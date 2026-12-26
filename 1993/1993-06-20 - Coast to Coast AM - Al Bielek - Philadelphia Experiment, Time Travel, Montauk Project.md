@@ -1919,7 +1919,7 @@ Oh, okay.
 I mean, if you in other words, if you buy the story, then you've got to buy the control factor as well, and ABC wouldn't be.
 
 [02:44:01] Caller 29:  
-No, I don't necessarily know if I if I do. I'm just you know I'd like to believe this more than anything. Yeah, I would.
+No, I don't necessarily know if I do. I'm just you know I'd like to believe this more than anything. Yeah, I would.
 
 [02:44:08] Art Bell:  
 So would I because I have been fascinated with and love the idea of time travel. I love it.

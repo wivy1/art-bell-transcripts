@@ -55,7 +55,7 @@ I'm right outside this restricted zone.
 Listen to me. When you fly, when you fly into that zone, they are going to either force you down or shoot you down. Don't you know that?
 
 [00:01:40] Caller 1 (Jimmy Joe):  
-Well, you know, I've been in a lot of air force bases, and I'm in the air force for many years. I'm an ex-air force, but I'm just going to tell you that you know, as American citizens, we have the right to know what's up there in this Area 51. And I've been listening to you boys talk about this. Hold on here. I'm taking a turn right now. Just a sec here. And I'm, and I'm going to go on up there and see what's going on. And I just wanted to let you go about that before I do that. Don't you know?
+Well, you know, I've been in a lot of air force bases, and I'm in the air force for many years. I'm an ex-air force, but I'm just going to tell you that you know, as American citizens, we have the right to know what's up there in this Area 51. And I've been listening to you boys talk about this. Hold on here. I'm taking a turn right now. Just a sec here. And I'm going to go on up there and see what's going on. And I just wanted to let you go about that before I do that. Don't you know?
 
 [00:02:07] Art Bell:  
 How long, how long do you estimate it's going to be before you?

@@ -576,7 +576,7 @@ It was it happened many times before, multiple times in fact, and it seemed as i
 And so that was that was very upsetting to me because having made all those adjustments is still producing the same result of a very unhappy relationship. I thought, my God, what does it take? But beyond that, my career had reached a dead end as well.
 
 [01:08:13] George Noory:  
-So all this is all this is happening to you then at the same time.
+So all this is happening to you then at the same time.
 
 [01:08:16] Neale Donald Walsch:  
 At the same time, I'm having my relationship fall apart. I'm having my career fall apart. I'm having my health fall apart, all at the same time, and that has never happened that way in my life prior to that. I had had times when my relationship was really doing well and my career was falling apart, or my career was not doing so well, but my relationship was at least hanging in there, or my health. But here was all three at the same time, and I have to tell you, I woke up one night after about three months of brooding about how everything, everything that could go wrong was going wrong.
@@ -1032,7 +1032,7 @@ Yes. But with regard to this question, I asked, what is it that's causing our pr
 
 So we, a an organization or a religion that insists on teaching of an angry, jealous, punishing God. Those religions have, for thousands of years, in some cases, and many hundreds of years, in most cases, been teaching humanity that violence as a way of resolving our problems is acceptable and okay. They've done it by teaching us of a God who resolves his problems by violence. They do it by telling us that if God doesn't like what humanity is doing, God punishes us and uses rather violent methods with which to do so.
 
-That, in fact, to use one of the many holy scriptures on the planet, not to pick this one out in particular, but in the Bible, if you do it by actual count, you will you will just take an adding machine and read the Bible one year, and at the end of the year, add up all the numbers of the of the people recorded in the Bible that were smote by God's hand. That is, that God is proclaimed to have killed directly or ordered his minions on Earth to kill, and the number exceeds one million by actual count.
+That, in fact, to use one of the many holy scriptures on the planet, not to pick this one out in particular, but in the Bible, if you do it by actual count, you will just take an adding machine and read the Bible one year, and at the end of the year, add up all the numbers of the people recorded in the Bible that were smote by God's hand. That is, that God is proclaimed to have killed directly or ordered his minions on Earth to kill, and the number exceeds one million by actual count.
 
 But just reading the Bible, and the Quran is no better. The Bhagavad Gita isn't a heck of a lot better, and the Book of Mormon is kind of scary too when you look at it. So the fact of the matter is that almost every one of the holy scriptures of our most sacred religious traditions teaches us of a God who uses violence routinely as a means of resolving his anger and punishing those who displease him? He also, and it's quoted in chapter and verse of all those sacred texts that I've just described.
 
@@ -1096,13 +1096,13 @@ He asked the question: Is it possible that maybe some of the things that people 
 Off with his head.
 
 [02:46:59] Neale Donald Walsch:  
-And that is the way the world treats new ideas in the area of theology. Our punitive, exclusivist, organized religions have not seriously considered a new theological thought in hundreds, if not thousands, of years. If we if we halted our own progress in our thinking in any other area of life in our medical sciences in our technologies in our social and political sciences we'd be still back in the dark ages.
+And that is the way the world treats new ideas in the area of theology. Our punitive, exclusivist, organized religions have not seriously considered a new theological thought in hundreds, if not thousands, of years. If we halted our own progress in our thinking in any other area of life in our medical sciences in our technologies in our social and political sciences we'd be still back in the dark ages.
 
 [02:47:25] George Noory:  
 Well, do you believe, Neale, that there is indeed a higher power somewhere?
 
 [02:47:30] Neale Donald Walsch:  
-There is not a higher power in the sense of being more powerful than that which is the only power of which we are all a part, but there is a greater power in the sense of the cumulative effect of power when it is used collectively. That is to say, whenever two or more are gathered, and so if you're asking me if it's if it's more powerful for ten people to think a thought or take an action than it is for one person to do so, there's no question about that, and that's higher power.
+There is not a higher power in the sense of being more powerful than that which is the only power of which we are all a part, but there is a greater power in the sense of the cumulative effect of power when it is used collectively. That is to say, whenever two or more are gathered, and so if you're asking me if it's more powerful for ten people to think a thought or take an action than it is for one person to do so, there's no question about that, and that's higher power.
 
 That's the power of God when it's focused and utilized in a collective way, and there are ways to do that. Not the least of which is prayer. By the way, let me say, having said that, 95% of what the world's organized religions teach us is, in fact, extremely valuable, very wise, insightful, and wonderful stuff. And that's why the world clings to so much of it so avidly, because we see that is, we can tell that it is, we inherently know that.
 

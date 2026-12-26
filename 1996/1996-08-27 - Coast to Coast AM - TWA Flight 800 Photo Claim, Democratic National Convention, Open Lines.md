@@ -175,7 +175,7 @@ Okay,
 And I want to start a debate that doesn't have to end tonight. All right. Based on everything I'm hearing coming out of the Democratic convention, God forbid, should Bill Clinton win re-election and Hillary Clinton run in 2000, the American people may have to arm themselves to defend themselves from their government. I'm trying to figure out what is the right type of long gun for me to obtain, and what is the right cartridge that should be adopted by the American people when they choose weapons with which to defend themselves. Is it .30-30? Is it maybe the NATO .50-62? Is that it? Which is the equivalent of the .223 Remington? Americans, tell me, what should we choose as the right cartridge based on ammunition availability when we decide to defend ourselves? Since we should all- all the right people should choose the right cartridge. And I want your listeners to start thinking, what should we choose? Maybe we should go back to the M1 Garand and get .308. All right,
 
 [00:38:21] Art Bell:  
-Thank you very much. I think that the question you ask is kind of a flippant one, in the sense that you would appear to be asking what is the right equipment to stock up for a revolution, you know, if I'm reading through what you're saying correctly, and I'm sure I am. And in other words, to fight off the government. Well, I don't think it's going to come to that. If you're if you're sincerely asking what is a good self-defense weapon, that would vary from person to person, their capabilities, their stature, their abilities, and all the rest of it. So, but that is not what, in fact, you were saying. It was readily transparent what you were saying, and kind of silly. East of the Rockies, you're on the air. Hello.
+Thank you very much. I think that the question you ask is kind of a flippant one, in the sense that you would appear to be asking what is the right equipment to stock up for a revolution, you know, if I'm reading through what you're saying correctly, and I'm sure I am. And in other words, to fight off the government. Well, I don't think it's going to come to that. If you're sincerely asking what is a good self-defense weapon, that would vary from person to person, their capabilities, their stature, their abilities, and all the rest of it. So, but that is not what, in fact, you were saying. It was readily transparent what you were saying, and kind of silly. East of the Rockies, you're on the air. Hello.
 
 [00:39:14] Caller 6:  
 Hey, how you doing?
@@ -853,7 +853,7 @@ Well, no more than Mr. Clinton. I actually see both of them morphing as needed t
 Well, that's true. Both will do or say anything to get elected, and that's about the truth. But Clinton said he's going to put people first back in his election campaign. Now you hear Bob Dole say we're going to put the American people first. He's stealing all his ideas, and as you say, they're morphing.
 
 [01:23:09] Art Bell:  
-Well, yes. On that one point, we can agree, and I do agree. Of course, they're doing that. Bob Dole is doing it. He's picked out certain things that he thinks will resonate with the American people, offering the candy of a 15% tax cut. Has in the process of necessity had to become sort of a supply side philosopher. So I so I agree. He's morphed, and so is Clinton. Politicians morph-that's what they do.
+Well, yes. On that one point, we can agree, and I do agree. Of course, they're doing that. Bob Dole is doing it. He's picked out certain things that he thinks will resonate with the American people, offering the candy of a 15% tax cut. Has in the process of necessity had to become sort of a supply side philosopher. So I agree. He's morphed, and so is Clinton. Politicians morph-that's what they do.
 
 [01:24:48] Art Bell:  
 This is so politically incorrect.
@@ -2570,7 +2570,7 @@ Well, I just wanted to say a couple things about good old Charlie Liberal. I cou
 It's so repetitive and so predictable that I guess I'm getting. It's almost like an immunity, you know, when you get you get hit with something so many times, you finally start getting immune to it. It's just sort of like la da da da. You guys, you guys, you cruel guys, you child killers, blah blah blah.
 
 [02:57:21] Caller 45 (Don):  
-That was getting kind of repugnant to me. The idea that I would that I would ever allow my grandparents or my children or anybody to suffer because of what I believed it just made me feel like he was calling me dirt other bad words.
+That was getting kind of repugnant to me. The idea that I would ever allow my grandparents or my children or anybody to suffer because of what I believed it just made me feel like he was calling me dirt other bad words.
 
 [02:57:38] Art Bell:  
 Yeah, he was. Yeah, he was.
@@ -2993,7 +2993,7 @@ But it's supposed to go up. That's the way it works.
 No, it's not. It's supposed to be democratic. It's supposed to be spread around.
 
 [03:17:37] Art Bell:  
-Well, you see, when it when it rains heavily on the canopy, then it drops on down, and that's how it works. That's its biological nature.
+Well, you see, when it rains heavily on the canopy, then it drops on down, and that's how it works. That's its biological nature.
 
 [03:17:44] Caller 49:  
 People, you hear this? Do you see that this is wrong? That this is not right for a country. We're a country of all family and everyone working together. It's not right

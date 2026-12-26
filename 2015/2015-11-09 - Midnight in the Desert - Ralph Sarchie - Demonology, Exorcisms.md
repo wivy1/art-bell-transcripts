@@ -176,7 +176,7 @@ Well, yes, I would have to say so. It at least the infestations and the oppressi
 I know,
 
 [00:31:25] Ralph Sarchie:  
-Which is not a smart which is not a smart move. They're opening up these doors and. Some really nasty stuff is coming through.
+Which is not a smart move. They're opening up these doors and. Some really nasty stuff is coming through.
 
 [00:31:33] Art Bell:  
 All right, as a guy who was a cop, I'm going to ask you a really, really tough question, and that is, if people are in fact possessed by a demon or possessed by the devil, shouldn't that be a legal defense in court?
@@ -290,7 +290,7 @@ Well, they want to dominate the world. We know that, and you know, we know that 
 Well, is it? I mean, if the devil really does get into people and or his representative, or a demon, or whatever. In fact, we ought to really break that down a little bit. And even before we do that, you said there were, you believed levels to what we talk about as heaven or the afterlife, and you said you also believe there are levels, you know, down below. What are those? Warm, hot, and fire, or
 
 [00:43:56] Ralph Sarchie:  
-Well, no, I believe it. It goes according to the way you've lived your life. Well, you know, you look at heaven and you say, okay, we have these virtues that we're given. Like if you're martyred, if you live a chaste life, you know, I don't. That's all. That's about all I know right now, and I look at and I look at the complete opposite. The flip side to the coin would be okay. The levels of hell. What is a serious sin? Murder, you know, the willfully taking of another human's life, an innocent person.
+Well, no, I believe it. It goes according to the way you've lived your life. Well, you know, you look at heaven and you say, okay, we have these virtues that we're given. Like if you're martyred, if you live a chaste life, you know, I don't. That's all. That's about all I know right now, and I look at the complete opposite. The flip side to the coin would be okay. The levels of hell. What is a serious sin? Murder, you know, the willfully taking of another human's life, an innocent person.
 
 [00:44:34] Art Bell:  
 Definitely,

@@ -32,7 +32,7 @@ Well, I started surveys in 1961 and 62 at the University of North Dakota, and th
 Your memory may be correct, but mine is such that I can't really confirm it. I don't recall.
 
 [00:04:38] Art Bell:  
-Well, it happens to us. But yeah, I think we did talk once before. But this will be just like a whole new talk. When I when I last talked to you, I was speaking purely as a. I don't know. Uninitiated. Un. I was not initiated into the reality of what is. And since that time, I've had two experiences with craft that were impossible, close experiences. And the conclusion I came to after seeing what I saw Was that either we have technology that's so far ahead of anything we can even imagine, you know, anti-gravity, all the rest of it, or it's from elsewhere, or elsewhen? I don't know, but that's you can only come to those conclusions. It boils down to that. This thing was 150 feet above me, a triangle. Could throw a rock at the damn thing. I was with my wife, came over silently, not making a sound. A gigantic thing, you know. Stars went away, moon went away. Really a close encounter. It changes you.
+Well, it happens to us. But yeah, I think we did talk once before. But this will be just like a whole new talk. When I last talked to you, I was speaking purely as a. I don't know. Uninitiated. Un. I was not initiated into the reality of what is. And since that time, I've had two experiences with craft that were impossible, close experiences. And the conclusion I came to after seeing what I saw Was that either we have technology that's so far ahead of anything we can even imagine, you know, anti-gravity, all the rest of it, or it's from elsewhere, or elsewhen? I don't know, but that's you can only come to those conclusions. It boils down to that. This thing was 150 feet above me, a triangle. Could throw a rock at the damn thing. I was with my wife, came over silently, not making a sound. A gigantic thing, you know. Stars went away, moon went away. Really a close encounter. It changes you.
 
 [00:05:47] R. Leo Sprinkle:  
 Yes, indeed.
@@ -1128,7 +1128,7 @@ It wasn't goofy. It was actually very well done.
 The trailers were goofy. But my point being that if you know if you know that that it's temporary, I mean, really consciously in this life, and you haven't done the meditation and you haven't done all these things, then you can get by because it's a blink of an eyelash, and and and so you really don't have a life experience.
 
 [01:50:44] R. Leo Sprinkle:  
-Good point that we can fear the possibility of another incarnation and what we might have to learn, or we can try to stay in the middle. Like in the army, if someone came out and said we need volunteers to help serve the meal, Well, some people would turn away and they'd get caught. Some people would look at the sergeant and get caught. But the people who were sharp, they looked just off to one side. And in the same way, some people they don't they don't want to rock the boat, so to speak, and so they just drift along from lifetime to lifetime. But sooner or later, according to the theory, well, the lessons will be learned.
+Good point that we can fear the possibility of another incarnation and what we might have to learn, or we can try to stay in the middle. Like in the army, if someone came out and said we need volunteers to help serve the meal, Well, some people would turn away and they'd get caught. Some people would look at the sergeant and get caught. But the people who were sharp, they looked just off to one side. And in the same way, some people they don't want to rock the boat, so to speak, and so they just drift along from lifetime to lifetime. But sooner or later, according to the theory, well, the lessons will be learned.
 
 [01:51:21] Art Bell:  
 Yeah, I did a lot of KP.
@@ -1575,7 +1575,7 @@ Doesn't that almost support my theory that that if you're interested in it, if y
 No, not necessarily. We're talking about its occurrence or its experience by a person. You're suggesting it's all within the mind. I'm saying, well, the process to get there may be within mind, but it may be as real as I said in the dreamland, open as the air you breathe.
 
 [02:16:38] Caller 13:  
-You see, I hope it is, and I'm and I'm open to it. It just you know nothing's presented itself, and I and I guess I just you know I wish these aliens would just come come down and just come on, let's get it over with.
+You see, I hope it is, and I'm open to it. It just you know nothing's presented itself, and I guess I just you know I wish these aliens would just come come down and just come on, let's get it over with.
 
 [02:16:52] Art Bell:  
 Sometimes you can't see past the nose on your face. Other times you can see for miles, miles, miles.

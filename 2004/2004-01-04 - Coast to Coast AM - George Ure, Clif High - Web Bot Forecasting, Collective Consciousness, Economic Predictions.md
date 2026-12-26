@@ -428,7 +428,7 @@ Hi.
 Hello.
 
 [00:29:12] Caller 7:  
-I just couldn't help chuckle and listen and comment on my in my own head when you were when you were saying things to people. I have a problem, and I need your help, and I need your listeners' help.
+I just couldn't help chuckle and listen and comment on my in my own head when you were saying things to people. I have a problem, and I need your help, and I need your listeners' help.
 
 [00:29:26] Art Bell:  
 Listening.
@@ -782,7 +782,7 @@ I always have this feeling like when I'm taking a shower, like there's this my c
 Everybody knows monsters are in closets.
 
 [00:39:27] Caller 11:  
-I know, and I cannot I cannot sleep in my house, so I have to leave a light on. I can't sleep in the dark in my house. There's one bedroom I I just I cannot go in during the night time.
+I know, and I cannot sleep in my house, so I have to leave a light on. I can't sleep in the dark in my house. There's one bedroom I I just I cannot go in during the night time.
 
 [00:39:39] Art Bell:  
 Well, once again, conventional thought knows that monsters don't like light.
@@ -827,7 +827,7 @@ I'd put a light by that mirror, and I gotta go. All right.
 Bye,
 
 [00:41:05] Art Bell:  
-Archie. Yeah, good good luck. Well, there it was, the hour of the possessed. We're gonna take a break, and when we come back, George Ure will be here. We're going to talk about collective consciousness as it as it relates to our web, the ever-growing internet. This will be fascinating. Stay right where you are.
+Archie. Yeah, good good luck. Well, there it was, the hour of the possessed. We're gonna take a break, and when we come back, George Ure will be here. We're going to talk about collective consciousness as it relates to our web, the ever-growing internet. This will be fascinating. Stay right where you are.
 
 [00:42:37] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
@@ -992,7 +992,7 @@ We'll call it, and it would do a lot of searching on the web and come to conclus
 No, it's more of a data gatherer at that stage. Then our then once the data comes back here in vast quantities, all of which is text, by the way, because we don't care about images, because what we're really after is an emotional quantity here to be able to quantify the emotions with which people might be dealing with a particular subject. And so once that brings back all that that information, then I have all these prolog programs that go through and compare it. That is, compare the words that have been brought back with a much augmented version of the Oxford English Dictionary. I went through a number of years ago for another software project and obtained a copy of 110,000. English word lexicon from Oxford, and I've supplemented that by putting emotional values to the words. Then we then we make these little matrices and make some decisions, and populate it in a sort of a CAD program, and then we make conclusions.
 
 [00:53:35] George Ure:  
-Yeah, let me explain so I can and listeners can visualize it a little bit. What ends up happening is after after Clif deploys the webbots, they send back this huge pile of information, and then what Clif does is he goes through based on timestamps and all the other things involved in this, and builds in three-dimensional model space. If you if you picture a loaf of bread, each slice of bread becomes a layer in what we call model space, and it's actually fairly large. It's what thirty feet or so square. Clif, sixty, sixty. Okay, so so so this model space gives you a way of looking at collections of dots, and as the collections of dots change over time, you see entities. An entity is a collection of dots. Where as you look through this loaf of bread, you'll see maybe halfway down the loaf, all of the dots coalesce into a single area of the slice of bread, and over time you can see shifts of language this way.
+Yeah, let me explain so I can and listeners can visualize it a little bit. What ends up happening is after after Clif deploys the webbots, they send back this huge pile of information, and then what Clif does is he goes through based on timestamps and all the other things involved in this, and builds in three-dimensional model space. If you picture a loaf of bread, each slice of bread becomes a layer in what we call model space, and it's actually fairly large. It's what thirty feet or so square. Clif, sixty, sixty. Okay, so so so this model space gives you a way of looking at collections of dots, and as the collections of dots change over time, you see entities. An entity is a collection of dots. Where as you look through this loaf of bread, you'll see maybe halfway down the loaf, all of the dots coalesce into a single area of the slice of bread, and over time you can see shifts of language this way.
 
 [00:54:55] Art Bell:  
 Shifts of language.
@@ -1613,7 +1613,7 @@ It must have been an awful shock, suddenly realizing,
 Oh.
 
 [01:37:38] Clif High:  
-I think George heard me in Florida when I when I discovered what I was looking at. Because first off, I saw it as validation. Bear in mind that for years, since like '97, I've been pretty much toiling in in the little garage here, not even knowing if my basic premise was successful or would be successful.
+I think George heard me in Florida when I discovered what I was looking at. Because first off, I saw it as validation. Bear in mind that for years, since like '97, I've been pretty much toiling in in the little garage here, not even knowing if my basic premise was successful or would be successful.
 
 [01:37:58] Art Bell:  
 Well, when do you do you have any sense of the source in China? You probably wouldn't. I mean, is it another guy like you?
@@ -1694,7 +1694,7 @@ You want me to tackle that one, Clif?
 Go right ahead.
 
 [01:45:43] George Ure:  
-Oh, it's real simple. I don't think so. The psychic experience is usually an individual thing, at least when you when you have one of those things happen to you yourself. So so in terms of individuals and exploring their own consciousness, I don't think computers can replace it. On the other hand, there is this what seems to be a spread spectrum kind of thing, where where certain types of knowledge of the future appear to be dispersed broadly across the internet, if you know how to lay seven or eight layers of Prolog against language shift.
+Oh, it's real simple. I don't think so. The psychic experience is usually an individual thing, at least when you have one of those things happen to you yourself. So so in terms of individuals and exploring their own consciousness, I don't think computers can replace it. On the other hand, there is this what seems to be a spread spectrum kind of thing, where where certain types of knowledge of the future appear to be dispersed broadly across the internet, if you know how to lay seven or eight layers of Prolog against language shift.
 
 [01:46:27] Art Bell:  
 Right.
@@ -1994,7 +1994,7 @@ Unfortunately, to do that, we would have to have had the bots pretty much contin
 Yes,
 
 [02:10:35] George Ure:  
-Which is up on his website, and and one of the things that's unique about this particular run, is it focuses on immediacy. So, in other words, back to that Toronto listener's question, what seems to happen is there's the shift in language that happens, let's say 45 to 60 days before a major emotional event, and then a couple of hours before the event. As think of it as this quantum potential for an event moves forward in time, it begins to get into a non-linear curve and begins. The potential rises at an exponential rate, and at some point as it as it ascends this exponential probability curve, the Princeton eggs go. Yep, that's it. And then the event itself is the actual realization of the quantum change. Does it make sense?
+Which is up on his website, and and one of the things that's unique about this particular run, is it focuses on immediacy. So, in other words, back to that Toronto listener's question, what seems to happen is there's the shift in language that happens, let's say 45 to 60 days before a major emotional event, and then a couple of hours before the event. As think of it as this quantum potential for an event moves forward in time, it begins to get into a non-linear curve and begins. The potential rises at an exponential rate, and at some point as it ascends this exponential probability curve, the Princeton eggs go. Yep, that's it. And then the event itself is the actual realization of the quantum change. Does it make sense?
 
 [02:11:36] Art Bell:  
 I believe so. And so potentially your method, your method of sending out these bots, would be better at longer range predictions than than what Princeton has demonstrated so far. Would that be fair?
@@ -2201,7 +2201,7 @@ I love it, Art.
 Well, I'm trying to think market here, you know. Yeah. And I figured you'd love it because I can see which side of this you're on, and this, you know, so this is one way. You really could do this. I mean, if you could sort of work this into a program that would would run, it would be real popular, and you would make money.
 
 [02:30:57] George Ure:  
-Well, you could actually use the technology in a little different way. You could you could build something that would scan all of your incoming emails and would tell you what people really think about you because it's a lexical shift over time.
+Well, you could actually use the technology in a little different way. You could build something that would scan all of your incoming emails and would tell you what people really think about you because it's a lexical shift over time.
 
 [02:31:15] Art Bell:  
 You know, if I were to run that with my current email, people would they would think that I'm under deprived in my manhood because there'd be so many of those that would come through. You know, the patches and the lotions and the potions and all the rest of that. So how do you? I wonder how your bots do they get affected by this horrible onslaught of crap that's on the internet?
@@ -2408,7 +2408,7 @@ Probably,
 Yeah,
 
 [02:42:34] George Ure:  
-Yeah. But but we would we would want to do it. I mean, if we were going to do it with a private investment group, it would be you know kind of like 25% of the profit, normal hedge fund terms. But that's not our concern. Our concern is kind of bigger than that because when you read the outlets, we got issues like terrorism and how far does a dollar fall.
+Yeah. But but we would want to do it. I mean, if we were going to do it with a private investment group, it would be you know kind of like 25% of the profit, normal hedge fund terms. But that's not our concern. Our concern is kind of bigger than that because when you read the outlets, we got issues like terrorism and how far does a dollar fall.
 
 [02:42:53] Art Bell:  
 No, I'm with you all the way. Look, we're out of program. You two been absolutely fascinating.

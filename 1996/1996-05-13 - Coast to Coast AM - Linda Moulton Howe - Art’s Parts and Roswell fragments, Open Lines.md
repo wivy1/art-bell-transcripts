@@ -1586,7 +1586,7 @@ Uh...
 It's like the Bigfoot thing.
 
 [01:55:39] Art Bell:  
-But how could the reports be coming from first Puerto Rico for years, then South America, Central America, and now the U.S.? I mean, you could you could think that it would happen in a localized way, but this is fairly international at this point.
+But how could the reports be coming from first Puerto Rico for years, then South America, Central America, and now the U.S.? I mean, you could think that it would happen in a localized way, but this is fairly international at this point.
 
 [01:55:56] Caller 35:  
 I'm not doubting. Maybe something happened down in what was that other country you're talking about?

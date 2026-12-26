@@ -1243,7 +1243,7 @@ But it would be your belief you could.
 Possibly, but I would never try. I have never tried. It's certainly possible because you can misuse the power. That's what the black arts is all about.
 
 [01:54:50] Art Bell:  
-Well, Alan, if you were if you were sitting strapped in a chair,
+Well, Alan, if you were sitting strapped in a chair,
 
 [01:54:53] Alan Mesher:  
 Yes,
@@ -1324,7 +1324,7 @@ Right.
 We're talking about an energy.
 
 [01:56:30] Caller 7 (Carrie):  
-I also found that by pressing the frontal nasal veins in your head, you can see this light that's coming from the incisive canal, which runs through all your teeth and through your bones, where this great source of this electricity and light is from, and I think that would be a great thing for you, Art, to tell Terence to do because he can he can track that himself, and then send that electricity, which is so much in the brain, to surround the tumor itself, and actually electrocute the cancer cells. It's one of the things Dean had told me that he had done.
+I also found that by pressing the frontal nasal veins in your head, you can see this light that's coming from the incisive canal, which runs through all your teeth and through your bones, where this great source of this electricity and light is from, and I think that would be a great thing for you, Art, to tell Terence to do because he can track that himself, and then send that electricity, which is so much in the brain, to surround the tumor itself, and actually electrocute the cancer cells. It's one of the things Dean had told me that he had done.
 
 [01:57:02] Art Bell:  
 All right. Well, yeah. I mean, well, I think Terence is going to come on the air sometime this week. No bets, absolutely. But he indicated he might well do it. He was thinking about it. I, knowing Terence, I thought he would do that, and he's going to. West of the Rockies, you're on the air with Alan Mesher and Art Bell. Good morning.

@@ -343,7 +343,7 @@ Yeah, if you've got
 Actually, actually, it was brighter and much more of a pinpoint with the telescope, more like a star, frankly. With and then, of course, I could see the coma, but I was right in the middle of it. So, you're correct about that.
 
 [00:27:23] Alan Hale:  
-Yeah, in fact, if you if you might have also seen there's a lot of jets going off in that comet, incredible amount of activity going on.
+Yeah, in fact, if you might have also seen there's a lot of jets going off in that comet, incredible amount of activity going on.
 
 [00:27:31] Art Bell:  
 As a matter of fact, Doctor, the recent space shuttle mission, there was radio commentary, and others have said that they see two tails. Can that be?
@@ -418,7 +418,7 @@ Yes, it is what we're seeing. I mean, of course, the star formation process is s
 Yes.
 
 [00:34:51] Alan Hale:  
-So, and if we if we were able to come back and look at that exact same part of the sky five million years from now, we would see it looking quite a bit different. We'd see stars there that we don't really see right now because those stars will have formed, will started to blow some of their dust envelopes away, and so on. I mean, this again, this is a process which, on our human timescales, takes an enormously long amount of time, although on an astronomical timescale, it's actually not that long.
+So, and if we were able to come back and look at that exact same part of the sky five million years from now, we would see it looking quite a bit different. We'd see stars there that we don't really see right now because those stars will have formed, will started to blow some of their dust envelopes away, and so on. I mean, this again, this is a process which, on our human timescales, takes an enormously long amount of time, although on an astronomical timescale, it's actually not that long.
 
 [00:35:19] Art Bell:  
 Doctor, in the universe, do you think it more likely that life is prolific or non-existent on the scale that we have it here on Earth?
@@ -2233,7 +2233,7 @@ Well, yes,
 Point debater.
 
 [02:29:13] Art Bell:  
-Yeah. In other words, it's right down my alley. The problem is, of course, that on a weekly basis, I would have to fly to Atlanta or New York, either one. Atlanta is a hell of a lot better than New York, but it would it would steal the last free segment of my life.
+Yeah. In other words, it's right down my alley. The problem is, of course, that on a weekly basis, I would have to fly to Atlanta or New York, either one. Atlanta is a hell of a lot better than New York, but it would steal the last free segment of my life.
 
 [02:29:31] Caller 14:  
 I think would also violate the empty bag theory.
@@ -3582,7 +3582,7 @@ That's because I'm in a big truck. But I gotta make this short. I was listening 
 I had to say this, sir, but we had better reception of HAARP than we're getting from you.
 
 [03:09:42] Caller 35:  
-Well, anyway, I could I could see hail bop at 7:30 yesterday evening.
+Well, anyway, I could see hail bop at 7:30 yesterday evening.
 
 [03:09:48] Art Bell:  
 Wow!

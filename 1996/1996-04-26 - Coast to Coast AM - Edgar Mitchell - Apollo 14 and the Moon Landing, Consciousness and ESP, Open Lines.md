@@ -320,7 +320,7 @@ Granted, the ban already allowed for the life of the mother to be endangered. Th
 Yes. Oh, I'm familiar with how this all came down.
 
 [00:32:52] Caller 7:  
-Yes. Okay. And what really bothers me is that health is defined so broadly by the Supreme Court that it could even mean the mother's depression. Okay, that this perfectly healthy baby could still be killed in this manner. And my question is, if it's if it's partially delivered to this point, why can't it just be given up for abortion? I mean, given up for—
+Yes. Okay. And what really bothers me is that health is defined so broadly by the Supreme Court that it could even mean the mother's depression. Okay, that this perfectly healthy baby could still be killed in this manner. And my question is, if it's partially delivered to this point, why can't it just be given up for abortion? I mean, given up for—
 
 [00:33:14] Art Bell:  
 You mean adoption?
@@ -1443,7 +1443,7 @@ Not too many, a little over four. The liftoff is really relatively light. It's t
 What is human endurance for g's roughly?
 
 [01:38:01] Edgar Mitchell:  
-Depends on how you're taking it. Transverse g's through the body, like we were taking it, you're going to start to black out above sixteen if you if you sustain it too long. Well, you can take a jerk or short impulses higher than that. You may tear a few blood vessels, but you'll survive it. I don't really know what the absolute limit is? They tested that out in the White Sands by Colonel Harold Stapp tested out in the White Sands back in the sixties with rocket sleds that he brought to a screeching halt up to twenty or thirty g's, as I recall.
+Depends on how you're taking it. Transverse g's through the body, like we were taking it, you're going to start to black out above sixteen if you sustain it too long. Well, you can take a jerk or short impulses higher than that. You may tear a few blood vessels, but you'll survive it. I don't really know what the absolute limit is? They tested that out in the White Sands by Colonel Harold Stapp tested out in the White Sands back in the sixties with rocket sleds that he brought to a screeching halt up to twenty or thirty g's, as I recall.
 
 [01:38:42] Art Bell:  
 Wow!
@@ -1769,7 +1769,7 @@ I doubt if it really started that way, but there's some interesting speculation 
 Zecharia
 
 [02:10:16] Edgar Mitchell:  
-Sitchin. Zech Sitchin. Thank you. That says, well, maybe they intervened along the way, and that the historical biblical story out of out of Samaria could very well have been that sort of influence. I would love to have Sitchin's work either confirmed or denied by additional scholarship because it's intriguing and he makes a very strong case and it's interesting stuff, and it's quite possible. But I think we probably originated much like life originated elsewhere. And the model for that is what I give in my new book as to how that could possibly happen.
+Sitchin. Zech Sitchin. Thank you. That says, well, maybe they intervened along the way, and that the historical biblical story out of Samaria could very well have been that sort of influence. I would love to have Sitchin's work either confirmed or denied by additional scholarship because it's intriguing and he makes a very strong case and it's interesting stuff, and it's quite possible. But I think we probably originated much like life originated elsewhere. And the model for that is what I give in my new book as to how that could possibly happen.
 
 [02:10:58] Art Bell:  
 Ah, interesting.
@@ -2178,7 +2178,7 @@ Buzz Aldrin on Larry King Show.
 Very good.
 
 [02:49:04] Caller 28 (Matt):  
-About a year ago. Anyway, I don't really have a question per se, other than just a little personal experience that I had. As far as Dr. Mitchell, when you talk about you know the experience of the oneness and whatnot, back in 1988, I was standing on the shore of Jackson Lake, Grand Teton Lodge, Grand Teton Park, and it was a perfectly smooth lake on a cloudless, beautiful night. And I was standing there; the whole lake was like a mirror. And all of a sudden, I'm getting this. It's really hard to explain. It's like you said, but if you if you do experience it, you'll never forget it.
+About a year ago. Anyway, I don't really have a question per se, other than just a little personal experience that I had. As far as Dr. Mitchell, when you talk about you know the experience of the oneness and whatnot, back in 1988, I was standing on the shore of Jackson Lake, Grand Teton Lodge, Grand Teton Park, and it was a perfectly smooth lake on a cloudless, beautiful night. And I was standing there; the whole lake was like a mirror. And all of a sudden, I'm getting this. It's really hard to explain. It's like you said, but if you do experience it, you'll never forget it.
 
 [02:49:43] Edgar Mitchell:  
 That's exactly the point. The experience is sometimes ineffable, but once you have experienced it, you never forget it, and it's very hard sometimes to explain to someone else unless they've had the same experience. Then you don't need to explain it to them.

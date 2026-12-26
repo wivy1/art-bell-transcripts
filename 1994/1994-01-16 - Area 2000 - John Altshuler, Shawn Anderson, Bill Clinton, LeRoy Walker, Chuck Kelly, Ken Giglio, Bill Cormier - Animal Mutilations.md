@@ -234,7 +234,7 @@ When you talk to somebody like that, do you in essence hear an echo of your own 
 [00:28:52] John Altshuler:  
 Absolutely, unquestionably, absolutely. I think you hit the nail squarely on the head.
 
-It's a threat. Look, let's face it. It is a threat to anyone who is in a position of either requiring continuation of tenders or in a position of balance where they where they could be ridiculed and criticized, and I can't blame them because it is in fact a it is a frightening place to be. Situation where one could be attacked,
+It's a threat. Look, let's face it. It is a threat to anyone who is in a position of either requiring continuation of tenders or in a position of balance where they could be ridiculed and criticized, and I can't blame them because it is in fact a it is a frightening place to be. Situation where one could be attacked,
 
 [00:29:34] Art Bell:  
 And that really hasn't changed, has it?
@@ -886,7 +886,7 @@ A lack of odor. And usually you're finding these animals after after some time a
 I really cannot because the animals that the case that I did examine that was pretty obviously predator had a significant odor to it. I can assure you.
 
 [01:23:29] Art Bell:  
-So there was a normal deterioration. Well, for there not to be an odor, and I'm not a doctor, you would you would have to presume that a normal deterioration after death was not occurring.
+So there was a normal deterioration. Well, for there not to be an odor, and I'm not a doctor, you would have to presume that a normal deterioration after death was not occurring.
 
 [01:23:43] John Altshuler:  
 Well, that may be a valid conclusion. I think that I have not examined enough animals of this size to really tell you from my own experience. But this is what I've heard, and I can only repeat that. But that's not firsthand evidence for me.
@@ -951,7 +951,7 @@ Yes,
 It is so odd that predators have not approached the carcass. Have you tried anything of that sort?
 
 [01:26:36] John Altshuler:  
-Well, I haven't personally tried it, but I will I will tell you that the following tale. I don't know of anybody that has taken the animals after they've been found dead and moved them to a another area that is known to be loaded with predators to see if they'd come near the animal. I don't know anybody that's ever done that, and that really is not a bad idea. I think that's certainly a thing that should be done.
+Well, I haven't personally tried it, but I will tell you that the following tale. I don't know of anybody that has taken the animals after they've been found dead and moved them to a another area that is known to be loaded with predators to see if they'd come near the animal. I don't know anybody that's ever done that, and that really is not a bad idea. I think that's certainly a thing that should be done.
 
 However, I know of one of the more recent mutilations that took place in Colorado in the Alamosa area with cattle. It was in a ranch where this particular rancher has now lost seven seven cows, which has been an expensive and devastating event for him. And the last one, there were coyotes that came within I don't know what the range I can't give the exact feet, but very close to the carcass. Maybe twenty or thirty people would not go to the carcass itself, and they had seen the coyotes, and you see him come up and then stop, and not when he closes. Why? I don't know. But that's been an observation by folks who told me about it, and I think he's really honest. I think he knows. Don't the man's been doing quite
 

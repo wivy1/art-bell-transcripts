@@ -195,7 +195,7 @@ Tunguska. Yes.
 Yeah. So, do you think he had anything to do with that, with his experiment that he was working on?
 
 [00:34:36] Art Bell:  
-No. Thank you. Not to the best of my knowledge. No. Tunguska was a big old rock coming in, something like that. But Nikola Tesla, of course, is a fascinating individual, and I didn't really give you any updates on my antenna. I have this monstrous antenna out there, and since we last spoke, I decided well the ground out here wasn't very good. You know, we have we live in the desert, and gosh, in the desert we have what we call poufder, and it's not a very good ground. And so I went out and purchased 1,000 feet of this four foot wide mesh know, wire welded wire mesh, and then I put this wire all the way around 1,000 feet of the antenna, and I connected it to my water well, which goes down 160 feet into the water. I connected it to about 15 ground rods to my tower ground, to my radio station ground here, and everything. And so I've got this monstrous man-made grounding system underneath my antenna right now. And yesterday, after the storm, the afternoon storm yesterday had cleared away. I went out to do some work on my antenna, and I took a moment to, in doing so, I had to disconnect it from the special grounding arrangement I've put in there to, you know, to stop all this electricity that I don't want in here, that mysteriously appears on my antenna. Well, of course, in the process of doing that, I miscalculated as usual and got the wire between myself and ground, and I took one hell of a jolt. Oh my gracious, did I take a jolt? Now we had what I would call debris clouds overhead at the time. It wasn't an active storm or even anything electrical, just debris clouds. But that's all it took, and there was enough voltage on that antenna so that after I got myself up off the ground, after getting knocked on my keister, I held one side of the antenna near ground, and I got a good half-inch blue spark jumping to ground. And so, you know, Mr. Tesla may have been absolutely correct. There is an awful lot of something coming from somewhere, and as you know, when Nikola Tesla died, they rushed right in and took all his stuff and took it away, and they have sequestered it and done who knows what with it. But yeah, he thought he could pluck energy right from the from the air. West of the Rockies, you're on the air. Hello. Yes. Yes, sir. Hi.
+No. Thank you. Not to the best of my knowledge. No. Tunguska was a big old rock coming in, something like that. But Nikola Tesla, of course, is a fascinating individual, and I didn't really give you any updates on my antenna. I have this monstrous antenna out there, and since we last spoke, I decided well the ground out here wasn't very good. You know, we have we live in the desert, and gosh, in the desert we have what we call poufder, and it's not a very good ground. And so I went out and purchased 1,000 feet of this four foot wide mesh know, wire welded wire mesh, and then I put this wire all the way around 1,000 feet of the antenna, and I connected it to my water well, which goes down 160 feet into the water. I connected it to about 15 ground rods to my tower ground, to my radio station ground here, and everything. And so I've got this monstrous man-made grounding system underneath my antenna right now. And yesterday, after the storm, the afternoon storm yesterday had cleared away. I went out to do some work on my antenna, and I took a moment to, in doing so, I had to disconnect it from the special grounding arrangement I've put in there to, you know, to stop all this electricity that I don't want in here, that mysteriously appears on my antenna. Well, of course, in the process of doing that, I miscalculated as usual and got the wire between myself and ground, and I took one hell of a jolt. Oh my gracious, did I take a jolt? Now we had what I would call debris clouds overhead at the time. It wasn't an active storm or even anything electrical, just debris clouds. But that's all it took, and there was enough voltage on that antenna so that after I got myself up off the ground, after getting knocked on my keister, I held one side of the antenna near ground, and I got a good half-inch blue spark jumping to ground. And so, you know, Mr. Tesla may have been absolutely correct. There is an awful lot of something coming from somewhere, and as you know, when Nikola Tesla died, they rushed right in and took all his stuff and took it away, and they have sequestered it and done who knows what with it. But yeah, he thought he could pluck energy right from the air. West of the Rockies, you're on the air. Hello. Yes. Yes, sir. Hi.
 
 [00:37:11] Caller 5:  
 Hi.
@@ -297,7 +297,7 @@ Oh yes, Death Valley is probably the closest actual place to where I am, other t
 Indubitably, we had to go. The only place to shop was Vegas, and we had to. If anybody had any brains, we had to drive through Pahrump.
 
 [00:40:27] Art Bell:  
-Yes, well, you see, now all of that has changed. Were you to come back to this area now, you would notice an incredible change in this little town. There was nothing more than a little dust spot originally. Pahrump now boasts our own Walmart. We have a Walmart here in Pahrump. We have really grown up. Pahrump is blossoming and going absolutely berserk. And so now, one who previously would have to go to Las Vegas for his shopping from Death Valley-how anybody could ever live in that place! Do you know what the temperatures are like in Death Valley? Typically, on a on a typical summer day, temperatures are, say, 126 degrees, 130 degrees in Death Valley. West of the Rockies, you're on the air. Hello.
+Yes, well, you see, now all of that has changed. Were you to come back to this area now, you would notice an incredible change in this little town. There was nothing more than a little dust spot originally. Pahrump now boasts our own Walmart. We have a Walmart here in Pahrump. We have really grown up. Pahrump is blossoming and going absolutely berserk. And so now, one who previously would have to go to Las Vegas for his shopping from Death Valley-how anybody could ever live in that place! Do you know what the temperatures are like in Death Valley? Typically, on a typical summer day, temperatures are, say, 126 degrees, 130 degrees in Death Valley. West of the Rockies, you're on the air. Hello.
 
 [00:41:15] Caller 7:  
 Hi.
@@ -356,7 +356,7 @@ Good evening, boy. It's my pleasure to be with you. You're the king of late nigh
 It is an honor to be here, actually. Thank you. I'm probably going to twist all of your questions out of the proper order here. The first thing I'm really quite curious about is *Tea with Terrorists*. Why? Why would you? Why did you decide? Well, no. Even before I ask you that, let me go back. What the hell is a vapor billionaire? I mean, you were a billionaire for a little while.
 
 [00:48:28] Craig Winn:  
-I was indeed. Well, that's what my stock certificates said. Anyway, if you when you found a company, you own 100% of the shares, and you gradually give up a percentage as you raise money. I raised 300 million dollars for Value America, and by the time I had finished raising money, I owned about 45% of the of the company, and when we went public, if you multiply my number of shares times the, I think it was seventy some odd dollars a share, I was worth well over a billion dollars.
+I was indeed. Well, that's what my stock certificates said. Anyway, if you when you found a company, you own 100% of the shares, and you gradually give up a percentage as you raise money. I raised 300 million dollars for Value America, and by the time I had finished raising money, I owned about 45% of the company, and when we went public, if you multiply my number of shares times the, I think it was seventy some odd dollars a share, I was worth well over a billion dollars.
 
 [00:48:57] Art Bell:  
 What does that feel like?
@@ -755,7 +755,7 @@ But since really knowing what Muhammad was like and what he said, and understand
 They would be so. You're suggesting they would be so morally offended by a proper interpretation that they simply wouldn't move in that direction.
 
 [01:20:03] Craig Winn:  
-Yes, and I and I wouldn't even use the word interpretation. You don't need to interpret these things.
+Yes, and I wouldn't even use the word interpretation. You don't need to interpret these things.
 
 [01:20:07] Art Bell:  
 By
@@ -785,7 +785,7 @@ Yeah, that's a real interesting thing. In Islam, there is there are two forms of
 Gee, I shouldn't laugh, but I had no idea there were such provisions for buying oneself out of the necessity. Believe that's crazy. You know, I guess just about every war we really ever fight, or the reason we kill each other mostly is over religion, isn't it?
 
 [01:22:34] Craig Winn:  
-Well, you know, when I when I studied this, I came to the conclusion that that religion is poison.
+Well, you know, when I studied this, I came to the conclusion that that religion is poison.
 
 [01:22:39] Art Bell:  
 Now,
@@ -812,7 +812,7 @@ Yeah, we'll take that. Yes, just hold it right there. We'll be right back. We'll
 Premiere Radio Networks presents Coast to Coast AM with George Noory, and now filling in for George, here's special guest host Art Bell.
 
 [01:26:07] Art Bell:  
-Yes, that would be me. What an honor to be in here for George. Thank you very much, everybody. My guest is Craig Winn. He went into the lair of those who would see us dead, and on a fairly regular basis lately have been demonstrating that it's quite a discussion to have. Now, bear in mind what he just said. Shocking as it may have been, that the American media and even our president have it all wrong, and that if you really read the words and adhere to them in a very fundamentalist way, might be a way to put it, that they'd all be terrorists. Well, no, they wouldn't. 90, 95% might not be, but that that'd be because once they understood what it really means, their basic center, moral center, would stop them and make them instead walk away from those beliefs. So that clear is 90 or 95%, I suppose, in that in that sense. So we're not talking about all of Islam. We're talking about those who don't interpret things a certain way, but simply believe them in a very, very fundamental way. We'll get back to all of that, Craig Winn, in a moment. Once again, Craig Winn. Craig, here's what I'm curious about: if our president, if certainly our government and our intelligence agencies within our government and other governments understand if what you say is so. They understand the same things. They know what this is all about. So, based on that, and what they must have told our president, unless they're lying to our president, after 9/11, what should the president have said versus what he did say? Oh, Craig's not there. I'm going to have to redial Craig. Craig Winn is is gone. I wonder how that happened. Good old telephone systems. I'll tell you. Now I'm going to have to rephrase that entire question. Well, I'm used to this live radio. That's the way it works. Let's see if we can get Craig back. And if he didn't hear that, I'll rephrase it for him. Are you there, Craig?
+Yes, that would be me. What an honor to be in here for George. Thank you very much, everybody. My guest is Craig Winn. He went into the lair of those who would see us dead, and on a fairly regular basis lately have been demonstrating that it's quite a discussion to have. Now, bear in mind what he just said. Shocking as it may have been, that the American media and even our president have it all wrong, and that if you really read the words and adhere to them in a very fundamentalist way, might be a way to put it, that they'd all be terrorists. Well, no, they wouldn't. 90, 95% might not be, but that that'd be because once they understood what it really means, their basic center, moral center, would stop them and make them instead walk away from those beliefs. So that clear is 90 or 95%, I suppose, in that sense. So we're not talking about all of Islam. We're talking about those who don't interpret things a certain way, but simply believe them in a very, very fundamental way. We'll get back to all of that, Craig Winn, in a moment. Once again, Craig Winn. Craig, here's what I'm curious about: if our president, if certainly our government and our intelligence agencies within our government and other governments understand if what you say is so. They understand the same things. They know what this is all about. So, based on that, and what they must have told our president, unless they're lying to our president, after 9/11, what should the president have said versus what he did say? Oh, Craig's not there. I'm going to have to redial Craig. Craig Winn is is gone. I wonder how that happened. Good old telephone systems. I'll tell you. Now I'm going to have to rephrase that entire question. Well, I'm used to this live radio. That's the way it works. Let's see if we can get Craig back. And if he didn't hear that, I'll rephrase it for him. Are you there, Craig?
 
 [01:28:35] Craig Winn:  
 Yes.
@@ -890,7 +890,7 @@ I mean, a billion dollars a day of black gold. That black gold is being spent to
 It is. So go ahead.
 
 [01:33:33] Craig Winn:  
-Okay, let me read the the definition right out of the the Koran. It's 80% of the mosques in America, in fact, in the free world, are built by the. the Fahd family in Saudi Arabia. So this definition that I'm going to read is out of the Quran that the Fahd family not only translated but is in all of the mosques in the in the in the Western world.
+Okay, let me read the the definition right out of the the Koran. It's 80% of the mosques in America, in fact, in the free world, are built by the. the Fahd family in Saudi Arabia. So this definition that I'm going to read is out of the Quran that the Fahd family not only translated but is in all of the mosques in the Western world.
 
 [01:33:58] Art Bell:  
 All right.
@@ -917,7 +917,7 @@ Okay, it could be called against other Islamics that have perhaps lost the path.
 Yes. Well, but what it has to be is it has to be in Allah's cause. Allah's cause is defined as two different things. One is subduing the disbelievers, the non-Muslims, and this is the really the most frightening part. If you are a what you may want to call a Christmas and Easter Muslim, if you will, if you're a Muslim that doesn't know your scriptures very well, or if you're a peace-loving person and happen to be a Muslim, is that Allah's greatest enemy, according to the Quran, is not us disbelieving infidels; it's peaceful Muslims. The Medina Surahs, the last revealed, the last twenty-four, are very explicit in describing the difference between a good Muslim and a bad Muslim from Allah's perspective, and he says that a bad Muslim is one who does not leave their home to fight jihad in His cause. He calls them a hypocrite, and he says they're the most vile of creatures, the worst of animals, and the hottest places in hell are reserved for the peaceful Muslims. Well, if you're a peaceful Muslim, your God doesn't like you very much.
 
 [01:36:19] Art Bell:  
-Well, then I don't, I don't mean to be flippant, but then there, there are plenty of those around. So why aren't they going after them, and why are they coming after us?
+Well, then I don't mean to be flippant, but then there, there are plenty of those around. So why aren't they going after them, and why are they coming after us?
 
 [01:36:27] Craig Winn:  
 They have been going after them. In fact, when they blew up the UN building in Iraq, that's what they were doing. When they went in and blew up the mosque in Iraq here a couple of days ago, that's what they were doing.
@@ -1001,7 +1001,7 @@ They're mercenaries. They're doing it for the money.
 Yes,
 
 [01:40:26] Craig Winn:  
-And the same thing is true with all these jihadists that have gone into Iraq to take shots at our men, but the reason that we are so vulnerable there is we've got our men walking down the streets of Baghdad and other cities, and you know you might as well put a target on and say shoot me. Now to surround a facility that's out in the middle of the desert versus trying trying to walk through the streets and to and to enter people's homes is you know is a millionfold different in terms of vulnerability and difficulty.
+And the same thing is true with all these jihadists that have gone into Iraq to take shots at our men, but the reason that we are so vulnerable there is we've got our men walking down the streets of Baghdad and other cities, and you know you might as well put a target on and say shoot me. Now to surround a facility that's out in the middle of the desert versus trying trying to walk through the streets and to enter people's homes is you know is a millionfold different in terms of vulnerability and difficulty.
 
 [01:40:57] Art Bell:  
 All right, but I guarantee you, we're we're not going to go marching into Saudi Arabia and surround the oil fields and take them without a fight, or Syria, or I don't know Iran or any anywhere you want to talk about.
@@ -1112,7 +1112,7 @@ Just thought I understand in a situation where where it reaches the Cambodian st
 We didn't, though.
 
 [01:52:32] Craig Winn:  
-I know we didn't. But, but would I believe that when it when it gets to the point we're talking about millions, like it is in the Sudan, like it is, like it was in Cambodia, like it was in Nazi Germany, at that point, boy, it's awful hard to justify not doing anything allowing millions of people to die.
+I know we didn't. But, but would I believe that when it gets to the point we're talking about millions, like it is in the Sudan, like it is, like it was in Cambodia, like it was in Nazi Germany, at that point, boy, it's awful hard to justify not doing anything allowing millions of people to die.
 
 [01:52:49] Art Bell:  
 I know, and that's probably what the UN is for, if it's for anything. But, but, but again, that is.
@@ -1670,7 +1670,7 @@ Well, it is, but it's all about oil for only one reason, not for the reasons the
 Too far. You know, Saddam Hussein supported terrorists in Palestine. You said they're all part of the same group. Okay, I think they got problems. Obviously, they're not getting enough because they need to get it after they die. I mean, they can be re-educated somehow. Your solution, I appreciate. It's not going to work, unfortunately, but I appreciate what you're doing. Thank you.
 
 [02:24:52] Craig Winn:  
-Yeah. By the way, I agree. It's not what I'm suggesting. America doesn't have the courage to do. But understand that what we put ourselves in is a situation that if we continue to send a billion dollars over there a day, we are only paying for our own funeral, and so we have some very hard choices to make. And if we if we don't at least stop that billion dollars a day, then the future, the likelihood of America losing a major city is in the 99 percentile. And so I think that consequences...
+Yeah. By the way, I agree. It's not what I'm suggesting. America doesn't have the courage to do. But understand that what we put ourselves in is a situation that if we continue to send a billion dollars over there a day, we are only paying for our own funeral, and so we have some very hard choices to make. And if we don't at least stop that billion dollars a day, then the future, the likelihood of America losing a major city is in the 99 percentile. And so I think that consequences...
 
 [02:25:24] Art Bell:  
 Well, then move that up to an inevitability. In other words...
@@ -1955,7 +1955,7 @@ The Bible itself says that there's going to be a false prophet in the end days. 
 There are many who could compare some general principles and morals dispensed in the Bible and the Quran and find similarities. Actually,
 
 [02:41:39] Craig Winn:  
-What happens is that the that about two thirds of the Quran is based upon a twisted version of the Talmud, particularly the Talmud as it as it does a commentary on the Torah, and Muhammad had these scriptures read to him. The Quran says, " By Jews, he paid the Jews for them. He twisted them to serve his interests, and so many of the stories, although they're twisted, are common. Although beyond the fact that there's common characters, there is nothing in terms of the moral lessons. There is nothing in common. The the God of the the Quran and the God of the Bible are are polar opposites.
+What happens is that the that about two thirds of the Quran is based upon a twisted version of the Talmud, particularly the Talmud as it does a commentary on the Torah, and Muhammad had these scriptures read to him. The Quran says, " By Jews, he paid the Jews for them. He twisted them to serve his interests, and so many of the stories, although they're twisted, are common. Although beyond the fact that there's common characters, there is nothing in terms of the moral lessons. There is nothing in common. The the God of the the Quran and the God of the Bible are are polar opposites.
 
 [02:42:15] Art Bell:  
 So you don't you're not you're no friend of religion, huh?

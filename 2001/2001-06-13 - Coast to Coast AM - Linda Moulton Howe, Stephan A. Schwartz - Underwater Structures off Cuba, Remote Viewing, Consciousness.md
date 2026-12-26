@@ -1921,7 +1921,7 @@ Well, how well do you remember what you heard?
 It just as plain as day.
 
 [02:41:46] Art Bell:  
-I mean, if you if you heard it again, would you know?
+I mean, if you heard it again, would you know?
 
 [02:41:49] Caller 11 (Colleen):  
 Yes.

@@ -137,7 +137,7 @@ Yeah. So, but yeah, long story short, basically, I ended up. It's like, well, if
 Right. So, what you had was blown up, sort of. I guess there were some salvageable parts, but the laser was all gone.
 
 [00:15:51] Michael Marcum:  
-Yeah, it's like okay. I'm just I could probably just use a CO2 laser. I mean, those tend to be tend to be high power to begin with, expensive, but at least at least it would last longer.
+Yeah, it's like okay. I'm just I could probably just use a CO2 laser. I mean, those tend to be high power to begin with, expensive, but at least at least it would last longer.
 
 [00:16:01] Art Bell:  
 I do have this question. Did you come to a conclusion? You know, after throwing that screw through a few times, about what was happening to it?
@@ -827,7 +827,7 @@ So yeah, and that was the long commutes. I most of the time I just hung out. I j
 Right. Got it. Three million volts at an amp. So you've got these rotating magnetic fields, and then you've got you set a cylinder inside a cylinder.
 
 [00:50:14] Michael Marcum:  
-Yeah. Instead of just two metal rods, spark in between. Basically, well, at any at any one time, there's actually twenty three sparks because there it's actually each one of those three million volts.
+Yeah. Instead of just two metal rods, spark in between. Basically, well, at any one time, there's actually twenty three sparks because there it's actually each one of those three million volts.
 
 [00:50:24] Art Bell:  
 Right.
@@ -1118,7 +1118,7 @@ Yeah, well, the inside. Well, that's yeah, that's a concern because the inside d
 Absolutely. So there's so many points of failure. You could jump through and keep going, and as you point out, hit the floor and break probably your neck and be dead. Or you could jump through. Part of you would touch the wrong thing, and what would have happened to you if you'd done that?
 
 [01:07:36] Michael Marcum:  
-Well, that's the most of the. See, as far as the electricity goes, most of it, I wasn't about to test the theory and find out. But the inner, the inner, well, the inner electrode, I guess you could say, was grounded. So, but well, usually if you touch a grounded object without kind of voltage, you're going to get a piece. You won't, you won't necessarily get the whole three million one, basically three megawatts, but you'll still get a piece of them, probably enough to kill you.
+Well, that's the most of the. See, as far as the electricity goes, most of it, I wasn't about to test the theory and find out. But the inner, the inner, well, the inner electrode, I guess you could say, was grounded. So, but well, usually if you touch a grounded object without kind of voltage, you're going to get a piece. You won't necessarily get the whole three million one, basically three megawatts, but you'll still get a piece of them, probably enough to kill you.
 
 [01:08:03] Art Bell:  
 Sure. So you climbed up, and I, I can't even imagine. I mean, yeah, everything turned on, humming like crazy. I'm sure.
@@ -1157,7 +1157,7 @@ They are. And and a lot of them never make thirty.
 Yeah. But ended up, I don't know. I guess I thought of it about a minute or two. Basically, I made sure everybody made sure the camera is ready. Because, like I said, if I had thought about it too much, I would have said, "Okay, this is dumb. I'm, I'm, I'm not doing it."
 
 [01:09:14] Art Bell:  
-So, well, why not? I mean, this is an obvious question to me. I would, I would have some kind of cushioning, you know, like they do with stuntmen, where they have cardboard boxes and other stuff, so that if you did hit the floor, you might live.
+So, well, why not? I mean, this is an obvious question to me. I would have some kind of cushioning, you know, like they do with stuntmen, where they have cardboard boxes and other stuff, so that if you did hit the floor, you might live.
 
 [01:09:30] Michael Marcum:  
 Well, keep well. Keep in mind, the only thing insulating the bottom of this was air. If I stuck anything below, there's between the between the top, the bottom of that thing, and the floor is basically three million volts trying to get to ground. It basically burned anything you set under. basically. You put it underneath it.
@@ -1244,7 +1244,7 @@ Yeah. So basically, not only did I jump 800 miles, but it was two. It was skippe
 This is all the time I thought you were dead.
 
 [01:13:42] Michael Marcum:  
-Well, from everybody else's point of view, for two years I didn't exist. I mean, if you if you basically do a social security search on me, for two years they won't be a peep.
+Well, from everybody else's point of view, for two years I didn't exist. I mean, if you basically do a social security search on me, for two years they won't be a peep.
 
 [01:13:53] Art Bell:  
 Oh, I believe it. I trust me. I believe it. I searched for you. I looked for you, and you did not exist. It's true. So I, where to pick up on the story? All right. So now you're slowly beginning to remember. But at this point you don't have a home. You're what 800 miles away from where you ought to be, or where you started, and as your memory slowly comes back, I mean, what do you do? Do you go up to somebody's door, knock on the door, or wander into a town, or what?
@@ -1298,7 +1298,7 @@ No, I mean it was from my point of view, and it only took I was only the only I 
 Yeah, fair enough, but I mean, you know, a lot would have changed if your body had actually spent a linear two years. You'd be shaggy. You'd have a long beard. You have long fingernails. You know.
 
 [01:21:54] Michael Marcum:  
-Yeah, I mean, that's well, that's the thing from my point of view. It only took it only took a couple seconds.
+Yeah, I mean, that's well, that's the thing from my point of view. It only took a couple seconds.
 
 [01:21:59] Art Bell:  
 When okay, so when did you first learn? Oh my God, it's the year two thousand.
@@ -1412,7 +1412,7 @@ Yeah, well, that's that's the thing about. I didn't even have one single RF burn
 Do you remember enough of your system that if you wanted to rebuild it now, you could?
 
 [01:28:51] Michael Marcum:  
-Yeah, I mean, I'd say it's not 100%, but I would say probably between 90 and 95%. So, the rest I could I could basically do the trial and error thing and figure it out again. So,
+Yeah, I mean, I'd say it's not 100%, but I would say probably between 90 and 95%. So, the rest I could basically do the trial and error thing and figure it out again. So,
 
 [01:29:02] Art Bell:  
 Do
@@ -1839,7 +1839,7 @@ Hi, Art. What a pleasure to be on the phone with you and with Mike. First of all
 Never ending.
 
 [01:58:30] Caller 5:  
-Because you have such an interest, it allows all of us who also have an interest to enjoy these topics in depth. But my question is this: we know obviously that he ended up in our dimension. In other words, when he when he went through this so-called time machine, he didn't go into like another dimension or an alternate future. He obviously was stayed within our own dimension, our own time, our own space. So that begs the question: the Earth is in a different spot two years from now. So if he ended up in the same locale, I'm sorry, the same dimension as we are. No,
+Because you have such an interest, it allows all of us who also have an interest to enjoy these topics in depth. But my question is this: we know obviously that he ended up in our dimension. In other words, when he went through this so-called time machine, he didn't go into like another dimension or an alternate future. He obviously was stayed within our own dimension, our own time, our own space. So that begs the question: the Earth is in a different spot two years from now. So if he ended up in the same locale, I'm sorry, the same dimension as we are. No,
 
 [01:59:09] Art Bell:  
 No, wait a minute. He moved 800 miles. Remember?
@@ -2310,7 +2310,7 @@ Well,
 I'm still here. Yeah, like alternate reality.
 
 [02:28:56] Caller 14:  
-Yeah, it would, it would make sense even you know if all your stuff has vanished.
+Yeah, it would make sense even you know if all your stuff has vanished.
 
 [02:29:01] Michael Marcum:  
 Well...
@@ -2655,7 +2655,7 @@ I bet there's a million rumors about what happened.
 Yeah. There's about half most of those stories don't take it word for word. Basically, what they're doing since I was more or less kept to myself for the past 15 years, so more or less people guessing what happened. And well, you know, you tell a story and you pass it to the next guy, and it changes a little bit. Well, fifteen years for that, it's going to be something totally different. Like I don't know where that cat came from. That cat story came from, but it didn't come from me. So
 
 [02:51:09] Caller 19:  
-Anyhow, anyhow, I know we don't have a lot of time, so I'm just gonna. I just got a quick question for you here. Okay, now now you talk about about body mass, right? And maybe maybe you got projected two years into the future because your body mass is larger than like let's say a smaller animal, if you get what I'm saying. Like if you send something through, it appears a minute later. Yeah. If you're if you're larger, you're going to get projected further.
+Anyhow, anyhow, I know we don't have a lot of time, so I'm just gonna. I just got a quick question for you here. Okay, now now you talk about about body mass, right? And maybe maybe you got projected two years into the future because your body mass is larger than like let's say a smaller animal, if you get what I'm saying. Like if you send something through, it appears a minute later. Yeah. If you're larger, you're going to get projected further.
 
 [02:51:42] Michael Marcum:  
 That's like yeah, that's actually crossed my mind. I mean, it's kind of counterintuitive. I mean, like if you're taking a rocket to the moon or whatever. I mean, it usually takes more energy to transport more mass. So I think it would be working in reverse, but maybe that's not the case. So yeah, it's a possibility. So yeah,

@@ -598,7 +598,7 @@ That-
 Only usually the first time. And if I'm training somebody and they can't handle that, then they go no further with that. We'll sidetrack them into something that they prefer. Maybe archaeology is there.
 
 [00:29:43] Art Bell:  
-Is it? Is it really that hard? In other words, if you view, if you view a brutal crime that's taken place, do you, in essence, live that crime to be able to understand what occurred?
+Is it? Is it really that hard? In other words, if you view a brutal crime that's taken place, do you, in essence, live that crime to be able to understand what occurred?
 
 [00:29:57] Beverly Jaegers:  
 Not. Hopefully not. No. the first time you ever try something like that, it can be traumatic for a while. But after that, you become more like, let's say, an emergency medical tech. They see the worst of the worst.
@@ -691,7 +691,7 @@ Yes, just like it is for them. There's a golden thirty six hours.
 Right.
 
 [00:34:55] Beverly Jaegers:  
-And if we get in, it's the same for us as it as it is for the police officers that we're working with. Because if if we're there at approximately sometime in that thirty six hours, it's easier for us to work.
+And if we get in, it's the same for us as it is for the police officers that we're working with. Because if if we're there at approximately sometime in that thirty six hours, it's easier for us to work.
 
 [00:35:11] Art Bell:  
 Any idea why that is true? In the world, in the psychic world?
@@ -784,7 +784,7 @@ It's just a natural thing that occurs. Men have more facility with the fact, jus
 And yet, according to what you just said, the female component of any squad would be perhaps even critical to the job.
 
 [00:42:22] Beverly Jaegers:  
-Yeah, we don't we don't eliminate them. I mean, there's there's not a sex barrier here, but the majority say two out of ten or twelve are female.
+Yeah, we don't eliminate them. I mean, there's there's not a sex barrier here, but the majority say two out of ten or twelve are female.
 
 [00:42:36] Art Bell:  
 And it usually takes a team of that size to go after a project. Oh, I don't know, a major murder case or something, you would apply that many people to a project like that.
@@ -826,7 +826,7 @@ So I asked them to bring over a utility company map, which is big scale. One tow
 Right.
 
 [00:44:55] Beverly Jaegers:  
-And I gave it back to the officer, and he went back, was late in the evening when we did that. The next morning, she was found exactly where the X was, and they sent a car to bring me over to the site immediately, as soon as they'd taken the body away, to find out more. I had a sketch of the individual. He had long sideburns like Elvis Presley, and his name began with a B. And then they asked me where he lived, and I indicated an area in the town. And then they let me have the socks that had been on the body to take back to the squad. And the next thing that was done was that I told them that he was an individual who'd done something similar to that before. He was going to do it again, but they would catch him in the commission of one of these crimes. About a week later, he took a girl out of a drive-up window at a bank, and the officer in charge of that didn't want to work with the squad, so we had to work under the counter with Chief Beal, who had called us in on the first girl. And about two weeks later, after they found the second body, he took another girl out of a laundromat, but she got away, and she remembered enough of the license plate to describe this individual who was then picked up and thrown in jail. And then the chief, the resemblances, went in and they leaned on him just a little bit, and he eventually admitted that he had committed all of those other crimes. And his name was his name was Bowman.
+And I gave it back to the officer, and he went back, was late in the evening when we did that. The next morning, she was found exactly where the X was, and they sent a car to bring me over to the site immediately, as soon as they'd taken the body away, to find out more. I had a sketch of the individual. He had long sideburns like Elvis Presley, and his name began with a B. And then they asked me where he lived, and I indicated an area in the town. And then they let me have the socks that had been on the body to take back to the squad. And the next thing that was done was that I told them that he was an individual who'd done something similar to that before. He was going to do it again, but they would catch him in the commission of one of these crimes. About a week later, he took a girl out of a drive-up window at a bank, and the officer in charge of that didn't want to work with the squad, so we had to work under the counter with Chief Beal, who had called us in on the first girl. And about two weeks later, after they found the second body, he took another girl out of a laundromat, but she got away, and she remembered enough of the license plate to describe this individual who was then picked up and thrown in jail. And then the chief, the resemblances, went in and they leaned on him just a little bit, and he eventually admitted that he had committed all of those other crimes. And his name was Bowman.
 
 [00:46:42] Art Bell:  
 Well, you know, Beverly, I guess once you're established, it's fine. But if I was a cop, if I was a homicide detective, and you were actually able to take a map and put an X where the body would be found the next day, I would consider you a prime suspect.
@@ -1015,7 +1015,7 @@ All right, I've got a whole bunch of questions I want to ask you about.
 Sure.
 
 [00:59:09] Art Bell:  
-Ah, since, since, with the ability, the abilities that every human has, if they nurture them and learn, you can look in through time. Then, the obvious question is whether you can use this ability to prevent something that would occur, that would be negative. Or are we all sort of marionettes dancing to somebody's string, and what's going to happen is going to happen? In other words, let's see how to put this. If you, well, you saw the shuttle disaster. Apply that to something else. If you if you saw somebody you knew getting into a horrible automobile accident, Could you intervene and stop that? In other words, is time and the events in time are is it all malleable? Is it all changeable?
+Ah, since, since, with the ability, the abilities that every human has, if they nurture them and learn, you can look in through time. Then, the obvious question is whether you can use this ability to prevent something that would occur, that would be negative. Or are we all sort of marionettes dancing to somebody's string, and what's going to happen is going to happen? In other words, let's see how to put this. If you, well, you saw the shuttle disaster. Apply that to something else. If you saw somebody you knew getting into a horrible automobile accident, Could you intervene and stop that? In other words, is time and the events in time are is it all malleable? Is it all changeable?
 
 [01:00:12] Beverly Jaegers:  
 We are creatures of total free will. Ask Fred Cole, the NASA engineer who tried to get the O-ring fixed before that happened. No, I believe that many times we're given a warning so that we can do something about it. There are certain things we can't do anything about.
@@ -1876,7 +1876,7 @@ One of them is that I have my boyfriend is is very interested in Russia. He spen
 Okay,
 
 [01:45:43] Beverly Jaegers:  
-I don't think they're related at all. To be, to be honest, I work with some people online who are intuitive, and we seem to be doing different things. Not that one is not as good as the other.
+I don't think they're related at all. To be honest, I work with some people online who are intuitive, and we seem to be doing different things. Not that one is not as good as the other.
 
 [01:45:56] Art Bell:  
 They're just different.
@@ -3134,7 +3134,7 @@ That's right.
 I have to commend you. That first forty-five minutes, I mean, you should be at the United Nations negotiating. I mean, how you diplomatically? I mean, these people. All you were asking is, does God hear prayers from other people other than Christians? And they couldn't answer the question. Forty-five minutes you spent, you know, well, as polite as possible. Well, yes, it was a waste of time. They couldn't just come out with yes, no, or we don't know. You know.
 
 [02:37:21] Art Bell:  
-But the fact of the matter is, in order for that to come across to you, the listener, I would like to point out, it is not necessary. to be jumping all over somebody. In fact, when you when you just do it calmly and reasonably, then the message couldn't come through stronger, as evidenced by your call just now.
+But the fact of the matter is, in order for that to come across to you, the listener, I would like to point out, it is not necessary. to be jumping all over somebody. In fact, when you just do it calmly and reasonably, then the message couldn't come through stronger, as evidenced by your call just now.
 
 [02:37:43] Caller 22 (Marcus):  
 Right.

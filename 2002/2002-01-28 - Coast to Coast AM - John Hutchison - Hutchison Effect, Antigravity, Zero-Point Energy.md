@@ -152,7 +152,7 @@ Half million.
 Okay. And then as time went on, I always would upgrade the laboratory.
 
 [00:09:10] Art Bell:  
-Of course, but if I've got if I've got it right, three Tesla coils, 7.5 kilohertz, 14 megahertz. Now, those would be that's a harmonic, right?
+Of course, but if I've got it right, three Tesla coils, 7.5 kilohertz, 14 megahertz. Now, those would be that's a harmonic, right?
 
 [00:09:21] John Hutchison:  
 Getting in close to harmonic.
@@ -493,7 +493,7 @@ So it was you, and they no doubt used that. Yeah, I see.
 Okay, that was kind of an interesting adventure.
 
 [00:24:26] Art Bell:  
-It just it it's not logical for things to. Would you say they are? Defying gravity, in other words, how would you, how would you phrase what's happening to these metal objects and solid objects?
+It just it it's not logical for things to. Would you say they are? Defying gravity, in other words, how would you phrase what's happening to these metal objects and solid objects?
 
 [00:24:41] John Hutchison:  
 Well, defying a lot of laws and old laws, I would say, in science. But I always find the academics get very upset over this, while the military scientists don't. All the military scientists I encountered seem to be highly excited about this. Well, I can see why. Wrote the reports in Canada. There was a lobby group in the Senate that was lobbying for Pharos Tech. Like I never traveled to any of these places. The business people that were doing this one was George Hathaway, he's a scientist. The other was Alexis Pezarro, a well-known oil fellow who basically found me in Lynn Valley and started promoting this effect. And I at that time really didn't think anything of it. but Alex said, "John, what are you doing? You're throwing out metal samples." Said, "Well, so what?" But he had, as Alex said, it took a year to convince me what I was doing was very important.
@@ -604,7 +604,7 @@ That would have been my guess.
 Yeah. see. Nick was hammering away for a long time on this project to find answers to the black budget, the billion dollar question. It first aired on in 2000 on TLC, where this Boyd Bushman starts to admit things and showing my videos.
 
 [00:31:49] Art Bell:  
-As a matter, as a matter of fact, on one of the videos, it says in block letters, I think TLC. So this ran on the Learning Channel.
+As a matter of fact, on one of the videos, it says in block letters, I think TLC. So this ran on the Learning Channel.
 
 [00:31:58] John Hutchison:  
 Yeah, some of these were on the Learning Channel and Fox TV. I
@@ -817,7 +817,7 @@ All linked together.
 Yeah, I've tried experiments with one being omitted, and then nothing would happen.
 
 [00:43:53] Art Bell:  
-Okay. Do you remember when you first saw your first anomalous occurrence? As you were, I mean, what when you when you began experimenting with all of this, John? What did what were your expectations? What did you expect to happen?
+Okay. Do you remember when you first saw your first anomalous occurrence? As you were, I mean, what when you began experimenting with all of this, John? What did what were your expectations? What did you expect to happen?
 
 [00:44:08] John Hutchison:  
 In the very early days?

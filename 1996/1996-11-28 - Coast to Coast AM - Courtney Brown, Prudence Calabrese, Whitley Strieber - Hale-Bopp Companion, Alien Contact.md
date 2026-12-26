@@ -284,7 +284,7 @@ The evidence is very clear on this. Wherever there are beings, they organize the
 Doctor, do you have any idea what this vessel, this ship, that we're getting light and radio signals from, and have verified on photographic film here, what this ship is going to do when it gets near Earth? Comet Hale-Bopp will pass within 123 million miles of Earth in around April 1st.
 
 [00:38:00] Courtney Brown:  
-Well, you can you can rest assured that if they wanted to get to Earth in the next minute, they could. Anybody who can move a spaceship around that's bigger than the size of a planet could easily get that. It has easy abilities. That spaceship did not come from Earth. It did not come from our solar system. In order to cover those distances, in order to get here, and to go through this level of theater to slowly approach us, if they wanted to be here, they could be here tomorrow. But they're not doing that. So the real reason that what we can say is that that those beings are are probably holding their cards. They play poker very well, and they're probably holding their cards very close to themselves. And there's probably going to be a spectacular, theatrical demonstration in the very near future.
+Well, you can rest assured that if they wanted to get to Earth in the next minute, they could. Anybody who can move a spaceship around that's bigger than the size of a planet could easily get that. It has easy abilities. That spaceship did not come from Earth. It did not come from our solar system. In order to cover those distances, in order to get here, and to go through this level of theater to slowly approach us, if they wanted to be here, they could be here tomorrow. But they're not doing that. So the real reason that what we can say is that that those beings are are probably holding their cards. They play poker very well, and they're probably holding their cards very close to themselves. And there's probably going to be a spectacular, theatrical demonstration in the very near future.
 
 [00:38:44] Art Bell:  
 Any idea how soon?
@@ -515,7 +515,7 @@ Larger than the Earth.
 Now, an object this size, one would think. Well, if it's truly larger than the Earth, wouldn't the comet be orbiting it? And that brings us to the idea that it is most likely hollow. Hollow. Therefore, the mass is low.
 
 [00:56:51] Art Bell:  
-So you conclude that because it is not otherwise, the comet would indeed because of the gravitic attraction. It would it would either consume it or or orbit it.
+So you conclude that because it is not otherwise, the comet would indeed because of the gravitic attraction. It would either consume it or or orbit it.
 
 [00:57:05] Prudence Calabrese:  
 Exactly.
@@ -799,7 +799,7 @@ For if you look at its present trajectory, then the closest it's going to come t
 Yes.
 
 [01:13:42] Prudence Calabrese:  
-Relation to the Earth, and at that at that point, you know, Hale-Bopp is still so far away.
+Relation to the Earth, and at that point, you know, Hale-Bopp is still so far away.
 
 [01:13:48] Art Bell:  
 123 million miles. Correct.
@@ -994,7 +994,7 @@ Right.
 And there are a number of pretty heavyweight people, including Prudence, including Professor Brown, including Whitley Strieber, who've got their necks out on the line.
 
 [01:29:58] Caller 1 (Jeff):  
-Right. Yeah. Yeah, I really have no problem with that if it's if it's true, just in the sense of a hoax. I mean, you're going back to the the War of the Worlds time with Orson Welles and that kind of stuff. It's a hoax. I mean, it could cause a lot of problems. I and so I understand that you probably went through that dilemma before you came on the show tonight.
+Right. Yeah. Yeah, I really have no problem with that if it's true, just in the sense of a hoax. I mean, you're going back to the the War of the Worlds time with Orson Welles and that kind of stuff. It's a hoax. I mean, it could cause a lot of problems. I and so I understand that you probably went through that dilemma before you came on the show tonight.
 
 [01:30:17] Art Bell:  
 You've got that right.
@@ -1231,7 +1231,7 @@ Also, the comet is supposed to be coming close to Earth in the beginning of Apri
 Oh, these are both very good questions. Yes. All right. So in April, what will our sky look like? In all likelihood, Prudence,
 
 [01:44:54] Prudence Calabrese:  
-You'll be able to see Hale-Bopp, and it should be very visible to just about anybody, and if this object traveling with it were to maintain its present brightness, you would you would see it. It would be very bright in the sky, and it would appear almost as a another sun. Not not quite that bright, but there would be a very large luminous object with the comet. You may not even be able to see the comet.
+You'll be able to see Hale-Bopp, and it should be very visible to just about anybody, and if this object traveling with it were to maintain its present brightness, you would see it. It would be very bright in the sky, and it would appear almost as a another sun. Not not quite that bright, but there would be a very large luminous object with the comet. You may not even be able to see the comet.
 
 [01:45:26] Art Bell:  
 Would it be brighter than the moon?
@@ -1650,7 +1650,7 @@ Yeah, even if the picture has been made by somebody, it's still a wonderful accl
 All right. One of the things that you said in the email that you sent me about this photograph was that there were certain things about the Greys, and and we all know if you've read Communion, you've had experience with these creatures, that you have never intentionally, never told anybody that are that's apparent in this photograph.
 
 [02:26:32] Whitley Strieber:  
-Well, that was one of them. We just got one of them out. That was the main one. Actually, was about this strange thing about, and this gentleman I can see has noticed this and has seen that the photograph bears a record of this strange reflectivity. Exactly as I as I thought it it did.
+Well, that was one of them. We just got one of them out. That was the main one. Actually, was about this strange thing about, and this gentleman I can see has noticed this and has seen that the photograph bears a record of this strange reflectivity. Exactly as I thought it it did.
 
 [02:26:52] Art Bell:  
 All right, here's a question for you: If the Hale-Bopp companion object is associated with the Greys and other aliens that are reported to have been hanging around the earth for centuries now, and should by now know our languages. And if their intent is actually to communicate with us, then why are they broadcasting to us in code?
@@ -1866,7 +1866,7 @@ A tree shaker, no question.
 All right, Whitley, does that sound reasonable? What he just described in terms of an encounter.
 
 [02:50:20] Whitley Strieber:  
-Well, it's unusual in that it's only one. Most people have a whole lifetime of encounters. If you if you have this in your life, it's in your life from the early from the beginning. But but not not totally. He's not the only one. There are plenty of people out there also who have just single encounters. That that's also common, but not nearly as common as lifetime.
+Well, it's unusual in that it's only one. Most people have a whole lifetime of encounters. If you have this in your life, it's in your life from the early from the beginning. But but not not totally. He's not the only one. There are plenty of people out there also who have just single encounters. That that's also common, but not nearly as common as lifetime.
 
 [02:50:40] Art Bell:  
 Well, since you've had encounters with these beings more than the average, what if you had to guess regarding their motivations for contacting us, for doing abductions, for the whole interaction business, maybe for this ship or whatever it is coming toward us? What do they want?
@@ -1899,13 +1899,13 @@ Oh, well, good.
 I had an experience that lured me towards your books. I had a light, a strobe light that took control of me and gave me paralysis. Can you give me some insight on that? And why aren't you talking about the benevolent side of the aliens?
 
 [02:52:30] Whitley Strieber:  
-Well, I think I am talking about the benevolent side, really. I mean, I don't, I don't want to ignore the other side of it, but at the same time, like my new book, The Secret School, is it's called The Secret School: Preparation for Contact. Why it happens to be coming out at the same time this object is coming in, I don't know. But I mean, sometimes you think that this whole thing is kind of already woven together by somebody. But what it's about is about the positive side of the experience, which is the part of becoming a companion to them, and also therefore for mankind to become a cosmic being, to begin to learn to use the part of our mind that lives outside of time, and to really wake up into a newer, into a new, much more potent and much more alive level of humanity. It's ironic in a way that the book is about about returning to the innocence of childhood and taking the wisdom of the adult with you, so that you can see see with an adult's wisdom, but the open eyes of a child. That apparently is the stance that they're looking for as we come into closer contact with them. And there's nothing negative about that. It's a terribly positive thing, I think.
+Well, I think I am talking about the benevolent side, really. I mean, I don't want to ignore the other side of it, but at the same time, like my new book, The Secret School, is it's called The Secret School: Preparation for Contact. Why it happens to be coming out at the same time this object is coming in, I don't know. But I mean, sometimes you think that this whole thing is kind of already woven together by somebody. But what it's about is about the positive side of the experience, which is the part of becoming a companion to them, and also therefore for mankind to become a cosmic being, to begin to learn to use the part of our mind that lives outside of time, and to really wake up into a newer, into a new, much more potent and much more alive level of humanity. It's ironic in a way that the book is about about returning to the innocence of childhood and taking the wisdom of the adult with you, so that you can see see with an adult's wisdom, but the open eyes of a child. That apparently is the stance that they're looking for as we come into closer contact with them. And there's nothing negative about that. It's a terribly positive thing, I think.
 
 [02:53:56] Art Bell:  
 Right, Whitley, you know who this astronomer is. If you were able to talk to him, and at some point, no doubt you're going to be able to, and I'm sure you've been tempted to try, and were to give him advice at this point, with what we've already done, how would you advise him?
 
 [02:54:14] Whitley Strieber:  
-I would advise him to shoot his guns, just as make as much noise as he feels like he needs to make, and go ahead and duck and try to miss the incoming fire as much as he can. I mean, I did that when I when I came out with this. I was, after all, sort of a skeptical kind of average intellectual person. You know, I was very much a member of the New York literary community, and I knew that I would really, really never see my life would change forever, and it did. But
+I would advise him to shoot his guns, just as make as much noise as he feels like he needs to make, and go ahead and duck and try to miss the incoming fire as much as he can. I mean, I did that when I came out with this. I was, after all, sort of a skeptical kind of average intellectual person. You know, I was very much a member of the New York literary community, and I knew that I would really, really never see my life would change forever, and it did. But
 
 [02:54:55] Art Bell:  
 Well, there is there is though as much as you were out on a limb, some something of a difference here. You wrote personal experiences, and sure, you took flack for that. But here, we've got a mainstream top ten university astronomer,
@@ -1959,7 +1959,7 @@ All right, saying that, we'll hold it right there, Whitley. Thank you. Stand by,
 This is CBC. Whitley Strieber is my guest right now, and I think this will frame it well. Ken from Colorado sends the following, regarding your question as to what you should have done about presenting the information on Hale-Bopp, I think you should always ask yourself: one, is what you have done something that you could stand before your God with a clear conscience about? My answer is yes. I may get my radio neck lopped off for it, but my answer is an honest yes. Two, are your motives truly being presented? In other words, are you doing it for the sake of truth, or are you doing it for other reasons? I don't know. There may be a mixture of reasons, but with respect to the first question, it's a resounding yes. With respect to the second, sure, it's good radio. I wouldn't deny that for a second. But would I do it just to have good radio? And the answer is absolutely not. Of course not. To do that would be utterly irresponsible. So, there you have it. That's what I would say. How would you answer that, Whitley?
 
 [03:00:53] Whitley Strieber:  
-I feel exactly the same way. I think that the moral imperative is overwhelming. You, people like you, like me, like Courtney, like Prudence, who has recently come into this, all the other people in these in these many many different edge communities that have grown up along the frontier of human consciousness, are here to get kicked. We're here to put our necks in the noose and feel it tight. That's what we're supposed to do. That's our profession. So yeah, I think that's what we're doing tonight. And I think it's because I'll tell you right now. Knowing what I know about the data, this is real. This thing is out there. The likelihood is almost overwhelming that it's intelligently controlled, from what we're being told, and we have an absolute and immediate obligation to respond to that in every way we can. And the risk that it that that that this might somehow become part of the cover up is too great. This is too important. We can't let that happen.
+I feel exactly the same way. I think that the moral imperative is overwhelming. You, people like you, like me, like Courtney, like Prudence, who has recently come into this, all the other people in these many many different edge communities that have grown up along the frontier of human consciousness, are here to get kicked. We're here to put our necks in the noose and feel it tight. That's what we're supposed to do. That's our profession. So yeah, I think that's what we're doing tonight. And I think it's because I'll tell you right now. Knowing what I know about the data, this is real. This thing is out there. The likelihood is almost overwhelming that it's intelligently controlled, from what we're being told, and we have an absolute and immediate obligation to respond to that in every way we can. And the risk that it that that that this might somehow become part of the cover up is too great. This is too important. We can't let that happen.
 
 [03:02:05] Art Bell:  
 It can't slip through the cracks.

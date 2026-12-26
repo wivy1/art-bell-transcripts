@@ -838,7 +838,7 @@ And this. These are people that used to call me a hypochondriac. Go to doctors o
 Right.
 
 [01:19:33] Caller 7 (Lewis):  
-I hurt all over all the time. I go two, three, four days without sleep and talk like a zombie most of the time. Can't lay down. The pain is so bad. But these lines, and they always run just about the same way all the time. I've never seen them crisscross like a tic-tac-toe. But they're always right beside each other. And but they stay up in they stay up in the air for a long time, and then they just get wider and wider. Now the color of it, of course, it sends out the color, the clarity of it. But it is, and there's so many other things I want to talk to you about because.
+I hurt all over all the time. I go two, three, four days without sleep and talk like a zombie most of the time. Can't lay down. The pain is so bad. But these lines, and they always run just about the same way all the time. I've never seen them crisscross like a tic-tac-toe. But they're always right beside each other. And but they stay up in the air for a long time, and then they just get wider and wider. Now the color of it, of course, it sends out the color, the clarity of it. But it is, and there's so many other things I want to talk to you about because.
 
 [01:20:06] Art Bell:  
 Does that sound pretty much like what you're talking about, William?
@@ -958,7 +958,7 @@ Oh wow. You know, Art, I remember here a couple years ago. I think maybe Wednesd
 That's correct.
 
 [01:31:16] Caller 9 (Mike):  
-Yeah, I was just thinking, you know, if these are if they're just if the victims who are dying are displaying flu-like symptoms, I wonder if it I wonder if it could be something like that.
+Yeah, I was just thinking, you know, if these are if they're just if the victims who are dying are displaying flu-like symptoms, I wonder if it could be something like that.
 
 [01:31:28] Art Bell:  
 I don't know, sir. Thank you very much for the call. Just a quick email here, Art. Surely you are aware, aren't you, of the capability developed by either MI5, CIA, or KGB about 30 years ago, that was eventually made available to all three, which allowed them to inject a very small amount of a substance in a target and cause death by, in quotes, a massive heart attack. In a normal autopsy of such a victim, massive heart attack would be listed as the cause of death. If the person performing the autopsy was aware of the existence of the substance and was looking for it, it would be found. You need more than friends who will ask a lot of questions if something should happen to you or more of your friends. You need to find a pathologist who is knowledgeable about the substance and can be dispatched to participate in the autopsy. Well, there's a cheery little thought for you. Stay right where you are. We'll be right back. I think. Late at night with all of this, I really never know. Muddy waters or was it the contrail?

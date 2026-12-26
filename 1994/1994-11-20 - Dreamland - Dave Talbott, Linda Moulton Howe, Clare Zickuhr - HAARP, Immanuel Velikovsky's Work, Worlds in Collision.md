@@ -365,7 +365,7 @@ Well, no, let's see if we can answer this question first, then. What was happeni
 Right.
 
 [00:45:52] Dave Talbott:  
-We were part of a planetary system in which the planet Saturn loomed throughout the age, remembered mythically as the Golden Age. It loomed as an immense body in the sky. It was the ancient sun god, the central luminary of the sky, the universal monarch. Now, if you take any region's ancient traditions of kingship, you trace the lines of kings historically backwards. You eventually reach a mythical first king who is a very luminous figure who is in fact the ancient sun god, and that and that God is the planet Saturn ruling the sky as the universal monarch, considered by every ancient culture as the prototype of kings. That's how powerful this entire experience was on the human imagination.
+We were part of a planetary system in which the planet Saturn loomed throughout the age, remembered mythically as the Golden Age. It loomed as an immense body in the sky. It was the ancient sun god, the central luminary of the sky, the universal monarch. Now, if you take any region's ancient traditions of kingship, you trace the lines of kings historically backwards. You eventually reach a mythical first king who is a very luminous figure who is in fact the ancient sun god, and that God is the planet Saturn ruling the sky as the universal monarch, considered by every ancient culture as the prototype of kings. That's how powerful this entire experience was on the human imagination.
 
 [00:46:49] Art Bell:  
 Suggesting then what, that it was in an orbit almost similar to ours, very close to Earth?
@@ -377,7 +377,7 @@ Therefore, the tradition of the ancient central sun, the superior sun, the best 
 
 These forms behaving in very specific ways, and the history of that sun god, including the birth of the great comet Venus, which was mythically that central animating star appearing in the center of Venus, that its going forth as the great comet Venus was the exhalation or the departure of the sun god's own heart soul as a great comet, as the great fiery serpent dragon, and then there follows a period of incredible catastrophe, remembered as Cosmic Night, the wars of the gods, tremendous upheavals, and then a regeneration of the sky in a substantially transformed order. 
 
-And this great comet Venus is just raging across the sky as this as this mother goddess figure with flaming disheveled hair, or as a flaming serpent battling other powers in the sky. But that cometary figure was before this episode, the star Venus, seen in the center of the sun and worshipped around the world as the Great Mother. And that was the original identity of the planet Venus as the central luminous heart soul of the original universal monarch.
+And this great comet Venus is just raging across the sky as this mother goddess figure with flaming disheveled hair, or as a flaming serpent battling other powers in the sky. But that cometary figure was before this episode, the star Venus, seen in the center of the sun and worshipped around the world as the Great Mother. And that was the original identity of the planet Venus as the central luminous heart soul of the original universal monarch.
 
 [00:49:48] Art Bell:  
 All right. If that was the order of things, is there any suggestion what mixed up the order of things, turned it into a comet, realigned everything? Is there any suggestion in Velikovsky about?
@@ -476,7 +476,7 @@ I'm in Burden, Kansas.
 All right. Okay. Go ahead. You're on the air, sir. Go ahead.
 
 [00:59:01] Caller 2:  
-Yes, I read Velikovsky in the early '70s, and at at that time, I just from my understanding of Velikovsky, I made some predictions myself that have subsequently been proven by science, like the hole in the center of the galaxy. One of the predictions that I involved was the was that the solar system travels through the galactical plane. And a couple of weeks ago, on Art Bell's message from Mary, he described a wave coming across. Well, this would this this would this this would fit into the prediction that I made about the galactical plane having a wave. Do you know anything about this? And has your studies led you to believe anything in this in this regard?
+Yes, I read Velikovsky in the early '70s, and at at that time, I just from my understanding of Velikovsky, I made some predictions myself that have subsequently been proven by science, like the hole in the center of the galaxy. One of the predictions that I involved was the was that the solar system travels through the galactical plane. And a couple of weeks ago, on Art Bell's message from Mary, he described a wave coming across. Well, this would this this would this this would fit into the prediction that I made about the galactical plane having a wave. Do you know anything about this? And has your studies led you to believe anything in this regard?
 
 [01:00:03] Dave Talbott:  
 I'm all ears when anyone starts talking about that, but they'll have to teach me on this subject. I just I have no training in these areas. I've been so completely preoccupied with sifting through the ancient material and reconstructing the primary themes around the world that I have not had the time, except for more accidental discourse with astronomers and physicists that are pursuing the Velikovskian areas of research. It would be nice to sort of have a Velikovskian physicist, for example, sitting alongside me here because these questions are very fascinating, and I'm sorry I just I have no nothing that I could say to add to your comments.
@@ -512,7 +512,7 @@ I believe that configuration can be reconstructed down to a surprising level of 
 
 It's just that we've tried to interpret that story by reference to our sky today, and none of the story or none of the aspects of the story make any sense in reference to our sky today.
 
-Now, Sitchin is really coming from a completely different vantage point, and I and I really don't have an opinion other than this. I do feel that his approach to Mesopotamian gods that I did observe in a and I cannot recall the name of this particular book. I did feel that he was not representing the context in which those figures are actually presented in historical sources. He was not representing those contexts properly, but beyond that, I don't have anything anything to observe on that.
+Now, Sitchin is really coming from a completely different vantage point, and I really don't have an opinion other than this. I do feel that his approach to Mesopotamian gods that I did observe in a and I cannot recall the name of this particular book. I did feel that he was not representing the context in which those figures are actually presented in historical sources. He was not representing those contexts properly, but beyond that, I don't have anything anything to observe on that.
 
 [01:03:08] Caller 3:  
 Well, his theory is that he got this information by decoding ancient records way way back, maybe 30,000 years ago.

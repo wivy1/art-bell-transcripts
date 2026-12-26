@@ -1879,7 +1879,7 @@ Yes.
 Now, these beings are created angels out of his hands, so they're called sons of God, but they went over to the other side. And the book of Enoch is very interesting in how it lays it all out. Because if that book is correct in its analysis, we would then, at the end of the age, which we are now getting into, if we're not well into it, which I think we probably are, there would be then a return of these fallen angels posing as extraterrestrials coming in many different forms. Why would they do that?
 
 [02:07:52] Art Bell:  
-Bingo. I see. I think your explanation is every bit as reasonable as the scientists, the theoretical physicists who come on my program frequently and talk about the Big Bang and how it all began and everything came from something small and a little bitty quark, which we're not even sure about right now. And I and I can't wrap my mind around that one. Haven't been able to yet. I tell them all, and then I ask them, “Well, what was before that?” And they say, “I don’t know.” That’s what they say: “I don’t know.”
+Bingo. I see. I think your explanation is every bit as reasonable as the scientists, the theoretical physicists who come on my program frequently and talk about the Big Bang and how it all began and everything came from something small and a little bitty quark, which we're not even sure about right now. And I can't wrap my mind around that one. Haven't been able to yet. I tell them all, and then I ask them, “Well, what was before that?” And they say, “I don’t know.” That’s what they say: “I don’t know.”
 
 [02:08:23] Stewart Best:  
 Yeah. Well, yeah. From a biblical perspective, God is outside of time and space. He actually created space and time and put the universe within it. At least that's what he says.
@@ -2011,7 +2011,7 @@ start to its metabolism would start to slow down, and it would not digest that f
 Okay,
 
 [02:12:56] Caller 3:  
-wouldn't be an instantaneous death, but it wouldn't have time; it wouldn't be it wouldn't be able to digest whatever it had.
+wouldn't be an instantaneous death, but it wouldn't have time; it wouldn't be able to digest whatever it had.
 
 [02:13:01] Art Bell:  
 All right, but now the woolly mammoth is in thousands of feet of ice,
@@ -2290,7 +2290,7 @@ Sure.
 And I, you know, I'm a skeptic. I want to believe. You know, I'm like Agent Mulder. You from The X-Files.
 
 [02:28:20] Art Bell:  
-Why do you want to believe? I mean, if you, if you want to believe in the prophecy of Nostradamus, if you want to believe in the prophecy of Christ and the Bible, then you're believing as Stewart is believing, and it's just about time to rock and roll if you believe. So why why do you want to believe?
+Why do you want to believe? I mean, if you want to believe in the prophecy of Nostradamus, if you want to believe in the prophecy of Christ and the Bible, then you're believing as Stewart is believing, and it's just about time to rock and roll if you believe. So why why do you want to believe?
 
 [02:28:38] Caller 6 (Tim):  
 Well, I disagree with you on that because in Matthew 24, and I think your guest is familiar with that chapter.
@@ -2467,7 +2467,7 @@ well, if it was
 I can't believe that.
 
 [02:36:20] Art Bell:  
-But if it was if it was as slow as you suggest, then you're going to have to tell me where the woolly mammoth, the and all the rest of this sort of thing, where there was vegetation, where it was tropical, and then suddenly it was ice.
+But if it was as slow as you suggest, then you're going to have to tell me where the woolly mammoth, the and all the rest of this sort of thing, where there was vegetation, where it was tropical, and then suddenly it was ice.
 
 [02:36:34] Caller 8 (John):  
 Well, Art, Art, there's no scientific literature over the last 30 years where they've looked at these mammoths, where it says that the vegetation was tropical. What what it says is that you had arctic type plants in the stomach of these animals.

@@ -1131,7 +1131,7 @@ Well-
 I just- I mean, do you think it's dangerous or what?
 
 [00:41:06] Caller 1 (Maureen):  
-No, well, I think it's, I think it's just very dangerous as far as I'm sure some of the listeners that you, that you, that you have.
+No, well, I think it's just very dangerous as far as I'm sure some of the listeners that you, that you, that you have.
 
 [00:41:16] Art Bell:  
 Okay, okay. Maybe this will help. Maybe this will help, ma'am. Listen, everybody, do not try this at home.
@@ -2271,7 +2271,7 @@ And what he likes to talk about, and this is also very fascinating, it's also ha
 All right, we're about out of time here.
 
 [01:26:15] Caller 16:  
-Okay. Well, he says when you're coming back out the other way, you meet yourself. Now, I also wondered if you threw the screw in. Did you take a look at the screw and see if it was turned left- or right-handed thread when you, when you found it?
+Okay. Well, he says when you're coming back out the other way, you meet yourself. Now, I also wondered if you threw the screw in. Did you take a look at the screw and see if it was turned left- or right-handed thread when you found it?
 
 [01:26:26] Art Bell:  
 Ooh.

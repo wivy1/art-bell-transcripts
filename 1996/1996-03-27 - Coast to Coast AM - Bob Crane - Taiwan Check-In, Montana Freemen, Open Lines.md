@@ -1855,7 +1855,7 @@ You know something. Those there are people when people decide to declare war on 
 That's Thompson Thompson
 
 [02:21:20] Caller 18 (Charlie Liberal):  
-Who decided to make those radical, in my opinion, terrorist statements. They were the guys who drew first blood. As far as I'm concerned, you know, this reminds me of what was happening during the time of the Civil War when those when those radicals in the South were trying to blame the Federals. This is not the Federal's fault. They are the ones who started this. They are the ones who continue to press this issue. These guys are these guys are right now in that building refusing to come out. But they are the ones who said they're going to hey, you know what? Let's go out and start killing federal killing officials in in this in their state. All right, said that they would be in that building right now.
+Who decided to make those radical, in my opinion, terrorist statements. They were the guys who drew first blood. As far as I'm concerned, you know, this reminds me of what was happening during the time of the Civil War when those radicals in the South were trying to blame the Federals. This is not the Federal's fault. They are the ones who started this. They are the ones who continue to press this issue. These guys are these guys are right now in that building refusing to come out. But they are the ones who said they're going to hey, you know what? Let's go out and start killing federal killing officials in in this in their state. All right, said that they would be in that building right now.
 
 [02:21:58] Art Bell:  
 Charles, I really can't do this. I know too much of your history. Stay right where you are. I'll find somebody for you here. I just can't do it. I can't do it.
@@ -2573,7 +2573,7 @@ No, no, no, no, no, no.
 That's why they're doing what they're doing.
 
 [02:54:56] Art Bell:  
-No, that's just plain BS. I mean, if you if you don't pay your mortgage, not saying if I don't pay my mortgage, they'll come and take my house away. It won't be the government that does it. It'll be the bank that does it.
+No, that's just plain BS. I mean, if you don't pay your mortgage, not saying if I don't pay my mortgage, they'll come and take my house away. It won't be the government that does it. It'll be the bank that does it.
 
 [02:55:06] Caller 25:  
 That's right. But in that in their narrow view, they're seeing it as the government, and that's why they're doing what they're doing.
@@ -2732,7 +2732,7 @@ by the way, this off subject because I know you've been talking about the.
 No, we don't have a subject. We have a talk show, an open line talk show.
 
 [03:00:55] Caller 27:  
-Okay, but if you if you have nothing to judge it against, if you have a okay, you're in the desert, right?
+Okay, but if you have nothing to judge it against, if you have a okay, you're in the desert, right?
 
 [03:01:01] Art Bell:  
 Good guess,
@@ -2756,7 +2756,7 @@ Okay, and if you see something sticking above, granted, it'd be hard to imagine 
 Look, sir, I'm not an expert on these photographs. What I'm saying is, if you look at the floor, no, no, Now you pause for a moment. I'm not an expert on these. Richard Hoagland is, and I have him on frequently. And the next time I have him on, you can call up and say, " Are you kidding? How do you come by what you're telling me?" And he will give you the measurements and tell you what objects were used to reference and how he came to the conclusions about the size of the objects. He did. I can't do that.
 
 [03:02:10] Caller 27:  
-I guess the only thing, yeah, is that if you if you blow up an image, my background's in digital imagery as well, and if you blow up an image and your pixels become distorted, uh-huh, or if you blow it up such that you know you're enhancing a digital image basically when you put it in a computer, and the pixels become larger and larger until that you know you can no longer tell what the image actually is.
+I guess the only thing, yeah, is that if you blow up an image, my background's in digital imagery as well, and if you blow up an image and your pixels become distorted, uh-huh, or if you blow it up such that you know you're enhancing a digital image basically when you put it in a computer, and the pixels become larger and larger until that you know you can no longer tell what the image actually is.
 
 [03:02:39] Art Bell:  
 Oh, I agree with you.

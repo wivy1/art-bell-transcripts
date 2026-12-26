@@ -727,7 +727,7 @@ A million light years. That's much farther than we look. Overdoing it. Overdoing
 Well, that's a lot. Yes, I mean that could be. It could be. Yes, a couple of things to begin with. In general, we're looking, you know, tens, hundreds of light years away. So, you know, the difference isn't that enormous. But the point is still valid. But so what? You know.
 
 [00:55:51] Art Bell:  
-Well, what do you mean? So what? Well, they would come. They would they would wish us gone, and we'd be gone if that's what they wanted. That's how powerful they would be.
+Well, what do you mean? So what? Well, they would come. They would wish us gone, and we'd be gone if that's what they wanted. That's how powerful they would be.
 
 [00:55:59] Seth Shostak:  
 They could be very powerful. But again, we all we did was pick up their signal. They didn't know that we did that. And the other thing is the fact that it's old information. In this case, your example there, Art, 1,000 years old. So what? I read Julius Caesar in high school. That information was 2,000 years old. It was still interesting to read, and Julius Caesar wasn't going to attack me for it, and I didn't have to worry about the fact that if I talked back to him, he was now more advanced, anything like that. So what? I mean, the fundamental point is that if you pick up a signal, yes, it's old. It might only be 10 or 20 or 50 or 100 or 500 years old. It might be 1,000 years old. A million is much much farther than any of us ever have looked.

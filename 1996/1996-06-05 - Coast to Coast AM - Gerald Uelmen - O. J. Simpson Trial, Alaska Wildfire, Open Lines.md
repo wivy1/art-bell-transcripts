@@ -65,7 +65,7 @@ Was actually dismissed for lying to the judge in an investigation he conducted i
 I think we tend to grasp at straws that support what we want to believe.
 
 [00:08:51] Gerald Uelmen:  
-You know, there's a lot of truth to that. That people have come to a conclusion and they tend to emphasize the portions of the case that support their conclusion, I saw that a lot with the with the commentators. It got so you could almost predict what spin they would put on the day's events once you knew how they wanted the case to come out.
+You know, there's a lot of truth to that. That people have come to a conclusion and they tend to emphasize the portions of the case that support their conclusion, I saw that a lot with the commentators. It got so you could almost predict what spin they would put on the day's events once you knew how they wanted the case to come out.
 
 [00:09:15] Art Bell:  
 I'll tell you frankly, in the beginning, I very much thought O.J. Simpson was guilty. But when I watched the trial, and you got to the point where you had the motion to dismiss because of an alleged Fourth Amendment violation when investigators jumped the fence and all the rest of it, I thought that was a very very strong case. And I said, you know, guilty or not, as as I look at this, I think they've made their case. There was a Fourth Amendment violation, and to this day, I believe that.
@@ -211,7 +211,7 @@ Well, you know that the difference in style, in part, reflected the different ro
 All right. Well, again, the motion, though, to dismiss: were you surprised that did not succeed on the Fourth Amendment violation grounds?
 
 [00:30:07] Gerald Uelmen:  
-No, I was disappointed, but I wasn't surprised because I realized how difficult it is for judges to call police officers liars, and they will they will use every device possible to avoid coming to that conclusion. And I think that's one reason that police perjury is so prevalent. They regularly get away with it.
+No, I was disappointed, but I wasn't surprised because I realized how difficult it is for judges to call police officers liars, and they will use every device possible to avoid coming to that conclusion. And I think that's one reason that police perjury is so prevalent. They regularly get away with it.
 
 [00:30:37] Art Bell:  
 What about Judge Ito? How would you assess his performance throughout?
@@ -223,7 +223,7 @@ You know, I in the book give Judge Ito an A plus for the jury selection. I thoug
 In Mm. In fact, for me as a viewer, my heart skipped a beat when the day he was prepared to throw television cameras out, and in fact, really had done so, and then reversed himself. Why do you think he did that?
 
 [00:31:45] Gerald Uelmen:  
-Well, actually, the arguments in favor of keeping the cameras at that point were were quite persuasive arguments. I thought the lawyers representing the media did a wonderful job of really stressing the the level of public interest and public concern with this with this case. Ultimately, though, I think the cameras were a mistake. But I have to admit we had some benefits from the camera too. People tend to overlook the fact that, but for the television cameras, there's testimony and witnesses that never would have been found in this case. The best example of that from the defense side is is Kathleen Bell, a key witness in impeaching Detective Fuhrman, who recognized him when he was testifying on television and said, "Hey, that's that's the same cop I heard making all those racist comments five years ago."
+Well, actually, the arguments in favor of keeping the cameras at that point were were quite persuasive arguments. I thought the lawyers representing the media did a wonderful job of really stressing the the level of public interest and public concern with this case. Ultimately, though, I think the cameras were a mistake. But I have to admit we had some benefits from the camera too. People tend to overlook the fact that, but for the television cameras, there's testimony and witnesses that never would have been found in this case. The best example of that from the defense side is is Kathleen Bell, a key witness in impeaching Detective Fuhrman, who recognized him when he was testifying on television and said, "Hey, that's that's the same cop I heard making all those racist comments five years ago."
 
 [00:32:51] Art Bell:  
 Post trial, there's been a zillion interviews. Most recently with Chris Darden, who was on with Howard Stern and sort of actively not denying an allegation that he had had a relationship with Marcia Clark, an intimate relationship with Marcia Clark, and laughing it off and suggesting that it well yeah might have happened. What would you say about the professional level of two prosecutors who would become personally involved during the course of the case?
@@ -307,7 +307,7 @@ That
 That
 
 [00:35:17] Gerald Uelmen:  
-Blood was removed from the gate three weeks after the murder, after the crime scene had been washed down, and and it's what's most interesting is that the concentration of DNA in that blood spot was was higher than any other blood sample that that they found, and there was traces of EDTA in that in that blood spot. So that was a very very suspicious.
+Blood was removed from the gate three weeks after the murder, after the crime scene had been washed down, and and it's what's most interesting is that the concentration of DNA in that blood spot was was higher than any other blood sample that that they found, and there was traces of EDTA in that blood spot. So that was a very very suspicious.
 
 [00:35:49] Art Bell:  
 You think it was planted?
@@ -331,7 +331,7 @@ Yeah, there's there's no question but that the resources that he had gave him a 
 Was he, in effect, able to purchase reasonable doubt? Is that unfair?
 
 [00:37:49] Gerald Uelmen:  
-Yeah, I think it's unfair. I think we would have had the same outcome, but it just would have taken a lot longer to get there. What what worries me is that if we if we have to admit that that money makes a difference, and I think we do, then we have to admit that lack of money makes a difference, and I'm more concerned about the injustice that occurs when we don't provide a defendant with the necessary resources. Within weeks after this verdict came down, Congress voted to defund 20 death penalty resource centers throughout the country. And these centers were just doing marvelous work of raising the level of competence of representation for indigents who were on trial for their life. And in effect, Congress is saying we don't want to spend the money that it takes to ensure that that those on trial for their life are well represented. And to me, that's just incongruous when when everybody says, "Oh, look at the the difference that money made in this case."
+Yeah, I think it's unfair. I think we would have had the same outcome, but it just would have taken a lot longer to get there. What what worries me is that if we have to admit that that money makes a difference, and I think we do, then we have to admit that lack of money makes a difference, and I'm more concerned about the injustice that occurs when we don't provide a defendant with the necessary resources. Within weeks after this verdict came down, Congress voted to defund 20 death penalty resource centers throughout the country. And these centers were just doing marvelous work of raising the level of competence of representation for indigents who were on trial for their life. And in effect, Congress is saying we don't want to spend the money that it takes to ensure that that those on trial for their life are well represented. And to me, that's just incongruous when when everybody says, "Oh, look at the the difference that money made in this case."
 
 [00:39:07] Art Bell:  
 Professor, while we're going down this road, there is presently a death row inmate, and I'm sure you're up on this, who has been, I think, appealing since about 1986 or seven. And of course, the president, as part of the anti-terrorism bill, signed a new law limiting appeals to one, and then a quick review by a three-judge panel to stop frivolous appeals. After that, he is challenging that whole thing, claiming it's unconstitutional to limit appeals, and it's going to go to the U.S. Supreme Court, where there is going to be possibly a constitutional crisis? In I guess the issue is, can the U.S. Supreme Court be told by Congress what cases it can and cannot hear? Is this going to be a crisis?
@@ -1047,7 +1047,7 @@ Well, I was that that was a joke.
 I know, I know, but I'll.
 
 [01:44:03] Art Bell:  
-I'm glad to tell you what I know, sir. Listen on the air. The Chupacabra is, I believe, some sort of creature, and I don't know exactly what it is, but it has something, has killed about two thousand animals, and whatever you may hear or read, the truth of the matter is that there have been there have been a number of autopsies done, many autopsies done on animals that have been killed by this creature. The autopsies show the bite marks in the neck, typically on the outside, two large bite marks, and then on the inside, four marks. The blood has been drained from these creatures. The chupacabra is not a bat, and I don't want to want to get gross with you here, but bats bite necks and then lap up the blood. They do not, as a vampire would, suck the blood. This creature, this chupacabra, or whatever you want to call it, or imagine that it is, does that, or something out there is doing that. It began with reports as far back as a couple of years ago in Puerto Rico. Then began to be reported in South America, then Central America, now border states including California, Arizona, Texas, and other areas. So there is something to this. How much there is to it, I don't know. Somebody sent me what purports to be a photograph of a chupacabra. It is the only one I know of. It may be real. It may be a fake. I don't know. It's on the web page. There have been drawings by eyewitnesses. They too have been scoffed at by zoologists, as has my photograph. It's not. I didn't take it. If you want to see the drawings and the photograph of the chupacabra, which by the way are going to be published in our newsletter, otherwise we get the photographs up on the internet. My web page is `www.artbell.com`. That's `www.artbell.com`. East of the Rockies, you're on the air.
+I'm glad to tell you what I know, sir. Listen on the air. The Chupacabra is, I believe, some sort of creature, and I don't know exactly what it is, but it has something, has killed about two thousand animals, and whatever you may hear or read, the truth of the matter is that there have been a number of autopsies done, many autopsies done on animals that have been killed by this creature. The autopsies show the bite marks in the neck, typically on the outside, two large bite marks, and then on the inside, four marks. The blood has been drained from these creatures. The chupacabra is not a bat, and I don't want to want to get gross with you here, but bats bite necks and then lap up the blood. They do not, as a vampire would, suck the blood. This creature, this chupacabra, or whatever you want to call it, or imagine that it is, does that, or something out there is doing that. It began with reports as far back as a couple of years ago in Puerto Rico. Then began to be reported in South America, then Central America, now border states including California, Arizona, Texas, and other areas. So there is something to this. How much there is to it, I don't know. Somebody sent me what purports to be a photograph of a chupacabra. It is the only one I know of. It may be real. It may be a fake. I don't know. It's on the web page. There have been drawings by eyewitnesses. They too have been scoffed at by zoologists, as has my photograph. It's not. I didn't take it. If you want to see the drawings and the photograph of the chupacabra, which by the way are going to be published in our newsletter, otherwise we get the photographs up on the internet. My web page is `www.artbell.com`. That's `www.artbell.com`. East of the Rockies, you're on the air.
 
 [01:46:32] Caller 15:  
 Hi, Art.
@@ -2247,7 +2247,7 @@ No, actually, well, yeah, I think they did run a show about the satellite.
 Right, I saw that one.
 
 [02:40:01] Caller 34 (Mark):  
-But they also had they also had one on the SR seventy one Blackbird.
+But they also had one on the SR seventy one Blackbird.
 
 [02:40:06] Art Bell:  
 Right.
@@ -2763,7 +2763,7 @@ Yeah, I can see that. All I can tell you is why don't you proceed to get a modem
 Huh.
 
 [03:02:18] Art Bell:  
-Huh. All right. Well, thanks for the call, and I hope you know I can tell I didn't impart an understanding of it to you, but nobody really on- nobody really owns the internet as such. It is just a loose confederation of interconnected facilities that has now become worldwide. It is an absolutely incredible information source, and I'm sorry I couldn't I couldn't come up with really the words to beyond what I did to get you to understand what the internet is. So I'll think about it, and maybe there's some little speech or something I can come up with that will better explain it. I understand. For a lot of non-computer literate people, it's very difficult. And even when you're computer literate, trying to get somebody who doesn't understand about it is to understand is very difficult. There are certain library services and access points at educational points? You know, universities where they really don't charge. But understand that it certainly, at some level, is costing somebody some money, even if it's a free access through some educational facility or something. It still costs money. It's just—
+Huh. All right. Well, thanks for the call, and I hope you know I can tell I didn't impart an understanding of it to you, but nobody really on- nobody really owns the internet as such. It is just a loose confederation of interconnected facilities that has now become worldwide. It is an absolutely incredible information source, and I'm sorry I couldn't come up with really the words to beyond what I did to get you to understand what the internet is. So I'll think about it, and maybe there's some little speech or something I can come up with that will better explain it. I understand. For a lot of non-computer literate people, it's very difficult. And even when you're computer literate, trying to get somebody who doesn't understand about it is to understand is very difficult. There are certain library services and access points at educational points? You know, universities where they really don't charge. But understand that it certainly, at some level, is costing somebody some money, even if it's a free access through some educational facility or something. It still costs money. It's just—
 
 [03:03:40] Art Bell:  
 West of the Rockies. You're on the air. Hello.
@@ -3192,7 +3192,7 @@ Hi, Anne.
 It's just too bad they won't let you run the country from Pahrump.
 
 [03:19:53] Art Bell:  
-Well, I'd be a good I'd be a good benign dictator.
+Well, I'd be a good benign dictator.
 
 [03:19:58] Caller 49 (Anne):  
 No one has mentioned tonight the atrocity that happened about this time last night in Fullerton. I don't know if you've heard about it or not. Maybe you did, and you didn't even want to air it. Four high school students at Troy High in Fullerton.

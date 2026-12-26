@@ -907,7 +907,7 @@ But you know, these lie detector tests, it's not just like they ask you a series
 Oh boy!
 
 [00:45:45] Mike Rogers:  
-So, you know, you really get grilled, and so you don't you don't just go through the thing one time. What happened is Allen had gone through like two run-throughs of this thing, and somewhere along the line, and more or less in the middle of the testing series, something happened between him and the examiner where Allen got mad, thought that indeed this guy was bought off by the government for some reason, and and that in combination, that feeling because of something that the examiner had said to him, and so he gets up and he pulls himself loose from the machine and he stomps out of the room and and came back and I think I think he was like the second one tested. There was one before him, and he had drawn the straw for second, I'd drawn straws for like fifth or something like that. So at that point, I volunteered to go in ahead of my schedule, fifth place in line and went next after Allen, because I figured that somebody needed to cool the situation down. I knew that we couldn't just all get up and walk out, but because of Allen's anger, because knowing Allen's personality, I figured that his reaction there was was more his personality than anything, and we didn't want to have this thing end that way.
+So, you know, you really get grilled, and so you don't just go through the thing one time. What happened is Allen had gone through like two run-throughs of this thing, and somewhere along the line, and more or less in the middle of the testing series, something happened between him and the examiner where Allen got mad, thought that indeed this guy was bought off by the government for some reason, and and that in combination, that feeling because of something that the examiner had said to him, and so he gets up and he pulls himself loose from the machine and he stomps out of the room and and came back and I think I think he was like the second one tested. There was one before him, and he had drawn the straw for second, I'd drawn straws for like fifth or something like that. So at that point, I volunteered to go in ahead of my schedule, fifth place in line and went next after Allen, because I figured that somebody needed to cool the situation down. I knew that we couldn't just all get up and walk out, but because of Allen's anger, because knowing Allen's personality, I figured that his reaction there was was more his personality than anything, and we didn't want to have this thing end that way.
 
 So I went in next, and the examiner kind of explained a little bit of what happened with Allen, but he wouldn't tell me a whole lot. He just he just said, well, you know, he thought I was the next one in. Only those guys knew who was in order because we'd drawn straws among us to go, you know, in order.
 
@@ -1314,7 +1314,7 @@ Probably glad to be back on Earth.
 Oh, yeah. You know, I just ran just as hard as I could down across the bridge. There was some lights on in this one building.
 
 [01:05:26] Art Bell:  
-Did you? Let me ask you, Travis. Did you know where you were when you, when you regained consciousness and looked around? Did you recognize where you were?
+Did you? Let me ask you, Travis. Did you know where you were when you regained consciousness and looked around? Did you recognize where you were?
 
 [01:05:33] Travis Walton:  
 Well, at first I didn't, but I figured out the stretch of road and the lights down there, where I must be. And, I then ran down into the town. The closer I got, of course, the more I knew that it was the town.
@@ -1603,7 +1603,7 @@ Yeah. There was also the possibility it was just an injury that I'd received at 
 Okay. How has this experience affected your life? In other words, spiritually, emotionally, psychologically, is it a major trauma to your life, or is it?
 
 [01:21:41] Travis Walton:  
-You know, it's just like my life ended at that point, and a new life started. I mean, I, you know, kind of like, you know, a measured time in terms of this thing happening. It's just, it just changed everything. It's just one of those things, like when you come to a fork in the road and you and you take this path, and you know that this is a very different thing that you've gone off on. You have no way of knowing what it would been like to have gone down the other road.
+You know, it's just like my life ended at that point, and a new life started. I mean, I, you know, kind of like, you know, a measured time in terms of this thing happening. It's just, it just changed everything. It's just one of those things, like when you come to a fork in the road and you take this path, and you know that this is a very different thing that you've gone off on. You have no way of knowing what it would been like to have gone down the other road.
 
 [01:22:12] Art Bell:  
 Would you say the same thing, Mike? In other words, did did your life from that moment on change forever?
@@ -1666,7 +1666,7 @@ I'm sure.
 You know, in retrospect, I have to say that I was returned alive and whole.
 
 [01:25:03] Art Bell:  
-As you as you think back over it now, and I understand at the time you'd be terrified. Hell, who wouldn't? But as you look back on it now, did you get good treatment? Really, I mean, your your terror was your own, not really produced by what they were doing.
+As you think back over it now, and I understand at the time you'd be terrified. Hell, who wouldn't? But as you look back on it now, did you get good treatment? Really, I mean, your your terror was your own, not really produced by what they were doing.
 
 [01:25:18] Travis Walton:  
 Yeah, and and the pain I was feeling, you know, they weren't actually inflicting that on me. That was something that I had when I came too, but I just sort of combined, you know, connected that with them.
@@ -1856,7 +1856,7 @@ And it's partly a personal thing. You know, a lot of people that I meet very oft
 [01:34:20] Art Bell:  
 Well, it seems to me as though the real story, as you two have told it tonight, is to me a lot more convincing and a lot less trying to throw doubt in the mind of the audience than the movie. I mean, they threw doubt at several places with the tabloid newspaper that never happened, all the rest of it.
 
-When you when you guys sat down and you watched that movie for the first time, how would you describe your feelings after seeing it? Were you amused, upset, angry?
+When you guys sat down and you watched that movie for the first time, how would you describe your feelings after seeing it? Were you amused, upset, angry?
 
 [01:34:52] Travis Walton:  
 Well, you know, it kind of became apparent to me in a sort of a gradual way that how these departures were being made, and I was- I fought against that as best I could, and successfully to a certain extent. You should have seen what they wanted to do.

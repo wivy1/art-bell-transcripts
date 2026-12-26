@@ -115,7 +115,7 @@ But
 So it depends on what criterion you want to use. I really don't know. Frankly, the committee can do whatever the hell they want to do.
 
 [00:28:11] Caller 1 (Stu):  
-Yeah, you know, I don't, I don't understand who anointed them to make the decision as to who we should hear anyway.
+Yeah, you know, I don't understand who anointed them to make the decision as to who we should hear anyway.
 
 [00:28:19] Art Bell:  
 Probably the two major parties.
@@ -505,7 +505,7 @@ Kind of like if you don't want your children watching Beavis and Butt Head on MT
 Right.
 
 [00:49:58] Caller 7 (Cindy):  
-You don't you don't legislate to have MTV taken off the air. You monitor it yourself.
+You don't legislate to have MTV taken off the air. You monitor it yourself.
 
 [00:50:05] Art Bell:  
 Right.
@@ -718,7 +718,7 @@ Well, I think that's prudent.
 I don't know. It just-I don't know if you've heard if you heard that rumor or not.
 
 [00:59:18] Art Bell:  
-Ah, no. Ah, it's one of many, and I and I appreciate you're putting that one in the pot. We've got plenty of them.
+Ah, no. Ah, it's one of many, and I appreciate you're putting that one in the pot. We've got plenty of them.
 
 [00:59:23] Caller 11 (John):  
 I'm sure you do.
@@ -1708,7 +1708,7 @@ Mm-hmm.
 So, in that sense, I don't understand it. In other words, I have never walked a mile, nor even nor even a few feet, in the shoes of a homosexual. So that is something I don't understand.
 
 [02:25:41] Caller 25 (Lou):  
-Yeah, I can I can appreciate from that way. For me, the issue is about love, and it's just about love when two people fall in love.
+Yeah, I can appreciate from that way. For me, the issue is about love, and it's just about love when two people fall in love.
 
 [02:25:51] Art Bell:  
 Well, that's a strong issue.
@@ -1744,7 +1744,7 @@ Yeah. What What is it that's so heinous about same sex relationships? Do you thi
 I think the biggest objection to it in the minds of those who do object to it is religious.
 
 [02:26:59] Caller 25 (Lou):  
-Mm-hmm. In what way, as if as if there's something in the Bible for those who are?
+Mm-hmm. In what way, as if there's something in the Bible for those who are?
 
 [02:27:05] Art Bell:  
 Oh, there there is. There's plenty in the Bible about homosexuality,
@@ -1774,7 +1774,7 @@ Yeah, all right. I'm just wondering for yourself, do you have gay friends? Do yo
 In in sure in my life in my life I have known gay people.
 
 [02:28:09] Caller 25 (Lou):  
-Presently, I mean, do you have do you have gay friends now? I I the reason why I ask is that it seems to me that often in really knowing a person and really talking with a person, and that's one way to get as close as one can.
+Presently, I mean, do you have gay friends now? I I the reason why I ask is that it seems to me that often in really knowing a person and really talking with a person, and that's one way to get as close as one can.
 
 [02:28:27] Art Bell:  
 Well, it gets you near it gets you near their shoes, but it doesn't get you in them.
@@ -1867,7 +1867,7 @@ Well, the only thing I agree with you so far on academically is your first state
 I understand.
 
 [02:31:48] Art Bell:  
-Then there are other issues: social security, insurance, right, taxes, and I can't, I can't really think of any reason why people involved in a same-sex relationship shouldn't be entitled to the same benefits as as everybody else is. But, but, but you're right; the country's not ready.
+Then there are other issues: social security, insurance, right, taxes, and I can't really think of any reason why people involved in a same-sex relationship shouldn't be entitled to the same benefits as as everybody else is. But, but, but you're right; the country's not ready.
 
 [02:32:10] Caller 26:  
 Also, also, I want to make a statement about the country's acceptance, and that is, I think, gays should be thankful they live in a country such as ours. God bless this country for the opportunity they give us now, and that is basically we have places where we can go, we have things where we can do as groups, we have nonprofit organizations set up, we have churches, we have all kinds of things that would not be tolerated for a moment.
@@ -2608,7 +2608,7 @@ It's part of the package, though. It's the same thing as what we're arguing or t
 Yeah,
 
 [03:13:28] Caller 38 (George):  
-And you know, we somehow managed to get wrapped around the axle with these things, with marriage and stuff. My personal view on this on this whole thrust is that basically you've got people who want to get married to a large extent due to our social programs. And it's essentially a similar argument to
+And you know, we somehow managed to get wrapped around the axle with these things, with marriage and stuff. My personal view on this whole thrust is that basically you've got people who want to get married to a large extent due to our social programs. And it's essentially a similar argument to
 
 [03:13:52] Art Bell:  
 That's true.
@@ -2668,7 +2668,7 @@ Art, I tell you, you are on a subject that should be discussed. But I can tell y
 Good night, sir, and thank you for the call. And that that is not what the Supreme Court justices will do when they sit down with this one. That is to say, sit down with the Bible. They will do what they are supposed to do and look at a law passed with regard to its constitutionality. And I think it's going to be blown out like a prairie dog at three hundred miles an hour. First time caller line, you're on the air. Hi.
 
 [03:17:39] Caller 40:  
-Hi. This is the first time I've called in. A person that called a while ago did something when he when he dealt with the preamble. I thought he had done something substantive in that the Constitution arose out of a certain type of people that Congress envisioned, and I felt like the man that called about the bestiality issue and the thing that you acknowledged on people
+Hi. This is the first time I've called in. A person that called a while ago did something when he dealt with the preamble. I thought he had done something substantive in that the Constitution arose out of a certain type of people that Congress envisioned, and I felt like the man that called about the bestiality issue and the thing that you acknowledged on people
 
 [03:18:03] Art Bell:  
 Brothers, brothers and sisters. Yes, that

@@ -929,7 +929,7 @@ Yes, I live in the Bible Belt. Yes, sir. I have a question or answer to your que
 Proceed. I'm listening. Go ahead.
 
 [01:41:39] Caller 17 (Matt):  
-Okay. Things that are happening in our society or the way of the world, you know, I live in. You know, I've lived in Tennessee all my life, and people used to, you know, wave their finger when they're driving by, you know, and slowly it's going away. I think the reason is greed. You know, money is the root of all evil. I don't want to say that, you know, is all of the 100% cause of it, but people just lost their sense of. Well, like you said earlier, you know, talking to people, looking people in the eye. I mean, when you go into when you go into the you know, convenience store, you look at your money, you give the money to the person, you don't look them in the eye anymore, you don't say thanks, you don't say hey.
+Okay. Things that are happening in our society or the way of the world, you know, I live in. You know, I've lived in Tennessee all my life, and people used to, you know, wave their finger when they're driving by, you know, and slowly it's going away. I think the reason is greed. You know, money is the root of all evil. I don't want to say that, you know, is all of the 100% cause of it, but people just lost their sense of. Well, like you said earlier, you know, talking to people, looking people in the eye. I mean, when you go into the you know, convenience store, you look at your money, you give the money to the person, you don't look them in the eye anymore, you don't say thanks, you don't say hey.
 
 [01:42:43] Art Bell:  
 I'm not at all sure that money is the root of all evil. I know that's a nice little catchphrase, and it's been used for a long time. But I'm not at all sure that it's really the. It's not the root of all evil. I think that the lack of interpersonal contact may be the root of all evil. I'm going to give that some thought, though. West of the Rockies, you would have been on the air. Let's make it east of the Rockies. You are on the air.
@@ -1001,7 +1001,7 @@ Right, exactly. And whether it had anything to do with religion or morals and va
 Well, now there's an excuse for everything, isn't there?
 
 [01:49:00] Caller 20 (Terry):  
-Exactly, and it's in the last 20 to 30 years, I think one of the big one of the big three reasons for our downfall in society is the fact that nobody can be held accountable for what they do anymore. That the blame always has to be put somewhere else because that's what we want. That's what we want to see. We want to see someone else blamed.
+Exactly, and it's in the last 20 to 30 years, I think one of the big three reasons for our downfall in society is the fact that nobody can be held accountable for what they do anymore. That the blame always has to be put somewhere else because that's what we want. That's what we want to see. We want to see someone else blamed.
 
 [01:49:19] Art Bell:  
 Do you think that's a natural outgrowth of in quotes our system, our legal system, for example, that allows all of this, or what?

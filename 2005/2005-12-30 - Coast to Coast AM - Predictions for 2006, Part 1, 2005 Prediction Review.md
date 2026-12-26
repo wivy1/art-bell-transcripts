@@ -1636,7 +1636,7 @@ And I think that we're going to see some transitions there that lead to somethin
 And so, you believe they'll become suddenly very political?
 
 [01:17:35] Caller 31 (Jack):  
-Yeah, I believe. I think that Pope Benedict is going to make a strong is going to make a strong push to make them a much more political power and much more powerful politically worldwide.
+Yeah, I believe. I think that Pope Benedict is going to make a strong push to make them a much more political power and much more powerful politically worldwide.
 
 [01:17:45] Art Bell:  
 God, think about that. That is something to think about. All right, number 31. Thank you very much. That's quite a bit to think about. If the Catholic Church, led of course by the Pope, were to decide that it wished to become a political power and have political influence. Not that it doesn't now, but I mean, you know, just come right out of the closet, so to speak, on the issue, and really begin to influence politics worldwide. It could do it, couldn't it? And that would cause all kinds of difficulty. I must say, you're coming up with a lot of very interesting and unusual predictions this year. Very specific as well. Wildcard line, you're on the air. Hi.

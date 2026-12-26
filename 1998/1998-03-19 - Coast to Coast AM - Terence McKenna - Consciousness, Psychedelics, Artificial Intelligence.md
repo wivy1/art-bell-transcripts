@@ -1268,7 +1268,7 @@ Well, I have a statement and a question. The question, the. I just I want to com
 And what point do you want to make about that?
 
 [03:36:54] Caller 7:  
-Well, say you take 120 IQ as being one, and a 60 IQ as being 0.5, and a 240 IQ as being two. You not only square the intelligences, but you square the difference of the intelligences as well. So if you are so if you are four times as intelligent as somebody else, and you take a substance, you could become 16 times as intelligent as that person, and that person would actually become stupider, and you would become much smarter.
+Well, say you take 120 IQ as being one, and a 60 IQ as being 0.5, and a 240 IQ as being two. You not only square the intelligences, but you square the difference of the intelligences as well. So if you are four times as intelligent as somebody else, and you take a substance, you could become 16 times as intelligent as that person, and that person would actually become stupider, and you would become much smarter.
 
 [03:37:24] Art Bell:  
 All right. Well, let's hold it there.

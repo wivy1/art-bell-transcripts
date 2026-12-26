@@ -479,7 +479,7 @@ Yes, I recall.
 We did. We knew it organic. We knew that it would eventuate in killing plants, but we did not know if we were dealing with a virus, bacteria, fungi, mycoplasma. We had no idea.
 
 [00:58:41] Art Bell:  
-So now you know it's you know it's fungus.
+So now you know it's fungus.
 
 [00:58:44] Edward A. Dames:  
 Now we know it's a fungus, but it's a new genus of fungus. It's probably it's some type of a super blight. And again, we'll work some more on it, but we may be overcome by events because I think this is going to go through certain plant communities like stuff through a goose, beginning in Africa. And again, because it was disseminated so high, it was very high in the atmosphere. We think at least twenty thousand feet where we're detecting some of these spores. Then the trade winds will quickly carry this in a matter of oh weeks to the Caribbean and Latin America, so we're dealing with a new genus of fungi, and we may actually just see it occur before PSI TECH finishes any more work on ident on identifying its characteristics. All right. Now, now fungi produce many fungi, many species of fungi produce mycotoxins, and those are poisonous to people. So if you eat, if one ingests an infected plant infected by a fungi that produces mycotoxins, then people and cattle, for instance, will become very ill. So it's you know damned if you do, damned if you don't type of situation with an infected plant. So this is a very serious thing. Whoever you know, whoever sent this special delivery package, engineered it. Quite it was quite an ingenious a thing in terms of a military weapon.
@@ -1319,7 +1319,7 @@ No, not accurately. That can't be done. But spontaneous ESP, of course, everybod
 Actually, Ed, there are photographs of a very, very large object approaching that spacecraft just before it went.
 
 [02:23:42] Edward A. Dames:  
-Yeah. Be careful though, here, Art, because just because there's a big flash of light that looks like reflected light off the surface of something does not necessarily mean that there was an object there. For instance, it could have been it could have been an electromagnetic impulse, let's say a particle beam that hit the camera, right, and not the reflection off of the surface of something outside the spacecraft. So we have to be very careful about those preconceived notions.
+Yeah. Be careful though, here, Art, because just because there's a big flash of light that looks like reflected light off the surface of something does not necessarily mean that there was an object there. For instance, it could have been an electromagnetic impulse, let's say a particle beam that hit the camera, right, and not the reflection off of the surface of something outside the spacecraft. So we have to be very careful about those preconceived notions.
 
 [02:24:10] Art Bell:  
 But you're saying he is correct. There is something.

@@ -1113,7 +1113,7 @@ Quite well, sir. Thank you.
 Thank you. I have a theory to add to the discussion of mass conscious, and if it is in fact an energy like we think of other energies, you were talking earlier a bit on the localization of these random generators, and if they in fact, or if in fact the phenomenon that's going on is that, but you guys pretty much have stated it, but I believe this energy, this mass conscious energy, undergoes an inverse square law, like how light energy is more prominent at source and it spreads out and dissipates at greater distances.
 
 [02:13:03] Art Bell:  
-And I don't, I don't think that's true, Doctor. You know, in a traditional transmitter, like an AM or an FM transmitter, what that caller said is certainly true. It's very very strong at the source and then spreads out and becomes measurably weaker as it covers more geography. That does not seem to be true, or does it?
+And I don't think that's true, Doctor. You know, in a traditional transmitter, like an AM or an FM transmitter, what that caller said is certainly true. It's very very strong at the source and then spreads out and becomes measurably weaker as it covers more geography. That does not seem to be true, or does it?
 
 [02:13:25] Dean Radin:  
 Well, it's an interesting question because there is some evidence that these effects drop off with distance, and I actually, yeah, I actually discuss that evidence in Entangled Minds because while it is very clear that something like remote viewing can work over distance of the planet, well, radio can work across the distance of the planet as well. You know, there are ways of getting signals in very far distances, and the fact is that we really haven't tested the non-locality beyond from about here to halfway to the moon, which is about as far as we've gone. When Edgar Mitchell did a test from the coming back from the moon,
@@ -1277,7 +1277,7 @@ So my question for Dr. Radin is, what happens when you have two groups that are 
 Well, you have the Middle East. I don't know, Dr. Radin. Any comments?
 
 [02:28:19] Dean Radin:  
-Well, if we were able to visualize the intention itself, I imagine it might look like something like waves or a distortion in the medium in which we live, or something of that sort, like like a disturbance in the force from Star Wars. Ideally, they would they would cancel each other out, and so nothing would happen. But in the less than ideal case, they might interfere in a constructive way and create havoc. It would not be a pretty sight.
+Well, if we were able to visualize the intention itself, I imagine it might look like something like waves or a distortion in the medium in which we live, or something of that sort, like like a disturbance in the force from Star Wars. Ideally, they would cancel each other out, and so nothing would happen. But in the less than ideal case, they might interfere in a constructive way and create havoc. It would not be a pretty sight.
 
 [02:28:52] Art Bell:  
 Yeah, it wouldn't. Well, what's bothered me about this, Doctor, is that those in the world, for example, who really wish us ill and would plow airplanes into buildings or be willing to kill themselves to take some of us out or whatever, have an extremely strong intent. And of course, we're just sort of whistling in the wind here, going along, hoping for no terrorism or no trouble. But the intent on the part of somebody who's willing to give their life for their cause is going to be strength-wise much stronger than ours.

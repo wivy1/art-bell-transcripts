@@ -2507,7 +2507,7 @@ It's true.
 They did indeed do tests on African American males to see how they would react to
 
 [02:01:10] Art Bell:  
-Tuskegee experiments. Yeah, that's true. Dead kids, plutonium. It goes on and on. So, in other words, if we if we embrace that as the truth, then we should embrace what you are saying as the truth. It is easily as believable. Yeah, it's true.
+Tuskegee experiments. Yeah, that's true. Dead kids, plutonium. It goes on and on. So, in other words, if we embrace that as the truth, then we should embrace what you are saying as the truth. It is easily as believable. Yeah, it's true.
 
 [02:01:26] Caller 19:  
 You know, you got to look at everything that at the core of every conspiracy theory or everything that's going on, there is a certain amount of truth.

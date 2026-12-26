@@ -686,7 +686,7 @@ No, I think that our theory has always been that the people who, for example, we
 Uh-huh.
 
 [00:53:37] Kevin Randle:  
-You can't you can't prosecute somebody for inventing a tale of a flying saucer if there's nothing to it.
+You can't prosecute somebody for inventing a tale of a flying saucer if there's nothing to it.
 
 [00:53:43] Caller 5 (Doug):  
 I see.
@@ -1143,7 +1143,7 @@ Presently, or to be grammatically correct, at the present, we believe that all w
 All right, I've got a lot of faxes here. Here's one of them, Kevin. It's a two-part question. Two things bothered me about the testimony of Steve McKenzie. He said he was an intelligence officer, radar operator, and a key person to the crash site. From what I know of the military, people are pigeonholed into specific roles. How could McKenzie do all these things?
 
 [01:25:39] Kevin Randle:  
-Well, the reader has misunderstood, probably because we didn't make it clear. McKenzie was not a radar operator. He was an intelligence officer who had been sent to monitor the operation, monitor the radars at White Sands. All he was doing was watching what was going on. He was not a radar operator. But when you, when you move into the intelligence field, oftentimes people are put in a lot of different situations to monitor things and prepare reports.
+Well, the reader has misunderstood, probably because we didn't make it clear. McKenzie was not a radar operator. He was an intelligence officer who had been sent to monitor the operation, monitor the radars at White Sands. All he was doing was watching what was going on. He was not a radar operator. But when you move into the intelligence field, oftentimes people are put in a lot of different situations to monitor things and prepare reports.
 
 But the idea that McKenzie wasn't, in fact, a radar operator is something that others have questioned us on, and so it's clear from the book that we made a mistake in not clarifying that he was not a radar operator per se.
 
@@ -1349,7 +1349,7 @@ I really have no clues about the propulsion. We have no evidences for that at al
 So are you suggesting then that any craft that had moved through the kind of space it would have moved through to come here would have at least produced something above, or should have produced something above background radiation levels?
 
 [01:39:51] Kevin Randle:  
-There should be, there should that the craft itself should become irradiated as it moves through space at near relativistic speeds, unless there's something else going on that we don't understand, and I and I assume that's what's happening because very few cases is there any kind of radioactivity associated with the craft, whether it is the propulsion system or or the fact it's been bombarded by the hydrogen atoms as it moves through space.
+There should be, there should that the craft itself should become irradiated as it moves through space at near relativistic speeds, unless there's something else going on that we don't understand, and I assume that's what's happening because very few cases is there any kind of radioactivity associated with the craft, whether it is the propulsion system or or the fact it's been bombarded by the hydrogen atoms as it moves through space.
 
 [01:40:14] Art Bell:  
 All right, this is going to have to be a quick answer. Chris in Everett, Washington, wants to know about something reported in the L.A. Times regarding a UFO fired on by the military allegedly. Have you heard of that?
@@ -1599,7 +1599,7 @@ Yeah. But all the debris, it was broken into small pieces, and the bodies suppos
 All right, all right. We'll tackle that. Well, I believe the answer to that would be there was a debris field, and then supposedly a second site at which the main body of the craft with the bodies was found. Correct?
 
 [01:54:56] Kevin Randle:  
-Yes. Yeah, that may explain it right there. But frankly, we don't have a good answer for that question. All we can do is report on the testimony that we've been given and look at that. And it may be that there was some kind of outer shell that that was shed by this thing that accounts for the debris field, and the bodies themselves were protected in the in the in the vehicle or whatever that was found on the impact site. We just don't have a good answer for that.
+Yes. Yeah, that may explain it right there. But frankly, we don't have a good answer for that question. All we can do is report on the testimony that we've been given and look at that. And it may be that there was some kind of outer shell that that was shed by this thing that accounts for the debris field, and the bodies themselves were protected in the vehicle or whatever that was found on the impact site. We just don't have a good answer for that.
 
 [01:55:22] Art Bell:  
 All right, good. On the wildcard line, you're on the air with Kevin Randle. Good evening.

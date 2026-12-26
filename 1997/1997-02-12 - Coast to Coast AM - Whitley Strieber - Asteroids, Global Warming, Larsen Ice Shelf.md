@@ -218,7 +218,7 @@ And would have a better, a bigger budget than NASA does. That's just a guess.
 It is also thought that comets and/or asteroids might be the seeders of life, that they may in fact carry the basic building blocks of life from one part of the cosmos to another. Do you think that might be so?
 
 [00:16:43] Whitley Strieber:  
-Well, I think it's a distinct possibility. I think we're learning that the universe is interlinked in all kinds of extraordinary ways. And if the Mars rock that we have does indeed have tiny particles of life on it, it could be, for example, that there has been- we're going to go to Mars and find life forms that are familiar to us here because of the fact that the two planets have been trading bits of debris so often in the distant past that they in effect seeded each other. It's a very interesting story about the Venus flytrap. I believe that is an unusual plant that lives in a small valley. I think only in one place in the world in Rhode Island or somewhere some unlikely spot like that that is so genetically different from everything else on the planet that it's been theorized it may be have been I mean just sort of jokingly theorized that it may it may have been something that dropped in a came via a meteor. I think that the that movie that was made about the man-eating plant that was made eventually into a musical was based on that idea when that story was current in the newspapers.
+Well, I think it's a distinct possibility. I think we're learning that the universe is interlinked in all kinds of extraordinary ways. And if the Mars rock that we have does indeed have tiny particles of life on it, it could be, for example, that there has been- we're going to go to Mars and find life forms that are familiar to us here because of the fact that the two planets have been trading bits of debris so often in the distant past that they in effect seeded each other. It's a very interesting story about the Venus flytrap. I believe that is an unusual plant that lives in a small valley. I think only in one place in the world in Rhode Island or somewhere some unlikely spot like that that is so genetically different from everything else on the planet that it's been theorized it may be have been I mean just sort of jokingly theorized that it may have been something that dropped in a came via a meteor. I think that the that movie that was made about the man-eating plant that was made eventually into a musical was based on that idea when that story was current in the newspapers.
 
 [00:18:14] Art Bell:  
 Whitley, we had something a planet killer, a killer asteroid, something a mile in size or bigger that would literally wipe out mankind.
@@ -844,7 +844,7 @@ Hey Art, I just wanted to say from everybody in Middle Tennessee, we regard you 
 I thank you.
 
 [01:30:27] Caller 1:  
-I had one thing to say. A while back, I took a in vitro chemistry course, and on in there, the professor talked about that there's a basic formula in nature itself that nature, whether it's radioactivity or or bacteria in a petri dish, there's a basic curve, and it's I think he called it the bell curve, where things grow geometrically to a point and then they stop or they or they severely diminish and taper off, and this is true throughout the course of any kind of scientific study. I'm sure Whitley,
+I had one thing to say. A while back, I took a in vitro chemistry course, and on in there, the professor talked about that there's a basic formula in nature itself that nature, whether it's radioactivity or or bacteria in a petri dish, there's a basic curve, and it's I think he called it the bell curve, where things grow geometrically to a point and then they stop or they severely diminish and taper off, and this is true throughout the course of any kind of scientific study. I'm sure Whitley,
 
 [01:31:05] Whitley Strieber:  
 That's right. It is true, and it tells us that there is going to be a mechanism that reduces the human population at some point when we trip that wire, wherever it is.
@@ -2074,7 +2074,7 @@ You know, that's right. And when you know, when you ask if if we knew that if we
 That's right.
 
 [02:59:14] Caller 22:  
-I would I would have to be with my family, I think.
+I would have to be with my family, I think.
 
 [02:59:17] Art Bell:  
 Well, I think most most people would answer that way, but thank you. But I really think that there would be a mixture going on. That in the beginning there would be a lot of lawlessness, a lot of anarchy, a lot of police and law enforcement people would just flat walk off the job, and who would blame them to go be with their families. But then I think that toward the very end there would be a sort of a quiet that would take over. That's just a guess, though. And I could be all wrong about that. All wet. East of the Rockies, you're on the air. Hi.

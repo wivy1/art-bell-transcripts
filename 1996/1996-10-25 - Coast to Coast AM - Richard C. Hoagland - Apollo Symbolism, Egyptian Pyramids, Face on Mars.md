@@ -554,7 +554,7 @@ You know, drop sugar in a coffee cup and see what happens.
 Sure.
 
 [00:41:34] Richard C. Hoagland:  
-So limestone is eroded by water. It's dissolved. It is water soluble, which is the term. So if the water table is rising, and I do believe that's in part because of the industrialization and you know megapolis that Cairo has become, and probably the dams and the bridges built over the Nile are in part responsible for this, and as well drilling for water. You know, when you're when you're in a country in a desert, they've been drilling a lot of wells to try to find more water.
+So limestone is eroded by water. It's dissolved. It is water soluble, which is the term. So if the water table is rising, and I do believe that's in part because of the industrialization and you know megapolis that Cairo has become, and probably the dams and the bridges built over the Nile are in part responsible for this, and as well drilling for water. You know, when you're in a country in a desert, they've been drilling a lot of wells to try to find more water.
 
 [00:42:07] Art Bell:  
 Right.
@@ -887,7 +887,7 @@ In a kind of an eerie foreshadowing about what happened, you know, a year later 
 So you think it's already been done? We've already
 
 [01:09:37] Richard C. Hoagland:  
-Well, we have an example of how it was done, and I lay out the specifics in Mars in the in the in the last chapter of my book to how it was done before, and this of course is a red flag and a warning. Again, if the witness can be proven to have lied about one element in a case that is material, then the judge can instruct the jury, and we're the jury, we the American people, to disregard that witness in all subsequent testimony on that same subject.
+Well, we have an example of how it was done, and I lay out the specifics in Mars in the last chapter of my book to how it was done before, and this of course is a red flag and a warning. Again, if the witness can be proven to have lied about one element in a case that is material, then the judge can instruct the jury, and we're the jury, we the American people, to disregard that witness in all subsequent testimony on that same subject.
 
 [01:10:03] Art Bell:  
 I heard that in the Simpson trial.
@@ -1079,7 +1079,7 @@ And there are ripples coming all over the place from it. I've been hearing them 
 Well, you know, having been a Roman Catholic and having reconciled, you know, the apparently irreconcilable a long time ago, you can't have truth arguing with truth. You know, the God that I imagine is a God that you know basically didn't create paradox and contradiction. The paradox and contradiction come from the fallibility of human beings in attempting to impose their interpretations on the reality of the universe itself. And since science is a process of figuring it out, of admitting and understanding human fallibility, that's why when you keep comparing my positions on your show now to what I said four or five weeks ago, and I gently remind you that this is a moving target, this is a scientific process, and what I always say is an approximation because we're not infallible. This is a human activity of uncovering the truth, and it's a never-ending process. You never get to the end of the journey.
 
 [01:24:19] Art Bell:  
-I know, I know, and I'm doing it for a reason, Richard. I'm doing it because if I don't, the audience will sit out there and shred your credibility based on the fact that you have changed seemingly your position, and they don't they don't like that. They're not comfortable with that, and so I need for you to explain to them why that's occurring. That the truth, as it's uncovered, is in fact a moving target, as you explain.
+I know, I know, and I'm doing it for a reason, Richard. I'm doing it because if I don't, the audience will sit out there and shred your credibility based on the fact that you have changed seemingly your position, and they don't like that. They're not comfortable with that, and so I need for you to explain to them why that's occurring. That the truth, as it's uncovered, is in fact a moving target, as you explain.
 
 [01:24:41] Richard C. Hoagland:  
 We've learned new stuff.
@@ -1100,7 +1100,7 @@ Sure. This connection with Egypt is so incredibly fascinating and should not exi
 Right?
 
 [01:25:26] Richard C. Hoagland:  
-Which is connected to Egypt. We land on the moon at Tranquility, on the date which is constrained by that heliacal rising of Isis and Osiris, not Apollo. What else is there to be mined in this in this fertile field? So we have some computer programs now which are extremely good and extremely democratizable. They are astronomy software programs. Redshift is one commercial name that we're using, which was given to me, by the way, by Omni Magazine, and I'm very grateful to them because without them I probably wouldn't have tripped over this for quite a while. And you're able to, in the computer, either at a PC or with a laptop or whatever, a Mac, to literally put yourself on the surface of any other planet in the solar system. That's
+Which is connected to Egypt. We land on the moon at Tranquility, on the date which is constrained by that heliacal rising of Isis and Osiris, not Apollo. What else is there to be mined in this fertile field? So we have some computer programs now which are extremely good and extremely democratizable. They are astronomy software programs. Redshift is one commercial name that we're using, which was given to me, by the way, by Omni Magazine, and I'm very grateful to them because without them I probably wouldn't have tripped over this for quite a while. And you're able to, in the computer, either at a PC or with a laptop or whatever, a Mac, to literally put yourself on the surface of any other planet in the solar system. That's
 
 [01:26:14] Art Bell:  
 Right.

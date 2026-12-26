@@ -421,7 +421,7 @@ Wow.
 And of course, in those days, it was very difficult to learn celestial navigation, so we used a noon sight method, and we actually hit Hilo right on the money. But we were all worried about it.
 
 [00:48:57] Art Bell:  
-When you when you get out there and you lose wind and you're in what do they call that? A
+When you get out there and you lose wind and you're in what do they call that? A
 
 [00:49:01] Robert D. Miles:  
 Well, they call it the doldrums.
@@ -522,7 +522,7 @@ Well, we were in the Hawaiian Islands and we were aboard that first vessel, and 
 The hard life. You were enduring, yes.
 
 [00:53:23] Robert D. Miles:  
-Yeah, but it actually began to seem like there wasn't a lot to it, and I and I started asking myself the question: There's got to be more to life than this. There's got to be some greater meaning there. There has to be something. I just didn't seem to have a feeling that I wanted to make the trip to sail around the world.
+Yeah, but it actually began to seem like there wasn't a lot to it, and I started asking myself the question: There's got to be more to life than this. There's got to be some greater meaning there. There has to be something. I just didn't seem to have a feeling that I wanted to make the trip to sail around the world.
 
 [00:53:43] Art Bell:  
 And this perfect island that I'm on, with an absolute paradise at my fingertips, the beautiful women in bikinis, the boats, the surfing. God, there's got to be more to life. But what?
@@ -807,7 +807,7 @@ I had a sensation of movement,
 Of movement,
 
 [01:09:48] Robert D. Miles:  
-Of movement. That there, I knew that something had happened, but to describe that it that there was, you know, I didn't, I didn't have a headlong lurch through a long tunnel or anything like that.
+Of movement. That there, I knew that something had happened, but to describe that it that there was, you know, I didn't have a headlong lurch through a long tunnel or anything like that.
 
 [01:10:03] Art Bell:  
 Nothing like that.
@@ -1668,7 +1668,7 @@ Well, hopefully that that would not occur.
 Well, aha, there's a but here, isn't there? But if it does, that is what it's for. Am I getting that correctly?
 
 [01:57:39] Robert D. Miles:  
-No, it's not really for that. It could it could be used as a safe space for people, but there also would be island communities, and there would also be organic farms, and there would also be, well, if you would call them model cities, where people would be doing the same thing. Not everyone wants to go to go to sea, and as the conditions change, and things get better, the lifestyle on the planet becomes totally different. It becomes one of harmony and people working together, and those things those things can take place. There's, you, I'm sure you realize that just in a matter of a few days, the whole consciousness.
+No, it's not really for that. It could be used as a safe space for people, but there also would be island communities, and there would also be organic farms, and there would also be, well, if you would call them model cities, where people would be doing the same thing. Not everyone wants to go to go to sea, and as the conditions change, and things get better, the lifestyle on the planet becomes totally different. It becomes one of harmony and people working together, and those things those things can take place. There's, you, I'm sure you realize that just in a matter of a few days, the whole consciousness.
 
 [01:58:32] Art Bell:  
 But you're not talking about. I mean, unless you're talking about dumping mass Valium or something. We live on a planet where people agitate, fight, have disagreements with each other, have gigantic political disagreements, have large-scale disagreements that we call wars. I mean, this is our world today.
@@ -1851,7 +1851,7 @@ Huh.
 And also a lot of love.
 
 [02:10:57] Art Bell:  
-Got that. Can you explain? You say in here that your that our minds are implanted by the Federation. When you when you say implanted, do you mean as we've heard from others, implants, things put in people's brains?
+Got that. Can you explain? You say in here that your that our minds are implanted by the Federation. When you say implanted, do you mean as we've heard from others, implants, things put in people's brains?
 
 [02:11:15] Robert D. Miles:  
 I think that the brain itself, as a device, is complex enough and capable of having implants and blocks that don't necessarily have to be physical. That's not to say there aren't physical implants, because many of the alien species that are in contact with the planet are using technology and involving themselves in our society.
@@ -1961,7 +1961,7 @@ Yeah,
 All right. Yeah, I'll give you. I'll give you this. I'll give you this, Robert. Listen, gold is, and every human I think can relate to this. I don't consider myself gold crazy, but but when you hold a gold coin in your hand, or you hold us a solid gold chunk in your hand. There's something that can't even be explained about the reaction that human beings have to that. It is like there's some ancient, buried something about gold that puts it in a separate category. You can hold gold and it feels ooh so special. So there is that.
 
 [02:17:36] Robert D. Miles:  
-Yeah, and I and I invite your listeners to you know do some research that's being done you know like by Hal Puthoff and by other individuals on on the power of this monoatomic gold and and the fact that it's been used in ancient civilizations down since recorded time, and we as individuals you know have a requirement for gold within our system to be able to help make, if you would, the vibrational leap into some of these other dimensions, and a lot of this information I think will be forthcoming in the future because science is working on it now. The quantum physicists are dealing with it, you know, on a day to day basis, and they're discovering that it has amazing properties.
+Yeah, and I invite your listeners to you know do some research that's being done you know like by Hal Puthoff and by other individuals on on the power of this monoatomic gold and and the fact that it's been used in ancient civilizations down since recorded time, and we as individuals you know have a requirement for gold within our system to be able to help make, if you would, the vibrational leap into some of these other dimensions, and a lot of this information I think will be forthcoming in the future because science is working on it now. The quantum physicists are dealing with it, you know, on a day to day basis, and they're discovering that it has amazing properties.
 
 [02:18:32] Art Bell:  
 Well, again, Robert, at the beginning of the program, I spent a lot of time on you because I knew what you were going to say was going to go pretty far out on a limb, and you know, to go that far out on a little limb, you got to be sure you got a big limb behind you, and so you had a pretty straight-on early life, nothing crazy, nothing whack. But this thing is so far out of left field to happen to you, or to anybody, for that matter. I just I felt like I had to establish that base before you went off, and even with having done that, it's still pretty out there. But you think you met the people that Zecharia Sitchin has always talked about?
@@ -2057,7 +2057,7 @@ And leadership.
 I wouldn't want to press for, for example, a demonstration of a miracle. But I'm telling you, in this modern world, Robert, to preach what you're preaching is fine, and there's a lot of people doing it, and the world is still headed down that same rough road we talked about a little while ago. They're preaching their hearts away and using God's name and others in trying to get things redirected. So you're going to have to have more than good words to turn things around.
 
 [02:26:37] Robert D. Miles:  
-Well, and I think that's why we need the demonstrations. We need the we need the communities. We need the examples of people doing things that are positive, and then those need to be to be shown, and they need to be brought into the minds of people that they can do it too, and that they can work together and they can create together. I mean, look what we did with our space program when we had the goals, when we were looking at expansion instead of contraction.
+Well, and I think that's why we need the demonstrations. We need the we need the communities. We need the examples of people doing things that are positive, and then those need to be shown, and they need to be brought into the minds of people that they can do it too, and that they can work together and they can create together. I mean, look what we did with our space program when we had the goals, when we were looking at expansion instead of contraction.
 
 [02:27:06] Art Bell:  
 Yes.

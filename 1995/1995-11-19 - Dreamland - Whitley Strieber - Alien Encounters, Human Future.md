@@ -17,7 +17,7 @@ I said that?
 He he said that you had said that to him, and possibly you've forgotten it, or possibly it was never said. But I wanted to ask.
 
 [00:03:50] Whitley Strieber:  
-Who knows? I mean, I've said a lot of things in this in this lifetime. I wouldn't say I haven't said that, but at the same time, I don't know quite what the context of it would have been. I don't remember the conversation. I had some conversations with John, though, so it's possible, I guess.
+Who knows? I mean, I've said a lot of things in this lifetime. I wouldn't say I haven't said that, but at the same time, I don't know quite what the context of it would have been. I don't remember the conversation. I had some conversations with John, though, so it's possible, I guess.
 
 [00:04:04] Art Bell:  
 Interesting.
@@ -108,7 +108,7 @@ They knew. In other words, they were passing on intentionally disinformation.
 [00:10:19] Whitley Strieber:  
 Well, yeah, that they were passing on information that was being generated essentially within the KGB, which is why the United States did not understand that the Soviet Union was falling until and that's the reason that's so disturbing. Is this? It means to me. I mean, I know a fair amount about the intelligence community. James Angleton was was struggling for years to try to find a mole within the CIA. He felt that the CIA had been turned. [unclear: James painted it for babies.] 
 
-My problem is this: the people who were who were there are still mostly a lot of them are still there now. If they if they are knowingly passing information that was that that that was handed to them by the KGB to the administration, not telling the administration that this stuff tainted. Not telling the National Security Agency and the Defense Department that it's no good. Why aren't they KGB agents? Who do they serve?
+My problem is this: the people who were who were there are still mostly a lot of them are still there now. If they are knowingly passing information that was that that that was handed to them by the KGB to the administration, not telling the administration that this stuff tainted. Not telling the National Security Agency and the Defense Department that it's no good. Why aren't they KGB agents? Who do they serve?
 
 [00:11:23] Art Bell:  
 In other words, Whitley, how many of them do you think reasonably for this to have occurred would have knowingly had to have passed on the disinformation?
@@ -521,7 +521,7 @@ But yeah. But another thing, though, and don't forget this: there are people wit
 How likely is it that we are confusing altogether beings from another place with beings from another time?
 
 [00:48:25] Whitley Strieber:  
-It's of course possible, and since the visitors have have a completely breathtaking command of movement through time, who knows where they come from in terms of time? However, with regard to this Roswell footage, until the chemicals themselves are not just the film, not just the type of film is identified, but the chemicals are dated to that to that period. It's not certain that it's genuine. I would say that it's about an 80% chance that it's genuine, but the 20% is a big 20% because there are people out there with the resources and the motivation to go to the trouble of counterfeiting that film on empty celluloid, absolutely counterfeiting it from the get.
+It's of course possible, and since the visitors have have a completely breathtaking command of movement through time, who knows where they come from in terms of time? However, with regard to this Roswell footage, until the chemicals themselves are not just the film, not just the type of film is identified, but the chemicals are dated to that period. It's not certain that it's genuine. I would say that it's about an 80% chance that it's genuine, but the 20% is a big 20% because there are people out there with the resources and the motivation to go to the trouble of counterfeiting that film on empty celluloid, absolutely counterfeiting it from the get.
 
 [00:49:22] Art Bell:  
 Right. I will give you without question that they have the resources. Let me question you about the motivation. In other words, why would they do that?
@@ -734,7 +734,7 @@ Suggests that there can be warping of space time connected with that. However, w
 Yeah, who knows? That's right. I feel the same way. Yeah, who knows? And so you think they may be tampering with forces that they have no moral, ethical right to be tampering with without our permission.
 
 [01:07:22] Whitley Strieber:  
-Without our permission, spending our money on this without this whole secret, this whole black budget, the whole thing, which is a it's a cancer that's grown up on the body of the of this American Republic, and it should be exorcised. We should we should have only a line item budget. Things that some of it can be classified, but it should be line item by line item. No more great big black hole to drop $50 billion a year into.
+Without our permission, spending our money on this without this whole secret, this whole black budget, the whole thing, which is a it's a cancer that's grown up on the body of the of this American Republic, and it should be exorcised. We should have only a line item budget. Things that some of it can be classified, but it should be line item by line item. No more great big black hole to drop $50 billion a year into.
 
 [01:07:45] Art Bell:  
 Well, that sounds good, but it's not going to happen.
@@ -908,7 +908,7 @@ Hi, Dorothy.
 [01:20:26] Caller 5 (Dorothy):  
 Yes. Oh, what an interesting guest, Mr. Strieber. You mentioned one time about the three knocks.
 
-Yes. I've been experiencing this now very frequently. Three, there's three knocks on the door, three knocks on the wall, or the phone ringing three times. Nobody's there. Also, in one of my encounters, they were explaining to me how we are all asleep, and our future is really our past. And then we would we would come awake that we're reliving our past at this time or that time at the time it happened. By the way, I have also been given something from them. It is three blue rocks that vibrate.
+Yes. I've been experiencing this now very frequently. Three, there's three knocks on the door, three knocks on the wall, or the phone ringing three times. Nobody's there. Also, in one of my encounters, they were explaining to me how we are all asleep, and our future is really our past. And then we would come awake that we're reliving our past at this time or that time at the time it happened. By the way, I have also been given something from them. It is three blue rocks that vibrate.
 
 [01:21:05] Whitley Strieber:  
 Oh, really?

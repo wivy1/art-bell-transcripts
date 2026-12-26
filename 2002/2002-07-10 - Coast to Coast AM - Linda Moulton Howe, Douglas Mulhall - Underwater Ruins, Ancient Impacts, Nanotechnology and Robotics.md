@@ -500,7 +500,7 @@ Could be by our own hands. And the real question is: Are we going to enhance our
 It'll keep going.
 
 [01:16:07] Art Bell:  
-So the very next leap after 2030, if that if that date is roughly accurate, the very next leap would be smarter than human, and then from that point on, it would be very much smarter than human. So then the obvious question is, are we simply preparing the evolution of the machine? In other words, humans will eventually be.
+So the very next leap after 2030, if that date is roughly accurate, the very next leap would be smarter than human, and then from that point on, it would be very much smarter than human. So then the obvious question is, are we simply preparing the evolution of the machine? In other words, humans will eventually be.
 
 [01:16:33] Douglas Mulhall:  
 Will we be superseded or not? That's the question.
@@ -767,7 +767,7 @@ Well, actually, you can turn it into resources, not just gray goo. You can conve
 Yes.
 
 [01:53:24] Douglas Mulhall:  
-We can deposit a package of molecular disassemblers that can that can turn an asteroid into a factory and convert it into resources, or at the very worst, small projectiles that will burn up in Earth's atmosphere instead of causing us a lot of trouble. And with the with again with the exponential replication rates of molecular assemblers, in theory, we have the possibility to intercept these asteroids at a much closer range than the current 10-year deflection scenario that has been touted for so many years now, so we may be able to intercept one that's just entering the solar system, for example. And by the time it reaches Earth, it can either be put into orbit as resources to be brought in controlled way, or simply burn up in the atmosphere.
+We can deposit a package of molecular disassemblers that can turn an asteroid into a factory and convert it into resources, or at the very worst, small projectiles that will burn up in Earth's atmosphere instead of causing us a lot of trouble. And with the with again with the exponential replication rates of molecular assemblers, in theory, we have the possibility to intercept these asteroids at a much closer range than the current 10-year deflection scenario that has been touted for so many years now, so we may be able to intercept one that's just entering the solar system, for example. And by the time it reaches Earth, it can either be put into orbit as resources to be brought in controlled way, or simply burn up in the atmosphere.
 
 [01:54:25] Art Bell:  
 Well, Douglas, before we do that, we're going to have to learn how to see them because the one that missed us just a couple weeks ago,

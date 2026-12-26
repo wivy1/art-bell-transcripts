@@ -1144,7 +1144,7 @@ After I've created my time machine.
 Oh, you still got the possibility. Oh,
 
 [01:22:33] J. Richard Gott III:  
-You could still kill yourself, or you could go from you could go from the year 3100 back to the year 3001, and then you could kill your grandmother as a young girl.
+You could still kill yourself, or you could go from the year 3100 back to the year 3001, and then you could kill your grandmother as a young girl.
 
 [01:22:45] Art Bell:  
 Okay. Okay. Then let's talk about that. I know what Professor Kaku said in answer to that question. If you were to go back and kill your grandmother, your mother, whatever, even yourself.

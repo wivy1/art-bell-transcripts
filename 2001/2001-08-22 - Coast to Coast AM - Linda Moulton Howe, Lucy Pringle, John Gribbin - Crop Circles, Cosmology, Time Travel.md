@@ -1224,13 +1224,13 @@ Yeah, I'm not prepared yet to release that information. All I can tell you is an
 right? Right.
 
 [02:14:07] Art Bell:  
-Aside from that, I mean, the discovery of Atlantis, for God's sakes, is going to be a gigantic story, and it's going to be all over the mainstream press. And when it when it gets there, all I ask is, I'm so sure of this. All I ask is, you remember that you heard it here first.
+Aside from that, I mean, the discovery of Atlantis, for God's sakes, is going to be a gigantic story, and it's going to be all over the mainstream press. And when it gets there, all I ask is, I'm so sure of this. All I ask is, you remember that you heard it here first.
 
 [02:14:22] Caller 7:  
 Well, there's no doubt, and I just can't wait to hear more about it. And I'll be listening diligently for sure.
 
 [02:14:29] Art Bell:  
-All right, sir. I appreciate the call. Thank you very much. You did hear that first here, and so I'm not yet obviously prepared. There are sources that would be compromised. That right now, in search of more information on this, we cannot compromise. I mean, if we if we blew it now, by telling you where this information is coming from, it would it would blow the whole thing. So I'm sworn not to say more. A wild card line. You're on the air. Hello.
+All right, sir. I appreciate the call. Thank you very much. You did hear that first here, and so I'm not yet obviously prepared. There are sources that would be compromised. That right now, in search of more information on this, we cannot compromise. I mean, if we blew it now, by telling you where this information is coming from, it would it would blow the whole thing. So I'm sworn not to say more. A wild card line. You're on the air. Hello.
 
 [02:15:04] Caller 8 (Eddie):  
 Hello.
@@ -1953,7 +1953,7 @@ Yes.
 Yeah, we did, and so this might be indeed a manner of first contact, a face of this kind, right?
 
 [02:46:21] Caller 18 (Jerry):  
-That that would seem to be pretty straightforward to me. I would seem, I would seem to think that.
+That that would seem to be pretty straightforward to me. I would seem to think that.
 
 [02:46:28] Art Bell:  
 Yeah. Me too, sir. I appreciate the call. Thank you. Yeah. Face. And only, remotely, a human. I still think, as I look at it now, there's going to be a lot of argument about all of this, including the nature of the face. I think the person who is going to sit straight up is going to be Richard C. Hoagland, because there are feline aspects to it, as there are on the face on Mars. This is going to totally flip people out. East of the Rockies, you're on the air. Hello.
@@ -2058,7 +2058,7 @@ Oh, really?
 Yeah, I believe there may be you know what we call.
 
 [02:50:46] Art Bell:  
-Well, I mean, if they've if they've been here since then, then they know we got tossed out on our ears, right?
+Well, I mean, if they've been here since then, then they know we got tossed out on our ears, right?
 
 [02:50:51] Caller 20:  
 Oh yeah.

@@ -707,7 +707,7 @@ Like a bow shock of a comet or a planet or something. So we know that they're th
 More frequently than chance. Now, why would that be? Because you would imagine the sun being roughly a great big ball would be ejecting, you know, randomly in all kinds of directions. So, why would there be a better than normal chance of it hitting Earth?
 
 [00:57:21] Charles Cagle:  
-You got me. I mean, when I look at when I look at it, you know, if you imagine the one of these things with 800,000 miles in diameter, and you just take a look at the cross section of that. So you and then you think about what the cross section of the surface of the sphere is 93 million miles with a radius of 93 million miles. The chances, if they just hit on the equatorial plane, it's about one in 54,000. But if they hit anywhere, in other words, if they're ejected in any direction, but they're not. They're typically ejected. I think. I think they typically pass along the solar equatorial plane. It's actually.
+You got me. I mean, when I look at it, you know, if you imagine the one of these things with 800,000 miles in diameter, and you just take a look at the cross section of that. So you and then you think about what the cross section of the surface of the sphere is 93 million miles with a radius of 93 million miles. The chances, if they just hit on the equatorial plane, it's about one in 54,000. But if they hit anywhere, in other words, if they're ejected in any direction, but they're not. They're typically ejected. I think. I think they typically pass along the solar equatorial plane. It's actually.
 
 [00:58:03] Art Bell:  
 Could it be that we attract them?
@@ -980,7 +980,7 @@ Yeah.
 What about continental shift itself? I mean, how very serious would this be, and how many of us? I know it's asking a lot for you to predict or even think about this, but how damaging would it be to Earth?
 
 [01:14:30] Charles Cagle:  
-Well, it's going to be it's going to be quite significant in the sense that now there's no you're not going to see any continental shift. What you are going to see is because at the same time that there's a very large now if this thing can produce these big magnetic loop systems, which are toroidal structures in the core of the Earth,
+Well, it's going to be quite significant in the sense that now there's no you're not going to see any continental shift. What you are going to see is because at the same time that there's a very large now if this thing can produce these big magnetic loop systems, which are toroidal structures in the core of the Earth,
 
 [01:14:50] Art Bell:  
 Right,

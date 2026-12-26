@@ -2780,7 +2780,7 @@ Oh my.
 Last night you were talking about people with missing time, um, you know, like “…eam me up, Scotty,” that kind of a deal? Um, I’m not some religious fanatic, but
 
 [02:57:49] Art Bell:  
-Sir, sir, I'm sorry, I'm going to have to stop you. It's illegible. They should all be put in a giant pile, the cell phones, and burned. It would probably help society in the long run. I know they're convenient at times, but they should all be burned, either that or they should be fixed so they work. Now, I give you what we just had as an example. You call this a leap in technology? I don't. Cell phones used to at least they had a little clicking sound every now and then, but other than that, there was good analog audio, and then they went to this digital crap, and that's just what you heard was absolute crap, digital crap, and they're serving this up to the American public as the latest thing. It's baloney. Absolute baloney. We should we should step back and go back away from digital cell phones and go back to analog cell phones, unless they can get it figured out, because what you just heard is not viable. Wildcard line, you're on the air.
+Sir, sir, I'm sorry, I'm going to have to stop you. It's illegible. They should all be put in a giant pile, the cell phones, and burned. It would probably help society in the long run. I know they're convenient at times, but they should all be burned, either that or they should be fixed so they work. Now, I give you what we just had as an example. You call this a leap in technology? I don't. Cell phones used to at least they had a little clicking sound every now and then, but other than that, there was good analog audio, and then they went to this digital crap, and that's just what you heard was absolute crap, digital crap, and they're serving this up to the American public as the latest thing. It's baloney. Absolute baloney. We should step back and go back away from digital cell phones and go back to analog cell phones, unless they can get it figured out, because what you just heard is not viable. Wildcard line, you're on the air.
 
 [02:58:58] Caller 27:  
 Yes. Hi, Art.
@@ -2888,7 +2888,7 @@ So in other words, the temperature of the earth propagated through the swimming 
 Right.
 
 [03:02:24] Art Bell:  
-All right, I I understand, and I still hear radio on in the background. No radios. Turn them off when you get on the air. The problem is that we have husbands and friends who want to sit in the in the room and listen. No no no no no no can't do that. I understand exactly what she just said though. That's interesting, isn't it? That at the bottom level, you go way down, you create a swimming pool, which is the central part at the bottom of your house, and the house, no matter what, will stay at 70 degrees. Now that's a fairly appealing idea. First-time caller line, you're on the air. Hello.
+All right, I I understand, and I still hear radio on in the background. No radios. Turn them off when you get on the air. The problem is that we have husbands and friends who want to sit in the room and listen. No no no no no no can't do that. I understand exactly what she just said though. That's interesting, isn't it? That at the bottom level, you go way down, you create a swimming pool, which is the central part at the bottom of your house, and the house, no matter what, will stay at 70 degrees. Now that's a fairly appealing idea. First-time caller line, you're on the air. Hello.
 
 [03:03:05] Caller 29:  
 Yes. Good morning, Art.
@@ -3152,7 +3152,7 @@ You got to think bigger, sir.
 You would think so.
 
 [03:12:35] Art Bell:  
-Yes, sure. Yeah, yeah. In other words, if you if you actually have the technology, don't tell me you're not going to give it a try.
+Yes, sure. Yeah, yeah. In other words, if you actually have the technology, don't tell me you're not going to give it a try.
 
 [03:12:43] Caller 33 (Mike):  
 Well, of course you're going to try, but what what are you going to do?
@@ -3500,7 +3500,7 @@ But there was something that I could feel. I can't. I don't know how to say it. 
 Of course.
 
 [03:25:51] Caller 37:  
-If that if if that could do that because it was weird because I, because I had had some experience with that before, I'm not with anything like trying to overcome me, but controlling and directing my energy.
+If that if if that could do that because it was weird because I had had some experience with that before, I'm not with anything like trying to overcome me, but controlling and directing my energy.
 
 [03:26:02] Art Bell:  
 Yes.

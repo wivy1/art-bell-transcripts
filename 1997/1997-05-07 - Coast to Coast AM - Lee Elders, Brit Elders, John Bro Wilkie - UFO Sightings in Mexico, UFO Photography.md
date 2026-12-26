@@ -746,7 +746,7 @@ Sure.
 So my brain kept working on this concept. You know, not only is the sun too bright to look at, its blinding corona flares out to about ten times its size.
 
 [01:14:28] Art Bell:  
-Oh yeah, you don't you don't look at the sun.
+Oh yeah, you don't look at the sun.
 
 [01:14:30] John Bro Wilkie:  
 No way. And the logic of this scheme intensified in my analysis. It seemed simple yet sinister because all that would be required for a special craft to achieve this type of alignment would be a computation of a few measurements and the ability to hover in formation. So my problem was if he's in Antelope Valley and I'm in, you know, Rosita here, which is where it all began. Actually, not Van Nuys. We wouldn't be at the same angle. If they were lining up to hide from him, then I would catch them out of direct alignment.
@@ -1256,7 +1256,7 @@ A few months ago, I had a situation happen to me in my home, and I woke up, and 
 In your face.
 
 [01:38:13] Caller 7:  
-In my instantly. I mean, like in an instant. As soon as I saw them, they were on me, and they were like all silver, except for their faces had like a veil over it. But I could see through the veil and see their faces, but not clear faces. But I could see that see they had like human-like faces. And what they said to me was that the Earth has gone through three cycles, and this is the fourth. And that was it. And I found myself at another time. All this has happened within the last few months. I found myself at another at another time, sitting in a room with my sister, one of my older sisters.
+In my instantly. I mean, like in an instant. As soon as I saw them, they were on me, and they were like all silver, except for their faces had like a veil over it. But I could see through the veil and see their faces, but not clear faces. But I could see that see they had like human-like faces. And what they said to me was that the Earth has gone through three cycles, and this is the fourth. And that was it. And I found myself at another time. All this has happened within the last few months. I found myself at another time, sitting in a room with my sister, one of my older sisters.
 
 [01:38:57] Art Bell:  
 Yes.
@@ -1286,7 +1286,7 @@ And they brought us out of this room, and I see all these people, and they're li
 Oh brother.
 
 [01:40:14] Caller 7:  
-And when I when I woke up, so help me God, when I woke up, I see this guy going into the mirror in my room. I mean like like he's leaving out when he's phasing backwards. Now I've been listening to you now for about six months, and the reason I'm even calling is because you had Whitley, I think, Strieber, right?
+And when I woke up, so help me God, when I woke up, I see this guy going into the mirror in my room. I mean like like he's leaving out when he's phasing backwards. Now I've been listening to you now for about six months, and the reason I'm even calling is because you had Whitley, I think, Strieber, right?
 
 [01:40:33] Art Bell:  
 Whitley Strieber, yes, sir.

@@ -76,7 +76,7 @@ So very, very, very linear world kind of a job.
 Sure, real world job, and in that regard, our lives, your life, and my life have so many parallels. It's striking in our early life, but then at some point, and I'm remembering vaguely this story. But you were in the middle of cutting some kind of big business deal, all right? And you were giving an address to a group of businessmen, and that's where it all began, huh?
 
 [00:03:54] Gordon-Michael Scallion:  
-It began at a meeting. I used to work very very hard for short periods of time, trying to put together packages for schools in particular. This one was a school, and then the package would make me enough money where I could afford to then just go sailing for six months. So I would I would work around the clock very hard for three to four months, and then then go sailing for as long as the money would last me.
+It began at a meeting. I used to work very very hard for short periods of time, trying to put together packages for schools in particular. This one was a school, and then the package would make me enough money where I could afford to then just go sailing for six months. So I would work around the clock very hard for three to four months, and then then go sailing for as long as the money would last me.
 
 And in the process of a presentation, and the deal was a was well over $250,000 of sales, of which a very large percentage would have gone to me.
 
@@ -406,7 +406,7 @@ It was the same kind of a vision, except this vision was very specific to him. M
 Wow.
 
 [00:35:41] Gordon-Michael Scallion:  
-And so I don't know how that part of it came out, but he knew. I mean, he, he knew and he did it. And they left. And, and then I saw him again about two three months later they stop by and I and I immediately noticed the difference in his aura at that time, and he came in, and I remember joking. I remember saying, "Looks, looks like he decided to stay," is what I said to him.
+And so I don't know how that part of it came out, but he knew. I mean, he, he knew and he did it. And they left. And, and then I saw him again about two three months later they stop by and I immediately noticed the difference in his aura at that time, and he came in, and I remember joking. I remember saying, "Looks, looks like he decided to stay," is what I said to him.
 
 And, and that started the healing process for me, which which lasted up until 1991, and and at that time, all of the healing work that I had done from, from, from '82 to, to '91 stopped. It just stopped abruptly.
 
@@ -477,7 +477,7 @@ Almost like a satellite imagery.
 Yes, very actually actually excellent example of that. It's like infrared, but but full full body color, and interestingly, the colors were very similar in different places. Whenever I saw oceans, the colors around oceans reminded me so much of when I would see the blood in people's bodies. Sometimes
 
 [00:43:01] Gordon-Michael Scallion:  
-The, the imagery was so similar. And when I would see certain areas of landmass, whenever I would see blockages, for example, in people's arteries and things, I would I would see the same kind of things, same same kind of colors. So it was almost as if the the Earth became human, in which which I my personal belief is that the Earth is a sentient being, and as my experiences and my correlations with it are were too exact and
+The, the imagery was so similar. And when I would see certain areas of landmass, whenever I would see blockages, for example, in people's arteries and things, I would see the same kind of things, same same kind of colors. So it was almost as if the the Earth became human, in which which I my personal belief is that the Earth is a sentient being, and as my experiences and my correlations with it are were too exact and
 
 [00:43:30] Art Bell:  
 Do you think
@@ -625,7 +625,7 @@ Which which the next major quake I see is in California in the Palm Springs area
 That close.
 
 [00:56:34] Gordon-Michael Scallion:  
-Yeah, and and I and I think we'll see a magnitude that'll be greater than eight. So that would that would fulfill that part of the prophecy that there would be three quakes in that area in those specific magnitudes. When those happen, when that completes its cycle, it then establishes a benchmark for other things to happen.
+Yeah, and and I and I think we'll see a magnitude that'll be greater than eight. So that would fulfill that part of the prophecy that there would be three quakes in that area in those specific magnitudes. When those happen, when that completes its cycle, it then establishes a benchmark for other things to happen.
 
 One of the most difficult things with forecasters, whether it's a financial forecaster or any type of forecasting is is time, and so you know if we're into financial matters, we buy all the newsletters and we try to figure out who has a track on what's going to happen and when is gold going to go up, when is silver going to go up, and so forth, so on.
 
@@ -694,7 +694,7 @@ You know, you can understand that. But when you're seeing large large sections o
 Yes. And this is going to turn to the social aspect for a second. But I've been using a term, Gordon. I watch the news very carefully. I talk about it every night here on the air, and we'll get to some contemporary news here shortly. But I feel, Gordon, a quickening, a quickening of everything, of our social deterioration, of the events like the weather stuff we were just talking about. Almost in every aspect of human life, there's a kind of a quickening going on, and things are beginning to occur at a faster pace.
 
 [01:04:23] Gordon-Michael Scallion:  
-It's an exponential thing. As my prophecies were that in 1990, that it would begin the cycle. Actually, '89 would begin the cycle. That each year there would be about a magnitude 10 increase on on various, which I would call energy dynamics. That the reaction of the Earth, which it's like a train pulling out of a station. It has a lot of weight to pull, and it chugs along, and it and it gets moving, and as it gets moving, it gets faster and faster and faster.
+It's an exponential thing. As my prophecies were that in 1990, that it would begin the cycle. Actually, '89 would begin the cycle. That each year there would be about a magnitude 10 increase on on various, which I would call energy dynamics. That the reaction of the Earth, which it's like a train pulling out of a station. It has a lot of weight to pull, and it chugs along, and it gets moving, and as it gets moving, it gets faster and faster and faster.
 
 So what you are referring to as the quickening, I referred to as a planetary energy release that's going on. And this release, you you can't do anything in the physical Earth without an effect in all of us. We're we're so we're so tied into it.
 
@@ -725,10 +725,10 @@ Almost constantly.
 Yeah, and so it is. It while this is not, it doesn't fulfill the prediction because it doesn't have the right magnitude, which is that all the quakes would be greater than seven. However, that scenario is running right now, even though they're lower in magnitude, some of them got up to seven. But the Japan quake did not get up to seven; it was, I think, a little over six. But I still would caution on it, in which case, within a couple of weeks, we may very well see see a quake in the West Coast. But I do want to state that the the major four-quake scenario has not begun because we have not had a quake greater than seven in Japan.
 
 [01:08:39] Art Bell:  
-Let us discuss then when the major cycle quakes of seven plus begin. What then will come when it when it comes around and gets to the fourth event in California?
+Let us discuss then when the major cycle quakes of seven plus begin. What then will come when it comes around and gets to the fourth event in California?
 
 [01:08:53] Gordon-Michael Scallion:  
-If if it completes itself, if all four aspects of the quake, let's say that there is a quake in the next 60 days in Japan that is greater than seven, and it completes itself, and then it comes to the west coast. Then in Southern California is where I see the the event occurring, and when it when it does occur, it would be a a major quake. In fact, the quake would be it would be it would be reported as the big one that everybody's been waiting for.
+If if it completes itself, if all four aspects of the quake, let's say that there is a quake in the next 60 days in Japan that is greater than seven, and it completes itself, and then it comes to the west coast. Then in Southern California is where I see the the event occurring, and when it does occur, it would be a a major quake. In fact, the quake would be it would be it would be reported as the big one that everybody's been waiting for.
 
 [01:09:23] Art Bell:  
 And you have narrowed that area now. Again, repeat, please. A
@@ -833,7 +833,7 @@ Yeah, the Mexico City quake in '85 showed me the magnitude and and also that the
 But you haven't seen that for the Los Angeles area.
 
 [01:16:37] Gordon-Michael Scallion:  
-No, it's a rarity that I see a newspaper. When it when it is, it's great because it's so specific that that we can we can pinpoint it. The earlier quakes in '92 were a result of of newspapers where we're able to get the epicenter exact and the magnitude exact and the time exact.
+No, it's a rarity that I see a newspaper. When it is, it's great because it's so specific that that we can pinpoint it. The earlier quakes in '92 were a result of of newspapers where we're able to get the epicenter exact and the magnitude exact and the time exact.
 
 [01:16:57] Art Bell:  
 All right, one of your predictions for '95 is Sonoma County in the Bay areas of Northern California to be hit by a magnitude 8.5 plus or minus 0.3, it says. Now, could that vision of the twisted Golden Gate Bridge- I've never heard you say that before. Could it be from that quake? It
@@ -871,7 +871,7 @@ You're listening to a man who's got between a 79 and 87% hit or accuracy record 
 With that as background information, Mr. Scallion has predicted a 8.0 plus earthquake for within now a narrowed area of 50 miles around Palm Springs. Sonoma County, the Bay Area of Northern California, to be hit by a magnitude 8.5 earthquake, plus or minus three. These things are predicted to occur in this year, 1995. Remember, it doesn't have to be, but according to Gordon, well, let's ask Gordon. It doesn't have to be, but how likely is this scenario beginning to become in your mind?
 
 [01:22:07] Gordon-Michael Scallion:  
-Since the first one has ran its course and went through all four stages, it indicates to me that the probability is high. I do not believe that we will we will go through 1995 without a major earthquake on the West Coast. Whether we have multiple ones or a single one be seen, but I do not believe we will get through this year without at least one major quake occurring.
+Since the first one has ran its course and went through all four stages, it indicates to me that the probability is high. I do not believe that we will go through 1995 without a major earthquake on the West Coast. Whether we have multiple ones or a single one be seen, but I do not believe we will get through this year without at least one major quake occurring.
 
 [01:22:37] Art Bell:  
 Have you seen more? Have you seen you've seen the results? You've seen the glass on the ground from the skyscrapers. But what about the social effect? You told me something that I'll never forget. You told me where I am here in southern Nevada will be through the first event a place that people will flee to, along with no doubt many others. And there will be a movement of refugees or victims or the walking wounded from California that will move en masse toward my area. Is that correct?
@@ -885,7 +885,7 @@ One of the visions I had showed, and it was a nighttime scene where I saw cars t
 Do you see numbers of dead? Do you know numbers of dead? Do you know what kind of human price is going to be paid if if and when this occurs?
 
 [01:25:06] Gordon-Michael Scallion:  
-I do not know specific numbers, and and I think that there's so many variables. The only thing that keeps me going, doing what I'm doing, was that when I when I when I produced this map in '82 and it was rejected by by friends and peers and others, and then I reemerged it in '91 again because the visions were just so clear, and I knew initially that it would be it would be a hard thing to present that that myself and my family would go through a lot of of negativity as a result of it.
+I do not know specific numbers, and and I think that there's so many variables. The only thing that keeps me going, doing what I'm doing, was that when I when I when I produced this map in '82 and it was rejected by by friends and peers and others, and then I reemerged it in '91 again because the visions were just so clear, and I knew initially that it would be a hard thing to present that that myself and my family would go through a lot of of negativity as a result of it.
 
 But I felt that here was a snapshot of at least what one person's visions were, and whether it was entirely accurate or not, I don't think it was as important. That even if a part of it was accurate, even if one, 1% of it was accurate, it could be valid and it could act as an early warning sign. And so I felt that that from that that point of view, it would be a valuable thing to create this this Future Map of the United States, and and to that end, I'm beginning to see those kind of things happening. I'm seeing I'm seeing more people who are willing to look at it and say, "Well, I could see this. This might possibly be."
 
@@ -1001,7 +1001,7 @@ Okay. Probably the most. There's two things that I think are that are important 
 So so it's so it's even better than just a map. In other words, it is a map, but then within that map, it will show you what to look for before that change occurs.
 
 [01:35:24] Gordon-Michael Scallion:  
-Correct, and it gives you the stages, and it actually shows you with insets. This is what happens first. This is what happens second, and seventh, and third. So you can see see that. And we've been talking about the West Coast, but there's also going to be changes in the in the in the central portions of the states and the East Coast. That map I've made it affordable for people just to get it out. It's $12 plus a shipping charge.
+Correct, and it gives you the stages, and it actually shows you with insets. This is what happens first. This is what happens second, and seventh, and third. So you can see see that. And we've been talking about the West Coast, but there's also going to be changes in the central portions of the states and the East Coast. That map I've made it affordable for people just to get it out. It's $12 plus a shipping charge.
 
 And the other item is to keep people informed is our newsletter. It's a monthly newsletter. It's called the Earth Changes Report. It's mailed out first-class mail, so I want to be sure that everybody gets it, that it's not not locked up in some post office because of bulk mail demands.
 
@@ -1088,7 +1088,7 @@ But we are definitely in a cycle. It's clearly in a cycle. So I am- I, I would s
 Now, Gordon, I want to do something that I didn't do last time, even though because of the obvious massive changes coming that you've seen to the West Coast. Let's talk a little bit about the Central and East Coast, and then for ever- for whatever you do, don't let me forget to ask about Alaska and Hawaii. But right now, Central and East, what's going happen when all of this change occurs on the West Coast, and then people begin fleeing, the survivors anyway? Then what?
 
 [01:43:42] Gordon-Michael Scallion:  
-Well, there's a there's a time delay between the, the West Coast- West Coast occurs first, and then it will move to the to the central portion of the country, and then the east portion of the country. And what will happen is that people who are who have displaced- most of Californians are not native Californians. A lot of people who who moved there during the high tech times, especially in the '80s, a lot of those have family on the East Coast and and other parts. So those people who have family will will go there. The thing that's going to drive these changes is a actual shift in the North American plate. That's actually what's I see occurring. I've actually watched the thing in slow motion in multiple visions, and I-
+Well, there's a there's a time delay between the, the West Coast- West Coast occurs first, and then it will move to the central portion of the country, and then the east portion of the country. And what will happen is that people who are who have displaced- most of Californians are not native Californians. A lot of people who who moved there during the high tech times, especially in the '80s, a lot of those have family on the East Coast and and other parts. So those people who have family will will go there. The thing that's going to drive these changes is a actual shift in the North American plate. That's actually what's I see occurring. I've actually watched the thing in slow motion in multiple visions, and I-
 
 [01:44:24] Art Bell:  
 You've seen it happen. What I've-
@@ -1200,7 +1200,7 @@ Two suns?
 There's two. It's a two-sun system, but it's smaller, much smaller. But it's clearly, if you look in the sky during the day, and one sun is just coming up on the horizon, you can see the second one setting almost, and it's smaller. It's like a huge bright star, but it's clearly another sun.
 
 [01:54:23] Art Bell:  
-Well, as in as in the motion picture 2010, a star will be born. Or yes,
+Well, as in the motion picture 2010, a star will be born. Or yes,
 
 [01:54:30] Gordon-Michael Scallion:  
 Yeah.
@@ -1266,7 +1266,7 @@ Yes, sir.
 I was wondering about the sun. You said there's going to be two suns. Will the sun split, or will it just- Where will the other sun come from?
 
 [02:01:40] Gordon-Michael Scallion:  
-I've done an article on it in our newsletter. It's a past issue. If you want all the details, it's available there. But generally, what I've seen in the vision is that another sun moves. We the Earth itself doesn't move into another orbit, but another another sun moves in almost. In the vision, it was like it just appeared, but I was aware that that it had moved outside of our system and entered into and entered into our system, and it literally appeared overnight. And again, you have to remember that this would be like a star. Like you could imagine at night looking at the brightest star, you can see it would be like that during the day. It would be clearly visible, and then you would know that this is a tiny another sun, but it would be clearly there. So how how it happens and the whole dynamics of that is another matter entirely. But it comes from outside of our system, really.
+I've done an article on it in our newsletter. It's a past issue. If you want all the details, it's available there. But generally, what I've seen in the vision is that another sun moves. We the Earth itself doesn't move into another orbit, but another another sun moves in almost. In the vision, it was like it just appeared, but I was aware that that it had moved outside of our system and entered into our system, and it literally appeared overnight. And again, you have to remember that this would be like a star. Like you could imagine at night looking at the brightest star, you can see it would be like that during the day. It would be clearly visible, and then you would know that this is a tiny another sun, but it would be clearly there. So how how it happens and the whole dynamics of that is another matter entirely. But it comes from outside of our system, really.
 
 [02:02:47] Art Bell:  
 All right, sir. Thank you. Fascinating. First-time caller line. You're on the air with Gordon-Michael Scallion.
@@ -1290,7 +1290,7 @@ And I have his Future Map of the United States, and it doesn't show anything aro
 Well, now there's a very good question. You've given us a map of our country, Gordon. What about the world?
 
 [02:03:25] Gordon-Michael Scallion:  
-Yeah, that's probably the one of the top three questions that's asked to me. What I have been doing is producing tapes on each continent as I as I get enough information. I'm assuming that because I live in the United States and and in traveling here that that I get the deepest clarity. I have- I wait until I see a vision occur so many times that I that I'm sure that it's a stable vision. I'm very cautious before I release any information. And in many places in the world, I have not seen that kind of specific vision.
+Yeah, that's probably the one of the top three questions that's asked to me. What I have been doing is producing tapes on each continent as I get enough information. I'm assuming that because I live in the United States and and in traveling here that that I get the deepest clarity. I have- I wait until I see a vision occur so many times that I that I'm sure that it's a stable vision. I'm very cautious before I release any information. And in many places in the world, I have not seen that kind of specific vision.
 
 I have, I have done audio tapes on the world. They're available. And to do the map, the first map took took so many years. And I find that my schedule is such now that I'm working 18 hours a day, seven days a week. It's hard to put that together. I have no plans at this stage to do it. My first emphasis right now is to focus on what I can do for this country, and I'm trusting that other futurists and other countries will will be somehow guided to do what they have to do.
 
@@ -1306,7 +1306,7 @@ Every day that goes by, I actually almost say a prayer that says, you know, "I d
 Yes,
 
 [02:05:20] Gordon-Michael Scallion:  
-I say, well, you know, what if I see another piece that could be helpful? And then I find myself continuing on. So I'm in a an inner battle with myself constantly. If it's helpful, then then I'll do it. And and if it if it stops and I no longer see visions, then then it go away. I would I would do that. I would say yes, let it go away.
+I say, well, you know, what if I see another piece that could be helpful? And then I find myself continuing on. So I'm in a an inner battle with myself constantly. If it's helpful, then then I'll do it. And and if it stops and I no longer see visions, then then it go away. I would I would do that. I would say yes, let it go away.
 
 [02:05:41] Art Bell:  
 All right. West of the Rockies, you're on the air with Gordon-Michael Scallion.
@@ -1441,7 +1441,7 @@ You say you saw its construction. It seems impossible that human beings could ha
 [02:15:03] Gordon-Michael Scallion:  
 The stones themselves were quarried on site. Many of them. If you would remove the pyramid from its base, what you would find is is the center of it is a passageways that descend down four hundred or five hundred feet deep. So underneath the pyramid, there's all kinds of cutting that was done, not only there but in and around the plateau. So a lot of the limestone came right from that side.
 
-I was watching them cut holes, and they and they used a form of a laser. Is the only way I could describe it because it was a loud humming sound and a very sharp a light that would occur at the stone, but between the instrument and the stone, I didn't observe any light. But when it hit the stone, it was a light. So they actually cut these stones from from using a laser technology.
+I was watching them cut holes, and they used a form of a laser. Is the only way I could describe it because it was a loud humming sound and a very sharp a light that would occur at the stone, but between the instrument and the stone, I didn't observe any light. But when it hit the stone, it was a light. So they actually cut these stones from from using a laser technology.
 
 [02:16:00] Art Bell:  
 But that implies a technological civilization that did not exist, and that implies that there have been previous civilizations on this very Earth, really, that have come and gone. Yes? No?
@@ -1486,7 +1486,7 @@ The the chemicals and many of those things that's another story. I see much of t
 Water water, worth the price of gold.
 
 [02:20:17] Gordon-Michael Scallion:  
-Right. I mean, who? I wouldn't have believed 10 years ago that you know you're buying a bottle of water for a couple of dollars. True. And so you know it's going to increase that that much. So we're going to have we're going to have problems. We solve some of the problems. Other the problems are going to be difficult. Fresh drinking water is going to be going to be a major problem. There will be some technology that will come out, filtration systems. There'll be a lot of that that will be it'll be forced out. We already have these technologies.
+Right. I mean, who? I wouldn't have believed 10 years ago that you know you're buying a bottle of water for a couple of dollars. True. And so you know it's going to increase that that much. So we're going to have problems. We solve some of the problems. Other the problems are going to be difficult. Fresh drinking water is going to be going to be a major problem. There will be some technology that will come out, filtration systems. There'll be a lot of that that will be it'll be forced out. We already have these technologies.
 
 [02:20:48] Art Bell:  
 It would it would have to. One other question. We now have AIDS. We have other things that are attacking us. We have Ebola Zaire, and Ebola, several other varieties, things that are attacking human beings, diseases, the flesh eaters, the rest of it, that are occurring now on a scale that rivals the increase in activity in every other area we've talked about. What's going on with disease?
@@ -1501,7 +1501,7 @@ Yes.
 I mean, the difference is that there's very little life force in it. So it's amazing that we're able to even sustain ourselves. And yet we're in it. We're in a society that we, if we live in a city, we can't very well go and have big garden plots to serve our whole family. There are things that we can do, though. But in any case, I see I see the changing in the earth itself, the magnetic forces, all the chemicals we've pumped into the air, the pollution, the heavy positive ionization of the atmosphere.
 
 [02:22:19] Gordon-Michael Scallion:  
-I see all of that as having broken our systems down. And I'm here just speaking about the physical body. Now, if I look and start talking about the subtle bodies that I see, the things that that I see that science doesn't accept yet, I see those bodies in much worse shape. When the physical body finally breaks down, it's happens at other levels first. Happens at the mental level and the subtle bodies first. And so it's so if you're a healer and you tend to, if you want to see where the cause is coming from and you want to see the stages of it, you look at the subtle bodies. It's going to continue, and these and these diseases and plagues will continue. And there's going to be seven that that I forecast in '91 that we would see in the '90s. There'll be seven seven plagues that will occur.
+I see all of that as having broken our systems down. And I'm here just speaking about the physical body. Now, if I look and start talking about the subtle bodies that I see, the things that that I see that science doesn't accept yet, I see those bodies in much worse shape. When the physical body finally breaks down, it's happens at other levels first. Happens at the mental level and the subtle bodies first. And so it's so if you're a healer and you tend to, if you want to see where the cause is coming from and you want to see the stages of it, you look at the subtle bodies. It's going to continue, and these diseases and plagues will continue. And there's going to be seven that that I forecast in '91 that we would see in the '90s. There'll be seven seven plagues that will occur.
 
 The the positive side of this, side of this, if there can be, is that at the turn of the century in the year 2002, when I looked there, most of the diseases that we had are gone. Like AIDS is totally gone, and it goes away in a snap. And it's a result of the changing magnetic field of the Earth. Its frequency and its density changes, and it simply eradicates most of the diseases. It creates new new difficulties for us, of course, as we would imagine. But the but but AIDS in particular just simply vanishes.
 
@@ -1612,7 +1612,7 @@ Anybody with a telephone anywhere in the world will be able to call in a predict
 Sure.
 
 [02:31:21] Gordon-Michael Scallion:  
-They're afraid to even admit it to themselves. Yes. They can call this in, and this database is updated on an hourly basis and tabulated. And any time that we get a consensus of something's going to happen, we post it on this on this network, this phone network as as a early warning system.
+They're afraid to even admit it to themselves. Yes. They can call this in, and this database is updated on an hourly basis and tabulated. And any time that we get a consensus of something's going to happen, we post it on this network, this phone network as as a early warning system.
 
 [02:31:38] Art Bell:  
 Oh, that's fascinating.

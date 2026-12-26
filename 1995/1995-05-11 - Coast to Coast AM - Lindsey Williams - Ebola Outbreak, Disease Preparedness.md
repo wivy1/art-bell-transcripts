@@ -159,7 +159,7 @@ Yes.
 And it has been known for some time that it is airborne.
 
 [00:18:41] Art Bell:  
-Okay, Lindsey, let me stop you there. You heard me mention again in coverage that we've been getting from a lot of sources that the hospital in Kikwit was abandoned. They said the CDC team said it was one of the most eerie things they've ever seen. Doctors and nurses fleeing, and they have no idea where they've where they've gone. By the way, even the patients gone. Now, if it was not airborne, what about it could scare them so much to do that? I've been- I've been thinking about that today.
+Okay, Lindsey, let me stop you there. You heard me mention again in coverage that we've been getting from a lot of sources that the hospital in Kikwit was abandoned. They said the CDC team said it was one of the most eerie things they've ever seen. Doctors and nurses fleeing, and they have no idea where they've gone. By the way, even the patients gone. Now, if it was not airborne, what about it could scare them so much to do that? I've been- I've been thinking about that today.
 
 [00:19:13] Lindsey Williams:  
 Well, I don't think there was anything that would. Let me put it the best that I think I've ever seen it put, and that was in the New York Times. I never believed I would see it in this tabloid. Well,
@@ -300,7 +300,7 @@ Oh, you know that really? I doubt they're going to show those. You know, that's 
 Stock footage taken a long time ago.
 
 [00:33:04] Art Bell:  
-Now, as this story ratchets up, which it is doing right now, even if it even if it gets here, it goes back down. Right now, it's ratcheting up. You're damn right. The networks and everybody else concerned are going to be sending correspondents. I'm sure they're on the way right now.
+Now, as this story ratchets up, which it is doing right now, even if it gets here, it goes back down. Right now, it's ratcheting up. You're damn right. The networks and everybody else concerned are going to be sending correspondents. I'm sure they're on the way right now.
 
 [00:33:20] Lindsey Williams:  
 Well, they'll sneak in there if they don't. I don't know of a man in his right mind that would take such an assignment as that. But if some news person wants that startling picture that they get a fortune for, or that particular story that's going to make real news, they'll sneak in through the jungle and get it.
@@ -801,7 +801,7 @@ Great. We'll be back in just a moment. Let's define again airborne. You have sai
 A nurse described airborne to me this morning over a talk show that I was on. Called in and said, "Let me give a definition of airborne. A person coughs or they sneeze. Normally, you would put your hand up to your face if you're in company. Then, in turn, that hand would touch a doorknob." The nurse said, any person within seven feet of you, even if you're talking loud and your mouth is open and some particles come out of the mouth, within seven feet, a person could be described as contracting what you have airborne. So we need to understand the definition of airborne. Now, if you want to say the airborne is, is that you've got to, to- well, let's say they're saying it's not airborne, but we've got to go back to what the true definition of airborne is from a nurse.
 
 [01:35:34] Art Bell:  
-Well, if it's, if it's not airborne, one might ask why the CDC people who work on it need spacesuits.
+Well, if it's not airborne, one might ask why the CDC people who work on it need spacesuits.
 
 [01:35:43] Lindsey Williams:  
 Exactly right. Why would they go over there with all of this? Now, I was talking this afternoon with the owner of one of the largest herbal companies in America, supplement companies, and it seems that they have three doctors on staff to make sure that they do everything meticulously perfect.
@@ -1527,7 +1527,7 @@ And, and I believe there was a man, a scientist, at the end who, who said that w
 And then, if we destroy nature, you're saying nature in turn reacts.
 
 [02:35:45] Caller 10 (Jane):  
-Partly that, but also that that these things just happen as part, as part of a cycle of life. And, and we work so hard at controlling things and trying to use technology to survive, really, and nature is always one step ahead of us.
+Partly that, but also that that these things just happen as part of a cycle of life. And, and we work so hard at controlling things and trying to use technology to survive, really, and nature is always one step ahead of us.
 
 [02:36:05] Lindsey Williams:  
 Are you indicating that this possibly might be the nature or the divine method of controlling mass population?

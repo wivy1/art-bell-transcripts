@@ -23,7 +23,7 @@ Don't don't the rats end up killing them each other?
 Killing each other and themselves. That's correct.
 
 [00:06:25] Art Bell:  
-And where it oh, and themselves, huh? And themselves. That's pretty key. Right. So they don't they don't just reduce the population to a manageable point. They end up killing and then and then committing suicide.
+And where it oh, and themselves, huh? And themselves. That's pretty key. Right. So they don't just reduce the population to a manageable point. They end up killing and then and then committing suicide.
 
 [00:06:39] Whitley Strieber:  
 Well, it's variable. It depends on the colony and the particular study, and the way it was done, and the degree to which the overpopulation was allowed to continue, is just how badly they die back. They also become impotent. They become sexually interested in their own sex. A lot of things happen to them as they get more and more trapped in this kind of a situation. And we need to think about this because one of the things that happened is happening to us now is a lot of people are getting what is essentially a death wish. I refer, of course, to the rapture, the idea that they would be raptured away, as I say in my journal, by a heartless mythical Jesus that self-deluded people have conjured out of their own ignorance and greed, and that's what it is. It is self-delusion. It stems from the rapture stems from the work of two people, John Nelson Darby and Cyrus Scofield, who was a disciple of his. Who
@@ -86,7 +86,7 @@ It's not. This was a man who was a very, very unique, advanced thinker in terms 
 Yes.
 
 [00:12:41] Whitley Strieber:  
-And and and of course, a lot of people go along with that this without realizing quite what is going on, or quite who is really behind it, and what they ultimately want to do. Because in and of itself, it seems like a good idea. I mean, I have to admit, I try to follow the Ten Commandments, and I see no reason why they shouldn't be up in public places. But when I see who's behind it, I get scared. The and you know we live we're like there's a sword of Damocles hanging over our heads in this in this world. For example, if a great terrorist act were to suddenly destroy the government of the United States, which is something so serious and so of such concern that U.S. Congress has recently been dealing with institution survival issues and trying to bring out a bring take through a bill that will guide the way to the survival of institutions. Should that happen, so it's a pretty serious threat.
+And and and of course, a lot of people go along with that this without realizing quite what is going on, or quite who is really behind it, and what they ultimately want to do. Because in and of itself, it seems like a good idea. I mean, I have to admit, I try to follow the Ten Commandments, and I see no reason why they shouldn't be up in public places. But when I see who's behind it, I get scared. The and you know we live we're like there's a sword of Damocles hanging over our heads in this world. For example, if a great terrorist act were to suddenly destroy the government of the United States, which is something so serious and so of such concern that U.S. Congress has recently been dealing with institution survival issues and trying to bring out a bring take through a bill that will guide the way to the survival of institutions. Should that happen, so it's a pretty serious threat.
 
 [00:13:39] Art Bell:  
 It sure is.
@@ -287,7 +287,7 @@ Oh, this comes from the very top. I don't know. I have to be honest with you. I 
 Such a president, if he really believed that, would probably be sabotaging the Middle East peace initiative.
 
 [00:29:40] Whitley Strieber:  
-Well, exactly. And if he if he believed something like that and had any honor, he would also say it publicly. But I do think that there are a lot of people in the administration, not necessarily at high places in the administration,
+Well, exactly. And if he believed something like that and had any honor, he would also say it publicly. But I do think that there are a lot of people in the administration, not necessarily at high places in the administration,
 
 [00:29:56] Art Bell:  
 But who do believe it.

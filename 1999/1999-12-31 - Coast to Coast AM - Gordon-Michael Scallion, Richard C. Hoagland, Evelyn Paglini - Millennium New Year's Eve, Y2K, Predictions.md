@@ -227,7 +227,7 @@ This is from page 260 in Notes from the Cosmos. The question that I had asked my
 Bending time,
 
 [00:33:48] Gordon-Michael Scallion:  
-So as to provide a process for initiation. However, the manner in which this was accomplished provided other benefits for its people. These varied from increased crop yield, weather control, form of electrical power, and a learning institute for the study of the heavens, astronomy, astrology, and cosmic forces, mathematics, chemistry, inner world dimensions, and the seven levels of initiation. All of these were part of its design. So, it would be kind of like Polymar, in one sense. And in doing that, these people were, if we were to look at them with our today, they would they would almost seem to be blinking off and on. In my visions, when I've looked back at that time period, they're not as dense physically in matter. They're somewhat lighter. They're, you know, the Atlanteans that I see on that site look very similar to Native American Indians. The only way I can describe them: a little taller, perhaps, and lighter colored hair, kind of a blue gray eyes, and a little taller, but but very similar feature wise to Native Americans.
+So as to provide a process for initiation. However, the manner in which this was accomplished provided other benefits for its people. These varied from increased crop yield, weather control, form of electrical power, and a learning institute for the study of the heavens, astronomy, astrology, and cosmic forces, mathematics, chemistry, inner world dimensions, and the seven levels of initiation. All of these were part of its design. So, it would be kind of like Polymar, in one sense. And in doing that, these people were, if we were to look at them with our today, they would almost seem to be blinking off and on. In my visions, when I've looked back at that time period, they're not as dense physically in matter. They're somewhat lighter. They're, you know, the Atlanteans that I see on that site look very similar to Native American Indians. The only way I can describe them: a little taller, perhaps, and lighter colored hair, kind of a blue gray eyes, and a little taller, but but very similar feature wise to Native Americans.
 
 [00:35:09] Art Bell:  
 What destroyed Atlantis? All right, you said Earth changes. I mean, did it virtually sink beneath the sea? What happened?
@@ -876,7 +876,7 @@ Yes. Uh huh. And I believe it is the same thing. I believe it's the standing wav
 That's correct.
 
 [01:55:30] Gordon-Michael Scallion:  
-And and so you know, there is a potential difference between the cloud and the earth, but the earth itself, as Tesla found out, is is full of electricity. It's totally. I mean, we think of it as ground earth, but it's really relative to the atmosphere. It's highly charged, and we will use that technology, that magnetic field technology, to power devices in the future. That's that that will before the decade is out. That technology will be in place, and it could it could come earlier. Crises seems to bring on technology faster.
+And and so you know, there is a potential difference between the cloud and the earth, but the earth itself, as Tesla found out, is is full of electricity. It's totally. I mean, we think of it as ground earth, but it's really relative to the atmosphere. It's highly charged, and we will use that technology, that magnetic field technology, to power devices in the future. That's that that will before the decade is out. That technology will be in place, and it could come earlier. Crises seems to bring on technology faster.
 
 [01:56:05] Art Bell:  
 Yes, it does. We are in the longest sustained economic boom in our nation's history. We have never seen anything like it. People refer to it as now the endless, the endless economic boom. And is it really endless?
@@ -900,7 +900,7 @@ I was one of those who felt that the market would would do a correction near the
 But it didn't.
 
 [01:56:57] Gordon-Michael Scallion:  
-It didn't, and it's defying things, but if you if you follow any cycle, I mean there will be a correction. What's driving the market, which is becoming an international thing, of course, is the technology stocks, and you know you've got a few stocks that are heavily weighted. You know the the the Qualcomm's and the Microsofts. I mean you've got these few stocks here who are who are moving so fast, and yet there's nothing solid. I mean if you ask, if they had to liquidate, the value is not there. It's so overinflated. It's all based on potential. But I see I see the technical market continuing to race ahead. I do see the Fed stepping in next year a couple times.
+It didn't, and it's defying things, but if you follow any cycle, I mean there will be a correction. What's driving the market, which is becoming an international thing, of course, is the technology stocks, and you know you've got a few stocks that are heavily weighted. You know the the the Qualcomm's and the Microsofts. I mean you've got these few stocks here who are who are moving so fast, and yet there's nothing solid. I mean if you ask, if they had to liquidate, the value is not there. It's so overinflated. It's all based on potential. But I see I see the technical market continuing to race ahead. I do see the Fed stepping in next year a couple times.
 
 [01:57:46] Art Bell:  
 So in other words, the interest rates probably will bump a couple of times to try.
@@ -1103,7 +1103,7 @@ I don't think we will go backwards. I think it's a natural process. One of the t
 Yes.
 
 [02:17:01] Gordon-Michael Scallion:  
-And not only you know computers that they can do you know young people can master computers at young ages five six seven you know it's more than that they have an understanding. There's a lot of prophecies if we look at biblical, Native American, almost any culture talks about this millennium of peace that's coming, which we have just entered, and you will in another hour or two. This period of time is-it's like the Earth gets bathed, if you will, in this spiritual matrix. And what it does is it it floods you with this incredible energy, and then you have a choice: you can take the energy, take it in, and work with it, or you can deny it. And of course, this is true with anything in life. But the vibration of this Earth and the Sun and everything that's going on now is happening so fast. I mean, the changes that I've seen in the speed in the past two years is is is unbelievable, and if I look back ten years, you know, or twenty years, I can just see we're like this freight train that's pulled out of the Clown, Saturday Night Deloitte, RNT. It's in the middle part of the country station, and now we're starting to really roll. What we have to do as once you become aware of something, there's various phases we go through. We can we can go through denial, we can go through anger, you know. Eventually, depending on our path, we come to acceptance. And there's only one thing that I have found that that we can really do as a society, and that is that we have to be constantly taking some time every day to kind of go inside and ask those questions that are important to us, and trust that there is a greater universe of intelligence. There is a God, and regardless of your race, your belief system, it's this universal force. And the window for communications with this force is opening up wide. And for a thousand years, we're going to have this wide open window, where it is going to be easy for everybody to be a visionary, if we choose to take the time to listen. And that means that we can't one day say, "I'm too busy. I've got to do this." You have to make the time. It doesn't have to be much. I suggest in my courses, I tell my students take seven minutes a day, and in that seven minutes, get a notebook. Write down whatever questions. If your question, Karen, was that, you know, how can I be of service during these times to my family, to friends, to neighbors, and and you do the seven minute exercise, and you do it every day faithfully at the same time, it sets up a window of communications with spiritual forces. Those forces are within you and without you. It's a uniform energy system, and when you start hearing things at first, you'll be amazed, and you write them in your journal. And I find that if people do it for twenty one consecutive days without missing a day or a time, That their intuition levels are off the charts. It's almost scary. I get letters from students saying, you know, I did this and now I'm really nervous, and and that's when you really have to trust. You have to keep it going. If you miss a day in the 21 days, then you need to start all over again from day one.
+And not only you know computers that they can do you know young people can master computers at young ages five six seven you know it's more than that they have an understanding. There's a lot of prophecies if we look at biblical, Native American, almost any culture talks about this millennium of peace that's coming, which we have just entered, and you will in another hour or two. This period of time is-it's like the Earth gets bathed, if you will, in this spiritual matrix. And what it does is it it floods you with this incredible energy, and then you have a choice: you can take the energy, take it in, and work with it, or you can deny it. And of course, this is true with anything in life. But the vibration of this Earth and the Sun and everything that's going on now is happening so fast. I mean, the changes that I've seen in the speed in the past two years is is is unbelievable, and if I look back ten years, you know, or twenty years, I can just see we're like this freight train that's pulled out of the Clown, Saturday Night Deloitte, RNT. It's in the middle part of the country station, and now we're starting to really roll. What we have to do as once you become aware of something, there's various phases we go through. We can go through denial, we can go through anger, you know. Eventually, depending on our path, we come to acceptance. And there's only one thing that I have found that that we can really do as a society, and that is that we have to be constantly taking some time every day to kind of go inside and ask those questions that are important to us, and trust that there is a greater universe of intelligence. There is a God, and regardless of your race, your belief system, it's this universal force. And the window for communications with this force is opening up wide. And for a thousand years, we're going to have this wide open window, where it is going to be easy for everybody to be a visionary, if we choose to take the time to listen. And that means that we can't one day say, "I'm too busy. I've got to do this." You have to make the time. It doesn't have to be much. I suggest in my courses, I tell my students take seven minutes a day, and in that seven minutes, get a notebook. Write down whatever questions. If your question, Karen, was that, you know, how can I be of service during these times to my family, to friends, to neighbors, and and you do the seven minute exercise, and you do it every day faithfully at the same time, it sets up a window of communications with spiritual forces. Those forces are within you and without you. It's a uniform energy system, and when you start hearing things at first, you'll be amazed, and you write them in your journal. And I find that if people do it for twenty one consecutive days without missing a day or a time, That their intuition levels are off the charts. It's almost scary. I get letters from students saying, you know, I did this and now I'm really nervous, and and that's when you really have to trust. You have to keep it going. If you miss a day in the 21 days, then you need to start all over again from day one.
 
 [02:20:34] Caller 2 (Karen):  
 Well, I understand what you mean by trust because I do trust that a grand creator does not make mistakes. So everything must be in place, and so I feel like if we can really draw on that, then we will be following the right lead.
@@ -1331,7 +1331,7 @@ We're both in the desert.
 Yeah.
 
 [02:43:40] Art Bell:  
-Yeah, and we both have and we both have things buried in the desert too.
+Yeah, and we both have things buried in the desert too.
 
 [02:43:44] Caller 4:  
 Yeah.
@@ -4584,7 +4584,7 @@ Okay, a dog predicts earthquakes.
 I mean, when? How soon?
 
 [04:46:43] Caller 38:  
-Within the next few weeks. And I and I predict you will be the king of the next big pizza chain across the United States. And the other thing is, if you would have run an ABBA CD,
+Within the next few weeks. And I predict you will be the king of the next big pizza chain across the United States. And the other thing is, if you would have run an ABBA CD,
 
 [04:46:59] Art Bell:  
 Yeah.
@@ -4593,7 +4593,7 @@ Yeah.
 I probably still couldn't have got it, but I really would like to hear the clip.
 
 [04:47:05] Art Bell:  
-Well, that'd be a giveaway. I mean, you can't you can't run one group and then you get a groupie of that group who just names them right off, and there goes my hundred. What kind of deal is that?
+Well, that'd be a giveaway. I mean, you can't run one group and then you get a groupie of that group who just names them right off, and there goes my hundred. What kind of deal is that?
 
 [04:47:15] Caller 38:  
 Well, it's kind of a sure bet.
@@ -6336,7 +6336,7 @@ You don't remember me sending you that video, then?
 I I vaguely do, but but
 
 [06:15:10] Caller 59 (Ron):  
-Yeah. Well, anyway, we got about we got about sixty two below out here for the last two days now.
+Yeah. Well, anyway, we got about sixty two below out here for the last two days now.
 
 [06:15:16] Art Bell:  
 Sixty-two below.

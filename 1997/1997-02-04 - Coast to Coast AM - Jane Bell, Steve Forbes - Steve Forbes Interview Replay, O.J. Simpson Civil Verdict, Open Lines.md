@@ -1648,7 +1648,7 @@ I'd like to share one more thing about the O.J. trial if I may have been wanting
 All right.
 
 [01:24:07] Caller 23 (David):  
-I used to live a catty corner and a on the other side of the block from where Nicole and Ron were murdered, and I was there that night. But my mom had passed away. I don't know a couple years before that, but I was still very depressed about it. And I saw two vehicles leave the scene. One was the white Bronco, and you know, and I and I followed them. I saw them across the street.
+I used to live a catty corner and a on the other side of the block from where Nicole and Ron were murdered, and I was there that night. But my mom had passed away. I don't know a couple years before that, but I was still very depressed about it. And I saw two vehicles leave the scene. One was the white Bronco, and you know, and I followed them. I saw them across the street.
 
 [01:24:31] Art Bell:  
 Evon, come on now. If you'd done all this, you should have been in contact with.
@@ -5184,7 +5184,7 @@ Good morning, Art.
 Good morning.
 
 [03:27:00] Caller 82:  
-Good morning. I want to ask a question. In 1959 and 60, I was restricted to the island of Guam by the Navy. I drove a crash truck there. In mid-afternoon one day, I was sitting on the flight line, and I had a CB on the truck. And I caught a radio station, probably the strongest at that time, from Del Rio, Texas. I don't I don't recall the call letters. They always come on at nighttime when I was in the states. And it came over just as clear as an art bell, you know, at two o'clock in the afternoon.
+Good morning. I want to ask a question. In 1959 and 60, I was restricted to the island of Guam by the Navy. I drove a crash truck there. In mid-afternoon one day, I was sitting on the flight line, and I had a CB on the truck. And I caught a radio station, probably the strongest at that time, from Del Rio, Texas. I don't recall the call letters. They always come on at nighttime when I was in the states. And it came over just as clear as an art bell, you know, at two o'clock in the afternoon.
 
 [03:27:42] Art Bell:  
 Really?

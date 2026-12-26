@@ -365,7 +365,7 @@ The break? Oh, oh yes, oh yes.
 It would go swing ring, and that just drew me into Coast to Coast. That's what did it for me, Art. And then I was.
 
 [00:30:58] Art Bell:  
-It was my personal favorite, sir. My personal favorite, all time favorite, is the thunder. When I when I heard the thunder, I mean that thunder. Boy, if you listen carefully, and of course you're not getting it for the most of you, in fact all of you, really in stereo, you're getting it in mono. But if you had the thunder in stereo, you would hear it. It was as it's as though it's echoing across a valley. It sounds so cool in stereo, but even mono, it's excellent, and it fits right in for this kind of program, from my point of view. Wildcard line, you are on the air. Hello.
+It was my personal favorite, sir. My personal favorite, all time favorite, is the thunder. When I heard the thunder, I mean that thunder. Boy, if you listen carefully, and of course you're not getting it for the most of you, in fact all of you, really in stereo, you're getting it in mono. But if you had the thunder in stereo, you would hear it. It was as it's as though it's echoing across a valley. It sounds so cool in stereo, but even mono, it's excellent, and it fits right in for this kind of program, from my point of view. Wildcard line, you are on the air. Hello.
 
 [00:31:36] Caller 10:  
 Hello, Mr. Bell.
@@ -2515,7 +2515,7 @@ Oh yeah, radio sounds exactly like radio.
 That's right.
 
 [02:39:24] Barbara McBeath:  
-When we have recorded radio, which we have, you can you can tell that it's radio. There's no doubt. You can tell the disc jockey's voice. You know,
+When we have recorded radio, which we have, you can tell that it's radio. There's no doubt. You can tell the disc jockey's voice. You know,
 
 [02:39:34] Art Bell:  
 Absolutely.

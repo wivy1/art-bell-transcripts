@@ -62,7 +62,7 @@ So there were close to about 100 people there that came for that particular case
 Do you think that the that kind of attendance has any effect on a federal judge? You know, I mean, he can obviously see it's packed. There's tremendous interest in this. Does it? Would it have any subtle effect?
 
 [00:09:21] Peter Gersten:  
-Well, I think maybe not generally, but in this particular case, it might have because one of his questions during the arguments was directed to the fact that I only had a sample number of affidavits from certain locations that he considered populated, and he wanted to know if this object was seen in populated areas. How come I wouldn't have more affidavits? So basically, I indicated to him that I could have produced hundreds and thousands of affidavits. These were just samples, and I alluded to the audience, and I and I made reference to the fact that I would say that at least half the people in the audience, if not more, has seen this object. So I would think the fact that not only was the audience packed, but it was full of people who were eyewitnesses to what it is that I was trying to prove existed, to infer that the Department of Defense would have to have information on it. I think for that effect, it was was effective.
+Well, I think maybe not generally, but in this particular case, it might have because one of his questions during the arguments was directed to the fact that I only had a sample number of affidavits from certain locations that he considered populated, and he wanted to know if this object was seen in populated areas. How come I wouldn't have more affidavits? So basically, I indicated to him that I could have produced hundreds and thousands of affidavits. These were just samples, and I alluded to the audience, and I made reference to the fact that I would say that at least half the people in the audience, if not more, has seen this object. So I would think the fact that not only was the audience packed, but it was full of people who were eyewitnesses to what it is that I was trying to prove existed, to infer that the Department of Defense would have to have information on it. I think for that effect, it was was effective.
 
 [00:10:22] Art Bell:  
 What was the other side of the aisle like? What what kind of attorneys were there representing the DOD?
@@ -253,7 +253,7 @@ Yeah, same document.
 Yeah.
 
 [00:22:38] Peter Gersten:  
-Basically, it has component search results. One box says records found, and the other box says no records. So what you have in the records found box is an X that is blocked over, and in the no records box is an X. Now, of course, they would have to check the records found box first. Would there be no reason to check it after the no records? You know. So for some reason they checked that, crossed it out, then checked the no records. Now I don't know why it's a it's a regular form. Why they didn't just destroy the form and start over again, with it with a clean copy. But it's funny because this judge was so open to my arguments, he was very sharp. He was an independent thinker, and usually, I can use a comparison in a criminal case when you when you sum up the summations, the closing arguments. You're supposed to confine yourself to the evidence that was introduced at trial, and not go outside of the evidence and make all kinds of inferences. Sure. Well, it's the same thing in the argument before the federal judge. I was supposed to confine myself to my responses that I had made, my arguments on paper in response to the summary judgment motion, and comment on that, argue those points, and not argue points that weren't in those papers. But in referring, it's funny. I think I'm hanging out with Richard too much. In referring to this SD Form 472, where it initially had record found checked and then crossed out, then no record. I said to the judge, "Judge, there is some belief that within the Department of Defense there are the good guys for disclosure and the bad guys who are for secrecy, and maybe, maybe this is some type of message from the good guys that they're off record." You're right.
+Basically, it has component search results. One box says records found, and the other box says no records. So what you have in the records found box is an X that is blocked over, and in the no records box is an X. Now, of course, they would have to check the records found box first. Would there be no reason to check it after the no records? You know. So for some reason they checked that, crossed it out, then checked the no records. Now I don't know why it's a it's a regular form. Why they didn't just destroy the form and start over again, with it with a clean copy. But it's funny because this judge was so open to my arguments, he was very sharp. He was an independent thinker, and usually, I can use a comparison in a criminal case when you sum up the summations, the closing arguments. You're supposed to confine yourself to the evidence that was introduced at trial, and not go outside of the evidence and make all kinds of inferences. Sure. Well, it's the same thing in the argument before the federal judge. I was supposed to confine myself to my responses that I had made, my arguments on paper in response to the summary judgment motion, and comment on that, argue those points, and not argue points that weren't in those papers. But in referring, it's funny. I think I'm hanging out with Richard too much. In referring to this SD Form 472, where it initially had record found checked and then crossed out, then no record. I said to the judge, "Judge, there is some belief that within the Department of Defense there are the good guys for disclosure and the bad guys who are for secrecy, and maybe, maybe this is some type of message from the good guys that they're off record." You're right.
 
 [00:24:26] Art Bell:  
 You've been hanging out with Richard Dulo. I know,
@@ -333,7 +333,7 @@ You know, you would get an acknowledgement that the object exists at least, but 
 Yeah, I noticed also the president just the other day, without referring to Area 51 by name, said the military facility or secret facility near Groom Lake, and he signed another document holding that as secret.
 
 [00:30:26] Peter Gersten:  
-Yeah, of course they would they would withhold the documents. National security. It might get some attention in the beginning, and then it would blow over like like it always does.
+Yeah, of course they would withhold the documents. National security. It might get some attention in the beginning, and then it would blow over like like it always does.
 
 [00:30:34] Art Bell:  
 Sure. So okay. So how do you most effectively use the time you've got?
@@ -369,7 +369,7 @@ Well, well, it depends. The judge might set certain limitations on my subpoena p
 Right.
 
 [00:31:39] Peter Gersten:  
-All right. Start out with Betty Good. You can start out with interrogatories. You can submit a hundred questions to the DOD. Okay, we can do that. You can you can subpoena your civilian researchers, or or submit a list of people you want to subpoena, and the U.S. Attorney or the DOD can select like ten. But me, I would start at the top, Secretary of Defense, if I had a choice.
+All right. Start out with Betty Good. You can start out with interrogatories. You can submit a hundred questions to the DOD. Okay, we can do that. You can subpoena your civilian researchers, or or submit a list of people you want to subpoena, and the U.S. Attorney or the DOD can select like ten. But me, I would start at the top, Secretary of Defense, if I had a choice.
 
 [00:32:02] Art Bell:  
 They probably won't let you.
@@ -381,7 +381,7 @@ No, they won't let me. But basically, in any civil suit, if you subpoena an offi
 All right. As usual at this juncture, I would ask, what would you like the large audience out there to do to help?
 
 [00:32:38] Peter Gersten:  
-Well, first of all, they can they can support CAUS by going to the website and and and signing up for the free CAUS updates, the mailing list.
+Well, first of all, they can support CAUS by going to the website and and and signing up for the free CAUS updates, the mailing list.
 
 [00:32:48] Art Bell:  
 Yeah, it comes to your email, folks. Free. I mean, just absolutely free. All you've got to do is sign up, and you get this daily report of what's going on in the world of ufology, free of charge. You can't beat that price. and that website is
@@ -596,7 +596,7 @@ Well, there were a lot of issues, you know, and there were a lot going on with h
 Yeah.
 
 [00:56:39] Joel Rothschild:  
-The coroner arrived. The police arrived. I'm screaming. I'm hysterical, and I'm not rational. And in the midst of and there's no note, no explanation, and I needed an explanation. I needed to know why. Not only why, I needed to know that he loved me when he was alive. If he if he wrote my name across the sky in a rainbow, at that point it didn't matter because he had he had violated this this this commitment that we had and not said goodbye to me.
+The coroner arrived. The police arrived. I'm screaming. I'm hysterical, and I'm not rational. And in the midst of and there's no note, no explanation, and I needed an explanation. I needed to know why. Not only why, I needed to know that he loved me when he was alive. If he wrote my name across the sky in a rainbow, at that point it didn't matter because he had he had violated this this this commitment that we had and not said goodbye to me.
 
 [00:57:09] Art Bell:  
 Yeah,
@@ -1077,7 +1077,7 @@ Point, yes,
 You really should not have made it this far.
 
 [01:35:45] Joel Rothschild:  
-I shouldn't be here. All right, I've gone through I've gone through four bouts of pneumocystis pneumonia before there was treatment for it, and and know that was at that time you know a fatal infection, so I shouldn't be here.
+I shouldn't be here. All right, I've gone through four bouts of pneumocystis pneumonia before there was treatment for it, and and know that was at that time you know a fatal infection, so I shouldn't be here.
 
 [01:35:57] Art Bell:  
 How close did you get to taking your own life? How close did you actually get?
@@ -1532,7 +1532,7 @@ Right. And Albert's presence was there, and he said, "You know it's me, don't yo
 With terror?
 
 [02:08:40] Joel Rothschild:  
-No, I had some fear. Another good question. I had some fear for a few seconds. I don't know what time frame this whole thing transpired, but initially I had a sense of fear. But as I as I realized he was there, very calm. But I was just frozen. I couldn't move. I was just completely immobile.
+No, I had some fear. Another good question. I had some fear for a few seconds. I don't know what time frame this whole thing transpired, but initially I had a sense of fear. But as I realized he was there, very calm. But I was just frozen. I couldn't move. I was just completely immobile.
 
 [02:09:02] Art Bell:  
 I've got you. East of the Rockies, you're on the air with Joel Rothschild. Hi.
@@ -1691,7 +1691,7 @@ The only time I ever heard of anything like that was tonight on your show, Art. 
 Where there's one, there'll be more.
 
 [02:17:41] Joel Rothschild:  
-Yeah, and in and in my particular case, yes, that was the case.
+Yeah, and in my particular case, yes, that was the case.
 
 [02:17:45] Art Bell:  
 All right, caller.
@@ -1871,7 +1871,7 @@ Well, that's a, you know, when is the exact moment is a Kevorkian question. Yeah
 It is, I guess.
 
 [02:34:22] Joel Rothschild:  
-A bizarre Kevorkian question, but I can tell you that three friends died, and I was with them when they when they died. I was in the room, and so I don't know when the exact moment was. I'm not sure of the exact second. I was there, or you know, the millisecond. But there was a sense of peace, and there was a sense of peace before that. But there was a stronger sense of peace
+A bizarre Kevorkian question, but I can tell you that three friends died, and I was with them when they died. I was in the room, and so I don't know when the exact moment was. I'm not sure of the exact second. I was there, or you know, the millisecond. But there was a sense of peace, and there was a sense of peace before that. But there was a stronger sense of peace
 
 [02:34:48] Art Bell:  
 After.

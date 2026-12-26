@@ -1766,7 +1766,7 @@ Well, I mean, it's such a the atmosphere was virtually stripped away. The water,
 I guess it could have been the same thing that happened, you know, when they think the planet Venus is what stopped the Earth's rotation that one day in biblical history, and that may have stripped an atmosphere away. I don't think there's a way to know scientifically.
 
 [02:07:55] Art Bell:  
-How do you feel about, how do you feel about the Bible and then what you have remote viewed in the past? Have you ever tried to verify through remote viewing anything that the Bible tells us happened?
+How do you feel about the Bible and then what you have remote viewed in the past? Have you ever tried to verify through remote viewing anything that the Bible tells us happened?
 
 [02:08:13] Lyn Buchanan:  
 Oh yeah, and in fact, there's a lot of absolute truth. That's you know, much of it is masked with religious terminology or with religious interpretation, and yet the truth is still there. And the Bible is a good book. It's a really valuable book, and has a lot of information that we need and that we can go by. I wouldn't write that book off in a long time. You know, I it has a lot of potential.

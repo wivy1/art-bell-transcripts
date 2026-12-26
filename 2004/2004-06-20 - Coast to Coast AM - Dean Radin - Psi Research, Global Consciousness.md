@@ -88,7 +88,7 @@ Well, when God came to me October 1999 and told me exactly who I was, which is t
 Oh, so well, all right. Then you must have much to tell us about our future. I'm listening. 2012 or otherwise, what's coming?
 
 [00:13:23] Caller 1 (Daniel):  
-Well, one vision I can tell you about is one where I was transported into the future to the year 2092. What I learned at that time is that society had long since collapsed, and then like the cities were abandoned at that time. So I asked when I when I was transported there. I asked one of the people there who I met. I asked him what caused all this. Like what did this?
+Well, one vision I can tell you about is one where I was transported into the future to the year 2092. What I learned at that time is that society had long since collapsed, and then like the cities were abandoned at that time. So I asked when I was transported there. I asked one of the people there who I met. I asked him what caused all this. Like what did this?
 
 [00:13:54] Art Bell:  
 Right.
@@ -216,7 +216,7 @@ The reason why the reason I called you tonight was the title of this story, and 
 
 The year was 1973. This happened 31 years ago. So the trucker that was out there at the time, I don't know if he's retired or not, but this is what happened. I'm on I-95. I just passed over the border line of South Carolina, North Carolina, and I and. I have a Harley. I had a Harley-Davidson chopper, fully chopped, long front end. There were only two people on the road. There was a car on the right-hand side of the lane, the slow lane, and there was this old lady and guy in there. And as I passed their car, my mufflers would bounce off of it, and they just gave me this look, and you know they rolled up their window.
 
-And way in front of me was this eighteen-wheeler truck. So, and that and that was in the center lane. So I pulled up, I nailed it, and I just went wham right up to this truck. And I was remembering what my science teacher said in school. He said, if you go up close enough to a truck, you'll find out there's no, there's absolutely no air in behind the back of it, there's no air disturbance. There's a void back there. So I figured I would try it out. So I got directly behind the truck, and sure enough, I was right up to the back of the truck, and there was absolutely no wind back there at all. It was nice and calm. I just heard the sound of the truck, the sound of my motor, and it's a good thing I knew enough about physics to not just pull, you know, right out alongside, you know, get back into the wind. Otherwise, the wind would have knocked me right down, you know, because I was going around 65 miles an hour.
+And way in front of me was this eighteen-wheeler truck. So, and that was in the center lane. So I pulled up, I nailed it, and I just went wham right up to this truck. And I was remembering what my science teacher said in school. He said, if you go up close enough to a truck, you'll find out there's no, there's absolutely no air in behind the back of it, there's no air disturbance. There's a void back there. So I figured I would try it out. So I got directly behind the truck, and sure enough, I was right up to the back of the truck, and there was absolutely no wind back there at all. It was nice and calm. I just heard the sound of the truck, the sound of my motor, and it's a good thing I knew enough about physics to not just pull, you know, right out alongside, you know, get back into the wind. Otherwise, the wind would have knocked me right down, you know, because I was going around 65 miles an hour.
 
 So I slowly backed up from the truck and had all the air pressure get back on me, you know, and then I moved over to the left-hand lane and started to pass the truck. As I get up to the cab of the truck, Art, the truck driver sees my bike and it was so hot, you know, he just leans out and he gives me the arm up. You know, like all right, you know, hot bike and stuff. So I, you know, I gave it back and just at that point, I heard like a shotgun sound go off and I hear boom and then I hear. I look to the back and I my rear wheel is locked and I started to slow up.
 
@@ -1866,7 +1866,7 @@ Yes,
 And the answer is yes, it does have a demonstrable change.
 
 [02:06:43] Art Bell:  
-How do you how do you measure that, Dean?
+How do you measure that, Dean?
 
 [02:06:46] Dean Radin:  
 Well, in the setup that we're currently using, we have a very heavily shielded steel room where we put the patient.
@@ -2130,7 +2130,7 @@ Not publicly, no. No.
 It could happen some other way.
 
 [02:23:39] Art Bell:  
-So I hadn't considered until you mentioned it the concept of a parallel effort, but sure, why not? It would be it would be the easier way to go.
+So I hadn't considered until you mentioned it the concept of a parallel effort, but sure, why not? It would be the easier way to go.
 
 [02:23:47] Dean Radin:  
 Much easier.

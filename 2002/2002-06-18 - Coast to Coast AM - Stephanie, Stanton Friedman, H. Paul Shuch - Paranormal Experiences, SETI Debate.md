@@ -598,7 +598,7 @@ Well then, that's the kind of thing you better follow.
 Don't. Don't you believe in that? Because it's the second time he's given me messages like.
 
 [00:29:42] Art Bell:  
-Ma'am, I'm not sure what I believe. I think I do believe that such things can occur. And if I received that, and I thought as you do, I would, I would avoid malls.
+Ma'am, I'm not sure what I believe. I think I do believe that such things can occur. And if I received that, and I thought as you do, I would avoid malls.
 
 [00:29:51] Caller 3:  
 Well, thank you and happy birthday, Mr. Oh,
@@ -1715,7 +1715,7 @@ Although I'm not totally convinced, I'm certainly open to the possibility. Why I
 Well, it's got to be because you're more convinced. It's got to be because you're more convinced that it's baloney that they have...
 
 [01:54:19] H. Paul Shuch:  
-No, not necessarily. There are people like there are people like Stan who are doing the research and doing it in a credible way. I will defer to them. Stan uses the term SETI specialist. I think this is an important term and an appropriate one because we do in the sciences and in technology tends to specialize. We put our skills and energies to work in a direction where we think we can make the greatest contribution. There are a lot of people out there who are capable of doing UFO research, I salute them. I wish them well. I am one of many people capable of doing astrophysical research using radio telescopes, and I will continue to concentrate on what I know best. And I'll encourage Stan to concentrate on what he knows best, hoping that we will, of course, share our findings.
+No, not necessarily. There are people like Stan who are doing the research and doing it in a credible way. I will defer to them. Stan uses the term SETI specialist. I think this is an important term and an appropriate one because we do in the sciences and in technology tends to specialize. We put our skills and energies to work in a direction where we think we can make the greatest contribution. There are a lot of people out there who are capable of doing UFO research, I salute them. I wish them well. I am one of many people capable of doing astrophysical research using radio telescopes, and I will continue to concentrate on what I know best. And I'll encourage Stan to concentrate on what he knows best, hoping that we will, of course, share our findings.
 
 [01:55:03] Art Bell:  
 Doctor, if you were to find a very loud signal with your 12 foot dish, like the 12 footer I got back here, who would you call first? Would you call? Would you call a newspaper? Would you call the government? Would you call Stan? Would you call me? Who would you call?

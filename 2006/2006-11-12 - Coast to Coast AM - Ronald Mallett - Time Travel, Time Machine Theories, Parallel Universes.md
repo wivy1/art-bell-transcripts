@@ -993,7 +993,7 @@ A practical and interesting question, actually.
 Well, as a matter of fact, you would. I mean, as I said, I don't think it's something that someone would engage in lightly, and you would have to have given it a lot of forethought, and you would have to decide that you were going to be making a lot of sacrifices by doing it. But for me, as I said, it would, if I were to do it, it would be for not something light. It would be for the reason that I mentioned, to try to prevent an assassination of someone like, you know, Martin Luther King, or to see my father, or something, and I would be willing to sacrifice and take the chance that in the new universe I would have to see how I would have to fend for myself. But yes, someone who was doing that, it is not something that you would engage in routinely because yes, your entire life would be altered and you would have to live with those consequences. So I couldn't agree with you more.
 
 [02:23:43] Art Bell:  
-Professor. Would there theoretically be a way to calibrate it carefully enough so that you could, so that you could pick the time?
+Professor. Would there theoretically be a way to calibrate it carefully enough so that you could pick the time?
 
 [02:23:53] Ronald Mallett:  
 Oh yes, I mean you could actually pick the time that you're going back, but because you're moving in space as well as moving in time, and so you can actually calibrate. As I said, if you turn the device on for ten years, you could decide whether you want to come back two years, five years, eight years, up to ten years. So yes, that can be done.

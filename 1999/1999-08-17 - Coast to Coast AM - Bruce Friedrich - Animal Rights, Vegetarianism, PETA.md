@@ -3208,7 +3208,7 @@ Well, okay, that's true. That's true.
 Excuse me, Art. The guest only said that it would be wiser, whatever his words were, for McDonald's to be burned down. He wasn't actually breaking the law. He only said that McDonald's has been breaking the law.
 
 [03:06:11] Art Bell:  
-But he's but he's advocating it in a sense. When when
+But he's advocating it in a sense. When when
 
 [03:06:14] Caller 16:  
 No. He said if it were up to him or something.
@@ -3577,7 +3577,7 @@ Well. Well, now wait a minute. Now, what he's advocating that I agree with is th
 Yeah, he is pretty radical on that. But growing up in the farming community and being a being a hunter all my life, I realized that you know once I'm kind of nervous here, but once okay, like say a deer, once that people won't be using them for food, the economic factor that would be gone, so there'd be no reason for the state to have a game and fish, and then in turn, there would not have habitat for them, and eventually, there wouldn't be any left.
 
 [03:23:11] Art Bell:  
-Well, yeah, I'm. You can look at it that way. Sure, I. I guess you can look at it that way. Why not? And you could you could say that some controls would be gone, and that overpopulations would be produced, and then, in order for the land to support x numbers of whatever wildlife you're talking about, there would have to be a kill off anyway. I mean, we do live on managed land. It's not a raw earth where humans are not any longer present. We are here. We are having an effect on the earth, and there are some things that we must manage, or they will overrun us. We still have to do that. A wild card line. You're on the air. Hello.
+Well, yeah, I'm. You can look at it that way. Sure, I. I guess you can look at it that way. Why not? And you could say that some controls would be gone, and that overpopulations would be produced, and then, in order for the land to support x numbers of whatever wildlife you're talking about, there would have to be a kill off anyway. I mean, we do live on managed land. It's not a raw earth where humans are not any longer present. We are here. We are having an effect on the earth, and there are some things that we must manage, or they will overrun us. We still have to do that. A wild card line. You're on the air. Hello.
 
 [03:23:57] Caller 21:  
 Get the radio turned down here.
@@ -3859,7 +3859,7 @@ I work all by my lonesome self.
 You do an amazing job. Is there nothing that I can do? I want to be.
 
 [03:32:18] Art Bell:  
-There really isn't. If there was any, anything at all, I noticed that a lot of these other talk show hosts have, you know, people that help them out and interns and that kind of thing. I wouldn't know what to do with somebody. Honest to God, if I if I thought you could help, I would I would absolutely have responded.
+There really isn't. If there was any, anything at all, I noticed that a lot of these other talk show hosts have, you know, people that help them out and interns and that kind of thing. I wouldn't know what to do with somebody. Honest to God, if I thought you could help, I would absolutely have responded.
 
 [03:32:40] Caller 24 (Steve):  
 Sir, I would polish your shoes. I will polish your webcam. I will do anything. I want to be close to the presence. You keep me alive.

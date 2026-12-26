@@ -1677,7 +1677,7 @@ Hello.
 Yes, you're on the air.
 
 [02:14:30] Caller 27 (Dorothy):  
-Oh, I want to ask you. I tell you, I that this is Dorothy from Cal real real cityville, California. Yes. And the what I see in this here three mile three mile island and the nuclear centers, they have to demand the people enforce to any action done, all state by state, or just just a humongous amount of people. If we started with all your listeners, then that would that would be the first step in getting action.
+Oh, I want to ask you. I tell you, I that this is Dorothy from Cal real real cityville, California. Yes. And the what I see in this here three mile three mile island and the nuclear centers, they have to demand the people enforce to any action done, all state by state, or just just a humongous amount of people. If we started with all your listeners, then that would be the first step in getting action.
 
 [02:15:15] Art Bell:  
 Well, that was the idea, dear lady, of the program to try to get action and to try to get an honest examination of what the dangers are, the real dangers, with regard to somebody who would be intent on killing a lot of us. And believe me, there are a lot of people out there who don't like our butts. But I don't really need to tell you that, do I? And we've imagined people constructing from loose bomb grade material, a bomb and sneaking it into the country. Well, if you listen carefully to what Scott said, there could be a radiation release a thousand times worse than a bomb, simply by blowing up or properly sabotaging one of these reactors. Are you with me here? Wildcard line, you're on the air. Hi. Hello. Hello. Hello. Turn your radio off, please. Turn your. Hi there. Hi. Hang on, let me
@@ -1761,7 +1761,7 @@ There, there is there. The mafia has really moved in on the toxic waste disposal
 No, but we need to set something up.
 
 [02:17:58] Art Bell:  
-You can be, you can be pretty sure that they're not taking care of it the way you would have it done.
+You can be pretty sure that they're not taking care of it the way you would have it done.
 
 [02:18:03] Caller 29:  
 Pay them to take care of it the way we'd have it done.
@@ -1878,7 +1878,7 @@ One thing I'd like to bring up is the fact that in America we have a lot of diff
 Right.
 
 [02:24:35] Caller 31 (PJ):  
-Whereas in France they have like one prototype, so if anything goes wrong, you basically have the same type of people working on the same type of problem, so that so that it can be solved easier.
+Whereas in France they have like one prototype, so if anything goes wrong, you basically have the same type of people working on the same type of problem, so that it can be solved easier.
 
 [02:24:49] Art Bell:  
 So, kind of like with the Apollo 13 disaster, they were able to go to a simulator and precisely duplicate the problem and solve it in that way.
@@ -1953,7 +1953,7 @@ Well, there there was a satellite the United States launched, and the people in 
 Brian, there's something about this.
 
 [02:26:43] Caller 32 (Jerry):  
-Yeah, and it's the one that we it's replacing. This one here is like 100 times more powerful. So you know, I don't I don't know what they want to look like. But anyway, I saw Hale Bopp through my new telescope. You did? Yes, I did. I was watching it with my binoculars for months, and all I could see was like the big halo. But with my new telescope, I could see it is just a beautiful aqua blue color, kind of a green tint to it. And it's not turning or spinning. I couldn't see any other objects behind it. But however, when I was observing it with my binoculars, I could see that it had a pulsating light, kind of like a searchlight they used during the World War II, looking for the bombers, but on a very tight pattern. And also, you were seeing something earlier tonight about the the music they were playing at Waco, Texas. I believe that was contained subliminal messages to the people inside, kind of like a psychological warfare.
+Yeah, and it's the one that we it's replacing. This one here is like 100 times more powerful. So you know, I don't know what they want to look like. But anyway, I saw Hale Bopp through my new telescope. You did? Yes, I did. I was watching it with my binoculars for months, and all I could see was like the big halo. But with my new telescope, I could see it is just a beautiful aqua blue color, kind of a green tint to it. And it's not turning or spinning. I couldn't see any other objects behind it. But however, when I was observing it with my binoculars, I could see that it had a pulsating light, kind of like a searchlight they used during the World War II, looking for the bombers, but on a very tight pattern. And also, you were seeing something earlier tonight about the the music they were playing at Waco, Texas. I believe that was contained subliminal messages to the people inside, kind of like a psychological warfare.
 
 [02:27:43] Art Bell:  
 Well, that and the sound dying rabbits and hard metal bands and that kind of stuff. Yeah, I believe
@@ -2231,7 +2231,7 @@ Not me.
 No interdimensional travel in your piece?
 
 [02:39:16] Art Bell:  
-Oh well, on the other hand, if I if I get word that a bunch of my listeners seem to have traveled successfully, then you bet I'll order one.
+Oh well, on the other hand, if I get word that a bunch of my listeners seem to have traveled successfully, then you bet I'll order one.
 
 [02:39:24] Caller 36 (Doc):  
 Well, if I get one, I'll be more than happy to be one of those judges for

@@ -679,7 +679,7 @@ Well, that's a big honor.
 I slipped in a Britney Spears DVD for you too, so, so that's all in the package, too.
 
 [00:44:39] Art Bell:  
-We'll see if it we'll see if it ever makes it past Oregon.
+We'll see if it ever makes it past Oregon.
 
 [00:44:43] Sean David Morton:  
 Yeah, she's got it up at Premiere, and I've got a couple of other movies too. I've got The Royal Tenenbaums and Evolution, and I'm not sure if you've seen any of them, but
@@ -724,7 +724,7 @@ Which then operates the vortex. But my prediction was that there would be a mass
 Oh, I know you did. You hit all that on the nose.
 
 [00:47:28] Sean David Morton:  
-The percentage that Clinton would win by, and also interestingly enough, and this was something that was just that I really just freaked out about just in the last just in the last week and a half or so was that one of the things that I kept seeing, and this had directly to do with Osama bin Laden as being what I call one of the what one of the I guess you could call antichrist figures that were coming up in the future, and this face that I kept seeing around the turn of the century that was responsible for all this terror in the United States, and was the leader of a terrorist network all around the world, and this face was so clear to me that I worked with a friend of mine, Steve Hills, who lived up the street from me in Hermosa Beach, who actually worked as a police artist, and we actually came up with a sketch of this face: the large eyes, the sort of large lips, what looks like what looked like an indentation on the side of the face.
+The percentage that Clinton would win by, and also interestingly enough, and this was something that was just that I really just freaked out about just in the last week and a half or so was that one of the things that I kept seeing, and this had directly to do with Osama bin Laden as being what I call one of the what one of the I guess you could call antichrist figures that were coming up in the future, and this face that I kept seeing around the turn of the century that was responsible for all this terror in the United States, and was the leader of a terrorist network all around the world, and this face was so clear to me that I worked with a friend of mine, Steve Hills, who lived up the street from me in Hermosa Beach, who actually worked as a police artist, and we actually came up with a sketch of this face: the large eyes, the sort of large lips, what looks like what looked like an indentation on the side of the face.
 
 [00:48:23] Art Bell:  
 Right.
@@ -1712,7 +1712,7 @@ Which is then going to lead to one of my major predictions for the Bush administ
 Right.
 
 [02:18:34] Sean David Morton:  
-And something else that I'm seeing too, and this is New York. I'm seeing New York, Vermont, and Pennsylvania. And this is what I this is what I don't get, and I can't really clarify it now. But there's going to be something that's going to happen this spring that is either it looks like an either an earthquake or some kind of ripping earthquake, or maybe an attack on like a nuclear plant or something. But there's something huge happening in New York City. I'll get more specifics on it and put it in the newsletter.
+And something else that I'm seeing too, and this is New York. I'm seeing New York, Vermont, and Pennsylvania. And this is what I don't get, and I can't really clarify it now. But there's going to be something that's going to happen this spring that is either it looks like an either an earthquake or some kind of ripping earthquake, or maybe an attack on like a nuclear plant or something. But there's something huge happening in New York City. I'll get more specifics on it and put it in the newsletter.
 
 [02:19:02] Art Bell:  
 Something seismic.

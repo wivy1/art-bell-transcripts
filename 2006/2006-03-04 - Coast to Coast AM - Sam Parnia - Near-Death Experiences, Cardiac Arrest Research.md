@@ -1430,7 +1430,7 @@ Yeah, exactly. So I wondered what the doctor had to say about that. And my secon
 Well, I bet we never hear from the people who say I don't want to go back. All right, listen. Thank you very much for the call. Both very good questions. The first question, doctor, about energy.
 
 [02:06:58] Sam Parnia:  
-Well, obviously, as you as you pointed out, that is something that is well accepted. That energy just changes, but it doesn't die out. The problem we have, though, in relation to consciousness, is that we simply don't know what the nature of consciousness is yet, and we're limited by our scientific tools. We don't have the right apparatus. In the same way that you know, 50 years ago, if you said to somebody, "We can have a scanner that can look inside the brain up to one or two millimeters accuracy," in other words, an MRI scanner, they would have laughed at us.
+Well, obviously, as you pointed out, that is something that is well accepted. That energy just changes, but it doesn't die out. The problem we have, though, in relation to consciousness, is that we simply don't know what the nature of consciousness is yet, and we're limited by our scientific tools. We don't have the right apparatus. In the same way that you know, 50 years ago, if you said to somebody, "We can have a scanner that can look inside the brain up to one or two millimeters accuracy," in other words, an MRI scanner, they would have laughed at us.
 
 [02:07:28] Art Bell:  
 Oh yes.

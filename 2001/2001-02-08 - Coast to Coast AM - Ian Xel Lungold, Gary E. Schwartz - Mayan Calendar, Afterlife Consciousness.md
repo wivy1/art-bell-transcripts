@@ -1043,7 +1043,7 @@ As he was?
 Precisely.
 
 [01:16:42] Gary E. Schwartz:  
-And here's what the theory predicted. What the theory predicted and predicts is that in the same way that our energy and information is contained within a structure which has cells and boundaries, okay, which is what defines our body. Right. The reason that we, the reason that we have energy and information that we don't just all diffuse into space is because we also have a locality, which is based on the boundary conditions and ways of maintaining this system. What the theory predicted was that the history of our boundary conditions also was retained. In other words,
+And here's what the theory predicted. What the theory predicted and predicts is that in the same way that our energy and information is contained within a structure which has cells and boundaries, okay, which is what defines our body. Right. The reason that we have energy and information that we don't just all diffuse into space is because we also have a locality, which is based on the boundary conditions and ways of maintaining this system. What the theory predicted was that the history of our boundary conditions also was retained. In other words,
 
 [01:17:26] Art Bell:  
 Meaning?

@@ -392,7 +392,7 @@ In 1977, in Illinois, of course, you have the classic case of in Lawndale, Illin
 Well, Mothman almost sounds like a comic book hero.
 
 [00:46:24] Loren Coleman:  
-Well, it was named. A copy editor in an Ohio newspaper decided that he loved the series on TV called Batman, and he came up with he came up with the name Mothman. The witnesses down there called it Big Bird or Bird or the Giant Bird.
+Well, it was named. A copy editor in an Ohio newspaper decided that he loved the series on TV called Batman, and he came up with the name Mothman. The witnesses down there called it Big Bird or Bird or the Giant Bird.
 
 [00:46:42] Art Bell:  
 Yeah, Big Bird, that's good. All right, well listen, John A. Keel is coming up next. Loren, thank you. Nice talking to you. Boy, am I glad you got through, my friend.

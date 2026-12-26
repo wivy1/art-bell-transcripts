@@ -182,7 +182,7 @@ Well, yes and no. Dynastic Egypt, the Egypt that everyone knows about, of the te
 Okay.
 
 [00:23:41] John Anthony West:  
-However, they are built. They either replace or, in one case, certainly, are superimposed upon earlier structures. And the Sphinx, of course, which is central to this whole to this whole investigation, dates almost certainly from.
+However, they are built. They either replace or, in one case, certainly, are superimposed upon earlier structures. And the Sphinx, of course, which is central to this whole investigation, dates almost certainly from.
 
 [00:24:35] Ross Mitchell (recording):  
 Talk with Art Bell. First time callers to Dreamland dialed 702-727-1222. This is Dreamland on the CBC Radio Network.
@@ -514,7 +514,7 @@ Yes, you may.
 [01:01:41] John Anthony West:  
 I mean, you know, I lead trips to Egypt all the time. Yes, mostly my living comes out of leading trips to Egypt, and we always do a meditation session in the King's Chamber of the Great Pyramid. Yes, and there are very few people who come out of that unmoved. And I've been in there on a number of occasions with people who were deeply skeptical and didn't want to know, and they were moved too. In other words, they were not prepared. You know, lots of people go in there expecting something brilliant, and then they get something brilliant or unusual and just a self fulfilling prophecy. If you get people in there who are determined not to experience anything, and they come out shaken and moved. Well, that's something else altogether.
 
-So, so I think that the purpose of the pyramids is when the Egyptians talk about, you know, the pharaoh. That question that came at me just before of going in a spaceship to the stars. Well, I don't think it's a spaceship so much, a physical spaceship. I really do believe that the pyramids are designed in order to give us access to these to these higher consciousness, spiritual states symbolized by the by the stars.
+So, so I think that the purpose of the pyramids is when the Egyptians talk about, you know, the pharaoh. That question that came at me just before of going in a spaceship to the stars. Well, I don't think it's a spaceship so much, a physical spaceship. I really do believe that the pyramids are designed in order to give us access to these higher consciousness, spiritual states symbolized by the by the stars.
 
 [01:02:49] Art Bell:  
 All right, we're at our break point here, John. Okay. My interruption, and I'm sorry I interrupted you.
@@ -828,4 +828,4 @@ Really, as far as Sitchin is concerned, it's his materialistic philosophy that I
 What about - what about John Anthony West?
 
 [01:23:14] John Anthony West:  
-I try not to, but you know, if somebody if somebody if somebody comes up and says, well, yes, you're fudging it here, or you're making it conform to your own specifications, I'm usually prepared to argue it out. Because I'm very conscious of how easy it is to do that. I try not to, but you know, everybody, it's ridiculous. As soon as somebody says to me when I'm on television or radio, and someone...
+I try not to, but you know, if somebody comes up and says, well, yes, you're fudging it here, or you're making it conform to your own specifications, I'm usually prepared to argue it out. Because I'm very conscious of how easy it is to do that. I try not to, but you know, everybody, it's ridiculous. As soon as somebody says to me when I'm on television or radio, and someone...

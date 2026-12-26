@@ -320,7 +320,7 @@ Yeah.
 You know, and I was thinking, what they really ought to do is collect, assemble our accomplished spiritual adepts from around the planet on their spaceship. And what I'm thinking is, I've got an idea that it might be possible for a team of those guys to maybe activate a healing of world karma. I mean, I know it's pretty off the wall, but what I'm thinking is that I know,
 
 [00:40:56] Art Bell:  
-But you know, it would be the spirituals that they'd be gathering on spaceship, and then we'd be right back in same old trouble we're always in because nobody ever believes the spirituals. Why not simply gather? I don't know all the congressmen, all the senators, the vice president, even the president, which would upset everybody because they'd both be gone at once, and leaders of other countries as well, and take them on board the spaceship. Then you'd see some action, sir. But you know, if it's if it's the spiritualists that are gathered and then have to come back and preach the word, to get the minds to concentrate on some great world healing, if that would be the object, they wouldn't have a whole lot of success. But I mean, you get Bush and Cheney up there, now you're talking. You get the Russian leaders, the Chinese leaders up there, now you're talking. I think they're the policymakers. They don't much listen to the spiritual people in our society, do they? They kind of blow them off. So yeah, get the politicians up there. It'd be it'd be kind of fun, and in my opinion, kind of interesting to hear all their stories when they got back. Anyway, anyway, don't take. All right, coming up, we're going to move into the world of the FBI. And the world of the FBI since nine eleven, believe me, is a very changed place.
+But you know, it would be the spirituals that they'd be gathering on spaceship, and then we'd be right back in same old trouble we're always in because nobody ever believes the spirituals. Why not simply gather? I don't know all the congressmen, all the senators, the vice president, even the president, which would upset everybody because they'd both be gone at once, and leaders of other countries as well, and take them on board the spaceship. Then you'd see some action, sir. But you know, if it's the spiritualists that are gathered and then have to come back and preach the word, to get the minds to concentrate on some great world healing, if that would be the object, they wouldn't have a whole lot of success. But I mean, you get Bush and Cheney up there, now you're talking. You get the Russian leaders, the Chinese leaders up there, now you're talking. I think they're the policymakers. They don't much listen to the spiritual people in our society, do they? They kind of blow them off. So yeah, get the politicians up there. It'd be it'd be kind of fun, and in my opinion, kind of interesting to hear all their stories when they got back. Anyway, anyway, don't take. All right, coming up, we're going to move into the world of the FBI. And the world of the FBI since nine eleven, believe me, is a very changed place.
 
 [00:43:29] Unknown Speaker 1:  
 What's
@@ -412,7 +412,7 @@ You've heard that officially.
 No, I've heard it over the radio.
 
 [00:53:19] Art Bell:  
-Same place I got it. Yeah. So you don't you don't know that to be true from official sources or how much connection do you still have?
+Same place I got it. Yeah. So you don't know that to be true from official sources or how much connection do you still have?
 
 [00:53:28] Candice DeLong:  
 Well, I still have a lot of friends that are in the bureau, but I don't have a security clearance anymore, so they can't talk to me about anything classified or even confidential. And I certainly wouldn't even ask them; wouldn't want them to get in trouble.
@@ -586,7 +586,7 @@ Yeah.
 In the Patriot Act, he didn't get it. What he got was we can only hold people for it used to be 24 hours without charging them. Now it's seven days. You have to charge them. the there have been a lot of people were arrested on INS violations after 9/11. Still, are they just arrested somebody in Florida last week on an INS violation whom they believe was was also involved in this dirty bomb plot?
 
 [01:03:14] Art Bell:  
-That's right. Well, if it's if it's INS related, then you can hold them flat long as you want, right?
+That's right. Well, if it's INS related, then you can hold them flat long as you want, right?
 
 [01:03:20] Candice DeLong:  
 You have to charge them, but they can be held. Yes,
@@ -966,7 +966,7 @@ Yeah. And if it turns out to be a woman, I will eat my book on public TV,
 National TV. Why'd you say this guy? Well,
 
 [01:39:37] Candice DeLong:  
-A few reasons. Historically, there has never been a case like this. It's a it's Think of the anthrax letters as little bombs. Mail bombers, such as Ted Kaczynski, or people that place bombs down. There has never been a serial bomber that was a woman. That's one thing, and we have to look at. You have to look at statistics when you're when you're profiling, and so that that is one of the reasons right there. Also, why? Well, that is the $64,000 question. There's an awful lot of crimes, types of crimes that are only committed by men.
+A few reasons. Historically, there has never been a case like this. It's a it's Think of the anthrax letters as little bombs. Mail bombers, such as Ted Kaczynski, or people that place bombs down. There has never been a serial bomber that was a woman. That's one thing, and we have to look at. You have to look at statistics when you're profiling, and so that that is one of the reasons right there. Also, why? Well, that is the $64,000 question. There's an awful lot of crimes, types of crimes that are only committed by men.
 
 [01:40:19] Art Bell:  
 Well, those are the questions I'm paid to ask. So, so I really do wonder why. I mean, serial killers are almost all exclusively white Anglo-Saxon men. Bombers are men. Poisoners are men. Why?
@@ -1112,7 +1112,7 @@ Well, that's a good.
 Or even even better. Sorry to interrupt. If this person, and after all, he's narrowed down. You said probably three initials after his name is, or they've got it narrowed down, and they see he sees. I'll stay with the he for you. Sees that he's being closed in on. Would he do it again before they got to him?
 
 [01:52:03] Candice DeLong:  
-Well, that's a very specific question. I let me answer what I was going to say before you narrowed it down that way. I think that he's laying low, and if he is not apprehended, he will he will attack again. Generally speaking, people that do these kinds of crimes don't just stop. It's the beginning of a spree. It's the beginning of a long. What unless it's abated by law enforcement? This is what they do. This is what gives them pleasure. This is how they cope with their problems, and he's not going to stop unless he's apprehended. If he feels he's being, I don't. That's I don't know that anyone could predict that. Whether if he's being closed in on or feels that not that he's being closed in on, but that if he is being closed in on, that he will attack again.
+Well, that's a very specific question. I let me answer what I was going to say before you narrowed it down that way. I think that he's laying low, and if he is not apprehended, he will attack again. Generally speaking, people that do these kinds of crimes don't just stop. It's the beginning of a spree. It's the beginning of a long. What unless it's abated by law enforcement? This is what they do. This is what gives them pleasure. This is how they cope with their problems, and he's not going to stop unless he's apprehended. If he feels he's being, I don't. That's I don't know that anyone could predict that. Whether if he's being closed in on or feels that not that he's being closed in on, but that if he is being closed in on, that he will attack again.
 
 [01:53:05] Art Bell:  
 That's right.
@@ -1157,7 +1157,7 @@ It was enough to build up to completely blow up the 41-unit building that we fou
 Yeah, and we don't generally hear a whole lot about them. Or or are we now in an environment where we will?
 
 [01:56:35] Candice DeLong:  
-There's always probably going to be things that you're not going to hear about. But there are some of the bigger ones. 1993, there was a case called Terror Stop T E R R Stop, and it was a five prong attack. The first one was the World Trade Center bombing in 1993. The plan was that one building would fall, hit the other building and knock it over. It didn't work, as we know. But five people did die, and several hundred were injured. The four other prongs of that attack were the Lincoln Tunnel, the Holland Tunnel were going to be blown up, the New York Division of the FBI building, and the United Nations building. And that was stopped because we had an informant in the group, who was one of them, and he became ideologically disenchanted with what they were going to do, and he came to us. And we worked him, and the New York Joint Terrorism Task Force, which is comprised of cops and FBI agents and Secret Service and ATF. And basically, when they when they were ready to make the arrest, they knocked the door down of this factory in Queens, I think it was, and they were literally stirring in these big sixty-gallon drums, stirring the precursor chemicals. Was called the Witch's Cauldron case.
+There's always probably going to be things that you're not going to hear about. But there are some of the bigger ones. 1993, there was a case called Terror Stop T E R R Stop, and it was a five prong attack. The first one was the World Trade Center bombing in 1993. The plan was that one building would fall, hit the other building and knock it over. It didn't work, as we know. But five people did die, and several hundred were injured. The four other prongs of that attack were the Lincoln Tunnel, the Holland Tunnel were going to be blown up, the New York Division of the FBI building, and the United Nations building. And that was stopped because we had an informant in the group, who was one of them, and he became ideologically disenchanted with what they were going to do, and he came to us. And we worked him, and the New York Joint Terrorism Task Force, which is comprised of cops and FBI agents and Secret Service and ATF. And basically, when they were ready to make the arrest, they knocked the door down of this factory in Queens, I think it was, and they were literally stirring in these big sixty-gallon drums, stirring the precursor chemicals. Was called the Witch's Cauldron case.
 
 [01:57:56] Art Bell:  
 And your informant, no doubt, was in there stirring away.
@@ -1484,7 +1484,7 @@ One of the few places where they don't need a search warrant.
 So the yes might have been sort of a last ditch, maybe once I say yes, they won't bother that kind of attempt.
 
 [02:23:27] Candice DeLong:  
-Right, but look, but look what happened. Just because she was on her on her game that day and a little suspicious of this this this man who did look middle eastern, and one thing led to another, and that act alone, God knows what she prevented from happening in Seattle.
+Right, but look, but look what happened. Just because she was on her game that day and a little suspicious of this this this man who did look middle eastern, and one thing led to another, and that act alone, God knows what she prevented from happening in Seattle.
 
 [02:23:49] Art Bell:  
 Now, do you think that there could be a case made that non-U.S. citizens who are here for whatever reason would be shown the door as much for their own safety as ours. I mean, could you make that?
@@ -1700,7 +1700,7 @@ Yeah, pretty much. If it's found, just without question, that that somebody knew
 Candice,
 
 [02:41:08] Candice DeLong:  
-You know, I think that we in not related to this film that you're talking about, but in response to what you just said, you know, how would people respond? I think we just went through that in May when the fur started flying, about what did the White House know? When did they know it? What did the FBI know? What did the CIA know? And no, and you saw what happened. There's this flurry of activity, Congress passes a bunch of new laws, we have a new government agency is going to be formed, Homeland Security is turned into a cabinet level position, and there's all these knee-jerk responses, and then it all went away. I would be surprised to find out that with absolute certainty, the administration knew exactly what was going to happen when because I was in government work long enough to know, two government employees can't keep a secret, and that would just be a secret that is way too, too hot to handle. It would it would have gotten out. I admit it looks suspicious.
+You know, I think that we in not related to this film that you're talking about, but in response to what you just said, you know, how would people respond? I think we just went through that in May when the fur started flying, about what did the White House know? When did they know it? What did the FBI know? What did the CIA know? And no, and you saw what happened. There's this flurry of activity, Congress passes a bunch of new laws, we have a new government agency is going to be formed, Homeland Security is turned into a cabinet level position, and there's all these knee-jerk responses, and then it all went away. I would be surprised to find out that with absolute certainty, the administration knew exactly what was going to happen when because I was in government work long enough to know, two government employees can't keep a secret, and that would just be a secret that is way too, too hot to handle. It would have gotten out. I admit it looks suspicious.
 
 [02:42:12] Art Bell:  
 Yeah, you know, I mean, a lot of people believe that it was well known that we were going to be attacked at Pearl Harbor, and it was allowed to occur. So,
@@ -1784,7 +1784,7 @@ The the it's my understanding there was absolutely no evidence whatsoever recove
 Well, we a lot a lot of bad things have happened, Candice, and a lot of times we attributed to, in the case of planes, pilot error or mechanical difficulties or a million different things that that could be said, and one has to wonder how many terrorist originated things have occurred that have been attributed to something else, and nobody really came out and get took credit for doing it, or that credit never became public.
 
 [02:48:27] Candice DeLong:  
-Well, here's the thing about that, Art. It's a good question, but if you if you look at the nature of terrorism and what it is the terrorist is trying to do, why wouldn't they take credit for a plane going down? Because that's they want to terrorize people. So.
+Well, here's the thing about that, Art. It's a good question, but if you look at the nature of terrorism and what it is the terrorist is trying to do, why wouldn't they take credit for a plane going down? Because that's they want to terrorize people. So.
 
 [02:48:43] Art Bell:  
 Well, when did Al Qaeda officially take credit for this?

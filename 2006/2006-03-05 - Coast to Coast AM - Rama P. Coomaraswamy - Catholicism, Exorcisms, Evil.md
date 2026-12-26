@@ -332,7 +332,7 @@ Well, we're not doing a real good job at the moment.
 No, we're certainly not.
 
 [00:26:02] Art Bell:  
-And and with regard to peace, dear lady, a lot of people, of course, have promulgated the idea of mass consciousness directed toward peace. What I worry about, and I know this may seem silly to you, I have now concluded and firmly believe that directed mass consciousness absolutely does work, but it doesn't always work as intended. So it could be, for example, that you would want, you would you would study and just concentrate and go into all kinds of, you know, we could have millions of people concentrating on peace, and then it could all get turned around on us. I mean, there could be a big nuclear war, and then there'd be peace. Pieces. All I'm trying to say is that somehow, without knowing exactly what we're doing in directing mass consciousness, I really am concerned that we would do the wrong thing. I think we need to do investigation-very heavy investigation-into this area and then begin to tentatively explore. West of the Rockies, you're on the air. Hi.
+And and with regard to peace, dear lady, a lot of people, of course, have promulgated the idea of mass consciousness directed toward peace. What I worry about, and I know this may seem silly to you, I have now concluded and firmly believe that directed mass consciousness absolutely does work, but it doesn't always work as intended. So it could be, for example, that you would want, you would study and just concentrate and go into all kinds of, you know, we could have millions of people concentrating on peace, and then it could all get turned around on us. I mean, there could be a big nuclear war, and then there'd be peace. Pieces. All I'm trying to say is that somehow, without knowing exactly what we're doing in directing mass consciousness, I really am concerned that we would do the wrong thing. I think we need to do investigation-very heavy investigation-into this area and then begin to tentatively explore. West of the Rockies, you're on the air. Hi.
 
 [00:27:19] Caller 7:  
 Hey, Art. Hi. I think you're. First of all, you're absolutely right. We're not smart enough to do mass consciousness.
@@ -2033,7 +2033,7 @@ Yes, I was married to a man that was possessed perfectly, and it was due to Fath
 Yes.
 
 [02:06:23] Caller 22:  
-And thank goodness, because I was about ready to go crazy because I didn't know what I was dealing with, and so eventually I contacted a few. I had been born and raised a Catholic, but I left about when I was 18, but I knew that they were, you know, into exorcisms things. So I needed help, and but when I when I brought the subject up to him after reading the book review, I realized that he had all the symptoms. I had no idea until I read that, and including the non-human smell, and you know various other things. And so, when I contacted the priest, he had a stroke.
+And thank goodness, because I was about ready to go crazy because I didn't know what I was dealing with, and so eventually I contacted a few. I had been born and raised a Catholic, but I left about when I was 18, but I knew that they were, you know, into exorcisms things. So I needed help, and but when I brought the subject up to him after reading the book review, I realized that he had all the symptoms. I had no idea until I read that, and including the non-human smell, and you know various other things. And so, when I contacted the priest, he had a stroke.
 
 [02:07:07] Art Bell:  
 Oh no, sir! Let's cut it short. Are you saying you had an exorcism?

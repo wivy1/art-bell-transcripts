@@ -806,7 +806,7 @@ Because these I got a very I got the impression that these beings were not benev
 Oh shit! You felt you would have been probably you you might have been cut up, mutilated, and otherwise spindled.
 
 [01:00:49] Caller 4:  
-Exactly, exactly. But I know, I know deep in my heart that there is there is a good, there are good, benevolent races out there which I will make which I will make contact with, which I will go with. But
+Exactly, exactly. But I know, I know deep in my heart that there is there is a good, there are good, benevolent races out there which I will make contact with, which I will go with. But
 
 [01:01:03] Art Bell:  
 Well, the truth of the matter, sir, is when you flash that flashlight, you don't know what's going to come.
@@ -2610,7 +2610,7 @@ So in other words, they created the sound, right?
 I guess I have no idea where they got it from.
 
 [02:32:56] Art Bell:  
-I see. Well, that's interesting, but that comes from a rock band, and I can I can do you one better.
+I see. Well, that's interesting, but that comes from a rock band, and I can do you one better.
 
 [02:33:04] Caller 31:  
 Yeah, well, I think you should hear this one though.

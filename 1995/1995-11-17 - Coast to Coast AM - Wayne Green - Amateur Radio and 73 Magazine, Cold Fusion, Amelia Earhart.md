@@ -1225,7 +1225,7 @@ No, it's by Boone, B, double O, N, E is the fellow's name that wrote it.
 Hmm.
 
 [01:22:35] Wayne Green:  
-So I'm- I can give you. I can even give an ISBN number if you if you want it.
+So I'm- I can give you. I can even give an ISBN number if you want it.
 
 [01:22:41] Art Bell:  
 Sure.
@@ -1912,7 +1912,7 @@ Yeah, we've known Mike for years.
 I know he mentioned. In fact, he wanted me to call. He's kind of got a. He's sick tonight, so he couldn't get on here.
 
 [01:49:28] Wayne Green:  
-Well, feed him right. He won't get sick if you if you read Maximize Immunity by Doctor Bruno Comby. He will never be sick again.
+Well, feed him right. He won't get sick if you read Maximize Immunity by Doctor Bruno Comby. He will never be sick again.
 
 [01:49:36] Caller 17:  
 Well, I'll have I have your all your numbers here, so I'll give you a call and get a list of your books.

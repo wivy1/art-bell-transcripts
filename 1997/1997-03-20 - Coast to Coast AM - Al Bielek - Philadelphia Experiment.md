@@ -340,7 +340,7 @@ To both radar and.
 Well, at that time they weren't concerned really about radar because this was 1940 and radar was not yet accepted throughout the fleet.
 
 [00:24:04] Art Bell:  
-Very good point. Very good point. So it actually became invisible. Now when it when it did, Al, I mean here's a ship in the water displacing water, right?
+Very good point. Very good point. So it actually became invisible. Now when it did, Al, I mean here's a ship in the water displacing water, right?
 
 [00:24:15] Al Bielek:  
 Yes.
@@ -1195,7 +1195,7 @@ And you were apparently falling into what blackness or mist or
 Into a strange hazy mist with all kinds of strange boiling lights and this sort of thing.
 
 [01:20:38] Art Bell:  
-So you could you could really see each other, and you were just sort of and you were in free fall as as though you dropped out of an airplane or something.
+So you could really see each other, and you were just sort of and you were in free fall as as though you dropped out of an airplane or something.
 
 [01:20:46] Al Bielek:  
 Absolutely.
@@ -1240,7 +1240,7 @@ Yeah, of course. All right, that's a great place for a cliffhanger. Al, hold on,
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [01:24:03] Art Bell:  
-One of the last surviving participants in the Philadelphia Experiment, Al Bielek, is my guest. Al's now about seventy, and I'm describing him as venerable. We'll find out when we when we bring him back here in a moment whether that's an okay description. Listen, I've got to announce that we pushed back the appearance of Sean David Morton by his and with his permission by one hour. However, I want you to use that hour wisely. Those of you with internet capability, you've got a mission right now. Sean David Morton earlier in the day sent me a photograph, snapped, that is taken from a videotape allegedly smuggled out of Area 51. What's on What's on the videotape? How about the interrogation of a real alien? That's what's on the videotape, and that's what's in the photograph. Obviously not as good quality as we would like it to be, but certainly good enough that there is no mistaking what you're looking at. It is a worldwide exclusive provided to us by Sean David Morton, and I should warn you it is the sole property of Rocket Home Video. may not be downloaded, reproduced in any form other than the one now on the Art Bell website, with exclusive permission given from Rocket Video and arranged by Sean Morton, who you're going to be hearing from in about an hour. So it's copyrighted, but I want you to see it. He wants you to see it. Nobody has ever seen it before. You will find it at `www.artbell.com`. `www.artbell.com`. The things we get our hands on, huh? All right. Once again, back to Al Bielek. Al, would it be proper to refer to you as venerable?
+One of the last surviving participants in the Philadelphia Experiment, Al Bielek, is my guest. Al's now about seventy, and I'm describing him as venerable. We'll find out when we bring him back here in a moment whether that's an okay description. Listen, I've got to announce that we pushed back the appearance of Sean David Morton by his and with his permission by one hour. However, I want you to use that hour wisely. Those of you with internet capability, you've got a mission right now. Sean David Morton earlier in the day sent me a photograph, snapped, that is taken from a videotape allegedly smuggled out of Area 51. What's on What's on the videotape? How about the interrogation of a real alien? That's what's on the videotape, and that's what's in the photograph. Obviously not as good quality as we would like it to be, but certainly good enough that there is no mistaking what you're looking at. It is a worldwide exclusive provided to us by Sean David Morton, and I should warn you it is the sole property of Rocket Home Video. may not be downloaded, reproduced in any form other than the one now on the Art Bell website, with exclusive permission given from Rocket Video and arranged by Sean Morton, who you're going to be hearing from in about an hour. So it's copyrighted, but I want you to see it. He wants you to see it. Nobody has ever seen it before. You will find it at `www.artbell.com`. `www.artbell.com`. The things we get our hands on, huh? All right. Once again, back to Al Bielek. Al, would it be proper to refer to you as venerable?
 
 [01:26:21] Al Bielek:  
 Well, if you wish, I don't particularly care one way or the other. Because actually, venerable means somebody that's quite old. And if you consider the fact that I'm essentially 70 as Al Bielek plus 30 years as Ed Cameron, that puts me up in the category of being 100. So maybe that's venerable.

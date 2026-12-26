@@ -142,7 +142,7 @@ All right, Jordan. You talk a great deal about symbols and mythology.
 [00:13:41] Jordan Maxwell:  
 Yes, that is actually the subject, which I am most interested in is the influence of secret societies and fraternal orders on us today, and, and how they affect us, and that's the thing that I have been very interested in for some time.
 
-If you, if you go back into the occult symbols that are used in religion and the secret societies, the fraternal orders, you will find that we're using the same symbols today.
+If you go back into the occult symbols that are used in religion and the secret societies, the fraternal orders, you will find that we're using the same symbols today.
 
 [00:14:17] Art Bell:  
 I'm hearing something in the background there, Jordan.

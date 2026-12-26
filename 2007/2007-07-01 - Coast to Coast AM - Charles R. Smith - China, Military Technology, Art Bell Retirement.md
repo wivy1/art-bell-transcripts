@@ -548,7 +548,7 @@ Now the
 No, and it's hard to believe, but I guess
 
 [01:05:47] Charles R. Smith:  
-Hard to believe, but quite true. And it's also extremely devastating from the point of view that if you if you look very carefully here, last year we catch two guys peddling the Kuwei two, which is better than any Stinger we've ever developed because it's a modern missile.
+Hard to believe, but quite true. And it's also extremely devastating from the point of view that if you look very carefully here, last year we catch two guys peddling the Kuwei two, which is better than any Stinger we've ever developed because it's a modern missile.
 
 [01:06:08] Art Bell:  
 Right.
@@ -644,7 +644,7 @@ Yeah, that's a different story.
 Keep in mind, Hezbollah showed up last year with a Chinese C-801 cruise missile. They skewered an Israeli warship with it. They sunk an Egyptian freighter and killed everyone on board with one. A cruise missile is not something that you normally hand to a terrorist organization. This is a fairly large and extremely sophisticated weapon.
 
 [01:13:23] Art Bell:  
-Charles, if you were if you were the president of the United States, Charles, just out of curiosity, what would your policy be toward China?
+Charles, if you were the president of the United States, Charles, just out of curiosity, what would your policy be toward China?
 
 [01:13:31] Charles R. Smith:  
 The very first thing I'd do would be to shut down the three thousand Chinese army-owned companies operating here in the United States. That's a number that comes right out of the FBI. There are three thousand front companies operating here in the United States, mainly for espionage. Many of them do compete unfairly on the market for things like loans and contracts, but for the most part, they're designed for economic and military industrial espionage. I would shut them down and send them home.
@@ -770,7 +770,7 @@ Right, I'm aware of that.
 Right. If an American general made a similar statement, well, let's see that he could kiss his career goodbye.
 
 [01:22:00] Art Bell:  
-Listen, if if the Chinese attacked Los Angeles, I can assure you, Charles, there wouldn't be talk. There would be action, and it would it would decapitate the Chinese political establishment. It would decapitate and destroy the Chinese military. It would take out their infrastructure, and it would take out cities. It would be suicide.
+Listen, if if the Chinese attacked Los Angeles, I can assure you, Charles, there wouldn't be talk. There would be action, and it would decapitate the Chinese political establishment. It would decapitate and destroy the Chinese military. It would take out their infrastructure, and it would take out cities. It would be suicide.
 
 [01:22:27] Charles R. Smith:  
 Now let's put this into the actual context of where combat would take place. Would we, on the other hand, strike at one of their cities if they, say, detonated a nuclear weapon in low-altitude space, say over one of our carrier battle groups in the Pacific?
@@ -1106,7 +1106,7 @@ So I've got a question for you. You obviously study this kind of thing, Charles.
 Actually, if there is any answer to it, it's very highly classified. Keep in mind, the Patriot One at that point had never been tested against a ballistic missile because we were scared to death that we were going to break the ABM treaty with the Russians. So we'd never tested it against a ballistic missile. It the Patriot One was never designed to intercept a ballistic missile. It was the best we had that we could press into play.
 
 [01:55:20] Art Bell:  
-Well, sure, but you don't you don't know the answer to it then.
+Well, sure, but you don't know the answer to it then.
 
 [01:55:22] Charles R. Smith:  
 No, I would suspect that there were some intercepts that were successful because we can see the results. I do know that there were some where we didn't even detect the incoming, and the results were terrible. When you look at Gulf II, on the other hand, the Patriot did perform. PAC-3 performed very nicely. In fact, it performed a little too good. In the case of one British Tornado and one F-18 Hornet, neither one was able to get away from a PAC-3 that was fired at them. So we had a little problem identifying our own guys in the region. The SM three, on the other hand, you know, it's different build, different designer. The Navy has been doing this for quite some time because they have to defend warships. So this is not something that's easy or you can do just overnight. You can build the missiles, but you got to train the guys. The navy, on the other hand, sits out and fires these things all the time. They train their personnel twenty four seven when they're on it, so that's the whole different ball game. The U S. based interceptors, we've had an on and off success with them. They're better than nothing, frankly. I would rather have something in comparison to just sitting here going, "Give me one right in the face." You are going to see them based down in California. You are going to see them based in Alaska. There is a very good chance that we may end up seeing some of them based on in Guam. Right now, there's obviously a big controversy with Putin about basing a couple about ten or twelve of them out in Eastern Europe. And

@@ -263,7 +263,7 @@ Art, I have tried. Believe me, I have tried. My son set up, you know, video came
 Really?
 
 [00:24:08] Elaine:  
-Yeah. And my son saw me. He said, "Did you unplug the camera?" I said, "No." And he said, "Well, it keeps getting unplugged." And if there's and he doesn't come around either. You know, I've sat up all night trying putting food out there, trying to see him. I never see him. I he was. I had a puppy that was an aggressive dog, and she would bark and when he would come around. And so one night, my son and I saw the dog run towards the road and turn around and come back and run under the house. I said he's out there. So I told my son, I said, "Don't shine the light out there until we open the door and we're on the front porch." And so we opened the door, went on the front porch, shined the light straight ahead with a million power light, and there he was. He was hiding behind a big round bale of hay, and you could see him from his middle of his face up, and his eyes were yellow; they were glowing in the light. Right. And he and he just slowly, slowly sank down behind the hay bale.
+Yeah. And my son saw me. He said, "Did you unplug the camera?" I said, "No." And he said, "Well, it keeps getting unplugged." And if there's and he doesn't come around either. You know, I've sat up all night trying putting food out there, trying to see him. I never see him. I he was. I had a puppy that was an aggressive dog, and she would bark and when he would come around. And so one night, my son and I saw the dog run towards the road and turn around and come back and run under the house. I said he's out there. So I told my son, I said, "Don't shine the light out there until we open the door and we're on the front porch." And so we opened the door, went on the front porch, shined the light straight ahead with a million power light, and there he was. He was hiding behind a big round bale of hay, and you could see him from his middle of his face up, and his eyes were yellow; they were glowing in the light. Right. And he just slowly, slowly sank down behind the hay bale.
 
 [00:25:23] Art Bell:  
 Do Do you think of this creature as gentle in any way?
@@ -1178,7 +1178,7 @@ Yeah, me too.
 I wonder if a creature like this would have enough intelligence, for example, to know that she's talking about it publicly. That might not be true.
 
 [01:34:45] Caller 8 (Tom):  
-I mean, we yeah, we. I mean, we don't know anything about these beings or creatures, whatever you want to call them. I mean, they could, they could definitely sense things, for all we know.
+I mean, we yeah, we. I mean, we don't know anything about these beings or creatures, whatever you want to call them. I mean, they could definitely sense things, for all we know.
 
 [01:34:55] Art Bell:  
 All right. Well, let me ask you this: you've been listening to her now, what for an hour and a half, something like that, a couple hours. You know, is it something you're buying into, or do you think she's got some reason to be hoaxing this, or what do you feel?
@@ -1619,7 +1619,7 @@ And could it be that it's above the 20k limit that humans hear, and they're able
 Of course, that could be true, sure.
 
 [02:04:38] Caller 16 (Aaron):  
-And another thing that I want to you know, wish I hadn't have gave my name now, but anyway, I want I want I won't mention the name of the other person that was involved in this. But back during the 90s, when I was in high school, me and a friend of mine, we used to go out coon hunting in the in the Trinity River bottom, and we would hear that exact sound that was on her recording. We would hear that sound behind us as we followed our tracking dogs. This one this went on all one all one season when we were hunting
+And another thing that I want to you know, wish I hadn't have gave my name now, but anyway, I want I want I won't mention the name of the other person that was involved in this. But back during the 90s, when I was in high school, me and a friend of mine, we used to go out coon hunting in the Trinity River bottom, and we would hear that exact sound that was on her recording. We would hear that sound behind us as we followed our tracking dogs. This one this went on all one all one season when we were hunting
 
 [02:05:13] Art Bell:  
 Behind us, any direction for me. If I heard that sound, I'd be running the other direction.
@@ -1670,7 +1670,7 @@ Some of them do. Yeah, I think some of them migrate and some of them hang out. I
 Oh yeah.
 
 [02:10:42] Art Bell:  
-Why move if you know if there's if there's food sustenance in the area?
+Why move if you know if there's food sustenance in the area?
 
 [02:10:47] Caller 16 (Aaron):  
 Food, why move? That's right.

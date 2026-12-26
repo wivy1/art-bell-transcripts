@@ -603,7 +603,7 @@ It's when it's fired. Yeah, it's when the munitions are fired.
 Exactly. Exactly. The isotope uranium 128, when it impacts against composite armor, it creates a dust. pretty pretty lethal to the enemy tank if it doesn't brew up. But on the battlefield itself, it it's sort of an underlying. It we were worried more about that than than any NBC problem.
 
 [01:17:00] Art Bell:  
-All right, Joyce, the man has a point. I've heard a great deal about the depleted uranium problem. Now he brought up the fact that when it when it hits a tank, it creates a dust. I'm sure it does. But when it's fired, it creates a dust as well. What do you know about that?
+All right, Joyce, the man has a point. I've heard a great deal about the depleted uranium problem. Now he brought up the fact that when it hits a tank, it creates a dust. I'm sure it does. But when it's fired, it creates a dust as well. What do you know about that?
 
 [01:17:17] Joyce Riley:  
 I am not an expert on depleted uranium. I do want to say though that the government does recognize this as having been a problem. And anyone who wants to get a GAO report, there's a report that's declassified, Operation Desert Storm. The Army was not adequately prepared to deal with depleted uranium contamination. And that GAO report is 93-90. And I would encourage people to get that. That's a whole different area. Yes, do I believe it's a problem? Absolutely. But I just am not dealing with that mainly because I'm more concerned about the contagious disease right now that's being brought home.
@@ -1091,7 +1091,7 @@ KFRU.
 All right.
 
 [01:58:36] Caller 14 (Mike):  
-Ah yes. Yeah. One thing I would like to say to Joyce, I am familiar with the incident she was talking about with the with the with the Iraqi mugger that blew up.
+Ah yes. Yeah. One thing I would like to say to Joyce, I am familiar with the incident she was talking about with the Iraqi mugger that blew up.
 
 [01:58:49] Joyce Riley:  
 Yes.
@@ -1811,7 +1811,7 @@ Oh, Art, it's your own quickening here. It's all about you know power and who sh
 This is not the quickening; it is the quickened.
 
 [02:47:39] Caller 32:  
-But you're but you're looking at it right there. It's about power and who shall rule. And if things are going to go, you know, in a disorganized fashion, of course the government wants these little rules to whip out of their black book.
+But you're looking at it right there. It's about power and who shall rule. And if things are going to go, you know, in a disorganized fashion, of course the government wants these little rules to whip out of their black book.
 
 [02:47:55] Art Bell:  
 Little rules, little rules, little rules. I'm flabbergasted. This week has been too much. First time caller line, you're on the air. Hello.
@@ -1829,7 +1829,7 @@ Long time listener, first time caller.
 Yes, sir.
 
 [02:48:15] Caller 33 (Greg):  
-The reason that I was calling, I was listening tonight, and excuse me, I'm a little nervous. When I when I hear about like the Gulf War disease, it always reminds me of people like going back to the time before the war when they first heard about it, and they were upset that we were even going there. And Saddam Hussein is still there, and you know these people like are soldiers, and we sent them over there to fight a war, and people get hurt. And I'm not advocating that that these people are sick. You know, I mean, sorry, I'm just really passionate about this. It just makes me mad because it's not, you know, I mean, I listen to your show, and you know, like I hear people talking about, you know, the government dupes us or people dupes, and it's like, man, you know, I have like so many instances where this has happened to people year after year. There's always something that comes up, and you know,
+The reason that I was calling, I was listening tonight, and excuse me, I'm a little nervous. When I hear about like the Gulf War disease, it always reminds me of people like going back to the time before the war when they first heard about it, and they were upset that we were even going there. And Saddam Hussein is still there, and you know these people like are soldiers, and we sent them over there to fight a war, and people get hurt. And I'm not advocating that that these people are sick. You know, I mean, sorry, I'm just really passionate about this. It just makes me mad because it's not, you know, I mean, I listen to your show, and you know, like I hear people talking about, you know, the government dupes us or people dupes, and it's like, man, you know, I have like so many instances where this has happened to people year after year. There's always something that comes up, and you know,
 
 [02:49:18] Art Bell:  
 I mean, you know, let me put it to you this way, sir. There was a time when at least we had the illusion that our government was fairly moral. Fairly moral. We had that illusion. We had the illusion that when the FBI said something, you could generally believe it. We had the illusion that when we, as a nation, did something, there was a moral principle behind it. Try and explain to me, if you can, the morality of a provision, a statute that allows experimentation with biological weapons on civilian populations. Good God! East of the Rockies, you're on the air. Hello. Going once. Going twice. Gone. First time caller line. You're on the air.
@@ -1895,7 +1895,7 @@ That didn't.
 I see what you're driving at, and I, you know, it's not unreasonable to imagine. Look, not unreasonable at all. I mean, based on what we've got right here, hell yeah. I mean, why would they be experimenting on the American civilian population? Experimenting on us for what?
 
 [02:51:44] Caller 34 (Brian):  
-Exactly, and I've you know I've talked I've talked to friends around the country, and I just brought that up, and I didn't I didn't indicate that that's what I had that's what I had thought, and they and I talked about them, they and a lot of them, one in Miami said, yeah, you know, I felt real fatigued, tired, you know, we're on the same time, and I thought to myself, you know, just little things that you put together and it kind of gives you a big, you know, kind of gives you a big picture. But in my mind, I always had that, I always had that idea that maybe the urban areas, the larger urban areas, that they might have done something like that to call the populace down.
+Exactly, and I've you know I've talked I've talked to friends around the country, and I just brought that up, and I didn't indicate that that's what I had that's what I had thought, and they and I talked about them, they and a lot of them, one in Miami said, yeah, you know, I felt real fatigued, tired, you know, we're on the same time, and I thought to myself, you know, just little things that you put together and it kind of gives you a big, you know, kind of gives you a big picture. But in my mind, I always had that, I always had that idea that maybe the urban areas, the larger urban areas, that they might have done something like that to call the populace down.
 
 [02:52:17] Art Bell:  
 Well, maybe that's just one of the that would be. Well, listen. Thanks for the call. I've got to calm down to try to get my thoughts together. I'm too angry. I'm too angry. I'll listen. If you want to read a copy of the letter that was the subject matter discussed during yesterday's program, it's on the web page. If you want to see this utter insanity that seems so impossible but is obviously true, The link there to Cornell, to the Cornell Law School, is on my webpage now. I really, really, really, before they take the link down or something, suggest you go get it, print it out, show it to your friends, stew about it yourself. I really don't know what I'm going to do about this, but I'm going to do something. They've lost their minds. Absolutely, have lost their minds. So that's on the website, and I, you know, I haven't even really had an opportunity to say this because I've been so angry. There were three really nice guys down at Disneyland who did a really nice thing for me, and there's a photograph of them up on the website, so you can go take a look at that too. It's something a little lighter in this heavy, heavy week. That's on the website. You take a look at that. The website is `www.artbell.com`. `www.artbell.com`. First time caller line, you're on the air. Hi.
@@ -2075,7 +2075,7 @@ So then they've probably been doing it for a number of years.
 And number two, this isn't just an isolated case of a breach of the trust, I guess you'd call that. These people pass something of reason that comes to mind. If and I say if it's ever misused or abused against the American people, could very easily create the exact type of scenario that happened during the Inquisition.
 
 [03:02:10] Art Bell:  
-Maybe you could explain to me how this would be properly used. How do you how do you experiment on the American people with chemical or biological agents in a proper manner? In other words, I'm sorry. Where do you say you were? In Kansas. Kansas, Kansas. Yeah, that's good. All right. So, a jet goes streaking over your little area of Kansas. There, shh, purple stuff descends down, and you have no idea what it is, of course. And where is explain to me the proper use of this?
+Maybe you could explain to me how this would be properly used. How do you experiment on the American people with chemical or biological agents in a proper manner? In other words, I'm sorry. Where do you say you were? In Kansas. Kansas, Kansas. Yeah, that's good. All right. So, a jet goes streaking over your little area of Kansas. There, shh, purple stuff descends down, and you have no idea what it is, of course. And where is explain to me the proper use of this?
 
 [03:02:50] Caller 37 (Mike):  
 I don't think I could.
@@ -2174,7 +2174,7 @@ Yes.
 The internet. That would be their biggest enemy.
 
 [03:07:20] Caller 39 (Paul):  
-Right. Yeah, I'm not yet on it, but I but I appreciate everything that that I hear that that is on it.
+Right. Yeah, I'm not yet on it, but I appreciate everything that that I hear that that is on it.
 
 [03:07:25] Art Bell:  
 All right, sir.
@@ -2540,7 +2540,7 @@ very close to the ear,
 very bad.
 
 [03:25:56] Caller 47:  
-Well, I don't know. Yeah, I didn't have any fear about it. It was just really fascinating. And when I when I put it up on the email list with other people, I received about five or six people that had the same kind of thing happen. One, especially from a guy named Dean in Arizona, mentioned that he was a college professor and he went down to a deal where where there was a like an Indian shaman or whatever, and what he did is he had like about twenty or so people in the room, and he rubbed like an eagle feather in his hand just back and forth, you know, like like he would roll a cigarette or whatever in his hand, just really fast, and everybody in the room heard it, and they were all in kind of a meditative state. I'm just wondering, you know, maybe to toss it out on the old airwaves here, if if you know, because it seems that it's not that uncommon. So I thought maybe we could toss it out there and see if
+Well, I don't know. Yeah, I didn't have any fear about it. It was just really fascinating. And when I put it up on the email list with other people, I received about five or six people that had the same kind of thing happen. One, especially from a guy named Dean in Arizona, mentioned that he was a college professor and he went down to a deal where where there was a like an Indian shaman or whatever, and what he did is he had like about twenty or so people in the room, and he rubbed like an eagle feather in his hand just back and forth, you know, like like he would roll a cigarette or whatever in his hand, just really fast, and everybody in the room heard it, and they were all in kind of a meditative state. I'm just wondering, you know, maybe to toss it out on the old airwaves here, if if you know, because it seems that it's not that uncommon. So I thought maybe we could toss it out there and see if
 
 [03:26:57] Art Bell:  
 anybody else has experienced it. All right, sure, the beating of wings, the beating of wings. Any of the rest of you heard that? Not nearly so disturbing as the clump of the. of the four horsemen, but disturbing nevertheless. East of the Rockies, you're on the air. Hello.

@@ -255,7 +255,7 @@ And as soon as I raised up to go, bam! That's when I went out.
 Just at the very moment, common sense overtook you. Now, in the movie, it showed this bolt of light that came down and literally threw you up in the air. Is that accurate or is that dramatic license?
 
 [00:12:12] Mike Rogers:  
-What they did there in the movie didn't quite look the way it actually happened. In fact, the movie didn't make it quite dramatic enough. The movie did some things that were a little a little exaggerated. In other places, they under-exaggerated, and that's one of the places where the movie didn't make it as dramatic as it was in real life. The thing that hit Travis, whatever it was, was so powerful that it blew him back like an explosion. It didn't it didn't gently lift him up and throw him back like that. It it was his going backwards was the result of a very hard blast of some kind. I've described it many times as like a hand grenade going off in front of him, and he was blown backwards, literally.
+What they did there in the movie didn't quite look the way it actually happened. In fact, the movie didn't make it quite dramatic enough. The movie did some things that were a little a little exaggerated. In other places, they under-exaggerated, and that's one of the places where the movie didn't make it as dramatic as it was in real life. The thing that hit Travis, whatever it was, was so powerful that it blew him back like an explosion. It didn't gently lift him up and throw him back like that. It it was his going backwards was the result of a very hard blast of some kind. I've described it many times as like a hand grenade going off in front of him, and he was blown backwards, literally.
 
 [00:12:57] Art Bell:  
 Wow. And Travis, is that where your immediate memory ends? In other words, were you out cold?
@@ -757,7 +757,7 @@ Oh.
 That, but you know, it turned out that that just wasn't true. It just it was just simply a, you know, a feeling that we had that maybe this guy had been bought off and he, you know, we were all going to fail these tests even though we were telling the truth.
 
 [00:46:17] Art Bell:  
-Well, that's what I that's what I would have been worried about. That you know I would feel intimidated probably like Kato Kaelin in front of Marcia Clark or something, and my pulse would start racing and the machine would say I'm lying.
+Well, that's what I would have been worried about. That you know I would feel intimidated probably like Kato Kaelin in front of Marcia Clark or something, and my pulse would start racing and the machine would say I'm lying.
 
 [00:46:30] Mike Rogers:  
 Yeah.
@@ -790,7 +790,7 @@ Right. He-he was really on the spot, and he was concerned about being in that po
 Oh boy.
 
 [00:48:25] Mike Rogers:  
-So you know you really get grilled, and so you don't you don't just go through the thing one time. What happened is Allen had gone through like two run-throughs of this thing, and somewhere along the line, and more or less in the middle of the testing series, something happened between him and the examiner where Allen got mad, thought that indeed this guy bought off by the government for some reason, and and that in combination, that feeling because of something that the examiner had said to him, and so he gets up and he pulls himself loose from the machine and he stomps out of the room and and came back and I think he was like the second one tested. There was one before him and he had drawn the straw for second, and I'd drawn straws for like fifth or something like that. So at that point, I volunteered to go in ahead of my scheduled fifth place in line and went next after Allen, because I figured that somebody needed to cool a situation down. I knew that we couldn't just all get up and walk out, but but because of Allen's anger, because knowing Allen's personality, I figured that his reaction there was was more his personality than anything, and we didn't want to have this thing end that way. So I went in next, and the examiner kind of explained a little bit of what happened with Allen, but he wouldn't tell me a whole lot. He just he just said, well, you know, he thought I was the next one in, and only those guys knew who was in order because we'd drawn straws among us to go you know in order. But once in there, he went ahead and and convinced me by talking to me that that he was on the up and up, that there was nothing, you know, going on here. He hadn't been bought off. He was just doing his job, and
+So you know you really get grilled, and so you don't just go through the thing one time. What happened is Allen had gone through like two run-throughs of this thing, and somewhere along the line, and more or less in the middle of the testing series, something happened between him and the examiner where Allen got mad, thought that indeed this guy bought off by the government for some reason, and and that in combination, that feeling because of something that the examiner had said to him, and so he gets up and he pulls himself loose from the machine and he stomps out of the room and and came back and I think he was like the second one tested. There was one before him and he had drawn the straw for second, and I'd drawn straws for like fifth or something like that. So at that point, I volunteered to go in ahead of my scheduled fifth place in line and went next after Allen, because I figured that somebody needed to cool a situation down. I knew that we couldn't just all get up and walk out, but but because of Allen's anger, because knowing Allen's personality, I figured that his reaction there was was more his personality than anything, and we didn't want to have this thing end that way. So I went in next, and the examiner kind of explained a little bit of what happened with Allen, but he wouldn't tell me a whole lot. He just he just said, well, you know, he thought I was the next one in, and only those guys knew who was in order because we'd drawn straws among us to go you know in order. But once in there, he went ahead and and convinced me by talking to me that that he was on the up and up, that there was nothing, you know, going on here. He hadn't been bought off. He was just doing his job, and
 
 [00:50:18] Art Bell:  
 He was going to give you an honest test.
@@ -1169,7 +1169,7 @@ Probably glad to be back on Earth.
 Oh yeah, you know I just ran just as hard as I could down across the bridge. There was some lights on in this one building.
 
 [01:09:57] Art Bell:  
-Did you? Let me ask you, Travis. Did you know where you were when you when you regained consciousness and looked around? Did you recognize where you were?
+Did you? Let me ask you, Travis. Did you know where you were when you regained consciousness and looked around? Did you recognize where you were?
 
 [01:10:05] Travis Walton:  
 Well, at first I didn't, but I figured out the stretch of road and the lights down there, where I must be. And and then ran down into the town. The closer I got, of course, the more I knew that it was the town.
@@ -1250,7 +1250,7 @@ If you were to guess, and I know it is just speculation, but again, you think it
 Well, it it for a long time it was just something that you know there was just a it was like there was just a fragments of things and and you couldn't didn't really have enough information to go on and it was just something that would have just driven me nuts, you know, to try to piece something together from what I remembered at the time. So I just sort of put it out of my mind and tried to get on with my life and and live as normal a life as possible, not just constantly delve into it.
 
 [01:13:46] Art Bell:  
-You didn't you didn't end up being consumed by it, wanting to go to a hypnotherapist and get regressed and all the rest of that sort of stuff.
+You didn't end up being consumed by it, wanting to go to a hypnotherapist and get regressed and all the rest of that sort of stuff.
 
 [01:13:53] Travis Walton:  
 You know, I was invited to go to a lot of gatherings and you know approached by people who had similar sightings. To the greatest extent, I've avoided that, you know, and just tried to get on with my life.
@@ -1436,7 +1436,7 @@ Yeah. There was also the possibility it was just an injury that I'd received at 
 Okay. How has this experience affected your life? In other words, spiritually, emotionally, psychologically, is it a major trauma to your life, or is it?
 
 [01:27:02] Travis Walton:  
-You know, it's just like my life ended at that point, and a new life started. I mean, I, you know, kind of like, you know, a measured time in terms of this thing happening. It's just, it just changed everything. It's just one of those things, like when you come to a fork in the road and you and you take this path, and you know that this is a very different thing that you've gone off on. You have no way of knowing what it would been like to have gone down the other road.
+You know, it's just like my life ended at that point, and a new life started. I mean, I, you know, kind of like, you know, a measured time in terms of this thing happening. It's just, it just changed everything. It's just one of those things, like when you come to a fork in the road and you take this path, and you know that this is a very different thing that you've gone off on. You have no way of knowing what it would been like to have gone down the other road.
 
 [01:27:33] Art Bell:  
 Would you say the same thing, Mike? In other words, did did your life from that moment on change forever?
@@ -1499,7 +1499,7 @@ I'm sure.
 You know, in retrospect, I have to say that I was returned alive and whole.
 
 [01:30:24] Art Bell:  
-As you as you think back over it now, and I understand at the time you'd be terrified. Hell, who wouldn't? But as you look back on it now, did you get good treatment? Really, I mean, your your terror was your own, not really produced by what they were doing.
+As you think back over it now, and I understand at the time you'd be terrified. Hell, who wouldn't? But as you look back on it now, did you get good treatment? Really, I mean, your your terror was your own, not really produced by what they were doing.
 
 [01:30:39] Travis Walton:  
 Yeah, and and the pain I was feeling, you know, they weren't actually inflicting that on me. That was something that I had when I came too, but I just sort of combined, you know, connected that with them.
@@ -1685,7 +1685,7 @@ The movie did a lot for it too.
 And it's partly a personal thing. You know, a lot of people that I meet, very often remark that you know they're skeptical, but after meeting me, it it changes them. I mean, all of the actors in the movie, you know, said the same sorts of things.
 
 [01:39:42] Art Bell:  
-Well, it seems to me as though the real story, as you two have told it tonight, is to me a lot more convincing and a lot less trying to throw doubt in the mind of the audience than the movie. I mean, they threw doubt at several places with the tabloid newspaper that never happened. All the rest of it. When you when you guys sat down and you watched that movie for the first time, how would you describe your feelings after seeing it? Were you amused, upset, angry?
+Well, it seems to me as though the real story, as you two have told it tonight, is to me a lot more convincing and a lot less trying to throw doubt in the mind of the audience than the movie. I mean, they threw doubt at several places with the tabloid newspaper that never happened. All the rest of it. When you guys sat down and you watched that movie for the first time, how would you describe your feelings after seeing it? Were you amused, upset, angry?
 
 [01:40:13] Travis Walton:  
 Well, you know, it kind of became apparent to me in a sort of a gradual way that how these departures were being made, and I was I fought against that as best I could and successfully to a certain extent. You should have seen what they wanted to do.
@@ -1870,7 +1870,7 @@ Well, it was a really strange kind of a sound. You know, the closer I got to it,
 You were close enough to it that you should have been able to see. I really shouldn't say that. Oh, was it just a light glow, or could you perceive substance of a craft?
 
 [01:51:42] Travis Walton:  
-I could. You know, I it was not so. It was not like this blinding light that you couldn't look into. I could see the surface of the object. I could see that it was giving off light. But you know how you can look at a light bulb and you can still see the surface of it. It wasn't even that bright as far as looking directly into it. It didn't it didn't hurt my eyes to look at it, and I could see the surface of it was was very shiny and very very smooth, and you know there was there was no mistaking this for some glowing ball of gas. This was not what I was looking at, and you know all of us saw the same thing, and we you know we described the same object. But when it when it moved like that, I was really scared, and you know I jumped for cover right right when that happened. I got down behind a log that was sticking up there, and those guys were still yelling at me to get away from there, and you know tension was really building. I was pretty scared. I'd made up my mind to make a run for it, and when I when I raised up, I just felt this shock go through my body, just kind of a like a tingling sort of a feeling.
+I could. You know, I it was not so. It was not like this blinding light that you couldn't look into. I could see the surface of the object. I could see that it was giving off light. But you know how you can look at a light bulb and you can still see the surface of it. It wasn't even that bright as far as looking directly into it. It didn't hurt my eyes to look at it, and I could see the surface of it was was very shiny and very very smooth, and you know there was there was no mistaking this for some glowing ball of gas. This was not what I was looking at, and you know all of us saw the same thing, and we you know we described the same object. But when it moved like that, I was really scared, and you know I jumped for cover right right when that happened. I got down behind a log that was sticking up there, and those guys were still yelling at me to get away from there, and you know tension was really building. I was pretty scared. I'd made up my mind to make a run for it, and when I raised up, I just felt this shock go through my body, just kind of a like a tingling sort of a feeling.
 
 [01:52:49] Art Bell:  
 Well, everybody's had electrical shocks, yeah. It was kind of like that, was it?
@@ -1900,7 +1900,7 @@ Well, we don't know what it was that came from it. We know what it looked like.
 Okay.
 
 [01:53:43] Mike Rogers:  
-For myself personally, all I saw was a blinding light because I turned away just at that moment, just a second before that, I turned away to start the truck back up because I was feeling great apprehension. This thing was moving. It was. It was. It was. Its momentum was gaining speed, so to speak. Even though it didn't leave the spot it was in, it kind of it made slight motions within the same space it was in, and and the sound that it made got more powerful to the extent that it was shaking the truck and and you know you just created there was a building of apprehension to that. Yes, and I and I turned the truck back on, and just as I turned the key on, I see this blinding flash of light in front of the truck, and I turn my head back around, and Travis is flying through the air. The other guys that were there have all described everybody saw it except for me, the thing that hit him actually, and they've described it in various ways. For lack of better words, it's been called like a long blue flame or a bolt of lightning or yeah, Dwayne Smith described it
+For myself personally, all I saw was a blinding light because I turned away just at that moment, just a second before that, I turned away to start the truck back up because I was feeling great apprehension. This thing was moving. It was. It was. It was. Its momentum was gaining speed, so to speak. Even though it didn't leave the spot it was in, it kind of it made slight motions within the same space it was in, and and the sound that it made got more powerful to the extent that it was shaking the truck and and you know you just created there was a building of apprehension to that. Yes, and I turned the truck back on, and just as I turned the key on, I see this blinding flash of light in front of the truck, and I turn my head back around, and Travis is flying through the air. The other guys that were there have all described everybody saw it except for me, the thing that hit him actually, and they've described it in various ways. For lack of better words, it's been called like a long blue flame or a bolt of lightning or yeah, Dwayne Smith described it
 
 [01:54:45] Travis Walton:  
 As a bolt of lightning.
@@ -1924,7 +1924,7 @@ Oh, thank you.
 And it should it shows Travis being struck, his arms outstretched with this beam of whatever it was, and you actually and others actually saw Travis fly through the air.
 
 [01:55:14] Mike Rogers:  
-Yeah, as I turned my glance back back towards him, he I caught him like just right, barely after this thing hitting because he was still like lit up, and and he and he was blown backwards. It was like a like an explosion going off in front of him and blew him backwards, and he was flying through the air with his arms outstretched. And I could tell that he was unconscious, flying through the air. There, I mean, he wasn't wiggling his arms like to catch his balance or like that. He was just limp. I mean, he flew through the air like like he wasn't conscious at all. And he and he landed on the ground without breaking his fall at all. He just landed sort of to one side and mostly on his back, and he just bounced off the ground.
+Yeah, as I turned my glance back back towards him, he I caught him like just right, barely after this thing hitting because he was still like lit up, and and he and he was blown backwards. It was like a like an explosion going off in front of him and blew him backwards, and he was flying through the air with his arms outstretched. And I could tell that he was unconscious, flying through the air. There, I mean, he wasn't wiggling his arms like to catch his balance or like that. He was just limp. I mean, he flew through the air like like he wasn't conscious at all. And he landed on the ground without breaking his fall at all. He just landed sort of to one side and mostly on his back, and he just bounced off the ground.
 
 [01:55:53] Art Bell:  
 All right. Well, at this point, you've probably got the engine going, and you're ready to get the hell out of there, I assume.
@@ -2569,7 +2569,7 @@ Yeah, he certainly was, and that's the way he approached the makers of the film.
 So the well, this is very interesting. So he decided apparently that he wanted to talk you guys into doing another lie detector test. Is that right?
 
 [02:43:51] Mike Rogers:  
-That's right. He did talk us into it. He talked. He talked me into getting Allen Dalis to do it first. Allen Dalis had never actually passed a test, even though he had failed one. And so I got a hold of Allen, and Allen said, "Sure, I'll do that." And so they they got that going. And then he then he wanted me to take one, and I and I gave in fairly easily. I put up a little bit of fight. My main concern was that wouldn't the new tests sort of say that the old tests weren't weren't valid somehow? You know,
+That's right. He did talk us into it. He talked. He talked me into getting Allen Dalis to do it first. Allen Dalis had never actually passed a test, even though he had failed one. And so I got a hold of Allen, and Allen said, "Sure, I'll do that." And so they they got that going. And then he then he wanted me to take one, and I gave in fairly easily. I put up a little bit of fight. My main concern was that wouldn't the new tests sort of say that the old tests weren't weren't valid somehow? You know,
 
 [02:44:20] Art Bell:  
 And actually, as you put it in the book, you had everything to lose and in effect nothing to gain. Exactly. The movie was about to come out.

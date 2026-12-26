@@ -332,7 +332,7 @@ Huh. Are, are you saying now that there is going to be one within 24 hours? A bi
 Not now, but I just had it in the past. I just wanted to share that I do have this ability. Unfortunately, I never got any feeling when the big earthquake hit in India in western part. It and it was in fact in my own city where I'm from. I never got feeling, but otherwise, the last one in Japan, whatever seven point something. Before that, six point something. Like I and whenever I worked in Toronto in Canada, my brother-in-law, friends, wife, son, everybody is a witness that I told them that be watchful for next 48 hours for a big event of an earthquake.
 
 [00:35:24] Art Bell:  
-Okay, well, I appreciate the call, and I don't doubt you for a second. These precognitive feelings that people have about certain things are real. You know, I say that having experienced one myself, they are real. People do have precognitive ability. Now, I don't, I don't know that it, you know, in his case, it relates to earthquakes, and it may be, you know, for different people, different things. But having experienced precognition myself, I know it's real. So I think if I were you, I would begin documenting this in a way, as opposed to telling friends and family. Write it down, put it in the mail, do something so that you can begin to document beyond question that you called it. You know whether you have to send it off to somebody, get a stamp on it, whatever it takes. Do that, and I would suggest that to all the rest of you who have feelings about things that are going to happen and are accurate. You can't really tell anybody about it because they go, "Oh, come on." We'll figure out a way to document that, and perhaps we can advance this whole field of parapsychology. First-time caller line. You're on the air. Good morning.
+Okay, well, I appreciate the call, and I don't doubt you for a second. These precognitive feelings that people have about certain things are real. You know, I say that having experienced one myself, they are real. People do have precognitive ability. Now, I don't know that it, you know, in his case, it relates to earthquakes, and it may be, you know, for different people, different things. But having experienced precognition myself, I know it's real. So I think if I were you, I would begin documenting this in a way, as opposed to telling friends and family. Write it down, put it in the mail, do something so that you can begin to document beyond question that you called it. You know whether you have to send it off to somebody, get a stamp on it, whatever it takes. Do that, and I would suggest that to all the rest of you who have feelings about things that are going to happen and are accurate. You can't really tell anybody about it because they go, "Oh, come on." We'll figure out a way to document that, and perhaps we can advance this whole field of parapsychology. First-time caller line. You're on the air. Good morning.
 
 [00:36:49] Caller 7:  
 Good morning, Art. Go.
@@ -761,7 +761,7 @@ And it is. He basically, as I'm speaking, I'm gonna look for it.
 Doesn't sound like something a U.S. president would say.
 
 [01:48:42] John Hogue:  
-Well, it was very shocking to hear him say it, I must say when I, when I, when I saw it, I'm going to search for it in the book so I can give you the exact.
+Well, it was very shocking to hear him say it, I must say when I saw it, I'm going to search for it in the book so I can give you the exact.
 
 [01:48:53] Art Bell:  
 Yeah, please do. And and who who reported it? Where can I look this up? Any

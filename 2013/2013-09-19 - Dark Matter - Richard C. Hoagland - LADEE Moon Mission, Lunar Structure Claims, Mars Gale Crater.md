@@ -804,7 +804,7 @@ I agree with that.
 If it's aliens, it means the human race as a species that evolved on this planet is not alone in the Milky Way galaxy, let alone the billions of galaxies you can see on those Hubble Deep Field photographs. And that means there's company out there. If there's company out there, it means they obviously were able to travel, because they you know where again the model we're discussing is aliens came to the solar system, picked the moon to build amazing things on, left for some reason, died, became extinct. Their stuff is now in ruins.
 
 [00:49:50] Art Bell:  
-Maybe the hole in maybe the hole in their dome, Richard.
+Maybe the hole in their dome, Richard.
 
 [00:49:53] Richard C. Hoagland:  
 Well, if you're not if you don't keep things up, things happen. You know when

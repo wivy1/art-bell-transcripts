@@ -840,7 +840,7 @@ There isn't any charter, and so there's no money for that. It has to be put into
 Major. There was a 2020 program. I think it was 2020, in which they documented objects that had appeared above Soviet missile silos, and as a matter of fact, one of them activated the launch sequence for a Soviet ICBM, and they continued to document. There was this object above, and and they went into launch sequence. There's no question about it. The Russians totally freaked out, tore everything apart. I mean everything, every panel out of there after this incident. Tried to find out what had happened, and there were no answers. No answers. And there have been stories of objects hovering above our sites as well.
 
 [01:34:06] Edward A. Dames:  
-That's true, but I want to get back to the that that is correct. Those events have happened. They are real. They are extraterrestrial in nature. I don't want to go too deeply into that now, except I want to make sure that we understand that the government isn't hiding anything, visa versa. That there's the satellite photography that can't be released is because we do not want to give away. As I didn't, I don't watch a lot of television. But if they suggested that some of these photographs can't be released because it would it would divulge the capabilities of the satellite, then that's correct. That's the reason that this is so classified. Some of those, and that's the only evidence that we have, other than art's part of allegedly alien activity.
+That's true, but I want to get back to the that that is correct. Those events have happened. They are real. They are extraterrestrial in nature. I don't want to go too deeply into that now, except I want to make sure that we understand that the government isn't hiding anything, visa versa. That there's the satellite photography that can't be released is because we do not want to give away. As I didn't, I don't watch a lot of television. But if they suggested that some of these photographs can't be released because it would divulge the capabilities of the satellite, then that's correct. That's the reason that this is so classified. Some of those, and that's the only evidence that we have, other than art's part of allegedly alien activity.
 
 [01:34:51] Art Bell:  
 Yes.
@@ -894,7 +894,7 @@ Begun to take a look at that, and that's kind of an easy target for us. So we're
 With all you have to say about what has occurred to Earth and the insult to Earth, shouldn't we be expanding our space program to look toward other planets possibly that could be inhabited by humans who don't really want to live underground?
 
 [01:38:48] Edward A. Dames:  
-Well, if one if one thinks that there might be a federation out there, I'm not so sure that the Federation would allow us to go out and trash another planet, aren't? Maybe we might have to take care of our own business here.
+Well, if one thinks that there might be a federation out there, I'm not so sure that the Federation would allow us to go out and trash another planet, aren't? Maybe we might have to take care of our own business here.
 
 [01:39:09] Art Bell:  
 Yes,
@@ -1008,7 +1008,7 @@ The chupacabra.
 Yes, sir. I have to ask.
 
 [01:45:45] Edward A. Dames:  
-It's in the docket. It's in the docket, and when we when we work it, we'll provide it as a report on our website.
+It's in the docket. It's in the docket, and when we work it, we'll provide it as a report on our website.
 
 [01:45:53] Art Bell:  
 Oh, you will.
@@ -1122,7 +1122,7 @@ I just can't answer that. I'm just an average guy.
 Knowing some events that are coming, and I don't know whether you can, you know, you probably cannot perceive the smaller events. But have you corporately experimented with the ability to modify what appears to be the unmodifiable?
 
 [01:52:04] Edward A. Dames:  
-That's rather tautological when you when you think about it, because how would we know? Really, we don't have a way of double checking. We run into a double paradox if we do that. If we remote view something to get feedback on something that we would plan upon doing, did we in fact affect it? What came first, you know, the chicken or the egg? Did we in fact affect the event, or did we effect the event, and that's difficult. It gives me headaches to think about. I don't know how much leeway we have in changing the future. It may be that the things that we as remote viewers perceive are only those things that have reached 100% likelihood in some other dimension and fallen out as data with us. We may not indeed be able to perceive things that that are less than 100% probable. I don't have the answers to those questions yet, nor will I probably ever. I we do not do research. We are we'll allow our students to do that in the future. We're strictly applied.
+That's rather tautological when you think about it, because how would we know? Really, we don't have a way of double checking. We run into a double paradox if we do that. If we remote view something to get feedback on something that we would plan upon doing, did we in fact affect it? What came first, you know, the chicken or the egg? Did we in fact affect the event, or did we effect the event, and that's difficult. It gives me headaches to think about. I don't know how much leeway we have in changing the future. It may be that the things that we as remote viewers perceive are only those things that have reached 100% likelihood in some other dimension and fallen out as data with us. We may not indeed be able to perceive things that that are less than 100% probable. I don't have the answers to those questions yet, nor will I probably ever. I we do not do research. We are we'll allow our students to do that in the future. We're strictly applied.
 
 [01:53:15] Art Bell:  
 Gordon Michael Scallion is a good friend of mine. He's been on the show many times. He does prophecy based on what he describes as seeing three TV screens or three visions. He likens it to three TV screens, with two of them being very pale pictures and one of them being bright and very colorful. Can you imagine that? With what you do as sort of a the more likely future, the more likely scenario?
@@ -1512,7 +1512,7 @@ It's all about nothing. You know it. I know it.
 An egregious, egregious is the word that Freeh used. Egregious violation of personal privacy.
 
 [02:16:51] Caller 3 (Charlie):  
-Well, I think the thing is is that you know these were some these were some things that you might call them some mistakes that were made in this first two years. There were a few mistakes made in the first two years.
+Well, I think the thing is is that you know these were some things that you might call them some mistakes that were made in this first two years. There were a few mistakes made in the first two years.
 
 [02:17:02] Art Bell:  
 Errors.
@@ -2061,7 +2061,7 @@ Oh.
 For Passover.
 
 [02:37:21] Art Bell:  
-Oh, I see. I think I remember when I saw it running. Yes. All right, sir. Thank you. I, I, my Gabriel's horn is great. I mean, it's great. That's all you can say about it. There's been very little criticism. There's been a little and said, Oh, I know of a better horn. Well, I haven't heard one yet. And I and I did find it there and then reprocessed it several times in the way I think it would happen if it was ever put to his lips. This is how I. This is my vision, I guess, of how I think it would sound. The walls would be coming down around us. The sound of the horses' hooves on the ground. That's that's about where. Now tell me that isn't a good horn. Wildcard line, you're on the air.
+Oh, I see. I think I remember when I saw it running. Yes. All right, sir. Thank you. I, I, my Gabriel's horn is great. I mean, it's great. That's all you can say about it. There's been very little criticism. There's been a little and said, Oh, I know of a better horn. Well, I haven't heard one yet. And I did find it there and then reprocessed it several times in the way I think it would happen if it was ever put to his lips. This is how I. This is my vision, I guess, of how I think it would sound. The walls would be coming down around us. The sound of the horses' hooves on the ground. That's that's about where. Now tell me that isn't a good horn. Wildcard line, you're on the air.
 
 [02:38:13] Caller 12:  
 Hello, Art, KABC, Los Angeles.

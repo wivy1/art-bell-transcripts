@@ -3304,7 +3304,7 @@ That's right, because nobody has ever done it before.
 —actually, asked to talk to me.
 
 [02:21:35] Art Bell:  
-I'm well. I've done a lot of firsts. So I've so I've got you, huh? You really are the you're the real McCoy.
+I'm well. I've done a lot of firsts. So I've got you, huh? You really are the you're the real McCoy.
 
 [02:21:45] Caller 39:  
 Well, I'm here, and I'm him.

@@ -495,7 +495,7 @@ And it... Through the center of it is a long metal rod, and what happens is you 
 Mm-hmm.
 
 [00:54:27] James McCanney:  
-And basically that metal rod sticking up in the air is going between let's say 100,000 volts plus and 100,000 volts minus, alternating every... about 30 times a second. Let's say that's the boom boom boom boom that they hear, and what it does is it flips the dipoles of the of the of the atoms of the molecules in the atmosphere, and it flips them up and down and up and down in unison because typically the dielectric in the air is due to the fact that all of these molecules are randomly oriented, and so when you go plus minus plus minus, it starts orienting all of these all the way up straight up in a vertical line above the tower, and it takes a tremendous amount of power to do this. As you being a radio operator, you would imagine this would take a lot of power to synchronize the motion of all those molecules all the way up to the ionosphere. It's about eighty to a hundred miles. I should say.
+And basically that metal rod sticking up in the air is going between let's say 100,000 volts plus and 100,000 volts minus, alternating every... about 30 times a second. Let's say that's the boom boom boom boom that they hear, and what it does is it flips the dipoles of the atoms of the molecules in the atmosphere, and it flips them up and down and up and down in unison because typically the dielectric in the air is due to the fact that all of these molecules are randomly oriented, and so when you go plus minus plus minus, it starts orienting all of these all the way up straight up in a vertical line above the tower, and it takes a tremendous amount of power to do this. As you being a radio operator, you would imagine this would take a lot of power to synchronize the motion of all those molecules all the way up to the ionosphere. It's about eighty to a hundred miles. I should say.
 
 [00:55:29] Art Bell:  
 I mean, this but this is some incredible allegation you're making. You're suggesting a Tesla-like experiment caused the entire Northeast power outage, and that this was going on in Canada, a joint U.S.-Canadian project. Are you really sure of what you're saying? No. Want to say that, huh?
@@ -503,7 +503,7 @@ I mean, this but this is some incredible allegation you're making. You're sugges
 [00:55:43] James McCanney:  
 Yes.
 
-And when they when they finally drilled through electrically, that what we're talking about here, the power that came down was so much more than they ever imagined, and they had no way to control it. And about a thousand megawatts of power came down, not through the lines, but around the lines, in about a ten-second period. In other words, enough power to power the entire Northeast grid system for a day.
+And when they finally drilled through electrically, that what we're talking about here, the power that came down was so much more than they ever imagined, and they had no way to control it. And about a thousand megawatts of power came down, not through the lines, but around the lines, in about a ten-second period. In other words, enough power to power the entire Northeast grid system for a day.
 
 [00:56:12] Art Bell:  
 Good. More. Hit it all at once, and of course, at that point, things begin to trip. Breakers go, plants would go down instantly. In other words, what happened?
@@ -569,7 +569,7 @@ And yeah, poof. And you have to account for the energy once again, just like our
 May I ask you this? Since you seem to know so much about what they were doing, what was their stated goal? In other words, what were they trying to do when they shut down the Northeast?
 
 [00:59:06] James McCanney:  
-Well, there's two ideas. One is that they didn't know what they were doing, and they did it out of out of ignorance, and the other is that they did it on purpose to then make all the claims that we have a deficient power grid system and we have to soak the public for all this money. So there's two ways of looking at it, and I myself, that's more of a political issue, so I can't really determine why someone would do that. But be that as it may.
+Well, there's two ideas. One is that they didn't know what they were doing, and they did it out of ignorance, and the other is that they did it on purpose to then make all the claims that we have a deficient power grid system and we have to soak the public for all this money. So there's two ways of looking at it, and I myself, that's more of a political issue, so I can't really determine why someone would do that. But be that as it may.
 
 [00:59:41] Art Bell:  
 But I mean, you don't. Are you stating you believe that was their intent? That was their motive.

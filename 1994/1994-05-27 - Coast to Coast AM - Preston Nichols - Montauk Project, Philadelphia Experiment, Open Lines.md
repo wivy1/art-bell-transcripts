@@ -2761,7 +2761,7 @@ Oh, okay.
 Yes,
 
 [02:17:58] Caller 31:  
-But anyway, you mentioned that you know, economic wise, we needed to go ahead and trade with China. Now, I don't, I don't disagree with that necessarily.
+But anyway, you mentioned that you know, economic wise, we needed to go ahead and trade with China. Now, I don't disagree with that necessarily.
 
 [02:18:11] Art Bell:  
 Economically and politically, in other words, I'm saying that China's eventual ascension economically will occur with or without the United States. The best we could do is probably affect the timeline a little bit, but not the final result.
@@ -2787,7 +2787,7 @@ Plus the billion people in China and the inevitability of their economy.
 So weigh those two factors against the human rights violations and give me a decision. So what is your decision?
 
 [02:20:36] Caller 31:  
-Well, a lot of times you have to pay. The price gets greater as you as you do not face a problem head on.
+Well, a lot of times you have to pay. The price gets greater as you do not face a problem head on.
 
 [02:20:47] Art Bell:  
 I agree.

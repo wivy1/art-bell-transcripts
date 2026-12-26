@@ -3473,7 +3473,7 @@ Yeah, you just weren't touching anything in the sky. I mean, you were totally mi
 Oh, Tony.
 
 [02:40:18] Tony Howell:  
-I know. It took them about it took them about a half an hour to get it back together. They had everybody scrambling around GE, trying to get it oriented properly.
+I know. It took them about a half an hour to get it back together. They had everybody scrambling around GE, trying to get it oriented properly.
 
 [02:40:30] Art Bell:  
 Well, I sure would like to understand how you can lose fifty channels out of a total of how many do you think?

@@ -990,7 +990,7 @@ Pretty dumb.
 A triangle.
 
 [00:47:39] Art Bell:  
-Well, now they don't they don't admit the Aurora even exists.
+Well, now they don't admit the Aurora even exists.
 
 [00:47:43] Caller 12:  
 Oh.
@@ -3461,7 +3461,7 @@ I mean, you can feel can can you feel this in your soul?
 Yeah.
 
 [02:33:28] Art Bell:  
-Or or do you think it might be it might be more hormonal?
+Or or do you think it might be more hormonal?
 
 [02:33:32] Caller 51:  
 Well, I just think that we had some kind of click there.
@@ -5374,7 +5374,7 @@ Absolutely, I highly recommend it.
 Well, listen, I would hope that you would call us from time to time, and particularly if something begins to come down in Korea. I am not convinced. You know, it's one of the world's hot spots, and so if something happens, we're going to depend on you to call and report.
 
 [03:27:34] Caller 75 (Heavy Barrel):  
-Well, you know, I can't compromise anything though. I can I can give you the company line. That's about it.
+Well, you know, I can't compromise anything though. I can give you the company line. That's about it.
 
 [03:27:39] Art Bell:  
 The company line, huh? Well, that's fine. That's fine. Well, let's do so on twenty meters some night, huh? I'll write you a letter to your P.O. box and we'll set up a schedule. Are you on the air on twenty over there already?

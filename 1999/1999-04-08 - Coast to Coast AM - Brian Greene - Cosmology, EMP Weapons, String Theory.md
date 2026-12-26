@@ -104,7 +104,7 @@ That gentleman knows aviation, as we heard him say. He's been a police officer i
 Well, I do. How about they weren't? If you're in a pursuit of suspects, you're looking everywhere but up. The last place your suspects are going to be is the sky above you. You're looking for your suspects real hard.
 
 [00:16:46] Peter Davenport:  
-Yeah, that would be my guess too. Particularly if you have any reason to believe they might be armed, you're not going to be you're not going to be looking at the sky to see if there are UFOs over you. You've got other issues, as I believe you correctly point out.
+Yeah, that would be my guess too. Particularly if you have any reason to believe they might be armed, you're not going to be looking at the sky to see if there are UFOs over you. You've got other issues, as I believe you correctly point out.
 
 [00:16:59] Art Bell:  
 Yes.

@@ -121,7 +121,7 @@ Yes, I have three things for you this morning. First off, is a contrail sighting
 I know. I'm getting. I'm getting reports, sir, from all across Canada.
 
 [00:16:18] Caller 2:  
-Yes, I'm not sick. I don't know anyone else who is sick. But well, I was outside for I was outside for two hours when they happened, and
+Yes, I'm not sick. I don't know anyone else who is sick. But well, I was outside for two hours when they happened, and
 
 [00:16:27] Art Bell:  
 Well, let let me try this with you. They were contrails. Okay, there's contrails all the time. Some weather conditions do maintain even regular jet contrails in the sky for quite a while, instead of their usual quick dissipation. What was different about the contrails, than normal contrails?
@@ -283,7 +283,7 @@ Really.
 And this year, it's further in toward the coast, and it's ever been is pointing right to the Juan de Fuca plate, and so all I can say about the El Niño and La Niña effects is that what we're the patterns we're seeing now are nothing like normal. They're nothing like El Niño, and they're nothing like La Niña. They're chaos compared to that.
 
 [00:26:00] Art Bell:  
-I know, Stan. I read a little thing. I'm sure you didn't hear it because you were getting ready to eat. But I read a little thing about scientists here blaming what's going on now on La Nina. I think not. I think we're undergoing a fairly rapid climatic change. What do you, what do you think?
+I know, Stan. I read a little thing. I'm sure you didn't hear it because you were getting ready to eat. But I read a little thing about scientists here blaming what's going on now on La Nina. I think not. I think we're undergoing a fairly rapid climatic change. What do you think?
 
 [00:26:17] Stan Deyo:  
 I think so. La Nina is finished. We're now going into the next whatever it is. And I've jokingly put up my website that I think we'll call this one El Surprize-oh because I have no idea what's coming out of except bad, bad climate.
@@ -382,7 +382,7 @@ Well, it really depends if you're talking about functioning ecosystems, if you'r
 Give me both.
 
 [00:33:13] Dirt:  
-And basically, when you talk about functioning ecosystems, we've lost most of the higher mammals on this on this great and mighty continent, and so it's gone. When you're talking about individual trees, there is in ways up to you know 10%, but really the common number is 95 95% has already been cut of the original forests that were on this landscape.
+And basically, when you talk about functioning ecosystems, we've lost most of the higher mammals on this great and mighty continent, and so it's gone. When you're talking about individual trees, there is in ways up to you know 10%, but really the common number is 95 95% has already been cut of the original forests that were on this landscape.
 
 [00:33:38] Art Bell:  
 God,

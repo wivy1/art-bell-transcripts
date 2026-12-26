@@ -281,7 +281,7 @@ A lot of people go three kilowatts and they cringe, you know.
 Well, only because look, I know and you know, how commercial broadcasters are going to react to that. Oh, come on!
 
 [00:16:33] Rodger Skinner:  
-But I, but I hasten to add, a lot of the frequencies won't hold three kilowatts. We're proposing that as a purely as a maximum. For instance, I did a study on a channel down here in the Fort Lauderdale area that I'm interested in. It won't hold three kilowatts. It will hold 900 watts. Now that'll give me about 10 to 11 miles.
+But I hasten to add, a lot of the frequencies won't hold three kilowatts. We're proposing that as a purely as a maximum. For instance, I did a study on a channel down here in the Fort Lauderdale area that I'm interested in. It won't hold three kilowatts. It will hold 900 watts. Now that'll give me about 10 to 11 miles.
 
 [00:16:53] Art Bell:  
 Right.
@@ -478,7 +478,7 @@ Quick question.
 Yes.
 
 [00:24:32] Caller 2 (Gene):  
-Do you feel amateur radio? You know, with the loss of Heathkit, is dying, or what do you what do you think about it? It's still somewhat of a viable hobby. I know, it's a kid next door came over and looked at my equipment, and was explaining to him, showing everything, and I said, "You know, you got to learn to send Morse code at 13 words a minute to get a license, or five words minute for a novice."
+Do you feel amateur radio? You know, with the loss of Heathkit, is dying, or what do you think about it? It's still somewhat of a viable hobby. I know, it's a kid next door came over and looked at my equipment, and was explaining to him, showing everything, and I said, "You know, you got to learn to send Morse code at 13 words a minute to get a license, or five words minute for a novice."
 
 [00:24:52] Art Bell:  
 Well, yeah, but there's a wait a minute now. There's a no code license. Where have you been?
@@ -1361,7 +1361,7 @@ Yes,
 and show very clearly that according to any common sense and legal perception of the facts, they were never ratified. But it doesn't make any difference. Another case says it doesn't. The Supreme Court said-
 
 [01:04:26] Art Bell:  
-Look, you live in America where if you really want to argue these fine legal points and maybe win, who knows? You can you can get an attorney, find an attorney or a team of them, and take this thing all the way up.
+Look, you live in America where if you really want to argue these fine legal points and maybe win, who knows? You can get an attorney, find an attorney or a team of them, and take this thing all the way up.
 
 [01:04:40] Caller 12 (Ken):  
 How about a little support from the talk radio hosts, Art?

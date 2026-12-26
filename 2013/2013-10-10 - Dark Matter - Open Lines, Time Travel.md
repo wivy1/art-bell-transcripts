@@ -100,7 +100,7 @@ It produces a very very great deal of energy. However, capturing it and storing 
 Yes.
 
 [00:12:02] Art Bell:  
-Is not so easy. Very high voltage, very high current will kill you quite quickly if it if it gets you. But there is no reasonable way. Well, there's a reasonable way to get it, but not store it. That's the problem.
+Is not so easy. Very high voltage, very high current will kill you quite quickly if it gets you. But there is no reasonable way. Well, there's a reasonable way to get it, but not store it. That's the problem.
 
 [00:12:19] Caller 2 (Benjamin Baron):  
 All right. Well, you know, driving by all those wind turbines that you see them putting out there in the Midwest out there.
@@ -2143,7 +2143,7 @@ I don't know if that rings any bells or not.
 It does. I remember. Yes.
 
 [02:35:15] Caller 46:  
-Okay. I was in a situation where I was tortured back in the days. So I had started. I had started doing meditation maybe a year or two ago. I found this astral projection thing on YouTube. I started toying around with it, and I think this is time travel. I'm almost positive the year's 2050. Why I know the year's 2050, and it's so cool. I can't see my you know when I put my hand out in front of me I can't I can't really see it, but it's almost translucent. But I was in a personal vehicle. Okay, for you stock people out there, it's called Personal Vehicle Technology Corporation. Buy that stock. I don't know. I don't know when the company started. Where where I was at? There's no private vehicles. Everything is this personal vehicle transportation. And
+Okay. I was in a situation where I was tortured back in the days. So I had started. I had started doing meditation maybe a year or two ago. I found this astral projection thing on YouTube. I started toying around with it, and I think this is time travel. I'm almost positive the year's 2050. Why I know the year's 2050, and it's so cool. I can't see my you know when I put my hand out in front of me I can't really see it, but it's almost translucent. But I was in a personal vehicle. Okay, for you stock people out there, it's called Personal Vehicle Technology Corporation. Buy that stock. I don't know. I don't know when the company started. Where where I was at? There's no private vehicles. Everything is this personal vehicle transportation. And
 
 [02:36:30] Art Bell:  
 You're saying this is in the future?

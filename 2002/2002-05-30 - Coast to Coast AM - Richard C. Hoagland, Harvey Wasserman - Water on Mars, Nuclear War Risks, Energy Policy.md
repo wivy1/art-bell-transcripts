@@ -661,7 +661,7 @@ That's going to really happen is going to
 Happen between Putin and Bush, who are dinner buddies.
 
 [00:35:47] Richard C. Hoagland:  
-Now, what the Pravda piece goes on to say, and I didn't I didn't read it, but let me let me you know this is the rest of the story, as Paul Harvey would say. However, the organization of the expedition could cost six hundred billion, a sum hardly available to NASA, Russia's Aerospace Agency, or any other organization. At the same time, NASA has more of a chance than any other organization to launch such an expedition to Mars. This is not because the USA is the world's richest country. Hint, hint, wink, wink. America would like to organize the mission for the sake of its prestige.
+Now, what the Pravda piece goes on to say, and I didn't read it, but let me let me you know this is the rest of the story, as Paul Harvey would say. However, the organization of the expedition could cost six hundred billion, a sum hardly available to NASA, Russia's Aerospace Agency, or any other organization. At the same time, NASA has more of a chance than any other organization to launch such an expedition to Mars. This is not because the USA is the world's richest country. Hint, hint, wink, wink. America would like to organize the mission for the sake of its prestige.
 
 [00:36:25] Art Bell:  
 Well, that is a lot of money.
@@ -858,7 +858,7 @@ Yeah, well, you know, once they hit the ground, forget it, because then you have
 Is there any way? Is there any way you can tell us what that might mean for Americans if, if an all-out war, you know, if they threw everything they have essentially at each other, if it got that bad, and a nuclear war, I guess, gets bad like that. What really would it mean? Would it mean people here would get sick? Would it mean cancers would go up? Would it mean that some people might die? What? What
 
 [00:47:46] Harvey Wasserman:  
-Do you? All of the above. All of the above. I mean, if these if these bombs hit the ground and dirt and other and structure are turned into vaporized radioactive material that becomes particulate emissions. The entire planet will be not necessarily carpeted, but there will be a tremendous amount of radiation that we will ingest, and cancer rates will go up. Infant death rates will be the first thing you'll see. You'll see a very an immediate jump in mortality among newborns. You'll see smaller birth weights. You'll see premature births, spontaneous abortions, which are not generally recorded, but nonetheless will occur. Mutations, stillbirths-I mean, all the bad stuff that we saw after Hiroshima and Nagasaki will be worldwide. You got to remember the bombs that destroyed Hiroshima and Nagasaki are tiny. Even the even the bombs that India and Pakistan would have, which we would consider primitive compared to the U.S. and USSR arsenals, are still going to be much more, much larger than the ones that destroyed Hiroshima and Nagasaki. Those were 22 kilotons and less. That's you know that's a thimble compared to what is readily available to even countries like India and Pakistan now. And if those bombs hit the ground, you know, dirty bomb, clean bomb doesn't matter. Those particles will go everywhere. They will come here, and people will suffer. That's why Chernobyl was so devastating because it was it vaporized so much hard material into particulate emissions that went all over the planet. I mean, there are those who believe that there were substantial casualties in the United States from Chernobyl. Now it's a matter of debate, but there will not be a matter of debate if India and Pakistan have nuclear weapons that touch the ground and that stuff goes into the jet stream. I mean, forget it; it will go everywhere. There's nowhere to hide. I hate to be such a doomsayer, Art, but
+Do you? All of the above. All of the above. I mean, if these bombs hit the ground and dirt and other and structure are turned into vaporized radioactive material that becomes particulate emissions. The entire planet will be not necessarily carpeted, but there will be a tremendous amount of radiation that we will ingest, and cancer rates will go up. Infant death rates will be the first thing you'll see. You'll see a very an immediate jump in mortality among newborns. You'll see smaller birth weights. You'll see premature births, spontaneous abortions, which are not generally recorded, but nonetheless will occur. Mutations, stillbirths-I mean, all the bad stuff that we saw after Hiroshima and Nagasaki will be worldwide. You got to remember the bombs that destroyed Hiroshima and Nagasaki are tiny. Even the even the bombs that India and Pakistan would have, which we would consider primitive compared to the U.S. and USSR arsenals, are still going to be much more, much larger than the ones that destroyed Hiroshima and Nagasaki. Those were 22 kilotons and less. That's you know that's a thimble compared to what is readily available to even countries like India and Pakistan now. And if those bombs hit the ground, you know, dirty bomb, clean bomb doesn't matter. Those particles will go everywhere. They will come here, and people will suffer. That's why Chernobyl was so devastating because it was it vaporized so much hard material into particulate emissions that went all over the planet. I mean, there are those who believe that there were substantial casualties in the United States from Chernobyl. Now it's a matter of debate, but there will not be a matter of debate if India and Pakistan have nuclear weapons that touch the ground and that stuff goes into the jet stream. I mean, forget it; it will go everywhere. There's nowhere to hide. I hate to be such a doomsayer, Art, but
 
 [00:49:41] Art Bell:  
 And how about the immediate areas, the areas of warfare? For how long would I mean the millions we know we've got the death count here if it happens millions and millions and millions? But but what about the region itself? The region certainly is going to be more heavily affected than we are by what the jet stream carries. So,
@@ -1335,7 +1335,7 @@ Absolutely. I mean, you have to. This is hard to envision. You know, we can't. S
 Right?
 
 [01:24:25] Harvey Wasserman:  
-You. So what happens? You have boric acid, which is a you know an essential ingredient in containing re boron, as you as you know slows down neutrons, and so boron is mixed in with the liquid that's in the containment of a nuclear plant, and it flows freely through many parts of the nuclear plant. It leaked from a faulty nozzle onto the top of this six and three eighths inch containment, which is essential containing the.
+You. So what happens? You have boric acid, which is a you know an essential ingredient in containing re boron, as you know slows down neutrons, and so boron is mixed in with the liquid that's in the containment of a nuclear plant, and it flows freely through many parts of the nuclear plant. It leaked from a faulty nozzle onto the top of this six and three eighths inch containment, which is essential containing the.
 
 [01:24:52] Art Bell:  
 And you're telling me it got to within three. It went through 6 inches of this stuff.
@@ -1821,7 +1821,7 @@ I know, but as I said earlier, I know the Bush administration is embracing the f
 Well, they're wrong. It's not going to happen that way. It'll start with natural gas, but it's certainly not going to be oil or gasoline. And natural gas will be used in fuel cells to begin with, but it soon will be hydrogen.
 
 [01:58:46] Art Bell:  
-Why? I mean, it doesn't really matter what energy you use. You can you can make the fuel cells. You can make them from oil, right?
+Why? I mean, it doesn't really matter what energy you use. You can make the fuel cells. You can make them from oil, right?
 
 [01:58:53] Harvey Wasserman:  
 Well, yes and no. Well, yes. Most of yes. The fuel cells are pretty much designed for a fuel where the hydrogen is pretty easily liberated and the carbon and it's a methane. It's going to start with methane.
@@ -2399,7 +2399,7 @@ Well, they've already said it, Harvey. They've already said it that if we find, 
 Well, Harvey, you know, all I can say is if you value your children, stick them in a bunker somewhere because that's what it's coming to, and all your efforts are not going to work. The genie is out of the bottle, and the last chance this planet had to probably save itself was back in the '60s, and we missed. And so now,
 
 [02:34:37] Harvey Wasserman:  
-All. Well, I'm not quite so pessimistic, and that's why I argue for renewables and for removing the genie. The genie may be out of the bottle, but we can we can make sure there aren't so many out there that are about to be attacked.
+All. Well, I'm not quite so pessimistic, and that's why I argue for renewables and for removing the genie. The genie may be out of the bottle, but we can make sure there aren't so many out there that are about to be attacked.
 
 [02:34:50] Caller 6:  
 Yeah, but that's the idealistic point of view.
@@ -2509,7 +2509,7 @@ Lot of options. If you want, you want to contact me directly. Solar Business at 
 All right, let's squeeze one more in west of the Rockies. You're on there with Harvey Wasserman. Not a lot of time. Hello.
 
 [02:40:03] Caller 8:  
-Yeah, I was just I was just wondering if he thought that the Unocal Oil Corporation got away easy with the Avila Beach cleanup.
+Yeah, I was just wondering if he thought that the Unocal Oil Corporation got away easy with the Avila Beach cleanup.
 
 [02:40:11] Harvey Wasserman:  
 Yeah, we did, and you know I, I was actually arrested near Avila Beach because that's where the Diablo Canyon Nuclear Plant is.

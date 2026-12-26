@@ -413,7 +413,7 @@ In the world.
 Always. It's going to be a big month.
 
 [00:49:55] Caller 7 (Gina):  
-And you're and you're not here to make comment immediately. You know, it seems like the last two or three times when you went on your cruise last year, it always I forget what happened,
+And you're not here to make comment immediately. You know, it seems like the last two or three times when you went on your cruise last year, it always I forget what happened,
 
 [00:50:06] Art Bell:  
 But Mars happened. They found the Mars rock.

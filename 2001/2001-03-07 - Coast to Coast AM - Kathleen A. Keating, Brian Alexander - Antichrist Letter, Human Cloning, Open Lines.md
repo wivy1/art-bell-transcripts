@@ -3620,7 +3620,7 @@ No, I can see your point on that totally. Here's another question, though.
 That was back when they burned people for things like that.
 
 [02:57:34] Caller 34:  
-Yeah, and we and we know what they do with them now. So, I'm wondering if there is just like one length of time, like you and I. We're talking right here and now. This is our time together, whatever.
+Yeah, and we know what they do with them now. So, I'm wondering if there is just like one length of time, like you and I. We're talking right here and now. This is our time together, whatever.
 
 [02:57:48] Art Bell:  
 Right.
@@ -4157,7 +4157,7 @@ You are.
 Oh yes.
 
 [03:23:38] Caller 39:  
-Okay. Will you put that on your website when you when you manage it?
+Okay. Will you put that on your website when you manage it?
 
 [03:23:42] Art Bell:  
 You can absolutely depend on it.

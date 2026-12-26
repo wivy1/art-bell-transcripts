@@ -1847,7 +1847,7 @@ Yes.
 Well, that's you know some people differ on that, and anyway in thinking that you also have to know that God is an all loving person. I mean God, and
 
 [02:56:52] Art Bell:  
-I always had a little I always had a little problem with the God fearing part.
+I always had a little problem with the God fearing part.
 
 [02:56:56] Caller 16:  
 Yeah.

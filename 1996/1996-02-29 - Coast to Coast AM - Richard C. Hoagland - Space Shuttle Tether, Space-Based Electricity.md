@@ -367,7 +367,7 @@ Because what Faraday found, unlike what you are taught in every textbook everywh
 It makes it easy to criticize.
 
 [00:25:54] Richard C. Hoagland:  
-Exactly, and in fact, it's a politically loaded term because things in the society that are free, we do not value. So there's a whole other dimension to that that we could we could get into, which I will not. I will I will avoid the sidetracks here.
+Exactly, and in fact, it's a politically loaded term because things in the society that are free, we do not value. So there's a whole other dimension to that that we could get into, which I will not. I will avoid the sidetracks here.
 
 [00:26:08] Art Bell:  
 Okay.

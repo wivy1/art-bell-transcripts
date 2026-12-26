@@ -228,7 +228,7 @@ Arrested trying to board a plane.
 Yes.
 
 [00:15:25] Caller 4:  
-Well, first of all, I would think you'd have to be a total idiot to be a Middle Eastern person and have a fake ID as a pilot and try to expect that you're going to be able to get on a plane at this time. So my concern is that of course they're willing to give away their life for things like that. So why wouldn't one of them agree to be arrested just to keep our planes on the ground? In other words, I don't think that pilot or any of them intended on actually getting through, but knew that they would get that they would get arrested and caught. This possibility. This would keep our planes on the ground even longer if they knew that the planes would be grounded again.
+Well, first of all, I would think you'd have to be a total idiot to be a Middle Eastern person and have a fake ID as a pilot and try to expect that you're going to be able to get on a plane at this time. So my concern is that of course they're willing to give away their life for things like that. So why wouldn't one of them agree to be arrested just to keep our planes on the ground? In other words, I don't think that pilot or any of them intended on actually getting through, but knew that they would get arrested and caught. This possibility. This would keep our planes on the ground even longer if they knew that the planes would be grounded again.
 
 [00:15:57] Art Bell:  
 Well, it sure did close up LaGuardia and JFK quick enough, didn't it?

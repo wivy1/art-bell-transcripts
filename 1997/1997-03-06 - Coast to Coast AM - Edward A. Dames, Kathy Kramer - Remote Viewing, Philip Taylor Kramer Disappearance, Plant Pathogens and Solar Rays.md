@@ -124,7 +124,7 @@ Well, it's ongoing. What we do first is ascertain whether or not the target is d
 All right, I take it then. The details beyond that get significantly more difficult because you're looking and trying to identify a physical area.
 
 [00:16:47] Edward A. Dames:  
-Some some of the details are not that difficult, but the locational data, if we're dealing with a homogeneous area, yes, it can be quite difficult. That was the case when we when we did work for the FBI in the Unabomber. There is another set of individuals that are involved in the Unabomber cases, as I've mentioned, and locating them in a city in the Midwest was was very difficult because there's very many cities that are homogeneous in nature. They all look and feel the same, and it took a matter of a few weeks to locate the other individuals. It's the same with the Kramer case. We're dealing with a site, a burial site, and now we are dealing with a murder. So it's
+Some some of the details are not that difficult, but the locational data, if we're dealing with a homogeneous area, yes, it can be quite difficult. That was the case when we did work for the FBI in the Unabomber. There is another set of individuals that are involved in the Unabomber cases, as I've mentioned, and locating them in a city in the Midwest was was very difficult because there's very many cities that are homogeneous in nature. They all look and feel the same, and it took a matter of a few weeks to locate the other individuals. It's the same with the Kramer case. We're dealing with a site, a burial site, and now we are dealing with a murder. So it's
 
 [00:17:28] Art Bell:  
 Our was this the Taylor case more or less difficult than other missing persons that you've had to go look for or have gone look to look for?
@@ -211,7 +211,7 @@ Philip Taylor Kramer was murdered in his own vehicle. He was shot. There were tw
 When you say details, without giving us the details, details of what aspects? It
 
 [00:24:22] Edward A. Dames:  
-Details of the relationship of the individuals to Mr. Kramer and why the relationship and and why he might have why he might have allowed them in his auto. There was a prior relationship. And
+Details of the relationship of the individuals to Mr. Kramer and why the relationship and and why he might have allowed them in his auto. There was a prior relationship. And
 
 [00:24:39] Kathy Kramer:  
 And Did you anything? Do you think it was from the technology or
@@ -259,7 +259,7 @@ Well, I just wondered what he was trying to say. I mean, that was the last words
 I think he knew he was going to be killed.
 
 [00:27:26] Art Bell:  
-Yeah, that might make sense if you if you reflect back on what he said, Kathy. That could apply to a suicide or somebody who knew he was going to die. Period.
+Yeah, that might make sense if you reflect back on what he said, Kathy. That could apply to a suicide or somebody who knew he was going to die. Period.
 
 [00:27:37] Edward A. Dames:  
 Your brother, your brother was in trouble, and I don't want to go much deeper than that. But he was he got himself into a situation, and it cost him his life.
@@ -535,7 +535,7 @@ What we're talking about, I understand the question, but as a simple man, I am t
 We're talking about the summer of ninety eight, and we're not talking about a maybe; we're talking about a commercial-sized investigation targeting of this that you have done. So it is not a 70% probability, as far as you're concerned. It's an eventuality.
 
 [00:55:46] Edward A. Dames:  
-We're facing in the summer of ninety-eight the beginning of a global economic collapse, not not caused by war or other or other things, but by disease.
+We're facing in the summer of ninety-eight the beginning of a global economic collapse, not not caused by war or other things, but by disease.
 
 [00:55:58] Art Bell:  
 And to be fair, not only the you know what's produced by the plant pathogen, but a lot of other disease. Can you be any more specific beyond the pathogen part?
@@ -547,7 +547,7 @@ Microbial attack by virtue of many people dying, and because the immune systems 
 Another very good question, I thought, connected with this: if all of this begins to occur with Africa and then the rest of the world, the question would be: Will seeds survive. That's a very good question because if we are ultimately to survive, some of us, we will eventually need plants, and for that you need seeds. So it's a good question.
 
 [00:57:10] Edward A. Dames:  
-Seeds will survive as long as in the next several years they're protected from the environment. Because what we're seeing are something like spores that are airborne. These plant pathogens produce something like let's call it a spore. This is an airborne problem, and so if you're raising something from seeds, no matter how many seeds you have, it'll still be decimated by this pathogen. And we're still going to be we're still going to be stricken with this what these weather problems that will not allow us to grow food the way that we traditionally grow food, food crops. So that you have that problem, and a degrading atmosphere that's allowing increased levels of ozone. So we're the ecology essentially is collapsing around us.
+Seeds will survive as long as in the next several years they're protected from the environment. Because what we're seeing are something like spores that are airborne. These plant pathogens produce something like let's call it a spore. This is an airborne problem, and so if you're raising something from seeds, no matter how many seeds you have, it'll still be decimated by this pathogen. And we're still going to be stricken with this what these weather problems that will not allow us to grow food the way that we traditionally grow food, food crops. So that you have that problem, and a degrading atmosphere that's allowing increased levels of ozone. So we're the ecology essentially is collapsing around us.
 
 [00:58:02] Art Bell:  
 How quickly will the weather continue to deteriorate? Because I mean, we're already talking about events that are producing hundreds of millions of dollars of damage, lost lives, entire areas, thousands of people without homes, that kind of thing. That's with us now. That's not a prediction. Well, it was. It is. It is today's reality. The question is, how much faster is it going to begin to? How much worse is it going to get, Ed?
@@ -658,7 +658,7 @@ Yes.
 All right. If you make enough money from these tapes to retire and to go to a safe spot, which, by the way, I think is the one you won't name. We'll talk about that here in a bit. That is the unabashed, truthful goal of what you're doing. In other words,
 
 [01:14:53] Edward A. Dames:  
-That's not the goal. Is I can retire now, but we can't we can't really do it responsibly until until we're sure that everything that we know is in the hands of everyone out there, and then we expect them to share results on the internet very quickly. And I think this will spread like wildfire. Even I don't know what the next step in the evolution of this very powerful consciousness tool is, but I think that young people will take this faster and farther than I could even have imagined. What do you have a lot of time?
+That's not the goal. Is I can retire now, but we can't really do it responsibly until until we're sure that everything that we know is in the hands of everyone out there, and then we expect them to share results on the internet very quickly. And I think this will spread like wildfire. Even I don't know what the next step in the evolution of this very powerful consciousness tool is, but I think that young people will take this faster and farther than I could even have imagined. What do you have a lot of time?
 
 [01:15:30] Art Bell:  
 Yeah, I understand. What do you anticipate the results will be, or can it not be anticipated? Of so many people suddenly being able to do what you're able to do, is there any consequence to that, Ed?
@@ -1057,7 +1057,7 @@ Geopolitically as well as ecologically.
 Are there any? You talked about Los Angeles. Are there any geophysical events that you would care to attach or can attach a specific timeline to?
 
 [01:53:05] Edward A. Dames:  
-Not specific. I'll say, well, we're going to have another quake here in around 14 or 18 months, and if you really are interested in those kinds of things, then we'll pin it down to day and hour. But it's so what. Buildings are going to shake, the earth is going to quake, and and we may lose a few people here and there. But it won't be as big as the last one. And but I know that timelines are important to some people, and that would be a good that would be a good proof for principle. I think to pin down the next quake, and I think we'll do that.
+Not specific. I'll say, well, we're going to have another quake here in around 14 or 18 months, and if you really are interested in those kinds of things, then we'll pin it down to day and hour. But it's so what. Buildings are going to shake, the earth is going to quake, and and we may lose a few people here and there. But it won't be as big as the last one. And but I know that timelines are important to some people, and that would be a good proof for principle. I think to pin down the next quake, and I think we'll do that.
 
 [01:53:40] Art Bell:  
 All right. A little bit of background. The cylindrical object that had been attached to or with Hale-Bopp, which has now left Hale-Bopp, and you believe is on the way toward Earth, or maybe even be close, may be close now.
@@ -1291,7 +1291,7 @@ He was talking about earthquakes, and he said cavalierly about something about a
 Well, yes, Los Angeles.
 
 [02:13:11] Caller 4:  
-Los Angeles. Okay, I live out in Los Angeles, and I don't take it too too likely that a few people are going to die because that could that could be my mother, that could be my father, and I just feel that if we have a see our Nostradamus in our midst, that we should know where's Hey, where's that third place he's going to be hanging out at? Where are these? I want to know all three of them so we can get to high ground so you know we're not going to get hit by whatever.
+Los Angeles. Okay, I live out in Los Angeles, and I don't take it too too likely that a few people are going to die because that could be my mother, that could be my father, and I just feel that if we have a see our Nostradamus in our midst, that we should know where's Hey, where's that third place he's going to be hanging out at? Where are these? I want to know all three of them so we can get to high ground so you know we're not going to get hit by whatever.
 
 [02:13:35] Art Bell:  
 Well, he gave you two of them, and if you're too lame to make it to one of them, that's your problem, not his. And with regard to the earthquake, he said that it would be of a lesser magnitude than the last, which means that it's not going to be particularly life threatening. Would that be right, Ed? That's
@@ -1495,7 +1495,7 @@ I first of all, I want to thank Ed Dames for all the work he's done. I believe t
 Yes.
 
 [02:23:01] Caller 9 (Terry):  
-Okay. I went to a week long workshop to basically learn how to deal with this coming event, and he and he spoke of it in depth, and I just want to know if you want to say anything about that.
+Okay. I went to a week long workshop to basically learn how to deal with this coming event, and he spoke of it in depth, and I just want to know if you want to say anything about that.
 
 [02:23:16] Edward A. Dames:  
 I'm only familiar with the individual indirectly, and I'm not familiar with his message, so I can't speak about it.
@@ -1663,7 +1663,7 @@ He sounds like a botanist. He's talking about the plants themselves, and I don't
 Okay.
 
 [02:32:05] Edward A. Dames:  
-But I wanted to talk to you about them. Again, when we're when we're looking at the survivors on barren wasteland, they have these vats full of chlorella. Chlorella is an algae, and I mentioned that this plant pathogen that's going to spread like wildfire and sweep through continents, taking out land plants, green plants. Luckily, based upon our work, it is not going to affect plants in the sea, most of which are algae, brown, blue-green, blue and green. We're very lucky because they make up majority of the phytoplankton, the first 200 feet generally of the ocean that produce a great deal of the oxygen that we breathe. So we're quite lucky in that regard. But what do we do for food? Well, in these tanks, the substance of which people were eating is chlorella. Chlorella is an algae. It's been around on Earth for about two and a half billion years. It was here when the ozone layer was little or nothing. That means it loves UV. It thrives in high sun, high a lot of sunlight and high levels of ultraviolet radiation, And it Thrives under the conditions, those conditions where mammals and many other many other animals and plants will die. So that's a good thing because those are the kinds of conditions we're entering. Don't go out in the sun. But this particular algae has all of the vital amino acids that we require as human beings, and it's very healthy to boot. It tastes like something terrible. I mean, it's bland as can be, as those healthful food aficionados are already aware. I just tried the stuff to see what it would be like after having discovered that this is what people are surviving on. It is first a food supplement, and then it becomes a staple. And as as this doctor who faxed you the letter mentioned, it is extremely easy to grow. It is a fresh water algae, and it is indeed the kind of pond scum and the algae you see in your aquarium once in a while if You don't clean it.
+But I wanted to talk to you about them. Again, when we're looking at the survivors on barren wasteland, they have these vats full of chlorella. Chlorella is an algae, and I mentioned that this plant pathogen that's going to spread like wildfire and sweep through continents, taking out land plants, green plants. Luckily, based upon our work, it is not going to affect plants in the sea, most of which are algae, brown, blue-green, blue and green. We're very lucky because they make up majority of the phytoplankton, the first 200 feet generally of the ocean that produce a great deal of the oxygen that we breathe. So we're quite lucky in that regard. But what do we do for food? Well, in these tanks, the substance of which people were eating is chlorella. Chlorella is an algae. It's been around on Earth for about two and a half billion years. It was here when the ozone layer was little or nothing. That means it loves UV. It thrives in high sun, high a lot of sunlight and high levels of ultraviolet radiation, And it Thrives under the conditions, those conditions where mammals and many other many other animals and plants will die. So that's a good thing because those are the kinds of conditions we're entering. Don't go out in the sun. But this particular algae has all of the vital amino acids that we require as human beings, and it's very healthy to boot. It tastes like something terrible. I mean, it's bland as can be, as those healthful food aficionados are already aware. I just tried the stuff to see what it would be like after having discovered that this is what people are surviving on. It is first a food supplement, and then it becomes a staple. And as as this doctor who faxed you the letter mentioned, it is extremely easy to grow. It is a fresh water algae, and it is indeed the kind of pond scum and the algae you see in your aquarium once in a while if You don't clean it.
 
 And in concentration, and when prepared and dried and and and prepared a certain way that that commercial companies prepare it now very well. I might add, when it's eaten, it can be used solely as a food source, nothing else, and it's going to be, and it'll be the thing that saves us. We'll survive only because we'll weather the storm only because this algae will be become our food. It'll become green algae cakes. Will become the money of the future, the lingua franca, because you can't eat gold.
 

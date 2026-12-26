@@ -209,7 +209,7 @@ I guess the fun thing, the cool thing to say in UFO circles these days is that i
 How are the publications, the various UFO publications, treating the Lazar story?
 
 [00:28:09] George Knapp:  
-Poorly. In general, it's like I said, it got cool to say it's all disinformation. There was one very prominent UFO publication that sent some people out to the Rachel get-together a couple of months ago, and the article generally focused on Bob, the fact that he drove up in a Corvette and that he was wearing a white turtleneck and he had his latest female flame on his arm, and he and he had a Hollywood hairdo, those sorts of things.
+Poorly. In general, it's like I said, it got cool to say it's all disinformation. There was one very prominent UFO publication that sent some people out to the Rachel get-together a couple of months ago, and the article generally focused on Bob, the fact that he drove up in a Corvette and that he was wearing a white turtleneck and he had his latest female flame on his arm, and he had a Hollywood hairdo, those sorts of things.
 
 Of course, the mainstream press has been even nastier. You know, it's amazing to me. After we did our stories, the series in 1989, everyone took potshots at it. But none of the other media here in Nevada were willing to send a reporter 80 miles up the road to check this stuff out. Now this is a heck of a big story. It's a heck of a big story if it's true. It's a very interesting story if it's not true.
 

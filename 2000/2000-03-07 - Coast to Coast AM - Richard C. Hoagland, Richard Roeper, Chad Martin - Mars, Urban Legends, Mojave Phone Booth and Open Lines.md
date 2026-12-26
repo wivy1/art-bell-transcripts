@@ -842,7 +842,7 @@ Are you on the internet a lot?
 Absolutely every day.
 
 [00:53:52] Art Bell:  
-Okay. Well, I don't I don't think this necessarily qualifies as an urban legend. But if you're on the internet every day, your mailbox has got to be full of these giant warnings in capital letters, exclamation points! Don't open so and so. It's a virus. Your entire computer system will be destroyed.
+Okay. Well, I don't think this necessarily qualifies as an urban legend. But if you're on the internet every day, your mailbox has got to be full of these giant warnings in capital letters, exclamation points! Don't open so and so. It's a virus. Your entire computer system will be destroyed.
 
 [00:54:10] Richard Roeper:  
 Yeah,
@@ -1250,7 +1250,7 @@ Most of them were were caught before. You know, they're in the stores, but hadn'
 But you think the other ones with the subliminal sex messages and the The extra parts on Robert on the Rabbit and so forth. What about those?
 
 [01:29:18] Richard Roeper:  
-I think in I think in Who Framed Roger Rabbit that some of the early laserdisc versions you did see Jessica Rabbit perhaps forgetting to wear her underwear. If you're kidding, I think that actually did happen. Although in the later versions that that image is erased. The movie The Little Mermaid. There's a lot of controversy about the minister who performs a wedding between the characters of Prince Eric and Ursula. And some people say that the minister at some point actually looks as if he's becoming physically aroused himself. I say that it's actually his knees that were looking. Those are his knees sticking out from under his tunic. So, but there were a lot of religious groups that said no, no, no, Disney's trying to get away with something here. Same thing with the movie The Lion King. Some people say that you can actually see the letters S E X appearing in a cloud of dust at one point.
+I think in Who Framed Roger Rabbit that some of the early laserdisc versions you did see Jessica Rabbit perhaps forgetting to wear her underwear. If you're kidding, I think that actually did happen. Although in the later versions that that image is erased. The movie The Little Mermaid. There's a lot of controversy about the minister who performs a wedding between the characters of Prince Eric and Ursula. And some people say that the minister at some point actually looks as if he's becoming physically aroused himself. I say that it's actually his knees that were looking. Those are his knees sticking out from under his tunic. So, but there were a lot of religious groups that said no, no, no, Disney's trying to get away with something here. Same thing with the movie The Lion King. Some people say that you can actually see the letters S E X appearing in a cloud of dust at one point.
 
 [01:30:11] Unknown Speaker 4:  
 Oh.
@@ -1583,7 +1583,7 @@ Yeah, there's some sort of structure in the background that looks really, really
 All right. Well, I have another one. Now this is a total urban legend. My friend told me this, and he heard it from another friend, that on the internet, there's a man who actually showed live human mutilation over the internet. Yeah,
 
 [01:46:41] Richard Roeper:  
-That's version of the of the snuff film legend. There are all sorts of little grainy films you can you can supposedly see, but you're right, you're hearing an urban legend there.
+That's version of the of the snuff film legend. There are all sorts of little grainy films you can supposedly see, but you're right, you're hearing an urban legend there.
 
 [01:46:50] Art Bell:  
 Ah, all right, it is one. Wildcard line, you're on the air with Richard Roeper. Good morning.
@@ -1944,7 +1944,7 @@ Well, yeah.
 And and and women from Paris, France. Women from Paris. Oh, women from Paris. Women from Germany. Women from Tahiti. Really? Oh, the girls from Tahiti just laugh and laugh and laugh and just scream. ‘We love American men.’
 
 [02:03:37] Art Bell:  
-We love American men. Have you ever, have you ever met anybody that you have talked to on that phone?
+We love American men. Have you ever met anybody that you have talked to on that phone?
 
 [02:03:45] Chad Martin:  
 Actually, I have. I've talked. I was up there for the millennium, and as a few of the callers coming in, they're really intrigued that I was standing out there in the middle of nowhere.
@@ -1956,7 +1956,7 @@ I mean, especially the girls from France.
 Well, yeah, some of the girls from France have my cell phone number now, and they say when they learn better English, they're gonna call me.
 
 [02:04:04] Art Bell:  
-You've got to be kidding! So you never know. You could you could meet your mate.
+You've got to be kidding! So you never know. You could meet your mate.
 
 [02:04:07] Chad Martin:  
 Oh, definitely. You can meet some really unique people out there. I mean, this one guy from Germany called, and I like to ask them what their name is, where they're calling from, and just you know questions about their life. And this guy told me he couldn't tell me his real name. He called himself Cinderella. Said he was wanted by the FBI. He was the Antichrist. He was into satanic things. I mean, they get some wild calls, and I'll hang up the phone, and the next call will be like a ten-year-old innocent little girl from Germany who I can't even understand her name.
@@ -2598,7 +2598,7 @@ I think what you do is cool. Now, I can have Keith. I'm going to give your websi
 Sure.
 
 [02:31:41] Art Bell:  
-And I and I can have Keith put a link up to it now. Is the in addition to photographs of the phone booth, the phone number is there also?
+And I can have Keith put a link up to it now. Is the in addition to photographs of the phone booth, the phone number is there also?
 
 [02:31:52] Chad Martin:  
 The phone number is on my opening page. Yes.
@@ -3304,7 +3304,7 @@ Have you seen the pictures of the phone booth?
 Yeah. Who put who in the world would put a phone booth there? Would they think that was going to be a boom area or something?
 
 [03:03:26] Art Bell:  
-Well, according to Chad, there was apparently a mine up there a long time ago. The part I the part I liked was I mean all the glass is out of it, right?
+Well, according to Chad, there was apparently a mine up there a long time ago. The part I liked was I mean all the glass is out of it, right?
 
 [03:03:33] Caller 17 (Dago Dave):  
 Yeah.

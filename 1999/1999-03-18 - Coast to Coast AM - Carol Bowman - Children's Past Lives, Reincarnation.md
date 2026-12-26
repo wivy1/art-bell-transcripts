@@ -2192,7 +2192,7 @@ That would do it.
 Yeah, and what happened—well, today, and—’cause we were just discussing this, oh, not more’n a few days ago. And what she has, she has a strange mole. It's an odd-looking thing, and it's on her right shoulder. And she says that is where, that is where he stabbed me, and she has trouble with that shoulder, you know.
 
 [03:04:46] Art Bell:  
-Well, sounds like you sounds like you ought to be communicating with my guest.
+Well, sounds like you ought to be communicating with my guest.
 
 [03:04:50] Caller 19:  
 Well, you know what I just meant. I have a I have a computer. I could do that. And the other girl, she's kind of interesting. I have a different marriage. She used to talk about a lady that used to visit her at night. She had her own room because she had a brother, and we separated them when she was about two and a half, three years old. And she'd always talk about this pretty lady that used to visit her every night. And at that time, my wife at the time, myself, we were kind of we were into this kind of thing, and so we didn't discourage her. So we'd have her describe it. Well, she had a she was tall, gray haired, and she had a not a long. I don't see a gown, but a dress, kind of a whitish color. And I says, Well, what does she do there? Oh, she checks in on me every night, just like she always has." Now, the interesting thing about this art is, like everybody has been saying, including your guest, is that the memory of this seems to lose; it seems to be lost after about four or five.

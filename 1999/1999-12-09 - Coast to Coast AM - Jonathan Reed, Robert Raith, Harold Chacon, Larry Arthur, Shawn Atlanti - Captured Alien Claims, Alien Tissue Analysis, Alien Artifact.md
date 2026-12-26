@@ -757,7 +757,7 @@ Okay. In terms of the of the technology that humanity has right now,
 Yes, yes,
 
 [01:14:44] Harold Chacon:  
-We can deal with genes. Yeah, we can we can open DNA strands. But as you know, even the human genome is not completely set right now. So we don't even know our own DNA system completely. We cannot say actually all how many how many genes we have working for certain situations in our body. So it's very difficult right now to tamper something like this. It's very it would be very difficult to add a chromosome
+We can deal with genes. Yeah, we can open DNA strands. But as you know, even the human genome is not completely set right now. So we don't even know our own DNA system completely. We cannot say actually all how many how many genes we have working for certain situations in our body. So it's very difficult right now to tamper something like this. It's very it would be very difficult to add a chromosome
 
 [01:15:14] Art Bell:  
 Right
@@ -790,7 +790,7 @@ Not not just.
 No, you go ahead. You ask. You ask them. What what what other?
 
 [01:16:03] Harold Chacon:  
-Okay, yeah. Talk about the cranial tissue. Yeah, that is very interesting too. This is the other findings that I'm going. In the samples that Doctor Reed gave me, there was apparently he put the samples from one to four, but in fact there were five. One of the vials actually contained two tissue samples stuck together due to their growth relationship. It's normally that they grow together. So when Dr. Reed took this sample, thinking that it's just a single thing, he took two. Actually, that second sample consists of what it would be brain matter. In this in this case, that would be the third sample. It resembles what is called the dura and the pia mater of the human brain. It resembles them. This tissue is a very fine vascular membrane, which cushions the brain against the skull. It would be like the folding. It would be like a bag that the brain is actually floating in inside this bag, and it protects it against the direct contact with the skull bone. This lining we should call extends over the entire surface of the gray matter of the brain. So this is covering the whole brain. In this case, was a dense, inelastic and fibrous material lining the skull inside. Below this tissue, we found what is called the subarachnoid space tissue, and it's like a spongy or a gel-like tissue, consisting of a delicate, connective, fibrous material meshing. With in humans, it's called the subarachnoid fluid. We found this to be a similar material, but unlike in humans, it contained large, really really large nerve endings and oval or sometimes round surfaces. These nerves are totally different and foreign to anything we even closely relating to the human nerve tissue and our anatomy. This is completely different. The arrangement is completely different of the nerves. Another really interesting finding is that under closer examination, this tissue area did not at all resemble human tissue. In more closely study, the cranial membrane resembles probably the one of a reptilian type animal, because it have a much different structural anatomy.
+Okay, yeah. Talk about the cranial tissue. Yeah, that is very interesting too. This is the other findings that I'm going. In the samples that Doctor Reed gave me, there was apparently he put the samples from one to four, but in fact there were five. One of the vials actually contained two tissue samples stuck together due to their growth relationship. It's normally that they grow together. So when Dr. Reed took this sample, thinking that it's just a single thing, he took two. Actually, that second sample consists of what it would be brain matter. In this case, that would be the third sample. It resembles what is called the dura and the pia mater of the human brain. It resembles them. This tissue is a very fine vascular membrane, which cushions the brain against the skull. It would be like the folding. It would be like a bag that the brain is actually floating in inside this bag, and it protects it against the direct contact with the skull bone. This lining we should call extends over the entire surface of the gray matter of the brain. So this is covering the whole brain. In this case, was a dense, inelastic and fibrous material lining the skull inside. Below this tissue, we found what is called the subarachnoid space tissue, and it's like a spongy or a gel-like tissue, consisting of a delicate, connective, fibrous material meshing. With in humans, it's called the subarachnoid fluid. We found this to be a similar material, but unlike in humans, it contained large, really really large nerve endings and oval or sometimes round surfaces. These nerves are totally different and foreign to anything we even closely relating to the human nerve tissue and our anatomy. This is completely different. The arrangement is completely different of the nerves. Another really interesting finding is that under closer examination, this tissue area did not at all resemble human tissue. In more closely study, the cranial membrane resembles probably the one of a reptilian type animal, because it have a much different structural anatomy.
 
 [01:18:33] Art Bell:  
 All right, doctor. We're very short on time. You've given us a very great deal of information. Is there anything else critical to get out before we move on?
@@ -802,7 +802,7 @@ Yes. Yeah. It's something really, really interesting. We found some new structur
 New structures.
 
 [01:18:51] Harold Chacon:  
-New structures inside this. The only, the only part of the brain. You know that the brains got certain convolutions. When you, when you look at a brain.
+New structures inside this. The only, the only part of the brain. You know that the brains got certain convolutions. When you look at a brain.
 
 [01:19:00] Art Bell:  
 Sure.
@@ -814,7 +814,7 @@ The only part that we have from this sample was what it would be considered the 
 Doctor, I don't know how to thank you for delivering all of this astounding information to us. I really appreciate your report. We're woefully short on time. We have so much we have to get to tonight, but Doctor, thank you, and I would love to see a written summary of your findings, as I'm sure the audience would.
 
 [01:20:42] Harold Chacon:  
-Yes, there's going to be there's going to be information to be publicized shortly.
+Yes, there's going to be information to be publicized shortly.
 
 [01:20:48] Art Bell:  
 All right, Doctor, I'm going to say thank you and and good night to you.
@@ -1231,7 +1231,7 @@ Yeah.
 And and about 110 people saw it in San Diego March 14th, and it is very impressive and very impactful. And I think to really judge this whole story, someone really needs to see that. Okay, and meet Jonathan to really be a true judge.
 
 [01:45:39] Art Bell:  
-Well, can you give can you give people your impression of that video? In other words, what did you see? What did you hear?
+Well, can you give people your impression of that video? In other words, what did you see? What did you hear?
 
 [01:45:43] Shawn Atlanti:  
 Okay. Well, in the forest, you know, as he described, there's interference. Okay, there's definite interference going on. It's jumping around in a sense. One very impressive thing though is that you do see the alien laying on the space blanket, and it's a bluish gray color, at least from a distance. I guess it could be bluish pink close up. Okay.
@@ -1240,7 +1240,7 @@ Okay. Well, in the forest, you know, as he described, there's interference. Okay
 All right.
 
 [01:46:06] Shawn Atlanti:  
-Now, so we have so we have two different colors of the alien here, and it changed, you know, obviously when it was in the freezer to a brownish color. Then you also see the ob the obelisk from a distance, and it's jumping around also. Okay, so there's a lot of interference, and you and you do hear Jonathan breathing heavy, hyperventilating, and you do also hear him get sick.
+Now, so we have two different colors of the alien here, and it changed, you know, obviously when it was in the freezer to a brownish color. Then you also see the ob the obelisk from a distance, and it's jumping around also. Okay, so there's a lot of interference, and you and you do hear Jonathan breathing heavy, hyperventilating, and you do also hear him get sick.
 
 [01:46:27] Art Bell:  
 That's right.
@@ -1576,7 +1576,7 @@ Okay, tell you what I've done, and I want to get your permission before we do it
 Do it. Do it. Do it.
 
 [02:12:23] Art Bell:  
-Done. All right. All right, gentlemen, hold on. Keith, you heard the permission given, so go ahead as soon as you have received it, Keith. Go ahead and post the negatives. I don't, I don't know if that's even ever been done before, a scan of a negative, but I would like to prove to the audience that they are the legitimate negatives of the photographs that you can see the full photographs that are scanned perfectly. I think he says humbly, I've been scanning for quite a while now, but we're going to get the negatives up there. So there you've got it, you have it rather. And if you want to go to my website here in a few moments, those negatives will be available for you to see. So in a moment we're going to resume the story. Right, once again, everybody, the photographs and now the negatives as well, for whatever that's worth. I don't think we've ever done that before. Are on my website or about to be at `www.artbell.com`. And by the way, my guests also have a website up. And before we resume the story, I want to get that address out. What what is that, Robert? What is the website you have?
+Done. All right. All right, gentlemen, hold on. Keith, you heard the permission given, so go ahead as soon as you have received it, Keith. Go ahead and post the negatives. I don't know if that's even ever been done before, a scan of a negative, but I would like to prove to the audience that they are the legitimate negatives of the photographs that you can see the full photographs that are scanned perfectly. I think he says humbly, I've been scanning for quite a while now, but we're going to get the negatives up there. So there you've got it, you have it rather. And if you want to go to my website here in a few moments, those negatives will be available for you to see. So in a moment we're going to resume the story. Right, once again, everybody, the photographs and now the negatives as well, for whatever that's worth. I don't think we've ever done that before. Are on my website or about to be at `www.artbell.com`. And by the way, my guests also have a website up. And before we resume the story, I want to get that address out. What what is that, Robert? What is the website you have?
 
 [02:16:15] Robert Raith:  
 `www.odysseylink.net`. `www.odysseylink.net`. Absolutely, it's a O D Y S S E Y L I N K. dot net, and and through there you can also order our book.
@@ -3290,7 +3290,7 @@ And the phone number is 1-800-905-8367. And operators are standing by. The book 
 All right, 1-800-905-8367, $19.95, and it is it is the story that you've heard here and a lot more.
 
 [03:36:14] Jonathan Reed:  
-And we will we will be speaking at the international UFO conference in March in Laughlin, Nevada.
+And we will be speaking at the international UFO conference in March in Laughlin, Nevada.
 
 [03:36:22] Robert Raith:  
 Absolutely.

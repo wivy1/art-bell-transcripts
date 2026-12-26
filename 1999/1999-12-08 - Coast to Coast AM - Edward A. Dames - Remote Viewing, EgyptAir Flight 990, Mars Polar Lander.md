@@ -170,7 +170,7 @@ Now there's something interesting though. However, about this process, if for in
 Words, well, okay, let me simplify it. Suppose, for example, that the God forbid the quarterback of Jacksonville, which looks very likely, were to be injured between now and Super Bowl time, or even playoff time. That could certainly change the outcome. If if somebody knew Jacksonville was going to win, and they intentionally sent some 350 pounder straight at the quarterback and did something awful to him, that could change the outcome,
 
 [00:20:39] Edward A. Dames:  
-Right? That's right. But if that intent and if that action was also highly likely, then the remote viewer would not be able to determine the winner of the game. So that's where we run into the paradox problem. In a very in a very simple explanation, if I wanted to remote view where you would eat dinner tonight. Let's say you were going to a restaurant or eating at home. I were to remote view where you would eat dinner the next dinner, the next night. Right. That would be a fairly easy thing to do in most cases. At least oh eight to ten hours before you did that, it would already be resolved. But if there were any intent, and unconscious knows this, by the way, the universal mind knows that the intent is real. If there were any intent for me to tell you that I know where you're going to eat and then allow you to change your mind, then I would not be able to remote view the outcome in the first place. That's the paradox.
+Right? That's right. But if that intent and if that action was also highly likely, then the remote viewer would not be able to determine the winner of the game. So that's where we run into the paradox problem. In a very simple explanation, if I wanted to remote view where you would eat dinner tonight. Let's say you were going to a restaurant or eating at home. I were to remote view where you would eat dinner the next dinner, the next night. Right. That would be a fairly easy thing to do in most cases. At least oh eight to ten hours before you did that, it would already be resolved. But if there were any intent, and unconscious knows this, by the way, the universal mind knows that the intent is real. If there were any intent for me to tell you that I know where you're going to eat and then allow you to change your mind, then I would not be able to remote view the outcome in the first place. That's the paradox.
 
 [00:21:39] Art Bell:  
 All right, we're looking at January thirtieth of two thousand for Super Bowl, and it's going to be in Atlanta. In Atlanta, that's right. Okay, that's a done deal.
@@ -509,7 +509,7 @@ Well, the American native says and knows this, so I'm not surprised to hear you 
 I say to them reassess the priorities in their lives.
 
 [01:03:04] Art Bell:  
-Yeah, that's a good that's a good thing to say to them.
+Yeah, that's a good thing to say to them.
 
 [01:03:09] Edward A. Dames:  
 And and I think that this is you know all of this doom and gloom is is not necessarily a bad thing. It might be a wake up call.
@@ -689,7 +689,7 @@ The general answer is no, except the people that that do the best in training ar
 All right, and the last, not not really so. It's not so frivolous, really. In other words, everybody yearns for, and few have a soulmate, and she's envisioning hers, and he doesn't even know her yet. And is he out there? Is there some way she can use remote viewing?
 
 [01:19:33] Edward A. Dames:  
-What we do in my business is we can look at a person's what we call a personal trajectory. I've mentioned this before. You can remote view those key events that are to the right on the timeline. By convention, the right is the future, left is the past, from a point that we call now. And so, if I were to look at your personal trajectory art, I would pop up with things like, for let's say, if you move, if you take a new job, anything that's emotionally powerful in your life, right? I can describe. However, it appears to be another type of trajectory, and that's one that is one's personal destiny trajectory is what we call it. What a person could be doing to maximize their potential in terms of fulfillment and happiness. Yes. So if we were to look at this caller from Grauss Creek, Utah's personal trajectory, there may be a man in her future who she's going to meet and let's say marry. Okay. Yes. And that would be that would be a fait accompli. It's going to happen. And she did nothing. Did not lift a finger.
+What we do in my business is we can look at a person's what we call a personal trajectory. I've mentioned this before. You can remote view those key events that are to the right on the timeline. By convention, the right is the future, left is the past, from a point that we call now. And so, if I were to look at your personal trajectory art, I would pop up with things like, for let's say, if you move, if you take a new job, anything that's emotionally powerful in your life, right? I can describe. However, it appears to be another type of trajectory, and that's one that is one's personal destiny trajectory is what we call it. What a person could be doing to maximize their potential in terms of fulfillment and happiness. Yes. So if we were to look at this caller from Grauss Creek, Utah's personal trajectory, there may be a man in her future who she's going to meet and let's say marry. Okay. Yes. And that would be a fait accompli. It's going to happen. And she did nothing. Did not lift a finger.
 
 [01:20:43] Art Bell:  
 Oh, I've got you. But try it. I guess the real question is, could she use remote viewing to find that special person? Yes.
@@ -985,7 +985,7 @@ View
 It.
 
 [01:42:33] Art Bell:  
-I'm not sure that answered my question. If somebody if somebody wanted to inject into the collective unconscious concept that oh hell I don't know, the sun is going to explode and wipe out Earth or whatever some some major something like that. Would that
+I'm not sure that answered my question. If somebody wanted to inject into the collective unconscious concept that oh hell I don't know, the sun is going to explode and wipe out Earth or whatever some some major something like that. Would that
 
 [01:42:59] Edward A. Dames:  
 We can discriminate in technical remote viewing between an idea and a physic just in the idea itself, right? And the physicality of an event, okay? All right, we that's that's an easily distinguishable thing, especially to skilled viewers. For instance, the idea that let's say there's a movie out there about an explosion at a nuclear plant, right? And it's a popular movie, that happens to be the subject, the search subject of a professional remote viewer. They come up with an explosion at a nuclear plant. The professional remote viewer is going to know that the difference between the movie and the real event. So if if there really is no explosion at a nuclear plant in the near future, and that's the subject of search, and the viewer comes up with the idea of this movie, they're going to know that hey, this is not real. It's what I'm looking for. Does not exist. It's just a movie.

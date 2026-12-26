@@ -1223,7 +1223,7 @@ You know, we're assuming this man has a television set. I mean, you kind of have
 If if not, maybe he's got a radio, huh?
 
 [01:27:35] Mike:  
-Yeah, yeah, that could be. That could be. Just, you know, there's a lot of the factors in there that we can assume and interject in there that that I don't know. I mean, to be honest with you, Art, this whole investigation, up to, up to the point where it was breaking, made absolutely no sense. Then all of a sudden, it completely fell together.
+Yeah, yeah, that could be. That could be. Just, you know, there's a lot of the factors in there that we can assume and interject in there that that I don't know. I mean, to be honest with you, Art, this whole investigation, up to the point where it was breaking, made absolutely no sense. Then all of a sudden, it completely fell together.
 
 [01:27:52] Art Bell:  
 All right, and that's where we'll pick up when we come back. Stay put. We'll be right back.
@@ -1989,7 +1989,7 @@ It is a very, very important story, and all I can tell you is nobody has come to
 Mm-hmm.
 
 [02:21:41] Art Bell:  
-And I, I don't know. I mean, look, either either we're out to find out the truth about this, or we're not. And if we're gonna if we're gonna find out the truth, then when you get to a credible inquiry, which I believe KFOR is doing, Either you go down that road, or you say, "Well, no, sorry, I I don't want to know," and you you ignore it. If you don't want to think there's a foreign connection, you ignore it.
+And I, I don't know. I mean, look, either either we're out to find out the truth about this, or we're not. And if we're gonna find out the truth, then when you get to a credible inquiry, which I believe KFOR is doing, Either you go down that road, or you say, "Well, no, sorry, I I don't want to know," and you you ignore it. If you don't want to think there's a foreign connection, you ignore it.
 
 [02:22:09] Caller 18 (Kay):  
 Well, I think one of the things it it it sounds to me is if because the people talked about the foreign connection at first, and then it was so heavily poo pooed that now it's like, do we really want to say that? Well, it might be there.
@@ -2124,7 +2124,7 @@ I'm not convinced yet. As far as this quote, Arab accent, I do not believe that 
 Okay, then you again. You weren't listening closely because I said that that was in the original fax. But according to Mike, the private investigator we had on, it was a foreign language or foreign sounding, but not necessarily specifically identified as Arabic.
 
 [02:29:41] Caller 22 (Gary):  
-Okay. Well, as you as you well know, and Israeli or Palestinian accent is is for the average person is not distinguishable to an Arab or Libyan accent.
+Okay. Well, as you well know, and Israeli or Palestinian accent is is for the average person is not distinguishable to an Arab or Libyan accent.
 
 [02:29:53] Art Bell:  
 Okay, and as I just tried to tell you, sir, they didn't distinguish it. That that was an error.
@@ -2320,10 +2320,10 @@ Yeah.
 I've always wondered why would he bomb a building in Oklahoma if he was retaliating against something to do with Branch Davidian, it seems like Dallas might be it more.
 
 [02:40:54] Art Bell:  
-Well, and you know what I would say, you know, and I'm really out on a speculative edge here, but it may well have something to do with the Branch Davidian business. In other words, that day may have been picked if there was if there was a conspiracy. There it is, the word between the accused McVeigh and this person they seem to have ided as John Doe number two, and even then John, and wait a minute, and even then John Doe number three. Then what one can easily begin to imagine is an American Iraqi connection. I'm saying this; they're not one in which similar goals were pursued, and the date the date may have been the choice of the American side of the alleged conspiracy.
+Well, and you know what I would say, you know, and I'm really out on a speculative edge here, but it may well have something to do with the Branch Davidian business. In other words, that day may have been picked if there was a conspiracy. There it is, the word between the accused McVeigh and this person they seem to have ided as John Doe number two, and even then John, and wait a minute, and even then John Doe number three. Then what one can easily begin to imagine is an American Iraqi connection. I'm saying this; they're not one in which similar goals were pursued, and the date the date may have been the choice of the American side of the alleged conspiracy.
 
 [02:41:54] Caller 26 (Steve):  
-Well, I don't I don't know about that, but if the guy here does does live in Oklahoma, that would at least explain partially why it took place here, which is something that I was wondering.
+Well, I don't know about that, but if the guy here does does live in Oklahoma, that would at least explain partially why it took place here, which is something that I was wondering.
 
 [02:42:04] Art Bell:  
 It's another good point. Yeah,
@@ -2669,10 +2669,10 @@ The end, the end justifies the election, right?
 But I mean, you look at you got, you got Dole, who's another- who's basically another George Bush, and it's just- it's an absolutely- I think you guys- Bill Clinton is going to need to make a mistake as it is in order to- in order for a Republican to win.
 
 [02:59:24] Art Bell:  
-Well, Charles, I wouldn't, I wouldn't rule that one out.
+Well, Charles, I wouldn't rule that one out.
 
 [02:59:27] Caller 31 (Charlie Liberal):  
-I- well, and also on this, on this thing with the bombing, I, I don't know. I think there's a- there might be a slight chance that there's something international, but I don't know. You look at- you- I just can't see. Maybe you can help me on this. How, how would, how would the Iraqis make contact with the militias, and help me with that? How would that work exactly?
+I- well, and also on this thing with the bombing, I, I don't know. I think there's a- there might be a slight chance that there's something international, but I don't know. You look at- you- I just can't see. Maybe you can help me on this. How, how would, how would the Iraqis make contact with the militias, and help me with that? How would that work exactly?
 
 [02:59:54] Art Bell:  
 Oh, well, all right, Charles. I'll try and help you with that. How would they do that? Well, let us imagine. How could that be done? Gosh, that would sure be impossible, wouldn't it? There would be no way that an Iraqi operative could get into America undetected. Oh, well, you know, the borders are like barriers of solid steel, so it's unimaginable that an Iraqi operative could make it across our borders. So I guess, I guess you're right, Charles. That, that certainly rules out the possibility there could have been any contact between an American and an Iraqi operative. Gosh, Charles, you make such profound arguments.

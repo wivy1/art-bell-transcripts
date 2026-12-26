@@ -77,7 +77,7 @@ Yes.
 But then, obviously, when they began to make the connection to the Oklahoma bombing, that changed everything, and he's now held without bail.
 
 [00:09:25] Douglas Palaschak:  
-Well, it shortened the game up. Otherwise, we probably would have spent weeks or months or years. He would have been in hiding and maybe forever. You know, we learned from the, from the '60s that some of these people hide out for 20 years.
+Well, it shortened the game up. Otherwise, we probably would have spent weeks or months or years. He would have been in hiding and maybe forever. You know, we learned from the '60s that some of these people hide out for 20 years.
 
 [00:09:37] Art Bell:  
 All right. Well, look, they will have, I believe, and I'm speculating a little, so we can have this discussion, but they will have eyewitnesses who will identify Mr. McVeigh as buying the fertilizer. They've got a one-ton receipt for fertilizer with Mr. McVeigh's fingerprints on it. Mr. McVeigh was seen, I believe, at the scene and caught on security cameras either in or leaving the Ryder van.
@@ -951,7 +951,7 @@ Oh, oh. So, so then you're saying that for America to be great, we need to keep 
 I'm saying for America to be great, the government needs to stay out of our bedroom and not interfere in what we choose to eat, including drugs. Drugs are food. Food is nutrition. Drugs become the body.
 
 [00:55:41] Art Bell:  
-I believe that the Supreme Court would determine that there is harm done. For example, there was a lady, not because there was a law against it, Douglas, not because of any crime associated with it, but because she was doing crack cocaine. She threw her baby out of, out of a window. It wasn't even an open window. She didn't even bother to open the window in Chicago a couple of weeks ago. Just threw the baby right through the window, high as a kite on crack.
+I believe that the Supreme Court would determine that there is harm done. For example, there was a lady, not because there was a law against it, Douglas, not because of any crime associated with it, but because she was doing crack cocaine. She threw her baby out of a window. It wasn't even an open window. She didn't even bother to open the window in Chicago a couple of weeks ago. Just threw the baby right through the window, high as a kite on crack.
 
 [00:56:13] Douglas Palaschak:  
 So because one person killed somebody with their hand in crack, we're going to ignore the hundreds and thousands of people who killed somebody under the influence of alcohol, and we're going to hate crack and the people who use it.
@@ -1895,7 +1895,7 @@ All right. There's three points here that I have. The first one, you know, I'd l
 
 Then there's another point I'd like to cover in a minute, dealing with something you said, Art, later- earlier, about your uneasiness about attorneys and the way they do certain things. I- yeah, yes, yeah, yes, yes, yes.
 
-Okay, there's another point here though that really has been bothering me for some time here as I've heard this case, and I really wanted to get through on this thing. This issue of the well, not only the Waco and the kids there, but McVeigh. It seems to me that when he when he went to the place there and and and bombed it and so forth. I don't think that he knew that there were kids involved. Now this is an issue that I don't think has really been raised or addressed. But if you stop and think about it, first of all, I've been to a lot of federal buildings. I know.
+Okay, there's another point here though that really has been bothering me for some time here as I've heard this case, and I really wanted to get through on this thing. This issue of the well, not only the Waco and the kids there, but McVeigh. It seems to me that when he went to the place there and and and bombed it and so forth. I don't think that he knew that there were kids involved. Now this is an issue that I don't think has really been raised or addressed. But if you stop and think about it, first of all, I've been to a lot of federal buildings. I know.
 
 [01:44:29] Art Bell:  
 Right, right. We're not going anywhere with this argument. My contention would be McVeigh knew exactly how to kill as many people as possible. Whether or not he knew there were children, he knew damn well that at nine o'clock in the morning, in the middle of Oklahoma City, he was going to kill a lot of people. And I see no argument the other way. East of the Rockies, you're on the air with Douglas.
@@ -2131,7 +2131,7 @@ Just somewhere out of Oklahoma. I think that's where. That the problem there is 
 All right. On the wild card line, you're on the air with Douglas.
 
 [01:57:54] Caller 38:  
-Well, good evening, Art. Good evening, Douglas. Good evening. I was calling. I just tuned in a little bit ago, and I was I was also wondering about this. Now, there's been speculation on the O.J. trial as to what's going to happen if O.J. is cut loose. What's going to happen if he if he is you know declared guilty? Blah, blah, blah. And I would put this question, this same question, to the both of you for the simple fact that I kind of like to hear some other people's opinions.
+Well, good evening, Art. Good evening, Douglas. Good evening. I was calling. I just tuned in a little bit ago, and I was I was also wondering about this. Now, there's been speculation on the O.J. trial as to what's going to happen if O.J. is cut loose. What's going to happen if he is you know declared guilty? Blah, blah, blah. And I would put this question, this same question, to the both of you for the simple fact that I kind of like to hear some other people's opinions.
 
 [01:58:22] Art Bell:  
 What is it?
@@ -2312,7 +2312,7 @@ Are you really ready to lose your country? You people out there that are calling
 
 Do a little travel, get a life, find out what the rest of the world is like. Travel's good for you in that regard. Try going to a few other countries where they really don't have the freedoms that we still have, despite the real erosion that is occurring. Go find out what it's like in a land where you don't have freedom of travel or movement, or where they can arrest you and take you down, beat the holy hell out of you until you confess to something that you didn't commit. Try visiting one of those countries before you decide to take to arms to try to change this one into God knows what.
 
-I'm beginning to feel a little sad because I'm beginning to feel that that there may not be any way to stop this except perhaps by this kind of an appeal. Before you before you in such a cavalier way decide to cast everything this country stands for aside, you better go take a look at place that you might end up with after you start firing your gun, so you think damn hard before you do it. America ought to be a place where people don't have to think about things like that.
+I'm beginning to feel a little sad because I'm beginning to feel that that there may not be any way to stop this except perhaps by this kind of an appeal. Before you in such a cavalier way decide to cast everything this country stands for aside, you better go take a look at place that you might end up with after you start firing your gun, so you think damn hard before you do it. America ought to be a place where people don't have to think about things like that.
 
 West of the Rockies, you're on the air.
 
@@ -2595,7 +2595,7 @@ They can go to school. They can get an education.
 Well, I'll tell you what. Part of it is, ma'am. Aside from the conspiracy business, there are a lot of people who, when they fail in life, you know, or fail in business, or fail on a personal basis, they need someone to blame and be angry at. And the government is just that entity, you know. So it's so easy to blame things on the government.
 
 [02:34:55] Caller 45:  
-Well, I mean, I can, I can get mad at the government, and then I just go and vote for somebody else. But and and if I don't agree with them, I call them. I give them my opinion. And if people would talk up and tell their congressmen what their ideas are, maybe it would, you know, they might get an idea.
+Well, I mean, I can get mad at the government, and then I just go and vote for somebody else. But and and if I don't agree with them, I call them. I give them my opinion. And if people would talk up and tell their congressmen what their ideas are, maybe it would, you know, they might get an idea.
 
 I don't agree with the government. I don't agree with Dole. I think Dole, Dole right now, if just to be president will sell his soul to anybody. And I don't think they should do anything about Medicare. My mother lives on Medicare, and she only gets $593 a month, and we have to find the rest to pay for $1,875 in assisted living.
 
@@ -2763,7 +2763,7 @@ Yeah, you question their. I mean, the president's advisers and his his intellige
 Of course, of course they are. It's unbelievable. So even not debating this man's qualifications, he may be eminently qualified as a law enforcement official. The political decision to do what they have done was obviously deliberate. They had to know the message it would send out. The militias are going to be receiving that, like warning of Armageddon day after tomorrow, and so this clash is coming. And how do we stop it?
 
 [02:54:58] Caller 48 (Dave):  
-As a citizen, what I'm going to do tomorrow morning is, and I don't know what else I can do except to call the White House and and tell them how I feel as a as a as a voting, sane, middle of the road American, and and call your show, I guess, and encourage other people to do the same.
+As a citizen, what I'm going to do tomorrow morning is, and I don't know what else I can do except to call the White House and and tell them how I feel as a voting, sane, middle of the road American, and and call your show, I guess, and encourage other people to do the same.
 
 [02:55:16] Art Bell:  
 Yeah.

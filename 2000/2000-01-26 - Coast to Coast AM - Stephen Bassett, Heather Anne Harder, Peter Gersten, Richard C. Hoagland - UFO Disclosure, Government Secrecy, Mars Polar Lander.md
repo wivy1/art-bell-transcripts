@@ -277,7 +277,7 @@ Stephen, anything before the top of the hour?
 [00:31:52] Stephen Bassett:  
 Hit the nail on the head. We have, in spite of our great wealth and enormous political and military power, we've got a serious dysfunctional situation going on, almost like a cancer, an imbalance between the the three main branches of government and this vast intelligence complex. The Constitution was not written with that in mind. It was written with checks and balances to adjust between those three branches: judiciary, and executive and legislature.
 
-They didn't envision this huge military-industrial complex with huge intelligence segments. The balance of power shifted so significantly in certain areas that major issues, not the least of which is an extraterrestrial issue, are considered off limits for certain presidents. Some, if they are deemed worthy, we think are briefed. Others are not. This is about as bad a thing that could happen to a nation otherwise healthy as you can imagine. And if we don't get people up on the stage with these standard candidates bringing up those kinds of ideas, and there's many others that Dr. Harder has on her on her website, which you are not going to see in the campaign, we can talk about those later. Unless those kind of ideas get up on those stages, this game is going to keep going on and going on until maybe something very unpleasant happens.
+They didn't envision this huge military-industrial complex with huge intelligence segments. The balance of power shifted so significantly in certain areas that major issues, not the least of which is an extraterrestrial issue, are considered off limits for certain presidents. Some, if they are deemed worthy, we think are briefed. Others are not. This is about as bad a thing that could happen to a nation otherwise healthy as you can imagine. And if we don't get people up on the stage with these standard candidates bringing up those kinds of ideas, and there's many others that Dr. Harder has on her website, which you are not going to see in the campaign, we can talk about those later. Unless those kind of ideas get up on those stages, this game is going to keep going on and going on until maybe something very unpleasant happens.
 
 [00:33:02] Art Bell:  
 Do you agree, Doctor Harder, that some presidents have been briefed on things that others have not?
@@ -422,7 +422,7 @@ Do you think a woman president would be less likely to get us into a war?
 I think the history shown a woman can lead in war, but I don't think they would go there as quickly. I think they would look for every kind of alternative, every kind of way of peacefully negotiating a settlement before we moved and used aggression to stop aggression. But I don't think a woman would call it peace if she's using bombs and and bullets and body bags. And that's what our current politicians do. And as long as we're calling war peace, we will never know peace.
 
 [00:51:25] Stephen Bassett:  
-Another way to look at it is we, with that worldview, sharing the stage, we would we would have policy. We would stop having these war on drugs, war on poverty, war on crime. This concept that we have to be at war with our own people and our own nation. This is an extremely male dominated concept. We've got to move away from that. This is Heidi. It's not a war. It's a pattern of policies toward the common good. Women are orientated toward coalition, communication. They are less territorial, less predatory, less violent. All right. They have been out of the game, and they've got to get in the game.
+Another way to look at it is we, with that worldview, sharing the stage, we would have policy. We would stop having these war on drugs, war on poverty, war on crime. This concept that we have to be at war with our own people and our own nation. This is an extremely male dominated concept. We've got to move away from that. This is Heidi. It's not a war. It's a pattern of policies toward the common good. Women are orientated toward coalition, communication. They are less territorial, less predatory, less violent. All right. They have been out of the game, and they've got to get in the game.
 
 [00:52:02] Art Bell:  
 All right. Getting in the game, Doctor. How can people help you get in the game? We only have a few seconds here.
@@ -783,7 +783,7 @@ Well, they talk about political questions the same as as suing the government an
 Well then, Peter, do you think your approach is going to continue to meet with brick walls? And the better idea right now is to try to inject this whole issue into the political campaign ongoing.
 
 [01:26:50] Peter Gersten:  
-Well, my position on disclosure has been consistent. It's a practical impossibility. It's never going to happen. If you if you step back and think about it for any length of time, you realize that it's not going to happen. No one in authority is going to going to admit that the American people have been lied to for 50 years, because if they did, it would create a media frenzy. It would make the OJ trial and the impeachment hearings look like a minor diversion.
+Well, my position on disclosure has been consistent. It's a practical impossibility. It's never going to happen. If you step back and think about it for any length of time, you realize that it's not going to happen. No one in authority is going to going to admit that the American people have been lied to for 50 years, because if they did, it would create a media frenzy. It would make the OJ trial and the impeachment hearings look like a minor diversion.
 
 [01:27:14] Art Bell:  
 Okay, then here is my question. Remember earlier, Stephen, you said that Monica Lewinsky came and everything else stopped. Maybe I could phrase that in a better way.
@@ -1604,7 +1604,7 @@ You'd have a big signal.
 [02:21:33] Richard C. Hoagland:  
 You'd have a huge signal. I'm telling the guys, the good guys who are listening to us at Stanford and NASA tonight, just listen when Cydonia is in view, and have JPL run the test again, because of course the way that JPL could have rigged the test this afternoon is to have the spacecraft broadcast at the wrong time, so that it would never even receive a signal to send a signal.
 
-In other words, if they if they sent their signal when it was ostensibly in view at the South Pole, the signal from JPL from Goldstone would never get to the lander because that is X band, that is line of sight, that is like light, and it couldn't go through Mars to get to the computer on the polar lander. They have to send the signal in this model when the spacecraft is in view, and if it's really at Cydonia and not at the South Pole, it would explain all this data.
+In other words, if they sent their signal when it was ostensibly in view at the South Pole, the signal from JPL from Goldstone would never get to the lander because that is X band, that is line of sight, that is like light, and it couldn't go through Mars to get to the computer on the polar lander. They have to send the signal in this model when the spacecraft is in view, and if it's really at Cydonia and not at the South Pole, it would explain all this data.
 
 It would explain why they got a positive tonight, and it would explain why they're freaked out and why this guy barely called me because he frankly was afraid that he would he would be you know outed that I would talk about him on the air. I had to spend a half an hour assuring him that my days at Cronkite and on I have learned how to keep sources confidential and private, and no one would ever find out how we got this information.
 
@@ -1959,7 +1959,7 @@ Mars, although it is, in the words of Elton John, not the kind of place to try t
 I'm also told in a generation or two, probably Mars, if we wanted could be terraformed.
 
 [02:40:31] Richard C. Hoagland:  
-Yes. More like four or five. I mean, it would take a hundred or so years, even with some of the best ideas that I've seen. But yes, you could you could produce a Mars much more Earth like with current ideas and technology.
+Yes. More like four or five. I mean, it would take a hundred or so years, even with some of the best ideas that I've seen. But yes, you could produce a Mars much more Earth like with current ideas and technology.
 
 [02:40:44] Art Bell:  
 Fascinating. All right, west of the Rockies, you're on the air with Richard C. Hoagland.
@@ -1983,7 +1983,7 @@ Okay. Richard, with the good guys in NASA, how likely is it though that they cou
 I think that what we're seeing in the last several days are deliberate leaks by the good guys. I mean, I think the story in the Denver Post. I think the fact that they were able to politically get an actual test, meaning uplink commands to the lander, and then the guys at Stanford listening at the right time, and then this call tonight was just too amazingly timed to be coincidence.
 
 [02:41:32] Art Bell:  
-All right, Richard, what can they have it do? What can they try? Let's assume that they confirm they've got UHF weak contact. We can we can pump out lots of RF from Earth. We can get commands to it. What can they command to do and try and resurrect the mission in some manner?
+All right, Richard, what can they have it do? What can they try? Let's assume that they confirm they've got UHF weak contact. We can pump out lots of RF from Earth. We can get commands to it. What can they command to do and try and resurrect the mission in some manner?
 
 [02:41:50] Richard C. Hoagland:  
 If if we are correct and it's sitting safe and sound at Cydonia, then there's nothing wrong with it, and that means that if you send commands, that's
@@ -2120,7 +2120,7 @@ Right?
 [02:49:01] Richard C. Hoagland:  
 They've had the the Stanford team listening to the UHF, and there's nothing there, et cetera, et cetera, right? Right, right.
 
-The actual means by which we think they have got the data home is to send the data from Mars Polar Lander to Mars Global Surveyor on the UHF link. Oh, when it when it gets to the surveyor spacecraft, it is put into Malin's camera computer. It's right in the official document.
+The actual means by which we think they have got the data home is to send the data from Mars Polar Lander to Mars Global Surveyor on the UHF link. Oh, when it gets to the surveyor spacecraft, it is put into Malin's camera computer. It's right in the official document.
 
 [02:49:31] Art Bell:  
 No, okay, I'm already with you on that.

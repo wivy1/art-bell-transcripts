@@ -1720,7 +1720,7 @@ All right, and you were calling to comment on the Richard Hoagland findings on t
 Well, what what basically I wanted to say there is absolutely no doubt in my mind that NASA has a lot to answer for. They have, in fact, been deceptive numerous times in the past concerning various areas. I have a contact. It's a former NASA employee that stated to me off the record that this individual routinely watched NASA technicians airbrush photographs, and I personally have some photographs from the unmanned missions prior to the Apollo landings that show some anomalous objects on the moon. Now, what they are is anybody's guess. But the point that that I want to make is, until this information that Hoagland has been touting has independent verification, there's just no way in the light of what's gone on in the last year with the Mars Observer mission that he was so public about that many people in the science in the scientific establishment will take him seriously.
 
 [01:29:20] Art Bell:  
-As I as I did say, now I want to say it again, since a lot of new stations are here, there has been, and I have copies of one independent investigation of Hoagland's work on the moon. Doctor
+As I did say, now I want to say it again, since a lot of new stations are here, there has been, and I have copies of one independent investigation of Hoagland's work on the moon. Doctor
 
 [01:29:31] Don Ecker:  
 Bruce Cornet.
@@ -2128,7 +2128,7 @@ Well, we have only heard the leaks. Right,
 I understand.
 
 [01:50:50] Art Bell:  
-And they may they may be totally wrong.
+And they may be totally wrong.
 
 [01:50:52] Caller 25 (Don):  
 Well, they may be, but this is the part that I'm thinking about. It's amazing that there's probably more leaks and circumstantial evidence on our Bill Clinton with a K in the White House than there has been on O.J. and Doc.

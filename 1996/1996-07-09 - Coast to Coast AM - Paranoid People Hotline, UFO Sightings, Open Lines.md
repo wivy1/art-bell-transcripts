@@ -249,7 +249,7 @@ Maybe they have good reason to be afraid of you.
 So, you know, it's it hurts. I haven't changed my religious beliefs. I still have my beliefs. I don't see why it has to make a difference in your beliefs.
 
 [00:30:44] Art Bell:  
-Well, because they're not tolerant. They're not tolerant of any divergence of belief, and it's not all Christians. I mean, there are a lot of Christians who loosely can believe that there are others elsewhere that they may be visiting or may have visited, without being threatened. And then there are Christians that are not at all tolerant of that kind of thought, and they're all demons, and they don't they don't still burn people at the stake down there and make them, do they?
+Well, because they're not tolerant. They're not tolerant of any divergence of belief, and it's not all Christians. I mean, there are a lot of Christians who loosely can believe that there are others elsewhere that they may be visiting or may have visited, without being threatened. And then there are Christians that are not at all tolerant of that kind of thought, and they're all demons, and they don't still burn people at the stake down there and make them, do they?
 
 [00:31:12] Caller 3:  
 No, but they can make you feel like they are.
@@ -757,7 +757,7 @@ You have the stuff in your family. Some long term chronic ailment in your family
 Well, I've always enjoyed salt myself, and people warn me about it. You know.
 
 [00:50:33] Caller 10 (Terrence):  
-I would like to send you a copy of something that would if you if you tried it, your wife's asthma would be gone thirty days.
+I would like to send you a copy of something that would if you tried it, your wife's asthma would be gone thirty days.
 
 [00:50:41] Art Bell:  
 Send it along.
@@ -1237,7 +1237,7 @@ They would.
 They would.
 
 [01:09:56] Art Bell:  
-The answer is they would. I'm not a believer in that in that baloney. I don't. You know, there are powerful people out there, and that is as it should be. But great conspiracy, I think not. And if they're running things, they're doing a damn poor job of it.
+The answer is they would. I'm not a believer in that baloney. I don't. You know, there are powerful people out there, and that is as it should be. But great conspiracy, I think not. And if they're running things, they're doing a damn poor job of it.
 
 [01:10:09] Caller 17:  
 Indeed, they are.
@@ -1449,7 +1449,7 @@ No, he doesn't.
 It's not funny. I mean, it's really true.
 
 [01:15:55] Caller 20 (American Observer):  
-Well, I'm an independent, so it's funny to me. Whether it's a battle with a with a with a towering intellectual like Katie Couric, or it's the latest on gun control.
+Well, I'm an independent, so it's funny to me. Whether it's a battle with a towering intellectual like Katie Couric, or it's the latest on gun control.
 
 [01:16:07] Art Bell:  
 Yeah, that was a big mistake.
@@ -1852,7 +1852,7 @@ Well, for example, you take electrons at rest. You use magnets and wires, and th
 That is not nothing.
 
 [01:30:41] Caller 25:  
-Well, we start with we start with something that's not happening, and so really do have something. You're right. That we are separating.
+Well, we start with something that's not happening, and so really do have something. You're right. That we are separating.
 
 [01:30:49] Art Bell:  
 All right, fine. All right.
@@ -1888,13 +1888,13 @@ It doesn't matter what speed you're going.
 No, that's right. That's exactly
 
 [01:31:30] Caller 25:  
-This this machine here. I just got this on paper here, but I've been doing some I've been doing some work with it. What it is is it takes rotational acceleration. You know about rotational acceleration?
+This this machine here. I just got this on paper here, but I've been doing some work with it. What it is is it takes rotational acceleration. You know about rotational acceleration?
 
 [01:31:45] Art Bell:  
 I do.
 
 [01:31:45] Caller 25:  
-And what happens is you do the same thing like you do with a battery. If you split the two components, right, and then it works for you. In that in that idea, what you do is you take the rotational acceleration and basically you convert it into a linear direction.
+And what happens is you do the same thing like you do with a battery. If you split the two components, right, and then it works for you. In that idea, what you do is you take the rotational acceleration and basically you convert it into a linear direction.
 
 [01:32:07] Art Bell:  
 Now you've lost me. It doesn't matter. Why don't you build this thing?

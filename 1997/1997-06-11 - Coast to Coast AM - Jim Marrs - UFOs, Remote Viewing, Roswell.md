@@ -1394,7 +1394,7 @@ Yes, that's covered mainly in the agenda.
 Also, be darned. Boy, you didn't miss much.
 
 [02:22:12] Jim Marrs:  
-But and here's the thing: it seems to be it seems to be moving closer to us because it started the chupacabras started off in Puerto Rico, and then were reported in Central America, and then in Mexico, and then just since first this year, I've got I had some news clippings from the Dallas Morning News. There was reports from South Texas of the chupacabra.
+But and here's the thing: it seems to be moving closer to us because it started the chupacabras started off in Puerto Rico, and then were reported in Central America, and then in Mexico, and then just since first this year, I've got I had some news clippings from the Dallas Morning News. There was reports from South Texas of the chupacabra.
 
 [02:22:35] Art Bell:  
 Really?
@@ -2508,7 +2508,7 @@ Excuse me, I asked him if I could talk about aliens, and they said, "No, call Ar
 Well, I just really appreciate your show.
 
 [03:26:14] Art Bell:  
-Thank you. That's the way it is. There are more talk shows, and not sir, I appreciate that are not open line talk. I mean, that's all there is to it. They're not open line talk. They are not what they say they are. They don't they don't allow anything on. They don't want talked about. They screen calls either for content or demographic. They won't let older people talk. They won't let younger people talk. They won't let people talk about subjects that they don't feel they can handle or want to handle. If another talk show host is mentioned, it's oh my god, and so you never get on the air, and that's fine. But really, when they then advertise themselves as being open line talk radio, it's sort of a misrepresentation, isn't it? So que sera, they can do their thing, and I shall do mine. First-time caller line, you're on the air. Hi.
+Thank you. That's the way it is. There are more talk shows, and not sir, I appreciate that are not open line talk. I mean, that's all there is to it. They're not open line talk. They are not what they say they are. They don't allow anything on. They don't want talked about. They screen calls either for content or demographic. They won't let older people talk. They won't let younger people talk. They won't let people talk about subjects that they don't feel they can handle or want to handle. If another talk show host is mentioned, it's oh my god, and so you never get on the air, and that's fine. But really, when they then advertise themselves as being open line talk radio, it's sort of a misrepresentation, isn't it? So que sera, they can do their thing, and I shall do mine. First-time caller line, you're on the air. Hi.
 
 [03:27:14] Caller 23 (Jerry):  
 Yes, my name is Jerry from Hemet, California.

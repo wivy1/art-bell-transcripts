@@ -115,7 +115,7 @@ And at the time when the Church of Scientology International was established bac
 I had worked for the church. Oh, let's see. By that time, I had been a full time staff member for a little over 10 years, and the board of directors was formed. And at that time, they were looking for someone to be the president. And since I had established myself as a executive and worked for the church for all those years, it was decided that I would be the president. And that's I was the first president, and I've been that president since 1981.
 
 [00:13:11] Art Bell:  
-No, no little puffs of smoke rising from Scientology headquarters or anything. I take it, in other words, you don't you don't have that sort of a pomp and circumstance.
+No, no little puffs of smoke rising from Scientology headquarters or anything. I take it, in other words, you don't have that sort of a pomp and circumstance.
 
 [00:13:21] Heber Jentzsch:  
 No, it's funny you mentioned that. I guess not. You know, it's just we're hardworking folks, and you know, we recognize that. No, I see what you're saying. No, I when you said the puffs of smoke, you know, I live here in L.A. and we've had riots and everything else and earthquakes. And I, for a second, I just shifted my attention. But I see what you're saying. No, there's no papal bull there. There's no no such thing. It's not a not something like that. I missed the humor for a second, but no, no, no. People who are in Scientology hold positions of trust based on their competence and their long long years of service.
@@ -294,7 +294,7 @@ Yeah, exactly, and you know, this is something which I think people have to look
 
 Along with that, at the same time, people don't realize that there was also this problem, which was that the government was also involved in biological weapons, chemical weapons, and experimenting vastly on the American public, where a lot of people died. And we were able to put a lot of that together using the Freedom of Information Act as a vehicle to obtain the documents.
 
-Part of our social reform programs, and we are considered the church or the organization with the most information on that particular area. It has been devastating to the American people that it's occurred. People in Las Vegas, people around the country, getting hit with radiation, and you see radiation is residual. It doesn't, it doesn't just get a hit and then disappear. It builds up.
+Part of our social reform programs, and we are considered the church or the organization with the most information on that particular area. It has been devastating to the American people that it's occurred. People in Las Vegas, people around the country, getting hit with radiation, and you see radiation is residual. It doesn't just get a hit and then disappear. It builds up.
 
 So the background radiation you get from, you know, from the sun and from the regular part of the world, or from various microwaves and so forth, is one thing. But add to that atomic radiation and atomic fallout, and you are creating a very dangerous situation for the society, as we know with Chernobyl and with the other fallout and with the atomic testing above ground.
 
@@ -863,7 +863,7 @@ I've heard that name, but I couldn't tell you that I know that much about it. I 
 No, it is not. Caller's off the line now, Reverend. Can a person get the benefits of Scientology by reading Dianetics without necessarily going through the formal regimen in the church?
 
 [01:21:01] Heber Jentzsch:  
-Sure, I meet people all over the world who have been using Dianetics for years and years, and use it in their lives. They've never stepped inside of a church. Sure, a person can pick up Dianetics, learn how to do it, and they can they can apply it to themselves and to others, and they may never walk into a church. That's quite to me. That's quite possible, since, as I say, there are about 17 million copies of Dianetics out there.
+Sure, I meet people all over the world who have been using Dianetics for years and years, and use it in their lives. They've never stepped inside of a church. Sure, a person can pick up Dianetics, learn how to do it, and they can apply it to themselves and to others, and they may never walk into a church. That's quite to me. That's quite possible, since, as I say, there are about 17 million copies of Dianetics out there.
 
 That's just individual copies. It doesn't take into consideration the number of times a book would pass through the hands of different people. I think a figure a book has about a six person. It goes through about six persons' hands in a lifetime of a book.
 
@@ -2106,7 +2106,7 @@ And they that they mean a lot of money for this economy.
 Well, it's odd, and I'll try and stand top of the story.
 
 [02:30:45] Caller 29:  
-Yeah, I would I would appreciate that because this really burns us up here.
+Yeah, I would appreciate that because this really burns us up here.
 
 [02:30:49] Art Bell:  
 All right, thank you.

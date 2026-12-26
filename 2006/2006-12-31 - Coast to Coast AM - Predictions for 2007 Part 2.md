@@ -127,7 +127,7 @@ How did this come to you?
 Well, they they've ruled that administered that country before the years leading up to World War One. You know, under the British British Empire, you know, the colony type thing. They were the the the the the was called the Government of India.
 
 [00:15:40] Art Bell:  
-You know, it wouldn't be it wouldn't be such a bad way for us to get out of the whole thing, would it?
+You know, it wouldn't be such a bad way for us to get out of the whole thing, would it?
 
 [00:15:45] Caller 3 (John):  
 No, because they have ruled it before. They administered the area. I mean, they install the rupee as the currency in the whole general area, including Arabia and Kuwait. You know, before they started getting money from the oil, they were very very poor. You know, people in that Arabian Peninsula, and so when they ruled Iraq for a few years, they were essentially ruling the whole area, and they ruled it with the rupee, and everybody was making money, and actually everybody was kind of happy there for a while.
@@ -1565,7 +1565,7 @@ Yes.
 [01:47:11] Caller 38 (Peter):  
 It's when the two witnesses are killed in Jerusalem. That gives us a three and a half day warning for Armageddon.
 
-And my dream, I had, was that actually going back to you know I told you in that in that letter that that we attacked Israel. I want to show you that it's true that you know Sunni happened to be a son of Gad. Gad was one of the twelve sons of Israel or Jacob. Jacob prophesied that that at first a troop will overcome them.
+And my dream, I had, was that actually going back to you know I told you in that letter that that we attacked Israel. I want to show you that it's true that you know Sunni happened to be a son of Gad. Gad was one of the twelve sons of Israel or Jacob. Jacob prophesied that that at first a troop will overcome them.
 
 [01:47:47] Art Bell:  
 All right, sir. I don't I don't mean to cut you short, but I need a specific prediction.
@@ -1786,7 +1786,7 @@ Thank you.
 Yes. Okay, my prediction is, or you can call it prediction, you can call it premonition, or just one heck of a strong gut feeling from an old marine. I believe that the United States is going to start up the draft again before this before summer ends.
 
 [02:02:23] Art Bell:  
-You know, I can almost feel that coming. If they if they decide to put more troops in Iraq, and I think that's what they're going to do.
+You know, I can almost feel that coming. If they decide to put more troops in Iraq, and I think that's what they're going to do.
 
 [02:02:34] Caller 45 (Bob):  
 It's going to be more nade art. I do believe, you know, that I think North Korea. I think that guy, even though if he doesn't attack the U.S., he's going to draw the U.S. into a confrontation by sending a missile over to either Japan or South Korea. He can do this. So,
@@ -2155,7 +2155,7 @@ Well,
 The final revelation.
 
 [02:23:55] Art Bell:  
-That would be that would be something I would really look forward to Mike, so I'm gonna I'm gonna hope it's a ding,
+That would be something I would really look forward to Mike, so I'm gonna I'm gonna hope it's a ding,
 
 [02:24:04] Caller 51 (Mafia Mike):  
 And it will be confirmed to you by your wife, Airyn.

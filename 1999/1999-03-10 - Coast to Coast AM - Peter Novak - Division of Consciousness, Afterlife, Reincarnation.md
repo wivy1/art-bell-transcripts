@@ -1611,7 +1611,7 @@ Well, I can certainly put him down if you like.
 I'd like to. I've read everything. Well, I read *James the Brother of Jesus*, what he just wrote recently, and I've also read *The Dead Sea Scrolls Deception* by Michael Baigent, and the the what they've gone into and how what their theory is about him being from the royal line of David, and that he was married, and that his offspring, along with Mary, of course, ended up in the south of France, and that's where all the Masonic ideas come from. How they went back to Jerusalem later on and and and excavated under the temple and found evidence of all this, and that's what it all is. I was just wondering if how much credence you put on that.
 
 [02:09:18] Art Bell:  
-Huh. You could have asked me almost any question but that. I have a lot of hesitation about almost everything. I am, despite what people think, such a horrible skeptic that unless I have experienced it or I can prove it to myself or put my hand on it, I, to use a Stan Friedmanism, put it in a gray basket and sort of don't. So I can't I can't give you a comment. I'm sorry.
+Huh. You could have asked me almost any question but that. I have a lot of hesitation about almost everything. I am, despite what people think, such a horrible skeptic that unless I have experienced it or I can prove it to myself or put my hand on it, I, to use a Stan Friedmanism, put it in a gray basket and sort of don't. So I can't give you a comment. I'm sorry.
 
 [02:09:47] Caller 14:  
 Well, I just wanted to bring that up because you seem to be as most people are. We seem to be obsessed with exactly who was this man who inspired such a you know the Western religion.

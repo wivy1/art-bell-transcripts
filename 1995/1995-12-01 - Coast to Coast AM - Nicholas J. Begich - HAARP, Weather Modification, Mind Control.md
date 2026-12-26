@@ -137,7 +137,7 @@ And the document that we found specifically was " Low Intensity Conflict and Mod
 Let me let me try and understand. What can you can you describe what the physiological effects, or what we know about the physiological effects of very low frequency, high intensity RF? How does it affect the human being?
 
 [00:24:56] Nicholas J. Begich:  
-Okay, well let's talk about let's talk about mental function primarily.
+Okay, well let's talk about mental function primarily.
 
 [00:25:00] Art Bell:  
 All right,
@@ -149,7 +149,7 @@ And we can start with research that goes back to the the 60s. There was a gentle
 Okay, my next question may be one you cannot answer. Are they able? Do you know to direct the? You say over a very broad area. They bounce this wide then narrow beam at the ionosphere off the ionosphere and it comes back to Earth. Are they able to direct where it comes back?
 
 [00:26:31] Nicholas J. Begich:  
-Yes, within within certain perimeters. The way they the way they do that is the ionospheric or the plasma mirror that they create with that blast.
+Yes, within within certain perimeters. The way they do that is the ionospheric or the plasma mirror that they create with that blast.
 
 [00:26:41] Art Bell:  
 Yes.
@@ -197,7 +197,7 @@ But if you hit the resonating frequency of those chemicals, you can in fact crea
 You know, this is going to surprise you, but over the past several days, Doctor, I've been getting faxes. We had this whole magnetic anomaly brouhaha. Do you listen up there? Do you get to listen in Alaska?
 
 [00:29:53] Nicholas J. Begich:  
-Right, and I and I have picked up some of that same same data, and and you know the issues come to me, and people have asked, you know, could this be HAARP? And the answer is, yeah, it could be, you know, but that's against Speculative. But I wanted to add to that. On top of the night, we had all this magnetic anomaly baloney going on. I started getting faxes from people. You may have even heard me read one from people who said, you know, it's funny thing, we were in this wonderful mood, and the other day, and on the very day the magnetic business occurred, and all of a sudden, a light-hearted, happy mood turned into a depressed, for no reason, and there was a whole group, a depressed, unusual, strange mood, just like that.
+Right, and I have picked up some of that same same data, and and you know the issues come to me, and people have asked, you know, could this be HAARP? And the answer is, yeah, it could be, you know, but that's against Speculative. But I wanted to add to that. On top of the night, we had all this magnetic anomaly baloney going on. I started getting faxes from people. You may have even heard me read one from people who said, you know, it's funny thing, we were in this wonderful mood, and the other day, and on the very day the magnetic business occurred, and all of a sudden, a light-hearted, happy mood turned into a depressed, for no reason, and there was a whole group, a depressed, unusual, strange mood, just like that.
 
 Yeah, and that can happen, and... But what it requires in order to happen is it requires an ELF in the low range, in the one to thirty hertz range, is what the research shows, and we point to that research in the text. The text has three hundred and fifty-seven footnoted sources, so as people roll through, they can actually go to those source documents and see for themselves. But when you're operating in that low frequency range, if it's delivered in the right waveform at the right frequency, you can create these effects. Now let's talk about what the military said when we interviewed them about the earth-penetrating tomography application. What they told us...
 
@@ -229,7 +229,7 @@ The only difference is it had to be coherent or rhythmic.
 Pulsed. Uh-huh. Modulated. Pulsed.
 
 [00:32:03] Nicholas J. Begich:  
-That's right. And so here's what we have: we have HAARP that's able to be directed over a very large area, create conditions fifty times more powerful than what's necessary, and yet they're not talking about this. There's no biological scientists on the front end of this project, at least that that are attached to this project. I mean, we don't know what's behind the scenes, but we certainly have a pretty good idea. The way the the way the research unfolded and what we were able to find in the government records were, I mean, they're scary. But at the same time, What we tried to do with this text is deliver the information so people would know and could react to it in a logical and sequenced pace. And we use a lot of metaphor. I mean, we take a complex idea and we keep breaking it down so that no matter who reads this text, you'll understand it. And that and that was the key because it's not like an oil spill that you can go wrap your hands around and feel badly about. It's radio frequency energy. You Can't see it. All right, Doctor, you said there were other ionospheric heaters about the world. Again, I'm a ham radio operator, and for years we suffered with something that we called the woodpecker, right,
+That's right. And so here's what we have: we have HAARP that's able to be directed over a very large area, create conditions fifty times more powerful than what's necessary, and yet they're not talking about this. There's no biological scientists on the front end of this project, at least that that are attached to this project. I mean, we don't know what's behind the scenes, but we certainly have a pretty good idea. The way the the way the research unfolded and what we were able to find in the government records were, I mean, they're scary. But at the same time, What we tried to do with this text is deliver the information so people would know and could react to it in a logical and sequenced pace. And we use a lot of metaphor. I mean, we take a complex idea and we keep breaking it down so that no matter who reads this text, you'll understand it. And that was the key because it's not like an oil spill that you can go wrap your hands around and feel badly about. It's radio frequency energy. You Can't see it. All right, Doctor, you said there were other ionospheric heaters about the world. Again, I'm a ham radio operator, and for years we suffered with something that we called the woodpecker, right,
 
 [00:33:10] Art Bell:  
 Which which was ostensibly an over the horizon radar attempt by the Russians. Let's
@@ -387,7 +387,7 @@ They're saying for communication purposes.
 Communication.
 
 [00:52:26] Nicholas J. Begich:  
-But when you look at when you look at HAARP, think of it. Think of this transmitter as a hammer, and you can build a whole lot of different things with that hammer, depending on the knowledge and intent of the operator. You can build that that earth-penetrating tomography application, look into the earth. You can build the over-the-horizon radar application, which they talk about. You can build the communication application. Interesting thing about the communications applications is that the high enough power level, they can essentially, according to the patents, knock out communication land, sea, and air, while using the same system to carry their own communications. In other words, they can wipe out the radio stations that we're talking on tonight, television, every bit of communication.
+But when you look at HAARP, think of it. Think of this transmitter as a hammer, and you can build a whole lot of different things with that hammer, depending on the knowledge and intent of the operator. You can build that that earth-penetrating tomography application, look into the earth. You can build the over-the-horizon radar application, which they talk about. You can build the communication application. Interesting thing about the communications applications is that the high enough power level, they can essentially, according to the patents, knock out communication land, sea, and air, while using the same system to carry their own communications. In other words, they can wipe out the radio stations that we're talking on tonight, television, every bit of communication.
 
 [00:53:11] Art Bell:  
 Wow!
@@ -654,7 +654,7 @@ I don't know.
 And I think the magnification is the issue, but again, going back to what we said earlier, you have to think of living systems starting as energy, and that energy create you know has an effect. You have atoms, then you have molecules, and what what human beings are and what everything is is the outward we our form is the outward expression of our internal arrangement of atoms, which are absolutely impacted by every kind of electromagnetic energy form.
 
 [01:30:12] Art Bell:  
-And I and I want to say this again for those who don't think that they would be developing this as a weapons system, you all are out of your minds because HAARP potentially is a project that could focus an energy beam of low frequency radiation, bounced off the ionosphere, and directed, for example, to a battlefield where it could completely disorient the enemy. At least that's the idea. And so, if you could do that, it would be worth a hell of a lot of black budget money to go after.
+And I want to say this again for those who don't think that they would be developing this as a weapons system, you all are out of your minds because HAARP potentially is a project that could focus an energy beam of low frequency radiation, bounced off the ionosphere, and directed, for example, to a battlefield where it could completely disorient the enemy. At least that's the idea. And so, if you could do that, it would be worth a hell of a lot of black budget money to go after.
 
 [01:30:45] Nicholas J. Begich:  
 And let me tell you something. The where we show that particular application is in a document by Maxwell Air Force Base, and it's called "Low Intensity Conflict and Modern Technology." It was written in June of 1986 and can be obtained through interlibrary loan through most public libraries. But guess who wrote the foreword to that?
@@ -781,7 +781,7 @@ So you don't create the effect. But here's the other part of that equation: at t
 It is. In addition, when they go to this hundred billion watt mode, and you're talking about a 30 degree beam width coming back to Earth. How do you control aircraft in such a wide zone as that?
 
 [01:42:40] Nicholas J. Begich:  
-Exactly. And that 100 billion watt, again, I want to emphasize, that was the desired level in Technical Memorandum 195 by the government. The absolute required level is is up to 10 billion watts, which is where they're where they're where they're headed with this project. All right.
+Exactly. And that 100 billion watt, again, I want to emphasize, that was the desired level in Technical Memorandum 195 by the government. The absolute required level is is up to 10 billion watts, which is where they're headed with this project. All right.
 
 [01:42:58] Art Bell:  
 Everybody needs to know this is not science fiction. Some of it is speculation about effect, but they are really doing this. This project is now built and beginning to operate. East of the Rockies, you're on the air with Dr. Nick Begich.
@@ -874,7 +874,7 @@ We had no idea what was going on. And then later, we tried re-engaging the autop
 All right, thank you. Now that's pretty serious stuff.
 
 [01:46:49] Nicholas J. Begich:  
-That's exactly the kind of thing that we're talking about. This is serious business. You're talking about technologies that you know that are that are they're not so difficult to understand when you when you think about how do you translate it out? And that was really our role when we wrote wrote our book was to translate complex science into into easy to understand terms, yet leaving the science intact, so you can read it at any level and understand it. And it is an important book. And again, if I can give that number for folks to get that, I sure would like to.
+That's exactly the kind of thing that we're talking about. This is serious business. You're talking about technologies that you know that are that are they're not so difficult to understand when you think about how do you translate it out? And that was really our role when we wrote wrote our book was to translate complex science into into easy to understand terms, yet leaving the science intact, so you can read it at any level and understand it. And it is an important book. And again, if I can give that number for folks to get that, I sure would like to.
 
 [01:47:22] Art Bell:  
 Yeah, you can. Of course you can. No, we're not done. No, you're not done. We can't leave it here. East of the Rockies. If you've got a quick question for Dr. Nick Begich, you're on the air. Where are you calling from, please?
@@ -972,7 +972,7 @@ Yes.
 In other words, could you calm people, literally almost putting them into a comatose or sleep state?
 
 [01:58:51] Nicholas J. Begich:  
-Yes, you can. In fact, there was a device used by the Russians during the Vietnam War called the LIDA device, L I D A, and that device was used for placing prisoners of war in trance, and it was using a radio frequency to do it. And what it did is put them in trance, put them in a very relaxed sleep state, where then they could extract intelligence from them. What your what what has happened since then is the development of a new class of weapons that are you know HAARP is like the biggest one there is, but you know scaling it down to battlefield type equipment. The answer is yes, and I believe that the U.S. government and other governments have this technology now. And this you know and this kind of begs the other question. And you know my area of research before jumping into this project was was electrophysiology, and the and basically the other the bright side of this technology in the sense that what's going on with brain entrainment technologies. There's a whole array of equipment and research happening all over the world. I just returned from a conference in Sri Lanka that was an alternative medicine conference. Sixty-seven countries represented, talking about all of the things that are happening in these in these areas. And there's a lot going on. This same basic knowledge, the same basic science, can be applied to living systems in a positive way. The kinds of things that are happening with this technology, dealing with say hyperactive children,
+Yes, you can. In fact, there was a device used by the Russians during the Vietnam War called the LIDA device, L I D A, and that device was used for placing prisoners of war in trance, and it was using a radio frequency to do it. And what it did is put them in trance, put them in a very relaxed sleep state, where then they could extract intelligence from them. What your what what has happened since then is the development of a new class of weapons that are you know HAARP is like the biggest one there is, but you know scaling it down to battlefield type equipment. The answer is yes, and I believe that the U.S. government and other governments have this technology now. And this you know and this kind of begs the other question. And you know my area of research before jumping into this project was was electrophysiology, and the and basically the other the bright side of this technology in the sense that what's going on with brain entrainment technologies. There's a whole array of equipment and research happening all over the world. I just returned from a conference in Sri Lanka that was an alternative medicine conference. Sixty-seven countries represented, talking about all of the things that are happening in these areas. And there's a lot going on. This same basic knowledge, the same basic science, can be applied to living systems in a positive way. The kinds of things that are happening with this technology, dealing with say hyperactive children,
 
 [02:00:16] Art Bell:  
 For instance,
@@ -1173,7 +1173,7 @@ Exactly. So there are other radio frequency transmitters, and and you know, and 
 Battlefield HAARP, so to speak, huh?
 
 [02:11:08] Nicholas J. Begich:  
-Right, and you know, and what we did in the text is we touched on those things, but we really delineate between what speculation and what the facts are. And as we as we roll through the book, each place where there's a fact, we footnote it right at the bottom of the page, so a person can go right to it and know where we drew it from.
+Right, and you know, and what we did in the text is we touched on those things, but we really delineate between what speculation and what the facts are. And as we roll through the book, each place where there's a fact, we footnote it right at the bottom of the page, so a person can go right to it and know where we drew it from.
 
 [02:11:24] Art Bell:  
 All right.

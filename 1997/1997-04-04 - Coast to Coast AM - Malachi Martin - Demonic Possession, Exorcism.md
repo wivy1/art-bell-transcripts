@@ -680,7 +680,7 @@ But at the same time, you and I, being adults, we know that once we really conve
 Of course.
 
 [00:58:39] Malachi Martin:  
-And when you when you do converse with somebody like that, then you are really talking. You're dialoguing. You're really communicating. But and words are what they're meant to be, mere physical vehicles of your thought.
+And when you do converse with somebody like that, then you are really talking. You're dialoguing. You're really communicating. But and words are what they're meant to be, mere physical vehicles of your thought.
 
 [00:58:52] Art Bell:  
 So it's apparent very quickly then what you're up against, and I suppose it must be very sobering even for somebody who has done what you have done to realize you are up against something very strong, very serious,
@@ -725,7 +725,7 @@ It's just sort of like the last year and a half was a big blank.
 A big blank, and then they begin to get memories and images, and the psychologist has to deal with those.
 
 [01:02:29] Art Bell:  
-All right, I would be interested when we come back. Relax for a moment, Father. In when you know you've got him, that moment after a year and a half, when you know you've got him, and how you know that. Fascinating stuff. Exorcism, the exorcist, Father Malachi Martin. We'll be right back. If you've ever wanted to meet the exorcist, this is your morning. He is Father Malachi Martin. He has been doing exorcisms for 30 years. We'll get back to him in just a moment. I'm Art Bell, and this, of course, is CBC. All right, back now to Father Malachi Martin. Father, hello. How do you know, Father, when you have arrived at that moment when you have him, when you have found the weakness in this evil, and you can you can cause it to leave? How do you know when that moment arrives?
+All right, I would be interested when we come back. Relax for a moment, Father. In when you know you've got him, that moment after a year and a half, when you know you've got him, and how you know that. Fascinating stuff. Exorcism, the exorcist, Father Malachi Martin. We'll be right back. If you've ever wanted to meet the exorcist, this is your morning. He is Father Malachi Martin. He has been doing exorcisms for 30 years. We'll get back to him in just a moment. I'm Art Bell, and this, of course, is CBC. All right, back now to Father Malachi Martin. Father, hello. How do you know, Father, when you have arrived at that moment when you have him, when you have found the weakness in this evil, and you can cause it to leave? How do you know when that moment arrives?
 
 [01:03:37] Malachi Martin:  
 That is a question I want to answer, and it's something along the following lines, okay, the confrontation has gone badly for the demon, and it has had to yield its name. And when it started to possess this particular person, and what were its intent, and what has it achieved? And finally, there comes the point where you insist, commandingly, that it depart, and it depart in the name of Jesus Christ.
@@ -1691,7 +1691,7 @@ Yes.
 What is the difference?
 
 [02:29:25] Malachi Martin:  
-There's no difference as regards as far as God is concerned. Once you're baptized, you're baptized, and if you're baptized, it's got rid of any original sin in you, and you are a child of God, and you belong to Christ, and you can benefit from your salvation. The second baptism is adding cream to the cake. But it doesn't mean that you get. It may mean it may mean that you get an increase of grace, but it does not mean that you are baptized all over again. Once baptism takes place, you're baptized, and once is enough,
+There's no difference as regards as far as God is concerned. Once you're baptized, you're baptized, and if you're baptized, it's got rid of any original sin in you, and you are a child of God, and you belong to Christ, and you can benefit from your salvation. The second baptism is adding cream to the cake. But it doesn't mean that you get. It may mean that you get an increase of grace, but it does not mean that you are baptized all over again. Once baptism takes place, you're baptized, and once is enough,
 
 [02:30:00] Art Bell:  
 Father. He asked about also how he could protect his family from evil.
@@ -2777,7 +2777,7 @@ Yes, I think he did. I think he did. I've scoured the magazines, on the papers, 
 Yes, I do.
 
 [03:19:57] Malachi Martin:  
-So I don't find the middle plateau gifts. Perhaps he had them. He had a great gift of persuasion. Everybody says that he could he could talk you into anything, you know. But he seems to have been a very troubled individual, passing from heterosexuality to castration,
+So I don't find the middle plateau gifts. Perhaps he had them. He had a great gift of persuasion. Everybody says that he could talk you into anything, you know. But he seems to have been a very troubled individual, passing from heterosexuality to castration,
 
 [03:20:17] Art Bell:  
 Yes,

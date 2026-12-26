@@ -922,7 +922,7 @@ Well, some some nights we think we do.
 Thanks for the call. I want to hear from Louisville. This is a very strange story. Maybe my wife will come up with a vampire for me on in the ParaScope room. First-time caller line. No, wrong vampire line. You're on the air.
 
 [01:19:32] Caller 15:  
-Oh, or I couldn't. I couldn't take listening to those to those ones that were saying that they were vampires. I don't know what they are, but where was the blood?
+Oh, or I couldn't. I couldn't take listening to those ones that were saying that they were vampires. I don't know what they are, but where was the blood?
 
 [01:19:43] Art Bell:  
 Are you a vampire?
@@ -1168,7 +1168,7 @@ You're in great danger. Yeah, this is
 After after listening to you, I feel in great danger. Listen, I've got to go. Thank you very much for the call. I appreciate it. Well, there you go. We'll be right back.
 
 [01:28:40] Art Bell:  
-The stock market yesterday very nearly sucking the vital juices from many investors. The day before, definitely doing so. Volatile. Boris Yeltsin, looking like his vital juices are not exactly at a high point. Vice President says they are, but you've got to wonder about his vital juices altogether. Everybody else, the reporters who saw Yeltsin, think that he looks kind of pale, perhaps drained. Actually, heart trouble. Otherwise, there is not a lot in the news. Bob Dole, I guess. Everybody's wondering about his vital juices. Otherwise, believe it or not, we have for the last couple of hours been talking vampires. I was asked yesterday to reread a fax I had received from somebody who was on the internet-a vampire fax-which I did. Then somebody faxed me and said, "Open a vampire line," and you know me. So I opened a vampire line. I just finished talking to a nurse who admitted she was a vampire for five years. She drank blood, and and she had a ready supply of blood, and she also took it from people who volunteered to give it. So we've been talking about the nature of vampires a little bit. It's been actually very interesting. Right now, my wife is entertaining those with the guts to go up into America Online's chat room. She's up using my name. That's how you'll know it's Ramona because she's using my logon, Art Bell. And if you want to go in and say hello, you may do so. Simply go on America Online, hit keyword up there, and type in Art Bell, and you'll go to this little area where you'll see my photograph, and then check on the Grassy Knoll. Just check or click on Grassy Knoll, and you'll be in that chat room, and there she will be. So I've got two things. Oh yes, in the Nashville story, I want to find out about that. Doggone it! Where's my Nashville story? Darn it! There is a story that apparently ran on the Nashville News tonight about a man, a man who swears he was attacked by an alien. It actually ripped up part of his porch and bit his dog. And so, would somebody from Nashville please give me a call and tell me if this is true or baloney? He says it's really true and swears he will take a lie detector test. So an attack in Nashville, maybe. so. How about it, Nashville? Only Nashville, please. East of the Rockies. If anybody knows anything about this story, please call now. 1-800-825-5033. Everybody else, hold off. Hold off. Nashville only at 1-800-825-5033. Reminding you, we return your radio to normal talk tomorrow night. Harry Browne, the Libertarian candidate, will be here. And by the way, thank you for all the faxes regarding vampirism, as it as it relates in your opinion to politicians and attorneys and ex-wives. But I choose not to read them. One politician, Harry Browne, will be here tomorrow night, and we will interview him. He is Libertarian Party's candidate for the presidency. Then on Friday, Courtney Brown, a professor from Emory University, doing a lot of work with remote viewing, is going to be here. His target: Mars. He'll tell you about Mars and more. Now to my vampire line. You are on the air.
+The stock market yesterday very nearly sucking the vital juices from many investors. The day before, definitely doing so. Volatile. Boris Yeltsin, looking like his vital juices are not exactly at a high point. Vice President says they are, but you've got to wonder about his vital juices altogether. Everybody else, the reporters who saw Yeltsin, think that he looks kind of pale, perhaps drained. Actually, heart trouble. Otherwise, there is not a lot in the news. Bob Dole, I guess. Everybody's wondering about his vital juices. Otherwise, believe it or not, we have for the last couple of hours been talking vampires. I was asked yesterday to reread a fax I had received from somebody who was on the internet-a vampire fax-which I did. Then somebody faxed me and said, "Open a vampire line," and you know me. So I opened a vampire line. I just finished talking to a nurse who admitted she was a vampire for five years. She drank blood, and and she had a ready supply of blood, and she also took it from people who volunteered to give it. So we've been talking about the nature of vampires a little bit. It's been actually very interesting. Right now, my wife is entertaining those with the guts to go up into America Online's chat room. She's up using my name. That's how you'll know it's Ramona because she's using my logon, Art Bell. And if you want to go in and say hello, you may do so. Simply go on America Online, hit keyword up there, and type in Art Bell, and you'll go to this little area where you'll see my photograph, and then check on the Grassy Knoll. Just check or click on Grassy Knoll, and you'll be in that chat room, and there she will be. So I've got two things. Oh yes, in the Nashville story, I want to find out about that. Doggone it! Where's my Nashville story? Darn it! There is a story that apparently ran on the Nashville News tonight about a man, a man who swears he was attacked by an alien. It actually ripped up part of his porch and bit his dog. And so, would somebody from Nashville please give me a call and tell me if this is true or baloney? He says it's really true and swears he will take a lie detector test. So an attack in Nashville, maybe. so. How about it, Nashville? Only Nashville, please. East of the Rockies. If anybody knows anything about this story, please call now. 1-800-825-5033. Everybody else, hold off. Hold off. Nashville only at 1-800-825-5033. Reminding you, we return your radio to normal talk tomorrow night. Harry Browne, the Libertarian candidate, will be here. And by the way, thank you for all the faxes regarding vampirism, as it relates in your opinion to politicians and attorneys and ex-wives. But I choose not to read them. One politician, Harry Browne, will be here tomorrow night, and we will interview him. He is Libertarian Party's candidate for the presidency. Then on Friday, Courtney Brown, a professor from Emory University, doing a lot of work with remote viewing, is going to be here. His target: Mars. He'll tell you about Mars and more. Now to my vampire line. You are on the air.
 
 [01:32:44] Caller 16:  
 Good morning, Mr. Bell.
@@ -2236,7 +2236,7 @@ How you doing?
 Well, you're listening.
 
 [02:17:02] Caller 29 (Rex):  
-Well, I don't know. I think some of this vampire stuff-I haven't heard somebody who sounded truly convincing yet. You can really hear it in people's voices when they're when they're like the genuine article. A lot of these people sound like they've read a lot of good books and seen some good movies.
+Well, I don't know. I think some of this vampire stuff-I haven't heard somebody who sounded truly convincing yet. You can really hear it in people's voices when they're like the genuine article. A lot of these people sound like they've read a lot of good books and seen some good movies.
 
 [02:17:13] Art Bell:  
 Yeah, but I mean, uh, what is your reference for the genuine article, sir?
@@ -2260,7 +2260,7 @@ Well, maybe it might be a minor psychosis or something. I don't know, but it did
 Yes,
 
 [02:17:38] Caller 29 (Rex):  
-You know, it's just you don't you don't get that sound that this person is savvy for being alive at least over a hundred years or something. You know what I mean? They're like stumbling with their words, like that last caller. He couldn't even pronounce Nasratu. You know, he said Nasdarafu.
+You know, it's just you don't get that sound that this person is savvy for being alive at least over a hundred years or something. You know what I mean? They're like stumbling with their words, like that last caller. He couldn't even pronounce Nasratu. You know, he said Nasdarafu.
 
 [02:17:51] Art Bell:  
 Well, yes, I know, but what's to suggest that ignorance or even a lack of the ability to spell or read does not survive the ages? I'm sure that it does.
@@ -2461,7 +2461,7 @@ I'm twenty-one.
 Twenty-one. Will you age?
 
 [02:21:21] Caller 30 (Job):  
-Yeah, I will. Yeah, a little bit, but I'll go back to yeah. I can assume pretty much any physical form that I wish. Actually, it just takes time. Years, actually. I could, I could practically go back to being a baby, but that would be
+Yeah, I will. Yeah, a little bit, but I'll go back to yeah. I can assume pretty much any physical form that I wish. Actually, it just takes time. Years, actually. I could practically go back to being a baby, but that would be
 
 [02:21:40] Art Bell:  
 sort of a slow but sure metamorphosis into something, or—
@@ -2623,7 +2623,7 @@ Well, I'd like to give some. Well, you know, you have to keep up the jargon beca
 What do you mean?
 
 [02:26:04] Caller 34 (Chris):  
-Well, if you, if you talk like you did in the 1750s, nobody will think you're a normal person. Oh,
+Well, if you talk like you did in the 1750s, nobody will think you're a normal person. Oh,
 
 [02:26:14] Art Bell:  
 Oh! I see. So you're addressing the guy who called up and said that he just didn't buy the way people were were talking.
@@ -3214,7 +3214,7 @@ I am an independent voter. I voted Republican. I voted Independent, and I voted 
 That requires. I'm not really sure I have the answer to that.
 
 [02:52:22] Caller 42 (Mark):  
-You would think that they would they would find some flashy flashy young guy with
+You would think that they would find some flashy flashy young guy with
 
 [02:52:27] Art Bell:  
 Yeah yeah why do we have Bob Dole
@@ -3603,7 +3603,7 @@ You can understand that. In other words, that's well, it all depends. I mean, yo
 In other words, that's your opinion, and that's fine. You can have yours. Don't tell me what mine must be.
 
 [03:13:17] Caller 49:  
-No, I'm not telling you what your opinion must be. But you also have to understand that more Intelligent human beings are able to pick up easier able to assemble patterns from other people and other and other observations they make.
+No, I'm not telling you what your opinion must be. But you also have to understand that more Intelligent human beings are able to pick up easier able to assemble patterns from other people and other observations they make.
 
 [03:13:31] Art Bell:  
 All right.

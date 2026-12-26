@@ -154,7 +154,7 @@ Okay, Harry, let's stay with money for a second. In the last election, I don't m
 Well, I'll be glad to talk about it.
 
 [00:33:39] Art Bell:  
-Please do, because if you if you were elected and virtually eliminated income tax. As slim as the chances are now, they're going to be able to do anything about this horrible debt and where it's going. How would you do something about it?
+Please do, because if you were elected and virtually eliminated income tax. As slim as the chances are now, they're going to be able to do anything about this horrible debt and where it's going. How would you do something about it?
 
 [00:33:54] Harry Browne:  
 Well, the first thing we need to do is to get the federal government out of everything where it doesn't belong, so that we reduce the budget and we reduce the hemorrhaging. The second thing we do simultaneously with that is to get rid of all of the assets of the federal government for which there is no constitutional authority or no constitutional purpose being served. And there is a fantastic number of things that the federal government owns, like the 52% of the land in the 13 western states. It owns pipelines, power companies, commodity reserves, thousands, tens of thousands of buildings buildings around the country, unused military bases, unneeded military harbor. I want to see a six-year program of auctioning these assets off and getting the proceeds from them. The first proceeds that come in should be used to buy private lifetime annuities for everyone who is dependent on Social Security today. That means your parents or your grandparents will have a firm, fixed contract with a company like Oh Equitable or Prudential or State Farm, some company that has never broken its promises, unlike the Congress of the United States. And that way, your parents or grandparents will never have to worry again that Congress is going to take their benefits away and will be freed from the 15% payroll tax. But then we continue selling the assets, and all of the additional proceeds that come in would be used to pay down the federal debt. Now, no one knows how much those assets are worth and how much they would bring in that six-year program. There's no way it could be estimated in advance. But if it turns out that they bring $12 trillion over a six-year period, it will be enough to liquidate the social security system without anybody being hurt and to pay off the entire federal debt. And $12 trillion is not an unreasonable possibility. There have been estimates as large as $50 trillion as to the worth of all of those assets. But nobody, again, I have to emphasize, nobody really knows what they will bring.
@@ -1668,7 +1668,7 @@ think that I think that most of America is leaning towards that way, leaning awa
 Sure.
 
 [03:17:50] Caller 20:  
-First of all, I felt that that your guest, Mr. Harry Browne, although he is a distinguished candidate, and I and I probably would vote for him over Mr. Perot, whoever's going to lead the Reform Party, because I'm not going to waste any more of my young votes on the Republicans or Democrats anymore. But he did. I felt mock your audience intelligence. You asked him about if he were elected president, he would release files if there are some. That's what he said about well, you oppose whatever.
+First of all, I felt that that your guest, Mr. Harry Browne, although he is a distinguished candidate, and I probably would vote for him over Mr. Perot, whoever's going to lead the Reform Party, because I'm not going to waste any more of my young votes on the Republicans or Democrats anymore. But he did. I felt mock your audience intelligence. You asked him about if he were elected president, he would release files if there are some. That's what he said about well, you oppose whatever.
 
 [03:18:27] Art Bell:  
 Yeah, but that's a fair comment. I mean, he's not there yet. He doesn't know. And frankly, I'm not even convinced presidents know generally.
@@ -1809,7 +1809,7 @@ Maybe even a little better than that. Yeah, I think it's about an hour in St. Lo
 That'd be fine. All right. That'd be fine. That'd probably be the only chance I ever get to meet you.
 
 [03:24:25] Art Bell:  
-Well, I'd be glad to shake your hand. Okay. All right. Thank you. Take care. Yep. We're going to stop. The trip is going to be from Las Vegas, for me, that is, from Las Vegas to St. Louis, to Kennedy in New York, and then from Kennedy on TWA flight eight six six to Copenhagen, and then the return trip again TWA, but this time back to Washington D.C. Yikes! And then to Las Vegas. So Washington D.C. is a stop on the way back, and I'll try and get the schedule together. Now I don't know. I mean, when I when I pull into the St. Louis airport, I don't know what situation will be. I would presume that there would be an opportunity to say hi to somebody if they were there. I don't know. I'm going to have to find out.
+Well, I'd be glad to shake your hand. Okay. All right. Thank you. Take care. Yep. We're going to stop. The trip is going to be from Las Vegas, for me, that is, from Las Vegas to St. Louis, to Kennedy in New York, and then from Kennedy on TWA flight eight six six to Copenhagen, and then the return trip again TWA, but this time back to Washington D.C. Yikes! And then to Las Vegas. So Washington D.C. is a stop on the way back, and I'll try and get the schedule together. Now I don't know. I mean, when I pull into the St. Louis airport, I don't know what situation will be. I would presume that there would be an opportunity to say hi to somebody if they were there. I don't know. I'm going to have to find out.
 
 [03:25:24] Art Bell:  
 East of the Rockies, you're on the air. Hello.
@@ -1869,7 +1869,7 @@ Next door to impossible.
 That's kind of what I thought.
 
 [03:28:15] Caller 24:  
-Yeah, that that really is all there is to it. There've been more than just the one case where engines dropped off, etc., and it's just there's no real, no real reason to believe it is possible. But you can't you can't rule out things you don't know.
+Yeah, that that really is all there is to it. There've been more than just the one case where engines dropped off, etc., and it's just there's no real, no real reason to believe it is possible. But you can't rule out things you don't know.
 
 [03:28:31] Art Bell:  
 That's right. But if you were to lay down odds, you'd be betting it was foul play.
@@ -1926,7 +1926,7 @@ Well, we talked about that, and he said, " No, there is no reason to regulate it
 Well, it seems to me that you need some kind of control to keep free enterprise against trading partners like Japan from ruining our industry.
 
 [03:30:15] Art Bell:  
-Right. He would he would remove it seems to me all barriers and regulation in law that limit or retaliate for bad behavior on other nations' part parts. And I think that libertarians are wonderful people, but they're a little naive.
+Right. He would remove it seems to me all barriers and regulation in law that limit or retaliate for bad behavior on other nations' part parts. And I think that libertarians are wonderful people, but they're a little naive.
 
 [03:30:35] Caller 25 (Tim):  
 Well, I really, I really liked his honesty and his straightforward answers to your questions, and he didn't tap dance around any of it.

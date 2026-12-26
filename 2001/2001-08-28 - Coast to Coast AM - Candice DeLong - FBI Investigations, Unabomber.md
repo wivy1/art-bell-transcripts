@@ -776,7 +776,7 @@ By the time you've got eight in, I don't know. Eight's a lot to have in. Walk aw
 Hopefully, you'll stick around for the duration and keep me through it, Art.
 
 [00:40:26] Art Bell:  
-Well, it's going to be it's going to be an unusual time, and so you know the flip side to the scary aspect of this is, you're going to have a really, really interesting job to do. Hard job, but interesting if you can keep it together and not get changed by what's going on.
+Well, it's going to be an unusual time, and so you know the flip side to the scary aspect of this is, you're going to have a really, really interesting job to do. Hard job, but interesting if you can keep it together and not get changed by what's going on.
 
 [00:40:41] Caller 9 (Rick):  
 I can already feel some changes happening. Just have to try to fight through it and live the best way I can. Hopefully, I can make it through.

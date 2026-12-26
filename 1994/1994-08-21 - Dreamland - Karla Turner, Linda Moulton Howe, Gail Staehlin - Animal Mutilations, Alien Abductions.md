@@ -628,7 +628,7 @@ Exactly.
 Dr. Mack is not a blind to the possibility that these creatures, whatever they are, may come from either another time or another dimension, but in fact from this Earth on some plane, from this very Earth. And if that would be true, it would explain the materials being common to this Earth.
 
 [00:47:47] Karla Turner:  
-Certainly, if they had been interacting with our species for a long, long time, they would know very well the materials on this, on this plane, our Earth.
+Certainly, if they had been interacting with our species for a long, long time, they would know very well the materials on this plane, our Earth.
 
 [00:47:56] Art Bell:  
 Sure, they would use them.
@@ -1145,7 +1145,7 @@ I won't say damaging, but I think frustrating. As far as being, she said, Now, i
 Well, I'm remembering Close Encounters of the Third Kind when it began make mounds of potatoes and became obsessed with it. Then
 
 [01:20:30] Karla Turner:  
-You really don't have a choice. That's what I was telling her. If it, if it reaches a point where something internal pushes her hard enough, she will make a breakthrough in some way, whether it's spontaneously or by feeling compelled to seek out an investigator or a hypnotist or whatever to try to get more information. Yeah, then that will happen because she has to do it.
+You really don't have a choice. That's what I was telling her. If it reaches a point where something internal pushes her hard enough, she will make a breakthrough in some way, whether it's spontaneously or by feeling compelled to seek out an investigator or a hypnotist or whatever to try to get more information. Yeah, then that will happen because she has to do it.
 
 [01:20:53] Art Bell:  
 All right, Doctor Turner, stand by. We'll come back to you. Break time. You're listening to Dreamland, kind of a disturbing one on the CBC Radio Network.
@@ -1287,7 +1287,7 @@ Well, I can see a number of reasons they might want to, but again, we're theoriz
 It sure is.
 
 [01:27:09] Karla Turner:  
-You're not always in equal relationships in that bond, however. Certainly, there would be, you know, reasons for that kind of approach in the in the setup from their point of view.
+You're not always in equal relationships in that bond, however. Certainly, there would be, you know, reasons for that kind of approach in the setup from their point of view.
 
 [01:27:19] Art Bell:  
 All right, on the wild card line, you're on the air with Dr. Turner. Good evening.
@@ -1738,7 +1738,7 @@ All right, sir. I'm sorry, but we're going to have to stop it there. Dr. Turner,
 Yes, sir.
 
 [01:58:50] Art Bell:  
-I'm terribly sorry. We're going to have to do this again. You've been a very good guest. While it's been unsettling, it's been fascinating, and I would, I would like to know that you would come back and do it again.
+I'm terribly sorry. We're going to have to do this again. You've been a very good guest. While it's been unsettling, it's been fascinating, and I would like to know that you would come back and do it again.
 
 [01:59:00] Karla Turner:  
 I would very much like to. There's so much material we didn't even get close to talking about, and I would love to do it again at any point. May I add one thing about my book?

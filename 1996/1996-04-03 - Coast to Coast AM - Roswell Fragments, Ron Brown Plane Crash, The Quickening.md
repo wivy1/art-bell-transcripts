@@ -313,7 +313,7 @@ Yeah, just saying, don't panic your little head just because we've agreed a coup
 Thank you. Thank you.
 
 [00:29:39] Caller 6 (Charlie Liberal):  
-I just say that, but our principles and our laws are superior, and they should not ever ever be compromised. Because the thing is, once you start compromising our laws, it's like unraveling a thread. And once you start unraveling that thread, who knows where it's going to stop? And unfortunately, I think a lot of people look at these guys. Yeah, they were Mexicans. Yeah, they were breaking the law. But you have to look at it this way too. If those, if you know something, these guys in Montana-they're pointing guns at police off at peace officers. They're disrespecting the law. And if you say that if these people should be beaten because they're disrespecting the law, then we should go in there and do what we got to do to these Montana guys because they're because they're doing the same thing. Because you know you have to even things out. To me, that's absolutely right. If you're going to say the other one's right, if they're both wrong and they're both wrong, but let's not let's not start unraveling our laws and saying maybe we should be more like those guys in Mexico.
+I just say that, but our principles and our laws are superior, and they should not ever ever be compromised. Because the thing is, once you start compromising our laws, it's like unraveling a thread. And once you start unraveling that thread, who knows where it's going to stop? And unfortunately, I think a lot of people look at these guys. Yeah, they were Mexicans. Yeah, they were breaking the law. But you have to look at it this way too. If those, if you know something, these guys in Montana-they're pointing guns at police off at peace officers. They're disrespecting the law. And if you say that if these people should be beaten because they're disrespecting the law, then we should go in there and do what we got to do to these Montana guys because they're doing the same thing. Because you know you have to even things out. To me, that's absolutely right. If you're going to say the other one's right, if they're both wrong and they're both wrong, but let's not let's not start unraveling our laws and saying maybe we should be more like those guys in Mexico.
 
 [00:30:36] Art Bell:  
 Look, Charles, I wouldn't be any more in favor of the FBI or anybody else who would catch one of the suspects in Montana and beat the hell out of them.
@@ -813,7 +813,7 @@ Yeah, yeah. I'm pretty sure. You know, I'm pretty sure a lot of people are have 
 Guy who called me last night. I know he'd beat him.
 
 [01:05:38] Caller 11 (Jay):  
-Yeah, I'm pretty. You know, if some if some of these aliens were to come around and abduct me and try to stick needles in me, or to do anything to harm me, you know, I'm the kind of guy I would put up a fight.
+Yeah, I'm pretty. You know, if some of these aliens were to come around and abduct me and try to stick needles in me, or to do anything to harm me, you know, I'm the kind of guy I would put up a fight.
 
 [01:05:49] Art Bell:  
 I had an abduction on Dreamland last weekend, and she was joyful about it, to put it mildly. And I said, "Well, that's probably because nothing bad happened. No needles, huh?" And she said, "No, I got a needle in the eye."
@@ -1931,7 +1931,7 @@ What do you think about all the publicity your state is getting now?
 Well, again, you know, I've heard a lot of people on other stations, and you got it. Montana people are are the actual ones. Well, his relatives turned him in, but as far as the Freemen is, it was the people of Montana that turned these guys in, and they don't like the publicity, and they don't like the mess cases. They want to have a nice, peaceful place in Montana.
 
 [02:21:20] Art Bell:  
-I don't blame I don't blame them. I understand the latest from the Freemen is they will turn themselves in. They say, as long as a grand jury created by their own court system will be the ones to judge them.
+I don't blame them. I understand the latest from the Freemen is they will turn themselves in. They say, as long as a grand jury created by their own court system will be the ones to judge them.
 
 [02:21:32] Caller 25 (James):  
 Yeah, yeah. Well, as long as they keep talking, I wanted to.
@@ -2195,7 +2195,7 @@ Okay. You said 60 feet of antenna, right?
 That's what I'd recommend if you can get it up. Yeah.
 
 [02:36:13] Caller 28 (Rod):  
-Yeah. Well, on the top of a roof. What do you, what do you think about about a foot off the top of the roof or 2 feet or?
+Yeah. Well, on the top of a roof. What do you think about about a foot off the top of the roof or 2 feet or?
 
 [02:36:20] Art Bell:  
 Well, in general, the higher you can get, the better. But anything at all is better than say a whip antenna. Yeah. If

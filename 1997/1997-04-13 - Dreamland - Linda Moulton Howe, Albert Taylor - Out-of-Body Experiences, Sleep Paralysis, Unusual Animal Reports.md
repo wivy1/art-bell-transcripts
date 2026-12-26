@@ -1005,7 +1005,7 @@ Aha.
 And is there an alarm to tell you that, or do you just come back and there's no body left?
 
 [01:40:11] Albert Taylor:  
-Oh, you would know it right away. You are not disconnected. You you can you can do what one viewer when I was on the show last time called being in both places. You can sense what's going on in the room. You can hear noises, and if there was the slightest little danger, or let's say someone even just walked in and touched you, you would be back so fast it would it would shock you. Matter of fact, you'd feel as if you were slammed into the body. So you're not totally disconnected at all.
+Oh, you would know it right away. You are not disconnected. You you can you can do what one viewer when I was on the show last time called being in both places. You can sense what's going on in the room. You can hear noises, and if there was the slightest little danger, or let's say someone even just walked in and touched you, you would be back so fast it would shock you. Matter of fact, you'd feel as if you were slammed into the body. So you're not totally disconnected at all.
 
 [01:40:37] Caller 2:  
 One other thing, when I was younger, I would get those buzzes, but they would scare the heck out of me. I thought maybe I was going into a, oh something like something I don't know what was, but it wasn't enjoyable. So I'd, yep, I'd change my position or something. I wasn't really, you know, frozen.
@@ -1483,7 +1483,7 @@ Hello.
 All right, you need an encore presentation of this gentleman and Elizabeth Clare Prophet. Prophet. I think the two of them would just burn the radio line.
 
 [02:13:26] Art Bell:  
-Well, you know, a lot of my guests. When you when you think about it, range from Catholic priests to people who claim to remote view to people who soul travel, like Albert Taylor, and I have reason to believe they're all moving in the same plane.
+Well, you know, a lot of my guests. When you think about it, range from Catholic priests to people who claim to remote view to people who soul travel, like Albert Taylor, and I have reason to believe they're all moving in the same plane.
 
 [02:13:42] Unknown Speaker 13:  
 Yeah,
@@ -1579,7 +1579,7 @@ Correct?
 And and LSD will put you on any drug will put you in an altered state. Some will hinder it, and some claim to cause it to happen.
 
 [02:17:21] Art Bell:  
-So you don't you don't dismiss it?
+So you don't dismiss it?
 
 [02:17:23] Albert Taylor:  
 No, not at all, not at all. Because, like I said, it all we sometimes a nudge, and it could be a chemical nudge can push you into a spontaneous out of body experience. That wishing he describes sounds exactly like a spontaneous...

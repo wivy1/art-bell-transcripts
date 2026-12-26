@@ -2122,7 +2122,7 @@ You know, NASA does have a planetary protection officer, and that is all he thin
 Just one guy.
 
 [02:26:36] Tess Gerritsen:  
-One. The last I heard, there was one guy, but that is his entire job. So they are considering that whole scenario. I don't, I don't know how careful they are though when they retrieve stuff from Mars, for instance, and bring it back. Or
+One. The last I heard, there was one guy, but that is his entire job. So they are considering that whole scenario. I don't know how careful they are though when they retrieve stuff from Mars, for instance, and bring it back. Or
 
 [02:26:51] Art Bell:  
 A reverse question. That's a real chiller. This might even be the plot for something. Did you know that until the last, oh, I don't know, two or three missions to Mars, we never considered sterilizing anything that we sent to Mars.
@@ -2329,7 +2329,7 @@ Gerritsen. Sorry, Dr. Gerritsen is reading, with as part of a book list where sh
 All righty, you betcha, coming right up. Okay, so yes, we live in an age of terror, and being a doctor and up on this sort of thing, you probably know how how big and terrible a threat is a biological attack on the U.S.
 
 [02:42:06] Tess Gerritsen:  
-It depends on the organism. Anthrax, I'm not too worried about. Ebola would be a pretty serious threat. The trouble is, it's very hard to control. You know, once you've let it out there, how are you going to keep your vector from getting sick himself? And the other concern, of course, was smallpox because if that got out, that would that would be bad. But you know what?
+It depends on the organism. Anthrax, I'm not too worried about. Ebola would be a pretty serious threat. The trouble is, it's very hard to control. You know, once you've let it out there, how are you going to keep your vector from getting sick himself? And the other concern, of course, was smallpox because if that got out, that would be bad. But you know what?
 
 [02:42:27] Art Bell:  
 Well, you got to remember, we live in a day and age where we're dealing with people who are willing to die to kill us.

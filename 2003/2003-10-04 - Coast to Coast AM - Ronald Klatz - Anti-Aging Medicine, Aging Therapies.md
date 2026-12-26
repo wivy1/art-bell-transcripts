@@ -552,7 +552,7 @@ Well, that would only make sense since cancer is the out-of-control growth of ce
 [01:00:57] Ronald Klatz:  
 Exactly.
 
-Once you have a control of that, you may be able to use your understanding of telomeres to help to reprogram the cells so that they continue to reproduce in a more youthful way. Okay. Well, you know, if you can accomplish that, then you're going to be in really good shape because then you can then you can extend human lifespan quite significantly.
+Once you have a control of that, you may be able to use your understanding of telomeres to help to reprogram the cells so that they continue to reproduce in a more youthful way. Okay. Well, you know, if you can accomplish that, then you're going to be in really good shape because then you can extend human lifespan quite significantly.
 
 [01:01:20] Art Bell:  
 Okay, doctor, you know where the leading edge research on this sort of thing is, right?
@@ -1050,7 +1050,7 @@ The well, there's a lot of ethical issues involved.
 I'll say
 
 [01:33:55] Ronald Klatz:  
-Certainly you don't want to grow another human body and decapitate its head, and you know that's kind of cruel and and unusual and unethical, I'm sure, and and not really in the tradition of humanitarian medicine. So we wouldn't we wouldn't want to support that. But you could grow a body that was essentially headless, or you certainly could grow the organs.
+Certainly you don't want to grow another human body and decapitate its head, and you know that's kind of cruel and and unusual and unethical, I'm sure, and and not really in the tradition of humanitarian medicine. So we wouldn't want to support that. But you could grow a body that was essentially headless, or you certainly could grow the organs.
 
 [01:34:16] Art Bell:  
 You really think it would be possible to grow a body essentially headless? In other words, with the spine terminating there, and with probably just a little bud on that's the brainstem.

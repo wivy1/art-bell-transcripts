@@ -1780,7 +1780,7 @@ When do you think you're going to have such thing on the market, John?
 Well, it all depends on what friendly investor pops up on the scene. That's the main problem. I've met a number of investors already who've seen the thing, and well, they always ask the question, " Oh, can it power a house?" I'm thinking, " Oh, not one of these problems again. Because to do that, you need to go really into heavy research and R and D to build something like that. You need to go into vacuum depositing type factories where they make microchips to build.
 
 [01:55:42] Art Bell:  
-But if it's if it's any part of the basic technology that would lead to that, then that's still a pretty big deal, huh?
+But if it's any part of the basic technology that would lead to that, then that's still a pretty big deal, huh?
 
 [01:55:49] John Hutchison:  
 Well, yeah. I mean, that could go through the military again. They did have a solicitation in their handbook, 1998, for an energy scavenging cell, but I didn't fill out the forms. I thought, you know, this it gets kind of tough here, where I maybe won't be able to do TV shows like for Fox and doing some of my other weird experiments in this apartment here, like the flying saucer thing.
@@ -2065,7 +2065,7 @@ Stay right where you are. So, you've got the numbers. If you'd like to question 
 From coast to coast and worldwide on the internet, this is Coast to Coast AM with George Noory. Filling in for George, tonight's special guest host is Art Bell. To talk with Art, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. East of the Rockies, call 800-825-5033, and west of the Rockies, call 800-618-8255. International callers may reach Art by calling the AT&T international operator and dialing toll-free 800-893-0903. Now for George Noory, special guest host Art Bell.
 
 [02:10:04] Art Bell:  
-And I think that would be me. Good morning, everybody. You've got to take what you're hearing tonight. I think in one of two ways from John. John Hutchison is my guest, the Hutchison effect, the subject, and when you're talking about the levitation of material things, the liquefaction of metal, the possible, I don't know, bending of time space, that kind of thing, you've either got to say, look, we're dealing with a total lunatic here who's lying his butt off to us, or maybe there really is something to this. I certainly can't dismiss it totally. I don't because I've seen things, I've experienced things myself. I can't dismiss it dismiss it totally, but I guess you know you could you could look at John as someone who's just plain not telling you the truth. You'd have to wonder why, and I think we'll talk about that aspect and take phone calls in a moment. Loony, crazy, prevaricator, huckster. I would imagine, John, that you understand that a lot of people, when they hear of these kinds of claims, particularly you know physicists, for example, PhDs, people in the sciences, people even in industry who who might be interested in what you're doing, potentially interested, certainly if your claims were true, they might be tempted to call you lots of those things and to call you crazy and just I mean on the there's such fantastic claims you either have to react to it with enough interest to pursue it and try and figure out what's going on here. This is so incredible, or just dismiss it and throw one of those words out. I guess you're used to dealing with that, right?
+And I think that would be me. Good morning, everybody. You've got to take what you're hearing tonight. I think in one of two ways from John. John Hutchison is my guest, the Hutchison effect, the subject, and when you're talking about the levitation of material things, the liquefaction of metal, the possible, I don't know, bending of time space, that kind of thing, you've either got to say, look, we're dealing with a total lunatic here who's lying his butt off to us, or maybe there really is something to this. I certainly can't dismiss it totally. I don't because I've seen things, I've experienced things myself. I can't dismiss it dismiss it totally, but I guess you know you could look at John as someone who's just plain not telling you the truth. You'd have to wonder why, and I think we'll talk about that aspect and take phone calls in a moment. Loony, crazy, prevaricator, huckster. I would imagine, John, that you understand that a lot of people, when they hear of these kinds of claims, particularly you know physicists, for example, PhDs, people in the sciences, people even in industry who who might be interested in what you're doing, potentially interested, certainly if your claims were true, they might be tempted to call you lots of those things and to call you crazy and just I mean on the there's such fantastic claims you either have to react to it with enough interest to pursue it and try and figure out what's going on here. This is so incredible, or just dismiss it and throw one of those words out. I guess you're used to dealing with that, right?
 
 [02:12:00] John Hutchison:  
 Actually, I've never. I've had a few negative comments from academics, but from all the scientists I met, they seem to be involved with the military-industrial complex throughout the United United States, Germany, and that has no negativity. They seem to have quite an interest in it.
@@ -2691,7 +2691,7 @@ Well,
 Trying to keep a sense of humor here myself.
 
 [02:36:12] Art Bell:  
-Well, I wasn't so much thinking of you, to be honest, as I as I was some others. But I'll just let that go and move on here. Wildcard line, you're on the air with John Hutchison. Hello.
+Well, I wasn't so much thinking of you, to be honest, as I was some others. But I'll just let that go and move on here. Wildcard line, you're on the air with John Hutchison. Hello.
 
 [02:36:23] Caller 7:  
 Hi. How you doing?
@@ -2811,7 +2811,7 @@ You would
 Absolutely.
 
 [02:41:48] Art Bell:  
-I said, "He's unbelievable." That's the important question. And if you if you really would, then maybe such a thing would work. Who knows? I must admit I still have some doubts. I'm intrigued because I know there's something to this. I just don't know how much yet. I know there's something here because I've observed it myself.
+I said, "He's unbelievable." That's the important question. And if you really would, then maybe such a thing would work. Who knows? I must admit I still have some doubts. I'm intrigued because I know there's something to this. I just don't know how much yet. I know there's something here because I've observed it myself.
 
 [02:42:07] Caller 8 (Michael):  
 Well, I talked to Dean Radin two and a half years ago when he was on with Mike Siegel. He's a very serious scientist, as you know. You've talked to him.

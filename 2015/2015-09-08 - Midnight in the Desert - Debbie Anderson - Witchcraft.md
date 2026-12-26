@@ -1166,7 +1166,7 @@ I apologize. I don't have a problem with them. As a matter of fact, I have quite
 Why do you have a problem with it, caller? Where where?
 
 [01:22:48] Caller 6 (Larry):  
-Well, it may it may be that I just don't know enough about it. But the things that I have heard about it, when I also heard, I didn't think women could get be masons.
+Well, it may be that I just don't know enough about it. But the things that I have heard about it, when I also heard, I didn't think women could get be masons.
 
 [01:23:00] Debbie Anderson:  
 That is true for the two predominant orders of Freemasonry in the United States, one being Free and Accepted Masonry, the second is Prince Hall Masonry. I am a member of the order Le Droit Humain, the American Federation. This is an order that came out of France, and was and also had a lot of has a lot of adherents in England. But we are co equal with men in my order. There is no difference, man or woman, religion or not religion. We're all Freemasons and brothers and sisters together.
@@ -2368,4 +2368,4 @@ Good night.
 All good things.
 
 [02:20:24] Art Bell:  
-Thank you. All right. Now listen. Tomorrow night, I'm going to have I'm going to have a lady on who has been with Bigfoot in East Texas for many, many years. It's going to be a show you're never going to forget. Again, that's tomorrow night. It's East Texas. That that location may resonate with you. From the high desert, I'm Art Bell. Good night.
+Thank you. All right. Now listen. Tomorrow night, I'm going to have a lady on who has been with Bigfoot in East Texas for many, many years. It's going to be a show you're never going to forget. Again, that's tomorrow night. It's East Texas. That that location may resonate with you. From the high desert, I'm Art Bell. Good night.

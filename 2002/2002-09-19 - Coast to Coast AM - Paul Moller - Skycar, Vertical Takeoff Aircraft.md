@@ -1190,7 +1190,7 @@ Oh yes, paramilitary applications are really big, and they're ideal because you 
 On the other hand, the drug guys would have it too.
 
 [02:00:24] Paul Moller:  
-Well, I mean, with all the advantages, there are ways to control that. Of course, in the world that I've described, where we have a completely electronically integrated control network, we're going to know everybody who's out there. I mean, that's one element where security of you know personal security of people worrying about knowing who they are and where they are is going to go away. We're going to know where everybody is and who they are up there at all times. So it's going to be it's going to be part of a changing world, not just because of the Skycar, but because that's the way we're going.
+Well, I mean, with all the advantages, there are ways to control that. Of course, in the world that I've described, where we have a completely electronically integrated control network, we're going to know everybody who's out there. I mean, that's one element where security of you know personal security of people worrying about knowing who they are and where they are is going to go away. We're going to know where everybody is and who they are up there at all times. So it's going to be part of a changing world, not just because of the Skycar, but because that's the way we're going.
 
 [02:00:54] Art Bell:  
 Doctor, isn't this likely to totally destroy these speed trap towns?

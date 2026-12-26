@@ -466,7 +466,7 @@ Because he's talking about predictions and stuff that things that are going to b
 All right. Well, let me tell you a little secret. All right. Mm-hmm. This is Art Bell, and you are on the air, and so everybody heard what you just said. Uh-oh.
 
 [00:34:51] Caller 9:  
-Okay. Well, let me. Here's the thing: is there is a scripture in the Book of Mormon that talks about that talks about when Christ came to visit the Central American area, and he came down there and talked to some people that became his apostles there, and they. I'm sorry, I'm so nervous.
+Okay. Well, let me. Here's the thing: is there is a scripture in the Book of Mormon that talks about when Christ came to visit the Central American area, and he came down there and talked to some people that became his apostles there, and they. I'm sorry, I'm so nervous.
 
 [00:35:30] Art Bell:  
 Just try to get to your point, sir.

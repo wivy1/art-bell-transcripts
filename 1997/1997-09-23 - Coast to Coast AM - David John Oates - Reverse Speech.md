@@ -428,7 +428,7 @@ And yes, a very aggressive reversal. We all use Nazi love. Yeah, he's Nazi love.
 We all, yeah, we all use Nazi love.
 
 [00:27:57] David John Oates:  
-Nazi love. And he's talking forwards about he's talking forwards about the protection and the force that supposedly takes place in this Area 51. So I think he's getting into that whole thought pattern. And is there's a conspiratorial type tone to his voice and the whole way he's speaking? And I can certainly see how he would have gotten your back up that there's this man an enemy, and we all use Nazi love. Are two very direct attacking reversals. And then your whole tone in the interview shifted fairly, fairly dramatically. And let me play you the next reversal on you. With this is right at the very end, and I've got several reversals on you this time. You asked me last time to.
+Nazi love. And he's talking forwards about the protection and the force that supposedly takes place in this Area 51. So I think he's getting into that whole thought pattern. And is there's a conspiratorial type tone to his voice and the whole way he's speaking? And I can certainly see how he would have gotten your back up that there's this man an enemy, and we all use Nazi love. Are two very direct attacking reversals. And then your whole tone in the interview shifted fairly, fairly dramatically. And let me play you the next reversal on you. With this is right at the very end, and I've got several reversals on you this time. You asked me last time to.
 
 [00:28:48] Art Bell:  
 I did. I said, "Yeah, go ahead and reverse me."

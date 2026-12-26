@@ -722,7 +722,7 @@ And it's made with a material stronger than Teflon.
 Yes, but if it were to encounter winds anywhere near 300 miles an hour, imagine what would occur.
 
 [00:44:29] Caller 11 (Scott):  
-Well, I'm I they took this into consideration. I guess time will tell on Friday, but I don't believe there's going to be any problem with it. They did they spent most of the research money that they had on testing the system, and they tested it through a lot of different scenarios. And I don't believe that they're going to be they're going to be kiboshed by a strong wind. They tested it for stronger winds than that they're going to then 300. So I don't see any problem. But time will tell on Friday, won't it?
+Well, I'm I they took this into consideration. I guess time will tell on Friday, but I don't believe there's going to be any problem with it. They did they spent most of the research money that they had on testing the system, and they tested it through a lot of different scenarios. And I don't believe that they're going to be kiboshed by a strong wind. They tested it for stronger winds than that they're going to then 300. So I don't see any problem. But time will tell on Friday, won't it?
 
 [00:44:55] Art Bell:  
 Yes, sir. It will. Anyway, I love. And again, I'm not I don't I'm not reading anything into anything. I just read the story as it came across.

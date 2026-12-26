@@ -245,7 +245,7 @@ Oh, that's really creepy. Oh, that's very creepy.
 And then I popped out of this like trance-like state, and I had like ghost temple. I was like, whoa.
 
 [00:33:21] Art Bell:  
-That would that would utterly totally do me in, Sandy. Thank you. I'm expecting we're going to hear that was Sandy in Chicago. We're going to hear probably more like that. That would be that would utterly completely creep me out. Can you imagine turning around? There you are, right? But the eyes are looking down or something, and then as you watch in the mirror, the eyes look-they come up to you. Ay ay ay. Incredible, absolutely incredible. That would that would do me. On the first time caller line, you're on the air. Good morning.
+That would utterly totally do me in, Sandy. Thank you. I'm expecting we're going to hear that was Sandy in Chicago. We're going to hear probably more like that. That would be that would utterly completely creep me out. Can you imagine turning around? There you are, right? But the eyes are looking down or something, and then as you watch in the mirror, the eyes look-they come up to you. Ay ay ay. Incredible, absolutely incredible. That would that would do me. On the first time caller line, you're on the air. Good morning.
 
 [00:34:01] Caller 5 (Eric):  
 Yeah, this is Eric from St. Paul.
@@ -2781,7 +2781,7 @@ Right, there's residual radiation from it, and the concern was, was it a weapon,
 Right.
 
 [02:48:42] Caller 31 (Mark):  
-And we were brought out from Virginia, steamed out, and not to give you specific minutes, seconds, location, just approximately 250 miles out of Aberdeen, Scotland, is where we were. You can draw a circle and narrow it down pretty quick. At that depth, you can you can limit the waters.
+And we were brought out from Virginia, steamed out, and not to give you specific minutes, seconds, location, just approximately 250 miles out of Aberdeen, Scotland, is where we were. You can draw a circle and narrow it down pretty quick. At that depth, you can limit the waters.
 
 [02:49:01] Art Bell:  
 Yes, sir.
@@ -2811,7 +2811,7 @@ Triangle. In best way to describe it, it would be nosed in with about two thirds
 Yes, sir.
 
 [02:50:11] Caller 31 (Mark):  
-And as you come out the triangular shape at the back, it was rounded as it as it came to the corner. What would be the corner of the triangle? They were rounded on both sides and flat across.
+And as you come out the triangular shape at the back, it was rounded as it came to the corner. What would be the corner of the triangle? They were rounded on both sides and flat across.
 
 [02:50:23] Art Bell:  
 Oh, really?
@@ -2955,7 +2955,7 @@ Just under a mile and a half, right?
 A mile and a half down, and you located this craft, which was a triangular in shape, and you were seeing the back portion of it.
 
 [03:01:50] Caller 31 (Mark):  
-Right at this at this point, we we'd come over almost what you I would best describe as broadside to the craft. The nose, what I would determine is the nose end was submerged in mud.
+Right at this point, we we'd come over almost what you I would best describe as broadside to the craft. The nose, what I would determine is the nose end was submerged in mud.
 
 [03:02:07] Art Bell:  
 And what were you? What was your ship? What were you in?
@@ -3490,7 +3490,7 @@ That's really weird, and and you you knew he was looking for the two of you.
 Well, he was looking for her mainly, yeah, and he was like peeping in their back window and stuff. And he had gotten down off of there, and we were like, honest to gosh, we were like 4 feet away from each other, eye to eye, and nothing.
 
 [03:34:39] Art Bell:  
-It may it may have had to do with intent.
+It may have had to do with intent.
 
 [03:34:42] Caller 33:  
 Ah, maybe so. He was so focused.

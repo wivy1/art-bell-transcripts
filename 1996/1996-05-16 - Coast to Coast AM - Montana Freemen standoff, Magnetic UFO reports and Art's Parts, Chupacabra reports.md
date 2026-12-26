@@ -379,7 +379,7 @@ No.
 I mean, we got militias all around here and everywhere else.
 
 [00:37:20] Art Bell:  
-Yeah. No, I don't. I think there are some fringe groups that are supporting the freemen, but that by and large, most mainstream militias are hanging back. Do not support. Nor do they say they're going to come rushing in if something begins to occur. However, if enough fringe groups were to become involved in a confrontation, and it spread, then some of the mainstream militias would begin to move, and then you'd have, then you'd have a war. Does that answer your question?
+Yeah. No, I don't. I think there are some fringe groups that are supporting the freemen, but that by and large, most mainstream militias are hanging back. Do not support. Nor do they say they're going to come rushing in if something begins to occur. However, if enough fringe groups were to become involved in a confrontation, and it spread, then some of the mainstream militias would begin to move, and then you'd have a war. Does that answer your question?
 
 [00:38:00] Caller 8 (Todd):  
 Yeah, it does. It would take quite a bit to get the bigger ones into it. I'd say
@@ -922,10 +922,10 @@ Right, you're right, and and because they haven't, that shows you that most most
 And if they haven't, we're behind them. I'm sure in making that decision. So if if the militia has not made that decision, then what should be done? Should these men then be brought to just justice as you would be or I would be?
 
 [01:14:35] Caller 16 (Tim):  
-Yeah, I think they should, and I think they will be. And as far as what gives them the right to have their say before they are brought to justice, I think if you look at it from their point of view, they're about to be railroaded. Now, I don't believe they are. You don't. We both. I think we both agree that they should be in jail, or at least be in court in front of a jury. But from their point of view, they're about to get railroaded. So they want to get they want to make public whatever it is they want to say before they are, you know, shelved, put away. And I think that's what gives them the right to take their stand and have their say before they before they are put away.
+Yeah, I think they should, and I think they will be. And as far as what gives them the right to have their say before they are brought to justice, I think if you look at it from their point of view, they're about to be railroaded. Now, I don't believe they are. You don't. We both. I think we both agree that they should be in jail, or at least be in court in front of a jury. But from their point of view, they're about to get railroaded. So they want to get they want to make public whatever it is they want to say before they are, you know, shelved, put away. And I think that's what gives them the right to take their stand and have their say before they are put away.
 
 [01:15:24] Art Bell:  
-Well, well, all right. Then, what do you, what do you have to say about this? That then other people, groups, or individuals, at the point of a gun or the threat of a bomb or whatever it is, will demand their various little demands before they are taken in front of a court for judgment. You think that's okay? That that would begin to happen generally?
+Well, well, all right. Then, what do you have to say about this? That then other people, groups, or individuals, at the point of a gun or the threat of a bomb or whatever it is, will demand their various little demands before they are taken in front of a court for judgment. You think that's okay? That that would begin to happen generally?
 
 [01:15:52] Caller 16 (Tim):  
 Well, it may or may not begin to happen generally. If it does, obviously, or I think by by course, the authorities, the law enforcement, are going to take each each situation case by case, and if if if they have the if the situation allows them to take the person into custody without giving them their say, that they're going to do that. If they're in a situation like this, where it saves everybody a lot of trouble by letting them say what they want to say, then they'll let them have their say. I think it's a case by case type thing.
@@ -1466,7 +1466,7 @@ You know, I have to say, particularly with regard to your last caller, this woma
 Well, sir, I believe she said it would not be legal for that to be done. She simply wished it could be. She didn't say it could be, sir. Were you listening?
 
 [01:48:12] Caller 25 (Mark):  
-Well, yes, I was, and I didn't hear that. She must have said it as you were speaking, also. But anyway, you know, as far as dealing with these people, you know, fraud. There's no statute limitations on fraud. These people can be taken into custody at any time, and with regard to their request for, you know, having their points of law being reviewed by the Justice Department, you know, I think that in a court of law, there are provisions for administrative remedies like they're talking about, and you know, although I'm not familiar with the finer points of, you know, what they're trying to say, it is legal, and in fact, it's being done in a number of places around the country to establish what are called congressional survey common law townships. Now, I don't know if that's what they're trying to do there, but there are areas where people are basically self-administering their own small government. I mean, and after all, that's how this country was founded. It started from the bottom up, you know, of by and for the people, you know. And I just I think that maybe the best way to save lives and resolve the matter is to let these people come into a courtroom peacefully and you know present their case. And also, as far as the warrants that are being served on them, for example, many warrants will describe the place where the warrant is to be served as the premises. But under law and legal terms, the premises is a place where merchandise is bought or sold. It would have to say that the warrant was being served on a house or a home or a farm or whatever it is for it to be valid. Plus, under the Fourth and the Fifth Amendment, when a warrant is served, it also has to be accompanied by an oath and an affidavit swearing out the probable cause and the people to be taken and the places to be searched. You know, if these if these criteria are met, then the warrant is invalid.
+Well, yes, I was, and I didn't hear that. She must have said it as you were speaking, also. But anyway, you know, as far as dealing with these people, you know, fraud. There's no statute limitations on fraud. These people can be taken into custody at any time, and with regard to their request for, you know, having their points of law being reviewed by the Justice Department, you know, I think that in a court of law, there are provisions for administrative remedies like they're talking about, and you know, although I'm not familiar with the finer points of, you know, what they're trying to say, it is legal, and in fact, it's being done in a number of places around the country to establish what are called congressional survey common law townships. Now, I don't know if that's what they're trying to do there, but there are areas where people are basically self-administering their own small government. I mean, and after all, that's how this country was founded. It started from the bottom up, you know, of by and for the people, you know. And I just I think that maybe the best way to save lives and resolve the matter is to let these people come into a courtroom peacefully and you know present their case. And also, as far as the warrants that are being served on them, for example, many warrants will describe the place where the warrant is to be served as the premises. But under law and legal terms, the premises is a place where merchandise is bought or sold. It would have to say that the warrant was being served on a house or a home or a farm or whatever it is for it to be valid. Plus, under the Fourth and the Fifth Amendment, when a warrant is served, it also has to be accompanied by an oath and an affidavit swearing out the probable cause and the people to be taken and the places to be searched. You know, if these criteria are met, then the warrant is invalid.
 
 [01:50:22] Art Bell:  
 Well, what makes you think the criterion has not been met?
@@ -1577,7 +1577,7 @@ I appreciate your having said it, sir. And I don't imagine they are the same thi
 Is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [02:00:18] Art Bell:  
-"Art, I love the idea of a required class on conspiracies. We were talking about that earlier. But if such a class should be developed, the next big conspiracy theory will be about which conspiracies were so important they were protected by not being included in the curriculum. My head hurts." Brian in Albuquerque. Well, I was just thinking that if we had a good required class in school on conspiracies, then we would be able to talk more intelligently about them. In other words, we would have all of the names which you can get anyway behind the Trilateral Commission, for example, of Council on Foreign Relations, and we'd all be able to toss about the Bilderbergs' name and all the rest of them at a moment's notice. Wonder who would teach a class like that? Somebody really good with conspiracies, somebody who would put a chill down your spine every moment as you as you went through each new chapter. Then, of course, which would be the conspiracies that would be the center portion of the curriculum, which would be left out, and as this faxer says, there would be such a big argument over the fact that this or that conspiracy was not included, which in itself would be then a conspiracy, and finally have to be included. Take two aspirin. Call me in the morning, Brian. East of the Rockies, you're on the air. Hi.
+"Art, I love the idea of a required class on conspiracies. We were talking about that earlier. But if such a class should be developed, the next big conspiracy theory will be about which conspiracies were so important they were protected by not being included in the curriculum. My head hurts." Brian in Albuquerque. Well, I was just thinking that if we had a good required class in school on conspiracies, then we would be able to talk more intelligently about them. In other words, we would have all of the names which you can get anyway behind the Trilateral Commission, for example, of Council on Foreign Relations, and we'd all be able to toss about the Bilderbergs' name and all the rest of them at a moment's notice. Wonder who would teach a class like that? Somebody really good with conspiracies, somebody who would put a chill down your spine every moment as you went through each new chapter. Then, of course, which would be the conspiracies that would be the center portion of the curriculum, which would be left out, and as this faxer says, there would be such a big argument over the fact that this or that conspiracy was not included, which in itself would be then a conspiracy, and finally have to be included. Take two aspirin. Call me in the morning, Brian. East of the Rockies, you're on the air. Hi.
 
 [02:01:54] Caller 29 (Mike):  
 Hi. This is Mike from Michigan.
@@ -1805,7 +1805,7 @@ You know these new $100 bills. I noticed something about them. Well, not only ar
 They are ugly.
 
 [02:16:44] Caller 33:  
-Yeah, but they're ugly-looking to make them look cheaper, to make it to give them the perception they're talking about devaluing the money, and then even go further; they put cheaper ink on these on these bills than they do on the former bills.
+Yeah, but they're ugly-looking to make them look cheaper, to make it to give them the perception they're talking about devaluing the money, and then even go further; they put cheaper ink on these bills than they do on the former bills.
 
 [02:17:01] Art Bell:  
 Mm-hmm.
@@ -2114,7 +2114,7 @@ And we keep coming back until we learn all our lessons. And evidently there was 
 kind of like kind of like flunking in school.
 
 [02:31:32] Caller 38 (Sierra):  
-What that or almost like a computer glitch? I don't know. I don't know. But I just remember I was really sad at having to go, and then my next memory was being in my mother's womb before I was born, and I remember the safeness, the security. Like the other lady that briefly spoke about the light. It was a pinkish color. I don't remember hearing anything when I when I was there in the womb, but but I remember the delivery. I remember the bright lights. I even remember them wheeling me out beside my mother in the hospital in the particular room because I'm 47 now, so it's quite a few years ago. But I can tell you what the bed was like. In fact, I me and my mother went back about five years ago. My mother and I, I should say, and we went to the hospital where I was born. And I knew exactly, exactly the room we were in, the room number, and this isn't anything my mother discussed with me. It's
+What that or almost like a computer glitch? I don't know. I don't know. But I just remember I was really sad at having to go, and then my next memory was being in my mother's womb before I was born, and I remember the safeness, the security. Like the other lady that briefly spoke about the light. It was a pinkish color. I don't remember hearing anything when I was there in the womb, but but I remember the delivery. I remember the bright lights. I even remember them wheeling me out beside my mother in the hospital in the particular room because I'm 47 now, so it's quite a few years ago. But I can tell you what the bed was like. In fact, I me and my mother went back about five years ago. My mother and I, I should say, and we went to the hospital where I was born. And I knew exactly, exactly the room we were in, the room number, and this isn't anything my mother discussed with me. It's
 
 [02:32:37] Art Bell:  
 Amazing.
@@ -2306,13 +2306,13 @@ I think they probably would have been found guilty.
 And OJ gets acquitted.
 
 [02:44:11] Caller 40 (Matt):  
-But that in and of itself has nothing to do with the Freemen. I only used OJ and his flight as you know, in the context of illustrating a point that guilt is guilt. When you when you show that you're guilty, you are guilty.
+But that in and of itself has nothing to do with the Freemen. I only used OJ and his flight as you know, in the context of illustrating a point that guilt is guilt. When you show that you're guilty, you are guilty.
 
 [02:44:27] Caller 39 (Kevin):  
 That's not entirely true.
 
 [02:44:27] Caller 40 (Matt):  
-And there again, I will say if they if they truly are innocent, if they haven't done a dang thing wrong, then let them come out, have their day in court. Otherwise, in that you know that dog don't hunt.
+And there again, I will say if they truly are innocent, if they haven't done a dang thing wrong, then let them come out, have their day in court. Otherwise, in that you know that dog don't hunt.
 
 [02:44:40] Caller 39 (Kevin):  
 No, because I'll tell you why our courts are are a sham. That's why they know what goes on in court. The fact is that if you can throw mega bucks at the court system, you can maybe get your due process. Okay, but if you don't have mega bucks, you'll be slammed in jail just like Schweitzer is waiting in jail right now. You will not have access to law, not have access to your families, not have access to decent counsel because the lawyers are all all a bunch of whores that'll do whatever the government tells them to do, and they took an oath to that effect. They took an oath to support the Constitution, but to defend the government. Okay, I bet you didn't know about that one.
@@ -2587,7 +2587,7 @@ And I was wondering if there was any chance you might could do us a favor. There
 Yes.
 
 [03:08:26] Caller 44 (Joe):  
-But we never get enough of it. So what my idea is, why don't you why don't you make a a compilation, a tape or a CD or whatever you prefer, of all of your bumper music and and then you could put on the air and we could all play those songs all the way through.
+But we never get enough of it. So what my idea is, why don't you make a a compilation, a tape or a CD or whatever you prefer, of all of your bumper music and and then you could put on the air and we could all play those songs all the way through.
 
 [03:08:42] Art Bell:  
 Well, the problem with that is that each one of those songs is in itself copyrighted, obviously, and it would be a nightmare trying to get releases on all the copyrights. It's not impossible, but it would be quite a you know a job.
@@ -2611,7 +2611,7 @@ And I wanted to say one other thing. I was listening to Charlie tonight, and on 
 Really?
 
 [03:09:40] Caller 44 (Joe):  
-But he sort of sounded like his old self again tonight, and it and it seems fitting to me that he would admire someone like William Tecumseh Sherman, who, being a Texan, is not dear to my heart, and I think that really he's he's vilified much as Charlie is by people on in both the north and the south, and he's he is given to fits of uncontrollable anger, or at least he was.
+But he sort of sounded like his old self again tonight, and it seems fitting to me that he would admire someone like William Tecumseh Sherman, who, being a Texan, is not dear to my heart, and I think that really he's he's vilified much as Charlie is by people on in both the north and the south, and he's he is given to fits of uncontrollable anger, or at least he was.
 
 [03:10:05] Art Bell:  
 So you like Charlie better when he's his cantankerous, ridiculous self, eh?

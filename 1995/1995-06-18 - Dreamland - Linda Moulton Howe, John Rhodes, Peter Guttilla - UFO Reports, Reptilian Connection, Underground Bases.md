@@ -459,7 +459,7 @@ That the low magnitude earthquakes between 1982 and 1993. Some of them, like I t
 Yes, that's what I've been doing, and and I've been doing, John, talk radio a long time now, and it is to the point now where I'm reporting one or two earthquakes a day most times. So you say there's an 8,000%?
 
 [00:42:57] John Rhodes:  
-In some in some cases it is. The larger magnitude earthquakes have not increased in frequency. There's beginning to, but overall the lower magnitude earthquakes have over a ten year period or twelve year period. This shows that it's building up for massive energy release because it's got to snap somewhere along the line.
+In some cases it is. The larger magnitude earthquakes have not increased in frequency. There's beginning to, but overall the lower magnitude earthquakes have over a ten year period or twelve year period. This shows that it's building up for massive energy release because it's got to snap somewhere along the line.
 
 When we look at the fact that FEMA, as an organization, $10 out of $11, according to some of the reports and newspapers that were reported, said that FEMA spent $11, excuse me, $11 out of $12 preparing the United States for Armageddon, I think that yes, there's a definite worry about nuclear weapons getting into third world countries' hands and terrorist hands. But there's also a very logical precaution that our government would have to take in order to ensure ensure its own survival, and that's one of the reasons that, like since the 1950s, they've been heavily heavily involved with building very very deep underground bunkers.
 
@@ -961,7 +961,7 @@ Absolutely. And-
 So that that process is ongoing.
 
 [01:27:40] John Rhodes:  
-Oh yeah, and if they if they land there first, and finally they start reacting properly, or so that when we are finally able to see that they have been there, and we don't see people running through the streets, then it'll help us react a little bit more calmly to the acceptance of their arrival.
+Oh yeah, and if they land there first, and finally they start reacting properly, or so that when we are finally able to see that they have been there, and we don't see people running through the streets, then it'll help us react a little bit more calmly to the acceptance of their arrival.
 
 But also remember Mexico City sits atop an ancient city of Mexico called Tenochtitlan. Tenochtitlan was the initial city created by the Aztecs, and of course, the ancient god of the Aztecs was Quetzalcoatl. Now, when Quetzalcoatl was done, this winged serpent being was done with all his divine work down there. He said, when he left, "I will return one day and I will redeem my people," which is exactly the same promise as you've heard other religious deities throughout all Earth say.
 

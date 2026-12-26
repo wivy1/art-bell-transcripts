@@ -131,7 +131,7 @@ As long as those were the values that that were prevailing.
 Yeah, and as long as they do, there will not be a one world government, so you don't have anything to worry about. But as I said, if there is, I want a high position.
 
 [00:26:03] Caller 2 (Gib):  
-Where do you think the quickening? I mean, when you when you talk about all of these things like the quickening, what what is your thoughts as to where it's leading?
+Where do you think the quickening? I mean, when you talk about all of these things like the quickening, what what is your thoughts as to where it's leading?
 
 [00:26:10] Art Bell:  
 Or you know, that's a very good question. And the honest answer is, I have no idea. I am an observer. I am not a prophet. I am not a religious. I don't come at it from a religious angle. I don't think God's about to come down and rapture us all, or part of it. I don't. I have no idea, sir. What are you saying? I leave that to all of you. I simply observe the news, close in, close up, day in and day out for years and years and years, and I clearly see there is an acceleration.
@@ -557,7 +557,7 @@ It was a mutual agreement.
 Mutual agreement. Where, Major, can this go? In other words, as these abilities continue to develop, where do you think the ceiling might be?
 
 [01:04:33] Edward A. Dames:  
-I don't know, Mr. Bell. I really don't know. would be a world without secrets. What kind of a world that would be? I think it might be a better world, but I can only I can only speculate, as as can you. It's a profound tool.
+I don't know, Mr. Bell. I really don't know. would be a world without secrets. What kind of a world that would be? I think it might be a better world, but I can only speculate, as as can you. It's a profound tool.
 
 [01:04:48] Art Bell:  
 I understand why it scares people. I don't want somebody in my mind.
@@ -650,7 +650,7 @@ AIDS research.
 Yeah, some AIDS research. We actually had almost land on the project to look at the origin of AIDS. Now, now we have to be careful when we do something like this too. AIDS is both a disease and a virus. So when you're searching the collective unconscious, the way that we do it in a very rigorous systematic manner, if we are looking for the origin of the AIDS virus, we can go back ten thousand, forty thousand years, where appeared to be a canine virus that jumped ship and became simian or monkey born. But if we look for if we just target the topical idea of AIDS, then we see a number of a couple decades ago its its beginnings as a pandemic. So we have to be very careful about what we call cueing those search terms.
 
 [01:13:37] Art Bell:  
-All right, you keep using the term collective unconscious. Now delineate that kind of work with a specific target. How do you how do you collect information from the collective? And by that, I assume you mean the world's unconscious,
+All right, you keep using the term collective unconscious. Now delineate that kind of work with a specific target. How do you collect information from the collective? And by that, I assume you mean the world's unconscious,
 
 [01:13:54] Edward A. Dames:  
 The global mind. The
@@ -1206,7 +1206,7 @@ Well, no, not really, because I'm not really affiliated any longer with any acad
 No, well, colleagues colleagues can level some pretty vicious criticism.
 
 [01:55:33] Dr. Rod Lewis:  
-Sure, and I'm always happy to discuss the matter with them, and and I don't I don't have all the answers, right? That's for sure. I'm I consider myself a relative newcomer to the field and sort of a novice at all this, but I certainly think there's a lot of things that we don't understand, and certainly science does have a habit of changing rather drastically. Opinions about how things work. One being, for a number of years I can remember as a as an elementary school student and a junior high school student being told that the dinosaurs died because of climate changes, and this happened very slowly and over millions and millions of years. And now we hear about the KT event, which they think that perhaps what happened was a large impactor hit somewhere around the Yucatan Peninsula,
+Sure, and I'm always happy to discuss the matter with them, and and I don't have all the answers, right? That's for sure. I'm I consider myself a relative newcomer to the field and sort of a novice at all this, but I certainly think there's a lot of things that we don't understand, and certainly science does have a habit of changing rather drastically. Opinions about how things work. One being, for a number of years I can remember as a as an elementary school student and a junior high school student being told that the dinosaurs died because of climate changes, and this happened very slowly and over millions and millions of years. And now we hear about the KT event, which they think that perhaps what happened was a large impactor hit somewhere around the Yucatan Peninsula,
 
 [01:56:21] Art Bell:  
 Mm-hmm.
@@ -1533,7 +1533,7 @@ Hi, and and I have I have a degree at UCSD in cognitive science. We study the na
 Right. So- excuse me, where are you going with this?
 
 [02:18:36] Caller 12 (Steve):  
-Well, my point is, I'm really interested in how could you. I'm very open. I'm really curious about about this stuff. How could you convince somebody with hard science in terms of double blind studies, research results available, say on the internet or wherever else that we could look at data that could support in terms in terms of the nature of the studies and the science behind behind it all to convince somebody at UCSD that this is not like my fiance and I reading each other's minds when we just know each other really well.
+Well, my point is, I'm really interested in how could you. I'm very open. I'm really curious about about this stuff. How could you convince somebody with hard science in terms of double blind studies, research results available, say on the internet or wherever else that we could look at data that could support in terms of the nature of the studies and the science behind behind it all to convince somebody at UCSD that this is not like my fiance and I reading each other's minds when we just know each other really well.
 
 [02:19:13] Art Bell:  
 All right. Well, I'll let you answer it, Doctor.
@@ -1614,7 +1614,7 @@ Certainly, a lot of people are waking up to that one,
 Right?
 
 [02:22:17] Art Bell:  
-So it's very much it is very much the same, really. There are many paths to this to this knowledge or to this contact with whatever it is, and we're not really sure, are we, exactly what it is that we're reaching out and sort of touching?
+So it's very much it is very much the same, really. There are many paths to this knowledge or to this contact with whatever it is, and we're not really sure, are we, exactly what it is that we're reaching out and sort of touching?
 
 [02:22:34] Dr. Rod Lewis:  
 No, and I don't think we're going to know, Art, until we look at it in hindsight. It's going to be 2020

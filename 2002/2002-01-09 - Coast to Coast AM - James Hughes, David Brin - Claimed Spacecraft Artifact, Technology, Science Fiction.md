@@ -1237,7 +1237,7 @@ Maybe there's none. I don't know. I was just curious how you.
 Well, I would like to make sure that that child is loved. I'd like to make sure first off that there's not a huge expectation that this is going to be a duplicate of this person because he's not. He's going to be raised differently, and that he deserves to run his own life.
 
 [01:10:14] Art Bell:  
-All right. What about the prospect then taking another leap, and that is, it would be possible to have designer people. For example, you could you could certainly in the cloning process ensure that some functions of the brain are essentially disabled, and that this being is and would be a very nice, happy, fulfilled, willing slave.
+All right. What about the prospect then taking another leap, and that is, it would be possible to have designer people. For example, you could certainly in the cloning process ensure that some functions of the brain are essentially disabled, and that this being is and would be a very nice, happy, fulfilled, willing slave.
 
 [01:10:44] David Brin:  
 Well, again, we have to make decisions ourselves in ways that that well, it goes back to what we were talking about before. The ideal set of laws for Americans is law is a set of laws that lets us have our cake and eat it. In other words, we're used to trying our best to get the good and eliminate the bad, and we've been very, very good at it.
@@ -1749,7 +1749,7 @@ Well, of course they like him. Don't you know why they like him?
 Go on.
 
 [01:45:18] Art Bell:  
-Well, actually, I just told you why they like him when I when I made the analogy to the Air Force presentation.
+Well, actually, I just told you why they like him when I made the analogy to the Air Force presentation.
 
 [01:45:24] David Brin:  
 Well, perhaps I know the guy to be very very smart.
@@ -2528,7 +2528,7 @@ I think that's an utterly fascinating subject, an utterly fascinating possibilit
 All alone.
 
 [02:38:59] David Brin:  
-We may be the first to go out there, and there may be something that's systematically winnowing and chaffing, just just cutting down the numbers, cutting down new life forms as they as they make it up. Now we used to think that it would be nuclear war, but we seem to at least prove that it's possible to get past it. Even if we fry ourselves in the nuclear war, we proved that we could have not done it. Maybe it's ecological self-destruction. But you know what? Each time we run into one of these things, we turn out to be a little smarter than we thought we were. Just as we're proving to be a little nicer and a little wiser than we thought we were a few years ago. Now I may be known as this freaking optimist, but it may be that we will be the first intelligent life form to evade all of these traps and get out there and and teach the others. In other words, instead of like the Earth stood still, aliens coming down and lecturing to us, maybe we'll be the ones to get out there and rescue, not only dolphins and chimps from their frustration here on Earth, but to go out there and rescue everybody else who might get trapped or or might get destroyed by their own self indulgences.
+We may be the first to go out there, and there may be something that's systematically winnowing and chaffing, just just cutting down the numbers, cutting down new life forms as they make it up. Now we used to think that it would be nuclear war, but we seem to at least prove that it's possible to get past it. Even if we fry ourselves in the nuclear war, we proved that we could have not done it. Maybe it's ecological self-destruction. But you know what? Each time we run into one of these things, we turn out to be a little smarter than we thought we were. Just as we're proving to be a little nicer and a little wiser than we thought we were a few years ago. Now I may be known as this freaking optimist, but it may be that we will be the first intelligent life form to evade all of these traps and get out there and and teach the others. In other words, instead of like the Earth stood still, aliens coming down and lecturing to us, maybe we'll be the ones to get out there and rescue, not only dolphins and chimps from their frustration here on Earth, but to go out there and rescue everybody else who might get trapped or or might get destroyed by their own self indulgences.
 
 [02:40:12] Art Bell:  
 Well, and or even going a step further, there is no other life. In other words, we are alone.

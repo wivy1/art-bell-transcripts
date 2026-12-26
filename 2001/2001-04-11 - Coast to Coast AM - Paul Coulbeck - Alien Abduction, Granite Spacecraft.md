@@ -3170,7 +3170,7 @@ Oh that's amazing.
 Yeah, to go on its own, it'll explode.
 
 [02:59:43] Caller 15 (Daniel):  
-There's something really interesting I want to point out, and I and I won't take a lot of time, Art. I'm out in the desert, and I could lose you any time here. But my brother had an implant at the time, and he's never had that even looked at. But it in his leg, it's in his thigh, and I just thought, you know, that is really interesting. There's something that we really ought to look at, and that is to look at the implant he's got. Now he's seen it on X-ray, but we'll get a look at that. And I just want to commend your caller and the fellow who he is working with, and say good job, and thank you also. What you're doing on here tonight has given me a lot of information and a lot of help where I couldn't get it before, and I just want to say thanks to all three of you.
+There's something really interesting I want to point out, and I won't take a lot of time, Art. I'm out in the desert, and I could lose you any time here. But my brother had an implant at the time, and he's never had that even looked at. But it in his leg, it's in his thigh, and I just thought, you know, that is really interesting. There's something that we really ought to look at, and that is to look at the implant he's got. Now he's seen it on X-ray, but we'll get a look at that. And I just want to commend your caller and the fellow who he is working with, and say good job, and thank you also. What you're doing on here tonight has given me a lot of information and a lot of help where I couldn't get it before, and I just want to say thanks to all three of you.
 
 [03:00:22] Art Bell:  
 You're very welcome. Thank you very much, and take care out there in the desert. And here's a fast blast from Carol in Sedona, Arizona. And maybe this makes sense with what I'm hearing after this last caller. She says, "Your guest is right on. Ever since my experience, I've been obsessed with building a magnetic ship. But I thought I was crazy." So this last caller, Daniel, said that these plans are all over the place. That they have been given to us, as in human beings, for a long time. Maybe as long ago as Stonehenge. And so these plans are not all that unique. However, they're real. I mean, that's what I got out of it. You think that's roughly correct?
@@ -3272,7 +3272,7 @@ and that at the same time that this was happening that they would try to do some
 That'd be a welcome beaming,
 
 [03:07:15] Paul Coulbeck:  
-Wouldn't that be right? So I don't I don't know if that's talked about in any religious books or anything, but that's some of the things that they had had put forward.
+Wouldn't that be right? So I don't know if that's talked about in any religious books or anything, but that's some of the things that they had had put forward.
 
 [03:07:27] Art Bell:  
 Knowledge of the krill.
@@ -3716,7 +3716,7 @@ Cleared up her speech entirely, and they gave her this blessing of these little,
 People came and took most of them again. That's why we're not giving the real last name. We don't want to inflame a rush to destroy this man's privacy, and that's exactly what will happen if if we do. So I'm glad we're not doing that. I'm glad. So you actually held the leaves in your hand.
 
 [03:30:10] Paul Coulbeck:  
-Yes, she actually has some now, and then after they told her a lot of things, and she was very comforted by this. They got up, they walked out the door, right by him, like he wasn't even there. They got into the car, drove away. He went back over to talk to her, and she was right back to the way she was before, but not unhappy about being that way because that's the way she is, and she'll tell you that when you when you talk to her.
+Yes, she actually has some now, and then after they told her a lot of things, and she was very comforted by this. They got up, they walked out the door, right by him, like he wasn't even there. They got into the car, drove away. He went back over to talk to her, and she was right back to the way she was before, but not unhappy about being that way because that's the way she is, and she'll tell you that when you talk to her.
 
 [03:30:43] Art Bell:  
 She can speak now.

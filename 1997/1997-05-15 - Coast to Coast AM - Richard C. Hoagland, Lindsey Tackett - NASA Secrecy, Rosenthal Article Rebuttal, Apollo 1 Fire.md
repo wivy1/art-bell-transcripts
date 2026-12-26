@@ -555,7 +555,7 @@ That you. That's right. He asked. His exact words were, I wanted, I wanted the a
 His language translating to the most irate.
 
 [00:59:38] Lindsey Tackett:  
-Right. And and then I said you got you mean to tell me that you got twenty four but you only printed six or have a mini? And he said, well maybe it was about twenty. And those and those were his exact words. And I mean, as as the thirty minutes or so progressed, the things that he was saying were just absolutely incredible. What? Well, I'll give you an example. As as the minutes progress, I started to ask him about well why didn't you want to why did why did you want to put such a slant on it why didn't you want to have more of a less of a derogatory slant and why didn't you want to have more of one favorable to Richard's position and he said it's not it's because the people don't want to hear that stuff they want to hear the screaming wackos and all that stuff he didn't want it in that way but but he those were his in essence what he was saying he wanted
+Right. And and then I said you got you mean to tell me that you got twenty four but you only printed six or have a mini? And he said, well maybe it was about twenty. And those were his exact words. And I mean, as as the thirty minutes or so progressed, the things that he was saying were just absolutely incredible. What? Well, I'll give you an example. As as the minutes progress, I started to ask him about well why didn't you want to why did why did you want to put such a slant on it why didn't you want to have more of a less of a derogatory slant and why didn't you want to have more of one favorable to Richard's position and he said it's not it's because the people don't want to hear that stuff they want to hear the screaming wackos and all that stuff he didn't want it in that way but but he those were his in essence what he was saying he wanted
 
 [01:00:27] Richard C. Hoagland:  
 Well what were his precise words if you can remember
@@ -801,7 +801,7 @@ But you can't really.
 I mean, if you only have an opinion, you've never met a person. How in the hell can you form an opinion detrimentally or? It
 
 [01:19:03] Richard C. Hoagland:  
-Sounds to me like there's a really loaded thing here. It's more than merely an intellectual. You're not worth the oxygen you breathe. There there is there there's real animus. Now again, where does this animus come from? I would I would venture a speculation that Harry Rosenthal is reflecting the opinions and attitudes of people that he trusts and admires and adheres to, and those people are at NASA. So this is a personal reflection of the conversations and discussions in NASA regarding what we're trying to accomplish. If my question would be, if we're so inconsequential, why is there that animus at NASA?
+Sounds to me like there's a really loaded thing here. It's more than merely an intellectual. You're not worth the oxygen you breathe. There there is there there's real animus. Now again, where does this animus come from? I would venture a speculation that Harry Rosenthal is reflecting the opinions and attitudes of people that he trusts and admires and adheres to, and those people are at NASA. So this is a personal reflection of the conversations and discussions in NASA regarding what we're trying to accomplish. If my question would be, if we're so inconsequential, why is there that animus at NASA?
 
 [01:19:52] Art Bell:  
 Well, or for that matter, Richard, if the whole matter is so inconsequential, and you are not worth the air you breathe, why are you worth a two-page Associated Press national news article?
@@ -1726,7 +1726,7 @@ The problem with Kennedy is that the murder of John Kennedy, and it was murder, 
 By somebody.
 
 [02:30:44] Richard C. Hoagland:  
-Took place in a totally different era, when when authority said, when the FBI said, when the Warren Commission said, this is the way it is. Most Americans simply accepted it. There were a few, you know, the guys who wrote the books and the and the I I know a couple of the researchers and have had long discussions. I remember because he's dead now. I can I can tell the story. I stayed one weekend with Carl Sagan when he and Linda were were together. I was it was an extraordinarily interesting weekend. I remember that our weekend parted on a severe note of dissension. This is back in the early seventies because I believe the Warren Commission. Look how far we've come.
+Took place in a totally different era, when when authority said, when the FBI said, when the Warren Commission said, this is the way it is. Most Americans simply accepted it. There were a few, you know, the guys who wrote the books and the and the I I know a couple of the researchers and have had long discussions. I remember because he's dead now. I can tell the story. I stayed one weekend with Carl Sagan when he and Linda were were together. I was it was an extraordinarily interesting weekend. I remember that our weekend parted on a severe note of dissension. This is back in the early seventies because I believe the Warren Commission. Look how far we've come.
 
 [02:31:32] Art Bell:  
 And

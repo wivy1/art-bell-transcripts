@@ -253,7 +253,7 @@ Huh. All right, Lindsey. Hold on. We're going to take a bottom of the hour break
 We continue with your calls to the Kingdom of Nye and Coast to Coast AM with Art Bell. Now here again is Art.
 
 [00:21:35] Art Bell:  
-Here again I am. Let your phone rest easy for the moment. We're talking with a Lindsey Williams about new diseases, and I guess some old ones that are new again in a way. And we're going to begin establishing right now the regimen of taking care of our commercial content right up front, so we can so we can just rock.
+Here again I am. Let your phone rest easy for the moment. We're talking with a Lindsey Williams about new diseases, and I guess some old ones that are new again in a way. And we're going to begin establishing right now the regimen of taking care of our commercial content right up front, so we can just rock.
 
 All right. Once again, my guest, if you're just tuning in, is Lindsey Williams. He's isolated down in an area in Arizona, out in the in a rural area on a cellular telephone, and kind enough to be with us this morning. He's talking about new diseases. He is author of a book called You Can Live. We'll find out more about that, but we are talking about new diseases. AIDS is a new disease. Lindsey, are you there?
 

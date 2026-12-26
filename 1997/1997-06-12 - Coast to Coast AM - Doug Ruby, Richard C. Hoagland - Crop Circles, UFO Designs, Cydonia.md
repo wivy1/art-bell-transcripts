@@ -2469,7 +2469,7 @@ Hi, Jim.
 I was watching your studio cam, and I saw behind you. It looked like a Commodore computer.
 
 [03:23:53] Art Bell:  
-As a matter of fact, there is one there, and my intent for that Commodore. Well, for one thing, if you if you look back there, you will see the Commodore monitor. Yeah. It's one of the best old monitors in the world, and the Commodore computer is presently doing absolutely nothing. But I had planned to use it for ham radio packet, and that's why I'm holding on to it. But otherwise, it is sitting there gathering dust.
+As a matter of fact, there is one there, and my intent for that Commodore. Well, for one thing, if you look back there, you will see the Commodore monitor. Yeah. It's one of the best old monitors in the world, and the Commodore computer is presently doing absolutely nothing. But I had planned to use it for ham radio packet, and that's why I'm holding on to it. But otherwise, it is sitting there gathering dust.
 
 [03:24:23] Caller 27 (Jim):  
 All right, I'm old Commodore fan. Have bunch of them laying around.

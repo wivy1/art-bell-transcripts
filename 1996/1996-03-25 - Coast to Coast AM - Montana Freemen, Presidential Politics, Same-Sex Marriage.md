@@ -452,7 +452,7 @@ I mean, everybody to their own. No. Personally, I like to just hold an open mind
 Yeah, I well, I think we don't know half what's going on. So anyway, keep up the good work.
 
 [00:52:58] Art Bell:  
-Thank you very much. I just hold an open mind on things until I've got proof one way or the other. That's why I allow these topics. I don't I don't trash anything that I'm not sure of. Nor do I support anything that I'm not sure of. 
+Thank you very much. I just hold an open mind on things until I've got proof one way or the other. That's why I allow these topics. I don't trash anything that I'm not sure of. Nor do I support anything that I'm not sure of. 
 
 The dismay of many, I had some lady who wrote me a letter. It was about a ten-page letter, and she told me that I was a traitor, a Nazi, for not supporting Pat Buchanan. And she told me that I was going to be responsible for the brown and black people taking over America. That my kind of attitude was, in her words, traitorous. I wish I had the letter. I'd read you portions of it, but that is paraphrasing it. That's about right. That I personally am going to be responsible for the browning and the blackening of America. Credible. The only way this could have been saved, she said, was my support of Pat Buchanan. But I vacillated. I didn't support him, and I didn't support anybody, actually. And I still don't, actually. You know that? I still don't. I don't support anybody. I don't. I don't support, nor do I embrace any candidate running. Not yet. Maybe not at all. Maybe not ever. I don't know. I'm rather disgusted with the whole thing. I bet there's some other people that feel that way. Don't Clinton? Shh. What difference does it make? Well, it will make some, and I'm sure I'll come around to that point of view eventually. There is a difference between Bob Dole and Bill Clinton. Not as much as I would like. Anyway, back to the phones. First time caller line, you're on the air. Hello.
 
@@ -775,7 +775,7 @@ It's Ryan.
 It's Ryan. Excuse me. Yeah. I'll go the lead this way. I'm interested to know that you said you are Christian and things of that sort. Yes, I am. From my understanding of the Bible, and it's pretty much labeled out there pretty clearly that in God's eyes, two men being together is an abomination. Also, one of the reasons Sodom and Gomorrah were destroyed because of that practice becomes more and more pronounced. My feeling is somewhat is the ripple effect of society. The more things that you let get away, the more rules and rules that you start breaking, and you try to it just becomes more of a ripple effect where you lose your whole semblance of civilization. Or
 
 [01:19:13] Caller 15 (Ryan):  
-You're bringing up another concept here, which is that freedom is safety. Freedom, everything this society does to make things free is to make things safe, and I don't I don't agree with that. With freedom comes a certain responsibility, and safety does not equal freedom.
+You're bringing up another concept here, which is that freedom is safety. Freedom, everything this society does to make things free is to make things safe, and I don't agree with that. With freedom comes a certain responsibility, and safety does not equal freedom.
 
 [01:19:39] Caller 16 (John):  
 Okay, first, let's take it one at a time.
@@ -814,7 +814,7 @@ I said, "How about an abomination in the eyes of the Lord?"
 There's no abomination being taking place here.
 
 [01:20:24] Caller 16 (John):  
-Well, as far as I can see, if you're if you're saying that homosexuality is okay and you should be able to get married and be able to live that type of life, that's exactly what you're professing.
+Well, as far as I can see, if you're saying that homosexuality is okay and you should be able to get married and be able to live that type of life, that's exactly what you're professing.
 
 [01:20:39] Caller 15 (Ryan):  
 I profess to be a Christian. I also profess that marriage is not solely a religious ceremony in this country. It is a legal thing, and the fact is that you can get as he said before, you can get married in a courthouse without any legal, without any religious ramifications. You know what I'm saying? And-
@@ -1329,7 +1329,7 @@ You should live by them by yourself. You should not try to force them on other p
 Well, no, no, no. Wait a minute. Anson. Let her answer one of the questions. You're answering your own questions, so Alice. If you've got an answer for that, who's it going to hurt? Answer.
 
 [01:39:55] Caller 18 (Alice):  
-The only person are the only ones that I see that it might hurt the people themselves involved, and also the and also like you were speaking about raising the family, you know, children and that. I do believe I've heard other people talk on the radio earlier about it, and I do believe that if a child grows up in that type of environment, it will it will change their way of thinking. Now, I heard you also argue back,
+The only person are the only ones that I see that it might hurt the people themselves involved, and also the and also like you were speaking about raising the family, you know, children and that. I do believe I've heard other people talk on the radio earlier about it, and I do believe that if a child grows up in that type of environment, it will change their way of thinking. Now, I heard you also argue back,
 
 [01:40:28] Caller 17 (Anson):  
 But do you think they're going to be gay if they grow up in a gay family?
@@ -1714,7 +1714,7 @@ Attorneys here.
 I know.
 
 [01:53:36] Caller 20 (Scott):  
-And I'm going back to school to get a better career in a different field, so I can take better care of the kids. And I didn't know if you've ever dealt in a situation like this. Most most women that I have met, most women who who call in to somebody like you, who get on the radio or get on the talk shows, their attitude is, you know, I would love to have an ex-husband that wants to take an interest in the kids. I would I would love to be able to communicate and work things out. This is an individual where it's like this was a grandmaster scheme and a plan to begin with, way up front.
+And I'm going back to school to get a better career in a different field, so I can take better care of the kids. And I didn't know if you've ever dealt in a situation like this. Most most women that I have met, most women who who call in to somebody like you, who get on the radio or get on the talk shows, their attitude is, you know, I would love to have an ex-husband that wants to take an interest in the kids. I would love to be able to communicate and work things out. This is an individual where it's like this was a grandmaster scheme and a plan to begin with, way up front.
 
 [01:54:16] Art Bell:  
 Well, look, she's probably manifesting her dislike, active dislike, even hatred for you, by punishing you by not allowing you to see the children. So I don't think you're going to get anywhere with her. You're doing the right thing. Get yourself a career going, afford a lawyer, hire one in Ohio, and go after her. That's all you can do.
@@ -1867,7 +1867,7 @@ Yeah, I thought I'd weigh in on our homosexuality issue this morning.
 Yes.
 
 [02:02:51] Caller 23 (Mitch):  
-Of course, as you as you well know by my moniker, I'm a Bible believing Christian. Therefore, I've got to come down on the side of our Somewhat, my brothers and sisters, this morning have been somewhat slow-spoken. I've noticed, and a little, a little bit less than well-armed when it when it comes to the battle of wits, especially when it came to Anson. Well, that guy was a machine gun, wasn't he?
+Of course, as you well know by my moniker, I'm a Bible believing Christian. Therefore, I've got to come down on the side of our Somewhat, my brothers and sisters, this morning have been somewhat slow-spoken. I've noticed, and a little, a little bit less than well-armed when it comes to the battle of wits, especially when it came to Anson. Well, that guy was a machine gun, wasn't he?
 
 [02:03:15] Art Bell:  
 Yeah. All right. So you've got the answers. Give them.

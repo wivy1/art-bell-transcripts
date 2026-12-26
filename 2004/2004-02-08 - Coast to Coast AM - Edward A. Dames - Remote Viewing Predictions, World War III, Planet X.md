@@ -1082,7 +1082,7 @@ I did seven years ago on your show, and it really dovetails with your own book, 
 I know.
 
 [01:30:31] Edward A. Dames:  
-The fact is that we, the forecast, whether you're a remote viewer or whether you're just downright intuitive like yourself, is this: is that the weather is- we will no longer be able to grow crops if they're not infected to begin with, the same way that we've done in the past, they're going to need to be grown in sealed, environmentally protected structures that will eventually become the template for human habitats. Because the surface of a planet, including our own, the vicissitudes of the weather and the changes there are, you can't support the kind of population densities that we have by growing crops out in the open and exposing our water supplies in that way. Think of Earth as a spaceship. You know, we need to have we need to have stable environments, either above ground or below ground. That's the long and the short of
+The fact is that we, the forecast, whether you're a remote viewer or whether you're just downright intuitive like yourself, is this: is that the weather is- we will no longer be able to grow crops if they're not infected to begin with, the same way that we've done in the past, they're going to need to be grown in sealed, environmentally protected structures that will eventually become the template for human habitats. Because the surface of a planet, including our own, the vicissitudes of the weather and the changes there are, you can't support the kind of population densities that we have by growing crops out in the open and exposing our water supplies in that way. Think of Earth as a spaceship. You know, we need to have stable environments, either above ground or below ground. That's the long and the short of
 
 [01:31:30] Art Bell:  
 How quickly are we going to need this?
@@ -1574,7 +1574,7 @@ Why not? I've never been there. I heard they're pretty nice. Something like that
 Yeah. Yes. Well, okay. That's something people always ask about, and of course, they always want to know. Well, okay, when? And you're now saying close soon, 2005, 2007. That span.
 
 [02:02:12] Edward A. Dames:  
-That's just a guess, and it's going to be it's going to be coincident with the beginning with the popping when you see the North Koreans pop a nuclear weapon, which is the madness par excellence. Nuclear weapons are madness to begin with. When that happens, all bets are off. I have nothing more to say.
+That's just a guess, and it's going to be coincident with the beginning with the popping when you see the North Koreans pop a nuclear weapon, which is the madness par excellence. Nuclear weapons are madness to begin with. When that happens, all bets are off. I have nothing more to say.
 
 [02:02:36] Art Bell:  
 You certainly the thing I will say of you is you have stuck by the things that you've said. A lot of time goes by, and of course people out there say, "See, he was wrong." Well, a lot of times then you're right. And can you articulate, Ed, your biggest goofs, your biggest wrong calls? Have there been many?

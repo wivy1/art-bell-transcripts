@@ -446,7 +446,7 @@ No kidding. I have to confess, I'm the thing I'm going to miss is what how you'r
 Ah, good point, Bryce. Very good point. Star Trek. You may recall, sure. It debuted. It was incredible. People loved it the way they loved Dark Skies, and then it got in trouble.
 
 [00:32:11] Bryce Zabel:  
-Well, you know why? It's because when you play at the number one network level, they're looking for home runs. That's the game they play. So Star Trek wasn't a home run in its its run on NBC, and it and it took time to build to the phenomenon it is now. And we weren't a home run on our first season either.
+Well, you know why? It's because when you play at the number one network level, they're looking for home runs. That's the game they play. So Star Trek wasn't a home run in its its run on NBC, and it took time to build to the phenomenon it is now. And we weren't a home run on our first season either.
 
 [00:32:34] Art Bell:  
 I know, but you didn't have very many innings.
@@ -464,7 +464,7 @@ Through a lot of different. Let me put it this way: let's let's analyze the eigh
 You know what I would have loved had it been on the air long enough that the timeline could have caught up and I could have played myself.
 
 [00:34:39] Bryce Zabel:  
-And you would have. You would have been the prophet of doom in the in the desert.
+And you would have. You would have been the prophet of doom in the desert.
 
 [00:34:44] Art Bell:  
 Ah, the prophet of doom. Well, that'd be just right on west of the Rockies. You're on the air with Bryce Zabel.
@@ -515,7 +515,7 @@ Yes.
 What about a motion picture based on the Dark Skies concept?
 
 [00:37:11] Bryce Zabel:  
-Well, not. I would love to. Although, and Sony is certainly a producer of motion pictures, so potentially we could we could do that. Another idea that has been suggested would be a series of movies in the same way that they maintained the Alien Nation franchise after the series itself was canceled. I have said repeatedly that if it comes to it, I'll have to stand on a street corner with a mimeograph machine and and tell the story. I'd rather avoid that and try to tell it in film.
+Well, not. I would love to. Although, and Sony is certainly a producer of motion pictures, so potentially we could do that. Another idea that has been suggested would be a series of movies in the same way that they maintained the Alien Nation franchise after the series itself was canceled. I have said repeatedly that if it comes to it, I'll have to stand on a street corner with a mimeograph machine and and tell the story. I'd rather avoid that and try to tell it in film.
 
 [00:37:43] Art Bell:  
 Well,
@@ -551,7 +551,7 @@ Well, I think reasonably we could say that UPN is a very strong possibility beca
 What about networks in general, Bryce? They're getting in increasingly more trouble all the time. Their share is dropping as a general rule, isn't it?
 
 [00:40:29] Bryce Zabel:  
-Yep, that's so true, and that's also, I think, possibly one of the ways that we'll save ourselves. There's just a lot of other customers out there because there aren't just three networks. The big three are way, way down, but that-that's-that's good news for diversity of product. Yes, it is. One of the things that even HBO and Showtime are doing their own shows right now, and that's really, in fact, I mean, let's face it. If I if I had a creative place where you'd want to put Dark Skies, it would be on, say, Showtime, where they do Outer Limits or Poltergeist, because you could at least push the limits. The same for HBO. I mean, on cable, you can. Oh, there's a lot more. A lot of things you could do that you couldn't do on NBC. Although I have to say, there were certain episodes that we did, like the Warren Omission, where we talked about, you know, the whole Kennedy assassination, Roswell, Warren Commission testimony, and I found myself just shaking my head, saying, "I can't believe a national network is going to put this on the air," but they did. We even had Norman Schwarzkopf as a member of Majestic Twelve, and never heard a peep from anybody about it.
+Yep, that's so true, and that's also, I think, possibly one of the ways that we'll save ourselves. There's just a lot of other customers out there because there aren't just three networks. The big three are way, way down, but that-that's-that's good news for diversity of product. Yes, it is. One of the things that even HBO and Showtime are doing their own shows right now, and that's really, in fact, I mean, let's face it. If I had a creative place where you'd want to put Dark Skies, it would be on, say, Showtime, where they do Outer Limits or Poltergeist, because you could at least push the limits. The same for HBO. I mean, on cable, you can. Oh, there's a lot more. A lot of things you could do that you couldn't do on NBC. Although I have to say, there were certain episodes that we did, like the Warren Omission, where we talked about, you know, the whole Kennedy assassination, Roswell, Warren Commission testimony, and I found myself just shaking my head, saying, "I can't believe a national network is going to put this on the air," but they did. We even had Norman Schwarzkopf as a member of Majestic Twelve, and never heard a peep from anybody about it.
 
 [00:41:36] Art Bell:  
 Interesting. Well, all right, Bryce. I want to thank you for coming on. I suspect that Dark Skies is far from done. So, though it may seem like a dark day, tomorrow's bound to be better. And you watch all the response.

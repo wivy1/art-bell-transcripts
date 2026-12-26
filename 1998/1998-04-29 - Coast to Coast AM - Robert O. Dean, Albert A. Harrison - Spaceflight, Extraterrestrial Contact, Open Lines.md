@@ -2252,7 +2252,7 @@ Absolutely, and the other thing is that ten years ago, people, even you know, fi
 Absolutely correct. Now let me. I. I do. I should point out here that my colleagues, other people in National Talk Radio, are constantly, constantly sniping and taking shots at me. So it's not as though the chuckle factor has gone entirely. However, the mass of people are not, I guess, listening to those snipings and those remarks, and are nevertheless listening to this program. The survey results obviously show that. So perhaps the my colleagues had better stop and take a second look.
 
 [03:17:02] Caller 26 (Mark):  
-Well, not only that, but you know, you know, the letter that you put up with the Waverider prediction. That's up there, and the news reports and the MSNBC thing that you've got up on your website, it's like those things would those things would never be out, even with chuckle factor in the mainstream media, if there wasn't some kind of energy moving that kind of thought.
+Well, not only that, but you know, you know, the letter that you put up with the Waverider prediction. That's up there, and the news reports and the MSNBC thing that you've got up on your website, it's like those things would never be out, even with chuckle factor in the mainstream media, if there wasn't some kind of energy moving that kind of thought.
 
 [03:17:27] Art Bell:  
 Boy, are you right.

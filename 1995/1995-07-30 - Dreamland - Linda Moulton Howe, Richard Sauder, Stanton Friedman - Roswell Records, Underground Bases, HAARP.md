@@ -444,7 +444,7 @@ I think that's preposterous. Clearly, I assume Linda Moulton Howe was either a s
 Huh.
 
 [00:53:35] Art Bell:  
-And to and to even propose that records in 1947 were destroyed by somebody for future profit of something that had not yet even begun to germinate an interest in UFOs is also preposterous.
+And to even propose that records in 1947 were destroyed by somebody for future profit of something that had not yet even begun to germinate an interest in UFOs is also preposterous.
 
 [00:53:48] Richard Sauder:  
 Yes, well, I think the writer of the fax displays the refreshing naivete in her in thinking that that people like Art Bell, as powerful as you are, would have access to secret files in the Pentagon, and would be able to go in and willy-nilly wipe out entire years full of files.
@@ -1217,10 +1217,10 @@ I agree with you that we are living in a period of seemingly frantic change, whe
 Richard, let me say this in closing. I kind of like it here above ground, and I don't know what's below ground. Maybe many tunnels and bases and all the rest of it, but I wouldn't want to have to be forced to live there, and I can't imagine anybody, including even government guys, would. So we better not foul what we have up here.
 
 [01:59:51] Richard Sauder:  
-Well, you know, there's the old classics, the Alternative 3 book, which you'll see kicking around sometimes, and for sale in- at UFO workshops and so forth. And in that, in that scenario, going underground was one of the ways which the elite planned to save themselves.
+Well, you know, there's the old classics, the Alternative 3 book, which you'll see kicking around sometimes, and for sale in- at UFO workshops and so forth. And in that scenario, going underground was one of the ways which the elite planned to save themselves.
 
 [02:00:15] Art Bell:  
-You know, I don't, I don't doubt that for one second. Richard, we're out of time. Thank you, sir. That's it. Clock says we got to go. Thank you, Richard.
+You know, I don't doubt that for one second. Richard, we're out of time. Thank you, sir. That's it. Clock says we got to go. Thank you, Richard.
 
 [02:00:22] Richard Sauder:  
 Thank you for having me.

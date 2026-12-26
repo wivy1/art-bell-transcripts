@@ -812,7 +812,7 @@ Yeah, a plague upon the earth.
 A plague on the earth.
 
 [01:21:13] Moira Timms:  
-Or I might see them. I'm just sort of would see that we're gearing up for something that is important to us, and we're about to have a collective experience that will that will improve our situation.
+Or I might see them. I'm just sort of would see that we're gearing up for something that is important to us, and we're about to have a collective experience that will improve our situation.
 
 [01:21:27] Art Bell:  
 Gee, you scared me for a moment. I thought I heard your positive karma slipping.

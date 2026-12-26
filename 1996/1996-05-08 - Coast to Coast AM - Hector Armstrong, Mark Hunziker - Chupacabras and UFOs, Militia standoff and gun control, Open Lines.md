@@ -2624,7 +2624,7 @@ You are damn straight. You've never asked me that question. You are damn straigh
 Huh.
 
 [02:31:42] Caller 29 (Charlie):  
-And you don't consider you don't consider yourself a terrorist.
+And you don't consider yourself a terrorist.
 
 [02:31:45] Caller 27 (Jay):  
 I do not consider myself a terrorist. I consider myself a rebel.
@@ -3101,7 +3101,7 @@ Well, that would be understandable.
 You know, I know that your program has offered a forum for debate, and I think that the most important thing is that the government offer a forum for debate and allow this thing to be publicized and televised.
 
 [03:03:23] Art Bell:  
-Well, I don't know. I don't know. I mean, if I were in if I were in the government or a spokesman, and I knew that there had been some attacks on military installations or what have you, I would be hard pressed to know whether I'd be better off publicizing it or keeping it quiet. It seems to me like there's a lot of people on edge, just waiting for the first shot heard round the country. You know. Yeah. So I'm not sure. I'm not sure which is right.
+Well, I don't know. I don't know. I mean, if I were in the government or a spokesman, and I knew that there had been some attacks on military installations or what have you, I would be hard pressed to know whether I'd be better off publicizing it or keeping it quiet. It seems to me like there's a lot of people on edge, just waiting for the first shot heard round the country. You know. Yeah. So I'm not sure. I'm not sure which is right.
 
 [03:03:55] Caller 33 (Bob):  
 Well, you know, the people in Waco at that trial, the jury, poor woman, she cried and said that the wrong people were on trial there, and then the judge threw 40 years at the people that were on trial.
@@ -3113,7 +3113,7 @@ Yeah, I know, I know. But what's going on in Montana is not Waco.
 Well, you know, there is a cord of similarity between the three groups: Weaver, Waco, and these Freemen.
 
 [03:04:19] Art Bell:  
-Well, there's standoffs. That's the similarity. Beyond that, I don't I don't see that the people at Waco, nor do I see that what occurred up at Ruby Ridge, it's not the same. I mean, here we've got people that are clearly, simply, in my opinion, thugs violating the law and writing hot checks and scheming and trying to do by sleight of hand what they couldn't do with sweat of the brow.
+Well, there's standoffs. That's the similarity. Beyond that, I don't see that the people at Waco, nor do I see that what occurred up at Ruby Ridge, it's not the same. I mean, here we've got people that are clearly, simply, in my opinion, thugs violating the law and writing hot checks and scheming and trying to do by sleight of hand what they couldn't do with sweat of the brow.
 
 [03:04:48] Caller 33 (Bob):  
 Well, what they're doing is much the same as what the government has done, with sleight of hand and what's called sophistry in language and legalities.

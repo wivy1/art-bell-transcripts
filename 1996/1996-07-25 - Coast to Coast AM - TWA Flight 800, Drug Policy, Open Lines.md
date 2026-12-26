@@ -658,7 +658,7 @@ And what happened is he was incarcerated for a murder in 1967, and Bob Dylan don
 Uh huh.
 
 [00:51:24] Caller 9:  
-And if you're if you're wanting to make just a few appeals in a case like that, the innocent man would have died, and that's just-it's just a hard call, you know. I can understand the plight of people whose children die and stuff, or or whatever, or people who die in murders. But you know, it would be much worse for us as a culture to kill an innocent man than for an individual to kill an innocent man, in my opinion. But that doesn't really matter. But I just appreciate you giving me a chance to say that.
+And if you're wanting to make just a few appeals in a case like that, the innocent man would have died, and that's just-it's just a hard call, you know. I can understand the plight of people whose children die and stuff, or or whatever, or people who die in murders. But you know, it would be much worse for us as a culture to kill an innocent man than for an individual to kill an innocent man, in my opinion. But that doesn't really matter. But I just appreciate you giving me a chance to say that.
 
 [00:51:52] Art Bell:  
 Well, you said it, and thank you for the call.
@@ -820,7 +820,7 @@ Because of drugs.
 Well, you know that's well and good, but you know your argument, like what about Art's bag of heroin? Who'd buy Art's bag of heroin from Juan Valdes's back forty when I could get it from my local pharmacist?
 
 [00:57:58] Art Bell:  
-Who'd buy it? Well, that's not my argument. I think that it would lessen crime to some degree for a while, but those who have been making their living by selling Anybody's bag of heroin would turn not flipping burgers, which would probably be their only marketable talent, but to some other form of crime. So I think the crime argument doesn't stand up. And I think, and if you if you can argue against this, go right ahead. But I think why can't argue against why not why
+Who'd buy it? Well, that's not my argument. I think that it would lessen crime to some degree for a while, but those who have been making their living by selling Anybody's bag of heroin would turn not flipping burgers, which would probably be their only marketable talent, but to some other form of crime. So I think the crime argument doesn't stand up. And I think, and if you can argue against this, go right ahead. But I think why can't argue against why not why
 
 [00:58:34] Caller 12:  
 Not up the competition?
@@ -874,7 +874,7 @@ Yes.
 Okay. said that they got the black box and everything, and they had something like what 11 minutes of.
 
 [01:01:20] Art Bell:  
-A little over 11 minutes of, you know, the people in the press corps asked him, were all the parameters normal prior to that last little fraction of a second, and he was unable to answer at that at that point during the press conference. He had a fax saying only that they had that last little bit.
+A little over 11 minutes of, you know, the people in the press corps asked him, were all the parameters normal prior to that last little fraction of a second, and he was unable to answer at that point during the press conference. He had a fax saying only that they had that last little bit.
 
 [01:01:42] Caller 13 (Ron):  
 Yeah, Art, I know you don't know what happened or anything, but what happened to that SOS? I mean, Mayday.
@@ -1495,7 +1495,7 @@ Well, that's political, sir.
 Yeah.
 
 [01:33:48] Art Bell:  
-Have a good morning. That's political, and you wonder why I don't talk about politics that much. That's why. That's one of the reasons why. It's so pathetic, so utterly pathetic, that it's just-it's not even worth. Look, maybe I'll yet get excited, but right now, Bill Clinton is what Bill Clinton is, Bob Dole is what Bob Dole is, and they're both politicians, and they're both willing to compromise their principles to achieve their goals. And I could I could go down the list with Bob Dole with regard to gun control and abortion and a lot of other issues that Bob Dole has compromised on that he should not have. Y'all know that. And Bill Clinton is even more in that category. So I'm just I'm fed up with both of them and the entire process right now. And I consider it to be a bunch of hot air to sit here and argue back and forth about which of them is the larger of the politicians. In other words, call us toll free at 1-800-618-8255. No, no, no, no, no! You're not allowed to use your last name on the air, sir. Sorry about that, Art. One actual rule that we have that we really have got to follow: no last names. So, what is your first name?
+Have a good morning. That's political, and you wonder why I don't talk about politics that much. That's why. That's one of the reasons why. It's so pathetic, so utterly pathetic, that it's just-it's not even worth. Look, maybe I'll yet get excited, but right now, Bill Clinton is what Bill Clinton is, Bob Dole is what Bob Dole is, and they're both politicians, and they're both willing to compromise their principles to achieve their goals. And I could go down the list with Bob Dole with regard to gun control and abortion and a lot of other issues that Bob Dole has compromised on that he should not have. Y'all know that. And Bill Clinton is even more in that category. So I'm just I'm fed up with both of them and the entire process right now. And I consider it to be a bunch of hot air to sit here and argue back and forth about which of them is the larger of the politicians. In other words, call us toll free at 1-800-618-8255. No, no, no, no, no! You're not allowed to use your last name on the air, sir. Sorry about that, Art. One actual rule that we have that we really have got to follow: no last names. So, what is your first name?
 
 [01:35:20] Caller 21 (Greg):  
 Greg, and I'm calling from Colchester, Illinois.
@@ -1597,7 +1597,7 @@ Yes, it is. Of course.
 You can save the whole thing to your computer.
 
 [01:39:08] Art Bell:  
-Yeah. Well, if you if you want any disk space left, I don't recommend it. But
+Yeah. Well, if you want any disk space left, I don't recommend it. But
 
 [01:39:12] Caller 22 (Jake):  
 Actually, it wasn't that. It wasn't really that big.
@@ -1627,7 +1627,7 @@ Do you do you understand then what I was telling that caller?
 Yeah. Yes, I do. Yes, I do. It was just absolutely amazing. Some of I wish that he would have explained a little bit more about how he actually did the procedures.
 
 [01:39:42] Art Bell:  
-Well, I tried to go as far into it as I as I could go. I know.
+Well, I tried to go as far into it as I could go. I know.
 
 And you know, before we really let loose with what he had determined, he saw.
 
@@ -3302,7 +3302,7 @@ But the camaraderie was was just incredible.
 Oh, it was. I know it was. It it really was. It was amazing.
 
 [02:40:37] Caller 41 (Kendra):  
-I mean, it was like I was best friends with the people I was in line with. Yep. And we and we were there, you know, for six hours.
+I mean, it was like I was best friends with the people I was in line with. Yep. And we were there, you know, for six hours.
 
 [02:40:44] Art Bell:  
 It was a happening.
@@ -3452,7 +3452,7 @@ You're right,
 Erden. Well, no, you didn't quite catch it. When the U.S. does something good in a foreign country, like when we go, for example, marching into Bosnia and we try to hold these people apart from killing each other and committing genocide, you bet. We're ostensibly doing a good thing, but there is a possibility that one side or the other just took down one of our airliners because we're there. And when we leave, there is every probability that war will resume, and that's what I mean by no good deed goes unpunished. We do good things around the world, and we're hated for it.
 
 [02:46:57] Caller 44 (James):  
-Yeah, well, we live close to the U.S. border here. We have no problems. You know, like the people. I don't know. I don't know where it where it comes from, but there's a lot of hatred there. And like I say, we're grateful to be your neighbors. Put it that way. So,
+Yeah, well, we live close to the U.S. border here. We have no problems. You know, like the people. I don't know. I don't know where it comes from, but there's a lot of hatred there. And like I say, we're grateful to be your neighbors. Put it that way. So,
 
 [02:47:12] Art Bell:  
 Well, we're grateful to have you two there.

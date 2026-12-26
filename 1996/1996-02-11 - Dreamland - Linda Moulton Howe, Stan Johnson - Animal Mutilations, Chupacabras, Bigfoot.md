@@ -1301,7 +1301,7 @@ All right. Well, I appreciate your call. He says, from a physics point of view, 
 But I don't know. I cut that. I have a seventh grade education. I don't know anything about that physics, but I do know that I can travel thousands and thousands of miles with their help in about five to ten seconds, because you travel by thought and mind alone, and that's how now they run a lot of their spaceships. They put a helmet on their head or a strap around their head deal, and they think about where they're going, and that's where they're going. In the Bible, there's one place that says man will learn to travel, but thought alone. I had a Catholic priest to tell me that, and I have had a lot of them coming and congratulate me on what I said about where we came from.
 
 [00:58:04] Art Bell:  
-Well, actually, on that score, you're not very far off at all. As a matter of fact, right now, Stan, they are testing helmets for our jet fighters that, in fact, allow aircraft to be allow aircraft to be manipulated by thought alone. Stay right where you are, Stan. We'll be right back to you. This is Dreamland. 
+Well, actually, on that score, you're not very far off at all. As a matter of fact, right now, Stan, they are testing helmets for our jet fighters that, in fact, allow aircraft to be manipulated by thought alone. Stay right where you are, Stan. We'll be right back to you. This is Dreamland. 
 
 All right, let's try and reconnect here with the fifth dimension, Stan. Yeah. Okay. Let's take a couple more calls here, Stan, and see what people are saying. East of the Rockies, you're on the air with Stan Johnson. Hi. Hello there. Yes. You're on the air, sir. Where are you?
 

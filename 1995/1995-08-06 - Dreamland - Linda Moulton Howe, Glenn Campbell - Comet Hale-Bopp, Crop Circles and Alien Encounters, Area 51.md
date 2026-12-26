@@ -535,7 +535,7 @@ These are camouflage-clad security guys with no name tags, no insignia.
 Really,
 
 [00:50:39] Glenn Campbell:  
-The best information is that they work for a government contractor, EG&G. But they won't, will not identify themselves. They will not identify who they work, who they work for. And if you try to approach them, they'll certainly run away. It's a very curious phenomenon.
+The best information is that they work for a government contractor, EG&G. But they won't, will not identify themselves. They will not identify who they work for. And if you try to approach them, they'll certainly run away. It's a very curious phenomenon.
 
 However, if you stick your big toe across that line, you're suddenly going to find a whole lot of them surrounding you, and they will not be gentle. Generally, this means face down in the dirt, and
 
@@ -696,7 +696,7 @@ First time. This is a former government worker who I've reported on in my Desert
 Well, now this is really important. I had never heard this, and this is cooperation, then, for Lazar? Do their story? How well do their stories mesh?
 
 [01:01:21] Glenn Campbell:  
-They don't mesh exactly, but they mesh well enough to say, well, if this is real, then they reflect upon each other. But I, I, like all these stories, I stop short of saying I it's completely real. I'm at the stage of I'm investigating something. I want to collect the facts. I want to see how the facts mesh together before I make a judgment. And I, and I think that if you collect and organize the data right, the solution will show itself. You don't have to make a decision. You don't have to force your force a belief upon it.
+They don't mesh exactly, but they mesh well enough to say, well, if this is real, then they reflect upon each other. But I, I, like all these stories, I stop short of saying I it's completely real. I'm at the stage of I'm investigating something. I want to collect the facts. I want to see how the facts mesh together before I make a judgment. And I think that if you collect and organize the data right, the solution will show itself. You don't have to make a decision. You don't have to force your force a belief upon it.
 
 Anyway, I can tell you a little bit about this man's story. He claims to have worked with, to have designed certain components of a simulator, which, which, a flight simulator to train pilots to fly flying discs...
 
@@ -1166,7 +1166,7 @@ Well, his question is a good one, though. Suppose you went just outside the airs
 [01:23:35] Glenn Campbell:  
 Yes, you could do that, but you have you'll have to be a good distance away, a thirteen miles away before you you restrict you'll hit the unrestricted airspace. And yes, you could do that. You can fly a small plane. People have done this by fly a small Cessna along the border.
 
-However, in a Cessna or in a balloon, you're dealing with a lot of shaking, a lot of forces, and generally, it's not going to be very satisfying, especially if you have to use a telephoto lens to see anything at the base. No one's tried it, so no one has really done anything seriously in this in this realm.
+However, in a Cessna or in a balloon, you're dealing with a lot of shaking, a lot of forces, and generally, it's not going to be very satisfying, especially if you have to use a telephoto lens to see anything at the base. No one's tried it, so no one has really done anything seriously in this realm.
 
 [01:24:11] Art Bell:  
 All right. So there you go, Kentucky. Maybe you'll be the first. First-time caller line. You're on the air with Glenn Campbell. Hi.
@@ -1579,7 +1579,7 @@ Yes. I was wondering if copper would attract any kind of a energy from space.
 I have no idea. No idea.
 
 [01:43:08] Art Bell:  
-Why do you - why do you ask that?
+Why do you ask that?
 
 [01:43:10] Caller 16:  
 Because my father once - once he was in Fresno where they have copper mines, and he saw some lights up there.

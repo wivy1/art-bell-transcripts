@@ -516,7 +516,7 @@ And then for seven years he tried. He even went to medical. Was going to become 
 All right. Well, that that may be. It may be. That's this is why I'm saying this is. It's never going to be over. The Schiavo case is going to be argued long after you and I have left, you know, shuffled off this earth. I think it's that big a deal. I have, I don't. Let's see. In recent memory, when was the last time? 9/11, maybe. I, I think we should check with Princeton and take a look at the whole Schiavo business. And I'm sure Princeton is doing that right now to see what the, in what way the eggs reacted. Because without a doubt, the Schiavo case was as emotional. I saw friends fighting with friends. I heard friends fighting over this, and I mean big fights over the Schiavo case and the way they felt about it. It was extremely divisive, and I'm sure that if the eggs are the real McCoy, they must have been bouncing up and down like crazy, just like 9/11, almost that much trauma. East of the Rockies, you're on the air. Hi.
 
 [00:39:13] Caller 12:  
-Yes, hi. I heard you talk about the Terri Schiavo case, and I just heard something on another program about these judicial systems. They say they're becoming a dictatorship, and they said that we're in trouble. And they said they're even looking at laws in other countries to bring to this to this country. And they said we're in serious trouble, and they said we've got to the people have got to stand up and do something about this. But now I've been through this, like Terri Schiavo, my grandson was on a feeding tube and a Ventilator, and they did the same thing. They just killed him, and we never had any closure or anything on it. And this is happening to a lot of people, and it's horrible because I know God says only He can take a life, nobody else can. And her husband, I know he went through a bad time, but what he did was wrong, and only he should let God do this instead of him.
+Yes, hi. I heard you talk about the Terri Schiavo case, and I just heard something on another program about these judicial systems. They say they're becoming a dictatorship, and they said that we're in trouble. And they said they're even looking at laws in other countries to bring to this country. And they said we're in serious trouble, and they said we've got to the people have got to stand up and do something about this. But now I've been through this, like Terri Schiavo, my grandson was on a feeding tube and a Ventilator, and they did the same thing. They just killed him, and we never had any closure or anything on it. And this is happening to a lot of people, and it's horrible because I know God says only He can take a life, nobody else can. And her husband, I know he went through a bad time, but what he did was wrong, and only he should let God do this instead of him.
 
 [00:40:10] Art Bell:  
 All right, there's the other side, folks. So there you go, two callers, two passionate, very very very passionate opinions, and that's exactly the example. I mean, if I were to go to my email, which I did, I had thousands of emails about this subject. And by the way, I love getting email, and I do read it. So by all means, please send it. I'm Art Bell at `aol.com` or Art Bell at `mindspring.com`. A R T B E L L at `aol.com` or `mindspring.com`. It's really about a fifty-fifty split. Even though I know some of the national polls, depending on the question asked, indicated otherwise, my emails were about evenly split. I would say. West of the Rockies, you're on the air. Hi.
@@ -888,7 +888,7 @@ Correct.
 Would be so perfect.
 
 [01:11:35] Charles Ostman:  
-It would be it would be a complete change of the current way of looking at how these engines run. But let me walk a little bit further, if I may. I mean, right now we're looking at hybrid cars, and hybrid cars are kind of a combination between traditional combustion engines and using batteries. And when the car slows down or brakes, you actually capture that energy and then refeed that back into the batteries and so on, which is, I think, a very good idea. I think this is a very good intermediate step. So let's talk about batteries for a moment. The battery technology world is also going to be changed by nanotechnology because, once again, you can have a much higher charge density, and a much longer lifetime, if you will, for the materials. Now this is still a few years away.
+It would be a complete change of the current way of looking at how these engines run. But let me walk a little bit further, if I may. I mean, right now we're looking at hybrid cars, and hybrid cars are kind of a combination between traditional combustion engines and using batteries. And when the car slows down or brakes, you actually capture that energy and then refeed that back into the batteries and so on, which is, I think, a very good idea. I think this is a very good intermediate step. So let's talk about batteries for a moment. The battery technology world is also going to be changed by nanotechnology because, once again, you can have a much higher charge density, and a much longer lifetime, if you will, for the materials. Now this is still a few years away.
 
 [01:12:17] Art Bell:  
 But but again, I want to stop you. Let's say we had a nano battery, a one and a half volt flashlight size nano battery.
@@ -927,7 +927,7 @@ All right, just give me an idea. A watch battery. You know, usually my watch bat
 Well, you would expect a battery that could be recharged many, many times over again, hold the charge much longer, and not degrade over time. That would be the ultimate goal. And again, the reason is because you can now force the particles or the substrates within the battery to much more precisely align themselves. Think of it like this: in traditional chemistry, you're trying to mix together a couple of solutions, you catalyze the reaction, now the other end comes another solution. But that's only with a bulk of material, and then all the molecules are still kind of loosely flopping around inside the material. What you're hoping to do is create a much more structured, much more precise way to get all the molecules in question to form up into a pattern or to form into layers or whatever the target goal might be.
 
 [01:14:21] Art Bell:  
-Much like I'd like a much more precise answer. I I've got I've got a 1-year watch battery. If if if if I've got one that you're thinking of in the future, how long might it last?
+Much like I'd like a much more precise answer. I I've got I've got a 1-year watch battery. If I've got one that you're thinking of in the future, how long might it last?
 
 [01:14:33] Charles Ostman:  
 It might last forever. Just depends on how how often you have to charge it and how how severe the discharge process is.
@@ -1350,7 +1350,7 @@ So we were designing particle beams and lasers and that kind of stuff to deal wi
 That's right.
 
 [01:39:53] Charles Ostman:  
-With nuclear technology in general, you can see what's going on, even with Iran and so forth. Now we can we can tell what they're doing. We can measure. We can see it. We sort of know what's going on. With this nano stuff, you can't really see anything. I mean, it could be easily hidden away inside of an office building or in an ordinary looking, even a domestic house of some sort. I mean, it doesn't take a big giant facility with lots of infrastructure.
+With nuclear technology in general, you can see what's going on, even with Iran and so forth. Now we can tell what they're doing. We can measure. We can see it. We sort of know what's going on. With this nano stuff, you can't really see anything. I mean, it could be easily hidden away inside of an office building or in an ordinary looking, even a domestic house of some sort. I mean, it doesn't take a big giant facility with lots of infrastructure.
 
 [01:40:14] Art Bell:  
 I'm not so convinced, Charles. We know what's going on.
@@ -1398,7 +1398,7 @@ Okay. Well, this is more of a nanobiology world, but the two sort of overlap, an
 For example,
 
 [01:42:04] Charles Ostman:  
-Like a racial trait, people of a certain racial proclivity. You could you could key on anything that could be genetically mapped could be theoretically targeted by the right kind of designer. I'll call it a quasi-viral component for a better choice of words. And a virus, just to let the audience kind of get a picture of this, what a virus does, really, like a hand to a glove. It has a proteomic surface. It's like a chemical coating.
+Like a racial trait, people of a certain racial proclivity. You could key on anything that could be genetically mapped could be theoretically targeted by the right kind of designer. I'll call it a quasi-viral component for a better choice of words. And a virus, just to let the audience kind of get a picture of this, what a virus does, really, like a hand to a glove. It has a proteomic surface. It's like a chemical coating.
 
 [01:42:28] Art Bell:  
 Right?
@@ -1731,7 +1731,7 @@ Flip side of that coin.
 All right, East of the Rockies, you're on the air with Charles Ostman. Good morning.
 
 [02:04:10] Caller 15:  
-Good morning, Art. Good morning to your guest and good morning to the listening audience. All right, for biotechnology is concerned, it is suggested that the AIDS virus was manufactured in that in that vein. There is a website that that kind of stimulus stipulates that.
+Good morning, Art. Good morning to your guest and good morning to the listening audience. All right, for biotechnology is concerned, it is suggested that the AIDS virus was manufactured in that vein. There is a website that that kind of stimulus stipulates that.
 
 [02:04:26] Art Bell:  
 I'm not going to allow you to put it on the air, but okay.
@@ -1749,7 +1749,7 @@ I won't put it on there.
 Thank you.
 
 [02:04:31] Caller 15:  
-But I will say this: seems like seems like there there seems to be a heavy proclivity for the AIDS virus to affect black people other than other races because we're no more promiscuous than anybody else, and it seems to have been, according to this to this website, seems to have been manufactured to affect a particular race. Look at how it's devastating Africa. Would your guest speak to that?
+But I will say this: seems like seems like there there seems to be a heavy proclivity for the AIDS virus to affect black people other than other races because we're no more promiscuous than anybody else, and it seems to have been, according to this website, seems to have been manufactured to affect a particular race. Look at how it's devastating Africa. Would your guest speak to that?
 
 [02:04:57] Charles Ostman:  
 Well,

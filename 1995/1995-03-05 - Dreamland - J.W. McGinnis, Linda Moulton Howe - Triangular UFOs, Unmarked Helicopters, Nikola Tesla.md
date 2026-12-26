@@ -312,7 +312,7 @@ Okay, there are- this is what gives so so many people so much to talk about.
 Sure,
 
 [00:29:19] J.W. McGinnis:  
-Is number one. We have the case of our government withholding information from the public, and if it if it made sense, Art, I could understand it. But the man's been dead for 50 years, and in spite of that,
+Is number one. We have the case of our government withholding information from the public, and if it made sense, Art, I could understand it. But the man's been dead for 50 years, and in spite of that,
 
 [00:29:33] Art Bell:  
 Well, is there any indication that his technology is being used or was developed further based on what was-
@@ -674,7 +674,7 @@ Snakes going up. Yes. Crisscross each other.
 Yes, sir.
 
 [00:57:04] J.W. McGinnis:  
-Okay. Well, this is a caduceus coil. This was in there, and then in one half of this box was an area that was squared off, and right in the middle of it was a small Möbius strip. This is stranded wire. One circle of it was right there, and it and it had next to it a couple of switches. You know, for- there were three settings, as well as one switch that seemed to act as some sort of an attenuator.
+Okay. Well, this is a caduceus coil. This was in there, and then in one half of this box was an area that was squared off, and right in the middle of it was a small Möbius strip. This is stranded wire. One circle of it was right there, and it had next to it a couple of switches. You know, for- there were three settings, as well as one switch that seemed to act as some sort of an attenuator.
 
 [00:57:33] Art Bell:  
 Okay.
@@ -1425,7 +1425,7 @@ Makes sense.
 But to give you the immensity of this lightning, at one inch of spark at sea level is equivalent to about 12,500 volts. Now, in excess of 100,000 feet, it's a humongous amount of power to get spark one inch. But our space shuttle observed a- Thank you.
 
 [01:43:24] Art Bell:  
-I was just about, I was just about to ask you about this. Now, this was energy, was it not, that was actually shooting into space?
+I was just about to ask you about this. Now, this was energy, was it not, that was actually shooting into space?
 
 [01:43:32] J.W. McGinnis:  
 Well, right. This magnetic field of ours, it can go both ways. But it is an enormous amount of vital energy that we have all around us. But I was just talking about this one charge over 100 miles long. If you're figuring that at one inch in excess of 80,000 feet, being equivalent to maybe a half a million volts, imagine what 101-mile-long strike would be equivalent to.

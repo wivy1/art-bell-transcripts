@@ -1134,7 +1134,7 @@ I am.
 In Third Nephi, it talks about when the Savior came to Bethlehem on the on the western the American continent. Pretty much the exact opposite of what you're talking about happened. There was a day and a night and a day with no darkness.
 
 [01:29:23] Art Bell:  
-Well, it's as good a question. I mean, what if you if you were ready to go to bed and nightfall should be coming and there was no nightfall and the sun just sat there? What would you conclude?
+Well, it's as good a question. I mean, what if you were ready to go to bed and nightfall should be coming and there was no nightfall and the sun just sat there? What would you conclude?
 
 [01:29:35] Caller 16 (Michael):  
 Well, being a Mormon myself, I guess I'd have to conclude that the Savior was coming again. When the Savior died 33 years later, pretty much the same thing that happened. Only there was three days of darkness.
@@ -2011,7 +2011,7 @@ message to us.
 could take anything as a sign. You've got to be specific so that we'd understand it when we see it.
 
 [02:16:45] Caller 27:  
-Well, tell us where you where you ended up. Some kind of proof that you actually made it. Some kind of a message that was sent on a certain date. You know, you know, postmarked or something. You know, certified mail.
+Well, tell us where you ended up. Some kind of proof that you actually made it. Some kind of a message that was sent on a certain date. You know, you know, postmarked or something. You know, certified mail.
 
 [02:16:59] Art Bell:  
 There is an idea.
@@ -2809,7 +2809,7 @@ Kicked out the Discovery Channel and the Learning Channel for this one. I don't 
 I Know,
 
 [02:55:26] Caller 41 (Mike):  
-And that's good that you don't. Having said that, I will say this: I think Bob Dole is out of his element when he's out representing the Republican Party as the nominee. When he was in the Senate and was leader of the Senate, now he had a lot of people that pledged allegiance to him, and and whatever his opinion or whatever statement he made and everything was came across with a great deal of homage and and and and respect, and he probably thought that if he said it, it was so, and that's pretty much the way he is campaigned. You know, he just makes a statement with no charisma about it, no conviction, no no aura of self confidence, and with without even a plan, he seems to just say, "Well, you know, we cut taxes 15%, and everybody should accept that and run to the polls and vote for him." And it just don't work that way.
+And that's good that you don't. Having said that, I will say this: I think Bob Dole is out of his element when he's out representing the Republican Party as the nominee. When he was in the Senate and was leader of the Senate, now he had a lot of people that pledged allegiance to him, and and whatever his opinion or whatever statement he made and everything was came across with a great deal of homage and respect, and he probably thought that if he said it, it was so, and that's pretty much the way he is campaigned. You know, he just makes a statement with no charisma about it, no conviction, no no aura of self confidence, and with without even a plan, he seems to just say, "Well, you know, we cut taxes 15%, and everybody should accept that and run to the polls and vote for him." And it just don't work that way.
 
 [02:56:18] Art Bell:  
 No, it doesn't.

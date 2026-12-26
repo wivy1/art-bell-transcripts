@@ -1562,7 +1562,7 @@ Yes, sir.
 Oh, I love that book.
 
 [02:22:23] Art Bell:  
-I do too, and I and I wrote it. But I still still we live in it today, and when I wrote it, I saw it, I felt it, I knew it. I'm not a prophet. Damn it, I'm not a prophet.
+I do too, and I wrote it. But I still still we live in it today, and when I wrote it, I saw it, I felt it, I knew it. I'm not a prophet. Damn it, I'm not a prophet.
 
 [02:22:35] Caller 7 (Pat):  
 No,

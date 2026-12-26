@@ -488,7 +488,7 @@ All right, well I can't stand it. Can you tell us?
 I believe you're holding a copy of the list, and so what I will answer in this regard. The translation appears to be very much along the lines of what we might find on a marine poster on a navy ship somewhere, essentially without revealing the exact information because I want to reserve that for Los Angeles next week in my last appearance there. Essentially, it says that the beings of this ship are are ready, they're aware, and then it identifies them in fact as a female warrior, and that's about as close as I can get.
 
 [00:58:03] Art Bell:  
-Gee, with your opening comments, I would have translated that to mean the Star People want you, kind of like kind of like the old Uncle Sam with his finger pointing at you to recruit.
+Gee, with your opening comments, I would have translated that to mean the Star People want you, kind of like the old Uncle Sam with his finger pointing at you to recruit.
 
 [00:58:15] Robert Morning Sky:  
 Right. Well, my apologies. The translation, the decipherment that we came up with after the study of the linguistics breakdown, in fact, is more of a semper fidelis. You know, Marines ready and prepared that kind of situation.
@@ -809,7 +809,7 @@ And I have a question for Mister Morning Star. Sky, Morning Sky. Morning Sky. I'
 Okay. In response to the first question, I do believe in angels, but I don't believe in the concept that is generally portrayed now as a glowing being with a halo and wings. I believe that there is a basis for this figure. Again, in *The Terra Papers* that we wrote, we present an explanation of what the angels really are. So, my answer: yes, I do, but not in the commonly accepted.
 
 [01:26:28] Art Bell:  
-Can you give, can you give me the short version of what Robert Morning Sky believes an angel is? What is an angel?
+Can you give me the short version of what Robert Morning Sky believes an angel is? What is an angel?
 
 [01:26:37] Robert Morning Sky:  
 Very good question. There were essentially figures who assisted the star beings who colonized the solar system and planet Earth. Zecharia Sitchin refers to them as the Nephilim, the Anunnaki. The term "angel" is actually derived from two root words: Enki and El. Enki is Prince Ea; he is essentially the star being who created mankind, and El simply means the Lord. The angels or the angels were those who assisted mankind, who helped in the development, education, and becoming more human. And so, yes, I do believe in them, but not quite in the fashion that is being portrayed. They are absolutely accurate, and I believe they exist today. I think there are star beings who continue to motivate and assist mankind in achieving a different spirituality, a different level of consciousness.

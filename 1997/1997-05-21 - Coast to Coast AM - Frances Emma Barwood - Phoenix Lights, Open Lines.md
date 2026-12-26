@@ -401,7 +401,7 @@ That's right.
 All right. So you went in and you requested they investigate publicly. Requested that they investigate what occurred in Phoenix, and you got a deathly silence, I guess. And you got people saying you shouldn't be bringing this subject up. And then what?
 
 [00:30:19] Frances Emma Barwood:  
-Well, you know, little odds and ends, little snickers and stuff like that. Which I, you know, that I understand that. But you know, it came out that I asked about UFOs, and I never ever said that. What I said was there were these lights that were over Phoenix and traveling very slow. And you know, they're not investigating. We should we should look into it. Now, I would think, you know, being the city, that at least there would be some concern as to if okay if this was an airplane and it was you know in our airspace over populated area where it shouldn't be something's wrong here we have to look into it.
+Well, you know, little odds and ends, little snickers and stuff like that. Which I, you know, that I understand that. But you know, it came out that I asked about UFOs, and I never ever said that. What I said was there were these lights that were over Phoenix and traveling very slow. And you know, they're not investigating. We should look into it. Now, I would think, you know, being the city, that at least there would be some concern as to if okay if this was an airplane and it was you know in our airspace over populated area where it shouldn't be something's wrong here we have to look into it.
 
 [00:30:59] Art Bell:  
 I couldn't agree more. Now did they look into it? What did what did the air force base say? They said is is the article correct? They said we just don't know anything about it. We're not investigating or what?
@@ -641,7 +641,7 @@ Then the least they could do is say so. It's a classified project. Yes, it was u
 Exactly. I mean, that would be the reasonable thing to do instead of being, you know, evasive. Like, well, they aren't even being evasive. They said they it wasn't them at all.
 
 [00:48:14] Art Bell:  
-Even that's puzzling because you would think if the military was doing it, that they would they would not do it directly over the city of Phoenix, of all places. I mean, there's a lot of barren land for them do that kind of thing in. Certainly,
+Even that's puzzling because you would think if the military was doing it, that they would not do it directly over the city of Phoenix, of all places. I mean, there's a lot of barren land for them do that kind of thing in. Certainly,
 
 [00:48:31] Caller 1:  
 It's just all I can say is everybody here that I know is kind of like in denial. We really don't want to believe it, but it's scaring the heck out of us. If it's you know, if it's a UFO, that might you know explain some of the denial. People don't want to believe in that kind of stuff.
@@ -1515,7 +1515,7 @@ Yeah.
 Just that little that little escapade there cost me $150, suspended bust. They took my weapon away from me for six months, and took my driver's license away from me, and I didn't get all that reinstated till a month before I got out of service. You know, it-
 
 [01:52:11] Art Bell:  
-Well, I look. Let me tell you something. I have serious questions about women in the military, period. And I have asked these questions before, and I get a lot of argument about it. And I and I know they now comprise a significant percentage of our military and are very necessary to what we do. But in combat situations, I don't know that I'm. Have any of you seen a movie? It's currently making the pay-per-view rounds, and I'm sitting here trying to think of the the name of it right now. It's a very good movie. It'll occur to me shortly, about the Gulf War and about a captain who flew a helicopter. And actually, it portrayed her. Well, I, you know, I don't want to tell you the plot of the movie. But it's worth seeing in view of what is going on right now. I highly recommend it, and I will go and get the name of the movie, or somebody will fax it to me. A very very good movie, by the way. West of the Rockies. You're on the air. Hello.
+Well, I look. Let me tell you something. I have serious questions about women in the military, period. And I have asked these questions before, and I get a lot of argument about it. And I know they now comprise a significant percentage of our military and are very necessary to what we do. But in combat situations, I don't know that I'm. Have any of you seen a movie? It's currently making the pay-per-view rounds, and I'm sitting here trying to think of the the name of it right now. It's a very good movie. It'll occur to me shortly, about the Gulf War and about a captain who flew a helicopter. And actually, it portrayed her. Well, I, you know, I don't want to tell you the plot of the movie. But it's worth seeing in view of what is going on right now. I highly recommend it, and I will go and get the name of the movie, or somebody will fax it to me. A very very good movie, by the way. West of the Rockies. You're on the air. Hello.
 
 [01:53:24] Caller 14:  
 Yes, that would be Courage Under Fire.
@@ -1700,7 +1700,7 @@ I got to get in on that before I leave you, buddy.
 Yeah, sure.
 
 [01:59:29] Caller 15:  
-Because I am from Mesa, and I didn't, I didn't see the actual happening, but I saw the video on my news station.
+Because I am from Mesa, and I didn't see the actual happening, but I saw the video on my news station.
 
 [01:59:38] Art Bell:  
 Right,

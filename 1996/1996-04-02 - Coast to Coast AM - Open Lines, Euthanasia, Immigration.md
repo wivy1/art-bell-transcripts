@@ -1737,7 +1737,7 @@ It was my understanding, sir, that the founder of your religion admonished peopl
 Well, you know, like the people say, these people judge. The word judges. A lot of energetic energetically believing Christians really choose, and it's already been mentioned on this radio show tonight already, choose to spend their lives pointing fingers. No, the word judges. The word says, "Do not commit murder. Do not commit adultery, so on and so forth." The Ten Commandments, you know, and it says, "Do not murder." And what does murder mean to you? Does that mean, under certain circumstances, it's okay to kill somebody? But according to what you think your philosophy is on it, or how do you feel? You either take it for what it says, or you disregard it altogether.
 
 [02:00:23] Caller 23 (John):  
-My conscience tells me not to murder, and I and I expect never that I should murder.
+My conscience tells me not to murder, and I expect never that I should murder.
 
 [02:00:28] Caller 22 (Dave):  
 Okay, well then, then how can you can sit there and condone what's going on with aiding someone that's dying?
@@ -1809,7 +1809,7 @@ Doctors all over this nation and all over the world have, from today back into t
 No, they have never assisted in murder.
 
 [02:04:19] Caller 23 (John):  
-They have been doing it forever, and it is only recently that you Christian zealots have become have become on this bandwagon to start shaking their fingers at people choosing the time and manner of their own dying, which I think is entirely their prerogative. You have, in your judgmental and let me say somewhat limited range of vision, decided to start pointing and wagging fingers and sitting in judgment upon others. Well, I tell you what, you fly in violation of one of the prime one of the prime instructions given to you by the founder of your faith, Jesus the Christ.
+They have been doing it forever, and it is only recently that you Christian zealots have become have become on this bandwagon to start shaking their fingers at people choosing the time and manner of their own dying, which I think is entirely their prerogative. You have, in your judgmental and let me say somewhat limited range of vision, decided to start pointing and wagging fingers and sitting in judgment upon others. Well, I tell you what, you fly in violation of one of the prime instructions given to you by the founder of your faith, Jesus the Christ.
 
 [02:05:01] Caller 22 (Dave):  
 As I mentioned, let's get away from the religious aspect of it. Let's go to the Constitution. The Constitution and the laws of the land said murder is murder in any state of the union you want to go to. Murder is murder.
@@ -2389,7 +2389,7 @@ Yeah. All right. As far as the incident that we had in my glorious county, River
 Were you part of it, by the way?
 
 [02:37:03] Caller 28 (Charlie):  
-No, I work for I work for Riverside County.
+No, I work for Riverside County.
 
 [02:37:05] Art Bell:  
 I understand. That's why I asked. And conceivably, you could have been in on that. Were you, Charlie? Were you out there with one of those batons, Charlie?
@@ -2407,7 +2407,7 @@ Nah. I just want to know. I just want to say one thing, though.
 Very quick.
 
 [02:37:20] Caller 28 (Charlie):  
-I hope these people will stand. Stand up for the illegal aliens the same way they stand up for these for these militia nuts out there.
+I hope these people will stand. Stand up for the illegal aliens the same way they stand up for these militia nuts out there.
 
 [02:37:27] Art Bell:  
 All right. Having said that, time to go. Time to do the news. You're listening to the American CBC Radio Network.
@@ -2828,7 +2828,7 @@ Well, it's a good attempt. I know that some people want to stay ignorant. I know
 It is, however, revealing. And if they stay on the line long enough to reveal what they're really all about, then you know, Dan, I don't have to do anything. I just have to draw them out, and what they're about is obvious to even a casual observer.
 
 [03:08:01] Caller 36 (Dan):  
-Yeah, yeah, and the same with these, you know, people who go off the deep end with the religious stuff. It's really anyway. You're doing good, and I and I hope you don't lose your hard edge. I think you're hard but fair, and there's nothing wrong with that. And did you know that the Roswell Daily Record ran a couple stories on that metal sample?
+Yeah, yeah, and the same with these, you know, people who go off the deep end with the religious stuff. It's really anyway. You're doing good, and I hope you don't lose your hard edge. I think you're hard but fair, and there's nothing wrong with that. And did you know that the Roswell Daily Record ran a couple stories on that metal sample?
 
 [03:08:26] Art Bell:  
 I have both.

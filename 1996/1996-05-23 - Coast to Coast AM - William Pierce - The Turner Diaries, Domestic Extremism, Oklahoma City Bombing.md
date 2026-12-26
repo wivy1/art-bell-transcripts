@@ -484,7 +484,7 @@ Well, I guess it depends upon how you look at it. I think that the Unabomber was
 All right, Timothy McVeigh. For a second aside, how do you feel about the fact that your book has been embraced as sort of a bible of the extreme right? Is that upsetting to you? Pleasing to you? How do you feel about that?
 
 [00:52:17] William Pierce:  
-Well, I don't know that I have. I don't know that I am upset by this claim or or that I am pleased by this claim. I am not sure that the claim is true. You know what you call the extreme right is a pretty heterogeneous bunch of people. There are a lot of different types of folks. There there are these Identity Christians. I understand that. That's what these people up in Montana are-the Montana Freemen. There are people with other ideas, and I doubt that the the all of the people who are opposed to the government for one reason or another could agree that the Turner Diaries is is a Bible for them. I think maybe a lot of people who are opposed to the government find certain ideas of interest in the Turner Diaries, but I don't think that, as a whole, they would they would accept it as a Bible.
+Well, I don't know that I have. I don't know that I am upset by this claim or or that I am pleased by this claim. I am not sure that the claim is true. You know what you call the extreme right is a pretty heterogeneous bunch of people. There are a lot of different types of folks. There there are these Identity Christians. I understand that. That's what these people up in Montana are-the Montana Freemen. There are people with other ideas, and I doubt that the the all of the people who are opposed to the government for one reason or another could agree that the Turner Diaries is is a Bible for them. I think maybe a lot of people who are opposed to the government find certain ideas of interest in the Turner Diaries, but I don't think that, as a whole, they would accept it as a Bible.
 
 [00:53:19] Art Bell:  
 Are you a religious
@@ -526,7 +526,7 @@ Okay.
 Do you think that that which you describe? You said you believe in God. Then you said, "Well, God is kind of nature, or maybe nature." Do you think that nature or God looks upon white people in a in a more kindly way than it does those of other skin colors?
 
 [00:54:43] William Pierce:  
-And now you're You're making God anthropomorphic. I am here, and I don't I don't look at it that way at all. I am a person of European ancestry. I value more the things that my people have done. I value things like Western civilization and the values that are at the root of Western civilization. I value the history of my own people. I value the great men of my own people more than I do the values and the people and the history associated with other racial groups. Okay. I can't. I can't speak for God.
+And now you're You're making God anthropomorphic. I am here, and I don't look at it that way at all. I am a person of European ancestry. I value more the things that my people have done. I value things like Western civilization and the values that are at the root of Western civilization. I value the history of my own people. I value the great men of my own people more than I do the values and the people and the history associated with other racial groups. Okay. I can't. I can't speak for God.
 
 [00:55:33] Art Bell:  
 Wouldn't it be these very men that you describe, that you admire, values you admire, who would bring about a system of identification that you would see blown up? Wouldn't it be?
@@ -588,7 +588,7 @@ Sort of like Southern California today.
 Yeah, sort of like Southern California today. And so there was a pacification program which involved hanging an awful lot of people in order to calm things down. A very unpleasant episode in the book, but one which seems to have stuck in the minds of most of the readers.
 
 [01:02:43] Art Bell:  
-Would who for what offense in that in that book would one be hung?
+Would who for what offense in that book would one be hung?
 
 [01:02:49] William Pierce:  
 Well, there were people who were hung for having betrayed their race. I remember a specific example of a who was hanged because he had participated in a program which provided lower cost housing to racially mixed couples, for example, and the revolutionaries regarded him as an advocate of this program, which they regarded as racially destructive, and so he was hanged not only as part of the pacification program, but as an example to the rest of the population.

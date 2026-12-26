@@ -639,7 +639,7 @@ I'm. I feel real bad that everyone seems to be doing what the press is orchestra
 Everybody looks like a father figure compared to Bill Clinton.
 
 [00:45:18] Caller 6:  
-Especially when he when he does that thing where he swallows his upper lip. You know, oh God, like when he looked at his wife, I thought, if that isn't phony. But anyway, I think I honestly think that they have orchestrated a lot of opinion in our time, and this is another just another example of it. If Dole ran, I do believe he would win. We would go reluctantly, like little kids,
+Especially when he does that thing where he swallows his upper lip. You know, oh God, like when he looked at his wife, I thought, if that isn't phony. But anyway, I think I honestly think that they have orchestrated a lot of opinion in our time, and this is another just another example of it. If Dole ran, I do believe he would win. We would go reluctantly, like little kids,
 
 [00:45:45] Art Bell:  
 But I'm sorry. I think you're wrong.
@@ -1028,7 +1028,7 @@ Yeah.
 [01:02:52] Art Bell:  
 So I look. There are two segments to the Kennedy-Kassebaum bill. One is portability, and I think that's fine. If you're buying insurance, there is no reason that you should lose it when you change jobs. I'm all for that. Easy to do with legislation, but this this you cannot be turned down. Business removes the whole the very basis of the idea of insurance. And companies will insure you based on risk. In other words, as you get older, insurance costs more. If you are a risky lifestyle, it costs you more, and so forth and so on. And based on that, they can eke out a profit.
 
-But if you if you are allowed to go down and run and get insurance after the fact, then who's going to carry it? Who could afford it? The people who do carry insurance would have such a burden placed on them, premium-wise, to take care of all those people who wouldn't go down and get it till they get sick, that the whole thing would collapse. But it wouldn't, you see, because the government would subsidize it. So then, what would we have? We'd have the Clinton plan right through the back door. East of the Rockies, you're on the air.
+But if you are allowed to go down and run and get insurance after the fact, then who's going to carry it? Who could afford it? The people who do carry insurance would have such a burden placed on them, premium-wise, to take care of all those people who wouldn't go down and get it till they get sick, that the whole thing would collapse. But it wouldn't, you see, because the government would subsidize it. So then, what would we have? We'd have the Clinton plan right through the back door. East of the Rockies, you're on the air.
 
 [01:04:33] Caller 11 (Jeff):  
 Yes, Art.
@@ -2561,7 +2561,7 @@ But I think why hasn't he caught fire? Because I think it shows you how extremis
 Not altogether untrue, but the extreme of your party is just as far out there, Charlie.
 
 [02:04:18] Caller 26 (Charlie):  
-Well, all I can all I can say is that if you run a guy who's a who the first the first thing he's going to do is get get rid of one of the major tax deductions as far as as far as the homes,
+Well, all I can say is that if you run a guy who's a who the first the first thing he's going to do is get get rid of one of the major tax deductions as far as as far as the homes,
 
 [02:04:33] Art Bell:  
 Home mortgages, yeah,
@@ -2714,7 +2714,7 @@ Okay,
 So I'm not sure.
 
 [02:10:43] Caller 27:  
-Okay, if this is if this is just a straight 17% with no deduction, of course I'd get nailed for more than for more than what I am now. But assuming that there is some, you know, substantial, you know, deduction even for a
+Okay, if this is just a straight 17% with no deduction, of course I'd get nailed for more than what I am now. But assuming that there is some, you know, substantial, you know, deduction even for a
 
 [02:11:00] Art Bell:  
 single guy,
@@ -3232,7 +3232,7 @@ No, no, you don't know, and I was calling you to tell you this because I've hear
 You think he's a graduate of the class of '70 or something?
 
 [02:41:56] Caller 34 (Ernie):  
-Well, I would bet money. He's probably probably taking this class, so and I and I thought of that, you know, and I it was just a few days ago. You might want to call him and get this guy's name or something. But
+Well, I would bet money. He's probably probably taking this class, so and I thought of that, you know, and I it was just a few days ago. You might want to call him and get this guy's name or something. But
 
 [02:42:06] Art Bell:  
 That's funny. He actually. How did Mohan treat him?
@@ -3675,7 +3675,7 @@ So they've given them that money. They're going to give them that money. They ha
 [03:02:47] Art Bell:  
 All right, well yes, but it is merely all right. Thank you.
 
-It is merely an extension of, for example, what the Federal Communications Commission does now with broadcasting. They monitor broadcasting. Telephones are monitored for certain things, and of necessity, eventually, digital communications are going to have to be monitored for certain things. We don't want people planning bombs and planning crimes on the internet. You know, let us go back to the original definition of freedom. All right, freedom means that you are free within certain limits, and there are limits. Like everything else, there are limits to freedom. You are free to do this and or that, but you're not free to distribute child pornography. You're not free to plan or conspire a crime. And so, the internet is going to have to be watched, as telephones are watched, as the mails are watched, to the degree that things that we as a society do not want to go on don't go on, or if they do, they're stopped. So it is logical to me, and I understand that the law is of necessity kind kind of vague, and that ends up scaring a lot of people. But I don't think the internet police are going to be closing in on some poor little guy running a server or running a internet access. And something slips through. It's like every now and then, even on this program, I've had a word over the years. The S-word, probably the F-word. Although I don't think so. I think I've caught them. But you know, every now and then it happens. And the commission looks at that. They went after Howard Stern. Why? Because it was a daily diet of objectionable material, what what a lot of people consider to be objectionable material, day after day after day, intentional, repetitive, and to many people who wrote in and complained, so they went after him. And it's going to be kind of that way on the internet. If an occasional word slips, they're not going to come tearing into your house. But if you are a provider which specializes in the passing of pornography, well, then yes, they might, they might come after you if you're if you're distributing knowingly to children, or distributing child pornography to adults. I don't think that encompasses freedom. First-time caller line, you're on the air.
+It is merely an extension of, for example, what the Federal Communications Commission does now with broadcasting. They monitor broadcasting. Telephones are monitored for certain things, and of necessity, eventually, digital communications are going to have to be monitored for certain things. We don't want people planning bombs and planning crimes on the internet. You know, let us go back to the original definition of freedom. All right, freedom means that you are free within certain limits, and there are limits. Like everything else, there are limits to freedom. You are free to do this and or that, but you're not free to distribute child pornography. You're not free to plan or conspire a crime. And so, the internet is going to have to be watched, as telephones are watched, as the mails are watched, to the degree that things that we as a society do not want to go on don't go on, or if they do, they're stopped. So it is logical to me, and I understand that the law is of necessity kind kind of vague, and that ends up scaring a lot of people. But I don't think the internet police are going to be closing in on some poor little guy running a server or running a internet access. And something slips through. It's like every now and then, even on this program, I've had a word over the years. The S-word, probably the F-word. Although I don't think so. I think I've caught them. But you know, every now and then it happens. And the commission looks at that. They went after Howard Stern. Why? Because it was a daily diet of objectionable material, what what a lot of people consider to be objectionable material, day after day after day, intentional, repetitive, and to many people who wrote in and complained, so they went after him. And it's going to be kind of that way on the internet. If an occasional word slips, they're not going to come tearing into your house. But if you are a provider which specializes in the passing of pornography, well, then yes, they might, they might come after you if you're distributing knowingly to children, or distributing child pornography to adults. I don't think that encompasses freedom. First-time caller line, you're on the air.
 
 [03:05:50] Caller 38:  
 Yes, not what I wanted to talk about, but I believe what the internet provider was concerned about. It's possibly that another area like the seizure laws, where they can.

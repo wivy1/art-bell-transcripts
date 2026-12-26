@@ -194,7 +194,7 @@ Believe me, I know. I live in India. From off the A. C. Yes.
 In Bangkok, for example, half the police who direct traffic have lung disease, serious, fatal lung disease. I mean, it's horrible, absolutely horrible. And these third world nations are all moving and walking toward what we have. That's not going to be possible, and the world will collapse onto itself long before they achieve it.
 
 [00:32:06] John Hogue:  
-And this and this is why what we're doing right now tonight and the internet can do for the world is so important. We make the alchemy to make this with our awareness and creativity a system that warns people in the third world that warns and also offers alternatives to the status quo ideas and gets people more in a position to make their own responsible choices.
+And this is why what we're doing right now tonight and the internet can do for the world is so important. We make the alchemy to make this with our awareness and creativity a system that warns people in the third world that warns and also offers alternatives to the status quo ideas and gets people more in a position to make their own responsible choices.
 
 [00:32:38] Art Bell:  
 Oh, you're quite right. As a matter of fact, I've read to you that business related to. I don't necessarily agree with that. He doesn't have to be a professor at a university as well as a scholar. He does not have to.

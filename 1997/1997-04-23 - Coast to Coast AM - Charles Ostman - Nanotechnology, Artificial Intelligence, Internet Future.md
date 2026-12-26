@@ -883,7 +883,7 @@ Well, this is precisely what I'm trying to do. That's why I'm on the Science Adv
 Well, the reason I ask is I tell, you know, fellow students, professors I have, I try to mention nanotechnology to them, and they just kind of blow it off. They kind of give it like the you know the heave ho.
 
 [01:24:29] Charles Ostman:  
-I think the reasoning is just because as follows, and I and I want to be careful not to throw stones in a glass house. Scientific American came out. I actually read it. They had a very stupid essay. Why are they doing this? And I'm sad to see Scientific American stumbling around trying to find a new dummy for itself, it's like they're trying to become sort of a popular science magazine, which is very sad. But at one point, they had extraordinarily high standards. Unlike the journal Nature, which is a very solid, serious scientific journal, Scientific American sadly has kind of gotten a little fluffier in their presentation material. The thing is, nanotechnology is not a singularity. You can go to the Foresight Institute and talk with Eric Drexler and Ralph Merkle and all those folks, or visit the website. You'll see their particular implementation of a diamondoid or silicon-based nanomechanical machine system, which is probably like the classical vision that most people theorize about nanotech. That's only one really small, no pun intended, little side note of a much larger plethora of both biological and non-biological systems, some of which are self-assembling, some of which are self-organizing, some of which involve machine-like systems, others which involve more evolutionary aspects, or like controlled organisms. If you want to look at it from that perspective.
+I think the reasoning is just because as follows, and I want to be careful not to throw stones in a glass house. Scientific American came out. I actually read it. They had a very stupid essay. Why are they doing this? And I'm sad to see Scientific American stumbling around trying to find a new dummy for itself, it's like they're trying to become sort of a popular science magazine, which is very sad. But at one point, they had extraordinarily high standards. Unlike the journal Nature, which is a very solid, serious scientific journal, Scientific American sadly has kind of gotten a little fluffier in their presentation material. The thing is, nanotechnology is not a singularity. You can go to the Foresight Institute and talk with Eric Drexler and Ralph Merkle and all those folks, or visit the website. You'll see their particular implementation of a diamondoid or silicon-based nanomechanical machine system, which is probably like the classical vision that most people theorize about nanotech. That's only one really small, no pun intended, little side note of a much larger plethora of both biological and non-biological systems, some of which are self-assembling, some of which are self-organizing, some of which involve machine-like systems, others which involve more evolutionary aspects, or like controlled organisms. If you want to look at it from that perspective.
 
 [01:25:41] Art Bell:  
 Well, I'll tell you what scares me. You know what really scares me? From the last time you were on this program to this time, what you are talking about now is such a leap from where you were that that really is frightening.
@@ -2539,7 +2539,7 @@ I just have a quick question or a comment, actually, form of either one. What wh
 Yeah, that's right.
 
 [03:04:37] Caller 24:  
-But if you're if you're to say there are no absolutes, well, that's one absolute that there's no absolutes.
+But if you're to say there are no absolutes, well, that's one absolute that there's no absolutes.
 
 [03:04:42] Charles Ostman:  
 And then
@@ -2746,7 +2746,7 @@ I have read the Upanishad just briefly. I've read the Bible. I've looked at the 
 Yes,
 
 [03:16:43] Charles Ostman:  
-And ethics that were common to all cultures. And interestingly enough, almost without exception, even the Mayan books and so forth, they talk about this test point we're about to come to, which happens to be right about now, as a matter of fact, where this enormous global scale change is about to occur. And I and I look at all this and I go, just as an empirical data set, it's interesting. There should be something to this. You know, what did they see? How did they see this? And under what context was the conclusion drawn?
+And ethics that were common to all cultures. And interestingly enough, almost without exception, even the Mayan books and so forth, they talk about this test point we're about to come to, which happens to be right about now, as a matter of fact, where this enormous global scale change is about to occur. And I look at all this and I go, just as an empirical data set, it's interesting. There should be something to this. You know, what did they see? How did they see this? And under what context was the conclusion drawn?
 
 [03:17:11] Art Bell:  
 Well, I know that clearly you don't feel that you're the virus.

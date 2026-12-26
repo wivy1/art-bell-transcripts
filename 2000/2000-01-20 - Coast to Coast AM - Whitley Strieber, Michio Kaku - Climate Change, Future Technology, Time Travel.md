@@ -234,7 +234,7 @@ In some sense, yeah. If if you were able to seize control of an enemy's computer
 If you throw sand in the enemy's eyes for a few brief minutes, he's paralyzed, right? He's defenseless. It'll take time for him to get his bearings again, right?
 
 [00:22:00] Art Bell:  
-So you could you could kill a lot of people with a computer.
+So you could kill a lot of people with a computer.
 
 [00:22:05] Michio Kaku:  
 That's right, and that's why in the future, okay, the opening shots of a war will be fought with computers first to soften up the enemy, to blind them,
@@ -486,7 +486,7 @@ I think that eventually we will have silicon consciousness, and this is of cours
 Huh. But we won't have human consciousness. We will have some kind of silicon molecular consciousness that will be different from ours, but it will be very close. They probably will be self-aware, and I think we should be very careful to have one of our hands on their plug when this happens, so that we can unplug them if they get too arrogant.
 
 [00:38:16] Art Bell:  
-Well, I wouldn't I wouldn't place any bets on that one because you know what you can't unplug the internet.
+Well, I wouldn't place any bets on that one because you know what you can't unplug the internet.
 
 [00:38:23] Michio Kaku:  
 That's correct. Yeah, the internet is unpluggable because it's decentralized.
@@ -748,7 +748,7 @@ Well, you know, in Physical Review Letters, which is the magazine that we publis
 Warp drive, like in Star Trek.
 
 [00:56:58] Michio Kaku:  
-That's right. Transporters, I think, are out of out of question. But warp drive, we have a theory of warp drive. The problem is you have to have the gasoline, the energy, the source of energy that drives the warp drive.
+That's right. Transporters, I think, are out of question. But warp drive, we have a theory of warp drive. The problem is you have to have the gasoline, the energy, the source of energy that drives the warp drive.
 
 [00:57:13] Art Bell:  
 And if you have that, you could bend space.

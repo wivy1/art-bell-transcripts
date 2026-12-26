@@ -212,7 +212,7 @@ And maybe these are things young people can think about.
 It won't help them, but it'll be fun for them.
 
 [00:25:51] Caller 3:  
-Well, it'll help them if they if they take it to heart. I wish I wish I knew that when you make a mistake, it's not the end of your life.
+Well, it'll help them if they take it to heart. I wish I wish I knew that when you make a mistake, it's not the end of your life.
 
 [00:25:58] Art Bell:  
 That
@@ -1141,7 +1141,7 @@ Well, at least you didn't do it with your permanent ones.
 That's true. That's true.
 
 [01:14:09] Art Bell:  
-All right. Thank you. Yes, I think that one may qualify right up there with the pack on the on the on the back of the Chevy. I should dig that out and read it to you. First time caller line. You're on the air. Hi.
+All right. Thank you. Yes, I think that one may qualify right up there with the pack on the back of the Chevy. I should dig that out and read it to you. First time caller line. You're on the air. Hi.
 
 [01:14:24] Caller 16:  
 Hi.
@@ -1559,7 +1559,7 @@ Does it sound better?
 No. Sorry, it was worth a try. But
 
 [01:31:37] Caller 21:  
-See, I asked you if I could unintentionally cause people psychic harm. See, you could you could be an unintentional psychic vampire and not even know it.
+See, I asked you if I could unintentionally cause people psychic harm. See, you could be an unintentional psychic vampire and not even know it.
 
 [01:31:47] Art Bell:  
 Yeah, that's right. That's what we were discussing last night. Actually,
@@ -1799,7 +1799,7 @@ Oh, it's wonderful. Oh, the reason I called though I was curious because listeni
 Yes.
 
 [01:40:42] Caller 24:  
-So I, so I took you up on the challenge. I went down to the bank and I asked the lady for one of their, you know, new $100 bills so I could compare them.
+So I took you up on the challenge. I went down to the bank and I asked the lady for one of their, you know, new $100 bills so I could compare them.
 
 [01:40:49] Art Bell:  
 Right.
@@ -3189,7 +3189,7 @@ Yeah, that is an interesting widening of the fact, but it just it caught me by s
 In my heart, I do not think Bob Dole is going to be our next president, sir.
 
 [02:34:15] Caller 44 (Joe):  
-Well, you know there he has such a a obstacle to surmount, and that is that is liberalism, and I don't I don't mean to say it as a bad word, but it's just so popular.
+Well, you know there he has such a a obstacle to surmount, and that is that is liberalism, and I don't mean to say it as a bad word, but it's just so popular.
 
 [02:34:26] Art Bell:  
 He has what what he has so much to surmount. He has. conservative, benign neglect. There's no excitement. He's got the age factor, and
@@ -3746,7 +3746,7 @@ Ask them how you get out of the real time timeline, and and get get so you can l
 Well, apparently it's a deeper, you know, it's a it's thing you've got to be taught. But I will ask about that. the the The image is even fainter yet. So I don't know the discipline in doing that, but I it would be good to ask.
 
 [03:00:35] Caller 51:  
-Okay, because if if I choose the target real careful, I can I can make the jump, but I haven't been able to figure out how to do it outside of real time.
+Okay, because if if I choose the target real careful, I can make the jump, but I haven't been able to figure out how to do it outside of real time.
 
 [03:00:47] Art Bell:  
 All right, good enough. Thank you. I will ask. Thank you. Take care. West of the Rockies, you're on the air. Hi.

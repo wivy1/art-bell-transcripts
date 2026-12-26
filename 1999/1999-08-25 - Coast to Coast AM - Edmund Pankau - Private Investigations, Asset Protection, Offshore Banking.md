@@ -397,7 +397,7 @@ he got to keep it.
 Well, then I will. Listen, I would accept talking to him on the phone.
 
 [00:31:09] Caller 4 (Joe):  
-Really? That's what I emailed you about it, but I didn't. I know you get tons, and you probably. But yeah, I'll try to get a hold of him, and I guess I'll fax you if I if I get his name and stuff.
+Really? That's what I emailed you about it, but I didn't. I know you get tons, and you probably. But yeah, I'll try to get a hold of him, and I guess I'll fax you if I get his name and stuff.
 
 [00:31:20] Art Bell:  
 Okay. Do you have my fax number?

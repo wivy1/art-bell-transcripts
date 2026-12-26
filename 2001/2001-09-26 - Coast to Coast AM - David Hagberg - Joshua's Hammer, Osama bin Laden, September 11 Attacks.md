@@ -888,7 +888,7 @@ Yeah, well, not so much that brought it down. He brought it back up. The BCCI ba
 Several states, they said.
 
 [01:31:21] David Hagberg:  
-Well, worldwide, we've or law enforcement officers have arrested what pushing 400 people, and there's another 300 or 400 on the wanted list, and that's a pretty big dent in majority of these organizations. I mean, there's supposedly 10,000, according to Amnesty International, 10,000 organizations, but there's probably less than a hundred that are really, really super effective, like Al Qaeda, like Hamas. There's a number of PLO splinter organizations. These are the real dedicated, fanatical people, willing to die. By the way, they get that from they get that from Japanese samurai philosophy.
+Well, worldwide, we've or law enforcement officers have arrested what pushing 400 people, and there's another 300 or 400 on the wanted list, and that's a pretty big dent in majority of these organizations. I mean, there's supposedly 10,000, according to Amnesty International, 10,000 organizations, but there's probably less than a hundred that are really, really super effective, like Al Qaeda, like Hamas. There's a number of PLO splinter organizations. These are the real dedicated, fanatical people, willing to die. By the way, they get that from Japanese samurai philosophy.
 
 [01:32:08] Art Bell:  
 Yes, of course.
@@ -1214,7 +1214,7 @@ Well, I'm not. I am, and I'm not. I'm connected with-I'm connected with some peo
 Yeah, you're obviously connected.
 
 [01:59:08] David Hagberg:  
-You read. And number two, I read all the available literature. You understand? In our free society, you want to learn how to make a nuclear weapon? Just go to the library and look it up. They're going to show you how to do it. So I take what I can get out of real-world news services, sources like Jane's Defence Weekly, on talking with CIA people or ex-CIA people. And right down the road from me, about 10 miles away, is the SEAL UDT Museum, and I hang out there a lot, talk about these. I have some know some people who were SEALs, and Bill Terrell's son is a SEAL, lives just south of here, was a SEAL, and so all I do is get the flavor. The rest, honest to God, it's as easy as I make it up, but I make it up. It's fiction. I make it up based on real-world happenings. And if I were in if I were in a position of let's say command, then this is the things I would be saying and doing. And sometimes it's correct. Sometimes it's not so correct.
+You read. And number two, I read all the available literature. You understand? In our free society, you want to learn how to make a nuclear weapon? Just go to the library and look it up. They're going to show you how to do it. So I take what I can get out of real-world news services, sources like Jane's Defence Weekly, on talking with CIA people or ex-CIA people. And right down the road from me, about 10 miles away, is the SEAL UDT Museum, and I hang out there a lot, talk about these. I have some know some people who were SEALs, and Bill Terrell's son is a SEAL, lives just south of here, was a SEAL, and so all I do is get the flavor. The rest, honest to God, it's as easy as I make it up, but I make it up. It's fiction. I make it up based on real-world happenings. And if I were in a position of let's say command, then this is the things I would be saying and doing. And sometimes it's correct. Sometimes it's not so correct.
 
 [02:00:07] Art Bell:  
 All right, wildcard line. You're on the air.

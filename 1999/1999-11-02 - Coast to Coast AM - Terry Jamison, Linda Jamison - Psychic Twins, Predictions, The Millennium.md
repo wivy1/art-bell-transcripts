@@ -3107,7 +3107,7 @@ Right.
 But they did not.
 
 [02:53:43] Caller 43:  
-Well, when they when they tried to accuse me having to do with a robbery, I told the one of the owners of the store the day I hear I have to appear in the courthouse is the day I quit. And like I'm talking to you about a month later, he's telling me about the court scene. I spun around, walked out the door, and made up my mind to take my cow into the courtroom with me. And that was the best character witness I could have at that time. By the way, too, she also stopped the presidential motorcade when Reagan was in the old town area.
+Well, when they tried to accuse me having to do with a robbery, I told the one of the owners of the store the day I hear I have to appear in the courthouse is the day I quit. And like I'm talking to you about a month later, he's telling me about the court scene. I spun around, walked out the door, and made up my mind to take my cow into the courtroom with me. And that was the best character witness I could have at that time. By the way, too, she also stopped the presidential motorcade when Reagan was in the old town area.
 
 [02:54:17] Art Bell:  
 Who? Who did?

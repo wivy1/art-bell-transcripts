@@ -496,7 +496,7 @@ Yeah.
 And again, the same, the very same sound. Now, the audience ought to know when you're listening to reverse speech. Generally, you just get a bunch of gibberish that doesn't have that ethereal sound to it. And and when you stumble into a reversal, there is that ethereal sound.
 
 [00:37:49] David John Oates:  
-Correct, correct. Well, listen. Let me move on to another one in speech then, okay? You'd better hear this one. I'm just I wasn't planning planning on playing this one, but let's pull it up anyway. And oh, I just saw another one. Kids, I should play you too. But I'm just loading this file up now. This is a client. This is from a client session, and I need to say that any client sessions I play, I have full permission to play these examples, okay? And this is a client of mine who has just finished the entire session process, okay? And I'm and I'm asking for his reaction.
+Correct, correct. Well, listen. Let me move on to another one in speech then, okay? You'd better hear this one. I'm just I wasn't planning planning on playing this one, but let's pull it up anyway. And oh, I just saw another one. Kids, I should play you too. But I'm just loading this file up now. This is a client. This is from a client session, and I need to say that any client sessions I play, I have full permission to play these examples, okay? And this is a client of mine who has just finished the entire session process, okay? And I'm asking for his reaction.
 
 [00:38:23] Art Bell:  
 David, wait.
@@ -2054,7 +2054,7 @@ Very serious.
 I'm yeah, I kind of a little scared with that, but I think it's a good thing. I you know I'm for truth, you know. I think overall it's better. Well, and
 
 [01:47:24] David John Oates:  
-Look, I understand skepticism, too. I mean, it took me many years to fully grasp it myself. You know, I mean, I'm just basically I'm a typical Aussie from the outback, you know, and I'm as scept sceptical as everyone else. And I suddenly found myself in this whole new field, you know, and I'm going, oh my gosh, what on earth does this mean? And it took me it took me many years to really own it and grasp it and say, oh my gosh, this really is real.
+Look, I understand skepticism, too. I mean, it took me many years to fully grasp it myself. You know, I mean, I'm just basically I'm a typical Aussie from the outback, you know, and I'm as scept sceptical as everyone else. And I suddenly found myself in this whole new field, you know, and I'm going, oh my gosh, what on earth does this mean? And it took me many years to really own it and grasp it and say, oh my gosh, this really is real.
 
 [01:47:54] Art Bell:  
 I know, I know, David, but still, I'm not up there with you just yet. I'm still knowing that if you get a room full of People, Who are bound and promised to tell each other the truth, more times than not, it ends up in a great big fist fight.

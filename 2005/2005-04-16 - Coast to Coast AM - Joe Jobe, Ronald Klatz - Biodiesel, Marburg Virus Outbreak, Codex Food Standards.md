@@ -110,7 +110,7 @@ Yeah, well, pure biodiesel is very comparable to number two diesel fuel. It has 
 Would I notice the difference if I put a tank of bio in my RV diesel RV? Would I notice?
 
 [00:13:38] Joe Jobe:  
-You would most likely not notice the difference. You might you might notice a difference in fuel economy, perhaps up to 7% 7% difference in fuel economy.
+You would most likely not notice the difference. You might notice a difference in fuel economy, perhaps up to 7% 7% difference in fuel economy.
 
 [00:13:49] Art Bell:  
 Meaning more or less?
@@ -374,7 +374,7 @@ Well, because that removal of sulfur also removes lubricity. There's most of the
 Wow!
 
 [00:37:28] Joe Jobe:  
-So it is. Wow! It is very likely that what will happen is, as we move forward into the implementation of ultra low sulfur diesel fuel, biodiesel offers an opportunity to blend at the 157 refineries that we have right here in the United States. Put it in at 2% to 5% blend levels. Move it throughout the pipeline system, the distribution system. It's completely seamless, and we have the opportunity to, in the very near term, to immediately displace up to 5% of our of our imported petroleum for diesel fuel use. There's really no other alternative. That's really serious. That is that is positioned that well to do that.
+So it is. Wow! It is very likely that what will happen is, as we move forward into the implementation of ultra low sulfur diesel fuel, biodiesel offers an opportunity to blend at the 157 refineries that we have right here in the United States. Put it in at 2% to 5% blend levels. Move it throughout the pipeline system, the distribution system. It's completely seamless, and we have the opportunity to, in the very near term, to immediately displace up to 5% of our imported petroleum for diesel fuel use. There's really no other alternative. That's really serious. That is that is positioned that well to do that.
 
 [00:38:13] Art Bell:  
 Got it. All right, listen, Joe. Question: You were a fraud investigator for the Missouri Attorney General's office, so you look at the. You I'm sure your mind still tends to look for the holes, for the catches, for the, you know, fraud's a strong word, but I mean, you know, if there's something wrong with an idea like biodiesel, seems to me you would have sniffed it out and found it by now.
@@ -434,7 +434,7 @@ Take care, buddy. And I really meant that. The events unfolding before our very 
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5 and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:45:38] Art Bell:  
-It is escorting you all through the weekend. How you doing? It's a beautiful one here in the desert, kind of a clear, cool, high desert kind of night with the stars blazing out there, completely clear, just ideal. What not? What is not so ideal? Maybe coming up. Of course, he's probably the world's leading authority in the new clinical science of anti-aging medicine, and so normally he's a very, very optimistic guy, doctor actually. For over a decade now, Dr. Klatz has been integral in the pioneering exploration of new therapies for the treatment and prevention of age-related degenerative disease. He is the physician founder and president of the American Academy of Anti-Aging Medicine., Dr. Klatz is highly regarded by scientific and academic colleagues for his continuing medical education lectures on the demographics of aging and the impact of biomedical technologies on longevity. A consultant for the biotechnology industry and a respected advisor to several members of the U.S. Congress and others on Capitol Hill, Dr. Klatz devotes much of his time to research and to the development of advanced biosciences for the benefit of humanity. So, there's the outline of a very optimistic guy, and normally when when he's on the program, he is very optimistic and very excited about the ability of science, the increasing ability to keep us alive for longer and longer, and and perhaps ultimately even indefinite amounts of time. But he may not sound quite as optimistic tonight because we're going to discuss kind of a different thing with Dr. Klatz, although I'm sure we'll certainly touch on anti-aging. The news on Marburg is not good. Marburg is a disease, terrible. Actually, we will describe the disease in some detail and its current outbreak in Africa. Some are very concerned that it may be or may be about to become airborne, which would be a nightmare of the of the really of the first most dire degree. So, coming up in a moment, Doctor Ronald Klatz. Stay right where you are. Would you like? Perhaps I'm easily frightened. I don't know. But last week, I read to all of you, and there have been many stories since. A couple of stories about Marburg, which has broken out now in Africa in a very in a very terrible way. Two stories. The second story concerned the possibility that it may be may become airborne, or perhaps already has become airborne. And they were saying that healthcare workers who were using precautions, you know, standard precautions, were coming down with this killer disease. And killer is an understatement, indeed. The mortality rate of this particular strain of Marburg appears to be up around 92 to 100%. I mean, it you get it, it kills you. That's all there is to it. But let us begin at the beginning. Doctor Klatz, welcome to the program.
+It is escorting you all through the weekend. How you doing? It's a beautiful one here in the desert, kind of a clear, cool, high desert kind of night with the stars blazing out there, completely clear, just ideal. What not? What is not so ideal? Maybe coming up. Of course, he's probably the world's leading authority in the new clinical science of anti-aging medicine, and so normally he's a very, very optimistic guy, doctor actually. For over a decade now, Dr. Klatz has been integral in the pioneering exploration of new therapies for the treatment and prevention of age-related degenerative disease. He is the physician founder and president of the American Academy of Anti-Aging Medicine., Dr. Klatz is highly regarded by scientific and academic colleagues for his continuing medical education lectures on the demographics of aging and the impact of biomedical technologies on longevity. A consultant for the biotechnology industry and a respected advisor to several members of the U.S. Congress and others on Capitol Hill, Dr. Klatz devotes much of his time to research and to the development of advanced biosciences for the benefit of humanity. So, there's the outline of a very optimistic guy, and normally when when he's on the program, he is very optimistic and very excited about the ability of science, the increasing ability to keep us alive for longer and longer, and and perhaps ultimately even indefinite amounts of time. But he may not sound quite as optimistic tonight because we're going to discuss kind of a different thing with Dr. Klatz, although I'm sure we'll certainly touch on anti-aging. The news on Marburg is not good. Marburg is a disease, terrible. Actually, we will describe the disease in some detail and its current outbreak in Africa. Some are very concerned that it may be or may be about to become airborne, which would be a nightmare of the of the really of the first most dire degree. So, coming up in a moment, Doctor Ronald Klatz. Stay right where you are. Would you like? Perhaps I'm easily frightened. I don't know. But last week, I read to all of you, and there have been many stories since. A couple of stories about Marburg, which has broken out now in Africa in a very terrible way. Two stories. The second story concerned the possibility that it may be may become airborne, or perhaps already has become airborne. And they were saying that healthcare workers who were using precautions, you know, standard precautions, were coming down with this killer disease. And killer is an understatement, indeed. The mortality rate of this particular strain of Marburg appears to be up around 92 to 100%. I mean, it you get it, it kills you. That's all there is to it. But let us begin at the beginning. Doctor Klatz, welcome to the program.
 
 [00:49:22] Ronald Klatz:  
 Good evening, Art.
@@ -494,7 +494,7 @@ So would you then officially classify this as airborne? Is that what this means?
 I I you know it's not to me to classify these things. I'm not really you know, I'm not in that that particular specialty of infectious disease. But you know, from all intents and purposes, if you can spread this by droplet infection, which is a sneeze will do it, you know, it'll kill you as quick as you know somebody you know giving you a deep kiss.
 
 [00:53:33] Art Bell:  
-Well, look, I know that you know scientists and doctors don't like to concern people, but isn't this just semantics? I mean, if you can if you can do it with a sneeze, that's the same way you spread. I don't know the flu,
+Well, look, I know that you know scientists and doctors don't like to concern people, but isn't this just semantics? I mean, if you can do it with a sneeze, that's the same way you spread. I don't know the flu,
 
 [00:53:49] Ronald Klatz:  
 The flu, or tuberculosis, or any or or black plague.
@@ -753,7 +753,7 @@ You could potentially infect hundreds of thousands of people in the space of a d
 If you were going to test a newer, deadlier version of Marburg with a very, very high.
 
 [01:16:43] Ronald Klatz:  
-Now the good news is, there's a caveat, and the good news is, is that many of these biologicals are are are inactivated by sunlight. So if it was if it was sprayed during the day and it was you know any reasonable exposure to you know high intensity sunlight that would tend to deactivate the virus.
+Now the good news is, there's a caveat, and the good news is, is that many of these biologicals are are are inactivated by sunlight. So if it was sprayed during the day and it was you know any reasonable exposure to you know high intensity sunlight that would tend to deactivate the virus.
 
 [01:17:05] Art Bell:  
 Well, then they wouldn't spray it during the
@@ -1332,7 +1332,7 @@ Very true, Art. Very true. You've pretty much hit on the kernel of my angst.
 Yes, your angst. It's and
 
 [01:59:04] Ronald Klatz:  
-It's certainly no fun to you know it's no fun to be to be the last man to die.
+It's certainly no fun to you know it's no fun to be the last man to die.
 
 [01:59:13] Art Bell:  
 Yeah,
@@ -1750,7 +1750,7 @@ Yes, it does. And I have one final statement, real quickly.
 Sure.
 
 [02:29:21] Caller 2:  
-I don't know if the doctor is aware that the vast bio warfare arsenal that the Soviet Union has had in the past is still in Russia, and these are viruses that have been combined together, where there is no cure for them. If you if we they are ever used on the United States, we are in deep deep trouble because there is no cure, and they and they keep modifying themselves. So I want people to keep in mind that Russia has never disposed of their biological arsenal.
+I don't know if the doctor is aware that the vast bio warfare arsenal that the Soviet Union has had in the past is still in Russia, and these are viruses that have been combined together, where there is no cure for them. If you if we they are ever used on the United States, we are in deep deep trouble because there is no cure, and they keep modifying themselves. So I want people to keep in mind that Russia has never disposed of their biological arsenal.
 
 [02:29:57] Art Bell:  
 But but of course, there's one aspect here: if there's no cure, truly no cure, then you'd have to think many times before you release something that would be suicidal.
@@ -1765,7 +1765,7 @@ Are the Russia has it? Then I guess that means we have it too, huh?
 I hear that we have been disposing of ours. I don't know how true that is, but that's the latest information that I have.
 
 [02:30:20] Art Bell:  
-But then there would be there would be a doomsday virus gap. So,
+But then there would be a doomsday virus gap. So,
 
 [02:30:25] Caller 2:  
 Well, this is true, but let's hope that it's never used. And one final statement: I have to wonder if we are not our own worst enemies out there. And I would agree with everything you have said. I'm very suspicious.
@@ -1942,7 +1942,7 @@ Right. There's a tremendous amount of information out there because it's being p
 Doctor, is this all for financial motive? In your opinion, in other words, you make things available only through prescription, and then you get a lot more doctor visits. Is that the motive behind this, or is there more?
 
 [02:44:24] Ronald Klatz:  
-I think it's a it's a it's an issue of global control. I think it's an issue of finance and global control. Alternative healthcare, and I don't I don't really like the term alternative healthcare, but you know, people using nutritional therapies and managing themselves their own healthcare is, in the opinion of certain factions in the pharmaceutical industry, is not a good thing. And for every dollar that's spent on nutritional therapies, it could be construed as costing the pharmaceutical industry $10 to $20. in those countries where Codex is the law of the land, Germany and the Netherlands. A bottle of zinc supplements that would cost $4 here is now selling for $56.
+I think it's a it's a it's an issue of global control. I think it's an issue of finance and global control. Alternative healthcare, and I don't really like the term alternative healthcare, but you know, people using nutritional therapies and managing themselves their own healthcare is, in the opinion of certain factions in the pharmaceutical industry, is not a good thing. And for every dollar that's spent on nutritional therapies, it could be construed as costing the pharmaceutical industry $10 to $20. in those countries where Codex is the law of the land, Germany and the Netherlands. A bottle of zinc supplements that would cost $4 here is now selling for $56.
 
 [02:45:16] Art Bell:  
 Well, all right. I get the idea. West of the Rockies, you're on the air with Dr. Klatz. Good morning.

@@ -45,7 +45,7 @@ You know, in Native American lore, the coyote was the trickster. So it sounds li
 Right? Well, you know, I think I had a confrontation with something that heard me coming and hunkered down. You know, they can do that. I mean, coyotes, when you see them, a lot of times they're kind of sneaking around, and it was just waiting for me to go away, and when it didn't go away, well, all I can say is I would have had my heart attack then, so I must have a strong heart. Anyway, good to have you on the show. Now, you've got an awfully conventional background in medicine to be coming on the air and talking about the things you're going to talk about tonight.
 
 [00:07:01] Larry Dossey:  
-Well, I must say that I didn't develop these ideas overnight, and as a matter of fact, I sort of came into these considerations kicking and screaming. I didn't really want to have anything to do with these things, but sometimes your experiences can be so dramatic that you just can't back down from them. And if you if you also keep your mind open and you begin to look around at some of the interesting data in medicine on the nature of consciousness these days, you know what choice do you have? You can try to weanie out of these sorts of things and backpedal, or you can confront these issues. And so, it's it. I must say, it took me a long time to gather the courage to confront them. But eventually, I began to take a hard look at these things.
+Well, I must say that I didn't develop these ideas overnight, and as a matter of fact, I sort of came into these considerations kicking and screaming. I didn't really want to have anything to do with these things, but sometimes your experiences can be so dramatic that you just can't back down from them. And if you also keep your mind open and you begin to look around at some of the interesting data in medicine on the nature of consciousness these days, you know what choice do you have? You can try to weanie out of these sorts of things and backpedal, or you can confront these issues. And so, it's it. I must say, it took me a long time to gather the courage to confront them. But eventually, I began to take a hard look at these things.
 
 [00:07:47] Art Bell:  
 Did you, by any chance, catch the show I did last week with Matthew Alper? Or I?
@@ -731,7 +731,7 @@ Well, the two gentlemen who invented it have had to leave the country.
 Washington, D.C. That's right. And the reason is because about half the universities that tested the process found that yes, the process in fact works. The other half couldn't get it to work at all. I mean, it just flat didn't work, and so the scientists sort of cast it away because it could not be repeated reliably each time. They're over there doing a lot of really good work right now, by the way. But I just wonder if the process you just described might not, in some way, bear on that process.
 
 [01:16:04] Larry Dossey:  
-Well, I think in the next few years we're going to see the relevance of this phenomenon that I just mentioned here, tampering with the outcome of the experiments in this in this particular way, and we're going to have to go back and assess many of those studies. How were they done? At what point did the individual observe the recording of the outcome of the study and that sort of thing. So, this is terribly exciting. And all of those experiments that Dr. Braud reported, those 19, there were less than three chances in one billion that those outcomes could be explained by chance.
+Well, I think in the next few years we're going to see the relevance of this phenomenon that I just mentioned here, tampering with the outcome of the experiments in this particular way, and we're going to have to go back and assess many of those studies. How were they done? At what point did the individual observe the recording of the outcome of the study and that sort of thing. So, this is terribly exciting. And all of those experiments that Dr. Braud reported, those 19, there were less than three chances in one billion that those outcomes could be explained by chance.
 
 [01:16:48] Art Bell:  
 Three in a billion?
@@ -840,7 +840,7 @@ There's no way.
 No, no. Plus, even if you said that there was some sort of subtle signal that was so subtle we just haven't been able to detect it yet, that still wouldn't help us understand how you're going to have time displacement. So, and plus, there are other other possible signals also. For example, there's no diminution in the strength of telepathy with distance. It doesn't matter if you're at one inch or on the other side of the earth from somebody. So, all sorts of energetic signals fall off according to the inverse square law in physics. They get weaker the farther you get from the source. Telepathy doesn't behave like that. There's no evidence that it does. So we're beyond energy for another reason. We're beyond energy and energetic signals for yet another reason. You can't shield this stuff.
 
 [01:25:42] Larry Dossey:  
-You can put the recipient or the sender in a Faraday cage, a lead-lined box that blocks for all intents and purposes electromagnetic signals of all of all sorts. But the signal of the telepathy gets through just as if the box wasn't there. So for many lines of reasoning, I think that we're going to have to go beyond this idea that there's any specific sort of energetic signal connecting distant individuals when they have telepathic or clairvoyant communications.
+You can put the recipient or the sender in a Faraday cage, a lead-lined box that blocks for all intents and purposes electromagnetic signals of all sorts. But the signal of the telepathy gets through just as if the box wasn't there. So for many lines of reasoning, I think that we're going to have to go beyond this idea that there's any specific sort of energetic signal connecting distant individuals when they have telepathic or clairvoyant communications.
 
 [01:26:11] Art Bell:  
 Did you know that one of our astronauts? one of our Apollo 14 astronauts conducted experiments like that halfway to the moon. I'm sure, much to the chagrin of NASA, secretly conducted experiments which he declared to be successful.
@@ -1196,7 +1196,7 @@ Exactly.
 New age.
 
 [01:56:01] Caller 8:  
-My family, even though they tried to, I went to a Catholic school and the nuns the whole bit, and I rejected you know the whole concept of Jesus and you know I was Matthew Alper, you know I, and pretty much when I was exposed to this, I was confronted in such a manner that I could not deny it. My father-I mean, he thought I lost my mind. I mean, my father went to the seminary and he couldn't even accept this. And you know, being an attorney, you know, he's pretty hardline. But you know, they read about it here and there, and they start coming around a little bit. But more importantly, I wanted to mention briefly the contrails here are like daily, very heavy, every day for God knows how long. And I and I treat people all the time for upper respiratory things and you know all types of like fibromyalgia symptoms, and they don't know where it's coming from, and they're you know usually healthy people, and I can't go telling them, oh yeah, by the way, it's the contrails, you know.
+My family, even though they tried to, I went to a Catholic school and the nuns the whole bit, and I rejected you know the whole concept of Jesus and you know I was Matthew Alper, you know I, and pretty much when I was exposed to this, I was confronted in such a manner that I could not deny it. My father-I mean, he thought I lost my mind. I mean, my father went to the seminary and he couldn't even accept this. And you know, being an attorney, you know, he's pretty hardline. But you know, they read about it here and there, and they start coming around a little bit. But more importantly, I wanted to mention briefly the contrails here are like daily, very heavy, every day for God knows how long. And I treat people all the time for upper respiratory things and you know all types of like fibromyalgia symptoms, and they don't know where it's coming from, and they're you know usually healthy people, and I can't go telling them, oh yeah, by the way, it's the contrails, you know.
 
 [01:56:53] Art Bell:  
 Well,
@@ -1529,7 +1529,7 @@ Yeah.
 And I had seen a picture of the ozone hole in the Antarctic, and I was shocked to see one that was huge over the Northwest here. And I live just down down the island from him. He lives up a ways from me, and I don't know exactly what's going on, but I'm absolutely shocked and amazed to see these huge contrails. And I'm wondering if if they're spraying to make a patch, then that means that there are some undesirable effects. And one thing I wondered is if the ozone layer is not covered, maybe there is a immune suppressant effect because of the radiation that would be coming in. Yeah,
 
 [02:12:57] Art Bell:  
-We well, we can we can imagine all kinds of terrible things, sir. All kinds of things, and and that's all we're doing really is speculating until we get an air sample and find out what this really is. We're all just sort of speculating, and what I said a little while ago is nothing more than that-just just speculation. First time caller line, you are on the air. Good morning.
+We well, we can imagine all kinds of terrible things, sir. All kinds of things, and and that's all we're doing really is speculating until we get an air sample and find out what this really is. We're all just sort of speculating, and what I said a little while ago is nothing more than that-just just speculation. First time caller line, you are on the air. Good morning.
 
 [02:13:21] Caller 15:  
 Wow, I made it.
@@ -1814,7 +1814,7 @@ Touch subjects that nobody else wants to mess with.
 I know.
 
 [02:25:38] Caller 19 (Christopher):  
-Wants to mess with, but your last caller about healing. I'm not a healer or anything, but I've been called to set up this place to do that here in Southern Colorado, and and it would be a really great thing to have, like he suggested, having a board, kind of a thing for healers. That a way you know we could we could weed them out.
+Wants to mess with, but your last caller about healing. I'm not a healer or anything, but I've been called to set up this place to do that here in Southern Colorado, and and it would be a really great thing to have, like he suggested, having a board, kind of a thing for healers. That a way you know we could weed them out.
 
 [02:26:09] Art Bell:  
 And well, it may come to that someday, but we're still pretty far away from that because, despite all the discussion, for example, on this show and other open-minded forums, we're still a long ways away.
@@ -1823,7 +1823,7 @@ And well, it may come to that someday, but we're still pretty far away from that
 Oh, I don't think so. I think I think that's I think it's getting pretty clear, pretty quick with the diseases we're getting. That
 
 [02:26:31] Art Bell:  
-For a lot of people it is, but I'm talking about the medical scientific establishment that would that would have to be responsible for implementing this.
+For a lot of people it is, but I'm talking about the medical scientific establishment that would have to be responsible for implementing this.
 
 [02:26:39] Caller 19 (Christopher):  
 I think the mainstream is going more spiritual now.

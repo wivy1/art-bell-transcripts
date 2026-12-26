@@ -377,7 +377,7 @@ Yes, indeed. All right. Thank you very much for the call. And again, because thi
 One of, as you say, from bulk to get something smaller and functional, a machine. Nanotechnology starts at the bottom at the molecular level and builds up and builds up. Kind of like as it's sort of like nature.
 
 [00:27:40] Elton Elliott:  
-Exactly. Exactly. Nanotechnology may not be. We may not do it exactly the way that nature does it. But we know that molecular technology, which is really what this is, another term for it, molecular nanotechnology. We know that it works because nature already does it. That's a key factor, and that's one of the things that a lot of people miss when they when they first hear about this technology. So therefore, once you get accustomed to the notion of of shall we say operating from a program, for instance, you can for instance you could take and let's let's talk about let's talk about a house. All right. Our houses today are are remarkably inefficient. I mean, they're nice caves. They protect us from the elements, but at tremendous cost. How about the notion of smart bricks? Okay, the notion of bricks pre-programmed, for instance, to in the summertime in the coolness of the evening to let the cool air in to open their pores, in the middle of the day when it's hot to close their pores. Wow. Period.
+Exactly. Exactly. Nanotechnology may not be. We may not do it exactly the way that nature does it. But we know that molecular technology, which is really what this is, another term for it, molecular nanotechnology. We know that it works because nature already does it. That's a key factor, and that's one of the things that a lot of people miss when they first hear about this technology. So therefore, once you get accustomed to the notion of of shall we say operating from a program, for instance, you can for instance you could take and let's let's talk about let's talk about a house. All right. Our houses today are are remarkably inefficient. I mean, they're nice caves. They protect us from the elements, but at tremendous cost. How about the notion of smart bricks? Okay, the notion of bricks pre-programmed, for instance, to in the summertime in the coolness of the evening to let the cool air in to open their pores, in the middle of the day when it's hot to close their pores. Wow. Period.
 
 [00:28:49] Art Bell:  
 Wow, that's incredible. In other words, well, all right. Let me try to understand.
@@ -476,7 +476,7 @@ That's true. That's true. We we can say certain things. We do know that there we
 The nano curve,
 
 [00:37:21] Elton Elliott:  
-Behind the nano curve. I would I would hope it's being done. The key thing is, I am concerned about this technology being developed secretly. I'm very concerned about that.
+Behind the nano curve. I would hope it's being done. The key thing is, I am concerned about this technology being developed secretly. I'm very concerned about that.
 
 [00:37:31] Art Bell:  
 Well, I would be too.
@@ -494,7 +494,7 @@ Oh, absolutely, absolutely, it does. Although there are some things that are out
 Todd, that's frightening.
 
 [00:38:24] Elton Elliott:  
-And you can do it a lot faster than you can than you can say through a normal computer. At the same time, Intel has just sold to Sandia National Laboratories the first computer capable of making teraflop operations, which is a trillion calculations per second.
+And you can do it a lot faster than you can say through a normal computer. At the same time, Intel has just sold to Sandia National Laboratories the first computer capable of making teraflop operations, which is a trillion calculations per second.
 
 [00:38:40] Art Bell:  
 A trillion?
@@ -695,7 +695,7 @@ That's going to be very, that's going to be very, very interesting. And one of t
 Our entire existence will be modified. In other words, yeah. With nanotechnology comes essentially replication, and that's what I was saying when I launched into that commercial. Elton, wouldn't it? Isn't it possible that this would produce a world of people at the extreme, who would have nothing to do physically or work to do physically? They would simply, you know, it's the horn of plenty.
 
 [00:52:34] Elton Elliott:  
-I think that it's I think that it's very possible that that nanotechnology could bring about a world where you don't define yourself by work. But and there are some people who may sit back and become lazy and do nothing and become unproductive. However, there are going to be plenty of people who are going to be phenomenally creative. There are going to be plenty of people who who are going to want to essentially go into space. One of the things you can do with nanotechnology is you can create worldlets.
+I think that it's very possible that that nanotechnology could bring about a world where you don't define yourself by work. But and there are some people who may sit back and become lazy and do nothing and become unproductive. However, there are going to be plenty of people who are going to be phenomenally creative. There are going to be plenty of people who who are going to want to essentially go into space. One of the things you can do with nanotechnology is you can create worldlets.
 
 [00:53:05] Art Bell:  
 Well, the entire definition of productivity is would likely change, wouldn't it?
@@ -803,7 +803,7 @@ Hi, Owen.
 It seems to me that if this technology is really for real, then we'll have enormous population increase. Am I right? Am I thinking there? All right. Oh, and sorry. And if I am, then don't you think that throughout history good and evil has kind of evened out? And if we have sudden population increases, don't you think that we would have many cataclysmic events?
 
 [01:01:26] Elton Elliott:  
-No, no, absolutely not. Because that's along the notions that life is limited to the Earth, and it's manifestly manifestly not. I mean, if if not life, certainly at least living space. I think you could I think you could very easily foresee human beings going. I mean, as soon as nanotechnology develops, various human beings that want to go elsewhere in the universe, whether you know for the same reason that the pilgrims and others went to America, you could have people. I mean, you could see an entire sphere or globe of humanity spreading outward into the galaxy.
+No, no, absolutely not. Because that's along the notions that life is limited to the Earth, and it's manifestly manifestly not. I mean, if if not life, certainly at least living space. I think you could very easily foresee human beings going. I mean, as soon as nanotechnology develops, various human beings that want to go elsewhere in the universe, whether you know for the same reason that the pilgrims and others went to America, you could have people. I mean, you could see an entire sphere or globe of humanity spreading outward into the galaxy.
 
 [01:02:01] Art Bell:  
 Could it be a great jump from the smart brick to the smart spaceship? The spaceship created from seawater?
@@ -815,7 +815,7 @@ No, absolutely, absolutely not. I think that I think one of the things one of th
 Well, explain that.
 
 [01:02:22] Elton Elliott:  
-Okay, well these are spacecraft that essentially have that essentially are are self repairing. I mean there was kind of a notion of this, a rather crude notion of this in Star Trek, with a race of robots called the Borg, or half robot half organic. And in this case though it's in this case it's far more subtle, but it would be it would be something that would essentially be be self repairing, so that that when you go in space at speeds near the speed of light, I mean very very very small particle, I mean very very small pieces of matter, and near the speed of light are are can do tremendous damage to any craft. So consequently, you're going to have to have capabilities of repairing yourself. You're going to have to have capabilities of generating electromagnetic fields and all these sorts of things if you're going to travel in space in a safe fashion.
+Okay, well these are spacecraft that essentially have that essentially are are self repairing. I mean there was kind of a notion of this, a rather crude notion of this in Star Trek, with a race of robots called the Borg, or half robot half organic. And in this case though it's in this case it's far more subtle, but it would be something that would essentially be be self repairing, so that that when you go in space at speeds near the speed of light, I mean very very very small particle, I mean very very small pieces of matter, and near the speed of light are are can do tremendous damage to any craft. So consequently, you're going to have to have capabilities of repairing yourself. You're going to have to have capabilities of generating electromagnetic fields and all these sorts of things if you're going to travel in space in a safe fashion.
 
 [01:03:14] Art Bell:  
 The future version of the self sealing tire.
@@ -866,7 +866,7 @@ Well, because that's probably what the government's telling them to do. Or oh,
 Oh, yeah, I know, I know. That's exactly. I know that's exactly what they're doing. What they're what they're
 
 [01:05:53] Art Bell:  
-Basically. My comment. Look, it's more of a general comment on humanity and how ready we are for this technology that we would that we would use it to model nuclear detonations.
+Basically. My comment. Look, it's more of a general comment on humanity and how ready we are for this technology that we would use it to model nuclear detonations.
 
 [01:06:04] Elton Elliott:  
 Yes.
@@ -907,7 +907,7 @@ For instance, well, for instance, in the biotechnology field, before that, nanot
 Comments, Elton.
 
 [01:07:02] Elton Elliott:  
-Well, once again, I once again, I think that I think that in terms of how in terms of how understanding how the cell operates, I think we're I think we're a lot further along. Obviously, if if what you're saying is correct, and it's you know much ado about very little, then then fine. No, I mean fine. It that that that doesn't particularly bother me. In some ways, in some ways, it would be a relief. It would be comforting.
+Well, once again, I once again, I think that I think that in terms of how in terms of how understanding how the cell operates, I think we're a lot further along. Obviously, if if what you're saying is correct, and it's you know much ado about very little, then then fine. No, I mean fine. It that that that doesn't particularly bother me. In some ways, in some ways, it would be a relief. It would be comforting.
 
 [01:07:30] Art Bell:  
 I agree. Oh yeah. And I utterly, utterly disagree with the last caller. He's wrong. I think he's wishing and hoping. He's not looking at reality. I
@@ -988,7 +988,7 @@ Yes.
 And what is the answer?
 
 [01:12:19] Elton Elliott:  
-And the well, the answer is, is that they're talking about phased array diamond, diamond structures, diamond-like structures, so that so that so that you structure them very very precisely and very hard patterns, so that they simply flow along.
+And the well, the answer is, is that they're talking about phased array diamond, diamond structures, diamond-like structures, so that you structure them very very precisely and very hard patterns, so that they simply flow along.
 
 [01:12:34] Art Bell:  
 They actually flow and don't. They are their own lubricant. The very, the very precise nature of them is lubricant. God, that's fascinating. Elton Elliott is my guest. He'll be right back now. UFO News World Report. A little name change from UFO Facts. UFO News World Report. Please be very polite with him.
@@ -1000,7 +1000,7 @@ That's involved with protein folding in chemistry, in physics of further miniatu
 Elton, I'd almost be willing to bet, Back in the horse and buggy days, they said a machine that works as well as a horse.
 
 [01:13:11] Elton Elliott:  
-Yep. Well, exactly. And the fact of the matter is, is that for all these people who, who you know are basically critics of this, all I can all I can say is that because nanotechnology mimics nature, there is a certain inevitability to it, and and
+Yep. Well, exactly. And the fact of the matter is, is that for all these people who, who you know are basically critics of this, all I can say is that because nanotechnology mimics nature, there is a certain inevitability to it, and and
 
 [01:13:33] Art Bell:  
 I know,
@@ -1105,7 +1105,7 @@ Absolutely absolutely.
 There wouldn't be money.
 
 [01:18:35] Elton Elliott:  
-You might you might have something along the lines of a British thermal unit, which would still have some meaning. I mean, there would be medium. There would be a medium of exchange. You could you could do that, but it would be but it but it couldn't be based upon anything hard like gold or silver.
+You might have something along the lines of a British thermal unit, which would still have some meaning. I mean, there would be medium. There would be a medium of exchange. You could do that, but it would be but it but it couldn't be based upon anything hard like gold or silver.
 
 [01:18:48] Art Bell:  
 All right, hold it right there. We'll be right back to you. You don't have to put up with it. What am I talking about? Hard, foul water. That's right. Hard water gets into everything, fouls it up. You know what I mean? The white scaly stuff that sticks to about everything, including even your hair, your skin, caked your showerhead, gets in your pipes, clogs your water heater until you're paying about $300 more a year just to heat the water. Well, there is an answer. Magnetic water conditioning by GMX. I've been telling you about Joan in Boulder, Colorado. Well, how about Sam and Kelly in Las Vegas? They're also using GMX to unfoul their home. They write, quote, "Everything Art Bell said about GMX magnetic water conditioner came true in our house. Our glasses are clearer, our shower walls cleaner. We're using less soap. We're very happy with our investment in GMX." End quote. Thanks, Sam. Thanks, Kelly. Most of you know I've got it here in my home. It magnetically conditions the water so it will not foul up your home, hair, or car. The cost $600 for the average house, and it comes with a ninety day money back guarantee. Call right now 1-800-4060-GMX. Ordering is easy. Becoming one of the many satisfied GMX customers is a snap. Call toll free 1-800-4060-GMX. That's 1-800-4060-GMX. The exact opposite of nano in this case is absolutely fresh flowers, because their shipment is humongous, gigantic. Nothing nano about it. If you want to absolutely blow away a female in your life, and it doesn't matter any female, they all react the same way. Oh, there's an occasional abnormal female who will say, "I hate flowers." I've had one in all the years. Otherwise, they love them. There is no better deal in America than the deal you get when you deal straight with the flower farm. You pay $39.95. That's all. That includes delivery by FedEx next day during the week. Get a little handwritten card from you, signed by you, and some flower preservative. Nothing nano about it. You want the best deal in America on flowers? Call them now. 1-800-562-6438. That's 1-800-562-6438.
@@ -1144,7 +1144,7 @@ That's right. That's right. And they may be they may be able to manage something
 I sorrowfully agree with you. In a way, it's the genie's out. It's not going to be put back in the bottle. The trouble is, I've got this awful feeling they're far ahead of the private sector. I mean, I'm sure they've got labs working. Anything this powerful, anything this powerful, Elton, they're working on it hard. You know it.
 
 [01:23:38] Elton Elliott:  
-If indeed they if indeed they are working on it hard, then it's going to be. If we indeed are going to be living in extremely interesting times,
+If indeed they are working on it hard, then it's going to be. If we indeed are going to be living in extremely interesting times,
 
 [01:23:47] Art Bell:  
 That's putting it mildly.
@@ -1348,7 +1348,7 @@ One of the things I was wondering, listening to this nanotechnology, is very int
 Yes,
 
 [01:37:29] Caller 14 (Jerry):  
-And those strains of viruses, and I was kind of wondering, since they haven't been able to find the host or the source of these viruses, if it if it might not be one of these nanotechnology experiments gone wrong.
+And those strains of viruses, and I was kind of wondering, since they haven't been able to find the host or the source of these viruses, if it might not be one of these nanotechnology experiments gone wrong.
 
 [01:37:41] Art Bell:  
 What a damn good question! You know, the caller is right. Ebola, they have speculated it comes from crystals and caves, and they've talked about a million different things, but they don't know. They have no idea where it keeps coming from.
@@ -1396,7 +1396,7 @@ Sure.
 Elton, here's a fax. Art, I've always wondered how the aliens could make materials that could not be violated by any human means. Now I believe I know how they do it. Nanotechnology. Could we now be seeing the results of the Roswell recovery of alien saucer material? Can't believe that we have happened upon this technology without some outside help.
 
 [01:39:06] Elton Elliott:  
-Okay, I can. I I really think this is. I really think this is one that I can that I can answer authoritatively. Most of the people that that came up with the original notions of nanotechnology, most of it came from the. I mean, codifying all of these various notions came from the brain of one person, Eric Drexler. Okay, and and Eric Drexler, although I never met him in high school, he and I went to the same went went to went to high school near each other in the mid Willamette Valley in Oregon. I mean, I know Eric Drexler. I've sat down. I've eaten with him. He's human. Okay, I mean, the people that came up with this. No, this is this is is not this is not something that that is reverse engineered alien technology or anything like that. No, this is this is human.
+Okay, I can. I I really think this is. I really think this is one that I can answer authoritatively. Most of the people that that came up with the original notions of nanotechnology, most of it came from the. I mean, codifying all of these various notions came from the brain of one person, Eric Drexler. Okay, and and Eric Drexler, although I never met him in high school, he and I went to the same went went to went to high school near each other in the mid Willamette Valley in Oregon. I mean, I know Eric Drexler. I've sat down. I've eaten with him. He's human. Okay, I mean, the people that came up with this. No, this is this is is not this is not something that that is reverse engineered alien technology or anything like that. No, this is this is human.
 
 [01:39:55] Art Bell:  
 How can you know that?

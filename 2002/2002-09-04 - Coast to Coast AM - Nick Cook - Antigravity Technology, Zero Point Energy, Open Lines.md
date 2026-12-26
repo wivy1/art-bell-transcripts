@@ -1183,7 +1183,7 @@ Well, I'm for the past five years or so. I've been a consultant to Jane's. I'm. 
 But I mean, you got to admit it's pretty fringy, right?
 
 [02:35:52] Nick Cook:  
-Well, it would be pretty fringy if it weren't for the fact that Jane's knew me so well. I mean, I've worked with them for a very long time. They know my work. I've given them a number of exclusives over the years, which you know, thankfully, have made the news all around the world. But I have. They also know that I'm a very sober-minded reporter, and that I have a very I have a very good editor who I briefed on my work, told him what I was doing, and he knew based on how he knew me and on the work that I'd covered, which had been consistently in this high technology area, that I wouldn't be writing this stuff if there weren't a clear pathway of evidence supporting the facts. And they have had no problem with it.
+Well, it would be pretty fringy if it weren't for the fact that Jane's knew me so well. I mean, I've worked with them for a very long time. They know my work. I've given them a number of exclusives over the years, which you know, thankfully, have made the news all around the world. But I have. They also know that I'm a very sober-minded reporter, and that I have a very good editor who I briefed on my work, told him what I was doing, and he knew based on how he knew me and on the work that I'd covered, which had been consistently in this high technology area, that I wouldn't be writing this stuff if there weren't a clear pathway of evidence supporting the facts. And they have had no problem with it.
 
 [02:36:40] Art Bell:  
 So they're receiving it well.

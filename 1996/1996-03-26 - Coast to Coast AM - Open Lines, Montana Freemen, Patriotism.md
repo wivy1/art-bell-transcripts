@@ -252,7 +252,7 @@ Well, what I'm saying is that those kind of incidents that breed the Freemen of 
 No, it is not.
 
 [00:31:44] Caller 4 (Bill):  
-And that's all my point. I don't I don't agree with them. I think they're too extreme, but by the same token, I can see what they're responding to. It isn't that they're just responding to thin air.
+And that's all my point. I don't agree with them. I think they're too extreme, but by the same token, I can see what they're responding to. It isn't that they're just responding to thin air.
 
 [00:31:56] Art Bell:  
 That's fair. Is it a circumstance that is going to spiral out of control? I guess is the question. In other words, I've said for a long time that the government, the ATF, the IRS, even the FBI, to a lesser degree, have got some hot dogs in their organization that are doing the kinds of things you talked about,
@@ -908,7 +908,7 @@ We received a letter about three weeks ago,
 And
 
 [01:14:40] Caller 13:  
-He you know kind of said something about how they've all just been planning something. You know, he's always been talking about how there's a plan, there's some kind of plan that's gonna that's gonna set us all straight. You know, and never really talks too much about what he's dealing into. I don't I don't really know what goes on up there. He came back about three months ago. He's been he headed out to wherever he went with these guys about six months ago,
+He you know kind of said something about how they've all just been planning something. You know, he's always been talking about how there's a plan, there's some kind of plan that's gonna that's gonna set us all straight. You know, and never really talks too much about what he's dealing into. I don't really know what goes on up there. He came back about three months ago. He's been he headed out to wherever he went with these guys about six months ago,
 
 [01:15:09] Art Bell:  
 And
@@ -1079,7 +1079,7 @@ That's not in the papers up here.
 Matter of fact, quite the opposite. I understand that this group actually issued an arrest warrant or something for the head of the Montana militia.
 
 [01:26:11] Caller 15:  
-I have I have heard that too. I couldn't I couldn't give you any type of an official on that, but we have freemen that are in this county, and we have members of the militia, and we've never had a problem with the militia members. It seems more with the freemen that that think the local law enforcement has no type of authority over them, and that seems to be the main problem that that we have in this county around Bozeman, Montana.
+I have I have heard that too. I couldn't give you any type of an official on that, but we have freemen that are in this county, and we have members of the militia, and we've never had a problem with the militia members. It seems more with the freemen that that think the local law enforcement has no type of authority over them, and that seems to be the main problem that that we have in this county around Bozeman, Montana.
 
 [01:26:37] Art Bell:  
 If you were in charge of having to deal with this, would you take the attitude of just sort of, in effect, surrounding them, or or having a standoff and just waiting till hell freezes over, if necessary, so that it can end peacefully, or how would you handle it?
@@ -1088,7 +1088,7 @@ If you were in charge of having to deal with this, would you take the attitude o
 Well, I think that what's being done is the correct way. There's a good quote in in Billings paper that that stated that taking Leroy Schweitzer away from the Freemen was like having half of your brain removed. That's a quote out of the Billings Gazette, and I think that's a good quote. Him and Mister Peterson were both spearheading this. They're the the mouthpieces for for them folks up there.
 
 [01:27:26] Art Bell:  
-So, in other words, it may it may sort of fall apart given a little bit of time without their presence.
+So, in other words, it may sort of fall apart given a little bit of time without their presence.
 
 [01:27:31] Caller 15:  
 Well, let’s hope so. I sure hope that it can be solved peacefully.
@@ -1244,7 +1244,7 @@ Yes, am I on the air?
 You are. Turn your radio off.
 
 [01:38:14] Caller 19:  
-Okay. I've been waiting all night. I kind of got excited when I when I got to talk to you. I did an interview with a Freeman that was involved in the courthouse fiasco today. Oh,
+Okay. I've been waiting all night. I kind of got excited when I got to talk to you. I did an interview with a Freeman that was involved in the courthouse fiasco today. Oh,
 
 [01:38:24] Art Bell:  
 You did.
@@ -1586,7 +1586,7 @@ Good
 Old boys. They're local guys, and I just hope that it. And so far, it's just been state and local.
 
 [01:55:10] Art Bell:  
-All right, sir. Thank you very much for the call. Look, state and local. I don't think so. The FBI is there. That's confirmed by the mainstream press and by other people. The FBI is certainly there, and that's federal. Look here. There is always choices in life. Even if you owe the IRS money, even if you're in debt, there continue to be choices in life, and you don't have to choose to be holed up in a farmhouse somewhere or a compound, armed to the teeth, ready for a personal Armageddon. You just don't have to do that. There are other choices in life. There is bankruptcy. There's going out to get another job. Is going out to get into another career field. There is life generally, and life is not an easy path. Nobody ever said it was going to be a rose garden. It is not. So there are choices, and I disagree that these people have been forced into a situation where they have no choice left. They do have a choice, every step of the way. They've got a choice to walk out now and have this end peaceably. As far as I'm concerned, when I look at this situation, law enforcement has been very, very patient. In fact, maybe a little too much so for my taste, but very patient up until now. And I would like to prevent this becoming a cause célèbre. In other words, all the anti-government, anti-tax, anti-driver's license, anti-people, adjoining in with these people and having some sort of horrible incident, volatile. the caller said. Well, yes, it is very volatile right now. But they're making choices as we speak. Every minute, they've got an opportunity to make a choice, and right now, their choice is to stay, hold up, armed to the teeth, ready for a personal Armageddon, and eventually, it will no doubt come. Listen, a quick word about my book. I wrote a book, you know, a lot of you don't know because I know that there's an awful lot of new listeners out there. I wrote a book called The Art of Talk, and I wrote it to be, and I was bluntly honest. I was really, really bluntly honest, and I guess maybe too much so for some, because I have a lot of people who won't talk to me now. And one person who bought the book returned it to me. I got it today. She said, "I'm a Christian and I cannot abide the kind of behavior you wrote about in there." Well, I didn't think it was that bad. I just told the truth. Let those without without sin cast the first stone, and my book hit me in the head when it came back. So, she sent my book back and said, "I can't abide this. I read it, and I'm a Christian person, and I didn't think it was that bad." But she sent it back. So anyway, there you are. So I've got I got a free copy of my own book back. My it's the only one I've received back. It kind of startled me earlier today. I received my own book back. I said, "Wow, free copy of my book." It was a signed edition too. And she said she just couldn't tolerate the kind of behavior that I wrote about. Well, some of the rest of you read it. Is it was it that bizarre, that out of line, that it would it would cause you to say I I can't I can't abide this. I cannot have this evil book in my house. First time caller line, you're on the air. Hello.
+All right, sir. Thank you very much for the call. Look, state and local. I don't think so. The FBI is there. That's confirmed by the mainstream press and by other people. The FBI is certainly there, and that's federal. Look here. There is always choices in life. Even if you owe the IRS money, even if you're in debt, there continue to be choices in life, and you don't have to choose to be holed up in a farmhouse somewhere or a compound, armed to the teeth, ready for a personal Armageddon. You just don't have to do that. There are other choices in life. There is bankruptcy. There's going out to get another job. Is going out to get into another career field. There is life generally, and life is not an easy path. Nobody ever said it was going to be a rose garden. It is not. So there are choices, and I disagree that these people have been forced into a situation where they have no choice left. They do have a choice, every step of the way. They've got a choice to walk out now and have this end peaceably. As far as I'm concerned, when I look at this situation, law enforcement has been very, very patient. In fact, maybe a little too much so for my taste, but very patient up until now. And I would like to prevent this becoming a cause célèbre. In other words, all the anti-government, anti-tax, anti-driver's license, anti-people, adjoining in with these people and having some sort of horrible incident, volatile. the caller said. Well, yes, it is very volatile right now. But they're making choices as we speak. Every minute, they've got an opportunity to make a choice, and right now, their choice is to stay, hold up, armed to the teeth, ready for a personal Armageddon, and eventually, it will no doubt come. Listen, a quick word about my book. I wrote a book, you know, a lot of you don't know because I know that there's an awful lot of new listeners out there. I wrote a book called The Art of Talk, and I wrote it to be, and I was bluntly honest. I was really, really bluntly honest, and I guess maybe too much so for some, because I have a lot of people who won't talk to me now. And one person who bought the book returned it to me. I got it today. She said, "I'm a Christian and I cannot abide the kind of behavior you wrote about in there." Well, I didn't think it was that bad. I just told the truth. Let those without without sin cast the first stone, and my book hit me in the head when it came back. So, she sent my book back and said, "I can't abide this. I read it, and I'm a Christian person, and I didn't think it was that bad." But she sent it back. So anyway, there you are. So I've got I got a free copy of my own book back. My it's the only one I've received back. It kind of startled me earlier today. I received my own book back. I said, "Wow, free copy of my book." It was a signed edition too. And she said she just couldn't tolerate the kind of behavior that I wrote about. Well, some of the rest of you read it. Is it was it that bizarre, that out of line, that it would cause you to say I I can't I can't abide this. I cannot have this evil book in my house. First time caller line, you're on the air. Hello.
 
 [01:59:10] Caller 21 (Jason):  
 Hey, this is Jason.
@@ -2669,7 +2669,7 @@ What was the attendance there? About. Well, it was probably over three thousand,
 Lot of people up there.
 
 [02:39:41] Art Bell:  
-I know. I know. I was actually able to sign for about, I think, twenty-one hundred and some odd people, and that and that had me signing from twelve noon until eight thirty at night, sir. Oh boy! I didn't quit until eight thirty at night. So what the people who got the doors closed on them did not understand, or were the hundreds and hundreds of people that were still inside when when that occurred, and that kept me going straight on without break except once. Yeah, until
+I know. I know. I was actually able to sign for about, I think, twenty-one hundred and some odd people, and that had me signing from twelve noon until eight thirty at night, sir. Oh boy! I didn't quit until eight thirty at night. So what the people who got the doors closed on them did not understand, or were the hundreds and hundreds of people that were still inside when when that occurred, and that kept me going straight on without break except once. Yeah, until
 
 [02:40:15] Caller 28:  
 You were almost up to you when you took your first break. I figured you had to go in, go out, and have a cigarette.

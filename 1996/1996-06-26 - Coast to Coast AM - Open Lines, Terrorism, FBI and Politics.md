@@ -140,7 +140,7 @@ What is this? The mainframe computer that that holds all this information is cal
 Apparently, they've been assembling a database from day one in the White House. This reported on CNN and also on CBN.
 
 [00:26:31] Art Bell:  
-Yeah, I can almost I can almost picture Craig Livingstone with a big old piece of mainframe computer lugging it down to the basement of the White House on his back, beginning to do data entry.
+Yeah, I can almost picture Craig Livingstone with a big old piece of mainframe computer lugging it down to the basement of the White House on his back, beginning to do data entry.
 
 [00:26:43] Caller 2 (Jerry):  
 He almost became a sympathetic character. It was so he was so out of his league. It was just almost pathetic.
@@ -1489,7 +1489,7 @@ In that, on her resume for her qualifications, she said she had two PhDs. Yeah. 
 Well, clerical error is a phrase that covers a very great number of sins.
 
 [01:48:12] Caller 23 (Michael):  
-It was so ironic to have her- I mean, birds of a feather are flocking together at the White House, and they're all going down with this. With this, they all look good up front, but then when you when you dig just below the surface, it's all all smoke and puff.
+It was so ironic to have her- I mean, birds of a feather are flocking together at the White House, and they're all going down with this. With this, they all look good up front, but then when you dig just below the surface, it's all all smoke and puff.
 
 [01:48:27] Art Bell:  
 Yeah, but Americans do not seem prepared to dig below the surface. Again, I hold up to you this poll that says seven out of ten Americans just about believe they're using this for foul purposes. These files, and yet still favor Clinton by seventeen points.
@@ -2074,7 +2074,7 @@ You didn't. Well, then get it deducted from whatever she claims you owe.
 Sounds easy, Art, but
 
 [02:25:36] Art Bell:  
-Well, look-it's the best I can do for you, sir. I appreciate the call, but you're going to have to get in there and fight for yourself. That's all there is to it. I don't know what you expect. Nobody's going to give you anything. The courts are rough. Divorces and custody is rough, and all I can say is, if you if you in fact had custody, then you don't owe that child support, and it ought to be deducted from whatever she claims you owe. Simple as that. 
+Well, look-it's the best I can do for you, sir. I appreciate the call, but you're going to have to get in there and fight for yourself. That's all there is to it. I don't know what you expect. Nobody's going to give you anything. The courts are rough. Divorces and custody is rough, and all I can say is, if you in fact had custody, then you don't owe that child support, and it ought to be deducted from whatever she claims you owe. Simple as that. 
 
 To the bottom of the hour with the restful Maria.
 

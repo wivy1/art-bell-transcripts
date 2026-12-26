@@ -59,7 +59,7 @@ They have the shaggy fur. They have the long snout. They have big fangs. They ha
 All right,
 
 [00:14:54] Linda S. Godfrey:  
-But you wouldn't you wouldn't see a human.
+But you wouldn't see a human.
 
 [00:14:56] Art Bell:  
 All right, this brings another question to mind. Then a number of years ago, and even fairly recently, Linda, there have been reports of what people down south call a chupacabra. Now, what you're describing sounds a sounds damn close to a chupacabra. To be honest with you, are you're obviously you would be aware of the chupacabra. Any thoughts?
@@ -629,7 +629,7 @@ It is.
 You know, there were a lot of people taking pictures, of course, during all of that, and what do you think? I mean, how big is that thing?
 
 [01:16:36] Linda S. Godfrey:  
-Yeah, it's you know, like I was saying, when it's when it's in the sky and all that's really next to it is clouds, it's hard to say with any certainty. But I mean, it looks gigantic at first glance. Yeah, like it's one of those twenty, twenty-five foot or more wingspan birds, and it's hard to tell just from that what the species is too. You know, it's maybe somebody who is-
+Yeah, it's you know, like I was saying, when it's in the sky and all that's really next to it is clouds, it's hard to say with any certainty. But I mean, it looks gigantic at first glance. Yeah, like it's one of those twenty, twenty-five foot or more wingspan birds, and it's hard to tell just from that what the species is too. You know, it's maybe somebody who is-
 
 [01:17:01] Art Bell:  
 Well, it's obviously, look, Linda. It's not in the foreground. Take a good look at the picture at the bottom there, where you see it with reference to the building.
@@ -743,7 +743,7 @@ The most disturbing thing about it that I didn't hear you comment that still hau
 You know, it's funny you should say that because I just recently had somebody write me the same thing. They said it was, as they looked at it, it was moving its head sort of back and forth as if it was kind of trying to measure when was the best time to pounce. Mm-hmm.
 
 [01:23:32] Caller 3:  
-And when I saw this, it was maybe about two feet away from me. Yeah, yeah. And I don't, I don't think it knew I was there because I was sleeping in a Volkswagen van, and it was in a campground called Otter Lake in Pennsylvania. And there was a couple of hunters that were up fairly late by the fire, and it seemed to be very engaged in what they were doing, and it was paying a lot of attention to them, peering its head around at the campers very you know suddenly. And at first, I thought it was another camper, and you know, my eyes adjusted, and I saw it was. You know, I was absolutely terrified. And for the rest of the night, I you know me and my buddy just you know cowered in the van, and we even called the state police, and you know they acted like they didn't know where we were and thought we were drunk.
+And when I saw this, it was maybe about two feet away from me. Yeah, yeah. And I don't think it knew I was there because I was sleeping in a Volkswagen van, and it was in a campground called Otter Lake in Pennsylvania. And there was a couple of hunters that were up fairly late by the fire, and it seemed to be very engaged in what they were doing, and it was paying a lot of attention to them, peering its head around at the campers very you know suddenly. And at first, I thought it was another camper, and you know, my eyes adjusted, and I saw it was. You know, I was absolutely terrified. And for the rest of the night, I you know me and my buddy just you know cowered in the van, and we even called the state police, and you know they acted like they didn't know where we were and thought we were drunk.
 
 [01:24:28] Art Bell:  
 How did they treat you?
@@ -818,7 +818,7 @@ My car was dented. It looked like a person. You said. What?
 It looked like a person, you said?
 
 [01:29:02] Caller 4 (Abby):  
-Yeah, like out of the corner of my eye. I was really tired, so I don't, you know, I don't know what I saw, but I could have sworn it was on, it was on two legs, and it was probably about six feet tall or taller, and in the corner of my eye, I saw it, and what I thought I saw was a man wearing a gray sweatshirt with a hood on.
+Yeah, like out of the corner of my eye. I was really tired, so I don't, you know, I don't know what I saw, but I could have sworn it was on two legs, and it was probably about six feet tall or taller, and in the corner of my eye, I saw it, and what I thought I saw was a man wearing a gray sweatshirt with a hood on.
 
 [01:29:22] Art Bell:  
 Holy smokes! All right, listen to me. Let's have the rest of the story. I don't want to get. I don't want this hanging. So obviously, you would stop your car, right?

@@ -59,7 +59,7 @@ I'm telling you, these guys are really tightening it down. It's incredible. That
 No, I tell you, by the time you have faxed a newspaper article to me, and then I take my already degraded fax and try and scan it, bad idea. Won't work. No, no way.
 
 [00:23:44] Caller 1:  
-Right, and you know those commercials. It's way out of out of line. But that's just my opinion. I don't mean to upset anyone.
+Right, and you know those commercials. It's way out of line. But that's just my opinion. I don't mean to upset anyone.
 
 [00:23:51] Art Bell:  
 Actually, it's if you want to know the truth.
@@ -68,7 +68,7 @@ Actually, it's if you want to know the truth.
 Yes, I
 
 [00:23:54] Art Bell:  
-Really. It is the industry standard. In other words, if you if you listen to Rush or Laura or any of the others, you'll find the same amount of. I understand
+Really. It is the industry standard. In other words, if you listen to Rush or Laura or any of the others, you'll find the same amount of. I understand
 
 [00:24:04] Caller 1:  
 That,
@@ -218,7 +218,7 @@ I absolutely agree with that position. However, I don't think there's one chance
 In Eugene here, we have actually quite a few people who have done it. And sitting in my picture window every morning, you see easily a dozen people ride by on their bikes, and that's too.
 
 [00:28:45] Art Bell:  
-Well, I know, but if you if you took all the people that feel that way and put them together, you could you could kill them all with one eighteen wheeler.
+Well, I know, but if you took all the people that feel that way and put them together, you could kill them all with one eighteen wheeler.
 
 [00:28:54] Caller 3 (Towasi):  
 Well, that's probably true, but the point is that there are solutions out there, and
@@ -780,7 +780,7 @@ Personally,
 Sort of. But but you are. Yeah, but you're arguing the case for it, though.
 
 [00:53:22] John A. Nolan:  
-Yeah, if I were if I were to want to trade my family's well-being, and ultimately comes down to trust, is my family going to be disadvantaged by the government, or would the government, for its basic purpose, and that is protecting its citizens from internal and external threats, then if it's doing that, then at some point you just got to say, ladies and gentlemen, I trust them, or I don't trust them. Okay, but an individual purpose-that's an individual decision that people got to make. But well, I go back to your earlier statement: the freedom that we believe we enjoy and the privacy is in fact an illusion.
+Yeah, if I were to want to trade my family's well-being, and ultimately comes down to trust, is my family going to be disadvantaged by the government, or would the government, for its basic purpose, and that is protecting its citizens from internal and external threats, then if it's doing that, then at some point you just got to say, ladies and gentlemen, I trust them, or I don't trust them. Okay, but an individual purpose-that's an individual decision that people got to make. But well, I go back to your earlier statement: the freedom that we believe we enjoy and the privacy is in fact an illusion.
 
 Oh, yeah, I think so.
 
@@ -1034,7 +1034,7 @@ I am, she may not. As a matter of fact, that's why she's sleeping upstairs.
 These shows are archived.
 
 [01:08:49] John A. Nolan:  
-Yes, the deal is that if you know what it is that you need to protect, whether it's your secret patent application elements, whether it's your mistress, whether it's your bank account, whether it's the dope that you're selling to the guy down the street, whatever it is, and you and you know that that's got certain nuggets to it, then you just don't place those nuggets out there where people can find them. You don't put them in the newspaper, you don't talk about them over the phone, and etc. The second part of it is knowing who can get that from you, who has an interest in getting that from you. Okay, may I
+Yes, the deal is that if you know what it is that you need to protect, whether it's your secret patent application elements, whether it's your mistress, whether it's your bank account, whether it's the dope that you're selling to the guy down the street, whatever it is, and you know that that's got certain nuggets to it, then you just don't place those nuggets out there where people can find them. You don't put them in the newspaper, you don't talk about them over the phone, and etc. The second part of it is knowing who can get that from you, who has an interest in getting that from you. Okay, may I
 
 [01:09:28] Art Bell:  
 Ask you a question?
@@ -1085,10 +1085,10 @@ Yeah you must also understand that there is a Frenchelon as well that is a joint
 Well now there is a surprise usually the French don't want a damn thing to do with anybody else they do it themselves
 
 [01:11:30] John A. Nolan:  
-Well that well you know back in the days of the back in the days of the the Cold War the East Germans had a terribly difficult time with their signals intercept sites being able to pick up American military American German and British military and aerospace defense industry information from Bavaria and southern southern Germany and Bavaria and so and so what they did was because they couldn't get enough coverage there. They relied upon their ability to penetrate the French, who were monitoring the Brits, the Americans, and the Germans. And then when the when the when the French were downloading their stuff and sending it back to Paris from BCT and Montvallon, their primary listening stations. That's when East Germans put the grabs on the information that the French had already collected against the Americans, the Brits, and the Germans.
+Well that well you know back in the days of the back in the days of the the Cold War the East Germans had a terribly difficult time with their signals intercept sites being able to pick up American military American German and British military and aerospace defense industry information from Bavaria and southern southern Germany and Bavaria and so and so what they did was because they couldn't get enough coverage there. They relied upon their ability to penetrate the French, who were monitoring the Brits, the Americans, and the Germans. And then when the French were downloading their stuff and sending it back to Paris from BCT and Montvallon, their primary listening stations. That's when East Germans put the grabs on the information that the French had already collected against the Americans, the Brits, and the Germans.
 
 [01:12:30] Art Bell:  
-Oh yeah, see, I imagine all that, and I imagine very high deals made and swaps of information made. And my imagination just virtually runs away with me, John. And I don't, I don't think I'm wrong.
+Oh yeah, see, I imagine all that, and I imagine very high deals made and swaps of information made. And my imagination just virtually runs away with me, John. And I don't think I'm wrong.
 
 [01:12:44] John A. Nolan:  
 No, let's go to another piece of it, though that may be a little bit more close to home, that that you may even find of some interest, and it may have been what what Rod was talking about. As you know, my company, the whole reason for my book, and the whole reason for me being on with you tonight, is that I'm a former intelligence officer, and that now we do business intelligence work. Companies hire us to find out what their competitors are doing and to help protect them from their competitors.
@@ -1151,7 +1151,7 @@ Telephone conversations up and down from the Gulf Coast up to Maine.
 Oh, I look. Okay. Never for one second did I doubt that that was there. Okay.
 
 [01:15:44] John A. Nolan:  
-Now in the high in the high point of the Cold War, there were about 1,200 people there, okay, Russians, mostly English speakers, who and some Spanish speakers, who would be intercepting voice communications along the eastern seaboard and up the Gulf Coast, up the Mississippi.
+Now in the high point of the Cold War, there were about 1,200 people there, okay, Russians, mostly English speakers, who and some Spanish speakers, who would be intercepting voice communications along the eastern seaboard and up the Gulf Coast, up the Mississippi.
 
 [01:16:06] Art Bell:  
 Yes.
@@ -1178,7 +1178,7 @@ And so you would think that those 1,200 people sitting there at Lourdes would ha
 Well, or at least they certainly would have been downsized. The Russian version of downsized.
 
 [01:16:44] John A. Nolan:  
-And that's and that's exactly what did happen in the KGB and GRU presence in the United States. They went from about 250 officers in the United States down to like 70 something. Last fall they were back up over 400.
+And that's exactly what did happen in the KGB and GRU presence in the United States. They went from about 250 officers in the United States down to like 70 something. Last fall they were back up over 400.
 
 [01:17:03] Art Bell:  
 Really?
@@ -1511,7 +1511,7 @@ Yeah. They will either undertake orders. They will undertake to fulfill illegal 
 Okay. So your book, anyway, your book. Back to that for a second. Will instruct what companies and individuals in ways to regain some of what obviously we've already discussed. It is already lost.
 
 [01:35:00] John A. Nolan:  
-Sure, sure. On one level, you know, the whole book was written for the purpose of leveling the playing field, and it the origins of it were in protection. That is helping people understand how others get information from you. The techniques used by intelligence people. Many of the people who bought the book as a result of the last time that we talked, and I thank you very much for your for your for your having mentioned it previously as well. Many of the people who have done that have have written to me and said, "Hey, I'm a nurse. I bought this book and I used it to to deal better with my patients." Some guys, PIs, have written and said this opens a whole new realm for me of gathering information instead of having to interview or interrogate people for it. At the same time, when you understand how people get information from you, then you can take certain protective measures. You can once you appreciate how somebody's going to approach you, then you can be much more on guard, and that's whether you're afraid of a government guy coming to you, or a private guy, or a scam artist of some sort. Because I mean, these kinds of techniques are not peculiar only to the intelligence community.
+Sure, sure. On one level, you know, the whole book was written for the purpose of leveling the playing field, and it the origins of it were in protection. That is helping people understand how others get information from you. The techniques used by intelligence people. Many of the people who bought the book as a result of the last time that we talked, and I thank you very much for your having mentioned it previously as well. Many of the people who have done that have have written to me and said, "Hey, I'm a nurse. I bought this book and I used it to to deal better with my patients." Some guys, PIs, have written and said this opens a whole new realm for me of gathering information instead of having to interview or interrogate people for it. At the same time, when you understand how people get information from you, then you can take certain protective measures. You can once you appreciate how somebody's going to approach you, then you can be much more on guard, and that's whether you're afraid of a government guy coming to you, or a private guy, or a scam artist of some sort. Because I mean, these kinds of techniques are not peculiar only to the intelligence community.
 
 [01:36:17] Art Bell:  
 But John, I mean, do you realize what you've told the American people this morning-that really they're living in this matrix where they think they're really free, where they think they're really they have real privacy, where you know the old-fashioned view of America-if anybody has listened to you tonight and even slightly listened between the lines-all of that is shattered. That's a bunch of BS. There's no such thing. That's a big thing to tell the American people, and it really is.
@@ -2391,7 +2391,7 @@ Now, see, you know what? Let me tell you something. What you're saying right now
 Well, Art, let me tell you this.
 
 [02:13:06] Art Bell:  
-Yeah, I'm sure you heard clicks, but know this: they don't need to do something as stupid as have a clicking sound to monitor your conversation, my friend. You would never, you'd never even hear a little stray static. Well, you wouldn't, you wouldn't begin to know that you're being monitored.
+Yeah, I'm sure you heard clicks, but know this: they don't need to do something as stupid as have a clicking sound to monitor your conversation, my friend. You would never, you'd never even hear a little stray static. Well, you wouldn't begin to know that you're being monitored.
 
 [02:13:24] Caller 13:  
 You may be right. Maybe I am right. Okay, I agree. Maybe maybe that's sophisticated today, but let me just finish it this out, Art. After about an hour, and I'm sure your man there can confirm this. If you mess with it, and they determine that you're just somebody goofballing off,
@@ -2547,7 +2547,7 @@ Sure,
 Is certainly not necessarily preventing all of that going on right now. And oh no,
 
 [02:19:52] John A. Nolan:  
-No, absolutely not. I would I would be the first to suggest that when just about anything to include the towels in the Lincoln bedroom are for sale, courtesy of this administration, you can buy anything in this world from me. Yeah.
+No, absolutely not. I would be the first to suggest that when just about anything to include the towels in the Lincoln bedroom are for sale, courtesy of this administration, you can buy anything in this world from me. Yeah.
 
 [02:20:09] Art Bell:  
 Well, so then the Poindexter example stands more as an example of why it's bad to be caught.

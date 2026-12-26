@@ -32,7 +32,7 @@ Uh huh. Eighty percent, ninety percent. Well, you know, you Pakistan has been cl
 No.
 
 [00:06:09] Art Bell:  
-No, huh? And that's India's bitching about that, and and I suppose in a sense we are too. What What do you really think that the U.S. position in all this is? I had Richard C. Hoagland on the other night. You know what he said? He said that we have the technology to actually blast those things in the in the in the lift phase and prevent that war essentially from occurring. We we we do you think we do?
+No, huh? And that's India's bitching about that, and and I suppose in a sense we are too. What What do you really think that the U.S. position in all this is? I had Richard C. Hoagland on the other night. You know what he said? He said that we have the technology to actually blast those things in the lift phase and prevent that war essentially from occurring. We we we do you think we do?
 
 [00:06:37] Stephen Quayle:  
 Yes, I do. But I think what Richard C. Hoagland's missing is the fact that you can have low low very low technology delivery systems. You know, we're talking about missiles. In an intercontinental ballistic missile... We have our different space-based weapons platforms that are operational. But when you're talking about some of the really short-range ballistic missiles, I don't think that we have the time because again, seven minutes. Now, if we wanted to facilitate and basically target each and every launcher, and my question is, could we find them all? We couldn't seemingly find all the scuds during Desert Storm. You remember when Saddam Hussein was moving them around the desert? I would just say this: I find it highly unlikely because pretty much Pakistan's going to be using F-16 aircraft. They're going to be using aircraft, you know, nuclear bombs in addition to their missiles, and I can tell you this: no one ever tells the truth. You can bet your bottom dollar when they're saying they have this many, they probably have more. So, you know, really trying to focus in on who's got what is almost maybe it's counterproductive. The point is, is that these guys, both these countries, have to understand that this isn't just you know throwing sticks and stones with a bigger stick and a bigger stone. That the ramifications are going to be awesome. Getting back to your question, could it be used as let's just call it this: a guinea pig type exchange to bring about a you know a change in world perspective?
@@ -275,7 +275,7 @@ Well, and in fact, about the same time in my childhood, I had a recurring daydre
 Is it still part of your truth?
 
 [00:33:35] Bruce Moen:  
-Yes, I would say that with the explorations I've done since then, that it's gotten a little trickier to talk about. But I would I would continue to agree that we come to this physical world more than once.
+Yes, I would say that with the explorations I've done since then, that it's gotten a little trickier to talk about. But I would continue to agree that we come to this physical world more than once.
 
 [00:33:49] Art Bell:  
 Are you saying then that some of your research that we're going to discuss tonight would perhaps argue in some way with the concept of reincarnation?
@@ -320,7 +320,7 @@ I don't care. They they did it because they want us dead, and so I want them dea
 Yes.
 
 [00:36:33] Art Bell:  
-But but it ain't easy. Yeah, it ain't easy. I can't think of any better way to put it. It ain't easy, and I and I certainly couldn't practice it with regard to what those people did. I just gave you a very extreme example. I know, and I really put you in a corner there. But that-that is, I mean, ultimately, when you say unconditional, you provoke that kind of a question, right?
+But but it ain't easy. Yeah, it ain't easy. I can't think of any better way to put it. It ain't easy, and I certainly couldn't practice it with regard to what those people did. I just gave you a very extreme example. I know, and I really put you in a corner there. But that-that is, I mean, ultimately, when you say unconditional, you provoke that kind of a question, right?
 
 [00:36:59] Bruce Moen:  
 Yes, you do. Yes, you do.
@@ -500,7 +500,7 @@ In that particular case, it did not happen. I have some examples from my own exp
 All right, give me some of those.
 
 [00:49:48] Bruce Moen:  
-Probably within about two years into my trying to prove this to myself, a person asked me to check on her grandmother. Her grandmother had died about nine months before our conversation. Asked me to check on her grandmother, and using these techniques that I learned in the Monroe Institute's Lifeline program, I made contact with the woman, and it was my impression that this grandmother was sitting in a wooden chair in a kitchen that she hadn't had two thoughts that you could have said were serial in a very long time. Very confused. My impression was that this woman had Alzheimer's. It was that sort of confusion in her in her face. And during the interaction with this woman, she was approached by two other non-physical people. One of whom she looked at and said, "Maggie, Maggie, what are you doing here?" Well, it turned out the deceased woman's mother's name was Margaret, and that everyone, including the deceased woman, called her Maggie. There was one little bit of evidence, and one that at the time I explained away as just a an interesting coincidence. I didn't feel that really proved it to myself, but over a period of time, there was eventually an experience that that did prove it to me.
+Probably within about two years into my trying to prove this to myself, a person asked me to check on her grandmother. Her grandmother had died about nine months before our conversation. Asked me to check on her grandmother, and using these techniques that I learned in the Monroe Institute's Lifeline program, I made contact with the woman, and it was my impression that this grandmother was sitting in a wooden chair in a kitchen that she hadn't had two thoughts that you could have said were serial in a very long time. Very confused. My impression was that this woman had Alzheimer's. It was that sort of confusion in her face. And during the interaction with this woman, she was approached by two other non-physical people. One of whom she looked at and said, "Maggie, Maggie, what are you doing here?" Well, it turned out the deceased woman's mother's name was Margaret, and that everyone, including the deceased woman, called her Maggie. There was one little bit of evidence, and one that at the time I explained away as just a an interesting coincidence. I didn't feel that really proved it to myself, but over a period of time, there was eventually an experience that that did prove it to me.
 
 [00:51:08] Art Bell:  
 Let's have it.
@@ -758,7 +758,7 @@ That's right.
 And
 
 [01:10:24] Art Bell:  
-That would be your expectation. If you're if you're a Catholic, you would think that you're going to go and you know your faith is going to be fulfilled, right?
+That would be your expectation. If you're a Catholic, you would think that you're going to go and you know your faith is going to be fulfilled, right?
 
 [01:10:33] Bruce Moen:  
 Yes, and and I would say that that any any belief held by a group, such as a religion, that describes an afterlife environment like a heaven,
@@ -971,7 +971,7 @@ You're right,
 And my explorations so far indicate that it's more our own beliefs and lifestyle that draw us into a place that resonates with our beliefs and lifestyle.
 
 [01:21:41] Art Bell:  
-Well, then let's do a flip on this. If you if you can get a back door out of hell, and you can get bumped up the ladder a little bit. Then it seems to me, let's look at the opposite and what we call heaven.
+Well, then let's do a flip on this. If you can get a back door out of hell, and you can get bumped up the ladder a little bit. Then it seems to me, let's look at the opposite and what we call heaven.
 
 [01:21:53] Bruce Moen:  
 Sure.

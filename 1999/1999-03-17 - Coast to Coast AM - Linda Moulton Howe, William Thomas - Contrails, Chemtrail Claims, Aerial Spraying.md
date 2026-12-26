@@ -1399,7 +1399,7 @@ Thank you, Art.
 Are you aware of that website that has?
 
 [02:57:32] William Thomas:  
-I am. That's a very that's a very good website, the Strange Haze, and I'm communicating with that person.
+I am. That's a very good website, the Strange Haze, and I'm communicating with that person.
 
 [02:57:39] Art Bell:  
 Okay, that is a proper link then, Strange Haze.

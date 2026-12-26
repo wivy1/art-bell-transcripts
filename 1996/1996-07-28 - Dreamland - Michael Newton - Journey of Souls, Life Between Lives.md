@@ -47,7 +47,7 @@ So I felt that I could work with that, and we could deal with some of those even
 Yes, doctor, it must have raised even being a doubter. It must have raised the hairs on the back of your neck to suddenly, yeah,
 
 [00:04:50] Michael Newton:  
-It did, and that's a very excellent way to describe it, Art. That's exactly what it did. I said, "My God, have I entered this field almost without knowing it?" And I know something of history. And when he when he explained about his division, I asked him, you know, to tell me about his particular division, what battle he was fighting in, and so forth. And he was so deadly accurate, you know, that from that case, I had to realize that there was something to this that I had been ignoring, but I must tell you this, Art, to kind of close out your question. It was a number of years before a case that was rather similar in terms of someone who went in very deep, very quickly introduced me to the spirit world. This was a whole separate form of technique that I had to learn to get into the spirit world.
+It did, and that's a very excellent way to describe it, Art. That's exactly what it did. I said, "My God, have I entered this field almost without knowing it?" And I know something of history. And when he explained about his division, I asked him, you know, to tell me about his particular division, what battle he was fighting in, and so forth. And he was so deadly accurate, you know, that from that case, I had to realize that there was something to this that I had been ignoring, but I must tell you this, Art, to kind of close out your question. It was a number of years before a case that was rather similar in terms of someone who went in very deep, very quickly introduced me to the spirit world. This was a whole separate form of technique that I had to learn to get into the spirit world.
 
 [00:05:39] Art Bell:  
 There
@@ -59,7 +59,7 @@ Are many past life regressionists who I've talked to who have difficulty with th
 The life that we live between lives. All right. We will come to that. Let me ask you a little bit about the nature of our soul before we can understand where it moves and so forth and so on. And we should understand or try to understand a little of the nature of what we call the soul or the energy that that that that lives beyond. What what is it? Do you think?
 
 [00:06:29] Michael Newton:  
-Well, you know, Art, we can't really define the soul in a physical way, and and any attempts to do so kind of limits something that is almost divine. And I mean, it is divine, if you if you will. And not being a religious person, I think I can say that. I see, you know, I find it hard to describe the soul of the people, but I frankly see it as an intelligent life force, perhaps similar similar to electromagnetic energy. What I have spent years trying to understand is how a soul joins with a human body to interface with the brain of that body, so that in fact a soul's character can meld with the personality of the host body in terms of the life we live and and understanding, you know, why that soul chose this particular body to live its life. And this has been what has been so challenging, challenging to me in terms of psychotherapy.
+Well, you know, Art, we can't really define the soul in a physical way, and and any attempts to do so kind of limits something that is almost divine. And I mean, it is divine, if you will. And not being a religious person, I think I can say that. I see, you know, I find it hard to describe the soul of the people, but I frankly see it as an intelligent life force, perhaps similar similar to electromagnetic energy. What I have spent years trying to understand is how a soul joins with a human body to interface with the brain of that body, so that in fact a soul's character can meld with the personality of the host body in terms of the life we live and and understanding, you know, why that soul chose this particular body to live its life. And this has been what has been so challenging, challenging to me in terms of psychotherapy.
 
 [00:07:35] Art Bell:  
 Do we do we have a choice
@@ -275,7 +275,7 @@ A ghost is very different. You could, I suppose, say that well, it's an energy l
 Well, I hope we don't have to go through metal detectors. Let us talk for a second about the nature of time. You mentioned that before the Big Bang, if the Big Bang is what began everything, there really could not have been time because there was no space nor material objects from which to measure, no movement from which to measure. So, is time, in effect, our invention?
 
 [00:27:43] Michael Newton:  
-Well, it's a major aspect that is confusing to people. The whole concept of timelessness, where past, present, and future are all one, because of course, you know, we live in a physical world of biological aging, and and and and we see the sun coming up in the morning and and going down at night. We see movement in the sky.
+Well, it's a major aspect that is confusing to people. The whole concept of timelessness, where past, present, and future are all one, because of course, you know, we live in a physical world of biological aging, and we see the sun coming up in the morning and and going down at night. We see movement in the sky.
 
 [00:28:02] Art Bell:  
 Exactly.
@@ -400,7 +400,7 @@ But I, you know, I hope I'm making progress. I like to think of myself as a mess
 All right. Souls have seeded Earth in different cycles. What do you think the term " different cycles" is referring to? Cyclic ice ages, cycles of civilization, as in the whole Atlantean business.
 
 [00:41:58] Michael Newton:  
-Well, you know, I've had many clients who've gone back into the Stone Age, and and and and some that have gone back even beyond what we know in terms of fossilized remains, back perhaps as close as 150,000 years. Most of my clients who go back early are somewhere between 20 and 50,000 years old in terms of their experience. So we have cycles on Earth to be sure, but all of the people that I have talked to have been in periods of time that that that I can definitely use as chronology in terms of what we know as far as human development. Now, I have never had a subject, for example, who's been on Earth 65 million years ago during the dinosaur age? Never,
+Well, you know, I've had many clients who've gone back into the Stone Age, and some that have gone back even beyond what we know in terms of fossilized remains, back perhaps as close as 150,000 years. Most of my clients who go back early are somewhere between 20 and 50,000 years old in terms of their experience. So we have cycles on Earth to be sure, but all of the people that I have talked to have been in periods of time that that that I can definitely use as chronology in terms of what we know as far as human development. Now, I have never had a subject, for example, who's been on Earth 65 million years ago during the dinosaur age? Never,
 
 [00:42:48] Art Bell:  
 Very interesting.
@@ -547,13 +547,13 @@ Of course. And and it makes sense that you would ask such a question because, af
 Exactly.
 
 [00:53:24] Michael Newton:  
-Of course, people who work in demography, you know, they vary in their calculations on how many individuals have lived in total. The average seems to be around 50 billion, but that's pretty broad. But specifically to answer your question as to how we differ today in terms of the the billions that we have on this planet today, it what what I find is is interesting. It doesn't it doesn't specifically talk about the number of visitations by different souls because the same souls continue to incarnate, reincarnate, and there are many who occupy more than one body at a time, so that's why there's an endless supply. And even if it weren't for that, there would be an endless supply of souls. It just it doesn't seem to be something that we ever need to worry about.
+Of course, people who work in demography, you know, they vary in their calculations on how many individuals have lived in total. The average seems to be around 50 billion, but that's pretty broad. But specifically to answer your question as to how we differ today in terms of the the billions that we have on this planet today, it what what I find is is interesting. It doesn't specifically talk about the number of visitations by different souls because the same souls continue to incarnate, reincarnate, and there are many who occupy more than one body at a time, so that's why there's an endless supply. And even if it weren't for that, there would be an endless supply of souls. It just it doesn't seem to be something that we ever need to worry about.
 
 [00:54:14] Art Bell:  
 Wouldn't it? Wouldn't it make sense though that in your field you would begin to encounter more and more people with a population boom, who are in the beginning stage, down for the first time, as it were?
 
 [00:54:27] Michael Newton:  
-Yes, and I and I must tell you that that too is in the book. I show figures that that indicate very definitely that when I was doing my study, I had an awful lot of beginner souls, and that's absolutely right. It makes me kind of nervous about what's going on in the world, but it's very true, Art. That that I feel just based on the clients who I've seen over the years, that there is a very high percentage of beginner or, shall we say, upper beginner, lower intermediate type souls. Yes.
+Yes, and I must tell you that that too is in the book. I show figures that that indicate very definitely that when I was doing my study, I had an awful lot of beginner souls, and that's absolutely right. It makes me kind of nervous about what's going on in the world, but it's very true, Art. That that I feel just based on the clients who I've seen over the years, that there is a very high percentage of beginner or, shall we say, upper beginner, lower intermediate type souls. Yes.
 
 [00:54:56] Art Bell:  
 All right, Doctor. We are once again at the top of the hour, so I'm going to ask you to pause the doctor's book, Journey of Souls. Well, I could go on forever with my questions and hog the airtime, but I am now going to turn Doctor Newton over to the audience. How's that, Doctor? Can I do that?

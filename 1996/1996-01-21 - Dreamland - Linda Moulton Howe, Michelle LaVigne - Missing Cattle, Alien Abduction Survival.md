@@ -221,7 +221,7 @@ Oh gee, that is really a stuffed question, if you will, because a lot of my reco
 Yeah, but I'm not after that. I'm after your story.
 
 [00:19:13] Michelle LaVigne:  
-Okay, let me think. On in general, I'm usually picked up from my home, usually in my bedroom. Generally, I'm woken up somehow. Sometimes they they like to pull my hair or say my name, and I and I wake up and I find that the room has usually there's a bluish, like a almost an electric powder blue. I know it's hard to explain the color light in the room.
+Okay, let me think. On in general, I'm usually picked up from my home, usually in my bedroom. Generally, I'm woken up somehow. Sometimes they they like to pull my hair or say my name, and I wake up and I find that the room has usually there's a bluish, like a almost an electric powder blue. I know it's hard to explain the color light in the room.
 
 [00:19:39] Art Bell:  
 And are you married, Michelle?
@@ -463,7 +463,7 @@ Well, that's a really difficult question because there seems to be an awful lot.
 Mean like abductee support groups.
 
 [00:33:07] Michelle LaVigne:  
-Kind of like that. Only also sort of like a UFO high is the way I kind of put it, where people are taught things. They interact with other with other humans and other ETS, and and so a lot of my abductions have a lot to do with this experience beyond the medical experiences. A lot of times when I'm picked up, I'm asked to teach classes where I you know have a group of people and I and I'm teaching them one concept or another. Other times when after a medical exam, I may be asked to attend a lecture or something. So, there seems to be an awful lot of learning going on and an awful lot of teaching going on. The ETs seem to.
+Kind of like that. Only also sort of like a UFO high is the way I kind of put it, where people are taught things. They interact with other humans and other ETS, and and so a lot of my abductions have a lot to do with this experience beyond the medical experiences. A lot of times when I'm picked up, I'm asked to teach classes where I you know have a group of people and I and I'm teaching them one concept or another. Other times when after a medical exam, I may be asked to attend a lecture or something. So, there seems to be an awful lot of learning going on and an awful lot of teaching going on. The ETs seem to.
 
 [00:33:52] Art Bell:  
 Well, okay, hold it. If there's a lot of learning and a lot of teaching, then you ought to be able to more or less answer my question, and that is, what do they want with us?
@@ -592,7 +592,7 @@ So in his subconscious reality, maybe humming worked.
 All right. I'm going to ask you now a serious question. I've been joking around a lot, but yeah, for somebody who is being abducted, if it can't be prevented, and it sounds like your answer said there's really no way that you found, then what advice do you give to an abductee? How do they survive the experience?
 
 [00:41:07] Michelle LaVigne:  
-Well, the first thing they have to realize is that they don't have to be a victim. Okay. Many times when you when you find out this is happening to you, especially if you get involved with the media blitz and a lot of the scary stuff that they put on TV and things, right away you say to myself yourself, oh my God, I'm a victim. I'm you know I'm being used, I'm being abused. How can I stop this? And that's very natural, okay. But the next step of feeling victimized is saying, oh, I can't do anything to stop this, and you start to have a low self-esteem. First thing you have to do is say, I don't have to be a victim anymore. The next thing that you have to do is you have to start taking control of your situation. It is very important, and I know that some people are going to say this sounds silly.
+Well, the first thing they have to realize is that they don't have to be a victim. Okay. Many times when you find out this is happening to you, especially if you get involved with the media blitz and a lot of the scary stuff that they put on TV and things, right away you say to myself yourself, oh my God, I'm a victim. I'm you know I'm being used, I'm being abused. How can I stop this? And that's very natural, okay. But the next step of feeling victimized is saying, oh, I can't do anything to stop this, and you start to have a low self-esteem. First thing you have to do is say, I don't have to be a victim anymore. The next thing that you have to do is you have to start taking control of your situation. It is very important, and I know that some people are going to say this sounds silly.
 
 [00:41:49] Art Bell:  
 I know, but I've got to stop you already. I, you know, that sounds so touchy feely to say, I don't have to be a victim. But if you cannot stop the abductions, then you are going to be a continuing victim of abduction.
@@ -640,7 +640,7 @@ And I'm not sure that all of them know how to talk English. I couldn't tell you 
 Then I wonder how it really is possible to discern the difference between hearing something in your mind and hearing it with your ear. Yeah,
 
 [00:45:03] Michelle LaVigne:  
-You know, I thought about that myself at some points. Because if you're if you're half asleep and you're dazed, and they come walking in the room and you hear, and they contact you, it's harder. But if you are in a situation where you've been awake for a little while and you're more conscious of what's going on, it's a lot easier because you can you you hear it inside. It passes by the ears. I'm
+You know, I thought about that myself at some points. Because if you're half asleep and you're dazed, and they come walking in the room and you hear, and they contact you, it's harder. But if you are in a situation where you've been awake for a little while and you're more conscious of what's going on, it's a lot easier because you can you you hear it inside. It passes by the ears. I'm
 
 [00:45:27] Art Bell:  
 Going to ask you a very hard question, Michelle.
@@ -1627,7 +1627,7 @@ In a sentence, or a
 Paragraph.
 
 [01:38:14] Michelle LaVigne:  
-Sentence or paragraph, I think I would I would tell them that they have to be true to their own heart and and as far as anything else that they're exposed to, whether it be my book or someone else's book or a television show or a radio show guest, that they have to learn to be discerning in what they believe and what they don't believe. That they have to start keeping a log in a journal of what happens to them. Not only does it help you with your memories, but it also helps you to work out the emotions so that the next time you recall it, these things tend to flash back in your mind. The emotions won't hit you as hard. You have to start. You have to start taking control. You have to start saying, " Okay, I realize this is happening to me, and I can't stop it from happening. So how am I going to not only live with it, but I have to learn to cope with it? I have to try to turn it around and be my own boss here.
+Sentence or paragraph, I think I would tell them that they have to be true to their own heart and and as far as anything else that they're exposed to, whether it be my book or someone else's book or a television show or a radio show guest, that they have to learn to be discerning in what they believe and what they don't believe. That they have to start keeping a log in a journal of what happens to them. Not only does it help you with your memories, but it also helps you to work out the emotions so that the next time you recall it, these things tend to flash back in your mind. The emotions won't hit you as hard. You have to start. You have to start taking control. You have to start saying, " Okay, I realize this is happening to me, and I can't stop it from happening. So how am I going to not only live with it, but I have to learn to cope with it? I have to try to turn it around and be my own boss here.
 
 [01:39:11] Art Bell:  
 Well, as I said to you at the beginning of the program, a lot of that sounds touchy feely, but if the true fact is that you're going to be abducted and there's nothing you can do about it, you might as well, I suppose, learn to accept it and be psychologically sound with it. And Michelle, I we're out of time.

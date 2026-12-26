@@ -112,7 +112,7 @@ Linda, I wonder how we can follow up on that. How to get more information? That'
 Well, it is, and I will continue. In fact, I talked with a reporter tonight down in the San Luis Valley. He has sent me a package of photographs and other reports and newspaper articles, and it will be on my desk when I finally, if I can get back into Philadelphia because of all the ice and the snow. But I plan to be back there at the end of this week, and hopefully next Sunday, I can even bring you more information about it.
 
 [00:14:18] Art Bell:  
-All right. Well, hopefully you make it home very safely, and it's I'm sure glad you made it this week, Linda, and I and I wish the best, and I know everybody does for your family.
+All right. Well, hopefully you make it home very safely, and it's I'm sure glad you made it this week, Linda, and I wish the best, and I know everybody does for your family.
 
 [00:14:28] Linda Moulton Howe:  
 Well, thank you very much, and life must go on, and I'm glad we're back, and my mom is at least better.

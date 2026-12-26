@@ -532,7 +532,7 @@ All right. Suppose you were Michael in the government, well aware that we've had
 [00:45:41] Michael Lindemann:  
 Oh boy! It's a perfectly fair question, and I'm thinking here. Holy Moses, this guy's got some tough questions. What do you do? Sit up all night thinking of these things. It's a very fair question. What would we do?
 
-Well, I think we would we would have to first of all ask people to sit tight for some very important information, and then walk them through some historical background. I think that that's very important. I think what happens right away is there's a breakdown in confidence, and what the people want is confidence that whoever is talking to them actually has the quote unquote answer.
+Well, I think we would have to first of all ask people to sit tight for some very important information, and then walk them through some historical background. I think that that's very important. I think what happens right away is there's a breakdown in confidence, and what the people want is confidence that whoever is talking to them actually has the quote unquote answer.
 
 Now that's going to be very tough, and that has been a tough problem from the get go, which is why I think the government has not done exactly what you say, and why? Frankly, I am not confident that they're going to anytime soon.
 
@@ -792,7 +792,7 @@ Oh, I would probably tell that story, yes, but not with any great hopes of toppl
 Suppose I said, fine, you go public with this, and a, nobody is going to believe you, and b, we're going to ruin you.
 
 [01:07:56] Michael Lindemann:  
-Actually, that would be highly believable. That they could ruin me is beyond beyond dispute. If they if they choose to, yes, that they could do that.
+Actually, that would be highly believable. That they could ruin me is beyond beyond dispute. If they choose to, yes, that they could do that.
 
 [01:08:06] Art Bell:  
 Would that stop you? Yes.
@@ -826,7 +826,7 @@ But I think we do have a chance of doing better than we've been doing. I do not,
 
 I do, however, know for certain that we are headed for a world grave in instability. And even the best government faced with instability on a grand scale becomes extremely defensive, paranoid, and in and sometimes dangerous. We are not immune to that. I think that the American people, in terms of growing up, have to recognize that all around the world, societies are being shaken to their roots. My lord, we just saw the second greatest superpower on the planet disintegrate. And if we think we're immune, we're dead wrong, and we're and putting ourselves in grave danger.
 
-But I would not pin it on the government to say that they're the problem and they're and they're the enemy. Not at all.
+But I would not pin it on the government to say that they're the problem and they're the enemy. Not at all.
 
 [01:10:42] Art Bell:  
 Well, they're certainly they're they're being reactive, Michael. But the present trends in society, particularly with violent crime, are horrendous, and the government's going to be forced to respond to that, and it's going to be with possibly in some occasions with some force. I mean, we could have cities out of control. You can imagine that. In fact, some of our inner cities right now, Michael, are almost out of control. They're sort of an anarchy or almost anarchy.
@@ -875,7 +875,7 @@ There have been several assessments down the years, starting back with the Rober
 And therefore, the question is, are we actually not threatened by destruction so much as we are threatened by strangeness? We are threatened by beliefs that don't hold up against this.
 
 [01:14:07] Art Bell:  
-The reason I mentioned this is several times during his presidency, Ronald Reagan referred to the possibility that humanity, or the world, would be unified because of because of some external threat or alien threat.
+The reason I mentioned this is several times during his presidency, Ronald Reagan referred to the possibility that humanity, or the world, would be unified because of some external threat or alien threat.
 
 [01:14:26] Michael Lindemann:  
 He did say that. In fact, I think he said it at least five times in various public venues, and people have held that up and said, "Isn't it puzzling that Reagan would say such a thing?"
@@ -946,7 +946,7 @@ Do you really conclude that based on present trends? If you only had to read our
 [01:19:49] Michael Lindemann:  
 No, I don't. I'm not. I'm not counting on miracles. I really do think it's up to us.
 
-However, I do think that there is a first of all a gigantic resilience in the basic forms of life on this planet, including human life. People discover when they're when they're in their worst condition just how much they can take, and it is constantly amazing what people can take.
+However, I do think that there is a first of all a gigantic resilience in the basic forms of life on this planet, including human life. People discover when they're in their worst condition just how much they can take, and it is constantly amazing what people can take.
 
 But what I think we must recognize is the amount of destruction that can come from our unwillingness to get serious. The amount of destruction is is truly awesome, and it is it is coming. All the trends are very ugly, so we must you know sit up, take stock, pay attention, and get down to business.
 
@@ -1029,7 +1029,7 @@ Now, the perception of that is easily put out, and there will be demagogues. I m
 I really don't believe the evidence suggests that at all. I think what the evidence suggests is a profound mystery, which requires that we be much more conscious and much more discerning, much more sophisticated to even grasp the nature of what we're looking at. If we would accept this as a challenge to grow rather than as a reason to fear, you would be miles ahead. And God willing, we will do that.
 
 [01:28:46] Art Bell:  
-Well, God willing, we will. You're right. I guess if I if I were to ask you for the date by which all of this might occur, or consciousness, the dawn of consciousness about the presence might finally collectively reach some crescendo, and everybody says, "Aha! Yes, it is true. There is something to this. They are here." That kind of a slow building revelation. You think that might occur before the turn of the century?
+Well, God willing, we will. You're right. I guess if I were to ask you for the date by which all of this might occur, or consciousness, the dawn of consciousness about the presence might finally collectively reach some crescendo, and everybody says, "Aha! Yes, it is true. There is something to this. They are here." That kind of a slow building revelation. You think that might occur before the turn of the century?
 
 [01:29:14] Michael Lindemann:  
 Well. I can only offer a guess. What I say is there's a tremendous momentum occurring, and all the people who are, you might say, casting prophecies, seem to be in general agreement that we have reached that period of time when something has to give. It has to happen.

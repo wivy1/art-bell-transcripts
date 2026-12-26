@@ -296,7 +296,7 @@ As they do with nuclear warfare, right? And this were to occur, based on current
 [00:24:58] John Zajac:  
 Maybe, you know, handfuls of people would survive. Let me give you a for instance. For instance, in the American arsenal, we talk about having 10,000 nuclear weapons, thermonuclear weapons. The Russians claim to have 9,000 or 10,000, but our resources suggest perhaps 40,000. However, the average size of the American arsenal is about half a megaton. It's roughly a little bit bigger than that, approaching one megaton for the Russians.
 
-If we added what's known of the American and Russian arsenals together, and even added in all the stuff we think the Russians are hiding, we're talking in the vicinity of 50,000 weapons, less than one megaton apiece. That would, that would be to say that if World War III broke out and every single weapon got used and went off, we're talking in the terms of 50,000 megatons.
+If we added what's known of the American and Russian arsenals together, and even added in all the stuff we think the Russians are hiding, we're talking in the vicinity of 50,000 weapons, less than one megaton apiece. That would be to say that if World War III broke out and every single weapon got used and went off, we're talking in the terms of 50,000 megatons.
 
 [00:25:50] Art Bell:  
 Okay.
@@ -532,7 +532,7 @@ I can't summarize it to you in fast terms because the Great Pyramid story has a 
 Could not be done?
 
 [00:49:19] John Zajac:  
-It's a mathematical impossibility, and we will do that. And it's spine-tingling, but you can't, you can't do it without going from beginning, middle to end.
+It's a mathematical impossibility, and we will do that. And it's spine-tingling, but you can't do it without going from beginning, middle to end.
 
 And if we have just a few minutes before the bottom of the hour, maybe we should close off on this connection thing with the asteroid, and that is to say the following. You know, one of the nice things about your program is it says, "Let's look at things, let's look at them intelligently, and let's look at all aspects, but let's not put it in a box."
 

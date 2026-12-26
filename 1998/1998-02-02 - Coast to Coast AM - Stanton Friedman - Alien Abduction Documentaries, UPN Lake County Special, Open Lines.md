@@ -68,7 +68,7 @@ Okay.
 You remember a while back they had? This is going to really sound really far out. Okay, Art, so don't cut me off. Okay. Okay, you remember a while back how they had that fire that happened, and they had a skin diver that was scooped up out of the ocean.
 
 [00:17:07] Art Bell:  
-Oh, that's. That's not a true story. That's not. That's no. That's urban legend. They scooped him up and dropped him on a forest fire. The story goes. No, that's an urban that's an urban legend.
+Oh, that's. That's not a true story. That's not. That's no. That's urban legend. They scooped him up and dropped him on a forest fire. The story goes. No, that's an urban legend.
 
 [00:17:23] Caller 2:  
 Let go further with it, like how?

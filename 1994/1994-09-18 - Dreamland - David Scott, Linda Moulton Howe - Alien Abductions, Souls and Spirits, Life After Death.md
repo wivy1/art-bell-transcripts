@@ -174,7 +174,7 @@ Absolutely.
 [00:20:23] David Scott:  
 And she experienced the opportunity to go to a plane of existence that is far higher than what others have described in their experiences. She says she actually met Christ and was permitted to tour around the universe, so to speak, and see all the creations of God.
 
-And in that, in that setting there, she was able to, as she called it, a life review. And this is the interesting thing that I thought was fascinating, because it's just not her that was relating this story about the life review. It was many others, where she said that not only does she have the opportunity to see her life, but she had the opportunity to view it from the perspective of the individual that she was relating with at the time.
+And in that setting there, she was able to, as she called it, a life review. And this is the interesting thing that I thought was fascinating, because it's just not her that was relating this story about the life review. It was many others, where she said that not only does she have the opportunity to see her life, but she had the opportunity to view it from the perspective of the individual that she was relating with at the time.
 
 For instance, if you hurt someone's feelings, not only were you able to see you hurting that person's feelings, but you were also able to feel how that person felt when their feelings were hurt.
 
@@ -1115,7 +1115,7 @@ Hello, Peter.
 [01:22:00] Caller 11 (Peter):  
 Got a couple of simple ones here. Well, actually, not really simple since we are diving in and out of the Bible. I'm not real familiar with nitpicking out of the Bible, but I do know that there's one passage in the Bible that says that even those who do not find Christ will still be able to find the way. And I wonder how you can- how David can sit there and say that Christ is the only way. And what about those of us- and this is where this comes out of.
 
-I was born a telepath, empath, high-level psychic abilities, and I've always been that way. And most of the Christian religions have made me very leery of any religion, so I don't, I don't get in with any of them. I am walking my own path in the spiritual levels and stuff like that.
+I was born a telepath, empath, high-level psychic abilities, and I've always been that way. And most of the Christian religions have made me very leery of any religion, so I don't get in with any of them. I am walking my own path in the spiritual levels and stuff like that.
 
 [01:22:54] Art Bell:  
 No, that's a very good question. To those who, in effect, walk their own path, can they find the correct path?

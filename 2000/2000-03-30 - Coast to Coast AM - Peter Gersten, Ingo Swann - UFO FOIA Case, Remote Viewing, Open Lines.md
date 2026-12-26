@@ -929,7 +929,7 @@ Yes,
 We were all shocked.
 
 [01:11:25] Ingo Swann:  
-You had to produce results though really fast, so it wasn't just merely hypothesis. You had to put you had to put your results where your mouth was eventually.
+You had to produce results though really fast, so it wasn't just merely hypothesis. You had to put your results where your mouth was eventually.
 
 [01:11:34] Art Bell:  
 Well, you did that right, or it was done.

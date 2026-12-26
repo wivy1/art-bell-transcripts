@@ -2515,7 +2515,7 @@ It's been my home since 1938. I'm happy to talk to you.
 [02:23:34] Art Bell:  
 Thank you, my friend, Billings, Montana. That's a long time ago. That's right. It's where it all began for this program a decade ago. We're about a decade now at KDWN Las Vegas. It's where it all began. There will be many stories in the book about KDWN Las Vegas. Oh, there'll be some stories.
 
-Now here we have another one. This is all wrapped in blue paper, and they put it together with this tape. You know that does not come off, and this is absolutely unrepairable stuff. I didn't even know they could make it. Oh, now this is just gone too far. This has gone too far. This is in this is in poor taste. I'm not going to tell you what this is, but it goes with the Fixodent and the Geritol and the Grecian Plus. God, the perverted sense of humor out there.
+Now here we have another one. This is all wrapped in blue paper, and they put it together with this tape. You know that does not come off, and this is absolutely unrepairable stuff. I didn't even know they could make it. Oh, now this is just gone too far. This has gone too far. This is in poor taste. I'm not going to tell you what this is, but it goes with the Fixodent and the Geritol and the Grecian Plus. God, the perverted sense of humor out there.
 
 East of the Rockies, you're on the air. Hello.
 

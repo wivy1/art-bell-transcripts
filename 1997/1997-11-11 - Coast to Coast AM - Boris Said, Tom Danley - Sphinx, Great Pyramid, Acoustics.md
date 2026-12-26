@@ -2177,7 +2177,7 @@ What were they built for?
 Ah, that's the sixty-four million dollar question.
 
 [03:25:06] Caller 20:  
-That's right. That's what the whole that's what the whole thing is about here. The and they and they've been invaded, broken into around the earth. Oh yes. What's been found in them?
+That's right. That's what the whole thing is about here. The and they and they've been invaded, broken into around the earth. Oh yes. What's been found in them?
 
 [03:25:15] Art Bell:  
 Nothing. Nothing. Yeah. See, that's the great myth. The great myth is that pyramids are burial tombs, and that's absolutely incorrect. So if you get anything out of the program tonight, get that, and that should start you wondering. Well, then, what are they? And that's what this is all about. West of the Rockies, you're on the air with Boris Said. Hello.

@@ -889,7 +889,7 @@ Now, those footprints were discovered in Cambrian shale in Utah, and that rock i
 Something was wearing shoes.
 
 [01:12:25] Michael Cremo:  
-On the, on the, on the surface of the Earth at all. Maybe there would have been some marine creatures, just life in the ocean.
+On the surface of the Earth at all. Maybe there would have been some marine creatures, just life in the ocean.
 
 [01:12:34] Art Bell:  
 Michael, what about-

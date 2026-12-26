@@ -233,7 +233,7 @@ Oh no, oh no.
 Well, I think it is for a lot of people.
 
 [00:24:22] Caller 2 (Jeff):  
-Oh, definitely. And I grew up with that, and it's the thing. I'm going to speak in a lot of generalizations when I when I when I say what I do say. You tend, if you don't agree with it in the South, depending on who you're around, you tend you tend to just grin and bear it. You hear racists, you hear them make their statements and their comments.
+Oh, definitely. And I grew up with that, and it's the thing. I'm going to speak in a lot of generalizations when I say what I do say. You tend, if you don't agree with it in the South, depending on who you're around, you tend you tend to just grin and bear it. You hear racists, you hear them make their statements and their comments.
 
 [00:24:45] Art Bell:  
 Oh, that's a really good point, and I've been around a number of racists in recent years, as a matter of fact, and that's kind of what you have to do.
@@ -325,7 +325,7 @@ Oh
 Kind of stay up because I work during the day, and if I stay up, I don't I can't work too good. I've done it a few times. I've let
 
 [00:27:10] Art Bell:  
-No, I understand. You get hooked on a program and you can't you can't put it down. It's like a good book. You can't put it down.
+No, I understand. You get hooked on a program and you can't put it down. It's like a good book. You can't put it down.
 
 [00:27:16] Caller 3:  
 Well, I'm looking forward to. I believe his name's Al
@@ -669,7 +669,7 @@ Wasn't that something?
 Even guppies will go after swordtails and platies.
 
 [00:40:41] Art Bell:  
-Well, I don't, I don't know where he came up with that. I, to me, he was concocting and making science and little bits and pieces that he's heard to fit his view of the two races or races mixing.
+Well, I don't know where he came up with that. I, to me, he was concocting and making science and little bits and pieces that he's heard to fit his view of the two races or races mixing.
 
 [00:40:55] Caller 6:  
 Yeah. Okay. Well, thanks, Lonner.
@@ -741,7 +741,7 @@ Up through the first 15 minutes, where it deviated from the actual facts, was af
 In any case, that part awakened my dormant memories, and after a lot of further memory searching and memories coming up, and a lot of further research, have been able to put together most of the story. Most of it is from memory. Some of it is from contact with other people who remember me from that period, and that includes both one former naval officer who is still alive, one of the few that is still alive.
 
 [00:50:10] Art Bell:  
-I was about to ask Al when you when you die, who's going to be left, if anybody, if it were to occur today? Who would tell the story as you're able to tell it?
+I was about to ask Al when you die, who's going to be left, if anybody, if it were to occur today? Who would tell the story as you're able to tell it?
 
 [00:50:22] Al Bielek:  
 The only one who would know any part of the story today would be one retired naval officer living in New York City, and my brother Duncan, the younger brother, who remembers a good part of the story at having been resurrected under hypnosis. And he is not one, however, to go around the circuit doing a lecturing. He prefers to be somewhat retiring and makes little effort, not doing any lectures. He's been at one or two with me, but
@@ -1078,7 +1078,7 @@ Okay.
 You can't say kilowatts because that refers to DC. kVA is AC with what the phase angles or power factor may be involved?
 
 [01:15:03] Art Bell:  
-All right. At this at this point, Tesla was involved in the experiment. Correct?
+All right. At this point, Tesla was involved in the experiment. Correct?
 
 [01:15:07] Al Bielek:  
 That is correct. He was the first director, and he remained a director through this period of time. Now, let me go into my history, how I became involved, as well as my brother.

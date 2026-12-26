@@ -1424,7 +1424,7 @@ Well, that's even worse.
 Well,
 
 [02:20:14] Art Bell:  
-In other words, if if if you don't know what you did to bring it on, and you kept getting five little samples, up to five samples of hell. You must, you must have a lot of questions.
+In other words, if if if you don't know what you did to bring it on, and you kept getting five little samples, up to five samples of hell. You must have a lot of questions.
 
 [02:20:26] Caller 10 (Howard):  
 Well, the first time it occurred, it was because I kept asking God for it, and I was foolish. Last shouldn't have, but it kept happening anyway. And what occurred, that what happened was that. I don't,

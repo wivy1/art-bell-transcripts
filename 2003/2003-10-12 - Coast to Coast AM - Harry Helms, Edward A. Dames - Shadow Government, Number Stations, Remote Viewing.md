@@ -1002,7 +1002,7 @@ Getting there.
 Okay.
 
 [01:13:48] Edward A. Dames:  
-Plan C. The statement was made because there was a there's a postulate. How do we if if we can't get contact on their terms, whoever they are, who who own those phenomena, and I can sort and sift through some of that later. But if we can't elicit contact, then let's monkey with them since we're monkeys. And by that I mean, if if you're operating in this neck of the woods, whether you're whether you're transdimensional coming in from other dimensions, whether you're extragalactic coming in from another galaxy, could be anything. You have a base of operations in this parsec.
+Plan C. The statement was made because there was a there's a postulate. How do we if if we can't get contact on their terms, whoever they are, who who own those phenomena, and I can sort and sift through some of that later. But if we can't elicit contact, then let's monkey with them since we're monkeys. And by that I mean, if if you're operating in this neck of the woods, whether you're transdimensional coming in from other dimensions, whether you're extragalactic coming in from another galaxy, could be anything. You have a base of operations in this parsec.
 
 [01:14:29] Art Bell:  
 Yes.
@@ -1080,7 +1080,7 @@ I like adventure too. Let's see what happens. You know what we're doing here, Ar
 Yes,
 
 [01:18:22] Edward A. Dames:  
-That changes the relationship. Now they may choose to vaporize us, but that would leave them with the idea that somebody else is still going to know and be able to do this. The higher order of intelligence is that hey, they know. That means they have a consciousness tool that can that can look at anything. There's no secrets with remote viewing, as you'll see when I talk about the Chinese secret weapons program. So we go we go to the primary resupply point where, like bees or insects, they're taking away the stuff and have. It's not they. They have tools that they're doing very, very transcendental technology tools that are going and grabbing the raw material fossil fuel in this case and taking it away. We're not sure where they're taking it to yet, but we know they're taking it. And there's a primary collection point in North America, and it's gonna. It's not going to take us many more weeks to locate that. Now we're going to stand there and see what happens. Well, I'm not. I'm going to have a couple members of my team. I'll watch them from a distance.
+That changes the relationship. Now they may choose to vaporize us, but that would leave them with the idea that somebody else is still going to know and be able to do this. The higher order of intelligence is that hey, they know. That means they have a consciousness tool that can look at anything. There's no secrets with remote viewing, as you'll see when I talk about the Chinese secret weapons program. So we go we go to the primary resupply point where, like bees or insects, they're taking away the stuff and have. It's not they. They have tools that they're doing very, very transcendental technology tools that are going and grabbing the raw material fossil fuel in this case and taking it away. We're not sure where they're taking it to yet, but we know they're taking it. And there's a primary collection point in North America, and it's gonna. It's not going to take us many more weeks to locate that. Now we're going to stand there and see what happens. Well, I'm not. I'm going to have a couple members of my team. I'll watch them from a distance.
 
 [01:19:24] Art Bell:  
 Safe distance.
@@ -1212,7 +1212,7 @@ That's the way it's supposed to be. But that's not to say we'll ever use them. F
 Right.
 
 [01:33:37] Edward A. Dames:  
-The programs that are really secret are secret. That secret and that classified for a couple of different reasons. One is to make sure that a potential enemy or threat doesn't get access to the information, so they can they can develop a defense against.
+The programs that are really secret are secret. That secret and that classified for a couple of different reasons. One is to make sure that a potential enemy or threat doesn't get access to the information, so they can develop a defense against.
 
 [01:33:54] Art Bell:  
 Oh, of course.
@@ -1442,7 +1442,7 @@ I know it via remote viewing, and I also know what's possible because of my own 
 Yeah, well, I can see, for example, that the Chinese as a state would certainly not directly do something like that, but would they put it in the hands of some terrorist who would just love to see the U.S. economy go up in flames and starving people and whatever it would produce?
 
 [01:45:11] Edward A. Dames:  
-Mark, if they put it in the hands of a terrorist or if they did it themselves, it doesn't make any difference. It's still a Chinese weapon, and the and the and the goal of that particular weapon is to break us economically so that we cannot achieve the military high ground. So this is a big, broad picture here, and I'm not shelling it for you.
+Mark, if they put it in the hands of a terrorist or if they did it themselves, it doesn't make any difference. It's still a Chinese weapon, and the goal of that particular weapon is to break us economically so that we cannot achieve the military high ground. So this is a big, broad picture here, and I'm not shelling it for you.
 
 [01:45:32] Art Bell:  
 But you're saying that at the highest levels, we would know it came from the Chinese, but we would have to.
@@ -1570,7 +1570,7 @@ So that doesn't the test doesn't qualify for that, but the next one after does.
 And any update on the timeline since it was not during or immediately following our invasion of Iraq? Then
 
 [01:56:45] Edward A. Dames:  
-We can do it. We can do it. It's going to take. And by the time, if let's see, if you give me, if we have two months, and you give me two months, we can come back to you with a statement. I will come back and stand by a statement of what that marker will be-a recognizable event that's very close preceding the first use of a weapon on the peninsula, something that everybody will recognize. So that when that particular event happens, it will be it will be sooner than later after that event. But we have to actually do the work.
+We can do it. We can do it. It's going to take. And by the time, if let's see, if you give me, if we have two months, and you give me two months, we can come back to you with a statement. I will come back and stand by a statement of what that marker will be-a recognizable event that's very close preceding the first use of a weapon on the peninsula, something that everybody will recognize. So that when that particular event happens, it will be sooner than later after that event. But we have to actually do the work.
 
 [01:57:23] Art Bell:  
 Okay. All right. This is something that you and I have talked about for years now, and it's stuck in everybody's craw as well as should. The kill shot from the sun. You suggest that our star, our sun, is going to go on a rampage and begin to affect, or your word, terminate, Earth's living system dynamics, and you, with a little dark humor, suggests please cancel any long-term plans for your future. Now, I've this is something that actually has worried me for some time, Ed. I've been looking at the dynamics of the sun, and I've been looking at some real hard science, which would indicate that every now and then a sun like ours, which is thought to be stable, like ours, relatively stable, suddenly does something very does a very unstable thing, and that could result in virtually a planet becoming sterilized or scorched or who knows. But I've been watching our sun very closely. You obviously still feel that this so-called kill shot or problem with our sun is ahead of us; that it's going to occur.
@@ -1998,7 +1998,7 @@ I assume that the buying gold is one way out, but if you buy gold, you know, and
 But Ed, if you have a good idea of what precipitates the collapse, then by extension, you should perhaps have some ideas about how you'd protect yourself against the effects of it.
 
 [02:33:11] Edward A. Dames:  
-I can only speak personally. Art, I can only speak of myself personally. What I would do, and I don't think I would like to say what that is on the air. It might be it might be viewed as not too patriotic.
+I can only speak personally. Art, I can only speak of myself personally. What I would do, and I don't think I would like to say what that is on the air. It might be viewed as not too patriotic.
 
 [02:33:25] Art Bell:  
 All right.
@@ -2090,7 +2090,7 @@ That's correct.
 I wonder if that's still a viable projection, and if there's any correlation between that pathogen and the pathogen he speaks of with the Chinese weapon. Ed,
 
 [02:38:32] Edward A. Dames:  
-No correlation with the Chinese weapon. The if I could, if I ever went back and could retract certain things I said, one would be that not because I don't think it's true, but because it's just too off the wall. What I what I said specifically was that something detached from Hale-Bopp or or near it entered the Earth's atmosphere. Something hard, like like a carbon piece of matter, and disintegrated in the Earth's atmosphere, but on that and embedded in it was a fungi like Claviceps purpurea, a fungi that that came down over Africa and infected some of the grasses in Africa, and that infection spread has already spread to Latin America and is moving up through Texas now. But that's the kind of thing I think I should have kept because that's what causes the baby to be thrown out with the with the bathwater, as far as I'm concerned.
+No correlation with the Chinese weapon. The if I could, if I ever went back and could retract certain things I said, one would be that not because I don't think it's true, but because it's just too off the wall. What I what I said specifically was that something detached from Hale-Bopp or or near it entered the Earth's atmosphere. Something hard, like like a carbon piece of matter, and disintegrated in the Earth's atmosphere, but on that and embedded in it was a fungi like Claviceps purpurea, a fungi that that came down over Africa and infected some of the grasses in Africa, and that infection spread has already spread to Latin America and is moving up through Texas now. But that's the kind of thing I think I should have kept because that's what causes the baby to be thrown out with the bathwater, as far as I'm concerned.
 
 [02:39:33] Art Bell:  
 Okay, onward. East of the Rockies. You're on the air with Major Ed Dames. Hi. Hello.

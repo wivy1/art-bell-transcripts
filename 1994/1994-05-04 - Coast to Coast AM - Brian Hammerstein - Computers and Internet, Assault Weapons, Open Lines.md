@@ -1400,7 +1400,7 @@ On health care, and I've got you know. Let me read this to you again. The way NB
 
 Hello, Art. Before you start attacking the quote Republican plan end quote set forth by Senator John Chafee, you must tell everyone that Chafee is one of the most liberal Republicans in the Senate. Yeah, that's true. There are many health plans being talked about now on Capitol Hill, including some from conservative Republicans that are based on free market principles. Thank you, Matthew, the science political science major from Federal Way, Washington.
 
-P.S. Paula Jones is important because I believe Clinton was president-elect at the time. If she wasn't credible, the Washington Post wouldn't have used the whole front page today to talk about her allegations. Well, maybe, but if it if it was that recent that he was president-elect, why is the statute of limitations about to expire on it? That's longer than that, isn't it? So, but it would be more important certainly if he were president-elect, I suppose. Although I'm not even sure about that, frankly.
+P.S. Paula Jones is important because I believe Clinton was president-elect at the time. If she wasn't credible, the Washington Post wouldn't have used the whole front page today to talk about her allegations. Well, maybe, but if it was that recent that he was president-elect, why is the statute of limitations about to expire on it? That's longer than that, isn't it? So, but it would be more important certainly if he were president-elect, I suppose. Although I'm not even sure about that, frankly.
 
 On the wild card line, you're on the air.
 
@@ -3399,7 +3399,7 @@ That just seems far out. I mean, I do believe in the right of revolution, but it
 Well, I just said it on the air. I'll know when it's time, and I presume that most sensible people, most sensible Americans, or at least enough of them, will also know when it's time. So our argument is not about the ills that America has right now.
 
 [02:51:58] Caller 47 (Nathan):  
-I too, I too fear, or I'm concerned, and I've and I've been concerned a long time about the possibility of an oncoming police state, and I'm not insensitive to that.
+I too, I too fear, or I'm concerned, and I've been concerned a long time about the possibility of an oncoming police state, and I'm not insensitive to that.
 
 [02:52:09] Art Bell:  
 If a whole bunch of people march on to Washington with guns, and then we're liable to get that.
@@ -4136,7 +4136,7 @@ Only we certainly can have a mortar. That's not correct.
 Really?
 
 [03:20:37] Caller 57 (Charles):  
-Yeah, you can you can possess a mortar or a LAW rocket, but the tax stamp is more expensive for it, and you have to also register each round, and the tax stamps for those are very expensive. There's very very few of them held in private hands. I know people here in Arizona who have legally possessed LAW rockets.
+Yeah, you can possess a mortar or a LAW rocket, but the tax stamp is more expensive for it, and you have to also register each round, and the tax stamps for those are very expensive. There's very very few of them held in private hands. I know people here in Arizona who have legally possessed LAW rockets.
 
 [03:20:53] Art Bell:  
 Wow.

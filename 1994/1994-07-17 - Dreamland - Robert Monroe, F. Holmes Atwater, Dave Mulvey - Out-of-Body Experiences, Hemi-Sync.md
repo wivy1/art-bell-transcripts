@@ -661,7 +661,7 @@ Yes, that's right.
 Accepted as a condition of entry. I gather this, that lives, times, and events are happening simultaneously. This is a very confusing concept.
 
 [00:58:59] Robert Monroe:  
-It is indeed, and it's very, very surprising how we are locked into certain things that are peculiar to time and space, and time is one of the key ones. And when you get up into these other states of being, you got to realize that time is not. You can you can go backwards or go forwards, and in your own personal life and in other lives, you are locked into we think 1994, but it isn't so.
+It is indeed, and it's very, very surprising how we are locked into certain things that are peculiar to time and space, and time is one of the key ones. And when you get up into these other states of being, you got to realize that time is not. You can go backwards or go forwards, and in your own personal life and in other lives, you are locked into we think 1994, but it isn't so.
 
 [00:59:35] Art Bell:  
 But it is not so.
@@ -687,7 +687,7 @@ All right.
 When your time comes and you pass, what will happen to the Monroe Institute, and will the work continue?
 
 [01:02:06] Robert Monroe:  
-That is very specifically in has been set up to do to do that. There's much too many people involved in it, not just here, but as you said, worldwide. I can give you a number of illustrations, but it is being set up so that it will it will have a support system to continue well into the 21st century.
+That is very specifically in has been set up to do to do that. There's much too many people involved in it, not just here, but as you said, worldwide. I can give you a number of illustrations, but it is being set up so that it will have a support system to continue well into the 21st century.
 
 [01:02:37] Art Bell:  
 Well, that's wonderful to hear, and I know a lot of people have wondered about it. If we could, Mr. Monroe, very quickly, let's try and begin to take a couple of calls here on our toll-free line. You're on the air with Robert Monroe.
@@ -728,7 +728,7 @@ Exactly, out of necessity, as a matter of fact, and I, I, one of the most surpri
 [01:03:58] Art Bell:  
 One has to wonder, Mr. Monroe, how many people worldwide are going through exactly what you went through, perhaps without the support system that you luckily had nearby. Mr. Monroe, we're going to break here for the news at the top of the hour and come back and open up the phone lines. How's that? All right, very good, very good. Robert Monroe from the Monroe Institute, a very unique opportunity to talk with a researcher who has been there. We'll be back.
 
-On a Sunday evening, particularly appropriate, I think this evening, the name of our program derived from its physical adjacency to that area known as Dreamland, but with dual application in the interview of Robert Monroe, who doesn't give that many interviews. It is a great pleasure, and we are going to get phone lines open this hour and let you ask quite a quite a few more questions. In that in that hope, let me go ahead and take care of a little commercial obligation right now, and in just a moment, Robert Monroe. Once again, Robert Monroe, Mr. Monroe.
+On a Sunday evening, particularly appropriate, I think this evening, the name of our program derived from its physical adjacency to that area known as Dreamland, but with dual application in the interview of Robert Monroe, who doesn't give that many interviews. It is a great pleasure, and we are going to get phone lines open this hour and let you ask quite a quite a few more questions. In that hope, let me go ahead and take care of a little commercial obligation right now, and in just a moment, Robert Monroe. Once again, Robert Monroe, Mr. Monroe.
 
 [01:05:08] Robert Monroe:  
 Yes.

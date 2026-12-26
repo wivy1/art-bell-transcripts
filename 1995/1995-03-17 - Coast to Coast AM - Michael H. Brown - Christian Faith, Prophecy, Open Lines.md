@@ -228,7 +228,7 @@ All right. Why? How do you know- how- if I were to ask you how you- what you saw
 [00:21:38] Michael H. Brown:  
 Well, I mean it could be. I just never had a three-part dream before. Haven't had one since. So I guess you had to be there. It was it was it was a feeling that was you know right to the quick. I mean it was right to the heart. You you had no doubt you were encountering something that was extremely unusual and certainly wasn't your standard dream. And that was, as I said, Art- I don't know. I mean, you could say it was subconscious, but that was one in a series of, quite frankly, many other events that began to occur, indicating to me that all of this talk about poltergeist phenomena- Yes. And I had done research earlier as a journalist of writing for the Atlantic Monthly and and other publications, and as a newspaper reporter, I had done some investigating into people who claimed haunted houses and experiments with parapsychology and all of that other junk and and so forth.
 
-You know, I think that all of this tied in that when you that that when you when you really look at things, there is a dimension outside of the body, and you better be careful what you fool around with because it can bring something to your door.
+You know, I think that all of this tied in that when you that that when you really look at things, there is a dimension outside of the body, and you better be careful what you fool around with because it can bring something to your door.
 
 [00:22:57] Art Bell:  
 All right, I do a program on that kind of thing, Michael. It's called Dreamland, and it deals with UFOs and it deals with life after death, if there is such thing. It explores those possibilities, and occasionally, of course, it moves into those realms. We talk talk to a lot of people like Dr. Moody and others who believe. Well, I'm sure you're well aware of what they believe, and I take it that your view of that sort of thing is negative.
@@ -517,7 +517,7 @@ And that's because they are seeing things like this. Some people are seeing UFOs
 But Michael, yours was clearly spiritual. Mine was such a gray area. I saw a craft, something that almost could not have been of this earth, and so I'm left wondering, out in the middle of nowhere, what it was. But your experience was kind of spiritual and seemed very clear.
 
 [00:52:03] Michael H. Brown:  
-I know, and I've run into people, including a brother of mine, who saw this craft pretty low in the sky, not not too much higher than a house, go over and said it was enormous one time years ago. And again, you think, gee, it seems mechanical, doesn't it? And but but you don't know what this type of phenomena. Again, maybe it was. How do I know what you saw? How do I know? I know from the type of person you are that you saw something, but, you know, I couldn't, I couldn't pretend to know and explain exactly what it is you saw, what a lot of people have seen. But I do know that the descriptions of quite a few of these cases reeks of spiritual phenomena.
+I know, and I've run into people, including a brother of mine, who saw this craft pretty low in the sky, not not too much higher than a house, go over and said it was enormous one time years ago. And again, you think, gee, it seems mechanical, doesn't it? And but but you don't know what this type of phenomena. Again, maybe it was. How do I know what you saw? How do I know? I know from the type of person you are that you saw something, but, you know, I couldn't pretend to know and explain exactly what it is you saw, what a lot of people have seen. But I do know that the descriptions of quite a few of these cases reeks of spiritual phenomena.
 
 [00:52:43] Art Bell:  
 All right, you investigated. I know you investigated telekinesis, didn't you?
@@ -742,7 +742,7 @@ Oh, I believe so. Yes, they're doing.
 I've seen a lot of stories, Michael. They've had a lot of shows on about angels, guardian angels, that sort of thing. You believe in those?
 
 [01:09:41] Michael H. Brown:  
-I do. I believe they're all around, and I and I believe that that's the positive side of all this. You got to be careful that it's not a deception, whether from the imagination or from another realm. But I believe that this whole explosion of people with angel experiences is another aspect of the supernatural episode in progress, the spiritual warfare.
+I do. I believe they're all around, and I believe that that's the positive side of all this. You got to be careful that it's not a deception, whether from the imagination or from another realm. But I believe that this whole explosion of people with angel experiences is another aspect of the supernatural episode in progress, the spiritual warfare.
 
 [01:10:04] Art Bell:  
 Okay, I'm going to tell you something, and I'm going to stick to my story here. Over the years, I've done programs with a fellow named John Lear. He is the son of Bill Lear, who invented the Learjet. He is a ufologist. He studied UFOs for a long time, and he has come in recent years to the spiritual side of the question with regard to UFOs. And he thinks, in fact, that they may be demonic in nature.
@@ -903,7 +903,7 @@ Charlotte, up in Portland, Michael. Oh, wait a minute. Let's press the button. M
 [01:23:24] Michael H. Brown:  
 Yeah, I don't know. I really don't know anything about gemstones and all that. But it makes me a little bit wary because it gets into all this crystal New Age-type things, and I, I don't know. I mean, I guess I'm Christian enough that what I- if I'm going to wear something, it's going to be a cross, a crucifix. But I I really don't know. It's something that may make him feel anxious because it's tied into- some of it can be tied into the occult.
 
-Again, this gets back to ancient pagan practices, and you know they call it New Age, but it's old age in a new in a new bottle. It's just a rehashed occultism, and we have to be careful.
+Again, this gets back to ancient pagan practices, and you know they call it New Age, but it's old age in a new bottle. It's just a rehashed occultism, and we have to be careful.
 
 [01:24:02] Art Bell:  
 A new label.
@@ -943,7 +943,7 @@ Now, this sounds preposterous to a lot of people, and in fact, if you look histo
 All right, economically, politically, I would say the new world order is on the way, Michael. Anybody with any common sense looks at how things develop, and they develop first economically, and we are now hooked up economically, without any doubt, if not interdependent, and the political changes inevitably follow that. So we're headed, you know, toward a one world something. Does it have to be, in your opinion, evil?
 
 [01:28:24] Michael H. Brown:  
-Well, certainly it doesn't have to be. Or will it be? It's very, very dangerous. Art, I got to be honest with you. I'm wary of the, I'm wary a lot of times of the United Nations and and what they propagate. Indeed. Because if if you put if you have anything that can control a world from a single source, you have to be you have to be wary that that single source is going to end up being evil.
+Well, certainly it doesn't have to be. Or will it be? It's very, very dangerous. Art, I got to be honest with you. I'm wary of the, I'm wary a lot of times of the United Nations and and what they propagate. Indeed. Because if if you put if you have anything that can control a world from a single source, you have to be wary that that single source is going to end up being evil.
 
 Throughout history, the world has never been united as as one world, and and you're right. There are movements in that direction. There are some frightening things that when you look at what's happening in Brussels with unifying Europe, when you look at the trade agreements and so forth.
 
@@ -1013,7 +1013,7 @@ Michael from AP down in San Diego, would you ask your guest his impression of Ha
 [01:36:28] Michael H. Brown:  
 Elizabeth Clare Prophet, from what I understand is, and I don't know anything about her, but certainly a lot of people say that it gets into this New Age stuff, and I'd like to stay away from that.
 
-And Hal Lindsey, Hal Lindsey's a Christian. He gets into a lot of biblical prophecy from the Protestant perspective or from the non-denominational perspective. I - he goes, he goes further than I do. He, he says, he says some things in a stronger way than I, I would as a journalist. Again, I, as I mentioned, I can't, I can't sit here from my vantage point and tell you that we're in the last days or that we're approaching some final coming or final judgment.
+And Hal Lindsey, Hal Lindsey's a Christian. He gets into a lot of biblical prophecy from the Protestant perspective or from the non-denominational perspective. I - he goes, he goes further than I do. He, he says, he says some things in a stronger way than I, I would as a journalist. Again, I, as I mentioned, I can't sit here from my vantage point and tell you that we're in the last days or that we're approaching some final coming or final judgment.
 
 But I will say that guys like Hal Lindsey are feeling some type of prophetic impulse. Something like you like you're feeling too, Art.
 
@@ -1134,7 +1134,7 @@ A place, you know, where all of the merchants of the earth came and had all thes
 Michael, how do you view AIDS?
 
 [01:44:07] Michael H. Brown:  
-I, I find it - I find it peculiar that, you know, that it strikes the way it does. There's always plagues that take innocence with them. I'd be a liar if I, if I told you it didn't have some of the earmarks of a classical plague. Of a - but, you know, I know that that raises tremendous ire with people, and yet it seems kind of site-specific.
+I, I find it - I find it peculiar that, you know, that it strikes the way it does. There's always plagues that take innocence with them. I'd be a liar if I told you it didn't have some of the earmarks of a classical plague. Of a - but, you know, I know that that raises tremendous ire with people, and yet it seems kind of site-specific.
 
 [01:44:35] Art Bell:  
 It does, but as you mentioned, of course, it takes with it innocence -
@@ -1259,7 +1259,7 @@ So, I mean, I think in our lifetimes, if we're in our forties and fifties, certa
 
 And I think I got to tell you, Art, I'll tell you straight from the shoulder because that's the way I like to talk when I get in this realm. If America doesn't change course, and it's a good country with good people with a good heart and a good spirit, it was founded on Christianity and even Washington had an alleged apparition of a angelic or a female being, a beautiful being. If it doesn't change current course, America as we know it is going to basically dissemble. It's going to fall apart. It's not going to be recognizable in 25 to 30 years through through not just natural disasters, but through societal chaos and rioting and economic problems.
 
-And I and I think that I think you're going to see some very interesting economic things in the in the in the future as well as all of these other events. I would again keep an eye on all kinds of events occurring in parts of the country as being precursors for larger storms and larger, larger societal chaos, larger crimes.
+And I and I think that I think you're going to see some very interesting economic things in the future as well as all of these other events. I would again keep an eye on all kinds of events occurring in parts of the country as being precursors for larger storms and larger, larger societal chaos, larger crimes.
 
 [01:58:19] Art Bell:  
 The knocks on the door will get more frequent, more urgent, and louder until the door itself is blown in.
@@ -1479,7 +1479,7 @@ No. What they're doing is they're taking from the school lunch program to pay fo
 Just about every pundit that I've heard, Charles, says that the president's budget is weak. The president could have done a great deal about the deficit, but he's projected two hundred billion dollar deficits, as they say, far as the eye can see. Why is the president not doing more, Charles?
 
 [02:23:15] Caller 13 (Charlie):  
-The president has done as has has done as much as any president in the last in the last twenty years, and you know it. It's time for the Republicans to do something.
+The president has done as has has done as much as any president in the last twenty years, and you know it. It's time for the Republicans to do something.
 
 [02:23:25] Art Bell:  
 All right, and by God, they've done something, and they're sending the and they're sending these cuts to the president, and he's saying he's saying he's going to veto the.
@@ -1680,7 +1680,7 @@ He was excellent. What I find is fascinating is that many of the prediction he h
 Well, what startled me was the similarity to what Gordon Michael Scallion said regarding a smaller event, yet we'll think of it as large, followed by a gigantic event. There were so many similarities in what the two men said, and yet they come from such dissimilar points of view.
 
 [02:34:34] Caller 18 (Bill):  
-It is amazing, and and if you if you read and you understand the Bible, much most of what he said is is quite understandable. The Virgin Mary appearing all over the place, making predictions that are going to come true.
+It is amazing, and and if you read and you understand the Bible, much most of what he said is is quite understandable. The Virgin Mary appearing all over the place, making predictions that are going to come true.
 
 [02:34:46] Art Bell:  
 Yes,
@@ -1768,7 +1768,7 @@ Okay, I was going to talk about the- ask about the National Guard deal there in 
 Well, it's being debated mightily, and I can tell you, I yesterday I took call after call after call from New Orleans, and seven out of ten, maybe eight out of ten, wanted the National Guard there now.
 
 [02:39:55] Caller 20:  
-Yeah. Well, I'm calling a Kansas City, and it's starting to get real bad in this area too. But yeah, they're starting to have a lot of problems with drugs and stuff. But I don't I don't know how how it is compared to New Orleans though. But-
+Yeah. Well, I'm calling a Kansas City, and it's starting to get real bad in this area too. But yeah, they're starting to have a lot of problems with drugs and stuff. But I don't know how how it is compared to New Orleans though. But-
 
 [02:40:09] Art Bell:  
 Well, I think New Orleans is just up at the head of the parade right now. There's lots of other cities that are marching not very far behind.
@@ -2274,7 +2274,7 @@ Yes, and it, it, it's, it's [unclear: discerning and brightening]. But you know,
 [03:02:23] Art Bell:  
 All right, ma'am, I have got to run, but thank you.
 
-Well, look, I'm going to say this again. The three hours that we spent with Michael Brown, I thought were particularly interesting, particularly disturbing, if you, if you were listening carefully to the parallels with that which Scallion had to say. I mean, there were right down the line. So, coming from a, a secular perspective, one who really did not associate himself with God as, as Michael Brown would explain God or Michael Brown's God, but yet both of these men, very insightful in their own way, even brilliant, really had the same thing to say if you were listening carefully.
+Well, look, I'm going to say this again. The three hours that we spent with Michael Brown, I thought were particularly interesting, particularly disturbing, if you were listening carefully to the parallels with that which Scallion had to say. I mean, there were right down the line. So, coming from a, a secular perspective, one who really did not associate himself with God as, as Michael Brown would explain God or Michael Brown's God, but yet both of these men, very insightful in their own way, even brilliant, really had the same thing to say if you were listening carefully.
 
 So you all, as usual, with what I give you on the air, take it for what you will, make of it what you will, dismiss it if you wish. I think that taken together, they are not so easily dismissed. The knocking is getting louder.
 

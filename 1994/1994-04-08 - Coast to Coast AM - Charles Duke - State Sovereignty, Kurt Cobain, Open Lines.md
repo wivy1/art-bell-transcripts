@@ -1137,7 +1137,7 @@ I think we owe Representative Duke and his state a great deal of gratitude. It's
 Well, we sort of have a track record. We have to uphold now.
 
 [01:32:33] Caller 13 (Jeff):  
-Well, I'm impressed, and I'll do what I can to support the state if any if any backlash hits the state. But my question is, how long is this going to take before your state gets to where that the gauntlet is thrown? I mean, now it's sort of thrown, but when does it become legal in your state?
+Well, I'm impressed, and I'll do what I can to support the state if any backlash hits the state. But my question is, how long is this going to take before your state gets to where that the gauntlet is thrown? I mean, now it's sort of thrown, but when does it become legal in your state?
 
 [01:32:52] Art Bell:  
 Good question.
@@ -1201,7 +1201,7 @@ Oh, I know you do. I and and I don't mean to cast aspersions on the Indian reser
 That's a very good point, caller. And so then, in effect, representative, they're doing in a way what you're also trying to do. But in answering his question, you suggested that they would be better integrated into the larger society, and the reservations would disappear.
 
 [01:39:49] Charles Duke:  
-Well, I sure think so, but that's my own personal view. I don't know that others would agree with me. It might be interesting to hear how your listeners feel about that. But right now, the Indians are completely exempt from any regulation by the state. Once a state adopts gambling, then the Indian reservations may put in gambling to any extent they choose. So we have limited stakes gambling here in Colorado, $5 limit, that kind of thing. But the Indians are not restricted in that regard. Further, they don't have to pay any of the normal taxes that that we would place on gambling, they're exempt from those taxes, and so they come back and it and it has a downside in that they place demands on the infrastructure from highways and and sewer systems and that sort of thing that the activity creates, and they want state taxpayers to pick up the charges for those, but they're not willing to come back and pay any of this. And the other part of it is, in many cases, I know in some cases here in Colorado, these are not Indians running these gambling casinos. They have contracted that out.
+Well, I sure think so, but that's my own personal view. I don't know that others would agree with me. It might be interesting to hear how your listeners feel about that. But right now, the Indians are completely exempt from any regulation by the state. Once a state adopts gambling, then the Indian reservations may put in gambling to any extent they choose. So we have limited stakes gambling here in Colorado, $5 limit, that kind of thing. But the Indians are not restricted in that regard. Further, they don't have to pay any of the normal taxes that that we would place on gambling, they're exempt from those taxes, and so they come back and it has a downside in that they place demands on the infrastructure from highways and and sewer systems and that sort of thing that the activity creates, and they want state taxpayers to pick up the charges for those, but they're not willing to come back and pay any of this. And the other part of it is, in many cases, I know in some cases here in Colorado, these are not Indians running these gambling casinos. They have contracted that out.
 
 [01:41:04] Art Bell:  
 That's true.
@@ -1387,7 +1387,7 @@ Oh, I completely agree, and I think you do as well, Representative. correct?
 [01:52:30] Charles Duke:  
 Absolutely, I, I think that would be a disaster. You know, you just have to imagine the same people who are designing healthcare systems and that sort of thing are the ones who would be running that convention. And I do not trust those people, and I do not wish to give them the authority to change something that has been fairly useful for 150 years.
 
-And it's only in the last 50 years that we, as the people, have let have become complacent and allowed them to usurp it. And we don't have to do that. We can we can reassert it.
+And it's only in the last 50 years that we, as the people, have let have become complacent and allowed them to usurp it. And we don't have to do that. We can reassert it.
 
 [01:53:07] Art Bell:  
 All right, caller.
@@ -1420,7 +1420,7 @@ Oh gosh, no doubt about it. It was the ability to make your own decisions. the a
 I'm not sure who said it, but somebody great said, "Our most profound right is the right to be left alone."
 
 [01:55:01] Charles Duke:  
-Well, that's similar to what I was saying. It's a marvelous gift in a very special time when this country was formed. And I don't, I don't think it's reactionary at all to say, "Let's return to some of the principles that made this country good." It's not dissimilar from someone who's in a bad state of health trying to do healthy things now in order to get yourself back healthy again.
+Well, that's similar to what I was saying. It's a marvelous gift in a very special time when this country was formed. And I don't think it's reactionary at all to say, "Let's return to some of the principles that made this country good." It's not dissimilar from someone who's in a bad state of health trying to do healthy things now in order to get yourself back healthy again.
 
 [01:55:27] Art Bell:  
 That's a good way to look at it. On our toll free line. You're on the air. Good morning. Hello there.
@@ -2377,7 +2377,7 @@ I don't know much about the particular character in question, but it was, in fac
 Yeah, kind of a ragtag. Got it from the local, you know, cheap store. Look, yeah, I understand.
 
 [02:40:12] Caller 32 (Tom):  
-It's like like everybody thinks that the word dope was, you know, brought on by dopers. It was actually probably somebody that that doesn't take it is describing, you know, what happens to an idiot when they when they get on it.
+It's like like everybody thinks that the word dope was, you know, brought on by dopers. It was actually probably somebody that that doesn't take it is describing, you know, what happens to an idiot when they get on it.
 
 [02:40:29] Art Bell:  
 Sure.
@@ -2579,7 +2579,7 @@ And it's not about depression. It's not about all this stuff. I mean, it's just 
 Well, why, why is so much of the music apparently depressing? As in talking about suicide or depression, or you know, kind of the dark side of everything. Is there anything to that?
 
 [02:50:30] Caller 36 (Damian):  
-Oh, I'll tell you one thing. I mean, if you if you sit down and actually listen to some of the music, it doesn't talk about that.
+Oh, I'll tell you one thing. I mean, if you sit down and actually listen to some of the music, it doesn't talk about that.
 
 [02:50:37] Art Bell:  
 It doesn't.
@@ -2633,7 +2633,7 @@ Good morning, Art. I wanted to ask you if you'd heard about the latest. Well, I 
 No, I've not heard of it. What is it?
 
 [02:52:30] Caller 37:  
-It's where they're taking a laser beam and a microchip, and they're inserting it in the earlobe of customers, if that's what you want to call them. And what they're doing is they're you well, they only gave three logos: Pepsi Cola, Apple Computer, and IBM. And you, this laser and chip is put into your earlobe with the logo. When you go to a various store for a purchase, you get 10% off the off the retail price if you have this logo.
+It's where they're taking a laser beam and a microchip, and they're inserting it in the earlobe of customers, if that's what you want to call them. And what they're doing is they're you well, they only gave three logos: Pepsi Cola, Apple Computer, and IBM. And you, this laser and chip is put into your earlobe with the logo. When you go to a various store for a purchase, you get 10% off the retail price if you have this logo.
 
 Now, my question is, well, first of all, that's kind of scary to me, but I don't understand why they have to put a computer chip in there. They could just put a tattoo on there. I guess it's the scanning device that they're going to use on your earlobe.
 
@@ -2659,7 +2659,7 @@ Well, it was on public radio three days ago. They were interviewing the young la
 Well, sounds grungy to me.
 
 [02:53:47] Caller 37:  
-Well, it sounds like it's gonna. If it if it takes hold, there's gonna be a lot of people wearing various logos on their earlobe. But what bothers me is the
+Well, it sounds like it's gonna. If it takes hold, there's gonna be a lot of people wearing various logos on their earlobe. But what bothers me is the
 
 [02:53:58] Art Bell:  
 Why. Why don't they just put it on your shoulder?

@@ -447,7 +447,7 @@ No, no. Don and Ray last night misrepresented what's been going on. There has be
 Yes.
 
 [00:46:21] Richard C. Hoagland:  
-As opposed to cameras designed by Mike Malin, and that when they were designed by NASA, it was one set of rules, and now that they're designed by individual investigators and built by grad students, there's no way of saying slave labor. You know that the rules have changed. In fact, from the beginning, and I know about this because I was asked by Goddard to do a history of the orbiting astronomical observatory program from beginning to end, back in the early to mid 60s when it was the honest agency that we keep talking about. And even then, from the contracts I saw and from the other examples that I had to go and compare the OAO experience against, what NASA would do is it would it would basically put out what's called an RFP, a request for proposal, and then scientists around the country at various universities or various laboratories, government labs or NASA center would write up their best
+As opposed to cameras designed by Mike Malin, and that when they were designed by NASA, it was one set of rules, and now that they're designed by individual investigators and built by grad students, there's no way of saying slave labor. You know that the rules have changed. In fact, from the beginning, and I know about this because I was asked by Goddard to do a history of the orbiting astronomical observatory program from beginning to end, back in the early to mid 60s when it was the honest agency that we keep talking about. And even then, from the contracts I saw and from the other examples that I had to go and compare the OAO experience against, what NASA would do is it would basically put out what's called an RFP, a request for proposal, and then scientists around the country at various universities or various laboratories, government labs or NASA center would write up their best
 
 [00:47:18] Richard C. Hoagland:  
 Shot. Would basically give it their best shot and say, I got this neat idea. I want to measure so and so. 
@@ -612,7 +612,7 @@ No, no, the conventional explanation. I think there's a confusion in terms. For 
 Right.
 
 [01:05:27] Richard C. Hoagland:  
-The shuttle attitude in the in the in the field of view does not change. Before we actually demonstrate on the NASA on our own analysis where we put arrows on the star and the and the angles don't change before and after the so-called thruster
+The shuttle attitude in the field of view does not change. Before we actually demonstrate on the NASA on our own analysis where we put arrows on the star and the and the angles don't change before and after the so-called thruster
 
 [01:05:41] Art Bell:  
 Firing.
@@ -1069,7 +1069,7 @@ And so the atmosphere just keeps escaping and is blown back by the light pressur
 Isn't there one other thing that's possible, gentlemen, and that is that both models are correct, that some comets are singular while other comets may have pieces orbiting each other. Aren't both possible?
 
 [01:37:16] Richard C. Hoagland:  
-Well, the short answer is, of course, but it's more interesting. If you if you look at Halley's orbit, Tom, jump in any time here because you're the expert on the celestial mechanics. Halley's orbit now is a short period. It's 75 years, right?
+Well, the short answer is, of course, but it's more interesting. If you look at Halley's orbit, Tom, jump in any time here because you're the expert on the celestial mechanics. Halley's orbit now is a short period. It's 75 years, right?
 
 [01:37:32] Tom Van Flandern:  
 Yes.
@@ -2217,7 +2217,7 @@ Great to talk to both of you. I feel like I won the lottery or something. I don'
 And but you seem to project two theories. One is that it's the humans doing it, and they want to keep it quiet so we don't know they have the technology. And the other one is that they're so there's really aliens, and maybe the aliens are telling us not to, you know, you know they're contacting government, but they don't want the people to know. Now, if it is just a black technology and we humans are doing it, why would they be so weirded out that we would even test for organic chemicals on Europa? And also, why would there be a conspiracy not to let us look at the core of a comet? How would that fit either of those theories?
 
 [02:46:05] Richard C. Hoagland:  
-All right. Excellent questions. I don't think we have enough time this morning to answer them. But these are really good. These are the most important questions. All right. And to and to really do service to them would require several minutes. Let me try to give you a broad picture. All right. If we're if if our investigation is accurate, if we're looking at stuff out there, artificial things, artifacts, ruins, ancient cities, and all that, they were made by somebody. There's only two models if they're made by somebody. It's either other guys or it's our guys.
+All right. Excellent questions. I don't think we have enough time this morning to answer them. But these are really good. These are the most important questions. All right. And to really do service to them would require several minutes. Let me try to give you a broad picture. All right. If we're if if our investigation is accurate, if we're looking at stuff out there, artificial things, artifacts, ruins, ancient cities, and all that, they were made by somebody. There's only two models if they're made by somebody. It's either other guys or it's our guys.
 
 [02:46:37] Art Bell:  
 Or it's us.
@@ -2249,7 +2249,7 @@ You to assign probability. Option number, but I can't. I don't have enough infor
 Yeah,
 
 [02:47:30] Richard C. Hoagland:  
-That's telling us that somebody is afraid for some reason. Now there would be an internal reason to be afraid. It would it would open the system to too much discussion about everything else they've been hiding. Right. So don't keep them down on the farm and don't let them know anything interesting. Or maybe there is an outside influence, meaning if it is humans that have left all this stuff in the solar system, and they're here now, you know they're back. they, being in touch with our guys in power, might have simply laid down the law and said, " You're not going to let this out of the bag." 
+That's telling us that somebody is afraid for some reason. Now there would be an internal reason to be afraid. It would open the system to too much discussion about everything else they've been hiding. Right. So don't keep them down on the farm and don't let them know anything interesting. Or maybe there is an outside influence, meaning if it is humans that have left all this stuff in the solar system, and they're here now, you know they're back. they, being in touch with our guys in power, might have simply laid down the law and said, " You're not going to let this out of the bag." 
 
 And what happened is that that overt policy from the exterior bumped up against the natural scientific bubbling enthusiasm within the system from the interior, and this sudden flip flop is where it hit the it basically hit the fan. All right. I can't prove any of this. It's just an idea. And what I found in our investigation, our 15 years, is if we follow the most outrageous ideas, not screen them, not filter them, not say, " Oh no, that can't happen." Yes. Eventually, you find out. Where you don't find out is when you say, "Oh no, that can't possibly happen."
 

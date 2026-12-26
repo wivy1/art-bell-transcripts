@@ -607,7 +607,7 @@ That's a good point. They force the insurers here in New Jersey. You're right. N
 Yes.
 
 [00:46:38] Andrew Gause:  
-We had 6 feet of snow, and the people were they were knocking each other down in the supermarket trying to get the groceries off the shelves. And I and I thought to myself, this is just a little snowstorm.
+We had 6 feet of snow, and the people were they were knocking each other down in the supermarket trying to get the groceries off the shelves. And I thought to myself, this is just a little snowstorm.
 
 [00:46:48] Art Bell:  
 Yeah.
@@ -862,7 +862,7 @@ Well, I'm the guy who said that.
 Yeah, it has proper uses. Like for example, if the farmer wants to plant corn, and at the end of the year he doesn't know what corn is going to be worth, so he wants the ability to sell his corn before he grows it, and that's the proper use of a derivative.
 
 [00:57:55] Caller 5:  
-Well, there's no. You can't. Yeah, I know. I understand why a physical hedger uses the forward market, right? And that's and that's why the futures market was first implemented as as a risk management tool, especially for the physical owner or the long of of the product.
+Well, there's no. You can't. Yeah, I know. I understand why a physical hedger uses the forward market, right? And that's why the futures market was first implemented as as a risk management tool, especially for the physical owner or the long of of the product.
 
 [00:58:18] Art Bell:  
 All right, caller. My understanding of the runway aspect of the derivatives is kind of like a football game where you bet, for example, that Joe Montana, where he's still there, would throw a ninety-yard pass in the second half. You make that bet, and derivatives, when they're based on solid things, as Mr. Gause said, are one thing. But have would you agree that they've moved off into the almost gambling area?
@@ -1030,7 +1030,7 @@ It's a big pile. It's one of the biggest finds in North America, and so, a matte
 She's gone now.
 
 [01:08:53] Andrew Gause:  
-Oh yeah, the studies show it would bring a hundred thousand jobs to that region. You'd have miners making twice as much as the average monthly wage for the whole state. You know, a real shot in the arm to the local economy, and they've passed all the hurdles. It's not even in the park. It's like two miles outside of the park, but just every pressure has been brought to bear, and when it when it was clear that there was no domestic pressure that could stop this mine from opening, then the Interior Secretary asked the United Nations UNESCO to declare this park a World Heritage Site, meaning we, the people, no longer have sovereignty over the Yosemite National Park.
+Oh yeah, the studies show it would bring a hundred thousand jobs to that region. You'd have miners making twice as much as the average monthly wage for the whole state. You know, a real shot in the arm to the local economy, and they've passed all the hurdles. It's not even in the park. It's like two miles outside of the park, but just every pressure has been brought to bear, and when it was clear that there was no domestic pressure that could stop this mine from opening, then the Interior Secretary asked the United Nations UNESCO to declare this park a World Heritage Site, meaning we, the people, no longer have sovereignty over the Yosemite National Park.
 
 [01:09:33] Art Bell:  
 Yes, my question is, why are they doing this, Andrew?
@@ -1135,7 +1135,7 @@ Well, they certain technology companies I think will clean up in the years to co
 Okay, so a person would be better off than in foreign currencies or global funds or.
 
 [01:16:48] Andrew Gause:  
-Yeah, I like foreign currencies that are stronger than the dollar. I would stay away from anything weaker than the dollar. I mean, you don't you don't want to be in the Italian lira or the British pound or the French franc, but certainly the Swiss franc or the German mark will probably fare better in the coming years.
+Yeah, I like foreign currencies that are stronger than the dollar. I would stay away from anything weaker than the dollar. I mean, you don't want to be in the Italian lira or the British pound or the French franc, but certainly the Swiss franc or the German mark will probably fare better in the coming years.
 
 [01:17:03] Art Bell:  
 What about the Japanese yen?
@@ -1285,7 +1285,7 @@ I like Pat. He's honest. He's straightforward. Means what he says. Says what he 
 Certainly dangerous.
 
 [01:26:10] Art Bell:  
-But he would literally build a wall around us economically, and I guess in reality, you know, down on the border. But economically, he would he would close trade, and he we'd kind of stick our economic heads in the sand. What would that bring on?
+But he would literally build a wall around us economically, and I guess in reality, you know, down on the border. But economically, he would close trade, and he we'd kind of stick our economic heads in the sand. What would that bring on?
 
 [01:26:28] Andrew Gause:  
 Well, there's a certain amount to be said for that. I certainly would would start protecting what little industry is left in this nation? I see the alarm in Pat's reasoning. You cannot manufacture wealth out of thin air. You need a productive society, and we have frankly encouraged our corporations and our people to not produce. I mean, how many farmers are we paying not to grow? It's true. You know, it's ridiculous this notion of stopping or slowing production in this country. We are the most productive nation on earth, folks. And until you get off of this taxing production and and not taxing consumption kick, we're going to continue down the path that we're on.
@@ -1300,7 +1300,7 @@ No, it's not. It's a you know same woman, different gown. A flat tax is no diffe
 So you would rather see it based on consumption?
 
 [01:27:51] Andrew Gause:  
-Absolutely, because you know what? If I decide I'm going to go in my yard and grow a garden, so I don't have to buy fruits and vegetables and pay a tax on that, then I'm going to do it. If I if I decide to recycle stuff, or to you know, it will just encourage a drop in consumption, which is what we need. We need more production, more savings, less consumption. We cannot be the world's consumer. We cannot have other nations producing their goods and then bringing them here for us to consume. We need to produce.
+Absolutely, because you know what? If I decide I'm going to go in my yard and grow a garden, so I don't have to buy fruits and vegetables and pay a tax on that, then I'm going to do it. If I decide to recycle stuff, or to you know, it will just encourage a drop in consumption, which is what we need. We need more production, more savings, less consumption. We cannot be the world's consumer. We cannot have other nations producing their goods and then bringing them here for us to consume. We need to produce.
 
 [01:28:18] Art Bell:  
 All right, on the first-time caller line, you're on the air with Andrew Gause. Hi.
@@ -1989,7 +1989,7 @@ Okay, I see what you're saying.
 Do you?
 
 [02:05:32] Caller 22 (Tim):  
-I think so. Okay. So that's so if you if you want to resell it then, Boy, it would be hard for me to sell it. Then I'd have to sell it back to the company, or how would how would I sell it?
+I think so. Okay. So that's so if you want to resell it then, Boy, it would be hard for me to sell it. Then I'd have to sell it back to the company, or how would how would I sell it?
 
 [02:05:45] Art Bell:  
 There's there's they're very well established prices and grading systems,

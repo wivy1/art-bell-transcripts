@@ -383,7 +383,7 @@ And and a few other famous. His most recent one is he was Kathy Willett, the lad
 Remember that. Yeah, I remember that.
 
 [00:25:05] James Collier:  
-Right. Okay. So that's Alex. He he was he's a terrific attorney. Anyway, it didn't cost us a nickel. Court appointed him. He saw it all, and he and he talked to the FBI and organized crime bureau, and they all agreed it's a rigged election, and we had proven how they had done it down to the letter. So he takes it all to the state attorney's office.
+Right. Okay. So that's Alex. He he was he's a terrific attorney. Anyway, it didn't cost us a nickel. Court appointed him. He saw it all, and he talked to the FBI and organized crime bureau, and they all agreed it's a rigged election, and we had proven how they had done it down to the letter. So he takes it all to the state attorney's office.
 
 [00:25:26] Art Bell:  
 Right.
@@ -886,7 +886,7 @@ Well, at least the paper. If you have a paper ballot and someone starts monkeyin
 Oh, I see.
 
 [00:58:39] Caller 1 (Tom):  
-When everything is stored in the computer, then there's nothing for you to tangibly record. For instance, in a bank, if you did not have any written statements or records of deposits, etc., you could not prove that somebody's embezzling money. If everything is done in the computer and they control the computer, you could you could program that computer to change the numbers at will for the votes.
+When everything is stored in the computer, then there's nothing for you to tangibly record. For instance, in a bank, if you did not have any written statements or records of deposits, etc., you could not prove that somebody's embezzling money. If everything is done in the computer and they control the computer, you could program that computer to change the numbers at will for the votes.
 
 [00:59:01] Art Bell:  
 Oh, sure.
@@ -1060,7 +1060,7 @@ Pre pre done pre done ahead of time.
 No kidding.
 
 [01:08:11] James Collier:  
-Yeah, and I and I tell people get to have them open the back so you can see it. And so far, no, not a single precinct in this country have they ever allowed anyone to look at those pieces of paper in there.
+Yeah, and I tell people get to have them open the back so you can see it. And so far, no, not a single precinct in this country have they ever allowed anyone to look at those pieces of paper in there.
 
 [01:08:24] Caller 4:  
 Oh,
@@ -2671,7 +2671,7 @@ Athletes.
 I understand.
 
 [02:21:51] Caller 28:  
-And it eats very well, and it digests very well, and it doesn't it doesn't take your body on the digestive roller coaster, and so forth. But we're here to set up an international sales and marketing organization for all of Europe.
+And it eats very well, and it digests very well, and it doesn't take your body on the digestive roller coaster, and so forth. But we're here to set up an international sales and marketing organization for all of Europe.
 
 [02:22:07] Art Bell:  
 Wow, excellent.
@@ -2707,7 +2707,7 @@ Oh yes.
 And it's unfortunate. I've been discussing this with my colleague. I don't think that we'll see any kind of drug law reform in the United States in my lifetime, and I'm only 30. And the reason is because the issue is simply not up for discussion.
 
 [02:23:26] Art Bell:  
-How do they, how do they treat drugs in Germany?
+How do they treat drugs in Germany?
 
 [02:23:29] Caller 28:  
 In Germany, the law is just in the process of changing. A year and a half or so ago, the German Supreme Court struck down the laws making use and possession of marijuana for personal use illegal, and thus they left it up to the individual German states to determine what is an acceptable amount. Later on, another court in one of the northern states, issued a ruling that said that the allowable personal amount would be 4 kilograms, which which is about 8 pounds. That's quite a lot. That scandalized everybody. And mostly, what the situation is is that until 10 grams of marijuana, nothing happens to
@@ -3319,7 +3319,7 @@ All right.
 And I'd like to state to you that many of the things that you stand for, that you believed in, and now that you've got your kingdom of people listening to you, I want you to consider for a minute, minute of the many, many people who have felt like you all their lives have been institutionalized, looked down with raised eyebrows, called queers, nerds, and you everything else, and never have been able to get the belief system that you have got now. That is just remarkable, and we're all in awe of the ability that you've had to become come to your pinnacle, where we all are still the submerged people. Probably some of those that don't vote, because see with your program tonight about fixed voting and all that. Many of us don't vote because we believed a long time ago that the system was a fake. You see, so many of us who do not take part of the general activity of people in the United States have already lost faith.
 
 [02:48:20] Art Bell:  
-Well, yeah, but you might you might want to vote just so you can make it harder for him to fix it. So they got to work harder.
+Well, yeah, but you might want to vote just so you can make it harder for him to fix it. So they got to work harder.
 
 [02:48:29] Caller 36:  
 Well, thanks for the delightful one.
@@ -3403,7 +3403,7 @@ You know, it's a funny thing. I was ready to ask him about the Russian elections
 Right.
 
 [02:50:52] Art Bell:  
-Now, if they were if they were rigged in favor of democracy, is that a good thing or a bad thing?
+Now, if they were rigged in favor of democracy, is that a good thing or a bad thing?
 
 [02:51:00] Caller 37 (Bill):  
 Well, that's a good question. You

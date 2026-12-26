@@ -30,7 +30,7 @@ Here's a fax on the subject from our liberal down in Phoenix, Doc Berry. Maybe c
 
 So obviously, what he means by this is quite clearly why yes, we are racist. Yes, we hate brown-skinned people. And on and on and on. Well, it's not the first time I've been accused of that, Doc. And I understand that when you liberals run out of gas on any subject intellectually, you charge racism.
 
-And I think you were out of out of gas on this one, Doc, weeks ago. If you wish to think me racist and hating brown-skinned children, Doc, you just go right ahead. It's not going to cause me to shrink away from support of something that would possibly give the educational system in this country, in this part of the country, back to the students and back to the taxpayers, which is where it belongs, not hands of anybody from anywhere else. Period. Trouble with liberals is their compassion is mindless and endless.
+And I think you were out of gas on this one, Doc, weeks ago. If you wish to think me racist and hating brown-skinned children, Doc, you just go right ahead. It's not going to cause me to shrink away from support of something that would possibly give the educational system in this country, in this part of the country, back to the students and back to the taxpayers, which is where it belongs, not hands of anybody from anywhere else. Period. Trouble with liberals is their compassion is mindless and endless.
 
 [00:14:27] Art Bell:  
 Newt Gingrich, the likely new Speaker of the House of Representatives, is upset. He's upset with the Washington Post. Probably not the first time he's been upset with the Post, which yesterday quoted Mr. Gingrich as referring to Mr. Clinton or actually the Clintons, plural, even though you don't see much of her these days, as, quote, "counterculture McGovernicks." Counterculture McGovernicks. Plus, he referred, according to the Post, to those folks who work for the Clintons as left-wing elitists. Mr. Gingrich is angry. He is being portrayed by the left-wing press as a right-wing bomb thrower, and he said he's been trying to be good lately. And the Washington Post has quoted him, he said, out of context. To me, it sounds like something Gingrich did say, and I don't think he ought to shrink from it. They are counter-culture McGovernicks. They are left-wing elitists in the White House. Why apologize for that? Why would people like Newt Gingrich, admittedly a bomb thrower, political bomb thrower. Why would he want to change what has propelled him as far as he has gone now? If he becomes a wimp, then he'll just be like the rest of them, which, by the way, on some subjects he is anyway.
@@ -425,7 +425,7 @@ Not, not Watergate. They'll let that one go with Nixon. Whitewater. Yes. Thank y
 Everybody gets that confused. What I'm thinking is, I'd like to kind of pose a question for the audience and for you: is should Clinton, for the good of the country, should he offer his resignation?
 
 [00:39:49] Art Bell:  
-Ooh, that is all right. Thank you. That is actually a pretty interesting question. Do you think this last election, along with the post-election surveys that show it was indeed, in effect, a referendum on the Clinton administration, since we don't have votes of confidence in our system in this country, and we don't, we don't have them, he's entitled to stay in office for a couple more years, but in effect, since this election has been shown to be such a referendum on the work of Mr. Clinton, do you think that he should resign? That he should offer to resign now? Now, bear in mind, if he does resign, that's going to mean we get the guy who looks like he's got a board strapped to his butt, the vice president, and straight up is bad. Never seen anybody sits at attention the way the vice president does. Al Gore would be president.
+Ooh, that is all right. Thank you. That is actually a pretty interesting question. Do you think this last election, along with the post-election surveys that show it was indeed, in effect, a referendum on the Clinton administration, since we don't have votes of confidence in our system in this country, and we don't have them, he's entitled to stay in office for a couple more years, but in effect, since this election has been shown to be such a referendum on the work of Mr. Clinton, do you think that he should resign? That he should offer to resign now? Now, bear in mind, if he does resign, that's going to mean we get the guy who looks like he's got a board strapped to his butt, the vice president, and straight up is bad. Never seen anybody sits at attention the way the vice president does. Al Gore would be president.
 
 How many of you think the president ought to resign? On the toll free line, you're on the air. Hello.
 
@@ -1512,7 +1512,7 @@ And I think if that happens, and if if they make abortion outlawing abortion a p
 Well, they're not going to. No, they're not going to do that. What they I can tell you what they're going to do. They are going to attempt to reinstitute the gag rule on abortion discussion in clinics. That's about as far as I believe they're going to go.
 
 [01:37:04] Caller 26:  
-Okay. Well, I just think you know if they can balance the budget and they put through the balanced budget amendment and they put through term limits and things of that sort, that they will continue to maintain a majority for quite some time. But if they if they start leaning back towards right wing right wing extremism, then I think that probably in two years, I certainly will have to lean towards the left again just to try to moderate things or bring things towards the center.
+Okay. Well, I just think you know if they can balance the budget and they put through the balanced budget amendment and they put through term limits and things of that sort, that they will continue to maintain a majority for quite some time. But if they start leaning back towards right wing right wing extremism, then I think that probably in two years, I certainly will have to lean towards the left again just to try to moderate things or bring things towards the center.
 
 [01:37:33] Art Bell:  
 All right, sir. I appreciate your call. Thank you. And that is, of course, a danger. I do agree that if the pendulum swings too hard, there will be, as there was when the Democrats went too far left, a revolt. So, if the Republicans are smart-and they are-they will seek a middle-of-the-road agenda. They will come out with real welfare reform. That means work. They will come out with a balanced budget amendment. I don't consider that extremism. This last caller might have. And they will perhaps restore our gun rights while coming up with real crime legislation.
@@ -1733,7 +1733,7 @@ I think that they're the Republicans are hurting the country if they bring up Wh
 Oh wait, now wait a minute. Now, well, yes. I mean, if there is nothing to Whitewater and it's just a political crucifixion, you're absolutely correct. But what if there is something to it? I mean, we certainly don't know from the sham of an investigation they had into Whitewater here recently.
 
 [01:46:11] Caller 29 (Bill):  
-Well, if they can if they can come up with a way that it has affected his presidency and affected the way that he's governed the country,
+Well, if they can come up with a way that it has affected his presidency and affected the way that he's governed the country,
 
 [01:46:16] Art Bell:  
 Well, no, no, no, no. Wait a minute. Wait a minute. Wait a minute now. If he broke the law, he broke the law.
@@ -1855,7 +1855,7 @@ I heard Mr. Clinton say that he's going to do everything in his power to continu
 That's correct.
 
 [01:52:59] Caller 31:  
-Now, I wonder if you heard this. I heard Rush Limbaugh talking about this the other day. On your $20 bills, nineteen and ninety one sequence, there is down in the lower right hand corner a little international code. It's between the layers, and he said that that they took one apart, yeah, and found that if you go on a plane with money, and you've got one of those bills in your pocket, they can they can run you through the scanner and find out exactly how much money you're taking out of the country. Had you heard that?
+Now, I wonder if you heard this. I heard Rush Limbaugh talking about this the other day. On your $20 bills, nineteen and ninety one sequence, there is down in the lower right hand corner a little international code. It's between the layers, and he said that that they took one apart, yeah, and found that if you go on a plane with money, and you've got one of those bills in your pocket, they can run you through the scanner and find out exactly how much money you're taking out of the country. Had you heard that?
 
 [01:53:38] Art Bell:  
 No, but I have heard there's a new currency about to dawn, and I wouldn't be surprised, but that they might have that ability with this new currency. We don't know what the makeup of it is yet.
@@ -1867,7 +1867,7 @@ Well, that's the currency that we now have.
 Yeah, I I don't I don't.
 
 [01:53:57] Caller 31:  
-Well, if you've got one, just look at it and see. It's a little it's a little international code down in the lower right hand corner.
+Well, if you've got one, just look at it and see. It's a little international code down in the lower right hand corner.
 
 [01:54:03] Art Bell:  
 Well, I'll save up and take a look. Sorry, I had not heard that. From Arkansas, I got a pretty neat letter from Arkansas yesterday, and I meant to bring that out here. I think I've got it in the other room. I'll go and fetch it here in the next break. But it is a pretty neat letter from somebody in Arkansas who was has just was absolutely amazed that nobody ever bothered to ask him or anybody else seemingly in Arkansas about Bill Clinton before we took him on nationally. You're on the air, coast to coast AM with Art Bell. Where are you calling from, please?
@@ -2270,7 +2270,7 @@ Well,
 and oh god, that sounds awful.
 
 [02:19:12] Caller 39:  
-I think if this if this really became a real severe problem, you know, L.A. riots magnified a thousand fold, sure.
+I think if this really became a real severe problem, you know, L.A. riots magnified a thousand fold, sure.
 
 [02:19:22] Art Bell:  
 Well, I'll tell you what, sir. If the L.A. riots were magnified a thousand fold, the government damn well better call for martial law, and I would be in support of it. I would be in support of it. I don't share these what I consider to be, frankly, kind of kooky fears about the United Nations. The United Nations is ridiculous. The United Nations can't control little third world countries. The United Nations-I do not fear the United Nations. You want to fear social unrest? You've got something really to fear there. There may be social unrest. There could be trouble with Mexico. There could be riots in our streets. And if there are, it is indeed the government's job to reinstall law and order. And if that's going to take martial law, then so be it. And if these people want to riot because of 187, then so be it. I hope we crack down with both feet. You know what I mean, sir. Wildcard line, you're on the air.
@@ -2873,7 +2873,7 @@ Yeah, I well, we agree about the substance of those issues. I would think we jus
 I see. Now I absolutely agree with you. I really do. There is a danger that Republicans may misinterpret their mandate.
 
 [02:40:42] Caller 47:  
-And if and if they do, they alienate that group without without small majority and a White House in opposition. We're not going to be able to make the tough choices we need to make about this gigantic deficit we have. And what will happen is people will be completely disgusted in '96, and they will leave both the Democratic Republican parties in droves, and we'll have third parties, not just one but several. And then we'll be even less likely to be able to make these tough choices, like means testing Social Security, like putting a hard freeze on Medicare and Medicaid, and you know those kind of like cutting discretionary spendings by at least 25%. Now these things must occur. This might be our last chance to do this, and if we don't, early in the next century, we're going to have to monetize the debt, which will be hyperinflationary.
+And if they do, they alienate that group without without small majority and a White House in opposition. We're not going to be able to make the tough choices we need to make about this gigantic deficit we have. And what will happen is people will be completely disgusted in '96, and they will leave both the Democratic Republican parties in droves, and we'll have third parties, not just one but several. And then we'll be even less likely to be able to make these tough choices, like means testing Social Security, like putting a hard freeze on Medicare and Medicaid, and you know those kind of like cutting discretionary spendings by at least 25%. Now these things must occur. This might be our last chance to do this, and if we don't, early in the next century, we're going to have to monetize the debt, which will be hyperinflationary.
 
 [02:41:26] Art Bell:  
 I think your point, sir. I think your point is very, very well taken. Thank you. There's no question about it. We could make a tragic mistake by moving as far to the right as the Democrats moved to the left, and if we interpret this massive, massive mandate on Tuesday in the wrong way, we could absolutely, as he put, as he pointed out, we could blow it. There's no question about it. We could blow it. As the president squandered his capital on the gay issue, for example, right after he got into office, he really blew it by doing that. Really blew it, and wasted a lot of valuable political capital on that. If the Republicans, in essence, do the same thing in bowing to the extreme right wing, they too could blow it. This is a mandate from Middle America, and the program the Republicans come up with had better be conservative and appealing to Middle America. So we must all guard against radical a demonstration of radicalism. The American people will not go for it. On the wild card line, you're on the air. Hi.
@@ -3535,7 +3535,7 @@ That's
 That's the daytime. Oh, I see.
 
 [03:04:22] Caller 57 (Dave):  
-So at night, when I'm, when I'm working the midnight watch here, I listen to you and Roger Fredinburg, and during the day watch, I listen to Rush.
+So at night, when I'm working the midnight watch here, I listen to you and Roger Fredinburg, and during the day watch, I listen to Rush.
 
 [03:04:30] Art Bell:  
 Oh, there you go.

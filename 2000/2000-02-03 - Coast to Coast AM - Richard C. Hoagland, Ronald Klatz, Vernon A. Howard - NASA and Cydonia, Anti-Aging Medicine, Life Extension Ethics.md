@@ -164,7 +164,7 @@ Now, the face is interesting because it's not the famous, infamous face on Mars.
 Yeah,
 
 [00:12:43] Richard C. Hoagland:  
-I know. Suddenly, they backed a major film, and of course, as I as I looked at the trailer, it was obvious to me from one of those images, the image of the face itself that they're putting forward.
+I know. Suddenly, they backed a major film, and of course, as I looked at the trailer, it was obvious to me from one of those images, the image of the face itself that they're putting forward.
 
 [00:12:54] Art Bell:  
 Yes,
@@ -947,13 +947,13 @@ I disagree with you know. I hate to disagree with Doctor Howard because I such g
 No, that's wrong. Come on.
 
 [01:18:53] Ronald Klatz:  
-But I have to disagree with this. Now, you know what Doctor Howard hasn't told you and what we haven't brought up, and I think it's really important. And this is, by the way, this is a historic show, Art. Again, you're at the very cutting edge of technology and of social issues. This is a the issue of the ageless society and anti-aging medicine has not been addressed by the media. Period. This is the first time in the history of the world, by the way, I must say, because you know I'm the guy who came up who coined the term anti-aging medicine, and so I'm often sought out by the media when they when they go to discuss these issues.
+But I have to disagree with this. Now, you know what Doctor Howard hasn't told you and what we haven't brought up, and I think it's really important. And this is, by the way, this is a historic show, Art. Again, you're at the very cutting edge of technology and of social issues. This is a the issue of the ageless society and anti-aging medicine has not been addressed by the media. Period. This is the first time in the history of the world, by the way, I must say, because you know I'm the guy who came up who coined the term anti-aging medicine, and so I'm often sought out by the media when they go to discuss these issues.
 
 [01:19:30] Art Bell:  
 Well, most of the media is spineless, Doctor.
 
 [01:19:32] Ronald Klatz:  
-Yes, that's why you're here. And I'm glad you have quite a strong backbone, Art. I think you're doing a service to humanity and certainly to your listeners. And I commend you for that. But Doctor Howard is at Tufts University, and he can tell you more about his credentials there. But Tufts is taking a very is taking a very bold step and creating a dialogue to look at the social implications of anti-aging and ageless society in a number of symposia that will be held over the next several years, which Doctor Vernon Howard will be chairing.
+Yes, that's why you're here. And I'm glad you have quite a strong backbone, Art. I think you're doing a service to humanity and certainly to your listeners. And I commend you for that. But Doctor Howard is at Tufts University, and he can tell you more about his credentials there. But Tufts is taking a very bold step and creating a dialogue to look at the social implications of anti-aging and ageless society in a number of symposia that will be held over the next several years, which Doctor Vernon Howard will be chairing.
 
 [01:20:12] Art Bell:  
 All right, listen. The two of you have a point of disagreement. We're at the top of the hour. Both of you hold on. We'll come back and find out exactly what that really is. Well, I'll tell you, academics when they disagree with each other, it's like listening to senators disagree. I'm Art Bell, and this is Coast to Coast AM.
@@ -1279,7 +1279,7 @@ When when you have, I know that you have panels of doctors and you have meetings
 Yes.
 
 [01:49:53] Art Bell:  
-When you when you all get going, what turns out to be the center of attention? What turns out to be the center of contention?
+When you all get going, what turns out to be the center of attention? What turns out to be the center of contention?
 
 [01:50:01] Ronald Klatz:  
 You know, the contention is basically focused around who will have access to this technology and who will control this technology.
@@ -1372,7 +1372,7 @@ I doubt that they could stay out of it. I'm no prophet, but one of the reasons t
 Sure, it is,
 
 [01:54:55] Vernon A. Howard:  
-And and and to press ahead. I think you would fully agree with me that other people with other interests, sociological, ethical, political, need to be added, brought on board to consider the very issues which you've been raising as adjacent fields, deserving of attention in order to keep the democratic process going so that so that the knock will not come at the door in any clandestine way.
+And and and to press ahead. I think you would fully agree with me that other people with other interests, sociological, ethical, political, need to be added, brought on board to consider the very issues which you've been raising as adjacent fields, deserving of attention in order to keep the democratic process going so that the knock will not come at the door in any clandestine way.
 
 [01:55:25] Art Bell:  
 So, Doctor Klatz, when you have the seminars with other doctors like Doctor Howard, and you get to this part of the discussion, does your side of the table tend to go yeah, yeah, yeah?
@@ -1492,7 +1492,7 @@ All right, I like you, Art. Then that's what's coming next. Hold tight, both of 
 song says it: falling in love could be our mistake. Falling in love with technology could be our mistake. We are prone to them, you know. We're only human, but we're going to plow ahead and do it anyway, aren't we?
 
 [02:03:53] Art Bell:  
-You know this group, right? It's ABBA. We were talking about ABBA last night. Do you remember why? Because ABBA was just offered $1 billion—that's with a B—to get back together again and do a world tour. Now, it was perhaps just coincidence, but when I when I left the area yesterday morning and I turned on the television, there was something called ABBA: The Movie, and I watched it a good portion of it. And the members of ABBA, when they were singing songs like the one you're hearing right now, are about my age. Most of them born in 1945, 1946, somewhere in there. So they'd presently be what, my age, right? About 55 or 56, somewhere in there. Well, you know, they declined the offer of a billion dollars to go on a world tour. And you know why I think they did that? Because they know they could not be what they were. They're my age now. The voices have changed. The skin has changed. The look has changed. Let's face it. Like everybody else, they're getting old, and they'd, frankly, rather be remembered the way they were when they did this—a kind of eternity. It's all about aging. We've got Dr. Ronald Klatz, who is an anti-aging expert, be the world's expert, and Doctor Vernon Howard, who is considering the social, ethical, moral aspects of this race toward immortality, and that's really what it is. And we're about to go to the phone lines, gentlemen. Welcome back. Are you still there?
+You know this group, right? It's ABBA. We were talking about ABBA last night. Do you remember why? Because ABBA was just offered $1 billion—that's with a B—to get back together again and do a world tour. Now, it was perhaps just coincidence, but when I left the area yesterday morning and I turned on the television, there was something called ABBA: The Movie, and I watched it a good portion of it. And the members of ABBA, when they were singing songs like the one you're hearing right now, are about my age. Most of them born in 1945, 1946, somewhere in there. So they'd presently be what, my age, right? About 55 or 56, somewhere in there. Well, you know, they declined the offer of a billion dollars to go on a world tour. And you know why I think they did that? Because they know they could not be what they were. They're my age now. The voices have changed. The skin has changed. The look has changed. Let's face it. Like everybody else, they're getting old, and they'd, frankly, rather be remembered the way they were when they did this—a kind of eternity. It's all about aging. We've got Dr. Ronald Klatz, who is an anti-aging expert, be the world's expert, and Doctor Vernon Howard, who is considering the social, ethical, moral aspects of this race toward immortality, and that's really what it is. And we're about to go to the phone lines, gentlemen. Welcome back. Are you still there?
 
 [02:05:43] Ronald Klatz:  
 Yes. I know you're here, Art, but if that fellow who offered ABBA the billion is still is listening, I'll get them back to the way they were for half that.
@@ -1549,7 +1549,7 @@ Okay. Well, right now, you can take your risk for cancer and heart disease down 
 Wow!
 
 [02:08:24] Ronald Klatz:  
-That's for starters. Now that's if you if you prevent heart attacks, you're going to prevent stroke. If you beat cancer, stroke, and heart disease, you can add anywhere from eight to thirteen years to your expected lifespan. That's available right now.
+That's for starters. Now that's if you prevent heart attacks, you're going to prevent stroke. If you beat cancer, stroke, and heart disease, you can add anywhere from eight to thirteen years to your expected lifespan. That's available right now.
 
 [02:08:45] Art Bell:  
 You're saying that can be done now.
@@ -1666,7 +1666,7 @@ get us out of here.
 Yeah, they're going to have to come across with ways to you know find new worlds to colonize because you know Earth's carrying capacity is probably ten billion or less, and we're getting pretty close to that right now.
 
 [02:15:40] Vernon A. Howard:  
-Well, let me interject something here. In general, Ron, I would agree with you. I mean, as as an individual, but I can understand the gentleman's concern, and I can I can see it both as a theological and as a metaphysical matter and a moral matter and I think that there are millions of people who might agree with him. Now, a lot of this has to do with education, and I'm not saying I'm not condescending in saying let's educate people out of their religious persuasions and so on. But there are many, many similar conceptual standoffs, moral standoffs that one can anticipate as the technology gets ever more sophisticated. And many of these problems do not have technological medical solutions because they are moral, conceptual, religious problems to the people who are confronting the technology. And I'm not saying which way it should go, but I'm simply saying these problems are very real, and the speaker's question beautifully illustrates it.
+Well, let me interject something here. In general, Ron, I would agree with you. I mean, as as an individual, but I can understand the gentleman's concern, and I can see it both as a theological and as a metaphysical matter and a moral matter and I think that there are millions of people who might agree with him. Now, a lot of this has to do with education, and I'm not saying I'm not condescending in saying let's educate people out of their religious persuasions and so on. But there are many, many similar conceptual standoffs, moral standoffs that one can anticipate as the technology gets ever more sophisticated. And many of these problems do not have technological medical solutions because they are moral, conceptual, religious problems to the people who are confronting the technology. And I'm not saying which way it should go, but I'm simply saying these problems are very real, and the speaker's question beautifully illustrates it.
 
 [02:16:47] Art Bell:  
 You're yeah, you're simply stating a fact.
@@ -1965,7 +1965,7 @@ You will see them first. We're seeing them now. We're seeing laboratory mice tha
 Has there been any experimentation on higher mammals? You know, cats, dogs, monkeys.
 
 [02:50:27] Ronald Klatz:  
-Well, my dog was a was an experiment in progress, I suppose. I mean, I didn't I didn't experiment with my dog before I first got it worked out with my patients and my my my family members. Of course, after I was my dog, I couldn't take any chances with him. But Lex, Lex the Wonder Dog, I called him. He was a an incredible example of the powers of anti aging medical therapies. At eleven, he was an old dog with gray hair and a gray nose and clouded eyes, and we put him on an anti aging medicine program, and he, in the space of six months, reverted back to the equivalent of an 8-year-old Airedale. He was running and frolicking with a golden retriever down the block,
+Well, my dog was a was an experiment in progress, I suppose. I mean, I didn't experiment with my dog before I first got it worked out with my patients and my my my family members. Of course, after I was my dog, I couldn't take any chances with him. But Lex, Lex the Wonder Dog, I called him. He was a an incredible example of the powers of anti aging medical therapies. At eleven, he was an old dog with gray hair and a gray nose and clouded eyes, and we put him on an anti aging medicine program, and he, in the space of six months, reverted back to the equivalent of an 8-year-old Airedale. He was running and frolicking with a golden retriever down the block,
 
 [02:51:12] Art Bell:  
 Really?
@@ -2362,7 +2362,7 @@ You know, it's interesting. A lot of callers are interested in these anti-aging 
 Obviously.
 
 [03:15:57] Ronald Klatz:  
-On our website at `www.worldhealthnet` with the American Academy of Anti Aging Medicine, our website has literally thousands of pages, several hundred of them devoted to new anti aging drug therapies and nutrients, and really an in depth look at many of these of these new therapies that are out there. And our site is completely non commercial. You need to be very careful on the internet because so many of the sites are selling a product. We don't sell anything, and we're a nonprofit medical society, so we try and walk that very very straight and narrow line of being scientific and accurate. But what we do offer on our website at worldhealthnet is information that addresses almost all aspects of anti aging pharmacology treatment, and with Dr. Howard's help and Tufts University, we're even going to start delving into the philosophical and sociological issues of aging that will be on our website as well.
+On our website at `www.worldhealthnet` with the American Academy of Anti Aging Medicine, our website has literally thousands of pages, several hundred of them devoted to new anti aging drug therapies and nutrients, and really an in depth look at many of these new therapies that are out there. And our site is completely non commercial. You need to be very careful on the internet because so many of the sites are selling a product. We don't sell anything, and we're a nonprofit medical society, so we try and walk that very very straight and narrow line of being scientific and accurate. But what we do offer on our website at worldhealthnet is information that addresses almost all aspects of anti aging pharmacology treatment, and with Dr. Howard's help and Tufts University, we're even going to start delving into the philosophical and sociological issues of aging that will be on our website as well.
 
 [03:16:55] Art Bell:  
 Oh, it will.

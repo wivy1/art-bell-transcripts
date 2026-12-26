@@ -473,7 +473,7 @@ Yeah. Yeah. That's what I heard. They couldn't raise the funding for it. It seem
 Oh, no question about it. But they stopped it cold, and there's the super accelerator shall not be.
 
 [00:37:52] Caller 5:  
-Yeah. It makes me wonder though if they're if they're still trying to continue with it, maybe with private funding. I still have a lot of friends and relatives down there in Texas, and they say there's still just you know a lot of buzz going around down there around the Air Force base, and you know that that would probably be a really good way to try to try to travel in time.
+Yeah. It makes me wonder though if they're still trying to continue with it, maybe with private funding. I still have a lot of friends and relatives down there in Texas, and they say there's still just you know a lot of buzz going around down there around the Air Force base, and you know that that would probably be a really good way to try to try to travel in time.
 
 [00:38:13] Art Bell:  
 Well, it would at least lead. thank you very much, to some continued research that would eventually answer the question about time. And I say again, before you put down these people, like the fellow who called a little while ago about the drop zones, you've got to understand that if you consider time travel now to be likely someday, when enough power, or understanding, or computer power, whatever it's going to take, is attained, then, well, then there are time travelers. And if there are time travelers, then do not be surprised at things occasionally getting modified in our past. Of course, you're not going to be surprised because you're not even going to know it. West of the Rockies, you're on the air.

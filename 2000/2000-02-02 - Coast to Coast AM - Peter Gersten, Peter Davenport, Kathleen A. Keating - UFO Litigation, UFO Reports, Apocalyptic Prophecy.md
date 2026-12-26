@@ -707,7 +707,7 @@ It's changing.
 You know, that's not an argument, a point to be argued anymore. As far as I'm concerned, the threshold of the obvious has been passed. On that one, I think everybody knows we're in the middle of a climate change of some sort.
 
 [00:48:20] Kathleen A. Keating:  
-We are, and I think we're in for a political change as well. I think that the powers that be are really coming together. I think we're seeing things. We can feel things changing. We can we can just see the signs that something is not normal. I don't know if you've noticed that sunlight doesn't look the same. Have you noticed that? I mean, the light is different.
+We are, and I think we're in for a political change as well. I think that the powers that be are really coming together. I think we're seeing things. We can feel things changing. We can just see the signs that something is not normal. I don't know if you've noticed that sunlight doesn't look the same. Have you noticed that? I mean, the light is different.
 
 [00:48:43] Art Bell:  
 Yes, yes. Yes, I have noticed that. Now, nobody is supposed to look at the sun.
@@ -2276,7 +2276,7 @@ No, no, no. It's not. Let's let's get a response. I'm interested, Kathleen.
 He's right,
 
 [02:18:00] Kathleen A. Keating:  
-Andy is right to a certain extent, and I and I don't think that God judges these people because they don't hear the gospel. I think that He treats them the way He does everybody else. If you live a good life, you live a good life. But I do think that I think unwittingly, people, missionaries or whatever, some of course out of a sense of duty, no matter what Christian faith it is, is to spread the news of the gospel to all corners of the earth. That that unwitting sense in there is to fulfill prophecy. We're almost driven subconsciously to get the news to the four corners of the earth so that God can come back.
+Andy is right to a certain extent, and I don't think that God judges these people because they don't hear the gospel. I think that He treats them the way He does everybody else. If you live a good life, you live a good life. But I do think that I think unwittingly, people, missionaries or whatever, some of course out of a sense of duty, no matter what Christian faith it is, is to spread the news of the gospel to all corners of the earth. That that unwitting sense in there is to fulfill prophecy. We're almost driven subconsciously to get the news to the four corners of the earth so that God can come back.
 
 [02:18:36] Art Bell:  
 Kathleen, we are seeing increasingly things in our skies: triangular craft, round craft,
@@ -2625,7 +2625,7 @@ Yes.
 Oh, it frightened me to death at first.
 
 [02:38:11] Art Bell:  
-But but you don't you don't regard that as a demonic encounter?
+But but you don't regard that as a demonic encounter?
 
 [02:38:14] Caller 9 (Julia):  
 Well, no. It frightened me because it was unusual, and I think we question anything that is unusual.
@@ -2634,7 +2634,7 @@ Well, no. It frightened me because it was unusual, and I think we question anyth
 Yeah, but if you hadn't gone under the covers, you might have a totally different point of view, right now.
 
 [02:38:23] Caller 9 (Julia):  
-But I, but I brought the covers back over my head and opened my eyes, and witnessed the pink light, and a peace came over me, and I saw the pink light. At this point, was pink. It went out of the house.
+But I brought the covers back over my head and opened my eyes, and witnessed the pink light, and a peace came over me, and I saw the pink light. At this point, was pink. It went out of the house.
 
 [02:38:37] Art Bell:  
 Okay, and then later a healing,

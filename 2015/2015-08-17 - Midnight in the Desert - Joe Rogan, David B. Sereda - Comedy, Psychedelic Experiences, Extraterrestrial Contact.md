@@ -1349,7 +1349,7 @@ Yeah, but we're millions of miles from being able to do that.
 We're not. That's what I'm saying. Look up DNA transistors. There are.
 
 [01:48:02] Art Bell:  
-Well, I mean, I think they are theoretical physicists are thinking about this stuff, but I don't, I don't know of anybody who's actually done it.
+Well, I mean, I think they are theoretical physicists are thinking about this stuff, but I don't know of anybody who's actually done it.
 
 [01:48:11] David B. Sereda:  
 Talk to- I'm trying to remember his name. He's the solid state physicist from Stanford who was in the movie What the Bleep Do We Know? His name, I don't know why it's.

@@ -541,7 +541,7 @@ That's thirty-two bits. Oh well, everything's going to thirty-two bits.
 Windows ninety-five. Anyway,
 
 [00:51:02] Art Bell:  
-Look, I don't want to get into a into a nerd argument here on the air. You know, we'll get too deep and we'll lose a lot of people. Let's just suffice to say, enjoy your beta while you can still get movies to play in it, sir, and have a good night. That's going to bring a lot of nasty faxes to me. First-time caller line, you're on the air.
+Look, I don't want to get into a nerd argument here on the air. You know, we'll get too deep and we'll lose a lot of people. Let's just suffice to say, enjoy your beta while you can still get movies to play in it, sir, and have a good night. That's going to bring a lot of nasty faxes to me. First-time caller line, you're on the air.
 
 [00:51:24] Caller 9:  
 How are you?

@@ -649,7 +649,7 @@ Well, unless there's a specialized head count, there's probably Sog teams out ru
 Well, when I was in the Air Force, you counted the days until you were going to be out or reenlisted, whatever the case would be. I mean, you actually did a day countdown. So I think these guys would be really bitching, unhappy.
 
 [00:57:49] Caller 6:  
-Not necessarily. They're looking at they're looking at mission requirements. It's a way to hide them.
+Not necessarily. They're looking at mission requirements. It's a way to hide them.
 
 [00:57:57] Art Bell:  
 All right. Well, I'll tell you, all my lines sound like they're secret people tonight, don't they? We will be right back.
@@ -868,7 +868,7 @@ You brought up the 911 system a lot this evening. I just wanted to add a little 
 Pass. I don't listen. There are some things I worked in a nine one one system in Monterey, so I know. Now you think about this. What if you cannot, for example, call a call an appropriate fire station?
 
 [01:13:02] Caller 8 (Larry):  
-Well, what happens is if it if it doesn't come in on the nine one one system, it defaults to a regular seven digit number, and you lose what is known as the ANI information. Probably when you worked at it, you only had the phone number, but
+Well, what happens is if it doesn't come in on the nine one one system, it defaults to a regular seven digit number, and you lose what is known as the ANI information. Probably when you worked at it, you only had the phone number, but
 
 [01:13:13] Art Bell:  
 No, no, no. But I'm talking about dispatch responsibilities. If the software that allows you to hit the fire button and dispatch appropriately doesn't work, or electronic controls or data information going to police cars is no longer flowing,
@@ -1432,7 +1432,7 @@ Yeah.
 Microbial life, everything.
 
 [01:49:42] George Carlin:  
-Would would this allow for a good fossil record to be to be left? Because I don't know how the fossil record that we have matches that scenario as well as it might match the one.
+Would would this allow for a good fossil record to be left? Because I don't know how the fossil record that we have matches that scenario as well as it might match the one.
 
 [01:49:52] Art Bell:  
 Well, we might be future fuel.
@@ -1771,7 +1771,7 @@ No, I I started to and
 He actually had a lot of good points. Well,
 
 [02:13:05] George Carlin:  
-Of course, you know, well, I happen to admire people like that. To tell you the truth, I know that the taking of human life to some people is not a good thing, but I don't think we've made human life very very valuable in this in this culture we've evolved and I think I think there's a place for people who decide to take lives in order to make a point. Well,
+Of course, you know, well, I happen to admire people like that. To tell you the truth, I know that the taking of human life to some people is not a good thing, but I don't think we've made human life very very valuable in this culture we've evolved and I think I think there's a place for people who decide to take lives in order to make a point. Well,
 
 [02:13:30] Art Bell:  
 There's a lot of that going on. I there was a guy on TV and I can't remember the special I saw, but it was a you know one of these LA gang members, and he looked right into the screen, and he said, "I don't give a damn whether I live or die."
@@ -1891,7 +1891,7 @@ That I've written everything, and that I don't need help. This is a self-contain
 Do you ever wonder? And I ask a lot of famous people about this because Ted Turner once said on a Pinnacle show I saw him, and he said, you know, having all this money, having everything, the CNN, the whole thing that I've got, he said at the end of the day, it's all kind of an empty bag. That's what he said. It's kind of an empty bag. He's got so much money, so much everything, it doesn't mean much to him anymore. It's an empty bag.
 
 [02:21:56] George Carlin:  
-Well, that sounds as if as if he doesn't get much joy from the process that he's in. I'm assuming he didn't think to mention that part. No, I consider myself lucky and privileged to have been able to use my natural gifts in a way that satisfied me without, you know, but doing it all on my own terms and being rewarded for it, not just with money, but with this, you know. Oh, that's the positive thing I was going to say a long time back. Here's what it is.
+Well, that sounds as if he doesn't get much joy from the process that he's in. I'm assuming he didn't think to mention that part. No, I consider myself lucky and privileged to have been able to use my natural gifts in a way that satisfied me without, you know, but doing it all on my own terms and being rewarded for it, not just with money, but with this, you know. Oh, that's the positive thing I was going to say a long time back. Here's what it is.
 
 [02:22:28] Art Bell:  
 Yes.
@@ -2113,7 +2113,7 @@ Something that takes you over and says, This is it, buddy.
 It actually, it's almost like it's a drive that's almost more than drive. It's madness almost.
 
 [02:34:24] George Carlin:  
-Yeah, I think it I think it has a lot to do with genetics. I mean, I honestly think they're finding out. Of course, the more they map this human genome and start to isolate some of these genes, and some of it's oversimplified, I know, but I think they're finding. And I've always said that it's mostly genetic. There's a good amount of environmental. I mean, there's a lot of nurture, but boy, nature is really in charge.
+Yeah, I think it has a lot to do with genetics. I mean, I honestly think they're finding out. Of course, the more they map this human genome and start to isolate some of these genes, and some of it's oversimplified, I know, but I think they're finding. And I've always said that it's mostly genetic. There's a good amount of environmental. I mean, there's a lot of nurture, but boy, nature is really in charge.
 
 [02:34:47] Art Bell:  
 How how old do you say you were?
@@ -2425,7 +2425,7 @@ Yeah.
 Even doing stuff for kids. You do some stuff for kids, don't you?
 
 [02:46:29] George Carlin:  
-No, I did a show on H - I'm sorry, on PBS. I did 45 episodes. I followed - I took the place of Ringo Starr. In that respect, I'm kind of the anti-Pete Best. A very inside rock joke. I'm the anti-Pete Best, but I played a character called Mr. Conductor, and it was a sweet, sweet, well-produced and well-written children's show. It was not a kind of a garbage show, and I took a lot of pride in that. I did it because it gave me a chance to act a little in a manner where other people might not see that side of me, you know. This thing I do is all about self-expression, you know, kind of like exposing yourself to people and showing who you are. And this gave me a chance to show that I have another side, that I have another quality to me that perhaps they didn't they didn't think about.
+No, I did a show on H - I'm sorry, on PBS. I did 45 episodes. I followed - I took the place of Ringo Starr. In that respect, I'm kind of the anti-Pete Best. A very inside rock joke. I'm the anti-Pete Best, but I played a character called Mr. Conductor, and it was a sweet, sweet, well-produced and well-written children's show. It was not a kind of a garbage show, and I took a lot of pride in that. I did it because it gave me a chance to act a little in a manner where other people might not see that side of me, you know. This thing I do is all about self-expression, you know, kind of like exposing yourself to people and showing who you are. And this gave me a chance to show that I have another side, that I have another quality to me that perhaps they didn't think about.
 
 [02:47:20] Art Bell:  
 Oh, you obviously do.

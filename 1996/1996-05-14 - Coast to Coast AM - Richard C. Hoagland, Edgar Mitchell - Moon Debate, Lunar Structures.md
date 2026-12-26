@@ -356,7 +356,7 @@ And I have literally stacks of papers from the lunar science conferences.
 Okay, but go ahead and tie that in to why that is consistent with the structure, though.
 
 [00:44:10] Richard C. Hoagland:  
-Because if we're looking at a glass trestle-like material, we're looking at glass structure, which has a very low Q, it resonates and transmits sound very efficiently. Then that would that would be consistent with what we're seeing in the seismic data. The other thing that's interesting is the most.
+Because if we're looking at a glass trestle-like material, we're looking at glass structure, which has a very low Q, it resonates and transmits sound very efficiently. Then that would be consistent with what we're seeing in the seismic data. The other thing that's interesting is the most.
 
 [00:44:28] Edgar Mitchell:  
 You're pushing that too far, Richard. Let let's let our audience know that most any solid structure is going to ring to a certain extent. That what it means is that that the sound is not being attenuated or the wave is not being attenuated. That is continuing to reverberate through the structure itself.
@@ -464,7 +464,7 @@ Well, that's speculation. I don't know.
 Well, what in the world are you doing?
 
 [00:53:08] Richard C. Hoagland:  
-No, no, no. The radical difference is we're looking at effects on film and optical effects consistent with known physics, and trying to explain what we're seeing in the in the in the images, and speculating who did it and where they came from, that is real speculation. I have no idea.
+No, no, no. The radical difference is we're looking at effects on film and optical effects consistent with known physics, and trying to explain what we're seeing in the images, and speculating who did it and where they came from, that is real speculation. I have no idea.
 
 [00:53:24] Edgar Mitchell:  
 But wait a minute, what type of I think the structure here is our problem. I don't have any problem at all with a molecular effect, but when you're talking an unnatural structure, then you're talking something that is not occurring by natural physics. Okay,

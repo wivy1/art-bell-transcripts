@@ -1732,7 +1732,7 @@ Well, we don't die if the earth dies, okay? But there is not reincarnation. This
 So it is a collective.
 
 [02:21:08] Aaron C. Donahue:  
-Yes, it's an information system. It's another way that the universe and all other universes gather and store information. We have galaxies long burned out; they're gone, but the information will be there forever. Information never goes away, and this is another example of it. But if you become a ghost, your past life, you don't have a future. You don't have lips to talk, and I have to laugh at these people who claim they can talk to the dead. That's a load. That is simply not true. You don't talk to the dead. You're talking to a VCR machine of a of a recorded past life, and it's not alive.
+Yes, it's an information system. It's another way that the universe and all other universes gather and store information. We have galaxies long burned out; they're gone, but the information will be there forever. Information never goes away, and this is another example of it. But if you become a ghost, your past life, you don't have a future. You don't have lips to talk, and I have to laugh at these people who claim they can talk to the dead. That's a load. That is simply not true. You don't talk to the dead. You're talking to a VCR machine of a recorded past life, and it's not alive.
 
 [02:21:45] Art Bell:  
 Yeah, it could be.

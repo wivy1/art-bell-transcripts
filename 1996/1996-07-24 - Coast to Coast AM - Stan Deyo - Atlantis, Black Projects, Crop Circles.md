@@ -2859,7 +2859,7 @@ Well, have you seen the photos? Obviously, you haven't.
 I have not been on your website yet.
 
 [02:41:19] Art Bell:  
-Well, if you if you ever get up there, get a friend to get you the photos. They can print them out, take a look. You'll agree instantly. The two guys from the pub are.
+Well, if you ever get up there, get a friend to get you the photos. They can print them out, take a look. You'll agree instantly. The two guys from the pub are.
 
 [02:41:29] Caller 43:  
 They did a pretty good job, though.
@@ -3531,7 +3531,7 @@ Okay. Well, anyway, maybe some of your listeners could.
 Maybe they could.
 
 [03:05:01] Caller 54 (Bob):  
-Could get into that. But you know, on this on this white explosion, you know, had a heat seeker like the SA-7, the Grail.
+Could get into that. But you know, on this white explosion, you know, had a heat seeker like the SA-7, the Grail.
 
 [03:05:09] Art Bell:  
 Right.
@@ -3642,7 +3642,7 @@ Yes. Yes, but the people in America, the way it breaks down, with wealth belongi
 It's out of balance a little bit, but well, all free all free societies are always going to be out of balance.
 
 [03:08:29] Caller 55:  
-I don't I don't know that this is a rather free society.
+I don't know that this is a rather free society.
 
 [03:08:33] Art Bell:  
 The only way you achieve real balance is true communism.

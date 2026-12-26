@@ -70,7 +70,7 @@ And I'm very excited about Art's Parts. I can't wait to hear what that's going t
 Oh, these new ones. Ooh, there's something.
 
 [00:24:55] Caller 1 (Charles):  
-Yeah. You must you must feel pretty good about being able to receive such invitations to things like that.
+Yeah. You must feel pretty good about being able to receive such invitations to things like that.
 
 [00:25:00] Art Bell:  
 Well, now there's a story to be told there. I'll tell you, my friend. Listen on the air, and thank you for welcoming me to Cleveland. I'm standing up. Take care. Be in touch. Right. You know, when you first get something like this, you are happy. Wow! Look what I've got! Look at this! And then it slowly sinks in on you that it's not so much a blessing as it is a curse. You've just got to trust me on this. People begin bugging you. People that you know naturally all want to come over and touch it, right? So I tell them. I tell people these days. Well, you know, it hasn't been tested. Same thing. Everybody told me, as far as I know, they've not yet tested for radiation. So people go, well, that's all right. I don't need to touch it. But honestly, it is kind of a curse in a lot of ways. We've gone through a very painful period of testing, still with no definitive results. So what have I got? Junk, maybe. Treasure, maybe. It's one of the two. In the meantime, it's kind of a pain in the neck if you want to know the truth, east of the Rockies, you're on the air. Hi.
@@ -2943,7 +2943,7 @@ And.
 What militia secrets did you discern?
 
 [02:33:08] Caller 46 (Mark):  
-Well, you know you have to be a little careful about these things. I'm in a small town here, but I mean they're really serious, and I can I can see where they would be if they believe some you know some of these videos that are out there.
+Well, you know you have to be a little careful about these things. I'm in a small town here, but I mean they're really serious, and I can see where they would be if they believe some you know some of these videos that are out there.
 
 [02:33:23] Caller 46 (Mark):  
 But you're absolutely right that if there's a confrontation, it won't be a good thing at all.
@@ -3557,7 +3557,7 @@ Yeah, I'm going to be going down next Monday into Mexico City, and I wanted to t
 Now, I don't know if that's a good idea. I mean, what if one hitched a ride back with you now. If Hawaii doesn't even have snakes, right? And I, I know for dog on shore, they don't want chupacabras.
 
 [03:00:53] Caller 55 (Johnny):  
-Well, I was just going to ask inquire about them and see if they, if they know any more than than the people in the, you know, the San Diego, Texas area and stuff like that. And
+Well, I was just going to ask inquire about them and see if they know any more than than the people in the, you know, the San Diego, Texas area and stuff like that. And
 
 [03:01:04] Art Bell:  
 I mean, just hearing this makes me want to tell you guys to set up a chupacabra checkpoint.

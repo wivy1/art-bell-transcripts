@@ -215,7 +215,7 @@ Is that anything you recognize?
 No. And as I explained to you, I am going to show this videotape and the photos that I have to a zoologist at the university, one of the big universities here, and I will see what scientific comment there is, and hopefully do it as an audio cassette interview. And if there is any story here, I'll report it on an upcoming Dreamland in the next few weeks.
 
 [00:14:34] Art Bell:  
-All right, I will look forward to it. Sounds like your plate is full, and you're off to New Mexico. When do when do you actually leave, Linda?
+All right, I will look forward to it. Sounds like your plate is full, and you're off to New Mexico. When do you actually leave, Linda?
 
 [00:14:40] Linda Moulton Howe:  
 I will leave Wednesday, and by next Sunday, hopefully I will have some, I think, some very interesting eyewitness reports, as well as we hope some more information back from the veterinarian pathologists who have been studying the most recent animals.
@@ -737,7 +737,7 @@ Yes, Jim.
 Years ago, I had a encounter with a ghost. What are those exactly?
 
 [01:20:35] Bruce Goldberg:  
-Well, the ghosts, the poltergeists, are actually astral bodies. There, when you when you die or clinically cross into spirit, as the term that we use, you now become a less material form of body that we call an astral body. So what you're getting are the different plane in that astral dimension or astral plane. There are no physical as we know. So now what you see is a body that actually represents the space-time continuum. That's what people call ghosts.
+Well, the ghosts, the poltergeists, are actually astral bodies. There, when you die or clinically cross into spirit, as the term that we use, you now become a less material form of body that we call an astral body. So what you're getting are the different plane in that astral dimension or astral plane. There are no physical as we know. So now what you see is a body that actually represents the space-time continuum. That's what people call ghosts.
 
 [01:20:58] Art Bell:  
 Doctor, while we're on the subject of ghosts, I've got I've got some pictures of ghosts, the doggonedest thing I've ever seen. I consider them to be legitimate. One partially materialized, and another of a group of people in period dress, taken recently, mostly materialized. They'll stand the hair on the back of your head up. Do you think that's possible?
@@ -896,7 +896,7 @@ And Art, you know, when he was explaining to you about the helicopter and trying
 That's a good analogy.
 
 [01:30:22] Bruce Goldberg:  
-It's a very good analogy. Instead of using letters in a book, if you if you put that as energy itself and just absorbing the energy just like you would feel the rays of the sun, then you really get the concept of the space-time continuum.
+It's a very good analogy. Instead of using letters in a book, if you put that as energy itself and just absorbing the energy just like you would feel the rays of the sun, then you really get the concept of the space-time continuum.
 
 [01:30:33] Caller 4:  
 Yeah, that was just my simplest way to explain it to people because I haven't told too many people because they think I'm a little screwy.
@@ -1117,7 +1117,7 @@ Hi. This is Benita Plymail from Albuquerque.
 Albuquerque. All right. Welcome to the program.
 
 [01:41:36] Caller 9 (Benita Plymail):  
-Thank you. When you when you were listening to Linda at the beginning of the program, she was telling about the witnesses.
+Thank you. When you were listening to Linda at the beginning of the program, she was telling about the witnesses.
 
 [01:41:43] Art Bell:  
 Yes. Uh huh.
@@ -1299,7 +1299,7 @@ If you're perceiving a future life, then what you're focusing in on is really th
 Right. Right.
 
 [01:53:34] Bruce Goldberg:  
-But but basically, the techniques that you learned there can be applied also if you want to specify to the current life by using- I don't know if you if you got one of the age progression tapes or the future life progression tapes.
+But but basically, the techniques that you learned there can be applied also if you want to specify to the current life by using- I don't know if you got one of the age progression tapes or the future life progression tapes.
 
 [01:53:45] Caller 13 (Joyce):  
 No, I just attended that one seminar.
@@ -1491,7 +1491,7 @@ Go ahead.
 My questions are: You've been talking a little bit about astral projections. How can I, with my girlfriend, sit down and for us to both go through this and to experience?
 
 [02:02:20] Bruce Goldberg:  
-Very simple. What I would suggest you do is call 1-800-527-6248, and let, let me- My office will be open tomorrow. You can give me your full name and address, and I'll be happy to send you a list of the tapes. The one that you're looking for is the Out-of-Body Experience tape. This is a self-hypnotic tape that you and your girlfriend can use together or separately, and it will it will train you and give you all the techniques to lift out, have a very safe trip, and come back into the body perfectly at ease with memories of what you've experienced.
+Very simple. What I would suggest you do is call 1-800-527-6248, and let, let me- My office will be open tomorrow. You can give me your full name and address, and I'll be happy to send you a list of the tapes. The one that you're looking for is the Out-of-Body Experience tape. This is a self-hypnotic tape that you and your girlfriend can use together or separately, and it will train you and give you all the techniques to lift out, have a very safe trip, and come back into the body perfectly at ease with memories of what you've experienced.
 
 And what we call now, we call it actually remote viewing, but it's a very simple technique. I mean, it takes a little conditioning, but it's something that is perfectly safe, and you can do it by tape very simply.
 

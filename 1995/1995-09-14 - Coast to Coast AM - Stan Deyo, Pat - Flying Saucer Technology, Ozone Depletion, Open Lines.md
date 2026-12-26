@@ -157,7 +157,7 @@ A great deal of it, yes. It has. They have broadened the horizon since then and 
 All right. What was, Stan, the latest craft that you had anything to do with? What were its capabilities? What could it do?
 
 [00:27:56] Stan Deyo:  
-The ones that I that I actually designed and drew papers up for the aeronautical research group was a an aircraft that superheated air. It was slow starting. It would it would throw the air up out a hole in the middle of the saucer shape like a donut, splash it around the surface down underneath, and recirculate the air as I say, like a bumblebee spinning or like a smoke ring. And we would inject a 6% CO two solution in a nitrogen gas envelope in the center of that, and that's how we would start it and make it an electric plasma, like as in fluorescent lights, and that's why they glow, or those type did. Now that's what I was working on because I had not come to the level yet of these pulse magnetic field craft. I was shown the other stuff, and certainly we have craft that fly using technology very similar, as you pointed out, to the Philadelphia radar shield experiment. I have tried these things. I've tried to recreate them in my lab here, and have proceeded to hurt myself, one of my staff, to the point that we are not going to do it for a while until we think we understand a couple of things a little bit better. It produces magnetic fields that just that they they they hurt you.
+The ones that I that I actually designed and drew papers up for the aeronautical research group was a an aircraft that superheated air. It was slow starting. It would throw the air up out a hole in the middle of the saucer shape like a donut, splash it around the surface down underneath, and recirculate the air as I say, like a bumblebee spinning or like a smoke ring. And we would inject a 6% CO two solution in a nitrogen gas envelope in the center of that, and that's how we would start it and make it an electric plasma, like as in fluorescent lights, and that's why they glow, or those type did. Now that's what I was working on because I had not come to the level yet of these pulse magnetic field craft. I was shown the other stuff, and certainly we have craft that fly using technology very similar, as you pointed out, to the Philadelphia radar shield experiment. I have tried these things. I've tried to recreate them in my lab here, and have proceeded to hurt myself, one of my staff, to the point that we are not going to do it for a while until we think we understand a couple of things a little bit better. It produces magnetic fields that just that they they they hurt you.
 
 [00:29:10] Art Bell:  
 I've talked with so many people about magnetic fields. It has been a lifelong fascination for me. I'm going to jump away ahead here because we're going to have to come back to the technical part. I'm going to jump ahead and ask you about one of the paragraphs you sent me in the email, and it is: I encourage you in your search for the truth in these matters, but I caution you to ask yourself: What do you do when you find out? Will you like the answer? Will you wish you had not found out? Why? Why? What did you mean by that? And please explain.
@@ -1105,7 +1105,7 @@ But how long does that stuff stay up there? That's the question.
 Well, it mixes it well. So far today, we've had kind of no winds around the Big Island down here, and we have a phenomenon called vog, and it's been hanging around, making it makes it look like Los Angeles, unfortunately, until the trade winds come. And we're talking hundreds of times more pollutants into the air from not only from Kilauea but there's other volcanoes around the Ring of Fire. There was one that went off down in the South Pacific a couple months ago, making a new island, and there's just plenty of them. See, these are just like you say, pounds. No comparison to hundreds of tons every day.
 
 [01:42:05] Art Bell:  
-In other words, okay. Well, I appreciate the call, obviously, from the large island of Hawaii. He's saying that he's saying, in essence, what a lot of conservatives argue-that what man does is just absolutely nothing compared to what Mother Nature is doing. How do you how do you argue with that, Pat?
+In other words, okay. Well, I appreciate the call, obviously, from the large island of Hawaii. He's saying that he's saying, in essence, what a lot of conservatives argue-that what man does is just absolutely nothing compared to what Mother Nature is doing. How do you argue with that, Pat?
 
 [01:42:25] Pat:  
 Well, let me say this: volcanoes erupt, and most of what comes out of them stays in the lower atmosphere. It doesn't reach the upper ozone, and where the ultraviolet rays are constantly building and destroying ozone, the carbon atom actually raises very stably. That's the problem with the freon. It's so stable, it stays together for so long that it finally reaches the upper echelon, and finally gets broken apart. All the damage is being done from the outside in by the carbon atoms, whereas everything the planet is doing is happening from the inside out, and most of the effects come back down to the planet rather than go up.
@@ -1331,19 +1331,19 @@ Well, let me take all that back. Let me just say that these guys who constantly 
 We can, Charlie. We can deal with what we can control.
 
 [02:10:31] Caller 17 (Charlie):  
-That's absolutely true, but there are no there are no environmental problems that are going to cause that are going to cause mass extinction, massive loss of life. I don't believe that. And for people who people who come on the radio and say that thing, they're absolutely absurd. And I'll tell you something.
+That's absolutely true, but there are no there are no environmental problems that are going to cause mass extinction, massive loss of life. I don't believe that. And for people who people who come on the radio and say that thing, they're absolutely absurd. And I'll tell you something.
 
 [02:10:47] Art Bell:  
 Well, it is anybody who does not believe that massive earth movement is possible.
 
 [02:10:51] Caller 17 (Charlie):  
-Now, massive earth movement is absolutely possible. Yes, it is. Constant. It's been constant for years. But certainly, certainly, if you look at the deaths that have occurred, you haven't had like losses of hundreds of thousands of people in one end. You've had thousands. But I think the thing is this: I envy any child born right now who will live well into the next century. If you look at if you look at the things that we've done in this century, going from create creating planes to creating vehicles.
+Now, massive earth movement is absolutely possible. Yes, it is. Constant. It's been constant for years. But certainly, certainly, if you look at the deaths that have occurred, you haven't had like losses of hundreds of thousands of people in one end. You've had thousands. But I think the thing is this: I envy any child born right now who will live well into the next century. If you look at the things that we've done in this century, going from create creating planes to creating vehicles.
 
 [02:11:21] Art Bell:  
 Oh, it's amazing!
 
 [02:11:22] Caller 17 (Charlie):  
-It is absolutely incredible. It is, and I think that in the next century, you are going to see things that will that will be beyond belief. And I think we have challenges, but I think we're capable of overcoming those challenges. And it just all of these guys who have all who are down on down on man. Yes, we've done. We are capable of doing terrible things, but the reverse is true also. We are capable of doing great things, and I think that we tend to forget that.
+It is absolutely incredible. It is, and I think that in the next century, you are going to see things that will be beyond belief. And I think we have challenges, but I think we're capable of overcoming those challenges. And it just all of these guys who have all who are down on down on man. Yes, we've done. We are capable of doing terrible things, but the reverse is true also. We are capable of doing great things, and I think that we tend to forget that.
 
 [02:11:51] Art Bell:  
 I have a question for you. It is a political question, so you should enjoy it. Is what NATO is doing right now in Bosnia, in your mind, a great thing.
@@ -1355,7 +1355,7 @@ I think that that what you're seeing after the Soviet Union collapsed is you're 
 Not against working together. I'm asking you whether NATO or sending 18,000 American troops into Bosnia to police an ethnically, geographically separated, enforced peace is a good idea.
 
 [02:12:54] Caller 17 (Charlie):  
-Might not, might not be a good idea. But I think these people constantly criticize NATO. You know something? You're seeing some tremendously horrible things happening there. And I, and I tell you this: at least these people are trying. And I'll tell you what: why, why weren't we doing that in 1945? In the 1940s, when Hitler was butchering all these Jews.
+Might not, might not be a good idea. But I think these people constantly criticize NATO. You know something? You're seeing some tremendously horrible things happening there. And I tell you this: at least these people are trying. And I'll tell you what: why, why weren't we doing that in 1945? In the 1940s, when Hitler was butchering all these Jews.
 
 [02:13:17] Art Bell:  
 All right. Well, of course, we did finally enter the fray, as you well know.

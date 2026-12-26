@@ -351,7 +351,7 @@ So he was in favor of secrecy, and there loads. That's another thing. There are 
 So, to get back to Bob Lazar for a moment, the question isn't can the government keep secret all kinds of strange activities at Area 51. I don't have any qualms at all. I mean, I know that they can. That doesn't make his story legitimate.
 
 [00:41:00] Art Bell:  
-Well, I was told. I've been told by a number of people that they pick a certain type of person to work on these things, so that if there ever is a problem, they can, in effect, either make them disappear or give out information about them that would be that would be damaging to them and damage therefore the rest of whatever they might have to say.
+Well, I was told. I've been told by a number of people that they pick a certain type of person to work on these things, so that if there ever is a problem, they can, in effect, either make them disappear or give out information about them that would be damaging to them and damage therefore the rest of whatever they might have to say.
 
 [00:41:26] Stanton Friedman:  
 Let me give you a parallel for Bob's story that the government wiped his records clean.

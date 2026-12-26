@@ -343,7 +343,7 @@ What about Bob Dole?
 Well, I'm pretty far right and I'm pretty religious, but he hasn't fooled me any. As far as I'm concerned, I wouldn't vote for him even if it was only him and Clinton.
 
 [00:39:23] Art Bell:  
-Even if he even if he blasts movies like Natural Born Killers and that kind of thing, that doesn't that that doesn't attract you.
+Even if he blasts movies like Natural Born Killers and that kind of thing, that doesn't that that doesn't attract you.
 
 [00:39:30] Caller 7 (Bob):  
 Not a bit. Not a bit. That's just. I think it's all politics. Got nothing to do with anything. That's like President Clinton blasting talk radio. That was just to make points with somebody. That all the same thing. I think.
@@ -1741,7 +1741,7 @@ Yes.
 Are you familiar with it?
 
 [02:13:56] Art Bell:  
-No, I mean, unless we're talking about we're talking about a wobble, right?
+No, I mean, unless we're talking about a wobble, right?
 
 [02:14:00] Caller 31 (Paul):  
 Well, do you realize that the Earth has two axes?
@@ -2179,7 +2179,7 @@ Well, come on now, if it was a beauty contest, would I be suggesting Newt Gingri
 No, but he has as many enemies as he has friends, and everybody says Clinton he's such a great speaker and so forth. But by now, I think everybody in the country knows that the man is incapable of telling the truth or sticking to the same line.
 
 [02:28:56] Art Bell:  
-Oh, not that's right. That's right, sir. Thank you. Not even two days in a row. I mean, it's so utterly frustrating. The man one day says one thing, next day says another thing. It drives me absolutely bananas. We've got to get him out of the White House, and that's why this is so important. I honestly don't think Bob Dole can do it. I don't think Bob Dole can beat Bill Clinton. I think Bill Clinton is a good campaigner with a lot of energy. He campaigns like crazy. Does a good job campaigning. I mean, he really is a good campaigner. He does it full time. He's practicing full time. OJT. He's been campaigning since the day he got there, but waitily puts it in high gear. You need somebody. It's like think of think of you know when we do debates here on the air. Think of Bill Clinton as Charlie. Okay, there are a lot of that's good analogy. Think of Bill Clinton as Charlie, and then taking a well-intentioned but very slow speaking a person in a debate with Charlie. That's not really bad analogy. You know, Charlie's got more decibel level. He'll scream and yell. His points will be so loud they will be heard over that of the slower but well-intentioned person, the Bob Dole, and unfortunately in America, you've got to have a good presentation. You've got to have an energetic, good presentation, and be a good defender of what you believe, or you or you lose, or at least the perception is that you lose. And in American politics, perception they say is everything. And we get Bill Clinton for another four years. You follow me? Was a wild card line. You're on the air.
+Oh, not that's right. That's right, sir. Thank you. Not even two days in a row. I mean, it's so utterly frustrating. The man one day says one thing, next day says another thing. It drives me absolutely bananas. We've got to get him out of the White House, and that's why this is so important. I honestly don't think Bob Dole can do it. I don't think Bob Dole can beat Bill Clinton. I think Bill Clinton is a good campaigner with a lot of energy. He campaigns like crazy. Does a good job campaigning. I mean, he really is a good campaigner. He does it full time. He's practicing full time. OJT. He's been campaigning since the day he got there, but waitily puts it in high gear. You need somebody. It's like think of think of you know when we do debates here on the air. Think of Bill Clinton as Charlie. Okay, there are a lot of that's good analogy. Think of Bill Clinton as Charlie, and then taking a well-intentioned but very slow speaking a person in a debate with Charlie. That's not really bad analogy. You know, Charlie's got more decibel level. He'll scream and yell. His points will be so loud they will be heard over that of the slower but well-intentioned person, the Bob Dole, and unfortunately in America, you've got to have a good presentation. You've got to have an energetic, good presentation, and be a good defender of what you believe, or you lose, or at least the perception is that you lose. And in American politics, perception they say is everything. And we get Bill Clinton for another four years. You follow me? Was a wild card line. You're on the air.
 
 [02:30:48] Caller 37 (Robert):  
 Hi, this is Robert.
@@ -2522,7 +2522,7 @@ I'll tell you who the the best person would be: Colin Powell.
 You think so?
 
 [02:45:46] Art Bell:  
-Oh yeah, yeah that that would that would do all kinds of things. I mean, I could I could make a whole list about why Colin Powell would be an incredible running mate for Newt Gingrich. Now there would be a ticket.
+Oh yeah, yeah that that would that would do all kinds of things. I mean, I could make a whole list about why Colin Powell would be an incredible running mate for Newt Gingrich. Now there would be a ticket.
 
 [02:45:58] Caller 43 (Anthony):  
 Yeah, that that definitely would. That would be a power play. Boy, you'd have all the big guns coming out.
@@ -2643,7 +2643,7 @@ Yeah, well, that's what I'm saying. I think that the cases where people are comi
 I've got you. I know, but I, you know, I don't care. At some point, to me, a reasonable person says, no matter the circumstance, when you take that child away after all these years, even if you've been sitting fighting in court, you know, trying to get the thing done at some point, a reasonable person says, "For the the welfare of this child, it needs to remain with the people who are doing a great job raising it."
 
 [02:52:33] Caller 45 (Archie):  
-Because the court screwed up, I don't think that's right. Well, they should they should get their act together, and then there wouldn't be so much hardship on these kids.
+Because the court screwed up, I don't think that's right. Well, they should get their act together, and then there wouldn't be so much hardship on these kids.
 
 [02:52:42] Art Bell:  
 Well, yeah, but see, that's the whole point: the kids, sir. That you know, if they are really, really, and everybody always says it, oh, the child has got to be the number one consideration. If if that's the only consideration, then what should happen? The welfare of the child is what I'm talking about now. Not not not the parents that are or want to be the welfare of the child. What's best for that child?
@@ -2946,7 +2946,7 @@ Well, then, it's not something to be good, is it?
 No, it's not a good thing.
 
 [03:04:12] Art Bell:  
-So, if you'd been taking birth, if you'd been taking birth control, you would have never had to make that decision, would you?
+So, if you'd been taking birth control, you would have never had to make that decision, would you?
 
 [03:04:19] Caller 49:  
 Yeah, you're right. You're right. But you know, like young people don't want to go in a store, a drugstore, and ask for like contraceptives. You know.

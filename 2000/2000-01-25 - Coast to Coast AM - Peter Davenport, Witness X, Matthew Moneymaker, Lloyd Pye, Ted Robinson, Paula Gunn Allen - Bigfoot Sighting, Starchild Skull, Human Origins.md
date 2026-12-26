@@ -32,7 +32,7 @@ All right, we'll ask him that. Anyway, here he is on his way to his stove.
 He's on his on his way to his woodpile. He got no further than the front porch of his house, and to his amazement, there was an object standing, looking through his picture window, that caused him to react so violently that my understanding is he threw himself back through that front door, quickly slammed the door, locked it, locked all the doors and windows. Fortunately, whatever was there, and I'm going to let him tell that story, was gone by the time he mustered the courage to look back out through his picture window. But
 
 [00:07:22] Art Bell:  
-Well, I like his story already because that's what I would have done if I if I encountered what what I think I'm about to hear. I'd slam the damn door too. He doesn't have a phone, so he's out in the middle of the cold right now to tell us his story. Here he is. Let's bring him on the air. And hello there, Mr. Witness.
+Well, I like his story already because that's what I would have done if I encountered what what I think I'm about to hear. I'd slam the damn door too. He doesn't have a phone, so he's out in the middle of the cold right now to tell us his story. Here he is. Let's bring him on the air. And hello there, Mr. Witness.
 
 [00:07:39] Witness X:  
 Howdy, Art.
@@ -176,7 +176,7 @@ You're about six. You're a little over six. Six
 Two, yeah.
 
 [00:11:03] Art Bell:  
-And he and he had to be at least seven two.
+And he had to be at least seven two.
 
 [00:11:06] Witness X:  
 Yeah.
@@ -332,7 +332,7 @@ Well, I sure wouldn't want to have shot it. The only way I would have done that 
 All right, that makes sense.
 
 [00:18:36] Witness X:  
-And when I when I went back in, I have a little handgun, and and I'll tell you, it felt real darn small. I wanted to go get a bigger weapon, but I was afraid to walk past my dining room window.
+And when I went back in, I have a little handgun, and and I'll tell you, it felt real darn small. I wanted to go get a bigger weapon, but I was afraid to walk past my dining room window.
 
 [00:18:55] Art Bell:  
 Yeah, you know, unless you get it just right, small caliber weapons would make something that big angry.
@@ -545,7 +545,7 @@ About ninety-nine point nine nine percent of them fall into the category of not 
 All right, all right. That answers the question, Peter.
 
 [00:38:54] Matthew Moneymaker:  
-And see that would that's relevant in that when we when we contrast that with all the rest, that 99.99%, where we're very often able to get to the actual eyewitnesses, and you know we have to take that into consideration. The very few to begin with that might mention interdimensional paranormal behavior, we can't get to the witness. I mean, in the normal course of doing ones that even describe biological behavior, we would write those off.
+And see that would that's relevant in that when we contrast that with all the rest, that 99.99%, where we're very often able to get to the actual eyewitnesses, and you know we have to take that into consideration. The very few to begin with that might mention interdimensional paranormal behavior, we can't get to the witness. I mean, in the normal course of doing ones that even describe biological behavior, we would write those off.
 
 [00:39:19] Art Bell:  
 So the evidence doesn't stack in that direction.
@@ -1034,7 +1034,7 @@ I took it to a number of anthropologists in different aspects of cranial physiol
 I don't know. I don't know what all that is.
 
 [01:12:45] Lloyd Pye:  
-I know it's these are all genetic disorders, and I wasn't hearing the same thing from anybody, but I was hearing great assurance from everybody that their opinion was correct. And so for the first few weeks until I could get, I was out on a road trip at that time that I got it. So until I got back to New Orleans, I was my my belief that it was unusual had been pretty battered. They were all telling me now there's nothing unusual about this. We see these all the time. Until I went into medical libraries myself and began to look it up for myself, and I found out it wasn't true. They were not telling me the truth. Either they were misleading me, or they were remembering wrong, or or whatever was the case. There was nothing like that in the books that I could find anywhere, having to do with deformity, and there are certain rules of deformity, and this thing broke all the rules. So it didn't strike me anymore that they really knew what they were talking about. That I had something here that was indeed highly unusual and had never been seen before in terms of a standard genetic type of deformity. It really didn't have a name. So that had that there are two kinds of deformities. There's genetic and there's congenital. A congenital deformity is a one-time sperm-egg misconnect. Something goes wrong. Some kind of tragic developmental mistake. And in those cases, they almost never survive when they're extensive. You can you can survive one thing going wrong with your head, possibly two things, three things, you're pretty much out of the money. This thing, all every area of it, all eight major areas, all parts of it, nothing is the same as it would be on a human. So, and yet it lived. It shouldn't have lived. It shouldn't have been kept around in those kinds of societies that long ago when something came out really badly misformed or misshapen. There was no stigma. If
+I know it's these are all genetic disorders, and I wasn't hearing the same thing from anybody, but I was hearing great assurance from everybody that their opinion was correct. And so for the first few weeks until I could get, I was out on a road trip at that time that I got it. So until I got back to New Orleans, I was my my belief that it was unusual had been pretty battered. They were all telling me now there's nothing unusual about this. We see these all the time. Until I went into medical libraries myself and began to look it up for myself, and I found out it wasn't true. They were not telling me the truth. Either they were misleading me, or they were remembering wrong, or or whatever was the case. There was nothing like that in the books that I could find anywhere, having to do with deformity, and there are certain rules of deformity, and this thing broke all the rules. So it didn't strike me anymore that they really knew what they were talking about. That I had something here that was indeed highly unusual and had never been seen before in terms of a standard genetic type of deformity. It really didn't have a name. So that had that there are two kinds of deformities. There's genetic and there's congenital. A congenital deformity is a one-time sperm-egg misconnect. Something goes wrong. Some kind of tragic developmental mistake. And in those cases, they almost never survive when they're extensive. You can survive one thing going wrong with your head, possibly two things, three things, you're pretty much out of the money. This thing, all every area of it, all eight major areas, all parts of it, nothing is the same as it would be on a human. So, and yet it lived. It shouldn't have lived. It shouldn't have been kept around in those kinds of societies that long ago when something came out really badly misformed or misshapen. There was no stigma. If
 
 [01:14:44] Art Bell:  
 You were to relate this thing to human ages, was there a way that the experts could tell you what the probable age of this? Ah,
@@ -1145,7 +1145,7 @@ One? One would be on the side of the other, as I understand it. It looks to us v
 A mother taking her deformed child's life and then and then her own, maybe
 
 [01:23:58] Lloyd Pye:  
-Right. Are a mother taking, you know, the child dying, and for whatever reason she would she would take her own life.
+Right. Are a mother taking, you know, the child dying, and for whatever reason she would take her own life.
 
 [01:24:06] Art Bell:  
 Follow with it
@@ -1541,7 +1541,7 @@ No, I was web surfing one night and I ran into his website called Starchild.
 Right.
 
 [02:01:46] Paula Gunn Allen:  
-And I was just, I was just thrilled because people who do the kind of research Lloyd is doing almost never know about the star being or star husband.
+And I was just thrilled because people who do the kind of research Lloyd is doing almost never know about the star being or star husband.
 
 [02:01:54] Art Bell:  
 Have you even seen photographs of the? Just
@@ -1856,7 +1856,7 @@ Right?
 To confirm this, you wouldn't mind.
 
 [02:26:47] Lloyd Pye:  
-No, I wouldn't mind. We would we would certainly have to look at the at who it is, what their motivation is, and and make sure that we wouldn't be setting ourselves up for some trouble down the road with that particular, like for example, if John Gotti were to call, you know, from jail and say that he was going to arrange it, we would have to take a second look at that. If you see what I mean, but we would, we would, we are definitely looking for the funding that we need to get it done. We know that's what we need. We know that's what everybody wants. It's what we want. It's what we all want. It's what we
+No, I wouldn't mind. We would certainly have to look at the at who it is, what their motivation is, and and make sure that we wouldn't be setting ourselves up for some trouble down the road with that particular, like for example, if John Gotti were to call, you know, from jail and say that he was going to arrange it, we would have to take a second look at that. If you see what I mean, but we would, we would, we are definitely looking for the funding that we need to get it done. We know that's what we need. We know that's what everybody wants. It's what we want. It's what we all want. It's what we
 
 [02:27:19] Art Bell:  
 Yeah. But if you so, I mean, so what if it's John Gotti?
@@ -1933,7 +1933,7 @@ Well close interspecies breeding does work.
 Well, close interspecies, but I don't.
 
 [02:31:08] Art Bell:  
-Well, since you're since you're unfamiliar with the structure, the genetic structure of this being X, we'll call it, that the hypothesis said mated with a human being. How can you know it's not close?
+Well, since you're unfamiliar with the structure, the genetic structure of this being X, we'll call it, that the hypothesis said mated with a human being. How can you know it's not close?
 
 [02:31:25] Caller 1 (Calvin):  
 Well, I'm not saying I'm not saying it's impossible. I'm just saying that's the one big difficulty I'm having.
@@ -2002,7 +2002,7 @@ I think that's a very unfair allegation. Well, you don't know that to be true at
 It may be. I'm not saying that it's not. I'm not saying anything, and I'm not casting aspersions on them at all. I'm saying that when I look at what the critics are going to do to us, that's I'm trying to avert that as much as possible.
 
 [02:40:11] Art Bell:  
-Yeah, but NIDS is a very legitimate upscale organization that provides scientists and scientific inquiry, and I can't I can't understand why you would turn up your nose at that.
+Yeah, but NIDS is a very legitimate upscale organization that provides scientists and scientific inquiry, and I can't understand why you would turn up your nose at that.
 
 [02:40:25] Lloyd Pye:  
 Well, I'm again I'm not turning my nose up at it. We when I decided when we were talking to owners and I about how it was a policy we were going to follow with this. This was the policy that came out, and I would certainly have to clear any connection to NIDS or anyone else with them. And if you want to try to arrange something, I'll be happy to do that. But it had they have not been, nor any organization like that, has not been at the head of our list of people we wanted to contact about this. Huh? We were hoping to make it, and we are still hoping to make it a people's project, and have it be you know funded by the people for the people. They're the ones that I think will benefit by a positive result if we get a positive result. And I think it will be the results will be a lot less questionable if they are if they're just done out of the pockets of ordinary people, that's been our philosophy philosophy from the beginning. And if the owners want to change now, certainly we've had a difficult time. I've had a difficult time keeping to that. And in as much as I'm moving off the project, maybe maybe it will be taken in a different direction. And you're
@@ -2164,7 +2164,7 @@ So possibly that you know maybe maybe their genes reflect that. I mean, this is 
 I don't know. That's as good a theory as anybody's, Lloyd.
 
 [02:48:32] Lloyd Pye:  
-I don't. I don't really think so because progeria is a genetic defect that's pretty well known. For those who don't know what it is, it's the disease that afflicts children and makes them age very rapidly, and they all have a very distinct look about themselves. That's right. Very easy to see a progeria child, but the problem there is they occur in, as far as I know, in all races across the broad spectrum of humanity. Always have, and perhaps always will. It is a fundamental genetic flaw in our gene pool, and we have many like that. And I don't I don't think it was one that got loose and just put one put a few progeria children in their area. It would have it would have had to be when humanity was first getting started.
+I don't. I don't really think so because progeria is a genetic defect that's pretty well known. For those who don't know what it is, it's the disease that afflicts children and makes them age very rapidly, and they all have a very distinct look about themselves. That's right. Very easy to see a progeria child, but the problem there is they occur in, as far as I know, in all races across the broad spectrum of humanity. Always have, and perhaps always will. It is a fundamental genetic flaw in our gene pool, and we have many like that. And I don't I don't think it was one that got loose and just put one put a few progeria children in their area. It would have had to be when humanity was first getting started.
 
 [02:49:19] Art Bell:  
 All right, then in fact, not a very likely scenario. Not a scenario. All right, west of the Rockies, you're on the air with Lloyd Pye. Hello,
@@ -2215,7 +2215,7 @@ Sure.
 That is exactly what I believe and talk about in my book. So yes, that would have been my answer. And also his question presupposed that these hybrids are the result of sexual union, and it's I think very unlikely that that's the case. Even though there are many stories of actual sexual intercourse between aliens and human women, I think in producing the offspring.
 
 [02:52:10] Art Bell:  
-Now that flies in that flies in the face, of course, of what your second guest said, Lloyd.
+Now that flies in the face, of course, of what your second guest said, Lloyd.
 
 [02:52:16] Lloyd Pye:  
 That's no. What I'm saying is it could. Though there are many many reports of that, yes, of sexual union, and some are do indeed produce hybrids, but others could be produced by in vitro by by manipulation by genetic manipulation because many stories about greys many stories about greys and there are other kinds of of aliens understand

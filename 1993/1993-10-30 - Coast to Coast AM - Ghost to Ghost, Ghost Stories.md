@@ -1378,7 +1378,7 @@ When we got back, my mom was having a glass of high cherry wine. Dad had made al
 And all of a sudden, I remembered that vision of that gray coat, and I looked at my husband. He was wearing that gray jacket, and it was him. He was coming, you know, in that tiny plane, and that's how he had gotten there. He had flown there, chartered a small plane to come into Woodville, and taken a taxi and come to the house. And all of a sudden, all the pieces fit together. And I looked back and I thought, " Oh my God!" You know, he told me that he was going down the hall right before his father died.
 
 [01:45:21] Art Bell:  
-Well, listen, we're out of time, but if ever a woman had reason not to see an ex, if you if you hear he's on the way to visit you, I'd grab the nearest passport and be headed out.
+Well, listen, we're out of time, but if ever a woman had reason not to see an ex, if you hear he's on the way to visit you, I'd grab the nearest passport and be headed out.
 
 [01:45:32] Caller 23 (Joyce Button):  
 Think I will.
@@ -1867,7 +1867,7 @@ I mean, come on.
 I'm recording your program, and there are quacking ducks or poltergeist or something on your program. I'm sure other listeners.
 
 [02:22:35] Art Bell:  
-Ah, do you have do you have the tape there?
+Ah, do you have the tape there?
 
 [02:22:37] Caller 32 (John):  
 I have the tape going right now.
@@ -1915,12 +1915,12 @@ All right.
 I'll try to do that because I wanted to share a couple stories with you.
 
 [02:23:15] Art Bell:  
-Well, if you if you wanted to, all right, fine. Go ahead and share. You've got time to share one now. Go ahead.
+Well, if you wanted to, all right, fine. Go ahead and share. You've got time to share one now. Go ahead.
 
 [02:23:20] Caller 32 (John):  
 I'll try to do that. But when I went to school, I went to school with this boy, and he had a pretty rough life. He lost one brother in the eighth grade due to some childhood illness, and then a brother that was a couple years older than him went to Vietnam, and he was killed when he was a gunner on board a helicopter, and he was killed in action in Vietnam.
 
-And he led a fairly unhappy life, and we parted ways, and I joined the Air Force, and I ended up in Alaska, and I was stationed at Eielson Air Force Base, and one night he came to me in a dream, and he was very sad in the dream, and he was crying, and he and he expressed to me in the dream that he was he'd been hurt badly, and he just had a car wreck, and I just thought it was a dream, and a few days later I received a letter from my mom and a newspaper clipping that he'd been killed in a car wreck.
+And he led a fairly unhappy life, and we parted ways, and I joined the Air Force, and I ended up in Alaska, and I was stationed at Eielson Air Force Base, and one night he came to me in a dream, and he was very sad in the dream, and he was crying, and he expressed to me in the dream that he was he'd been hurt badly, and he just had a car wreck, and I just thought it was a dream, and a few days later I received a letter from my mom and a newspaper clipping that he'd been killed in a car wreck.
 
 [02:24:19] Art Bell:  
 Oh boy!
@@ -2252,7 +2252,7 @@ It was. It was the most crazy thing that happened over there while I was there.
 Imagine everybody check their ammunition.
 
 [02:42:10] Caller 38:  
-Well, you know, when you when you let go with a claymore, you know something goes.
+Well, you know, when you let go with a claymore, you know something goes.
 
 [02:42:14] Art Bell:  
 Absolutely,

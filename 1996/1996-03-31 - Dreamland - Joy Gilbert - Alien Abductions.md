@@ -271,7 +271,7 @@ Yeah. Our like cars, and a car has the ability to take you somewhere.
 Yes.
 
 [00:15:56] Joy Gilbert:  
-Without a car, you don't always get to New York, or you can't get to the store. But when you're in a body, when your physical form, when you're in a physical form, you have an opportunity to have experiences that you cannot have when you're when you're not in form. And but that body, like like I believe my perception is, is my body has been manipulated by them in order to have and to experience frequencies of energy that I experience now, such as a radio. It's like when they they took they took an implant out of me.
+Without a car, you don't always get to New York, or you can't get to the store. But when you're in a body, when your physical form, when you're in a physical form, you have an opportunity to have experiences that you cannot have when you're not in form. And but that body, like like I believe my perception is, is my body has been manipulated by them in order to have and to experience frequencies of energy that I experience now, such as a radio. It's like when they they took they took an implant out of me.
 
 [00:16:34] Art Bell:  
 All right, Joy, hold it right there.
@@ -821,7 +821,7 @@ I mean, just because, just you think that it's so far out, or I might think it's
 Well, I guess that's your interpretation, right? It's just-it's just craziness to take an experience like that and try to turn it into some type of a positive experience. Is beyond me.
 
 [00:48:17] Art Bell:  
-Well, everything. Look, I don't react to it that way either, as you as you must know if you've been listening. With joy here, everything is light. It's spirit. It's happiness. Yep. Yep.
+Well, everything. Look, I don't react to it that way either, as you must know if you've been listening. With joy here, everything is light. It's spirit. It's happiness. Yep. Yep.
 
 [00:48:30] Joy Gilbert:  
 That's right.
@@ -1356,7 +1356,7 @@ More time.
 J. That's Joy Gilbert, P. O. Box four zero seven zero seven eight eight Eugene Oregon nine seven four zero four.
 
 [01:15:05] Art Bell:  
-Well, I can see how you would be a big attraction in a lot of these seminars and so forth, because you're so up about the whole thing. You're very different than a lot of people that I've had on about it. When you when you go to these things and you encounter others who tell and believe many negative things about them, whoever we think they are, how do you deal with that?
+Well, I can see how you would be a big attraction in a lot of these seminars and so forth, because you're so up about the whole thing. You're very different than a lot of people that I've had on about it. When you go to these things and you encounter others who tell and believe many negative things about them, whoever we think they are, how do you deal with that?
 
 [01:15:33] Joy Gilbert:  
 I don't try to dissuade somebody from their own experience, but I allow them to express it and show them through who I am that there is something beyond the terror, there is something beyond the fear, and that they can navigate into knowledge and understanding. pass through the gate into knowledge and understanding. That they don't have to hang out there in the terror, which is something that a lot of professionals and a lot of people in the field seem to be perpetuating.

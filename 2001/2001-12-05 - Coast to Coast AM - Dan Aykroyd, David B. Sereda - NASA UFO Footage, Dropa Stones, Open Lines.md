@@ -82,7 +82,7 @@ And a cat ran in front of my Jeep. I lost control, and it turned two times into 
 Oh my God!
 
 [00:13:13] Caller 2 (Denise):  
-And I have no serious injuries, and I just feel like I just feel like something was there protecting me, and it was just so incredible. And I've been dying to tell you this. I've been meaning to email you, and I tried to call a couple times, and I'm so excited that I was able to tell you.
+And I have no serious injuries, and I just feel like something was there protecting me, and it was just so incredible. And I've been dying to tell you this. I've been meaning to email you, and I tried to call a couple times, and I'm so excited that I was able to tell you.
 
 [00:13:26] Art Bell:  
 What happened to the cat?

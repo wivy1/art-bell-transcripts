@@ -632,7 +632,7 @@ How would they get to it?
 They connect to a server. The way that I do it is, you know, I just type in server, and then, you know, I think mine goes to Boston University. And, you know, as long once they connect with the server, a screen comes up showing them, you know, the various areas that they can enter. And it's a pretty interesting thing. And but
 
 [01:14:30] Art Bell:  
-I mean, what do you what do you type to get to my group? Is what I'm asking.
+I mean, what do you type to get to my group? Is what I'm asking.
 
 [01:14:33] Caller 9 (Paul):  
 What do I type? I think it was art a r t dash bell, and you always have to put a little number before it, so it's like number sign art dash bell.
@@ -1665,7 +1665,7 @@ Yeah. Well, I sure enjoy your show, Art, and I'm glad you caught the little crit
 You heard him, okay? Did you?
 
 [02:35:38] Caller 23 (Larry):  
-Yeah, he sounded he sounded fine. He sounded like he's sounded like he's relieved to be inside. As a matter of fact.
+Yeah, he sounded he sounded fine. He sounded like he's relieved to be inside. As a matter of fact.
 
 [02:35:44] Art Bell:  
 Well, wouldn't you be?
@@ -2194,7 +2194,7 @@ The trouble is that a lot of people who are actually alcoholics have more than j
 Yeah, it's a psychological addiction as well.
 
 [03:19:27] Caller 29 (Kurt):  
-But when you when you take this pill every day, and if you do drink, you will not feel anything. I was on it for three months, and I haven't drank since February 24th.
+But when you take this pill every day, and if you do drink, you will not feel anything. I was on it for three months, and I haven't drank since February 24th.
 
 [03:19:38] Art Bell:  
 Excellent.
@@ -2885,7 +2885,7 @@ Got into the trap and ate it.
 Yeah, well, yeah, got into the trap and ate it, and then something came along and ate the dog.
 
 [03:51:25] Caller 39 (Bob):  
-Well, I hope you, I hope you gave the poor kitty another tin of the Port Chatham because you know he fell for it, so we should at least get that as a reward, huh?
+Well, I hope you gave the poor kitty another tin of the Port Chatham because you know he fell for it, so we should at least get that as a reward, huh?
 
 [03:51:34] Art Bell:  
 Good night, sir.

@@ -1510,7 +1510,7 @@ Oh gosh, no, absolutely not.
 Okay, that's and it's like it's been absolutely okay.
 
 [02:32:24] Amelia Kinkade:  
-They develop immunities more than we give them credit for. Now they're out being exposed to cats that have leukemia and cats that have AIDS. Now this is no different from a human virus. You're not going to catch every virus you're exposed to. If you if you were, we'd all be dead.
+They develop immunities more than we give them credit for. Now they're out being exposed to cats that have leukemia and cats that have AIDS. Now this is no different from a human virus. You're not going to catch every virus you're exposed to. If you were, we'd all be dead.
 
 [02:32:42] Art Bell:  
 Right.

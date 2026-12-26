@@ -133,7 +133,7 @@ They show very, very clear pictures taken over several hours of the comet. And a
 Do the best you can.
 
 [00:07:57] Lee Shargel:  
-If anybody has ever seen the HST PRC ninety five dash forty one photo taken on October 5th, 1995, there is two definite objects in that in that Hubble picture, and that's because the Hubble was looking at it dead on.
+If anybody has ever seen the HST PRC ninety five dash forty one photo taken on October 5th, 1995, there is two definite objects in that Hubble picture, and that's because the Hubble was looking at it dead on.
 
 [00:08:17] Art Bell:  
 Is that the one that they call Hale-Bopp's eyes?
@@ -610,7 +610,7 @@ What is that?
 Sarinet is a highly classified installation in Antarctica. HAARP and Saronet will both link together, and they will create a shield around this entire planet. And it is something good, not bad. HAARP is not a bad thing.
 
 [00:33:18] Art Bell:  
-Well, not if it not if it becomes a shield. HAARP is ostensibly something to heat the ionosphere, an ionospheric heater. And they say the two reasons for it, which may be pure baloney, who knows, are to study radio communications and to map underground tunnels and bunkers of all things. That sounds pretty far fetched to me. Well, it did to me too. In order to get underground to get enough radiation underground, after coming off the ionosphere, you would have to penetrate everything above ground, like people. Exactly. Things locked around here. Would
+Well, not if it becomes a shield. HAARP is ostensibly something to heat the ionosphere, an ionospheric heater. And they say the two reasons for it, which may be pure baloney, who knows, are to study radio communications and to map underground tunnels and bunkers of all things. That sounds pretty far fetched to me. Well, it did to me too. In order to get underground to get enough radiation underground, after coming off the ionosphere, you would have to penetrate everything above ground, like people. Exactly. Things locked around here. Would
 
 [00:33:55] Unknown Speaker 1:  
 Be
@@ -787,7 +787,7 @@ Yes, it does have a noticeable pattern.
 Ah.
 
 [00:39:35] Lee Shargel:  
-Okay, and the way that it spreads out, it doesn't spread out like a like a cloud would spread. It spreads out more like the rings of Saturn would spread in a in a in a very flattened trajectory.
+Okay, and the way that it spreads out, it doesn't spread out like a like a cloud would spread. It spreads out more like the rings of Saturn would spread in a very flattened trajectory.
 
 [00:39:50] Art Bell:  
 All right,

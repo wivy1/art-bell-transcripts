@@ -741,7 +741,7 @@ Hold tight, Seth. We'll be right back. It is bottom of the hour, and this is rea
 Oh.
 
 [01:06:20] Art Bell:  
-And we're talking with Seth Shostak, who's actually at Arecibo in at the observatory in Puerto Rico right now. If you follow the links, you can actually see photographs updating about every minute with Seth Shostak, and the operator of the telescope on the right, and Jill Tarter, who indeed contact was based on, on the left. Now it is pretty congested, but if you hang in there, you will you will get photographs, and it's absolutely cool being able to look at them. And I can see Seth now getting ready to get back on the air again. To be able to look at somebody that many miles, four time zones away, as you speak with them is pretty cool stuff, especially inside Arecibo. We'll be right back.
+And we're talking with Seth Shostak, who's actually at Arecibo in at the observatory in Puerto Rico right now. If you follow the links, you can actually see photographs updating about every minute with Seth Shostak, and the operator of the telescope on the right, and Jill Tarter, who indeed contact was based on, on the left. Now it is pretty congested, but if you hang in there, you will get photographs, and it's absolutely cool being able to look at them. And I can see Seth now getting ready to get back on the air again. To be able to look at somebody that many miles, four time zones away, as you speak with them is pretty cool stuff, especially inside Arecibo. We'll be right back.
 
 [01:07:47] Art Bell:  
 All right, I'm going to take one second and Seth Shostak is back with us, I presume, Seth.

@@ -731,7 +731,7 @@ Right.
 It is immensely powerful. So, and then we also talked already a little about cellular memory. Now, you take those millions of cells. We know the heart has 40,000 neurons in it. Years ago, they formed a field called neural cardiology, endocardiology, knowing that the heart has hormones in it. It has substances we used to think were only in the brain, but we now find them in the heart. A substance, a substance called atrial natriuretic factor. It's a factor we call the balance hormone. It keeps the body in balance. That's in the heart. It looks to us in our research that the heart reacts to signals in our environment faster. And yes, I said faster than the brain. So if we're going to put that heart in somebody else's chest, it is awfully naive to think that that powerful organ isn't really doing something more than we thought it did.
 
 [00:56:56] Art Bell:  
-Well, but you know, if you if you prove that, doctor, then you raise ethical questions for heart transplant surgeons that have never been raised before. I mean, it's tough enough as it is right now, and I wonder if you've been told that by some of them because it's obvious to me. If you if you prove what you're telling us tonight, and I have a feeling you will to this audience, then then they've got ethical problems that go beyond the ones they've got already.
+Well, but you know, if you prove that, doctor, then you raise ethical questions for heart transplant surgeons that have never been raised before. I mean, it's tough enough as it is right now, and I wonder if you've been told that by some of them because it's obvious to me. If you prove what you're telling us tonight, and I have a feeling you will to this audience, then then they've got ethical problems that go beyond the ones they've got already.
 
 [00:57:27] Paul Pearsall:  
 Well, you know, the good news for me as a scientist, Art, is that actually just the opposite. We'll talk a little later. I'm a transplant recipient, not of a heart, but a bone marrow transplant, because I almost died of cancer, as you described earlier. And the good news here is because transplant is such a sacred process that when we interview these donor families and recipient families, as we'll discuss this evening, this is a source of relief, not fear or ethical dilemma, because we are we to say that by taking that sacred gift, it's nothing but a piece of tissue. It is not. It is a sacred gift, and the research we'll present tonight actually documents how important that is and how gracious a gift that is, rather than alarming people away from it.
@@ -1351,7 +1351,7 @@ Sure.
 All three times that I had died, I saw my grandmother in Hawaii, and they call the word tūtū. There she is in her wheelchair, saying clear to me as could possibly be each time, pointing to her heart, which is why she died, her heart, saying, "Go back, you must tell them. Go back, you must tell them." Every time I went through this, I saw her. The surgeons, when I was in for surgery for this cancer, said even under anesthesia, which is bizarre, coming out of this, you would say, "Grandma, tell them what." Grandma, tell them what. So I've had that experience over and over again.
 
 [01:38:28] Art Bell:  
-Do you remember the context in which in which you saw her? I mean, was can you compare the reality that's around you right now as you're on the phone with me with the experience you had with your grandmother? In other words, was she solid? Were you in a place you did not recognize? Were you in a setting you did recognize? How did you? How did this manifest?
+Do you remember the context in which you saw her? I mean, was can you compare the reality that's around you right now as you're on the phone with me with the experience you had with your grandmother? In other words, was she solid? Were you in a place you did not recognize? Were you in a setting you did recognize? How did you? How did this manifest?
 
 [01:38:54] Paul Pearsall:  
 All three times, and again, this is my solo experience. It was not like where I sit now, we talk. You and I talked about nonlocality.
@@ -2327,7 +2327,7 @@ We we tested even Art on that earlier in the show, and he did that.
 And it worked.
 
 [02:46:13] Paul Pearsall:  
-And it absolutely works. And and it's funny. Not only that, when we when we tell somebody a very funny joke and it's really they'll touch there, point there. If it's a shock or a sad thing, you've seen that. Oh my goodness. Oh my gosh.
+And it absolutely works. And and it's funny. Not only that, when we tell somebody a very funny joke and it's really they'll touch there, point there. If it's a shock or a sad thing, you've seen that. Oh my goodness. Oh my gosh.
 
 [02:46:26] Art Bell:  
 Yes.

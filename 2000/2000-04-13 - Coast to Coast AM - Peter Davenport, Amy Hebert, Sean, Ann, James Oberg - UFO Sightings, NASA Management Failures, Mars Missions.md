@@ -1739,7 +1739,7 @@ That's been around for a while, and it remains an attractive idea. It's one of t
 Yes.
 
 [02:34:40] James Oberg:  
-I think there's serious proposals, and I think we should be doing more experiments in terms of prototype experiments in space. Doing that, I'm sorry that it's the Russians alone doing these space mirror doing these space mirror tests, and they're about to run a tether test on the mirror for a tether engine to actually propel the mirror using an electrical motor in space.
+I think there's serious proposals, and I think we should be doing more experiments in terms of prototype experiments in space. Doing that, I'm sorry that it's the Russians alone doing these space mirror tests, and they're about to run a tether test on the mirror for a tether engine to actually propel the mirror using an electrical motor in space.
 
 [02:35:03] Art Bell:  
 That whole tether thing that we did was pretty weird.

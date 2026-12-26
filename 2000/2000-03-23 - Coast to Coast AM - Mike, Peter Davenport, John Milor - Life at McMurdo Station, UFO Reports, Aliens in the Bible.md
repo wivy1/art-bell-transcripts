@@ -1619,7 +1619,7 @@ You probably did. You're saying he's not a mediator.
 The Pope is part of an organized religion, but if you read the doctrine of the Gospel and the doctrine of Christ, it talks about a relationship, not a religion.
 
 [02:12:37] Art Bell:  
-So the pope has no greater relationship to God, or is no or is no greater a mediator to God for the human race than anybody else. Is that true?
+So the pope has no greater relationship to God, or is no greater a mediator to God for the human race than anybody else. Is that true?
 
 [02:12:49] John Milor:  
 Where the pope is at with the Lord is his business. That's between him and God.
@@ -1634,7 +1634,7 @@ Where I'm at with God, that's between me and God.
 Gotcha.
 
 [02:12:58] John Milor:  
-And see, the pope. I mean, you don't you don't need to go twist Mary's arm, or you don't need to go beg to the pope to ask the saint to go to Jesus. You can go straight to Jesus in the scripture.
+And see, the pope. I mean, you don't need to go twist Mary's arm, or you don't need to go beg to the pope to ask the saint to go to Jesus. You can go straight to Jesus in the scripture.
 
 [02:13:09] Art Bell:  
 Okay, okay. All right. Good luck, John. I know I already stepped in it. East of the Rockies, you're on the air with John Milor. Hi. Hi. You're going to have to yell at us, dear. You're not very loud. Where are you?
@@ -1823,7 +1823,7 @@ And people simply disappearing off the planet-that's something God's doing. That
 Well, John, I've asked, and I have not yet had an answer. You know, I've done that. Show me a sign. We all probably have done it in our heads privately, really reverently, with reverence rather. And I've never had an answer yet.
 
 [02:26:04] John Milor:  
-Keep asking. Sometimes it's slow coming. I asked for quite a while, and you know, I was involved in a lot of things, and I was searching. And I can I can tell you know the fact that you have this show on and that you're involved in all of these things that are you know spiritual in nature.
+Keep asking. Sometimes it's slow coming. I asked for quite a while, and you know, I was involved in a lot of things, and I was searching. And I can tell you know the fact that you have this show on and that you're involved in all of these things that are you know spiritual in nature.
 
 [02:26:19] Art Bell:  
 Searching, yes.

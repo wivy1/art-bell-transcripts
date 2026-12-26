@@ -1414,7 +1414,7 @@ I hate to make that indictment, and I really don't want to make that indictment 
 Well, is that more of it, or is it the religion?
 
 [01:57:39] Ronald Klatz:  
-I think there's more than I think there's more than just religion. I don't see protesters out there with picket signs in front of stem cell research centers, like you would at abortion clinics. I can understand people's emotional and religious ferocity with regard to the issue of abortion. It can be very visceral for many people. But I just don't see that around stem cells.
+I think there's more than just religion. I don't see protesters out there with picket signs in front of stem cell research centers, like you would at abortion clinics. I can understand people's emotional and religious ferocity with regard to the issue of abortion. It can be very visceral for many people. But I just don't see that around stem cells.
 
 [01:58:03] Art Bell:  
 I don't either. Not the way you've described it. Not at all.

@@ -657,7 +657,7 @@ I didn't turn out to be Nostradamus or Edgar Cayce. I keep seeing the stuff come
 If it goes the wrong way, Dannion, what are we facing? Geophysical changes, earthquakes? People want to know. I've got a guy here in San Francisco. What's coming? He wants
 
 [01:07:25] Dannion Brinkley:  
-Well geophysically, and that's going to happen anyway. And I don't, I don't try to get people to understand that I'm not like every other earthquake prophesier.
+Well geophysically, and that's going to happen anyway. And I don't try to get people to understand that I'm not like every other earthquake prophesier.
 
 [01:07:36] Art Bell:  
 Well, that's the question. In other words, did you see? Oh yeah. Let's forget earthquakes. Did you see earth changes?
@@ -840,7 +840,7 @@ I don't know which of those two people you like the most, but anyone who takes t
 Love to. I would love to. I really would love to. I
 
 [01:24:06] Dannion Brinkley:  
-Mean, you're welcome, and I'll see to it, and I'll talk to Abbas, and I try to go two or three times a year because it gives me the calm, tranquil inner peace that I need to get out and fight for the rights of people who are leaving this world, to defend the rights, and to give insight to people in my age group who are losing people, and to show them the true joy and the mystical side of this of this whole life and this adventure. Now, think of this, Art. I was doing a television show for UPN called Paranormal Borderline.
+Mean, you're welcome, and I'll see to it, and I'll talk to Abbas, and I try to go two or three times a year because it gives me the calm, tranquil inner peace that I need to get out and fight for the rights of people who are leaving this world, to defend the rights, and to give insight to people in my age group who are losing people, and to show them the true joy and the mystical side of this whole life and this adventure. Now, think of this, Art. I was doing a television show for UPN called Paranormal Borderline.
 
 [01:24:37] Art Bell:  
 Oh, Gordon Michael did it as well.

@@ -444,7 +444,7 @@ And I don't have any data as far as aircraft losses and things like that that I 
 Right?
 
 [00:48:13] David Pares:  
-You've got this stuff as the they call it as the introduction of this plasma, the flux transfer, and it's and it's not the flux capacitor here. We're not back to the future here, but the flux transfer is an actual component of where excess amounts of energy from space get into the upper atmosphere and can alter the atmosphere.
+You've got this stuff as the they call it as the introduction of this plasma, the flux transfer, and it's not the flux capacitor here. We're not back to the future here, but the flux transfer is an actual component of where excess amounts of energy from space get into the upper atmosphere and can alter the atmosphere.
 
 [00:48:37] Art Bell:  
 Got it, Professor. I'm sorry, I've got to break in. We've got a quick break here. Two minutes. We'll be right back, Professor David Pares.
@@ -513,7 +513,7 @@ I mean, we could probably use a lot of other frequencies, but we have gotten the
 Got you, no problem. Part of it. Had to ask. Sorry.
 
 [00:54:05] David Pares:  
-Well, of course, of course. I and I understand that. That's why we have our websites, and that's why we have our Facebook, and we and we post there all the results of our experiments and what we're doing and things like that. But we don't give everything away.
+Well, of course, of course. I and I understand that. That's why we have our websites, and that's why we have our Facebook, and we post there all the results of our experiments and what we're doing and things like that. But we don't give everything away.
 
 [00:54:18] Art Bell:  
 Right.
@@ -891,7 +891,7 @@ But I mean, well, it's a paradigm shift. When are we going to accept something o
 Well, if we don't, we're never going to get to the stars with what we're doing now. That's for sure.
 
 [01:31:49] David Pares:  
-And I'm a proponent to get to the stars. You know, characteristics of papers that I've read, citing that faster than light travel in this kind of mechanism could be maybe a hundred times, maybe a thousand times. It is unknown. I don't know, and I and I can't even speculate in that respect.
+And I'm a proponent to get to the stars. You know, characteristics of papers that I've read, citing that faster than light travel in this kind of mechanism could be maybe a hundred times, maybe a thousand times. It is unknown. I don't know, and I can't even speculate in that respect.
 
 [01:32:07] Art Bell:  
 All right, speculate on this. How how what do you consider the chances that when you build this model, you're going to prove exactly what you're talking about. It's going to lift and hold.

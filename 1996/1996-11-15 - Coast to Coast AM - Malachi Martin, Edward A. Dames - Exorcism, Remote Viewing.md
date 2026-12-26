@@ -424,7 +424,7 @@ However, for individuals that are balanced,
 Yes,
 
 [00:42:16] Edward A. Dames:  
-They can perceive many many things, including turning this light on to the very deepest, darkest, scariest aspect of all their own mind. And if they have the courage to look, they can they can achieve a great leap in spirituality if they choose. But to get back to the subject at hand, I have noticed on the part of my seniors, including a major general, a two star general, and and a very high intelligence executive. That remote viewing; these techniques became replacements for religion.
+They can perceive many many things, including turning this light on to the very deepest, darkest, scariest aspect of all their own mind. And if they have the courage to look, they can achieve a great leap in spirituality if they choose. But to get back to the subject at hand, I have noticed on the part of my seniors, including a major general, a two star general, and and a very high intelligence executive. That remote viewing; these techniques became replacements for religion.
 
 [00:42:54] Edward A. Dames:  
 These were in the; these were people who were in their fifties and sixties, who essentially were men without gods.
@@ -529,7 +529,7 @@ Well, and and some other experiences. Individuals who feel presences around them
 And can't it also solve a lot of problems that people go with which people go to psychiatrists and psychologists?
 
 [00:47:06] Edward A. Dames:  
-It can indeed. In fact, I listened to part of one of your programs on Art Show, and I thought if I would if I would be with Father Martin during one of his exorcisms. I could assist greatly by using these methods and techniques, especially employed as a team because we do medical diagnostics to determine whether or not you would you would of course endorse these is another question, endorse these techniques, but to determine what we are dealing with, whether it's a psychological trauma, the source of that trauma was it a multiple trauma, was it trauma over over a long period of time, or are we dealing with an attachment or attachmentment, and what are the what is the nature of that? How affixed are they, and at what point do they depart? These are things that you already are know. You can recognize those, I'm sure.
+It can indeed. In fact, I listened to part of one of your programs on Art Show, and I thought if I would be with Father Martin during one of his exorcisms. I could assist greatly by using these methods and techniques, especially employed as a team because we do medical diagnostics to determine whether or not you would of course endorse these is another question, endorse these techniques, but to determine what we are dealing with, whether it's a psychological trauma, the source of that trauma was it a multiple trauma, was it trauma over over a long period of time, or are we dealing with an attachment or attachmentment, and what are the what is the nature of that? How affixed are they, and at what point do they depart? These are things that you already are know. You can recognize those, I'm sure.
 
 [00:47:58] Malachi Martin:  
 Of course, that that would be a very interesting collaboration, Ed. It really would, a marvelous collaboration. It really would. Well, itself, objectively, just without considering anything else, because there are other implications also. But anyway, the Penetration Club should go on, please.
@@ -799,7 +799,7 @@ I didn't know that. That's all right. I'll understand that because I would like 
 I'll make that connection, and Art will be our middleman. I was going to ask you that perhaps we could corroborate in the future, or is there a case that an exorcist case in the past that you found intractable or or or irresolvable that perhaps my company could turn its attention to?
 
 [01:19:03] Malachi Martin:  
-There, there, there, there may well be, and I think we should talk about that between the two of us outside of the public radio. But the an answer to add Bell's question: No, I have no. I'm not. I'm not even chary about entrusting myself to the methods and the technology used because it seems to me, Major Ed, and I'm speaking as a priest here, and as as as as an exorcist, it seems to me that you are overshadowed by a godliness which I can only ascribe to my Savior. Now I'm using my Christian language, and you forgive that. But it's need to
+There, there, there, there may well be, and I think we should talk about that between the two of us outside of the public radio. But the an answer to add Bell's question: No, I have no. I'm not. I'm not even chary about entrusting myself to the methods and the technology used because it seems to me, Major Ed, and I'm speaking as a priest here, and as an exorcist, it seems to me that you are overshadowed by a godliness which I can only ascribe to my Savior. Now I'm using my Christian language, and you forgive that. But it's need to
 
 [01:19:43] Edward A. Dames:  
 Forgive that.
@@ -1779,7 +1779,7 @@ Hi, Tim.
 Good morning, Jim.
 
 [02:21:06] Caller 4 (Tim):  
-Dr. Martin, you impress me as a as a as a wise person.
+Dr. Martin, you impress me as a wise person.
 
 [02:21:10] Malachi Martin:  
 Well, thank you very much. It's a it's a compliment, really.
@@ -1973,7 +1973,7 @@ All right. And anything else you want to ask?
 No, I just want to ask about the Dante. I just want to. It's very enlightening.
 
 [02:27:12] Malachi Martin:  
-And I'll tell you something, caller. Too, if you if you do read that, do read in the Italian or the English.
+And I'll tell you something, caller. Too, if you do read that, do read in the Italian or the English.
 
 [02:27:19] Caller 6:  
 I read in the English.
@@ -2564,7 +2564,7 @@ We don't know in between, unfortunately. That's the terrible thing about oracles
 Now, can I get a copy of those anywhere, Doctor?
 
 [02:45:12] Malachi Martin:  
-Oh yes, if if if if I had an address, I'll send you a copy. They've been published in ordinary pamphlet form.
+Oh yes, if I had an address, I'll send you a copy. They've been published in ordinary pamphlet form.
 
 [02:45:19] Art Bell:  
 Okay, both of you. I'm sorry, I've got to interrupt. Think about that one. We'll pick it up after the break. Back now to Doctor Martin. And Doctor, are you there?
@@ -2824,7 +2824,7 @@ Yes, I'm told it. I'm told it. Yes. I don't know much about it because I remembe
 What is your sense of those monuments?
 
 [02:54:01] Malachi Martin:  
-They are marvelous monuments to the religious instinct of man. That the entire civilization of Pharaonic Egypt, which is the marvelous civilization, and started way back three thousand years before Christ, by the way, contemporaneously with the Chinese civilization in three thousand four thousand B.C. That that could attain, could be built on the idea of death. Everything centered around dying and immortality in the in the in the Pharaonic religion, and it was an amazing achievement. And the Book of the Dead, one of their famous more famous books, is full of this very sublime truths. And they had a beautiful civilization. It also has it has its faults, as we say. You know, it has its faults.
+They are marvelous monuments to the religious instinct of man. That the entire civilization of Pharaonic Egypt, which is the marvelous civilization, and started way back three thousand years before Christ, by the way, contemporaneously with the Chinese civilization in three thousand four thousand B.C. That that could attain, could be built on the idea of death. Everything centered around dying and immortality in the Pharaonic religion, and it was an amazing achievement. And the Book of the Dead, one of their famous more famous books, is full of this very sublime truths. And they had a beautiful civilization. It also has it has its faults, as we say. You know, it has its faults.
 
 [02:54:49] Art Bell:  
 So they knew some things before they knew.
@@ -2974,7 +2974,7 @@ Well, unfortunately, but truly, that is also predicted in the third secret of Fa
 Father, are we in this country making those errors now?
 
 [02:57:45] Malachi Martin:  
-No, no, no, no. We're not. But they, we're indulging in some of them. The main error was sheer materialism, the denial of the supernatural, denial of heaven, denial of sin, denial of evil, and the just living for this for this world. That was the main error. There also was the social error of Marxism, and we're not committing that. Yes, anyway.
+No, no, no, no. We're not. But they, we're indulging in some of them. The main error was sheer materialism, the denial of the supernatural, denial of heaven, denial of sin, denial of evil, and the just living for this world. That was the main error. There also was the social error of Marxism, and we're not committing that. Yes, anyway.
 
 [02:58:08] Art Bell:  
 All right, good. West of the Rockies, you're on the air with Dr. Martin. Hi.

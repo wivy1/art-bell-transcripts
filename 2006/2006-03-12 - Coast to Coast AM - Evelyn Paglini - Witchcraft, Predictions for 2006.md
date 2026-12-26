@@ -1142,7 +1142,7 @@ Correct.
 I wish you would write a book called the coming economic storm.
 
 [01:09:21] Art Bell:  
-Well, that was in The Quickening. I can I can certainly see it happening. And you're suggesting that the economic superstorm is going to be basically oil based. In other words, the price of everything, and that pushes. We all know that as goes oil, goes America.
+Well, that was in The Quickening. I can certainly see it happening. And you're suggesting that the economic superstorm is going to be basically oil based. In other words, the price of everything, and that pushes. We all know that as goes oil, goes America.
 
 [01:09:39] Evelyn Paglini:  
 Correct. So number one, if you still have an adjustable rate mortgage? Would you please get out of it?

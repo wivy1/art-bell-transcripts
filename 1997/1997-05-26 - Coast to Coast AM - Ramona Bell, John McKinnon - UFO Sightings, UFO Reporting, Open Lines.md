@@ -1755,7 +1755,7 @@ Well, I—
 I, I didn't need help.
 
 [01:50:40] Art Bell:  
-Look, you can, you can approach a publisher with a concept, and see where it goes. That's all you can do, sir.
+Look, you can approach a publisher with a concept, and see where it goes. That's all you can do, sir.
 
 [01:50:46] Caller 26 (Dave):  
 To just send them letters?
@@ -1857,7 +1857,7 @@ Yep, and there's been a follow-up to that. I got a fax today saying that within 
 What what is what system went off?
 
 [01:55:08] Art Bell:  
-A Halon fire system, and they and they had to evacuate. So I don't know if the two incidents are related or not. I have no way of knowing, but as a follow-up to that, I did want to mention that to you, and I forwarded that information to Peter Davenport. So there you are. And I have no confirmation of that other than what I sent to Peter, and he may have followed up. East of the Rockies, you're on the air. Good morning.
+A Halon fire system, and they had to evacuate. So I don't know if the two incidents are related or not. I have no way of knowing, but as a follow-up to that, I did want to mention that to you, and I forwarded that information to Peter Davenport. So there you are. And I have no confirmation of that other than what I sent to Peter, and he may have followed up. East of the Rockies, you're on the air. Good morning.
 
 [01:55:34] Caller 28:  
 Oh, that was quick.

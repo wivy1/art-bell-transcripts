@@ -2834,7 +2834,7 @@ Actually, I'm listening to the station out of Cleveland, or was. Okay.
 Yeah.
 
 [02:30:06] Caller 7 (Will):  
-But anyway, we've gone through a whole lot of things. In fact, when you when you mentioned the 2012, there, I glanced at my clock, and it was 17:12 Eastern time. So I. A little worried there for a few minutes. Ah. Anyway, we've gone through a lot of things, so I'll go real fast. A fellow was calling about viruses earlier, and I just had an idea for you: renal viruses, and that's what they say that AIDS virus is a type of a clone of a renal virus. Rhinovirus.
+But anyway, we've gone through a whole lot of things. In fact, when you mentioned the 2012, there, I glanced at my clock, and it was 17:12 Eastern time. So I. A little worried there for a few minutes. Ah. Anyway, we've gone through a lot of things, so I'll go real fast. A fellow was calling about viruses earlier, and I just had an idea for you: renal viruses, and that's what they say that AIDS virus is a type of a clone of a renal virus. Rhinovirus.
 
 [02:30:38] Art Bell:  
 Rhino,

@@ -202,7 +202,7 @@ Now, as far as I can figure out from his manifesto, he thinks that technology is
 No, well, that's that's not quite accurate. He thinks technology eventually will take us down. In other words, as we advance technologically, socially, we regress.
 
 [00:36:30] Caller 3 (Pete):  
-Well, that is kind of true, but we started it. Remember, a while back we discussed the different modes of living, like migratory nomadism and agriculture, and building of cities. When you when you build a city, it's almost like a nuclear reactor where you bring uranium atoms together. They exchange particles and produce heat. When you bring people together, get them to set aside some of their freedoms. They exchange information and ideas and produce technology as a product.
+Well, that is kind of true, but we started it. Remember, a while back we discussed the different modes of living, like migratory nomadism and agriculture, and building of cities. When you build a city, it's almost like a nuclear reactor where you bring uranium atoms together. They exchange particles and produce heat. When you bring people together, get them to set aside some of their freedoms. They exchange information and ideas and produce technology as a product.
 
 [00:37:05] Art Bell:  
 Okay.
@@ -1282,7 +1282,7 @@ Yeah, I would like to talk to you about two things tonight. I was wondering, is 
 Of course. But we wait until there's specific reason. In other words, until something has changed. There's not much point in having him back to say essentially what he did before. If something new happens, you bet.
 
 [01:34:56] Caller 16 (Tom):  
-Okay. And the second thing, I don't, I don't know if you remember, but there was a 15 year old that called about a month ago, and I'd like to comment on what he was saying that that younger people like to listen to your show a lot. Everyone I've talked to, I'm 19, and I and everyone I've talked to loves your show.
+Okay. And the second thing, I don't know if you remember, but there was a 15 year old that called about a month ago, and I'd like to comment on what he was saying that that younger people like to listen to your show a lot. Everyone I've talked to, I'm 19, and I and everyone I've talked to loves your show.
 
 [01:35:16] Art Bell:  
 Well, thank you.
@@ -2021,7 +2021,7 @@ Right.
 So, like I suggest, we got it too good over here. That's why people don't mind going to prison.
 
 [02:06:45] Art Bell:  
-Well, I think it's you don't know what you got when you got it if you've never if you've never had an example of what it's really like to be without.
+Well, I think it's you don't know what you got when you got it if you've never had an example of what it's really like to be without.
 
 [02:06:54] Caller 26:  
 And I don't think a guy should get like $30,000 a game for sitting when he doesn't stand up for the national anthem. And nobody, I think, should make more than the president makes.
@@ -2460,7 +2460,7 @@ Well, people are are not going to prove that it was just an accident. The weathe
 Well, that's kind of what what Louis Farrakhan says when he's asked about the burden of proof over the murder of Malcolm X. Now we know what
 
 [02:23:28] Art Bell:  
-In that case though. In that case, he's right. If you make an allegation of murder against Farrakhan or anybody else, the burden of proof is on the people making the allegation. For example, when the state when the state makes an allegation, they are required through science, through investigative techniques, to go into court and, with a prosecutor, convince a jury that somebody is guilty. And so, sir, the burden of truth, truth, yeah, truth and proof remains squarely on your shoulders, and you offered up zip. West of the Rockies, you're on the air.
+In that case though. In that case, he's right. If you make an allegation of murder against Farrakhan or anybody else, the burden of proof is on the people making the allegation. For example, when the state makes an allegation, they are required through science, through investigative techniques, to go into court and, with a prosecutor, convince a jury that somebody is guilty. And so, sir, the burden of truth, truth, yeah, truth and proof remains squarely on your shoulders, and you offered up zip. West of the Rockies, you're on the air.
 
 [02:24:11] Caller 32 (Chris):  
 Hello.
@@ -2629,7 +2629,7 @@ About the violence.
 No electricity. Well, I am because we're measuring technological advance with respect to social retreat.
 
 [02:33:32] Caller 34:  
-Well, to answer that question, then I would think is the fact that people don't get to know each other anymore. As an individual, even as a woman, I don't need. I can work and make my own money. I can create my own environment. I can pay my own rent. Any individual can do that. At one time in history and society, people were interneeded each other very much. Now we've gotten where we don't get to know people, so whatever fears we have, we don't we don't have them dissipated by people discussing them. And people are alone and afraid. And so the best way to make yourself safe is say, "I'm safe in here, and it's bad out there." That's my look at it.
+Well, to answer that question, then I would think is the fact that people don't get to know each other anymore. As an individual, even as a woman, I don't need. I can work and make my own money. I can create my own environment. I can pay my own rent. Any individual can do that. At one time in history and society, people were interneeded each other very much. Now we've gotten where we don't get to know people, so whatever fears we have, we don't have them dissipated by people discussing them. And people are alone and afraid. And so the best way to make yourself safe is say, "I'm safe in here, and it's bad out there." That's my look at it.
 
 [02:34:10] Art Bell:  
 Fair enough. I thank you for the call. But I'm not sure how we soften the effects of technology and retain our social structure. I mean, that's really really an interesting question. How do we do that? How do we soften the negative effects of technology, or even cause it to enhance our social interaction rather than detract from it? That's a really good question. And would it be fun to ask the Unabomber that? What do you think he would say? Probably. Hey, Art, has the package arrived yet? First-time caller line. You're on the air.

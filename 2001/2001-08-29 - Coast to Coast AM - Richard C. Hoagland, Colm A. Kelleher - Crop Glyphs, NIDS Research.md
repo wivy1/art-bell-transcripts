@@ -595,7 +595,7 @@ The case we did in Utah, the animal was definitely pregnant, but the fetus was m
 My, my, completely missing, gone, not just tossed aside.
 
 [01:06:30] Colm Kelleher:  
-Not just tossed aside. No, and one of the intriguing one of the intriguing things about one of these cases was it happened in on the night of a storm, a lot of rain, a lot of thunder and lightning, but in the mud next to the animal was the tiny footprint of a calf. There was no calf present. The animal was lying mutilated in mud, but the only track there was a single track of a fetal calf print.
+Not just tossed aside. No, and one of the intriguing things about one of these cases was it happened in on the night of a storm, a lot of rain, a lot of thunder and lightning, but in the mud next to the animal was the tiny footprint of a calf. There was no calf present. The animal was lying mutilated in mud, but the only track there was a single track of a fetal calf print.
 
 [01:07:03] Art Bell:  
 Oh, that is weird.

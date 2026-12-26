@@ -591,7 +591,7 @@ Yeah,
 I guess is because it's really it's happening now. This is what's going on, and it's when you when I look at North America, when I look at the western coast of North America, even inland, the Rocky Mountains region, all the way to the east coast, it's and I look at past seismicity patterns. It doesn't seem like they match. Something's gone really quiet. We it looks like we should be having a few more of these sixes and sevens happening, but they're just they're not accompanying, and so you tap your finger and go, when are they going to occur?
 
 [00:37:00] Art Bell:  
-Yeah, when it when it goes quiet and it stays quiet for a long time in a particular area, is there more reason to be then concerned? Do you think? Is that a reasonable assumption?
+Yeah, when it goes quiet and it stays quiet for a long time in a particular area, is there more reason to be then concerned? Do you think? Is that a reasonable assumption?
 
 [00:37:11] Charles Watson:  
 Yeah, yeah. Standard plate tectonic says that the plates are in constant motion, and so that you always have these plates that are moving, and they have to relieve the strain of you know because some you know they bind and they don't quite move and they build up strain and then they go, and so that process of building strain is always going on. Places like Parkfield or famous place called San Juan Bautista along the San Andreas Fault.
@@ -606,7 +606,7 @@ They have active creep in which they get you know a few dozen you know ones, two
 All right, listen, we've got to get going. And now I will get back to you as events dictate. This is very interesting in the Aleutians, though, Charles. I want to thank you for coming on. Tell people how to get involved with your fax setup. I love that.
 
 [00:38:12] Charles Watson:  
-Yeah, if they if they'd like to get a fax, they can call us at 1-800-852-2960 and request a fax bulletin, and we can we can send those out to them and see if they like this. We also do email.
+Yeah, if they if they'd like to get a fax, they can call us at 1-800-852-2960 and request a fax bulletin, and we can send those out to them and see if they like this. We also do email.
 
 [00:38:28] Art Bell:  
 All right.
@@ -3176,7 +3176,7 @@ Study
 Longer.
 
 [02:55:20] Art Bell:  
-Does that make does that make them superior?
+Does that make them superior?
 
 [02:55:23] Caller 38 (Steve):  
 Not necessarily.

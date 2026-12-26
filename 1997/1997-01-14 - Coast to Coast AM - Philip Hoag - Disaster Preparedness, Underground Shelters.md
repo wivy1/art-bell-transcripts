@@ -1190,7 +1190,7 @@ Munitions and equipment that they ever needed for security forces. They had larg
 Right,
 
 [01:41:44] Philip Hoag:  
-For years, was putting over 50% of the nation's concrete resources into underground shelters. He didn't he didn't do that for any idle reasons.
+For years, was putting over 50% of the nation's concrete resources into underground shelters. He didn't do that for any idle reasons.
 
 [01:41:54] Caller 7 (Dick):  
 Right, that's amazing. I didn't know that. That's a lot. No wonder why they're broke.

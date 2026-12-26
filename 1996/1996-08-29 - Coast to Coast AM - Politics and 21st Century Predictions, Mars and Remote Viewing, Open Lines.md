@@ -1077,7 +1077,7 @@ Him.
 Yep. Absolutely excellent, sir. Thank you very much for the call. A bridge to the 21st century. Can it be done? Or a bridge to the past? Bob Dole's bridge to the past. Right back where we started from.
 
 [01:19:35] Art Bell:  
-Tell me something. If you if you had a time machine, you could you could press the lever forward or go in reverse. Which way would you go? Stay put. We'll be right back.
+Tell me something. If you had a time machine, you could press the lever forward or go in reverse. Which way would you go? Stay put. We'll be right back.
 
 [01:20:55] Art Bell:  
 The unabridged edition. We're talking bridges tonight. What kind of bridge is it the president was talking about? That central theme of his speech, talking about a bridge to the 21st century, is it a bridge over troubled waters, a bridge from democracy to socialism, a bridge too far? What kind of bridge exactly is it, and will it be in good repair, and will it hold up? So many bridges these days are coming down. We're talking about the president's speech. He features a bridge to a land where children love each other instead of killing each other, a a bridge where children are not terrorized by violence, home or at school, where they are not left to raise themselves, latchkey style. Where crime is a shocking exception and not the usual. So we're talking about bridges. Is it a bridge too far? Kind of bridges.
@@ -1250,7 +1250,7 @@ Yes.
 Simpson Ninnies, lava lamp liberals, racket jobbers, airs a baked wind and monkey doodle. Thank you.
 
 [01:30:53] Art Bell:  
-You're welcome. Well, I don't know. I thought both conventions were pretty boring. If you want to know the truth, pretty boring. As near as I can tell, I was out of the country. Not sorry about it either. During the Republican convention, it was pretty boring. And until yesterday, the Democrats' convention was extraordinarily boring. Then all of a sudden, we got the story about Morris, and it was I'll tell you, it was like it was like going out to Lake Mead and looking at all the and feeding the fish popcorn. It was fun watching the media yesterday. They got hold of the story on Morris and oh goody goody goody! Finally, we have something to talk about. And oh, they talked it to death yesterday. And they brought every Democrat operative they could find on television and said, "Well, is this going? This really is going to upstage the president's speech tonight, isn't it?" And all the Democrats were squirming, trying to figure out ways to say that it would not would not affect the president. Has nothing to do with the president. It is a remarkable thing to consider, isn't it? That well, here, let me read you something that I I just got on the subject. Well, I can't read it if I can't find it. Basically, it detailed some of the amazing things that this $200 per hour hooker was said to have been privy to, or alleged to have been privy to, some amazing things, even some secrets known only to seven people in the government, and of course this $200 per hour hooker. Even at that, though, if she had some real input into the first lady's speech or even the president's, then I would say she was grossly underpaid. and they say it got pretty kinky. That kinkier as it went. Then she sold her story. It goes to the Star, reprinted then by the Post, and then of course Chris Mash. Fascinating story, though, and it was fun watching the press handle it during the day. They were happy as clams because all of a sudden they actually had a story to talk about, and boy did they ever! East of the Rockies, you're on the air. Hi.
+You're welcome. Well, I don't know. I thought both conventions were pretty boring. If you want to know the truth, pretty boring. As near as I can tell, I was out of the country. Not sorry about it either. During the Republican convention, it was pretty boring. And until yesterday, the Democrats' convention was extraordinarily boring. Then all of a sudden, we got the story about Morris, and it was I'll tell you, it was like going out to Lake Mead and looking at all the and feeding the fish popcorn. It was fun watching the media yesterday. They got hold of the story on Morris and oh goody goody goody! Finally, we have something to talk about. And oh, they talked it to death yesterday. And they brought every Democrat operative they could find on television and said, "Well, is this going? This really is going to upstage the president's speech tonight, isn't it?" And all the Democrats were squirming, trying to figure out ways to say that it would not would not affect the president. Has nothing to do with the president. It is a remarkable thing to consider, isn't it? That well, here, let me read you something that I I just got on the subject. Well, I can't read it if I can't find it. Basically, it detailed some of the amazing things that this $200 per hour hooker was said to have been privy to, or alleged to have been privy to, some amazing things, even some secrets known only to seven people in the government, and of course this $200 per hour hooker. Even at that, though, if she had some real input into the first lady's speech or even the president's, then I would say she was grossly underpaid. and they say it got pretty kinky. That kinkier as it went. Then she sold her story. It goes to the Star, reprinted then by the Post, and then of course Chris Mash. Fascinating story, though, and it was fun watching the press handle it during the day. They were happy as clams because all of a sudden they actually had a story to talk about, and boy did they ever! East of the Rockies, you're on the air. Hi.
 
 [01:33:43] Caller 29 (Ron):  
 Hi, Art. It's Ron from Saskatoon.
@@ -1295,7 +1295,7 @@ Well, I'm not sure it was demolished. I don't, you know, I don't think there was
 Imagine it would be.
 
 [01:34:45] Caller 29 (Ron):  
-It was the strangest thing, you know, and I didn't catch all the details. I was in another room when this when this thing was on, and I was just sort of really listening hard, so I didn't see the photos. But it was on CTV News, the evening news at eleven o'clock.
+It was the strangest thing, you know, and I didn't catch all the details. I was in another room when this thing was on, and I was just sort of really listening hard, so I didn't see the photos. But it was on CTV News, the evening news at eleven o'clock.
 
 [01:34:58] Art Bell:  
 Did it show like a hole in the garage roof or what?
@@ -1391,7 +1391,7 @@ I would disagree with that. Bill Clinton is a. Bill Clinton has had one wife. He
 No evidence. No evidence that Bob Dole has had a series of.
 
 [01:43:28] Caller 31 (Charlie):  
-There certainly is evidence that he's the fact that he kicked his wife and kid out of the house, and not only that, his ex-wife was fighting him for money while he was paying Elizabeth Doll all this extra all this extra money for being his secretary. That's kind of funny how that was going on. But I think for you to say that you know we don't know how how moral Bob Doll is because we don't sleep with him. That's period. And so for us to get into that is absolutely ridiculous. But the thing is,
+There certainly is evidence that he's the fact that he kicked his wife and kid out of the house, and not only that, his ex-wife was fighting him for money while he was paying Elizabeth Doll all this extra money for being his secretary. That's kind of funny how that was going on. But I think for you to say that you know we don't know how how moral Bob Doll is because we don't sleep with him. That's period. And so for us to get into that is absolutely ridiculous. But the thing is,
 
 [01:43:52] Art Bell:  
 Well, what do you mean we, Tonto? I speak for your speak for yourself, Charles. Now I don't know what you do in your spare time.
@@ -1656,7 +1656,7 @@ Okay. On that day, 9 miles off the coast of New Jersey, 6 miles outside of our t
 They denied that. That that early on was said there was indeed an exercise going out on out there, but they said it was not live fire.
 
 [02:01:50] Caller 38:  
-That's what they're saying. Sir, I can't I can't swear to it. I wasn't there, but I do know a few people who were there, and they did launch. Three missiles were set away. I have I can confirm which types they were.
+That's what they're saying. Sir, I can't swear to it. I wasn't there, but I do know a few people who were there, and they did launch. Three missiles were set away. I have I can confirm which types they were.
 
 [02:02:06] Art Bell:  
 How do you how can you even confirm it was done?
@@ -2133,7 +2133,7 @@ Well, you're probably right. In environmental pressure, would probably be lesser
 And also, you know, this Dicky Morris-he before the primaries, him and some of the Clinton administration helped, got, came out once, Perot onto the ballot.
 
 [02:30:31] Art Bell:  
-Well, I think that there is more interest for the president in having Ross Perot on the on the on the ballot. Yes.
+Well, I think that there is more interest for the president in having Ross Perot on the ballot. Yes.
 
 [02:30:41] Caller 46:  
 And Ross Perot, he took a couple of million votes or something away from the like the libertarians. What he's on,
@@ -2253,7 +2253,7 @@ Well, that's an easy one.
 All right,
 
 [02:34:47] Art Bell:  
-That's an easy one. You would you would come toward me, my area, and then Area 51 up on the Extraterrestrial Highway, and you'd wait until you saw a saucer.
+That's an easy one. You would come toward me, my area, and then Area 51 up on the Extraterrestrial Highway, and you'd wait until you saw a saucer.
 
 [02:35:12] Art Bell:  
 You know these new coins? Every state is going to be able to put whatever they want on them. I think here in Nevada, we should have a saucer on one side. The saucer coin from Nevada.

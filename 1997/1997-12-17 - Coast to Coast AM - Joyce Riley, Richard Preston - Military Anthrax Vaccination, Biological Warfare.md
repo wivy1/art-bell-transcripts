@@ -1450,7 +1450,7 @@ Yeah, took long. But I was wondering if you know anything about that.
 Well, we know something about a super secret strain of anthrax, that's for sure.
 
 [02:31:23] Richard Preston:  
-Yeah, I don't know about that specific thing, but what I do know is that apparently the Russians themselves. What we know about the Russian program is largely on the basis of remarks dropped by Russian scientists to American visitors, saying, "Well, yeah, we know we do have this anthrax. It's yeah, it's multi drug resistant. It's a super anthrax," and they kind of guardedly confess to what they've done. Part of it is just a matter of pride. These guys are scientists, and you know even if you know even if we think that what they did is extremely ugly, they're kind of proud of it in a way. And even though they know that it's ugly, they also want the world to know that they did good science.
+Yeah, I don't know about that specific thing, but what I do know is that apparently the Russians themselves. What we know about the Russian program is largely on the basis of remarks dropped by Russian scientists to American visitors, saying, "Well, yeah, we know we do have this anthrax. It's yeah, it's multi drug resistant. It's a super anthrax," and they kind of guardedly confess to what they've done. Part of it is just a matter of pride. These guys are scientists, and you know even if we think that what they did is extremely ugly, they're kind of proud of it in a way. And even though they know that it's ugly, they also want the world to know that they did good science.
 
 [02:32:04] Art Bell:  
 There's a lot of pride there. Yeah, pride. Wildcard line, you're on the air with Richard Preston. Hello.
@@ -1837,7 +1837,7 @@ Excuse me, Kansas City, Missouri.
 Yeah, we'll call you Kansas City, and we'll make Missouri your last name.
 
 [02:52:04] Caller 18:  
-Okay, Art. And the thing is, if I if I could get the help of you and your listeners to have them call their state senators and congressmen to put a stop to this, it would be greatly appreciated. Because, like I said, once they get rid of the infantry units, since we're on the ground, we're well trained to prepare and deal with these types of situations in nuclear, chemical, and biological attacks.
+Okay, Art. And the thing is, if I could get the help of you and your listeners to have them call their state senators and congressmen to put a stop to this, it would be greatly appreciated. Because, like I said, once they get rid of the infantry units, since we're on the ground, we're well trained to prepare and deal with these types of situations in nuclear, chemical, and biological attacks.
 
 [02:52:25] Art Bell:  
 I look, I couldn't agree more, sir, and I think it's a good idea that people would do that. We've already cut back far enough. We've cut back our military far enough. You know, there's something else I want to react to. You know, this whole Ron Brown thing with Chris Ruddy, as you know, we've had him on, and now it's breaking in the major press everywhere. The president yesterday, commenting on the Ron Brown controversy, yes, it has reached the president. The president said, " This is something being cooked up on talk radio by enemies of the president."And you know, I thought about that a little bit, and I thought, why would the president make a remark like that? That this is something aimed at him, cooked up against him. Ah, nobody has said the president murdered Ron Brown. Nobody's even hinted at the fact that the president murdered Ron Brown. Certainly not in any of my broadcasts. I've not done it. I've not heard Chris Ruddy do it. I there's not even been a hint of that. So I was little. I was a little taken aback when the president was so defensive when it was mentioned. I thought at the time, why is he? Why is he responding that way? Now it may be that in other broadcast media, I don't know. There has been that loose and lousy allegation. I, I wouldn't have said any such thing. I have approached this story from a purely technical point of view, hole in the head, shrapnel pieces in the brain, in X-rays and that sort of thing. And so, as I said, I was a little taken aback when the president reacted in such an obviously defensive manner when it was brought up. I would think the president would be better served to be very interested in an investigation into what really did happen to his friend. I'll leave it there. East of the Rockies, you're on the air. Hello.
@@ -1975,7 +1975,7 @@ Well, the possibility of whether the considering of it.
 I said, with all the news in you know in the press right now, that I'm torn in my thinking between thinking the military ought not get them, or maybe I oughta go get one. I don't know.
 
 [03:04:20] Caller 22 (Ed):  
-Right. When are you gonna, when are you gonna open up a line for like a radiant health line or something like that, where people can call in and tell you stories of where they came back from extreme illness to radiant health, like either through fasting or through juicing or eating fruit or these type of things. I mean, for two years now, about I've been calling you about fasting, and it wasn't until Father Malachi Martin got on and said that yeah, fasting is a essential part of daily life that you started to listen. And it's like with the UFOs. Remember, until you had your UFO experience, you're kind of
+Right. When are you gonna open up a line for like a radiant health line or something like that, where people can call in and tell you stories of where they came back from extreme illness to radiant health, like either through fasting or through juicing or eating fruit or these type of things. I mean, for two years now, about I've been calling you about fasting, and it wasn't until Father Malachi Martin got on and said that yeah, fasting is a essential part of daily life that you started to listen. And it's like with the UFOs. Remember, until you had your UFO experience, you're kind of
 
 [03:04:56] Art Bell:  
 Look. I'm that way about everything. Until I see or touch or examine something and know it's true for myself, I have a hard time with it.
@@ -2191,7 +2191,7 @@ Yes, and he brought it up also, and he said that the truth is, is that the only 
 Well, I you know I'm I did a whole program on a fellow with a fellow about forgiveness, and I'm not real big on it. I mean, you want an honest answer? I'm giving it to you.
 
 [03:17:23] Caller 26 (Wolf):  
-Yeah, yeah, I could, I could kind of see where you're coming from, but what I'm, what I'm getting at, is that we kind of say, look, we know that we're going to find out about this eventually. Eventually, you're going to phase this in somehow. But the way to get it phased in earlier is to say, look, if you pass this ball on calmly, quietly, carefully, if the populace says, you know, maybe we're ready to hear some issues, maybe we're ready to evolve, maybe we're ready to deal.
+Yeah, yeah, I could kind of see where you're coming from, but what I'm, what I'm getting at, is that we kind of say, look, we know that we're going to find out about this eventually. Eventually, you're going to phase this in somehow. But the way to get it phased in earlier is to say, look, if you pass this ball on calmly, quietly, carefully, if the populace says, you know, maybe we're ready to hear some issues, maybe we're ready to evolve, maybe we're ready to deal.
 
 [03:17:51] Art Bell:  
 Yeah, but I don't think we are. See, I get into that. That is the one area that Richard and I disagree mightily on. If tomorrow President Clinton got on TV and announced that we had been for some time, let let me run the scenario by you. That we have been in contact with others for some time, and that some years ago we made a deal with these others that, in return for their technology, their help in certain areas, we would allow-this is just a scenario-we would allow some civilians to be abducted and experimented upon genetically. Now, how do you think the announcement of that kind of a deal would go down with the American public? Just give me your off-the-hip reaction here.
@@ -2218,7 +2218,7 @@ Yup. You got to spin that so it sounds good.
 The kind of person, the kind of person that would stand there and tell you anything but the truth, is participating in a game that has gone on for way too long. Now I think maybe you could agree with me on that.
 
 [03:19:34] Art Bell:  
-That's a Bill Clinton answer. See, you didn't you didn't spin that for me. You said something else entirely. Why don't you run for office?
+That's a Bill Clinton answer. See, you didn't spin that for me. You said something else entirely. Why don't you run for office?
 
 [03:19:45] Caller 26 (Wolf):  
 Actually, you know, Art—

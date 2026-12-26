@@ -955,7 +955,7 @@ And sometimes they come up places where they haven't come up before, and just be
 Well, you said the volcano, but it's really not. It's not a volcano in the sense of great big mountain volcano, is it?
 
 [01:42:16] Charles Watson:  
-No, it blew its top, but it's it just sits on the on the on the east side of the Sierras, which is a major fault zone. It's a the eastern Sierra frontal fault zone, as they call it. And the Owens Valley 8.0 quake was there in 1872. I mean, that was a monstrous quake. It was, and that's not far from you, by the way, Art.
+No, it blew its top, but it's it just sits on the east side of the Sierras, which is a major fault zone. It's a the eastern Sierra frontal fault zone, as they call it. And the Owens Valley 8.0 quake was there in 1872. I mean, that was a monstrous quake. It was, and that's not far from you, by the way, Art.
 
 [01:42:39] Art Bell:  
 Great.
@@ -991,7 +991,7 @@ Yeah.
 You see. I shouldn't have.
 
 [01:43:06] Charles Watson:  
-Well, I think that's what people like Gordon is doing, and what I'm trying to do is the idea is that if you if you live in earthquake prone areas, you need to be informed, and that's what my publications do. They inform the public of the activity, keeps it in the forefront of your mind on a weekly basis that earthquakes do occur. Just like watching the weather, you're going to put a jacket on, or you're gonna put your preparedness packet in the car, and you know, talk about those people that were in the Loma Prieta earthquake in San Francisco or Northridge, and all the freeways came down, and they're stuck in their car between freeways, but they've got their preparedness packet, they've got you know, 24 hours, 72 hours worth of food or water, and so you know, they get off, they finally get off their car, and everything's okay within that time.
+Well, I think that's what people like Gordon is doing, and what I'm trying to do is the idea is that if you live in earthquake prone areas, you need to be informed, and that's what my publications do. They inform the public of the activity, keeps it in the forefront of your mind on a weekly basis that earthquakes do occur. Just like watching the weather, you're going to put a jacket on, or you're gonna put your preparedness packet in the car, and you know, talk about those people that were in the Loma Prieta earthquake in San Francisco or Northridge, and all the freeways came down, and they're stuck in their car between freeways, but they've got their preparedness packet, they've got you know, 24 hours, 72 hours worth of food or water, and so you know, they get off, they finally get off their car, and everything's okay within that time.
 
 [01:43:55] Art Bell:  
 Charles, have you ever been in an earthquake?
@@ -1294,7 +1294,7 @@ Yeah, Alaska and Seattle. Right. And it goes all the way around.
 All right. What,
 
 [02:07:03] Charles Watson:  
-As far as we know, what I could suggest-that's right. I mean, the preparedness is that. I don't know if you're if you're under one of these eight point five. I'm not sure exactly what you can do, and we might want to call the people down there in New Guinea and ask them how it felt. But I think that the idea would be to just have as much preparedness products as you can have. You know, like flashlights, food and water for a number of days.
+As far as we know, what I could suggest-that's right. I mean, the preparedness is that. I don't know if you're under one of these eight point five. I'm not sure exactly what you can do, and we might want to call the people down there in New Guinea and ask them how it felt. But I think that the idea would be to just have as much preparedness products as you can have. You know, like flashlights, food and water for a number of days.
 
 [02:07:32] Art Bell:  
 But if you're roughly near the epicenter of an 8.5, it's
@@ -1350,7 +1350,7 @@ No,
 No. I've given you enough facts already. Look, here's one for you. Does Charles have an opinion about the French bomb tests and quakes? There's a lot of people that talk about French. You know, they were testing like crazy, and
 
 [02:10:04] Charles Watson:  
-Right. And actually, we were having a lot of earthquakes when they were doing that. Well, what we do is those do generate earthquakes. Okay. And excuse me, they do. Yeah, yeah. It's a blast. It's a high high energy blast, and so it will be recorded as a as a quake. And so we list the magnitude that that that detonation generated. And so I think the think the largest one they generated was a five six, relatively a firecracker compared to what the Chinese do on a routine basis.
+Right. And actually, we were having a lot of earthquakes when they were doing that. Well, what we do is those do generate earthquakes. Okay. And excuse me, they do. Yeah, yeah. It's a blast. It's a high high energy blast, and so it will be recorded as a quake. And so we list the magnitude that that that detonation generated. And so I think the think the largest one they generated was a five six, relatively a firecracker compared to what the Chinese do on a routine basis.
 
 [02:10:37] Art Bell:  
 Except, what about this question? Now that five six is a little firecracker, but can one event trigger another event? If
@@ -1419,7 +1419,7 @@ All right. Got a question?
 Yeah, I was wanting to ask him about a there's a supposedly I heard that there's a fault line right along the part of Alabama to the west of it that I was wondering about whether there's any. I heard that there was going to be some action.
 
 [02:13:20] Art Bell:  
-No, no, it's a good it's a good question. We concentrate so heavily on the Ring of Fire, Charles, that we may not, for example, in the middle part of the country, there is this horrible little possibility that we'll talk about, and then and then his question about Alabama-it's an unlikely place. Could it be?
+No, no, it's a good question. We concentrate so heavily on the Ring of Fire, Charles, that we may not, for example, in the middle part of the country, there is this horrible little possibility that we'll talk about, and then and then his question about Alabama-it's an unlikely place. Could it be?
 
 [02:13:42] Charles Watson:  
 Oh yeah, Alabama has a definite seismic belt that runs through it. It's kind of subdivided into a couple categories, but it's the tail end of the Appalachians that come down towards Birmingham. In fact, Birmingham was rocked back in 1916 by a 5.1 quake, and that was near Irondale. And there's like South Carolina's got a couple different seismic belt that run through the Appalachians, the coastal plains, and then right along the coast. Charleston, of course, was rocked back in the 1800s by a major quake.

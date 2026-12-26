@@ -1370,7 +1370,7 @@ No, wait a minute. I did see some of that.
 Yeah, I was going to mention I did too. But you know, now remember, these guys were approximately a quarter of a million miles away. If there would have been an accident, if something would have happened, they would have torn their suit or something. They would have had some serious problems. And and they had a very very tight schedule on scientific experiments that they were carrying out and various things. Plus those suits, from all accounts that I've read about those lunar suits, the space suits that they were wearing, are extraordinarily restrictive. I mean, they were pressurized suits, and it was pretty darn tough to operate in those. So, I would have to say that that I wouldn't judge the entire Apollo program by the fact that you didn't see these guys jumping around and playing all the time.
 
 [02:18:49] Caller 2:  
-Okay. Well, what about the video footage when they when they sped up the video footage? It clearly looked like that we're dealing with Earth-bound physics.
+Okay. Well, what about the video footage when they sped up the video footage? It clearly looked like that we're dealing with Earth-bound physics.
 
 [02:18:58] Art Bell:  
 Yeah, he makes a good point. In that Fox special, they sped up the footage of supposedly hopping across the moon, and when they sped it up, it just looked like somebody running. It really did. I've got to
@@ -1598,7 +1598,7 @@ That's correct. They were in orbit. They would take a scan of a section of the M
 All right, well, Don, I have yet to see. I mean, your photographs are very, very interesting. I admit, others that I've seen are very interesting, but I have never seen what I would regard as a smoking gun-a photograph so clear with something so obviously anomalous and something so obviously not natural.
 
 [02:32:58] Don Ecker:  
-Well, then I would, I would have you, Art, go back and take a look at these three photographs: the rolling object in Vitello Crater, King's Crater with those objects in the upper left-hand corner that I sent
+Well, then I would have you, Art, go back and take a look at these three photographs: the rolling object in Vitello Crater, King's Crater with those objects in the upper left-hand corner that I sent
 
 [02:33:12] Art Bell:  
 I agree. Blowed up, and Mare Crisium. No, I agree with you. It's anomalous. There's no question about it. These are anomalous photographs. Rocks don't roll up out of craters and across the face of the Moon.

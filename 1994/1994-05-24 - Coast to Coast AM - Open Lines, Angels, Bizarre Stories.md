@@ -1768,7 +1768,7 @@ In that situation, yes, these people don't have freedom anyway. You can't go if 
 Gee, no, Charlie. I'm curious. Why would you say the end justifies the means here? But when you look at something like support of the contras and anti-communist activity, Then all of a sudden, why the end does not justify the means? Because the means is anti-communist.
 
 [01:49:38] Caller 22 (Charlie Liberal):  
-Situation: the people would be less free under either one of those governments. They're both scuzz buckets. But I'm saying these people, these people need to be. These people are living in a state of siege in these in these urban dwellings, and they need to be protected. And I think that's what the law enforcement and government means to do, even if we have to get past the gun owners. Excuse me, gun nuts.
+Situation: the people would be less free under either one of those governments. They're both scuzz buckets. But I'm saying these people, these people need to be. These people are living in a state of siege in these urban dwellings, and they need to be protected. And I think that's what the law enforcement and government means to do, even if we have to get past the gun owners. Excuse me, gun nuts.
 
 [01:50:01] Art Bell:  
 So, if that means a virtual police state, case raw.
@@ -2716,7 +2716,7 @@ Well, I would think that you would still see something there because you can see
 Yeah. Not not necessarily, sir. If that wallboard was on fire, then you would see the fire. It would appear as fire, and it did appear as fire.
 
 [02:32:31] Caller 31:  
-Well, I know, but there's enough of the video there that, as I watched it, you can you can watch the flame kind of curl back underneath the tank, and you don't see anything else burning at that point. It kind it kind of dissipates at that point, and that's just before she does cut away from it. And now I'm not saying anything about her editing or anything like that because I can't you know without having seen all the footage that was available for her to be utilizing for that.
+Well, I know, but there's enough of the video there that, as I watched it, you can watch the flame kind of curl back underneath the tank, and you don't see anything else burning at that point. It kind it kind of dissipates at that point, and that's just before she does cut away from it. And now I'm not saying anything about her editing or anything like that because I can't you know without having seen all the footage that was available for her to be utilizing for that.
 
 [02:33:00] Art Bell:  
 Of course,

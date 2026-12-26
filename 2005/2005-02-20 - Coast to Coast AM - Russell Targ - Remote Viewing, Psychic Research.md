@@ -1159,7 +1159,7 @@ I want to just very briefly invite experienced, trained remote viewers to send m
 By all means, I'm sure you'll get plenty of response. But my question was about a cosmic ethical barrier. In other words, is there any? Is there no limit to what can be done, both on the positive end, the negative side? What some people might consider the negative side-personal gain-some people might consider that sort of a beyond some sort of ethical line for all of this. But apparently, there is no such line. Is that right?
 
 [01:54:40] Russell Targ:  
-It's the same line that limits your ethical behavior in any other, in any other way, that is there ethics that limit whether you go out and beat somebody up and rob them. That I'm six and a half feet tall, I could go up out down the street and beat somebody up and rob her. I don't do that because -
+It's the same line that limits your ethical behavior in any other way, that is there ethics that limit whether you go out and beat somebody up and rob them. That I'm six and a half feet tall, I could go up out down the street and beat somebody up and rob her. I don't do that because -
 
 [01:55:00] Art Bell:  
 But there's no such -

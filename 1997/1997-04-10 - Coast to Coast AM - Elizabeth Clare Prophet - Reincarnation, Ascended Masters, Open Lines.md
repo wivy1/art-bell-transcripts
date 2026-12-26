@@ -428,7 +428,7 @@ I peripherally looked at it, turned it over to my staff who deals with these kin
 Sure.
 
 [00:45:29] Elizabeth Clare Prophet:  
-And I decided to just quit it. You know, I don't, I don't have to hear about these things. I certainly was concerned, very concerned about this event happening. However,
+And I decided to just quit it. You know, I don't have to hear about these things. I certainly was concerned, very concerned about this event happening. However,
 
 [00:45:39] Art Bell:  
 Of course, there's no
@@ -455,7 +455,7 @@ How? So then, how did they get on the wrong path? I mean, how do you think it ha
 I came. I came to the conclusion as I was pondering this subject this week that these people do not have enough of the God stuff in them to be centered in that flame in the heart to remain as individuals. It seems that at some point they gave up their independent identity and became one group who are all going to do the same thing, and they're all going to go somewhere together? It's very odd to me that highly intelligent people cannot see the folly of their doings. And I had to conclude that they must not have spent much time meditating on the tremendous power that God has placed in the heart flame, the heart flame that beats on the altar of our heart from the time we're born to the time we leave. That is the heart flame of God. And when you have that, live that, walk and talk with God, you become very individualistic. You know, you you go back to the prophets and to Moses and the great lights that have come down to us. These individuals are not going to be moved because there's 38 of them or there's 37 of them. These people are not moved because they have a separate identity, and these people seem to not have had a separate identity. They saw themselves as almost like a flank of birds, you know, one one hole.
 
 [00:48:22] Art Bell:  
-All right. Well, the lack of a separate identity is typical of the way people will describe the effect of somebody in a cult. And of course, people have said that what you do amounts to a cult. I'm sure you argue with that. To me, it seems a cult, As opposed to a mainstream religion, only seems to be a difference in size. I can't, I can't quite figure it out. A cult is very difficult to define, but apparently in the classic sense, you have just suggested that these people were in a cult, that they had no separate identity, and that was stripped from them. You do not teach that, do you?
+All right. Well, the lack of a separate identity is typical of the way people will describe the effect of somebody in a cult. And of course, people have said that what you do amounts to a cult. I'm sure you argue with that. To me, it seems a cult, As opposed to a mainstream religion, only seems to be a difference in size. I can't quite figure it out. A cult is very difficult to define, but apparently in the classic sense, you have just suggested that these people were in a cult, that they had no separate identity, and that was stripped from them. You do not teach that, do you?
 
 [00:49:13] Elizabeth Clare Prophet:  
 I don't teach what.
@@ -464,7 +464,7 @@ I don't teach what.
 You don't teach that. In other words, you don't, in your teachings, strip individual identities.
 
 [00:49:20] Elizabeth Clare Prophet:  
-On the contrary, if you if you just look at the chart of the I Am Presence that is at our high altar, you see that each individual person who is a son or a daughter of God is centered in the Holy Spirit, centered in the Mentor, the Holy Christ Self, centered in the Threefold Flame, and that empowerment comes from within. It doesn't just come from without. It comes from the deep knowing that we have a part to play in God.
+On the contrary, if you just look at the chart of the I Am Presence that is at our high altar, you see that each individual person who is a son or a daughter of God is centered in the Holy Spirit, centered in the Mentor, the Holy Christ Self, centered in the Threefold Flame, and that empowerment comes from within. It doesn't just come from without. It comes from the deep knowing that we have a part to play in God.
 
 [00:49:55] Art Bell:  
 Can people right now, organized religion, except perhaps at the edges, is shrinking in size rapidly, and so it is reasonable then to ask whether it's possible for people to get back to God without returning to organized religion.
@@ -614,7 +614,7 @@ And suddenly you're very public again. What changed? Why did you decide to do th
 Because I feel that we have a window of opportunity for of three years or less to give people a real spiritual dimension and a Holy Spirit centered life, where no matter what happens happens to them, whether we go into a golden age or whether we see a period of great darkness, that the people I talk to that I give that empowerment to of the science of the spoken word that they will have something to hang on to, no matter what happens in this world, in the United States, in the whole planet.
 
 [01:01:13] Art Bell:  
-Do you think, in fact, life will go on? I visualize a change, and I don't I don't know what it is. Whether it is a gigantic spiritual event, a physical event like a war, I have no idea. I just know we're racing towards something, and it seems to me there will be something on the other side of that. It's not the end of the world, but there's going to be a big change, isn't there?
+Do you think, in fact, life will go on? I visualize a change, and I don't know what it is. Whether it is a gigantic spiritual event, a physical event like a war, I have no idea. I just know we're racing towards something, and it seems to me there will be something on the other side of that. It's not the end of the world, but there's going to be a big change, isn't there?
 
 [01:01:36] Elizabeth Clare Prophet:  
 I think so. I think that life will go on, but it may go on quite differently. And I think it depends how much prayer force we bring to the altars of our churches, our synagogues, our mosques, our temples.
@@ -1121,7 +1121,7 @@ Okay. This one is called the Living Flame of Cosmic Freedom. It says, "I am the 
 So there you are, sir.
 
 [01:38:22] Caller 6 (Russell):  
-That's great. So I, so I can see how that would work perfect for me. But what about when I apply it for like nuclear war and stuff like that? Like I don't want it to happen.
+That's great. So I can see how that would work perfect for me. But what about when I apply it for like nuclear war and stuff like that? Like I don't want it to happen.
 
 [01:38:32] Art Bell:  
 In other words, what can you do to prevent what seems to be?
@@ -1742,7 +1742,7 @@ Right.
 And and they paint her the same way every time.
 
 [02:21:27] Caller 20 (William):  
-Well, I'll tell you, I have a group of friends out here. We're all in the church, and we listen to your show every night. And I think the thing we like about you too, and I think most of your callers could probably agree with this, is the quality of the heart. People can lie, but you know, when you get to a point, you can you can see through it.
+Well, I'll tell you, I have a group of friends out here. We're all in the church, and we listen to your show every night. And I think the thing we like about you too, and I think most of your callers could probably agree with this, is the quality of the heart. People can lie, but you know, when you get to a point, you can see through it.
 
 [02:21:47] Caller 20 (William):  
 Yeah.

@@ -1508,7 +1508,7 @@ In other words, because of the way everything is compartmentalized, they could k
 If there were five physicists, they had to work on the same project. Right. Each one would have the security, probably security, tracer on it, and they would have a different marker. They would identify which compartment it came from. So they would be able to identify the specific individual within a matter of hours. They would, if I was the one to receive it, they would never talk to me. They would come around. They would knock on that individual's door, and at that point, that man is in deep doo. I mean, he is. In other words, no
 
 [02:41:42] Art Bell:  
-Matter how you protect your source, the mere imparting of the information is going to tell is going to tell those who are watching over all this exactly where it came from.
+Matter how you protect your source, the mere imparting of the information is going to tell those who are watching over all this exactly where it came from.
 
 [02:41:52] Jaime Shandera:  
 Right. And so, so here's what would happen. What would happen next is they would then say, all right, we can destroy your future. We can jail you, we can blackball you, we can do anything you want. But before we make our mind up, here, give this to your journalist.

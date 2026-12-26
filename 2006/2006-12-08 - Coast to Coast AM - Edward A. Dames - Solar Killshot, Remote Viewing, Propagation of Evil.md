@@ -298,7 +298,7 @@ Yes.
 So, if I'm getting this right, then you want contact, and you apparently feel that intervention is the only way you're going to live. Is that is that is that it?
 
 [00:38:06] Edward A. Dames:  
-I thought the intervention was was a doable thing. I was looking for intervention on a global scale, but I don't think that's going to happen. What I think will happen is essentially a description of what this pickup from particular rallying points around the globe is going to consist of. In other words, if we if we can decompress people with the idea that hey, certain folks are going to leave, and this is how it's going to go down, and this is the agency that's doing it, if that if that can if to work on that idea, I mean that's what will exactly in fact happen in terms of contact. I don't know, but my hope is that escape exodus essentially an exodus.
+I thought the intervention was was a doable thing. I was looking for intervention on a global scale, but I don't think that's going to happen. What I think will happen is essentially a description of what this pickup from particular rallying points around the globe is going to consist of. In other words, if we can decompress people with the idea that hey, certain folks are going to leave, and this is how it's going to go down, and this is the agency that's doing it, if that if that can if to work on that idea, I mean that's what will exactly in fact happen in terms of contact. I don't know, but my hope is that escape exodus essentially an exodus.
 
 [00:38:49] Art Bell:  
 All right, look, you're going to be on your way to Ukraine shortly. This is obviously a very hot time with all of this going on. Will your research number one, continue. When you get to Ukraine, number two, am I going to be able to still get you on the air and get the latest reports from you about what's going on and happening?
@@ -351,7 +351,7 @@ I Ed Dames was talking about the kill shot, I was curious. In the past, you've t
 Yeah, well, one I've always said, sir, is that I will stop toying with it. I will stop experimenting with it. But I've always had a caveat that if something was coming our way that would virtually wipe out mankind. Then, at that point, I guess we wouldn't have much to lose, would we? So, if I see signs that that go even beyond what we see tonight, then yes, yes, yes. So that's your answer, yes. But you know, if we have no warning, if it's like you know a solar bullet that comes with all of eight minutes to get ready for it, then there's not much we can do.
 
 [00:49:12] Caller 1 (Truett):  
-Right. Well, I guess there's probably going to be no warning at all. Really, for something like a kill shot from the sun, we wouldn't know anyway. So we would have to do some kind of for for plan for it. I'm not sure what the word is, but on the other thing you were talking about, what is these what's happening to humankind now that we're wanting to kill innocent civilians? I'm coming to the conclusion that it's all about capitalism. I mean, when you when you look at these people over in other countries who are committing themselves, you know, committing suicide with themselves, and because they had no other alternative or option, I'm sure a lot of it has to do with lack of resources, lack of money, lack of anything to lack of. I
+Right. Well, I guess there's probably going to be no warning at all. Really, for something like a kill shot from the sun, we wouldn't know anyway. So we would have to do some kind of for for plan for it. I'm not sure what the word is, but on the other thing you were talking about, what is these what's happening to humankind now that we're wanting to kill innocent civilians? I'm coming to the conclusion that it's all about capitalism. I mean, when you look at these people over in other countries who are committing themselves, you know, committing suicide with themselves, and because they had no other alternative or option, I'm sure a lot of it has to do with lack of resources, lack of money, lack of anything to lack of. I
 
 [00:49:53] Art Bell:  
 Don't believe it. Listen, let me stop you. I don't believe it, and here's why I don't believe it. You can look on Google. I just printed it out the other day. The United States is not one of the happiest countries. It's not one of the saddest countries, but they did a rating of happy. You know, they they went. In fact, I'll see if I can go find a list. I hope it wasn't tossed. I put it out in the living room earlier, and the Philippine people, for example, they are just most of them are terribly poor. They are so poor. Oh God, it's so sad. They're so poor. But sir, they are one of the happiest people on the face of the globe, and they, as a general rule, other than terrorism in the south, little spots of it, other than that, they don't blow themselves up. They don't do that kind of thing. And and and here we are, America, a big rich nation, and we have people who sequester themselves in buildings with high-powered rifles, taking out as many as they can before they're taken out. Now, what the hell's that all about?
@@ -719,7 +719,7 @@ You may indeed.
 Please. I actually was thinking in the morning light. In the morning, the divine light comes, and actually you can see the sparkling lights going to the heavens, like the actually the souls that have made it to heaven. Now there's actually the other side too, where you can I mean you can see these little red lights like channel off, and in the center you can actually see the sparkling lights of I guess the decision making, what I would call it.
 
 [01:27:34] Art Bell:  
-Decision making. What do you, what do you mean by that?
+Decision making. What do you mean by that?
 
 [01:27:37] Caller 9 (Donna):  
 I would say that would be purgatory. Purgatory. Correct. I mean, whether you're going to go to heaven or hell, and and what's what's what's what it taught me about seeing all this and trying to actually convince people to come look and is that my I've never been more sound in my spirituality and I believe that what everybody chooses for their spirituality is it's not shown there you know there's no right, there's no wrong religion. There's you know it's absolutely just beautiful it's peaceful you know I mean it may be scary to other people but I believe that's what the world is missing is that if they could see that there is good and there is bad and it's right there in front of their eyes I mean it it happens every other day you can see it all right well
@@ -761,7 +761,7 @@ So you didn't much like Ed's description of people getting vacuumed up, but not 
 That goes yeah. That ties back into the statement that I made, where all things work together for the good of them who are in the call, who are the call of Christ Jesus. He simply, you know, through he's an enhanced human being, and what he's simply doing is he's lending credibility to something that's going to actually occur. And folks like,
 
 [01:32:35] Art Bell:  
-All right, John, I appreciate your call. I've got to scoot. Ed is an enhanced human being, huh? Well, perhaps so. It may be that the ability to remote view would certainly be considered an enhancement, right? But it's not exactly a biological enhancement because it's something that, according to Ed and many others, can be learned by virtually anybody. So perhaps enhancement is in our in our own hands, so to speak. Wildcard line three, Ray in Florida, you're on the air.
+All right, John, I appreciate your call. I've got to scoot. Ed is an enhanced human being, huh? Well, perhaps so. It may be that the ability to remote view would certainly be considered an enhancement, right? But it's not exactly a biological enhancement because it's something that, according to Ed and many others, can be learned by virtually anybody. So perhaps enhancement is in our own hands, so to speak. Wildcard line three, Ray in Florida, you're on the air.
 
 [01:33:11] Caller 11 (Ray):  
 Merry Christmas, Art.
@@ -788,7 +788,7 @@ Yes, sir. I'd like to start this conversation by saying I want to tell you somet
 Okay.
 
 [01:37:11] Caller 12 (Ken):  
-Okay. And I know that you can know God, and this and this is basically how it's done. When you hold yourself to Christ's standards, you try to keep His law. The law acts like a plow, and it also acts like going through labor pains. And after a few times of being tried and through this, he will really will reveal himself unto you. This is called the beatific vision, and it's look. You can look it up in the dictionary. I went through this vision. I know my Lord and Savior. I know He's no liar. That's what you have to know.
+Okay. And I know that you can know God, and this is basically how it's done. When you hold yourself to Christ's standards, you try to keep His law. The law acts like a plow, and it also acts like going through labor pains. And after a few times of being tried and through this, he will really will reveal himself unto you. This is called the beatific vision, and it's look. You can look it up in the dictionary. I went through this vision. I know my Lord and Savior. I know He's no liar. That's what you have to know.
 
 [01:37:48] Art Bell:  
 Okay. Well, I'm envious of you that you know this. I wish I did.
@@ -800,7 +800,7 @@ And you can. It's available to all. It says who's whoever will. So it's a matter
 Okay.
 
 [01:38:03] Caller 12 (Ken):  
-And it's you know it's just in doing it. You know if you if you follow what he says do and you hold yourself to his standards, you don't add nothing to it or take nothing from it.
+And it's you know it's just in doing it. You know if you follow what he says do and you hold yourself to his standards, you don't add nothing to it or take nothing from it.
 
 [01:38:15] Art Bell:  
 Okay,

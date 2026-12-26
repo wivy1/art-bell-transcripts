@@ -1131,7 +1131,7 @@ Right.
 Do you?
 
 [01:17:03] Caller 20 (Patrick):  
-No, I do not, and I'm aware of that. It's one thing I would, I would wonder about. I know they've been reporting that there were two two suicide notes that he left.
+No, I do not, and I'm aware of that. It's one thing I would wonder about. I know they've been reporting that there were two two suicide notes that he left.
 
 [01:17:15] Art Bell:  
 Right. One for the enlisted men.
@@ -1254,7 +1254,7 @@ All right. Let's find out why Douglas thinks they are. Douglas, you're on the ai
 Okay. What is what is your problem with the racial aspect that we're talking about here? From the There's
 
 [01:25:46] Caller 23 (Douglas):  
-No need to be antagonistic. It's not my problem. And if you're if you're trying to cast aspersions upon me, make this an ad hominem argument.
+No need to be antagonistic. It's not my problem. And if you're trying to cast aspersions upon me, make this an ad hominem argument.
 
 [01:25:56] Art Bell:  
 Okay. Well, he hasn't he hasn't said anything to you yet.
@@ -1329,7 +1329,7 @@ I understand. I understand. I watched sixty minutes.
 Moreover, America is disintegrating because of race mixing.
 
 [01:29:30] Caller 24 (Curtis):  
-I don't think that we should we should point the finger at ethnicity. I think everybody in this country is responsible for what happens in this country. We can't just point the finger at ethnicity. I don't understand why this race. I mean, why the human race here can't work together homogeneously.
+I don't think that we should point the finger at ethnicity. I think everybody in this country is responsible for what happens in this country. We can't just point the finger at ethnicity. I don't understand why this race. I mean, why the human race here can't work together homogeneously.
 
 [01:29:45] Art Bell:  
 Well, let him answer that. Why can't they?
@@ -1536,7 +1536,7 @@ Yeah, I'm curious too.
 I came to the Los Angeles area and saw how basically governments are disproportionately staffed. If you go into the United States District Court, for example, in Los Angeles for the Central District, it's almost all black women. If you go into other courts in Los Angeles, you'll find they're disproportionately staffed by black women, sometimes other minority groups, who seem to be in clusters. This is part of the group think. This is part of the herd instinct, and it's not healthy. You also find out that when you have bad policies in government, they're widely followed by these people who don't stand up and think for themselves. And I can give you one good example: car insurance. That a lot of less intelligent people tend to be more inclined to buy the insurance if they can afford it, if they can barely afford it, and they're they are insurance poor for that reason. What actually poor people do not need car insurance because if poor people get in a car wreck, all they have to do is do a bankruptcy, and they don't have to pay the judgment anyway. This simple truth is not understood. They think that they're smart to buy insurance. is only smartly purchased by people who have assets they can lose by bankruptcy.
 
 [01:38:21] Caller 24 (Curtis):  
-Yeah, but this poor poor person's theory that you're applying applies to all the races. There are whites that are poor that live in a culturally dense area of Los Angeles. They can they can buy this insurance or whatever you're talking about and file Chapter Seven or bankruptcy. How do you explain that?
+Yeah, but this poor poor person's theory that you're applying applies to all the races. There are whites that are poor that live in a culturally dense area of Los Angeles. They can buy this insurance or whatever you're talking about and file Chapter Seven or bankruptcy. How do you explain that?
 
 [01:38:38] Caller 23 (Douglas):  
 Well, you missed my point. My I don't think
@@ -1896,7 +1896,7 @@ No, where the point lies is, is we, our forefathers brought the blacks over here
 Heard you say that before.
 
 [01:55:20] Caller 28 (Dale):  
-Right. It. What happened was it created a population mass, and with that, with that, that much opening of freedom for different, different cultures, it everything started getting swamped here, and that's and that's where it started coming more abundant. People started rushing in over here because there was more openness, there was more freedom as far as the government. Everything was more relaxed.
+Right. It. What happened was it created a population mass, and with that, with that, that much opening of freedom for different, different cultures, it everything started getting swamped here, and that's where it started coming more abundant. People started rushing in over here because there was more openness, there was more freedom as far as the government. Everything was more relaxed.
 
 [01:55:43] Caller 29 (Shirley):  
 That was wrong.
@@ -2425,7 +2425,7 @@ I know.
 It's heading towards a disaster.
 
 [02:23:44] Art Bell:  
-I know. I know, and it's and it's picking up, speeding up along with everything else that seems to be going wrong. This hatred is building. There are more devotees, more followers, more people who, if they don't have their heads shaved, they ought to have.
+I know. I know, and it's picking up, speeding up along with everything else that seems to be going wrong. This hatred is building. There are more devotees, more followers, more people who, if they don't have their heads shaved, they ought to have.
 
 [02:24:03] Caller 37 (Joe):  
 Yeah, if you don't, you don't Believe in the right God, you dead. If you don't have the right color, you dead.

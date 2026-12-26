@@ -487,7 +487,7 @@ Oh, oh! Lying in the morgue in cold storage for three days-yes, that that's awfu
 Sends shivers up your spine, doesn't it?
 
 [00:48:38] Art Bell:  
-It truly does. And I forget who it was. I was interviewing another physician who told me that in the very old days, they would actually bury people with a rope and and and and a bell up top, so that in case they woke up, they could pull on yank on this rope, and a bell would ring, and I guess whoever was overseeing the cemetery would dig them up.
+It truly does. And I forget who it was. I was interviewing another physician who told me that in the very old days, they would actually bury people with a rope and a bell up top, so that in case they woke up, they could pull on yank on this rope, and a bell would ring, and I guess whoever was overseeing the cemetery would dig them up.
 
 [00:49:00] T. Lee Baumann:  
 Well, exactly. I've heard stories like that. The stories I've heard were more in relation at periods when narcolepsy was a real fear, when people would actually pass out and appear to be dead, which might you know go on for hours, if not longer, and these people would be buried. Of course, I would question how thorough that physical exam was at the time, but apart from that type of natural medical disorder, I think, you know, there still are cases where people have perhaps been buried when they might might still
@@ -627,7 +627,7 @@ That's really something. I would say the odds of that being a coincidence can't 
 But that is, you know, terming myself as psychically deprived except for that single experience.
 
 [01:03:32] Art Bell:  
-I've only had a couple myself, a couple of things in my whole life. So I don't, I don't think for the average person they're normal, they're Abby Normal. And if you're lucky, you have one or two in your life, and just enough to know that it can happen.
+I've only had a couple myself, a couple of things in my whole life. So I don't think for the average person they're normal, they're Abby Normal. And if you're lucky, you have one or two in your life, and just enough to know that it can happen.
 
 [01:03:48] T. Lee Baumann:  
 Exactly, I agree with that.
@@ -660,7 +660,7 @@ Yes,
 That must mean that most physicians, emergency room physicians, and so forth, have the same experience fairly frequently, and they don't talk about it.
 
 [01:06:26] T. Lee Baumann:  
-Well, they don't talk about it, and as we alluded to earlier in the conversation, many of these people are indeed atheists and agnostics, and they cannot they cannot understand in the least how these young people, you know, people with everything in the future look forward to, would come back and be upset that they were brought back from the dead. You know, to them, least of all, does it make any sense? To someone like me, who am now very spiritual, I think it makes you know excellent sense. But for an atheist, you know, to be challenged in the emergency room with such bitterness and anger, they have real difficulty accepting that.
+Well, they don't talk about it, and as we alluded to earlier in the conversation, many of these people are indeed atheists and agnostics, and they cannot understand in the least how these young people, you know, people with everything in the future look forward to, would come back and be upset that they were brought back from the dead. You know, to them, least of all, does it make any sense? To someone like me, who am now very spiritual, I think it makes you know excellent sense. But for an atheist, you know, to be challenged in the emergency room with such bitterness and anger, they have real difficulty accepting that.
 
 [01:07:16] Art Bell:  
 God at the Speed of Light. Your book apparently helped to inspire CBS's Joan of Arcadia. How did all that occur?

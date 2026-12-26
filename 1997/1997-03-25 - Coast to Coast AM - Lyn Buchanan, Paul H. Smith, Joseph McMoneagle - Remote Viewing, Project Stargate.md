@@ -86,7 +86,7 @@ Maybe I can add something here that will clarify. This is Joe. One of the things
 Would the three of you agree that it is the end of secrets as we have known them?
 
 [00:17:34] Paul H. Smith:  
-Paul, here, I wouldn't say it quite so precisely. One of the factors. Let's let's go back to the mind reading thing. One of the things you have to recall is how confusing everyone's thoughts are. Anyway, I mean we can we can think about one thing while we end up doing something else altogether. If we were reading Saddam Hussein's mind, you know, again not literally like that, but if we were doing that, we might pick up in the morning when he's in a bad mood and he intends to invade Kuwait tomorrow. And then later on the afternoon, he's already changed his mind and decided to do it some other time. You know, so and so it's never never quite that precise.
+Paul, here, I wouldn't say it quite so precisely. One of the factors. Let's let's go back to the mind reading thing. One of the things you have to recall is how confusing everyone's thoughts are. Anyway, I mean we can think about one thing while we end up doing something else altogether. If we were reading Saddam Hussein's mind, you know, again not literally like that, but if we were doing that, we might pick up in the morning when he's in a bad mood and he intends to invade Kuwait tomorrow. And then later on the afternoon, he's already changed his mind and decided to do it some other time. You know, so and so it's never never quite that precise.
 
 [00:18:13] Art Bell:  
 Oh boy, that that would be it. Must be very difficult for the remote viewer when you're dealing with a human target, which would, as you point out, change its mind.
@@ -191,7 +191,7 @@ No, from a research standpoint, everything that we have in the database that we'
 The eight won't be. All right. Our government, at least according to the Nightline program that ran, financed Stargate over 20 years with $20 million or something like that. At the end of which they more or less declared it to be a failure and stopped the program. So all three were in it. Was it a failure? This
 
 [00:26:52] Paul H. Smith:  
-Is Paul. No, it was far from being a failure. In fact, I back while I was still on active duty, I wrote a review of the CIA report on that, which I discussed many of the problems with that report. It, you know, it's hard to say for sure, but it almost looked like it was consciously intended to prove that the program was faulty, and yet they did not consider anywhere near all of the evidence available to make that determination. From my own experience, and I think the other two will agree, while there were times when we fell flat on our faces, there, there were times when we were unbelievably successful as well. That kind of holds true of any of the various intelligence disciplines. None of them are 100%. None of them are even close to 100%. Sometimes they're very successful, and sometimes they're not. So I would I would say we were at least as successful as any of the other intelligence disciplines, and sometimes perhaps more so.
+Is Paul. No, it was far from being a failure. In fact, I back while I was still on active duty, I wrote a review of the CIA report on that, which I discussed many of the problems with that report. It, you know, it's hard to say for sure, but it almost looked like it was consciously intended to prove that the program was faulty, and yet they did not consider anywhere near all of the evidence available to make that determination. From my own experience, and I think the other two will agree, while there were times when we fell flat on our faces, there, there were times when we were unbelievably successful as well. That kind of holds true of any of the various intelligence disciplines. None of them are 100%. None of them are even close to 100%. Sometimes they're very successful, and sometimes they're not. So I would say we were at least as successful as any of the other intelligence disciplines, and sometimes perhaps more so.
 
 [00:27:55] Art Bell:  
 Well, if that's true, then the declaration that it was a failure was was an intentional piece of disinformation, or otherwise known as a lie.
@@ -209,7 +209,7 @@ This is Joe. One of the a very very good example of that, since you brought up t
 Well, at least publicly. Now they suggested they stopped the remote viewing program altogether, and Stargate indeed has been disbanded. However, do all of you agree that the government is now doing absolutely no remote viewing work whatsoever? What do you believe?
 
 [00:30:02] Joseph McMoneagle:  
-This is Joe. I would agree with that. I have no knowledge whatsoever of anything that the government is now doing, either from a research or a collection standpoint, and and that's okay. I happen to think that this belongs in the private sector or belongs in the in the in the public sector where many labs and many individuals can be participating in the research. Only I I would have to add that I think if any of that research is being done publicly, then it needs to be open to peer review and evaluation, criticism, discussion, that sort of
+This is Joe. I would agree with that. I have no knowledge whatsoever of anything that the government is now doing, either from a research or a collection standpoint, and and that's okay. I happen to think that this belongs in the private sector or belongs in the public sector where many labs and many individuals can be participating in the research. Only I I would have to add that I think if any of that research is being done publicly, then it needs to be open to peer review and evaluation, criticism, discussion, that sort of
 
 [00:30:39] Art Bell:  
 Thing. Can you, Joe, tell me whether the stock market's going to go up or down tomorrow?
@@ -461,7 +461,7 @@ Nickname that was given to him in the unit before he came to us. He was called D
 Would you say that he has seen things that the rest of you have not seen?
 
 [00:52:45] Joseph McMoneagle:  
-That would be a fair assumption. This is true, and that's fine. One of the remarkable things about remote viewing is that when you when you make a prediction or you make a statement about something, one would hope that there would be some validity or some method by which you could prove validity or the veracity of the information.
+That would be a fair assumption. This is true, and that's fine. One of the remarkable things about remote viewing is that when you make a prediction or you make a statement about something, one would hope that there would be some validity or some method by which you could prove validity or the veracity of the information.
 
 [00:53:05] Art Bell:  
 Sure.
@@ -482,7 +482,7 @@ So forth. Okay, but if yes, but if if the controls were set up independently fro
 Sure, right. This is Joe. I'd like to say something about that. He doesn't accept the current scientific controls that have been verified, proven, and used across nine to eleven labs in the world, and so he's not hardly going to come on your show, Art, and and establish a valid or reasonable protocol and allow someone to attempt to do the remote viewing. So I have to support Ed in this because he really hasn't been proffered the opportunity to demonstrate under an appropriate protocol.
 
 [00:56:11] Art Bell:  
-Well, basically, the Amazing Randi wrote back to me and said, "I won't come on your program because I can't be in the studio with you." Well, either is Ed Dames. He's on the phone. He said further, CNN has made yourself and myself an offer to do a weekly program. It is true. CNN has approached me and has approached Randi to do a kind of point-counterpoint program, and I feel it would it would water down that program, and so I don't want to come on your show. All reasons that I considered unreasonable in terms of trying to set something up to really meet this challenge.
+Well, basically, the Amazing Randi wrote back to me and said, "I won't come on your program because I can't be in the studio with you." Well, either is Ed Dames. He's on the phone. He said further, CNN has made yourself and myself an offer to do a weekly program. It is true. CNN has approached me and has approached Randi to do a kind of point-counterpoint program, and I feel it would water down that program, and so I don't want to come on your show. All reasons that I considered unreasonable in terms of trying to set something up to really meet this challenge.
 
 [00:56:45] Joseph McMoneagle:  
 I agree. Where this is Joe, where where he essentially wants to hold all the marbles and make all the rules. That's in itself a invalidation of a truly scientific test. These things have to be open for discussion and bantering argument, and they are so within normal science. So he's actually violating the very rules that he says he has established.
@@ -497,7 +497,7 @@ This is Paul. Yes, as a matter of fact, the past is easier to do. The future is 
 Wow.
 
 [00:57:54] Joseph McMoneagle:  
-One of the problem. This is Joe. One of the problems you might you might run into in remote viewing the future. If you go out too many years, you may you may in fact have a 100% correct remote viewing. But since it involves some something that might pertain to technology or something that we don't yet know about, there's no conceptual conceptualization that you can put it in no order that will make sense. So, you run into some technical problems when you remote view the past. There's an even more interesting problem. History is sort of mobile, and history seems to be written to support whatever the political or social requirements of the present are
+One of the problem. This is Joe. One of the problems you might run into in remote viewing the future. If you go out too many years, you may in fact have a 100% correct remote viewing. But since it involves some something that might pertain to technology or something that we don't yet know about, there's no conceptual conceptualization that you can put it in no order that will make sense. So, you run into some technical problems when you remote view the past. There's an even more interesting problem. History is sort of mobile, and history seems to be written to support whatever the political or social requirements of the present are
 
 [00:58:35] Art Bell:  
 That's right.
@@ -761,7 +761,7 @@ Anybody have comments on it?
 I really, I think he was, I think he was set up for a trap and fell into it.
 
 [01:26:40] Joseph McMoneagle:  
-I, uh, this is Joe. I, you know, I really enjoyed his book, Cosmic Voyage. I, I think it was a wonderful book. I, I guess one of my problems is whenever someone needs to use remote viewing to validate their perceptions in a way that that creates possible, possible irresponsible panic or problems with the listening viewers. Then, then I think they're possibly playing with some ethical boundaries that need to be need to be underscored or looked at.
+I, uh, this is Joe. I, you know, I really enjoyed his book, Cosmic Voyage. I, I think it was a wonderful book. I, I guess one of my problems is whenever someone needs to use remote viewing to validate their perceptions in a way that that creates possible, possible irresponsible panic or problems with the listening viewers. Then, then I think they're possibly playing with some ethical boundaries that need to be underscored or looked at.
 
 [01:27:20] Art Bell:  
 All right, Ed Dames has complained bitterly that Courtney Brown modified the original protocols that you all suggest you have maintained fairly closely the military protocols. And I would like to ask if there's any basis to that. But look, guys, we're at the Look, guys, we're at the top of the hour. Anybody here have to bail out or can you stick around a little bit?
@@ -1166,7 +1166,7 @@ I would agree with that,
 Stephen. Is it one of those things that once you have begun? I mean, I have yet to talk to a remote viewer who was involved in the government program or otherwise who has said this is lousy. I'm bored or I'm uninterested. I'm not doing it anymore. Is it one of those things that once you've done, you will always do?
 
 [02:09:57] Joseph McMoneagle:  
-This is Joe. It's I. I always tell people that if you if you wanted me to sell my experience in this for $10 million, I probably wouldn't do it. However, if you offered me ten million at the beginning to do it, and then I knew what I knew now, I probably wouldn't participate.
+This is Joe. It's I. I always tell people that if you wanted me to sell my experience in this for $10 million, I probably wouldn't do it. However, if you offered me ten million at the beginning to do it, and then I knew what I knew now, I probably wouldn't participate.
 
 [02:10:13] Art Bell:  
 I guess. Yeah, that's a good answer. That's really a good answer. All right. Well, we're about out of time. Anybody want to issue any final words here? I, of course would love to have you all back at some future point. But any any final words for the American audience that is intensely interested in this whole thing you've been doing?
@@ -2053,7 +2053,7 @@ Yeah,
 And and now there's one evil dude.
 
 [03:08:53] Art Bell:  
-How do you how do you learn to let it go? I was a nine one one dispatcher for Monterey County for a year, and it damn near killed me. I actually had to leave because I kept taking my job home with me.
+How do you learn to let it go? I was a nine one one dispatcher for Monterey County for a year, and it damn near killed me. I actually had to leave because I kept taking my job home with me.
 
 [03:09:07] Lyn Buchanan:  
 Yeah,
@@ -2287,7 +2287,7 @@ Yes, huh. If you if you see the future and it's not what you want it to be, then
 Changing it. One obvious question for a remote viewer is: Have you ever thought of, or in fact, have you remote viewed your own time of death?
 
 [03:25:41] Lyn Buchanan:  
-Yes, I have. huh. I find it to be fairly peaceful death. I don't know how much that is wishful thinking, but that's you know the impression I got. Now this was in a sealed envelope, so that I didn't know what I was what I was viewing, what the target was, and basically what I got was an old fat man with you know in a bed with people around him that cared.
+Yes, I have. huh. I find it to be fairly peaceful death. I don't know how much that is wishful thinking, but that's you know the impression I got. Now this was in a sealed envelope, so that I didn't know what I was viewing, what the target was, and basically what I got was an old fat man with you know in a bed with people around him that cared.
 
 [03:26:15] Art Bell:  
 Well, that's good result. I I wonder though about the danger of giving somebody a target of that nature. In other words, if instead of the old fat guy in the bed with all his friends around, you saw you know a Mack truck bearing down on you, oh yeah, psychologically injuring injurious results.

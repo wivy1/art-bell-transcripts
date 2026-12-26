@@ -2044,7 +2044,7 @@ Somehow came over here. You've got a tracheal mite and a varroa mite,
 Right?
 
 [01:50:21] Caller 35 (Rich):  
-And the, if I'm, if I'm correct, I believe the tracheal mite attached itself to the bee, and for lack of better description, kind of drains the blood out of it. This is usually something that occurs during the winter.
+And the, if I'm correct, I believe the tracheal mite attached itself to the bee, and for lack of better description, kind of drains the blood out of it. This is usually something that occurs during the winter.
 
 [01:50:41] Art Bell:  
 What will happen? Yes, I'm aware of all this. It sounds like a tracheal mite has attached itself to you. Are Are you okay?
@@ -2056,7 +2056,7 @@ Yes. A little cold. I've got going on here.
 Yes. If the majority of the honey bees or the wild bees disappear, I'm more interested since it is occurring and what the impact of that will be.
 
 [01:51:03] Caller 35 (Rich):  
-Well, from what I understand, first of all, you know, I don't, I don't believe that this is going to be as significant as people think it's going to be.
+Well, from what I understand, first of all, you know, I don't believe that this is going to be as significant as people think it's going to be.
 
 [01:51:14] Art Bell:  
 Well, if 80% of them are gone, and I believe that is an accurate figure, that would seem fairly serious to me.
@@ -3158,7 +3158,7 @@ I tell you, I don't attribute it to formal education.
 Yeah.
 
 [02:29:50] Art Bell:  
-If I if I seem well rounded to you, it's because I've done a ton of travel. It's because my parents inculcated into me the passion to read. It's because I've had a lot of different jobs and I've done a lot of different things in my life. And so, what you hear from me is not a result of two years of college; it's a result of real life experience.
+If I seem well rounded to you, it's because I've done a ton of travel. It's because my parents inculcated into me the passion to read. It's because I've had a lot of different jobs and I've done a lot of different things in my life. And so, what you hear from me is not a result of two years of college; it's a result of real life experience.
 
 [02:30:14] Caller 56 (George):  
 Hey, well, there may be hope for me yet.

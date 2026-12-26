@@ -488,7 +488,7 @@ You did. What have you learned about the big stinky animal?
 Well, they stink, but also we've learned an amazing thing. There is four of us sitting around a table here, drinking a bottle of Canadian Club, and we came to an amazing conclusion about the USA.
 
 [00:53:21] Art Bell:  
-Ah, well, when you when you have enough Canadian Club, that is possible. What have you concluded?
+Ah, well, when you have enough Canadian Club, that is possible. What have you concluded?
 
 [00:53:27] Caller 6:  
 Well, your militia problem,
@@ -563,7 +563,7 @@ Well, no, it's not anti-American, but we're just kind of thinking that militia t
 All right, how is the weather in the Arctic, sir?
 
 [00:55:26] Caller 6:  
-All right, Right now, well, this is in this is in Canadian metric stuff, so okay, it's minus 44 Celsius, so it's about I guess that'd be 43 Fahrenheit, minus 43 Fahrenheit, minus
+All right, Right now, well, this is in Canadian metric stuff, so okay, it's minus 44 Celsius, so it's about I guess that'd be 43 Fahrenheit, minus 43 Fahrenheit, minus
 
 [00:55:41] Art Bell:  
 43 degrees, 43 degrees below zero.
@@ -1382,7 +1382,7 @@ That's right.
 Okay. Let me ask you this: Do you have to have somebody to go with, or can you go by yourself?
 
 [01:33:22] Paul Niskanen:  
-Well, you can go by yourself. It's always fun to travel with someone if you if you have a traveling companion. But we're matching folks, like we did last year, and it was very successful. So that if you're a single traveler, we'll match you in a stateroom. We'll try and we'll get some information about you, and we'll do our best to try and put you with someone, of course, of the same gender and somewhat of the same interests, if we can.
+Well, you can go by yourself. It's always fun to travel with someone if you have a traveling companion. But we're matching folks, like we did last year, and it was very successful. So that if you're a single traveler, we'll match you in a stateroom. We'll try and we'll get some information about you, and we'll do our best to try and put you with someone, of course, of the same gender and somewhat of the same interests, if we can.
 
 [01:33:48] Art Bell:  
 All right. A lot of people will probably sit out there and say, " Well, it sounds wonderful. Doesn't leave till August 3rd. Why do I have to be concerned about booking or talking to anybody about it now? It's August 3rd. That's a long ways..."
@@ -1457,7 +1457,7 @@ I got you. All right. Now I want to ask a question. We're going to be in St. Pet
 Yes,
 
 [01:36:30] Art Bell:  
-But I might get a wild hair and want to go to Moscow. Could I make a side trip to Moscow if I if I have the guts?
+But I might get a wild hair and want to go to Moscow. Could I make a side trip to Moscow if I have the guts?
 
 [01:36:40] Paul Niskanen:  
 There will be a side trip offered. It's by flight that you'll board a plane and fly to Moscow, have a full day of sightseeing there, and then be brought right back by plane back to the ship.
@@ -1505,7 +1505,7 @@ Helsinki, Finland.
 Helsinki was at one time controlled by the Swedes, and then for a hundred years controlled by the Russians. So, it's a mixture of architecture, a very friendly place, and a very beautiful city. And it'll be fun after Saint Petersburg to come out to this modern, friendly city.
 
 [01:39:20] Art Bell:  
-And when you get to cities like this, you can either I should tell everybody, go for the traditional sightseeing tours of the truly beautiful places, or you can go out and find the nightlife. Or you know, it's kind of like you're not tied to any sort of tour. You can you can go out and venture venture on your own.
+And when you get to cities like this, you can either I should tell everybody, go for the traditional sightseeing tours of the truly beautiful places, or you can go out and find the nightlife. Or you know, it's kind of like you're not tied to any sort of tour. You can go out and venture venture on your own.
 
 [01:39:41] Paul Niskanen:  
 Exactly. In most of the places we'll be visiting, Art, the ship pulls right up into the center of the city, so it's your hotel that you haven't had to change to pack and unpack again. Your hotel pulls right up into the city, and you can walk ashore and do everything on your own if that's what is your fancy.
@@ -1826,7 +1826,7 @@ To run out of the hotel to turn the cars on.
 I was very very lucky, and I got an opportunity to fly the Concorde to Paris. And when it took off from Las Vegas, it also knocked a whole bunch of people right up against the fence. My friend, I want to ask you something. I'm going, as you just may have heard, we're going to be in London in August. And if you had one thing, just one day in London, what would you say that we should be sure to go go and see?
 
 [01:55:20] Caller 11:  
-Oh, you can see the Tower of London itself, where you can see the Crown Jewels. You can go to Buckingham Palace, to Trafalgar Square. You can you can get a bus or a sightseeing tour, and it goes all round London for about oh £5, which would be about $7.50.
+Oh, you can see the Tower of London itself, where you can see the Crown Jewels. You can go to Buckingham Palace, to Trafalgar Square. You can get a bus or a sightseeing tour, and it goes all round London for about oh £5, which would be about $7.50.
 
 [01:55:44] Art Bell:  
 That's wonderful. And listen, my friend, thank you and thank you for your very sharp listening abilities. Okay. Take care. That's London, England, on our international line. Cool. You see, isn't this amazing? I always thought if I tried this, there would be a tremendous response, and frankly, it's much greater than than I even thought.
@@ -3159,7 +3159,7 @@ And they, of course, were shot.
 Correct.
 
 [02:45:37] Art Bell:  
-So then, as a 99th degree Mason, I could I could safely become president.
+So then, as a 99th degree Mason, I could safely become president.
 
 [02:45:43] Caller 28:  
 Right.

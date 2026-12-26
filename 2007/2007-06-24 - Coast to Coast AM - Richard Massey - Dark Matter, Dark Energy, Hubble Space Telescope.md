@@ -1619,7 +1619,7 @@ Hello.
 I was my question was with regards about the Bullet Cluster, fender bender, as you put it. Oh, I was wondering, applying our law of physics as we know it, and considering the different attributes of dark matter versus dark energy, as you explain them, looking at the unexpected behavior of the dark matter after the impact, is there any possibility that the dark matter was converted to dark energy?
 
 [02:35:34] Richard Massey:  
-Ooh. Well, we still see the dark matter, is the thing. We still, in the in the in the Bullet Cluster, we see this a lot of extra mass or a lot of invisible mass in a different place, crucially to the ordinary ordinary mass. But we still see it, and it's still there. It's just because it's dark matter, it passed through itself and carried on, and it's now a long way away from the point of impact. But it's still there.
+Ooh. Well, we still see the dark matter, is the thing. We still, in the Bullet Cluster, we see this a lot of extra mass or a lot of invisible mass in a different place, crucially to the ordinary ordinary mass. But we still see it, and it's still there. It's just because it's dark matter, it passed through itself and carried on, and it's now a long way away from the point of impact. But it's still there.
 
 [02:35:59] Art Bell:  
 Have you detected any slowing? Have you detected any slowing of the dark matter? Any movement, even a hint of movement, back toward the larger mass?

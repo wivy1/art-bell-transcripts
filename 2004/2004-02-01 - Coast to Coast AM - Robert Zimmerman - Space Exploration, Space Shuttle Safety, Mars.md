@@ -1649,7 +1649,7 @@ Right. And so he's climbing. They've been already out about four hours, five hou
 Right.
 
 [01:52:55] Robert Zimmerman:  
-So, and plus that he had a video camera and the wires got tangled up. So his partner climbs up to help, and meanwhile the astronaut, the cosmonaut's name was Artsebarsky, he rubs his chin at the base of his faceplate, so he can get like if he tilts his head down, he can kind of like get a little area. His chin clears the window. He can see a little bit, and it takes him about it takes him about two hours to get him back inside and close the hatch, which is just in time. They really were just about right over there.
+So, and plus that he had a video camera and the wires got tangled up. So his partner climbs up to help, and meanwhile the astronaut, the cosmonaut's name was Artsebarsky, he rubs his chin at the base of his faceplate, so he can get like if he tilts his head down, he can kind of like get a little area. His chin clears the window. He can see a little bit, and it takes him about two hours to get him back inside and close the hatch, which is just in time. They really were just about right over there.
 
 [01:53:24] Art Bell:  
 Where?

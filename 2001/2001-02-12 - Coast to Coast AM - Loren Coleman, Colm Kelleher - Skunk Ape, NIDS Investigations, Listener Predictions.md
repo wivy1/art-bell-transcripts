@@ -2324,7 +2324,7 @@ Probably not. But out of this economic rubble is where-and I believe this Russia
 the Antichrist.
 
 [03:30:43] Caller 13 (Jim):  
-Exactly, and he will he will rise because of the economic downturn and the economic misery of the people, and it'll probably take a while to actually ferment. He'll probably spend the first few years anyway, just kind of doing like Saddam Hussein did in his early part when we started paying attention to him, just being a general nuisance more than anything else, and then finally the general nuisance is going to turn into something more
+Exactly, and he will rise because of the economic downturn and the economic misery of the people, and it'll probably take a while to actually ferment. He'll probably spend the first few years anyway, just kind of doing like Saddam Hussein did in his early part when we started paying attention to him, just being a general nuisance more than anything else, and then finally the general nuisance is going to turn into something more
 
 [03:31:14] Art Bell:  
 As the turban turns.
@@ -2429,7 +2429,7 @@ Uh huh.
 Out of twelve thousand nine hundred twenty-nine members.
 
 [03:34:13] Art Bell:  
-Have you ever, have you ever seen a signal that got you jumping up and down while you were watching it crunch?
+Have you ever seen a signal that got you jumping up and down while you were watching it crunch?
 
 [03:34:21] Caller 15 (John):  
 Yeah, sure have. quite a few times when I used to run the graphic version. I run the command line now since it's a little faster.

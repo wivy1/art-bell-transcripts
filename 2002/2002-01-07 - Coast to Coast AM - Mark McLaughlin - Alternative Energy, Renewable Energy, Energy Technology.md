@@ -1919,7 +1919,7 @@ Caller.
 I can send to you the call number of the book that was published sometime in the future. I'm writing papers right now, but I can have it to you by Friday if you want.
 
 [01:54:08] Mark McLaughlin:  
-Oh, that would be great. I'm always interested in seeing what kind of information is out there, and I think one of the problems is one of the big problems that happens within any field. But as energy becomes more and more of a critical topic and such, you get all this just like this happening kind of with the global warming thing. You have all these competing and contrasting, you know, media that are. I think they really tend to confuse the picture, and they kind of make the regular person feel like, well, what can I do, or is this guy true, or is this guy real, is that right or not? But I can't go with I can't go with the eight years. But what was the second part of the question? I'm forgetting that now.
+Oh, that would be great. I'm always interested in seeing what kind of information is out there, and I think one of the problems is one of the big problems that happens within any field. But as energy becomes more and more of a critical topic and such, you get all this just like this happening kind of with the global warming thing. You have all these competing and contrasting, you know, media that are. I think they really tend to confuse the picture, and they kind of make the regular person feel like, well, what can I do, or is this guy true, or is this guy real, is that right or not? But I can't go with the eight years. But what was the second part of the question? I'm forgetting that now.
 
 [01:54:49] Caller 11 (D.G.):  
 Second part of the question: I was just asking, what do you see as the most viable part of fuel for the future?

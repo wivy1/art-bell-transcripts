@@ -334,7 +334,7 @@ Yes. Yes. You know, I'll tell you when my, which I believe is my mother in the h
 Oh.
 
 [00:36:05] Caller 2 (Mary Ann):  
-And we could not find out who the house was insured by because I would I would help her pay the insurance, but I didn't know who it was insured by.
+And we could not find out who the house was insured by because I would help her pay the insurance, but I didn't know who it was insured by.
 
 [00:36:13] Art Bell:  
 Right.
@@ -532,7 +532,7 @@ I, as I'm trying to consider the prospect of spirits beyond life, I absolutely u
 Right?
 
 [00:49:57] Art Bell:  
-Then you've crossed the line from what a living human brain can do, in my opinion, or might be able to do, if you if you stretch your imagination into an entire other area-the kind of area that I was I've been talking about tonight.
+Then you've crossed the line from what a living human brain can do, in my opinion, or might be able to do, if you stretch your imagination into an entire other area-the kind of area that I was I've been talking about tonight.
 
 [00:50:11] Caller 4 (Letty):  
 Oh, definitely. You know, I totally agree. I mean, as a nine-year-old, you know, there's clearly I'm open to so many different things, you know, and I don't have all these preconceived notions of anything. And yeah, yeah, and the only one that can back up my story is my uncle, who says that I did call him before anything really happened. But no one can, no one so far has, you know, admitted to calling me. No one knew I was there.

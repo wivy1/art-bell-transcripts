@@ -925,7 +925,7 @@ Oh, yes. Mm-hmm.
 Instead of Perot. I... Incidentally...
 
 [01:03:07] Art Bell:  
-I don't think that's the question. I think, is he- Thank you, sir. Is he the man to put up instead of Dole? And I would, I would rather see Pat Buchanan than I would Bob Dole. But I'm going to be honest with you. I'm not excited about either one completely. I've not picked anybody, in essence. That kind of bothers me. I wish I had somebody I could go yay, yay, yay for, but there is no such person yet.
+I don't think that's the question. I think, is he- Thank you, sir. Is he the man to put up instead of Dole? And I would rather see Pat Buchanan than I would Bob Dole. But I'm going to be honest with you. I'm not excited about either one completely. I've not picked anybody, in essence. That kind of bothers me. I wish I had somebody I could go yay, yay, yay for, but there is no such person yet.
 
 [01:05:02] Art Bell:  
 Dear Art, a few years back during an ice storm, my aunt and uncle's lives were saved by a cat. Seems the storm knocked out the electricity, so my uncle lit charcoal to stay warm. Big mistake. Both were knocked out by CO gas. Their cat, in a frenzy, awoke my aunt and she was able to drag my uncle outside to fresh air. I'm sure there are many, many such heroic cat stories around.
@@ -3267,7 +3267,7 @@ Two- two things really quickly on Hale-Bopp.
 Yes.
 
 [02:46:55] Caller 46 (Bill):  
-I don't know if anybody's pointed out to you or if you've thought about it. If it's, if it's a thousand miles across, it's not a hundred times bigger than Halley's comet. It's more like a million times bigger because we're talking volume, not diameter.
+I don't know if anybody's pointed out to you or if you've thought about it. If it's a thousand miles across, it's not a hundred times bigger than Halley's comet. It's more like a million times bigger because we're talking volume, not diameter.
 
 [02:47:08] Art Bell:  
 Well, that would depend on its physical makeup. In other words, is it a big round rock?

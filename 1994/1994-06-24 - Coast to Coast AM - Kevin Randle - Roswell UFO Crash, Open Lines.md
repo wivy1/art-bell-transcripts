@@ -290,7 +290,7 @@ We believe, based on the eyewitness testimony, the people we've talked to, that 
 I, I don't, I don't see it that way, Kevin. I could understand, for example, they would have an experimental craft up and it would crash. Then it would make sense. The government certainly would cover it up. Why, you know? So it does seem to me the burden of proof is that it was extraterrestrial in origin, not that there was a crash, because that could easily have occurred.
 
 [00:24:41] Kevin Randle:  
-I think the point is there was a cover-up that took place, and it, and it persists today. We've tried to research as carefully as possible all the alternative explanations. We looked into the, the Northrop Flying Wing, for example, because one researcher suggested that was what crashed there. We found it couldn't possibly have been. We looked at the rocket research out of White Sands. Nothing there to account for it.
+I think the point is there was a cover-up that took place, and it persists today. We've tried to research as carefully as possible all the alternative explanations. We looked into the, the Northrop Flying Wing, for example, because one researcher suggested that was what crashed there. We found it couldn't possibly have been. We looked at the rocket research out of White Sands. Nothing there to account for it.
 
 We looked into the balloon launchings of various projects, including Project Mogul, which was this, this idea that if you could put an instrument package into this acoustical level in the atmosphere, like the acoustical level in the ocean, they could monitor Soviet atomic experiments, and they couldn't discover a way of doing that, and they couldn't find the acoustical lever- level. So Project Mogul doesn't exist.
 
@@ -306,7 +306,7 @@ I guess what I'm, what I'm- I'm, I'm, I'm trying to say is, we must convince the
 Yeah, that's a good question. It, of course, is. I mean, with all the brouhaha, why let it continue if it was something that was secret then and certainly would not be now?
 
 [00:26:35] Kevin Randle:  
-Yeah, and that's our point. What would we have been testing in 1947 that would be persisting as a secret today? Even, even the early crashes of the SR-71, and some, and some of those are still partially classified. But we can get documentation, and we can write those things off. We can realize what's going on. With Roswell, it's completely missing. For example, the Project Blue Book files. Lots of these kinds of stories early on in the UFO phenomenon. Part of the Project Blue Book files. There's no mention of Roswell. There's no file for Roswell in Project Blue Book. Why not?
+Yeah, and that's our point. What would we have been testing in 1947 that would be persisting as a secret today? Even, even the early crashes of the SR-71, and some of those are still partially classified. But we can get documentation, and we can write those things off. We can realize what's going on. With Roswell, it's completely missing. For example, the Project Blue Book files. Lots of these kinds of stories early on in the UFO phenomenon. Part of the Project Blue Book files. There's no mention of Roswell. There's no file for Roswell in Project Blue Book. Why not?
 
 We can find some documentation that relates to it. There's an FBI document where J. Edgar Hoover, in his own handwriting, suggests something about the discs recovered, and the Army wouldn't let the FBI see it. Now there are alternative explanations for that handwritten note, but it opens the door for us.
 
@@ -382,7 +382,7 @@ But if we can convince people that the level of research is high enough and the 
 All right. What about what about Hazel O'Leary, who has released all this information in the administration about past atomic experiments, plutonium injections, and all the rest of the horrible stuff? They've released that. So then, why not this?
 
 [00:33:57] Kevin Randle:  
-That's a very good question. We think that part of the problem may be they're still still concerned about a panic. And I say I don't see how that can be because if they if they told us tomorrow that that the flying saucers are real, they're extraterrestrial, and one crashed at Roswell, your immediate reaction might be to panic. But then you'll say, you know, this happened 47 years ago. How has it adversely affected my life? But if one lands at the Pentagon tomorrow, we're not going to have that nice cushion to fall back on.
+That's a very good question. We think that part of the problem may be they're still still concerned about a panic. And I say I don't see how that can be because if they told us tomorrow that that the flying saucers are real, they're extraterrestrial, and one crashed at Roswell, your immediate reaction might be to panic. But then you'll say, you know, this happened 47 years ago. How has it adversely affected my life? But if one lands at the Pentagon tomorrow, we're not going to have that nice cushion to fall back on.
 
 [00:34:23] Art Bell:  
 Well, I've done talk show now, this round of talk shows anyway, for about nine years, Kevin, and I can tell you something.
@@ -664,7 +664,7 @@ Well, it winds back into what I was saying earlier, Kevin. If the abductions are
 [00:55:44] Kevin Randle:  
 Given that scenario, I think you're probably right, but that - the decision can be taken out of their hands. And of course, if one lands at the United Nations, then the decision is taken out of their hands.
 
-But if, but if there is no deal between our government and the aliens to allow the abductions to take place, and if the abduction phenomenon isn't as widespread as it seems to be, then there may be no deal, and we may be able to dig something out.
+But if there is no deal between our government and the aliens to allow the abductions to take place, and if the abduction phenomenon isn't as widespread as it seems to be, then there may be no deal, and we may be able to dig something out.
 
 [00:56:12] Art Bell:  
 That's true, Kevin. Hold on, just a moment.
@@ -946,7 +946,7 @@ I have a question or a comment. First of all, great show. I listen to you every 
 Thank you.
 
 [01:08:41] Caller 10:  
-On this whole thing about abduction, what I don't understand, and I and I kind of fail to believe, is that if the government had a deal made with these aliens to kind of look the other way for an abduction, why would they go through abducting and keeping it as a hot topic? When would they be able to find volunteers to have them study or learn?
+On this whole thing about abduction, what I don't understand, and I kind of fail to believe, is that if the government had a deal made with these aliens to kind of look the other way for an abduction, why would they go through abducting and keeping it as a hot topic? When would they be able to find volunteers to have them study or learn?
 
 [01:09:05] Art Bell:  
 Well, would, would you volunteer?
@@ -1020,7 +1020,7 @@ No kidding. And like I said, it scared me to death. And later in life, when I fi
 All right. Well, I thank you. I, I, you know, that worries me a little bit, Kevin. Why would anybody become a believer based on the fact that they saw a flash in the sky and it coincides with the rest at Roswell without seeing what happened at Roswell to become a believer on the basis of a flash?
 
 [01:11:22] Kevin Randle:  
-Well, my question would be, how does he relate it to the crash at Roswell? If he if he was four or five years old, how does he know it was was related to that?
+Well, my question would be, how does he relate it to the crash at Roswell? If he was four or five years old, how does he know it was was related to that?
 
 The best evidence we had is that there was no flash. There was a streak of light that was seen, but the people who saw it were all in the Roswell area, and it was a very wasn't very high in the atmosphere when it happened. Otherwise, we would have had reports like that from all over the Southwest, and we could write that off as some kind of a meteoric phenomenon or an astronomical phenomenon. So, the fact he's in Phoenix, and I just don't see how that would relate to Roswell at all.
 
@@ -2817,7 +2817,7 @@ He knew too much,
 And so then they killed his wife as a warning?
 
 [02:58:21] Caller 38 (Christine):  
-I believe so, and you know, it. A lot of people don't realize that. That's why a lot of people don't talk up, and they don't, they don't say anything.
+I believe so, and you know, it. A lot of people don't realize that. That's why a lot of people don't talk up, and they don't say anything.
 
 [02:58:34] Art Bell:  
 Well, if that was the case, my wife would have been dead long ago. For as much talking as I do about this sort of thing, or I'd have been dead, but here I am, still. After all these years.

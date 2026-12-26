@@ -335,7 +335,7 @@ No, that would not do it. What would do it though, and could do it, would be rea
 Right, because I'm a truck driver, and I think if something like that happened, I think a lot of truck drivers would be like, you know, I got to go home and defend the home front, and if freight stops moving,
 
 [00:31:33] Art Bell:  
-Well, what did we what did we learn from New Orleans, sir? All those policemen who chucked it in and just went and you know took care of their families or just plain left or whatever. That's going to happen in that scale of an emergency. Public service workers are human beings too. They're going to take care of their own.
+Well, what did we learn from New Orleans, sir? All those policemen who chucked it in and just went and you know took care of their families or just plain left or whatever. That's going to happen in that scale of an emergency. Public service workers are human beings too. They're going to take care of their own.
 
 [00:31:55] Caller 6 (Joey):  
 Right. Yeah. Well, let's hope it doesn't happen. But everybody should get prepared first.

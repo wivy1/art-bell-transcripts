@@ -1211,7 +1211,7 @@ Right, and there's another jack in there that comes out with a couple of silver 
 This is amazing. You want to
 
 [01:20:20] Wayne Green:  
-Learn more about? I'll be writing more about that as I as I report on these things.
+Learn more about? I'll be writing more about that as I report on these things.
 
 [01:20:26] Art Bell:  
 What kind of reaction you get to this kind of thing? Both the cold fusion and this. Do you make people angry with this stuff, Wayne?
@@ -2633,7 +2633,7 @@ Right, right.
 And the best way is to have a you know some kind of a cell with your metal in it and the electrolyte and just exchange that into whatever you want to radiate the heat from.
 
 [02:11:51] Art Bell:  
-In other words, for example, caller seems to me you could you could build a unit and literally put it inside of a water heater, for example.
+In other words, for example, caller seems to me you could build a unit and literally put it inside of a water heater, for example.
 
 [02:12:02] Wayne Green:  
 Right.

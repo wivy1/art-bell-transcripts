@@ -1921,7 +1921,7 @@ Oh, yeah, I wouldn't be surprised [unclear: if anything.]
 West of the Rockies, you're on the air with Bob Shell.
 
 [01:55:21] Caller 15:  
-Hi. Hi. You know, considering that the way that some of these visitors were sort of smacked around with rifle butts, I think we're kind of fortunate that their friends didn't come back and try to stage some sort of a rescue mission like we did with Scott O'Grady. I would- you know, I really would like to see some more information come out about these boxes and these laptops. They certainly sounded like laptops to me. And you know, it would, it would sure be nice if some of that technology could be brought, brought into, you know, the computer world.
+Hi. Hi. You know, considering that the way that some of these visitors were sort of smacked around with rifle butts, I think we're kind of fortunate that their friends didn't come back and try to stage some sort of a rescue mission like we did with Scott O'Grady. I would- you know, I really would like to see some more information come out about these boxes and these laptops. They certainly sounded like laptops to me. And you know, it would sure be nice if some of that technology could be brought, brought into, you know, the computer world.
 
 [01:56:00] Art Bell:  
 Well, how do you know it hasn't?
@@ -1999,7 +1999,7 @@ Channel five. I mean NBC or ABC.
 Well, I've been asking that. I would imagine after the program we're doing this morning that indeed the other networks are going to be approaching Mr. Shell. I- you know, one answer he gave earlier was that they don't have rights to the film. Fox bought rights to the film. They've got no right to show it without permission from Fox. And one can presume when Fox paid all the money, they're not going to be just handing out permission for everybody to broadcast.
 
 [01:59:43] Caller 16:  
-Yeah, but if you think of that big of a story, you think they would they would get the rights?
+Yeah, but if you think of that big of a story, you think they would get the rights?
 
 [01:59:46] Art Bell:  
 I agree. I mean I absolutely agree. Their news departments would be pursuing this. I also think, sir, that if there was a major hole that could be shot in this, NBC or ABC or one of the others would, would do it and, and get Fox at the same time. Wouldn't you?
@@ -2631,7 +2631,7 @@ Well, all I would say is this: at this point, with the amount of evidence that i
 Now, anybody who would laugh and chuckle and chortle at this, I don't know about them. I really don't know about them anymore. I know there are a lot of people who do, but it seems to me at this stage, it only reveals a very myopic way of thinking to continue to laugh.
 
 [02:41:39] Caller 20 (Charles):  
-Well, some people will always be in a state of denial, no matter how. I mean, a craft could land in their front yard; they'll still pretend it's not there. I mean, some people have such, like you said, they're scared, or they're, or they're so glued to a narrow, perhaps religious bent, or whatever it might be, that they simply can't admit it. It's beyond the scope of their reasoning. But again, to repeat, I think that the majority of most people today, the average working class folks, whatever, I think is acceptable. They've seen enough exposure through, you know, TV, Star Trek, to science fiction, to just everyday talk. This is no longer some fantastic breach of faith. It's kind of okay. It makes sense. Why not? You know, that kind of thing.
+Well, some people will always be in a state of denial, no matter how. I mean, a craft could land in their front yard; they'll still pretend it's not there. I mean, some people have such, like you said, they're scared, or they're so glued to a narrow, perhaps religious bent, or whatever it might be, that they simply can't admit it. It's beyond the scope of their reasoning. But again, to repeat, I think that the majority of most people today, the average working class folks, whatever, I think is acceptable. They've seen enough exposure through, you know, TV, Star Trek, to science fiction, to just everyday talk. This is no longer some fantastic breach of faith. It's kind of okay. It makes sense. Why not? You know, that kind of thing.
 
 [02:42:15] Art Bell:  
 I appreciate your call, sir.

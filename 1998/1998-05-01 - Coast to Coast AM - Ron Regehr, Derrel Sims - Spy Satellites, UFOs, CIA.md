@@ -346,7 +346,7 @@ That is way out there.
 But you know, here you have the guy who is the world-renowned expert on asteroids and comets, and then all of a sudden he goes, and now we're bombarded by things in Greenland, things on TV, movies. I don't know. We out on the limb. Sorry about that.
 
 [00:24:52] Art Bell:  
-Well, I mean, I just frankly over the weekend, something's liable to come screaming in and crash into Tucson or something. And if I if I were to wake up and read that news, I just wouldn't be surprised.
+Well, I mean, I just frankly over the weekend, something's liable to come screaming in and crash into Tucson or something. And if I were to wake up and read that news, I just wouldn't be surprised.
 
 [00:25:04] Caller 4:  
 I wouldn't either anymore. Not all of a sudden this happened over Colorado and everywhere else. To me, it'd be like, yeah, okay, you set us up. Okay, fine.

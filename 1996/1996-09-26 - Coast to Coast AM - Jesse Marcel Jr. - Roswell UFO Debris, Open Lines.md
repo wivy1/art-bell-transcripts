@@ -239,7 +239,7 @@ And I did try to confirm that we saw the same things. We remember the same thing
 Whatever it was, it was not English.
 
 [00:14:29] Jesse Marcel Jr.:  
-No, no. You know, when I first saw it, I thought, you know, I was a little kid. You know, I thought, wow, this is a look like hieroglyphics. And then, but when you look at it, no, it wasn't hieroglyphics either. It was, well, like geometric symbols of some kind. And I know the Air Force is trying to say, well, this was a flower pattern on some Scotch tape on some boltswood that was used to fix tinfoil to the boltswood. Well, no, it wasn't Scotch tape with flowers on it. I would know that, and I, and I knew what Balsa wood was. I built stick models all the time, and
+No, no. You know, when I first saw it, I thought, you know, I was a little kid. You know, I thought, wow, this is a look like hieroglyphics. And then, but when you look at it, no, it wasn't hieroglyphics either. It was, well, like geometric symbols of some kind. And I know the Air Force is trying to say, well, this was a flower pattern on some Scotch tape on some boltswood that was used to fix tinfoil to the boltswood. Well, no, it wasn't Scotch tape with flowers on it. I would know that, and I knew what Balsa wood was. I built stick models all the time, and
 
 [00:15:03] Art Bell:  
 This
@@ -1678,7 +1678,7 @@ I have a question for you.
 Okay.
 
 [01:36:42] Caller 13 (Tim):  
-If you're if you're driving along and somebody tails you in the car. What do you usually do if if they want to get out, want you to get out of your car and start a fight?
+If you're driving along and somebody tails you in the car. What do you usually do if if they want to get out, want you to get out of your car and start a fight?
 
 [01:36:53] Art Bell:  
 If I'm in a car and somebody is tailgating me, is that what you're asking?

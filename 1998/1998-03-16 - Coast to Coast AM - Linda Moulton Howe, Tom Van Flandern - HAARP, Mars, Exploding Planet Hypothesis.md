@@ -1010,7 +1010,7 @@ Not an explosion of matter into space.
 Well, it sounds like an explosion of the big bang theory.
 
 [02:13:24] Tom Van Flandern:  
-Yes, in a real sense, I like that analogy. But they're talking about an explosion of space itself, and therefore, when you, when you had the release of radiation into space, uh, that, that makes the, this microwave background that spreads all through space, so everybody sees that constantly in all directions ever thereafter. And when we're looking back, as far as we can see, the further out we go, the closer we get to being able to see all the way back to the Big Bang. So when I say 800 million years after the Big Bang, I'm talking about if the Big Bang was 15 billion years ago, then we can look back 14 billion, 200 million years.
+Yes, in a real sense, I like that analogy. But they're talking about an explosion of space itself, and therefore, when you had the release of radiation into space, uh, that, that makes the, this microwave background that spreads all through space, so everybody sees that constantly in all directions ever thereafter. And when we're looking back, as far as we can see, the further out we go, the closer we get to being able to see all the way back to the Big Bang. So when I say 800 million years after the Big Bang, I'm talking about if the Big Bang was 15 billion years ago, then we can look back 14 billion, 200 million years.
 
 [02:14:10] Art Bell:  
 Okay, what do you think? Once you get out to 15 billion years, what do you think would be beyond that?
@@ -1476,7 +1476,7 @@ You should have gotten it by Saturday. They told me it would take three days. I 
 All right, then there is a good chance I do not yet have it. We are backed up so far in mail. You wouldn't believe it.
 
 [02:48:59] Caller 8 (Dale):  
-Well, in the first part of it, I put the copy of a video, like a video documentary, not extreme. It's fairly professionally done. The quality of the video was somewhat not not as best as you could expect because it came from just different people, I believe, that recorded it off their TV. It had the some of the early footage, early reports out of Oklahoma City news about the about the bombing. The second half of the video is about an hour and a half interview with the federal grand juror Hoppy Heidelberg, who was you know the grand jury that was charged with the investigation of the whole affair. And he claims that he was dubiously thrown off the jury, taken off the jury because of his asking too many independent questions. And I really think he would he would be a good guest for your show. So if you watch that video, just give it some consideration, and I put my number in there. You can call me back, and I can tell you how to get get hold of him.
+Well, in the first part of it, I put the copy of a video, like a video documentary, not extreme. It's fairly professionally done. The quality of the video was somewhat not not as best as you could expect because it came from just different people, I believe, that recorded it off their TV. It had the some of the early footage, early reports out of Oklahoma City news about the bombing. The second half of the video is about an hour and a half interview with the federal grand juror Hoppy Heidelberg, who was you know the grand jury that was charged with the investigation of the whole affair. And he claims that he was dubiously thrown off the jury, taken off the jury because of his asking too many independent questions. And I really think he would be a good guest for your show. So if you watch that video, just give it some consideration, and I put my number in there. You can call me back, and I can tell you how to get get hold of him.
 
 [02:49:57] Art Bell:  
 All right, I certainly will.
@@ -1950,7 +1950,7 @@ Well, I, I don't really either. I've got to be honest with you. Something smalle
 Okay.
 
 [03:06:29] Art Bell:  
-I mean, it's. Yeah, I, I would just assume. I would, and I don't, I don't mean this in any derogatory way, but I would just assume believe that God said, " Let there be light." It's every bit as good as the Big Bang, in my opinion. Something smaller and quirkier than everything.
+I mean, it's. Yeah, I, I would just assume. I would, and I don't mean this in any derogatory way, but I would just assume believe that God said, " Let there be light." It's every bit as good as the Big Bang, in my opinion. Something smaller and quirkier than everything.
 
 [03:06:46] Caller 12:  
 Yeah, that one.

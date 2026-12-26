@@ -260,7 +260,7 @@ Yeah.
 Angry with you? Very, very displeased with you?
 
 [00:30:19] Caller 1:  
-Ironically, you would say that because the first time that I brought up quitting was about when everything started. I was talking, speaking with my fiancee on the phone, and I and I told her, you know, I'm going to go ahead and you know quit when spring comes around because my it's an outside cable construction company that started.
+Ironically, you would say that because the first time that I brought up quitting was about when everything started. I was talking, speaking with my fiancee on the phone, and I told her, you know, I'm going to go ahead and you know quit when spring comes around because my it's an outside cable construction company that started.
 
 [00:30:35] Art Bell:  
 So now we've got two causes and effects.
@@ -880,7 +880,7 @@ That was you know what fifteen years ago.
 That's right.
 
 [01:00:10] Albert Taylor:  
-You know, believe me, our technology when we when what's really interesting about technology is you can you can refine a certain configuration as much as you possibly can, like a transistor kind of thing, and then all of a sudden there's a breakthrough, and that breakthrough kicks you into a whole new ball game where everything you worked on previous to then becomes obsolete, which you well know. Well, in the last 15 years, I would imagine we've had a lot of breakthroughs, a lot of them, and a lot of them we probably won't hear about for the next forty to fifty years, at least.
+You know, believe me, our technology when we when what's really interesting about technology is you can refine a certain configuration as much as you possibly can, like a transistor kind of thing, and then all of a sudden there's a breakthrough, and that breakthrough kicks you into a whole new ball game where everything you worked on previous to then becomes obsolete, which you well know. Well, in the last 15 years, I would imagine we've had a lot of breakthroughs, a lot of them, and a lot of them we probably won't hear about for the next forty to fifty years, at least.
 
 [01:00:47] Art Bell:  
 Can you are you constricted from talking about any more detail?
@@ -1830,7 +1830,7 @@ Well, I don't want to imply that I'm painting with a broad brush, because that p
 So then you are backing off a little.
 
 [01:54:28] Albert Taylor:  
-But I no, but I can't say this that there are a lot of experiences that you can misinterpret, especially if you've only done it once or been there once, that you would definitely think were negative and real, but it doesn't mean that it's real. It's taken me, and this is why I say this, because here it is, all these years later, that I haven't had any more negative experiences once I understood how to control it. So if there was something negative to experience, I still should be having them, but that doesn't happen anymore. And I and I talk to a lot of people who have had out of body experiences. Bill Buhlman is one of my dear friends,
+But I no, but I can't say this that there are a lot of experiences that you can misinterpret, especially if you've only done it once or been there once, that you would definitely think were negative and real, but it doesn't mean that it's real. It's taken me, and this is why I say this, because here it is, all these years later, that I haven't had any more negative experiences once I understood how to control it. So if there was something negative to experience, I still should be having them, but that doesn't happen anymore. And I talk to a lot of people who have had out of body experiences. Bill Buhlman is one of my dear friends,
 
 [01:55:04] Art Bell:  
 Right?
@@ -1932,7 +1932,7 @@ Guided.
 Yeah.
 
 [02:02:37] Albert Taylor:  
-Well, if it were if it were not guided, then that probably would be something that I would have found out a long time ago. Especially with all the trials and horrors and and the head little the hell that my life has I've gone through the last three years. Believe me, I was looking for my guide, for this being that's around me, to tell me what was around the corner before I got there, because I really wanted to know. But he didn't do that because I needed to go through these experiences to flex my own particular faith muscles. I can tell you this: as a result of all these negative things that have happened to me, I am truly a better and stronger person, physically and mentally and spiritually. So those things had to happen so that I could get to this state, and I wouldn't trade this state for anything in the world.
+Well, if it were not guided, then that probably would be something that I would have found out a long time ago. Especially with all the trials and horrors and and the head little the hell that my life has I've gone through the last three years. Believe me, I was looking for my guide, for this being that's around me, to tell me what was around the corner before I got there, because I really wanted to know. But he didn't do that because I needed to go through these experiences to flex my own particular faith muscles. I can tell you this: as a result of all these negative things that have happened to me, I am truly a better and stronger person, physically and mentally and spiritually. So those things had to happen so that I could get to this state, and I wouldn't trade this state for anything in the world.
 
 [02:03:26] Art Bell:  
 Okay, well, so you're absolutely sure then that you're now better physical and
@@ -2079,7 +2079,7 @@ Yes.
 He was also on Forty Eight Hours. You know, that's a tough one because spiritually, I don't believe we're supposed to do that. But I understand what the government is doing. They're trying to protect the masses from someone they feel is incurable. So I understand that. I don't know. I couldn't criticize it unless I could come up with a better solution.
 
 [02:14:37] Art Bell:  
-So what do you what do you end up telling somebody like that before they go get the shot that says? Oh God!
+So what do you end up telling somebody like that before they go get the shot that says? Oh God!
 
 [02:14:44] Albert Taylor:  
 Alright, the question that I did.
@@ -2442,7 +2442,7 @@ That I understand,
 Right?
 
 [02:36:36] Caller 7:  
-And I was so, I mean, you're very much aware of this, and Art, I mean, you must, you must have really felt quite an exhilarating physical sensation when you were up over Paris,
+And I was so, I mean, you're very much aware of this, and Art, I mean, you must have really felt quite an exhilarating physical sensation when you were up over Paris,
 
 [02:36:47] Art Bell:  
 Right? Yes, yes. So absorbed into it that I really didn't pay attention to what was down below. I knew I was up there, right? Exactly. But it was far from the most important thing. I was just astounded.
@@ -2457,7 +2457,7 @@ Yeah. And basically, this only lasted a couple seconds because I got up to about
 Like a Roadrunner cartoon where he runs off the cliff and then he's running in midair and realizes he's off a cliff and then.
 
 [02:37:24] Caller 7:  
-Yeah, it's like. But I know I'm back in bed, or maybe I don't know. But I, but the next feeling is I'm flat on my back. My eyes are closed at this point. I'm not seeing anything at this point. But I'm flat on my back, and my arms are outstretched, directly straight up, and they're and they're frozen. I cannot move my arms, and they're. I'm certain that they're straight up above me. What's that?
+Yeah, it's like. But I know I'm back in bed, or maybe I don't know. But I, but the next feeling is I'm flat on my back. My eyes are closed at this point. I'm not seeing anything at this point. But I'm flat on my back, and my arms are outstretched, directly straight up, and they're frozen. I cannot move my arms, and they're. I'm certain that they're straight up above me. What's that?
 
 [02:37:47] Albert Taylor:  
 Your physical arms.
@@ -3355,7 +3355,7 @@ Well, you know, you got to. gotta. I have to back up to this. I'm a researcher. 
 Except, except perhaps for the hooded figures, you saw once.
 
 [03:29:59] Albert Taylor:  
-Well, but I don't know if they're negative because they didn't do anything. I had, you know, if they did something, but just by me looking at them and me being fearful, that is not not enough to convince me that, you know, they are negative. It may still be me, so I would. It's inconclusive as far as I'm concerned. It could very well be, but I really have to look at the evidence, and that's kind of how I. That's what I'm presenting when I when I talk about this and what I've written in my book. I am. If there were something negative there, believe me, I would put it out there for everybody to look at.
+Well, but I don't know if they're negative because they didn't do anything. I had, you know, if they did something, but just by me looking at them and me being fearful, that is not not enough to convince me that, you know, they are negative. It may still be me, so I would. It's inconclusive as far as I'm concerned. It could very well be, but I really have to look at the evidence, and that's kind of how I. That's what I'm presenting when I talk about this and what I've written in my book. I am. If there were something negative there, believe me, I would put it out there for everybody to look at.
 
 [03:30:30] Art Bell:  
 You are an astral optimist.

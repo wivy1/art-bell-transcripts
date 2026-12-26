@@ -1216,7 +1216,7 @@ And you would be calling to find out what your local
 Where your local one is or `www.va.gov` and they can find out where your local hospital.
 
 [01:25:03] Art Bell:  
-So you've got a big you've got a big drive going, and all you're asking people to do is send a Valentine to a vet.
+So you've got a big drive going, and all you're asking people to do is send a Valentine to a vet.
 
 [01:25:08] Dannion Brinkley:  
 That's all I'm asking, and if they can to go by and see them, and it's you know if the program is salute to our hospitalized veterans, and I want everybody to never use any other stamp in the world except hospice recognition stamps, so that every piece of mail you send out you make a statement about the quality of what hospice care is, and I want to try to improve the world's perspective because hospice is a great organization and it's about helping you deal with the loss and helping someone who is terminal be able to be home, and be able to have the gentleness and the kindness of their families and to resolve the issues that are in between them because I see so much of that stuff.
@@ -1995,7 +1995,7 @@ You know, it. I'm down to the last two chapters. I think it's supposed to come o
 Boy, I just can't wait to see your views on taxes in print. You know, that's a whole ’nother show, huh, Dan?
 
 [02:25:41] Dannion Brinkley:  
-Oh God, yes. Well, after we after we get through it, I look at UFOs. Oh, that would be really neat. I look at things that deal with everything that's going on around us, and I look at you know Steven Seagal is a friend, and he studies a lot of Tibetan Buddhist ways and the traditions, and you know, I talk to him about stuff like that. But when you look at this world we live in, which I think is the most thrilling, absolute jazz. I love the life that I see at the time that I'm living in it.
+Oh God, yes. Well, after we get through it, I look at UFOs. Oh, that would be really neat. I look at things that deal with everything that's going on around us, and I look at you know Steven Seagal is a friend, and he studies a lot of Tibetan Buddhist ways and the traditions, and you know, I talk to him about stuff like that. But when you look at this world we live in, which I think is the most thrilling, absolute jazz. I love the life that I see at the time that I'm living in it.
 
 [02:26:16] Art Bell:  
 You're very good friends with Steven Seagal, aren't you?

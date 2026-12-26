@@ -491,7 +491,7 @@ And one of the people, one of the researchers, met a guy who worked at the off m
 Wow, you know, as I go through the history, it is interesting in one respect. All of these occurrences, all of these witnesses, all of these bodies. How can it? Well, of course, it isn't really kept secret because here we are talking about it. But still, the official cloak of secrecy remains. How can that be?
 
 [00:46:56] John Lear:  
-It's great. They can keep a secret if they if they want to.
+It's great. They can keep a secret if they want to.
 
 [00:47:01] Art Bell:  
 Well, you know that's really true. And if anything, the revelations about the nuclear testing, I think, prove that. You know how I can't imagine how our government could have kept secret the fact that they were feeding radiation to children, that kind of thing.
@@ -1650,7 +1650,7 @@ Mr. Lear, I want to thank you on behalf of everyone listening for coming on the 
 Well, thank you.
 
 [01:59:14] Caller 14 (Jim):  
-You seem to be hitting everything right on. For people that call up, they read a book, or they're real religious. They obviously haven't been following some of the stuff covered on the show, the cover-up, the military involvement, politics, everything. You seem to be right on. I respect the fact that you don't want to go into the religion aspect because I've read a little bit. I think of what you what you've outlined there in a couple of different a couple of different books. But again, the astronauts, the whole thing of keeping quiet, people can't understand why the why aren't they talking about this and that this stuff really is happening.
+You seem to be hitting everything right on. For people that call up, they read a book, or they're real religious. They obviously haven't been following some of the stuff covered on the show, the cover-up, the military involvement, politics, everything. You seem to be right on. I respect the fact that you don't want to go into the religion aspect because I've read a little bit. I think of what you what you've outlined there in a couple of different books. But again, the astronauts, the whole thing of keeping quiet, people can't understand why the why aren't they talking about this and that this stuff really is happening.
 
 I'm getting announcements on our station here in KSD that say this is a warning. This is not the views of this this station. That's it is shocking. It's very shocking.
 
@@ -2542,7 +2542,7 @@ I think that what what he's trying to do is figure out how they can get from pla
 
 But the way it works is called the instantaneous propagation of gravity. Science doesn't know it yet, but gravity is instantaneous, and there's two forms of it, A and B. And basically, to travel hundreds of times faster than the speed of light, what you do is generate a very powerful beam of gravity and pull space towards you.
 
-Space is actually a fabric. It can it can be pulled this way and that. We think of it as nothing. We think it is something that has just one hydrogen atom per square meter.
+Space is actually a fabric. It can be pulled this way and that. We think of it as nothing. We think it is something that has just one hydrogen atom per square meter.
 
 [02:42:06] Art Bell:  
 You know, John. In a sense, then you're not really traveling through the space to get from A to B. You you are jumping across an area.

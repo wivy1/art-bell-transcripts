@@ -260,7 +260,7 @@ And that I would assume then are it have to be fairly large, to have that type o
 Okay, that's easy. There's another way to ask about it then. You have seen the effects of this asteroid hit, correct?
 
 [00:26:58] Lori Toye:  
-Yes, and they went on to explain. the master teachers went on to explain that that after the impact of this asteroid on the Earth's surface, that it would throw off tectonic plates, and that that impact itself would be so jarring that it would it would totally upset the Ring of Fire because Nevada is close to the Ring of Fire, close to California.
+Yes, and they went on to explain. the master teachers went on to explain that that after the impact of this asteroid on the Earth's surface, that it would throw off tectonic plates, and that that impact itself would be so jarring that it would totally upset the Ring of Fire because Nevada is close to the Ring of Fire, close to California.
 
 [00:27:24] Art Bell:  
 Oh yes.
@@ -344,7 +344,7 @@ But I love John Wayne.
 Here's the premise: There was an airplane crossing the Pacific Ocean. In those days, you know, they were prop engine planes. It's an old movie, and there would come a time when you'd get just past midway in your journey, and there'd be a little light that would come up on in the cockpit, and it would say "Point of No Return." In other words, you've now used up X number of gallons of gas or fuel, and you can only go forward to where you're going to go. You no longer have enough gas to turn around and go back to Los Angeles. And I think that the world's little red light came on a while ago.
 
 [00:36:17] Lori Toye:  
-I would tend to agree with you, although I'm sure the spiritual teachers would say no that there, you know, that we can we can make a difference every every day through the choices that we make.
+I would tend to agree with you, although I'm sure the spiritual teachers would say no that there, you know, that we can make a difference every every day through the choices that we make.
 
 [00:36:28] Art Bell:  
 Well, I would even agree with that. But I think that would then take the form of, well, maybe we can ditch the plane and there'll be survivors. You know, if we do the right things. But it would take that kind of form. In other words, I'm saying one way or the other, we're going on to what is next.
@@ -491,7 +491,7 @@ I have heard that before. Yes.
 Ed Dames, Major Ed Dames, who was in the military's remote viewing program and who now runs a civilian company, has been on my program doing his version of prophecy, collected in a very different manner, but I must say, with precisely the same predictions. He looks out at about the year 2000, 1998 to 2000, and there comes a point past which he cannot see, and he's saying there is going to be a great spiritual event. He says spiritual, and he doesn't know the nature of the event, but he can't see past it. I wonder if that is when it's going to happen.
 
 [00:47:58] Lori Toye:  
-I don't. I don't know either. Like I said before, I had always thought that that we would start seeing these changes around the year 1992. But according to the teachings, they say we are in the times of changes now, and just depending on you know how quickly these changes happen, we could we could be into changes for up to 600 years. The earth could be going through tremendous change, generations and generations of people born onto this earth, the remaining population of this earth, all know is is earth changes and and but I I also I also do know from these prophecies that there is also prophecy to be a global spiritual awakening alongside those changes.
+I don't. I don't know either. Like I said before, I had always thought that that we would start seeing these changes around the year 1992. But according to the teachings, they say we are in the times of changes now, and just depending on you know how quickly these changes happen, we could be into changes for up to 600 years. The earth could be going through tremendous change, generations and generations of people born onto this earth, the remaining population of this earth, all know is is earth changes and and but I I also I also do know from these prophecies that there is also prophecy to be a global spiritual awakening alongside those changes.
 
 [00:48:48] Art Bell:  
 Do you have any sense of what percentage of the population will be left after the changes?
@@ -743,7 +743,7 @@ Oh yeah, and also the El Ninos, you know, in California, that that affects what'
 In the Antarctic, the Larsen ice shelf, according to mainstream scientists, is about to break off, float away and melt.
 
 [01:07:11] Lori Toye:  
-Ocean floating glaciers-that's what they said in the prophecies, and that we would we would subsequently see the melting of the polar ice caps. They in the prophecies also they talked about extreme temperatures that we would see. You know, long autumns. You know, summers lasting. You know, almost up to December, and then winters. You know, into April and June. These things are happening.
+Ocean floating glaciers-that's what they said in the prophecies, and that we would subsequently see the melting of the polar ice caps. They in the prophecies also they talked about extreme temperatures that we would see. You know, long autumns. You know, summers lasting. You know, almost up to December, and then winters. You know, into April and June. These things are happening.
 
 [01:07:40] Art Bell:  
 They are. They're hurricane season by the year now. Every year is getting worse and longer.

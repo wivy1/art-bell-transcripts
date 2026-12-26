@@ -266,7 +266,7 @@ That's quite an easy thing for us to do. So we'll give them a few days, and if L
 Yes.
 
 [00:34:33] Edward A. Dames:  
-Four years ago, I conducted an in-house study of all everybody in the team worked this. When we used the word quickening, which was your term, and starving seabirds happen to be a hallmark, one of the key one of the key hallmarks of that that that result that the quickening resulted in a technical remote viewing topical search.
+Four years ago, I conducted an in-house study of all everybody in the team worked this. When we used the word quickening, which was your term, and starving seabirds happen to be a hallmark, one of the key hallmarks of that that that result that the quickening resulted in a technical remote viewing topical search.
 
 [00:35:00] Art Bell:  
 Yeah, you.

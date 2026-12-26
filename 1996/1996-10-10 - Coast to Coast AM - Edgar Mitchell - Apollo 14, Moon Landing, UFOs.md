@@ -743,7 +743,7 @@ All right. It goes on. If he says yes, nothing, then ask him if he has been inst
 Absolutely not. No, we're not instructed in any way, nor is there any pressure of any sort. We like to think that we're good observers, good reporters, and if there was something to say, we'd love to be able to say it. I certainly would, but we just didn't have that sort of experience.
 
 [01:04:34] Art Bell:  
-All right. Another area I had to ask. Here is another area, very interesting area, and I think it winds right into what we've been talking about. I began getting all these reports on the air, doctor, about people having episodes of sleep paralysis-that weird kind of thing that you get, or some people seem to get, in a in a twilight zone between sleep and wakefulness, or even in full wakefulness, in which they can't move a bone, they can't move anything in their body.
+All right. Another area I had to ask. Here is another area, very interesting area, and I think it winds right into what we've been talking about. I began getting all these reports on the air, doctor, about people having episodes of sleep paralysis-that weird kind of thing that you get, or some people seem to get, in a twilight zone between sleep and wakefulness, or even in full wakefulness, in which they can't move a bone, they can't move anything in their body.
 
 [01:05:03] Edgar Mitchell:  
 Yep.
@@ -752,7 +752,7 @@ Yep.
 And people like me, who are control freaks, fight it. I don't like it. I fight it, and so I come out of it. Now, other people have said, don't fight it, go with it, and you can actually have an out-of-body experience.
 
 [01:05:19] Edgar Mitchell:  
-Well, I don't have any doubt about that. It's nature's way of keeping us from hurting ourselves when we're when we're asleep. If you, the body doesn't really know the difference. If the mind is telling you to do flip flops, and it so happens that you're in the sleeping state, your body would tend to go ahead and do flip flops, and you could hurt yourself. So that's nature's way of keeping us safe. But yes, it does have some strange effects around the periphery of it, as you're half awake or in a lucid dream state or whatever, where you can start to control the dream. That sleep paralysis shouldn't get in your way, but perhaps it does for some people. I'm not an expert on it, by the way, but I do know that we all experience that.
+Well, I don't have any doubt about that. It's nature's way of keeping us from hurting ourselves when we're asleep. If you, the body doesn't really know the difference. If the mind is telling you to do flip flops, and it so happens that you're in the sleeping state, your body would tend to go ahead and do flip flops, and you could hurt yourself. So that's nature's way of keeping us safe. But yes, it does have some strange effects around the periphery of it, as you're half awake or in a lucid dream state or whatever, where you can start to control the dream. That sleep paralysis shouldn't get in your way, but perhaps it does for some people. I'm not an expert on it, by the way, but I do know that we all experience that.
 
 [01:06:04] Art Bell:  
 Could it be, Doctor, that the physical manner that you traveled to the moon with-how many millions of pounds of thrust did the Saturn develop? I forget. Yeah,
@@ -935,7 +935,7 @@ No,
 I know. It was. I see the black body of the craft. Yeah,
 
 [01:19:59] Edgar Mitchell:  
-I have. I have been working with people who are working on precisely those sorts of things, and there's just too many of them to ignore. And I don't have the answers. That's why I'm convinced that there's a classified domain of information that needs to be released in this whole area, so that we can we can talk about it. It's got to be released.
+I have. I have been working with people who are working on precisely those sorts of things, and there's just too many of them to ignore. And I don't have the answers. That's why I'm convinced that there's a classified domain of information that needs to be released in this whole area, so that we can talk about it. It's got to be released.
 
 [01:20:24] Art Bell:  
 Do
@@ -1427,7 +1427,7 @@ And I talked to you last time, Doctor Mitchell, when you were on our show. Oh, n
 Well, one can think of it that way in a metaphysical or metaphorical sense. I like to try to be more specific because that's what our science is about-is specificity. And but we sometimes we have to use generalizations and metaphors to express the idea.
 
 [01:51:16] Caller 6 (Matt):  
-Well, I mean, if you if you look at everything being interconnected, the conscious consciousness as well as matter. I don't know. Could you? You know, for me, it makes sense just to extend it all the way out. Just okay, the whole thing is one being. Being that you know.
+Well, I mean, if you look at everything being interconnected, the conscious consciousness as well as matter. I don't know. Could you? You know, for me, it makes sense just to extend it all the way out. Just okay, the whole thing is one being. Being that you know.
 
 [01:51:35] Edgar Mitchell:  
 Well, that's what we mean, I guess, when we say the universe. That's the word we use for that, which means everything that we know about it is sensibly knowable.
@@ -1805,7 +1805,7 @@ Yes. Have you seen any mutated frogs?
 No, I haven't made it out to the wetlands recently, but I've been hearing about it a lot lately. Boy,
 
 [02:14:47] Art Bell:  
-Are we hearing a lot about it? So if you if you do get out there and happen to see one, I'd be interested in your report.
+Are we hearing a lot about it? So if you do get out there and happen to see one, I'd be interested in your report.
 
 [02:14:54] Caller 12:  
 Yeah, I'll take a couple pictures if I could.
@@ -2561,7 +2561,7 @@ I did this twice. I enjoyed it.
 I guess so.
 
 [03:02:27] Caller 25:  
-And when you when you get to the top and you start back down, it lifts you up out of your seat about 3 or 4 inches for about three seconds, and that simulates anti gravity. And it's really a thrill.
+And when you get to the top and you start back down, it lifts you up out of your seat about 3 or 4 inches for about three seconds, and that simulates anti gravity. And it's really a thrill.
 
 [03:02:42] Art Bell:  
 Well, in Las Vegas, they have some similar rides.

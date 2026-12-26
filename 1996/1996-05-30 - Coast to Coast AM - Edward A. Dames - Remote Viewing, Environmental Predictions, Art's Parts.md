@@ -477,7 +477,7 @@ Yeah, yeah,
 I'm sure that's what a lot of the Palestinians are probably thinking this morning. You know, they wanted to ruin the peace process. Well, now they've got their wish.
 
 [00:58:59] Caller 6 (Charles):  
-Yeah. Okay. One, one more thing about that Freemen thing. I don't, I don't see how they can call themselves Freeman now that they're, that they're both.
+Yeah. Okay. One, one more thing about that Freemen thing. I don't see how they can call themselves Freeman now that they're, that they're both.
 
 [00:59:09] Art Bell:  
 And this Christian identity thing, white supremacy, and Christian values.
@@ -498,7 +498,7 @@ And that's being kind.
 Yeah, I think we got to come up with another name for them because I think that that's a misnomer.
 
 [00:59:32] Art Bell:  
-All right, thanks. Yeah, I agree with you completely. And confused men is what we ought to call them. Having said all that, you know, there's women, there's children in there, and I said this the other night. I'm going to say it again now. They can hear me. I know they can. We're covered more than any other radio program in Montana, and it's time to it's time to cut out the crap and come the hell out of there. I'm telling you right now, the FBI is beginning to get serious. They've moved the newspeople away. There's a reason for that. I'm sure they have set up the generator. They're getting set to cut power if they have not already done it. There's a reason for that too. You know, have you people lost your minds? Do you really think this is worth dying for? And if you do, then at least be be man enough, men enough, to send the women and children out. If you have decided you're going to fight this out and it's going to be World War III and Armaged personal Armageddon, then I'm telling you, get the women, get the children out of there, and then have your war. If that's really, really what you want. But if you're, if you're really men, you know, free men, then, then you'll get the women and children out first. We'll be right back.
+All right, thanks. Yeah, I agree with you completely. And confused men is what we ought to call them. Having said all that, you know, there's women, there's children in there, and I said this the other night. I'm going to say it again now. They can hear me. I know they can. We're covered more than any other radio program in Montana, and it's time to it's time to cut out the crap and come the hell out of there. I'm telling you right now, the FBI is beginning to get serious. They've moved the newspeople away. There's a reason for that. I'm sure they have set up the generator. They're getting set to cut power if they have not already done it. There's a reason for that too. You know, have you people lost your minds? Do you really think this is worth dying for? And if you do, then at least be be man enough, men enough, to send the women and children out. If you have decided you're going to fight this out and it's going to be World War III and Armaged personal Armageddon, then I'm telling you, get the women, get the children out of there, and then have your war. If that's really, really what you want. But if you're really men, you know, free men, then, then you'll get the women and children out first. We'll be right back.
 
 [01:02:13] Art Bell:  
 And I've got PSI TECH's president, Major Edward Dames, on the line, and we're going to bring him up here in just a moment. Let me clear the commercial load so we get the half hour clear. All right. Well, I don't have to tell you about the weather. The tornadoes that destroyed or damaged a thousand homes near Louisville yesterday. Tornadoes in northeast Colorado. Horrible tornadoes, giant tornadoes, and the nation has just been inundated with horrible weather. I got a fax a little while ago from Major Ed Dames. He is president of PSI TECH. They do remote viewing. It was the subject of Nightline. You'll recall the government, over many years now, has dumped a lot of money and time and effort into remote viewing. So it's not as crazy as it might seem. The fax from Major Dames says the jet stream is beginning to shift and writhe. In several years, it will sporadically drop down near the deck. We are the deck here. Look forward to catastrophic weather changes and very dark skies within the next few years. 125 mile per hour microbursts, 300 mile per hour grazing winds pick up lots of dust. And he says I'll save the really grim environmental stuff for later, and I managed to get him on the line. I know it's very, very late, Major. Welcome to the program.
@@ -600,7 +600,7 @@ About 10 years ago, and of course that kind of work had nothing to do with natio
 So it was really then, when you moved into the civilian sector, that you begin to begin to concentrate on this.
 
 [01:16:36] Edward A. Dames:  
-That's correct. When I civilianized the military technology and founded PSI TECH, we began to look at this. This and another project that we call Project Starman, that we keep pretty close to our chest. These are our two in-house projects that are our initiative PSI TECH projects, where we where we essentially do the studies and provide the public with the outcome.
+That's correct. When I civilianized the military technology and founded PSI TECH, we began to look at this. This and another project that we call Project Starman, that we keep pretty close to our chest. These are our two in-house projects that are our initiative PSI TECH projects, where we essentially do the studies and provide the public with the outcome.
 
 [01:17:00] Art Bell:  
 Major in our technology. As you as all right. As you look ahead, this grim outlook. Can you tell how long it will last? Whether there will be any relief, or does it just keep getting worse?
@@ -756,7 +756,7 @@ No, I think what's happening is you look at the black middle class, amount of do
 Well, it is, but no thanks to liberalism.
 
 [01:31:21] Caller 8 (Charlie Liberal):  
-No, that's exactly thanks to liberalism because when you look at when you look at the professions that blacks have broken into in the last 30 years, especially the medical profession, I police officers. Those are due to a affirmative action, but they're also due to the fact that money has been thrown into the college sector where people can get loans.
+No, that's exactly thanks to liberalism because when you look at the professions that blacks have broken into in the last 30 years, especially the medical profession, I police officers. Those are due to a affirmative action, but they're also due to the fact that money has been thrown into the college sector where people can get loans.
 
 [01:31:41] Art Bell:  
 Charlie, in your in your mind, in your mind, Charlie, liberalism is compassion. Conservatism is racism, right?
@@ -985,7 +985,7 @@ Mm-hmm.
 I've caught you up. In other words, the outside was pure aluminum. The inside is pure aluminum. They've measured and re-measured and re-measured according to Linda yesterday, and each time they remeasured, comes out the same. The weight is roughly twice what it should be. They thought, aha, a bad alloy, something inside. So they did all the same testing on the inside, and damn if it still doesn't come out to be 9999 aluminum, but twice the weight. So now they're moving toward isotope testing. What, what's a logical explanation for this?
 
 [01:56:45] Caller 13 (Mr. Nomad):  
-Well, that all this coming to a conclusion that it's an isotope. This is just you know from what I know about chemistry. I'm not an expert, but if you if you change the number of neutrons, then that becomes an isotope. It'll change the weight, but not really the chemical properties. So it'll look like aluminum, smell like aluminum, everything, except it'll just be heavier. But it may have different nuclear properties, how it reacts on like a nuclear level. So what it might be, obviously, just once again speculation. If this did come from an offworldly source, you would probably have to go through great effort to make this particular isotope. If you say it weighs twice as much as it should, perhaps some sort of special design of metal for shielding for you know interstellar travel. It will make it less susceptible to damaging radiation from that occurs naturally from stars, etc. Well, might act like lead shielding, except weigh a lot less.
+Well, that all this coming to a conclusion that it's an isotope. This is just you know from what I know about chemistry. I'm not an expert, but if you change the number of neutrons, then that becomes an isotope. It'll change the weight, but not really the chemical properties. So it'll look like aluminum, smell like aluminum, everything, except it'll just be heavier. But it may have different nuclear properties, how it reacts on like a nuclear level. So what it might be, obviously, just once again speculation. If this did come from an offworldly source, you would probably have to go through great effort to make this particular isotope. If you say it weighs twice as much as it should, perhaps some sort of special design of metal for shielding for you know interstellar travel. It will make it less susceptible to damaging radiation from that occurs naturally from stars, etc. Well, might act like lead shielding, except weigh a lot less.
 
 [01:57:42] Art Bell:  
 Except weigh a lot less, and also be an interesting environment if you presume. Now, here I go, Mr. Science. I'm not, but if you presume that there is some sort of magnetic drive being used, I barely know what I'm talking about here. It would seem that something like aluminum, which is conductive but not magnetically influenced, would be an ideal material to build from, wouldn't it?
@@ -1042,7 +1042,7 @@ Fourteen eighty Kray. Yes, sir. I wanted to let you know that your new affiliate
 You were hearing Cleveland in Wyoming?
 
 [02:06:30] Caller 14 (Mike):  
-Yeah, when you when you mentioned them at one o'clock, I flipped over there and they were loud and clear.
+Yeah, when you mentioned them at one o'clock, I flipped over there and they were loud and clear.
 
 [02:06:35] Art Bell:  
 Oh, man!
@@ -1060,7 +1060,7 @@ Ah, I had heard a rumor about the same thing about two meter and seventy centime
 No, they better not. I'll go to Geneva. You know, I'll march. I'll do whatever I've got. They're out of their minds.
 
 [02:06:57] Caller 14 (Mike):  
-Yeah, that would that would definitely be the pits.
+Yeah, that would definitely be the pits.
 
 [02:06:59] Art Bell:  
 What I had, I'll tell you how I found out about it. I had a internet message, which purported to be a ARRL bulletin. Now, you know, not everything you get on the internet can be trusted. So I'm I can't absolutely and won't absolutely confirm this is so. But if it's so, I'm going to go ballistic.
@@ -1095,7 +1095,7 @@ I'd say, look, even even for our friends in Cleveland, I would say Alaska'd be a
 Hey, it's funny what can happen, and hey, to hear you say you'll march, man, that's that is a commitment.
 
 [02:10:25] Art Bell:  
-Yeah, I don't I don't do it frequently, but if they really are considering taking that away from the Hams, I will go to Geneva.
+Yeah, I don't do it frequently, but if they really are considering taking that away from the Hams, I will go to Geneva.
 
 [02:10:34] Caller 15:  
 Yeah, it's a hard call. There, you know, once you commit yourself, it's something. And you know, when you talked about, or that guy last night was talking about you bowing at the Fed and all that. Oh

@@ -351,7 +351,7 @@ And just to show you what's the typical situation. Why I can say these very hars
 All right, let's look at motivation for a moment. There are those who say he works for the government; he's part of the disinformation campaign. Or do you think it's just a personal thing with him?
 
 [00:29:53] Budd Hopkins:  
-Well, I don't. I don't really know. I shouldn't even say. If he's working for the government, the government's not getting its money's worth. Let's put it that way. I don't know what his problem is. I think he adores the publicity. But at any rate, I just like to make one point very clear. This is an example of the way he operates. He started attacking abductees, and he doesn't he doesn't do this in any kind of even attempted a gentle way of saying well maybe these people are misguided or something. He implies everyone is a liar and a crook, and this is his basic. Recently in the Times, he said he was quoted as saying these these people aren't crazy, meaning there isn't a mental problem. They're just little nobodies. This is the only way they can get on the Oprah Winfrey Show, which I think is of course a wonderful piece of self description on his part.
+Well, I don't. I don't really know. I shouldn't even say. If he's working for the government, the government's not getting its money's worth. Let's put it that way. I don't know what his problem is. I think he adores the publicity. But at any rate, I just like to make one point very clear. This is an example of the way he operates. He started attacking abductees, and he doesn't do this in any kind of even attempted a gentle way of saying well maybe these people are misguided or something. He implies everyone is a liar and a crook, and this is his basic. Recently in the Times, he said he was quoted as saying these these people aren't crazy, meaning there isn't a mental problem. They're just little nobodies. This is the only way they can get on the Oprah Winfrey Show, which I think is of course a wonderful piece of self description on his part.
 
 [00:30:45] Art Bell:  
 I'll ask him about that.
@@ -913,7 +913,7 @@ And how likely are they right now? How likely do you think that they are?
 All right, thank you. That's a question about the credibility of Al Bielek.
 
 [01:09:07] Budd Hopkins:  
-Yes, well, that's a hard question for me to answer because I'm not as familiar with it as I should be. I'm aware of it. I know that he has devoted a lot of time to writing about it, lecturing about it, and I would I would prefer to just let this one kind of dangle. I don't like to step out and pontificate in areas that I'm not as sure as my knowledge and information as I should be. All right, well, let's let this one go.
+Yes, well, that's a hard question for me to answer because I'm not as familiar with it as I should be. I'm aware of it. I know that he has devoted a lot of time to writing about it, lecturing about it, and I would prefer to just let this one kind of dangle. I don't like to step out and pontificate in areas that I'm not as sure as my knowledge and information as I should be. All right, well, let's let this one go.
 
 [01:09:34] Art Bell:  
 All right, let's go away from Al Bielek though, and let me ask you about the Philadelphia Experiment. Did something, in your view, but happen?
@@ -1205,7 +1205,7 @@ But I can assure you that just even the questioning from what she remembered con
 Nevertheless, but it isn't really a defense you'd use anyway, is it? It wasn't me. It was the grays.
 
 [01:28:38] Budd Hopkins:  
-No, that it wouldn't hold any water. And I, and I really do feel now. See, there may be some cases. I would not ever say that there aren't any cases where what the gentleman suggested might not have happened, where somebody could have invented some sort of story. Lord knows the mind is very fertile when it comes to trying to cover up trauma and rationalize.
+No, that it wouldn't hold any water. And I really do feel now. See, there may be some cases. I would not ever say that there aren't any cases where what the gentleman suggested might not have happened, where somebody could have invented some sort of story. Lord knows the mind is very fertile when it comes to trying to cover up trauma and rationalize.
 
 [01:28:58] Art Bell:  
 It is. It reaches out and tries to explain. But we're at the top of the hour, so relax for about five minutes. We'll do one more hour.

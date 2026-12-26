@@ -248,7 +248,7 @@ And I think for me, what happened was I had so many conscious memories that afte
 Kind of like the Vasquez story that Linda told about. Yes, at some point in your life, even though it's perfectly hidden, it seems to start bubbling up many times with kind of dire consequences psychologically.
 
 [00:23:58] Katharina Wilson:  
-Right. Whether, whether, whether it's a spontaneous memory or it comes through nightmares or recurring dreams, eventually the information comes out. I think with most people, if it if it happens enough, you only have so much space in your mind, and and you eventually have to release it.
+Right. Whether, whether, whether it's a spontaneous memory or it comes through nightmares or recurring dreams, eventually the information comes out. I think with most people, if it happens enough, you only have so much space in your mind, and and you eventually have to release it.
 
 [00:24:18] Art Bell:  
 Well, what finally drove you, I guess, is the right word, to Budd Hopkins and any other researchers that you've seen?
@@ -802,13 +802,13 @@ Well, it was very sad for me. I felt great sadness during the experience and the
 Well, I guess it occurs to me, wrong way, but if that was a human boy, Katharina, he in effect is now possessed.
 
 [01:09:45] Katharina Wilson:  
-Well, it didn't seem - well, let's - let me. The way I look at it is, if the soul is eternal, which I believe we have a soul, and I believe the soul is eternal. For instance, each time we come back to this planet, we know we live in a human body or a physical body. And if we if we come back more than once, then we're going to need more than one body. So, you know, we're getting a little more into reincarnation here than than perhaps what we were talking about.
+Well, it didn't seem - well, let's - let me. The way I look at it is, if the soul is eternal, which I believe we have a soul, and I believe the soul is eternal. For instance, each time we come back to this planet, we know we live in a human body or a physical body. And if we come back more than once, then we're going to need more than one body. So, you know, we're getting a little more into reincarnation here than than perhaps what we were talking about.
 
 [01:10:18] Art Bell:  
 Are you a believer in reincarnation?
 
 [01:10:21] Katharina Wilson:  
-I, yes, in that in that respect, that I believe the soul is eternal, and that that part, the life force of the individual continues, whether you're in this physical body or not.
+I, yes, in that respect, that I believe the soul is eternal, and that that part, the life force of the individual continues, whether you're in this physical body or not.
 
 [01:10:36] Art Bell:  
 All right.
@@ -925,7 +925,7 @@ Yeah, I would say increasing numbers and leave it at that because I'm really... 
 What makes you think, Katharina, that we are not being, in effect, slowly - it's a hor- horrible scenario - but we are not being slowly replaced as as the gray replaced or joined the life force of the five-year-old boy you talked about?
 
 [01:16:45] Katharina Wilson:  
-Well, the you know when we when we talk about the existence of a soul, God, you know, can create many many different types of beings, not just human beings. I think that the mixing is probably you know perhaps there are alien souls incarnating on the planet, you know, into this Earth plane, if you will, and I don't see anything wrong with that.
+Well, the you know when we talk about the existence of a soul, God, you know, can create many many different types of beings, not just human beings. I think that the mixing is probably you know perhaps there are alien souls incarnating on the planet, you know, into this Earth plane, if you will, and I don't see anything wrong with that.
 
 I mean, who's to say that I'm not an alien soul? You know, who's to say that I don't really belong here because of where my soul originated? You know, nobody can really, you know, that's not fair.
 
@@ -1143,7 +1143,7 @@ Oh, I guess 30 seconds went by before either one of us said anything, and it was
 Unusual, Katharina, in what way?
 
 [01:32:28] Katharina Wilson:  
-Well, she was pregnant and she had it confirmed. She went in to see her doctor, you know, examinations and everything. And in her in her third month, early fourth month, she went to the doctor and lo and behold, there's nothing there. She's not pregnant anymore. She didn't have a miscarriage.
+Well, she was pregnant and she had it confirmed. She went in to see her doctor, you know, examinations and everything. And in her third month, early fourth month, she went to the doctor and lo and behold, there's nothing there. She's not pregnant anymore. She didn't have a miscarriage.
 
 [01:32:51] Art Bell:  
 Really?
@@ -1361,7 +1361,7 @@ Katharina. I almost share her feeling of unease about the way you presented this
 [01:42:25] Katharina Wilson:  
 Well, that that is what I feel my role is, my involvement in all of this, and that's the one thing I'm pretty darn sure of is that, you know, I feel like I'm supposed to be some kind of spokesperson or an educator, and I try to remain neutral and I try to present both sides of you know whatever of the information that I have, and I try to do it in a neutral way.
 
-You know I can I can get all upset and hate the aliens and and you know instill a lot of fear and negativity in everybody, but I don't see that as being very productive.
+You know I can get all upset and hate the aliens and and you know instill a lot of fear and negativity in everybody, but I don't see that as being very productive.
 
 [01:43:01] Art Bell:  
 All right.

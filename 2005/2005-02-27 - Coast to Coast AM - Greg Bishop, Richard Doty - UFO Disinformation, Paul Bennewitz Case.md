@@ -2129,7 +2129,7 @@ Uh-huh.
 In fact, his actual diagram was provided to a source through Wright-Patterson. I mean, it was he was that was right there on the television, and he died in '51.
 
 [02:09:26] Greg Bishop:  
-Well, that whole show was a whole disinformation operation, because at the end, I can't Robert Collins or somebody there, one of the other, one of the other agents that was in shadow there with the voice disguise said that the aliens like Tibetan music and strawberry ice cream, and at that point everybody shut down and said, "This is ridiculous."
+Well, that whole show was a whole disinformation operation, because at the end, I can't Robert Collins or somebody there, one of the other agents that was in shadow there with the voice disguise said that the aliens like Tibetan music and strawberry ice cream, and at that point everybody shut down and said, "This is ridiculous."
 
 [02:09:47] Richard Doty:  
 You know, the truth about that is that's exactly what was written. That was exactly what was written in the Red Book, which is our history of the ET, the extraterrestrial visitation. That's true. That's not a lie. That's true. I know it turned people off, but exactly that's true.

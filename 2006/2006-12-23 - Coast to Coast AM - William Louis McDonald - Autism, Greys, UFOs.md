@@ -53,7 +53,7 @@ Yeah, I know.
 I mean, who took you there?
 
 [00:27:13] Caller 1 (Jay):  
-I'm guessing it was my grandparents, and they had special qualifications because they were in the service. But anyway, there's a there's a. If you ever seen that movie Men in Black, there's a hallway there that represents the same thing as in that movie Men in Black, and it brought up this memory of me actually. There's this robot, right, and it and it looks like an alien, but it's actually a suit, and only a kid can wear it, so I was wondering if they were doing mock testing to confuse a type of species that is not native to the planet, and that's why this ship is decoying, playing games in the air.
+I'm guessing it was my grandparents, and they had special qualifications because they were in the service. But anyway, there's a there's a. If you ever seen that movie Men in Black, there's a hallway there that represents the same thing as in that movie Men in Black, and it brought up this memory of me actually. There's this robot, right, and it looks like an alien, but it's actually a suit, and only a kid can wear it, so I was wondering if they were doing mock testing to confuse a type of species that is not native to the planet, and that's why this ship is decoying, playing games in the air.
 
 [00:28:01] Art Bell:  
 I have no idea, sir. Truly, I have no idea, and I have pretty severe doubts that you actually made it to Area 51. I think that no children, under any circumstances that I can imagine or be aware of, have ever been allowed into that area. It is one of the most. No, I think it is the most secret, well protected. I mean, this is an area where you are warned. There's a sign that lethal force will be used if you pass this point. In other words, they're saying we will shoot you. So, perhaps your parents told you a story when you were young. Many of us form memories based on things our parents told us that eventually, as we get older, turn or transform into what seem to be real memories. Now, it could have happened. Anything in the world is possible, but I have great, great doubts indeed. Let's move to a wild card line. You are on the air. Hi. I think you're on the air. No, I pushed the button and nothing happened. Let's try again. Okay. Wildcard line. I think you're on the air.
@@ -254,7 +254,7 @@ I do.
 Okay.
 
 [00:47:13] Art Bell:  
-And I also have had people like the human calculator on my program. His social skills are pretty much intact, but he can do things that they're just not human. Bill, that's all there is to it. He can he can do numbers and all the rest of it, calculate things at a speed that nobody can keep up with on a calculator. It's just it's mind boggling, literally. That means that all our brains are really if if whatever is doing this manifests, all our brains are capable of this superhuman type behavior. but
+And I also have had people like the human calculator on my program. His social skills are pretty much intact, but he can do things that they're just not human. Bill, that's all there is to it. He can do numbers and all the rest of it, calculate things at a speed that nobody can keep up with on a calculator. It's just it's mind boggling, literally. That means that all our brains are really if if whatever is doing this manifests, all our brains are capable of this superhuman type behavior. but
 
 [00:47:55] William Louis McDonald:  
 In some autistics, Art, the superhuman behavior has not yet manifested. They haven't found their talent,
@@ -314,7 +314,7 @@ All right, you said this is either evolution or de evolution.
 Yeah,
 
 [00:54:05] Art Bell:  
-And I would I would agree with you. We don't know, do we? We have no idea which it is.
+And I would agree with you. We don't know, do we? We have no idea which it is.
 
 [00:54:10] William Louis McDonald:  
 Well, you know how Bryan Sykes has found problems with the Y chromosome in the human male.

@@ -174,7 +174,7 @@ You know, like the I think they.
 Why you know you would think every now and then they would pump their heads up for something or another.
 
 [00:30:16] Caller 2 (Jack):  
-Well, if they're well camouflaged, you know, maybe they have maybe they have good camouflage. But I mean, they have like underground cities there in Nevada, don't they?
+Well, if they're well camouflaged, you know, maybe they have good camouflage. But I mean, they have like underground cities there in Nevada, don't they?
 
 [00:30:27] Art Bell:  
 I'm unable to talk about that, sir.
@@ -2111,7 +2111,7 @@ No.
 So then you'll never know whether it was because you didn't go or...
 
 [01:59:41] Caller 28 (Ken):  
-Well, it was a 45-minute drive, you know. So. You know, I think it is. You know, and it's and it's not a good drive. It was a bad road anyway.
+Well, it was a 45-minute drive, you know. So. You know, I think it is. You know, and it's not a good drive. It was a bad road anyway.
 
 [01:59:49] Art Bell:  
 My advice would be to listen.
@@ -2600,7 +2600,7 @@ So what they've, what we've now done is that there's apparently another test, wh
 Ooh, well you're taking all the right steps then.
 
 [02:33:58] Ray Santilli:  
-Well, we've tried our best to keep it out the tabloids. We've tried to keep a lid on the story as much as possible, and you know we are in control of every frame, every slide, every piece of footage that's out there. So hopefully over the next few weeks we can we can get where we want to be with the film. You know, before we release it to the public.
+Well, we've tried our best to keep it out the tabloids. We've tried to keep a lid on the story as much as possible, and you know we are in control of every frame, every slide, every piece of footage that's out there. So hopefully over the next few weeks we can get where we want to be with the film. You know, before we release it to the public.
 
 [02:34:19] Art Bell:  
 Well, in a way, I guess the stills that got out were unauthorized. By
@@ -2690,7 +2690,7 @@ Hello, Art Bell.
 Yes.
 
 [02:35:46] Caller 34:  
-Hello, Ray, miss, hi. Has anybody asked you about about Mr. Stan Friedman who's a very dogged investigator on this case, but doesn't seem to have any doesn't seem to have any knowledge of these of these films.
+Hello, Ray, miss, hi. Has anybody asked you about about Mr. Stan Friedman who's a very dogged investigator on this case, but doesn't seem to have any knowledge of these films.
 
 [02:36:00] Art Bell:  
 All right, it is a good question. Where are you, please?
@@ -3260,7 +3260,7 @@ Well, you know the one that I really liked, and I felt like such an idiot for fa
 Yeah.
 
 [03:00:20] Caller 43 (Danny):  
-When I when I first saw that, I was like, wow, this is great. Yeah. And then I think I read on the internet on one of the Art Bell pages somebody who left a message saying, you know, hey, you know, hate to burst your bubble, this is actually a devilfish. I got one just like it. I was like, oh, I can't believe I fell for that.
+When I first saw that, I was like, wow, this is great. Yeah. And then I think I read on the internet on one of the Art Bell pages somebody who left a message saying, you know, hey, you know, hate to burst your bubble, this is actually a devilfish. I got one just like it. I was like, oh, I can't believe I fell for that.
 
 [03:00:36] Art Bell:  
 Well, there you are. That's, I think, that's what convinced me on these, and I'm pretty convinced. I'm, it's that this met my personal expectation of what an alien really might look like, more so than the little grays or all the traditional explanations what aliens look like. I think that's why I'm interested.
@@ -3499,7 +3499,7 @@ There we go. That's it. My mind went blank. And the more I listened to those two
 Well, so-called, yes. Oh. They're really at opposite ends of what anybody could call Republican. Pat Buchanan at one end. I would say Arlen Specter, along with Pete Wilson, at the other end.
 
 [03:17:35] Caller 47 (Dave):  
-You know, I think those two are Democrats. The way they talk like Democrats, they rebut as Democrats. I don't know why they even got an R in front of their logo when they when they talk on the TV like that. That was really amazing.
+You know, I think those two are Democrats. The way they talk like Democrats, they rebut as Democrats. I don't know why they even got an R in front of their logo when they talk on the TV like that. That was really amazing.
 
 [03:17:48] Art Bell:  
 Yeah, Specter did come off sounding like a Democrat.

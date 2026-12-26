@@ -53,7 +53,7 @@ All right. What years were you stationed at Malmstrom.
 I was there from about August of 1966 until June of 1969.
 
 [00:02:24] Art Bell:  
-Okay, so you were there about three years, right? What did you, what did you do there? What's at Malmstrom?
+Okay, so you were there about three years, right? What did you do there? What's at Malmstrom?
 
 [00:02:32] Robert Salas:  
 Well, Malmstrom has strategic missiles. They they're responsible. Well, they did at that time. I'm just not sure what.
@@ -553,7 +553,7 @@ Really?
 Yeah. This is the just one paragraph, the only paragraph that mentions anything about UFOs in this unit history. That.
 
 [00:33:36] Art Bell:  
-Well, how do you how do you account for that? In other words, people did see them.
+Well, how do you account for that? In other words, people did see them.
 
 [00:33:40] Robert Salas:  
 Absolutely. And so this is just a plain indication that the Air Force was covering this whole thing up, even even in it. And this document was classified, and even in this classified document, they were covering up the fact that many many airmen saw these UFOs, and these UFOs were reported to us officers in the capsules, and we reported them to our commanders, and at no time were were our stories disproven in any way. So, what else can I say?

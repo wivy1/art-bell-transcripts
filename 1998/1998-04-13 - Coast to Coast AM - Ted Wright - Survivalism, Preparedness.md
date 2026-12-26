@@ -2153,7 +2153,7 @@ All right.
 Don't use very much.
 
 [02:21:26] Art Bell:  
-I understand, and I appreciate the hint. Thank you, but I would I would not call it double o seven. You know, somehow or another, adding something from a little vial, labeled 007, just-I mean-that was licensed to. Well, you remember. On my international line, your whoops would have been on the air. We missed you. Sorry about that. East of the Rockies, you're on the air.
+I understand, and I appreciate the hint. Thank you, but I would not call it double o seven. You know, somehow or another, adding something from a little vial, labeled 007, just-I mean-that was licensed to. Well, you remember. On my international line, your whoops would have been on the air. We missed you. Sorry about that. East of the Rockies, you're on the air.
 
 [02:21:49] Caller 21:  
 I am.
@@ -2432,7 +2432,7 @@ Ah.
 Now, do you have a contact number for the Dalai Lama?
 
 [02:27:22] Caller 22 (Nathaniel):  
-You know what? I should have thought of that, but I will I will look it up, and I'll call you.
+You know what? I should have thought of that, but I will look it up, and I'll call you.
 
 [02:27:28] Art Bell:  
 It's not. It's probably not like he's listed in the directory.
@@ -2447,7 +2447,7 @@ Really?
 I'll do that if I can. I
 
 [02:27:37] Art Bell:  
-I would give my left I don't know some important appendage of some sort to be able to be able to interview the Dalai Lama.
+I would give my left I don't know some important appendage of some sort to be able to interview the Dalai Lama.
 
 [02:27:45] Caller 22 (Nathaniel):  
 Well, have you have you tried?
@@ -3014,7 +3014,7 @@ You haven't. Martin Lee, in charge of, I guess. Well, he's not in charge of, but
 No, I have not.
 
 [02:48:25] Caller 30 (Tom):  
-Okay. Anyway, what happened was a couple years ago. There's some suspicions about how he died, and I was reading in a letter that he wrote to my mother, dated August 2nd of 1968. That describes an experience that he had, which basically he was-he came down with some sort of illness, and what happened was he was met back to somewhere. I think it was south of Saigon, and put into a hospital, hooked up to an IV for about two weeks while he was while he was recovering. And during the time, he noticed that he started to hallucinate, and a woman doctor who wasn't part of the hospital staff kept coming in, taking readings.
+Okay. Anyway, what happened was a couple years ago. There's some suspicions about how he died, and I was reading in a letter that he wrote to my mother, dated August 2nd of 1968. That describes an experience that he had, which basically he was-he came down with some sort of illness, and what happened was he was met back to somewhere. I think it was south of Saigon, and put into a hospital, hooked up to an IV for about two weeks while he was recovering. And during the time, he noticed that he started to hallucinate, and a woman doctor who wasn't part of the hospital staff kept coming in, taking readings.
 
 [02:49:11] Art Bell:  
 All right, we're almost out of time now.

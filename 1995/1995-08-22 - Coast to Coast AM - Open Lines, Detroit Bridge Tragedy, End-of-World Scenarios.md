@@ -486,7 +486,7 @@ values. You know,
 I want to tell you something. You know what I heard yesterday. I heard that I had the highest ratings at KCMO Radio in Kansas City, and I, you know, I want to at least in part thank you.
 
 [00:50:17] Caller 7:  
-Well, yes, sir. You know, but you're the only choice we got. I can I can buzz up and down the dial, and you're
+Well, yes, sir. You know, but you're the only choice we got. I can buzz up and down the dial, and you're
 
 [00:50:23] Art Bell:  
 Yeah, but I'm talking about at any time of day, brother.
@@ -1148,7 +1148,7 @@ Yeah, They're all wet, huh?
 [01:31:12] Caller 15 (Charlie):  
 Well, let's put it. Let's put it this way: their human society is not in any. There are two things that could take society out: a full-scale nuclear war and a comet or, or meteorite or something like that. Both those things are extremely unlikely.
 
-As far as environmental problems, yeah, they're going to be a problem. They're going to be a serious problem into the next century. But there's nothing imminent that could take that could take human beings out. Human beings, human society is going to be around for the next hundred years, probably. Now, whether society deteriorates and we live in a Mad Max type of society, that's possible.
+As far as environmental problems, yeah, they're going to be a problem. They're going to be a serious problem into the next century. But there's nothing imminent that could take human beings out. Human beings, human society is going to be around for the next hundred years, probably. Now, whether society deteriorates and we live in a Mad Max type of society, that's possible.
 
 [01:31:49] Art Bell:  
 You said a hundred years. That's, that's not very long.
@@ -1160,7 +1160,7 @@ Well, no, it's not very long. But people who say that people that say human exis
 Well, maybe they will. But maybe if they are, it will turn into your Mad Max scenario.
 
 [01:32:13] Caller 15 (Charlie):  
-Well, yeah, it could it could go in that direction, but it could go in another direction. Who knows? But but I know.
+Well, yeah, it could go in that direction, but it could go in another direction. Who knows? But but I know.
 
 [01:32:18] Art Bell:  
 Well, is a person reasonably able to look at current events and discern a trend?
@@ -1449,7 +1449,7 @@ Well, I, I refuse to believe somebody would seriously say that.
 Oh, he's serious. He is, and he but he then he also criticizes you for your belief in UFOs, etc.
 
 [01:43:20] Art Bell:  
-Well, that's cool. I'm used to that. But if I was, if I was a doll, and you know people were sticking pins in me, you wouldn't be able to see my face for all the pins. So that's all right.
+Well, that's cool. I'm used to that. But if I was a doll, and you know people were sticking pins in me, you wouldn't be able to see my face for all the pins. So that's all right.
 
 [01:43:32] Caller 19:  
 Yeah, and then earlier you were talking about religious people who are always or something they're always pushing their morals or even standing on street corners preaching.
@@ -1670,7 +1670,7 @@ Yep.
 That's really fascinating because what do you think would happen if they had literal proof that the Genesis, you know, that far back that it all happened as described?
 
 [02:01:00] Art Bell:  
-Well, I think first of all there would be a certain percentage of the population that absolutely would not accept it, no matter what. You know, no matter what. I don't, I don't care what kind of scientific proof there would be; they would not accept it because it would spoil everything they believe. I think that a lot of other people would turn to religion. That a lot of people, percentage-wise, maybe even the majority, would turn to religion.
+Well, I think first of all there would be a certain percentage of the population that absolutely would not accept it, no matter what. You know, no matter what. I don't care what kind of scientific proof there would be; they would not accept it because it would spoil everything they believe. I think that a lot of other people would turn to religion. That a lot of people, percentage-wise, maybe even the majority, would turn to religion.
 
 [02:01:30] Caller 23 (Radio Free America):  
 Don't you think it would be a huge threat for the powers that be, so to speak, to make that that you know apparent?
@@ -2605,7 +2605,7 @@ I'm a reporter at a television station in Hawaii.
 Oh, you are?
 
 [02:45:15] Caller 36 (Dick):  
-Oh, yeah. Well, if I if I tried to do a story on any of this, and I did, we had those sightings in Kaneohe last January with some lights in the sky.
+Oh, yeah. Well, if I tried to do a story on any of this, and I did, we had those sightings in Kaneohe last January with some lights in the sky.
 
 [02:45:25] Art Bell:  
 I recall.

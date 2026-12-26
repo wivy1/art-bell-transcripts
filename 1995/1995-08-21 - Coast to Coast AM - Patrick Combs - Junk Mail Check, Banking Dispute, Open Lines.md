@@ -30,7 +30,7 @@ Nuclear proliferation-that's a hard word. Proliferation. Senator Lugar on the we
 [00:17:11] Art Bell:  
 Politics over the weekend. Haley Barbour, the RNC chairman and Don Fowler, the DNC chairman, squared off on Meet the Press. Now it was all about the straw poll. Ah, this is interesting. Here are the results. Let me give them to you of the straw poll in Iowa. Dole, 24%. Gramm, a dead tie, 24%. Followed by Buchanan, a respectable 18%. Lamar Alexander, Alan Keyes, Morry Taylor, Richard Lugar behind Morry Taylor, and finally Pete Wilson at 1%.
 
-Now, what can we draw from this? Yes, it was just a straw poll, but boy, we can draw an awful lot of conclusions. Number one, Robert Dole, as I told you, is not as strong as he as he thought he was, or people thought he was, or the press thought he was. Does this mean that Phil Gramm, who got up even with Bob Dole, is then the obvious front runner? Well, in a way, just because he tied Dole, in my mind anyway, it makes him the present front runner. But it doesn't say much. I am not wild. I actually let me see. I like Bob Dole and I like Phil Gramm, and I don't think either one of them are the right people to run against Bill Clinton. Buchanan, I like, but I'm not. But I worry. You know, I just there are a lot of things about Pat that are simply too much for me. Isolationism, most particularly. Lamar Alexander, Alan Keyes, Alan Keyes, a nice guy, but 8%. Morry Taylor, Richard Lugar, Pete Wilson. I told you Pete Wilson wasn't going to do much, and he did not.
+Now, what can we draw from this? Yes, it was just a straw poll, but boy, we can draw an awful lot of conclusions. Number one, Robert Dole, as I told you, is not as strong as he thought he was, or people thought he was, or the press thought he was. Does this mean that Phil Gramm, who got up even with Bob Dole, is then the obvious front runner? Well, in a way, just because he tied Dole, in my mind anyway, it makes him the present front runner. But it doesn't say much. I am not wild. I actually let me see. I like Bob Dole and I like Phil Gramm, and I don't think either one of them are the right people to run against Bill Clinton. Buchanan, I like, but I'm not. But I worry. You know, I just there are a lot of things about Pat that are simply too much for me. Isolationism, most particularly. Lamar Alexander, Alan Keyes, Alan Keyes, a nice guy, but 8%. Morry Taylor, Richard Lugar, Pete Wilson. I told you Pete Wilson wasn't going to do much, and he did not.
 
 So I'm not excited about any of the present field. Everybody in the poll, of course, came out put the best face on and said we're happy. So what does this mean? That I was right about the media hyping Dole, that he is not the front runner. Everybody thinks he is. Does this mean Gramm is strong, or just that Dole is not? Now there is a better way to put it. That's the way I put it. That Gramm is not strong. It's just that Dole is not. Pat Buchanan definitely stronger than most people thought, but still a long shot. Bradley looking as though he's going to make an independent run. And and so the straw poll, of course, very interesting. Why was Bob Dole, Dole so weak? You know, I would say because he's weak. Why was Gramm so strong? I would say he's not. He's just looks pretty good compared to Dole, and is Buchanan strong enough? Do we need a new candidate? Have both parties lost touch with us, as Senator Bradley said? Could an independent win? And what would happen to the two big political parties in America? Should we elect a third-party candidate? Did you know that recent surveys show the U.S. people in the U.S. by a margin of two to one want a third political party. And by the way, does anybody out there know what has happened to the Republican Eleventh Commandment? The one that says we shall not criticize other Republicans. Right down the drain, I would say. More news and a couple of fascinating items in just a moment.
 
@@ -414,7 +414,7 @@ A lawyer.
 The check said non-negotiable, right?
 
 [00:52:26] Patrick Combs:  
-Art, you're in for the surprise of your life. That that I that I got the shock of my life in the Hastings Law Library in San Francisco when I was reading about check law. You can write a check to someone and you can you can stamp non negotiable right across the front and non negotiable doesn't mean anything on a check.
+Art, you're in for the surprise of your life. That that I that I got the shock of my life in the Hastings Law Library in San Francisco when I was reading about check law. You can write a check to someone and you can stamp non negotiable right across the front and non negotiable doesn't mean anything on a check.
 
 [00:52:45] Art Bell:  
 Really?
@@ -549,7 +549,7 @@ Really?
 Yeah.
 
 [00:58:01] Art Bell:  
-And so, yeah, that's a point. That's just. You sure this isn't an inside job, right, Patrick? I mean, you don't you don't have any connections in the bank?
+And so, yeah, that's a point. That's just. You sure this isn't an inside job, right, Patrick? I mean, you don't have any connections in the bank?
 
 [00:58:12] Patrick Combs:  
 No, but my friend told me what I ought to do is go try and get a job at the bank now.
@@ -669,7 +669,7 @@ Under no circumstances have I been trying to have fun with this. It is fun to ha
 Not exactly because it began as fun, right?
 
 [01:03:36] Patrick Combs:  
-Right, but when it went to the media, it's not something I'm trying to have fun with because because I seriously want the bank to help to help me resolve this, but they're but they're not calling.
+Right, but when it went to the media, it's not something I'm trying to have fun with because because I seriously want the bank to help to help me resolve this, but they're not calling.
 
 [01:03:48] Art Bell:  
 Okay, what do you want? Let's let's try that.
@@ -933,7 +933,7 @@ Why aren't people questioning the bank's ethics? Like, hey, you know, Patrick le
 It's true.
 
 [01:19:54] Patrick Combs:  
-So why are they why are they telling him that he's got to give it back? Why don't they just go? We're playing by rules laid down in this book. We like this. We agree to this book. It's how we make a lot of profit every year, and you know, we didn't. He got it this time. So we move on.
+So why are they telling him that he's got to give it back? Why don't they just go? We're playing by rules laid down in this book. We like this. We agree to this book. It's how we make a lot of profit every year, and you know, we didn't. He got it this time. So we move on.
 
 [01:20:11] Art Bell:  
 All right. Hold on a second, Patrick.
@@ -1381,7 +1381,7 @@ Then, then you get.
 And if the tide was turned, and it was, and it was off your back, and you were losing $95,000.
 
 [01:45:24] Art Bell:  
-Then, sir, do you get do you get upset about the fact that the law does not conform to your morals? Because I do.
+Then, sir, do you get upset about the fact that the law does not conform to your morals? Because I do.
 
 [01:45:31] Caller 12 (Greg):  
 I think that each of us have got a moral character.
@@ -1493,7 +1493,7 @@ Yeah, this is Scott from Indianapolis.
 Yes, Scott.
 
 [01:53:18] Caller 14 (Scott):  
-I just want to tell Patrick, hats off to him. I think banks, as well as many other large corporations today, just they get away from the customer service aspect of it. And I don't, I don't feel like he's asking too much.
+I just want to tell Patrick, hats off to him. I think banks, as well as many other large corporations today, just they get away from the customer service aspect of it. And I don't feel like he's asking too much.
 
 [01:53:33] Art Bell:  
 Well, I don't either.
@@ -1502,7 +1502,7 @@ Well, I don't either.
 The personal the personal feel from it just isn't there anymore. And I think companies tend to act like we need them rather than they need us. And they're they're they are there for our service.
 
 [01:53:49] Art Bell:  
-It is a good point. And there was a day when you went to a gas station, Patrick, and they used to wipe your windows and say hi to you and check your oil and stuff. And banks have kind of gone the same way. There's not very much personal attention anymore. And you would think, when $95,000 is involved, you know, they wouldn't they wouldn't be so adverse to giving you a little personal attention.
+It is a good point. And there was a day when you went to a gas station, Patrick, and they used to wipe your windows and say hi to you and check your oil and stuff. And banks have kind of gone the same way. There's not very much personal attention anymore. And you would think, when $95,000 is involved, you know, they wouldn't be so adverse to giving you a little personal attention.
 
 [01:54:12] Patrick Combs:  
 I really appreciate the caller's comment. I also bring to attention that I understand that banks have you know they they've got they're guarding our money and they have security policies and they have to have security officers. My customer service complaint in this situation is that if I didn't break the law, I do believe it's wrong to call me and tell me that they're going to put policemen at my door and that I committed an act of fraud.
@@ -1843,7 +1843,7 @@ I thought the Encounters show last night was fabulous. All about Noah's Ark. The
 
 An archaeologist, in fact, the very guy who the Indiana Jones movies were modeled after, is beginning a dig on Mount Ararat this summer. Now, this thing that they think is Noah's Ark is larger than the Queen Mary. Try and imagine that, larger than the Queen Mary. What would it be doing up on Mount Ararat if it is not Noah's Ark? On the other hand, if it is Noah's Ark, oh my, that's going to change a lot of things, isn't it?
 
-There are a number of stories right now in the headlines, including the Roswell or wherever autopsy films, and we had real breaking news on that on Dreamland Sunday. To Noah's Ark. You know we are on the we're we're at a very interesting precipice right now, this human race of ours, and it's a very narrow little fence we're sitting on. And I really, frankly, wonder what would occur socially if they prove this is Noah's Ark on Mount Ararat. Try and imagine it. Try and think about it. Try and dream about it. What if this is it, and they think it is? What does that mean? Fair amount, actually, when you think about it, it happened once before. The Earth flooded so that mankind, basically, with the exception of those who were saved in Noah's Ark, perished. Everybody else gone. The animals two by two. Remember? Could this be it? If it is, what does it mean? Quite a bit. If these, if these, if these aliens that are depicted in this film are real, what does that mean? I should say quite a bit. Going to be broadcast on Fox August 28th worldwide. In fact, West of the Rockies, you're on the air. Hi.
+There are a number of stories right now in the headlines, including the Roswell or wherever autopsy films, and we had real breaking news on that on Dreamland Sunday. To Noah's Ark. You know we are on the we're we're at a very interesting precipice right now, this human race of ours, and it's a very narrow little fence we're sitting on. And I really, frankly, wonder what would occur socially if they prove this is Noah's Ark on Mount Ararat. Try and imagine it. Try and think about it. Try and dream about it. What if this is it, and they think it is? What does that mean? Fair amount, actually, when you think about it, it happened once before. The Earth flooded so that mankind, basically, with the exception of those who were saved in Noah's Ark, perished. Everybody else gone. The animals two by two. Remember? Could this be it? If it is, what does it mean? Quite a bit. If these aliens that are depicted in this film are real, what does that mean? I should say quite a bit. Going to be broadcast on Fox August 28th worldwide. In fact, West of the Rockies, you're on the air. Hi.
 
 [02:16:29] Caller 21 (Arthur):  
 Hi. This is Arthur in Santa Clara.
@@ -2008,7 +2008,7 @@ And and it would get rid of the refuse of the animal, and at the same time it wo
 That's amazing.
 
 [02:22:55] Caller 23 (Herr Wilhelm):  
-And there's considerably more that they found out from this ground imaging radar that they dug over the snowbank that was over the ark. Now the most interesting thing of the ark is that it was made of reeds, and the reeds were basically destroyed by other humans that got in the area and by rot, but inside the ark, it was plastered with a concrete substance, and that and that concrete was still intact after all of these centuries.
+And there's considerably more that they found out from this ground imaging radar that they dug over the snowbank that was over the ark. Now the most interesting thing of the ark is that it was made of reeds, and the reeds were basically destroyed by other humans that got in the area and by rot, but inside the ark, it was plastered with a concrete substance, and that concrete was still intact after all of these centuries.
 
 [02:23:28] Art Bell:  
 Holy smokes!
@@ -2534,7 +2534,7 @@ It is it is poetic justice, eh?
 Yeah, it is. I you know I don't think he's going to keep the money by the way he talked and.
 
 [02:42:44] Art Bell:  
-I've really, I, I, in a way, I agree with you. I mean, that's awful. If you if you have all the records to prove your case, then somebody, some human being at the bank, should be willing to sit down with you and go through it, just as a as as service to a customer.
+I've really, I, I, in a way, I agree with you. I mean, that's awful. If you have all the records to prove your case, then somebody, some human being at the bank, should be willing to sit down with you and go through it, just as a as as service to a customer.
 
 [02:43:01] Caller 28 (Marian):  
 Right, and especially what I really appreciated. I mean, I you know, $200 to them is not that big of a deal. But to me, it was a whole week's wages. You know, and and...

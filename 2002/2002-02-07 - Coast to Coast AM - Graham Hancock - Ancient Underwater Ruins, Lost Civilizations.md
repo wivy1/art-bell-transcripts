@@ -816,7 +816,7 @@ And, you know, now suddenly thousands of years earlier, we have these cities whi
 Our educational institutions around the world have not yet begun to respond to this. In other words, what they're teaching in school with regard to archaeology and our past remains virtually unchanged.
 
 [01:25:53] Graham Hancock:  
-I would expect that to be so for quite a while. It's going to take it's going to take the archaeological community about five years, I would guess, to digest this new information. First off, they have to get rid of all their objections to it and satisfy themselves that it is a genuine discovery, which I have no doubt that they'll do, and then come to terms with what it means. If it is what it seems to be, I think any archaeologist would agree that it turns over the established story of the origins of civilization.
+I would expect that to be so for quite a while. It's going to take the archaeological community about five years, I would guess, to digest this new information. First off, they have to get rid of all their objections to it and satisfy themselves that it is a genuine discovery, which I have no doubt that they'll do, and then come to terms with what it means. If it is what it seems to be, I think any archaeologist would agree that it turns over the established story of the origins of civilization.
 
 [01:26:27] Art Bell:  
 Well, in what way? In what way do you think they will now explain what they know about man's presence on the planet in such manner? I mean, what are they going to do?

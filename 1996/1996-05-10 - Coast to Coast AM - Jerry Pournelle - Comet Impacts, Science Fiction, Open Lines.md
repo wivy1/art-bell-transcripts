@@ -89,7 +89,7 @@ We have none. Zero. If we knew that a missile had been launched from Libya to la
 And
 
 [00:25:42] Jerry Pournelle:  
-You're in now. The official that said that has since disavowed it. But if we if we saw a missile launch from China at Los Angeles, all you could do is run, and you'd have about 20 minutes.
+You're in now. The official that said that has since disavowed it. But if we saw a missile launch from China at Los Angeles, all you could do is run, and you'd have about 20 minutes.
 
 [00:25:54] Art Bell:  
 So we

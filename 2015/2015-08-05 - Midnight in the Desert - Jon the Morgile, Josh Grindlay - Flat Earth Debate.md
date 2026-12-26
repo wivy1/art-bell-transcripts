@@ -1070,7 +1070,7 @@ Really? Okay. Okay.
 Bound to some, you know.
 
 [01:05:34] Jon the Morgile:  
-Well, I hope that you, I hope that you live up to that, and only you will know, you know, the truth of whether you're actually going to live up to that. But if you go by observation and the scientific method, then there's only one correct answer, and it is not a spinning globe.
+Well, I hope that you live up to that, and only you will know, you know, the truth of whether you're actually going to live up to that. But if you go by observation and the scientific method, then there's only one correct answer, and it is not a spinning globe.
 
 [01:05:46] Josh Grindlay:  
 Well, Jon, I'm afraid we're just having a rather pointless argument because you're denying mathematics and fact.

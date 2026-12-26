@@ -426,7 +426,7 @@ Well, chapter seven of my 2007 book is depression, and chapter eight is hyperinf
 Yeah, I guess we are. All right, I think for the audience, what we can do or should try to do is to start out by saying how the hell did we get here? Boy, it happened fast, Michael. America was so big, and our economy so giant, our military-well, it still is-but we were just so big for this to happen this quickly astounded me. How did we get to this point?
 
 [00:43:15] Michael J. Panzner:  
-Well, I have to tell you, even for me, and I certainly saw things unraveling. Even for me, it's been astounding. I think a lot of it has to do with the way the world got more connected. Originally, that was supposed to be a good idea-that you know you bring everybody into the party and it reduces risk and it, and it makes everybody sort of share the pain and share the gain. But what they- Carry on?
+Well, I have to tell you, even for me, and I certainly saw things unraveling. Even for me, it's been astounding. I think a lot of it has to do with the way the world got more connected. Originally, that was supposed to be a good idea-that you know you bring everybody into the party and it reduces risk and it makes everybody sort of share the pain and share the gain. But what they- Carry on?
 
 [00:43:41] Art Bell:  
 No, go ahead.

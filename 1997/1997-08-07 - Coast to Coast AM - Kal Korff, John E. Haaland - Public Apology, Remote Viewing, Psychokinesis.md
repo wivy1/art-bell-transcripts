@@ -1388,7 +1388,7 @@ A severe overload meltdown. I'm getting a lot of messages. If it is possible for
 Oh, by all means do it. If you can do it, uh, do it.
 
 [02:06:13] Art Bell:  
-All right, uh, that, that would… We've got some pretty wideband servers up there, and you know we can we can handle some pretty heavy traffic, so that might take off some of the load.
+All right, uh, that, that would… We've got some pretty wideband servers up there, and you know we can handle some pretty heavy traffic, so that might take off some of the load.
 
 [02:06:26] John E. Haaland:  
 Yeah, why don't you try it?
@@ -1400,7 +1400,7 @@ All right, because I'm telling you right now, she's in severe—
 We've been trying to download one ourselves here, and we can see it's hanging up.
 
 [02:06:32] Art Bell:  
-Yep, yep. Exactly. So when Keith is able to get through, or if there is a way that you can get this program to Keith through a private channel, because probably at this point Keith can't even get in, we would we would be more than willing to do that because there are probably millions of people right now trying to get in, and it's going to just stop everything up there. We'll discuss that at the bottom of the hour.
+Yep, yep. Exactly. So when Keith is able to get through, or if there is a way that you can get this program to Keith through a private channel, because probably at this point Keith can't even get in, we would be more than willing to do that because there are probably millions of people right now trying to get in, and it's going to just stop everything up there. We'll discuss that at the bottom of the hour.
 
 [02:06:59] John E. Haaland:  
 Yeah, we'll try and send it with an email attachment.
@@ -1508,7 +1508,7 @@ Where you were talking about manipulating people's thought processes. Processes.
 We were talking about people saying they could do that.
 
 [02:09:24] Caller 11:  
-Okay. Well, one one thought here is if you have a group of people who are doing who are doing something like that, there's a possibility. What I was thinking is that you had said that somebody would notice it, especially if they were of a strong mindset. You could do things like thought processes where they think that they're basically answering answering their own questions, couldn't you? A group of thought processes where it kind of leads them down a certain path, wouldn't that be possible?
+Okay. Well, one one thought here is if you have a group of people who are doing something like that, there's a possibility. What I was thinking is that you had said that somebody would notice it, especially if they were of a strong mindset. You could do things like thought processes where they think that they're basically answering answering their own questions, couldn't you? A group of thought processes where it kind of leads them down a certain path, wouldn't that be possible?
 
 [02:09:57] John E. Haaland:  
 It's a very subtle thing. Remember the in the humans tend to talk to themselves all the time.
@@ -1628,7 +1628,7 @@ A sort of an energy wave comes from the lower spinal area that works up through 
 Uh huh.
 
 [02:18:05] John E. Haaland:  
-But it's driven. It's a very deep phenomenon that is in the body itself. And so when I'm when I'm interested in the cellular phenomenon, I'm looking at the potential that what might be really driving this is very primitive.
+But it's driven. It's a very deep phenomenon that is in the body itself. And so when I'm interested in the cellular phenomenon, I'm looking at the potential that what might be really driving this is very primitive.
 
 [02:18:20] Art Bell:  
 All right.
@@ -1664,7 +1664,7 @@ It's really fascinating you ask that because I've had several people write to me
 Yes.
 
 [02:19:50] John E. Haaland:  
-And if that if that memory is associated with more places than neurons, it would be in the heart and lung. But it has to reach the neuron in order for to trigger the image. And in this case, if I transplanted the heart and lung, and I had memory stored in those small molecular structures, and they move through the blood system of the new host, that person would interpret this with the memory of the donor.
+And if that memory is associated with more places than neurons, it would be in the heart and lung. But it has to reach the neuron in order for to trigger the image. And in this case, if I transplanted the heart and lung, and I had memory stored in those small molecular structures, and they move through the blood system of the new host, that person would interpret this with the memory of the donor.
 
 [02:20:17] Art Bell:  
 My lord. All right, doctor. Hold. John, I'm sorry. We've got a break here. We'll be right back. I'm Art Bell. This is CBC.
@@ -1682,7 +1682,7 @@ Dr. Haaland, welcome back. We were discussing Claire Sylvia, and we were discuss
 Yes.
 
 [02:23:46] Art Bell:  
-And so you're suggesting that this ability, this inherent ability, whatever it is, may be in our entire in our entire being. Is that the proper way to put it?
+And so you're suggesting that this ability, this inherent ability, whatever it is, may be in our entire being. Is that the proper way to put it?
 
 [02:24:02] John E. Haaland:  
 Right. I. It turns out many of the more primitive a property is, the more common it is in all cells. So you can, like, you can isolate protein molecules associated with memory in a fruit fly, in a mouse and a human, same protein, and so that there is a if we're looking at in some of the properties, I'm if the theory we're looking at is if the property to be able to influence matter is even a tiny bit present at a cellular level, it would have a powerful directing influence on evolution itself. Doesn't have to be a big big factor, but survival is the issue,

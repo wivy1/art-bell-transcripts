@@ -717,7 +717,7 @@ Well, who knows what they were? They started they started what appeared to me to
 Wouldn't these kind of aircraft have a transponder operating in that kind of busy airspace? They
 
 [00:50:43] Captain Carl:  
-Certainly would. Sure, of course, if they if they were military airplanes and they were conducting in normal operations, they certainly would have a transponder illuminated.
+Certainly would. Sure, of course, if they were military airplanes and they were conducting in normal operations, they certainly would have a transponder illuminated.
 
 [00:50:55] Art Bell:  
 And if not, then they could be at least painted with radar, regular radar.
@@ -1034,7 +1034,7 @@ Don't think that's a way to go.
 Really? Well, they seem to think that the technology exists for us to be able to use basically super super TCAS to conduct our own air traffic control separation at altitude. I'm not I'm not real keen on that idea.
 
 [01:12:09] Jose:  
-That would be a long time coming. I I would personally I don't think our union nor would our airline go for something like that because there's a lot of factors that go into flying at night. And yes, it's easy to see lights in the distance. And transponder or not, you never know how a little electric shock or a little thunderstorm in the area could affect electrics like that. But I don't know about that. I wouldn't I wouldn't bet that that's going to be in the making anytime really soon.
+That would be a long time coming. I I would personally I don't think our union nor would our airline go for something like that because there's a lot of factors that go into flying at night. And yes, it's easy to see lights in the distance. And transponder or not, you never know how a little electric shock or a little thunderstorm in the area could affect electrics like that. But I don't know about that. I wouldn't bet that that's going to be in the making anytime really soon.
 
 [01:12:47] Art Bell:  
 Well, gentlemen, I want to thank you both for coming on the air and welcome to the club. Okay.
@@ -1100,7 +1100,7 @@ Arthur Dames at your service.
 It's great to have you back, always, Ed. Always. Listen, there is so much going on that I almost don't know where to start. But I think I would like to start with what we just heard earlier today. I told you I give you the rough outline of what was going to be on the air tonight. You know, two commercial airline pilot crews coming on and laying out what they actually saw. And I said, if you have time, take a look at this, if you would. It occurred over the skies of Texas, and I even told you I think the airline companies, which I'm not mentioning on the air, and so you got to hear them. And I wonder if earlier today you took a look at this. I realize it's not enough time to really get into something like this, but what did you come up with?
 
 [01:24:51] Edward A. Dames:  
-It was enough time. Our technical remote viewing is a pretty good problem solving tool, and it's rapid. In cases like this, anybody with intermediate skills in TRV could solve a problem like this in about an hour and a half or two hours. So I did look at it, but I wanted good target reference material. I went to Peter Davenport's website and I downloaded the little paragraph on that October 26 incident, and so I looked at this anomaly. Now, when I target something like this, our our our brain is an oscillator, and our unconscious mind has access to all things as patterns of information, but I need the I need to turn my unconscious attention to the right target, so that I can I can objectify the data into my conscious awareness in terms of words or sketches and make sure I'm on the right target.
+It was enough time. Our technical remote viewing is a pretty good problem solving tool, and it's rapid. In cases like this, anybody with intermediate skills in TRV could solve a problem like this in about an hour and a half or two hours. So I did look at it, but I wanted good target reference material. I went to Peter Davenport's website and I downloaded the little paragraph on that October 26 incident, and so I looked at this anomaly. Now, when I target something like this, our our our brain is an oscillator, and our unconscious mind has access to all things as patterns of information, but I need the I need to turn my unconscious attention to the right target, so that I can objectify the data into my conscious awareness in terms of words or sketches and make sure I'm on the right target.
 
 [01:25:46] Art Bell:  
 Sure.
@@ -1166,7 +1166,7 @@ Those are loose descriptions, and that is this new generation of vehicles that t
 Well?
 
 [01:29:32] Art Bell:  
-I'll say this. I'll say this, Ed. If we don't have them, I would I would be more surprised than not. In other words, obviously stealth is now old news, really old news, as you pointed out. We not tested
+I'll say this. I'll say this, Ed. If we don't have them, I would be more surprised than not. In other words, obviously stealth is now old news, really old news, as you pointed out. We not tested
 
 [01:29:46] Edward A. Dames:  
 At night. Remember, stealth was one of the best protected secrets that this country had. All the flights were flown at night. Sure,
@@ -1653,7 +1653,7 @@ Willing? How do we optimize that? That
 [02:11:58] Art Bell:  
 Was well.
 
-I guess you give that a lot of thought when you when you face your own mortality. So, you know, obviously I've got to ask, and you don't have to answer. What did you find out about your own death?
+I guess you give that a lot of thought when you face your own mortality. So, you know, obviously I've got to ask, and you don't have to answer. What did you find out about your own death?
 
 [02:12:10] Edward A. Dames:  
 In terms of the the
@@ -1895,7 +1895,7 @@ Yeah, superstorms. All right. Somebody faxed me the following that I respect, Ed
 Was not a separation, a complete separation. I hear this all the time, and there's nothing I can do to really ameliorate that. I can't outrun my legacy as an intelligence officer at very high levels of the government, and so the I think that there wouldn't be. I mean, what intelligence agency is connected so closely with the International Civil Aviation Organization that it monitors cockpit goings-on of all airliners? Common sense would tell you that there that is not a high priority, even if it ever existed. So, common sense really isn't used with conspiracy theorists.
 
 [02:30:11] Art Bell:  
-Anyway, it wouldn't it wouldn't matter how you denied it. People are going going to think whatever they want to think about you.
+Anyway, it wouldn't matter how you denied it. People are going going to think whatever they want to think about you.
 
 [02:30:18] Edward A. Dames:  
 Oh, the more I would deny it, the more they would think that I do.
@@ -2203,7 +2203,7 @@ Yes, I think it could be done. From some of the research that we've done and som
 What about the paradox problem?
 
 [02:51:50] Edward A. Dames:  
-Yes, the paradox problem is very real, but it appears in technical remote viewing in another sense most often, and that is if I if I remote view where you will eat dinner, for example, tonight. Say you're going to eat dinner. If you weren't going to eat dinner, it would come out in my remote viewing session that you weren't going to eat dinner tonight. So I would know that. But let's say you had decided to go to a restaurant and you were indeed going to go. If I remote view that, I could describe the restaurant where you will be eating tonight.
+Yes, the paradox problem is very real, but it appears in technical remote viewing in another sense most often, and that is if I remote view where you will eat dinner, for example, tonight. Say you're going to eat dinner. If you weren't going to eat dinner, it would come out in my remote viewing session that you weren't going to eat dinner tonight. So I would know that. But let's say you had decided to go to a restaurant and you were indeed going to go. If I remote view that, I could describe the restaurant where you will be eating tonight.
 
 [02:52:23] Art Bell:  
 Yes.

@@ -352,7 +352,7 @@ Well, you know, I can only speak for the one species that I've come in contact w
 Save our butts.
 
 [00:30:40] Phillip H. Krapf:  
-And that's not that's really not why they've come. If you if you really read the book carefully, I mean, yeah, they're compassionate and they're generous and they're moral and ethical and they'd like to give us a hand up and welcome us, you know, into the intergalactic federation. They're trying to establish diplomatic relations, but when you come right down to it, what you get is a species that's looking out for number one. Well, that's a little harsh. It's self-interest. They don't want an aggressive, warlike species going into space that would threaten the peace or threaten, you know, their planet, our planetary neighbors.
+And that's not that's really not why they've come. If you really read the book carefully, I mean, yeah, they're compassionate and they're generous and they're moral and ethical and they'd like to give us a hand up and welcome us, you know, into the intergalactic federation. They're trying to establish diplomatic relations, but when you come right down to it, what you get is a species that's looking out for number one. Well, that's a little harsh. It's self-interest. They don't want an aggressive, warlike species going into space that would threaten the peace or threaten, you know, their planet, our planetary neighbors.
 
 [00:31:17] Art Bell:  
 Well, if they're looking down on us generally, I mean, not just the immediate threat of the India-Pakistan war, but nuclear proliferation generally.
@@ -649,7 +649,7 @@ Well, I think yeah, I think they probably figured into it. Yeah, yeah. But they 
 What was this message, Phil? Yeah. A direct communiqué, do you think, to the ambassadors? In other words, giving them the or was that just for domestic total consumption. Do you think the ambassadors received specific instructions different from this?
 
 [00:53:26] Phillip H. Krapf:  
-I just can't say. I do know that they probably are more in contact with the aliens than I am. I got that indication before that they have more. You see, I've had difficulty in I've tried to establish communications and have not been very successful. And and when they want me to have information, somehow they seem to get it to me, and that's what has occurred in this in this situation here. Information has gotten to me. So there's as I say, there's this tenuous conduit that has kind of opened up, but I'm not actually exploiting it by saying, okay, I got I got the line open, you know. Now, quick, get in a whole bunch of questions and start, you know, engaging them in conversation and everything else. I I don't want to push it, so I just kind of wait because I know that the conduit is open right now, tenuously. I don't expect it to last much longer, and and this information came to me along that line, you know. So.
+I just can't say. I do know that they probably are more in contact with the aliens than I am. I got that indication before that they have more. You see, I've had difficulty in I've tried to establish communications and have not been very successful. And and when they want me to have information, somehow they seem to get it to me, and that's what has occurred in this situation here. Information has gotten to me. So there's as I say, there's this tenuous conduit that has kind of opened up, but I'm not actually exploiting it by saying, okay, I got I got the line open, you know. Now, quick, get in a whole bunch of questions and start, you know, engaging them in conversation and everything else. I I don't want to push it, so I just kind of wait because I know that the conduit is open right now, tenuously. I don't expect it to last much longer, and and this information came to me along that line, you know. So.
 
 [00:54:35] Art Bell:  
 So this would be a rather sad event for the human race. Not only what would occur here on Earth, but the loss of the opportunity for contact now. Who knows? In their time, they might not come by for a few thousand or a million more years.
@@ -1548,7 +1548,7 @@ Well, it's true.
 If we could overcome the fears.
 
 [01:45:01] Art Bell:  
-But it's I agree with you. Thank you. But it's the other. You see, it's the 180. I feel that love is probably ultimately the most potent force in the universe. I really believe that. But there's also, and I said this earlier myself. There's a primal part of me that wants to kill every last one of those bastards that knocked those buildings down, and killed our citizens. It was an act of war. Clear, clear, clear, act of war. As clear as you can get, my opinion. And I think they should be dead. And if they and if they think of reincarnation, then it's time for them to reincarnate, or whatever. But they should be dead. So the primal part of me fights with the knowing part of me about love, and I do not have that resolved, which may mean that I am not as evolved as some would hope that I would be. But you see, I think that's true of very many of us. Wildcard line, you're on the air. Hello.
+But it's I agree with you. Thank you. But it's the other. You see, it's the 180. I feel that love is probably ultimately the most potent force in the universe. I really believe that. But there's also, and I said this earlier myself. There's a primal part of me that wants to kill every last one of those bastards that knocked those buildings down, and killed our citizens. It was an act of war. Clear, clear, clear, act of war. As clear as you can get, my opinion. And I think they should be dead. And if they think of reincarnation, then it's time for them to reincarnate, or whatever. But they should be dead. So the primal part of me fights with the knowing part of me about love, and I do not have that resolved, which may mean that I am not as evolved as some would hope that I would be. But you see, I think that's true of very many of us. Wildcard line, you're on the air. Hello.
 
 [01:46:12] Caller 12:  
 Good morning, Art.
@@ -1827,13 +1827,13 @@ All right. So so someone like that is really addicted to hate. They feed on it.
 Yeah.
 
 [01:58:25] Caller 16:  
-And if you and if you shoot violence at them, in a sense, you're feeding them what they want.
+And if you shoot violence at them, in a sense, you're feeding them what they want.
 
 [01:58:30] Art Bell:  
 Yeah.
 
 [01:58:30] Caller 16:  
-Whereas whereas if you if you give them love, it's revolutionary. It's the total opposite.
+Whereas whereas if you give them love, it's revolutionary. It's the total opposite.
 
 [01:58:35] Art Bell:  
 So

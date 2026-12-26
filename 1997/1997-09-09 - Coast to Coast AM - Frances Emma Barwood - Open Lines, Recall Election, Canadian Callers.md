@@ -2345,7 +2345,7 @@ Well, to a certain degree, but when it gets to be forty below for six weeks in a
 it gets to be a drag.
 
 [02:16:03] Caller 27 (Mike):  
-Anything anything under that is is balmy. Have you ever have you ever been around when it's forty below?
+Anything anything under that is is balmy. Have you ever been around when it's forty below?
 
 [02:16:10] Art Bell:  
 As a matter of fact, yes.
@@ -2981,7 +2981,7 @@ It was in the news for a few days because it was kind of embarrassing and kind o
 Big orange icicle.
 
 [02:43:28] Caller 32:  
-Yeah, and they and they turned the shuttle around so this thing was facing the sun, right? Because they wanted to melt it. Well, the damn thing wouldn't melt. And finally, they had to send somebody out to chip it off.
+Yeah, and they turned the shuttle around so this thing was facing the sun, right? Because they wanted to melt it. Well, the damn thing wouldn't melt. And finally, they had to send somebody out to chip it off.
 
 [02:43:40] Art Bell:  
 Well, oh no.

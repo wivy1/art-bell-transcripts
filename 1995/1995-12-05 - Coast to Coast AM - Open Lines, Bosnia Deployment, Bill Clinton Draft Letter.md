@@ -726,7 +726,7 @@ Well, I can. I can. Let me tell you, I can remember Salt Lake then downtown, the
 Mm-hmm.
 
 [00:59:47] Art Bell:  
-And late at night, shortly after dark, you could you could kind of walk down the street, and it was almost like the world was closed. I mean, it was the doggoneest thing I ever saw.
+And late at night, shortly after dark, you could kind of walk down the street, and it was almost like the world was closed. I mean, it was the doggoneest thing I ever saw.
 
 [00:59:59] Caller 10 (Andy):  
 Shut down at 10 p.m., huh?
@@ -1938,7 +1938,7 @@ Yeah, sure would. And another thing about drafting-you said you drafted behind a
 Is that what it's called?
 
 [02:01:39] Caller 26 (Mike):  
-It's called drafting. Now, there's no feasible way that a truck could pull you if you're on a downhill slope, and you get in his draft pattern, you could you could stay with him. His truck will pull you a little ways, but it won't pull you very far. If you're on level ground.
+It's called drafting. Now, there's no feasible way that a truck could pull you if you're on a downhill slope, and you get in his draft pattern, you could stay with him. His truck will pull you a little ways, but it won't pull you very far. If you're on level ground.
 
 [02:01:54] Art Bell:  
 I did this on level ground in the Midwest.
@@ -2625,7 +2625,7 @@ Oh yeah.
 Well, hey, a lot of people might joke about that, but you know,
 
 [02:30:42] Art Bell:  
-I know they would. But at the time, she was in her serious prime. The eyes were about the deepest blue you've ever seen. Her face was absolutely vibrant, and you know, if you if you can remember back to the days of oh God, what was the name of that movie she did? Well, there
+I know they would. But at the time, she was in her serious prime. The eyes were about the deepest blue you've ever seen. Her face was absolutely vibrant, and you know, if you can remember back to the days of oh God, what was the name of that movie she did? Well, there
 
 [02:31:03] Caller 34 (Mike):  
 Were several.

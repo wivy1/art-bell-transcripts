@@ -62,7 +62,7 @@ It's 80 there. Uh huh. We're getting 40 miles per hour plus. It's screaming. The
 When it's not lightning.
 
 [00:08:02] Art Bell:  
-Yeah. Well, hey, did you like my little or maybe you didn't like? I don't know. When you hear when you hear that sound, does that have a sort of a mental effect on you?
+Yeah. Well, hey, did you like my little or maybe you didn't like? I don't know. When you hear that sound, does that have a sort of a mental effect on you?
 
 [00:08:14] Dannion Brinkley:  
 Absolutely, it does.
@@ -1530,7 +1530,7 @@ I started to build dannion dot com because I took these predictions and had them
 How many predictions, roughly?
 
 [01:43:01] Dannion Brinkley:  
-117. There were about 321, but 117 major things that I had to you know what Art I had to remember these things and how I could structure and see it. I said that I saw the Syrians and the and the and the Chinese building rockets of biological waste and technology and I mean biological warfare and technology and and you know that sounds pretty pretty weird. Well,
+117. There were about 321, but 117 major things that I had to you know what Art I had to remember these things and how I could structure and see it. I said that I saw the Syrians and the Chinese building rockets of biological waste and technology and I mean biological warfare and technology and and you know that sounds pretty pretty weird. Well,
 
 [01:43:28] Art Bell:  
 But
@@ -1968,7 +1968,7 @@ Is it continuing to fade?
 Well, to a certain point, thank God. Now I only know 90% of everybody's business, you know, but I don't have the power of the mind skills that I had when I could move objects and I could you know affect electricity. These are things in the first two years, like seventy six and seventy seven, I could do. I could change and put my hand over watches and like LED watches, not like you know like making watches stop or start. It have to be electronic. But those things have subsided. But the intuitive thing is, since I focus so much in end of life care, I believe that I can teach people how to do what I do. That's what Dannion dot com is about, and that's what you allow me to talk about. I because
 
 [02:20:51] Art Bell:  
-How do you how do you think that you can really teach people to do what you do without them having had the profound experience that you
+How do you think that you can really teach people to do what you do without them having had the profound experience that you
 
 [02:21:01] Dannion Brinkley:  
 Compassion in action. I mean, you know, just the foundation and the trainings. They really are the mat. They disguise. I want everybody to be Harry Potter. I want everybody to have and feel that place.
@@ -3292,7 +3292,7 @@ And you chose to come here. Listen, you chose to come here, and you were chosen 
 All right, about the machines.
 
 [03:43:19] Dannion Brinkley:  
-Oh yeah, as soon as you agree to do a program to experiment on them, we'll start talking about them. I believe Art that here comes a time in the next few months, as they refine these two new machines, that what Cayce predicted and what Edison spent his last days trying to figure out how to do was how to construct it. That these solar flares have created a magnetic pulse and a magnetic energy around the United, around the world, this Earth, and it'll hold here. And the quality of where these machines can tune for the first time, it'll work, and I know it. I know it will. And so, I want to help merge this with the centers in a way that the fact that that other side exists and it differs in different levels. There is a way at the near death experience that you can you can move deeper than most, but there are still ways here now that you can communicate and find your own reinforcement, and that's the joy of this next four years.
+Oh yeah, as soon as you agree to do a program to experiment on them, we'll start talking about them. I believe Art that here comes a time in the next few months, as they refine these two new machines, that what Cayce predicted and what Edison spent his last days trying to figure out how to do was how to construct it. That these solar flares have created a magnetic pulse and a magnetic energy around the United, around the world, this Earth, and it'll hold here. And the quality of where these machines can tune for the first time, it'll work, and I know it. I know it will. And so, I want to help merge this with the centers in a way that the fact that that other side exists and it differs in different levels. There is a way at the near death experience that you can move deeper than most, but there are still ways here now that you can communicate and find your own reinforcement, and that's the joy of this next four years.
 
 [03:44:20] Art Bell:  
 There's a lot of signs right now, Dan, that the other side is becoming more apparent without any machines at all, all around us. People are beginning to see some pretty strange things.

@@ -29,7 +29,7 @@ Okay.
 Hey, I like that that Roseanne Barr thing. That was kind of cool.
 
 [00:24:04] Art Bell:  
-That would be that would be possibly cruel and inhumane.
+That would be possibly cruel and inhumane.
 
 [00:24:10] Caller 1:  
 I agree. I agree. That might be a little much, actually. But you know what? Somebody, I guess, at Foxton had said something about shutting off the cable TV.
@@ -1942,7 +1942,7 @@ Well, I can tell you how to test, sir. What you do is you solicit the assistance
 Yeah, I've seen this happen a couple times.
 
 [02:02:17] Art Bell:  
-Oh, it's in all the movies, and then so if she is not attacked, you're safe. If she if she doesn't come back, time to move.
+Oh, it's in all the movies, and then so if she is not attacked, you're safe. If she doesn't come back, time to move.
 
 [02:02:23] Caller 34:  
 Yeah, time to move. Right. Do you mind if I get a little serious on you?
@@ -2485,7 +2485,7 @@ Yeah,
 I think it's kind of obvious at what he's scared of, but why is he scared like that? And he's got to be the first president that ever had to worry about something like this.
 
 [02:27:23] Art Bell:  
-Well, I'm not sure that's true. Actually, I'm not sure that's true at all, and I don't think it is unusual that you would want your audience in a political speech to not have their guns loaded. So I don't, I don't think that's a problem, and I think it's a reasonable request that that the guns be unloaded. But I'll say this, and I do really sincerely mean this. Bob Dole has been in a war. Bob Dole knows what a war is better than most of us do, and I would feel a damn sight more secure with Bob Dole at the reins, commander in chief wise than I ever would with Bill Clinton. Bill Clinton, as commander in chief, has scared the hell out of me. Bill Clinton is, for various reasons, more likely to do something extreme and make a terrible mistake than Bob Dole ever would. I trust that Bob Dole would judiciously use U.S. power and use it properly, far far more than I trust that Bill Clinton would do so. And that's an easy one. That's a no brainer. Wildcard line, you're on the air. Hello.
+Well, I'm not sure that's true. Actually, I'm not sure that's true at all, and I don't think it is unusual that you would want your audience in a political speech to not have their guns loaded. So I don't think that's a problem, and I think it's a reasonable request that that the guns be unloaded. But I'll say this, and I do really sincerely mean this. Bob Dole has been in a war. Bob Dole knows what a war is better than most of us do, and I would feel a damn sight more secure with Bob Dole at the reins, commander in chief wise than I ever would with Bill Clinton. Bill Clinton, as commander in chief, has scared the hell out of me. Bill Clinton is, for various reasons, more likely to do something extreme and make a terrible mistake than Bob Dole ever would. I trust that Bob Dole would judiciously use U.S. power and use it properly, far far more than I trust that Bill Clinton would do so. And that's an easy one. That's a no brainer. Wildcard line, you're on the air. Hello.
 
 [02:29:04] Caller 40:  
 Yes. Now you say you're pretty good at voices, Art Bell.
@@ -2974,7 +2974,7 @@ Please, I mean, you know, it's reached the point where these people are going to
 It's got to end.
 
 [02:51:36] Caller 48 (Sally):  
-So my suggestion is this: I don't agree with the Freemen, and I and I don't think it matters whether people agree or disagree. I think if they could try to reach the Freemen on a sort of human human basis and just say, " Look, you're a human being. Why don't you save your own life? Walk out, you know, just walk out.
+So my suggestion is this: I don't agree with the Freemen, and I don't think it matters whether people agree or disagree. I think if they could try to reach the Freemen on a sort of human human basis and just say, " Look, you're a human being. Why don't you save your own life? Walk out, you know, just walk out.
 
 [02:51:54] Art Bell:  
 Well, they have tried that, and they offered to drop state charges. They offered all kinds of things, and even Bo Gritz went in, talked to him. Bo came out and said, "These people are not going to give up. These people are going. It's going to end badly. A lot of their psychology is similar to that at Waco. You know, the Armageddon thing.
@@ -3091,7 +3091,7 @@ Not too bad. I just wanted to make two comments. One was on the smoking for the 
 Well, I I wish I wish I wish I wish I could do it.
 
 [02:57:37] Caller 49 (Dave):  
-It's real easy. All you got to do is just remember the most important thing is no matter how tempted you are, don't inhale. the The most psychological thing for me was is that if I eliminated cigarettes and took myself away from everybody that smoked. Then, when I when I came back around that, I had to have it. And I, you know, a couple I quit for a couple years even once. And but I isolated myself from anybody that smoked. I smelled it while I was working with somebody. I had to have a cigarette two years later.
+It's real easy. All you got to do is just remember the most important thing is no matter how tempted you are, don't inhale. the The most psychological thing for me was is that if I eliminated cigarettes and took myself away from everybody that smoked. Then, when I came back around that, I had to have it. And I, you know, a couple I quit for a couple years even once. And but I isolated myself from anybody that smoked. I smelled it while I was working with somebody. I had to have a cigarette two years later.
 
 [02:58:12] Art Bell:  
 Ah, yeah, it smells great. Yeah,
@@ -3319,7 +3319,7 @@ Okay.
 What I said is, why don't you start now and spew a little chupacabra repellent? In other words, tell the truth.
 
 [03:07:48] Caller 52:  
-Well, the truth is that people believe anything, but you got to look a little deeper. And and when you when you consider they haven't even trapped one, it's pretty hard to get all excited about them. Just like those Bigfoots, they haven't even got a femur bone on it.
+Well, the truth is that people believe anything, but you got to look a little deeper. And and when you consider they haven't even trapped one, it's pretty hard to get all excited about them. Just like those Bigfoots, they haven't even got a femur bone on it.
 
 [03:08:06] Art Bell:  
 Well, Bigfoot hasn't been killing a bunch of things.
@@ -3364,7 +3364,7 @@ Well, the problem with that is then they have received a different brand of just
 Well, consider this: we might get lucky. Maybe all these crazy groups will do that, and we'll lock them in for five or six years. Themselves in for five or six years, and we won't have to worry about them.
 
 [03:10:03] Art Bell:  
-Gee, wouldn't that be lucky? So everybody then would know they can go out and break the law, write hot checks, and the worst that's going to happen is they're going to, in effect, suffer house arrest, have to stay in their house. I don't, I don't think that's a proper solution. Look, whatever it is that we end up doing with regard to the Freemen, they have got to be brought to justice. That's the name of that tune. To the same justice that you would face, and or I would face if I broke the law. The court system presently in existence. Now, if they want to bring their common law arguments, their arguments in general, into a regular courtroom, let them do it. But they've got to be brought to that, and any other solution is going to be a detriment to all of society. East of the Rockies, you're on the air.
+Gee, wouldn't that be lucky? So everybody then would know they can go out and break the law, write hot checks, and the worst that's going to happen is they're going to, in effect, suffer house arrest, have to stay in their house. I don't think that's a proper solution. Look, whatever it is that we end up doing with regard to the Freemen, they have got to be brought to justice. That's the name of that tune. To the same justice that you would face, and or I would face if I broke the law. The court system presently in existence. Now, if they want to bring their common law arguments, their arguments in general, into a regular courtroom, let them do it. But they've got to be brought to that, and any other solution is going to be a detriment to all of society. East of the Rockies, you're on the air.
 
 [03:10:51] Caller 54 (Charles):  
 Hi, Art. Charles from St. Louis.

@@ -449,7 +449,7 @@ All our best friends. Yeah.
 All our best friends. Okay. And very a bad place to have to put an aircraft carrier if you've got everybody shooting at you.
 
 [00:52:53] Art Bell:  
-Mm. Well, there's going to be there's going to be shooting. There's no question about that. We have plans. I'm sure of it now. They're talking about it to take out Saddam Hussein, and that could spark you know the entire region really.
+Mm. Well, there's going to be shooting. There's no question about that. We have plans. I'm sure of it now. They're talking about it to take out Saddam Hussein, and that could spark you know the entire region really.
 
 [00:53:06] Donald Wulfinghoff:  
 It will, no question about it. And what the effect of oil prices will be, we don't know.

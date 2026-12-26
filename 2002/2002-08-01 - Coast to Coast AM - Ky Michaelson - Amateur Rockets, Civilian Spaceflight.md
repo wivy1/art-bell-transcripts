@@ -446,7 +446,7 @@ I think UFOs would show up all over the place. After all, there was a star that.
 Wasn't there some mention about lots of strange things in the sky prior to that moment when Gabe's horn lets loose?
 
 [00:41:02] Caller 4 (Walter):  
-Well, we shouldn't we shouldn't be afraid of it. I mean, we gotta we gotta meet it if it exists. And there was a star that that showed the wise men to Jesus when he was born. That's documented in history. So I think UFOs would be everywhere.
+Well, we shouldn't be afraid of it. I mean, we gotta we gotta meet it if it exists. And there was a star that that showed the wise men to Jesus when he was born. That's documented in history. So I think UFOs would be everywhere.
 
 [00:41:17] Art Bell:  
 Well, I'm sure they would be, but it would be, you know, the horsemen of the apocalypse. It would be the crumbling walls. It would be the end of everything. And and why wouldn't you want to just wait a little bit longer for all of that to come down? It's drastic.
@@ -1305,7 +1305,7 @@ Out of that whole bunch, we were the only ones that go out to the Black Rock Des
 Yeah,
 
 [01:38:30] Ky Michaelson:  
-There was a very bad wind shear, and it made the rocket bobble, and it put it under a lot of G forces, and it ended up, you know, breaking the airframe up on it. You know, we redesigned the rocket, and that sort of will be able to withstand those type of G forces if they if they come about again. But we've also developed all our own weather recording equipment now, and we launch balloons to various altitudes.
+There was a very bad wind shear, and it made the rocket bobble, and it put it under a lot of G forces, and it ended up, you know, breaking the airframe up on it. You know, we redesigned the rocket, and that sort of will be able to withstand those type of G forces if they come about again. But we've also developed all our own weather recording equipment now, and we launch balloons to various altitudes.
 
 [01:38:56] Art Bell:  
 So you've got to know if that shear is up there before you launch.
@@ -1365,7 +1365,7 @@ It kind of sounds like flying saucer stuff, you know?
 Kind
 
 [01:43:45] Ky Michaelson:  
-Of. The theory is out there. That's going to be that's going to be a fun deal if that happens because that's going to open up a can
+Of. The theory is out there. That's going to be a fun deal if that happens because that's going to open up a can
 
 [01:43:52] Art Bell:  
 Of worms. Well, at the very least, it has implications for energy needs for this country because that kind of propulsion system, of course, would create energy in a way that we really, really, really, really need right now. Well,
@@ -2040,7 +2040,7 @@ That's a all new game. You know, that's an all new game. In fact, once
 You're out there, really, once you're out there, you're just step away from the moon, aren't you?
 
 [02:21:15] Ky Michaelson:  
-Right, right. We're. I mean, what we're talking about is a very doable thing. You know, I mean, that it's. I mean, you can you can do a lot of reading, a lot of research. It's all there. It's just a matter of doing it, you know.
+Right, right. We're. I mean, what we're talking about is a very doable thing. You know, I mean, that it's. I mean, you can do a lot of reading, a lot of research. It's all there. It's just a matter of doing it, you know.
 
 [02:21:26] Art Bell:  
 All right, first time caller line. You're on the air with Ky Michaelson. Good morning.
@@ -2130,7 +2130,7 @@ Having. You know, I've had that in the back of my mind. As a matter of fact, it'
 All right, here's a question for you, Ky. You know, other than the man in Oregon, What about the prospect of launching a person, a person, to some great altitude, or even to low Earth orbit, or something of that magnitude? I mean, how far away? We're talking about payloads here, I suppose. But how far away? Once you launch something into low Earth orbit, would you be from launching a person? I mean,
 
 [02:25:54] Ky Michaelson:  
-It's doable. We the government we do it all the time. It's just what it's going to cost is, you know, it's kind of like altitude. It costs money. How high do you want to go? And when you get in there, of course, everything has to get bigger. I mean, you got more fuel, and you got more weight, so you got to have more fuel. It's it goes on and on and on. And I mean, but it's a doable thing. And guess what? Some people will be doing that in the near future, and you know, won't be long. You know, before we have the, I mean, actually, where you can actually take a ride in the space. I mean, the kids out there that are five, six years old, it's going to be, it's going to be a common occurrence by the time they're adults to be able to go in the space, take rides in the space.
+It's doable. We the government we do it all the time. It's just what it's going to cost is, you know, it's kind of like altitude. It costs money. How high do you want to go? And when you get in there, of course, everything has to get bigger. I mean, you got more fuel, and you got more weight, so you got to have more fuel. It's it goes on and on and on. And I mean, but it's a doable thing. And guess what? Some people will be doing that in the near future, and you know, won't be long. You know, before we have the, I mean, actually, where you can actually take a ride in the space. I mean, the kids out there that are five, six years old, it's going to be a common occurrence by the time they're adults to be able to go in the space, take rides in the space.
 
 [02:26:34] Art Bell:  
 Boy, that's something to think about.
@@ -2697,7 +2697,7 @@ Oh boy, you'd never get away with that, you know, in the country, you know, in t
 Yeah, well, that's what the X class of aircraft, the the the some of the early test aircraft were shown dropped out of the belly of a B-52, and then they travel, and then all of a sudden they ignite the rockets and shoot away they go. I think that's what he was talking about. Yeah,
 
 [02:51:40] Ky Michaelson:  
-Well, I mean, you know, it's something that we could not and yes, it would be much easier if you if you could.
+Well, I mean, you know, it's something that we could not and yes, it would be much easier if you could.
 
 [02:51:47] Art Bell:  
 Well, you need the belly of a B-52, and that's not going to be cheap right away.

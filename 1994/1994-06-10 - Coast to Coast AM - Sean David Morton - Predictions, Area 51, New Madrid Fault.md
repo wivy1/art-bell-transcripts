@@ -353,7 +353,7 @@ Trying to fight its way to consciousness, and now you're seeing, you know, in al
 All right. You mentioned a kind of a genetic memory, and I'm beginning to feel that myself, Sean. That there's some sort of collective memory that human beings have. And lately, Sean, we have been getting prediction after prediction after prediction of disaster and trouble on the way. And a lot of people have the quiet sense, and I'm one of them, that something big is coming. Don't know what, just have a feeling that we're on the edge. And do you have that sense?
 
 [00:36:44] Sean David Morton:  
-Well, absolutely, and it's and it's one of the reasons why, back in 1992, I wrote my book The Millennium Factor because we're coming to the end of so many cycles, and there's so many things that are pointing to the next 30 years as being possibly the most heroic and yet the most tragic period in the history of mankind.
+Well, absolutely, and it's one of the reasons why, back in 1992, I wrote my book The Millennium Factor because we're coming to the end of so many cycles, and there's so many things that are pointing to the next 30 years as being possibly the most heroic and yet the most tragic period in the history of mankind.
 
 [00:37:01] Art Bell:  
 Sounds interesting. Let's let's hear a little bit of it. In other words, what's coming?
@@ -429,7 +429,7 @@ Well, because my dad used to do it. He used to work out at that facility, and th
 All right, Sean, hang tight for a second. Sean Morton is my guest, and we'll be right back. All right, Sean, we've only got about a minute here. So to conclude on Area 51, you think it's now perhaps not what it used to be, and it's all been moved.
 
 [00:42:55] Sean David Morton:  
-Correct. I think a lot of the saucers, or at least the physical stuff, has actually been moved to. As I said, that site I was talking about in Maryland, and possibly a lot of things in Idaho. But I'm still working on it, and when I when I find out exactly where it's all been moved, then you know I'll start going out and taking a look at it, and this whole thing will start all over again.
+Correct. I think a lot of the saucers, or at least the physical stuff, has actually been moved to. As I said, that site I was talking about in Maryland, and possibly a lot of things in Idaho. But I'm still working on it, and when I find out exactly where it's all been moved, then you know I'll start going out and taking a look at it, and this whole thing will start all over again.
 
 [00:43:18] Art Bell:  
 You think wherever it is right now, it is going to continue?
@@ -716,7 +716,7 @@ Well, the problem is, is that is that this same source was telling me, and it wa
 I can tell you that this evening the tensions are up between North and South Korea. Both of their militaries are on heightened alert, and we're over there testing our anti-missile missile as best we can. They're exercising it like crazy, so something is about to pop.
 
 [01:10:54] Sean David Morton:  
-Well, it's oh goodness. I mean, all I can do is hope that is hope that it doesn't happen. I mean, I am seeing some kind of attack on Tokyo. I'm seeing. I mean, hopefully we'll be able we'll be able to stop it. And this gets into a lot of the prophetic work that I was talking about and the fact that I've been seeing an attack, a bomb missing Tokyo, and destroying a building that's outside of Tokyo, and taking out a large region of a place called Mount Fujiyama. Wow! So things are things are going to get very nasty over there very very quickly.
+Well, it's oh goodness. I mean, all I can do is hope that is hope that it doesn't happen. I mean, I am seeing some kind of attack on Tokyo. I'm seeing. I mean, hopefully we'll be able to stop it. And this gets into a lot of the prophetic work that I was talking about and the fact that I've been seeing an attack, a bomb missing Tokyo, and destroying a building that's outside of Tokyo, and taking out a large region of a place called Mount Fujiyama. Wow! So things are things are going to get very nasty over there very very quickly.
 
 [01:11:35] Art Bell:  
 All right, let's.
@@ -757,7 +757,7 @@ Well, go ahead.
 [01:12:07] Sean David Morton:  
 Oh, I'm sorry. The the point of prophecy, John, and the point of actually doing predictions, and maybe I should I should stress this more to your audience. Art is that the point of this is the fact that being forewarned is to be forearmed, and understanding that there are certain events and certain certain predictions that are about to occur gives us the ability of some foreknowledge to either prepare for them or to pray and meditate to be able to stop or diffuse situations.
 
-Every religion in the world has an aspect of what I call bio relativity that whether it's Buddhism, Christianity, Judaism, Baha'i, Sufiism, all the various religions of the world all talk about the fact that unless you behave in a certain manner, unless civilization takes a certain course, that the Earth itself will begin to strike back at you, and that the land upon which you live will begin to literally fester with fires and earthquakes and hurricanes and natural catastrophes, and the large number of wars that the United States are in, along with the catastrophes of biblical proportions, have a lot to do with the ending of the United States as a as a as a political power.
+Every religion in the world has an aspect of what I call bio relativity that whether it's Buddhism, Christianity, Judaism, Baha'i, Sufiism, all the various religions of the world all talk about the fact that unless you behave in a certain manner, unless civilization takes a certain course, that the Earth itself will begin to strike back at you, and that the land upon which you live will begin to literally fester with fires and earthquakes and hurricanes and natural catastrophes, and the large number of wars that the United States are in, along with the catastrophes of biblical proportions, have a lot to do with the ending of the United States as a political power.
 
 Have a great deal to do with the fact that we're at the end of this 200 year cycle where we have not done certain things, we have not lived up to certain expectations, or should I say, lived up to certain biblical laws, and this country is in fact being punished. And unless the country begins to break up and begin to reempower its people and its and the individuals within it, begins to realize that you can't leave the power in the hands of a few people for very long, and everything without everything just going straight to hell.
 
@@ -1111,7 +1111,7 @@ Good morning. This is Fritz from Phoenix calling.
 Hi, Fritz. How's everything?
 
 [01:42:48] Caller 4 (Fritz):  
-Everything's good, thanks. In the beginning of the program, of course, I was joyful to hear his name, Billy Meier, and you gave him a little credit there. And do you have any more scoop about Billy Meier? It's been very quiet out of out of Switzerland. What's happening with him?
+Everything's good, thanks. In the beginning of the program, of course, I was joyful to hear his name, Billy Meier, and you gave him a little credit there. And do you have any more scoop about Billy Meier? It's been very quiet out of Switzerland. What's happening with him?
 
 [01:43:06] Sean David Morton:  
 Well, we're right now in the process of trying to put the movie together. We've written the script, and we're talking to some very high level people about getting it done. The last I heard of the case, well, his son Methusalem and I are pretty good friends, and Methusalem came out and stayed with me here last year.
@@ -1744,7 +1744,7 @@ I have no response. I'm going to say that it's not.
 I'm. How do you know?
 
 [02:15:32] Sean David Morton:  
-Well, my aspect. I mean, having having studied demonology. I mean, when you're when you're talking about aspects of demonology, you're talking about someone or something that has the detriment of the evolution of mankind involved. Who attacks the spirit and attacks the soul? My whole gist of my teachings is to get people to return to the original laws of the Old Testament, the first five books of the Old Testament.
+Well, my aspect. I mean, having having studied demonology. I mean, when you're talking about aspects of demonology, you're talking about someone or something that has the detriment of the evolution of mankind involved. Who attacks the spirit and attacks the soul? My whole gist of my teachings is to get people to return to the original laws of the Old Testament, the first five books of the Old Testament.
 
 [02:15:59] Art Bell:  
 Nevertheless, with a lot of what you're saying, a hundred years ago, we'd have been building a fire under you.
@@ -1797,7 +1797,7 @@ Yeah,
 They're talking about all this civil unrest. Yes. And the more I think about it, and I've had dreams related to this, I have a feeling that you're not going. If you try to win these wars physically, you're not. You're going. They're just going to beat you, and you're going to lose. I think the only way the good or the positive forces are going to win is to do it psychically.
 
 [02:18:51] Sean David Morton:  
-Well, wow, you've hit on a really excellent point because that's going to be that's going to be a lot of what the future is going to be about. I would also say that it is our job to constantly work for the enlightenment of all sentient beings, and I take that vow very, very seriously. It is also the future has a lot to do with working for your own enlightened self-interest, but also a dog with no teeth is going to get kicked all day. So my suggestion is a well-armed populace is a is a populace that is can I say not exactly a wise populace, but the best defense against anybody any tyrant, any individual that's going to take away your rights.
+Well, wow, you've hit on a really excellent point because that's going to be a lot of what the future is going to be about. I would also say that it is our job to constantly work for the enlightenment of all sentient beings, and I take that vow very, very seriously. It is also the future has a lot to do with working for your own enlightened self-interest, but also a dog with no teeth is going to get kicked all day. So my suggestion is a well-armed populace is a is a populace that is can I say not exactly a wise populace, but the best defense against anybody any tyrant, any individual that's going to take away your rights.
 
 [02:19:34] Art Bell:  
 Sure, an armed populace. Sean, what is going to happen? Where is gun control going? What do we have to look forward to?
@@ -1845,7 +1845,7 @@ Yes,
 The Great Pyramid of Giza talks about us entering into, I guess, what we would call the next phase of humanity's evolution, what they call the Messianic Initiative phase of man's evolution. It talks about an event that occurred November 30th, 1985, and the Great Pyramid, through the sacred sacred geometry in it, states that, and I'm quoting now, powerful spiritual influences will begin to irradiate the enlightened, bringing them closer to spiritual and material perfection.
 
 [02:22:16] Sean David Morton:  
-Now, from 1985 to 1999, and it specifically points to February 21st of 1999. It says that the spiritual communities or communes of people coming out of the cities, beginning to live back in the land, back in harmony with the Earth, back in spirit with God and with each other, that the spiritual communities must be established, and that the final establishment of the Kingdom of the Spirit begins in February of 1999. In between, from 1985 and 1999, and the pyramid through most of it is actually rather chatty, where it talks about the sacred geology or the sacred, the sacred mathematics, talk about different events occurring in this phase, in that phase, and whatever. There's a blank slate, and that blank slate points to the fact that from 1985, when these influences begin to occur, to 1999, where we start going back to the personal responsibility, back to living in tune with the planet, back to living in tune with each other, it's basically saying, stating that you can do this the hard way or you can do this the easy way. You can do it the hard way by going through war, civil unrest, natural catastrophes, rioting, massive geological changes, which will spur many out of out of the cities or into these into now obeying the laws which they should have been obeying in the first place. Or you can do this the easy way. The way is primarily through one effect for others, starting with a strong, powerful family unit, loving your wife, loving your children, and then from there realizing that you're sovereign in your home and king of your castle, so to speak.
+Now, from 1985 to 1999, and it specifically points to February 21st of 1999. It says that the spiritual communities or communes of people coming out of the cities, beginning to live back in the land, back in harmony with the Earth, back in spirit with God and with each other, that the spiritual communities must be established, and that the final establishment of the Kingdom of the Spirit begins in February of 1999. In between, from 1985 and 1999, and the pyramid through most of it is actually rather chatty, where it talks about the sacred geology or the sacred, the sacred mathematics, talk about different events occurring in this phase, in that phase, and whatever. There's a blank slate, and that blank slate points to the fact that from 1985, when these influences begin to occur, to 1999, where we start going back to the personal responsibility, back to living in tune with the planet, back to living in tune with each other, it's basically saying, stating that you can do this the hard way or you can do this the easy way. You can do it the hard way by going through war, civil unrest, natural catastrophes, rioting, massive geological changes, which will spur many out of the cities or into these into now obeying the laws which they should have been obeying in the first place. Or you can do this the easy way. The way is primarily through one effect for others, starting with a strong, powerful family unit, loving your wife, loving your children, and then from there realizing that you're sovereign in your home and king of your castle, so to speak.
 
 [02:23:48] Art Bell:  
 All right, based on based on current trends, Sean, how are we doing?
@@ -1853,7 +1853,7 @@ All right, based on based on current trends, Sean, how are we doing?
 [02:23:53] Sean David Morton:  
 Not very well. Based on current trends, what we're looking at is we're we are currently looking at the political breakup and collapse of the United States by late 1995 to early 1996. We are looking at massive natural catastrophes, specifically earthquakes, that will occur beginning in Washington and then begin to fracture the state of California, all the way down, so that California by 1997 loses anywhere from 10 to about 35 to 40 miles of coastline. You're seeing, and I have a map in my book, The Millennium Factor, of what I think happens.
 
-You're seeing a substantial quake on the New Madrid Fault, which will begin to open the Mississippi River at its mouth. You're seeing snow that will begin to melt in the in the in the Canadian areas, which will then begin to feed into the Great Lakes, and the Great Lakes will begin to become one large inland sea with the Mississippi River actually becoming much larger, joining up with the Missouri and a number of other rivers, and then widening to anywhere between 15 miles wide to, as I said, about 100 miles at its mouth.
+You're seeing a substantial quake on the New Madrid Fault, which will begin to open the Mississippi River at its mouth. You're seeing snow that will begin to melt in the Canadian areas, which will then begin to feed into the Great Lakes, and the Great Lakes will begin to become one large inland sea with the Mississippi River actually becoming much larger, joining up with the Missouri and a number of other rivers, and then widening to anywhere between 15 miles wide to, as I said, about 100 miles at its mouth.
 
 [02:24:59] Art Bell:  
 Other, other than those changes, the future looks bright, though.
@@ -2160,7 +2160,7 @@ If there is reincarnation, Sean, how how does reincarnation or the theory of it 
 Well, I've always wondered about that.
 
 [02:49:09] Sean David Morton:  
-That's what I was talking about. Is that is it supposedly everyone who has either who has ever lived will be here now for this for this particular phase?
+That's what I was talking about. Is that is it supposedly everyone who has either who has ever lived will be here now for this particular phase?
 
 And as far as increasing in our numbers goes, I mean you have to understand that that we have had a super technology civilization on this planet for for I think at least the better part of forty thousand years, and possibly as far back as ninety to about a hundred thousand years or so.
 
@@ -2355,7 +2355,7 @@ Yes, sir. Was Vince Foster was that a suicide or a murder?
 All right, thank you, Vince Foster.
 
 [02:59:56] Sean David Morton:  
-I think the evidence points to it very very clearly that if it that if it was a suicide, it was the most ridiculous suicide ever, and and I do believe that there was some skullduggery involved. The entire Clinton administration sort of reminds me of The Godfather meets The Beverly Hillbillies.
+I think the evidence points to it very very clearly that if it was a suicide, it was the most ridiculous suicide ever, and and I do believe that there was some skullduggery involved. The entire Clinton administration sort of reminds me of The Godfather meets The Beverly Hillbillies.
 
 [03:00:14] Art Bell:  
 That's the funniest thing you've said all night. On the wild card line, you are on the air with Sean Morton.
@@ -2592,7 +2592,7 @@ Right.
 What do you know about them? Are they involved or involved?
 
 [03:10:47] Sean David Morton:  
-Well, just I mean, let me give it to you just in brief and how I believe the Masons got involved. The Illuminati was an organization that was started by Adam Weishaupt in 1776. Weishaupt basically went to a number of 33rd degree Masons all across Europe, and Weishaupt basically just invented a 34th, 5th, and 6th level of masonry. Went to a went to all these men that were 32nd, 33rd degree Masons and said, I represent the true white brotherhood. You've been such a good mason that we're going to initiate you into the real secret teachings, and basically play to their egos. And he and he was successful beyond his wildest dreams.
+Well, just I mean, let me give it to you just in brief and how I believe the Masons got involved. The Illuminati was an organization that was started by Adam Weishaupt in 1776. Weishaupt basically went to a number of 33rd degree Masons all across Europe, and Weishaupt basically just invented a 34th, 5th, and 6th level of masonry. Went to a went to all these men that were 32nd, 33rd degree Masons and said, I represent the true white brotherhood. You've been such a good mason that we're going to initiate you into the real secret teachings, and basically play to their egos. And he was successful beyond his wildest dreams.
 
 And his dream was eventual world conquest, and the way and and specifically through economic conquest. And the way to do this had to be to get rid of most of the monarchies in Europe and begin to create democracies where the people the people who would lead the people were always picked and chosen by the people with the most money. And Weishaupt was fabulously successful, and I think that's what the connection with the Masons was: is that these very successful Masons became what you would call thirty fourth, fifth, and sixth level Illuminati.
 

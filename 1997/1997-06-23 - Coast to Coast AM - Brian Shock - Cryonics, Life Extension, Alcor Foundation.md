@@ -1982,7 +1982,7 @@ Sure, you're asking a larger question, and I'm not sure that any of us have the 
 Well, like, what good would a contract do with people that probably won't even exist if these people are brought back? I mean, they would be brought back by scientists that would have an interest to bring back the dead for what purpose?
 
 [02:41:59] Art Bell:  
-Well, from the from the from the dead person's point of view, the fulfillment of the contract.
+Well, from the dead person's point of view, the fulfillment of the contract.
 
 [02:42:05] Caller 20 (Chris):  
 Well, I-

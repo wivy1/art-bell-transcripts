@@ -36,7 +36,7 @@ In Peterborough, north of London, about an hour. Drove here to meet George Wingf
 And with me is George Wingfield, an English researcher who spoke with us on Dreamland at the Seattle MUFON Conference and who has now been talking with Ray Santilli about new developments in this story, and he, George, attended this conference where Santilli screened a little more than 30 minutes of the black-and-white footage of both an autopsy and pieces of debris from what is now described as a crash site near Socorro, New Mexico, not Roswell. George, can you describe for us what you did see this weekend on film?
 
 [00:04:18] George Wingfield:  
-Well, on film, I saw the autopsy sequence, which I'd already seen on May the fifth in London, and in addition to that, I also saw some of the debris, some of which bore hieroglyphics, and also a very strange looking, what appeared to be a control panel or some kind of setting which had the imprints of alien hands. If we, if we accept these are six-fingered alien hands in the control panel, very strange.
+Well, on film, I saw the autopsy sequence, which I'd already seen on May the fifth in London, and in addition to that, I also saw some of the debris, some of which bore hieroglyphics, and also a very strange looking, what appeared to be a control panel or some kind of setting which had the imprints of alien hands. If we accept these are six-fingered alien hands in the control panel, very strange.
 
 [00:04:51] Linda Moulton Howe:  
 Meaning that there were depressions for six finger pads, two and two, so there were twelve finger pads altogether that you could see on the film.
@@ -289,7 +289,7 @@ That's correct.
 And that person is?
 
 [00:33:28] Robert Morning Sky:  
-My grandfather, my adopted grandfather. We called him Dareany, D-A-R-E-A-N-Y, Dareany. He was relatively fearless, foolish in the eyes of some. In the sense that he seemed to have no fear, he would he would confront situations where perhaps wiser people might walk away from a difficult situation. He would confront it fully. He had no fear of death, and you know, a brave person can certainly be called foolish by some and may be admired and respected by others. Dare, he essentially meant he was willing to not necessarily dare, but to accept virtually any challenge. He was not an unwise man. He always took calculated risks, and so I was very proud of him. But a lot of people do consider him, or did consider him, a renegade. Considered him a very foolish man. At the same time, as I said, I'm very proud of him. He
+My grandfather, my adopted grandfather. We called him Dareany, D-A-R-E-A-N-Y, Dareany. He was relatively fearless, foolish in the eyes of some. In the sense that he seemed to have no fear, he would confront situations where perhaps wiser people might walk away from a difficult situation. He would confront it fully. He had no fear of death, and you know, a brave person can certainly be called foolish by some and may be admired and respected by others. Dare, he essentially meant he was willing to not necessarily dare, but to accept virtually any challenge. He was not an unwise man. He always took calculated risks, and so I was very proud of him. But a lot of people do consider him, or did consider him, a renegade. Considered him a very foolish man. At the same time, as I said, I'm very proud of him. He
 
 [00:34:29] Art Bell:  
 Told you stories, didn't he?
@@ -615,7 +615,7 @@ Well, as a matter of fact, Steve, that's a little unfair. I'm going to get him t
 Oh, it's accurate.
 
 [01:27:05] Art Bell:  
-Well, it's not accurate because he's not been peddling his book. I'm going to make him peddle it here in a little while. So, as a matter of fact, while we're on the subject, we'll get to that. But would you like to respond one more time to Steve? If I if I were to respond to Steve, I would say it sounds to me like he is searching, like he is hurting, and I think that I share your view, Robert, and it's something that you feel at a very deep level, or you don't, I guess.
+Well, it's not accurate because he's not been peddling his book. I'm going to make him peddle it here in a little while. So, as a matter of fact, while we're on the subject, we'll get to that. But would you like to respond one more time to Steve? If I were to respond to Steve, I would say it sounds to me like he is searching, like he is hurting, and I think that I share your view, Robert, and it's something that you feel at a very deep level, or you don't, I guess.
 
 [01:27:41] Robert Morning Sky:  
 I want to thank Steve for you know, presenting his thoughts and and his perceptions, and and his reality, I will simply allow his statements to stand on their own, and what I have said to stand on its own.
@@ -811,7 +811,7 @@ Professor Robbins's technique would raise the level of these proteins in arthrit
 Mike and Diane were living the American dream, enjoying family life until unexpectedly Diane died. Since she had paid Social Security, her children now get monthly benefits. While nothing can replace their mother, Social Security can help replace her income. To find out more about how Social Security is helping three million kids pursue their dreams, call 1-800-772-1213. Ask for the booklet Basic Facts about Social Security for the times that count. Count on Social Security.
 
 [01:53:09] Robert Morning Sky:  
-Because in fact, the madness that you mentioned earlier will come to an end. But I also have to say that my heart it hurts, it pains to think that there will be those because they refuse to look around them, they cover their eyes with blinders, are not going to be able to see what is going on. And I can only suggest that the comet, the eclipse, and and what is going to occur between now and its appearance, I would suggest that we just let it speak for itself. And and if it if it doesn't seem to speak with a thunder, I would be surprised.
+Because in fact, the madness that you mentioned earlier will come to an end. But I also have to say that my heart it hurts, it pains to think that there will be those because they refuse to look around them, they cover their eyes with blinders, are not going to be able to see what is going on. And I can only suggest that the comet, the eclipse, and and what is going to occur between now and its appearance, I would suggest that we just let it speak for itself. And and if it doesn't seem to speak with a thunder, I would be surprised.
 
 [01:53:48] Art Bell:  
 Here's one other fact seems relevant. Art, would you please ask your guest if he is aware of Terence McKenna's Time Wave? is a map of time derived from the Chinese I Ching or Book of Changes, and claims the end of time to be December 21st, 2012. From Pam and Jeff in Eugene, Oregon.

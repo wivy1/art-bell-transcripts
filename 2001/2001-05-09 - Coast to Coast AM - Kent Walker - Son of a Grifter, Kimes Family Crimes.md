@@ -2735,7 +2735,7 @@ I never hear you on the—I never hear the last half hour of your show.
 Well, one thing they could do would be to take—pick up some of the pre-feeds, so that every evening before the live show begins, you get to hear the last of the last show.
 
 [03:07:48] Caller 20 (Bernard):  
-Yeah, but they also cut you off at four o'clock when they when they do the three seated show until one o'clock in the morning.
+Yeah, but they also cut you off at four o'clock when they do the three seated show until one o'clock in the morning.
 
 [03:07:55] Art Bell:  
 Right.
@@ -3122,7 +3122,7 @@ Yeah.
 Right, and if it explodes, well, actually, large portions of the Earth become untenable for a while.
 
 [03:29:15] Caller 25 (Christopher):  
-Well, I think it's Mother Nature is adjusting to the global warming. It's like the Gaia principle. It's like you know maybe there's no mind consciousness to the Earth, but there's a certain kind of a of a of a physical balance that goes on. When it gets a little bit too warm, it cools things off. When it gets too cool, it warms things up. Right now, we've been warming things up, so the Earth decides let's shoot off a few volcanoes
+Well, I think it's Mother Nature is adjusting to the global warming. It's like the Gaia principle. It's like you know maybe there's no mind consciousness to the Earth, but there's a certain kind of a physical balance that goes on. When it gets a little bit too warm, it cools things off. When it gets too cool, it warms things up. Right now, we've been warming things up, so the Earth decides let's shoot off a few volcanoes
 
 [03:29:39] Art Bell:  
 and cool it down.

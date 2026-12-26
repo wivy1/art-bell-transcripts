@@ -8,7 +8,7 @@ From the High Desert and the Great American Southwest. I bid you all good mornin
 
 The U.S.A. Radio News still referring to the straw poll taken in Iowa, the Dole-Gramm race, and everybody's trying to figure out is Bob Dole weak, is Phil Gramm strong? I don't think either one is the case. I think Gramm did well because Dole is weak, not because Gramm is strong. And I just, I don't, I don't, I can't find anybody in the field to get excited about.
 
-Harry Wu is free. Harry Wu, just one man, but indeed a naturalized American citizen, held in a Chinese prison for two months, threatening the possibility of the First Lady's visit to a conference on women's rights in Beijing. Women's rights in Beijing. I was in China. You know, that's really kind of cute. Women's rights in Beijing. It's like you can't even say that sentence without smiling or laughing. Sentenced to 15 years for spying, then expelled from the country. China obviously wanted to send a signal: " Come on, Hillary Clinton, we want you here." Wu snuck into China several times. Now, you know, Wu, while doing a, I guess, heroic thing for human human rights, really, you don't sneak into China. I tell you, you don't sneak into China. He did that several times with a little video camera, capturing images of forced prison labor, which of course they deny. And this really does not humor the communists at all. They're not a humorous people. When I when I crossed into communist China here, two three months ago, whenever it was, that's the one thing I noticed more than any other. They they don't laugh a lot. They're very serious people.
+Harry Wu is free. Harry Wu, just one man, but indeed a naturalized American citizen, held in a Chinese prison for two months, threatening the possibility of the First Lady's visit to a conference on women's rights in Beijing. Women's rights in Beijing. I was in China. You know, that's really kind of cute. Women's rights in Beijing. It's like you can't even say that sentence without smiling or laughing. Sentenced to 15 years for spying, then expelled from the country. China obviously wanted to send a signal: " Come on, Hillary Clinton, we want you here." Wu snuck into China several times. Now, you know, Wu, while doing a, I guess, heroic thing for human human rights, really, you don't sneak into China. I tell you, you don't sneak into China. He did that several times with a little video camera, capturing images of forced prison labor, which of course they deny. And this really does not humor the communists at all. They're not a humorous people. When I crossed into communist China here, two three months ago, whenever it was, that's the one thing I noticed more than any other. They they don't laugh a lot. They're very serious people.
 
 Anyway, Bob Dole says she still should not go. Says quote I think if I could give her any advice, she ought to stay right here. But it looks like the White House will indeed announce the trip is on. The First Lady will go to Beijing to talk about women's rights and human rights generally. Do you think she ought to go? Question one. Now that Harry Wu has been sprung. Should she go? Should Harry Wu try to go sneak back into China again? And if he does, does he deserve to get arrested? Shouldn't be sneaking into China. It's bad, bad, bad, bad. Should human rights be linked to commerce? Now, I guarantee you-you have my word-that China is going to be the eight hundred pound economic gorilla of the world in another 10 or 20 years. I mean, those who were with me in China here recently know exactly what I'm saying. There is going to be no stopping them. You might slow them down a little, but you're not going to stop them. Now, should commerce be linked to human rights? Should we not have commerce with China because they have what Harry Wu got when he snuck into China to take it proof of prison labor and that sort of thing? I don't know. All good questions.
 
@@ -103,7 +103,7 @@ So I applauded that when I thought it was real. I was sick when I found out it w
 True.
 
 [00:28:52] Art Bell:  
-I would I would slam on big time tariffs until they took theirs down, and I would really mean it. However, when they took theirs down, I would take ours down. I am an advocate of free open trade, but fair.
+I would slam on big time tariffs until they took theirs down, and I would really mean it. However, when they took theirs down, I would take ours down. I am an advocate of free open trade, but fair.
 
 [00:29:08] Caller 1 (Tony):  
 Well, fair enough. I just think you know maybe we ought to give him a chance. Maybe we ought to look at his ideas a little bit more closely.
@@ -147,7 +147,7 @@ If a situation like that happened in Europe, there would have been a war over it
 All right. Well, that is one compelling argument. The other compelling argument is, if you have been to China or seen China, as I have, you will know what a formidable force it is going to be. And with as many people as they have in China right now, counted in the in billions, not the millions, can you? Can we? Can the world afford to ignore China? And if we do, do we do it at our own peril? And I oscillate between these positions.
 
 [00:33:47] Caller 2 (Mike):  
-Well, do you think that if we if we don't ignore them, that there's something to be said for the fact that we will be making them a more sophisticated society, and that in some ways they may be more dangerous because of that?
+Well, do you think that if we don't ignore them, that there's something to be said for the fact that we will be making them a more sophisticated society, and that in some ways they may be more dangerous because of that?
 
 [00:34:00] Art Bell:  
 Well, I guess I guess I'm an advocate of economic upswing being followed by political change. It seems almost inevitable. And China has changed a little bit, sir, and it's because of the economic change.
@@ -1528,7 +1528,7 @@ Well, we're going to get a picture of it next next month from Mount Wilson. from
 Mount Wilson. Well, that that should be something.
 
 [01:57:07] Caller 21:  
-Well, see, we can we can lock on it, we can acquire it, and then track it, and then take a picture of it, and bring it back here to our local high school. Well, what I was going to ask is, why don't you get a real comet expert on one of your shows, like Shoemaker, Doctor Shoemaker, or David Levy, who are the who's worked a lot with comets.
+Well, see, we can lock on it, we can acquire it, and then track it, and then take a picture of it, and bring it back here to our local high school. Well, what I was going to ask is, why don't you get a real comet expert on one of your shows, like Shoemaker, Doctor Shoemaker, or David Levy, who are the who's worked a lot with comets.
 
 [01:57:26] Art Bell:  
 Well, I've had them on Dreamland.
@@ -1582,7 +1582,7 @@ Hello. Is this Art Bell?
 No, no, I'm a clone.
 
 [02:00:11] Caller 22:  
-You know, I don't, I don't think that Hillary should go to the Beijing thing either.
+You know, I don't think that Hillary should go to the Beijing thing either.
 
 [02:00:16] Art Bell:  
 Because of?

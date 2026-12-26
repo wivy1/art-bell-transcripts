@@ -810,7 +810,7 @@ That's quantum physics. This is called the
 Quantum physics, of course.
 
 [01:11:07] Bruce Goldberg:  
-Quantum physics or quantum mechanics is what we say is that there is no. We can't test things the way we'd really like to because your consciousness actually affects the results, even if you if you don't observe something, it doesn't exist. Is what it says.
+Quantum physics or quantum mechanics is what we say is that there is no. We can't test things the way we'd really like to because your consciousness actually affects the results, even if you don't observe something, it doesn't exist. Is what it says.
 
 [01:11:20] Art Bell:  
 There you go. So when you're sitting there with your patient and you're getting information from them, you are also involved in that information, right?
@@ -930,7 +930,7 @@ And I checked it out because you know the producer's nice man, but I want to mak
 All right, so the bottom line is, you're feuding with him.
 
 [01:21:17] Bruce Goldberg:  
-Well, it's not that I'm feuding with him. It's the two things. The two problems I have with him. Number one is I do not like people giving false credentials. I think it's a real problem. If you if you have a real degree, fine. If you don't, don't say you do. Number two, in his book, I have a lot of problem with the book definitely and the work in the sense that he never mentions the parallel universes in the book, and his book is very gloom and doom. It would make a lot of very cynical people very happy. But he also, if you read his book very carefully, you'll find out that Chet Snow is the person who brings the entity into as an extraterrestrial in the year in the 21st century in his next life, and I got a real problem with that. All right, I really
+Well, it's not that I'm feuding with him. It's the two things. The two problems I have with him. Number one is I do not like people giving false credentials. I think it's a real problem. If you have a real degree, fine. If you don't, don't say you do. Number two, in his book, I have a lot of problem with the book definitely and the work in the sense that he never mentions the parallel universes in the book, and his book is very gloom and doom. It would make a lot of very cynical people very happy. But he also, if you read his book very carefully, you'll find out that Chet Snow is the person who brings the entity into as an extraterrestrial in the year in the 21st century in his next life, and I got a real problem with that. All right, I really
 
 [01:21:53] Bruce Goldberg:  
 Do. I mean, those

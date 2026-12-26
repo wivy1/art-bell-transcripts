@@ -68,7 +68,7 @@ Wow, I see. That almost stops me. Let me ask you this: What about children versu
 Yeah, I've seen about eight or ten children now who have this syndrome, two of them under three. Which, by the way, Art, is one of the reasons why it's very difficult to utilize any kind of fancy personality theory to explain the abduction story, because it would be difficult to apply such theories to children as young as two and a half. When a little boy, as a case in mind, says, "Mommy, the, the owls came," because, you know, the, the big eyes often make the children think of owls. "The owls came in the night," and, or, "Mommy, the, the little men came in the night and took me into the sky, and you didn't stop them." They say it with fear. It's hard to attribute that to some kind of, you know, deep-seated personality problem.
 
 [00:12:52] Art Bell:  
-Sure is. They don't have one yet. Well, that's remarkable, and I would, I would guess it would take a very sensitive adult or parent to discern what's happened to this child versus just the usual, "You had a bad dream, dear."
+Sure is. They don't have one yet. Well, that's remarkable, and I would guess it would take a very sensitive adult or parent to discern what's happened to this child versus just the usual, "You had a bad dream, dear."
 
 [00:13:06] John Mack:  
 Yeah, but if the child over and over again points to the sky and says, "I went up there last night, and, you know, they, they, they took me up, and, and the house went away, you know," and they say that very clearly and vividly, it doesn't sound like a nightmare.
@@ -463,7 +463,7 @@ Scribner's.
 And where can folks get it?
 
 [00:48:37] John Mack:  
-Well, I hope they can get it in any bookstore in their town. If they if they can't, I hope they'll tell their book dealers to get it.
+Well, I hope they can get it in any bookstore in their town. If they can't, I hope they'll tell their book dealers to get it.
 
 [00:48:43] Art Bell:  
 But it's fairly widely available.
@@ -671,7 +671,7 @@ One, do you see any relationship between NDE and the possibility of another dime
 Well,
 
 [01:03:18] John Mack:  
-I think it would be hard to, I mean, Michael Sabom, who's a cardiologist who studied the near-death experiences, has several cases where people who were otherwise in a coma have actually been able to have their consciousness floated above the operating table, reported what the surgeons were wearing, reported what was on the instruments in the anesthesia instruments in the in the OR, or they could even see what was going on down the corridor with relatives of theirs.
+I think it would be hard to, I mean, Michael Sabom, who's a cardiologist who studied the near-death experiences, has several cases where people who were otherwise in a coma have actually been able to have their consciousness floated above the operating table, reported what the surgeons were wearing, reported what was on the instruments in the anesthesia instruments in the OR, or they could even see what was going on down the corridor with relatives of theirs.
 
 I mean, it's the near-death experience has a whole lot of elements to it which are difficult to explain purely in terms of the phenomenon of the dying brain, and I, I mean the consistency with which people report complex, extremely powerful, vivid encounters with light and with relatives and with beings down this tunnel, which they experience as altogether in a reality. I don't know. I mean, it doesn't. Just, why would the dying brain necessarily throw off that kind of experience? We don't know. We don't have much other evidence of a dying brain creating that kind of complex and and replicable experience. So I don't know. I mean, I.
 

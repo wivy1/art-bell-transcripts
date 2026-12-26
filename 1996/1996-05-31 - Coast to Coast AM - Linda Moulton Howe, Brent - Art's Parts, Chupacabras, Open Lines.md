@@ -185,7 +185,7 @@ Well, we're jumping ahead here.
 Yeah, and but it comes down to this issue of what could account for such huge density difference, and it might be that there is actually something at that kind of level that is different than in normal aluminum, and we're in an area where everybody I've talked to is puzzled about the densities.
 
 [00:18:13] Art Bell:  
-All right. Well, let's stop now. We had examined the exterior of it and found it to be essentially pure aluminum. And at that at that point, we had only looked at the outside. That's when you called me and said, "Hey, we want to be able to do, or can we have your permission to do a destructive test?" In other words, obviously at this point, it might have been a bad alloy. Remember, we talked about that some other metal inside that would account for this incredible weight difference. And so I authorized a destructive test. And when we come back, we'll talk about what happened. It's interesting. Stay right where you are. My guest is Linda Moulton Howe. I'm Art Bell from the Great American Southwest High Desert. This is CBC.
+All right. Well, let's stop now. We had examined the exterior of it and found it to be essentially pure aluminum. And at that point, we had only looked at the outside. That's when you called me and said, "Hey, we want to be able to do, or can we have your permission to do a destructive test?" In other words, obviously at this point, it might have been a bad alloy. Remember, we talked about that some other metal inside that would account for this incredible weight difference. And so I authorized a destructive test. And when we come back, we'll talk about what happened. It's interesting. Stay right where you are. My guest is Linda Moulton Howe. I'm Art Bell from the Great American Southwest High Desert. This is CBC.
 
 [00:19:27] Ross Mitchell (recording):  
 Call Art Bell toll free west of the Rockies at 1-800-618-8255 1-800-618-8255 East of the Rockies at 1-800-825-5033 1-800-825-5033 This is the CBC Radio Network.
@@ -412,7 +412,7 @@ Well, I know that, and I understand and sympathize with this man. I have talked 
 All right, Linda. Linda, maybe he'll do that. Let me ask this: Do you think you could say to him, with any degree of certainty, that if he were to provide that kind of information, in view of what we may have on our hands here, that that his career would not be in jeopardy?
 
 [00:47:54] Linda Moulton Howe:  
-I can't guarantee that. None of us can. It's one of the dilemmas of this of this age. It doesn't make sense. We should all, it seems to me, we should all know what the truth is here. But there is some kind of implied threat, and we've seen it in many cases in debriefings with military people who have come face to face with either a disc or some kind of non-human-looking creature, and they are they really literally come out of these briefings feeling like that their entire life will be threatened if they discuss anything. And I so I understand and sympathize with this man. On the other hand, if we have something that continues to be this anomalous, and we don't have more of a hard, firm, historic data to go around it. We don't even know. This would be helpful if he knows what specific, even latitude and longitude. If he knew those sort of details, or how many miles from what small town or larger town, or something that would place a specific knowledge of where this alleged crash was supposed to have happened. Because, as you and I so well know now, there are stories of many different types. It appears of crashes in different time periods. That whatever happened on the Corona Ranch in 1947 July may be one of only half a dozen or more types of crashes in and around forty six to maybe fifty three. Sure. Now, so we have that is a problem too.
+I can't guarantee that. None of us can. It's one of the dilemmas of this age. It doesn't make sense. We should all, it seems to me, we should all know what the truth is here. But there is some kind of implied threat, and we've seen it in many cases in debriefings with military people who have come face to face with either a disc or some kind of non-human-looking creature, and they are they really literally come out of these briefings feeling like that their entire life will be threatened if they discuss anything. And I so I understand and sympathize with this man. On the other hand, if we have something that continues to be this anomalous, and we don't have more of a hard, firm, historic data to go around it. We don't even know. This would be helpful if he knows what specific, even latitude and longitude. If he knew those sort of details, or how many miles from what small town or larger town, or something that would place a specific knowledge of where this alleged crash was supposed to have happened. Because, as you and I so well know now, there are stories of many different types. It appears of crashes in different time periods. That whatever happened on the Corona Ranch in 1947 July may be one of only half a dozen or more types of crashes in and around forty six to maybe fifty three. Sure. Now, so we have that is a problem too.
 
 [00:49:40] Art Bell:  
 These pieces, Linda, are of a size, aren't they? That somebody on a crash retrieval team might just be able to fit, you know, slip into their pocket, right?
@@ -947,7 +947,7 @@ Well, that would certainly be an interesting experiment to do. Do you know anyon
 No, but I can't think of any reason why anybody would have done it until now. It'd be kind of complicated to do, but it wouldn't be that impossible.
 
 [01:35:14] Art Bell:  
-Oh well, if you if if you're suggesting that somebody would have done this and then produced these other materials sent that Linda described, it would it would be an incredibly expensive way to do a hoax, and it's almost impossible to believe that that would have occurred. Is anybody suggesting that, Linda?
+Oh well, if you if if you're suggesting that somebody would have done this and then produced these other materials sent that Linda described, it would be an incredibly expensive way to do a hoax, and it's almost impossible to believe that that would have occurred. Is anybody suggesting that, Linda?
 
 [01:35:35] Linda Moulton Howe:  
 I don't think at this point anybody is suggesting that somebody would have the ability to hoax hoax what we're discussing at this point.
@@ -1651,7 +1651,7 @@ If you get in contact with it, kill you on the spot. So anything, anything in an
 Well, that's presumptive.
 
 [02:29:48] Caller 23 (Charlie Liberal):  
-So my conclusion, though, would be if they if they got a hold of a space an alien spacecraft, it would be the fuel that would be the most highly guarded thing.
+So my conclusion, though, would be if they got a hold of a space an alien spacecraft, it would be the fuel that would be the most highly guarded thing.
 
 [02:29:59] Art Bell:  
 I would think that would be true.

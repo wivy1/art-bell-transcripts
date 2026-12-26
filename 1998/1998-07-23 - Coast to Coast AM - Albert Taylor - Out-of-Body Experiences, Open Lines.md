@@ -245,7 +245,7 @@ Well, I think there are two steps. Step one would be to interview this gentleman
 Yeah, he'll probably come up saying that he's reluctant to do it because he doesn't want him to steal the design or whatever. Blah blah blah. But well,
 
 [00:25:22] Art Bell:  
-I think I might be too if I had this gun. It's kind of like it's kind of like if you had some really interesting mental power, and you could read people's minds, you would have to think about a hundred times before you ever told somebody that. Why? Because you're liable to end up on some government table, dissected piece by piece.
+I think I might be too if I had this gun. It's kind of like if you had some really interesting mental power, and you could read people's minds, you would have to think about a hundred times before you ever told somebody that. Why? Because you're liable to end up on some government table, dissected piece by piece.
 
 [00:25:50] Caller 4 (Justine):  
 Yeah, duct taped down and taking pieces off.

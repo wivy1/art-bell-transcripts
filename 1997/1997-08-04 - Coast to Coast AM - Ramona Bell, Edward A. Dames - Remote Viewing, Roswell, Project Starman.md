@@ -2468,7 +2468,7 @@ Sure.
 What do you see in the or what is your remote viewing scene for like the Midwest this area of Missouri, Illinois as far as future events? Is this not a good place to be, or should we be heading somewhere else?
 
 [03:09:54] Ed Dames:  
-Haven't focused on that specifically, and I'm going to wait for the people to learn how to do this using the tapes to do it for themselves. Because it's just too much to look at and too much to do. It's time to put it's time to put these skills in the other people's hands so they can do this for themselves.
+Haven't focused on that specifically, and I'm going to wait for the people to learn how to do this using the tapes to do it for themselves. Because it's just too much to look at and too much to do. It's time to put these skills in the other people's hands so they can do this for themselves.
 
 [03:10:10] Art Bell:  
 And that's exactly what you're doing. Next time we get on the air, whenever that is, Ed, hopefully the Phoenix lights. You might have some sort of answers for us on those. Those have been really, really plaguing us.

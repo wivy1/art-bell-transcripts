@@ -1610,7 +1610,7 @@ Fellowship of the Inner Light. Well,
 that's okay. You don't need to run through them all. Dale, there are many organizations like that. Would remote viewing lend itself to medical diagnosis? In other words, is that the lady was asking? Those kinds of organizations are they? I know you're going to turn that back on me, so I don't know what words to use. Remote sensing.
 
 [02:21:14] Dale Graff:  
-All right, I'm aware of a number of groups that explore the possibility of medical diagnostics using intuitive methods or their psi sensitivities, or if you want to call it remote viewing, but in this case you'd be accessing knowledge within someone else's mind. I would, I would imagine that would be the source of it. Yes, I'm aware of these activities. There's been a long-standing interest throughout the country for decades in this type of thing. Usually they keep a low profile, but I'm aware of some of them. Mm-hmm.
+All right, I'm aware of a number of groups that explore the possibility of medical diagnostics using intuitive methods or their psi sensitivities, or if you want to call it remote viewing, but in this case you'd be accessing knowledge within someone else's mind. I would imagine that would be the source of it. Yes, I'm aware of these activities. There's been a long-standing interest throughout the country for decades in this type of thing. Usually they keep a low profile, but I'm aware of some of them. Mm-hmm.
 
 [02:21:46] Art Bell:  
 Edgar Cayce. I interviewed Edgar E. Cayce, who is now in his 80s, about a week ago or so, two weeks ago, and of course his father was one of the greatest remote sensors, psychics, whatever you want to call it, of all time.
@@ -1736,7 +1736,7 @@ Yeah, again, with a positive twist, I can see why you can get some influence. Bu
 What about remotely influencing the president to walk out unexpectedly, stand in front of the mics, and tell the whole story of Monica Lewinsky? How about that?
 
 [02:27:39] Dale Graff:  
-I think there's going to be a lot of analytical overlay. To quote a term from the from the people I worked with over the years. All right, I really don't think, quite frankly, from what I've seen in looking at this issue over the years, that it's really a benign situation is possible unless unless the individual has bought into that concept and that system totally. But if you if you shrug it off, or if you lead a normal life, or you're well balanced, you're in harmony with nature, or whatever. You, we have our own self-defense system. We call it the immune system, and also we have, I think, an inner immune system that guards against this kind of stuff.
+I think there's going to be a lot of analytical overlay. To quote a term from the from the people I worked with over the years. All right, I really don't think, quite frankly, from what I've seen in looking at this issue over the years, that it's really a benign situation is possible unless unless the individual has bought into that concept and that system totally. But if you shrug it off, or if you lead a normal life, or you're well balanced, you're in harmony with nature, or whatever. You, we have our own self-defense system. We call it the immune system, and also we have, I think, an inner immune system that guards against this kind of stuff.
 
 [02:28:22] Art Bell:  
 Okay, but here's my take on it: remote viewing, remote sensing, whatever it is we want to call it, psi ability,
@@ -2093,7 +2093,7 @@ How are you? I had a couple of questions actually. One question was, what was Mr
 All right. Now, so I don't think we're going to get into that. We could start slinging around all kinds of names.
 
 [02:49:38] Caller 14:  
-No, no. I just not not a not a negative or a positive thing. I was just I was just wondering about his opinion of or his. Well,
+No, no. I just not not a not a negative or a positive thing. I was just wondering about his opinion of or his. Well,
 
 [02:49:45] Art Bell:  
 I'll leave. I'll look. I'll leave it up to him. Do you want to lay out opinions on people?
@@ -2144,7 +2144,7 @@ Yes.
 Then one one tactic would be to have lots of similar objects or things around. You know, just a concept to get the idea.
 
 [02:52:59] Art Bell:  
-Oh, I get the idea, indeed. You mean like you mean like twelve Saddam Husseins?
+Oh, I get the idea, indeed. You mean like twelve Saddam Husseins?
 
 [02:53:04] Dale Graff:  
 Yeah. Yeah. In fact, I'm pretty sure that's what's what's really going on anyway.

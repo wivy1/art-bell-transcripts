@@ -276,7 +276,7 @@ I understand. I was. I was. It's too bad. There's this fratricide problem. I was
 Or, as I was saying before, with precision-guided systems, you can now fly them in. If you get back to the nation-state kind of target, I mean, you can fly within a few meters of the target that you're trying to hit. If I have that kind of precision, then I can control the collateral effects.
 
 [00:32:10] Art Bell:  
-Doctor, you know, you talk about the information-rich societies, societies that depend for their infrastructure on computers, I can't think of any that is more dependent than we are. So if we're if we're designing this technology, and if you look at the world in general, it seems to me we are one of the richest targets for this kind of technology. Maybe the richest in the world.
+Doctor, you know, you talk about the information-rich societies, societies that depend for their infrastructure on computers, I can't think of any that is more dependent than we are. So if we're designing this technology, and if you look at the world in general, it seems to me we are one of the richest targets for this kind of technology. Maybe the richest in the world.
 
 [00:32:39] John B. Alexander:  
 Absolutely.
@@ -1688,7 +1688,7 @@ Can I put it another way?
 You mean that’s not accurate?
 
 [02:55:55] Caller 17:  
-Well, can I put it this way? If you if you took $150 billion, which is approximately what he says we are going in deficit, how many years would it take you to accrue a trillion on the on the national debt?
+Well, can I put it this way? If you took $150 billion, which is approximately what he says we are going in deficit, how many years would it take you to accrue a trillion on the on the national debt?
 
 [02:56:10] Art Bell:  
 Go and take a look at the interest on the national debt and how that accrues, sir.
@@ -1760,10 +1760,10 @@ And the way that I figure it, and tell me if you agree or not. But if you're tal
 Well, it's one line of thinking. You don't have to say that.
 
 [03:00:21] Caller 19 (Dave):  
-Well, if you're if you're going to accept the premise of time travel, then you've got to say that in an alternate reality, the future is taking place right now. Otherwise, how do you travel to where you're traveling?
+Well, if you're going to accept the premise of time travel, then you've got to say that in an alternate reality, the future is taking place right now. Otherwise, how do you travel to where you're traveling?
 
 [03:00:38] Art Bell:  
-Well, I don't know because I don't know that anybody has ever done it. I'm fascinated by it, but I don't I don't know enough about it to make any absolute statements. You're welcome to make them as you like.
+Well, I don't know because I don't know that anybody has ever done it. I'm fascinated by it, but I don't know enough about it to make any absolute statements. You're welcome to make them as you like.
 
 [03:00:51] Caller 19 (Dave):  
 Well, now, now, the theory of relativity tells us that with a massive gravitational field akin to a black hole, that that once you reach that critical mass, and what you would actually have to have is a spinning singularity.
@@ -1976,7 +1976,7 @@ Does he?
 Yep.
 
 [03:13:14] Art Bell:  
-Well, all you've got to do is prove to his satisfaction that you can, you can do this on not just occasionally, but under scientifically repeatable conditions.
+Well, all you've got to do is prove to his satisfaction that you can do this on not just occasionally, but under scientifically repeatable conditions.
 
 [03:13:25] Caller 22:  
 Oh really?
@@ -2291,7 +2291,7 @@ Interesting show tonight. Very very excellent. Just want to make a couple of qui
 Well,
 
 [03:19:43] Caller 25 (Will):  
-Secondly, I'm on doctor's side. It's great. I think he's a good American, and I'm on his side. I don't believe there is a conspiracy, but you know, you have to look at you have to look at what he did and say he was very honest, very open, but he did he did kind of skirt around a little bit.
+Secondly, I'm on doctor's side. It's great. I think he's a good American, and I'm on his side. I don't believe there is a conspiracy, but you know, you have to look at what he did and say he was very honest, very open, but he did he did kind of skirt around a little bit.
 
 [03:20:03] Art Bell:  
 Oh, I, I, I agree.

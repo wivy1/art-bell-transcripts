@@ -1345,7 +1345,7 @@ We were out for a long time.
 Let me go. Let me go. Let me go.
 
 [01:42:41] Art Bell:  
-All right, that wouldn't seem to be related to what you were, what you were saying. I mean, it just seemed to be. In fact, if you listen to the intonation of what was said, it was like begging. Let me go. Let me let me go. Right.
+All right, that wouldn't seem to be related to what you were saying. I mean, it just seemed to be. In fact, if you listen to the intonation of what was said, it was like begging. Let me go. Let me let me go. Right.
 
 [01:42:59] Barbara McBeath:  
 Yes. And he might have been wanting to go out where we had been.

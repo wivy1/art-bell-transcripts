@@ -398,7 +398,7 @@ Hi, Art.
 Hi.
 
 [00:34:39] Caller 8:  
-My goodness, you know, I'm 85 years old, and I and I have had an experience, and I shouldn't say an experience. I had a long experience with UFOs. It sounds really crazy. That's why I'm talking to a believer, and I hope you'll. I just have to tell you that it's a long story. It wasn't that I just saw a UFO for a second. It was a long, extended period of time. They were here a long time, almost a year, and at the end of the year, or at the end, I should say, the last time I saw one, I it was one of those things where I just got up for some reason or other, went to the window, and I saw these things. And I don't know how to start to tell you because all these years that I've been keeping this without telling people, because most of the times I would be, you know, just made a fool of, and it wasn't believed.
+My goodness, you know, I'm 85 years old, and I have had an experience, and I shouldn't say an experience. I had a long experience with UFOs. It sounds really crazy. That's why I'm talking to a believer, and I hope you'll. I just have to tell you that it's a long story. It wasn't that I just saw a UFO for a second. It was a long, extended period of time. They were here a long time, almost a year, and at the end of the year, or at the end, I should say, the last time I saw one, I it was one of those things where I just got up for some reason or other, went to the window, and I saw these things. And I don't know how to start to tell you because all these years that I've been keeping this without telling people, because most of the times I would be, you know, just made a fool of, and it wasn't believed.
 
 [00:35:40] Art Bell:  
 Okay, you said you were eighty-five.
@@ -614,7 +614,7 @@ And not good art.
 That's all right.
 
 [00:52:23] Aaron C. Donahue:  
-I released. I released the actual formula to debug this to decode it. Okay. The formula is one formula, not two. And when you when you plug it in, you realize, whoa, this guy really did do it for 11 days in a row.
+I released. I released the actual formula to debug this to decode it. Okay. The formula is one formula, not two. And when you plug it in, you realize, whoa, this guy really did do it for 11 days in a row.
 
 [00:52:40] Art Bell:  
 So you hit. You're claiming you hit a lottery or lotteries 11 days in a row.
@@ -1052,7 +1052,7 @@ Yes, that's the dark side, Art. The irony in our language it's in our language i
 Really?
 
 [01:23:10] Aaron C. Donahue:  
-Yeah, you should you should hang out with the dark side for a while. I could show you a darker side of Paris, Art. If you want to come there with me sometime.
+Yeah, you should hang out with the dark side for a while. I could show you a darker side of Paris, Art. If you want to come there with me sometime.
 
 [01:23:16] Art Bell:  
 Really? Is there a darker? Well, I'm sure there is a darker side of Paris.
@@ -1475,7 +1475,7 @@ Well, we have ecological problems that are horrifying.
 Yes, we do.
 
 [01:52:09] Aaron C. Donahue:  
-And that is going to do more. We see, I see famine this year in Africa. Unlike that, that's I see famine, pestilence. I see all the things in Revelation that we're looking at, and in terms of the end times, I see them happening now. But we created this because of a belief system and because of our ignorance. We can we can reverse all this. It's possible, but we need a human killing tide to take care of our numbers. That's nothing that we can do about. We can't do anything about that. I'm sorry. Bad English there. You have me so excited, Art.
+And that is going to do more. We see, I see famine this year in Africa. Unlike that, that's I see famine, pestilence. I see all the things in Revelation that we're looking at, and in terms of the end times, I see them happening now. But we created this because of a belief system and because of our ignorance. We can reverse all this. It's possible, but we need a human killing tide to take care of our numbers. That's nothing that we can do about. We can't do anything about that. I'm sorry. Bad English there. You have me so excited, Art.
 
 [01:52:38] Art Bell:  
 So, are you suggesting that human consciousness, directed, collected, directed with will and intent, can change everything?
@@ -1538,7 +1538,7 @@ Yes. Yes. You said you got very excited
 About Ed Dames and the whole possibility of being able to remote view. And as time went on, and it seemed like much of what he was saying wasn't panning out, and you know, being off by a thousand miles and calling it hits. And I, you know, I then heard you interviewing Aaron, and I thought, hmm, maybe there's something a bit better. So Aaron, now that you've gotten me and probably a bunch of other people excited about this PAN, I go to your website and it's really unclear. Are you actually about teaching it? Is there some way that we can actually learn this from you?
 
 [01:57:05] Aaron C. Donahue:  
-You bet. My sister Jennifer Sharp is actually teaching online, and if you if you go through my website, you'll see where you can sign up to learn lessons. And we give you the base program, remote viewing. There's no one in the world who knows more about remote viewing than my sister. She's a certified remote viewing instructor. She too was trained for by Ed Dames and myself, and she knows PAN.
+You bet. My sister Jennifer Sharp is actually teaching online, and if you go through my website, you'll see where you can sign up to learn lessons. And we give you the base program, remote viewing. There's no one in the world who knows more about remote viewing than my sister. She's a certified remote viewing instructor. She too was trained for by Ed Dames and myself, and she knows PAN.
 
 [01:57:23] Caller 10 (Fargo):  
 Because I clicked on it and there was no links to signing up.
@@ -1583,7 +1583,7 @@ She'll remind me.
 Psychic ability, and by the way, on this soul-selling stuff or trading, is there anything really to that, Aaron? Is there a is there a magic little moment where, well, I mean, we did talk about the perfectly possessed, where they make a decision within themselves. It doesn't have to be spoken, or the devil doesn't have to appear, and you don't have to sign a paper. It just is a done deal.
 
 [01:59:41] Aaron C. Donahue:  
-Aren't these are fractured, fractured people? It doesn't mean they're defective. It means something went wrong, usually in third trimester when the soul begins to be expressed. There's only one soul, and we all share it. What happens is some of these people are fractured. If they're if they're molested as children, you can damage their psyche to the extent that you can fracture. You can fracture them, and they are no longer a soul person. They are shells of being, and those are the people that are chosen. That those are the people. It's not a choice we make. It's a matter of, of well, ultimately it is a choice we make. You're right, Art. You're right about that. But what when it comes to possession, if you don't have the light of the soul in you, you're vulnerable. One third of the human race right now, these are people who are shells of beings. They were either molested or something happened to their psyche that does not allow them to express the soul completely.
+Aren't these are fractured, fractured people? It doesn't mean they're defective. It means something went wrong, usually in third trimester when the soul begins to be expressed. There's only one soul, and we all share it. What happens is some of these people are fractured. If they're molested as children, you can damage their psyche to the extent that you can fracture. You can fracture them, and they are no longer a soul person. They are shells of being, and those are the people that are chosen. That those are the people. It's not a choice we make. It's a matter of, of well, ultimately it is a choice we make. You're right, Art. You're right about that. But what when it comes to possession, if you don't have the light of the soul in you, you're vulnerable. One third of the human race right now, these are people who are shells of beings. They were either molested or something happened to their psyche that does not allow them to express the soul completely.
 
 [02:00:37] Art Bell:  
 All right, East of the Rockies, you're on the air with Aaron Donahue.
@@ -2174,7 +2174,7 @@ Yeah, I'd like to know how the experiment with Gabriel to hold and stop the othe
 All right.
 
 [02:28:23] Aaron C. Donahue:  
-Absolutely, the orgone energy, the sex energy, as Wilhelm Reich referred to, this this again is the is the in a way a food source for the angel that's inside women, and if you can control her sex, you can control her utterly. That's what this is all about in the Supreme Court. It's not about abortion. It's about controlling her sex. It's about controlling, and the angel wants control more than ever before, and we're going to take it away. Love not thy angel. Gabriel has actually turned against the other angels and has joined Lucifer, and what has happened is this is reorganizing the way religion is current. This is what this is what I mean when I say that this is the year that Christianity will begin to die. That you're going to see the four great religions start to fall apart. From here on out, you're going to see the very bitter end of it, and you're seeing a new system that's unified. A new world will be unified in the way that the angels are now unified. And so, what has happened with this unification of the angels is you see the death of these four great religions, which were the religions to feed the angels. And so you have angels on the side of Lucifer, angels on the side of the destruction of mankind, and guess who's winning? Lucifer. This is Lucifer's planet.
+Absolutely, the orgone energy, the sex energy, as Wilhelm Reich referred to, this this again is the is the in a way a food source for the angel that's inside women, and if you can control her sex, you can control her utterly. That's what this is all about in the Supreme Court. It's not about abortion. It's about controlling her sex. It's about controlling, and the angel wants control more than ever before, and we're going to take it away. Love not thy angel. Gabriel has actually turned against the other angels and has joined Lucifer, and what has happened is this is reorganizing the way religion is current. This is what I mean when I say that this is the year that Christianity will begin to die. That you're going to see the four great religions start to fall apart. From here on out, you're going to see the very bitter end of it, and you're seeing a new system that's unified. A new world will be unified in the way that the angels are now unified. And so, what has happened with this unification of the angels is you see the death of these four great religions, which were the religions to feed the angels. And so you have angels on the side of Lucifer, angels on the side of the destruction of mankind, and guess who's winning? Lucifer. This is Lucifer's planet.
 
 [02:29:46] Art Bell:  
 Wow.

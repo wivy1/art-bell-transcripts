@@ -14,7 +14,7 @@ Art, how are you? And and my regards too from a writer who I guess is going to b
 Dannion Brinkley, yeah.
 
 [00:02:29] The Amazing Kreskin:  
-I've got it, and I appreciate the time because you've been an important guest. And sometime in the future, I'd like to share with you my comments on the Levy case because this goes back to when it first broke. But that's a whole other story. Okay. Our reason I'm calling you is first of all, the thousands of people who've called my office and everywhere else. I owe this to you. I can't I can't talk to all of you folks. I understand how you feel and the tremendous curiosity and the interest and so forth. So I made a decision because I cannot address 3,000-some calls. You have to understand this, and this is what I decided to do, first of all.
+I've got it, and I appreciate the time because you've been an important guest. And sometime in the future, I'd like to share with you my comments on the Levy case because this goes back to when it first broke. But that's a whole other story. Okay. Our reason I'm calling you is first of all, the thousands of people who've called my office and everywhere else. I owe this to you. I can't talk to all of you folks. I understand how you feel and the tremendous curiosity and the interest and so forth. So I made a decision because I cannot address 3,000-some calls. You have to understand this, and this is what I decided to do, first of all.
 
 [00:03:06] Art Bell:  
 So we generated a few calls for you.
@@ -167,7 +167,7 @@ Oh yeah, I've spent quite a bit of time in Canada actually.
 When?
 
 [00:20:04] Art Bell:  
-Oh gosh, many times. I've been to Vancouver several times. I've driven the Alcan Highway up to Alaska through Canada and some pretty wild country three times, and I took the Canadian National Railroad from Vancouver over to over to the Falls. So I'd say I've done a fair amount of traveling there.
+Oh gosh, many times. I've been to Vancouver several times. I've driven the Alcan Highway up to Alaska through Canada and some pretty wild country three times, and I took the Canadian National Railroad from Vancouver over to the Falls. So I'd say I've done a fair amount of traveling there.
 
 [00:20:26] Caller 1:  
 Yeah,
@@ -994,7 +994,7 @@ No, there's not that many weapons there. No, there's not that many weapons there
 All right, well, I'm sure that you've given a lot of comfort to some people out there tonight, anyway, in the situation.
 
 [01:18:11] Edward A. Dames:  
-Well, I, you know, you should know that a lot of the tax dollars that go to these secret programs. I mean, we we in the military have looked at these scenarios as that just, you know, have lost a lot of sleep as in defending the country, like you know, you and I used to do. You lose a lot of sleep, you know, on looking ahead at scenarios like this, knowing that they're possible. And now there may be there may be the wherewithal to take care of it. Now, nuclear terrorism is is a far more difficult problem.
+Well, I, you know, you should know that a lot of the tax dollars that go to these secret programs. I mean, we we in the military have looked at these scenarios as that just, you know, have lost a lot of sleep as in defending the country, like you know, you and I used to do. You lose a lot of sleep, you know, on looking ahead at scenarios like this, knowing that they're possible. And now there may be the wherewithal to take care of it. Now, nuclear terrorism is is a far more difficult problem.
 
 [01:18:43] Art Bell:  
 Yeah, and one we'll talk about that too. In the meantime, actually, some pretty comforting words, if you buy them, Major Dames. So we can take those suckers out right on the pad. Keep our hand, but we could do it. Well, I guess that would be the time if you were going to do it, huh? I'm Art Bell, and this is Coast to Coast AM.

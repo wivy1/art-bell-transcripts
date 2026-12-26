@@ -2260,7 +2260,7 @@ And where it stands, I'm going to have to find out. I don't know. I know that th
 Well, I hope it's not going to be in limbo for much longer.
 
 [02:25:42] Art Bell:  
-Okay. All right. Thank you very much. Thank you very much for the call and take care. There seems to be there seems to be something of a connection between musicians and the propensity to be interested in the paranormal. And I'm not exactly sure why that is. Musicians, of course, are very creative people by nature, right? They're imaginative. They live kind of a mental life and so I guess I'm not too surprised at that. But over the years, I really I've ceased to become surprised, and I think that's why I think that's why so many people who are in the music field tend toward interest in the kind of things that we discuss on this program. I think that is the connection, the creativity. West of the Rockies, you're on the air. Hello.
+Okay. All right. Thank you very much. Thank you very much for the call and take care. There seems to be something of a connection between musicians and the propensity to be interested in the paranormal. And I'm not exactly sure why that is. Musicians, of course, are very creative people by nature, right? They're imaginative. They live kind of a mental life and so I guess I'm not too surprised at that. But over the years, I really I've ceased to become surprised, and I think that's why I think that's why so many people who are in the music field tend toward interest in the kind of things that we discuss on this program. I think that is the connection, the creativity. West of the Rockies, you're on the air. Hello.
 
 [02:26:41] Caller 40 (Tom):  
 Hello, Art.

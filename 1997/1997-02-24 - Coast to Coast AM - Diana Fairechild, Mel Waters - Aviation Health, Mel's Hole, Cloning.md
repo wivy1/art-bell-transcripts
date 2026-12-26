@@ -64,7 +64,7 @@ The last two years I was flying, I was sick most of the time. So from that point
 Well, that brings us to the meat of the matter, Diana. Number one, why are we getting so damn sick on airliners these days? What's going on?
 
 [00:12:13] Diana Fairechild:  
-It's a very complex situation, and it involves a number of biological and environmental factors. To start with, of course, is the traditional issue of time zone changes. When we when we shift time zones, our inner clock is out of sync with the outer clock. So all our hormonal and chemical rhythms have to change, and that that takes a couple of days to a couple of weeks, and even in my research, I found that even though hormones may start secreting, that they don't even reach their amplitude for six months. So it takes a while just for that. But the main thing that I started focusing on and pointing attention to it's the environmental stress in the plane itself, which is a place low in air pressure, humidity, and oxygen, and high in radiation, pesticides, and germs. It's low in air pressure. In other words, it's actually has the air pressure of a mountain resort. It's eight thousand feet in the plane.
+It's a very complex situation, and it involves a number of biological and environmental factors. To start with, of course, is the traditional issue of time zone changes. When we shift time zones, our inner clock is out of sync with the outer clock. So all our hormonal and chemical rhythms have to change, and that that takes a couple of days to a couple of weeks, and even in my research, I found that even though hormones may start secreting, that they don't even reach their amplitude for six months. So it takes a while just for that. But the main thing that I started focusing on and pointing attention to it's the environmental stress in the plane itself, which is a place low in air pressure, humidity, and oxygen, and high in radiation, pesticides, and germs. It's low in air pressure. In other words, it's actually has the air pressure of a mountain resort. It's eight thousand feet in the plane.
 
 [00:13:27] Art Bell:  
 Ah ha ha! Yes, indeed. Everybody knows your ears pop as you rise to cruise altitude. Whatever it is, it takes a while for you to adjust. So there is a different pressure, and you're saying it's like being at 8,000 feet.
@@ -2064,7 +2064,7 @@ No criminal record or anything?
 No, no, no criminal record. I'm retired.
 
 [02:10:15] Caller 11 (Philip):  
-Lawyer and get a local group of citizens and press and militia, and that's a good reason why we need the militias in this country is to prevent this type of situation from happening. The government coming in, taking over your property, threatening your life. You know, I would I would call their bluff. I don't I don't see how they can.
+Lawyer and get a local group of citizens and press and militia, and that's a good reason why we need the militias in this country is to prevent this type of situation from happening. The government coming in, taking over your property, threatening your life. You know, I would call their bluff. I don't see how they can.
 
 [02:10:38] Art Bell:  
 Well, that's easy to say, you know, from a distance. I'm not sure I'd call their bluff. I've got to be honest. Look, if you had a property, sir, and you're trying to get on it, and they had it all roped off, and they said, "Go away," you know, we could.
@@ -2598,7 +2598,7 @@ They would establish a right to it.
 All right, here's Daryl in Rancho Mirage who says, " Kidding aside, Mel's hole. If in fact he is sitting on top of an access point to an extraordinary depth, he's also right on top of a whole bunch of trouble. The potential military scientific significance can go as deep as one's imagination allows. One thing is for sure, the government doesn't have this kind of response to retrieve an old refrigerator. I think Mel better get an attorney, Presto, if he doesn't have one already. Remember, if they accuse him of a drug-related violation, they can recoup that property in a flash.
 
 [02:34:36] Mel Waters:  
-That that is that is exactly what I believe. And again, I have something on the property. I have an old prowler trailer out there that's been gutted, and it's where I do a lot of the work I do with the plants I have. And you know, I have solvents there. I have alcohol there. I have drying equipment out there. And you know, it you know it would it would take them thirty seconds to make it look like a you know a methamphetamine lab or whatever it is. I mean, it it just you know it's already my lab. I mean, that's where I do my work.
+That that is that is exactly what I believe. And again, I have something on the property. I have an old prowler trailer out there that's been gutted, and it's where I do a lot of the work I do with the plants I have. And you know, I have solvents there. I have alcohol there. I have drying equipment out there. And you know, it you know it would take them thirty seconds to make it look like a you know a methamphetamine lab or whatever it is. I mean, it it just you know it's already my lab. I mean, that's where I do my work.
 
 [02:35:06] Art Bell:  
 I hear you. All right, first time caller line. You're on the air with Mel. Hello. Hello. Hello. Where are you?

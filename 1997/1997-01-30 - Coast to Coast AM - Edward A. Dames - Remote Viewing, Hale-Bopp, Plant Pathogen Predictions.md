@@ -59,7 +59,7 @@ Yeah, it was a good guess. I mean, a pretty good guess or intuition.
 Uh huh. And that really is the same sort of thing in intuition.
 
 [00:13:26] Ed Dames:  
-It's simply remote viewing is disciplined. attention management. We gather our information from the collective unconscious, from the global mind, if you will, and it's very, very rigorously disciplined attention management. And it is a skill. It's not an experience. It's a rigorous skill. Very easy to do against easy targets and very easily teachable, but difficult against complex targets. If any, if for those of your listeners who have access to the internet, they would like more information. Psi Tech has a brand new website up now, and they can they can download some more information.
+It's simply remote viewing is disciplined. attention management. We gather our information from the collective unconscious, from the global mind, if you will, and it's very, very rigorously disciplined attention management. And it is a skill. It's not an experience. It's a rigorous skill. Very easy to do against easy targets and very easily teachable, but difficult against complex targets. If any, if for those of your listeners who have access to the internet, they would like more information. Psi Tech has a brand new website up now, and they can download some more information.
 
 [00:14:07] Art Bell:  
 We've got a link up there for you tonight on my website. A lot of people are used to going there. If you go there, you'll see Major Dames link to his. It's brand new, huh?
@@ -173,7 +173,7 @@ Another story. Well,
 Well, fine. Let's hear it. Everybody wants to know. Telstar 401, a major geosynchronous communication satellite, multi-million dollar, multi-million dollar, just suddenly gone.
 
 [00:26:17] Ed Dames:  
-Well, it didn't break, and it didn't get hit by a meteoroid. It was decommissioned. It was not decommissioned by anybody that we know. And so when we when we find things like that, very enigmatic and extremely interesting. In this case, I hate to use the word. I'm loath to use it, but it was a UFO that decommissioned Telstar 401. And what my company does for living is to put together all of the science, engineering, and technical data that allowed that to happen. And so we recreate the event, the way, and we establish how the satellite was decommissioned, exactly what happened, and what the perpetrators in this case
+Well, it didn't break, and it didn't get hit by a meteoroid. It was decommissioned. It was not decommissioned by anybody that we know. And so when we find things like that, very enigmatic and extremely interesting. In this case, I hate to use the word. I'm loath to use it, but it was a UFO that decommissioned Telstar 401. And what my company does for living is to put together all of the science, engineering, and technical data that allowed that to happen. And so we recreate the event, the way, and we establish how the satellite was decommissioned, exactly what happened, and what the perpetrators in this case
 
 [00:27:14] Art Bell:  
 Were. They were they angry at the Fox programming carried on it?
@@ -251,7 +251,7 @@ Well, in the case of training behind closed doors, training, we have celebrities
 You could look into them. You could enter a mind
 
 [00:32:39] Ed Dames:  
-Quite easily, and we have what we term a deep mind probe for our advanced students. In a deep mind probe, we're going into a person's psyche to look for trauma, because in some cases we do a lot of medical work. Also, in some cases, a problem, a medical problem, might be psychosomatic, and if we look, if we look at the source of trauma. The trauma may be affecting behavior in an individual to the point where it may be detrimental to an individual's life or well-being or happiness. So we do a lot of work in there too. We can we can go far deeper, far more quickly than hypnosis can go.
+Quite easily, and we have what we term a deep mind probe for our advanced students. In a deep mind probe, we're going into a person's psyche to look for trauma, because in some cases we do a lot of medical work. Also, in some cases, a problem, a medical problem, might be psychosomatic, and if we look, if we look at the source of trauma. The trauma may be affecting behavior in an individual to the point where it may be detrimental to an individual's life or well-being or happiness. So we do a lot of work in there too. We can go far deeper, far more quickly than hypnosis can go.
 
 [00:33:17] Art Bell:  
 All right. Well, something you might want to look at. You heard the bulletin at the bottom of the hour about the FBI office in San Diego. A bomb exploded also Thursday outside a courthouse near San Francisco, blew out windows. It was the third such incident in less than a week. There are bombs beginning to go off all over the place.
@@ -299,7 +299,7 @@ Those are fun projects for us.
 Fun, huh? Well, so you're saying you've not said this before. The alien autopsy is a fake.
 
 [00:36:48] Ed Dames:  
-It's a total hoax. It's kind of a cheesy hoax. It's a sack nylon and polypropylene and some other things. Wow. And it's it has in it a pump and circulating water. It's kept inflated by water. So when you when you cut it, it leaks. And there's a hose that runs up the under the table and through the back. That's
+It's a total hoax. It's kind of a cheesy hoax. It's a sack nylon and polypropylene and some other things. Wow. And it's it has in it a pump and circulating water. It's kept inflated by water. So when you cut it, it leaks. And there's a hose that runs up the under the table and through the back. That's
 
 [00:37:12] Art Bell:  
 When did when did you do this one?
@@ -562,7 +562,7 @@ I understand, but let's look at it this way: whoever did it, as you pointed out,
 Well, if they're if they hear if they're within earshot of our voices, they should be squirming a little bit right now. If they know who Psi Tech is.
 
 [00:58:45] Art Bell:  
-I would I would certainly think so. Psi Tech has in the past, for example, located gas canisters back during the the Iraq War. Didn't didn't you?
+I would certainly think so. Psi Tech has in the past, for example, located gas canisters back during the the Iraq War. Didn't didn't you?
 
 [00:58:56] Ed Dames:  
 We not only located the biological warfare or chemical canisters. We entered the bunker, the command bunker of Saddam Hussein, and downloaded all his battle plans. Then we went into his mind for the National Security Council and downloaded his intent. Then we went deeper and looked at his emotional state and how he got there from childhood.
@@ -742,7 +742,7 @@ Now, luckily, luckily it does not attack phytoplankton in the ocean. Otherwise, 
 Will some survive?
 
 [01:15:02] Ed Dames:  
-Yes, there will be some people survive. So what I, especially in developed countries where we have where we have some wealth, but as as food stocks go down, you're going to find some hard times, and the streets will be increasingly unsafe. Much less products on the shelves, and we're going to need to protect food crops. We're going to need to look at technologies that isolate growing plants from airborne particulate matter. That's not a hard technology to do. Thank goodness, it isn't. It doesn't mean that it has to be closed system.
+Yes, there will be some people survive. So what I, especially in developed countries where we have some wealth, but as as food stocks go down, you're going to find some hard times, and the streets will be increasingly unsafe. Much less products on the shelves, and we're going to need to protect food crops. We're going to need to look at technologies that isolate growing plants from airborne particulate matter. That's not a hard technology to do. Thank goodness, it isn't. It doesn't mean that it has to be closed system.
 
 [01:15:38] Art Bell:  
 What are we talking about?
@@ -784,7 +784,7 @@ They're not they're not human. That's all. That's about as as much as I can say 
 They're not human. I remember you predicting Ed a spiritual event, some massive event that would affect everybody. I guess Wormwood, if that's what it is, would qualify.
 
 [01:16:55] Ed Dames:  
-No, that's not it. It's something. This pathogen appears to run its course in about three years, and essentially, it either becomes dormant or it's engineered to live out its lifespan the same way our lives are. We have a clock inside, and when the time's up, it's up. So humans are alive then, Earth seems to be seems to be replanted, and I won't go into that right now. We just we don't have a lot of indication what's happening there.
+No, that's not it. It's something. This pathogen appears to run its course in about three years, and essentially, it either becomes dormant or it's engineered to live out its lifespan the same way our lives are. We have a clock inside, and when the time's up, it's up. So humans are alive then, Earth seems to be replanted, and I won't go into that right now. We just we don't have a lot of indication what's happening there.
 
 [01:17:23] Art Bell:  
 Do you know offhand how many of us get plowed under?
@@ -1294,7 +1294,7 @@ I'm familiar with the study.
 It's the doggonest thing, and the fact of the matter is, up to three quarters of an ounce of weight, otherwise totally unaccountable for, would be lost at the exact instant of death.
 
 [02:00:29] Ed Dames:  
-Furthermore, if you if you completely darken the room, you can, as many of your listeners know, see or especially people whose vision extends into the long wave long blue, they can see something flickering above the body, and that's not the salt. the soul. That's an angel.
+Furthermore, if you completely darken the room, you can, as many of your listeners know, see or especially people whose vision extends into the long wave long blue, they can see something flickering above the body, and that's not the salt. the soul. That's an angel.
 
 [02:00:47] Art Bell:  
 That's an angel.
@@ -1408,7 +1408,7 @@ I think it's a precognitive remote viewing, but it's more like a premonition. Re
 I've had those like for 25 years, and I thought when Halley's Comet was coming that maybe that was it. I don't know if this was going to be it or not. This is the one. But a significant event. Do you think that the death of human beings or or the or whatever the eradication of the disease is going to be random or selective? Do we have a better chance of surviving if we emanate the right vibrations?
 
 [02:10:19] Ed Dames:  
-I think that if we're connected enough, if we're if we're connected spiritually, we'll be able to know what where sanctuary is, whether it's something we have to do or someplace we have to go. In my case and my family's case, and for my family, it's a place where we have to go. And for other people, it's a different it's a different place.
+I think that if we're connected enough, if we're if we're connected spiritually, we'll be able to know what where sanctuary is, whether it's something we have to do or someplace we have to go. In my case and my family's case, and for my family, it's a place where we have to go. And for other people, it's a different place.
 
 [02:10:40] Art Bell:  
 Is there individual a predestination or predetermination, or can we individually make choices that will affect our own personal futures, irrespective of what's coming? The big one here.
@@ -1558,7 +1558,7 @@ If you cut a metal piece a certain way, it acts as a mirror for the radar screen
 That's right.
 
 [02:17:50] Ed Dames:  
-The scope it shines very brightly. Well, if you're way out in space and you're flying something, and you had, let's say, let's hypothesize a neutrino or high-powered gamma ray emitter, and you and you illuminated say an entire hemisphere of Earth, looking for your landing post that was perhaps underground.
+The scope it shines very brightly. Well, if you're way out in space and you're flying something, and you had, let's say, let's hypothesize a neutrino or high-powered gamma ray emitter, and you illuminated say an entire hemisphere of Earth, looking for your landing post that was perhaps underground.
 
 [02:18:09] Art Bell:  
 Right.
@@ -1618,7 +1618,7 @@ I wanted to know. I was listening to a talk show one time. A caller called in an
 All right. In other words, pre-program your dreams.
 
 [02:20:46] Ed Dames:  
-I I I don't know specifically what the question is, but I think I can give you something that's interesting and that works very well. If you discipline your mind just before you go to sleep, if you push all the, I think I mentioned this before, Art. If you push all the other thoughts out of your mind and you and you frame a question, many of your listeners know this already. If you frame it just like you would frame a picture,
+I I I don't know specifically what the question is, but I think I can give you something that's interesting and that works very well. If you discipline your mind just before you go to sleep, if you push all the, I think I mentioned this before, Art. If you push all the other thoughts out of your mind and you frame a question, many of your listeners know this already. If you frame it just like you would frame a picture,
 
 [02:21:11] Art Bell:  
 Sure.
@@ -1990,7 +1990,7 @@ Yeah, I'll get the radionics in a moment. The only experience that I and my team
 Angels block you?
 
 [02:38:42] Ed Dames:  
-Angels are real, and they can edit information. They can they can shunt you off and slide you off a target onto something else, and that's my experience with regard to radionics. There, it's a very interesting technology. It's a very if it is a technology at all? Whatever is there doesn't seem to be calibratable. It seems to differ. It has different standards from individual to individual. I attempted to utilize it in the military and to study it to see if it could be useful as a military tool in any number of areas. But we weren't able to calibrate it or to standardize its use. It was different from user to user, so it wasn't useful to us as a military tool.
+Angels are real, and they can edit information. They can shunt you off and slide you off a target onto something else, and that's my experience with regard to radionics. There, it's a very interesting technology. It's a very if it is a technology at all? Whatever is there doesn't seem to be calibratable. It seems to differ. It has different standards from individual to individual. I attempted to utilize it in the military and to study it to see if it could be useful as a military tool in any number of areas. But we weren't able to calibrate it or to standardize its use. It was different from user to user, so it wasn't useful to us as a military tool.
 
 [02:39:27] Caller 15:  
 Could it be very effective at times and other times not effective at all?
@@ -2068,7 +2068,7 @@ Call Art Bell, toll free, west of the Rockies at 1-800-618-8255 1-800-618-8255 e
 Is. All right. From Bellevue, Nebraska, Ed. The following: If this is to come to pass, what about the rainforests all over the world? They're a direct link to the weather around the world. And if they didn't exist, we here in the U.S. would not receive much rain. And without rain, the U.S. would be without water. And without water, nothing would grow.
 
 [02:44:36] Ed Dames:  
-That's exactly right. That's one of the reasons we're perceiving a barren earth because of that kind of quickening. That's when you when you talk about a quickening, there's a specific example of what we mean of an accelerating effects. The rainforests go. It affects all kinds of things. So it's a it's this pathogen, this plant pathogen, essentially a facilitator. It is something that starts the quickening, if you will, in terms of weather effects and atmospherics.
+That's exactly right. That's one of the reasons we're perceiving a barren earth because of that kind of quickening. That's when you talk about a quickening, there's a specific example of what we mean of an accelerating effects. The rainforests go. It affects all kinds of things. So it's a it's this pathogen, this plant pathogen, essentially a facilitator. It is something that starts the quickening, if you will, in terms of weather effects and atmospherics.
 
 [02:45:13] Art Bell:  
 All right, first time caller line. You're on the air with Major Ed Dames and Art Bell. Good morning.
@@ -2254,7 +2254,7 @@ And this is without any type of tissue sampling being done. This is without anyt
 All right, well let's let's hold it right there. Ed, has it begun this business with the milk and the babies?
 
 [02:55:30] Ed Dames:  
-Art, I personally think that if you eat meat, you're crazy. If it's meat and poultry, are pumped so full of it's not just the outside, the bacteria on the outside of meat, but what what is in the meat in terms of chemicals. If you if you care to look, you won't eat meat again.
+Art, I personally think that if you eat meat, you're crazy. If it's meat and poultry, are pumped so full of it's not just the outside, the bacteria on the outside of meat, but what what is in the meat in terms of chemicals. If you care to look, you won't eat meat again.
 
 [02:55:51] Art Bell:  
 Well, she really is right. You know about the inspection process. For the most part, it's touch and smell, and that's it.

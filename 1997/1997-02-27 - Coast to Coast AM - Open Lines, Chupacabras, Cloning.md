@@ -373,7 +373,7 @@ Is is gas and not chemical.
 They never talk about biologicals.
 
 [00:37:51] Caller 6 (Derek):  
-Your mention of virus is exactly what what I'm afraid of. If they're if they're covering it up, and they're not letting the people know, and it is it it is not money. The only other reason that I can think of besides liability is something was released that they don't want to let the public know because it's too late. If
+Your mention of virus is exactly what what I'm afraid of. If they're covering it up, and they're not letting the people know, and it is it it is not money. The only other reason that I can think of besides liability is something was released that they don't want to let the public know because it's too late. If
 
 [00:38:09] Art Bell:  
 It's well, that too is a good point. I mean, once it's too late, it's too late. Particularly if they have nothing, they can do about it.
@@ -1699,7 +1699,7 @@ Art Bell.
 Yes.
 
 [01:49:48] Caller 35:  
-If I were a dictator, if I were a dictator, what I would do is I would look into, I would, I would, I would analyze all of the races, and I would check into the ones that, that, to distinguish which one had godlike qualities, and those that distributed ungodlike qualities. I would first of all put them in check because there seem to be a group of people on the face of earth that distributes no compassion toward others. They're selfish. They want to rule at any, at any cost.
+If I were a dictator, if I were a dictator, what I would do is I would look into, I would, I would, I would analyze all of the races, and I would check into the ones that, that, to distinguish which one had godlike qualities, and those that distributed ungodlike qualities. I would first of all put them in check because there seem to be a group of people on the face of earth that distributes no compassion toward others. They're selfish. They want to rule at any cost.
 
 [01:50:13] Art Bell:  
 Well, let us define, Put them in check. What do you mean, put them in check? An entire race.
@@ -4352,7 +4352,7 @@ Okay.
 What the scientists did was not create life. They took a zygote that was already created by a male and female sheep, and they just swapped out the DNA. So they didn't create the life itself. That was already created by whatever you believe creates life. They merely took the life that was already created.
 
 [03:33:37] Art Bell:  
-No, that can that can easily be argued. When when you're doing in vitro in vitro fertilization. you could argue, as you are now arguing, when you're able to actually take the DNA strands and put them in a blank slate, essentially, and clone, then you are creating life because.
+No, that can easily be argued. When when you're doing in vitro in vitro fertilization. you could argue, as you are now arguing, when you're able to actually take the DNA strands and put them in a blank slate, essentially, and clone, then you are creating life because.
 
 [03:34:05] Caller 87 (Tim):  
 Wait, wait, wait, wait!

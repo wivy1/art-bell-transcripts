@@ -904,7 +904,7 @@ I just have a comment about the cigarette thing.
 Yes, sir.
 
 [01:18:30] Caller 14:  
-You know, if if they, you you think you know, I think it's just another way of organized crime trying to add another another little another little thing that they can they can control instead of government.
+You know, if if they, you you think you know, I think it's just another way of organized crime trying to add another another little another little thing that they can control instead of government.
 
 [01:18:43] Art Bell:  
 Well, it is going to result in that, isn't it? If cigarettes are reduced eventually, as a controlled substance would be, to a prescription item, I mean that is where they're going to head. Yeah. Then of course it's going to create a black market, and it is going to then give give the criminals one more opportunity. No question
@@ -1384,7 +1384,7 @@ I don't have the answer, but you were talking supply and demand. That's right. T
 And what do you do with them when you bust them?
 
 [01:54:11] Caller 20:  
-Well, hopefully the parents. You know, we got to get the parents involved. But you know, truck drivers have have drug testing. Airplane pilots have drug testing, and you can't you can't tell them not to use it unless you know they're using it.
+Well, hopefully the parents. You know, we got to get the parents involved. But you know, truck drivers have have drug testing. Airplane pilots have drug testing, and you can't tell them not to use it unless you know they're using it.
 
 [01:54:27] Art Bell:  
 Well, that's true.

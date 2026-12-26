@@ -902,7 +902,7 @@ It sent chills up my spine.
 It sounded exactly like what I've ever heard described.
 
 [01:18:24] Art Bell:  
-Oh my god! Yeah, I heard that very, very, very clearly. Actually, now there was a Jersey. You know, they said that it's possibly demonic in nature. That that kind of follows the Jersey Devil. What people say about it, because I don't, I don't rule anything out and one of the possibilities is that there is something demonic I mean, you just simply can't rule it out. You've got God and the Bible and the fact that, you know, they surely say there are these demons. Then a lot of people would believe it could be, so it could be demonic, couldn't it?
+Oh my god! Yeah, I heard that very, very, very clearly. Actually, now there was a Jersey. You know, they said that it's possibly demonic in nature. That that kind of follows the Jersey Devil. What people say about it, because I don't rule anything out and one of the possibilities is that there is something demonic I mean, you just simply can't rule it out. You've got God and the Bible and the fact that, you know, they surely say there are these demons. Then a lot of people would believe it could be, so it could be demonic, couldn't it?
 
 [01:19:05] Peter von Puttkamer:  
 Yeah I mean I think this is an incredible creature and phenomenon. I think more should be written and done, you know, to let people know about it because it's, for one thing, it's a great American legend. It's really as big a phenomenon as Bigfoot and just hasn't gotten the press
@@ -1882,7 +1882,7 @@ Well,
 You ever wonder about that? I mean, after all, you do go out, so you may eventually encounter.
 
 [02:43:54] Peter von Puttkamer:  
-I mean, I've shot wildlife and I've shot some dangerous animals, and I, you know, I was just down in Mexican caves looking for blind cave tarantulas. So I've been in, I've been in some fairly dangerous and tricky situations.
+I mean, I've shot wildlife and I've shot some dangerous animals, and I, you know, I was just down in Mexican caves looking for blind cave tarantulas. So I've been in some fairly dangerous and tricky situations.
 
 [02:44:10] Art Bell:  
 Let's roll over that again. You were just in Mexico in caves looking for what?

@@ -239,7 +239,7 @@ Yeah. Well, see, Dr. Deutsberg, I can tell you some fascinating things about Dr.
 You agree with him?
 
 [00:20:53] Leonard G. Horowitz:  
-I agree with that. Well, actually, I agree that HIV is a co-factor. I'm less strong about it than he is. See when I when I see Doctor Duesberg. Now you have to understand I'm an expert in media. I'm not an expert in virology. I'm an expert in media. I know how the media is used to twist people's minds and for what purposes. And I can tell you that what Doctor Duesberg is not saying is more important than the 80% of what he's saying. The 80% of what he's saying is that HIV does not cause AIDS. That the drugs, lifestyle risks, poppers, yep, and the AZT, ddI, 3TC, protease inhibitors, all that stuff is killing people. I agree. It is. There's probably more people dying from those drugs than the people dying from the actual virus.
+I agree with that. Well, actually, I agree that HIV is a co-factor. I'm less strong about it than he is. See when I see Doctor Duesberg. Now you have to understand I'm an expert in media. I'm not an expert in virology. I'm an expert in media. I know how the media is used to twist people's minds and for what purposes. And I can tell you that what Doctor Duesberg is not saying is more important than the 80% of what he's saying. The 80% of what he's saying is that HIV does not cause AIDS. That the drugs, lifestyle risks, poppers, yep, and the AZT, ddI, 3TC, protease inhibitors, all that stuff is killing people. I agree. It is. There's probably more people dying from those drugs than the people dying from the actual virus.
 
 [00:21:42] Art Bell:  
 Well, let me tell you what-that's what he said about AZT, that it's killing people. And he said, "Look, the immune system does, when you take AZT, show a brief spike. It shows a spike, and and you get a better count for a little while, but then it quickly goes downhill from there." And he claims that AZT is actually what's killing the people.
@@ -461,7 +461,7 @@ Because based on the evidence that I write about this in Emerging Viruses, AIDS,
 You're saying that this was done in order to get funding.
 
 [00:34:34] Leonard G. Horowitz:  
-Great publicity, great publicity, and that's what you you read the media. See, as a media expert, behavioral science expert, you can always look for the motive in the press releases. You know that 95% of the of the news that you read is based on a press release.
+Great publicity, great publicity, and that's what you you read the media. See, as a media expert, behavioral science expert, you can always look for the motive in the press releases. You know that 95% of the news that you read is based on a press release.
 
 [00:34:51] Art Bell:  
 That's a terribly serious allegation.
@@ -563,7 +563,7 @@ Exactly, you mutate it. That's what they did. That's exactly what they did. And 
 Well, then we do now.
 
 [00:40:50] Leonard G. Horowitz:  
-Well, see, oh yes, we certainly do now. But he was-he's lying. The bottom line is, all of his mentors had published, and he himself published doing it. They published it was possible. They did it even in biological weapons laboratories. In fact, the definitive text on biological weapons, Oxford University Press, contributed by David Baltimore, who's the grandfather to the National Academy of Sciences National Research Council, which if you read the Stricker material, yes, that document literally says that it was the National Academy of Sciences National Research Council informed the Department of Defense that they could do this work for $2 million a year for five years. They could develop immune system ravaging viruses for germ warfare, and that and that document not only shows that they were doing it before seventy five, but also the textbook published by Oxford University Press says the same thing. They were doing it between 1965 and 1975, very crudely, and it's like you know they're saying that Alexander Graham Bell did not need fiber optics to make his first telephone call.
+Well, see, oh yes, we certainly do now. But he was-he's lying. The bottom line is, all of his mentors had published, and he himself published doing it. They published it was possible. They did it even in biological weapons laboratories. In fact, the definitive text on biological weapons, Oxford University Press, contributed by David Baltimore, who's the grandfather to the National Academy of Sciences National Research Council, which if you read the Stricker material, yes, that document literally says that it was the National Academy of Sciences National Research Council informed the Department of Defense that they could do this work for $2 million a year for five years. They could develop immune system ravaging viruses for germ warfare, and that document not only shows that they were doing it before seventy five, but also the textbook published by Oxford University Press says the same thing. They were doing it between 1965 and 1975, very crudely, and it's like you know they're saying that Alexander Graham Bell did not need fiber optics to make his first telephone call.
 
 [00:41:53] Art Bell:  
 That's true.
@@ -611,7 +611,7 @@ That's very true.
 What is it?
 
 [00:43:30] Leonard G. Horowitz:  
-Well, if you read Doctor Nicholson's work, and I believe Nicholson is the most advanced researcher in the field of Gulf War syndrome, and he's been now removed, politically removed from MD Anderson Cancer Research Center. We've just placed on our website his new address in our FTP downloadable public access files, his new address in Southern California. But he had come out and in the American Journal of Occupational Medicine and Toxicology published finding in some in some 55% of Gulf War syndrome veterans a mycoplasma, which is a typical, it's a respiratory virus. A lot of people get it, causes pneumonia, but it's not such a hardly hard to treat problem, typically. But he found a unique strain of it that has the capacity to bury itself deep in the cells, and he found this in 55% of the Gulf War syndrome deaths. And he found, in addition to that, 30% of those mycoplasmas had a unique gene attached to it, spliced to it.
+Well, if you read Doctor Nicholson's work, and I believe Nicholson is the most advanced researcher in the field of Gulf War syndrome, and he's been now removed, politically removed from MD Anderson Cancer Research Center. We've just placed on our website his new address in our FTP downloadable public access files, his new address in Southern California. But he had come out and in the American Journal of Occupational Medicine and Toxicology published finding in some 55% of Gulf War syndrome veterans a mycoplasma, which is a typical, it's a respiratory virus. A lot of people get it, causes pneumonia, but it's not such a hardly hard to treat problem, typically. But he found a unique strain of it that has the capacity to bury itself deep in the cells, and he found this in 55% of the Gulf War syndrome deaths. And he found, in addition to that, 30% of those mycoplasmas had a unique gene attached to it, spliced to it.
 
 [00:44:37] Art Bell:  
 Oh.
@@ -3030,7 +3030,7 @@ Wouldn't those be bouncing off the walls and just going all through the room its
 No, I think they're directional. Those kind of waves clearly can be made to be directional. I think that's what he's done.
 
 [02:41:04] Caller 21 (Joe):  
-And also on the thermometers, I don't know how accurate they are. But has he tried switching them? You know, placing the, switching them out, seeing if the readings are the same or if they if they change? You know, back to where they are now.
+And also on the thermometers, I don't know how accurate they are. But has he tried switching them? You know, placing the, switching them out, seeing if the readings are the same or if they change? You know, back to where they are now.
 
 [02:41:18] Art Bell:  
 No, it's a very good point. In other words, for example, Rodney, have you tried putting another thermometer in there just to test the accuracy of that one, or have you tried taking that one out?
@@ -3794,7 +3794,7 @@ Well, there is an ominous thought.
 Yeah, I thought about that whenever you said something about that picture.
 
 [03:06:06] Caller 32 (Dave):  
-That that has been brought up before. Well, I'm I've been receiving kind of a sense of affirmation over the last several years about topics like this. And if it were me, I think I would I would just ask for some kind of assistance and guidance and see what happens from there. Maybe it might be a good idea to see if you can summon some positive forces. I'm not sure what to do about it myself, but that's my suggestion.
+That that has been brought up before. Well, I'm I've been receiving kind of a sense of affirmation over the last several years about topics like this. And if it were me, I think I would just ask for some kind of assistance and guidance and see what happens from there. Maybe it might be a good idea to see if you can summon some positive forces. I'm not sure what to do about it myself, but that's my suggestion.
 
 [03:06:30] Art Bell:  
 Well, you know what? We're about out of time here, and Rodney, I'm really afraid. I'm not going to give you any advice, because it might be the wrong advice. I really sense that you're between very much a rock and a hard place here. I'm not all sure it would be safe for you to release it, and I'm not sure it's safe for you to keep it.

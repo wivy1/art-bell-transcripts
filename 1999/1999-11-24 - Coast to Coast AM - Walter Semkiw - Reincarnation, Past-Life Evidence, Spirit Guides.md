@@ -312,7 +312,7 @@ Okay.
 I just wanted to comment on the EgyptAir disaster. It's quite interesting how the how the bureaucrats suddenly jumped to the sense of or complained about people who are making comments about you know speculation as to what happened. But
 
 [00:32:27] Art Bell:  
-Well, what happened, sir, is that our State Department all of a sudden said, "Oh my God, relations with the Egyptians are tanking. We can't let this happen. End of speculation. We're not going to talk about the relief pilot anymore. That's just speculation." And that all happened because of severe political pressure from the Egyptian government. And there's a lot of sensitive things going on over there in the Middle East, as you know. And we don't we don't want to antagonize the Egyptians, so so we're soft pedaling everything.
+Well, what happened, sir, is that our State Department all of a sudden said, "Oh my God, relations with the Egyptians are tanking. We can't let this happen. End of speculation. We're not going to talk about the relief pilot anymore. That's just speculation." And that all happened because of severe political pressure from the Egyptian government. And there's a lot of sensitive things going on over there in the Middle East, as you know. And we don't want to antagonize the Egyptians, so so we're soft pedaling everything.
 
 [00:33:01] Caller 4 (Eric):  
 But when I read that book about that free fall, about that the jet, the seven six seven that made a landing without any power.
@@ -767,7 +767,7 @@ Another, as a couple again.
 That was the ending, yes.
 
 [01:00:53] Walter Semkiw:  
-And if the movie continued, I would I would project that their kids from before would also come back to them as their children.
+And if the movie continued, I would project that their kids from before would also come back to them as their children.
 
 [01:01:03] Art Bell:  
 They left that one hanging. That was very interesting, wasn't it?
@@ -1136,7 +1136,7 @@ In other words, you would never have married her. You'd have said, I don't need 
 Or no, no. Or, or during the relationship, if I knew that this was a process of karmic, you know, payback, and that I wasn't supposed to be married to her forever, then I wouldn't have suffered emotionally. I wouldn't have felt the same rejection. Whereas now, since Nadia and I, I think we don't have any bad karma. We just have good karma.
 
 [01:41:02] Art Bell:  
-Right, right now, though. I mean, by your own, by your own description of how this works, you may have a blissful year or two. I mean, I don't want to suggest this to you as a possibility, but you've got to admit it's a possibility.
+Right, right now, though. I mean, by your own description of how this works, you may have a blissful year or two. I mean, I don't want to suggest this to you as a possibility, but you've got to admit it's a possibility.
 
 [01:41:20] Walter Semkiw:  
 Yeah, that's true. That's true.
@@ -1963,7 +1963,7 @@ Ah ha ha ha.
 It feels, that's destiny. That's your cat.
 
 [02:39:16] Art Bell:  
-What did you, what did you do with this cat?
+What did you do with this cat?
 
 [02:39:19] Caller 13 (Robert):  
 I don't know. I never fed it. It was just a stray, and it was a cat, little tiny kitty.
@@ -2014,7 +2014,7 @@ Yes.
 Yeah, I was calling about. Have you been able to get hold of that Carlos Castaneda?
 
 [02:40:59] Art Bell:  
-No. And I and I have tried. If you have a way, I can do it. I'm listening.
+No. And I have tried. If you have a way, I can do it. I'm listening.
 
 [02:41:04] Caller 14:  
 I read all his books, and I'm just kind of curious. There's any way,
@@ -2140,7 +2140,7 @@ Oh, I. No, no, no. That's suddenly keying something for me. I remember a story a
 Right. To me, it was the death and resurrection. But that. No, that's off on a different. Now I might be on a tangent there. But if you can get a hold of the film that I've seen, he will do things that just completely astound you are! It's not appears to be made up. It appears to be just this guy walking down the street with somebody that's not real good at it with a camera behind him, meeting people that he's never seen before in his life. He'll read their minds. He'll show his compassion, and it's just totally unbelievable. He'll actually levitate things.
 
 [02:46:07] Art Bell:  
-All right, I'm very interested, of course, in anybody like that. So get the information to me, and I will, I will proceed with it, and I'll see what I can do. But that sounds like something right down my alley. West of the Rockies, you're on the air. Hi.
+All right, I'm very interested, of course, in anybody like that. So get the information to me, and I will proceed with it, and I'll see what I can do. But that sounds like something right down my alley. West of the Rockies, you're on the air. Hi.
 
 [02:46:22] Caller 17 (Greg):  
 Hi, Art. This is Greg in Santa Ana.

@@ -39,7 +39,7 @@ Don't you suppose we're going to get a rock pretty soon anyway?
 Well, we have a president that's from the house of David, and don't you think that he needs to follow what God wants?
 
 [00:25:06] Art Bell:  
-Of course, I cannot possibly take issue, nor would I try to take issue with your religious beliefs. I mean, I know that you're going to say normal, natural, of God, and I have no argument for that. I'm just, you know, I'm saying, who's threatened by it? Well, I guess from your point of view, you know, if it's if it's God's will that's offended, then the rock's coming for sure.
+Of course, I cannot possibly take issue, nor would I try to take issue with your religious beliefs. I mean, I know that you're going to say normal, natural, of God, and I have no argument for that. I'm just, you know, I'm saying, who's threatened by it? Well, I guess from your point of view, you know, if it's God's will that's offended, then the rock's coming for sure.
 
 [00:25:31] Caller 1:  
 Yeah, and then you were talking about the little fellows, the little people from another place. My husband was trucking, and he went to a military base near Area 51, and he was delivering ice cream. And they said these little fellows love strawberry ice cream.
@@ -135,7 +135,7 @@ Honestly.
 Well, I just think the hidden agenda, the important issue in the secular world that we have to face every day, is the fact it's the burden of the costs of the disease of AIDS. Okay, that's just my thought. I think it's a it's a wonderful way to get the bills paid. For no, I
 
 [00:29:56] Art Bell:  
-Don't. You know what? It was spread early on with homosexuals because of the nature of the sex act, but it's well entrenched in the heterosexual population as well now, and I don't I don't think you can co-associate the two particularly anymore. So again, I suppose that gay people have to be safe the way heterosexual people have to be, and I don't think that I believe in a God that would send somebody who is gay from birth to hell. I don't. I just don't believe in that kind of a vengeful God. Well, there's only one God, Art. I know. I'll see the emails. It's one God, and it doesn't matter what you believe. I just don't think the God that I think of would do that. Boy, could I be wrong, huh? I'm big a lot of scores. West of the Rockies, you're on the air, huh?
+Don't. You know what? It was spread early on with homosexuals because of the nature of the sex act, but it's well entrenched in the heterosexual population as well now, and I don't think you can co-associate the two particularly anymore. So again, I suppose that gay people have to be safe the way heterosexual people have to be, and I don't think that I believe in a God that would send somebody who is gay from birth to hell. I don't. I just don't believe in that kind of a vengeful God. Well, there's only one God, Art. I know. I'll see the emails. It's one God, and it doesn't matter what you believe. I just don't think the God that I think of would do that. Boy, could I be wrong, huh? I'm big a lot of scores. West of the Rockies, you're on the air, huh?
 
 [00:30:57] Caller 4 (Sean):  
 Hello, Art.
@@ -1239,7 +1239,7 @@ Yeah,
 Yeah. I mean, devil, definitely devil. So you know, they feel that any such attachment between humans and machines is the beginning of the sign of the beast. And.
 
 [01:38:14] Brian Greene:  
-It's unfortunate that some people think that way. My own feeling is, my own feeling is that with better education in this country, and with more education that really describes what science does, what a computer does, how the human brain at the phenomenological level works, I think, I think that a lot of this mythology associated with the devil, or a lot of these thoughts that somehow the beast is rearing its head by virtue of our interfacing with mechanical devices, I think we go a long way to eradicating these unfortunate ideas.
+It's unfortunate that some people think that way. My own feeling is that with better education in this country, and with more education that really describes what science does, what a computer does, how the human brain at the phenomenological level works, I think, I think that a lot of this mythology associated with the devil, or a lot of these thoughts that somehow the beast is rearing its head by virtue of our interfacing with mechanical devices, I think we go a long way to eradicating these unfortunate ideas.
 
 [01:38:51] Art Bell:  
 So, if it were a positive situation, you'd say, hook me up.

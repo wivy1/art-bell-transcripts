@@ -363,7 +363,7 @@ Yes, I agree. I- the, the black helicopters or the incidents of unmarked helicop
 
 Now, there should be- if we understand anything at all about alien propulsion, it seems to me that one thing that we're aware of is that there are very very strong and probably characteristic microwave signatures associated with low-level UFO activity. We have lots of evidence that that's the case. Indeed, that may be directly involved in the creation of crop circles. That- it remains to be proven, but it's a possibility.
 
-In the case of the mutilations, if indeed a UFO must come close to the ground for a period of time in order that this event be be perpetrated, as it were, it is possible that that very peculiar and powerful microwave signature would be traceable. And indeed, since we know that these events occur in concentrations, and quite often, for reasons unknown, near major military bases- For example, the wave of things that have happened in northern Alabama happens to be rather close to the Huntsville area, which is an absolute military hotbed, of course, a major center for NASA as well. So we see, for again reasons unknown, that this happens a lot in areas where it would be feasible for the black helicopters to be to be scrambled in short order and to go see what's going on.
+In the case of the mutilations, if indeed a UFO must come close to the ground for a period of time in order that this event be be perpetrated, as it were, it is possible that that very peculiar and powerful microwave signature would be traceable. And indeed, since we know that these events occur in concentrations, and quite often, for reasons unknown, near major military bases- For example, the wave of things that have happened in northern Alabama happens to be rather close to the Huntsville area, which is an absolute military hotbed, of course, a major center for NASA as well. So we see, for again reasons unknown, that this happens a lot in areas where it would be feasible for the black helicopters to be scrambled in short order and to go see what's going on.
 
 [00:37:57] Art Bell:  
 Wow.
@@ -791,7 +791,7 @@ Sorry, caller.
 Well, that's all right.
 
 [01:11:41] Art Bell:  
-Michael, we're at the bottom of the hour, so what I would like you to do is just sort of hold on for a moment. We'll both look forward to those to those clippings.
+Michael, we're at the bottom of the hour, so what I would like you to do is just sort of hold on for a moment. We'll both look forward to those clippings.
 
 [01:11:51] Michael Lindemann:  
 I certainly will.
@@ -824,7 +824,7 @@ All,
 [01:14:06] Michael Lindemann:  
 And I can't honestly, I really can't satisfy the caller's inquiry directly because I really have to confess ignorance as to the real details of the red mercury problem.
 
-But I will say, generally speaking, that we have to be very careful when we when we congratulate ourselves on getting past the Cold War. We're not anywhere near out of the woods yet, and I think this is really what the red mercury scare is about: that there is a great deal of illicit nuclear material floating around, a lot of it missing from the former Soviet states, and even a lot of it missing from our own nuclear situation.
+But I will say, generally speaking, that we have to be very careful when we congratulate ourselves on getting past the Cold War. We're not anywhere near out of the woods yet, and I think this is really what the red mercury scare is about: that there is a great deal of illicit nuclear material floating around, a lot of it missing from the former Soviet states, and even a lot of it missing from our own nuclear situation.
 
 And of course, one of the big scares today is that nuclear material can get into the hands of terrorism. The single most likely way that we would still have nuclear detonations on this planet of a war of a war type would be in the hands of terrorists.
 
@@ -1193,7 +1193,7 @@ Well, let me not, let me not, let me not be up saying they're warm, fuzzy little
 
 Certainly, back in the 1940s and early '50s, our government, that is to say, the secret faction that was dealing with this information, was quite convinced that we were dealing with some kind of an invasion, and they wondered if there was a military response. They tried a few tests to see if there was a military response, and they quickly learned that if we approached the subject in a military fashion, we would get blown out of the sky. There was really no contest. Recently, a military man said to me that they stopped interpreting it as a military problem quite a long time ago for the simple reason that there is no military response. That does not mean there isn't a military problem, but it does mean that we are not properly positioned to take a military action which actually gets results we want. And therefore, it's a different problem.
 
-Therefore, it's a getting used to it problem. It's a handling the social perceptions problem. It's a, perhaps a diplomatic problem. There are people who think we're in diplomatic contact. I can't prove that, but I, but I have heard some stories which I'm, which I think may be true.
+Therefore, it's a getting used to it problem. It's a handling the social perceptions problem. It's a, perhaps a diplomatic problem. There are people who think we're in diplomatic contact. I can't prove that, but I have heard some stories which I'm, which I think may be true.
 
 So we're faced here with what do you do if you are up against overwhelming odds? If you are not only the military of some you know little third world republic, but you are actually you know you are the combined military of all the superpowers on earth. You have all the guns and all the money, and you know there isn't a clue, there isn't a chance.
 
@@ -1309,7 +1309,7 @@ All right, thank you. Yes, we're very well aware of the Portland crop circles, a
 [01:46:53] Michael Lindemann:  
 Yes, we are. But I think it's important to note, first of all, the crop circles have been occurring in this country, in quite a few different states from time to time over the last number of years. It's not just an English phenomenon, of course.
 
-Now we also have to say that we now know from the English experience that some crop circles, including some of the very unusual, large, highly ornate crop formations are hoaxes. It is possible to hoax some of these, but it is also next to impossible, according to our best information, to hoax some of the features of a genuine circle, such as the work of Dr. W. C. Levengood out of Pinelandia Labs, the work that he's done showing the changes in the cell pit structure, showing changes in growth rates, showing in germination rate, various changes, even changes in the electromagnetic behavior of the, of the, of the plant materials. Saying that this is the stuff that can't be hoaxed. It takes real work to test this stuff.
+Now we also have to say that we now know from the English experience that some crop circles, including some of the very unusual, large, highly ornate crop formations are hoaxes. It is possible to hoax some of these, but it is also next to impossible, according to our best information, to hoax some of the features of a genuine circle, such as the work of Dr. W. C. Levengood out of Pinelandia Labs, the work that he's done showing the changes in the cell pit structure, showing changes in growth rates, showing in germination rate, various changes, even changes in the electromagnetic behavior of the plant materials. Saying that this is the stuff that can't be hoaxed. It takes real work to test this stuff.
 
 Now that testing has not been done, to my knowledge, on the Oregon material. But Linda mentioned earlier that she's trying to get some samples. It would be important to find that out.
 
@@ -1595,7 +1595,7 @@ Can I comment on that?
 Yeah, please go right. It's a good one. And by the way, some of the people he mentioned are not at the center of the scientific community investigating this phenomenon. That is true. Go ahead, Michael.
 
 [02:03:25] Michael Lindemann:  
-All right. Bottom line, I have great respect for Jacques Vallée. Jacques Vallée is an important, you might say, an almost a dissident voice in UFO research today. But he, but he operates at an almost unique level of subtlety, and for that reason, he cannot be ignored. Even if he is making statements that make everybody angry, and he does that on a regular basis, but the fact is that Dr. Vallée is basically saying our, our analysis tends to be too simplistic, too linear, too Western scientistic. We are trying too hard to squeeze a round peg in a square hole. This ufology business is not a bunch of aliens that look approximately like us driving around in Toyota spacecraft. It isn't like that at all.
+All right. Bottom line, I have great respect for Jacques Vallée. Jacques Vallée is an important, you might say, an almost a dissident voice in UFO research today. But he operates at an almost unique level of subtlety, and for that reason, he cannot be ignored. Even if he is making statements that make everybody angry, and he does that on a regular basis, but the fact is that Dr. Vallée is basically saying our, our analysis tends to be too simplistic, too linear, too Western scientistic. We are trying too hard to squeeze a round peg in a square hole. This ufology business is not a bunch of aliens that look approximately like us driving around in Toyota spacecraft. It isn't like that at all.
 
 He says it's much more complicated, much more subtle, and he's right. I'm convinced he's right. Now that does not mean that everything he says is right. I think Dr. Vallée takes potshots sometimes because he's aggravated at the stupidity of some ufologists. So I would say read his book with respect, but also take it with a grain of salt. Revelations, in particular, is a book flawed by a number of simple factual inaccuracies, which he has had the graciousness to cop to on a few occasions. But Dr. Vallée, if nothing else, has done us a service by saying, "Look, it isn't all that simple." Guess again, and he's also pointed out that there may be a control system operating in which the aliens themselves are manipulating our perception of who they are.
 
@@ -1759,7 +1759,7 @@ Good, I missed it.
 Yes, you did.
 
 [02:11:38] Caller 21:  
-I wish you were on more in this, in this genre every night instead of more toward the political thing. But that's - well.
+I wish you were on more in this genre every night instead of more toward the political thing. But that's - well.
 
 [02:11:46] Art Bell:  
 Now wait a minute. You just complained about lack of coverage, and I just told you we covered it, and now you're saying you want this.

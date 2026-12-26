@@ -101,7 +101,7 @@ The Inuit, I believe,
 Yes, and they don't recognize the seasons, and the hunting is completely you know off for them.
 
 [00:23:05] Art Bell:  
-You're dead on. I've never seen it. I've got a whole I've got a whole story, a big story on that. I appreciate your call. Thank you.
+You're dead on. I've never seen it. I've got a whole story, a big story on that. I appreciate your call. Thank you.
 
 [00:23:11] Caller 1 (Heather):  
 You're very welcome from Denver.

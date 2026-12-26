@@ -1050,7 +1050,7 @@ Now, another thing that you said you disagree with the Libertarian Party in rega
 [01:26:01] Art Bell:  
 That's fine.
 
-Look, if it were up to me, I'll give it to you straight. I decriminalize marijuana, and I would I would take several very hard steps to try to eradicate the harder drugs, which I consider to be very dangerous.
+Look, if it were up to me, I'll give it to you straight. I decriminalize marijuana, and I would take several very hard steps to try to eradicate the harder drugs, which I consider to be very dangerous.
 
 [01:26:17] Caller 9:  
 Well, I agree with you; they are very dangerous. However, outlawing them in no way can eradicate them. What it can do is raise the price, which brings in the criminal element as well as corruption.
@@ -1173,7 +1173,7 @@ Yes, sir, Art. Yes, sir. Jeremy in Florence, Alabama. Your third call from Alaba
 How you doing?
 
 [01:33:31] Caller 11 (Jeremy):  
-Just fine. Listen, a quick story for you. I think you'll get a kick out of this. I'm actually from a rural area here in Alabama, and the largest industry in the area is poultry. And that being the case, we have a large, large population of Spanish immigrants to come in to work in that in that industry.
+Just fine. Listen, a quick story for you. I think you'll get a kick out of this. I'm actually from a rural area here in Alabama, and the largest industry in the area is poultry. And that being the case, we have a large, large population of Spanish immigrants to come in to work in that industry.
 
 [01:33:48] Art Bell:  
 Yes, sir.
@@ -1743,7 +1743,7 @@ A script.
 Yeah, I mean that's what makes me wonder why you're into conservatism and things like that, but you seem so unordinary.
 
 [01:57:57] Art Bell:  
-I am unordinary. I'm not. Look, you know, people call me a conservative. I am a conservative economically. I've been an economic conservative for a lot of my life, but I'm not totally politically conservative. I'm a great mixture of many things, my friend. So you can't you can't put me in a class with people who preach conservatism. I'm not Rush Limbaugh. Oh no. I'm not G. Gordon Liddy. I'm me, and I'm a mixture of many things.
+I am unordinary. I'm not. Look, you know, people call me a conservative. I am a conservative economically. I've been an economic conservative for a lot of my life, but I'm not totally politically conservative. I'm a great mixture of many things, my friend. So you can't put me in a class with people who preach conservatism. I'm not Rush Limbaugh. Oh no. I'm not G. Gordon Liddy. I'm me, and I'm a mixture of many things.
 
 [01:58:31] Caller 22 (Aaron):  
 Oh, I don't think of you as that way at all. In fact, I really respect you. That you know, you bring such diversity to everything, and your topics. But what disgusts me is that the way America is, it's like they don't believe in diversity. Like they want to preach it.

@@ -659,7 +659,7 @@ That or
 Not.
 
 [01:04:45] Art Bell:  
-So in other words, you don't you don't buy the present reason given for the alert?
+So in other words, you don't buy the present reason given for the alert?
 
 [01:04:50] Caller 7 (Doug):  
 Oh, absolutely not. Once you close the blast doors, and you go on your own water supply, air, you know, electricity or whatever, you're impervious to attack. I mean, it'll withstand that particular installation is hardened enough to where it supposedly will withstand a ground zero nuclear blast.
@@ -674,7 +674,7 @@ Yes,
 That's a pretty good point.
 
 [01:05:50] Peter Davenport:  
-That's my assessment too, and I think had they been worried about that A-10, they would have been they would have been initiating this elevated security two weeks ago, not now.
+That's my assessment too, and I think had they been worried about that A-10, they would have been initiating this elevated security two weeks ago, not now.
 
 [01:06:04] Art Bell:  
 Eastern of the Rockies, you are on the air with Peter Davenport and Art Bell. Where are you calling from, please?
@@ -1025,7 +1025,7 @@ All right.
 If he can do enhancement work, also one thing I'd invite him to do sounds like he has some technical expertise is look for a shadow around either one of the objects.
 
 [01:19:19] Art Bell:  
-All right. There are many, many, many people in the audience who are going to be going to work on these photographs, and they came directly from a from a government site. So I don't know what to tell you all. West of the Rockies, you're on the air with Peter Davenport and Art Bell. Hi.
+All right. There are many, many, many people in the audience who are going to be going to work on these photographs, and they came directly from a government site. So I don't know what to tell you all. West of the Rockies, you're on the air with Peter Davenport and Art Bell. Hi.
 
 [01:19:37] Caller 16 (William):  
 Hi, my name is William. I live in Hawaii.
@@ -1184,7 +1184,7 @@ Now, where would they be at this juncture? We have most of the land-based system
 That is an interesting question. My understanding is that a lot of the Russian subs are dry docked. Some of them remain active. I guess some of the top of the line stuff remains active for whatever reason. And that's about all I could tell you. I, you know, it's kind of information out of Russia is very scattered, and I don't know what they're doing militarily.
 
 [01:31:03] Edward A. Dames:  
-The Russians were no slumps when it came to military technology, as you know, yes, they lost the economic war, but they did not by any by any means lose the strategic war. In fact, some of their military capabilities were were extremely brilliant. The SS eighteen is is a good case in point. One of the best ICBMs ever made was one of the most formidable threats to this country until the end of the Cold War. But the Soviets had their own SDI program, or really a response to our SDI program.
+The Russians were no slumps when it came to military technology, as you know, yes, they lost the economic war, but they did not by any means lose the strategic war. In fact, some of their military capabilities were were extremely brilliant. The SS eighteen is is a good case in point. One of the best ICBMs ever made was one of the most formidable threats to this country until the end of the Cold War. But the Soviets had their own SDI program, or really a response to our SDI program.
 
 [01:31:44] Art Bell:  
 Right.
@@ -1325,7 +1325,7 @@ That might be a good guess.
 That's all I'm doing is guessing. Well, I know you've got a busy night, and I want to thank you for coming on the air. I'd be glad to hold you over half hour and let you take some calls if you want them, but it's up to you.
 
 [01:40:20] Edward A. Dames:  
-I think the calls would probably be of asking me about operational questions, and I and I don't think in this particular case, Art, I really would be able to answer them.
+I think the calls would probably be of asking me about operational questions, and I don't think in this particular case, Art, I really would be able to answer them.
 
 [01:40:33] Art Bell:  
 Okay, so you've given us basically as much as you can.
@@ -1705,7 +1705,7 @@ Well, I'm glad you did it too. And there's one other thing that nobody really re
 It's a good point. Although I'm not real crazy about this NORAD lockdown.
 
 [02:09:07] Caller 18:  
-Yeah, well, neither am I. And of course, we can we can guess all night long. We're really not going to know.
+Yeah, well, neither am I. And of course, we can guess all night long. We're really not going to know.
 
 [02:09:14] Art Bell:  
 And that's exactly what we're going to be doing: guessing all night long, missing a ten sightings everywhere, NORAD locking down. It's not good. No, I hope. All right, thank you very much for the call. I hope it's good, but I rather think that it is not. The sightings so far, no big deal. Of course, we're just people who see things in the sky. We are not NORAD. Now, NORAD may be reacting in a very different way with very much different information than we are privy to. But the caller is right, and I want to caution you all. What you're going to hear, other than what I've had in terms of hard information this morning, and I've reached out to get as much as I could. The rest of it is going to be speculation, and there's really nothing else one can do. East of the Rockies, you are on the air. Good morning.

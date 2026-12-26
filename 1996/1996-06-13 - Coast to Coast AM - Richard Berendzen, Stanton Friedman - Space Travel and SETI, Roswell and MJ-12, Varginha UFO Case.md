@@ -520,7 +520,7 @@ And so Hawking has done the computations, and others have too, which has suggest
 Well, that's my next question. If we should run into even a miniature black hole, theoretically, what would happen?
 
 [01:01:18] Richard Berendzen:  
-Well, it would it would penetrate through essentially anything it wanted. By the way, right now while we're sitting here, you know, neutrinos are zapping through your body, many of them per square centimeter all the time. So those kind of cosmic intruders are out there. We have, however, not detected any evidence of a miniature black hole colliding with anything. So you would think that eventually you would find some kind of evidence of it.
+Well, it would penetrate through essentially anything it wanted. By the way, right now while we're sitting here, you know, neutrinos are zapping through your body, many of them per square centimeter all the time. So those kind of cosmic intruders are out there. We have, however, not detected any evidence of a miniature black hole colliding with anything. So you would think that eventually you would find some kind of evidence of it.
 
 [01:01:45] Art Bell:  
 Would it just cut a hole straight through the Earth?

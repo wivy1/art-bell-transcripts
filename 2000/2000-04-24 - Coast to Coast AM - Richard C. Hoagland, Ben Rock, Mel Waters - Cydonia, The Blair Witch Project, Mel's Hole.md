@@ -1439,7 +1439,7 @@ A gun.
 Gun and a holster and those little odds and ends along with it there, and I just basically took this and threw it in my drawer in my little workshop there, my office that I had on property there, and then when I had to move, I gave it to this fellow and because I needed to move into an apartment, I gave to him as a deposit on the apartment.
 
 [00:57:30] Art Bell:  
-So it must have been it must have been a decent gun.
+So it must have been a decent gun.
 
 [00:57:32] Mel Waters:  
 It was from what I could tell, and I'm not a big gun man, but it was a German P38. It looked like one of those, you know, like the Nazis used to use back in World War II.

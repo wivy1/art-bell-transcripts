@@ -1892,7 +1892,7 @@ Well, let's go to the Don Ecker show first.
 Okay. Can we make sure he answers the question?
 
 [02:18:05] Art Bell:  
-Well, we got a straight we got a straight answer to the first one. Let's move on now to the second one. When Don the Don Ecker show, go ahead.
+Well, we got a straight answer to the first one. Let's move on now to the second one. When Don the Don Ecker show, go ahead.
 
 [02:18:13] Jim Dilettoso:  
 When Don Ecker called me and invited me to be on the show, I agreed and came on the show. And the first part of the show where he asked me about my educational background, I said I have a high school diploma. I have over 180 credits in various colleges, and I have no degree. And I've taught at universities and blah blah blah. The first caller in was Kal Korff, who slammed me with this McGill thing. And to excuse the situation and try to cover my tracks, I deliberately said, Yeah, it's an honorary degree.

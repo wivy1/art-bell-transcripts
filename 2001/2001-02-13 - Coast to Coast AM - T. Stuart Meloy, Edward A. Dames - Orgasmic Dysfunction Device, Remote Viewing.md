@@ -1859,7 +1859,7 @@ That's right. That's why four years in four years, almost never. That's right. I
 Okay, all right, we'll leave it there.
 
 [02:39:10] Ed Dames:  
-Now had I never been had I never been exposed to those projects and bleeps on them, if I were only to remote view them, then I could talk to you about them.
+Now had I never been exposed to those projects and bleeps on them, if I were only to remote view them, then I could talk to you about them.
 
 [02:39:23] Art Bell:  
 Is that a project you could take on from a remote viewing perspective only, or would not

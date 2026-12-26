@@ -1550,7 +1550,7 @@ Well, when substantial contact begins, Phillip, do you have an idea of how it wi
 According to their timetable, there is going to be a summit conference first, and the ambassadors will have informed government leaders, and government leaders will then converge on this spot for a period of week or so to get acquainted and things like that, and then the representatives will stay behind. The representatives of the government leaders, as the government leaders go back to their capitals, and the representatives will stay behind, and they will hammer out the details of the announcement, the formal entry into the federation. And this is going to be there's going to be a period of study,
 
 [01:47:44] Art Bell:  
-And do you have any do you have any sense time wise of when that will occur, when the summit will occur?
+And do you have any sense time wise of when that will occur, when the summit will occur?
 
 [01:47:55] Phillip H. Krapf:  
 Yes, according to the timetable. The reports are supposed to be done. I think around 2001. Then they get the they get processed up through the chain of command. About 2002. Then the various ambassadors are going to start going into action, supposedly, and then they'll lay the groundwork for the summit conference. The summit conference, I think, will take place somewhere around. I'm trying to remember it from the book around 2005, I believe. But then there'll be again more indoctrination and things like that of the representatives from Earth that will last for another several years, and then around 2008, 2009, in there I believe. And again, of course, I think I'm going to have to go back to the book to read it. And this is a general timetable. Of course, it's not very far away. Yeah, and it's not set in stone either.
@@ -1619,7 +1619,7 @@ That is. That was. Yes. That's a yes. That was explained to me in great detail w
 In the book.
 
 [01:51:57] Phillip H. Krapf:  
-It is, and they do not have they do not have marriage, but it's rather complicated. I can't answer it in a few sentences.
+It is, and they do not have marriage, but it's rather complicated. I can't answer it in a few sentences.
 
 [01:52:06] Art Bell:  
 So in other words, they have relationships without the benefit of marriage.

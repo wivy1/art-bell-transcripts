@@ -254,7 +254,7 @@ Ah, oh, she sure could.
 If you can trust her to set flame to something that close to your hair.
 
 [00:41:02] Art Bell:  
-Ah, from scissors to flame. All right. Ah, interesting. All right, let's talk a little bit about let's talk a little bit about dreams in general. There are a lot of people who say that it is possible to control your dream, that you can consciously control what you will dream. Do you believe that to be true?
+Ah, from scissors to flame. All right. Ah, interesting. All right, let's talk a little bit about dreams in general. There are a lot of people who say that it is possible to control your dream, that you can consciously control what you will dream. Do you believe that to be true?
 
 [00:41:28] Jim Fregia:  
 Yes, many people can, and we call this lucid dreaming.

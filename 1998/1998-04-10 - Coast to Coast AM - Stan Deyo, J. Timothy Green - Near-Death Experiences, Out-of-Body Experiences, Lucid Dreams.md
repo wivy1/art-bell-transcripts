@@ -2054,13 +2054,13 @@ I've got a story to relate to you, which some people might find hard to believe,
 Yes.
 
 [03:02:11] Caller 12:  
-I have a conscious memory, and so does he. And my parents could verify it for you, of course. But anyway, we both have this memory of when we were still in diapers, we were barely able to walk, and we hadn't learned to talk properly yet. And we were both a little bit premature, so we're small. And my parents kept my twin brother, who was smaller than myself, in their bedroom, and I was in an adjacent bedroom. But anyway, one night I climbed out of out of bed in this adjacent bedroom and found my way into my parents' bedroom where my twin brother was. And I remember this very clearly. I want I was trying to say now this I don't want to stir up speculation of previous lives because I, well, I don't, don't believe-
+I have a conscious memory, and so does he. And my parents could verify it for you, of course. But anyway, we both have this memory of when we were still in diapers, we were barely able to walk, and we hadn't learned to talk properly yet. And we were both a little bit premature, so we're small. And my parents kept my twin brother, who was smaller than myself, in their bedroom, and I was in an adjacent bedroom. But anyway, one night I climbed out of bed in this adjacent bedroom and found my way into my parents' bedroom where my twin brother was. And I remember this very clearly. I want I was trying to say now this I don't want to stir up speculation of previous lives because I, well, I don't, don't believe-
 
 [03:02:59] Art Bell:  
 Look, this is where you can do that kind of thing. Go ahead.
 
 [03:03:01] Caller 12:  
-Sure, I'm a Christian, so I so I have no issues with that. But anyway, I have this very distinct memory of being of wanting to go fishing, and fishing. That's right. So I approached his crib, and I tried to say to him, but I couldn't talk. But I was trying to project to him, “let's go fishing.” And he stirred, and he sat up, and I and I don't want to use the term heard. I felt in my mind, “nah.” And then I really wanted to go, so I projected to him, “come on.” And then the next thing I it literally was more like a feeling than than than than something I heard. Oh okay. And anyway, I'll cut that story short because basically that was the gist of the of what I considered telepathy. It was the only time it happened. So I do believe that I believe obviously obviously in spiritual matters and that we're spiritual beings. So there's a huge universe, so to speak.
+Sure, I'm a Christian, so I have no issues with that. But anyway, I have this very distinct memory of being of wanting to go fishing, and fishing. That's right. So I approached his crib, and I tried to say to him, but I couldn't talk. But I was trying to project to him, “let's go fishing.” And he stirred, and he sat up, and I and I don't want to use the term heard. I felt in my mind, “nah.” And then I really wanted to go, so I projected to him, “come on.” And then the next thing I it literally was more like a feeling than than than than something I heard. Oh okay. And anyway, I'll cut that story short because basically that was the gist of the of what I considered telepathy. It was the only time it happened. So I do believe that I believe obviously obviously in spiritual matters and that we're spiritual beings. So there's a huge universe, so to speak.
 
 [03:04:00] Art Bell:  
 I was waiting for you to tell me that two diaper-laden little runts went tromping off to the nearest lake and went. Well,
@@ -2687,7 +2687,7 @@ You mentioned some very fascinating things, and I just wanted to give you a litt
 Oh no, you're absolutely right. I mean, look at the percentage of time that we are sleeping.
 
 [03:32:31] Caller 21 (Andrew):  
-That's right, and it's and it's an incredible amount of it.
+That's right, and it's an incredible amount of it.
 
 [03:32:34] Art Bell:  
 Now, now here's I've got something for you to contemplate. You mentioned atomic energy, and while we're not going to have time to get into,

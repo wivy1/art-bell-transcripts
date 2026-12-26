@@ -284,7 +284,7 @@ No more than five times a year that you have a syzygy and a close approach or pe
 Then
 
 [00:21:24] Jim Berkland:  
-You the tides only give you an idea as to as to when. For any real earthquake prediction, you need to have when, where, how big, and you should give probability. So so we lick the when in many cases with the tides. So as to the where and how big, you rely upon the local effects. We know what the tides are going to be years ahead of time. So then, as we approach those critical periods, we should look at the animals, the water levels. You know, your water well may turn artesian just before quake. It may change its temperature. Yeah, changes water quality. Smell like rotten eggs. Get turbid.
+You the tides only give you an idea as to when. For any real earthquake prediction, you need to have when, where, how big, and you should give probability. So so we lick the when in many cases with the tides. So as to the where and how big, you rely upon the local effects. We know what the tides are going to be years ahead of time. So then, as we approach those critical periods, we should look at the animals, the water levels. You know, your water well may turn artesian just before quake. It may change its temperature. Yeah, changes water quality. Smell like rotten eggs. Get turbid.
 
 [00:21:59] Art Bell:  
 You know, I had a fellow years ago called my show who used to measure some sort of radiation that was coming.
@@ -975,7 +975,7 @@ At this time of night?
 It's fairly unusual. If you haven't heard it before, then you would say it's abnormal. That's it. What may be normal for a pet? You know, they said my my pet is crazy all the time. My cat is crazy all the time. And I said, well, if it starts acting normal, then look out. You know, it's acting differently.
 
 [01:06:47] Art Bell:  
-So, in other in other words, whatever is Abby normal?
+So, in other words, whatever is Abby normal?
 
 [01:06:49] Jim Berkland:  
 Yes. Yes.
@@ -2021,7 +2021,7 @@ Yeah.
 She did, and she had it packed away when her whole china cabinet toppled over, and what she would have lost $6,000 worth of crystal and china, and she told that to the reporter, and she said, "I don't care whether he reads chicken entrails. He's been accurate too often for me to ignore him."
 
 [02:12:03] Art Bell:  
-I know that's the way a lot of Californians feel about it. But if you if you if you saw an eight point quake coming, say for L.A., the truth is, you really couldn't publicize that.
+I know that's the way a lot of Californians feel about it. But if you saw an eight point quake coming, say for L.A., the truth is, you really couldn't publicize that.
 
 [02:12:14] Jim Berkland:  
 Well, I don't know how I could come up with that number. I could say a massive earthquake. Okay, like I did. I was speaking to the Foundation for the Study of Cycles. They invited me down to speak to their annual meeting in February of 1990. And on February 25th, I talked all about Loma Prieta and its twin quake of 1865 under identical astronomical conditions.
@@ -2390,7 +2390,7 @@ Yeah. They used to think it was all liquid, and then some lady seismologist, one
 right?
 
 [02:32:43] Jim Berkland:  
-They are slowed up by something in the by the liquid area. They knew that, but then if you were on the opposite side of the Earth, you would you would see that the waves sped up for a brief time, indicating that there's a solid inner core within the liquid outer core,
+They are slowed up by something in the by the liquid area. They knew that, but then if you were on the opposite side of the Earth, you would see that the waves sped up for a brief time, indicating that there's a solid inner core within the liquid outer core,
 
 [02:33:02] Art Bell:  
 which would transfer energy at a faster rate.
@@ -3233,7 +3233,7 @@ Well, then, then the six was a foreshock, yes. But you don't, you, you never can
 Oh, they do.
 
 [03:13:13] Jim Berkland:  
-Yeah, about half of them. And they, like, like that Long Beach quake in 1933. The day before, there was about a three point eight. Loma Prieta had two quakes of over five magnitude. One the year before, and one two months before. Interesting too. I got a call from a fellow on Santa Cruz Mountains who got was bedridden. He could he could hardly stand for a couple of weeks prior to that quake, he moved away to the to get closer to a hospital and he got better real fast. He went back on the mountain and he had a relapse. So, his friend was walking along the beach at Santa Cruz with a boyfriend,
+Yeah, about half of them. And they, like, like that Long Beach quake in 1933. The day before, there was about a three point eight. Loma Prieta had two quakes of over five magnitude. One the year before, and one two months before. Interesting too. I got a call from a fellow on Santa Cruz Mountains who got was bedridden. He could hardly stand for a couple of weeks prior to that quake, he moved away to the to get closer to a hospital and he got better real fast. He went back on the mountain and he had a relapse. So, his friend was walking along the beach at Santa Cruz with a boyfriend,
 
 [03:13:52] Caller 22 (Melissa):  
 Right?
@@ -3421,7 +3421,7 @@ Which could possibly include the West Coast, Western America, but doesn't necess
 All right, my friend. Well, by the way, in an earthquake, Jim, are you better off in a regular bed or a waterbed? I've always wondered that.
 
 [03:20:01] Jim Berkland:  
-Maybe under it. I noticed that in Mexico City, the desks kind of held up the ceiling. Water Waterbed, you you get a better ride for sure. And there was a convention of doctors here when the quake hit, and they were hoping they could they could count on the waterbed having a similar reaction the next time they have their convention here. But
+Maybe under it. I noticed that in Mexico City, the desks kind of held up the ceiling. Water Waterbed, you you get a better ride for sure. And there was a convention of doctors here when the quake hit, and they were hoping they could count on the waterbed having a similar reaction the next time they have their convention here. But
 
 [03:20:28] Art Bell:  
 All right, my friend, that's it. We're out of time. Jim Berkland, what a pleasure. I'm going to give you the honors. Do you know what they are?

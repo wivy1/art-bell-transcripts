@@ -110,7 +110,7 @@ Well, we don't have plutonium on these things. I mean, if this Cassini was power
 A few hundred watts.
 
 [00:13:42] Karl Grossman:  
-Watts. If it had solar panels. Worst comes to worst, it hit the atmosphere, debris would rain down, but not plutonium. The issue is injecting into the equation lethal nuclear poisons, and I mean, rockets are going to blow up on launch. What goes up, I mean, but you said it years ago. Will come down often. The issue here is not that accidents won't happen; they will happen. As you throw plutonium into the equation, and you're not just going and you're not just going to lose a lot of money and lose a lot of time. You're going to lose a lot of people.
+Watts. If it had solar panels. Worst comes to worst, it hit the atmosphere, debris would rain down, but not plutonium. The issue is injecting into the equation lethal nuclear poisons, and I mean, rockets are going to blow up on launch. What goes up, I mean, but you said it years ago. Will come down often. The issue here is not that accidents won't happen; they will happen. As you throw plutonium into the equation, and you're not just going to lose a lot of money and lose a lot of time. You're going to lose a lot of people.
 
 [00:14:20] Art Bell:  
 Yes, indeed, and of course they say when I say they, NASA says that they have tested all of this to the nth degree, and that the containment for the plutonium is impervious to anything. Now, that of course is an issue. They suggest it would come out whole intact. There would be no plutonium dispersment. Do you argue with that?

@@ -296,7 +296,7 @@ Exactly.
 Which may be exactly. I mean, I can't rule out what you're saying.
 
 [00:24:14] Richard C. Hoagland:  
-Well, again, as I as I try to do, I try to document these outrageous, you know, assertions. And tonight I have some pretty extraordinary and outrageous documentation of the outrageous assertions. And I must tell you that the audience at the Preparedness Expo was absolutely bowled over. They were dumbfounded with what we have now been able to put together. And we worked very hard on this. I was working most of this of the summer, even during my recovery from the heart attack, to put these pieces together. Because I frankly think, as I did ten, fifteen, twenty years ago, that NASA is is our last best hope. If we do not diversify, if we don't take the lessons from the solar system, if we don't understand the planet we live on as a planet, if we don't put human beings, you know, on Mars and on the Moon and in the rest of the solar system, the things that nature itself has planned for this planet, if we don't gather enough information to swing the difference to make a difference, are going to wind up with an awful lot of us being very very very sorry with nothing we can do about it.
+Well, again, as I try to do, I try to document these outrageous, you know, assertions. And tonight I have some pretty extraordinary and outrageous documentation of the outrageous assertions. And I must tell you that the audience at the Preparedness Expo was absolutely bowled over. They were dumbfounded with what we have now been able to put together. And we worked very hard on this. I was working most of this of the summer, even during my recovery from the heart attack, to put these pieces together. Because I frankly think, as I did ten, fifteen, twenty years ago, that NASA is is our last best hope. If we do not diversify, if we don't take the lessons from the solar system, if we don't understand the planet we live on as a planet, if we don't put human beings, you know, on Mars and on the Moon and in the rest of the solar system, the things that nature itself has planned for this planet, if we don't gather enough information to swing the difference to make a difference, are going to wind up with an awful lot of us being very very very sorry with nothing we can do about it.
 
 [00:25:15] Art Bell:  
 Well, Richard, right now they just reported the Arctic ice is 40% thinner than it was two decades ago. Now the New York Times is tonight reporting the North Atlantic Current may be changing now. If all of this happens, there may be indeed some very dark days ahead for Earth. Very dark days.
@@ -692,7 +692,7 @@ That's right.
 [01:04:16] Richard C. Hoagland:  
 So tonight, after we go through some evidence, we're going to lay out some things that we might do. Mainly, we need to create a big, big discussion around this in the mainstream media. Miles O'Brien and colleagues have to realize that they too have been snookered. That this does not make sense. You do not tell people to go home after five years before you find out whether your baby has arrived.
 
-I mean, that's like telling you know. Can you imagine a guy and a gal arrive at the hospital and she's about to have a baby, and they and they come out in the waiting room and they say, Well, Mr. So and So, you know, she's doing fine, and we don't know anything yet, but you can go home. Would he go?
+I mean, that's like telling you know. Can you imagine a guy and a gal arrive at the hospital and she's about to have a baby, and they come out in the waiting room and they say, Well, Mr. So and So, you know, she's doing fine, and we don't know anything yet, but you can go home. Would he go?
 
 [01:04:56] Art Bell:  
 No,
@@ -1235,7 +1235,7 @@ You know, you really are summarizing the last four hours very appropriately.
 You really are. You're almost saying exactly some some just very disturbing things. Things that I've heard on our Bell show. I've heard you guys talking about it a lot, and it's just all starting to tie together. This new world order.
 
 [01:46:59] Richard C. Hoagland:  
-The good news is the good news is that we have a forensic tool, which I've been talking about since '96. We've now got independent studies that demonstrate overwhelmingly it's real. I'm calling it our ritual fingerprint tool, and whenever you see a crime, the first thing that the cops or the FBI or whatever agency is in charge of investigating looks for is a modus operandi, a kind of a pattern of behavior. Sure. And when they see that pattern attached to a particular event, they say, "Oh, it's probable that so and so did it." We now have this extraordinary tool, and you don't have to believe what these guys believe to apply the tool.
+The good news is that we have a forensic tool, which I've been talking about since '96. We've now got independent studies that demonstrate overwhelmingly it's real. I'm calling it our ritual fingerprint tool, and whenever you see a crime, the first thing that the cops or the FBI or whatever agency is in charge of investigating looks for is a modus operandi, a kind of a pattern of behavior. Sure. And when they see that pattern attached to a particular event, they say, "Oh, it's probable that so and so did it." We now have this extraordinary tool, and you don't have to believe what these guys believe to apply the tool.
 
 [01:47:41] Caller 1:  
 Well,
@@ -1367,7 +1367,7 @@ Paper trail. Computers and they can go and do it. Thank you very much.
 There's a documented paper trail. This is the nexus that we have had to be very careful about approaching until we have the absolute evidence, and we do.
 
 [01:54:28] Art Bell:  
-Richard, you mentioned nine ninety, and I and I want to let the program get by before asking you about flight nine ninety. What what do you know?
+Richard, you mentioned nine ninety, and I want to let the program get by before asking you about flight nine ninety. What what do you know?
 
 [01:54:37] Richard C. Hoagland:  
 That is so complicated. In my opinion, based on our research for the last month, nine ninety was deliberately killed. It had too many of these key numbers, including 33 military officers, 33 passengers from Los Angeles, 33
@@ -1520,7 +1520,7 @@ What does this person mean?
 I don't know.
 
 [02:01:43] Richard C. Hoagland:  
-I you know it's like if you if you want to put your head in the sand if you don't want to go where we're going fine, but don't deny the actual documentation that we have assembled, which is available for anybody. The last caller who said just go to the web, yeah, do a search on Parsons. The web is an extraordinary tool.
+I you know it's like if you want to put your head in the sand if you don't want to go where we're going fine, but don't deny the actual documentation that we have assembled, which is available for anybody. The last caller who said just go to the web, yeah, do a search on Parsons. The web is an extraordinary tool.
 
 [02:02:02] Art Bell:  
 Certainly

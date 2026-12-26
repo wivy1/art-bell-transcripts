@@ -112,7 +112,7 @@ Pretty much. Is it totally his fault, or should Clark have stood in his face and
 Well, Clark was the chief prosecutor, and the co-prosecutor was a Darden. Clark knew about what was going to happen. She apparently was opposed to it, but not enough to say no. You can't do this. If she had intervened and said no, you're not going to do that. It would not have happened. Here's another area now of unbelievable incompetence. We've everyone's talked in the country about the fact that even a first-year law student is not going to conduct a serious experiment in court like this that could backfire on you without knowing what the results going to be in advance. Everyone knows that. But there's another aspect of that glove demonstration that no one's talked about, and I talk about it in the book. That's perhaps even more incompetent, and it goes. It goes to the next issue. The first issue is you don't conduct the experiment unless you know what's going to happen in advance. The second issue is if you do conduct the experiment, how do you conduct it? Now, it was the position of Darden and Clark that even though those gloves had shrunk, and even though Simpson was wearing latex gloves, they still would have fit him if Simpson hadn't prevented the fit by the way he positioned his hands and fingers when he was putting the gloves on. In fact, Darden argued to the jury Simpson faked it. He used the word Simpson faked it. Those gloves are were extremely important pieces of evidence, and as a prosecutor, you don't turn over any evidence in any case to the defendant of all people in the face of this earth and have him tell you if there's a match. Obviously, what you do if you want to find out if there's a fit, you have a third party put the gloves on him, feeling his hands and fingers along the way to make sure he doesn't do anything to inhibit the fit. Let me give you a parallel. It's not the best parallel, but I think it illustrates the point. Say the police find a gun on someone's person or in their home, and they suspect it's the murder weapon. Well, what they do, of course, they test fire the weapon, and then they take the test fire bullets and they put it under a comparison microscope with the evidence bullets and see if the striations or markings on the test fire bullets match up with the evidence bullets. They don't turn the gun over to the defendant and tell him to conduct the test and report back to them. That's absurd. What you had here, and this may sound cute when I say it, that I'm trying to be cute or sarcastic, but this is in essence what you have here, and it's unbelievable. Darden gives Simpson the gloves, and in effect tells Simpson, "If these gloves fit, you're in trouble. If they don't fit, you might be able to walk out of court and play golf." Now, knowing in advance that if these gloves don't fit, you might be able to walk out of here, tell us, OJ, do these gloves fit? Darden literally turned the gloves over to Simpson and let him be in complete charge and be the one to decide if there's a fit. That's beyond incompetence, Art. That's getting into the area of unprecedented, unheard of.
 
 [00:17:02] Art Bell:  
-You don't you don't make charges though beyond incompetence. In other words,
+You don't make charges though beyond incompetence. In other words,
 
 [00:17:06] Vincent Bugliosi:  
 No, absolutely not. No, no, there are people that say, well, maybe they wanted to lose, there was a payoff or whatever. No, no, no. These are good people. They wanted to win, but they just did not know how to try try a criminal case, and what I've told you so far, we're just touching the surface.
@@ -211,7 +211,7 @@ Right.
 But would you have done that?
 
 [00:29:41] Vincent Bugliosi:  
-No, no, no. It's okay to vigorously defend someone even though you know that they're guilty of a crime. You can vigorously defend them, but you don't fraudulently inject race into the case as these defense attorneys did. You don't falsely accuse innocent police officers of a conspiracy. These defense attorneys know that Simpson's guilty, and they and they know there was no frame-up. They have to know that. So they went beyond the proper bounds of advocacy. They went way beyond that.
+No, no, no. It's okay to vigorously defend someone even though you know that they're guilty of a crime. You can vigorously defend them, but you don't fraudulently inject race into the case as these defense attorneys did. You don't falsely accuse innocent police officers of a conspiracy. These defense attorneys know that Simpson's guilty, and they know there was no frame-up. They have to know that. So they went beyond the proper bounds of advocacy. They went way beyond that.
 
 [00:30:09] Art Bell:  
 So far, that somebody ought to be taken into the bar.
@@ -388,7 +388,7 @@ Yeah, he did have a chip on his shoulder.
 Boy, I'll tell
 
 [00:49:34] Vincent Bugliosi:  
-That that that's pretty colorful the way you articulated it there. Art, let me give you one one just unbelievable example of incompetence between the two prosecutors in this case, and it just it just illustrates. And again, the book is 356 pages of this of this type of thing. You're aware of the Van, the Vannatter bringing the vial of blood back to Rockingham. You're aware of that whole that whole issue. Oh
+That that that's pretty colorful the way you articulated it there. Art, let me give you one one just unbelievable example of incompetence between the two prosecutors in this case, and it just it just illustrates. And again, the book is 356 pages of this type of thing. You're aware of the Van, the Vannatter bringing the vial of blood back to Rockingham. You're aware of that whole that whole issue. Oh
 
 [00:49:56] Art Bell:  
 Yes.
@@ -466,7 +466,7 @@ You preempt. That's the exact word. You put it on yourself. You put it behind yo
 Yes.
 
 [00:57:20] Vincent Bugliosi:  
-Now here's why Fuhrman's mother called me, and and and and and why people are learning a little bit more about Fuhrman because it's all in the book. It didn't come out at the trial. Mark Fuhrman used to be a racist, no question about it. But he's not that bad a guy. In 1994, that's when the Fuhrman tapes ended. The last time when those Fuhrman tapes he had used the N word was in 1988, 6 years earlier. In 1994, Mark Fuhrman had black friends. He was getting up two, three mornings a week playing basketball at five in the morning with fellow black officers. More importantly, Art, I've confirmed this. Mark Fuhrman in 1994 worked very hard to free a black man by the name of Eric Harris, who was charged with the murder of a white man, Sean Stewart. When he came upon evidence favorable to Harris, in fact, he got the DA's office to dismiss the charges against Harris. Now, when you have the Fuhrman tapes being perceived by everyone to be very devastating to the prosecution, don't you automatically offer Art to this predominantly black jury the fact that Fuhrman worked hard to free a black man who was charged with the murder of a white man?
+Now here's why Fuhrman's mother called me, and why people are learning a little bit more about Fuhrman because it's all in the book. It didn't come out at the trial. Mark Fuhrman used to be a racist, no question about it. But he's not that bad a guy. In 1994, that's when the Fuhrman tapes ended. The last time when those Fuhrman tapes he had used the N word was in 1988, 6 years earlier. In 1994, Mark Fuhrman had black friends. He was getting up two, three mornings a week playing basketball at five in the morning with fellow black officers. More importantly, Art, I've confirmed this. Mark Fuhrman in 1994 worked very hard to free a black man by the name of Eric Harris, who was charged with the murder of a white man, Sean Stewart. When he came upon evidence favorable to Harris, in fact, he got the DA's office to dismiss the charges against Harris. Now, when you have the Fuhrman tapes being perceived by everyone to be very devastating to the prosecution, don't you automatically offer Art to this predominantly black jury the fact that Fuhrman worked hard to free a black man who was charged with the murder of a white man?
 
 [00:58:22] Art Bell:  
 The question is, why don't you?
@@ -1473,7 +1473,7 @@ They'd have a squadron of about 24 Marine aircraft there, flying around. Everybo
 No, these are a lot of facts. What do you? These are a lot of facts. So what are you saying that we shot down our own plane?
 
 [02:02:52] Caller 17:  
-I'm saying that it's not beyond the possibility that there was some kind of exercise up in that area that ended up firing a missile accident going astray. Because I don't, I don't believe that USS Guam incident was ever reported where they an LPD, and in between the LPD and our ship, the Guam, there was a drone ship.
+I'm saying that it's not beyond the possibility that there was some kind of exercise up in that area that ended up firing a missile accident going astray. Because I don't believe that USS Guam incident was ever reported where they an LPD, and in between the LPD and our ship, the Guam, there was a drone ship.
 
 [02:03:14] Art Bell:  
 All right, sir. Look, I appreciate all the good black helicopter inside info, but the fact of the matter is, I don't believe for one second that our own military black helicopters or whatever shot down this airplane. Had they done so, I believe they would have owned up to it. One, two. Even if they hadn't, the missile would have. I mean, they watch these things very, very carefully, and the missile would be reported as having been fired. They keep very. You know, I was in the Air Force, and that doesn't mean I know everything about the Air Force, but I know they keep track of these things very carefully, and we should know about that by now. In times we're in, folks.
@@ -2678,7 +2678,7 @@ Yes.
 Is probably nine. I'm 95% sure that it's a Florida black panther. They're about 50 to 75 pounds. They're black and they're like they're like a house cat on steroids.
 
 [03:00:13] Art Bell:  
-Like house cat on steroids. Well, I've never heard that expression before, but I can I can picture that since I have a wild feral cat that I'm taming right now, who shredded me at one point, and I you know it's like he was on steroids. So yes, I can picture that, but what I can't picture is it tearing up a Lexus.
+Like house cat on steroids. Well, I've never heard that expression before, but I can picture that since I have a wild feral cat that I'm taming right now, who shredded me at one point, and I you know it's like he was on steroids. So yes, I can picture that, but what I can't picture is it tearing up a Lexus.
 
 [03:00:35] Caller 31:  
 Oh, he's probably trying to get. He was probably very hungry and trying to get one of those pets that that he was trying to eat and that was hiding underneath the car, and trying to get to it, he probably scratched it. That would be my guess.
@@ -3218,7 +3218,7 @@ Yeah. Yeah. Well,
 I guess they were hiking, but I can't remember the whole thing. So.
 
 [03:30:15] Art Bell:  
-I could I could understand a World War vintage a World War II vintage aircraft going down and not being found for some time certainly.
+I could understand a World War vintage a World War II vintage aircraft going down and not being found for some time certainly.
 
 [03:30:24] Caller 42 (Victoria):  
 Maybe in Alaska.

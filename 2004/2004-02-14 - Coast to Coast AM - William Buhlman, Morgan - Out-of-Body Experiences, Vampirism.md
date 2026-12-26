@@ -2037,7 +2037,7 @@ Across the long black road to the darkened sky in its
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033, from west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll-free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:28:09] Art Bell:  
-If I've been listening to William correctly, and I think I have, he's telling us we really need to redefine everything we think we know about life, death, especially, and that we're simply talking about different vibrational rates, different dimensions, if you if you prefer, and all of this, all the dead, all of everything that's ever been or ever will be, is all around us in a different state. Something to really think about. We'll be right back.
+If I've been listening to William correctly, and I think I have, he's telling us we really need to redefine everything we think we know about life, death, especially, and that we're simply talking about different vibrational rates, different dimensions, if you prefer, and all of this, all the dead, all of everything that's ever been or ever will be, is all around us in a different state. Something to really think about. We'll be right back.
 
 [01:28:55] Art Bell:  
 I don't think I overdramatize that, did I? In other words, you have to sort of there there is no heaven, there is no hell as we think of them most traditionally, but then there is everything, and it's all around us. That includes the dead, and that includes what was, is, and will be, and in some way that we can't. Well, I guess you might understand. Is that fair?
@@ -2357,7 +2357,7 @@ So
 Many things. That was just kind of an example of the kind of things. Generally, that a lot of times they would observe the physical events that were happening around them.
 
 [01:52:09] Art Bell:  
-All right, let's pull back from that. Although recognizing it does occur, and if you were to give somebody right now a quick little 101, if you want to have, if you want to have an OBE, and you want it to be successful, how do I do it?
+All right, let's pull back from that. Although recognizing it does occur, and if you were to give somebody right now a quick little 101, if you want to have an OBE, and you want it to be successful, how do I do it?
 
 [01:52:29] William Buhlman:  
 Okay. The there is a lot of course, as you know, I disclose about 50 different ways. One of the most effective ways is to awaken in the middle of the night. In other words, set your alarm for about four hours.

@@ -529,7 +529,7 @@ I would like to know the spelling of the pilot's name and where you think he's l
 All right. Thank you, John. What can you tell us?
 
 [00:57:41] John Lear:  
-Russbacher. R-U-S-S-B-A-C-H-E-R. And if he'll listen in a little while, I'll thumb through some papers here. I looked for it just before when you when you brought that up to get that paper that I have. But if he'll listen later, I'll rattle around for the address where he can be contacted.
+Russbacher. R-U-S-S-B-A-C-H-E-R. And if he'll listen in a little while, I'll thumb through some papers here. I looked for it just before when you brought that up to get that paper that I have. But if he'll listen later, I'll rattle around for the address where he can be contacted.
 
 [00:57:59] Art Bell:  
 John.
@@ -840,7 +840,7 @@ So then you might conclude that emotions, anger, jealousy, all the strong ones, 
 Possibly, yeah.
 
 [01:23:36] Art Bell:  
-Or they are themselves some sort of energy that can be used in some in some way.
+Or they are themselves some sort of energy that can be used in some way.
 
 [01:23:41] John Lear:  
 Well, apparently, at least according to the abductees, the greys don't understand it. They don't have emotions themselves, at least like we do, and they're trying to understand the emotions as we feel them.
@@ -1161,7 +1161,7 @@ Well, it's my personal opinion that it was engineered by the government, specifi
 All right, pretty dark opinion. Pretty awful to imagine our own government would have done that to us and the world. Purpose unknown, population reduction possibly. Joe.
 
 [01:46:07] John Lear:  
-Well, when you say population reduction, it seems that they want to infect people, but it would it would certainly seem that there would be a better, a faster way of getting rid of large numbers of people. We would suppose they did affect- infect everybody in the next five years. AIDS doesn't kill immediately; it takes 1 to 10 years, and you would certainly overtax the hospital's ability to respond to so many people long before you'd be seeing a number of deaths.
+Well, when you say population reduction, it seems that they want to infect people, but it would certainly seem that there would be a better, a faster way of getting rid of large numbers of people. We would suppose they did affect- infect everybody in the next five years. AIDS doesn't kill immediately; it takes 1 to 10 years, and you would certainly overtax the hospital's ability to respond to so many people long before you'd be seeing a number of deaths.
 
 [01:46:41] Art Bell:  
 It's an awfully good point, right? First time caller line, you're on the air, Coast to Coast AM with John Lear and Art Bell. Hi,
@@ -1231,7 +1231,7 @@ Yes.
 Holy mackerel!
 
 [01:52:16] John Lear:  
-And the bottom line is, yes, you could you could very easily build a time machine-not very easily, but a lot simpler than you might think-to go forward. Now it's much much more difficult to go back in time, but it can be done.
+And the bottom line is, yes, you could very easily build a time machine-not very easily, but a lot simpler than you might think-to go forward. Now it's much much more difficult to go back in time, but it can be done.
 
 [01:52:30] Caller 12:  
 Well, Billy Meier, I understand, went back to the 15th century in France in his stories and gave the Frenchman some information on a battery-operated light, which he later looked up in a encyclopedia when he got back to our time. Wow! You heard about that, probably?
@@ -1363,7 +1363,7 @@ They bend or jump through bends in space or create bends in space. How would you
 [02:04:49] Bob Lazar:  
 Well, they essentially create them. They're using a device to artificially create gravity.
 
-This device in turns- Part of its nature, gravity distorts time and space. It bends space. It bends time. And this is how they this is how they travel. The discussion I got into John was, well, gee, you know, could is it possible to build something like that? Well, yeah, if you did have an antimatter reactor, a gravity amplifier, and somehow could contain the field so it wouldn't crush the occupant, and yeah,
+This device in turns- Part of its nature, gravity distorts time and space. It bends space. It bends time. And this is how they travel. The discussion I got into John was, well, gee, you know, could is it possible to build something like that? Well, yeah, if you did have an antimatter reactor, a gravity amplifier, and somehow could contain the field so it wouldn't crush the occupant, and yeah,
 
 [02:05:23] Art Bell:  
 I guess I know where there's a gravity amplifier, just not too many miles from here, huh?
@@ -1387,7 +1387,7 @@ You did something like that and could turn it on. Sit in a chair, and there's re
 I did ask John this, and let me try it on you. He couldn't answer it. Said I ought to ask you. If you could, first of all, could a biological entity pass through a black hole without being disrupted or something? And if so, what would be on the other side, Bob?
 
 [02:06:08] Bob Lazar:  
-I don't know, and I don't I don't believe anyone does know. There just isn't enough information about black holes to come up with that answer. As a guess, you know, you look at it from a physical standpoint. The gravitational tidal forces entering the black hole should absolutely obliterate anything that even comes near it. But you know, stranger things have happened, and maybe not. So, so really, who knows?
+I don't know, and I don't believe anyone does know. There just isn't enough information about black holes to come up with that answer. As a guess, you know, you look at it from a physical standpoint. The gravitational tidal forces entering the black hole should absolutely obliterate anything that even comes near it. But you know, stranger things have happened, and maybe not. So, so really, who knows?
 
 [02:06:39] Art Bell:  
 How much technology are you missing aside from the gravity amplifier, the ability to make a time machine, or in fact, something that would cause you to travel through time? Are we missing a lot of other technology, or given the gravity amp, could you go from there?
@@ -1716,7 +1716,7 @@ Just like to say, it's really a privilege to be on with Bob. You know, he is my 
 Well, let's try a question on you here. That's very nice compliment for Bob. If Bob Lazar did get the equipment or the technology, and ever did build a time machine, would you sit in it while he pulled the switch? You would. I think he would, Bob.
 
 [02:30:25] Bob Lazar:  
-No, it's strange. I've I get a lot of letters from people and there have been of quite a few people that really think that I have a time machine and I would I would really like to know how this got started. I mean there are people with honest requests wanting to know how much that I would charge them. They need to go back to the '50s to rescue their brother from being killed or something like that. And you know I really have to make it clear I really don't have a time machine and I don't possess the technology to make one either.
+No, it's strange. I've I get a lot of letters from people and there have been of quite a few people that really think that I have a time machine and I would really like to know how this got started. I mean there are people with honest requests wanting to know how much that I would charge them. They need to go back to the '50s to rescue their brother from being killed or something like that. And you know I really have to make it clear I really don't have a time machine and I don't possess the technology to make one either.
 
 [02:31:01] Art Bell:  
 Right.
@@ -1975,7 +1975,7 @@ All right, thank you, sir. The crop circles first.
 Obviously, it has nothing to do with the crop circles, but I don't know what, and I don't interest myself much with that phenomenon. It's pretty weird, and I read the magazines and stuff and look at it, but I don't know anything about it.
 
 [02:54:00] Art Bell:  
-Well, I'm interested in directing a little of that to Bob. Bob, since you're a physicist, these damn crop circles, they really are all over the world. They're in Australia. They're in too many places for two guys in a board and a chain, you know. What could they, what could they be?
+Well, I'm interested in directing a little of that to Bob. Bob, since you're a physicist, these damn crop circles, they really are all over the world. They're in Australia. They're in too many places for two guys in a board and a chain, you know. What could they be?
 
 [02:54:19] Bob Lazar:  
 I don't know. Certainly, it can be. I mean, it's possible. Of, I'm sure there are other explanations. It could certainly be the footprint of one of the crafts. The crafts can certainly be at altitude and compress a wheat field down like that. That's not a problem. As far as what else it could possibly be, some other prosaic explanation. I really, I really don't know.
@@ -2125,7 +2125,7 @@ I want to direct one question to John and Bob. By the way, thanks for staying on
 All right, thank you. It's a good question. If you dig tunnels, you end up with a lot of dirt.
 
 [03:04:16] John Lear:  
-Hey, that's been asked several times, and when they when they dug the supposed base at Dulce, I heard that they took the dirt and put it eighty miles away so that there wouldn't be any debris that would let you see if there was something built there. Apparently, according to this article that I said on the last program in Omni Magazine, 1983, and I forget what the month was. Apparently, that tunnel digger either compacts it or destroys it or turns it into some other form where they don't have to dump it somewhere else.
+Hey, that's been asked several times, and when they dug the supposed base at Dulce, I heard that they took the dirt and put it eighty miles away so that there wouldn't be any debris that would let you see if there was something built there. Apparently, according to this article that I said on the last program in Omni Magazine, 1983, and I forget what the month was. Apparently, that tunnel digger either compacts it or destroys it or turns it into some other form where they don't have to dump it somewhere else.
 
 [03:04:54] Art Bell:  
 All right. When I was a youngster, man who trained me in amateur radio got me introduced to amateur radio. Was himself a physicist. He was Polish of Polish extraction, and he was working on obtaining a nuclear reaction or a reaction of some sort from materials other than uranium. Would this be possible, Bob?
@@ -2661,7 +2661,7 @@ Oh, isn't that something? All right, thank you. So some of all this could be, in
 Well, when I say they staged it, I mean they staged it with real. Well, I'm not going to get into that.
 
 [03:31:07] Art Bell:  
-I get. Let me get into it a little bit. In other words, you can take something that is basic truth, like the appearance of UFOs and this and all the rest of it, and you can you can stretch it to an absurdity, And when you do, you discredit all that goes before it. Really, no, essentially that's it. All right, let's keep moving here. Good morning, you're on the air, Coast to Coast AM with Art Bell and John Lear. Where are you calling from, please?
+I get. Let me get into it a little bit. In other words, you can take something that is basic truth, like the appearance of UFOs and this and all the rest of it, and you can stretch it to an absurdity, And when you do, you discredit all that goes before it. Really, no, essentially that's it. All right, let's keep moving here. Good morning, you're on the air, Coast to Coast AM with Art Bell and John Lear. Where are you calling from, please?
 
 [03:31:35] Caller 22:  
 I'm Scottsdale again, Art.

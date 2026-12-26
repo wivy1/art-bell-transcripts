@@ -884,7 +884,7 @@ Did you get it right away?
 I don't know. What is your question?
 
 [01:06:53] Caller 2 (Frances):  
-OK. OK. First of all, the Las Vegas man who saw 48 UFOs, could that have been, could that have been a hologram and how could the mind be programmed to see holograms? And, um.
+OK. OK. First of all, the Las Vegas man who saw 48 UFOs, could that have been a hologram and how could the mind be programmed to see holograms? And, um.
 
 [01:07:12] Art Bell:  
 Alright. Well I'm gonna stop her right there because we don't possibly have any of the answers to those questions. When you hear about a sighting, you hear about a sighting and could it have been holograms? Yes. Could it have been a bit of undigested baloney?
@@ -1706,7 +1706,7 @@ Yes.
 God would immediately wash the planet clean, PSSHH! Just like that! Uh, there is a lot of that that goes on, uh, Papong may be one of the worst examples in Bangkok, but, all over the world.
 
 [01:49:06] Frank E. Stranges:  
-You've got white slavery going on right here in the United States. When I worked as an undercover agent both in Minnesota and Boston and many other places, we saw the exact same thing where little kiddies were kidnapped off of, off of the face of the earth.
+You've got white slavery going on right here in the United States. When I worked as an undercover agent both in Minnesota and Boston and many other places, we saw the exact same thing where little kiddies were kidnapped off of the face of the earth.
 
 [01:49:36] Art Bell:  
 Yup!

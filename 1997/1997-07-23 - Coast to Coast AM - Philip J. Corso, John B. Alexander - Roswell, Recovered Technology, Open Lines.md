@@ -2752,7 +2752,7 @@ Yeah, that's been around for a little while, actually. What I wanted to say abou
 Yeah, I know that's how everybody's reacting. I just but how do we break this out? How do we?
 
 [03:15:21] Caller 20:  
-Well, I the one the difference the thing that goes beyond that is that there's this is all technology and a consortium of people and groups that have been very cohesive for about fifty hundred years, and their higher, the deeper inner sanctum of the intelligentsia of that group, will let things trickle down in strange ways. Well, but they'll but they'll take their secrets to the grave with them, which is why I think he is he as much as he knows and as much as he's seen and as much as he is accurate, I believe he is still not as close to the source as we might hope. And I do believe that these
+Well, I the one the difference the thing that goes beyond that is that there's this is all technology and a consortium of people and groups that have been very cohesive for about fifty hundred years, and their higher, the deeper inner sanctum of the intelligentsia of that group, will let things trickle down in strange ways. Well, but they'll take their secrets to the grave with them, which is why I think he is he as much as he knows and as much as he's seen and as much as he is accurate, I believe he is still not as close to the source as we might hope. And I do believe that these
 
 [03:16:13] Art Bell:  
 That's probably that's probably right. I'm sure he would say so himself.

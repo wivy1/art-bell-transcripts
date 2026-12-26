@@ -156,7 +156,7 @@ Right, that's right. We had a report.
 Okay, and I was keeping track of crop circles and UFO activity at that time. I had a world map on the wall, and I was using pins to track activity. And I noticed that those two crop circles formed a perfect triangle with the Sun and Moon Pyramid in Mexico City.
 
 [00:23:21] Krsanna Duran:  
-And when I say perfect, I mean on the money. If you if you do your measurements on a globe, each leg of that triangle is two thousand one hundred and sixty miles long.
+And when I say perfect, I mean on the money. If you do your measurements on a globe, each leg of that triangle is two thousand one hundred and sixty miles long.
 
 [00:23:32] Art Bell:  
 Wow.
@@ -780,7 +780,7 @@ Absolutely, but okay. There's also other mineral factors.
 In fact, for those who doubt it, you can perform a basic experiment in a glass of water. You can take one side of a 110 volt line, the other side of a 110 volt line, put in a glass of water. It's dangerous. Don't do this. And the light will not come on. You can take a salt shaker and begin to put salt into the water, and it will cause conductivity, and that light will slowly begin to get brighter and brighter and brighter. The more the more the salt you put in, the more it gets bright.
 
 [00:57:22] Krsanna Duran:  
-Right, and you know somehow it affects magnetics, and I don't know how, but it's an observation that I've made, and I and I also noticed, and I thought it was really funny that up in New Mexico they are preparing a place to bury nuclear waste.
+Right, and you know somehow it affects magnetics, and I don't know how, but it's an observation that I've made, and I also noticed, and I thought it was really funny that up in New Mexico they are preparing a place to bury nuclear waste.
 
 [00:57:37] Art Bell:  
 Yeah, that's right. Yes,
@@ -798,7 +798,7 @@ And salt is a very very important factor. And remember, just remember this: that
 Right.
 
 [00:57:57] Krsanna Duran:  
-So in our environment, understanding this, we can we can arrange grounds, if you want to call them that. In other words, when you understand that it's just the base, it's really what you're doing is you're running an electrical system.
+So in our environment, understanding this, we can arrange grounds, if you want to call them that. In other words, when you understand that it's just the base, it's really what you're doing is you're running an electrical system.
 
 [00:58:12] Art Bell:  
 And you're saying you're saying that under the circumstances, there are some safer places to be than others.
@@ -1734,7 +1734,7 @@ So unless unless we connected to Da Nang, I doubt it.
 Well, I did go to Da Nang. I was a medic.
 
 [02:00:16] Art Bell:  
-Well, I was a medic too. So you never know; could be. I mean, I don't I don't recognize your voice, but then again, I wouldn't. I'll tell you, I am distra. I'm going to have to turn. Good, you're hearing me. I'm going to have to turn this video screen off. That's what I'm going to have to do. It's very distracting. I am so excited with this new technology that it is distracting me a little bit, and so I can fix that. I'll just turn it off, and you can see what you see. The C. Crane Company is part of this new technology, and I'm telling you, television is a strange thing. But let me tell you what I can do. I can reach over here, and I can. You can go click, and my monitor will go off, and I'll never even know you're there. Then it won't bother me a bit.
+Well, I was a medic too. So you never know; could be. I mean, I don't recognize your voice, but then again, I wouldn't. I'll tell you, I am distra. I'm going to have to turn. Good, you're hearing me. I'm going to have to turn this video screen off. That's what I'm going to have to do. It's very distracting. I am so excited with this new technology that it is distracting me a little bit, and so I can fix that. I'll just turn it off, and you can see what you see. The C. Crane Company is part of this new technology, and I'm telling you, television is a strange thing. But let me tell you what I can do. I can reach over here, and I can. You can go click, and my monitor will go off, and I'll never even know you're there. Then it won't bother me a bit.
 
 [02:01:49] Art Bell:  
 Ma Bell's here in a moment. Just as I said, if I sound a little distracted this morning, it's because I'm a little distracted this morning. We are doing a million things, getting a videophone set up, and here's a fax on it. And I thought you'd all like to hear it, so you know, it says, "Art, your Vidian setup is really neat. I got through after many tries. The phone line is usually busy, or the phone doesn't pick up when a normal dial tone is reached. The Vidian software log said I tried 15 times before I got in. But enough about the problems; it was well worth the wait. I really got a kick out of watching you do the program, dressed in a T-shirt, with a backdrop of your home studio. It adds a new and intriguing dimension to your show. Getting a personal hello during the commercial break was a nice touch too. This is cutting-edge technology, but you don't have to be a technoid to get it working. The software automatically detects all of the parameters used by your computer and modem. Works even without fine-tuning. Congratulations on successfully pulling us a little further into the 21st century. Do you plan to add more phone lines or set up access via the internet? I'll be dialing in frequently to see your show, but maybe I'll allow others to get in first. Next time I'll have a microphone plugged in to say hello back." Well, you can't do that with this software. It's one way. It's for demo. That's from Neil in Houston, Texas, who I guess was watching me a little earlier. There's going to be a lot of people out there. It's a lot of fun. All right. Let me talk to you about. By the way, I've got the camera focused on my mom, so that's who you're going to be seeing for this hour. And I've turned-I have no idea who's on there. I've turned my video screen off because it is simply too distracting. However, here is Ma Bell, yo mom. Say say hello.
@@ -3373,7 +3373,7 @@ I wanted to ask them a question. Is they said some of them because I listen to y
 Some of them, yeah.
 
 [02:48:55] Caller 42:  
-Well, I was wondering if they if they never seem to remember anything you know about the past. Should ask him what about the dinosaurs and the big meteor that hit the earth?
+Well, I was wondering if they never seem to remember anything you know about the past. Should ask him what about the dinosaurs and the big meteor that hit the earth?
 
 [02:49:05] Art Bell:  
 Yeah, well, those are all good questions. The one I like came yesterday. Somebody sent me a fax and said, "Next time you get an immortal on the line, ask him how long they can hold their breath for." So
@@ -3814,7 +3814,7 @@ Hi.
 I won't be able to hold over. I have a couple of questions. Number one, Art, we had another shooting in Eastern Washington, reported at Central College, and just a wound in the leg, but somebody discharged another another weapon. We're not proud of that. Ma Bell, two points: the book and your reaction to it, and his frankness therein, as well as did your military career end with Trey? Well, my daughter was asked to leave the Air Force when she became pregnant.
 
 [03:00:09] Art Bell:  
-All right, let's start with the book when you when you read it, and it is a very frank book. It's true.
+All right, let's start with the book when you read it, and it is a very frank book. It's true.
 
 [03:00:17] Jane Bell:  
 I think if it weren't frank, it would be dull reading. And I think the fact that it's so truthful and so well described his life and so forth and makes it very interesting reading. I enjoyed reading it very much. I read it in one sitting, of course.

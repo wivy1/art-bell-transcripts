@@ -1373,7 +1373,7 @@ That's, that's, this is another scientist on the east coast that's doing the sam
 So what do you think they were trying to do? Reproduce this?
 
 [01:16:16] Caller 2 (Chuck):  
-Well, here's here's what here's what I found out later is is they can take and take these spore cells, and they can they can cultivate them and actually grow them, and they were they were they're doing this documentary and my collector friend said the guy's going to get a Nobel Prize. Well, it sounds to me like, from what you said in the news tonight, there are other people working on the same thing. They're at least Sporso. Well, I said, well, I go out to the villages and buy ivory from the Eskimos, and I went. I says I sent a flyer out to this village out in the middle of Bering Sea where people have lived for over 2,000 years, and I put something on the board that said reward for you know ancient old meat caches in
+Well, here's here's what here's what I found out later is is they can take and take these spore cells, and they can cultivate them and actually grow them, and they were they were they're doing this documentary and my collector friend said the guy's going to get a Nobel Prize. Well, it sounds to me like, from what you said in the news tonight, there are other people working on the same thing. They're at least Sporso. Well, I said, well, I go out to the villages and buy ivory from the Eskimos, and I went. I says I sent a flyer out to this village out in the middle of Bering Sea where people have lived for over 2,000 years, and I put something on the board that said reward for you know ancient old meat caches in
 
 [01:17:00] Art Bell:  
 Frozen frozen flesh
@@ -1385,7 +1385,7 @@ Frozen meat, and it was real really a fascinating experience. I hadn't been out 
 So, in other words, they from time to time might come on a stash, a very ancient stash.
 
 [01:17:33] Caller 2 (Chuck):  
-Right. Well, on this on this same island, they also dig for these these these artifacts, and when they're digging in these old village sites, they find these meatballs. And this guy called me, and I you know I said yeah, and he says I've got two or three of these. I know where they're at, and I can dig them up for you. So I went out and videoed it, and I got two of these ancient meatballs.
+Right. Well, on this same island, they also dig for these these these artifacts, and when they're digging in these old village sites, they find these meatballs. And this guy called me, and I you know I said yeah, and he says I've got two or three of these. I know where they're at, and I can dig them up for you. So I went out and videoed it, and I got two of these ancient meatballs.
 
 [01:17:55] Art Bell:  
 Meatballs, you call them?
@@ -1409,7 +1409,7 @@ And it they just work all summer, like chipping concrete, to get these artifacts
 So you think you dug up this ancient meat to be reproduced?
 
 [01:18:53] Caller 2 (Chuck):  
-Well, I called the lady when I when I got back. I sent I FedEx this. I put it on dry ice and I sent it to this the guy that's doing the research. I'm not going to mention his name.
+Well, I called the lady when I got back. I sent I FedEx this. I put it on dry ice and I sent it to this the guy that's doing the research. I'm not going to mention his name.
 
 [01:19:05] Art Bell:  
 No, please don't.
@@ -1735,7 +1735,7 @@ Uh huh. And as this comet passes, there are going to be incredible disturbances,
 Yeah, electrical lightning storms. And you want to disconnect your electrical power at the main when it starts.
 
 [01:34:52] Art Bell:  
-Well, thanks for the warning. I'm going to really feel extremely stupid if I if I don't pay attention to that man, and it happens. Yes, I've got a tower. Another tower here in town, the radio station, and enough electronics to make up my own war room. You know, if I wanted to rewire it all. So. if we are about to have a gigantic comet pass and massive electrical storms in our atmosphere later today, well, I guess this will be my last chat with you if that comes true, huh? Because it's going to fry all my broadcast equipment, my uplink, and all the stuff at the end of the dish, you know, the head that transmits to the satellite, and God knows what it's going to do to the satellite. So, what chance do I have? First-time caller line, you're on the air. Hello.
+Well, thanks for the warning. I'm going to really feel extremely stupid if I don't pay attention to that man, and it happens. Yes, I've got a tower. Another tower here in town, the radio station, and enough electronics to make up my own war room. You know, if I wanted to rewire it all. So. if we are about to have a gigantic comet pass and massive electrical storms in our atmosphere later today, well, I guess this will be my last chat with you if that comes true, huh? Because it's going to fry all my broadcast equipment, my uplink, and all the stuff at the end of the dish, you know, the head that transmits to the satellite, and God knows what it's going to do to the satellite. So, what chance do I have? First-time caller line, you're on the air. Hello.
 
 [01:35:50] Caller 5 (Jason):  
 Art.
@@ -1993,7 +1993,7 @@ I am. I am. So, little it worried me a little bit, of course. And I'd come home 
 Your gun, sure, of course.
 
 [01:44:51] Caller 7 (Doug):  
-Well, yeah, and it was and it was near the sliding glass door, and so I I quickly got up, rounded the corner, and grabbed that. you know, because we also bring our own police vehicles home.
+Well, yeah, and it was near the sliding glass door, and so I I quickly got up, rounded the corner, and grabbed that. you know, because we also bring our own police vehicles home.
 
 [01:45:03] Art Bell:  
 How long have you been a police officer?
@@ -2146,7 +2146,7 @@ Yeah, it was shaped like that.
 Are you talking about the what he called the obelisk?
 
 [01:52:52] Caller 8 (Jay):  
-Yeah, it was shaped like it was shaped like the obelisk.
+Yeah, it was shaped like the obelisk.
 
 [01:52:55] Art Bell:  
 So that trucker, that trucker that blew the horn, was really trying to warn you, wasn't he?
@@ -2746,7 +2746,7 @@ Now, anyway, the other thing I was wanting to say is I've got a theory about thi
 The truth is, we don't know what these things are, sir.
 
 [02:27:12] Caller 13 (Shane):  
-Exactly, but the thing of it is, is I think that they feed on things. I think that when a person is when it's, I mean, it's like a stray dog. If you if you feed it, it comes back.
+Exactly, but the thing of it is, is I think that they feed on things. I think that when a person is when it's, I mean, it's like a stray dog. If you feed it, it comes back.
 
 [02:27:25] Art Bell:  
 That's an interesting analogy.
@@ -2826,7 +2826,7 @@ That's what it looked like to me.
 Okay.
 
 [02:30:10] Caller 14:  
-And it's like you know you're seeing this happening, and you know it's going to be awful if it if it happens.
+And it's like you know you're seeing this happening, and you know it's going to be awful if it happens.
 
 [02:30:14] Art Bell:  
 Of course, yes.

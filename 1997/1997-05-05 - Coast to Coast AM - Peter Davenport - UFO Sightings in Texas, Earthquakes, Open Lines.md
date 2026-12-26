@@ -679,7 +679,7 @@ In other words, if you read the Constitution, only Congress supposedly shall hav
 Exactly.
 
 [00:52:39] Art Bell:  
-So if it if it was federal, it would be constitutional. However, I have always, I don't want to get into a big discussion about the Fed because we'll go in circles. But people are aghast at the fact that the Fed is not federal, and constitutionally they have a right to be. But try and imagine if the people in Washington, who we elected, who are doing the spending, Congress, right? They're the ones who they appropriate money and they spend money, right? If they were also in charge of printing money, Now, bad as the Fed may be, or good as it may be, depending on your point of view, the fact that the people who spend the money cannot print the money, in my view, is better than not. By the way, some questions for you to ponder: If someone with multiple personalities threatens to kill himself, is it considered a hostage situation? Instead of talking to your plants, should you yell at them? Would they still grow? Only to be troubled and insecure. Wildcard line, you're on the air. Hi.
+So if it was federal, it would be constitutional. However, I have always, I don't want to get into a big discussion about the Fed because we'll go in circles. But people are aghast at the fact that the Fed is not federal, and constitutionally they have a right to be. But try and imagine if the people in Washington, who we elected, who are doing the spending, Congress, right? They're the ones who they appropriate money and they spend money, right? If they were also in charge of printing money, Now, bad as the Fed may be, or good as it may be, depending on your point of view, the fact that the people who spend the money cannot print the money, in my view, is better than not. By the way, some questions for you to ponder: If someone with multiple personalities threatens to kill himself, is it considered a hostage situation? Instead of talking to your plants, should you yell at them? Would they still grow? Only to be troubled and insecure. Wildcard line, you're on the air. Hi.
 
 [00:53:52] Caller 13 (Doug):  
 Art Bell.
@@ -2333,7 +2333,7 @@ See you later.
 Okay.
 
 [02:19:16] Art Bell:  
-Bye bye. There's somebody. Boy, I wanted somebody close. I got somebody close. All right. It is. It is really true. Close to high intensity RF fields, weird things occur. Very weird things occur. I lived for a lot of my adult life on the island of Okinawa, which is south of Japan on a map, and to the to the to the immediate east of the coast of mainland China. And there was a multi-million watt broadcast station on the island of Okinawa that transmitted to Korea, North Korea primarily. And there was some farmers that lived directly in the path of that, up on the northern part of the island, and their livestock would actually get burned on the fences. The fences, you know, that would keep the livestock in. They needed nothing to control the livestock because whenever they would touch the fence, they'd get a big burn, and that was from the transmitter. East of the Rockies, you're on the air. Hi.
+Bye bye. There's somebody. Boy, I wanted somebody close. I got somebody close. All right. It is. It is really true. Close to high intensity RF fields, weird things occur. Very weird things occur. I lived for a lot of my adult life on the island of Okinawa, which is south of Japan on a map, and to the immediate east of the coast of mainland China. And there was a multi-million watt broadcast station on the island of Okinawa that transmitted to Korea, North Korea primarily. And there was some farmers that lived directly in the path of that, up on the northern part of the island, and their livestock would actually get burned on the fences. The fences, you know, that would keep the livestock in. They needed nothing to control the livestock because whenever they would touch the fence, they'd get a big burn, and that was from the transmitter. East of the Rockies, you're on the air. Hi.
 
 [02:20:19] Caller 42 (Adam):  
 Ah yes, this is Adam from Philly.
@@ -2486,7 +2486,7 @@ Grow like organic, you know, potted plants and stuff like that.
 Yes.
 
 [02:24:29] Caller 43 (Lady of Knik):  
-And this, and this, this incinerator is like, you know, I had this party for like, and I invited like this Fairview Loop committee come over, and I like laid out food for them, and only three people showed up, and you know what? The people couldn't take the stink. It was that bad. I mean, it smells like it smells like Vietnam on top of this.
+And this, and this, this incinerator is like, you know, I had this party for like, and I invited like this Fairview Loop committee come over, and I like laid out food for them, and only three people showed up, and you know what? The people couldn't take the stink. It was that bad. I mean, it smells like Vietnam on top of this.
 
 [02:24:47] Art Bell:  
 I understand. All right. Thank you very much for the call. Look, I saw a feature piece earlier tonight on a. I'm trying to remember the name of the town now. now-I guess it doesn't matter. I won't name it. It was a small town, I think, in Pennsylvania. As a matter of fact, where children are dying of cancer at an outrageous rate. They have no idea what's causing it. They're just beginning to explore what could be doing it. They have suspicions about wells and so forth and so on. They're talking about a lot of things, but they have rates of deadly cancer that are about eight to ten times the national average, and they've got a lot of children dying there. So tomorrow night, you're not going to want to miss Linda Moulton Howe. We're going to be talking about a lot of what's going on: the weather changes, the environment generally. I'm not a tree hugger. I'm honestly not. I'm not an environmental nut. As a matter of fact, generally my politics, when I do talk about them, are more conservative. Certainly, conservative fiscally. Socially, I'm kind of a mixture politically. But with regard to the environment, I have become, I guess, an environmentalist because I clearly see what's going on around us, and it scares the hell out of me. We're under. Well, I'm not going to launch into a whole thing that really is written in my book, The Quickening, which you can't get right now anyway. East of the Rockies, you're on the air, hi.
@@ -2948,7 +2948,7 @@ You know,
 And it's coming to the point where I think that we're approaching. I think we're approaching a crisis point. Yeah, and something pretty big is going to happen. Ah, that is going to bring people to their senses. I'm not exactly sure what it is, but there's a shock looming ahead.
 
 [02:39:21] Caller 51:  
-Yeah, absolutely. And if I if I can tell a little story that my physics, my undergraduate physics professor told me this.
+Yeah, absolutely. And if I can tell a little story that my physics, my undergraduate physics professor told me this.
 
 [02:39:31] Art Bell:  
 Fire away.
@@ -3956,7 +3956,7 @@ Well, I have had some communication from Bryce Zabel, who is a producer, and it 
 Right.
 
 [03:20:06] Art Bell:  
-But it, but it does look like it's being canceled by the network. Now there is this tremendous internet upwelling of people trying to save it or get it moved to another network.
+But it does look like it's being canceled by the network. Now there is this tremendous internet upwelling of people trying to save it or get it moved to another network.
 
 [03:20:16] Caller 68:  
 Mm-hmm.
@@ -3974,7 +3974,7 @@ The baseball playoffs. Right. You name it.
 Right, right, right. That's a shame. I really enjoyed that. I enjoyed the premise.
 
 [03:20:45] Art Bell:  
-Ah, so you know, if you're if you're on the internet, get involved. I think they're signing petitions and doing all kinds of things.
+Ah, so you know, if you're on the internet, get involved. I think they're signing petitions and doing all kinds of things.
 
 [03:20:52] Caller 68:  
 Right. Okay, Art.
@@ -4055,7 +4055,7 @@ I also want to tell you, Art, that I think the best way that we cannot or would 
 Yes, sir.
 
 [03:23:38] Caller 70 (Chris):  
-Is if we just respond to each to each instant from the highest part of our being, and and maybe then we can just take all the changes and know that we will be unconditionally just fine.
+Is if we just respond to each instant from the highest part of our being, and and maybe then we can just take all the changes and know that we will be unconditionally just fine.
 
 [03:23:51] Art Bell:  
 Well, if we can get enough people to do that, maybe the changes will slow.
@@ -4130,7 +4130,7 @@ That's not a speed, is it? A speed is something you can measure. Instantaneous i
 Be from one point to another.
 
 [03:26:05] Art Bell:  
-Uh huh. All right. Well, right. It's a good, it's a good point. Now that that presumes, of course, that thought can be transferred other than from one brain firing neuron to the next, jumping across space and time. And I don't know that to be true. If I ask him, "What is the speed of thought?" Well, there is no speed. It is instantaneous. We don't know that for sure, do we? West of the Rockies, you're on the air. Hi.
+Uh huh. All right. Well, right. It's a good point. Now that that presumes, of course, that thought can be transferred other than from one brain firing neuron to the next, jumping across space and time. And I don't know that to be true. If I ask him, "What is the speed of thought?" Well, there is no speed. It is instantaneous. We don't know that for sure, do we? West of the Rockies, you're on the air. Hi.
 
 [03:26:43] Caller 72:  
 Hi. Just want to tell you how much I enjoy your show. Thank you. But I don't get to watch this often as I'd like, or listen to it as often as I'd like to.
@@ -4223,7 +4223,7 @@ He used to used to go up here all the time to Canterbury Downs.
 So how much did you win?
 
 [03:28:27] Caller 73 (Carl):  
-Oh, I can't I can't divulge that information, sir. Hey, I want to give a shout out to your mother out there in Long Island and wish her a happy Mother's Day.
+Oh, I can't divulge that information, sir. Hey, I want to give a shout out to your mother out there in Long Island and wish her a happy Mother's Day.
 
 [03:28:36] Art Bell:  
 Oh, thank you.

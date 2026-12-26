@@ -530,7 +530,7 @@ Thing. One other thing, sir. Michael New did not get drafted. He joined.
 Yeah, but see, also, but I feel like that's irrelevant because it comes to a point that when I feel like our government goes too far, somebody has got to stand up and say no. Just like I don't remember the lady's name, but the one black lady.
 
 [00:54:27] Art Bell:  
-But sir, but sir, sir, you are confusing, sir. You're confusing the way you say no. You don't do it as a member of the military service. You get out of the military service. You run for office. You call your congressman. You get the U.S. out of the treaty that you don't like. You don't join the military where you where you swear to obey lawful orders.
+But sir, but sir, sir, you are confusing, sir. You're confusing the way you say no. You don't do it as a member of the military service. You get out of the military service. You run for office. You call your congressman. You get the U.S. out of the treaty that you don't like. You don't join the military where you swear to obey lawful orders.
 
 [00:54:49] Caller 9 (Rob):  
 Yeah, but you don't get the same people that put us in the mess we're in to get us out of it. The people that the people that fired at the British soldiers in Lexington were breaking the law, but they got our country, they got the people, the colonists out from under the king's rule.
@@ -2032,7 +2032,7 @@ Right
 Areas that are so deep that you can't see the bottom, and it's starting to get white again out here.
 
 [02:19:49] Art Bell:  
-That's always been one of my biggest fears, Kathy. The earth opening up and falling in. I don't I don't like that.
+That's always been one of my biggest fears, Kathy. The earth opening up and falling in. I don't like that.
 
 [02:19:56] Caller 30 (Kathy):  
 As a kid, I always thought it was you know fantasy when they talked about that. You know, in the dinosaur movies and

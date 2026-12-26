@@ -138,7 +138,7 @@ I thought it was very interesting. It's about two or three years old, and I reme
 
 And of course George Knapp and Linda Howe were on there. You know, George.
 
-When I first went on George Knapp's program On the Record in 1987, you know, he I clearly remember him very very skeptical. You know, geez, John, you know, it's kind of hard to believe, you know, extraterrestrial craft at the test site, and after a couple years, he went, you know, got pretty involved in the research, and then did those very, very well done Best Evidence programs that he did, UFO: Best Evidence, and now he's out on the road. He does almost every UFO lecture on the on the on the lecture beat that there is.
+When I first went on George Knapp's program On the Record in 1987, you know, he I clearly remember him very very skeptical. You know, geez, John, you know, it's kind of hard to believe, you know, extraterrestrial craft at the test site, and after a couple years, he went, you know, got pretty involved in the research, and then did those very, very well done Best Evidence programs that he did, UFO: Best Evidence, and now he's out on the road. He does almost every UFO lecture on the lecture beat that there is.
 
 [00:16:54] Art Bell:  
 Right,
@@ -838,7 +838,7 @@ Oh no, I definitely I don't eat meat.
 Just a thought, sir.
 
 [01:15:36] Caller 5:  
-Yeah, I understand that, but I really don't think that if there was alien life forms out there, they're even going to want to do anything with us right now because I don't I don't think that this planet is even ready for something like that.
+Yeah, I understand that, but I really don't think that if there was alien life forms out there, they're even going to want to do anything with us right now because I don't think that this planet is even ready for something like that.
 
 [01:15:49] Art Bell:  
 Well, that is a good question. Thank you, John. We've talked of this before, and I found your answer surprising, perhaps even almost shocking.
@@ -1621,7 +1621,7 @@ Well, I'm sure you can go forward, but I doubt, doubt very seriously, you'll be 
 Yeah. Well. Okay. Well, we disagree on that.
 
 [01:50:48] Caller 22:  
-It's just on common sense, though. I mean, I don't, I don't understand how you think you can come back to a time that you can go forward, unless you're talking about this gravitational thing where you hold off and you're just, you're thinking you go in and forward in time, and you're you're never leaving the time that you're let you know your time stands still while you're gone.
+It's just on common sense, though. I mean, I don't understand how you think you can come back to a time that you can go forward, unless you're talking about this gravitational thing where you hold off and you're just, you're thinking you go in and forward in time, and you're you're never leaving the time that you're let you know your time stands still while you're gone.
 
 [01:51:05] Art Bell:  
 Where are you calling from, please?
@@ -1754,7 +1754,7 @@ Science doesn't know it yet, but gravity is instantaneous, and there's two forms
 
 And basically, to travel hundreds of times faster than the speed of light, what you do is generate a very powerful beam of gravity and pull space towards you.
 
-Space is actually a fabric. It can it can be pulled this way and that. We think of it as nothing. We think it is something that has just one hydrogen atom per square meter.
+Space is actually a fabric. It can be pulled this way and that. We think of it as nothing. We think it is something that has just one hydrogen atom per square meter.
 
 [01:56:21] Art Bell:  
 John, in a sense, then you're not really traveling through the space to get from A to B.

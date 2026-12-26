@@ -370,7 +370,7 @@ And in going up the stairs to investigate where there had been a lot of noise an
 Why? Do you have any sense of why something would be visual to a camera and not the human eye?
 
 [00:27:04] Dave Oester:  
-Yes, a lot of studies that when you when you go into some research on that is apparently on these entities are visible in a different portion of electromagnetic spectrum than what we can see, and that's why some films, which are more receptive to the higher frequencies, it will develop into. Because so many of the things that we, when we're there, I take the electromagnetic readings on a sensor to measure the gauss, and now I get your normal background rate, and there'll be a 0.1, 0.3.
+Yes, a lot of studies that when you go into some research on that is apparently on these entities are visible in a different portion of electromagnetic spectrum than what we can see, and that's why some films, which are more receptive to the higher frequencies, it will develop into. Because so many of the things that we, when we're there, I take the electromagnetic readings on a sensor to measure the gauss, and now I get your normal background rate, and there'll be a 0.1, 0.3.
 
 [00:27:42] Art Bell:  
 Now is this a magnetometer?
@@ -646,7 +646,7 @@ And yet, when NBC came out and did a story the next morning, when the manager or
 Yeah, see that that's an entity with a sense of humor.
 
 [00:49:13] Dave Oester:  
-Yeah. Yet now let's talk about this entity. That, as far as I know, his name was Paul. He was a pimp back in the, in the '30s, and he had two ladies of the evenings that worked for him, Lily and Mary. And Mary, and threw one of them off the balcony when she wanted to get out of the business, and the other lady got her throat slit in the main theater downstairs. And yet these three still continue to haunt there.
+Yeah. Yet now let's talk about this entity. That, as far as I know, his name was Paul. He was a pimp back in the '30s, and he had two ladies of the evenings that worked for him, Lily and Mary. And Mary, and threw one of them off the balcony when she wanted to get out of the business, and the other lady got her throat slit in the main theater downstairs. And yet these three still continue to haunt there.
 
 Paul has appeared to not only the manager but some of the customers at time, and appears as a six-foot man dressed in white, very slim, with a Panama hat, a white tuxedo, and a devilish smile on his face. And as soon as you look at him, he grins and he's gone instantly.
 
@@ -1054,7 +1054,7 @@ Maybe they'll change the name from Nightline to Night Spirit. I don't know. He d
 Yeah, and not really so much on the aspect that we cover the real aspect of entities or ghosts or whatever they are, but sort of the dress up and go get candy aspect, or the let's go look at the fireworks. Well, that'd be Fourth of July, but getting my holidays mixed up here. But, but the mask and the candy business and all the rest of it, instead of this aspect.
 
 [01:19:05] Dave Oester:  
-Well, you know there is a different aspect of it over in the Orient. You know where they, where they honor their ancestors. Yes. And there are many of the Eastern folks over there, Asians that you know believe their ancestors are there with them.
+Well, you know there is a different aspect of it over in the Orient. You know where they honor their ancestors. Yes. And there are many of the Eastern folks over there, Asians that you know believe their ancestors are there with them.
 
 [01:19:19] Art Bell:  
 Well, I lived on the island of Okinawa, and there is an interesting custom they have, which I got to participate in once, where at a certain time of the year, you go to a cave or a location, and you reverently clean the bones of your dead ancestors. And that makes me ask again about the link between the place of burial and the entities. In other words, try not to build on top of a graveyard of some sort. Is it generally true that entities stay close to what was their body?
@@ -1134,7 +1134,7 @@ Okay.
 I'm glad that you are doing what you're doing. Very glad because there are not enough people documenting this kind of thing. It's one of the reasons we put out the newsletter. We do, you know, you talk about them on the radio, and it's great. It's the theater of the mind, and we can, you know, tell people about these things. But once you've laid your eyes on a photograph or had an actual experience, it's a whole new realm, isn't it?
 
 [01:24:20] Dave Oester:  
-It really is, and we really enjoy your newsletter, you know, because when you, when you can visually observe an image, there's no doubt about, about what it is you're looking at.
+It really is, and we really enjoy your newsletter, you know, because when you can visually observe an image, there's no doubt about, about what it is you're looking at.
 
 [01:24:31] Art Bell:  
 Well, if there is, there certainly is less doubt. I mean, words are one thing, photographs, magnetometer readings, there's something else again, and it's a particular area of interest to me because I want to know, myself as you two do, I'm sure, whether this life is it, and then the worms crawl in and the worms crawl out, or whether it doesn't matter and your spirit goes someplace else.

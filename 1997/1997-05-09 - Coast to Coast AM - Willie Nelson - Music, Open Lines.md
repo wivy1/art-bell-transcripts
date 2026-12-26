@@ -493,7 +493,7 @@ That's weird, huh?
 Yeah, absolutely. Basically, the same thing happened to my career when I left Nashville and sort of gave up and decided that maybe you know, singing career of traveling around the world wasn't for me. So I moved back to Texas and well, you know, I'm just going to play where I want to play and do what I want to do and not really care what happens. And all of a sudden, everything started happening.
 
 [00:37:20] Art Bell:  
-Yeah, I don't, I don't understand that. It's like when you relax and you don't give a damn, then then it all just flows and it all happens. Yeah,
+Yeah, I don't understand that. It's like when you relax and you don't give a damn, then then it all just flows and it all happens. Yeah,
 
 [00:37:29] Willie Nelson:  
 You play golf?
@@ -1835,7 +1835,7 @@ Oh, that's a good question.
 Well, I'm a positive thinker, so naturally, I'm thinking that the fact that you and I and are and the people who called in tonight have the ability to be here tonight and say what we're thinking and to have it being heard by millions of people all over the world. To me, that's a positive sign because if enough of us get out there thinking and talking positively, then you know the Berlin Wall fell. So, what's next?
 
 [01:30:58] Art Bell:  
-What I find is that the older I get, the easier it seems like it is for me to say what I really feel, without caring. In other words, just to say what I feel, and and and and that's kind of recent for me. Like in the last decade or something, I sort of began to change and not care, and and so I just started saying exactly what I felt without regard for the consequences. And I'm sure you've become a little. You ever listen to Barry Goldwater?
+What I find is that the older I get, the easier it seems like it is for me to say what I really feel, without caring. In other words, just to say what I feel, and that's kind of recent for me. Like in the last decade or something, I sort of began to change and not care, and and so I just started saying exactly what I felt without regard for the consequences. And I'm sure you've become a little. You ever listen to Barry Goldwater?
 
 [01:31:28] Willie Nelson:  
 Sure, I'm a big Barry Goldwater fan.
@@ -2212,7 +2212,7 @@ Yeah, I know that. Yeah, I know that. But but so kind of like Larry Flint stood 
 Yeah, you can't, you can't tell people what to hear and what not to listen to. That's not what we do. Everyone should be able to listen to what they want to listen to, like what they like. That's why they put knobs on the radio so you can turn the dial.
 
 [01:49:13] Art Bell:  
-You've got that right. And yet, let me tell you something. There are a lot of people out there who hate my guts. At least some. You know, if you're not if you're not hated by some, you're probably not doing anything at all. And yet they're glued to listen to to remind themselves how much they hate me.
+You've got that right. And yet, let me tell you something. There are a lot of people out there who hate my guts. At least some. You know, if you're not hated by some, you're probably not doing anything at all. And yet they're glued to listen to to remind themselves how much they hate me.
 
 [01:49:32] Willie Nelson:  
 Well, they feed on that.
@@ -2724,7 +2724,7 @@ No. not really. I believe other people do have them, but I've never had one.
 That's me too. Except that I can feel the presence of those who have left. I think. I mean, it's not like some misty white thing appearing or something. Just they're with me.
 
 [02:06:18] Willie Nelson:  
-Yeah, and but it doesn't it doesn't appear to me as a ghost-like thing.
+Yeah, and but it doesn't appear to me as a ghost-like thing.
 
 [02:06:23] Willie Nelson:  
 It's a more of a natural thing.

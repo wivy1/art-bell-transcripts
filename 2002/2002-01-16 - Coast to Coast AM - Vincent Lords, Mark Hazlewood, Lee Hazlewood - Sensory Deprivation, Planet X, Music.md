@@ -1514,7 +1514,7 @@ No, but I see it as the most exciting times in thousands of years, and I believe
 So you think Arizona might be safe?
 
 [01:48:28] Mark Hazlewood:  
-Oh, there's going to be there's going to be places in Arizona, the you know high elevation, rolling hills, certainly.
+Oh, there's going to be places in Arizona, the you know high elevation, rolling hills, certainly.
 
 [01:48:35] Art Bell:  
 Okay. Not all of it. Any particular elevation that's more attractive to you than another?

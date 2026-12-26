@@ -500,7 +500,7 @@ And he said that this object was out into the trees, and I guess whoever was in 
 Really?
 
 [00:57:21] Jeremy Meador:  
-This is what this is what the man told me, and this is exactly what so some of the locals stick to this story.
+This is what the man told me, and this is exactly what so some of the locals stick to this story.
 
 [00:57:29] Art Bell:  
 All right. Well, here's okay. I'm sorry. Again, I'm going back to that YouTube investigation thing. You know, they looked through Ely and talked to the population of Ely as best they could. They couldn't find anybody who could relate the kind of stories you're telling. I mean, my God, if you had climbed on top of a UFO, you, your son, your daughter, your wife, everybody connected with you would have heard that story because you'd be telling it like crazy. So it would be there for generations to come.

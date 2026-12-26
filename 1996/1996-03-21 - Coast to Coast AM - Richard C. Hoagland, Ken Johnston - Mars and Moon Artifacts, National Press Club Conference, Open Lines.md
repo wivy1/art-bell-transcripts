@@ -784,7 +784,7 @@ Susan was very good. Let's hear it for Susan Karaban. She's editor of Martian Ho
 That's what I heard. Baptism of fire. Okay, again, describing viewing one of the films taken by the astronauts on Apollo footage with plumage that was removed from that film within 24 hours, tell us about that, please.
 
 [01:07:40] Ken Johnston:  
-Well, on that particular case, this was Apollo 14, and after we had received the film right after the astronauts returned to Earth, it had been processed in the NASA photo lab. It was my responsibility to put together a private viewing for the chief astronomer, that was Dr. Thornton Page, and his associate and contributing scientist. I took the film over and set it up into what's called a sequence camera. It's kind of like one of the gun cameras they use in the military, where you can stop, freeze frame, go forward, back up, and zoom in. And we were viewing the Apollo 14 footage coming around the back side of the Moon as we were approaching a large crater. Due to sun angle, on the front side that we'd be looking at, we'd be looking at probably more of a crescent at that point. On the back side, then the shadows and the craters were covering about half the crater. This particular large crater showed a cluster of about five or six lights down inside the rim, and this column or plume or outgassing or something coming up above the rim of the crater, where we could see that. At that point, Doctor Page had me stop and freeze and back up and go back and forth several times. And each time, he paused a second, looking at that. He finally turned to his associates and says, "Well, isn't that interesting?" And they all chuckled and laughed. And Doctor Page says, "Continue." Well, I finished up that viewing. I was told to check it back into NASA bonded storage in the photo lab.
+Well, on that particular case, this was Apollo 14, and after we had received the film right after the astronauts returned to Earth, it had been processed in the NASA photo lab. It was my responsibility to put together a private viewing for the chief astronomer, that was Dr. Thornton Page, and his associate and contributing scientist. I took the film over and set it up into what's called a sequence camera. It's kind of like one of the gun cameras they use in the military, where you can stop, freeze frame, go forward, back up, and zoom in. And we were viewing the Apollo 14 footage coming around the back side of the Moon as we were approaching a large crater. Due to sun angle, on the front side that we'd be looking at probably more of a crescent at that point. On the back side, then the shadows and the craters were covering about half the crater. This particular large crater showed a cluster of about five or six lights down inside the rim, and this column or plume or outgassing or something coming up above the rim of the crater, where we could see that. At that point, Doctor Page had me stop and freeze and back up and go back and forth several times. And each time, he paused a second, looking at that. He finally turned to his associates and says, "Well, isn't that interesting?" And they all chuckled and laughed. And Doctor Page says, "Continue." Well, I finished up that viewing. I was told to check it back into NASA bonded storage in the photo lab.
 
 [01:09:02] Art Bell:  
 Yes, sir.
@@ -901,7 +901,7 @@ And the thing that was so striking about Alan Keyes is he looked at the camera, 
 Matter of fact, he did, yes.
 
 [01:16:50] Richard C. Hoagland:  
-And I tried to get from C-SPAN. You know, C-SPAN is becoming my pain in the, you know what? We tried to get the tape because I wanted to run that tape to demonstrate in the idiom of the day, the presidential race, to these reporters that in fact even the candidates, at least one of them, the bright guy in the in the in the group, realizes there's something wrong at NASA, that it's business as usual when you're exploring something which is anything but usual.
+And I tried to get from C-SPAN. You know, C-SPAN is becoming my pain in the, you know what? We tried to get the tape because I wanted to run that tape to demonstrate in the idiom of the day, the presidential race, to these reporters that in fact even the candidates, at least one of them, the bright guy in the group, realizes there's something wrong at NASA, that it's business as usual when you're exploring something which is anything but usual.
 
 [01:17:18] Art Bell:  
 Indeed. Well, I think NASA feels a pain, or not NASA, but C-SPAN feels a pain in about the same location with your name on it.
@@ -2234,7 +2234,7 @@ Right. Another comment here on the whole Richard C. Hoagland and response to him
 Yes.
 
 [02:53:53] Caller 22 (Brian):  
-I you know I don't think the question is obviously I kind of think the way you do. I don't think the question is is that is that you know is it the truth or not is is can we handle it or not you know. That's right. Challenging the whole paradigm, but that's right. You know, as a religious factor, you know, I go to church once in a while, and that and and I just you know no one knew our Lord our Creator better than Adam if you if you want to go by the Bible.
+I you know I don't think the question is obviously I kind of think the way you do. I don't think the question is is that is that you know is it the truth or not is is can we handle it or not you know. That's right. Challenging the whole paradigm, but that's right. You know, as a religious factor, you know, I go to church once in a while, and that and and I just you know no one knew our Lord our Creator better than Adam if you want to go by the Bible.
 
 [02:54:20] Art Bell:  
 Huh.
@@ -2372,7 +2372,7 @@ And another thing, there was another story, A Canticle for Leibowitz. I'm wonder
 Oh come on!
 
 [02:58:38] Caller 23 (Pete):  
-And if you if you are, I want to bid for your thumb as a relic. I'm, you know, you're not using it any longer. So
+And if you are, I want to bid for your thumb as a relic. I'm, you know, you're not using it any longer. So
 
 [02:58:45] Art Bell:  
 A pickled thumb. All right, sir. Yeah, thank you. That's great. Canonized, pickled thumb, put on display somewhere. I have not had luck with this hand. I have just not had luck with this hand. But it figures. I mean, it's my right hand. It's the one I use. And if it's not a thumb, then it's a cat. This cat really got me. I mean, you guys have no idea. It's like I I'll count them for you. One, two, three, four, five, six, seven, eight, nine, ten, eleven, twelve, thirteen total puncture marks. Punctures, serious, deep punctures. Thirteen of them. Now you would think that I would be willing to quit after half that number, but it happened in a flash. It's like I grabbed the cat. He turned around and sunk his teeth in. And how stupid is it? Three seconds later, you know, I realized I had been bitten. But three seconds later, he's trying to get away because of course I dropped him when he bit me. Normal human reaction. I grabbed him again. He bit me again. Now that's stupid. First time caller line. You're on the air. Hi.

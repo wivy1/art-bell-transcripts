@@ -2021,7 +2021,7 @@ Yeah.
 Uh huh.
 
 [02:22:48] Caller 20 (Joseph):  
-Well, when I when I saw you, I didn't actually know it was you, but sounded pretty good.
+Well, when I saw you, I didn't actually know it was you, but sounded pretty good.
 
 [02:22:54] Art Bell:  
 Well, they said Art Bell. They put Art Bell on the screen there.

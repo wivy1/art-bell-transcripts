@@ -413,7 +413,7 @@ Exactly.
 Except that in this case, there were no you were not hardwired to anything, and you're telling me that once you mentally matched the audio tone, you'd begin to move the sine wave. That is a kind of a biofeedback.
 
 [00:32:14] Dan Sherman:  
-Well, it was actually a very, very momentous occasion because I could definitely sense when that happened. It was like something had fallen into place, and I call it in the book. I call it clicking. I clicked on it. It wasn't a physical clicking, but it's the closest thing I can come to describing it. No, okay, and it's in it. I must caution everybody to understand that this is not a tonal type of thing either. It's just that the tone that was the tone that was going into my ears was the only way that they could begin my mental process to understand what was going on, and it was kind of like a gradual process, and up with my mind clicking onto what it needed to click onto. It's a very, very difficult thing to describe.
+Well, it was actually a very, very momentous occasion because I could definitely sense when that happened. It was like something had fallen into place, and I call it in the book. I call it clicking. I clicked on it. It wasn't a physical clicking, but it's the closest thing I can come to describing it. No, okay, and it's in it. I must caution everybody to understand that this is not a tonal type of thing either. It's just that the tone that was going into my ears was the only way that they could begin my mental process to understand what was going on, and it was kind of like a gradual process, and up with my mind clicking onto what it needed to click onto. It's a very, very difficult thing to describe.
 
 [00:33:06] Art Bell:  
 And there would be ten of these, and you would have to manipulate finally each one by clicking on it, or coming in harmony with it, or however you want to put it.
@@ -1472,7 +1472,7 @@ I would be more than willing to do people have asked me about that in past, and 
 Yes.
 
 [02:13:51] Dan Sherman:  
-The story. But I kind of have some I kind of have some doubts as to what they'll find because when you search out DNA, you have to be looking for something. And if you don't know what you're looking for, I mean, this is my
+The story. But I kind of have some doubts as to what they'll find because when you search out DNA, you have to be looking for something. And if you don't know what you're looking for, I mean, this is my
 
 [02:14:08] Art Bell:  
 Then you've got a really big job. Yeah. Yeah.

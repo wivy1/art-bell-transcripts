@@ -493,13 +493,13 @@ Yeah.
 Now, what's happening there is that is that part of the road toward a reincarnated state? Do you believe, or
 
 [00:30:51] James R. Lewis:  
-Well, no. I mean, I think what the near-death experience is, and here again, I'm talking about my own my own beliefs, which I try I try not to talk about. But I believe that that's a foretaste of what will happen when you when you finally actually do die. And and again, even a reincarnationist scheme, when you die in this lifetime, you don't immediately reincarnate into a new body, but you spend a greater or lesser time in a heaven world.
+Well, no. I mean, I think what the near-death experience is, and here again, I'm talking about my own my own beliefs, which I try I try not to talk about. But I believe that that's a foretaste of what will happen when you finally actually do die. And and again, even a reincarnationist scheme, when you die in this lifetime, you don't immediately reincarnate into a new body, but you spend a greater or lesser time in a heaven world.
 
 [00:31:26] Art Bell:  
 Okay. Well, from the stories we get, there seems to be consciousness during this whole process.
 
 [00:31:32] James R. Lewis:  
-Oh yeah, oh yeah, oh yeah. You know, and I would, I would say that, you know, there there are even memories from that time that you spend in that state. How you would access those memories, I'm not sure.
+Oh yeah, oh yeah, oh yeah. You know, and I would say that, you know, there there are even memories from that time that you spend in that state. How you would access those memories, I'm not sure.
 
 [00:31:50] Art Bell:  
 Huh. So then, do you? I know it's like asking how high is the sky, but I'll probe anyway until you stop me. Okay. So so then, our consciousness, as we know it now, yeah, our reality continues to be that reality through a near-death experience and presumably into it or and or until we are reincarnated or or not.
@@ -587,7 +587,7 @@ Well, cannibalism is one thing, because you're eating the body of someone who's 
 You're right, of course.
 
 [00:37:42] James R. Lewis:  
-But you know, if you if you are actually depriving somebody else of life so that you can have life, I mean, I think again, it. I one can always argue and say that that would be ethical, according because we're all animals and that our primary goal is to survive.
+But you know, if you are actually depriving somebody else of life so that you can have life, I mean, I think again, it. I one can always argue and say that that would be ethical, according because we're all animals and that our primary goal is to survive.
 
 [00:38:02] Art Bell:  
 All right, we're at a break point here, but in fact, let's just break it off here and we'll come back. Relax for about seven minutes or so, and we'll talk about exorcism some more. Very interesting topic, rarely touched on on this program. Doctor James R. Lewis is my guest. This is Dreamland.
@@ -623,7 +623,7 @@ Doctor. How do we even get evidence of what goes on in an exorcism, for example,
 [00:42:11] James R. Lewis:  
 Oh, I mean, I there there are plenty of exorcisms that are recorded. I mean, you can there's a literature, there's an exorcism literature that you can go to a good library or a good university library and look up. And it's not just confined to the Catholic Church.
 
-I mean, there are even Protestant exorcism manuals now. Most mainstream denominations look at that as superstition now and don't like to talk about that, but I have a good friend who's a Methodist minister, and he showed me a Methodist exorcism manual. Really, really, really. And but you know, the modern Methodist Church has been so influenced by secularism that it kind of looks at that as antiquated superstition, and so it doesn't like to admit. Well, I mean, they'll of course they'll admit it, but they don't practice exorcism. I mean, I can't I can't imagine a Methodist minister, contemporary Methodist minister, performing an exorcism. But apparently, at one time, that was done.
+I mean, there are even Protestant exorcism manuals now. Most mainstream denominations look at that as superstition now and don't like to talk about that, but I have a good friend who's a Methodist minister, and he showed me a Methodist exorcism manual. Really, really, really. And but you know, the modern Methodist Church has been so influenced by secularism that it kind of looks at that as antiquated superstition, and so it doesn't like to admit. Well, I mean, they'll of course they'll admit it, but they don't practice exorcism. I mean, I can't imagine a Methodist minister, contemporary Methodist minister, performing an exorcism. But apparently, at one time, that was done.
 
 [00:43:29] Art Bell:  
 All right. Ah, My mother's husband, my stepdad,
@@ -750,7 +750,7 @@ Yeah, well, I mean, I do think that there can be communication from the other si
 So do I. Let's discuss for a second the other side. What is your best guess? The other side. In other words, is the other side another dimension? Is the other side a higher astral or a spiritual plane, or what is it?
 
 [00:51:09] James R. Lewis:  
-Well, again, again, I don't normally talk about my own beliefs, but well, I guess, I guess, I think, I personally, I think in terms of different planes or levels or dimensions of reality that are separated from each other by what by what we might call a different vibratory rate.
+Well, again, again, I don't normally talk about my own beliefs, but well, I guess, I guess, I think, I personally, I think in terms of different planes or levels or dimensions of reality that are separated from each other by what we might call a different vibratory rate.
 
 [00:51:36] Art Bell:  
 Okay, this comes very close to. Are you familiar with Dr. Monroe and the Monroe Institute? I have interviewed Dr. Monroe, and that is more or less what he believes that there there are levels,
@@ -1212,7 +1212,7 @@ It is. It is an interesting line, Doctor. People who see entities or ghosts or s
 Well, I think the answer to that is mixed because I think that the experience of seeing so-called ghosts ranges- is not a simple phenomenon because sometimes I think people do simply project and see something that's not there.
 
 [01:28:01] Art Bell:  
-You understand the implication of the question. In other words, if they if they see what they expect to see, then obviously the chances they made it up in their own mind are greater.
+You understand the implication of the question. In other words, if they see what they expect to see, then obviously the chances they made it up in their own mind are greater.
 
 [01:28:09] James R. Lewis:  
 Right. And you know, and then in other cases, you know, I think that the person is actually seeing something of a spiritual or quasi-spiritual nature.

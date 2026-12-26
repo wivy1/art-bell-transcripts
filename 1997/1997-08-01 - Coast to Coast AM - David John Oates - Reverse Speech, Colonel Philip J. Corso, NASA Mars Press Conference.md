@@ -1024,7 +1024,7 @@ Hear that one? Okay. Yeah, your friends.
 Oh, very, very okay. Yes.
 
 [01:18:44] David John Oates:  
-Yeah, and this is a theme. You know, I've done you know half a dozen of these analyses now, and I'm beginning to notice threads now connecting all these together. Common themes and common information being verified and confirmed. This next one is this next one is also a common theme, and this was in a veterinary office.
+Yeah, and this is a theme. You know, I've done you know half a dozen of these analyses now, and I'm beginning to notice threads now connecting all these together. Common themes and common information being verified and confirmed. This next one is also a common theme, and this was in a veterinary office.
 
 [01:19:09] Philip J. Corso (recording):  
 Well, we have veterinarians, and that's a logical place to keep some of this, sure.

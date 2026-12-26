@@ -1754,7 +1754,7 @@ It's a start, anyway.
 Yeah.
 
 [02:18:08] Caller 11 (Greg):  
-Well, I would like to hear more on that on that angle there, as to where where you would want to take this as you think of more things.
+Well, I would like to hear more on that angle there, as to where where you would want to take this as you think of more things.
 
 [02:18:17] Art Bell:  
 All right, I'll do it.

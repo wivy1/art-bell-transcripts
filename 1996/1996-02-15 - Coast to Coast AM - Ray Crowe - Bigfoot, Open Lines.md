@@ -357,7 +357,7 @@ Uh huh.
 And what is it that you've made out of that?
 
 [00:36:33] Ray Crowe:  
-We don't think. We think it's a model of some kind. There's all kinds of things that don't add up in that. For instance, it was supposedly taken in the summer, but the trees in the back don't have any leaves on like it was late fall or stuff. Some of the shadows don't match up. That is, they go one way and not the other way. Some of the grass in front of the thing-just normal grass-is knee high, meaning that hey, this is more probably some model of some kind. We don't we don't go along with that one at all either.
+We don't think. We think it's a model of some kind. There's all kinds of things that don't add up in that. For instance, it was supposedly taken in the summer, but the trees in the back don't have any leaves on like it was late fall or stuff. Some of the shadows don't match up. That is, they go one way and not the other way. Some of the grass in front of the thing-just normal grass-is knee high, meaning that hey, this is more probably some model of some kind. We don't go along with that one at all either.
 
 [00:37:05] Art Bell:  
 All right, now despite the fact that you looked at some of these things that have really made the headlines, and you come away doubtful about them, you still have a basic belief that the Bigfoot thing is real, don't you?
@@ -393,7 +393,7 @@ Very, very mixed. We get reports of all these things, and it's hard to nail them
 Do you think Bigfoot would regard modern man as a predator?
 
 [00:40:14] Ray Crowe:  
-I'm sure every animal does if he if he was capable of regarding man as a predator. I'm sure many instances where people have taken pot shots at him. As a matter of fact, we've often wondered, well, gee, what would be the attitude of a Bigfoot with a . shell in his shoulder towards white people then poor I
+I'm sure every animal does if he was capable of regarding man as a predator. I'm sure many instances where people have taken pot shots at him. As a matter of fact, we've often wondered, well, gee, what would be the attitude of a Bigfoot with a . shell in his shoulder towards white people then poor I
 
 [00:40:33] Art Bell:  
 Mean very very poor very
@@ -1191,7 +1191,7 @@ Right. That
 Does that. That's political expediency in the place I come from.
 
 [02:02:16] Caller 12 (Alan):  
-Yeah, well, it's just you know catering to the masses. People are going to react to it, so he's catering to the to the to the votes he wants to get.
+Yeah, well, it's just you know catering to the masses. People are going to react to it, so he's catering to the votes he wants to get.
 
 [02:02:24] Art Bell:  
 That means he's playing the game. I mean, to me, to me, Buchanan was always a man of rock solid principle. Well, if you're a man of rock solid principle and you come out and say it's a bunch of lies, and then you cut the guy loose, swinging in the breeze, without so much as a, how do you do? Then you're not the principled person I thought you were.

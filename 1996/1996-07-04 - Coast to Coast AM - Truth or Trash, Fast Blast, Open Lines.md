@@ -2644,7 +2644,7 @@ Yes.
 All right.
 
 [01:52:44] Caller 75 (Rich):  
-And sure enough, I made it over to this to this area, and I located this dirt strip and lined up the glider.
+And sure enough, I made it over to this area, and I located this dirt strip and lined up the glider.
 
 [01:52:54] Art Bell:  
 Yep.
@@ -2824,7 +2824,7 @@ The captain wanted to open the casket. You know. A little eerie. Federal law doe
 I understand.
 
 [01:59:18] Caller 77 (Gary):  
-So it's sealed where it's where it's put on the aircraft and unsealed by whoever picks it up.
+So it's sealed where it's put on the aircraft and unsealed by whoever picks it up.
 
 [01:59:25] Art Bell:  
 Nevertheless, short of any other reason for this knocking noise,
@@ -3481,7 +3481,7 @@ This guy's long dead.
 Yeah, okay.
 
 [02:26:21] Caller 95 (Seth):  
-And it said, “My name's Jason McFarley. I was one of the people that was involved with the gold robbery. I'm shot, and I'm surrounded by, you know, the the people have found me.” Basically, is what it said. But he was in a cabin apparently, and he wrote this note and he shoved it in the back of the book and he said where he had hid the gold, and it was it was in a rock out in the forest, and it really intrigued me. And I live about I don't know about 200 miles from the location. What it said, and and when I got some time, I went up there and I looked around and it things you know had changed, but it described the place that he hid it in a in a in a rock, and I looked around and I looked around and I walked around.
+And it said, “My name's Jason McFarley. I was one of the people that was involved with the gold robbery. I'm shot, and I'm surrounded by, you know, the the people have found me.” Basically, is what it said. But he was in a cabin apparently, and he wrote this note and he shoved it in the back of the book and he said where he had hid the gold, and it was it was in a rock out in the forest, and it really intrigued me. And I live about I don't know about 200 miles from the location. What it said, and and when I got some time, I went up there and I looked around and it things you know had changed, but it described the place that he hid it in a rock, and I looked around and I looked around and I walked around.
 
 [02:27:18] Art Bell:  
 You must mean you must mean under a rock.

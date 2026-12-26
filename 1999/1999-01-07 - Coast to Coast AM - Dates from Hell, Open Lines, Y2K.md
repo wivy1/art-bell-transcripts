@@ -2221,7 +2221,7 @@ Yep, talking about those dates from hell, and so I thought I'd call up and share
 Please.
 
 [01:43:21] Caller 26:  
-When I was in when I was in high school, I was pretty much an ugly duckling, so I didn't really know much about dating. So when I got out of high school later, I'd lost a bunch of weight, and so I was kind of confident, but still didn't know exactly how to get a date. So for whatever reason, I called a personal ad, responded to a personal ad, and I talked to the girl over the phone.
+When I was in high school, I was pretty much an ugly duckling, so I didn't really know much about dating. So when I got out of high school later, I'd lost a bunch of weight, and so I was kind of confident, but still didn't know exactly how to get a date. So for whatever reason, I called a personal ad, responded to a personal ad, and I talked to the girl over the phone.
 
 [01:43:44] Art Bell:  
 You mean in the newspaper?

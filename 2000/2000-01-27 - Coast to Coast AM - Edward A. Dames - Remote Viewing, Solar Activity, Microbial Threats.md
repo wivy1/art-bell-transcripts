@@ -743,7 +743,7 @@ That's the kind of intervention that I'm talking about. Why I say intervention? 
 Well, I also recall that when you remote viewed Satan and saw his lieutenant, I asked you, and you said that he seemed to turn and notice you, or take note of you, or be aware of your presence. Yes.
 
 [01:04:53] Edward A. Dames:  
-The entity that is connected with Satan when you when you remote view this.
+The entity that is connected with Satan when you remote view this.
 
 [01:05:01] Art Bell:  
 Yes.
@@ -1222,7 +1222,7 @@ And you've got streaming video that gives a little sample of. Oh, that's really 
 We have streaming video on our modules and on our news presentations of various networks where we've done work, so people can actually see us at work and what we've done in terms of the media. And I might add one other thing too. There's a growing number of high schools that have received our complete tape sets free under my project Operation Guiding Light. And high school librarians who wish to have this tape set in their libraries can write the company on their letterhead, and we provide the complete set free to high schools. The reason I initiated this program is because young people they really do not know who to trust or to believe anymore, and these techniques, technique remote viewing, teaches these young people how to learn how to trust themselves, and so.
 
 [01:42:54] Art Bell:  
-I would I would think your tapes in a school, would be a really controversial item, really controversial.
+I would think your tapes in a school, would be a really controversial item, really controversial.
 
 [01:43:01] Edward A. Dames:  
 It depends on the school. Are it all depends on the school, and I'm sometimes I'm a little reticent about the program myself, only because once high school kids get rolling on these tapes, they le they sometimes are remiss in doing their homework and other things because it's a very exciting thing, you know. You've got to realize to be able to look through time and space and discern things that you could never do before because you have a skill that is essentially a superpower, so there's some pros and cons about distributing these to young people, but I think the pros outweigh the cons.
@@ -1448,7 +1448,7 @@ It's right through the roof.
 Yeah, it's they need they need to expand they need some new parameters on their charts because the sun is going to going to do that more often.
 
 [02:00:05] Art Bell:  
-Well, I would hold this up, but somebody can go and get it. I guess there's a website for this if you if you want to see it, folks. It's unbelievable. You it really is actually off the chart.
+Well, I would hold this up, but somebody can go and get it. I guess there's a website for this if you want to see it, folks. It's unbelievable. You it really is actually off the chart.
 
 [02:00:15] Edward A. Dames:  
 Art, there's a connection to that website on your on Keith Rowland's got one up there on your website.
@@ -1492,7 +1492,7 @@ Sure.
 The I have studied Christian theologies and Hebrew theologies for a number of years, and I must say I take issue with you on one certain word. Satan is really an interpolation of the 16th century. The original word meant the opposers, plural. It never meant a single deity. And my understanding of remote viewing is you need a definite deity to be able to remote view such an item. Is this true?
 
 [02:03:13] Edward A. Dames:  
-No, you need a target reference. What we have is it can either be a discrete target or a topic. Satan. When I when I remote viewed Satan, it was done as what we term in our technology a topical search. Topical search. You have to. You're really not sure what the question is, or if the question is coherent. So you subject the topic to a series of technical remote viewing probes. Usually about six remote viewing sessions to see if there's coherent data there. When I did that, I came up with two entities. They were not human, connected with the topic of Satan.
+No, you need a target reference. What we have is it can either be a discrete target or a topic. Satan. When I remote viewed Satan, it was done as what we term in our technology a topical search. Topical search. You have to. You're really not sure what the question is, or if the question is coherent. So you subject the topic to a series of technical remote viewing probes. Usually about six remote viewing sessions to see if there's coherent data there. When I did that, I came up with two entities. They were not human, connected with the topic of Satan.
 
 [02:03:50] Caller 7 (Gordon):  
 I see. Art, you wrote a book with Brad Steiger, did you not?
@@ -1510,7 +1510,7 @@ Well, let let me elaborate upon this a little bit in terms of information scienc
 I have done a number of years in research into this, and I'll let you gentlemen go. One last thing I wanted to also say, Major Dames, was remember that angels are they have blossomed into this idea of these angelic beings, but angels stems from the Greek angelos, which simply means celestial messenger.
 
 [02:06:44] Edward A. Dames:  
-I'm well aware of what it means in a number of Lowhim and a number of other languages, and what what different people and different eras, what meanings they have given to that to that simple term.
+I'm well aware of what it means in a number of Lowhim and a number of other languages, and what what different people and different eras, what meanings they have given to that simple term.
 
 [02:06:56] Caller 7 (Gordon):  
 Yes, that that very epithet of messenger, and then later on the celestial, that could be anybody. It could be the departed father or mother reappearing or coming back. Anybody could be a celestial messenger, and that there again, that is another slogan that has been greatly interpolated into meaning something really different than the original context. Thank you very much, gentlemen.
@@ -1573,7 +1573,7 @@ You'd have to. Well, the FBI would know.
 Yeah. Well. Anyway, you're right, caller. He said that they did catch him, and there's no way to know whether that would have been it or not.
 
 [02:09:20] Caller 8 (Lee):  
-I guess one one other question, and this might be a little more philosophical or not. I don't know if it's even something you can even address, but that would be my. It's been my belief, and I and I don't know, just you know, as an uneducated person, I guess, compared to some of the other callers you probably get on the phone calls, but I'm wondering if we were planted here as a human race, whether, or do we actually evolve from a single cell? I guess I have a issue with that.
+I guess one one other question, and this might be a little more philosophical or not. I don't know if it's even something you can even address, but that would be my. It's been my belief, and I don't know, just you know, as an uneducated person, I guess, compared to some of the other callers you probably get on the phone calls, but I'm wondering if we were planted here as a human race, whether, or do we actually evolve from a single cell? I guess I have a issue with that.
 
 [02:09:49] Art Bell:  
 All right, all right. No, that's really a very, very good question, Ed. Have you looked at how we got here? Did we come crawling out of the muck after an appropriate lightning strike with proteins, or...?

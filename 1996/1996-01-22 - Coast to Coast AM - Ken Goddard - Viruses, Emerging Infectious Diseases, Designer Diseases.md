@@ -1109,7 +1109,7 @@ Ah yes, for now. Okay. Yeah,
 Sure.
 
 [01:05:30] Art Bell:  
-But I mean that would that would certainly do the trick, and it wouldn't take very long.
+But I mean that would certainly do the trick, and it wouldn't take very long.
 
 [01:05:35] Ken Goddard:  
 Well, I mean the theory is that we've got built-in mechanisms to control population, the mother nature variation, some of which are diseased, maybe the system internal ones.

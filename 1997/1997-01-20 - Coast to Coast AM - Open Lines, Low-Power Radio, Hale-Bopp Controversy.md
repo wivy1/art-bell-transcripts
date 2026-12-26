@@ -1417,7 +1417,7 @@ I see.
 It was founded by the military, so we got basically government factories here.
 
 [01:32:42] Art Bell:  
-Well, what do you what do you think they will do with this tank?
+Well, what do you think they will do with this tank?
 
 [01:32:44] Caller 18:  
 I really don't know. The people that I know in National Guard keep saying something about troop mobilization and that more information being pumped out about that. I don't understand exactly what they're saying.

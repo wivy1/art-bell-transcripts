@@ -250,7 +250,7 @@ Well, I've thought about this point a bit. I have a few few observations. The th
 Yes,
 
 [00:31:27] Caller 4:  
-And it's always been my thought that what's happening is that the technology is moving so quickly that our culture just doesn't have time to adjust, and what needs to occur is some sort of cultural transformation. We need to be able to have a culture that can that can adjust itself.
+And it's always been my thought that what's happening is that the technology is moving so quickly that our culture just doesn't have time to adjust, and what needs to occur is some sort of cultural transformation. We need to be able to have a culture that can adjust itself.
 
 [00:31:53] Art Bell:  
 I don't think this vehicle has reverse.
@@ -1328,7 +1328,7 @@ It was awful. I'm not a Republican, but right now, I just I don't know. I throw 
 I'm sure privately they are rejoicing at the White House.
 
 [01:35:50] Caller 24 (Tanya):  
-Oh, I'm sure they are, but you know, I wouldn't I wouldn't be rejoicing too long with all the Whitewater and other things coming down.
+Oh, I'm sure they are, but you know, I wouldn't be rejoicing too long with all the Whitewater and other things coming down.
 
 [01:36:01] Art Bell:  
 Well, that's it, though. They're not really coming down. They're out there percolating, but they really haven't gone anywhere. For all the allegations and accusations, and the president running out, having midnight trysts, and all the rest of it, none of it has really been proven, and none of it has really come to the president's doorstep. It's all around him, but not to him.
@@ -1544,7 +1544,7 @@ Yeah. So we went out there, and I we went into restricted area unknowingly.
 Yes.
 
 [01:45:16] Caller 28:  
-And the whole time, I hiked this one hill. It was about 400 feet into restricted area, and the whole time I was listening to you. And seriously, I couldn't have made it if I if I hadn't been listening to you.
+And the whole time, I hiked this one hill. It was about 400 feet into restricted area, and the whole time I was listening to you. And seriously, I couldn't have made it if I hadn't been listening to you.
 
 [01:45:28] Art Bell:  
 Really?

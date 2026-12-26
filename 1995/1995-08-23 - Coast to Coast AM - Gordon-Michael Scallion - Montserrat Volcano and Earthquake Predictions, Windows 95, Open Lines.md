@@ -202,7 +202,7 @@ Correct.
 And a lot of women born in 1945 have had very serious problems conceiving children. I'm one of those women. I had endometriosis, and I had to have a hysterectomy when I was 27 years old, a total hysterectomy from this terrible disease.
 
 [00:33:52] Art Bell:  
-Now, how do you how do you relate it to the atomic test?
+Now, how do you relate it to the atomic test?
 
 [00:33:56] Caller 4 (Marcia):  
 I was - my mother was pregnant with me.
@@ -226,7 +226,7 @@ Recall. Yes.
 Yes. And I was seriously wondering how many other women in the country were affected during these years in 1945.
 
 [00:34:39] Art Bell:  
-Well, it's hard to know. Actually, thank you. That was the year of my birth, 1945. Thank you very much. And I, boy, I'll tell you, that's a bit of a reach. There was atomic testing. Arguably, there was, there were higher levels of radioactivity in the atmosphere, and some of them, no doubt, reached Earth. But how on Earth you would you would conclude that this affected you or your mom? I'm not sure, and I'm not sure how you would ever ever make such a connection. West of the Rockies, you're on the air. Hi.
+Well, it's hard to know. Actually, thank you. That was the year of my birth, 1945. Thank you very much. And I, boy, I'll tell you, that's a bit of a reach. There was atomic testing. Arguably, there was, there were higher levels of radioactivity in the atmosphere, and some of them, no doubt, reached Earth. But how on Earth you would conclude that this affected you or your mom? I'm not sure, and I'm not sure how you would ever ever make such a connection. West of the Rockies, you're on the air. Hi.
 
 [00:35:19] Caller 5 (Andy):  
 Hi, Art. This is Andy. I'm one time, first time caller from Boise.
@@ -566,7 +566,7 @@ Good morning, Art. Baker, San Diego, listening on KOGO Country on the road here.
 Okay.
 
 [01:13:35] Caller 10:  
-Enjoy your show, immensely. Thank you. Just one quick question, and I'll, and I'll let you go. Have I? I wonder how come you have trouble admitting you're wrong all the time.
+Enjoy your show, immensely. Thank you. Just one quick question, and I'll let you go. Have I? I wonder how come you have trouble admitting you're wrong all the time.
 
 [01:13:44] Art Bell:  
 Well, give me an example.
@@ -584,7 +584,7 @@ A couple of minutes ago, a guy called and said something about the liver thing. 
 I sir, but sir, I was not wrong. My presentation of that had absolutely nothing to do with the celebrity aspect of it. It had to do with as I thought I stated correctly the first time and then restated again, simply whether alcohol should be treated as tobacco is treated legislatively. That's all I said.
 
 [01:14:39] Caller 10:  
-I agree. I agree with you there, and I and I guess it would be wrong of me. I can't point specifically anything, but I've heard you sometimes, and it's like you know. As much as I enjoy your show, I'd like to hear you admit, like you know, you got me once in a while. You follow?
+I agree. I agree with you there, and I guess it would be wrong of me. I can't point specifically anything, but I've heard you sometimes, and it's like you know. As much as I enjoy your show, I'd like to hear you admit, like you know, you got me once in a while. You follow?
 
 [01:14:52] Art Bell:  
 Well, when okay again, I would I would plead. Do you have? I'm giving you time to think here. Give me another example.
@@ -987,7 +987,7 @@ No, I remember. Well, it's really interesting because I'm a liberal black guy. I
 Oh, okay. Let me tell you. Let me tell you. I am pursuing that with all vigor. I spoke with Minister Keith X. Day before yesterday. Mm-hmm. I faxed them all the information, and he promises me he will try and pursue an interview with me for with Louis Farrakhan in the very near future, so it is in the works. I did my part. It's up to them now.
 
 [01:44:08] Caller 18:  
-And I just wanted to clarify something. A while back you had a show. It was about it was about the race issue in the United States.
+And I just wanted to clarify something. A while back you had a show. It was about the race issue in the United States.
 
 [01:44:16] Art Bell:  
 Yes, I recall.
@@ -1032,7 +1032,7 @@ My story is the master's house catches on fire on the plantation, and and the fi
 Well, I'll tell you, I sure would love to have you on if I can get him on.
 
 [01:49:38] Caller 18:  
-Well, yeah, it would be great. I would I would enjoy that.
+Well, yeah, it would be great. I would enjoy that.
 
 [01:49:41] Art Bell:  
 All right, sir, I've got to run. That was good call. I'm my attitude about Louis Farrakhan is one of it's a sort of a dual attitude. I'm repulsed by a lot of what he said, and I'm attracted intellectually to a lot of what he said. Certainly not anti-Semitic kind of stuff. But I'm intellectually stimulated by what he said with regard to blacks. As his caller just said, he might be thought of as a black conservative in a way. He does preach self-reliance very heavily. He's got a lot of very fascinating things to say. So we'll see. We'll see. He's just somebody on my list of people that I would like to interview.
@@ -1103,7 +1103,7 @@ No, they're not.
 It's like well, I'll give you an example. The guy who wrote Genesis, he when he said the earth was the, and the universe was created in six days, he could not have possibly have known that the earth that the sun is a second generation star, and that the universe probably existed ten billion years before the sun did.
 
 [01:56:49] Art Bell:  
-Well, how do we how do we know what a day meant to God?
+Well, how do we know what a day meant to God?
 
 [01:56:52] Caller 20 (Charlie Liberal):  
 Well, you can rationalize that all you want. I remember I remember arguing with one guy. He was talking about how this guy I guess fit fit all the animals of the earth on an ark, even though I explained to him that it'd be physically impossible. First of all, to collect all the animals and put them on the ark. And if you go to the San Diego Zoo, for example, you look at all those animals. They don't even represent a small percentage of the animals on the planet. And he was just - he simply said, " Well, God shrunk them down to to size." I said, " Well, you'd have to go all the all over the earth to collect all these animals." He said, " No, God made them all come to one location. Little bitty elephants, little bitty
@@ -1428,7 +1428,7 @@ Now, Mr. Clinton, ever since Mr. Clinton came into office, everything that's sup
 Wait a minute, wait a minute now, Doug. Why don't you confine yourself to what is up rather than what might be predicted to be up?
 
 [02:14:26] Caller 26 (Doctor Democrat):  
-SAT scores are up on a national level. They're at the highest rate since I guess two decades, according to the wire service. So Clinton said he was the education president. He promised that in '92, and that's one promise he has delivered. I mean, the results are right there. So everything you talk about, show me what's show me what's worse since Clinton came into office. I can't think of anything. And this guy deserves to be reelected, and that's why he's ahead in every poll. Art, I don't care what poll you match him one on one against anybody, he wins. If you match a three-way race, a four-way race, there's only one scenario that he might lose, and that's if Jesse Jackson gets in the race. He only loses by one point to Dole at that at that factor.
+SAT scores are up on a national level. They're at the highest rate since I guess two decades, according to the wire service. So Clinton said he was the education president. He promised that in '92, and that's one promise he has delivered. I mean, the results are right there. So everything you talk about, show me what's worse since Clinton came into office. I can't think of anything. And this guy deserves to be reelected, and that's why he's ahead in every poll. Art, I don't care what poll you match him one on one against anybody, he wins. If you match a three-way race, a four-way race, there's only one scenario that he might lose, and that's if Jesse Jackson gets in the race. He only loses by one point to Dole at that factor.
 
 [02:15:10] Art Bell:  
 All right, thanks. Well, you know about the last part. He really is correct. Like it or not, believe it or not, all of the latest polls show that Bill Clinton will beat Bob Dole substantially. I might add, in a head-on race, I'm sure you've seen it. Clinton will woop Dole straight out and by quite a bit. Now, of course, you know what does a poll mean right now, and you don't know until you get into a campaign what really is going on. However, you should hear these polls as you would hear the rattle of a snake, warning you that you're about to be bitten and come down with the severe illness that's going to last at least another four long, hard to bear years. I do not underestimate Bill Clinton. I do not underestimate the capacity of the American people to again be taken in by somebody who will tell people exactly what they want to hear. In other words, I don't think Bill Clinton's going to be a pushover at all in the election. I don't think Bob Dole can beat Bill Clinton. I don't think any of the other candidates, including Pat Buchanan, can beat Bill Clinton. I speak of presently announced candidates. I think that a Phil Gramm was not so much strong in the Iowa poll as Bob Dole was weak. I'm frankly disenchanted entirely with the presidential possibilities for a race at this point. And if you want to know the person I think that would give Clinton a run for his money, it's the Speaker of the House, Newt Gingrich. Think what you will of him. The man is extremely intelligent, very fast on his feet, would put on a campaign that wouldn't take any crapola from the the Clinton campaign, and there's going to be a lot of that chucked. And could answer everything quickly and efficiently, and would run a good campaign. That's my view. I know you may hate his guts, or you may not agree with me, or you may think somebody else is a better candidate. That's my pragmatic look at it. I don't think anybody else that I can imagine right now, that is presently even considering running, would have the chance against Clinton that Newt Gingrich would have.
@@ -2648,7 +2648,7 @@ The power. The PowerPC chips are blowing away the Pentiums, are blowing away the
 I don't know why I'm doing this. You baited me into it.
 
 [03:09:40] Caller 44:  
-I didn't mean to bait you, but I mean it. Just it just surprised me because when I when I looked at just watching on TV about the 95.
+I didn't mean to bait you, but I mean it. Just it just surprised me because when I looked at just watching on TV about the 95.
 
 [03:09:49] Art Bell:  
 Yes.
@@ -2672,7 +2672,7 @@ I know I'm sorry about that but I mean it it is amazing with the PowerPCs becaus
 Well, there'll be I understand that there'll be 130 or 40 megahertz chip out shortly for IBM.
 
 [03:10:28] Caller 44:  
-Shortly, but Macintosh is already there, so I don't think you'll be I don't think you'll be seeing the Macintosh.
+Shortly, but Macintosh is already there, so I don't think you'll be seeing the Macintosh.
 
 [03:10:33] Art Bell:  
 I'm blowing you. I'm blowing. I can't listen any more of this.
@@ -2861,7 +2861,7 @@ I did. Thank you.
 Okay, great. And I wanted to ask you, do pictures from newspapers turn out on faxes?
 
 [03:17:10] Art Bell:  
-Hardly ever. Okay. If you if you know what you're doing, and you go, you put it in light mode for transmit. You've got a real good chance. But if you let it go normally through, you generally get a black blob.
+Hardly ever. Okay. If you know what you're doing, and you go, you put it in light mode for transmit. You've got a real good chance. But if you let it go normally through, you generally get a black blob.
 
 [03:17:26] Caller 47 (Coma Vic):  
 Oh, okay. I wanted to just make one comment. I sure hope they use primer paint on the Space Needle. Would that be a good idea? You know, after the show is done, then you'll make-

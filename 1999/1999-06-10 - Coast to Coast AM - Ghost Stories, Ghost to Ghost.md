@@ -91,7 +91,7 @@ And then he began a story that began in 1966, when in the small town that I live
 Oh.
 
 [00:12:40] Caller 1:  
-At first, they were missing. I guess it would it would be wrong to say that they were murdered immediately. They were missing, one right after another. It soon got to the point where parents were not letting their children go out to play at nighttime.
+At first, they were missing. I guess it would be wrong to say that they were murdered immediately. They were missing, one right after another. It soon got to the point where parents were not letting their children go out to play at nighttime.
 
 [00:12:53] Art Bell:  
 That would occur very quickly. I mean, seventy-four children in a small community is a very, very, very large number.
@@ -256,7 +256,7 @@ He was attacked by a son who was clearly not in his own mind, and the deputy was
 I see.
 
 [00:20:30] Caller 1:  
-Therefore, killing him. the details I collected from my grandfather were sporadically. I mean, at different times, I was I had to piece it all together. you know, in increments. But anyway, the townspeople after this after this came out wouldn't let the boy be buried in my little town.
+Therefore, killing him. the details I collected from my grandfather were sporadically. I mean, at different times, I was I had to piece it all together. you know, in increments. But anyway, the townspeople after this came out wouldn't let the boy be buried in my little town.
 
 [00:20:58] Art Bell:  
 I understand
@@ -412,7 +412,7 @@ And I says, okay, and that was a, it shocked me.
 It would shock me too. I mean, if it happened right away, as you were discussing, it
 
 [00:27:58] Caller 2 (Ed):  
-wasn't two seconds. Art, it was like it was like a cheap movie script.
+wasn't two seconds. Art, it was like a cheap movie script.
 
 [00:28:01] Art Bell:  
 Well, I would be immediately looking at my wife's hands, trying to figure out if she had just manipulated the remote control.

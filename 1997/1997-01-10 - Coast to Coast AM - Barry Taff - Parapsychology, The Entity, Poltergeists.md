@@ -419,7 +419,7 @@ Perhaps. But I one of the reasons, and this is my own philosophy. One of the rea
 Of course.
 
 [00:48:37] Barry Taff:  
-And that's where everything goes. And if these if these abilities, these forces of nature, were turned into anti-personnel weapons, we'd all be dead by now.
+And that's where everything goes. And if these abilities, these forces of nature, were turned into anti-personnel weapons, we'd all be dead by now.
 
 [00:48:47] Art Bell:  
 Well, surely if it could be proven that Uri Geller could snap a blood vein in a brain as he could a spoon on a table, they would have him locked up, but good, wouldn't they?

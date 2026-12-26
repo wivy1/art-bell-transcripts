@@ -630,7 +630,7 @@ Well, I don't think there was a case for putting the guy down.
 I didn't, sir. I I didn't. I I did not. I simply corrected him.
 
 [00:33:31] Caller 8:  
-Yeah, and then on the Randy Weaver thing, after you after you told the guy that you didn't offer opinions about these things, then you turn right around and say, you know, my opinion has always been about the Randy Weaver case. It was best and so that is that is
+Yeah, and then on the Randy Weaver thing, after you told the guy that you didn't offer opinions about these things, then you turn right around and say, you know, my opinion has always been about the Randy Weaver case. It was best and so that is that is
 
 [00:33:45] Art Bell:  
 Correct.
@@ -2088,7 +2088,7 @@ Well, you can certainly do that. Yes.
 Mm-hmm. And we get a third loads and loads of movement gets going to do that more and more.
 
 [01:32:20] Art Bell:  
-Well, if enough if enough people do it, then there'll be a third party person elected. Yep. Yeah. All right, sir.
+Well, if enough people do it, then there'll be a third party person elected. Yep. Yeah. All right, sir.
 
 [01:32:30] Caller 31:  
 Yeah.

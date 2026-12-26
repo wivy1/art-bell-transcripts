@@ -170,7 +170,7 @@ You bet.
 Well, that's what was done for years, and you guys don't have warm, fuzzy little aliens at all.
 
 [00:17:26] Bryce Zabel:  
-We don't think they're we don't think they're warm and fuzzy.
+We don't think they're warm and fuzzy.
 
 [00:17:29] Art Bell:  
 That's a good answer.
@@ -671,7 +671,7 @@ Oh yes.
 There are things that appear as spheres that may be high-resolution probes that appear around it, and I believe it's the original military high-speed tape of the first event. And if you can get that tape and then slow it down and stop it one frame at a time, you can see these spheres how they appear, and things go past them and they don't move, and then they disappear.
 
 [00:50:50] Art Bell:  
-All right. Well, I'll tell now. Say what I've said to this man previously, and that is a fuel-air explosion is an incredibly violent event, and so that there would be anomalies on the film, seen at the edge of that explosion, with the you know video. If you if you get too bright, it blooms out, and I have a feeling that's what he's seeing, but you never know.
+All right. Well, I'll tell now. Say what I've said to this man previously, and that is a fuel-air explosion is an incredibly violent event, and so that there would be anomalies on the film, seen at the edge of that explosion, with the you know video. If you get too bright, it blooms out, and I have a feeling that's what he's seeing, but you never know.
 
 [00:51:13] Bryce Zabel:  
 Now, of course, if I were to use that on the show, it would probably not rise to the level of special effects, and people would say I was cheaping out on the special effects. So I'd have to do something fake to make people believe it was real. That's the kind of world we live in.
@@ -2693,7 +2693,7 @@ What would happen was this: we obviously just we we jumped out of our seats, out
 Yes,
 
 [02:30:13] Caller 29:  
-And we were so scared. What would happen was this: as we were staring at it for about a half a minute, it all of a sudden, like off of gravity, just just it didn't even leave a streak or nothing. It just took off to the right of us so quick that as if it were as if it were going off of gravity.
+And we were so scared. What would happen was this: as we were staring at it for about a half a minute, it all of a sudden, like off of gravity, just just it didn't even leave a streak or nothing. It just took off to the right of us so quick that as if it were going off of gravity.
 
 [02:30:35] Art Bell:  
 All right, sir. Well, I do appreciate the story, but there's nowhere we can go with that. I've almost stopped taking I saw UFO story back in the 70s. Now, when you're working on something that is current, like tonight's story, that's one thing. When you know there's a million UFO stories. I mean, literally millions, actually. And short of photographic evidence, which even then you've got to wonder about, physical evidence, which is great, abduction accounts. I don't know where you go just by taking. I saw a UFO kind of story. I so many people. I in fact, you know, I'd be willing to bet a third of the people in this country have seen a UFO. That's just a wag. A wild kind of guess. So lights in the sky, I don't know. You take the reports. Where do you go with them? Collectively, it means something. Collectively, it's important. Ah, individually, it's more stories about lights. It's zoomed about very quickly. East of the Rockies, you're on the air. Hi,
@@ -3608,7 +3608,7 @@ It's off. That's good. Aliens are just like humans. They got to turn their radio
 Yeah, alien,
 
 [03:02:02] Art Bell:  
-Alien radio. Alien radio. That's what it is. Oh yes. We don't we don't see evidence of anybody living on Mars, so we can only presume that you live below the surface there on Mars. Oh yeah, definitely. Definitely. Yes. Uh huh. Why are? Far below are you here?
+Alien radio. Alien radio. That's what it is. Oh yes. We don't see evidence of anybody living on Mars, so we can only presume that you live below the surface there on Mars. Oh yeah, definitely. Definitely. Yes. Uh huh. Why are? Far below are you here?
 
 [03:02:17] Caller 47 (Purvis):  
 I am here to straighten out things on Earth.
@@ -3917,7 +3917,7 @@ Okay, that they had a density that was so great.
 Yes.
 
 [03:12:58] Caller 50:  
-That in any area known to us on the surface of the Earth, they would they would not be able. The Earth wouldn't hold them up if there was a weight per cubic centimeter so great.
+That in any area known to us on the surface of the Earth, they would not be able. The Earth wouldn't hold them up if there was a weight per cubic centimeter so great.
 
 [03:13:13] Art Bell:  
 Well, that that certainly all right, sir. I appreciate your call. That explains why they would not come up. It would be very uncomfortable for them up here. Very uncomfortable indeed. So they stay down there in the area they know best, in their little tight body world. On my alien line, you're on the air.

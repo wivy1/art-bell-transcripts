@@ -339,7 +339,7 @@ Well, you know, I think that most Republicans would certainly prefer that you ha
 Well, gee, that's going to give him a tough choice. Suppose they come up with something that would in fact take him out.
 
 [00:29:10] Alan Keyes:  
-Well, but that's the point I'm making. If you if you take Clinton out, there would be the possibility, I think, that the Democrats would actually turn to somebody electable, who would give the Republicans a run. It would not necessarily decide the outcome, of course, because I think that, as shown in 1994, the American people, I think, are very deeply suspicious of the agenda that Democrats have to offer, and of the dominance in the Democratic Party of a liberal (read socialist) wing that really prefers government-dominated solutions and high taxes and high government spending. I think any Democrat is going to have to run with that wing of the party hanging around their neck, which I think is basically one that does not correspond to the values and preferences of the American people.
+Well, but that's the point I'm making. If you take Clinton out, there would be the possibility, I think, that the Democrats would actually turn to somebody electable, who would give the Republicans a run. It would not necessarily decide the outcome, of course, because I think that, as shown in 1994, the American people, I think, are very deeply suspicious of the agenda that Democrats have to offer, and of the dominance in the Democratic Party of a liberal (read socialist) wing that really prefers government-dominated solutions and high taxes and high government spending. I think any Democrat is going to have to run with that wing of the party hanging around their neck, which I think is basically one that does not correspond to the values and preferences of the American people.
 
 So the Republicans would still have their best shot in a long time at controlling both the White House and the Congress, but it might be a little tougher than if you're running against a Republican.
 
@@ -840,7 +840,7 @@ Too bad. I asked him, look, what if? Let us imagine there's something is going t
 Right.
 
 [01:21:58] Art Bell:  
-So, so there's a lot of different ways to look at, you know, at what's going on right now and what the Republicans would do if they actually came up with a smoking gun. It really is a very, very interesting question because, remember, folks, politics rules, doesn't it? So if they, if they have the smoking gun, ask yourself what would they do with it?
+So, so there's a lot of different ways to look at, you know, at what's going on right now and what the Republicans would do if they actually came up with a smoking gun. It really is a very, very interesting question because, remember, folks, politics rules, doesn't it? So if they have the smoking gun, ask yourself what would they do with it?
 
 [01:23:13] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now, here again, Art Bell.
@@ -1049,7 +1049,7 @@ I think we do that by keeping the doors of education open that Republicans, extr
 Wait a minute, wait a minute. Oh, but wait a minute now. That's a quota, if not a preference.
 
 [01:39:45] Caller 8 (Charles):  
-I love it when you when you when you bring your voice up a few octaves. That means you're trying to make a weird conservative point.
+I love it when you bring your voice up a few octaves. That means you're trying to make a weird conservative point.
 
 [01:39:50] Art Bell:  
 Really? You mean you mean it's an untruth? You mean that to give a preference is not to give a preference? Look, let me tell you. Let me tell you something. Congratulations! You're making every bit as much sense as the president did yesterday.
@@ -1117,7 +1117,7 @@ DJ, speak up, good and loud, or you're going to get buried by this guy.
 Okay. All right. So why should we? Why should we keep affirmative action, Charlie?
 
 [01:43:20] Caller 8 (Charles):  
-We should keep affirmative action because we still need affirmative action. We still need protection for minority groups. We still have racism in this country, and the problem is, is that we don't know where that racism is. And when you have, when you have minorities generally having to go to the white power structure and ask them for jobs, we need to make sure that those people have equal ground to compete. And affirmative action is a way of doing that.
+We should keep affirmative action because we still need affirmative action. We still need protection for minority groups. We still have racism in this country, and the problem is, is that we don't know where that racism is. And when you have minorities generally having to go to the white power structure and ask them for jobs, we need to make sure that those people have equal ground to compete. And affirmative action is a way of doing that.
 
 [01:43:48] Caller 9 (DJ):  
 Don't we have minority representation in the Congress? Don't we have minority representation in the Senate?
@@ -1930,7 +1930,7 @@ Right. On the drug question, he was absolutely right in terms of you need to dea
 Yeah, that, that probably still should not stop you from pursuing both avenues.
 
 [02:24:40] Caller 18 (Midiana):  
-Well, that's true, you know. But you know, if you if you deal with demand, and supply will dry up economically. Newsweek did have a story about gangs in the military. It's true. Oh yeah,
+Well, that's true, you know. But you know, if you deal with demand, and supply will dry up economically. Newsweek did have a story about gangs in the military. It's true. Oh yeah,
 
 [02:24:50] Art Bell:  
 I know. I read it.

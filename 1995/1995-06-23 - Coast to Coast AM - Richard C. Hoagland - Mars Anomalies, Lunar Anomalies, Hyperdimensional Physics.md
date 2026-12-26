@@ -886,7 +886,7 @@ Right.
 And the fact that they never rebooted the backup computer is a very important piece of circumstantial evidence. Remember, we're now in the world of circumstantial evidence. That, in fact, this weird scenario is is possibly not as weird as you might think.
 
 [00:52:35] Art Bell:  
-Well, when they when they rebooted the main computer, did it come back up properly?
+Well, when they rebooted the main computer, did it come back up properly?
 
 [00:52:40] Richard C. Hoagland:  
 No, nothing happened.
@@ -1193,7 +1193,7 @@ New knowledge is much more dangerous, Art, than cannons or lasers or beam weapon
 And I suppose the destruction or possible destruction of religious institutions, that sort of thing.
 
 [01:12:32] Richard C. Hoagland:  
-Which is the best control of all. If you if you sanction what you're doing in the name of God, that is your divine right, and we're only one step removed from the divine right of kings. Remember, it was very, very just a little while ago, that social Darwinism, basically, you know, acknowledged or tried to justify poor people and people dying on the basis that well God didn't love them and that they weren't fit to live. I mean that's a rather remarkable way to look at human history in recent years. But in fact, it is still with us, and it seems to be taking a resurgence in some quarters in our land, where people are being- well, we won't get into that.
+Which is the best control of all. If you sanction what you're doing in the name of God, that is your divine right, and we're only one step removed from the divine right of kings. Remember, it was very, very just a little while ago, that social Darwinism, basically, you know, acknowledged or tried to justify poor people and people dying on the basis that well God didn't love them and that they weren't fit to live. I mean that's a rather remarkable way to look at human history in recent years. But in fact, it is still with us, and it seems to be taking a resurgence in some quarters in our land, where people are being- well, we won't get into that.
 
 [01:13:14] Art Bell:  
 All right. Well, look, Mars is-
@@ -1307,7 +1307,7 @@ Oh yeah, Perkin-Elmer was supposed to have designed it, you know, ground it and 
 Yes.
 
 [01:21:43] Richard C. Hoagland:  
-Is you basically take a tin can, okay? NASA's got plenty of tin cans, right? Go to the soda machine down the hall, and you put a little hole in it. You empty the tin can and you cut the bottom out, and you have a little hole in the side with a with a with a pin.
+Is you basically take a tin can, okay? NASA's got plenty of tin cans, right? Go to the soda machine down the hall, and you put a little hole in it. You empty the tin can and you cut the bottom out, and you have a little hole in the side with a pin.
 
 [01:21:55] Art Bell:  
 Yes.
@@ -1458,7 +1458,7 @@ Yeah.
 [01:28:00] Richard C. Hoagland:  
 The military from the beginning had first dibs on the shuttle. In fact, a lot of NASA people think that the reason NASA is in trouble today is because it bet its soul and its grandmother on the shuttle, and the military basically designed it, but didn't pay for it. That NASA wound up paying for a shuttle designed to military specs with all kinds of very expensive things that it can do that they don't ever need. And then when push came to shove in the wake of the two-year hiatus on the Challenger, suddenly the Pentagon says, " Okay, guys, you can launch your civilian telescope."
 
-Now, that's where I get suspicious, because what this all meant was that because of the of the delay in the launching of Mars Observer, when it was launched and it got to Mars, the geometry of the Earth-Mars system was such that basically Mars was almost due to go behind the Sun as seen from Earth. Now, if it had been launched 2 years earlier on the original time frame in 1990, that would not have occurred.
+Now, that's where I get suspicious, because what this all meant was that because of the delay in the launching of Mars Observer, when it was launched and it got to Mars, the geometry of the Earth-Mars system was such that basically Mars was almost due to go behind the Sun as seen from Earth. Now, if it had been launched 2 years earlier on the original time frame in 1990, that would not have occurred.
 
 So here is what we have reconstructed, and this is really incredibly elegant and brilliant. And I got to hand it to whoever came up with this plan. It's diabolical. It's incredible, and it worked.
 
@@ -1831,7 +1831,7 @@ Skylab burn up.
 Yeah, whatever.
 
 [01:44:48] Richard C. Hoagland:  
-But you see, you don't even have to bring it back to test it. You can, you can basically make a little robot that you would launch with a very small rocket and rendezvous with Hubble on the front,
+But you see, you don't even have to bring it back to test it. You can basically make a little robot that you would launch with a very small rocket and rendezvous with Hubble on the front,
 
 [01:44:59] Art Bell:  
 Yes,
@@ -2765,7 +2765,7 @@ In the last month, when I was in Seattle, in Laura Lee's backyard, and did my tw
 Right.
 
 [02:27:27] Richard C. Hoagland:  
-We had some major breakthroughs. We had some key NASA people who worked for a major aerospace contractor in the Seattle area, which will remain nameless, who had formerly been at Johnson and Houston and all that as part of the Apollo program. They came and sat through my presentations and saw all our data from Apollo, Lunar Orbiter, Surveyor, and the Clementine mosaic analysis, which is in that document sitting in front of you there on the on the on the desk.
+We had some major breakthroughs. We had some key NASA people who worked for a major aerospace contractor in the Seattle area, which will remain nameless, who had formerly been at Johnson and Houston and all that as part of the Apollo program. They came and sat through my presentations and saw all our data from Apollo, Lunar Orbiter, Surveyor, and the Clementine mosaic analysis, which is in that document sitting in front of you there on the desk.
 
 [02:27:51] Art Bell:  
 Correct.

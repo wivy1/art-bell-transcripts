@@ -785,7 +785,7 @@ All right. This first one is from Virginia City in Nevada, which I'm sure you kn
 Oh yes.
 
 [00:57:26] Brendan Cook:  
-There's a house there. It's actually a hotel now called the Brewery Lodge. Built in, I believe, eighteen twenty something like that. We actually did an overnight investigation in this, in this house, and it had some interesting happenings.
+There's a house there. It's actually a hotel now called the Brewery Lodge. Built in, I believe, eighteen twenty something like that. We actually did an overnight investigation in this house, and it had some interesting happenings.
 
 [00:57:44] Art Bell:  
 Okay. As a matter of fact, I guess we're going to get about six recordings that were done at this Brewery Lodge.
@@ -1277,7 +1277,7 @@ Did the guards kill you, or did you kill yourself?
 Wow, that is clearly "I almost had the key." And that's something you would expect, I guess, to hear in a prison. I almost had the key. Everybody wants the key, of course. Right. I'd like to ask this: How did Barry know to ask a specific question like, "Did the guards kill you, or did you kill yourself?" I mean, why that question?
 
 [01:21:11] Brendan Cook:  
-In that, this goes back to what I was saying: being that there were so many deaths in that in that Siberia place, it was just something that we normally ask. It's almost like you know, what is your name? Is anybody with you? You know, what's it like where you're at in that place? It was just the context of where we're at. So he was saying, you know, before this, I believe he said, "How long have you been here? You know, what were you here for? That kind of stuff." And it just happened that it was responding to that question.
+In that, this goes back to what I was saying: being that there were so many deaths in that Siberia place, it was just something that we normally ask. It's almost like you know, what is your name? Is anybody with you? You know, what's it like where you're at in that place? It was just the context of where we're at. So he was saying, you know, before this, I believe he said, "How long have you been here? You know, what were you here for? That kind of stuff." And it just happened that it was responding to that question.
 
 [01:21:42] Art Bell:  
 One more time. Listen carefully now. I think we're going to get it. Here we go.

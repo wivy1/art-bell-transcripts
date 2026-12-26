@@ -929,7 +929,7 @@ Huh. My my. Is there any way to know, sitting out here, those who are employing 
 If you are going to hone and focus your attention on a particular area or group or society, yes, you can find out if they are using magic, and then you can learn the kind of magic they are using and learn to combat it, to block it, or to lessen it.
 
 [01:16:56] Art Bell:  
-In what in what way would you find out that some person or group is using magic? How would you endeavor to glean that knowledge?
+In what way would you find out that some person or group is using magic? How would you endeavor to glean that knowledge?
 
 [01:17:05] Evelyn Paglini:  
 Well, first of all, once you have the target, what you're going to do is you are going to send an astral projection. like a shadow person. Hear the wording?
@@ -1611,7 +1611,7 @@ They call it my spider senses are tingling.
 And may I ask in what manner, without being specific, how would a police officer use such power in their work?
 
 [01:56:09] Caller 1:  
-Oh, I can I can see people when they're trying to hide from me. have the ability to detect better when they're lying to me, or if there's something else that they're really doing wrong, kind of thing. And also, my quote-unquote spider senses have helped me to know when to look out for trouble. It saved my life quite a number of times.
+Oh, I can see people when they're trying to hide from me. have the ability to detect better when they're lying to me, or if there's something else that they're really doing wrong, kind of thing. And also, my quote-unquote spider senses have helped me to know when to look out for trouble. It saved my life quite a number of times.
 
 [01:56:37] Art Bell:  
 Wow! All right. Did you have a specific question for Evelyn?

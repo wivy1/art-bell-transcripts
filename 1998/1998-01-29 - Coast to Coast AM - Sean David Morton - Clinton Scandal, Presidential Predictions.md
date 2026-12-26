@@ -781,7 +781,7 @@ Now it's all there were four. According to Magda, there were actually four doubl
 Send me the photograph.
 
 [01:39:36] Sean David Morton:  
-The ears are the same. The eyes are the same. The only thing that's different was is that he chose a very large Semitic-looking nose, which is what they which is what they altered his face with, and when Father Crespi died in, he was a I think he was like 102. He died in 1993. He was sitting on probably a billion dollars worth of artwork, four thousand priceless pieces of art that had been looted, you know, that literally had the Louvre and you know various designations embedded directly on the backs of the piece of art, and they were loaded in a couple of Vatican 707s and shipped back to the Vatican when he died in 1933. Enough said.
+The ears are the same. The eyes are the same. The only thing that's different was is that he chose a very large Semitic-looking nose, which is what they altered his face with, and when Father Crespi died in, he was a I think he was like 102. He died in 1993. He was sitting on probably a billion dollars worth of artwork, four thousand priceless pieces of art that had been looted, you know, that literally had the Louvre and you know various designations embedded directly on the backs of the piece of art, and they were loaded in a couple of Vatican 707s and shipped back to the Vatican when he died in 1933. Enough said.
 
 [01:40:15] Art Bell:  
 Get me that photograph. I'll get it up on the website. And by the way, while we're on the subject, isn't it about time that you got a website?
@@ -1185,7 +1185,7 @@ Well, actually, you've got a better chance of it in Salt Lake City, just because
 Well,
 
 [02:09:03] Sean David Morton:  
-Yeah. If you're not well, and also the Mormons save more food. I think isn't the entire Mormon Tabernacle filled with canned food and canned goods? You see, once again, it's going to be not really when these societal structures begin to break down. It's going to be all about it's going to be all about knowledge and family. That's why you know people need to fix their family ties and you know start forming these communities. And of course, you know senior citizens are going to be valued immensely once again simply because of their grace and wisdom and knowledge.
+Yeah. If you're not well, and also the Mormons save more food. I think isn't the entire Mormon Tabernacle filled with canned food and canned goods? You see, once again, it's going to be not really when these societal structures begin to break down. It's going to be all about knowledge and family. That's why you know people need to fix their family ties and you know start forming these communities. And of course, you know senior citizens are going to be valued immensely once again simply because of their grace and wisdom and knowledge.
 
 [02:09:34] Art Bell:  
 No, I listen. I agree with Sean. You're a lot better off there. Imagine being in L.A. and having, oh my God, Social Security stop.

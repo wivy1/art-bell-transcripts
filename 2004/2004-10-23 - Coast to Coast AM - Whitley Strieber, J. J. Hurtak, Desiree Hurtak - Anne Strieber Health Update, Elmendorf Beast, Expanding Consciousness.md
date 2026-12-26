@@ -119,7 +119,7 @@ Yeah, I bet
 Done that. She did that last night. She refused at that point. She said, "I'm sick of sticking out my tongue," and she wouldn't stick her tongue out anymore. And then first sentence I heard her say was, "I'm an ordinary gal."
 
 [00:09:39] Art Bell:  
-The astronauts go through the astronauts go through that syndrome, you know. They get sick of being tested, and anyway, I understand. So, so off she is to get an angiogram. But answering questions, okay, and that's where it is right now.
+The astronauts go through that syndrome, you know. They get sick of being tested, and anyway, I understand. So, so off she is to get an angiogram. But answering questions, okay, and that's where it is right now.
 
 [00:09:51] Whitley Strieber:  
 Now we're hopeful that there's no further damage and that this vasospasm will be contained and controlled, if indeed that's what it is.

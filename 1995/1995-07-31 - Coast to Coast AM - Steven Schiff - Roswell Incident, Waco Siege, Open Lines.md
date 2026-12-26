@@ -314,9 +314,9 @@ Now here is is what is in the report. The report found two documents from this e
 So that would have that that would have been earlier cooked stuff for the original cover story.
 
 [00:23:59] Steven Schiff:  
-It could well have been. This does not mean that the people who wrote those articles so many years ago were lying to their to their constituency, if you will. It may mean that they were simply repeating what they were told when the Air Force, Army Air Corps - I'll say Air Force, but I mean Army Air Corps then - when the Air Force retracted its original flying disc story and said it was a weather balloon.
+It could well have been. This does not mean that the people who wrote those articles so many years ago were lying to their constituency, if you will. It may mean that they were simply repeating what they were told when the Air Force, Army Air Corps - I'll say Air Force, but I mean Army Air Corps then - when the Air Force retracted its original flying disc story and said it was a weather balloon.
 
-In my judgment, the most potentially significant records possible were were not found, and the military can give no explanation as to as to who destroyed them or under what authority. It's my understanding the records I'm about to talk about were supposed to be permanent records, which mean not destroyed by anyone, and what I'm talking about are the outgoing messages from Roswell Army Air Field. Messages are an internal military communication system, like a telegraph.
+In my judgment, the most potentially significant records possible were were not found, and the military can give no explanation as to who destroyed them or under what authority. It's my understanding the records I'm about to talk about were supposed to be permanent records, which mean not destroyed by anyone, and what I'm talking about are the outgoing messages from Roswell Army Air Field. Messages are an internal military communication system, like a telegraph.
 
 And I told the GAO that if we were going to find something, the most likely place to find something was there, because no matter what happened, there was enough national and even international interest in this that the military at Roswell would have been having to explain to all their higher-ups what's going on.
 
@@ -327,7 +327,7 @@ Absolutely.
 And I said, ‘Go look.’ Even if it was, ‘Oh my goodness, you know what we did? We just called a weather balloon a flying saucer,’ I mean, whatever whatever the explanation was, look there. And someone asked me, ‘How do you know they wouldn't just use the telephone?’ And that's a fair question. The answer to me is, they probably used both because there was a great deal of publicity after the Air Force, Army Air Corps, said this was a flying disc. So, one advantage of a message is it you can you can hit a number of your higher headquarters at one time.
 
 [00:25:48] Art Bell:  
-So it could it could not be fairly concluded then that there simply was no paper trail at all, that there was nothing destroyed because there was nothing to destroy.
+So it could not be fairly concluded then that there simply was no paper trail at all, that there was nothing destroyed because there was nothing to destroy.
 
 [00:25:58] Steven Schiff:  
 Well, well, the outgoing messages would have been all the messages that were sent from Roswell Army Air Field that year.
@@ -708,7 +708,7 @@ Well, but the president. Excuse me. Once again, I misspoke. The witnesses have s
 
 Webb Hubbell testified that he called the White House, not didn't talk to the president directly, but talked to White House staff to keep them advised of what was what was happening here.
 
-And the point is, we may all be talking about the same thing. And I and I don't find anything in the president asking to be kept informed - let's just start there - that by itself causes me any concern. And if the president was more involved, I don't know why that would be a negative in and of itself.
+And the point is, we may all be talking about the same thing. And I don't find anything in the president asking to be kept informed - let's just start there - that by itself causes me any concern. And if the president was more involved, I don't know why that would be a negative in and of itself.
 
 [00:53:54] Art Bell:  
 It's almost like-
@@ -768,7 +768,7 @@ The polite equivalent of "We're passing this on to the archive department."
 [00:57:59] Steven Schiff:  
 I don't think I don't think the memo got there necessarily. Here is the point: Secretary Bentsen is entirely correct when he says that the Treasury Department was out of responsibility, and and the Justice Department had taken it over.
 
-But this is all one government, and at the very least, what Secretary Bentsen should have done was pick up the telephone to the Attorney General and say, "My number two person has some concerns here. Perhaps he should come over and talk with you, or talk with somebody in your staff." If the attorney general had decided to proceed anyway, which which he had the authority to do, then Secretary Bentsen certainly could do nothing about that. But to but to get a warning like that and to just sit on it, I think that's inexplicable.
+But this is all one government, and at the very least, what Secretary Bentsen should have done was pick up the telephone to the Attorney General and say, "My number two person has some concerns here. Perhaps he should come over and talk with you, or talk with somebody in your staff." If the attorney general had decided to proceed anyway, which which he had the authority to do, then Secretary Bentsen certainly could do nothing about that. But to get a warning like that and to just sit on it, I think that's inexplicable.
 
 [00:58:47] Art Bell:  
 Janet Reno, shortly after the Waco incident tragedy, offered to resign. In retrospect, knowing what we now know, and maybe it's a little ahead of time since she'll be on the stand tomorrow, in effect, in front of you, should should the president have accept- you know, with regrets or whatever, accepted that resignation?
@@ -846,7 +846,7 @@ We've discussed Roswell, and now we're going to, in just a moment, get the telep
 [01:05:24] Steven Schiff:  
 I know you want to get the call, so let me just give two examples. The first I've given, I think the government had information of potential illegal firearms activity at the Branch Davidian compound, which shows me that they weren't just going around looking for an unpopular group to go after by itself. But the dimensions of the mistakes that were made by the government at that point are much greater than than the Treasury Department report states. The Treasury Department report blames certain supervisors at the scene for having botched the plan. Raid, in my view, the raid was mistake. What has come out to me from these hearings is an overwhelming view that the Bureau of Alcohol, Tobacco, and Firearms got the idea of a military kind of assault on the compound, and even though that was risky to their own agents, even though that was risky to children inside, a child abuse worker from the state of Texas has called that a fatal mistake. They were going to go ahead, come come heck or high water on that. Nothing was going to dissuade them.
 
-And just one example that demonstrates that is that they got military-type training from the military for their agents for this for this raid by telling the military unit they went to that this was a drug raid, and the reason they had to do that was, this military unit had a this was a special had special operations troops available, but only for training dealing with anti-drug activities.
+And just one example that demonstrates that is that they got military-type training from the military for their agents for this raid by telling the military unit they went to that this was a drug raid, and the reason they had to do that was, this military unit had a this was a special had special operations troops available, but only for training dealing with anti-drug activities.
 
 [01:06:58] Art Bell:  
 That's the only reason to violate Posse Comitatus, as I understand.
@@ -1953,7 +1953,7 @@ Right.
 What do you think?
 
 [02:30:53] Caller 18 (Libertarian Nationalist):  
-As I understand it, though, in this in this hearing, can't the the Republicans circumvent that? Isn't there another procedure for calling for a special prosecutor?
+As I understand it, though, in this hearing, can't the the Republicans circumvent that? Isn't there another procedure for calling for a special prosecutor?
 
 [02:31:07] Art Bell:  
 Well, I suppose there could be. If you'll recall back to the Nixon years, that was done. But I doubt that it's going to come to that. I think, though, you're going to see some going for the jugular today in the hearing. So don't miss it. They beginning, I think, at seven o'clock Pacific time.
@@ -2434,7 +2434,7 @@ And a related story in 1984, which about 6 years later, friends of mine on the m
 Bad.
 
 [02:52:20] Caller 24:  
-And they called the cops. The cops came up. Cops traced it, and they found this tourist from New York City buried in this in this snowdrift, without a hand, and they they basically they they never ascertained if it was buried by a human or an animal. I don't know if if it's related, but it happened in the same general area.
+And they called the cops. The cops came up. Cops traced it, and they found this tourist from New York City buried in this snowdrift, without a hand, and they they basically they they never ascertained if it was buried by a human or an animal. I don't know if if it's related, but it happened in the same general area.
 
 [02:52:43] Art Bell:  
 Well, I liked your Bigfoot story most. That was pretty good. You swear on all that's holy?

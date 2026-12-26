@@ -1926,7 +1926,7 @@ Exactly.
 Okay. All right. Well, then maybe it was something.
 
 [02:06:40] Caller 28 (Rachel):  
-So we let it. We didn't we didn't know what to think of it. So we didn't think too much on it. About 10 minutes later, we saw the exact same thing. And in this area that we live, sometimes I'll sit on my front deck and I look into the east, and I see orbs flying in the air.
+So we let it. We didn't know what to think of it. So we didn't think too much on it. About 10 minutes later, we saw the exact same thing. And in this area that we live, sometimes I'll sit on my front deck and I look into the east, and I see orbs flying in the air.
 
 [02:07:07] Art Bell:  
 Usually, orbs are only photographed, not seen with the naked eye.
@@ -2184,7 +2184,7 @@ Pretty much. Yes. Even better, perhaps.
 Oh, do you?
 
 [02:18:47] Art Bell:  
-Yeah, they don't make they don't make the Metro anymore, you know.
+Yeah, they don't make the Metro anymore, you know.
 
 [02:18:50] Caller 34 (Dave):  
 No, I know. I used to have one, and a friend of mine still got one. He's redoing it right now.

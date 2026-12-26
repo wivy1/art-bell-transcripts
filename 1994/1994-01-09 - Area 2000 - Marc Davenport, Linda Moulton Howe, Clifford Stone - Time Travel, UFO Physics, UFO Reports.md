@@ -861,7 +861,7 @@ Wow, that's an awfully good idea. A lot of people are doing abduction research n
 [01:21:39] Marc Davenport:  
 I think so, absolutely, because it kind of it reminds me of our SETI program, the search for extraterrestrial intelligence, where we were spending millions of dollars to look clear out to the edge of the universe in hopes of finding signs of intelligent life by decoding radio signals. Meanwhile, UFOs are landing by the hundreds of thousands in people's backyards, and I think we were kind of looking in the wrong place there.
 
-And I think maybe we're doing that when we when we take soil samples and things like that. Now I do this. I'm not trying to run it run this down, but I do think that maybe we're concentrating too much on the effects of these things rather than the cause. And I do think that it's extremely important that we study the abductions and what's going on.
+And I think maybe we're doing that when we take soil samples and things like that. Now I do this. I'm not trying to run it run this down, but I do think that maybe we're concentrating too much on the effects of these things rather than the cause. And I do think that it's extremely important that we study the abductions and what's going on.
 
 And I also, I'll go a little bit further and say I think it's very important that we listen to what these people are being told by these visitors.
 
@@ -970,7 +970,7 @@ Yes.
 So I think he probably has an agenda. Why he did that? He has a reason for doing that. It could be that he is employed by the government. It could be that he thinks it's for the best for some personal reason. I don't know, but I totally disagree. I agree with his article and everything up to the point where he makes that conclusion, and of course that's utterly fallacious.
 
 [01:33:07] Art Bell:  
-Or do you think that he might he might feel that it's getting close now, and the social impact of a revelation, or perhaps even support from somebody of his stature, would be very harmful?
+Or do you think that he might feel that it's getting close now, and the social impact of a revelation, or perhaps even support from somebody of his stature, would be very harmful?
 
 [01:33:23] Marc Davenport:  
 Well, if that were the case, then he probably should just not write an article.
@@ -1095,7 +1095,7 @@ Hello.
 Yeah, go ahead.
 
 [01:40:27] Marc Davenport:  
-Yes, I have read some of those things. Once again, I would I would kind of take it with a grain of salt because even though I think the channeled information needs to be looked at seriously and studied scientifically, I do think that the great bulk of it usually does not come to pass. There are all sorts of predictions about things that will happen.
+Yes, I have read some of those things. Once again, I would kind of take it with a grain of salt because even though I think the channeled information needs to be looked at seriously and studied scientifically, I do think that the great bulk of it usually does not come to pass. There are all sorts of predictions about things that will happen.
 
 For instance, the photon belt I think was a big scare last year or maybe the year before, where we were supposed to be coming into a period where the Earth would be there, the sky would be light all the time and electricity wouldn't work anymore. You know, there were there are all kinds of things like this that are predicted and nothing ever happens.
 

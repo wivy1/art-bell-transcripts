@@ -544,7 +544,7 @@ And that all this money would be poured back into the military-industrial comple
 There you are.
 
 [00:58:32] Sean David Morton:  
-At the same time, though, you know, I invest. You can invest in things like Apple Computer, for example, that makes movies, or computers, or pharmaceutical companies in certain aspects that are making certain, you know, life-enhancing drugs. You know, so there's a lot of different, a lot of different ways around it. So, or you could say, if you know Europe's going to freeze, what's the best thing to do? If you get a hold of all the oil in Iraq, then you've pretty much got Europe by the short hairs, don't you?
+At the same time, though, you know, I invest. You can invest in things like Apple Computer, for example, that makes movies, or computers, or pharmaceutical companies in certain aspects that are making certain, you know, life-enhancing drugs. You know, so there's a lot of different ways around it. So, or you could say, if you know Europe's going to freeze, what's the best thing to do? If you get a hold of all the oil in Iraq, then you've pretty much got Europe by the short hairs, don't you?
 
 [00:59:00] Art Bell:  
 Well, I haven't seen the weapons of mass destruction.
@@ -1458,7 +1458,7 @@ The attitude being that if you're written in the Book of Life, you know, you're 
 That is impressive. Yes,
 
 [02:28:52] Sean David Morton:  
-And them saying because there's a there's an entire body of evidence that says certain things are going to happen in regards to terrorist attacks on New York, Washington D.C., and Jerusalem, and names of people that might be responsible, and in fact countries that might be responsible for funding these attacks. And I think that's going to be I think that's going to be worked on. I mean, I'm convinced, for example, that Bush is going to win the election in the fall because he's gone through
+And them saying because there's a there's an entire body of evidence that says certain things are going to happen in regards to terrorist attacks on New York, Washington D.C., and Jerusalem, and names of people that might be responsible, and in fact countries that might be responsible for funding these attacks. And I think that's going to be worked on. I mean, I'm convinced, for example, that Bush is going to win the election in the fall because he's gone through
 
 [02:29:21] Art Bell:  
 Yeah, a landslide, I believe you. Yeah,

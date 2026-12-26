@@ -171,7 +171,7 @@ According to Dr. Nicolson, Mycoplasma incognitus was identified by the Departmen
 All right, I've got to slow you down here, Mike. Let's go back to Mycoplasma incognitus. Is that something that was originally, in your view, engineered somewhere for biological war? Did it show up naturally? Forget the connection to the AIDS part of it for a second. I've got to understand this first one.
 
 [00:33:27] Joyce Riley:  
-I believe that it was experimented with by the Department of Defense. I don't know that if it if it was developed by the DOD. I can't say that, but I can say that we know it was experimented upon.
+I believe that it was experimented with by the Department of Defense. I don't know that if it was developed by the DOD. I can't say that, but I can say that we know it was experimented upon.
 
 [00:33:39] Art Bell:  
 You don't think it occurred naturally?

@@ -446,7 +446,7 @@ Fibonacci.
 One of those.
 
 [00:51:08] Kevin Mitnick:  
-Those are God. I don't even recall. It's been so long. Basically, just a mathematical calc. I could I could look into Google, but I I don't even recall what
+Those are God. I don't even recall. It's been so long. Basically, just a mathematical calc. I could look into Google, but I I don't even recall what
 
 [00:51:18] Kevin Mitnick:  
 The Fibonacci numbers are. But anyway, so in any way, what I did is instead of writing that program, I wrote a program that would actually grab the teacher's password. It was kind of like to pull a prank on him.
@@ -914,7 +914,7 @@ Well, you know, they're chipping credit cards these days, and in fact, in Europe
 Really?
 
 [01:19:22] Kevin Mitnick:  
-So, yeah. Think about in America. Like, why would you want to bother yourself having to use all these fancy you know devices to prove who you are. When at the end of the day, it doesn't cost you a dime if you're if you're defrauded. It costs the bank. So you know people really you know don't care. But in Eastern European countries, you know it's the opposite. It's where the consumer takes the risk. So now they're interested in these you know better forms of authentication, and they're really pushing for it because they don't want to take the loss.
+So, yeah. Think about in America. Like, why would you want to bother yourself having to use all these fancy you know devices to prove who you are. When at the end of the day, it doesn't cost you a dime if you're defrauded. It costs the bank. So you know people really you know don't care. But in Eastern European countries, you know it's the opposite. It's where the consumer takes the risk. So now they're interested in these you know better forms of authentication, and they're really pushing for it because they don't want to take the loss.
 
 [01:19:52] Art Bell:  
 Fascinating. All right, we should be on some sort of track here, and I want to talk a little bit social engineering. I know you do anyway. What do you mean by what? Explain your definition of social engineering.
@@ -1235,7 +1235,7 @@ Oh, that's right. They wouldn't let you anywhere near a computer.
 Right they wouldn't let me anything near a transistor really if it had solid state you know I had to get permission to use it was it was quite it was quite interesting because again the government played me up as such a threat you know that I could start a world war by whistling into a telephone that scared the you know the
 
 [01:38:12] Art Bell:  
-I can almost I can almost hear what the prosecutor was saying. Judge, this man is so dangerous; he cannot be let near a seven-transistor radio, or the entire national defense could be. Well, I
+I can almost hear what the prosecutor was saying. Judge, this man is so dangerous; he cannot be let near a seven-transistor radio, or the entire national defense could be. Well, I
 
 [01:38:24] Kevin Mitnick:  
 Couldn't even use a fax machine. You know, it's like I had to call and get permission to use a fax machine. Eventually, that lasted about six months, and then they got tired of it because they realized how ludicrous it was. And then in the end, I even had permission to use a computer a lot sooner than the public had known about, and under the condition that I not tell the media about it, because it was all about. They were all most most of the concern was, you know, their public image. You know, the government's public image in this case. So a lot of things that I had to keep secret, as, in exchange for them lightening up on a lot of the restrictions that they had, so it's really about the.
@@ -1286,7 +1286,7 @@ Like a chat room.
 Sure.
 
 [01:40:39] Kevin Mitnick:  
-And this guy from India, whose name was Khalid Abraham, or I mean, is Khalid Abraham, and what he was doing is he's actively recruiting hackers to break into government and government, military, and DoD contractor sites. And these kids, because they were kind of lulled into the thrill of it all, one was doing it for money, one was doing it for the thrill. They were breaking into like Chinese universities, the Atomic Research Center in India, Lockheed Martin, and Boeing, and they actually actually successfully penetrated Boeing, and were able to get into their mail server from the outside. And this was through exploiting actually a known vulnerability. They put in what they call a sniffer. It's basically a program that you know captures all the network traffic, and they were able from the network traffic to obtain enough information to get further into Boeing's network. And they were able to get the schematics to the nose of the 747 aircraft for this for this guy in India, which turned out to be part of a terrorist group that may have been associated with Osama bin Laden. So, what's scary about this is, you know, are these you know foreign adversaries? Are potential terrorists trying to recruit kids, you know, or young, very young people that are impressionable on the internet into doing their dirty work for them and essentially being their cutout?
+And this guy from India, whose name was Khalid Abraham, or I mean, is Khalid Abraham, and what he was doing is he's actively recruiting hackers to break into government and government, military, and DoD contractor sites. And these kids, because they were kind of lulled into the thrill of it all, one was doing it for money, one was doing it for the thrill. They were breaking into like Chinese universities, the Atomic Research Center in India, Lockheed Martin, and Boeing, and they actually actually successfully penetrated Boeing, and were able to get into their mail server from the outside. And this was through exploiting actually a known vulnerability. They put in what they call a sniffer. It's basically a program that you know captures all the network traffic, and they were able from the network traffic to obtain enough information to get further into Boeing's network. And they were able to get the schematics to the nose of the 747 aircraft for this guy in India, which turned out to be part of a terrorist group that may have been associated with Osama bin Laden. So, what's scary about this is, you know, are these you know foreign adversaries? Are potential terrorists trying to recruit kids, you know, or young, very young people that are impressionable on the internet into doing their dirty work for them and essentially being their cutout?
 
 [01:42:11] Art Bell:  
 There is a lot of that going on. I mean, you cited just that example. Do you think there's a lot of it?
@@ -1652,7 +1652,7 @@ Don't use Internet Explorer. I mean, I heard Bill Gates recently was at some con
 And
 
 [02:03:20] Kevin Mitnick:  
-There's a lot of different programs out there. Microsoft has released one, a free one that people can use. But I've tested a lot of these, and what I did is I took there's a program, a company called SpectorSoft. SpectorSoft is the biggest commercial spyware vendor. What they do is they market products like eBlaster. It's basically a program you install on somebody's computer, and it will it will monitor everything they do and it will email it to you. And how they market it to get away with it is if you're an employer and want to watch your employees, or if you're
+There's a lot of different programs out there. Microsoft has released one, a free one that people can use. But I've tested a lot of these, and what I did is I took there's a program, a company called SpectorSoft. SpectorSoft is the biggest commercial spyware vendor. What they do is they market products like eBlaster. It's basically a program you install on somebody's computer, and it will monitor everything they do and it will email it to you. And how they market it to get away with it is if you're an employer and want to watch your employees, or if you're
 
 [02:03:54] Art Bell:  
 A parent
@@ -1724,7 +1724,7 @@ Maybe no. Yes. Did they did they ever
 Stop and ask, Kevin? I'm not violating violating anything by doing this, am I?
 
 [02:07:55] Kevin Mitnick:  
-No, they never did because it was it was very, yeah. A lot of a lot of times they would they would do a lot of the research and they'd come to me and say, Hey, this is kind of a current event, and you know, they you know, my producer would also give give give me ideas of what I should cover in the show. So it
+No, they never did because it was it was very, yeah. A lot of a lot of times they would do a lot of the research and they'd come to me and say, Hey, this is kind of a current event, and you know, they you know, my producer would also give give give me ideas of what I should cover in the show. So it
 
 [02:08:11] Art Bell:  
 Sounds
@@ -1871,7 +1871,7 @@ Hey,
 Hi, TJ.
 
 [02:15:47] Caller 7 (TJ):  
-I had a question about Internet Explorer. I've been using I've been using Firefox for about six months now, and it's such a great browser. It just blows Explorer out of the water. I have two part question. My first part was: Is it possible that Microsoft might have made Explorer vulnerable deliberately? And secondly, well,
+I had a question about Internet Explorer. I've been using Firefox for about six months now, and it's such a great browser. It just blows Explorer out of the water. I have two part question. My first part was: Is it possible that Microsoft might have made Explorer vulnerable deliberately? And secondly, well,
 
 [02:16:10] Art Bell:  
 No one at a time. Answer.
@@ -2300,7 +2300,7 @@ Right, but I mean, okay, we could guess with the other. It's the same, probably.
 I'm not saying.
 
 [02:32:00] Kevin Mitnick:  
-Hey, you know what? It's quite quite funny. I was also in a conference in New York a couple days ago, and I turned on my Nokia, and I and I just scanned to see, you know, who had Bluetooth enabled in the room. There were like three or four people, you know, and you completely when people don't realize the vulnerability of having Bluetooth on, because you could basically snag somebody's address book, you know, through Bluetooth. So, but with the your, what was your question on the wireless network again?
+Hey, you know what? It's quite quite funny. I was also in a conference in New York a couple days ago, and I turned on my Nokia, and I just scanned to see, you know, who had Bluetooth enabled in the room. There were like three or four people, you know, and you completely when people don't realize the vulnerability of having Bluetooth on, because you could basically snag somebody's address book, you know, through Bluetooth. So, but with the your, what was your question on the wireless network again?
 
 [02:32:26] Art Bell:  
 I don't even want to re ask it because we're rolling in music here to the bottom of the hour. So hold tight, we'll be right back with Kevin Mitnick. Is a guy who worries me. The whole the whole thing worries me. How much reality can the American people take? We're finding out tonight, and believe me, we'll find out tomorrow night.
@@ -2411,7 +2411,7 @@ Right.
 It went in just fine.
 
 [02:41:14] Kevin Mitnick:  
-The issues were compatibility issues with other with other software that the consumer used, and the compatibility issues. But a lot a lot of those issues have been largely worked out.
+The issues were compatibility issues with other software that the consumer used, and the compatibility issues. But a lot a lot of those issues have been largely worked out.
 
 [02:41:26] Art Bell:  
 Ah, so was it wise to wait a while before putting in Service Pack two?
@@ -2489,7 +2489,7 @@ Never imagine the company that you're conducting the transaction is it a reputab
 So you never explain man-in-the-middle really.
 
 [02:44:48] Kevin Mitnick:  
-Man-in-the-middle of attack is where it's a type of attack of where the consumer is communicating through the hacker's computer the legitimate site. So imagine that you are connecting to, you know, say you're with Washington Mutual and you're online banking. But unbeknownst to you, when you when you're connecting to your bank, you're really going through my computer, and I'm and I'm acting as the man in the middle, taking your information and relaying it to the bank, and the bank is sending me the information. I'm relaying it to you.
+Man-in-the-middle of attack is where it's a type of attack of where the consumer is communicating through the hacker's computer the legitimate site. So imagine that you are connecting to, you know, say you're with Washington Mutual and you're online banking. But unbeknownst to you, when you when you're connecting to your bank, you're really going through my computer, and I'm acting as the man in the middle, taking your information and relaying it to the bank, and the bank is sending me the information. I'm relaying it to you.
 
 [02:45:23] Art Bell:  
 Got it.

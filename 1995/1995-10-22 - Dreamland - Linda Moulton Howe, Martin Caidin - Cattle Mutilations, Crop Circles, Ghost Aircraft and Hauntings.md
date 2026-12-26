@@ -17,7 +17,7 @@ Never been over there with the board and the chain, huh?
 But so that our Dreamland listeners will understand, I had told you that I cringe every time someone says I'm an expert any one of these mysteries where we don't have any bottom line answers, and that I am fundamentally a journalist trying to get to the bottom and report facts, and so I do appreciate that change.
 
 [00:03:13] Art Bell:  
-Sure. Okay. Well, you wouldn't you wouldn't object if we wanted to come take a look in your basement for some big boards and chains.
+Sure. Okay. Well, you wouldn't object if we wanted to come take a look in your basement for some big boards and chains.
 
 [00:03:22] Linda Moulton Howe:  
 No, you can come look.
@@ -1396,7 +1396,7 @@ I understand.
 Well, more unhappy than they are impressed by what we're able to do.
 
 [02:03:59] Art Bell:  
-So lacking a complaint and tracking it, they wouldn't they wouldn't get fined. All right. How about this one from Phoenix? During your many years of investigation into strange airplane phenomena, have you ever found any evidence which might shed some new light on the disappearance of Amelia Earhart?
+So lacking a complaint and tracking it, they wouldn't get fined. All right. How about this one from Phoenix? During your many years of investigation into strange airplane phenomena, have you ever found any evidence which might shed some new light on the disappearance of Amelia Earhart?
 
 [02:04:16] Martin Caidin:  
 Negative. Negative. I believe she was lost because of very poor navigational procedures. Fred Noonan was not a good navigator, and he was a good drinker, and that was one of the main problems of that Lockheed 12, the small Electra, and that that's a tiny airplane for an incredibly big ocean.
@@ -1426,7 +1426,7 @@ Well, then I would I wouldn't want to be reporting one of those either.
 That's why the only guys that do report them are the ones that do not suffer any consequences for that report.
 
 [02:05:53] Art Bell:  
-Usually, when they're retired, when it when it doesn't matter anymore, and even then, it's hard to get. I'm sure. East of the Rockies, you're on the air with Martin Caidin.
+Usually, when they're retired, when it doesn't matter anymore, and even then, it's hard to get. I'm sure. East of the Rockies, you're on the air with Martin Caidin.
 
 [02:06:01] Caller 11:  
 Hi, Art, Martin, your stories are fascinating. I have a question, but first, can I say, Art, one of your guests had talked about the Bermuda Triangle, and he said that I think an asteroid hit in that area, and it was a magnetic force that was being that was pulling these planes into the sea.

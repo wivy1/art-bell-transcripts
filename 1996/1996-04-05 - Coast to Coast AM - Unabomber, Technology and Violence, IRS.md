@@ -83,7 +83,7 @@ Do you have any preferences? You know what I'm talking about, don't you? When I 
 Yeah, I've heard they had like those super huge stations that they used to use to block messages from the West.
 
 [00:26:56] Art Bell:  
-Well, that plus issue their own propaganda. But see, they don't have a lot to do these days, and you know you can you can get to them pretty reasonably. So that was our idea.
+Well, that plus issue their own propaganda. But see, they don't have a lot to do these days, and you know you can get to them pretty reasonably. So that was our idea.
 
 [00:27:08] Caller 2:  
 Yeah, they probably need the cash too.
@@ -193,7 +193,7 @@ That is, that is cute. Do by all means send in the 87¢. They're probably not ki
 Exactly. Well, I drive a truck. It's worth about $100,000, and they'd probably seize it.
 
 [00:30:26] Art Bell:  
-They put a chain around it so you couldn't open the door. All right. Thank you very much for the call. 87¢. People are obviously beginning to sit down and do their taxes. I got another one over here, and I'll read you here in a bit. But I find that at about this time of year, I begin encountering very unhappy people as they as they begin to do their taxes. First time caller line, you're on the air.
+They put a chain around it so you couldn't open the door. All right. Thank you very much for the call. 87¢. People are obviously beginning to sit down and do their taxes. I got another one over here, and I'll read you here in a bit. But I find that at about this time of year, I begin encountering very unhappy people as they begin to do their taxes. First time caller line, you're on the air.
 
 [00:30:56] Caller 4 (Victor):  
 Hi, Art. Hello. This is Victor. Call will I know?
@@ -1111,7 +1111,7 @@ Well, I'm not a joiner. I don't join anything. I never have been. I don't know w
 Well, what kind of organization is it? That's what I'm asking.
 
 [01:18:27] Art Bell:  
-Well, I'm sure you were able to read that in the brochures, and you know what they're concerned with-the things they're concerned with-that is-and you've just got to sit down and decide whether you associate with that, whether you agreed to the extent that you would become involved. I've just always shied away from involvement in that kind of thing. So, again, I wouldn't, I wouldn't advise you.
+Well, I'm sure you were able to read that in the brochures, and you know what they're concerned with-the things they're concerned with-that is-and you've just got to sit down and decide whether you associate with that, whether you agreed to the extent that you would become involved. I've just always shied away from involvement in that kind of thing. So, again, I wouldn't advise you.
 
 [01:18:52] Caller 19 (Ann):  
 Okay. Well, I don't know anything about political organizations and stuff, and I, so I just, I'll just toss it. I just. That's
@@ -1917,7 +1917,7 @@ Yeah, I had a question about. I've been getting some information about some pict
 Yes.
 
 [02:07:21] Caller 34:  
-About some artifacts. I don't know if you if you knew anything about that.
+About some artifacts. I don't know if you knew anything about that.
 
 [02:07:24] Art Bell:  
 Never heard a word about it.
@@ -2607,7 +2607,7 @@ Shanty World? I don't know about that.
 Some future world where we have realized that technology is the tool of the devil, and we've all given it up, trashed our microwaves, our cars, everything, gone back to living in shanties.
 
 [02:42:45] Caller 45:  
-Well, yeah, I don't exactly, I don't exactly see that happening. I don't think it's going to happen. But I wanted to talk to you about this Brando thing, the genetic engineering and stuff.
+Well, yeah, I don't exactly see that happening. I don't think it's going to happen. But I wanted to talk to you about this Brando thing, the genetic engineering and stuff.
 
 [02:42:56] Art Bell:  
 Yes.
@@ -2811,7 +2811,7 @@ Mm hmm.
 Well, thanks, Art.
 
 [02:52:37] Art Bell:  
-All right, thank you, sir. I had somebody do something very interesting, and I've got the file. He, it's another example of people having too much time on their hands. But he took the bigfoot yell, got a good recording of it, and did a digital enhancement of it, taking random noises out, and it was even, if anything, worse than the original. I should, I should get that and play it for you. The digitally enhanced Bigfoot scream-it's really awful. West of the Rockies, you're on the air. Hi.
+All right, thank you, sir. I had somebody do something very interesting, and I've got the file. He, it's another example of people having too much time on their hands. But he took the bigfoot yell, got a good recording of it, and did a digital enhancement of it, taking random noises out, and it was even, if anything, worse than the original. I should get that and play it for you. The digitally enhanced Bigfoot scream-it's really awful. West of the Rockies, you're on the air. Hi.
 
 [02:53:14] Caller 50 (Matt):  
 Hello, Art. Hello, sir. Matt from Idaho again.

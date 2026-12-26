@@ -219,7 +219,7 @@ Right. And on the initial showing, it was showed on CBS. It was a tape, you know
 Okay, what's the point?
 
 [00:22:50] Caller 6 (Don):  
-And it was showing the a man walked up to the engine, reached into the engine, and pulled something out, put it in his coat, and walked away. And then when they when they showed the tape later, that part was edited out at the later you know evening newses.
+And it was showing the a man walked up to the engine, reached into the engine, and pulled something out, put it in his coat, and walked away. And then when they showed the tape later, that part was edited out at the later you know evening newses.
 
 [00:23:09] George Noory:  
 All right. Well, thanks for your call. But let me tell you, investigators are all over the place. And they're going to get to the bottom of this. They're going to find out what happened, what brought this plane down, and every expert I talk to say this one was a very tragic accident. I'm George Noory. More of your open line phone calls just ahead on Coast to Coast AM.
@@ -396,7 +396,7 @@ All right, speak up real loudly, too, Doug, if you can.
 And the electrical engineer found these concentric concentric circles. When he stepped inside of them, there were 80 volts of static electricity coming up. Then nine one one happened, and I haven't heard anything more about the crop circles. I'm wondering if I missed the story. Is there any more news on that?
 
 [00:37:08] George Noory:  
-I don't think there is any more news. I have not heard anything either, other than those first reports that you did. I would I would be very curious, though, to get your impression on crop circles. You know, Linda Moulton Howe is a great reporter, and you know she has done some tremendous investigative work about crop circles. I'd like your take on it. Do you think these? What kind of phenomena do you think it is, or do you think it's all man-made?
+I don't think there is any more news. I have not heard anything either, other than those first reports that you did. I would be very curious, though, to get your impression on crop circles. You know, Linda Moulton Howe is a great reporter, and you know she has done some tremendous investigative work about crop circles. I'd like your take on it. Do you think these? What kind of phenomena do you think it is, or do you think it's all man-made?
 
 [00:37:33] Caller 10 (Doug):  
 Well, I think it's interesting that Richard C. Hoagland has said that he thought it was the government's way of breaking the news. I-that's you know-I've been listening to those reports and actually just started listening to the show right around that time and have listened to it faithfully since and haven't heard any more, which is why I called. But I have no idea what's going on. It all sounds amazing to me.
@@ -736,7 +736,7 @@ All right, there are many private companies in the United States working on this
 All right. What's...
 
 [01:16:28] Eugene Mallove:  
-What the world would look like with cold fusion is as follows: We would not have central power stations, in my opinion, in all likelihood. We would have small, compact units per home, or per apartment building, as an example, or in a major industrial complex. There might be one plant. Basically, the reactors would provide electricity and heat or cooling, and the cost of the produced electricity would be virtually zero. There would be no recurrent fuel cost because, really, the cost of the heavy water fraction out of water would be so minuscule compared to the value the energy, that it would it would not be a factor.
+What the world would look like with cold fusion is as follows: We would not have central power stations, in my opinion, in all likelihood. We would have small, compact units per home, or per apartment building, as an example, or in a major industrial complex. There might be one plant. Basically, the reactors would provide electricity and heat or cooling, and the cost of the produced electricity would be virtually zero. There would be no recurrent fuel cost because, really, the cost of the heavy water fraction out of water would be so minuscule compared to the value the energy, that it would not be a factor.
 
 Basically, there would be a capital cost to acquire the equipment, obviously, to produce the electricity and heat and cooling, but there would be no recurrent fuel cost. Now, this is a very alien concept to us. We're used to the idea that energy has to be expensive, or it has to at least be something that we have to pay for.
 
@@ -1146,7 +1146,7 @@ The UFO, UFO area.
 Mm-hmm.
 
 [02:09:24] Eugene Mallove:  
-I'm very interested in it. I'm a good friend of Steve Greer, and my view is, my view is that the scientific establishment again has pulled off a gigantic hoax on reality by ignoring the fact that there are interesting residues of UFO phenomena. I mean, not every light in the sky that you can't explain is possibly an extraterrestrial craft, but it certainly certainly should be studied and not ridiculed. And frankly, I am completely convinced that advanced civilizations using technologies that work on the ether, okay, as opposed to our conventional blindered physics, could come here very rapidly if they wish to, and could flit around and come in and out.
+I'm very interested in it. I'm a good friend of Steve Greer, and my view is that the scientific establishment again has pulled off a gigantic hoax on reality by ignoring the fact that there are interesting residues of UFO phenomena. I mean, not every light in the sky that you can't explain is possibly an extraterrestrial craft, but it certainly certainly should be studied and not ridiculed. And frankly, I am completely convinced that advanced civilizations using technologies that work on the ether, okay, as opposed to our conventional blindered physics, could come here very rapidly if they wish to, and could flit around and come in and out.
 
 And so, I see no no problem in the possibility that some part of the UFO phenomenon is indeed alien civilizations. Why not?
 

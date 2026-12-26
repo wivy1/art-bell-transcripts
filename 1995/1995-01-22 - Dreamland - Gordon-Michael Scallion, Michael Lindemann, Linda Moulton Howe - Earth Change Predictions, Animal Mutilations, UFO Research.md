@@ -135,7 +135,7 @@ And so over the period of the next month, I was seeing all kinds of things that 
 Gordon, you may be more of a student than, than I am, but I seem to recall that Nostradamus and others also suffered severe headaches.
 
 [00:11:22] Gordon-Michael Scallion:  
-I think my experience now, after being in this field for 15 years and meeting some very gifted intuitives and healers out there, is that that's a common trait that seems to go through it. Especially if you if you push hard trying to develop the ability, whatever level you're doing it. You know, when the body is not quite ready for it, you push too fast. These headaches, and I have observed that literally with hundreds of clients of mine and numerous very gifted people, as I said.
+I think my experience now, after being in this field for 15 years and meeting some very gifted intuitives and healers out there, is that that's a common trait that seems to go through it. Especially if you push hard trying to develop the ability, whatever level you're doing it. You know, when the body is not quite ready for it, you push too fast. These headaches, and I have observed that literally with hundreds of clients of mine and numerous very gifted people, as I said.
 
 [00:11:53] Art Bell:  
 Gordon, is it your view that the gift that you have is exactly that and relatively unique to you, or do you think that you've somehow simply developed what all of us may have?
@@ -169,18 +169,18 @@ And and then all of a sudden, I started seeing visions of the Earth as a living 
 Yes.
 
 [00:17:27] Gordon-Michael Scallion:  
-And and that's that's when I shifted my whole focus and then began to say that people need to know about what's going to be happening so they can they can prepare or hopefully if enough people get together we can modify what's going to happen.
+And and that's that's when I shifted my whole focus and then began to say that people need to know about what's going to be happening so they can prepare or hopefully if enough people get together we can modify what's going to happen.
 
 [00:17:47] Art Bell:  
 We're going to move quickly into earth changes. Do you still retain the ability to, in effect, call a human condition to, to - was, was there any healing involved, Gordon, or was it just the intuitive ability to call what it was that was wrong?
 
 [00:18:05] Gordon-Michael Scallion:  
-It was it was diagnostics. I was kind of like a giant X-ray machine. I could I could diagnose what was going on and give corrective remedies for it.
+It was it was diagnostics. I was kind of like a giant X-ray machine. I could diagnose what was going on and give corrective remedies for it.
 
 So some part of my super consciousness had this knowledge from some place. And but as far as the actual healing, that that's not something that I that I've ever done or that I'm aware of. Many people have said to me, and and I literally had hundreds of letters of people saying that you know I had I had shook their hand or something. But that is not something that that I consciously am aware of.
 
 [00:18:41] Art Bell:  
-Yes. So you don't you don't claim it?
+Yes. So you don't claim it?
 
 [00:18:43] Gordon-Michael Scallion:  
 No, I do not.
@@ -199,7 +199,7 @@ No, I haven't.
 No.
 
 [00:20:03] Gordon-Michael Scallion:  
-Very selfishly, there isn't a night that goes by when I when I don't say a prayer that I wish that I would see something different. I mean, there's so many positive things in the world, and and I really, you know, given my druthers, I would I would focus a lot on the positives, on the positive, and and in particular in children, which is a -
+Very selfishly, there isn't a night that goes by when I don't say a prayer that I wish that I would see something different. I mean, there's so many positive things in the world, and and I really, you know, given my druthers, I would focus a lot on the positives, on the positive, and and in particular in children, which is a -
 
 [00:20:25] Art Bell:  
 Right, Gordon, and I understand. We've got a break right here. We'll be right back.
@@ -244,7 +244,7 @@ Yeah. What we do is we publish in the month of February in our Earth Changes Rep
 Of course.
 
 [00:23:26] Gordon-Michael Scallion:  
-And we found that for each 100 that we had predicted, there were 13 errors, 13 misses out of out of each 100.
+And we found that for each 100 that we had predicted, there were 13 errors, 13 misses out of each 100.
 
 [00:23:37] Art Bell:  
 All right, that helps us judge what we're going to hear. That's incredible. That's absolutely incredible, and that was for '94. I have here your '95 predictions.
@@ -300,7 +300,7 @@ So, what I've learned is that these three visions are are three aspects of the s
 Do you interpret then the brightest one as the most probable reality?
 
 [00:28:35] Gordon-Michael Scallion:  
-Yes, and and then eventually what happens is that if I see a - I see many visions that I don't see again, and I and I don't publish those. I only publish the visions that I see at least three times. If I see the same vision three times over a period of weeks or months or even years, then I will publish it.
+Yes, and and then eventually what happens is that if I see a - I see many visions that I don't see again, and I don't publish those. I only publish the visions that I see at least three times. If I see the same vision three times over a period of weeks or months or even years, then I will publish it.
 
 I've learned. Usually by the time I see it for the third time, it's usually just one screen, and the other two screens are kind of a grayish color, and kind of washed out in less detail. And what that tells me is that the other two probabilities no longer are are there. That, that the - that what I'm seeing is probably going to occur.
 
@@ -318,7 +318,7 @@ I've had to literally train myself to be able to shut them off because after the
 
 So what happens is the visions are still running, and I kind of see through them. It's kind of like I just I fix my eyes and kind of a stare glaze, and I'm able to see right through the vision and then focus on something far, farther away.
 
-Because typically the visions that I'm seeing them, even though they're in my mind's eye, to me they appear to be three or four feet in front of me when I'm looking at them. I can even see periphery vision of these of these trees. But I've learned to be able to tune around it. But the vision will just keep running, and then if I don't pay attention to it, the vision will come back.
+Because typically the visions that I'm seeing them, even though they're in my mind's eye, to me they appear to be three or four feet in front of me when I'm looking at them. I can even see periphery vision of these trees. But I've learned to be able to tune around it. But the vision will just keep running, and then if I don't pay attention to it, the vision will come back.
 
 [00:30:58] Art Bell:  
 As though it's not finished. It's gonna, it's gonna play to you either now or later.
@@ -382,7 +382,7 @@ For example?
 [00:35:41] Gordon-Michael Scallion:  
 I've been predicting for two years that we're going to have a birth of a new volcano in California, Mammoth Lakes. There's indications now that something is going on there. There's enough geologists working in that area right now trying to figure out what's causing all the trees to die and things that are going on. If that should become a reality, that's a signal, and and we would, you know, if all of a sudden we start seeing on the news that this volcano is beginning to break the ground, starting to come out with some venting and some steaming, then then within probably within weeks we would see the quake.
 
-Another warning sign I've been given kind of a sequence scenario. The scenario was that a quake would hit in Japan first. This would be within within a period of about two weeks. We would see four quakes in the world in specific places with magnitudes that would be greater than seven. The sequence was that it would happen first in Japan. The next sequence would be is that we would see something that would occur in the Indian Ocean, someplace. The third sequence would be is it would go back to Japan, and then the fourth sequence is is that it would hit the west coast of the United States, and specifically here, I've targeted Palm Springs, but I really see this almost as a fracture in the in the in the ground. So I see it much larger than that.
+Another warning sign I've been given kind of a sequence scenario. The scenario was that a quake would hit in Japan first. This would be within within a period of about two weeks. We would see four quakes in the world in specific places with magnitudes that would be greater than seven. The sequence was that it would happen first in Japan. The next sequence would be is that we would see something that would occur in the Indian Ocean, someplace. The third sequence would be is it would go back to Japan, and then the fourth sequence is is that it would hit the west coast of the United States, and specifically here, I've targeted Palm Springs, but I really see this almost as a fracture in the ground. So I see it much larger than that.
 
 So if this sequence starts now, this sequence may have begun, but my sense is is that at least I'm hopeful that this quake will come later in the year rather than earlier, because I haven't had any visions since the Japan quake, other than more quakes in Japan. So those are two scenarios to watch for that would be early warning signs. Yes, if the sequence starts of the fourth, these things will all occur within a matter of two to three weeks.
 
@@ -402,7 +402,7 @@ There's triggers that that there's like three triggers, and the triggers that I 
 Gordon, what's the range of damage? Can you tell us about that at all? The extent range.
 
 [00:38:43] Gordon-Michael Scallion:  
-I'm not sure that I even understand what I see. I can I can only describe what the what the what the vision that's indelibly marked in my brain because this particular quake of the prophecy in 1989 that was given to me was that there would be three quakes in California before even larger things happen. The first one, they said it would be, you know, about a six, and it would occur, you know, in the LA area, and I defined where it was, the magnitude and the epicenter. Then it said it would it would follow by a quake that would be larger in the seven range, and that would occur a few months later. And then the third one would be larger, which would be in the eight range, 8.3 range. Now that has not occurred yet. The first the first two quakes have occurred.
+I'm not sure that I even understand what I see. I can only describe what the what the what the vision that's indelibly marked in my brain because this particular quake of the prophecy in 1989 that was given to me was that there would be three quakes in California before even larger things happen. The first one, they said it would be, you know, about a six, and it would occur, you know, in the LA area, and I defined where it was, the magnitude and the epicenter. Then it said it would it would follow by a quake that would be larger in the seven range, and that would occur a few months later. And then the third one would be larger, which would be in the eight range, 8.3 range. Now that has not occurred yet. The first the first two quakes have occurred.
 
 So the the one that I've been watching, or this this Palm Springs area quake, rips all the way to Bakersfield, so it goes from Palm Springs to Bakersfield. If you get your map out and draw a line between those two, you'll have a pretty good idea of the terror that I'm seeing. What I saw was that it was clearly Los Angeles, and I've been there a couple of times, and so I'm familiar with the city. And the thing that disturbed me was that when I saw the vision, all I could see was this glitter everywhere, and I thought it was water at first. I thought water had come in.
 
@@ -584,7 +584,7 @@ Cities themselves are going to be the most difficult place to be. Rural areas ar
 [00:58:54] Gordon-Michael Scallion:  
 If you look at Manhattan themselves, And Manhattan is is going to be devastated before the end of this decade. Everything comes over a bridge or an aqueduct.
 
-You lose water, and all we have to do is just look at what's going on in Kobe. I mean, here was an earthquake preparedness country, and and they had drills and they and they really worked at this, and yet all of that, I'm convinced that the people, many of the people who who were saved, were saved from an intuitive flash, you know, to maybe be away that day or to pay attention to your dreams that that are constantly giving us guidance.
+You lose water, and all we have to do is just look at what's going on in Kobe. I mean, here was an earthquake preparedness country, and and they had drills and they really worked at this, and yet all of that, I'm convinced that the people, many of the people who who were saved, were saved from an intuitive flash, you know, to maybe be away that day or to pay attention to your dreams that that are constantly giving us guidance.
 
 [00:59:29] Art Bell:  
 So much of it came to naught. The earthquake buildings that wouldn't fall down, the highways and railway trestles that wouldn't fall down. Gordon, they all fell down.
@@ -610,13 +610,13 @@ Yes, this is a one of my visions back in ninety-two, eighty-two rather, guided m
 Is New Hampshire through all of this that's coming, Gordon, a good place to be?
 
 [01:01:11] Gordon-Michael Scallion:  
-Parts of it are the fifty miles from where I am would not be towards the coast. Anything anything near a coastal area or any kind of a tributary, a river, major rivers like the Saint Louis, Saint Lawrence Seaway, or the Mississippi, which which will break all the way and go down to the Gulf. So you want to be away from water. And I, and personally, I love water. So you know, given my choice, I would, I would still be down in Florida. But the place where I am is, my visions have indicated is a is a solid long term area.
+Parts of it are the fifty miles from where I am would not be towards the coast. Anything anything near a coastal area or any kind of a tributary, a river, major rivers like the Saint Louis, Saint Lawrence Seaway, or the Mississippi, which which will break all the way and go down to the Gulf. So you want to be away from water. And I, and personally, I love water. So you know, given my choice, I would still be down in Florida. But the place where I am is, my visions have indicated is a is a solid long term area.
 
 [01:01:47] Art Bell:  
 Well, you mentioned Florida just before we go. You predict hundred mile an hour winds hitting the south, hitting Florida. I guess the Florida Keys, Georgia, the southeast.
 
 [01:01:59] Gordon-Michael Scallion:  
-Yeah, that that has occurred since I since I published that back in early December. But there's more. I see a lot more wind coming, and it's not just in the hurricane season, but I but I see it occurring in the spring, and continuing like I said, ninety-five is going to be, you know, the year of the strong winds, and you're going to see that everywhere, not just just in Florida, but you're going to going to be across the country.
+Yeah, that that has occurred since I published that back in early December. But there's more. I see a lot more wind coming, and it's not just in the hurricane season, but I see it occurring in the spring, and continuing like I said, ninety-five is going to be, you know, the year of the strong winds, and you're going to see that everywhere, not just just in Florida, but you're going to going to be across the country.
 
 [01:02:27] Art Bell:  
 Gordon, it's an incredible immediate future you have drawn for us. Very sobering. I want to thank you for being here. You've agreed to come on perhaps later in the year. We desperately want to have you on again. Sorry, this is all the time we have. But boy, what a pleasure!
@@ -1037,7 +1037,7 @@ And I just wanted to know, basically, the abduction theory.
 Yes.
 
 [01:44:05] Caller 2:  
-Yes. I went to bed one night and woke up the next morning with a funny scar on my arm and some strange memories of something that I really don't remember actually happening, but I can't I can't explain it. And I was just wondering, you know, why
+Yes. I went to bed one night and woke up the next morning with a funny scar on my arm and some strange memories of something that I really don't remember actually happening, but I can't explain it. And I was just wondering, you know, why
 
 [01:44:24] Art Bell:  
 How much credibility he gives to these abduction things?
@@ -1250,7 +1250,7 @@ Well, let's - you know what we have to notice is that weather in general is beco
 Okay, then okay, Michael. Then the and this is important to me. The extreme is real. I sit here as a talk host, reporting on this kind of thing all the time. I say, hey, look, the weather is stranger now. The earthquakes are more now, but I'm never sure, Michael. And I know that you do this kind of work. So, in other words, when we say it is getting more extreme, we're right?
 
 [01:56:49] Michael Lindemann:  
-Yes, you are. You are right, and we have to be very careful because, having said, we see a tendency toward more extreme. For example, we see a tendency toward higher mean global temperatures. Only a few tenths of a degree, but it is there. We have to ask ourselves: Is this within natural variation? Because there are cycles. They run a long period of time. They do not necessarily mean we're heading for you know global catastrophe. These cycles have a way of turning around. The planet is highly absorptive of these of these changes. So we don't know yet whether this really points to disaster.
+Yes, you are. You are right, and we have to be very careful because, having said, we see a tendency toward more extreme. For example, we see a tendency toward higher mean global temperatures. Only a few tenths of a degree, but it is there. We have to ask ourselves: Is this within natural variation? Because there are cycles. They run a long period of time. They do not necessarily mean we're heading for you know global catastrophe. These cycles have a way of turning around. The planet is highly absorptive of these changes. So we don't know yet whether this really points to disaster.
 
 But we have to say if, for example, human behavior is contributing as it may be to the so-called global warming effect, and there are people who say that's not really happening. I happen to think it is, Art. But it's up for grabs. We don't have proof. Okay, so we have to just say, well, okay. How does the data fall today? In my book, the data says we are contributing to the changing climate toward more extreme, and we should behave ourselves in a way that would ameliorate that. That's what I would say.
 

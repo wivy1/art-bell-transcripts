@@ -346,7 +346,7 @@ I'm well aware of where you are, and yes, I'm aware of what's been going on. You
 And I somewhere I have a picture of it. The cuts were like a laser. I mean, no blood, no nothing. They it took the off my calf. It took the over the nose and on the cheek, the hide, and then where the udder would be.
 
 [00:38:01] Art Bell:  
-If you if you have any way to scan that photograph and send it to me, I would really like that.
+If you have any way to scan that photograph and send it to me, I would really like that.
 
 [00:38:07] Caller 6 (Morris):  
 Okay, what where would I send it to?
@@ -545,7 +545,7 @@ You triple the assimilation of available oxygen. Now that's incredible.
 You triple. Wait a minute. You triple the assimilation of of
 
 [00:54:04] Carl Edward Baugh:  
-Oxygen. That's correct, but it requires the pressure to do so. For instance, the hemoglobin in the blood is saturated with four oxygen molecules, and you can't you can't improve on that. No matter how much oxygen you run through the respiratory system, you can't improve on four oxygen molecules being assimilated. But if you nearly double the atmospheric pressure, then the additional pressure drives the oxygen into the blood plasma. That's the secret.
+Oxygen. That's correct, but it requires the pressure to do so. For instance, the hemoglobin in the blood is saturated with four oxygen molecules, and you can't improve on that. No matter how much oxygen you run through the respiratory system, you can't improve on four oxygen molecules being assimilated. But if you nearly double the atmospheric pressure, then the additional pressure drives the oxygen into the blood plasma. That's the secret.
 
 [00:54:39] Art Bell:  
 All right. Well, what happens when either humans or plant life or whatever is in this? early creation of the way it used to be? What what happens?
@@ -1659,7 +1659,7 @@ Want to talk about the Sphinx?
 Yeah.
 
 [02:32:12] Art Bell:  
-All right, all right, all right, Doctor. The Sphinx. They can date the water erosion and all that to I don't know twelve, thirteen thousand years, and they're even talking about a lot more years now, that would that would seem to be a problem, Doctor.
+All right, all right, all right, Doctor. The Sphinx. They can date the water erosion and all that to I don't know twelve, thirteen thousand years, and they're even talking about a lot more years now, that would seem to be a problem, Doctor.
 
 [02:32:25] Carl Edward Baugh:  
 Okay, I have read John Anthony West's book. I have his book; have a copy. Find it very interesting. I don't simply exclude myself to those who agree with me totally. I want to be a thinker. I have seen the Sphinx in person, and I've climbed Cheops Pyramid adjacent to the Sphinx. Made a radio broadcast atop Cheops Pyramid.
@@ -1725,7 +1725,7 @@ That's right.
 Well, that is infinite velocity of light.
 
 [02:35:44] Art Bell:  
-Well, well, it could be creation, though. Well, this is where this is where people like yourself and scientists might have a meeting. Not you particularly, because you're talking six thousand years, but people who believe that that that God, in fact, was the creative force that there was nothing essentially. That that's consistent with theoretical physicists who say there was no time, there was no space, there was nothing, and then there was something. Now they don't try to. They don't even try to explain the instant prior to the Big Bang. And it seems to me that's where people like you and theoretical physicists might sit down and be able to have a decent conversation because why couldn't God have a hand in that instant?
+Well, well, it could be creation, though. Well, this is where people like yourself and scientists might have a meeting. Not you particularly, because you're talking six thousand years, but people who believe that that that God, in fact, was the creative force that there was nothing essentially. That that's consistent with theoretical physicists who say there was no time, there was no space, there was nothing, and then there was something. Now they don't try to. They don't even try to explain the instant prior to the Big Bang. And it seems to me that's where people like you and theoretical physicists might sit down and be able to have a decent conversation because why couldn't God have a hand in that instant?
 
 [02:36:37] Carl Edward Baugh:  
 Well, I have on staff a degreed physicist, Doctor Larry Mitcham, and I think we should actually address all primary issues so we're not pursuing he arguing any of them?

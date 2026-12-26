@@ -209,7 +209,7 @@ You're disabled. All right, and you obviously have some independent means, I gue
 Yeah.
 
 [00:07:45] Art Bell:  
-Yeah. All right. So then what? I mean, what what next? And where did where did this go? We're three years is a long time.
+Yeah. All right. So then what? I mean, what what next? And where did this go? We're three years is a long time.
 
 [00:07:52] Lawrence Notts:  
 Yeah. Well, I asked it. I thought maybe it was good. I said, if you're good, touch my hand and grab me by the arm. I said, I said, if you're good, touch my hand and grab me by the arm again. Grabbed it. Slid right down to my wrist and stopped. I said, well, if you're definitely bad, hit me on the hand. He hit me on the hand three times.
@@ -278,7 +278,7 @@ Well, we had taken 98 summer to ride bikes on Sundays, and I had recently went u
 Right.
 
 [00:11:07] Sonny Nestor:  
-So I left the house, and a couple days later I went. What the heck did I do with that hat? And I left it down there for now that might be a mundane thing for some at all. You just bought a hat, you've left it there. But it, but something drew me to the house that evening. I don't know why. I left the hat. So the following Saturday, I called, and his mother answered the phone, and I said, I asked her about this thing. She said, Well, something really did happen that Sunday night, really terrible. And I said, Well, I need my hat. I said, You had ever had any experiences about this? His mother, Orpha, and she had, and she said it went into her legs and done some other things with the grandchildren and everything. And so I got kind of nervous, and I went down to the preacher down here and had a couple crosses anointed and carried them in my carried one in my pocket and left one on top of the bed just to be safe. I maybe that's overly safe, but you know if you if you believe in one spirit, you got to believe in good and bad.
+So I left the house, and a couple days later I went. What the heck did I do with that hat? And I left it down there for now that might be a mundane thing for some at all. You just bought a hat, you've left it there. But it, but something drew me to the house that evening. I don't know why. I left the hat. So the following Saturday, I called, and his mother answered the phone, and I said, I asked her about this thing. She said, Well, something really did happen that Sunday night, really terrible. And I said, Well, I need my hat. I said, You had ever had any experiences about this? His mother, Orpha, and she had, and she said it went into her legs and done some other things with the grandchildren and everything. And so I got kind of nervous, and I went down to the preacher down here and had a couple crosses anointed and carried them in my carried one in my pocket and left one on top of the bed just to be safe. I maybe that's overly safe, but you know if you believe in one spirit, you got to believe in good and bad.
 
 [00:12:03] Art Bell:  
 You do what you believe.
@@ -392,7 +392,7 @@ Well, in a certain way, they burn your eyes, but they don't feel like a pin pric
 No, no, no.
 
 [00:16:18] Sonny Nestor:  
-And this is what happened to my left eye first, and within a matter of seconds, my left eye, then my right eye, and I was and and it hurt at that time when it when it felt like it pricked my eye.
+And this is what happened to my left eye first, and within a matter of seconds, my left eye, then my right eye, and I was and and it hurt at that time when it felt like it pricked my eye.
 
 [00:16:33] Art Bell:  
 Like somebody was putting a pin in your eye.
@@ -725,7 +725,7 @@ Every night.
 Every night. Well, recently, I think last week it skipped one night, and and maybe it was two nights last week it skipped. But that's the first time that skipped since this stuff started three years ago.
 
 [00:37:22] Art Bell:  
-Probably doesn't make much difference to you because you've got to assume it's there if it's if it's there every other night.
+Probably doesn't make much difference to you because you've got to assume it's there if it's there every other night.
 
 [00:37:27] Lawrence Notts:  
 Yeah. So even even when don't get to shake in the bed, that thing can actually read your thoughts. Now the Bible says, guard well your thoughts, because even your thoughts are heard in heaven. So I thought that was a little bit extreme, but that thing I can think of. If I'm laying in the bed and I want to know if it's around, my first lay down or something, but still there. All I have to do is just think, monkey. Don't you shake the bed, and that bed will start up and down. I don't have to say nothing. All I have to do is just think it, and that thing can hear your thoughts just like if they was just as if he was talking out loud.
@@ -1091,7 +1091,7 @@ I did that around the graveyard.
 Yeah, I I that that's what I've just heard this last half hour, and so I'm a little bit unsure. I'm unsure of what to tell you to do. I think I would like to see those videotapes. You know, to a lot of people, Lawrence, what you have on those tapes is evidence of either the survival of spirit after death, or maybe of evil personified in some sort of spirit. You know, I don't know how to put it, but in other words, you have very, very, very important evidence in the eyewitness testimony of your friend.
 
 [00:58:22] Lawrence Notts:  
-I'm sure one thing is, if you if you wondered whether the Bible was right or not, when something like that comes to messing with you, he won't have any trouble believing what the Bible tells you.
+I'm sure one thing is, if you wondered whether the Bible was right or not, when something like that comes to messing with you, he won't have any trouble believing what the Bible tells you.
 
 [00:58:37] Art Bell:  
 All right, my friend, listen. I'll tell you what. I'm going to give your number to somebody who can perhaps help you with your permission. I'll do that. All right. Okay. And you see about getting. Don't ever send me the original, but send me a copy of those videotapes. All right.
@@ -2324,7 +2324,7 @@ Harlot. The name Harlot. A lot of you will remember. Some of you may not ever ha
 Hi, Art, Dr. Katia, Lauri. What I was saying is that I don't feel that reincarnation conflicts with the Bible. What I was saying is that the Bible I read today just doesn't talk about it. And I know your guest talked about that it used to be there and now it's not. And I don't know much about that, but what I do know is that I don't spend much energy on it because in my faith, me being a Christian, God tells me that I only have to dwell on those things that'll save my salvation. You know what that'll save me, and that's why I don't dwell on much. The question I have for your guest is: I'm really interested if these two ladies have ever met Christians that were not shaken their faith by the subject of reincarnation.
 
 [02:23:08] Art Bell:  
-All right, yeah, it is interesting. If you if you discuss reincarnation with people of the Christian faith, does it always when you when you tell them what you know, ladies, about its once being what we knew to be true and then in essence voted out by human beings, taken out by human beings, does that shake Christians in every case almost?
+All right, yeah, it is interesting. If you discuss reincarnation with people of the Christian faith, does it always when you tell them what you know, ladies, about its once being what we knew to be true and then in essence voted out by human beings, taken out by human beings, does that shake Christians in every case almost?
 
 [02:23:36] Katia Romanoff:  
 No, absolutely not. Many Christians are working on their religious beliefs now, evolving them to fit the modern world. We have Christo pagans, we have Judeo Christians. There are Wiccan Christians. Many people are bringing the earth-based traditions and the traditions of ancient Judaism and merging them with their Christianity. And if that and Buddhism, a lot of people are merging that with Christianity because we need a new modern faith. We need a new myth, as they say.
@@ -3248,7 +3248,7 @@ Well,
 That's my own little pet thing that I've been following for years.
 
 [03:18:43] Caller 11:  
-Yeah, you and me both. Because of the fact is that just through the common sense, where if you're if you're taking on this type of energy, where is that energy going to go?
+Yeah, you and me both. Because of the fact is that just through the common sense, where if you're taking on this type of energy, where is that energy going to go?
 
 [03:18:51] Art Bell:  
 Yeah, I talked. You know, I talked to Jim Berkland about this, and he went, Yeah, right. So it'll be interesting to watch the next few days in more ways than one.

@@ -2714,7 +2714,7 @@ Right.
 and asked about the meeting were actually—were given information indicating there were meetings going on.
 
 [03:01:51] Caller 19:  
-See, I guess, like I say, if you if you do the homework or something, and the numbers that he uses, they do pop up. And this is from literature that's, you know, God knows how old this stuff is.
+See, I guess, like I say, if you do the homework or something, and the numbers that he uses, they do pop up. And this is from literature that's, you know, God knows how old this stuff is.
 
 [03:02:01] Art Bell:  
 And then we jump to sale prices for Old Navy store clothing.
@@ -2954,7 +2954,7 @@ I mean, it's on the obviously on the other side of the border. Just
 Flint is north and west of Detroit.
 
 [03:11:37] Art Bell:  
-Uh huh. Well, my guess would be you would you would hear us blasting away from Windsor. Well,
+Uh huh. Well, my guess would be you would hear us blasting away from Windsor. Well,
 
 [03:11:43] Caller 21:  
 great show, Art. I really, I really, you know, most nights I just can't. I turn down my radio, and the other guys come in the morning, but I listen to you until you go off at six.
@@ -3158,7 +3158,7 @@ Just waiting.
 Mm-hmm.
 
 [03:18:20] Art Bell:  
-What do you, what do you think would key their invasion?
+What do you think would key their invasion?
 
 [03:18:27] Caller 23:  
 Speculating, and I think it's more of a game. It's a game against the grays, with them, and I think it is happening. How involved this is with Nostradamus, and in that era,

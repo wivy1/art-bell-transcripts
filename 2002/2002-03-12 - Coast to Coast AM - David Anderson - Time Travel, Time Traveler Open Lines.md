@@ -1756,7 +1756,7 @@ Okay, fine, but you're not ruling out what I just said.
 I am not ruling out what you just said. There's no matter of fact. If any of us, it's kind of for us. It's the holy grail of space time physics to be able to actually jump into a field and.
 
 [01:45:45] Art Bell:  
-Doctor. Okay, doctor. If I if I were to do that, and now we'll enter the realm of speculation, specifying that having specified that, if I sat in this chair in the field and I went three years into the future, what would you see in the chair after I left?
+Doctor. Okay, doctor. If I were to do that, and now we'll enter the realm of speculation, specifying that having specified that, if I sat in this chair in the field and I went three years into the future, what would you see in the chair after I left?
 
 [01:46:06] David Anderson:  
 What would what would be seen in the chair after you left? At that rate, when you went went into the field, this I'm talking purely optical now. I'm not talking about moving into a parallel universe or anything like that. Purely optical. If we accelerated that time rate field, we would see the field become black, and essentially you disappear. You we wouldn't be able to see you. The field would have a very opaque appearance.
@@ -2371,7 +2371,7 @@ Yes, we we actually actually in the the current one that we've done, we've put t
 Have you well then you've taken an operating say video camera to the point where it begins to disappear?
 
 [02:24:36] David Anderson:  
-No, well when the camera is inside, we put a very small digital camera and recorder inside the field with an object, a target object in front of the lens, we showed that as we as we retarded the field or accelerated the field, and we saw the opaqueness from the outside is that the video was pretty much undisturbed except for some interference, minor interference. So the question was was that camera still seeing the object inside the field when we started the field? The answer was yes. So they're still there somewhere.
+No, well when the camera is inside, we put a very small digital camera and recorder inside the field with an object, a target object in front of the lens, we showed that as we retarded the field or accelerated the field, and we saw the opaqueness from the outside is that the video was pretty much undisturbed except for some interference, minor interference. So the question was was that camera still seeing the object inside the field when we started the field? The answer was yes. So they're still there somewhere.
 
 [02:25:08] Art Bell:  
 So what would what did when you prior to doing that experiment what did you expect to see?

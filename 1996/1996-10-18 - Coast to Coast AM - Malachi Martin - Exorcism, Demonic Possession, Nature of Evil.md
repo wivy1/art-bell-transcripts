@@ -793,7 +793,7 @@ This is like going to war. It's very much like going to war.
 You know what? What most people don't realize is that there's a spiritual war on, and as Saint Paul says, it's a war with the spirits. It's a war the with the forces of evil, the invisible forces that want men's souls.
 
 [01:44:10] Art Bell:  
-Are there times, as a priest, where even the very best of men, doctors, sometimes fear war. Reasonably, does a priest sometimes fear entering this war when you when you know you are about to meet up once again with the worst?
+Are there times, as a priest, where even the very best of men, doctors, sometimes fear war. Reasonably, does a priest sometimes fear entering this war when you know you are about to meet up once again with the worst?
 
 [01:44:28] Malachi Martin:  
 Yes, there's always that fear. And a very old exorcist gave me advice years ago in Ireland. I mentioned this to him, and he said, "Okay, but listen, learn to measure your love of God by the amount of fear in your heart," which is a very profound statement.
@@ -904,7 +904,7 @@ As we all shall.
 As we all shall.
 
 [01:50:57] Art Bell:  
-So even today, if you encountered it, you would you would still do it.
+So even today, if you encountered it, you would still do it.
 
 [01:51:03] Malachi Martin:  
 Oh yes, I would. Oh yes, I would. Because the commiseration, the human compassion, and the pity that the Holy Spirit puts in your heart impels you, because they are miserable and they make appeals to you. Unless they're completely possessed.
@@ -1633,7 +1633,7 @@ You know, you give something which is of your very soul, and we willingly do it 
 So then, when it happens to a priest or somebody of great faith or service to God, it is it is harder, it is deeper. It's...
 
 [02:50:37] Malachi Martin:  
-It is, and you know that if you if you were to get close to the present Pope, that's what strikes you about him at certain moments, the complete draining of his spirit. I remember I had to convey a message to him once he came home from a ten day tour of the Far East, and...
+It is, and you know that if you were to get close to the present Pope, that's what strikes you about him at certain moments, the complete draining of his spirit. I remember I had to convey a message to him once he came home from a ten day tour of the Far East, and...
 
 [02:50:58] Art Bell:  
 Doctor, Doctor, we're at the top of the hour. Are you constitutionally capable of another hour?
@@ -1966,7 +1966,7 @@ Pedophilia.
 Yes,
 
 [03:19:05] Malachi Martin:  
-There have. There's no doubt about it. There is a plague of pedophilia. Now, by the way, look out. There are 55,000 something, 55,000 priests in the dioceses of America, and of that, of that amount of 55,000, about approximately 2 to 4% have been found guilty of pedophilia. Have been pedophiliacs. It's still too much. and there's no Darabul. There's been a plague, and it's been worsened because of the policy of bishops to cover things up. Whereas, if you find a pedophile priest or layman, you go to the nearest precinct and report him. In my book, yes, but they didn't do that. They covered it up, and they transferred the man to another parish with more little boys and little girls to be violated, and therefore they have had a very severe amount of trouble. And by the way, since 1985, the church in America has spent well over $500 million or $600 million in out-of-court settlements.
+There have. There's no doubt about it. There is a plague of pedophilia. Now, by the way, look out. There are 55,000 something, 55,000 priests in the dioceses of America, and of that amount of 55,000, about approximately 2 to 4% have been found guilty of pedophilia. Have been pedophiliacs. It's still too much. and there's no Darabul. There's been a plague, and it's been worsened because of the policy of bishops to cover things up. Whereas, if you find a pedophile priest or layman, you go to the nearest precinct and report him. In my book, yes, but they didn't do that. They covered it up, and they transferred the man to another parish with more little boys and little girls to be violated, and therefore they have had a very severe amount of trouble. And by the way, since 1985, the church in America has spent well over $500 million or $600 million in out-of-court settlements.
 
 [03:20:03] Art Bell:  
 Oh my!
@@ -2104,7 +2104,7 @@ Would you be surprised if there is something very ancient found there?
 No, no, no, no. See, the soil of Egypt and of Palestine in general preserves things because it's dry. And I'm convinced that one of these days we're going to find the most extraordinary things, like, for instance, a copy of the Bible coming from pre-exilic times-that is, before the Babylonian captivity. That's about 580 BC. Which would be tremendous to find.
 
 [03:34:42] Art Bell:  
-And if we if we did, what would you imagine might be within that would cast doubt on much of what we believe?
+And if we did, what would you imagine might be within that would cast doubt on much of what we believe?
 
 [03:34:50] Malachi Martin:  
 It wouldn't. It would confirm.

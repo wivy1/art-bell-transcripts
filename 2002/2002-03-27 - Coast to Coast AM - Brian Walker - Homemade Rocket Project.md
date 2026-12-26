@@ -953,7 +953,7 @@ No, no. She's quite a bit younger. She's twenty. She'll be 29 in April.
 29\.
 
 [01:21:19] Brian Walker:  
-Yeah. Well, I want to have I want to have a child of my own. She wants to have another one, so it was imperative to find someone you know younger.
+Yeah. Well, I want to have a child of my own. She wants to have another one, so it was imperative to find someone you know younger.
 
 [01:21:27] Art Bell:  
 Wow. All right. Well, boy, you have had a rich, full life here of late, haven't you?
@@ -1298,7 +1298,7 @@ It'll well break the sound barrier very quickly once it you know it within the f
 Now I've broken the sound barrier. I've been in a jet, broken the sound barrier twice, a Mach two and better. How would you describe the feeling that you have when you break the sound barrier?
 
 [01:39:45] Brian Walker:  
-Well, you know when we when I broke the sound barrier in the MiG, I didn't even know it. The only way I could tell was looking at the instruments, all the instruments that depend upon airflow, you know, vertical or the airspeed indicator and stuff. Just as you reach that point, they flutter, and other than that, I didn't have any I didn't have any feeling that I was breaking the sound barrier.
+Well, you know when we when I broke the sound barrier in the MiG, I didn't even know it. The only way I could tell was looking at the instruments, all the instruments that depend upon airflow, you know, vertical or the airspeed indicator and stuff. Just as you reach that point, they flutter, and other than that, I didn't have any feeling that I was breaking the sound barrier.
 
 [01:40:07] Art Bell:  
 That sounds very interesting because I went to Paris on the Concorde, and of course it's a very smooth flight, probably unlike the MiG. But in the Concorde, when we hit Mach one, you could kind of feel a sort of a slight backward and then a slight forward motion. It was very subtle, but you could sort of feel a slight backward and then a forward motion. It was kind of it was really interesting. Same deal at Mach two.

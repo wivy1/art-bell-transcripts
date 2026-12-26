@@ -551,7 +551,7 @@ Was what looked to be a pile of stones. Now you remember the legend, right? They
 In other words, these two little kids scared to death. They had disturbed a sacred area, piled the rocks. Okay, yes.
 
 [01:03:48] Boris Said:  
-There were clearly some signs of disturbed stones down there in the bottom of that in the bottom of that well, and I just filed that knowledge away, and we went on, and we did our film, and we left, and so forth, and so on. And now the scene shifts, and we're back in 1996. And I said, when it turned out that we were not going to be allowed to drill a hole down into the room,
+There were clearly some signs of disturbed stones down there in the bottom of that well, and I just filed that knowledge away, and we went on, and we did our film, and we left, and so forth, and so on. And now the scene shifts, and we're back in 1996. And I said, when it turned out that we were not going to be allowed to drill a hole down into the room,
 
 [01:04:10] Art Bell:  
 Right?

@@ -154,7 +154,7 @@ He promised to help me, and at least because first of all he didn't know anythin
 All right, Luba, Luba, Luba. We're at the bottom of the hour. Hold on, we'll be right back. Luba Brezhnev is my guest, and she will be as we will be right back.
 
 [00:20:54] Art Bell:  
-Top of the morning to you. My guest is Luba Brezhnev, the niece of Leonid Brezhnev. She's got a lot to talk about with this, with regard to Russian. We'll get back to it in a moment. Once again, Luba Brezhnev, Luba, when you when you were very young, your parents must have tried to initiate you, as everybody else was in the Soviet Union, into communism. How did you resist that? Were you just a very rebellious young lady, or what happened?
+Top of the morning to you. My guest is Luba Brezhnev, the niece of Leonid Brezhnev. She's got a lot to talk about with this, with regard to Russian. We'll get back to it in a moment. Once again, Luba Brezhnev, Luba, when you were very young, your parents must have tried to initiate you, as everybody else was in the Soviet Union, into communism. How did you resist that? Were you just a very rebellious young lady, or what happened?
 
 [00:21:48] Luba Brezhneva:  
 Ah, first of all, my parents were divorced, and my mother got remarried.
@@ -552,7 +552,7 @@ Yeah, because now it's a you know a lot of young people. I mean, even children, 
 Yes, yes, yes,
 
 [00:58:00] Luba Brezhneva:  
-Among these children. And you understand that the most dangerous criminal people are the children because they don't they don't have any responsibility.
+Among these children. And you understand that the most dangerous criminal people are the children because they don't have any responsibility.
 
 [00:58:10] Art Bell:  
 Well, Luba, a year ago I went to communist China. I went to Canton. I went on up into China, and I noted two things. One, somebody was always watching me. But two, it was very very safe. It was very safe. A very few people, a very little crime. Many people, of course, but very little crime. And that is what so many of the Russian people, I guess, miss, isn't it? Now many of them have no bread at all. Before they had to wait in a long line for bread.
@@ -1051,7 +1051,7 @@ This is a third time caller from Denver. My name is Brian.
 Yes, Brian. Good to have you.
 
 [01:40:08] Caller 13 (Brian):  
-Yeah, good to be on. I just wanted to say that. Well, yeah, it's looking pretty pretty grim as far as well Bill Clinton goes. But I have a feeling that if he's if he's our next president again, he's going to invoke the wrath of God on this country. I just feel that.
+Yeah, good to be on. I just wanted to say that. Well, yeah, it's looking pretty pretty grim as far as well Bill Clinton goes. But I have a feeling that if he's our next president again, he's going to invoke the wrath of God on this country. I just feel that.
 
 [01:40:28] Art Bell:  
 Well, I don't know if I feel that. I think that the people that are going to invite the wrath of God upon this country are the people of this country.
@@ -1174,16 +1174,16 @@ Boy, I'm really cynical tonight. You know what's going on over in Russia with th
 Yes.
 
 [01:53:05] Caller 16 (Nonpartisan Tim):  
-If that were to happen here, if if things were to get so bad that a lot of the American people were were going hungry, we would we would take any solution that was handed to us. I know it. To hear these people talk and to just you know watch people how they support Clinton after all of his. I know. Blows me away. American people walk around, you know.
+If that were to happen here, if if things were to get so bad that a lot of the American people were were going hungry, we would take any solution that was handed to us. I know it. To hear these people talk and to just you know watch people how they support Clinton after all of his. I know. Blows me away. American people walk around, you know.
 
 [01:53:30] Art Bell:  
 If you listen carefully to Luba Brezhnev in that interview, it's not really going to much matter how the election turns out because that country is split down the middle, and that is the prescription in the shape they're in for a civil war, and that's what's going to come.
 
 [01:53:49] Caller 16 (Nonpartisan Tim):  
-That's right, and the same thing would happen here. And I get so tired of people walking around saying that it will never happen here. It will never happen here. You just take a little bit of somebody's food or toys away, you know the American people are nothing but a bunch of grazing cattle, and when it comes down to it, they would they would trade their freedom for comfort in a heartbeat.
+That's right, and the same thing would happen here. And I get so tired of people walking around saying that it will never happen here. It will never happen here. You just take a little bit of somebody's food or toys away, you know the American people are nothing but a bunch of grazing cattle, and when it comes down to it, they would trade their freedom for comfort in a heartbeat.
 
 [01:54:09] Art Bell:  
-Well, I suspect you're right. Thank you. And isn't that what they're doing? I mean, wasn't there a day when the American people would, for all the other scandals that are going on, and whatever may be in Mr. Clinton's past in Arkansas as governor, whatever, now there was a lot of you know what that went on down there, and for all his dalliances and whatever else we might talk about with respect to Clinton, that was nothing. You look at this FBI thing. Here they're already lying about where they got this list. That was evident yesterday. Even Biden was beside himself, as I as I illustrated to you with this comment earlier. This is frightening. I mean, this really is big government at its worst. This is 1984, in you know, few years later, and it's not even affecting the American people. If you believe the surveys, Clinton's on his way back up, 20 points or better. It's just, it's absolutely astounding. So, isn't that what they're doing? Trading freedom for what? For the comfort Clinton provides? For what? I don't even understand it. Wildcard line, you're on the air. Hello.
+Well, I suspect you're right. Thank you. And isn't that what they're doing? I mean, wasn't there a day when the American people would, for all the other scandals that are going on, and whatever may be in Mr. Clinton's past in Arkansas as governor, whatever, now there was a lot of you know what that went on down there, and for all his dalliances and whatever else we might talk about with respect to Clinton, that was nothing. You look at this FBI thing. Here they're already lying about where they got this list. That was evident yesterday. Even Biden was beside himself, as I illustrated to you with this comment earlier. This is frightening. I mean, this really is big government at its worst. This is 1984, in you know, few years later, and it's not even affecting the American people. If you believe the surveys, Clinton's on his way back up, 20 points or better. It's just, it's absolutely astounding. So, isn't that what they're doing? Trading freedom for what? For the comfort Clinton provides? For what? I don't even understand it. Wildcard line, you're on the air. Hello.
 
 [01:55:33] Caller 17 (Smoking Joe):  
 Good morning, Art.
@@ -1246,7 +1246,7 @@ No,
 He talks a good game. He's like he's like the guy. You know, you go and you take your car, and he said the guy says, "Yeah, I'm going to have three of my best guys on it right away, and we're going to take care of you and blah blah." He really talks that talk, but he doesn't walk that walk, and your car will never be the same again. That's the way I view Clinton.
 
 [01:57:26] Caller 18:  
-Right, but I just mean if you if you did have that choice, if you could have the good president, but he was going to be sleeping around and he was going to be doing these things, but he could run the country great. I mean, would you rather let that slide and let the country be run great?
+Right, but I just mean if you did have that choice, if you could have the good president, but he was going to be sleeping around and he was going to be doing these things, but he could run the country great. I mean, would you rather let that slide and let the country be run great?
 
 [01:57:40] Art Bell:  
 Yeah, I'm not such a blind moralist that I would ignore performance. because of personal flaws, with regard to a president. But I think you cannot really separate them, and the years of Clinton so far have really sort of proven that.
@@ -1264,7 +1264,7 @@ Morning, Art. Hey, JD from Missouri.
 Hi, JD.
 
 [01:58:33] Caller 19 (JD):  
-I wouldn't get too crazy over these polls, and I'll and I'll tell you why. I think even though the polls are very accurate as far as what they reflect from the respondents, you cannot. There's no way to tell what the people who refuse to participate in the poll think, and I think from my experience, there's a large number of conservatives that will not participate in polls because they feel they're going to be manipulated to you know say whatever they want. You know, the pollster wants them to say, and I think they just opt out of the polling process.
+I wouldn't get too crazy over these polls, and I'll tell you why. I think even though the polls are very accurate as far as what they reflect from the respondents, you cannot. There's no way to tell what the people who refuse to participate in the poll think, and I think from my experience, there's a large number of conservatives that will not participate in polls because they feel they're going to be manipulated to you know say whatever they want. You know, the pollster wants them to say, and I think they just opt out of the polling process.
 
 [01:59:08] Art Bell:  
 Well, I still think it's wishful thinking because the pollsters scientifically are sure that they get a representative sample. That's how you get a scientific poll.
@@ -1332,7 +1332,7 @@ Yeah, the things I mentioned are real. And what is Bob Dole doing about them? No
 That's what I say. If a third party candidate, American Independent or something, would get on there and do that, Libertarian, they could actually get enough votes, I think, to get in as a president.
 
 [02:08:39] Art Bell:  
-It would depend on who it is. Thank you. Sure, it could happen if somebody who came along who was actually viable. See, I don't think Harry Browne is viable. I'm going to tell you as much truth about Harry Browne as I feel about Dole. I don't think Brown's viable. I don't think the Libertarians are viable until the libertarians drop the purity of their ideology as it relates to drugs and so forth and so on. There is no way, no way. Someday maybe another third party candidate, a guy on a white horse, maybe. But I don't see it there now. Do you? Clearly, it's going to be Dole and Clinton, and Clinton is going to win, and we're going to have four more years of Clinton. That's what I believe is going to happen. If I if I see anything different or even the hope of anything different, I'll be sure to let you know. In the meantime, that's the way I see it going. West of the Rockies, you're on the air. Hello. Hello. Yes. Turn your radio off, please.
+It would depend on who it is. Thank you. Sure, it could happen if somebody who came along who was actually viable. See, I don't think Harry Browne is viable. I'm going to tell you as much truth about Harry Browne as I feel about Dole. I don't think Brown's viable. I don't think the Libertarians are viable until the libertarians drop the purity of their ideology as it relates to drugs and so forth and so on. There is no way, no way. Someday maybe another third party candidate, a guy on a white horse, maybe. But I don't see it there now. Do you? Clearly, it's going to be Dole and Clinton, and Clinton is going to win, and we're going to have four more years of Clinton. That's what I believe is going to happen. If I see anything different or even the hope of anything different, I'll be sure to let you know. In the meantime, that's the way I see it going. West of the Rockies, you're on the air. Hello. Hello. Yes. Turn your radio off, please.
 
 [02:09:52] Caller 21:  
 Yeah.

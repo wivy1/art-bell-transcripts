@@ -159,7 +159,7 @@ I'm certainly here.
 Okay.
 
 [00:19:09] Bruce Goldberg:  
-We were talking a little bit about how you can document some of these things, and again, the nice thing about when you when you work with this, I've been doing this for 20 years now, is that with people who I work with over many years, who I can then follow through on those three patients that were kind enough to go on The Other Side interview two months ago. These people had gone forward in time back in 1989 all the way till about '92 when I worked with some of these people, and this was now anywhere from two to five years after the fact.
+We were talking a little bit about how you can document some of these things, and again, the nice thing about when you work with this, I've been doing this for 20 years now, is that with people who I work with over many years, who I can then follow through on those three patients that were kind enough to go on The Other Side interview two months ago. These people had gone forward in time back in 1989 all the way till about '92 when I worked with some of these people, and this was now anywhere from two to five years after the fact.
 
 The perceptions that they had received and the ideal frequency that we're going to talk about how people can actually control their destiny was actually able to manifest themselves, so they actually documented the progressions. Now, if you can document age progressions, then using simple extrapolation principles you can also then make that a reasonable theory let's just say or hypothesis as to the future lives coming true too.
 
@@ -195,7 +195,7 @@ Well, you know, a good example of this. The best thing I can relate to is that i
 Sure.
 
 [00:22:59] Bruce Goldberg:  
-So what I did was I found out that about 80% of these of these people showed that on the frequency they were on, that May of 1988, they came up with the same figure. May of 1988, a nuclear war began.
+So what I did was I found out that about 80% of these people showed that on the frequency they were on, that May of 1988, they came up with the same figure. May of 1988, a nuclear war began.
 
 Now you know I don't read the papers every day, but you know I don't remember one. In fact, the nuclear war is going on right now on a certain frequency. We're not on that frequency. That's how similar and how different they are. It's on the same. It's on the same longitude, latitude. It's on the same, shall we say, dimension, if you will, out there. Except the parallel universe that it represents, which is proven by, by the way, by quantum physics since 1957. We know about parallel universes that has been documented at Princeton University, of all places, that they are that off. Just like a radio frequency is, if you change your dial, you're a hair off. You get a different frequency. You get a different show coming in.
 
@@ -395,7 +395,7 @@ Have said that the random firing of synapses.
 [00:40:39] Bruce Goldberg:  
 Well, I mean, do you think people all want to take a swan dive into some fjord? I mean, a lot of these dreams, which are really nothing but out of body experiences, are when people are floating in the air and they feel like they're they're they go into the splat on the ground, but they never quite splat. You know, they just sort of like fall, but they keep on falling. And these beautiful dreams. Some.
 
-What about the sexual dreams? Does that mean that all these sexual dreams people have, they're trying to do have to county? I mean, you know, it's not quite. Some of them are just wishful thinking, sure. Some of them are actual reviews of real past and future experiences, and some of them are nothing but a big, you might say, antipasto of just things that are going on in different levels. So I wouldn't I wouldn't sell the farm, based on a dream.
+What about the sexual dreams? Does that mean that all these sexual dreams people have, they're trying to do have to county? I mean, you know, it's not quite. Some of them are just wishful thinking, sure. Some of them are actual reviews of real past and future experiences, and some of them are nothing but a big, you might say, antipasto of just things that are going on in different levels. So I wouldn't sell the farm, based on a dream.
 
 [00:41:20] Art Bell:  
 I talked to somebody the other day, doctor, who said we're talking about falling dreams. He said, “I actually have come to the point where I'll have a falling dream and I'll wake up- or, no, wrong. I'll realize midway down, actually realize that I'm dreaming. And in order to have the experience, I willed myself to go ahead and fall the the rest of the way.” Yeah. And he said, “I landed or crashed more like it and laughed and got up and shook myself off and woke up.”
@@ -428,12 +428,12 @@ You know, there was a great movie called Dreamscape. I don't know if you remembe
 But no, dreams are actually most people when they die at night. Those people that are old, you know, elderly or dying of natural causes, if you will, they will die in the middle of the night in the dream levels because the dream levels represent a very uptight and very tense area as compared to the unconscious mind. Whereas during the waking day, the dream levels or the daydream levels of alpha or hypnosis or simple daydreams, as you would call is really the more relaxing part of the day.
 
 [00:44:18] Art Bell:  
-When you when you take somebody through regression or progression, how much of what you learn do you tell, and how much on a regular basis would you hold back?
+When you take somebody through regression or progression, how much of what you learn do you tell, and how much on a regular basis would you hold back?
 
 [00:44:29] Bruce Goldberg:  
 Well, actually, I hold back almost nothing because I don't have to hold back anything. They're telling me. I don't tell them. I'm not a psychic. I ask them the questions. It's almost like an O.J. Simpson interrogation here. I ask them the questions, and they say, “I see.” “Where are you?” “I'm in a carriage driving in London in 1921 with rhinestones on the boots,” whatever. They tell me everything.
 
-Now, the patients who will not be able to recall, where of course I will tape those sessions when they when they have what we call hypnoamnesia. Those are people who are in a fairly deep level of trance, and that's only going to be about maybe 20% of the population will do that, 80% minimum will have complete, absolute memories of everything that they do. So I don't have to withhold. I don't have to have past life regression interrupt us over anything here.
+Now, the patients who will not be able to recall, where of course I will tape those sessions when they have what we call hypnoamnesia. Those are people who are in a fairly deep level of trance, and that's only going to be about maybe 20% of the population will do that, 80% minimum will have complete, absolute memories of everything that they do. So I don't have to withhold. I don't have to have past life regression interrupt us over anything here.
 
 [00:45:10] Art Bell:  
 What is the process that will prevent recall? Do you suppose?
@@ -461,7 +461,7 @@ In fact, I've had people who just used my past life regression tape. Here's a ve
 
 So I think the information, if properly done, we're assuming the person is a competent therapist, we're assuming that the patient trusts the therapist, and that this isn't some sort of a game or joke, and that there is, you know, the person is is in a decent level of trance. That really isn't difficult at all, and I think the information, properly done, is extremely valid.
 
-So valid that not only am I, but my colleagues are, as a forensic consultant, hypnosis, age regression, just age regression, not past life, is used in all major police departments in this in this country. Every LAPD, NYPD, all of them, they all have either people like me, outside consultants, or captains, or sergeants, or lieutenants, etc. People who are trained to use investigative hypnosis to go back to get data that can be corroborated in the penalty in their investigation, and it's done all the time.
+So valid that not only am I, but my colleagues are, as a forensic consultant, hypnosis, age regression, just age regression, not past life, is used in all major police departments in this country. Every LAPD, NYPD, all of them, they all have either people like me, outside consultants, or captains, or sergeants, or lieutenants, etc. People who are trained to use investigative hypnosis to go back to get data that can be corroborated in the penalty in their investigation, and it's done all the time.
 
 [00:49:11] Art Bell:  
 It's remarkable. One of the things, again, just for a second, I can't resist on the O.J. trial. One of the things you recall with respect to this dream, the introduction of this testimony was made possible because O.J. had said to somebody, “I had a dream of this, and so I think it would affect my lie detector test results.” Would you think that to be a valid comment?
@@ -481,7 +481,7 @@ Having said that, though.
 [00:49:54] Bruce Goldberg:  
 All right. Having said that, the the dream himself- If the dream, if he was, if the dream convinced him one way or another, that's one thing. If the dream upset him, see the lie detector or polygraph, which of course is not admissible, only detects emotional spikes in your system. When you lie, you're supposed to have worry about it and get stressed, and the BMR, the basic metabolic rate, and the heart rate and the pulse rate is supposed to go up, and that's what the lie detector is measuring. That's all it measures.
 
-John Dillinger was infamous for being able to take lie detector tests when it was admissible and pass them. That's true. It's quite true. And he and he asked an FBI agent. I'll tell you about that. They, I have former agents who worked with me who told me that, and I've also read reports on that. He was, he was, he had no, no super ego, no soul, literally. He could just simply lie like a trooper. Didn't think it was lying, or didn't. He could just simply get away with it.
+John Dillinger was infamous for being able to take lie detector tests when it was admissible and pass them. That's true. It's quite true. And he asked an FBI agent. I'll tell you about that. They, I have former agents who worked with me who told me that, and I've also read reports on that. He was, he was, he had no, no super ego, no soul, literally. He could just simply lie like a trooper. Didn't think it was lying, or didn't. He could just simply get away with it.
 
 So, if anything, if he dreamt about his old TV series being canceled, you know, anything that would upset him, then that would make the lie detector, of course, the spike and jump and make him sound like he was lying.
 
@@ -513,7 +513,7 @@ The man. Do you know the book Abduction by John Mack?
 I talked to Dr. Mack not long ago here on the air. So yes, I know all about that.
 
 [00:51:38] Bruce Goldberg:  
-Yes. Well, there was a case that apparently got by him, and I don't know the details of that of that particular situation, but I have never run into that. I mean, I've been on so many television shows with patients of mine, radio and TV shows, that if anybody was trying to dupe me, or whether it be one of these organizations, like a certain one in Buffalo, New York, that we both, I'm sure, know very well, who like to plant people in places like that or research laboratories to try to say, oh, guess what, this is a magician and the whole thing's a scam, you know.
+Yes. Well, there was a case that apparently got by him, and I don't know the details of that particular situation, but I have never run into that. I mean, I've been on so many television shows with patients of mine, radio and TV shows, that if anybody was trying to dupe me, or whether it be one of these organizations, like a certain one in Buffalo, New York, that we both, I'm sure, know very well, who like to plant people in places like that or research laboratories to try to say, oh, guess what, this is a magician and the whole thing's a scam, you know.
 
 But I have never had that. I've been doing this for over 20 years, and boy, I'll tell you, I'm a real target if anybody wants to try to do that. Boy, you know, I mean, I'm very public with this.
 
@@ -991,7 +991,7 @@ All right, caller, you had a question about the light people.
 Yes, it seems like I was wondering what you thought of Shirley MacLaine's writing. It seems I think she wrote about light people. Yes,
 
 [01:23:48] Bruce Goldberg:  
-Well, Shirley MacLaine really wrote about, you know, driving in Peru with no hands too. But Shirley MacLaine brought a lot of people into the field, and I and I thank her for that.
+Well, Shirley MacLaine really wrote about, you know, driving in Peru with no hands too. But Shirley MacLaine brought a lot of people into the field, and I thank her for that.
 
 However, her writings really weren't dealing with light people so much as the classic out-of-body experience that she experienced in the Andes in South America, and basically what she was doing was reporting things that other people have reported. So there really isn't anything new or unusual about Shirley MacLaine's experience, except that it happened to Shirley MacLaine, the national film star.
 
