@@ -3771,7 +3771,7 @@ Hold on. Stay where you are. We'll be back to you.
 [03:00:11] Art Bell:  
 And I guess I'm reacting to the Polly Klaas business, which really was sickening. And hopefully it is nothing like that. And maybe this little girl did wander away from home, but 36 hours is a long time for a three-and-a-half-year-old to be missing. Period. And you would think at three and a half, if she just wandered off, certainly there would be some word or another. So I would imagine there's a substantial pool of suspicion that this is not just a wandered-off child after 36 hours. Hope for the best, but worry about the worst.
 
-And I'm really sick of this kind of story. I just think that Americans have about had it, and I mean the average American citizen. This kind of crime is not going to be tolerated if that's what it turns out to be. It's simply not going to be tolerated, and there are certain things that will begin to happen if it- if it turns out to be a crime that continues. I guarantee it.
+And I'm really sick of this kind of story. I just think that Americans have about had it, and I mean the average American citizen. This kind of crime is not going to be tolerated if that's what it turns out to be. It's simply not going to be tolerated, and there are certain things that will begin to happen if it turns out to be a crime that continues. I guarantee it.
 
 On our toll-free line, you're on the air.
 

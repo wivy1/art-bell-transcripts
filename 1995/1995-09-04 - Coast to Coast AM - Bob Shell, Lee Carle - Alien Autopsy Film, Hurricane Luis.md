@@ -1677,7 +1677,7 @@ Well, I hope that doesn't happen. I hope it does lead to more revelations and le
 Do you think there's- this, again, is way out of your field, but do you think there's any evidence as you look at say the last 20 years of the development of our technological culture, where you would see a leap point that might suggest something was successfully back engineered and of a sudden we had microchips, or the transistor, or is there any point at- as you look at the development of our technology that would suggest a leap that might have come from somewhere else?
 
 [01:40:28] Bob Shell:  
-I think the problem was that, that what we saw was so far ahead of what we had at the time that people really had no idea of what it- what it was they were looking at, and whether they have yet figured out enough to make any use of any of the technology, I don't know.
+I think the problem was that, that what we saw was so far ahead of what we had at the time that people really had no idea of what it was they were looking at, and whether they have yet figured out enough to make any use of any of the technology, I don't know.
 
 [01:40:46] Art Bell:  
 All right, let me tell you this: if I was ABC, CBS, or NBC, after hearing this show this morning, I'd be knocking real hard on your door, and that's probably going to occur, Bob. Are you going to be willing to talk to the big media?

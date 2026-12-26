@@ -152,7 +152,7 @@ Really?
 Yeah, not not an accurate pyramid like in Egypt, but very roughly.
 
 [00:12:02] Art Bell:  
-What about what about it makes you think that it has unusual properties? I mean, does it look like any sort of mechanism or machine, or is it smooth metal or what? We don't.
+What about it makes you think that it has unusual properties? I mean, does it look like any sort of mechanism or machine, or is it smooth metal or what? We don't.
 
 [00:12:15] James Hughes:  
 It has. Yeah, the different sides of it have different properties. On one side, one side is smooth. Another side has a bubbly structure, and the bubbly structure apparently was melted. Another part has looks like a stone, and the most interesting and important part is that part of it has a layered structure. And I have a theory, my own theory of the universe, and in my theory, anti-gravity has a layered structure, and I was really startled to find that I had been looking all these years at this piece and didn't notice the layers.

@@ -2683,7 +2683,7 @@ Because the only stuff we're we've been sampling and analyzing is basically in o
 Yes.
 
 [02:21:54] Richard C. Hoagland:  
-High temperature. If I- if I come back and land here in New York City in 1 million years, New York probably is not going to be here, right?
+High temperature. If I come back and land here in New York City in 1 million years, New York probably is not going to be here, right?
 
 [02:22:02] Art Bell:  
 Probably.

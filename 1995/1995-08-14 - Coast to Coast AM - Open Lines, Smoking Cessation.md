@@ -2874,7 +2874,7 @@ Oh.
 Because it's traveling at an ungodly speed, it takes to cover from I'll say trees from one side to the other.
 
 [02:29:25] Art Bell:  
-Can you can you hold on through the break?
+Can you hold on through the break?
 
 [02:29:28] Caller 40 (Bill):  
 Yeah.

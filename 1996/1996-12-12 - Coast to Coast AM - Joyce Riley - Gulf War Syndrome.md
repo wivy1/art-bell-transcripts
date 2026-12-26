@@ -2624,7 +2624,7 @@ Yeah, I got a message about that.
 Yeah, I faxed you something.
 
 [03:25:18] Art Bell:  
-Was that was that you? You hear the beating of wings when you're asleep or almost asleep?
+Was that you? You hear the beating of wings when you're asleep or almost asleep?
 
 [03:25:23] Caller 47:  
 No, not it. It no. This has actually happened about maybe five or six times over the last 10 years.

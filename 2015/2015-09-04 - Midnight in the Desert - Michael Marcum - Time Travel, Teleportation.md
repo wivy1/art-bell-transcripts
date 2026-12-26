@@ -1034,7 +1034,7 @@ Oh my God! So thirty, thirty five feet, you say above?
 Yeah, yeah, it was raised, the whole the whole contraption where well the hot part of it was yeah thirty five feet off the ground off the floor. So. And the thing itself was fifteen. Basically, from the bottom of it to the top of it was about 15 feet. So.
 
 [00:56:44] Art Bell:  
-So these people and you could observe these animals disappearing and then and then find them, and when you found them, were they intact?
+So these people and you could observe these animals disappearing and then find them, and when you found them, were they intact?
 
 [00:56:54] Michael Marcum:  
 Yeah I mean they were perfectly fine as far as I could tell I mean obviously they can't talk and report me and tell me how they feel or anything, but yeah. But as far as like physical condition, they were they were fine.

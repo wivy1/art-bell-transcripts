@@ -1334,7 +1334,7 @@ Well, because you must have really identified with the good doctor's description
 Yes, I really. My relative lasted a lot longer than anyone because she had many, many miracles. She had cancer.
 
 [03:13:23] Art Bell:  
-Can you can you hold through a break?
+Can you hold through a break?
 
 [03:13:25] Caller 4 (Marcy):  
 Yes, sir.

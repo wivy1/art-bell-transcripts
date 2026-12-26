@@ -2877,7 +2877,7 @@ Fantastic.
 *The Quickening*. Fantastic.
 
 [02:33:26] Art Bell:  
-Thank you. Have you- have you made it all the way through?
+Thank you. Have you made it all the way through?
 
 [02:33:29] Caller 41 (Mark):  
 Well, I tell you what. I picked it up the day I bought it. I brought it home. I started reading it at six, and I finished at ten.

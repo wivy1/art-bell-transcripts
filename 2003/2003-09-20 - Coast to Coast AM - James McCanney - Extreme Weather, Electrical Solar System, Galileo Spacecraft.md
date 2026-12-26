@@ -1241,7 +1241,7 @@ Yeah
 The tourist industry.
 
 [01:55:59] Art Bell:  
-Well, it might. And now, now also, I note on your materials that I got to look at. You also apparently have commented. You actually have a pamphlet entitled *Surviving Planet X Passage*. Well, there were some strange folks who thought who gave us dates for the passage of Planet X, and well, it didn't didn't happen. Correct. Basically, it didn't happen. So you've obviously looked into the Planet X phenomena and have some opinion about it. Do you do you have any comment on that or?
+Well, it might. And now, now also, I note on your materials that I got to look at. You also apparently have commented. You actually have a pamphlet entitled *Surviving Planet X Passage*. Well, there were some strange folks who thought who gave us dates for the passage of Planet X, and well, it didn't didn't happen. Correct. Basically, it didn't happen. So you've obviously looked into the Planet X phenomena and have some opinion about it. Do you have any comment on that or?
 
 [01:56:36] James McCanney:  
 Yes. Oh, absolutely. Yeah. And there again, when I realized even as we approached that May 15th date, and I had said all along, because I do my own observing as an astronomer, amateur astronomer, there was nothing coming in from there, and pictures were coming up on the internet, and I was looking and was well, I don't know what they're seeing, but I'm not seeing it.

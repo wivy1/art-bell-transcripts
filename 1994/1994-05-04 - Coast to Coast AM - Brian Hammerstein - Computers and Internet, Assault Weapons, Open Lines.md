@@ -37,7 +37,7 @@ I guess you heard the outline I gave. What I'd like to do, Brian, since you appa
 Certainly.
 
 [00:05:45] Art Bell:  
-All right. I read your. I read this all about you. Are you are you really a hardware or a software man?
+All right. I read your. I read this all about you. Are you really a hardware or a software man?
 
 [00:05:55] Brian Hammerstein:  
 Well, I suppose I'm a software person, Art. I haven't designed computers, but I've written some software for them, and people really shouldn't be afraid of either. Those just getting started. There are lots of organizations of people that are very interested in computers that are very willing to share their experience. Something that marks people who use computers is that tremendous enthusiasm and eagerness to socialize in groups that discuss them. So, if someone doesn't have a computer today and would like to consider getting a hold of one to use, a good start is to find out how to get in touch with the local PC users group, and those often meet in colleges and universities. Some of them meet in corporations that allow them to use space.

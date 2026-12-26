@@ -2035,7 +2035,7 @@ Well, what is it you're wanting to do? Write a book?
 No, I'm not I'm not looking to write a book. I've my wife has told me that I should. I've been a fan of yours since I was a young kid. 27 years old, and I'd just like to tell the story. And my wife, I tried to get to you last night, but unfortunately, I couldn't. And
 
 [02:46:41] Art Bell:  
-Well, what has what has become of this young man? Is he still in a government program somewhere?
+Well, what has become of this young man? Is he still in a government program somewhere?
 
 [02:46:46] Caller 12 (Steve):  
 No, he's believe it or not, he's highly successful in the stock market.

@@ -840,7 +840,7 @@ Washington D.C. is an acknowledged district within the boundaries of the United 
 It's a seat of government and it's a corporation. And until you understand that,
 
 [01:09:01] Caller 9 (Steve):  
-Well, will that be the case if you if you lived in Sacramento?
+Well, will that be the case if you lived in Sacramento?
 
 [01:09:04] Caller 8 (Bob):  
 That would be the same too. That's the seat of the state government, and there's two governments within every state. There's the corporate government, and then there's the republic, and they're two different entities altogether. One is a business.

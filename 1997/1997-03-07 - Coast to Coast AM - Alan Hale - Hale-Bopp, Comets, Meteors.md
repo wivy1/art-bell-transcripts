@@ -3765,7 +3765,7 @@ No, that's that'll that'll that'll definitely do. I could copy from the HAARP.
 Yeah.
 
 [03:15:14] Art Bell:  
-And then and then you were getting some QRM.
+And then you were getting some QRM.
 
 [03:15:16] Caller 38 (Jim):  
 Yeah, from the HAARP, ionospheric, and it goes on.

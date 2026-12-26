@@ -992,7 +992,7 @@ All right, we don't have a lot of time, so let's see how many calls we can get i
 Ah, how are you doing? Ah, I wanted to backtrack a little bit, if I may.
 
 [01:34:31] Art Bell:  
-You may. Where are, where are you, sir?
+You may. Where are you, sir?
 
 [01:34:33] Caller 5 (Stephen):  
 I'm in Baton Rouge, Louisiana. My name is Stephen.

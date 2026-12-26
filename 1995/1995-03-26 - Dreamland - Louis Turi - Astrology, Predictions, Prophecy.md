@@ -1343,7 +1343,7 @@ That's correct.
 Well, and I also think it will be interesting to take the dates given by Dr. Turi and apply them to whatever happens regarding specific predictions of Scallion.
 
 [01:17:25] Louis Turi:  
-Right, right. I want you to understand that when I- when I give dates like I did tonight, I want you to keep a close eye on it because I'm telling you it will happen. Not that because I saw it in a dream. That's because my past, my previous recorded prediction is, as I said, on TV and radio, is unarguable. Certified mail was sent to the Seismology Institute in Pasadena. There is many newspapers and books all over the world which are carrying my predictions, and it's all there and it can be given to anybody which is skeptical.
+Right, right. I want you to understand that when I give dates like I did tonight, I want you to keep a close eye on it because I'm telling you it will happen. Not that because I saw it in a dream. That's because my past, my previous recorded prediction is, as I said, on TV and radio, is unarguable. Certified mail was sent to the Seismology Institute in Pasadena. There is many newspapers and books all over the world which are carrying my predictions, and it's all there and it can be given to anybody which is skeptical.
 
 [01:17:55] Art Bell:  
 Don't worry, Doctor. We'll be watching.

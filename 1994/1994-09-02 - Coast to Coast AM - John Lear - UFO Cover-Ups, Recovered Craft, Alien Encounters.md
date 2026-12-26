@@ -384,7 +384,7 @@ Well, they got all everything done. Emenegger himself, Robert Emenegger, who was
 And so, if you ever see a copy of this, you'll see Rod Serling, who does the narration, say, "Let's consider an incident that could happen in the future, or already may have happened in the past, and in fact, it had happened." And that's how the film got released. But that was the incident, the Holloman incident that that they talk about.
 
 [00:37:30] Art Bell:  
-All right, what is what is Dulce? The building of Dulce.
+All right, what is Dulce? The building of Dulce.
 
 [00:37:33] John Lear:  
 Dulce was an underground base that that's still active. It's on the Colorado-New Mexico border in the near the town of Dulce. It's completely underground. It's my understanding. It's about thousand to 1,500 feet underground, and it's where supposedly the CIA and the aliens do joint genetic experiments.
@@ -2247,7 +2247,7 @@ I think you can order it in a bookstore. Yeah.
 Uh-huh. Well, thank you very much.
 
 [02:27:20] Art Bell:  
-All right. Thank you very much for the call, ma'am. Have a- have a good morning. On the wild card line, you're on the air with John Lear. Hi.
+All right. Thank you very much for the call, ma'am. Have a good morning. On the wild card line, you're on the air with John Lear. Hi.
 
 [02:27:27] Caller 26:  
 Radio Free America.

@@ -1277,7 +1277,7 @@ To expect otherwise would be naive, given what we know about the evolution of sc
 Yes. You got a chapter on computers in general, don't you?
 
 [02:32:26] Nicholas J. Begich:  
-Yeah. We and we touch on it throughout because the whole idea, what's happening, is the convergence of three main areas of technology: information technology, which we all pretty much understand; biotechnologies, which we are all learning an awful lot about in recent years; and then and then thirdly is nanotechnology, which is miniaturization that we're starting to hear a little bit more about.
+Yeah. We and we touch on it throughout because the whole idea, what's happening, is the convergence of three main areas of technology: information technology, which we all pretty much understand; biotechnologies, which we are all learning an awful lot about in recent years; and then thirdly is nanotechnology, which is miniaturization that we're starting to hear a little bit more about.
 
 [02:32:49] Art Bell:  
 Oh yes.

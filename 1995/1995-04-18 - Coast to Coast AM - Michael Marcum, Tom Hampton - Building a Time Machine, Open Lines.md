@@ -1995,7 +1995,7 @@ Maybe rather than giving out your address, Michael, you'd like to think about gi
 Well, it's already published in the phone book, so might as well.
 
 [01:17:30] Art Bell:  
-All right. What is- what is your phone number, Michael?
+All right. What is your phone number, Michael?
 
 [01:17:31] Michael Marcum:  
 It's 816-232.

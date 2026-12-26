@@ -304,7 +304,7 @@ That's true. Turn your radio off, please.
 Okay.
 
 [00:35:35] Art Bell:  
-It's important to do right away, or you will get confused because of the delay. What is what is your first name?
+It's important to do right away, or you will get confused because of the delay. What is your first name?
 
 [00:35:42] Caller 5 (Frank):  
 My name is Frank.

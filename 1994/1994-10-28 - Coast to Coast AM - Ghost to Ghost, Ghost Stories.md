@@ -1891,7 +1891,7 @@ Well, I hope so. I think so. What we're doing is, I admit, you know, I admit rea
 What do you mean by what you do?
 
 [02:10:31] Art Bell:  
-Well, from time to time on this program, as evidenced by this morning show and others like it that we do, we just sort of leave the beaten path and begin to talk about things that, frankly, a lot of others don't. Or if they- if they do, they don't talk about it seriously.
+Well, from time to time on this program, as evidenced by this morning show and others like it that we do, we just sort of leave the beaten path and begin to talk about things that, frankly, a lot of others don't. Or if they do, they don't talk about it seriously.
 
 [02:10:50] Caller 27:  
 Well, okay. I just thought that After Dark was used by two other people, and you'd lose the- the- what's it called?- the- the first impression.

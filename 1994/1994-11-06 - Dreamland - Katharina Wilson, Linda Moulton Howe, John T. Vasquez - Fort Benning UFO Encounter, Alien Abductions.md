@@ -409,7 +409,7 @@ All of them, all the ones that I talk about and write about.
 Yes.
 
 [00:36:25] Katharina Wilson:  
-Are vivid. They are. When I- when I talk about an abduction experience in my book, it is as real as my waking reality. My memories of the experiences I chose to write about and that I put in writing are are real. If I have a vague memory, it was not- if, if, you know, my vague memories and vague dreams were not published in the book. I have a lot of that, but what I wanted was the ones I was absolutely certain about.
+Are vivid. They are. When I talk about an abduction experience in my book, it is as real as my waking reality. My memories of the experiences I chose to write about and that I put in writing are are real. If I have a vague memory, it was not- if, if, you know, my vague memories and vague dreams were not published in the book. I have a lot of that, but what I wanted was the ones I was absolutely certain about.
 
 [00:36:58] Art Bell:  
 All right. All right. Well, then give me some of those that are very specific. Because what you described when you got your scoop mark, for example, where were you? Were you taken to a craft? What kind of a craft were you in? Who was this doctor? Was he- you said vaguely or fairly humanoid. Or-
@@ -968,7 +968,7 @@ Oh, thank you.
 And I would say this on your next journey, tell them that you want something in return for your cooperation. Tell them you want some knowledge about the coming Earth changes, or any information about- concerning a-
 
 [01:19:31] Katharina Wilson:  
-I think you have a good point. Maybe I am a little too obedient, and I, you know, could probably incubate some questions if I- if I feel or sense their presence again. I think that's probably a good step for me to take.
+I think you have a good point. Maybe I am a little too obedient, and I, you know, could probably incubate some questions if I feel or sense their presence again. I think that's probably a good step for me to take.
 
 [01:19:47] Caller 5 (Fitz):  
 Well, use your leverage. You're definitely a natural for that.

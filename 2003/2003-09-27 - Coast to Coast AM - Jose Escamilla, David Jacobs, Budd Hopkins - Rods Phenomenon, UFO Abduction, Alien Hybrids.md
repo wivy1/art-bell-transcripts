@@ -1204,7 +1204,7 @@ Oh my! So she was actually able to effect an apparent, I say apparent concession
 Well, the concession was that she would stop doing it, and then they didn't live up to their bargain, and that was. But you see, the problem is that you can't live your life like that. You can't do this every night. She's got a life to live, and there's other ways where people have found where they can kind of stop it a little bit, but but it, but they all intrude so much on a person's life that that your life effectively stops. So, but it gives us hope. That on an individual basis, this might be stopped in other ways, and which is why I say what we need is people who can think seriously about this subject.
 
 [02:07:02] Art Bell:  
-Okay, we're barely into it. We've got one more hour. Are you are you good to go?
+Okay, we're barely into it. We've got one more hour. Are you good to go?
 
 [02:07:07] David Jacobs:  
 Well, I don't know about another hour, Art. It's 4 o'clock in the morning here.

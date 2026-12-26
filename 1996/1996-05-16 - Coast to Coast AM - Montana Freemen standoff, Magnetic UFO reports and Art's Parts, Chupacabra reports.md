@@ -565,7 +565,7 @@ I absolutely agree with you, sir, and that's what I said last night. I went on i
 Yeah, it's really interesting about the wind tonight. I'm noticing, you know, the wind only blows. You know, I'm hearing you on a kind of a staticky station right now because you come in full force in about an hour.
 
 [00:55:47] Art Bell:  
-Where are where are you?
+Where are you?
 
 [00:55:48] Caller 12:  
 Oklahoma.

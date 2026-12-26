@@ -2361,7 +2361,7 @@ Short of his having stopped and done a little survey, I don't know.
 Well, if he thought they were military wives and being a Reaganite, he should have stopped and told them get a $5-an-hour job and start a business, but, but—
 
 [01:40:08] Art Bell:  
-Yeah, I'll tell you, sir. Look, I've got a break coming up. Can you can you afford to hold on?
+Yeah, I'll tell you, sir. Look, I've got a break coming up. Can you afford to hold on?
 
 [01:40:13] Caller 34:  
 Sure, I can.

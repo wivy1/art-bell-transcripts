@@ -2882,7 +2882,7 @@ Oh, you you did?
 Yeah. So I and I did a little bit of asking around, like students and all that stuff coming in and out of the building, just asking.
 
 [02:35:05] Art Bell:  
-Can you can you hold during our break?
+Can you hold during our break?
 
 [02:35:07] Caller 64 (JJ):  
 Sure. Sure.

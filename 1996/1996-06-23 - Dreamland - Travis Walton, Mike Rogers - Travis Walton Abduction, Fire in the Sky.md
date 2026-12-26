@@ -41,7 +41,7 @@ That's pretty high. I was up in the fir country. Ponderosa pine grows all the wa
 So you were winding your way down.
 
 [00:02:12] Mike Rogers:  
-Well, actually, this particular place where we were, we were going uphill to connect in with the main road, and then from there we'd go down that road a ways, and then and then downhill from there. But yeah, we were sort of making an incline up to the very top, and we were only a couple of hundred yards from the very top of the rim when these guys saw this thing and started noticing this light coming coming through the trees, and
+Well, actually, this particular place where we were, we were going uphill to connect in with the main road, and then from there we'd go down that road a ways, and then downhill from there. But yeah, we were sort of making an incline up to the very top, and we were only a couple of hundred yards from the very top of the rim when these guys saw this thing and started noticing this light coming coming through the trees, and
 
 [00:02:37] Art Bell:  
 Do you do you remember offhand who saw it first?

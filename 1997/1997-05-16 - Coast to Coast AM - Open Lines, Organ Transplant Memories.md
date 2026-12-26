@@ -1539,7 +1539,7 @@ Hi, Art Bell. Thank you for taking my call. Listen, my name is Mark. I'm an aspi
 Just describe what happened to you.
 
 [01:33:06] Caller 20 (Randy):  
-Well, as I got out the first time, I started saying to myself, "Out of body." I said, "Wow, this is it. I'm out of body. I've made it. I've done it." And I started roaming the hallways of the building where I where I am.
+Well, as I got out the first time, I started saying to myself, "Out of body." I said, "Wow, this is it. I'm out of body. I've made it. I've done it." And I started roaming the hallways of the building where I am.
 
 [01:33:16] Art Bell:  
 Yeah.

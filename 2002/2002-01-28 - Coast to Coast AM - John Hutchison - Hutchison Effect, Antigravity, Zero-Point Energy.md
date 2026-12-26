@@ -212,7 +212,7 @@ That'd
 Be 1987 time period when I was at peak. 88 to 89 time period when I was at peak efficiency with this stuff.
 
 [00:11:09] Art Bell:  
-And what in God's name are we seeing here? I mean, where was where was this, please?
+And what in God's name are we seeing here? I mean, where was this, please?
 
 [00:11:16] John Hutchison:  
 This was in another laboratory in Vancouver, Canada.

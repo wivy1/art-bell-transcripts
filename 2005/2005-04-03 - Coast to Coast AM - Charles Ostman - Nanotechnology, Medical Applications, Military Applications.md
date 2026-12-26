@@ -77,7 +77,7 @@ One last.
 Would you describe Coast to Coast as a community of sorts?
 
 [00:15:14] Art Bell:  
-Yes, I think I would describe it as a kind of a community. Sure. And it's a community that, believe me, doesn't always agree on anything. Yes, it's a community. The people who listen to this program comprise a community, but people of such varying belief systems and. I think that's the biggest thing about Coast is the demographic spread. The variety is just absolutely astounding. I think that we're all Peter Pan in that category. We don't ever grow up. When does the wonder end? Well, wonder is not over for me, and I'm almost sixty. I mean, I still find wonder in all the things that we talk about on this program. So that's one common thing. But then, but then the community occasionally gets divisive and fights a little bit. Those things happen. East of the Rockies, you're on the air. Hello.
+Yes, I think I would describe it as a kind of a community. Sure. And it's a community that, believe me, doesn't always agree on anything. Yes, it's a community. The people who listen to this program comprise a community, but people of such varying belief systems and. I think that's the biggest thing about Coast is the demographic spread. The variety is just absolutely astounding. I think that we're all Peter Pan in that category. We don't ever grow up. When does the wonder end? Well, wonder is not over for me, and I'm almost sixty. I mean, I still find wonder in all the things that we talk about on this program. So that's one common thing. But then the community occasionally gets divisive and fights a little bit. Those things happen. East of the Rockies, you're on the air. Hello.
 
 [00:16:14] Caller 2 (TJ):  
 Hi, Art.

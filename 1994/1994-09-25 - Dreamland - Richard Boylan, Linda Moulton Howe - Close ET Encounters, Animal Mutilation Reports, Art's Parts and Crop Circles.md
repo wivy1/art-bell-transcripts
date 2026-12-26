@@ -779,7 +779,7 @@ Well, they pose no threat to the well-being of the United States in the sense th
 Well, then, do you think their statement then meant no threat to the security of the social structure of the United States or the people of the United States?
 
 [01:17:59] Richard Boylan:  
-Right. There is no danger there. In fact, the gradualism the last 47 years, ETs have very slowly and laboriously gradually gotten us used to the idea that they're here, that they make contact, what they're- what they're about, what they look like, what their communications are, that they're about ecological and social balance, respect for individual, gradual understanding, it's a friendly invitation of us to join the larger community of intelligent civilizations out there. If only we'd adopt a little better manners.
+Right. There is no danger there. In fact, the gradualism the last 47 years, ETs have very slowly and laboriously gradually gotten us used to the idea that they're here, that they make contact, what they're about, what they look like, what their communications are, that they're about ecological and social balance, respect for individual, gradual understanding, it's a friendly invitation of us to join the larger community of intelligent civilizations out there. If only we'd adopt a little better manners.
 
 That is a gradualism that shows a lot of respect for us. They're definitely not a conquering power, and they're not arrogant in their superiority.
 
