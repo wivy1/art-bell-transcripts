@@ -2153,10 +2153,10 @@ Well, what was really interesting is the five years passed before I told anyone.
 Boy, I wonder how many of the Sharons are out there. Maybe it's many, many, many, and in that case, that would certainly change a lot of what, Doctor. How many do you, how many Sharons do you think are out there who haven't talked about it in five years, or maybe never?
 
 [02:42:11] Jeffrey Long:  
-I think the great majority of near-death experiencers find that their experience is so unlike earthly events, and they may, you know, falteringly try to share it with other people who aren't open to it. Will tell them that it's a dream, tell them that it's they were hallucinating, and Sharon, you know darn good and well, it wasn't a dream. You were probably more alert and lucid at that experience at any time in your life,
+I think the great majority of near-death experiencers find that their experience is so unlike earthly events, and they may, you know, falteringly try to share it with other people who aren't open to it. Will tell them that it's a dream, tell them that it's they were hallucinating, and Sharon, you know darn good and well, it wasn't a dream. You were probably more alert and lucid at that experience at any time in your life, right?
 
 [02:42:33] Art Bell:  
-Right? Doctor, I had a you know she's gone. I had an out of body experience.
+Doctor, I had a you know she's gone. I had an out of body experience.
 
 [02:42:37] Jeffrey Long:  
 Oh yes,

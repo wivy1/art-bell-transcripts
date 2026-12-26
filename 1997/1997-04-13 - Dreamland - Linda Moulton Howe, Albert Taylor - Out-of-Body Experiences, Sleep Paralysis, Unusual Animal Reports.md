@@ -1205,10 +1205,10 @@ Thank you.
 [01:41:40] Caller 3:  
 I was wondering. is that I've been having a lot of precognitive dreams.
 
-Isn't could not dreams fall into the category of an out of body experience? Yes,
+Isn't could not dreams fall into the category of an out of body experience?
 
 [01:41:52] Albert Taylor:  
-It is possible.
+Yes, it is possible.
 
 [01:41:53] Caller 3:  
 I mean, an out-of-body experience is something you're aware of. Dreams happen almost all the time. But you're not aware of it.

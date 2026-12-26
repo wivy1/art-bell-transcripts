@@ -1037,7 +1037,13 @@ No, I'm not.
 Oh, okay. Because I heard you talk something about that. You know. And I was just kind of.
 
 [02:03:20] Brad Steiger:  
-No, I said I was brought to a Roman Catholic hospital. Oh. In my near death experience and my first my ministry, so to speak, began in that hospital when the nuns asked me to testify or to help the grieving parents at the deathbed side of their daughter.
+No, I said I was brought to a Roman Catholic hospital.
+
+[02:03:23] Caller 3:  
+Oh, okay.
+
+[02:03:24] Brad Steiger:  
+In my near death experience and my first my ministry, so to speak, began in that hospital when the nuns asked me to testify or to help the grieving parents at the deathbed side of their daughter.
 
 [02:03:41] Caller 3:  
 Oh, okay. Because I was kind of wondering because I was, you know, kind of wanting to know a couple things, you know, about biblical things about the abominable church sitting upon seven hills and the.

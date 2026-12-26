@@ -317,7 +317,7 @@ All right. Well, let me give you an example of not only the thousands of patient
 No, I wouldn't say that. I'd say, how do you know?
 
 [00:45:56] Bruce Goldberg:  
-Well, I know because of the many thousands of not only patients that I've worked with who have done this. Many of my patients, probably at least a third of the 11,000 patients I've worked with, have died through out of body experiences. But here's where I put myself into the scientist slash experimental subject. Here, I've done this myself several thousand times. And if this was dangerous, you and I would be talking on the astral plane or maybe on the soul plane. We wouldn't be on the earth plane. But let me show you first. Let's show how simple and safe this is. Would you think that, for example, do you think that hypnosis is dangerous? The state of alpha is dangerous at all?
+Well, I know because of the many thousands of not only patients that I've worked with who have done this. Many of my patients, probably at least a third of the 11,000 patients I've worked with, I've guided through out of body experiences. But here's where I put myself into the scientist slash experimental subject. Here, I've done this myself several thousand times. And if this was dangerous, you and I would be talking on the astral plane or maybe on the soul plane. We wouldn't be on the earth plane. But let me show you first. Let's show how simple and safe this is. Would you think that, for example, do you think that hypnosis is dangerous? The state of alpha is dangerous at all?
 
 [00:46:32] Art Bell:  
 I think that hypnosis, if it's used by somebody like yourself in a negative way, could be dangerous.

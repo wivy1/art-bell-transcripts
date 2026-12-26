@@ -857,16 +857,22 @@ Yes, I don't know what which sort of transcendental drugs you're talking about, 
 Dangerous.
 
 [01:26:06] Stuart Wilde:  
-Yeah, I would think they're extremely dangerous, but you can do it naturally, and if you can treat if you can teach yourself to entrance yourself and not fall asleep, and we all entrance ourselves every night.
+Yeah, I would think they're extremely dangerous, but you can do it naturally, and if you can treat if you can teach yourself to entrance yourself and not fall asleep, and we all entrance ourselves every night, you know?
 
 [01:26:16] Art Bell:  
-Well, you're really talking now about simulation of an NDE, or are you talking about an OBE, or are they talking about an NDE now, a near-death experience?
+Well, are you really talking now about simulation of an NDE,
+
+[01:26:20] Stuart Wilde:  
+Yes.
+
+[01:26:20] Art Bell:  
+Or are you talking about an OBE, or are they...
 
 [01:26:22] Stuart Wilde:  
-But you're entranced, your body's catatonic, you cannot feel it, but you can actually see the near death tube. And when I started to see that near death tube, I discovered that at the bottom of the tube there's a singularity. And just to explain that, a singularity is an area of extreme gravity. So, like for example, Hawkins would talk about the singularity inside a black hole. Yes.
+No, I'm talking about an NDE now, a near-death experience. But you're entranced, your body's catatonic, you cannot feel it, but you can actually see the near death tube. And when I started to see that near death tube, I discovered that at the bottom of the tube there's a singularity. And just to explain that, a singularity is an area of extreme gravity. So, like for example, Hawkins would talk about the singularity inside a black hole, you know?
 
 [01:26:49] Art Bell:  
-Oh yes.
+Yes. Oh yes.
 
 [01:26:50] Stuart Wilde:  
 Okay. When I got, let's say, within 20 yards in my mind's eye from the bottom of the tube,

@@ -605,13 +605,19 @@ Hi. I'd like to ask Mr. Dames a question, if possible.
 All right.
 
 [00:51:45] Caller 4 (Susan):  
-I didn't find out till your show that I guess I've been remote viewing. I always thought I was just a clairvoyant, but I have astrally projected and I have seen a facility on Mars. It's underground, of course. Well, not far underground. There's a door. You know, there's lots of things, and I'm wondering if he could tell us if any of his people have seen
+I didn't find out till your show that I guess I've been remote viewing. I always thought I was just a clairvoyant, but I have astrally projected and I have seen a facility on Mars. It's underground, of course. Well, not far underground. There's a door. You know, there's lots of things, and I'm wondering if he could tell us if any of his people have seen that.
 
 [00:52:08] Art Bell:  
-That. All right, Major. Is astral projection or you know out of body a form of remote viewing or connected to remote viewing?
+All right, Major. Is astral projection or you know out of body a form of remote viewing or connected to remote viewing?
 
 [00:52:22] Edward A. Dames:  
-Only by definition it is not. Let me preface what I'm about to say with a statement, and that is that my employees have no monopoly on the truth. We only have a monopoly on accuracy, and that is by virtue of the United States government pouring lots of money into our day-to-day research and development of these tools. So, lots of people throughout history have, in fact, we're probably resurrecting something that ancient Egyptians did, but using modern twentieth-century requirements. Right. Intelligence gathering skills. We have indeed. We have lots of lots of work, lots of archival work on facilities on the surface and underground Mars. Astral projection was is not what we do. This is it's not similar, even similar to what we do. Although in the '70s, we attempted induce out of body states that some of your listeners might be familiar with. What out of bodies are? That's when it appears that your consciousness physically leaves your body, and you're looking back down at yourself.
+Only by definition it is not. Let me preface what I'm about to say with a statement, and that is that my employees have no monopoly on the truth. We only have a monopoly on accuracy, and that is by virtue of the United States government pouring lots of money into our day-to-day research and development of these tools. So, lots of people throughout history have, in fact, we're probably resurrecting something that ancient Egyptians did, but using modern twentieth-century requirements.
+
+[00:52:52] Art Bell:  
+Right.
+
+[00:52:52] Edward A. Dames:  
+That's all. Intelligence gathering skills. We have indeed. We have lots of lots of work, lots of archival work on facilities on the surface and underground Mars. Astral projection was is not what we do. This is it's not similar, even similar to what we do. Although in the '70s, we attempted induce out of body states that some of your listeners might be familiar with. What out of bodies are? That's when it appears that your consciousness physically leaves your body, and you're looking back down at yourself.
 
 [00:53:27] Art Bell:  
 Right.

@@ -1275,10 +1275,10 @@ What is I sense? I don't know. I sense a changed Dannion, an affected Dannion by
 Come, go with me, Art.
 
 [01:55:25] Art Bell:  
-Yeah, I. I
+Yeah, I... I hear you.
 
 [01:55:26] Dannion Brinkley:  
-Will walk you through a near death experience. I'll take you to the Crystal Cities, and I will. I have my program that I've designed, and lightning shamans, and I take them to a people to a monastery that has the most most spiritual energy. That there, it relaxes you, gives you new focus and direction. And I'm good for another six months, and then I'll burn out. I'll take myself right back down there.
+I will walk you through a near death experience. I'll take you to the Crystal Cities, and I will. I have my program that I've designed, and lightning shamans, and I take them to a people to a monastery that has the most most spiritual energy. That there, it relaxes you, gives you new focus and direction. And I'm good for another six months, and then I'll burn out. I'll take myself right back down there.
 
 [01:55:48] Art Bell:  
 Well, I'm past time, so it sounds.

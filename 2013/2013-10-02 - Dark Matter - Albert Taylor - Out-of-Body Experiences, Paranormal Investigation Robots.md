@@ -1325,7 +1325,13 @@ She had a near-death experience.
 A near death, oh,
 
 [03:07:07] Albert Taylor:  
-Which in the near death experience is a form of out of body experience or astral travel. It is same thing. Just one is controlled, one isn't. But the thing, this is the thing. Now think about this. Let me try to put it into a little tiny area that makes a lot of sense. If you now let's not think about the healing aspect. Let's think about the sick aspect of making you sick, we know that if you worry about something right now, your consciousness can cause ulcers, can cause your stomach to have you have ulcers. Your consciousness can damage your body. People who have during earthquakes, people because of the fear, not because of the physical danger, people because of the fear have had heart attacks. So we know that your consciousness can cause negative things. Well, why wouldn't your consciousness be able to cause positive things also, depending on your frame of mind? It has an effect on the body negatively when you worry. Wouldn't it have an effect? You think there would be some kind of effect on the positive side, if you weren't worried and used positive energy, so that's kind of how you have to look at it. There's really a yin and a yang to this, but most people, if you're not aware of the positive, we all too often focus on the negative.
+Which in the near death experience is a form of out of body experience or astral travel.
+
+[03:07:12] Art Bell:  
+Oh, I guess.
+
+[03:07:12] Albert Taylor:  
+It is the same thing. It's just one is controlled, one isn't. But the thing, this is the thing. Now think about this. Let me try to put it into a little tiny area that makes a lot of sense. If you now let's not think about the healing aspect. Let's think about the sick aspect of making you sick, we know that if you worry about something right now, your consciousness can cause ulcers, can cause your stomach to have you have ulcers. Your consciousness can damage your body. People who have during earthquakes, people because of the fear, not because of the physical danger, people because of the fear have had heart attacks. So we know that your consciousness can cause negative things. Well, why wouldn't your consciousness be able to cause positive things also, depending on your frame of mind? It has an effect on the body negatively when you worry. Wouldn't it have an effect? You think there would be some kind of effect on the positive side, if you weren't worried and used positive energy, so that's kind of how you have to look at it. There's really a yin and a yang to this, but most people, if you're not aware of the positive, we all too often focus on the negative.
 
 [03:08:28] Art Bell:  
 Totally makes sense to me. You're on the air with Doctor Taylor. Hello. Hello there. I know you're there.

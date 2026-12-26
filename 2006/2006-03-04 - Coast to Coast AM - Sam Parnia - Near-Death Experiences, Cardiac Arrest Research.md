@@ -137,7 +137,19 @@ Good morning, Art.
 Good morning.
 
 [00:22:19] Caller 3:  
-It's a real pleasure to talk to you. I want to express my sympathies to you too. I know I've gone through a similar experience as about the near death experience. Yes, I had a heart attack in 1999, and when they took me to the hospital, they brought a woman in who was having a heart attack, and they had her on the other side of the curtain from me.
+It's a real pleasure to talk to you. I want to express my sympathies to you too.
+
+[00:22:24] Art Bell:  
+Thank you.
+
+[00:22:24] Caller 3:  
+I know I've gone through a similar experience as about the near death experience.
+
+[00:22:30] Art Bell:  
+Yes.
+
+[00:22:30] Caller 3:  
+I had a heart attack in 1999, and when they took me to the hospital, they brought a woman in who was having a heart attack, and they had her on the other side of the curtain from me.
 
 [00:22:42] Art Bell:  
 Right.

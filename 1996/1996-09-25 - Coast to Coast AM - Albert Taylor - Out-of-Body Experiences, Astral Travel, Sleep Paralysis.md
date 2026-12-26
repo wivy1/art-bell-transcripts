@@ -382,7 +382,13 @@ Why?
 I'm a member of International Association of Near Death Studies, and when I had this experience, this OBE experience, suddenly I felt as if I'm finally home. Like that is my natural state, and this in the physical body is a very, very temporary state.
 
 [00:37:48] Albert Taylor:  
-All of a sudden, I understood who I really was, and I understood that not only would I survive death, but I, you know, I would continue consciously to experience another reality, so to speak. And this is what I tell people: if you travel out of body, that's as dead as you're ever going to get. That's what it feels like. It matches the same experiences that my colleagues and who have had near death experiences. It is exactly like that. That's as dead as you'll ever get. All right. So that's it. Then there's nothing to be afraid of.
+All of a sudden, I understood who I really was, and I understood that not only would I survive death, but I, you know, I would continue consciously to experience another reality, so to speak. And this is what I tell people: if you travel out of body, that's as dead as you're ever going to get. That's what it feels like. It matches the same experiences that my colleagues and who have had near death experiences. It is exactly like that. That's as dead as you'll ever get.
+
+[00:38:17] Art Bell:  
+All right, well...
+
+[00:38:17] Albert Taylor:  
+So if that's it, then there's nothing to be afraid of.
 
 [00:38:19] Art Bell:  
 I interviewed Dannion Brinkley.

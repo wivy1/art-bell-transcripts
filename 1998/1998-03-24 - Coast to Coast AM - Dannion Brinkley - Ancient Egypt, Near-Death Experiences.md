@@ -664,13 +664,25 @@ I had a very, very, not quite as strange as yours, but quite an odd experience, 
 I don't understand. What do you mean, Art?
 
 [00:53:25] Caller 4 (Art):  
-Well, Michio Kaku is a theoretical physicist that Art has had on several times, and he talks about you know the depth and the strangeness of the universe, and the wonderment.
+Well, Michio Kaku is a theoretical physicist that Art has had on several times, and he talks about you know the depth and the strangeness of the universe. From...
 
-[00:53:36] Dannion Brinkley:  
-Huh? And also the wonderment, I hope you didn't leave that out.
+[00:53:35] Dannion Brinkley:  
+And the wonderment.
+
+[00:53:36] Caller 4 (Art):  
+Huh?
+
+[00:53:37] Dannion Brinkley:  
+And also the wonderment, I hope you didn't leave that out.
 
 [00:53:38] Caller 4 (Art):  
-Yeah, absolutely. And you do too, in a different way, in a more spiritual way, you know. But the two of you to me come across you know with the true sense that comes in, and one of the things that thank you, Art. Well, you one of the things I wanted to mention to you was that one of after one of my near death experiences, a friend of mine quoted something I thought originally came from Mark Twain, but what he said cheered me up quite a bit. He said, "Well, he was meant to hang; need never fear drowning."
+And the wonderment. Yeah, absolutely. And you do too, in a different way, in a more spiritual way, you know. But the two of you to me come across you know with the true sense that comes in, and one of the things that...
+
+[00:53:53] Dannion Brinkley:  
+Thank you, Art.
+
+[00:53:54] Caller 4 (Art):  
+Well, you one of the things I wanted to mention to you was that one of after one of my near death experiences, a friend of mine quoted something I thought originally came from Mark Twain, but what he said cheered me up quite a bit. He said, "Well, he was meant to hang; need never fear drowning."
 
 [00:54:08] Dannion Brinkley:  
 Well, well, I hope it doesn't happen to me, but you know, I play the hand I'm dealt.
@@ -694,7 +706,19 @@ Hello. Hello. Oh, hi. I didn't know if I was on.
 Yep, you're on.
 
 [00:54:41] Caller 5:  
-First of all, enjoy your show. Finally, there's a show that you have host. You're the host and guests that think like me. I'll try to be brief as possible, but there seems to be a connection from other experiences. I've listened to shows that people with near death experiences. Yes. When I was a child, I was an infant actually, and my mother, who has passed since, told me that I came close to dying. But ever since my conscious in my life, I can remember even up till now, I'm 39. I always felt there was something different, or some enlightenment, something that I wasn't mainstream in my thinking. I couldn't accept things as they were. People told me, and it's a like it seems like there's a connection with people that have near death that has this new understanding or openness or whatever about life and about all these theories, but my problem I have when I talk to different priests about religion and what we're talking about all these discoveries that's really blown away all these theories that's established. Right. No priest that I talk to can answer my questions. As far as about the Bible, it's written a short time compared to history of the earth. No one can answer the question I have.
+First of all, enjoy your show. Finally, there's a show that you have host. You're the host and guests that think like me. I'll try to be brief as possible, but there seems to be a connection from other experiences. I've listened to shows that people with near death experiences.
+
+[00:54:57] Art Bell:  
+Yes.
+
+[00:54:57] Caller 5:  
+When I was a child, I was an infant actually, and my mother, who has passed since, told me that I came close to dying. But ever since my conscious in my life, I can remember even up till now, I'm 39. I always felt there was something different, or some enlightenment, something that I wasn't mainstream in my thinking. I couldn't accept things as they were. People told me, and it's a like it seems like there's a connection with people that have near death that has this new understanding or openness or whatever about life and about all these theories, but my problem I have when I talk to different priests about religion and what we're talking about all these discoveries that's really blown away all these theories that's established.
+
+[00:55:42] Art Bell:  
+Right.
+
+[00:55:43] Caller 5:  
+No priest that I talk to can answer my questions. As far as about the Bible, it's written a short time compared to history of the earth. No one can answer the question I have.
 
 [00:55:54] Art Bell:  
 Well, which would be one of your questions?

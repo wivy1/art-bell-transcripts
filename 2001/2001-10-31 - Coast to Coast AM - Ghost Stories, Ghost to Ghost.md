@@ -1297,7 +1297,13 @@ Okay.
 Right.
 
 [01:01:27] Caller 12 (Alan):  
-It began this way. Night after night after night, I would watch it. One morning, the closet doors were completely open. I questioned everybody in the house. No one had touched it. Okay, this is how it began. Secondly, I had one of these things I learned from your program was a, I guess, an out of body experience. I was frozen on my bed. Okay, I was tingling all over, and I could not move, and I was scared to death, and I just began praying to Jesus, please, Jesus, please.
+It began this way. Night after night after night, I would watch it. One morning, the closet doors were completely open. I questioned everybody in the house. No one had touched it. Okay, this is how it began. Secondly, I had one of these things I learned from your program was a, I guess, an out of body experience.
+
+[01:01:51] Art Bell:  
+Yes.
+
+[01:01:51] Caller 12 (Alan):  
+I was frozen on my bed. Okay, I was tingling all over, and I could not move, and I was scared to death, and I just began praying to Jesus, please, Jesus, please.
 
 [01:02:03] Art Bell:  
 That's a precursor to an out-of-body experience. Well,
