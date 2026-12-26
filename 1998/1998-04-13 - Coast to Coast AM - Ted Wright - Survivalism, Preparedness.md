@@ -2240,10 +2240,16 @@ That is, there was a thermonuclear war six thousand years ago. The Cro-Magnons a
 Now, the Cro-Magnons had a thermonuclear war.
 
 [02:22:59] Caller 21:  
-Where did the deserts come from? Why did they build pyramids? I don't the Snake Canyon come from? Where did the Grand Canyon come from? You told me the Colorado Creek created
+Where did the deserts come from? Why did they build pyramids?
+
+[02:23:03] Art Bell:  
+I don't know.
+
+[02:23:03] Caller 21:  
+Where did the Snake Canyon come from? Where did the Grand Canyon come from? You told me the Colorado Creek created the Grand Canyon.
 
 [02:23:10] Art Bell:  
-the Grand Canyon. No, it's a river, sir, not a creek. And yes, they think
+No, it's a river, sir, not a creek. And yes, they think
 
 [02:23:14] Caller 21:  
 that's not the worst of it. Listen, continue to listen, please.
@@ -2297,10 +2303,10 @@ So you're saying we're idiots?
 Basically. So far. I mean,
 
 [02:24:15] Art Bell:  
-What happens? So then then I must be a real idiot, and you are too, because here you are helping to modulate more signals to the bad guys. Right
+What happens? So then then I must be a real idiot, and you are too, because here you are helping to modulate more signals to the bad guys. Right now.
 
 [02:24:23] Caller 21:  
-now. Well, well, if you listen to what I'm going to say.
+Well, well, if you listen to what I'm going to say.
 
 [02:24:27] Art Bell:  
 Literally millions and millions of watts, as you speak each word, going out there and telling them we're here.

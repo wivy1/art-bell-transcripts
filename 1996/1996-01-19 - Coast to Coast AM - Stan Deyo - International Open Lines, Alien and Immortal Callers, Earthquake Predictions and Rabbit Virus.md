@@ -1445,13 +1445,13 @@ Right.
 The deposit, $650, as I recall, and that's all you have to put up until we get about 85 days before departure.
 
 [01:36:19] Art Bell:  
-Oh, okay. Then
+Oh, okay.
 
 [01:36:20] Paul Niskanen:  
-the final payment. Oh,
+Then the final payment.
 
 [01:36:21] Art Bell:  
-I got you. All right. Now I want to ask a question. We're going to be in St. Petersburg. My dad's been in St. Petersburg. He said it's just absolutely spectacular.
+Oh, I got you. All right. Now I want to ask a question. We're going to be in St. Petersburg. My dad's been in St. Petersburg. He said it's just absolutely spectacular.
 
 [01:36:30] Paul Niskanen:  
 Yes,
@@ -1475,10 +1475,10 @@ Well, that sounds wonderful, and I will certainly enjoy that. But I'm kind of a 
 Right.
 
 [01:38:14] Art Bell:  
-But just as I went up into communist China last time, and that was a little scary too. I thought, I've, I, I want to see Moscow, so I'll probably end up doing that, and that'll be an option for everybody. All
+But just as I went up into communist China last time, and that was a little scary too. I thought, I've, I, I want to see Moscow, so I'll probably end up doing that, and that'll be an option for everybody. All right, so-
 
 [01:38:26] Paul Niskanen:  
-right, so we'll get it organized for you.
+Absolutely, and we'll get it organized for you.
 
 [01:38:29] Art Bell:  
 So there we are, two days in Russia, one way or the other.
@@ -1523,16 +1523,22 @@ Yeah, it's a better way to travel, Paul. And while
 while while you're dancing the night away or seeing a show, having a wonderful dinner, the captain's driving the ship, and you can relax.
 
 [01:40:16] Art Bell:  
-Oh, they have Broadway kind of shows. Wonderful
+Oh, they have Broadway kind of shows, and-
 
 [01:40:19] Paul Niskanen:  
-shows.
+Wonderful shows.
 
 [01:40:19] Art Bell:  
-Motion pictures, current motion pictures, big theaters. People have no idea how. Oh man, these ships are incredible. All right, so Helsinki. Then
+Motion pictures, current motion pictures,
+
+[01:40:22] Paul Niskanen:  
+Exactly.
+
+[01:40:22] Art Bell:  
+Big theaters. People have no idea how. Oh man, these ships are incredible. All right, so Helsinki.
 
 [01:40:29] Paul Niskanen:  
-comes, even though my background is from Finland, I have to admit that on a sunny summer day, the most beautiful city in Europe has to be Stockholm, Sweden. We sail as we sail into Sweden. We'll sail through hundreds of islands in the Swedish archipelago. So it's important to be up on deck. You can. It feels as if you can literally reach out and touch the farmhouses and the summer houses and the salons and so forth, built right next to the sea in these islands. And the captain will will take a very winding course through these islands and go right into the famous harbor of Stockholm.
+Then comes, even though my background is from Finland, I have to admit that on a sunny summer day, the most beautiful city in Europe has to be Stockholm, Sweden. We sail as we sail into Sweden. We'll sail through hundreds of islands in the Swedish archipelago. So it's important to be up on deck. You can. It feels as if you can literally reach out and touch the farmhouses and the summer houses and the salons and so forth, built right next to the sea in these islands. And the captain will will take a very winding course through these islands and go right into the famous harbor of Stockholm.
 
 [01:41:09] Art Bell:  
 We will be at very northern latitudes. Yeah. At that time of year, what should we expect? Is there a lot of light during the day, or?
@@ -1664,22 +1670,22 @@ Well, the only thing we really missed there was the days at sea. There's a what,
 That's correct. Three days.
 
 [01:48:08] Art Bell:  
-And there, I've got to tell everybody, they're a blast. I mean, the days at sea are as much fun as the days at port, as far as I'm concerned. That's when you get to meet and talk and confab and have a lot of fun. And there's so many things to do on the ship. It's a wonder. It's like a wonderland at sea. So, Paul, that's it. That's the cruise. It will take up what a total of twelve
+And there, I've got to tell everybody, they're a blast. I mean, the days at sea are as much fun as the days at port, as far as I'm concerned. That's when you get to meet and talk and confab and have a lot of fun. And there's so many things to do on the ship. It's a wonder. It's like a wonderland at sea. So, Paul, that's it. That's the cruise. It will take up what, a total of twelve-
 
 [01:48:29] Paul Niskanen:  
-twelve days.
+Twelve days.
 
 [01:48:29] Art Bell:  
-Twelve days. Twelve
+Twelve days.
 
 [01:48:30] Paul Niskanen:  
-days.
+Twelve days.
 
 [01:48:31] Art Bell:  
-And we'd love to have people. You've got a wonderful brochure. Well,
+And we'd love to have people. You've got a wonderful brochure. And-
 
 [01:48:37] Paul Niskanen:  
-all it takes is a phone call, Art, and we'll get the brochure with a letter from you and all of the details sent right out to everybody. It's important to stress that you've been talking about it on the air for about two weeks now.
+Well, all it takes is a phone call, Art, and we'll get the brochure with a letter from you and all of the details sent right out to everybody. It's important to stress that you've been talking about it on the air for about two weeks now.
 
 [01:48:50] Art Bell:  
 That's right.

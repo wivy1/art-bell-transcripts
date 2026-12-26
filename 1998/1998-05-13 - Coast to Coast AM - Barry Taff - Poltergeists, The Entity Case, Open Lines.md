@@ -1886,10 +1886,10 @@ Yes, sir. How far? I know you record all your programs.
 That's true.
 
 [03:01:33] Caller 18 (John):  
-Yes, sir. How far back do you go? In other words, I've been calling since 1986, I'm wondering
+Yes, sir. How far back do you go? In other words, I've been calling since 1986, and I'm wondering-
 
 [03:01:46] Art Bell:  
-how far back the recordings go.
+How far back the recordings go?
 
 [03:01:48] Caller 18 (John):  
 Yes, sir.
@@ -2729,13 +2729,7 @@ Yeah, the altruistic thing of a total alien race that, according to his book, ar
 or in cooperation with them.
 
 [03:28:49] Caller 29 (Mike):  
-Or in cooperation with them, and I think that it's up to the citizens of this country to do what we can to dissuade these people. Either something primitive, like a homemade fletchit rocket, unguided, with fins, sharp pointed, armor piercing, to get in there to that bismuth magnesium layers and short them out.
-
-[03:29:10] Art Bell:  
-You know
-
-[03:29:11] Caller 29 (Mike):  
-something.
+Or in cooperation with them, and I think that it's up to the citizens of this country to do what we can to dissuade these people. Either something primitive, like a homemade fletchit rocket, unguided, with fins, sharp pointed, armor piercing, to get in there to that bismuth magnesium layers and short them out. You know, something.
 
 [03:29:12] Art Bell:  
 Now, now I'm not sure that shooting at them is the answer.

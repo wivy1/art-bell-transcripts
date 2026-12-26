@@ -1718,16 +1718,10 @@ Excuse me for a second. You said you think you have been. Can't let that go. I m
 It is, but it's nothing that you can prove. That's why I don't dwell on it too much.
 
 [02:13:40] Art Bell:  
-Well, I know, but if you had done it, you wouldn't be unsure about it. You would remember. My God, I was in a saucer. I was out of the atmosphere. I was all over the place. Something you'd remember, and you'd. So you're only. You're saying that you don't trust your own memory, or you just you're. It's just
+Well, I know, but if you had done it, you wouldn't be unsure about it. You would remember. My God, I was in a saucer. I was out of the atmosphere. I was all over the place. Something you'd remember, and you'd. So you're only. You're saying that you don't trust your own memory, or you just, you're hesitant-
 
 [02:13:59] Caller 17:  
-that I'm not sure.
-
-[02:14:00] Art Bell:  
-I see.
-
-[02:14:00] Caller 17:  
-I can remember it, but I cannot remember it like I can remember talking to you now. Later on, it's not that.
+It's just that I'm not sure. I- see, I can remember it, but I cannot remember it like I can remember talking to you now. Later on, it's not that clear.
 
 [02:14:05] Art Bell:  
 Well, maybe you just have a short-term memory problem.
@@ -2717,16 +2711,22 @@ Yeah.
 Oh my God! I would. What happened to you?
 
 [02:42:22] Caller 25:  
-Well, a light turned green. I pull through it, and a guy on a motorcycle pulls out in front of me, and I knock the guy for about 150 feet, tear up the whole left side of my brand new truck, recognize
+Well, a light turned green. I pull through it, and a guy on a motorcycle pulls out in front of me, and I knock the guy for about 150 feet, tear up the whole left side of my brand new truck, and, you know.
 
 [02:42:38] Art Bell:  
-that intersection now if you saw it?
+Would you recognize that intersection now if you saw it?
 
 [02:42:40] Caller 25:  
-Yes, yes. I've learned to do that. I wrote, wrote, viewed another instance where this has been about two years ago, where I got shot at, and in order to change that situation, I sold the truck I had. This one I just bought brand new. I did this time travel just the other night, and you know. So what
+Yes, yes. I've learned to do that. I wrote, wrote, viewed another instance where this has been about two years ago, where I got shot at, and in order to change that situation, I sold the truck I had. This one I just bought brand new. I did this time travel just the other night, and you know.
 
 [02:43:00] Art Bell:  
-are you going to do now? Sell it again?
+So what are you going to do now?
+
+[02:43:02] Caller 25:  
+Well-
+
+[02:43:02] Art Bell:  
+Sell it again?
 
 [02:43:03] Caller 25:  
 Huh?

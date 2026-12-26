@@ -2703,10 +2703,10 @@ Go ahead.
 Well, how do you do it?
 
 [02:59:46] Art Bell:  
-Well, when you find out, then you'll understand why they charge for access. But
+Well, when you find out, then you'll understand why they charge for access.
 
 [02:59:51] Caller 42:  
-if nobody owns it,
+But if nobody owns it,
 
 [02:59:53] Art Bell:  
 Yeah,
@@ -2715,25 +2715,37 @@ Yeah,
 then they keep all the money.
 
 [02:59:58] Art Bell:  
-They keep the money to provide the servers and the access telephone numbers and all the rest of it. Yeah, sure. And
+They keep the money to provide the servers and the access telephone numbers and all the rest of it. Yeah, sure. And if you if you wanted-
 
 [03:00:04] Caller 42:  
-if you if you wanted, makes sense. Who gets the money in the end at internet.
+It still doesn't make sense. Who gets the money in the end at internet?
 
 [03:00:09] Art Bell:  
-Well, and where
+Well-
 
 [03:00:10] Caller 42:  
-is their office?
+And where is their office?
 
 [03:00:11] Art Bell:  
-Money is their office. Their office.
+Money is- their office? Their office?
 
 [03:00:15] Caller 42:  
 Yes.
 
 [03:00:15] Art Bell:  
-We just said nobody owns it. It is a wide interconnected, a web of telecommunications, and nobody owns it. But access to it costs money, just like making a long distance call costs money, right? Right. Okay. Well, so it costs money to get access to the internet as well. People have to buy servers. Do you have a computer? Ah, yeah, laptop. You have a laptop. Are you on the internet?
+We just said nobody owns it. It is a wide interconnected, a web of telecommunications, and nobody owns it. But access to it costs money, just like making a long distance call costs money, right?
+
+[03:00:29] Caller 42:  
+Right.
+
+[03:00:30] Art Bell:  
+Okay. Well, so it costs money to get access to the internet as well. People have to buy servers. Do you have a computer?
+
+[03:00:38] Caller 42:  
+Ah, yeah, laptop.
+
+[03:00:39] Art Bell:  
+You have a laptop. Are you on the internet?
 
 [03:00:42] Caller 42:  
 No.
@@ -2826,10 +2838,10 @@ Very bad. Yes. Out of control. Utterly.
 Okay. Something else. A few weeks ago, you were talking about stealth. Stealth technology for helicopters.
 
 [03:04:30] Art Bell:  
-Oh yes. You
+Oh yes. Mm-hmm.
 
 [03:04:31] Caller 43 (Jason):  
-remember that one?
+You remember that one?
 
 [03:04:32] Art Bell:  
 Yes.
@@ -2958,13 +2970,7 @@ Now I think you'd be better off sending them to an expert and letting them ident
 Are you an expert?
 
 [03:08:33] Caller 44 (Chris in Nashville):  
-No, I am
-
-[03:08:33] Art Bell:  
-not.
-
-[03:08:34] Caller 44 (Chris in Nashville):  
-It just seems like the logical thing to do, though. You did that with the Art’s Parts, and everybody speculated and speculated.
+No, I am not. It just seems like the logical thing to do, though. You did that with the Art’s Parts, and everybody speculated and speculated.
 
 [03:08:41] Art Bell:  
 Yeah,
@@ -3201,10 +3207,10 @@ No one has mentioned tonight the atrocity that happened about this time last nig
 Yes.
 
 [03:20:17] Caller 49 (Anne):  
-Took a animals from a veterinarian hospital. They were dead, and nailed them to trees in the center of the Fullerton school. And they decapitated. They decapitated one of the cats, and the police say that they cannot file criminal. What is it? Charges, criminal
+Took a animals from a veterinarian hospital. They were dead, and nailed them to trees in the center of the Fullerton school. And they decapitated. They decapitated one of the cats, and the police say that they cannot file criminal. What is it? When, when-
 
 [03:20:47] Art Bell:  
-charges, because they were already dead.
+Charges, criminal charges, because they were already dead?
 
 [03:20:49] Caller 49 (Anne):  
 Right.
@@ -3285,10 +3291,10 @@ I just talked to my brother that lives in Anchorage, and he says it's not bad at
 Well, he's wrong.
 
 [03:23:02] Caller 50:  
-Well, I mean, he
+Well, he is?
 
 [03:23:03] Art Bell:  
-may be right about the present conditions in Anchorage, but the fire is utterly out of control, ma'am.
+I mean, he may be right about the present conditions in Anchorage, but the fire is utterly out of control, ma'am.
 
 [03:23:08] Caller 50:  
 Oh, he said it totally is.

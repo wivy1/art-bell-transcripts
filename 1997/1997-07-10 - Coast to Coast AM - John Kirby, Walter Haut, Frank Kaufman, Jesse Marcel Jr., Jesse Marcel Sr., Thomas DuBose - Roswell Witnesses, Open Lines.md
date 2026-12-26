@@ -1610,16 +1610,16 @@ We're not allowed to take last names on the air. How about that?
 Oh, that's not my last name.
 
 [02:09:50] Art Bell:  
-Well, you gave me a first and what sounded like a last name, so I had to bleep it out. Oh
+Well, you gave me a first and what sounded like a last name, so I had to bleep it out.
 
 [02:09:55] Caller 10 (Benny):  
-no. Anyways, well, no, that's my first, middle. And my last name I did not say.
+Oh no. Anyways, well, no, that's my first, middle. And my last name I did not say.
 
 [02:10:00] Art Bell:  
-It's kind
+Um-
 
 [02:10:00] Caller 10 (Benny):  
-like Anna Maria.
+It's kind of like Anna Maria.
 
 [02:10:01] Art Bell:  
 Yeah. Okay. Well. Anyway, what is your first name?
@@ -1634,16 +1634,28 @@ I'm sorry.
 Benny.
 
 [02:10:07] Art Bell:  
-Denny. All right. Benny
+Denny. All right.
 
 [02:10:08] Caller 10 (Benny):  
-with a B.
+Benny with a B.
 
 [02:10:09] Art Bell:  
 All right. Oh, Benny. Benny. Benny. Benny.
 
 [02:10:11] Caller 10 (Benny):  
-I'm calling from Blue Springs, Missouri. Okay, one of the things I had was today. It was occurring to me thinking about telephone communication. This is kind of a weird contradiction. You know, I looked it up in a physics book. I couldn't really find an answer to it. You and I right now are discussing something, and our voice is producing sound. Yes. And that is the speed of sound, correct?
+Okay, anyways, I'm calling from Blue Springs, Missouri.
+
+[02:10:13] Art Bell:  
+Yes, sir.
+
+[02:10:13] Caller 10 (Benny):  
+Okay, one of the things I had was today. It was occurring to me thinking about telephone communication. This is kind of a weird contradiction. You know, I looked it up in a physics book. I couldn't really find an answer to it. You and I right now are discussing something, and our voice is producing sound.
+
+[02:10:32] Art Bell:  
+Yes.
+
+[02:10:32] Caller 10 (Benny):  
+And that is the speed of sound, correct?
 
 [02:10:36] Art Bell:  
 Roughly yes.

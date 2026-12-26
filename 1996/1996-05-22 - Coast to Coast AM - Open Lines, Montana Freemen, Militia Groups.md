@@ -2062,10 +2062,10 @@ Mike Murphy from KCMO.
 Yeah.
 
 [02:19:44] Art Bell:  
-Oh. That's
+Oh.
 
 [02:19:46] Caller 31:  
-why I said. Did you say Tennessee?
+That's why I said, "Did you say Tennessee?"
 
 [02:19:47] Art Bell:  
 I don't. Well, listen, I don't. I don't chase tornadoes anymore.

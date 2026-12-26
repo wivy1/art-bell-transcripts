@@ -2485,22 +2485,28 @@ Yeah.
 And what about this business of blood?
 
 [02:22:04] Caller 30 (Job):  
-I personally do not suck blood. I guess I would suck souls. Would be
+I personally do not suck blood. I guess I would suck souls. Would be-
 
 [02:22:12] Art Bell:  
-the way of putting it.
+The way of putting it?
 
 [02:22:13] Caller 30 (Job):  
-Yeah. In fact, this is actually what I wanted to get to. I've actually had heart attacks anywhere. I have them anywhere actually.
+Yeah. In fact, this is actually what I wanted to get to. I've actually had heart attacks anywhere. I have them anywhere actually. Yeah.
 
 [02:22:27] Art Bell:  
-Yeah. What would happen if you were to die? I mean, what what if you had a massive massive coronary? Well, I'm sure it's painful. Massive coronary, but it
+What would happen if you were to die? I mean, what what if you had a massive-
+
+[02:22:32] Caller 30 (Job):  
+Painful.
+
+[02:22:33] Art Bell:  
+Massive coronary? Well, I'm sure it's painful. Massive coronary-
 
 [02:22:37] Caller 30 (Job):  
-happens in increments,
+But it happens in increments, so to speak.
 
-[02:22:39] Art Bell:  
-so to speak. Well, we all die in increments.
+[02:22:41] Art Bell:  
+Well, we all die in increments.
 
 [02:22:42] Caller 30 (Job):  
 Well, yes, yeah.
@@ -2728,19 +2734,37 @@ It's, it's a word everybody understands.
 You don't use the politically correct volunteers.
 
 [02:33:54] Caller 35:  
-Well, that reminds me of something that you know. As I began to really realize what this person was doing, my life force was-he was taking my life force and then giving me back his. But he started to withdraw, and to take away. It was sort of like one becoming, you know, causing one to become an addict, and then withdrawing, and he was always at the beginning asking permission to come in. And I found out later, not knowing a lot about vampire lore, that that's what vampires tend to do. They, you know, they're very courteous in that respect. Seems to be part of the folklore and the myth that who is doing it more
+Well, that reminds me of something that you know. As I began to really realize what this person was doing, my life force was-he was taking my life force and then giving me back his. But he started to withdraw, and to take away. It was sort of like one becoming, you know, causing one to become an addict, and then withdrawing, and he was always at the beginning asking permission to come in. And I found out later, not knowing a lot about vampire lore, that that's what vampires tend to do. They, you know, they're very courteous in that respect. Seems to be part of the folklore and the myth that who is doing it.
 
 [02:34:49] Art Bell:  
-more more takers than there are givers, are
+More, more, more takers than there are givers, are they?
 
 [02:34:53] Caller 35:  
-they? Yes, some. This one in particular, I, I, you know, I don't know where I'm going to go from here. It's an adventure. I'll see where and then also I think it has something to do with perhaps karma. I have had some always had very psychic dreams.
+Yes, some. This one in particular.
+
+[02:34:58] Art Bell:  
+Mm-hmm.
+
+[02:35:00] Caller 35:  
+I, I, you know, I don't know where I'm going to go from here. It's an adventure. I'll see where and then also I think it has something to do with perhaps karma. I have had some always had very psychic dreams.
 
 [02:35:15] Art Bell:  
-A lot of a lot of
+A lot of, a lot of-
 
 [02:35:16] Caller 35:  
-travel, and I remember another lifetime. A lot of was a vampire.
+And astral travel, and I remember
+
+[02:35:16] Art Bell:  
+Yeah.
+
+[02:35:17] Caller 35:  
+Another lifetime
+
+[02:35:17] Art Bell:  
+A lot of-
+
+[02:35:18] Caller 35:  
+I was a vampire.
 
 [02:35:18] Art Bell:  
 I understand, but a lot of people out there are saying this is all baloney. There is no such thing.

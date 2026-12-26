@@ -3698,7 +3698,13 @@ Is are they still like against it, like they were back when he was around?
 Well, I just don't think that a lot of modern physicists, you know, the really great minds in America that we have, think that Tesla was absolutely on to something. But unfortunately, nobody has actually delivered the system yet? Put the antenna in the air. Have the machine draw the free energy. Scientists believe it will be possible, but nobody's produced a machine yet.
 
 [03:35:42] Caller 40:  
-Yeah, because didn't they like confiscate all these papers and things so that nobody could find out about it?
+Yeah, because didn't they like confiscate all these papers and things
+
+[03:35:46] Art Bell:  
+Yes.
+
+[03:35:46] Caller 40:  
+So that nobody could find out about it?
 
 [03:35:48] Art Bell:  
 They did indeed. Yes.
@@ -3710,13 +3716,13 @@ So, so in that case, then people haven't been able to like rediscover it, maybe.
 Not yet. In other words, we don't have any little tower you can put up yet, attracting gazillions of kilowatts or whatever it is you need.
 
 [03:36:05] Caller 40:  
-Would be nice.
+Mm.
 
 [03:36:06] Art Bell:  
-Could that heart
+Would be nice.
 
 [03:36:07] Caller 40:  
-thing be having anything to do with all this?
+Could that HAARP thing be having anything to do with all this?
 
 [03:36:10] Art Bell:  
 Well,

@@ -2344,7 +2344,13 @@ that was a debate between those two guys, sir.
 In terms of right to life, that this was something Christian.
 
 [02:33:29] Art Bell:  
-You're rambling. No, you're rambling.
+You're rambling.
+
+[02:33:30] Caller 27:  
+No!
+
+[02:33:30] Art Bell:  
+You're rambling.
 
 [02:33:31] Caller 27:  
 In terms of it, you asked,

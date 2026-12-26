@@ -1704,16 +1704,22 @@ And he's seeing life just like in the very physical sense.
 And so, what's wrong with what he did?
 
 [02:30:01] Caller 29 (Crystal):  
-Well, I mean, yeah, you know, in some ways, what the point you're making is does have some validity in that. You know, he was using her probably for her body, but then again, she. In the same
+Well, I mean, yeah, you know, in some ways, what the point you're making is does have some validity in that. You know, he was using her probably for her body, but then again, she was-
 
 [02:30:10] Art Bell:  
-light, dear, that Charlie might consider you, despite the age difference. I mean, I mean, come on. The guy had $1 billion. He wanted a twenty-six-year-old. She wanted him. It was a match. It was a match. It was a match. It was a match made at the central bank. Come on.
+In the same, in the same light, dear, that Charlie might consider you, despite the age difference. I mean, I mean, come on. The guy had $1 billion. He wanted a twenty-six-year-old. She wanted him. It was a match.
+
+[02:30:25] Caller 29 (Crystal):  
+She wanted him for money!
+
+[02:30:25] Art Bell:  
+It was a match. It was a match. It was a match made at the central bank. Come on.
 
 [02:30:31] Caller 29 (Crystal):  
-Oh, come on! She was using him for his money. Look,
+Oh, come on! She was using him for his money.
 
 [02:30:35] Art Bell:  
-lots of lots of good deals are made when both parties are happy.
+Look, lots of lots of good deals are made when both parties are happy.
 
 [02:30:42] Caller 29 (Crystal):  
 Well, I think you know we need to look beyond this world of just form, and that's the whole thing behind you know spirituality. It's like going within, and because we all age, our bodies wear out.

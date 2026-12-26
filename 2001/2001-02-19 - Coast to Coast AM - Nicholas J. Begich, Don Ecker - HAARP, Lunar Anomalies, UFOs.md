@@ -1373,10 +1373,10 @@ Yeah, I was going to mention I did too. But you know, now remember, these guys w
 Okay. Well, what about the video footage when they sped up the video footage? It clearly looked like that we're dealing with Earth-bound physics.
 
 [02:18:58] Art Bell:  
-Yeah, he makes a good point. In that Fox special, they sped up the footage of supposedly hopping across the moon, and when they sped it up, it just looked like somebody running. It really did. I've got to
+Yeah, he makes a good point. In that Fox special, they sped up the footage of supposedly hopping across the moon, and when they sped it up, it just looked like somebody running. It really did. I've got to-
 
 [02:19:11] Don Ecker:  
-tell you, you know, Art. Now, I'm going to admit something here. I personally did not see the Fox program, but I've heard everything about it. I've read a lot of stuff about that program. One of the best sites on the net right now that basically takes that show apart is a website called www.badastronomy.com, and the fellow that is an astronomer that does that website basically shows why this Fox program was just basically a lot of garbage.
+Well, I'll tell you, you know, Art. Now, I'm going to admit something here. I personally did not see the Fox program, but I've heard everything about it. I've read a lot of stuff about that program. One of the best sites on the net right now that basically takes that show apart is a website called www.badastronomy.com, and the fellow that is an astronomer that does that website basically shows why this Fox program was just basically a lot of garbage.
 
 [02:19:52] Art Bell:  
 Well,
@@ -1385,10 +1385,10 @@ Well,
 I would recommend that
 
 [02:19:54] Art Bell:  
-you know if
+I'll take a look.
 
 [02:19:55] Don Ecker:  
-you're on the net, go up there, take a look at it. www.badastronomy.com.
+You know, if you're on the net, go up there, take a look at it. www.badastronomy.com.
 
 [02:20:00] Art Bell:  
 All right. Well, there was also a NASA response to the program, which was kind of interesting.
