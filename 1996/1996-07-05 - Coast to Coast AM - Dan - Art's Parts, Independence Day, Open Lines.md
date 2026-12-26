@@ -442,7 +442,7 @@ Oh well, that's not going to be until August.
 Oh. Oh. Oh. I thought you were going here in July.
 
 [00:37:48] Art Bell:  
-No, I'm. I'm leaving August 2nd.
+No, I'm leaving August 2nd.
 
 [00:37:50] Caller 6:  
 And you're going to Russia.

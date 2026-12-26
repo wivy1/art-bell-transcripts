@@ -553,7 +553,7 @@ About two years. It's kind-it's kind of growing into me, sort of. It's.
 That's the way it happens. It slowly comes on you. How about your? Are you married?
 
 [00:32:24] Caller 5:  
-No, I'm. I'm only nineteen.
+No, I'm only nineteen.
 
 [00:32:26] Art Bell:  
 Nineteen.
@@ -3796,7 +3796,7 @@ Newark, Newark, Delaware. I just have a couple of quick things. Name for your do
 Oh, it's an actress. Have you seen her?
 
 [02:42:30] Caller 31 (Mike):  
-No, I'm. I'm trying to get WebTV. I'm waiting for the price to go down a little bit.
+No, I'm trying to get WebTV. I'm waiting for the price to go down a little bit.
 
 [02:42:36] Art Bell:  
 Are you kidding? It's already.

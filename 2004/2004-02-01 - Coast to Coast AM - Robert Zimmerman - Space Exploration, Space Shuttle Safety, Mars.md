@@ -509,7 +509,7 @@ Hello, Art.
 Yes, hi.
 
 [00:33:48] Caller 9 (Adam):  
-Yes, I'm. I'm Adam, calling from River Falls, Wisconsin.
+Yes, I'm Adam, calling from River Falls, Wisconsin.
 
 [00:33:51] Art Bell:  
 Welcome

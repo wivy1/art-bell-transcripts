@@ -2258,7 +2258,7 @@ Of course. Well, we're headed for a ferry boat today to Helsinki, and then we mo
 Oh, that sounds so.
 
 [01:55:04] Caller 30 (Tom):  
-I just wanted to tell you that when you get to Oslo, there's so much to do. I'm. I'm Tom. I live in Carmel, right near where you used to work in Salinas.
+I just wanted to tell you that when you get to Oslo, there's so much to do. I'm Tom. I live in Carmel, right near where you used to work in Salinas.
 
 [01:55:14] Art Bell:  
 Oh, indeed, yes.

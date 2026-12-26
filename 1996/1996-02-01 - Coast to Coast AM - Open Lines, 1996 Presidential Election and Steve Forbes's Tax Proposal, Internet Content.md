@@ -2867,7 +2867,7 @@ Ah,
 That's the thing I don't know.
 
 [02:10:28] Art Bell:  
-Yeah, I'm. I'm not exactly sure. There would be something. I don't know what it would be.
+Yeah, I'm not exactly sure. There would be something. I don't know what it would be.
 
 [02:10:32] Caller 27:  
 Yeah, somebody's throwing around a figure of $13,000, but I. But you know, I've heard that a few times.

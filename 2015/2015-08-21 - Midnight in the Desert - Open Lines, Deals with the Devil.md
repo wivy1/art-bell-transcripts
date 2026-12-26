@@ -1081,7 +1081,7 @@ Absolutely. But I still think it's kind of a funny story. And just before I go, 
 Yes, sir. How are you?
 
 [00:52:29] Art Bell:  
-I'm. I'm very well. You really made a deal with the horned one.
+I'm very well. You really made a deal with the horned one.
 
 [00:52:36] Caller 14:  
 Yeah, pretty much similar to the other guy you had on that sex thing.

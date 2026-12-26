@@ -86,7 +86,7 @@ Kind of ironic, isn't it?
 Well, I've had a lot of people on, Larry, of varying cuts. One of them, the one that has impressed me the most to date, was Gordon Michael Scallion.
 
 [00:12:37] Larry Wilson:  
-Yes, I'm. I'm acquainted with some of his work.
+Yes, I'm acquainted with some of his work.
 
 [00:12:40] Art Bell:  
 I can imagine. And what chills me is when I have people on like him or you now, saying it seems to me virtually the same thing, but coming at it from a different perspective. Now, when you have Gordon Michael Scallion on, the people who have who are religious will call in extremely angry, even though his he's got an 87% accuracy rating or whatever, and I've been tracking them as a matter of fact. They call in angry and they say, look, even if he was as good as 99%, you know, the Bible says he is a false prophet, and all who make predictions are false prophets.

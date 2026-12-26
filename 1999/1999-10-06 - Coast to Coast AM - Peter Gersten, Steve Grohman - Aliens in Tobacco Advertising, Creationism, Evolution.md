@@ -3377,7 +3377,7 @@ Hi, my name's Shane. I'm calling from Sandy, Utah.
 Hi, Shane.
 
 [02:50:36] Caller 20 (Shane):  
-I'm. I'm watching you on the internet too. It's great.
+I'm watching you on the internet too. It's great.
 
 [02:50:40] Art Bell:  
 I'm waving at you, Shane.
