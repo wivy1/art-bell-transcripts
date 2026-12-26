@@ -1060,19 +1060,19 @@ You hear that one, okay?
 Yes. I wonder what I meant by that.
 
 [00:36:03] David John Oates:  
-Oh well, I think well the whole interview was very tense, and I think probably some of the things that he was communicating to you.
+Oh well, I think well the whole interview was very tense, and I think probably some of the things that he was communicating to you-
 
 [00:36:14] Art Bell:  
-Oh man, was it tense?
+Oh man, was it tense!
 
 [00:36:16] David John Oates:  
-Yeah,
+Yeah.
 
 [00:36:16] Art Bell:  
 The whole thing. He just wouldn't let up.
 
 [00:36:19] David John Oates:  
-No, he really wouldn't, and I think a lot of it was reacting to the reversal themselves, which were full of hatred and anger and violence. And this next one, which the last one I want to play on him, pretty well sums up the whole lot, along with denied faith deserves to die. He's talking about some of the anger the blacks feel in American society, the slave reissues discussed forwards as well
+No, he really wouldn't, and I think a lot of it was reacting to the reversals themselves, which were full of hatred and anger and violence. And this next one, which the last one I want to play on him, pretty well sums up the whole lot, along with denied faith deserves to die. He's talking about some of the anger the blacks feel in American society, the slavery issue's discussed forwards as well.
 
 [00:36:46] Brother Theron (recording):  
 Amongst the minds of the people, where they recognise that we will not get anything from being here in America. We are the descendants of slaves brought here on slave ships,

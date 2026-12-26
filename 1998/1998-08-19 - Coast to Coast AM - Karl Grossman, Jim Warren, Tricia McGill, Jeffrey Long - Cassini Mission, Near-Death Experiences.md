@@ -1700,13 +1700,25 @@ The best thing I can say is that an N an OBE, actually OBE, for out of the body 
 Yeah, I had a whopper. I had a whopper, and I will briefly describe it. But is there a difference, and or are they the same thing?
 
 [02:11:41] Tricia McGill:  
-To the degree that you have to separate your consciousness from your body, separates from the body.
+To the degree that you have to separate your consciousness-
+
+[02:11:46] Art Bell:  
+From- from your body.
+
+[02:11:46] Tricia McGill:  
+Or, if you will, your soul-
+
+[02:11:47] Art Bell:  
+Yes.
+
+[02:11:47] Tricia McGill:  
+Separates from the body.
 
 [02:11:48] Art Bell:  
-Yes,
+Yes.
 
 [02:11:49] Tricia McGill:  
-That is the absolute first step in both in NDE and an OBE.
+That is the absolute first step in both an NDE and an OBE.
 
 [02:11:55] Art Bell:  
 All right,

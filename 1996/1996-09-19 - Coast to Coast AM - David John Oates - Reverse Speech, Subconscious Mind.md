@@ -1517,19 +1517,19 @@ Are the consonant and vowel sounds clear and precise? Okay. Is it an O? Is it an
 I heard that in many of them, yeah.
 
 [01:25:37] David John Oates:  
-Right, and that's what, and that's very similar to single sideband for the amateur radio operators out there. So it's really the key things is to make sure the syllable count there.
+Right, and that's what, and that's very similar to single sideband for the amateur radio operators out there. So it's really- the key things is to make sure the syllable count's there.
 
 [01:25:47] Art Bell:  
-All right,
+All right, listen-
 
 [01:25:48] David John Oates:  
-Make sure the vowels and watch for the tone shift.
+Make sure the vowel's there. Watch- watch for the tone shift.
 
 [01:25:51] Art Bell:  
-All right, David, listen, we're out of time. Give out your 800 number again for your books. I want you to be able to do that.
+All right, David, listen, we're out of time. Give out your 800 number again for your books. I want you to be able to do that. It's 1-800-
 
 [01:25:58] David John Oates:  
-It's 1-800-231-1776.
+231-1776.
 
 [01:26:01] Art Bell:  
 231-1776.

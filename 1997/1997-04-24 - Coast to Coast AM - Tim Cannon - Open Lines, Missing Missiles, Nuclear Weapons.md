@@ -515,10 +515,22 @@ And this where it came from, I have no idea. But it says urgent memo. Please for
 Yeah, is this about the headwinds?
 
 [00:29:01] Caller 7:  
-Yeah,
+Yeah.
 
 [00:29:01] Art Bell:  
-The headwinds. Yeah, that's old stuff. That's been going around on the internet forever.
+Yeah, I- that's-
+
+[00:29:01] Caller 7:  
+The chill winds you- okay.
+
+[00:29:03] Art Bell:  
+Yeah, that's- that's old stuff.
+
+[00:29:04] Caller 7:  
+I-
+
+[00:29:04] Art Bell:  
+That's been going around on the internet forever.
 
 [00:29:07] Caller 7:  
 Oh really? Well, I say I don't have the internet. I don't have a computer.
@@ -527,7 +539,19 @@ Oh really? Well, I say I don't have the internet. I don't have a computer.
 Yep.
 
 [00:29:10] Caller 7:  
-And I'm just you know sick. You know it's phenomenal. A couple of people at work didn't get it, and I had to explain to them.
+And I'm just, you know-
+
+[00:29:13] Art Bell:  
+Sick joke.
+
+[00:29:13] Caller 7:  
+And you know what's phenomenal? A couple of people at work didn't get it, and I-
+
+[00:29:18] Art Bell:  
+Oh, really?
+
+[00:29:18] Caller 7:  
+I had to explain to them.
 
 [00:29:20] Art Bell:  
 Well, not everybody pays attention. Now, yes, I've seen that. It's on the internet. It's all over the place. East of the Rockies, you're on the air.

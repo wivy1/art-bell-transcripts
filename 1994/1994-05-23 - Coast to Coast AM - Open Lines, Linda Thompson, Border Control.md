@@ -2841,25 +2841,25 @@ What about those Russians?
 Well, the only Russians I saw were the ones that came over for the Lend-Lease reunion.
 
 [02:06:23] Art Bell:  
-Oh yeah,
+Oh yes.
 
 [02:06:23] Caller 38:  
-I think that was last summer.
+I believe that was last summer.
 
 [02:06:25] Art Bell:  
-Yes,
+Yes. So- so-
 
 [02:06:25] Caller 38:  
-And one of those boys gave me a.
+And one of those boys gave me a-
 
 [02:06:28] Art Bell:  
-So they've gone home peacefully.
+So they've gone home peacefully?
 
 [02:06:30] Caller 38:  
-As far as I know,
+As far as I know.
 
 [02:06:31] Art Bell:  
-They didn't. They didn't try to take over anything while they were there.
+They didn't- they didn't try to take over anything while they were there?
 
 [02:06:35] Caller 38:  
 Well, I think they tried to look up some of the older ladies that they met over here in World War II when they were picking up.

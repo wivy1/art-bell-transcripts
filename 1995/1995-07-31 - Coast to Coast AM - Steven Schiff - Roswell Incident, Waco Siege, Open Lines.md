@@ -804,10 +804,16 @@ One of the things that I heard the other day that I actually found chilling was 
 There's going to be some little spark somewhere again, and I fear that with Janet Reno still in office, there could be another Waco.
 
 [01:02:00] Steven Schiff:  
-I can only assume that the Attorney General meant based upon the information I was given at the time. I'm assuming that's the context, rather than based upon now that I know what would happen because it happened. But again, tomorrow, or tomorrow, there I go. Today, later this morning.
+I can only assume that the Attorney General meant based upon the information I was given at the time. I'm assuming that's the context, rather than based upon now that I know what would happen because it happened. But again, tomorrow- or tomorrow, there I go.
+
+[01:02:15] Art Bell:  
+Today.
+
+[01:02:15] Steven Schiff:  
+Later this morning.
 
 [01:02:16] Art Bell:  
-Yeah,
+Yeah.
 
 [01:02:16] Steven Schiff:  
 It seems that way. But later this morning, we will hear the testimony. If I can talk about Waco a little bit more here, I want to say that once again, once again, the main purpose of the hearings is people can get their own information and make their own decision. I've come to some conclusions, but that doesn't mean that I think everybody should come to the same conclusion I have because they're free to listen to the same testimony.

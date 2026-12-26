@@ -515,10 +515,10 @@ Well, I don't know. I could just pull a figure out of the air and say it probabl
 I remember that story. That made national news.
 
 [01:02:20] Brian Shock:  
-Yeah,
+Mm-hmm.
 
 [01:02:21] Art Bell:  
-I remember that story, and there was a big hubbub. And I don't remember how it worked out.
+Yeah, I remember that story, and there was a big hubbub. And I don't remember how it worked out.
 
 [01:02:26] Brian Shock:  
 Well, unfortunately, California did not allow him to do this. They didn't give him that sort of dispensation, so we could not have helped him there. Fortunately, Doctor Donaldson, his tumor went into remission, and he's still quite healthy. As a matter of fact, I just spoke with him the other day, Friday, and he's holding on. But who knows? This could end at any time, and he could need that again.

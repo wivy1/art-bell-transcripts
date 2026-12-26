@@ -894,7 +894,7 @@ But even then, there's a lot to work out. But I want to tell you that I am very 
 So realistically, I think it can be done, but my position would be it's going to have to be done at a very local, low power level, and so you know that I support. I really support that. I think it would be neat for the American public. I think it would be good for the First Amendment. I think a lot of things, and so I support that. In case you wondered, West of the Rockies, you're on the air. Hello.
 
 [00:44:09] Caller 6 (John):  
-Yeah. Go ahead, talk to your radios, John. This is John in Cupertino.
+Yeah. Good to talk to you, Art. Radio's down. This is John in Cupertino.
 
 [00:44:13] Art Bell:  
 Hi, John.
@@ -903,16 +903,16 @@ Hi, John.
 It just reminded me of one night last spring. We were out in the mountains, gold mining, gold panning, and so forth, and we had a BayGen radio with us.
 
 [00:44:24] Art Bell:  
-Oh yes,
+Oh yes, it's-
 
 [00:44:25] Caller 6 (John):  
 And oh, probably 70 miles from Sacramento, we couldn't pick up you from San Francisco or Sacramento.
 
 [00:44:33] Art Bell:  
-Right,
+Right.
 
 [00:44:34] Caller 6 (John):  
-You know, it was when the Hayleys call was out - the best I ever saw it. And we finally got you on the BayGen, and it was from Four Corners. I think it's thirteen two. Came in clear as the bells. Yeah, you just never know.
+You know, it was when the Halley's Comet was out - the best I ever saw it. And we finally got you on the BayGen, and it was from Four Corners. I think it's thirteen two. Came in clear as a bell. Yeah, you just never know.
 
 [00:44:47] Art Bell:  
 Yeah, that's the nature of radio. I mean, some nights you'll be getting one station very well, and the next night conditions are changed. If you're out in the boondocks and you're getting something else from a great distance,

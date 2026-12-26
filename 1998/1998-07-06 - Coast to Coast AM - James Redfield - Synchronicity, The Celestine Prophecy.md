@@ -734,13 +734,13 @@ That's right.
 And that's what you know. That's what can happen in any of these very negative, fearful institutions that comprise what we might call secret government? You know, they can get it. They may be the last to get it, but they can get it. I think it's important to hold that vision. You know, I think our you know all this discussion about you know the secret government and what's you know us against them is very very important to get the information out. But then after that, it has to be, hey, these are souls just like us that can be reached through prayer and can be reached through a kind of positive you know energy force that we can beam to them. But we can't do that if we say they're enemies. You know, we have to say they're souls that can turn around and help us save this thing.
 
 [01:12:02] Art Bell:  
-I've seen it. I've seen it happen. I've actually seen it happen. I think you know Dannion Brinkley.
+I've seen it. I've seen it happen. I've actually seen it happen. I think you know Dannion Brinkley, don't you?
 
 [01:12:09] James Redfield:  
-Yeah,
+Yes.
 
 [01:12:10] Art Bell:  
-He's a good friend, and as a matter of fact, he also is one of the people who said you got to get him on. You got to get James on. I watched a man who should have been dead a gazillion times over, somehow through the power of prayer, a whole nation praying, revive. I, it was unbelievable, absolutely unbelievable. So, you know, I don't know that I fully understand the source of it, but I sure do understand the power of it.
+He's a good friend, and as a matter of fact, he also is one of the people who said, "You got to get him on. You got to get James on." I watched a man who should have been dead a gazillion times over, somehow through the power of prayer, a whole nation praying, revive. I, it was unbelievable, absolutely unbelievable. So, you know, I don't know that I fully understand the source of it, but I sure do understand the power of it.
 
 [01:12:39] James Redfield:  
 Yes. Yes. You know, it's interesting now because there are a lot of there's a lot of science, not a lot, but very significant studies are happening right now that are going to really shock the scientific community. I mean, there's some big time studies on the effectiveness of prayer, and not just within the field of health, but in terms of solving problems and creating abundance and all those things. I mean, what we're going to be able to see, I think, in the next few years, is a real scientific wave of documentation that shows that our mental attitudes and our intention, the way we practice it consciously, has a great influence on the world. I mean,

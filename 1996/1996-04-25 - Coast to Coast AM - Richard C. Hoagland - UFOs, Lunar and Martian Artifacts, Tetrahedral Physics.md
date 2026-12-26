@@ -930,28 +930,34 @@ Sure.
 What is hyperdimensional physics?
 
 [01:10:16] Art Bell:  
-Yes,
+Yes, that's the question.
 
 [01:10:16] Richard C. Hoagland:  
-That's it's a physics that transcends our familiar three dimensions. It's a physics that explains the visible universe, the visible workings of reality, by recourse mathematically to a set of invisible realities that are only reachable through mathematics.
+It's a physics that transcends our familiar three dimensions. It's a physics that explains the visible universe, the visible workings of reality, by recourse mathematically to a set of invisible realities that are only reachable through mathematics.
 
 [01:10:35] Art Bell:  
 Invisible realities.
 
 [01:10:36] Richard C. Hoagland:  
-How
+Yeah.
 
 [01:10:36] Art Bell:  
-Do you?
+How- how do you- how-
 
 [01:10:38] Richard C. Hoagland:  
-Well, let me give you an example of an invisible reality which can be made visible by technology. Right now, through you and me, and through everybody listening, there are invisible waves moving through space. You can't see them. You can't taste them. You can't touch them. You can't feel them.
+Well, let me- let me give you an example of an invisible reality which can be made visible by technology. Right now, through you and me, and through everybody listening, there are invisible waves moving through space. You can't see them. You can't taste them. You can't touch them. You can't feel them.
 
 [01:10:55] Art Bell:  
 You are modulating them at this very moment.
 
 [01:10:57] Richard C. Hoagland:  
-But by speaking, I and you are modulating them. We call it radio. Yes. There's an even more complex version of this invisible, unseen reality, which, if you build the right kind of box and put the right kind of stuff in it and put the right kind of glass screen with phosphor on it, it turns into television. There's another version of this reality, which if I you know do the right things, it turns into a computer. In other words, we're looking at a technology that can make the invisible visible.
+But by speaking, I and you are modulating them. We call it radio.
+
+[01:11:01] Art Bell:  
+Yes.
+
+[01:11:02] Richard C. Hoagland:  
+There's an even more complex version of this invisible, unseen reality, which, if you build the right kind of box and put the right kind of stuff in it and put the right kind of glass screen with phosphor on it, it turns into television. There's another version of this reality, which if I you know do the right things, it turns into a computer. In other words, we're looking at a technology that can make the invisible visible.
 
 [01:11:27] Art Bell:  
 Yes.

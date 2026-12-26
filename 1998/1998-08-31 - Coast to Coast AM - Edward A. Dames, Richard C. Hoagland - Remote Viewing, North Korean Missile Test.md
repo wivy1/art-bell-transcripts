@@ -950,10 +950,10 @@ Well, you and I'll tell this audience one more time. You faxed me desperately on
 Yes, that's correct.
 
 [01:06:50] Art Bell:  
-East of the Rockies, you're on the air with Major Ed Dames and Art Bell.
+East of the Rockies, you're on the air with Major Ed Dames and Art Bell. Hi.
 
 [01:06:54] Caller 3 (Todd):  
-Hi. Hi, my name's Todd. I'm calling from Minneapolis.
+Hi, my name's Todd. I'm calling from Minneapolis.
 
 [01:06:57] Art Bell:  
 Hi, Todd.
@@ -962,10 +962,10 @@ Hi, Todd.
 Yeah, I just turned off my radio. I got a couple comments and then a question for Mr. Dames.
 
 [01:07:03] Art Bell:  
-Sure,
+Sure. Ed Dames.
 
 [01:07:04] Caller 3 (Todd):  
-Ed Dames. First, I've been listening to you since you first came on the air here in Twin Cities.
+First, I've been listening to you since you first came on the air here in Twin Cities.
 
 [01:07:08] Art Bell:  
 It's been a long time now.

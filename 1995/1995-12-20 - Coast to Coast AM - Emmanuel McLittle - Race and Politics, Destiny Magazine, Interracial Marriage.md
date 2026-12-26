@@ -24,10 +24,10 @@ Yes, in the hills of Oregon, where I've lived for the last year and a half, and 
 Well, it's a big, big change from inner city Detroit to the hills of Oregon.
 
 [00:04:54] Emmanuel McLittle:  
-Yes,
+Yes, it is.
 
 [00:04:55] Art Bell:  
-It is. Why? Why did you make that move?
+Why? Why did you make that move?
 
 [00:04:57] Emmanuel McLittle:  
 Well, I don't know why. I, I, sat as a young boy in what I didn't know at the time was a confusing, sometimes angry, frequently unnourishing environment, like millions of young black boys at seven or eight years of age, and I found comfort watching Hoss and Little Joe ride off into the sunset, and sit around a huge fireplace with a living room that looked like all outdoors, and speak about principles that I didn't hear spoken about in my home, and a love for that outdoors, that distance, that freedom, that sense of family touched me as a child and never left me.

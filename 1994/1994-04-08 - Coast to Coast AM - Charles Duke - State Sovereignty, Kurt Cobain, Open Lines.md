@@ -821,13 +821,13 @@ I think they are very dangerous times, and they're tenuous times. They're times 
 Of course, representative in most civil wars, both sides always claim to be upholding the Constitution or fighting for the sovereignty of the Constitution, whatever it happens to be. They always claim that, don't they?
 
 [01:17:51] Charles Duke:  
-Well, they do. Although in our case, I think the Patriots have cause to believe that there are the people who are the major problem would tell you that you may ignore the Constitution?
+Well, they do. Although in our case, I think the Patriots have cause to believe that there are- the people who are the major problem would tell you that you may ignore the Constitution.
 
 [01:18:04] Art Bell:  
-Yes,
+Yes, but if the-
 
 [01:18:04] Charles Duke:  
-But they are not defending it; they're ignoring it.
+They're not defending it; they're ignoring it.
 
 [01:18:06] Art Bell:  
 Yes, but if the federal government began to move in on you, I'm sure that you would have Attorney General Janet Reno making public statements about the good and the welfare of the country and the sovereignty of America and how it's being threatened by those nasty rebels out in Colorado.

@@ -1641,10 +1641,10 @@ Could I ask you one other question, Doctor?
 Yeah,
 
 [02:52:59] Caller 9 (Robert):  
-Just quickly, is there how do we as citizens financially become supportive of the work that you're doing? How do we acquaint ourselves with the procedures?
+Just quickly, is there- how do- how do we as citizens financially become supportive of the work that you're doing? How do we acquaint ourselves with the procedures?
 
 [02:53:12] Michio Kaku:  
-Well, you can email me my email address. Maybe I shouldn't do this.
+Well, you can email me. My email address- maybe I shouldn't do this.
 
 [02:53:17] Art Bell:  
 No, go ahead. Go ahead.

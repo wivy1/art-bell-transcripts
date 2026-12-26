@@ -1378,13 +1378,13 @@ You bet, not me.
 Okay, well, Thomas, what I believe we're seeing our history in the last 1,700 years. I'm going to keep going back to this. 1,700 years ago, we began to separate our spiritual outlook of life from everything else in life, and prior to that time, we did not. What I believe we're seeing now is a breakdown of the boundaries between what we consider to be spiritual and non-spiritual. The answer is yes. Science is being forced to define now actually what consciousness is, because it's consciousness within the cell that's allowing these changes to come about. So, in a nutshell, that's what I believe is happening. We can certainly expand on that, but I certainly see that happening when we go back into the ancient texts, the Egyptian traditions, the Mayan traditions, Native American, or the ancient Essenes. It's their spiritual understanding of honoring life within our bodies and honoring our relationship with the earth that brings about these changes.
 
 [01:42:32] Art Bell:  
-All right,
+All right, it-
 
 [01:42:33] Gregg Braden:  
 I believe that's where we're all moving right now.
 
 [01:42:35] Art Bell:  
-A fax: aren't your guests suggest that our DNA can possibly reconfigure itself?
+A- a fax: "Art, your- your guest suggests that our DNA can possibly reconfigure itself."
 
 [01:42:40] Gregg Braden:  
 Ah, precisely.

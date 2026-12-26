@@ -419,16 +419,28 @@ Well, Gary, you might very well be correct. We might indeed do that 1,000 years 
 True.
 
 [00:32:21] Elton Elliott:  
-Nanotechnology is going to change our culture. It will be a culture based on life. And yes, indeed, one of the things they are talking about are very, very small machines inside the human body, going through the human body. I don't know if these are things that are permanently in there, or if you take an occasional drink, say for instance, and put them in. But you can imagine very, very, very small, tiny machines, molecular machines with an onboard computer that, say, use the glucose in the bloodstream for an energy supply that use a flagellum like a bacteria to motor through the body. That they're very small, so the smallest capillary that you have in your body these machines is like a 128-lane freeway.
+Nanotechnology is going to change our culture. It will be a culture based on life. And yes, indeed, one of the things they are talking about are very, very small machines inside the human body, going through the human body. I don't know if these are things that are permanently in there, or if you take an occasional drink, say for instance, and put them in. But you can imagine very, very, very small, tiny machines, molecular machines with an onboard computer that, say, use the glucose in the bloodstream for an energy supply that use a flagellum like a bacteria-
+
+[00:32:54] Art Bell:  
+Mm-hmm.
+
+[00:32:54] Elton Elliott:  
+To- to motor through the body. That- they're very small, so the smallest capillary that you have in your body, to these machines, is like a 128-lane freeway.
 
 [00:33:03] Art Bell:  
-All right,
+Well, all right, uh-
 
 [00:33:04] Elton Elliott:  
-And they go through and they check for anything that shouldn't be there.
+And they go through and they check for anything that shouldn't be there-
 
 [00:33:08] Art Bell:  
-All right, again, let me back. Let me back up a little bit. In other words, from the moment we are born, we are dying.
+All right, again, now-
+
+[00:33:08] Elton Elliott:  
+And repair it.
+
+[00:33:08] Art Bell:  
+Let me back- let me back up a little bit. In other words, from the moment we are born, we are dying.
 
 [00:33:13] Elton Elliott:  
 Absolutely.

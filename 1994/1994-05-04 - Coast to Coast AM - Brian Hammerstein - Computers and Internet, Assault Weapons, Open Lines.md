@@ -3935,25 +3935,37 @@ Yeah, the commie Nazis are at us again. The assault weapons will go down. I thin
 Probably.
 
 [03:14:11] Caller 54:  
-Ah, it's unbelievable. Art.
+Ah, it's unbelievable, Art.
 
 [03:14:13] Art Bell:  
-Did you contemplate the shape of Michael's butt when I just asked you to.
+Did you contemplate the shape of Michael's butt when I just asked you to?
 
 [03:14:16] Caller 54:  
-Oh, it's a tragedy, and a first class spanking.
+Oh, it's a tragedy, and a first-
+
+[03:14:17] Art Bell:  
+Yeah.
+
+[03:14:18] Caller 54:  
+Class spanking.
 
 [03:14:18] Art Bell:  
-Yeah,
+Yeah.
 
 [03:14:19] Caller 54:  
-I tell you what, I can't believe I'm saying this, but I think Dole Democrat won the debate. He got his point. He won it.
+I tell you what, I can't believe I'm saying this, but I think Dolt Democrat won the debate. He got his point. He won it.
 
 [03:14:27] Art Bell:  
-Doc Democrat.
+Doc Democrat?
 
 [03:14:28] Caller 54:  
-Well, yeah, Dole is what I call him, but this time he did win. He made his point. You know, they're not going to solve any crime problem with that.
+Well, yeah, Dolt is what I call him, but-
+
+[03:14:31] Art Bell:  
+Yeah.
+
+[03:14:31] Caller 54:  
+This time he did win. He made his point. You know, they're not going to solve any crime problem with that.
 
 [03:14:39] Art Bell:  
 If he'd just stayed on the line, if I'd have kept him on two minutes longer, I'd have heard about the caning of Michael, and I would have.

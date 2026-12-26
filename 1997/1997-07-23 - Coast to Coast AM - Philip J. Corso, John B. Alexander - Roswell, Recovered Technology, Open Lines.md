@@ -1382,10 +1382,16 @@ Yes, John.
 May I interject a kind of an administrative thing? Having had a chance to talk, I might mention. You know, I thought said that Phil is high energy, and I think we can see that. But he's now in 17 hours today.
 
 [01:42:03] Art Bell:  
-I understand,
+I understand.
 
 [01:42:04] John B. Alexander:  
-But that might structure the kinds of questions you want to answer in this segment.
+So-
+
+[01:42:05] Art Bell:  
+Um-
+
+[01:42:05] John B. Alexander:  
+But that might structure the kinds of questions you want to answer in- in this segment.
 
 [01:42:09] Art Bell:  
 All right, there's news breaking tonight. This may seem funny, but it's not. They have constructed the world's tiniest guitar. It's about the size of a single blood cell, 20 times thinner than a human hair. It has six strings that can be plucked, but they are actually too small to be heard. Is this kind of actually scientists at Cornell University carved the guitar out of crystalline silicon to demonstrate the possibilities of building devices at the microscopic level? Could this be technology derived from this same group of artifacts, Colonel?

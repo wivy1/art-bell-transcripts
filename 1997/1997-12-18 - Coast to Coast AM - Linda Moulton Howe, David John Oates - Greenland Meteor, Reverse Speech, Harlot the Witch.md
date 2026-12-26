@@ -1637,16 +1637,22 @@ I would think there's many examples: Sony with Beta, Apple computers to try to l
 I'm very open to that suggestion, by the way.
 
 [01:56:12] Caller 3 (J.T.):  
-Good. Well, good because that gets me closer to getting the accreditation that I need to move further with what I'm doing with it, and that would be a great help to me.
+Good. Well, good because that gets me closer to getting the accreditation that I need-
+
+[01:56:15] David John Oates:  
+Right. Yeah.
+
+[01:56:16] Caller 3 (J.T.):  
+To move further with what I'm doing with it, and that would be a great help to me.
 
 [01:56:20] David John Oates:  
 Yeah, I would say generally the answer to that question will probably be yes.
 
 [01:56:24] Caller 3 (J.T.):  
-Okay,
+Okay.
 
 [01:56:25] David John Oates:  
-But will that's one of the top topics we'll be discussing at the convention.
+But we'll- that's one of the top topics we'll be discussing at the convention.
 
 [01:56:29] Caller 3 (J.T.):  
 Well, that's good to hear. One more thing, Jimmy Joe, our Area 51 pilot. I did reversals on him, and I have a package together that now that I've contacted you, Art, and David, maybe you too. I'll send them off to you now that you know who I am. I believe Jimmy Joe, given the nature of your program, Art, and the nature of your listeners, I view Jimmy Joe as a hero. I believe that he did what he said he did. His the reversals that I got off of his conversation with you all the way to the end were as hair-raising as anything that that I've heard transpire to this point, and that's my feelings on that particular situation. The caller where your show went down, I from my reversals on him, I viewed him as a fraud, not necessarily as somebody without the power to knock your radio station out or your satellite out, but somebody who. Of course. They both have reversals that are the same. In the caller, I'm convinced that his original call was so spastic. He was trying to avoid being reversed. Is my feelings on it? And one reversal I pulled out from that original phone call was flipping flip for head side up. Or wait a minute, I got it right in front of me here.
