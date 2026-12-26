@@ -1405,12 +1405,6 @@ Of course, we'll be here.
 [01:20:28] Art Bell:  
 Good, hold on. Stay right there, and we will be right back. And I'll recount that very briefly. Well, you just never know what you're going to run into on any given night.
 
-[01:20:59] Unknown Speaker 1:  
-Him?
-
-[01:21:35] Unknown Speaker 2:  
-We'll be right back.
-
 [01:23:02] Art Bell:  
 Good morning, everybody. Well, this song goes well for my friend of the last hour and a half prior to this last segment. Every day, I guess a heartache, huh? Anyway, coming up, we will continue with my current guests, Dr. Katia Romanoff. Now she doesn't use her last name, so we're going to just call her Dr. Katia and Lauri, both who normally come here and talk to us about dreams. And we are going to get to that because I've got a situation going on in my life with dreams. But it surely is trivial compared to what that poor man in West Virginia is going through right now.
 
@@ -2020,7 +2014,7 @@ Gotcha. All right. Well, anyway, the heck with me. That's enough. I wanted to ge
 [02:02:38] Art Bell:  
 Writes the following about the first hour and a half: The man from West Virginia, this is Darrell, sounds absolutely genuine. I thought he was remarkably calm given the circumstances. There is no projection here; projection does not move beds and distort video images. My advice to him: If he can't get the hell out, I'd get the hell out, liquidate the property, and get a nice little condo in Wheeling. No demons or devils in this one; just good old-fashioned spirits of Indian origin, and they are not happy. And there may be a more complicated way around it. These are my words, but otherwise I agree with Darrell. Oh, here's a neat little capper from Dale in Vancouver, who reminds me of something that I had almost forgotten, but not quite. Dale writes, "Hey, Art, I recall a few months ago, one of your callers was going to conduct an experiment wherein he was going to send you some type of sign in your dreams. Could this be it?" And you know, Dale's right. I remember that call. It was short and sweet, and the guy said, "I'm going to conduct an experiment. You're going to find out in your dreams." I remember that. I do remember that. So, he says, "Forgive me for being vague on details. Perhaps one of your other listeners can provide more detail." You know what? I can do better than that. I can go back in the archives of my programs. Maybe one of you will do it and send me the sound file of that particular call. We don't have the archives up right now. Bad idea. We can go in the network if we can figure out when it was and get a tape of it. So, there you are. And then just one more item as we go back to the ladies. This from Doug in Phoenix. And the ladies are going to just love this. Ladies, have you been seeing the coverage of the tornadoes that have been hitting Georgia and ravaging the southeast in general?
 
-[02:05:08] Unknown Speaker 3:  
+[02:05:08] Unknown Speaker 2:  
 Yeah, yeah.
 
 [02:05:09] Art Bell:  

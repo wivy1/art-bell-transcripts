@@ -15,9 +15,12 @@ He's the owner of the geologic consulting firm, Advanced Geologic Exploration in
 Do you remember my friend Lyn Whitlake, who, very much like me, frankly loves violent weather. Now I know a lot of people, you know, can't understand that, but we used to chase tornadoes, and Lyn has a passion for tornadoes, well, Charles Watson is the equivalent of Lyn Whitlake with regard to earthquakes. Let me read you what he wrote: "I've had the opportunity to ride through a few strong earthquakes and witness the Mount St. Helens volcanic eruptions. I'm probably different than most people in that when an earthquake begins, I get charged with excitement. My eyes begin searching everywhere for the effects, the motion of the ground, the buildings, trees, people, etc., taking it all in as though I was a kid in a candy shop with twenty bucks to spend. It's the Earth's dynamic physical process in action. These are the things I live for. I guess that's why I'm a geologist." I understand that kind of passion, Charles. Believe me, I share it. If not for earthquakes, then for violent storms and tornadoes. But I understand the passion. A lot of people don't. They probably think you're very weird, don't they?
 
 [00:04:50] Charles Watson:  
-I suspect there are probably a few. Yeah.
+I suspect there are probably a few.
 
-[00:04:54] Unknown Speaker 1:  
+[00:04:54] Art Bell:  
+Yeah.
+
+[00:04:55] Charles Watson:  
 Yeah.
 
 [00:04:55] Art Bell:  
@@ -86,8 +89,8 @@ That's a big earthquake.
 [00:07:51] Charles Watson:  
 Yeah, yeah. That's the 64, the Great Alaska earthquake, measured 9.2. These are moment magnitudes.
 
-[00:07:57] Unknown Speaker 2:  
-Huh.
+[00:07:57] Art Bell:  
+Uh-huh.
 
 [00:07:58] Charles Watson:  
 Yeah, these are. This is calculated on the length of the rupture of the fault that ruptures and the amount of force or the energy that's released. And so those are some of the two largest quakes that have ever struck the world the century, and that they fall second and third only from the the great Chilean quake, which was 1960, measured nine point six.
@@ -290,9 +293,6 @@ Yeah. Yeah. There's a key to that, Art.
 [00:18:45] Art Bell:  
 There are, there are scientists who have predicted some earthquakes sometimes successfully, and I wonder if they go sit on the or stand on the what they conclude is going to be the epicenter and check it out. All right, listen, Charles, hold on, I'll be back to you in just a moment. We've got a break here at the bottom of the hour, and again, we've got Charles here because there has been an incredible series of earthquakes in the Aleutian Islands, way out there.
 
-[00:19:29] Unknown Speaker 2:  
-Charles
-
 [00:20:52] Art Bell:  
 Here we go again. I'm going to give you an opportunity to ask Charles Watson, consulting geologist, a question in a moment. So if you've got something you would like to ask about earthquakes, now would be a good time to do it. All right, now back to Charles Watson. Charles, are you there?
 
@@ -419,11 +419,8 @@ Right.
 [00:28:15] Charles Watson:  
 There was nothing going on, but at the same time, microseismicity in North America increased substantially. And this is when we got the 4.7 San Jose earthquake. This is when we got the 5.4, 5.2 Duvall earthquake in Washington. There's been some. There was a 4.0 in Challis, Idaho. A 4.3 three, and the Wyoming Idaho border. Yellowstone started picking up. Oh, and even interesting for all your listeners on the east coast, the we have a map of the Saint Lawrence Seaway, the seismicity in the upper New England, southeastern Canada, and the activity nearly tripled in that area during this time, and it's still active there. So, I mean, they've been getting little quakes over there in Maine and New Hampshire, and the Western Quebec seismic zone has been quiet, but the upper Saint Lawrence has been.
 
-[00:29:12] Unknown Speaker 3:  
-Oops!
-
-[00:29:13] Art Bell:  
-Oops! Oops! Oops! Oops! It looks like we lost Charles. So, what I'm going to do here is take a very quick break, and I'm going to get Charles back online. I don't know how that happened, but it happens every now and then. The phone company just goes. That's it. Line finished. Click. So we'll be right back.
+[00:29:14] Art Bell:  
+Oops! Oops! Oops! Oops! Oops! It looks like we lost Charles. So, what I'm going to do here is take a very quick break, and I'm going to get Charles back online. I don't know how that happened, but it happens every now and then. The phone company just goes. That's it. Line finished. Click. So we'll be right back.
 
 [00:30:05] Art Bell:  
 All right, now I believe that we've got him back again, Charles. Are you there?
@@ -1746,14 +1743,8 @@ Take care.
 [01:40:07] Art Bell:  
 Have a nice day. All right. That is my advice. That's what I've done. Follow your own. You know, it sounds like something out of the Wizard of Oz or something, but follow your original founding principles. Television, radio, really with any endeavor, it doesn't have to be in the broadcast field. With any endeavor, if you form a company dedicated to quality, then no matter how you grow, you've got to find a way to continue that dedication to quality. And if you do, you will succeed. It is as simple as that. And generally, when people tell you that you can't do what you're doing, if you know they're wrong, then don't listen to them. One of the biggest mistakes you can make is begin to listen to people who think they, now that you've achieved some level of success, they are sure they know what you should do. Well, they don't. You know what you should do. You've always known. So keep doing it. That is my advice. And we'll be right back.
 
-[01:41:50] Unknown Speaker 4:  
-Only
-
 [01:42:59] Art Bell:  
-Associated Press article headline: Huge quake rattles Aleutians, no damage. It was a huge earthquake, and there have been many, many aftershocks. The Aleutians are really shaken.
-
-[01:43:13] Unknown Speaker 5:  
-Whew!
+Associated Press article headline: Huge quake rattles Aleutians, no damage. It was a huge earthquake, and there have been many, many aftershocks. The Aleutians are really shaken. Whew!
 
 [01:43:15] Art Bell:  
 And in the first hour, we had a geologist, Charles Watson, on, talked about it. Interesting. Wonder where it goes from here. He can't tell us. Maybe one of these days, huh? West of the Rockies, you're on the air. Good morning, Ralph. We're not allowed. We're gonna have to start all over again. The only rule we have here is you're not allowed to put your last name on the air.
@@ -2998,9 +2989,6 @@ Right. But at least they'll be able to do that to deduct the thing from charity.
 [02:45:02] Art Bell:  
 Well, I doubt they're going to get around to taxing churches at all, frankly, despite what you may have heard. Although, I think there is some constitutional basis for that argument. I don't want it to happen, but I consider it certainly possible. What a mess that would be.
 
-[02:46:11] Unknown Speaker 6:  
-Up.
-
 [02:47:07] Art Bell:  
 Good morning, everybody. Well, maybe we'll try something here in a minute. Hi there, West of the Rockies. Were you holding?
 
@@ -3449,9 +3437,6 @@ But as a general rule, I believe that it is our life, your life, my life, and I 
 
 I've got more on this in a moment.
 
-[03:07:51] Unknown Speaker 7:  
-Watson.
-
 [03:08:13] Art Bell:  
 Let's continue with this for a moment, shall we? The Kevorkian business-I'm no great fan of Kevorkians-that's for sure. And I don't think his way is the way. I think what he's doing is trying to create a debate. He certainly accomplished that. I do think that my life is my own. And toward the end, if I decided that I wasn't going to-well, look at our Medicare budget. Everybody's out there freaking out over Medicare right now. One third of the total, $200 billion yearly expenditure in Medicare is spent in the last 10 days of anybody's life. The last 10 days, keeping them awake, many times not even awake, not conscious, but alive, ticking, drawing like the chupacabra draws blood from a goat. The money from the family and the heirs and the estate, and keeping them alive for what? 
 
@@ -3530,11 +3515,8 @@ That's what he claims. Yes.
 [03:16:40] Caller 44 (Gary):  
 So would that make you a farmer or rancher?
 
-[03:16:42] Unknown Speaker 8:  
-Ha ha.
-
-[03:16:43] Art Bell:  
-Ha ha.
+[03:16:42] Art Bell:  
+Ha ha. Ha ha.
 
 [03:16:45] Caller 44 (Gary):  
 That's important.
@@ -3635,13 +3617,10 @@ I guess I do. And
 And hey, here's another humorous vein. Do you realize how much chicken we're eating, and how much turkey we're consuming? So what are we turning into a bunch of chickens and turkeys?
 
 [03:21:26] Art Bell:  
-Well, because
+Well, in more-
 
 [03:21:27] Caller 45:  
-We're afraid of the beef.
-
-[03:21:28] Unknown Speaker 9:  
-Thank
+Because we're afraid of the beef.
 
 [03:21:30] Art Bell:  
 Thank you. See you later, because we're afraid of the beef. Anybody want to take a stab at the old racism versus the new, the old hatreds versus the new ones? There has been a change. It's a very interesting thing to discuss, isn't it? I understood the structure of the segregation and, to some degree, racism in the Deep South when I was a youngster. I saw it. You know, I saw it. I saw a lot of it going on, but it was very different than what we have today. It was a structured kind of more of a segregation than it was racism. Sure, there was plenty of racism involved, part of many, but generally it was more segregation than racism. Make no mistake, there were certainly hatreds that brewed and manifested themselves in many terrible ways. But it was arguably different than those today. This is not your grandfather's racism. This is something totally new, and in a lot of ways more insidious. East of the Rockies, you're on the air. Hi.
