@@ -290,7 +290,7 @@ Why not? Why not?
 Because well, what they did at North American Aviation was run a test, and they evacuated a jar with dust in it.
 
 [00:17:20] Art Bell:  
-Yes,
+Yes?
 
 [00:17:21] Wayne Green:  
 And they dropped a steel ball on it, and it just barely made a dent. It doesn't kick up any dust at all because it takes atmosphere between the dust particles to make it dust.

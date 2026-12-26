@@ -1540,10 +1540,16 @@ Mm-hmm.
 Depending on where you're bringing your water in from, and whether you're in a small town and there's a big water tank on the hill, you might get five days, six days of water. Now you might not get treatment of that water, and the sewer problem might create havoc. But at some point, the water, the absence of water in the tap, and the absence of the flushed toilet will bring people to a real definitive reality. And I'm of the opinion that when that happens, people are going to know their lifestyles have to change and change very, very fast compared with whatever they've done before. And again, it gets back to water. We can do without refrigeration and we can do without the lights if we have to. It's tied to how long the water system can deliver the goods and take the bads away.
 
 [01:39:51] Art Bell:  
-All right. I'm going to ask you a very hard question. You've walked the walk that you've talked. You have prepared. There are a lot of major cities with millions and millions of people who are listening to you right now, and there are other people like you. I have prepared. You have prepared. Some others have prepared. When all of this happens, and the trigger of the effect is pulled, these people are going to be coming to your doorstep, Gary. They're going to be coming to my doorstep, and a lot of other people's. They're going to be hungry.
+All right. I'm going to ask you a very hard question. You've walked the walk that you've talked. You have prepared. There are a lot of major cities with millions and millions of people who are listening to you right now, and there are other people like you. I have prepared. You have prepared. Some others have prepared. When all of this happens, and the trigger of the effect is pulled, these people are going to be coming to your doorstep, Gary. They're going to be coming to my doorstep, and a lot of other people's.
+
+[01:40:29] Gary North:  
+Mm-hmm.
+
+[01:40:30] Art Bell:  
+They're going to be hungry.
 
 [01:40:30] Gary North:  
-Yep,
+Yep.
 
 [01:40:31] Art Bell:  
 They're going to be thirsty. They're going to want what I have, and then what?

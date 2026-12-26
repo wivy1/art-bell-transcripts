@@ -242,10 +242,16 @@ I interviewed the guy.
 Does it would it matter to you at all if you found out we killed a half a dozen traitors in Vietnam? I mean, we killed several million people over there. Everybody knows that.
 
 [00:28:59] Art Bell:  
-You know, I listen. Did you hear the interview first of all?
+You know-
+
+[00:29:00] Caller 2 (Jack):  
+And a lot of them-
+
+[00:29:00] Art Bell:  
+I- Listen. Did you hear the interview first of all?
 
 [00:29:02] Caller 2 (Jack):  
-Yeah,
+Yeah.
 
 [00:29:03] Art Bell:  
 You did. Was it clear to you that they were traitors?

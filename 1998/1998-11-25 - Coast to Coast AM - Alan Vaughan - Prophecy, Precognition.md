@@ -1318,10 +1318,16 @@ Oh yes, yes.
 Now he uses a rather unusual method. He watches newspapers for lost animals, and when the number of lost animals doubles or triples, goes up significantly. He will predict an earthquake, and of course, he's been dead on.
 
 [01:44:20] Alan Vaughan:  
-Well, for certain kind of earthquakes, of course, you know the Chinese have been-they were quite successful in predicting one earthquake. It happened in a certain way, but the next devastating one, they didn't have a clue about it.
+Well, for certain kind of earthquakes, of course, you know the Chinese have been-they were quite successful in predicting one earthquake. It happened in a certain way.
+
+[01:44:29] Art Bell:  
+Matter of fact, that's right.
+
+[01:44:29] Alan Vaughan:  
+But the next devastating one, they didn't have a clue about it.
 
 [01:44:31] Art Bell:  
-Right,
+Right.
 
 [01:44:33] Alan Vaughan:  
 And so I mean that's part of the problem that the earthquakes are caused in different ways. So what my hope is is that scientists, seismic scientists, will start taking this seriously, and instead of you know standing there with their arms folded and peering down over their glasses at these people they call themselves psychics, being judgmental, that they'll try to work with them so as to create a new science of seismology. I think there's so much more to be learned, and that the present physical methods have petered out. They just you know don't seem to go anywhere.

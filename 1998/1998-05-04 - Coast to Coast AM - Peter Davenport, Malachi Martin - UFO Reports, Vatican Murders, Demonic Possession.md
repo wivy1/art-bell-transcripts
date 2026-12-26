@@ -716,13 +716,19 @@ I was.
 It isn't pleasant to think about.
 
 [01:04:55] Art Bell:  
-I was at the very place in Bethlehem, where Christ was born. They mark it, they mark it. And when you were there, when you were standing right in front of that spot, you know whether you're a religious person or not. True, you know, you just you know what you know.
+I was at the very place in Bethlehem, where Christ was born. They mark it, they mark it. And when you were there, when you were standing right in front of that spot, you know whether you're a religious person or not.
 
-[01:05:19] Malachi Martin:  
-Something inside in you and everything around you tells you that.
+[01:05:16] Malachi Martin:  
+True.
+
+[01:05:17] Art Bell:  
+You know. You just know.
+
+[01:05:18] Malachi Martin:  
+You know, Art, you know. Something inside in you and everything around you tells you that.
 
 [01:05:22] Art Bell:  
-Yes,
+Yes.
 
 [01:05:23] Malachi Martin:  
 It's extraordinary. You recall my moment of truth there too.

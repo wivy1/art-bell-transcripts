@@ -428,7 +428,7 @@ All right. Before we're going to rapidly move forward, but before we do and away
 Right. That is the problem with that type of study, and they have studied that here in the United States, and they find that a very small percentage of people are willing to admit to having had a hellish experience.
 
 [00:52:11] Art Bell:  
-Right,
+That's right.
 
 [00:52:12] J. Timothy Green:  
 It's less than 1%. But your point is very well taken: is that if you've had a very bad experience, you're probably less likely to tell anyone about it.
@@ -1361,10 +1361,22 @@ It concerns me that somebody who is in the habit of being aware of dreaming woul
 Oh, you said well, okay. It is though an interesting question. Is there not any danger at all, doctor, in not being able to discern after a while between a dream state and a conscious state?
 
 [02:18:47] J. Timothy Green:  
-Well, the only danger is in somebody who has a history of problems with reality testing. So, in other words, if you have had psychotic episodes or schizophrenia, or if you have some major problem in reality testing, you probably you definitely would not be a candidate for this type of therapy. It is true that people, when they start having conscious dreams, their dream life starts to seem more real, and their everyday life starts to seem more dreamlike.
+Well, the only danger is in somebody who has a history of problems with reality testing. So, in other words, if you have had psychotic episodes or schizophrenia, or if you have some major problem in reality testing, you probably you definitely would not be a candidate for this type of therapy. It is true that people, when they start having conscious dreams, their dream life starts to seem more real-
+
+[02:19:19] Art Bell:  
+Mm-hmm.
+
+[02:19:19] J. Timothy Green:  
+And their everyday life-
+
+[02:19:20] Art Bell:  
+Yes.
+
+[02:19:20] J. Timothy Green:  
+Starts to seem more dreamlike.
 
 [02:19:21] Art Bell:  
-Yes,
+Yes.
 
 [02:19:22] J. Timothy Green:  
 But I don't think that's a problem. That may actually be the reality of the situation.

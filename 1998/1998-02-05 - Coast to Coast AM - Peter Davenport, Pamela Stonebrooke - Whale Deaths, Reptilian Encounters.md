@@ -197,10 +197,16 @@ The I believe I'm correct in saying that the bottlenose dolphin has a larger bra
 The bottlenose dolphin has a larger brain than man's. That's interesting.
 
 [00:30:48] Peter Davenport:  
-The other criterion we used was the brain mass to body mass ratio. We congratulated ourselves on how much of our weight was dedicated to brain. Again, I believe I'm correct in saying that again, the bottlenose dolphin has a higher brain mass to body mass ratio than man does. Now, the real clincher was the third criterion that we have used to argue our intelligence for years and years, and that is the percentage of our brains that is dedicated to neocortex.
+The other criterion we used was the brain mass to body mass ratio. We congratulated ourselves on how much of our weight was dedicated to brain. Again, I believe I'm correct in saying that again, the bottlenose dolphin has a higher brain mass to body mass ratio than man does. Now, the real clincher was the third criterion that we have used to argue our intelligence for years and years, and that is the percentage of our brains-
+
+[00:31:20] Art Bell:  
+That we use.
+
+[00:31:20] Peter Davenport:  
+That is dedicated to neocortex.
 
 [00:31:22] Art Bell:  
-Yes,
+Yes.
 
 [00:31:23] Peter Davenport:  
 The neocortex is that outer shell of the brain where the higher thought processes occur, where personality, things like personality, are thought to dwell, and so on. Well, the bottlenose dolphin and perhaps other cetaceans, but I believe the bottlenose has up to 98% of its brain dedicated to neocortex. So clearly, I cite these things to underscore the fact that those organisms are very intelligent by any measure.

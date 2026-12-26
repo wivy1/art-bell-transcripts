@@ -665,10 +665,22 @@ Well, yes. The final report, the report that was finally published in 1995, whic
 And you named it Stargate.
 
 [00:55:03] Dale Graff:  
-Yes, right. When I eventually became the chief or the director of the Stargate unit in 1989 thereabouts, until I retired in 1993, when I first took over the area, I renamed it. Of course, this was fairly standard when you change responsibilities to change names. In fact, it's almost automatic that you do this on any project.
+Yes, right. When I eventually became the chief or the director of the Stargate unit in 1989 thereabouts, until I retired in 1993, when I first took over the area, I renamed it. Of course, this was fairly standard when you change responsibilities-
+
+[00:55:24] Art Bell:  
+Sure.
+
+[00:55:25] Dale Graff:  
+To change names.
+
+[00:55:26] Art Bell:  
+Sure.
+
+[00:55:26] Dale Graff:  
+In fact, it's almost automatic that you do this on any project.
 
 [00:55:28] Art Bell:  
-Sure,
+Sure.
 
 [00:55:29] Dale Graff:  
 I coined the name Stargate. Now we had a group meeting on this, and there were a number of names considered, but none made any sense. I like. I wanted to have a name that had a ring to it that had some symbolism to it.

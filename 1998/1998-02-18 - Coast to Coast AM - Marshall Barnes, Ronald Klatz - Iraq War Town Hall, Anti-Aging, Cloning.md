@@ -1103,7 +1103,7 @@ Well, that's a good question. I'm not sure, but I believe that when people have 
 There was a terrible loss in Chicago today of Harry Caray.
 
 [01:52:38] Ronald Klatz:  
-Oh yes,
+Oh yes. Quite sad.
 
 [01:52:39] Art Bell:  
 He was a veteran broadcaster in my business, devoted, loved the work that he did, and he had a very, very high quality of life, right up until the very end. Doctor, his big loss. Could we, with 300% more, a life or even immortality, maintain the quality of life? That's a big question.

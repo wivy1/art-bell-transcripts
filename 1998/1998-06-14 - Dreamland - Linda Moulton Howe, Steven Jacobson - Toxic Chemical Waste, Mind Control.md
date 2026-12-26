@@ -483,13 +483,19 @@ That's right.
 That's right.
 
 [00:49:19] Steven Jacobson:  
-That's true. You remember when, let's see, the whole Monica Lewinsky story hit? It was about a week after the opening of the motion picture Wag the Dog.
+That's true. You remember when, let's see, the whole Monica Lewinsky story hit? It was about-
+
+[00:49:27] Art Bell:  
+Oh yeah.
+
+[00:49:27] Steven Jacobson:  
+A week after the opening of the motion picture Wag the Dog.
 
 [00:49:32] Art Bell:  
-Oh yes,
+Yeah. Oh yes. I- I re-
 
 [00:49:33] Steven Jacobson:  
-Wag the Dog was the story about the president getting involved in a sex scandal and the decision being made to distract the public with a war, a fictional war played solely on television.
+And Wag the Dog was the story about the president getting involved in a sex scandal and the decision being made to distract the public with a war, a fictional war played solely on television.
 
 [00:49:48] Art Bell:  
 I know. I saw the movie and I followed the scandal.

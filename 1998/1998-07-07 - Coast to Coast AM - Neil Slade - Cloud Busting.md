@@ -2054,10 +2054,10 @@ Now I don't know what happened to me, but I know something significant happened 
 I'm familiar with that, and actually that happens to me and to people who routinely, deliberately click into frontal lobes types of things. Just this was either last night or the night before, and it happens a lot while you're in bed. And I can explain why that is. But you just when you go to bed at night, what happens is you turn off a lot of your reptile brain.
 
 [02:22:05] Art Bell:  
-Okay,
+Mm-hmm.
 
 [02:22:06] Neil Slade:  
-As you go to sleep, your reptile brain is on hold. You click off self-defense counterattack. You're extremely vulnerable. So all of these defenses that you walk around with during the day click off, and what happens to that energy instead of going back, being diverted back into reptilian self-defense counterattack, then it's freed up, and it's allowed to then move forward into the frontal lobe.
+Okay? As you go to sleep, your reptile brain is on hold. You click off self-defense counterattack. You're extremely vulnerable. So all of these defenses that you walk around with during the day click off, and what happens to that energy instead of going back, being diverted back into reptilian self-defense counterattack, then it's freed up, and it's allowed to then move forward into the frontal lobe.
 
 [02:22:34] Art Bell:  
 Gotcha.

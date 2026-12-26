@@ -1009,10 +1009,34 @@ And can you understand why the powers that be will do everything, including mayb
 I know.
 
 [01:10:21] Richard C. Hoagland:  
-And yet, at the grassroots level, the message is getting through. Her integrity is getting through. And I am not making this up. There is there was a poll recently, and this is how curious the politics are in Arizona. There was a poll recently conducted in most of the major counties, and the local media reported that the governor's you know numbers and the treasurer numbers. They did not report the secretary of state numbers. So Frances had to call a source that was privy to those numbers.
+And yet, at the grassroots level, the message is getting through. Her integrity is getting through. And I am not making this up. There is there was a poll recently, and this is how curious the politics are in Arizona. There was a poll recently conducted in most of the major counties, and the local media reported that the governor's you know numbers and the treasurer numbers. They did not report the secretary of state numbers.
+
+[01:10:50] Art Bell:  
+Mm-hmm.
+
+[01:10:50] Richard C. Hoagland:  
+So Frances had to call a source-
+
+[01:10:53] Art Bell:  
+To get-
+
+[01:10:54] Richard C. Hoagland:  
+That was-
+
+[01:10:54] Art Bell:  
+To get-
+
+[01:10:54] Richard C. Hoagland:  
+Privy-
+
+[01:10:55] Art Bell:  
+Yeah.
+
+[01:10:55] Richard C. Hoagland:  
+To those numbers.
 
 [01:10:56] Art Bell:  
-Yeah,
+Yeah.
 
 [01:10:57] Richard C. Hoagland:  
 And we cannot reveal the source because that's how hatchet these politics are now. But it turned out that the reason they weren't reporting them is because against her opponent who has $200,000 to her $1,000 tonight, Frances is winning.

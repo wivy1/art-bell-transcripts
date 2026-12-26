@@ -356,10 +356,16 @@ That's right, but you know also, Art, we have to appreciate the way we appreciat
 Can't have the good without the bad. Can't know the good without the bad. Right. Exactly.
 
 [00:25:16] James Van Praagh:  
-Right. So you can appreciate it more. That's right. But yet, you know, I think that people should people have some faith with love. I mean, it's there. Just, I guess it takes evolution for each soul to evolve on their own path and their own progression, but love is the answer. I'll tell you, love is it, and that's one of the things about why I do the work I do. Because the love bonds that we create on this earth with our loved ones, they transcend death. And I'll tell you, those emotions are so real when I bring them through.
+Right. So you can appreciate it more. That's right. But yet, you know, I think that people should people have some faith with love. I mean, it's there. Just, I guess it takes evolution for each soul to evolve on their own path and their own progression, but love is the answer. I'll tell you, love is it, and that's one of the things about why I do the work I do. Because the love bonds that we create on this earth with our loved ones, they transcend death. And I'll tell you, those emotions-
+
+[00:25:43] Art Bell:  
+Mm-hmm.
+
+[00:25:43] James Van Praagh:  
+Are so real when I bring them through.
 
 [00:25:45] Art Bell:  
-Yes,
+Oh yes.
 
 [00:25:46] James Van Praagh:  
 That's why I do it because I feel a rush of energy when I do this work, which I cannot describe to you. How can you describe love? How can we describe it? It's like describing the wind.
