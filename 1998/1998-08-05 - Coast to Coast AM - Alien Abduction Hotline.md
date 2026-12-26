@@ -432,7 +432,7 @@ Top stories now from KOMO News Talk 1000, K-O-M-O, Seattle's news, traffic, and 
 [00:42:46] Dorothy McIntyre:  
 From ABC News, I'm Dorothy McIntyre. Iraq says it has stopped a team of UN inspectors from carrying out searches for banned weapons in Baghdad. However, the Iraqi government says it allowed monitoring of other sites already inspected to continue. No comment from the U.N. Special Commission in Baghdad. Professor Robert Phillips at the University of Connecticut says no one can stop the Iraqi president from playing what the White House calls his "cat-and-mouse game."
 
-[00:43:44] Robert Phillips:  
+[00:43:44] Robert Phillips (recording):  
 There really are no serious sanctions which we can use against him, short of military force, and that's not on the cards. No one is going to sanction military force of a serious nature against Saddam Hussein merely because he does not cooperate with arms inspectors.
 
 [00:44:01] Dorothy McIntyre:  
@@ -444,7 +444,7 @@ He will testify truthfully and completely, and I have no way of elaborating on h
 [00:44:25] Dorothy McIntyre:  
 That's White House spokesman Barry Toiv. Mr. Clinton met Wednesday with the House Democratic Caucus focusing on policy issues. Chairman Vic Fazio of California says the Lewinsky matter didn't come up.
 
-[00:44:36] Vic Fazio:  
+[00:44:36] Vic Fazio (recording):  
 We are not preoccupied on issues unrelated to what matters to Americans, the kitchen table issues that we hear about from our constituents.
 
 [00:44:45] Dorothy McIntyre:  
@@ -1249,13 +1249,13 @@ News Talk 1000 KOMO, Seattle's news, traffic, and weather station.
 From ABC News. I'm Dorothy McIntyre. A day after Iraq froze cooperation with UN weapons inspectors. It says it has stopped a team of UN inspectors from carrying out searches for the banned weapons in Baghdad. More from ABC's Sheila MacVicar.
 
 [01:42:08] Sheila MacVicar:  
-Richard Butler, the head of the UN's weapons team, has described this as being the fifth lap of a five-lap race, and he's indicated that he can't quite understand why somebody would want to drop out of the race at this point in time. But Saddam Hussein has always played a different game. He wants assurances that if, in fact, he does give up his remaining weapons of mass destruction, particularly his biological weapons, that the sanctions will come off.
+Richard Butler, the head of the UN's weapons teams, has described this as being the fifth lap of a five-lap race, and he's indicated that he can't quite understand why somebody would want to drop out of the race at this point in time. But Saddam Hussein has always played a different game. He wants assurances that if, in fact, he does give up his remaining weapons of mass destruction, particularly his biological weapons, that the sanctions will come off.
 
 [01:42:31] Dorothy McIntyre:  
 Butler plans to brief the UN Security Council today. Residents of Marion, Indiana, saw the worst flooding in decades Wednesday when the Mississinewa River spilled over its banks, forcing an evacuation.
 
 [01:42:42] Williams (recording):  
-Only thing we can do is try to Beat it and hope it doesn't rain anymore. But look like it is.
+Only thing we can do is try to beat it and hope it doesn't rain anymore. But look like it is.
 
 [01:42:48] Dorothy McIntyre:  
 That's Marion resident Flenny Williams. This is the day Monica Lewinsky goes before the federal grand jury investigating her relationship with President Clinton. She spent Wednesday with prosecutors reviewing what she's going to say. Mr. Clinton did some fundraising Wednesday night, speaking at a dinner in Washington. He pounded the podium as he talked about the pact he and Vice President Gore made with their top staffers right after they were reelected.
@@ -2065,10 +2065,10 @@ Saddam does not want to antagonize his friends in the United Nations, such as Fr
 ABC's John Cooley in Nicosia, Cyprus. Chief UN weapons inspector Richard Butler is scheduled to brief the Security Council on the matter today. Monica Lewinsky is to appear today before a federal grand jury to testify about her relationship with President Clinton.
 
 [02:40:55] Vic Ratner:  
-Security at the federal courthouse here in Washington, where Monica Lewinsky will testify, has been beefed up substantially. Extra marshals, extra police, and on the third floor, partitions block off a large area where the grand jury meets. So it's often impossible to tell who actually goes into the grand jury rooms and who just sits around and waits. Vic Ratner in Washington.
+Security at the federal courthouse here in Washington, where Monica Lewinsky will testify, has been beefed up substantially. Extra marshals, extra police, and on the third floor, partitions block off a large area where the grand jury meets. So it's often impossible to tell who actually goes into the grand jury rooms and who just sits around and waits.
 
-[02:41:17] Dorothy McIntyre:  
-Hall of Fame broadcaster Jack Brickhouse has died in Chicago. The longtime voice of the Chicago Cubs was 82. He had undergone surgery for a malignant brain tumor in March. And Todor Zhivkov, Bulgaria's former longtime communist dictator and the last surviving Soviet bloc Stalinist leader, has died. He was 86. Zhivkov had suffered from various health problems for several months. It's raining again in Marion, Indiana, but so far no additional evacuations have been ordered. Yesterday, heavy rain and a broken levee prompted the evacuation of 20 homes. Today marks the 53rd anniversary of the bombing of Hiroshima, Japan, the world's first atomic bombing. Thousands of people gathered there to remember the dead and renew their commitment to peace. You're listening to ABC News.
+[02:41:15] Dorothy McIntyre:  
+ABC's Vic Ratner in Washington. Hall of Fame broadcaster Jack Brickhouse has died in Chicago. The longtime voice of the Chicago Cubs was 82. He had undergone surgery for a malignant brain tumor in March. And Todor Zhivkov, Bulgaria's former longtime communist dictator and the last surviving Soviet bloc Stalinist leader, has died. He was 86. Zhivkov had suffered from various health problems for several months. It's raining again in Marion, Indiana, but so far no additional evacuations have been ordered. Yesterday, heavy rain and a broken levee prompted the evacuation of 20 homes. Today marks the 53rd anniversary of the bombing of Hiroshima, Japan, the world's first atomic bombing. Thousands of people gathered there to remember the dead and renew their commitment to peace. You're listening to ABC News.
 
 [02:42:01] Unknown Speaker 7 (recording):  
 News in the morning, stimulating talk all day on KOMO News Talk 1000.

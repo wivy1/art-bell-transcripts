@@ -679,13 +679,13 @@ Things like krypton, chlorine, radium, carbon, cesium, plus a couple of guns, bl
 [00:55:22] Rick Flagg:  
 The thermometer hit 100, and damages topped 100 million as wildfires continued to burn across North and Central Florida. Agriculture Commissioner Bob Crawford says the two-month drought is costing farmers dearly.
 
-[00:55:33] Bob Crawford:  
+[00:55:33] Bob Crawford (recording):  
 Of the $242 million crop in this region, a third of that has already been lost.
 
 [00:55:39] Rick Flagg:  
 The president has already declared an emergency, and Governor Lawton Chiles says Florida can use every able-bodied firefighter.
 
-[00:55:45] Lawton Chiles:  
+[00:55:45] Lawton Chiles (recording):  
 We got people who've been fighting fires for six and eight weeks. You know, and they're exhausted.
 
 [00:55:49] Rick Flagg:  
@@ -1757,9 +1757,9 @@ Yes. Now this is just one thing. Next thing we could talk about, if you wish, is
 All right, we will do that when we come back. We're going to take a break here at the top of the hour. Well, Disorder, Shipley and Garph are my guests. They're hackers. I'm Art Bell, and this is Coast to Coast AM. Stay right where you are.
 
 [01:54:00] Claudia Marshall:  
-CBS News. I'm Claudia Marshall. Florida is on fire. More than 2,000 firefighters are battling more than a hundred wildfires across Florida's northern tier. Officials say it's the worst fire season in 13 years, and there will certainly be no fireworks legally anyway. Come this Fourth of July,
+CBS News. I'm Claudia Marshall. Florida is on fire. More than 2,000 firefighters are battling more than a hundred wildfires across Florida's northern tier. Officials say it's the worst fire season in 13 years, and there will certainly be no fireworks, legally anyway, come this Fourth of July.
 
-[01:54:20] Bob Crawford:  
+[01:54:20] Bob Crawford (recording):  
 One sparkler thrown in the air that comes down in the field next door can set off a disastrous fire that can burn up your house and your entire neighborhood. And if there's any forest around, then you've got just a major calamity on your hands.
 
 [01:54:33] Claudia Marshall:  
@@ -3077,7 +3077,7 @@ Woodward maintains her innocence and says her shortened sentence was still too m
 279 days is a long time for an innocent person to serve for something that you didn't even do.
 
 [02:56:07] Claudia Marshall:  
-The infant's uncle says Woodward is a liar. The lawyer who is handling the infant civil suit against Ms. Woodward says she's already told her story and was found guilty beyond a reasonable doubt. He is a superstar, but it was a tribute to Paul McCartney's late wife Linda that the big crowds came for another memorial gathering. This one, in a New York City church.
+The infant's uncle says Woodward is a liar. The lawyer who is handling the Eappen civil suit against Ms. Woodward says she's already told her story and was found guilty beyond a reasonable doubt. He is a superstar, but it was a tribute to Paul McCartney's late wife Linda that the big crowds came for another memorial gathering. This one, in a New York City church.
 
 [02:56:27] Unknown Speaker 8 (recording):  
 Many friends and family sit up and, you know, told some stories about Linda, and it was great music and it was very touching and a moving experience.
@@ -3088,7 +3088,7 @@ Hundreds of fans stood outside the church for hours. Many saying they admired Li
 [02:58:01] Claudia Marshall:  
 St. Louis appeals court has ruled that it was okay for a district to fire a teacher who allowed students to use profanity in a short play they wrote and performed in class. New questions are being raised about whether the FDA is doing a good enough job ensuring drug safety. Now that another prescription drug is being pulled off the market, the second in two weeks, this one Duract has been linked to a rare and severe form of liver failure.
 
-[02:58:27] Larry Sasich:  
+[02:58:27] Larry Sasich (recording):  
 The remarkable thing about Duract is that even though the liver toxicity of this drug was known or suspected before it was approved, doctors wrote two and a half million prescriptions for this drug.
 
 [02:58:39] Claudia Marshall:  
@@ -4354,7 +4354,7 @@ Oh yeah. Good night, all. We'll be back with one hour of open lines next.
 [03:54:00] Frank Settipani:  
 CBS News. This is Frank Settipani. Cooler nighttime temperatures gave exhausted Florida firefighters a break, but higher daytime readings are expected to give new life to the state's worst wildfires in half a century. Fire Department spokesman Gary Parker says the threat from one blaze in the Port Orange area seems to be letting up.
 
-[03:54:19] Gary Parker:  
+[03:54:19] Gary Parker (recording):  
 The east side of it does back up to some homes, but those have been protected, and the fire is shifting away from that area.
 
 [03:54:27] Frank Settipani:  
@@ -4363,7 +4363,7 @@ Fires have burned about 100,000 acres of land since Memorial Day, leaving much o
 [03:54:37] Rick Flagg:  
 Florida's wildfires are the result of two months of desert-like conditions. The drought has wiped out 90% of the corn crop in North Florida. And Agriculture Commissioner Bob Crawford, says hay, peanut, cotton, watermelon, and soybean crops are taking a beating.
 
-[03:54:49] Bob Crawford:  
+[03:54:49] Bob Crawford (recording):  
 We estimate the damage at this point to be in excess of $100 million, and losses continue to mount on an hourly basis.
 
 [03:54:58] Rick Flagg:  
@@ -4372,13 +4372,13 @@ $10 million worth of timber has gone up in smoke, and the lack of hay is forcing
 [03:55:11] Frank Settipani:  
 United Nations inspectors reportedly found evidence that Iraq armed missile warheads with nerve gas just before the Gulf War. The Washington Post says the evidence was detected by Army experts who looked at warhead fragments collected last March. Four hundred of Linda McCartney's friends and relatives got together in New York last night for a memorial service, Peter Haskell of CBS radio station WCBS has that.
 
-[03:55:37] Peter Haskell:  
+[03:55:37] Peter Haskell (recording):  
 Paul McCartney waved and blew kisses to the nearly 200 fans here across the street from Riverside Church. They waited the two hours during the memorial service to show their respect and their admiration to him. Some of the folks who were inside said it was a very moving ceremony. They said Paul was funny, and in the closing minutes, a white stallion came down the aisle. One woman said she and everybody else just lost it at that point. Fans though just wanted to be a part of saying goodbye to Linda McCartney.
 
 [03:56:03] Frank Settipani:  
 Matthew Eappen's family is not pleased with the interview former au pair Louise Woodward gave the BBC. Woodward suggested that Eappen may have been killed by his parents. Paul Spellman is the boy's uncle.
 
-[03:56:14] Paul Spellman:  
+[03:56:14] Paul Spellman (recording):  
 They're certainly hurt and offended by this, but to a certain degree, found it not so shocking. You know, Louise has proven herself to be dishonest. She proved it on the stand, and now she's proving it in the public eye through her personal interviews.
 
 [03:56:32] Frank Settipani:  
