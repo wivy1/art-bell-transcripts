@@ -113,7 +113,13 @@ Uh huh. So in all the years, while the plant is operational, so that I've got th
 Yes, unless there's a test going on and you are required to sign a piece of paper saying you're closing them at what time and again when you open them.
 
 [00:16:19] Art Bell:  
-I know they keep or they should keep very careful records at a nuclear power plant, right? Yes. So would there not have been a record the last time for a test or whatever other reason, those valves were closed and then ostensibly, I suppose, reopened after the test.
+I know they keep or they should keep very careful records at a nuclear power plant, right?
+
+[00:16:25] Scott Portzline:  
+Yes.
+
+[00:16:25] Art Bell:  
+So would there not have been a record the last time for a test or whatever other reason, those valves were closed and then ostensibly, I suppose, reopened after the test.
 
 [00:16:37] Scott Portzline:  
 Yeah, in fact, there was a test just two days prior. That's why some of the investigators continued to assume that these workers forgot to open them. Both of the workers testified that they clearly remember opening the valves, and I forget the whether the paperwork showed that or not. I think they threw the paperwork away.
@@ -584,13 +590,64 @@ Have to agree with that. It seems that way. I have a hard time believing that th
 All right. Let's try a few phone calls and see what's on the minds of the audience. East of the Rockies, you're on the air with Scott Portzline. Hi.
 
 [01:04:19] Caller 1:  
-Hello. Hello. Yes, I wanted to ask Scott a couple questions. Go ahead. Where Where are you, sir? I'm in St. Louis. All right. Go Scott? Yeah. Scott? Yeah. Was Governor Thornburgh in Harrisburg on the day
+Hello.
 
-[01:04:38] Unknown Speaker 6:  
-That
+[01:04:20] Art Bell:  
+Hello.
 
-[01:04:39] Scott Portzline:  
-The catastrophe occurred? I can't recall if he was here, but he definitely ordered a meeting with the GPU executives and NRC within the first 48 hours. So I'm within the first 48 hours. See, my hometown is a hundred miles due north of Harrisburg, Scranton, Wilkes-Barre. I'm in southern New York. Okay, just west of Corning. Okay, Corning, New York. If the prevailing winds had been due north, my hometown could have been sent into oblivion for the next thousand years. Well, that's absolutely true. In fact, radiation did go northward, and it set off radiation alarms in Maine.
+[01:04:21] Caller 1:  
+Yes, I wanted to ask Scott a couple questions.
+
+[01:04:24] Art Bell:  
+Go ahead. Where Where are you, sir?
+
+[01:04:26] Caller 1:  
+I'm in St. Louis.
+
+[01:04:28] Art Bell:  
+All right. Go ahead.
+
+[01:04:30] Caller 1:  
+Scott?
+
+[01:04:30] Scott Portzline:  
+Yes.
+
+[01:04:31] Caller 1:  
+Scott?
+
+[01:04:32] Scott Portzline:  
+Yes.
+
+[01:04:34] Caller 1:  
+Was Governor Thornburgh in Harrisburg on the day that the catastrophe occurred?
+
+[01:04:43] Scott Portzline:  
+I can't recall if he was here, but he definitely ordered a meeting with the GPU executives and NRC within the first 48 hours. So I'm fairly certain-
+
+[01:04:52] Caller 1:  
+Oh, within the first 48 hours. See, my hometown is a hundred miles due north of Harrisburg.
+
+[01:04:58] Scott Portzline:  
+Scranton? Wilkes-Barre?
+
+[01:05:00] Caller 1:  
+No, I'm in southern New York.
+
+[01:05:02] Scott Portzline:  
+Okay.
+
+[01:05:02] Caller 1:  
+Just west of Corning.
+
+[01:05:03] Scott Portzline:  
+Okay.
+
+[01:05:04] Caller 1:  
+Corning, New York. If the prevailing winds had been due north, my hometown could have been sent into oblivion for the next thousand years.
+
+[01:05:17] Scott Portzline:  
+Well, that's absolutely true. In fact, radiation did go northward, and it set off radiation alarms in Maine.
 
 [01:05:23] Art Bell:  
 In Maine?
@@ -737,28 +794,52 @@ Right. You didn't let me finish my question. Do you disagree with the chronology
 Occurred? Well, it was an accident. There there was no plot. That's been proven over and over. And I disagree. What happened actually is they got a false reading. They had an overpressure.
 
 [01:16:33] Caller 6 (Lenny):  
-The safety valve released. It did not close back. It's supposed to close back. And so the operator and I've met him and talked to him. I met him at Wolf Creek Nuclear Power Plant in Kansas, where I was interviewing to be an instructor. What he said is they couldn't make up their mind to believe which instrument. So what was happening? They didn't. They believed that the safety valve, the release valve, not the safety valve, was closed. So they didn't realize that they were giving all this, venting all this moisture out. This is basically
+The safety valve released. It did not close back. It's supposed to close back. And so the operator and I've met him and talked to him. I met him at Wolf Creek Nuclear Power Plant in Kansas, where I was interviewing to be an instructor. What he said is they couldn't make up their mind to believe which instrument. So what was happening? They didn't. They believed that the safety valve, the release valve, not the safety valve, was closed. So they didn't realize that they were giving all this, venting all this moisture out. This is basically reactor coolant.
 
-[01:17:09] Scott Portzline:  
-Reactor coolant. So let me prove to your caller that I do know what I'm talking about. Okay, prove it. I did say that earlier that that's what stuck open and there was a great deal of confusion and they did not know which to believe. As I mentioned earlier in this conversation, that they were looking at their gauges and they were giving false indications. If they had known, if if Three Mile Island hadn't falsified leak rates, which was the first federal offense ever convicted against a nuclear plant, if they had paid attention to their temperatures on the other side of the pour valve, the high temperatures indicated that they had hot coolant going through that valve and they should have known it was still open. I agree with that. Am I accurate?
+[01:17:10] Scott Portzline:  
+So let me prove to your caller that I do know what I'm talking about.
+
+[01:17:12] Caller 6 (Lenny):  
+Okay, prove it.
+
+[01:17:13] Scott Portzline:  
+I did say that earlier that that's what stuck open and there was a great deal of confusion and they did not know which to believe. As I mentioned earlier in this conversation, that they were looking at their gauges and they were giving false indications. If they had known, if if Three Mile Island hadn't falsified leak rates, which was the first federal offense ever convicted against a nuclear plant, if they had paid attention to their temperatures on the other side of the pour valve, the high temperatures indicated that they had hot coolant going through that valve and they should have known it was still open.
+
+[01:17:52] Caller 6 (Lenny):  
+I agree with that.
+
+[01:17:53] Scott Portzline:  
+So, am I accurate?
 
 [01:17:54] Caller 6 (Lenny):  
-Yes, on that you're accurate. Okay, and the fact the guy that did it is now an instructor teaching how not to do it?
+Yes, on that you're accurate.
+
+[01:17:55] Scott Portzline:  
+Okay.
+
+[01:17:55] Caller 6 (Lenny):  
+And the fact the guy that did it is now an instructor teaching how not to do it?
 
 [01:18:00] Scott Portzline:  
-Right,
+Right.
 
-[01:18:00] Unknown Speaker 3:  
-Just like the. Are you talking about these? Are you talking
+[01:18:00] Caller 6 (Lenny):  
+Just like the-
+
+[01:18:02] Scott Portzline:  
+Are you talking about the-
+
+[01:18:02] Caller 6 (Lenny):  
+the Exxon Valdez captain.
 
 [01:18:04] Scott Portzline:  
-About Bill Zayway or what's this man's name?
+Are you talking about Bill Zayway or what's this man's name?
 
 [01:18:06] Caller 6 (Lenny):  
-He looks like a Beverly Hillbillies. I don't remember his name. Yeah,
+He looks like a Beverly Hillbillies. I don't remember his name.
 
 [01:18:09] Scott Portzline:  
-That's Bill Zayway.
+Yeah, that's Bill Zayway.
 
 [01:18:10] Caller 6 (Lenny):  
 Yeah, chewed tobacco.
@@ -1378,11 +1459,13 @@ At the NRC public document rooms, also from the Union of Concerned Scientists, w
 East of the Rockies, you're on the air with Scott Portzline. Hello.
 
 [01:58:02] Caller 22 (Ed):  
-Hi, this is Ed Milwaukee.
+Hi, this is Ed from Milwaukee.
 
-Yes, hi.
+[01:58:04] Art Bell:  
+Yes, hi, Ed.
 
-I was wondering if you were how you would be able to get some information and how you could stop leakage from nuclear plants.
+[01:58:05] Caller 22 (Ed):  
+I was wondering if you were to- how you would be able to get some information and how you could stop leakage from nuclear plants.
 
 [01:58:13] Art Bell:  
 All right. Well, Scott, do you send out any information to people, or do you want to make a recommendation to people, or do you have a contact number or address or what?
@@ -1501,25 +1584,91 @@ Well, I'll look forward to your progress, and I hope you'll keep us informed. I 
 I believe this is the only warfare that this country has to be alarmed of today.
 
 [02:11:57] Art Bell:  
-I appreciate your call, sir. Thank you, and that's why I thought this was a very important program. First-time caller line, you're on the air. Hello. No, I think we just missed somebody. Sorry about that. East of the Rockies, you're on the air.
+I appreciate your call, sir. Thank you, and that's why I thought this was a very important program. First-time caller line, you're on the air. Hello. No, I think we just missed somebody. Sorry about that. East of the Rockies, you're on the air. Hi.
 
-[02:12:14] Caller 22 (Ed):  
-Hi. Hi, how's it going? Fine. I have a question for you. Sure. Actually, a couple quick ones. This is Ed from Rocky again. Yes. I'm wondering, how you like that Super Bowl? I loved it. Packers really took care of business, didn't they? Yes. Okay. yeah, I was wondering if you do that Chupacabra voice.
+[02:12:16] Caller 22 (Ed):  
+Hi, Art, how's it going?
+
+[02:12:17] Art Bell:  
+Fine.
+
+[02:12:18] Caller 22 (Ed):  
+I have a question for you.
+
+[02:12:19] Art Bell:  
+Sure.
+
+[02:12:20] Caller 22 (Ed):  
+Actually, a couple quick ones. This is Ed from Milwaukee again.
+
+[02:12:23] Art Bell:  
+Yes.
+
+[02:12:23] Caller 22 (Ed):  
+I was wondering, how did you like that Super Bowl?
+
+[02:12:26] Art Bell:  
+I loved it.
+
+[02:12:28] Caller 22 (Ed):  
+Packers really took care of business, didn't they?
+
+[02:12:30] Art Bell:  
+Yes.
+
+[02:12:33] Caller 22 (Ed):  
+Yeah, I was wondering if you do that Chupacabra voice.
 
 [02:12:36] Art Bell:  
-Chupacabra? Oh, you mean the scream or whatever it was? Ah, no, that isn't a Chupacabra scream, sir. Oh. That's a Bigfoot scream. Oh yeah. I get mixed up. Yeah. Right. Well, I'll try and get it on for you. Yes, I've got it here, but it causes domestic animals to have bad moments, and I hear about it always when I do it. First time caller line, you're on the air.
+Chupacabra? Oh, you mean the-
+
+[02:12:40] Caller 22 (Ed):  
+The scream or whatever it was?
+
+[02:12:41] Art Bell:  
+Ah, no, that isn't a Chupacabra scream, sir.
+
+[02:12:44] Caller 22 (Ed):  
+Oh, okay.
+
+[02:12:45] Art Bell:  
+That's a Bigfoot scream.
+
+[02:12:46] Caller 22 (Ed):  
+Oh yeah. Oh, I get 'em mixed up.
+
+[02:12:48] Art Bell:  
+Yeah. Right. Well, I'll try and get it on for you. Yes, I've got it here, but it causes domestic animals to have bad moments, and I hear about it always when I do it. First time caller line, you're on the air.
 
 [02:13:01] Caller 26:  
-Hi, this is Chicken over here, the beach Delaware. Yes, sir. I used to live in Wilmington, Delaware, which is not too far from the artificial island plan, which sticks pretty much out into the Delaware River. Right. I always thought it would be so easy for somebody to just go up the Delaware River with, say, a small rocket and blow up Artificial Island. Yeah. Wipe out everything from Philly to, say, Cape May. I know.
+Hi, this is Chicken over here, the beach Delaware.
 
-[02:13:31] Unknown Speaker 7:  
-Because it wouldn't just be the wind that took the radiation with the water. The
+[02:13:04] Art Bell:  
+Yes, sir.
 
-[02:13:35] Caller 26:  
-Water.
+[02:13:05] Caller 26:  
+I used to live in Wilmington, Delaware, which is not too far from the Artificial Island plant, which sticks pretty much out into the Delaware River.
 
-[02:13:36] Art Bell:  
-Yeah, I think this is a very serious, very serious danger, and I think Scott is right on target. And I don't care what anybody has to say. We should examine possibilities and prepare for them, because the alternative is horrible if something would occur. You know, big deal that we thank you would increase budgets later. That we should have the National Guard surrounding nuclear plants. I don't know if we need all that. I don't know. I haven't done 13 years of research as he has. But I'm thoughtful on the matter, and if you matter, and if you listen to this program, you should be too. First time caller line, you're on the air. Hi. Hello.
+[02:13:12] Art Bell:  
+Right.
+
+[02:13:14] Caller 26:  
+I always thought it would be so easy for somebody to just go up the Delaware River with, say, a small rocket and blow up Artificial Island.
+
+[02:13:25] Art Bell:  
+Yeah.
+
+[02:13:26] Caller 26:  
+And wipe out everything from Philly to, say, Cape May.
+
+[02:13:31] Art Bell:  
+I know.
+
+[02:13:31] Caller 26:  
+Because it wouldn't just be the wind that took the radiation with the water.
+
+[02:13:35] Art Bell:  
+The water. Yeah, I think this is a very serious, very serious danger, and I think Scott is right on target. And I don't care what anybody has to say. We should examine possibilities and prepare for them, because the alternative is horrible if something would occur. You know, big deal that we thank you would increase budgets later. That we should have the National Guard surrounding nuclear plants. I don't know if we need all that. I don't know. I haven't done 13 years of research as he has. But I'm thoughtful on the matter, and if you matter, and if you listen to this program, you should be too. First time caller line, you're on the air. Hi. Hello.
 
 [02:14:28] Caller 27 (Dorothy):  
 Hello.
@@ -1603,19 +1752,16 @@ We, you know, I because I'm a very big fan of private sector.
 Well, because they can't make money that way.
 
 [02:17:47] Caller 29:  
-Make up what they can make money.
+Make it so they can make money.
 
-[02:17:49] Unknown Speaker 8:  
-There,
-
-[02:17:50] Art Bell:  
-There is there. The mafia has really moved in on the toxic waste disposal business, and
+[02:17:49] Art Bell:  
+There, there is there. The mafia has really moved in on the toxic waste disposal business, and
 
 [02:17:57] Caller 29:  
-No, but we need to
+No, but we need to set something up.
 
 [02:17:58] Art Bell:  
-Set something up. You can be, you can be pretty sure that they're not taking care of it the way you would have it done.
+You can be, you can be pretty sure that they're not taking care of it the way you would have it done.
 
 [02:18:03] Caller 29:  
 Pay them to take care of it the way we'd have it done.
@@ -1684,37 +1830,64 @@ I think the program he was questioning or wondering about was an episode of In S
 Right.
 
 [02:20:37] Caller 30 (Stu):  
-Yes, and on that show they showed an actual photograph that was taken at the moment of death, which showed Daisy something floating
+Yes, and on that show they showed an actual photograph that was taken at the moment of death, which showed Daisy something floating upward from the body.
 
-[02:20:48] Art Bell:  
-Upward from the body. They also referenced, I believe, the report that I've got up on the web page. Yes, they did. They mentioned that extensively and use that right and use that as the basis of what they did. I would very much like to see that, and somebody out there somewhere has it. There's one gentleman who had it in Super VHS or whatever it is, which is not compatible with normal VHS, unfortunately. But I'm sure we'll get a copy.
+[02:20:50] Art Bell:  
+They also referenced, I believe, the report that I've got up on the web page.
 
-[02:21:17] Unknown Speaker 9:  
-You're
+[02:20:56] Caller 30 (Stu):  
+Yes, they did. They mentioned that extensively.
+
+[02:20:59] Art Bell:  
+And use that, right, and use that as the basis of what they did. I would very much like to see that, and somebody out there somewhere has it. There's one gentleman who had it in Super VHS or whatever it is, which is not compatible with normal VHS, unfortunately. But I'm sure we'll get a copy.
 
 [02:21:19] Art Bell:  
-Exactly right, and I wonder about a lot of things. I wonder about, for example, in this 1907 medical report. I think there is enough evidence that there should have been more recent experiments trying to either duplicate or knock down this, but there haven't been, not that I know of. Yes, well, that's probably
+You're exactly right, and I wonder about a lot of things. I wonder about, for example, in this 1907 medical report. I think there is enough evidence that there should have been more recent experiments trying to either duplicate or knock down this, but there haven't been, not that I know of.
 
-[02:21:45] Caller 30 (Stu):  
-Due to the fact that, as I've said before, science is a religion, and anything that flies in the face of the high priests of science, what they prefer to believe, they don't want
+[02:21:44] Caller 30 (Stu):  
+Yes, well, that's probably due to the fact that, as I've said before, science is a religion, and anything that flies in the face of the high priests of science, what they prefer to believe,
 
 [02:21:55] Art Bell:  
-To mess with. You're exactly right. Thank you very much, sir. Okay, take care. We'll be right back.
+I gotcha.
+
+[02:21:56] Caller 30 (Stu):  
+they don't want to mess with.
+
+[02:21:57] Art Bell:  
+You're exactly right. Thank you very much, sir.
+
+[02:21:59] Caller 30 (Stu):  
+Okay.
+
+[02:22:00] Art Bell:  
+Take care. We'll be right back.
 
 [02:22:30] Art Bell:  
-Tomorrow night, no, actually tonight. This is always very confusing. Tonight, Kathy Kramer will be here, along with her dad. Now, who is Kathy Kramer? Kathy is the sister of the bass player for Iron Butterfly back in the '60s and '70s. He's missing, missing, and it's a-he's got a very strange story. I mean, this man, a dropped out, left Iron Butterfly. Maybe you remember " In-A-Gadda-Da-Vida," one of the great songs back then. Was part of that. Then dropped out, went back to school, got a 4.0 in electrical engineering. Worked at Northrop Aerospace. Headed the team that designed the inertial guidance system for the MX missile. I said headed the team. His father is a professor emeritus of electrical engineering, currently continuing his research on gravity waves. And at the time he came up missing, he was working on faster-than-light travel, and he suddenly disappeared, gone off the face of the earth. We're going to have both Kathy and her father on tomorrow night, and we are going to discuss this. It is a fascinating case. As a matter of fact, I believe a TV show is due to do something on this shortly. We'll find out about that tomorrow night, but that's coming tonight. Excuse me, tonight. West of the Rockies, you're on the air.
+Tomorrow night, no, actually tonight. This is always very confusing. Tonight, Kathy Kramer will be here, along with her dad. Now, who is Kathy Kramer? Kathy is the sister of the bass player for Iron Butterfly back in the '60s and '70s. He's missing, missing, and it's a-he's got a very strange story. I mean, this man, a dropped out, left Iron Butterfly. Maybe you remember " In-A-Gadda-Da-Vida," one of the great songs back then. Was part of that. Then dropped out, went back to school, got a 4.0 in electrical engineering. Worked at Northrop Aerospace. Headed the team that designed the inertial guidance system for the MX missile. I said headed the team. His father is a professor emeritus of electrical engineering, currently continuing his research on gravity waves. And at the time he came up missing, he was working on faster-than-light travel, and he suddenly disappeared, gone off the face of the earth. We're going to have both Kathy and her father on tomorrow night, and we are going to discuss this. It is a fascinating case. As a matter of fact, I believe a TV show is due to do something on this shortly. We'll find out about that tomorrow night, but that's coming tonight. Excuse me, tonight. West of the Rockies, you're on the air. Hi.
 
-[02:24:20] Caller 31 (PJ):  
-Hi. Hi, Art. It's PJ from Canyon Country.
+[02:24:21] Caller 31 (PJ):  
+Hi, Art. It's PJ from Canyon Country.
 
 [02:24:23] Art Bell:  
 Yes, sir.
 
 [02:24:23] Caller 31 (PJ):  
-One thing I'd like to bring up is the fact that in America we have a lot of different types of nuclear power plants. Right. Whereas in France they have like one prototype, so if anything goes wrong, you basically have the same type of people working on the same type of problem, so that so that it can be solved easier.
+One thing I'd like to bring up is the fact that in America we have a lot of different types of nuclear power plants.
+
+[02:24:34] Art Bell:  
+Right.
+
+[02:24:35] Caller 31 (PJ):  
+Whereas in France they have like one prototype, so if anything goes wrong, you basically have the same type of people working on the same type of problem, so that so that it can be solved easier.
 
 [02:24:49] Art Bell:  
-So, kind of like with the Apollo 13 disaster, they were able to go to a simulator and precisely duplicate the problem and solve it in that way. Right. Sure, I follow.
+So, kind of like with the Apollo 13 disaster, they were able to go to a simulator and precisely duplicate the problem and solve it in that way.
+
+[02:25:01] Caller 31 (PJ):  
+Right.
+
+[02:25:01] Art Bell:  
+Sure, I follow.
 
 [02:25:02] Caller 31 (PJ):  
 Yeah,
@@ -1723,7 +1896,37 @@ Yeah,
 I'd just like to see nuclear power be done away with, but I don't know.
 
 [02:25:09] Art Bell:  
-Well, I don't look. I don't know if I take that position. I've always been kind of a friend to nuclear power, but I absolutely agree with Scott that this possibility of sabotage or worse yet terrorism is horrible, absolutely horrible. I mean, do we want to see a hundred thousand dead. Do we want to see something the size of Pennsylvania uninhabitable for years in this country? Uh huh. Yeah. Is it possible? Yes. Yeah. So should we do something now, or should we have Senate hearings after it occurs? Oh well, I think it's going to happen after it occurs. Yeah. So do I. That's the way it works in this country. I know. I see. See, see, that's exactly what I envisioned. Wildcard line, you're on the air. Hello.
+Well, I don't look. I don't know if I take that position. I've always been kind of a friend to nuclear power, but I absolutely agree with Scott that this possibility of sabotage or worse yet terrorism is horrible, absolutely horrible. I mean, do we want to see a hundred thousand dead? Do we want to see something the size of Pennsylvania uninhabitable for years in this country? Uh-uh.
+
+[02:25:37] Caller 31 (PJ):  
+Yeah.
+
+[02:25:38] Art Bell:  
+Is it possible? Yes.
+
+[02:25:40] Caller 31 (PJ):  
+Yeah.
+
+[02:25:41] Art Bell:  
+So should we do something now, or should we have Senate hearings after it occurs?
+
+[02:25:47] Caller 31 (PJ):  
+Oh well, I think it's going to happen after it occurs.
+
+[02:25:50] Art Bell:  
+Yeah. So do I.
+
+[02:25:50] Caller 31 (PJ):  
+That's the way it works in this country.
+
+[02:25:52] Art Bell:  
+I know.
+
+[02:25:52] Caller 31 (PJ):  
+I'll see you.
+
+[02:25:53] Art Bell:  
+See you. See, that's exactly what I envisioned. Wildcard line, you're on the air. Hello.
 
 [02:26:01] Caller 32 (Jerry):  
 Yes, good evening.
@@ -1801,25 +2004,43 @@ Oh, you can't? Yeah, I had a chance to get a motor drive and turned it down. I d
 Ah, no. Okay. Not the last couple weeks. Well, he's been real busy with his, you know, trying to get his, you know, newsletter in order here.
 
 [02:29:53] Art Bell:  
-Richard will come to me when he has information he wants to get on the air. Right, right. Well, it's been nice talking to you. Take care, Steve, and thank you. Wildcard line, you're on the air. Hi. Hello there. Hello. Turn your radio off, please. No, you're the same guy who called earlier with a bad phone line, aren't you? Yeah, yeah,
+Richard will come to me when he has information he wants to get on the air.
 
-[02:30:14] Caller 9 (Jim):  
-We got a bad
+[02:29:57] Caller 33 (Steve):  
+Right, right. Well, it's been nice talking to you, Art.
 
-[02:30:15] Art Bell:  
-Wire.
+[02:30:00] Art Bell:  
+Take care, Steve, and thank you. Wildcard line, you're on the air. Hi.
 
-[02:30:16] Unknown Speaker 10:  
-All right, that's better. Go
+[02:30:05] Caller 28:  
+Hello there.
 
-[02:30:16] Caller 9 (Jim):  
-Ahead. Yeah, you were talking about toxic waste being released into the atmosphere, and I've myself being homeless in the Pacific Northwest witnessed tanker trucks back down to the ocean releasing fluid into the water. I know. Yeah, let's say that that let's say that I were an unscrupulous businessman, and you were a corporation. I'll go. Yeah, I'll get rid of your toxic waste for this amount of
+[02:30:06] Art Bell:  
+Hello. Turn your radio off, please. No, you're the same guy who called earlier with a bad phone line, aren't you?
+
+[02:30:14] Caller 28:  
+Yeah, yeah, we got a bad wire.
+
+[02:30:16] Art Bell:  
+All right, that's better. Go ahead.
+
+[02:30:17] Caller 28:  
+Yeah, you were talking about toxic waste being released into the atmosphere, and I've myself being homeless in the Pacific Northwest witnessed tanker trucks back down to the ocean releasing fluid into the water.
+
+[02:30:35] Art Bell:  
+I know.
+
+[02:30:36] Caller 28:  
+Yeah, let's say that that let's say that I were an unscrupulous businessman, and you were a corporation.
+
+[02:30:47] Art Bell:  
+I'll go-
+
+[02:30:47] Caller 28:  
+Yeah, I'll get rid of your toxic waste for this amount of price.
 
 [02:30:50] Art Bell:  
-Price. I'll go, sir. I'll go further than that with you. Listen on the air. In a lot of areas of the country, what we have always known as the mafia, organized crime, has moved from the traditional areas that organized crime was in to the waste and toxic waste disposal business. A lot of you listening know that I'm right. And what do you suppose people in organized crime would do with toxic waste. You think they would dispose of it in a proper manner?
-
-[02:31:45] Unknown Speaker 11:  
-Right.
+Yeah, I'll go, sir. I'll go further than that with you. Listen on the air. In a lot of areas of the country, what we have always known as the mafia, organized crime, has moved from the traditional areas that organized crime was in to the waste and toxic waste disposal business. A lot of you listening know that I'm right. And what do you suppose people in organized crime would do with toxic waste. You think they would dispose of it in a proper manner? Hmm? Right.
 
 [02:31:46] Art Bell:  
 West of the Rockies, you're on the air. Hello.
@@ -1827,11 +2048,23 @@ West of the Rockies, you're on the air. Hello.
 [02:31:48] Caller 34 (Sam):  
 Hi, Art.
 
-Hello. Hi, this is Sam from Hawaii again. Yes. I talked to you yesterday. Yes, Sam.
+[02:31:49] Art Bell:  
+Hello.
 
-Yeah.
+[02:31:49] Caller 34 (Sam):  
+Hi, this is Sam from Hawaii again.
 
-I wanted to discuss some possibilities. since you're very open-minded. Go ahead. well, I was just talking to you about this book I read about the extraterrestrial king Akunatan about Egypt. Yes. And I was wondering the possibility about the connection with Hale Bob and Egypt. Hale Bob, sir. B O B O P P.
+[02:31:51] Art Bell:  
+Yes.
+
+[02:31:52] Caller 34 (Sam):  
+I talked to you yesterday.
+
+[02:31:53] Art Bell:  
+Yes, Sam.
+
+[02:31:54] Caller 34 (Sam):  
+Yeah. I wanted to discuss some possibilities. since you're very open-minded. Go ahead. well, I was just talking to you about this book I read about the extraterrestrial king Akunatan about Egypt. Yes. And I was wondering the possibility about the connection with Hale Bob and Egypt. Hale Bob, sir. B O B O P P.
 
 [02:32:22] Art Bell:  
 B

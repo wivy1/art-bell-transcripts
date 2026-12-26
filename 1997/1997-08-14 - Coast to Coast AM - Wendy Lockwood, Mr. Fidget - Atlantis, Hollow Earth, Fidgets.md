@@ -1268,10 +1268,10 @@ Mm-hmm.
 Uh-uh. I don't.
 
 [01:18:30] Caller 10 (Bill):  
-It's interesting. I do find your show though fascinating. For you know, you have forums where you get you know different opinions and this and that.
+It's interesting. I do find your show though fascinating. For you know, you have forums where you get you know different opinions and this and that, but-
 
-[01:18:36] Art Bell:  
-But the whole idea.
+[01:18:37] Art Bell:  
+It's the whole idea.
 
 [01:18:38] Caller 10 (Bill):  
 I just got to go on the record. I find this one a little hard to swallow. But thank you very much.

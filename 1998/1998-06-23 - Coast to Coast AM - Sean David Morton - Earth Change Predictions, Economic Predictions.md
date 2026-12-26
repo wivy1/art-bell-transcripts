@@ -590,7 +590,13 @@ That these guys are that these guys are playing God with the weather patterns on
 Ah, there's a lot of arrogance in science.
 
 [00:58:25] Sean David Morton:  
-But here's two things that are interesting about it. I actually thought that, oh my God, they're affecting the weather, and holy smokes. Well, then my uncle Donnie gets me on the phone, and he says, "Well, you know, he says that what the HAARP project is doing is that they can they harden sections of the ionosphere, and they create lenses or actually disks, if you will, so that if we wanted to, for example, this thing about Moscow was very interesting. If we wanted to fry Moscow, we would actually create a pocket or a lens, harden the upper part of the atmosphere, and we could then bounce microwaves off that hardened lens, and we could cook everybody in Moscow. Did you hear what happened to Moscow? Thousands of trees and poles just snapped off like twigs. Here's the other thing that you can do with it is that simply by having a satellite up in the air, you can point a very advanced version of negative ion generator that people use to you know cleanse the air in their homes.
+But here's two things that are interesting about it. I actually thought that, oh my God, they're affecting the weather, and holy smokes. Well, then my uncle Donnie gets me on the phone, and he says, "Well, you know, he says that what the HAARP project is doing is that they can they harden sections of the ionosphere, and they create lenses or actually disks, if you will, so that if we wanted to, for example, this thing about Moscow was very interesting. If we wanted to fry Moscow, we would actually create a pocket or a lens, harden the upper part of the atmosphere, and we could then bounce microwaves off that hardened lens, and we could cook everybody in Moscow.
+
+[00:59:00] Art Bell:  
+Did you hear what happened to Moscow? Thousands of trees and poles just snapped off like twigs.
+
+[00:59:06] Sean David Morton:  
+Here's the other thing that you can do with it is that simply by having a satellite up in the air, you can point a very advanced version of negative ion generator that people use to you know cleanse the air in their homes.
 
 [00:59:19] Art Bell:  
 Yes.
