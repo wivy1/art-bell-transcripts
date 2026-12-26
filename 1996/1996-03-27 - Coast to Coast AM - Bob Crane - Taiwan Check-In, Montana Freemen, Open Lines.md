@@ -3041,7 +3041,7 @@ Okay hey you know on this Freeman thing and I think it shows a lot of and let me
 Who's wait a minute now? We've got guys here issuing warrants and rewards for publicly elected officials to be captured so they can be tried out at somebody's farm, and that's following somebody into a political or philosophical Armageddon. Where are you coming from?
 
 [03:16:21] Caller 32:  
-Well, where I'm coming from is is that I see this as as a couple of the other callers have have noted that I see this as a trend towards frustration in our government. I mean you know our politicians represent about a personality type that represents maybe 10% of our population.
+Well, where I'm coming from is is that I see this as as a couple of the other callers have noted that I see this as a trend towards frustration in our government. I mean you know our politicians represent about a personality type that represents maybe 10% of our population.
 
 [03:16:41] Art Bell:  
 What exactly—

@@ -444,7 +444,7 @@ Mile away.
 Quarter of a mile away, and you saw it lift up and streak away at this point?
 
 [00:19:58] Mike Rogers:  
-Right. It was- it was so fast, and, you know, you couldn't see it clearly because you're looking through the trees. Remember, these, these trees right next to us are, are reaching to the sky, and there wasn't any way that, that you can see anything clearly. But you can- you can see through the foliage. You can see this, this light a quarter of a mile away raise up and- and streak away.
+Right. It was- it was so fast, and, you know, you couldn't see it clearly because you're looking through the trees. Remember, these, these trees right next to us are reaching to the sky, and there wasn't any way that, that you can see anything clearly. But you can- you can see through the foliage. You can see this, this light a quarter of a mile away raise up and- and streak away.
 
 [00:20:17] Art Bell:  
 Wow.
@@ -482,7 +482,7 @@ Yeah.
 Okay, Mike. So here you are, I guess, headed back up the hill with everybody in the truck. You're going to find Travis, and I take it you go up a little slower than you came down.
 
 [00:22:21] Mike Rogers:  
-A lot slower. Yeah, we, we headed back up there and very, very slowly, very cautiously. We were still in a mild state of panic. I mean, wouldn't have taken much to cause us to turn around and run, but we were headed that way, and we did get back to the site where, where this had happened.
+A lot slower. Yeah, we headed back up there and very, very slowly, very cautiously. We were still in a mild state of panic. I mean, wouldn't have taken much to cause us to turn around and run, but we were headed that way, and we did get back to the site where, where this had happened.
 
 Upon doing so, since the thing was gone and there was no trace of it, it took a little bit of time to actually make certain that we had the right clearing. But once we had done that and were certain we had the right place, and were sure that we were in the right spot, we took a flashlight out of the glove box and shone it around there while we were still in the truck, not seeing anything, shone the flashlight into the clearing where Travis had fallen, and he wasn't there either.
 
@@ -907,7 +907,7 @@ But you know, these lie detector tests, it's not just like they ask you a series
 Oh boy!
 
 [00:45:45] Mike Rogers:  
-So, you know, you really get grilled, and so you don't just go through the thing one time. What happened is Allen had gone through like two run-throughs of this thing, and somewhere along the line, and more or less in the middle of the testing series, something happened between him and the examiner where Allen got mad, thought that indeed this guy was bought off by the government for some reason, and and that in combination, that feeling because of something that the examiner had said to him, and so he gets up and he pulls himself loose from the machine and he stomps out of the room and and came back and I think he was like the second one tested. There was one before him, and he had drawn the straw for second, I'd drawn straws for like fifth or something like that. So at that point, I volunteered to go in ahead of my schedule, fifth place in line and went next after Allen, because I figured that somebody needed to cool the situation down. I knew that we couldn't just all get up and walk out, but because of Allen's anger, because knowing Allen's personality, I figured that his reaction there was was more his personality than anything, and we didn't want to have this thing end that way.
+So, you know, you really get grilled, and so you don't just go through the thing one time. What happened is Allen had gone through like two run-throughs of this thing, and somewhere along the line, and more or less in the middle of the testing series, something happened between him and the examiner where Allen got mad, thought that indeed this guy was bought off by the government for some reason, and and that in combination, that feeling because of something that the examiner had said to him, and so he gets up and he pulls himself loose from the machine and he stomps out of the room and and came back and I think he was like the second one tested. There was one before him, and he had drawn the straw for second, I'd drawn straws for like fifth or something like that. So at that point, I volunteered to go in ahead of my schedule, fifth place in line and went next after Allen, because I figured that somebody needed to cool the situation down. I knew that we couldn't just all get up and walk out, but because of Allen's anger, because knowing Allen's personality, I figured that his reaction there was more his personality than anything, and we didn't want to have this thing end that way.
 
 So I went in next, and the examiner kind of explained a little bit of what happened with Allen, but he wouldn't tell me a whole lot. He just he just said, well, you know, he thought I was the next one in. Only those guys knew who was in order because we'd drawn straws among us to go, you know, in order.
 
@@ -1028,7 +1028,7 @@ Yeah, I was lying on my back, and there was a light above me, and-
 I know what you mean. You're kind of half conscious, in and out, in and out. I've been there myself. So you slowly, slowly came toward consciousness.
 
 [00:52:37] Travis Walton:  
-Yeah, and there was this thing lying across my chest. It was kind of like holding me down. I wasn't moving too much because it, it hurt, and I felt really, really weak.
+Yeah, and there was this thing lying across my chest. It was kind of like holding me down. I wasn't moving too much because it hurt, and I felt really, really weak.
 
 But when I finally got where I could focus my eyes and made out the, you know, these faces that were standing over me, you know, they were not doctors. This was something that just totally blew me away, is the appearance of these creatures.
 
@@ -1048,7 +1048,7 @@ It was, it was just such a shock. It just, you know, combined with the pain and,
 Were they just standing around you, or were they communicating among themselves? Can you recall?
 
 [00:53:39] Travis Walton:  
-Well, they were, you know, kind of standing over me. At least one of them was closer than the others. And when I saw him, I just involuntarily sort of lashed out at him. And I, I was just so weak that it was just more of a push than anything. And my, my arm hit him in the chest and knocked him back into, to the other one.
+Well, they were, you know, kind of standing over me. At least one of them was closer than the others. And when I saw him, I just involuntarily sort of lashed out at him. And I was just so weak that it was just more of a push than anything. And my, my arm hit him in the chest and knocked him back into, to the other one.
 
 [00:54:02] Art Bell:  
 Did he feel- I've never talked to anybody who's hit an alien before. Did he go over easily?
@@ -1072,7 +1072,7 @@ Yeah, sort of soft and spongy, but, you know, it was as real as anything.
 And he got pushed backwards?
 
 [00:54:25] Travis Walton:  
-Yeah. I, I was in a lot of pain and having a lot of trouble moving, but I managed to get to my feet and back away from him. Their thing fell off of me.
+Yeah. I was in a lot of pain and having a lot of trouble moving, but I managed to get to my feet and back away from him. Their thing fell off of me.
 
 [00:54:41] Art Bell:  
 That- what fell off?
@@ -1245,7 +1245,7 @@ And to me, you know, this- the, the amazing similarity to human is- this could b
 Maybe, maybe, maybe, Travis, the movie makers thought, gee, how pedestrian or how common to show somebody who looks like a human, and they wanted to just show aliens or alien-looking beings. Could that be?
 
 [01:02:38] Travis Walton:  
-Yeah, you know, I, I understand the reason for it, but, you know, in a commercial sense. But me, you know, trying to figure out what's going on here, this is- this seems to be a key element.
+Yeah, you know, I understand the reason for it, but, you know, in a commercial sense. But me, you know, trying to figure out what's going on here, this is- this seems to be a key element.
 
 [01:02:52] Art Bell:  
 Did, did this human type- was he as human as anybody else, or were there any differences?
@@ -1476,7 +1476,7 @@ Well, it is widely regarded as one of the best documented cases ever. There's no
 Let me go back just for a second to that moment when Travis phoned home, so to speak. And how did you get the news, Mike? I mean, it must have been pretty important to you. Here you are, missing a friend, probably accused in the minds of many of having committed murder, and all of a sudden, bang, Travis is back.
 
 [01:14:45] Mike Rogers:  
-It didn't happen like that with me. I wasn't the brother-in-law he called. Again, like I said earlier, they, they kind of used my character throughout the movie for a lot of things, even though I was present throughout this entire time and a kind of a lead character in the thing. They, they gave me the role of doing certain things like calling the police initially and then again, being the one that Travis called from telephone booth. You know.
+It didn't happen like that with me. I wasn't the brother-in-law he called. Again, like I said earlier, they kind of used my character throughout the movie for a lot of things, even though I was present throughout this entire time and a kind of a lead character in the thing. They gave me the role of doing certain things like calling the police initially and then again, being the one that Travis called from telephone booth. You know.
 
 [01:15:08] Art Bell:  
 Right. No, I understand that, that you were not the one called, but surely somebody at some point picked up the phone, called you, and said, "Guess what?" Right.
@@ -1780,7 +1780,7 @@ Other than when some crazy person from the media, like me, comes along and talks
 Well, I work at not letting it. You know, when somebody brings it up, I never bring it up, and I just never bring up the topic of conversation.
 
 [01:31:01] Art Bell:  
-I can't blame you. Are are the two of you now close? Would you both say you're close since it or what?
+I can't blame you. Are the two of you now close? Would you both say you're close since it or what?
 
 [01:31:12] Travis Walton:  
 Well, we were we were close, you know, prior to the incident, and, you know, we had a falling out in the interim, but we've kind of passed things up, and we're getting, you know, to where we more like it was before.

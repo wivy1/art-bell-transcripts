@@ -354,7 +354,7 @@ That's right.
 You know, it's somewhat reminiscent of that classic, classic UFO film from the early '50s. I think fifty-one. You, I was raised on it. You probably remember it well. Entitled The Thing.
 
 [00:24:10] Art Bell:  
-I have seen The Thing so many times. I, I like the latter version of The Thing. They really did a very, very good job.
+I have seen The Thing so many times. I like the latter version of The Thing. They really did a very, very good job.
 
 [00:24:17] Peter Davenport:  
 Oh, I haven't seen that.
@@ -479,7 +479,7 @@ Personal friend. She is as solid a person as you can imagine. We don't know what
 No, unless there's an emergency of some kind, military aircraft don't do that over civilians. They don't do it.
 
 [00:33:35] Peter Davenport:  
-Perhaps in wartime, perhaps during an emergency, as you say. But I, I have no idea what this formation was caused by.
+Perhaps in wartime, perhaps during an emergency, as you say. But I have no idea what this formation was caused by.
 
 [00:33:42] Art Bell:  
 Where I live, Peter, they occasionally do that at very low altitude, but you know that's what we're here for in Nevada. We have very open territory, and you watch them in parts of the valley that are uninhabited; they'll just go screaming across.

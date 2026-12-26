@@ -921,7 +921,7 @@ I'll tell you how I feel about that. When was the last time you heard of somebod
 It's not a problem. It's an invented problem, so that these people can have jobs, just like the drug war is an invented war because we don't have enough real bad guys anymore. Fortunately, society is evolving into a better society, so the people in the police and the war industry have to make up an enemy. We no longer have the Russians to push around, so let's get the drug dealers.
 
 [00:54:44] Caller 12:  
-Well, I disagree. I think that a lot of these laws that we have are are to protect the general population.
+Well, I disagree. I think that a lot of these laws that we have are to protect the general population.
 
 [00:54:52] Douglas Palaschak:  
 So you think that Janet Reno was protecting us when she went in there and destroyed those people at Waco because they had semi-automatic weapons?
@@ -1712,7 +1712,7 @@ In other words, caller, he's trying to get on the case.
 Oh, okay. My other question is, is what is the connection with PETA? The supposedly he belonged to this PETA organization. People for the Ethical Treatment of Animals. Yes, sir.
 
 [01:35:07] Douglas Palaschak:  
-I don't know that, but you're right. He was talking about beef and things generally. The- I think the psychological profile is that people sometimes who are driven to act to act on their beliefs are people who have very strong moralistic beliefs, and I think we all go through a phase where we realize that animals are are close to human beings and that they suffer pain also.
+I don't know that, but you're right. He was talking about beef and things generally. The- I think the psychological profile is that people sometimes who are driven to act to act on their beliefs are people who have very strong moralistic beliefs, and I think we all go through a phase where we realize that animals are close to human beings and that they suffer pain also.
 
 [01:35:32] Art Bell:  
 Maybe he'll use the opposite of the Twinkie defense. In other words, perhaps he'll argue he was mistaken in all his arguments against beef, and I have heard some of those letters he wrote. And because of some deficiency in his diet, he did what he did.

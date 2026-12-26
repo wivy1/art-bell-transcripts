@@ -1133,7 +1133,7 @@ That's right. It that surprised them. And when when the mini computer came out, 
 Yeah. But that's not happening with cold fusion.
 
 [01:33:07] Wayne Green:  
-No, with cold fusion, again, the research dollars have have blown away. So they're so close. I think just you know maybe a hundred thousand dollars or so would make it so that they would have a breadbox-sized unit that would heat a home.
+No, with cold fusion, again, the research dollars have blown away. So they're so close. I think just you know maybe a hundred thousand dollars or so would make it so that they would have a breadbox-sized unit that would heat a home.
 
 [01:33:32] Art Bell:  
 You see how sad that is, folks-a breadbox-sized unit that would heat a home for a hundred thousand dollars in research money.

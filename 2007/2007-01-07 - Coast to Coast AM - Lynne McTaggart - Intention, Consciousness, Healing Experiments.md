@@ -319,7 +319,7 @@ Okay, there's a series of anime that I like to point out to you called Crest of 
 No, you're exactly right. Human beings are not designed for interstellar space travel at all. We simply couldn't do it.
 
 [00:26:02] Caller 4 (Robert):  
-But what what's interesting about this series is they claim that they were manipulated from the original Earth people. This is fast forward, maybe eight, nine, ten thousand years down the line, where you have several different factions, these people are called the Abh, the genetically manipulated people. But you can actually become an Abh because they're like a state. And then you've got the Empire, mankind, and then you've got all the little independents. And the two of them are trying to gobble up control of all these different factions.
+But what's interesting about this series is they claim that they were manipulated from the original Earth people. This is fast forward, maybe eight, nine, ten thousand years down the line, where you have several different factions, these people are called the Abh, the genetically manipulated people. But you can actually become an Abh because they're like a state. And then you've got the Empire, mankind, and then you've got all the little independents. And the two of them are trying to gobble up control of all these different factions.
 
 [00:26:41] Art Bell:  
 Where do you see this, sir?
@@ -607,7 +607,7 @@ There have been studies showing that when they wrap around freezing cold blanket
 Okay, I had not heard that before. You always hear, quiet the mind, go into a meditative state. But you're saying the real masters of this, while they do that, they then go into another state where their mind is extremely active on intent.
 
 [01:04:48] Lynne McTaggart:  
-Absolutely. I mean, interesting studies of psychics. You know, the famous psychic and remote viewer Ingo Swann. Yes. He was studied as well in the while he was in the process of remote viewing, his brain was not in an alpha state of slowed down. That's when your brain wave is. Brain waves are are like light meditation or light dreaming. His brain waves were up there in gamma as well. So his his he had moved into a state of peak attention. So what I tend to suggest for people is that they try to do things like mindfulness meditation, which is a mindful and just exquisite awareness of the present, everything that's going out on what your breathing feels like, what the room smells like, just attending to every moment without judgment, and that helps you develop the state of peak attention.
+Absolutely. I mean, interesting studies of psychics. You know, the famous psychic and remote viewer Ingo Swann. Yes. He was studied as well in the while he was in the process of remote viewing, his brain was not in an alpha state of slowed down. That's when your brain wave is. Brain waves are like light meditation or light dreaming. His brain waves were up there in gamma as well. So his his he had moved into a state of peak attention. So what I tend to suggest for people is that they try to do things like mindfulness meditation, which is a mindful and just exquisite awareness of the present, everything that's going out on what your breathing feels like, what the room smells like, just attending to every moment without judgment, and that helps you develop the state of peak attention.
 
 [01:05:46] Art Bell:  
 Okay. You have so you you've looked at the studies of these people, or have you actually yourself ever studied these people, gone to these people?

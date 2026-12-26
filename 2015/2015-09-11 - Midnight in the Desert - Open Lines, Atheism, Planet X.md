@@ -2422,7 +2422,7 @@ I mean, what does all this have to do with Reddit? Is it supposedly a hangout fo
 Yeah, it's an atheist hangout. It really is.
 
 [01:54:52] Caller 15 (Matt):  
-Well, I mean, there are smart people there, and that is kind of a tech junky kind of place. I, I would assume that intellectuals and tech junkies would hang out there, and if they are atheists, well, hey, more power to them.
+Well, I mean, there are smart people there, and that is kind of a tech junky kind of place. I would assume that intellectuals and tech junkies would hang out there, and if they are atheists, well, hey, more power to them.
 
 [01:55:05] Caller 28 (Deku Tree):  
 But back to what I was saying, I consider myself an atheist, or maybe at the very least a Christian.

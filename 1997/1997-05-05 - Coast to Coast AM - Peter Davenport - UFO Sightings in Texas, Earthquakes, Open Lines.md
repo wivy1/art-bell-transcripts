@@ -1150,7 +1150,7 @@ My name's Brian. I'm calling you from Michigan.
 Yes, sir.
 
 [01:12:50] Caller 22 (Brian):  
-And I, I just wanted you to know what I go through to get to you every night.
+And I just wanted you to know what I go through to get to you every night.
 
 [01:12:54] Art Bell:  
 Well, I appreciate that, but I, you know, I'm holding this line open for
@@ -1396,7 +1396,7 @@ He
 Charles Ostman,
 
 [01:22:56] Caller 28:  
-That's him. And it showed this the world, and it showed the confrontation of a nuclear war, and it showed it going up in smoke, and all of a sudden it drew back, and it was a cloud of smoke coming out of a cop's coat standing on the beat, and it it was really amazing that he happened to hit that fact. One other thing I called about was the 800 flight that went down.
+That's him. And it showed this the world, and it showed the confrontation of a nuclear war, and it showed it going up in smoke, and all of a sudden it drew back, and it was a cloud of smoke coming out of a cop's coat standing on the beat, and it was really amazing that he happened to hit that fact. One other thing I called about was the 800 flight that went down.
 
 [01:23:22] Art Bell:  
 Yes.

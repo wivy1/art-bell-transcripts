@@ -1423,7 +1423,7 @@ Yeah
 Out, but not this kind of thing.
 
 [01:53:12] Caller 14:  
-But over time, the scrutiny to which a public official has been held has has gotten more and more. You know, we kept FDR's wheelchair out of out of many people didn't even know he was in a wheelchair, and nowadays, you know, we know what kind of underwear a president wears, like like we're supposed to care.
+But over time, the scrutiny to which a public official has been held has gotten more and more. You know, we kept FDR's wheelchair out of out of many people didn't even know he was in a wheelchair, and nowadays, you know, we know what kind of underwear a president wears, like like we're supposed to care.
 
 [01:53:30] Art Bell:  
 Yeah, like we're supposed to care, isn't it?

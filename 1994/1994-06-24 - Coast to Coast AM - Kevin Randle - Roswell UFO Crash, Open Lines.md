@@ -82,7 +82,7 @@ We have him on videotape.
 Oh, and and he admits this on videotape.
 
 [00:07:55] Kevin Randle:  
-Yes, he does. See, that's where this story has, has diverged from your normal UFO story, is that there are a large number of witnesses, and a lot of them who are in positions of power in 1947. We can demonstrate it by the records of who they were, and we have those statements on audio and videotape.
+Yes, he does. See, that's where this story has diverged from your normal UFO story, is that there are a large number of witnesses, and a lot of them who are in positions of power in 1947. We can demonstrate it by the records of who they were, and we have those statements on audio and videotape.
 
 [00:08:15] Art Bell:  
 All right. Down in New Mexico, Representative Schiff there, of course, has started the GAO investigation. I guess looking at the paper trail and the money trail and trying to figure out what really happened. Because of course, if it was transported up to Ohio, to Wright-Patt in Ohio, there would be record of the flight expenditures, I'm sure, and all kinds of things and ways to track it. What's going on with that investigation?
@@ -183,7 +183,7 @@ For example, we can prove what ufologists have said for years: the United States
 All right. Have they still got that today, Kevin? In other words, that secret parallel investigation, is that still going on today? Do you know?
 
 [00:17:37] Kevin Randle:  
-Blue Book. Blue Book was, was dropped in 1969.
+Blue Book. Blue Book was dropped in 1969.
 
 [00:17:40] Art Bell:  
 No, not Blue Book.
@@ -616,7 +616,7 @@ Okay, Kevin, have you looked at all at the work of Richard C. Hoagland with resp
 [00:50:41] Kevin Randle:  
 I've, I've, I've heard, I've heard him on the radio, and I, and I've read his book because I found it fascinating, and I think that the face on Mars, for example, I mean, there, there is an area where it demands that we take another look at it.
 
-Unfortunately, I, I like to joke about the reason we don't know more about it is because the aliens blew up the, blew up the Mars, Mars Observer, so we wouldn't have the answers and could question it longer. But I think that the, his work is very interesting.
+Unfortunately, I like to joke about the reason we don't know more about it is because the aliens blew up the, blew up the Mars, Mars Observer, so we wouldn't have the answers and could question it longer. But I think that the, his work is very interesting.
 
 [00:51:09] Art Bell:  
 Well, it is because it would suggest that either an ancient alien civilization visited here, or in the view of some, Kevin, there was a prior civilization, or even many of them, here on Earth that may have at one time colonized Mars.
@@ -652,9 +652,9 @@ All right. What about the source of criticism of Carl Sagan in this AP story I r
 [00:53:22] Kevin Randle:  
 I think that there is some good credibility to the abduction phenomenon. I also think there is some very poor research that's been done. If you go back and you read some of the earlier works on abductions, you see that the technician or the hypnotherapist has asked very leading questions and has led the witness in a lot of directions. We know from our, our current studies about the false memory syndrome, where you can actually induce memories in people by trying to convince them that, that events took place. So our, our, our level of research as researchers must increase and must improve so that those kind of criticisms can't be directed at us.
 
-But I did it - I looked at one of the abduction cases from 1973. I looked at it in 1976. And the thing that's always bothered me about this is a number of people from the same family abducted, and the oldest daughter said that she thought the abduction took place at one o'clock in the morning, but the mother told me that they had filed a police report because they, they thought there was somebody messing with the house, some kind of an intruder, although I hesitate to use that term. And I went and found the police report. The police report had been filed at 12:40 a.m.
+But I did it - I looked at one of the abduction cases from 1973. I looked at it in 1976. And the thing that's always bothered me about this is a number of people from the same family abducted, and the oldest daughter said that she thought the abduction took place at one o'clock in the morning, but the mother told me that they had filed a police report because they thought there was somebody messing with the house, some kind of an intruder, although I hesitate to use that term. And I went and found the police report. The police report had been filed at 12:40 a.m.
 
-Well, there's no way that the youngest daughter could be abducted at one o'clock in the morning if they, they were conscious enough to make a police report at 12:40, but then I discovered the youngest daughter was, was nearsighted, and the clock that she saw - the hands were almost the same size. So if you didn't get a look at the clock, five minutes after twelve looks an awful lot like one o'clock in the morning, and that's the kind of a detail that somebody inventing a story isn't going to make up.
+Well, there's no way that the youngest daughter could be abducted at one o'clock in the morning if they were conscious enough to make a police report at 12:40, but then I discovered the youngest daughter was nearsighted, and the clock that she saw - the hands were almost the same size. So if you didn't get a look at the clock, five minutes after twelve looks an awful lot like one o'clock in the morning, and that's the kind of a detail that somebody inventing a story isn't going to make up.
 
 So something clearly happened to this family, and I don't know what it is, and it seems to fit into the abduction phenomenon. So there are some interesting cases. I don't think it's nearly as prevalent as we're led to believe, but I think there is something to the phenomenon.
 
@@ -764,7 +764,7 @@ And somewhere around '52, '53, '54, they ran a small color pictorial in the back
 Now I don't know whether your guest is aware of that or not, or maybe he could find some archives to go back to that.
 
 [00:59:38] Kevin Randle:  
-I, I live in Iowa myself, and the University of Iowa has all those magazines there. We'd heard the story that one of the issues had been - dealt with the crash and had been - had disappeared completely. So we went back through them in the '40s and looked to see if there was anything missing, and there wasn't. I hadn't heard that there was something like that from Coronet in the early '50s, you say?
+I live in Iowa myself, and the University of Iowa has all those magazines there. We'd heard the story that one of the issues had been - dealt with the crash and had been - had disappeared completely. So we went back through them in the '40s and looked to see if there was anything missing, and there wasn't. I hadn't heard that there was something like that from Coronet in the early '50s, you say?
 
 [01:00:03] Caller 5:  
 Well, I hope so. I remember seeing the issue, and it fascinated me. And the issue was around my family home for many years.
@@ -982,7 +982,7 @@ And I think that the exchange of knowledge. It would seem that if they had volun
 Well, what would your what do you what? All right, all right. What do you think, Kevin?
 
 [01:09:41] Kevin Randle:  
-I - the problem is we're forced to speculate what an alien mind would be thinking, and we we just don't have a basis for that kind of a speculation.
+I - the problem is we're forced to speculate what an alien mind would be thinking, and we just don't have a basis for that kind of a speculation.
 
 And I'm not sure that there is any kind of agreement between our government and the aliens to allow the abductions to go on. It may be something they've just decided to do, but I don't think it's nearly as widespread as we're being led to believe. I think it's a much more limited phenomenon than than is being reported.
 
@@ -1020,7 +1020,7 @@ No kidding. And like I said, it scared me to death. And later in life, when I fi
 All right. Well, I thank you. I, I, you know, that worries me a little bit, Kevin. Why would anybody become a believer based on the fact that they saw a flash in the sky and it coincides with the rest at Roswell without seeing what happened at Roswell to become a believer on the basis of a flash?
 
 [01:11:22] Kevin Randle:  
-Well, my question would be, how does he relate it to the crash at Roswell? If he was four or five years old, how does he know it was was related to that?
+Well, my question would be, how does he relate it to the crash at Roswell? If he was four or five years old, how does he know it was related to that?
 
 The best evidence we had is that there was no flash. There was a streak of light that was seen, but the people who saw it were all in the Roswell area, and it was a very wasn't very high in the atmosphere when it happened. Otherwise, we would have had reports like that from all over the Southwest, and we could write that off as some kind of a meteoric phenomenon or an astronomical phenomenon. So, the fact he's in Phoenix, and I just don't see how that would relate to Roswell at all.
 
@@ -1399,7 +1399,7 @@ Get ready. Here comes Open Line Talk Radio. We do not screen calls. We, we don't
 
 No doubt about it. A legal bombshell. The defense of O.J. Simpson received what is certainly a remarkable boost yesterday when a judge did something that I have never seen a judge do before, and indeed it is confirmed as being very unusual. He went along with a request by Simpson's attorney. He asked members, or queried members, of a grand jury considering an indictment against Simpson for murder if they had been affected by the massive publicity surrounding this case. The answer was yes, and the grand jury was ordered immediately dissolved. Incredibly. So while the case against Simpson goes on, the job of prosecuting just got a lot, lot harder. Attorney Shapiro charged, quote, "prejudicial and improper expressions of personal opinions and uncorrected false and misleading descriptions of evidence uncovered in the investigation of this case." End quote. The judge bought it. The order is done. The grand jury action is ended. The files are sealed permanently.
 
-Now, what brought this on? Well, a whole raft of things brought it on. The 911 tapes were, were said to be exactly what I told you they were, very prejudicial, and the fact is some members of that grand jury apparently heard them. But that's not all. That's not all. Marcia Clark, the prosecutor in the case - I can only imagine this must have been a mistake, a slip of the lip. But what a slip of the lip! She said, and I quote, quote, "Mr. Simpson is charged alone because he is the sole murderer." End quote. Well, that's got to be a mistake, a slip of the lip, eh, Marcia? Because you never say he is the sole murderer. You say he is the sole murder suspect, or something like that. You don't say the sole murderer. That would have to be considered somewhat prejudgmental and certainly very prejudicial. And so it's another one of the mistakes made.
+Now, what brought this on? Well, a whole raft of things brought it on. The 911 tapes were said to be exactly what I told you they were, very prejudicial, and the fact is some members of that grand jury apparently heard them. But that's not all. That's not all. Marcia Clark, the prosecutor in the case - I can only imagine this must have been a mistake, a slip of the lip. But what a slip of the lip! She said, and I quote, quote, "Mr. Simpson is charged alone because he is the sole murderer." End quote. Well, that's got to be a mistake, a slip of the lip, eh, Marcia? Because you never say he is the sole murderer. You say he is the sole murder suspect, or something like that. You don't say the sole murderer. That would have to be considered somewhat prejudgmental and certainly very prejudicial. And so it's another one of the mistakes made.
 
 Now, the evidence. Are you ready for even more changes? Remember the bloody ski mask? Doesn't exist. They've got a blue ski cap they might have found there, but not a ski mask. No blood on it. Remember the bloody clothing yesterday? Yesterday's story was supposed to be in the washing machine in his house? Well, the LAPD has thus far had no comment on that evidence at all. Remember the supposed army entrenching tool that was found as the murder weapon? L.A. Times, Daily News, rather, reported that LAPD denies it. No entrenching tool, no murder weapon. Remember the report of blood in the golf bag? LAPD now denies it. Not true. Remember the report of scratches on Simpson's hand? Incredibly, Shapiro denies it. Not even a scratch. Maybe just one little mark where he had a broken glass. Nothing more, they say, than paper cuts. Paper cuts. Credible. Remember the concealed hand? The hand under the bag, all the way to Chicago? The flight attendant now denies she ever said anything like that, and in fact the passenger who sat all that time with O.J. also didn't see it. Then of course there's Garcetti, one of the prosecutors who said, well, he wouldn't be surprised. Last Sunday on Brinkley, he wouldn't be surprised to see a confession forthcoming from O.J.
 
@@ -1644,7 +1644,7 @@ Yes.
 And what I have found, which really scares me about my generation, which is pretty screwed up at the time, is the general attitude is that they believe with basically what Clinton says, are pretty much anti-religious, very socialist.
 
 [02:00:04] Art Bell:  
-I, I kind of felt sorry for the talk host on KMOX. I don't know who it was, but the president jumped all over his stuff. I mean, the poor guy simply asked Clinton about the thievery - or, the, maybe it shouldn't be called thievery - souvenir hunting of the White House staff while they were on board this aircraft carrier, right?
+I kind of felt sorry for the talk host on KMOX. I don't know who it was, but the president jumped all over his stuff. I mean, the poor guy simply asked Clinton about the thievery - or, the, maybe it shouldn't be called thievery - souvenir hunting of the White House staff while they were on board this aircraft carrier, right?
 
 [02:00:25] Caller 22 (Otis):  
 Right. Well, you know -
@@ -1668,7 +1668,7 @@ Yeah.
 Interesting things.
 
 [02:00:51] Art Bell:  
-I agree with you. Know - you know what the White House said later? The White House said, "Oh no," and they had this thing where he was shouting. They said he wasn't angry. He was just having to shout over the aircraft noise going on or something or another. Baloney. This guy was was crawling out of his skin.
+I agree with you. Know - you know what the White House said later? The White House said, "Oh no," and they had this thing where he was shouting. They said he wasn't angry. He was just having to shout over the aircraft noise going on or something or another. Baloney. This guy was crawling out of his skin.
 
 [02:01:07] Caller 22 (Otis):  
 Right. Well, I saw video footage on that just probably about an hour ago, and the hosts of the show were looking at each other in amazement, like, "I can't believe this is happening."
@@ -1830,7 +1830,7 @@ Oh, I haven't heard about the darkened windows or anything. Basically, what I've
 Yeah, but don't you get the same sense? I mean, why would they be so public about this, as if to say, "Here is where we're going to be. You want us? Come get us." You know, another standoff. "We're ready."
 
 [02:08:47] Caller 24 (Sean):  
-Right. Yeah, I, I kind of get that same aspect there, but just, I don't know. It seems like a big media hype to me.
+Right. Yeah, I kind of get that same aspect there, but just, I don't know. It seems like a big media hype to me.
 
 Okay, well, we got these Branch Davidians in Gunnison. We'll - we got to go in and take care of them there. You know, they're bad news having Davidians. You know, in America. Yeah,
 
@@ -2209,7 +2209,7 @@ Oh yes.
 [02:29:44] Caller 31 (Virginia):  
 I love politics. I have a rounded view, but when it comes to my faith, I'm very centered on it because I know exactly what I believe. But I don't believe in pushing it off on anybody else either.
 
-And I, I just don't understand the mentality the mentality of somebody that will say, "Bible thumper." What do they mean by that?
+And I just don't understand the mentality the mentality of somebody that will say, "Bible thumper." What do they mean by that?
 
 [02:30:06] Art Bell:  
 Jerry Falwell, Leonard, people who are vocal about their faith, and they are as extreme on one side as some of the faith are on the other. That's the way I view it.
@@ -2872,7 +2872,7 @@ Ah, on a couple of levels, it is. You know, it's the latest Nichols and Company 
 Right.
 
 [03:00:01] Art Bell:  
-And I, I feel that that video documents cronyism in the Clinton administration beyond any shadow of a doubt. It, it documents a lot of cronyism in Arkansas, but a lot of the charges it makes, unfortunately, I think, don't stand.
+And I feel that that video documents cronyism in the Clinton administration beyond any shadow of a doubt. It documents a lot of cronyism in Arkansas, but a lot of the charges it makes, unfortunately, I think, don't stand.
 
 [03:00:22] Caller 39:  
 It's got executive producer of 60 Minutes on it.
@@ -2961,7 +2961,7 @@ Yeah, but yeah, but I know. But he kind of lost it. And presidents, as a general
 [03:04:21] Caller 40 (Nathan):  
 Well, I am- have had many difficulties with various things in the Clinton administration. I will say though that, in my viewpoint, even Reagan, with the criticism he got, didn't seem to be as horrible.
 
-I mean, to me, the never-minding policy things and things you disagree with, the way that Clinton was was handled by the Republicans from the very beginning was absolutely- I mean, if anything could drive someone over the edge, to me, and this is how all how it seems to me, of course, it was how Clinton- not that everything wasn't fit. Not that everything was unfair, but how Clinton was handled. Just the that from the very beginning, that whole really, that whole Republican National Convention to me was a very, very big- buffoon. I don't know how to describe.
+I mean, to me, the never-minding policy things and things you disagree with, the way that Clinton was handled by the Republicans from the very beginning was absolutely- I mean, if anything could drive someone over the edge, to me, and this is how all how it seems to me, of course, it was how Clinton- not that everything wasn't fit. Not that everything was unfair, but how Clinton was handled. Just the that from the very beginning, that whole really, that whole Republican National Convention to me was a very, very big- buffoon. I don't know how to describe.
 
 [03:05:17] Art Bell:  
 All right. Well, that's good enough. Thank you. Well, with regard to Mr. Clinton and being driven over the edge, I think that it's, it's not a long journey.
@@ -3055,7 +3055,7 @@ Glad you've enjoyed
 It's too bad he couldn't stay a little longer, but-
 
 [03:08:39] Art Bell:  
-Yeah, I know. I, I tell you, top shows are like good books. I actually get upset with them when they're ending. It's like there's not enough time left. It's not fair.
+Yeah, I know. I tell you, top shows are like good books. I actually get upset with them when they're ending. It's like there's not enough time left. It's not fair.
 
 [03:08:47] Caller 42 (Mike):  
 Yeah, even with five hours, it seems short sometimes.
@@ -3073,7 +3073,7 @@ No, I missed it.
 Yeah, I taped half of it, and it was pretty good.
 
 [03:08:57] Art Bell:  
-There, you know, there was so much news going on, so much going on, that I just- I had to pay attention to that. The whole O.J. thing was going crackers. I, I needed to have a good understanding of what happened with the grand jury, so I spent time with that.
+There, you know, there was so much news going on, so much going on, that I just- I had to pay attention to that. The whole O.J. thing was going crackers. I needed to have a good understanding of what happened with the grand jury, so I spent time with that.
 
 [03:09:11] Caller 42 (Mike):  
 Yeah, it's really overwhelming with that story.

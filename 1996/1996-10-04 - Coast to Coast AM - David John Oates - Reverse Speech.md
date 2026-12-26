@@ -628,7 +628,7 @@ Basically correct. Yeah. Yeah. So we have a total mirror image situation.
 Oh, that was very very clear.
 
 [00:46:56] David John Oates:  
-Yeah. Yeah. Very well. You know, kids' children's reversals are are extremely clear. They really well. You know, and and
+Yeah. Yeah. Very well. You know, kids' children's reversals are extremely clear. They really well. You know, and and
 
 [00:47:04] Art Bell:  
 I hate to ask you to do this, but very quickly, if you would please go back for this new audience who joined us at one o'clock Pacific time and play that one of your child going from one room to another.

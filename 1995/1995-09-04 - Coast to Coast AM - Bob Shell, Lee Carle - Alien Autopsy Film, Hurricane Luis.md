@@ -815,7 +815,7 @@ That's why the question about the salt mine.
 Uh-huh. Oh, I see.
 
 [00:47:06] Bob Shell:  
-That's the only place where you can store something and limit the exposure to cosmic radiation. But even at that, when you're dealing with a very sensitive film, which this was for its time, it was one of the fastest films made at the time. You're dealing with a situation where after just a few years, the film has, has built up enough cosmic radiation exposure to show measurable fogging, which this film does not show.
+That's the only place where you can store something and limit the exposure to cosmic radiation. But even at that, when you're dealing with a very sensitive film, which this was for its time, it was one of the fastest films made at the time. You're dealing with a situation where after just a few years, the film has built up enough cosmic radiation exposure to show measurable fogging, which this film does not show.
 
 [00:47:37] Art Bell:  
 All right. And again, your work for this audience has at least on a preliminary basis, pinned down the year not to '27 or '67, but to 1947 or 1949, somewhere in that, in that range.
@@ -851,7 +851,7 @@ Fox, Fox, and I have had a sort of a, I would say, rocky relationship on this fr
 I see.
 
 [00:49:03] Bob Shell:  
-They, they want 100% guarantee that this film is what it's claimed to be, and they wanted it in time to use on their program.
+They want 100% guarantee that this film is what it's claimed to be, and they wanted it in time to use on their program.
 
 [00:49:11] Art Bell:  
 And you weren't prepared to do that at that point.
@@ -948,7 +948,7 @@ Oh. Oh. Gee, you're telling us a lot of new stuff tonight. And again, for the la
 Yeah. Debris, wreckage, whatever. When, when, when the thing came down, first of all, the thing came down possibly not by accident, possibly because we shot it down.
 
 [00:55:16] Art Bell:  
-Oh, stop there. The very large wound on the leg, which was the only very serious wound that I've discerned, and they, they talked about in Fox. They said that that might have been some sort of a missile or projectile or something that would produce that kind of wound. So that would be consistent then with perhaps having shot it down.
+Oh, stop there. The very large wound on the leg, which was the only very serious wound that I've discerned, and they talked about in Fox. They said that that might have been some sort of a missile or projectile or something that would produce that kind of wound. So that would be consistent then with perhaps having shot it down.
 
 [00:55:41] Bob Shell:  
 Well, the wound, the wound appears to be from the creature standing too close to an explosion of some sort. The wound goes all the way through the leg. It's a penetrating wound. There's an entry wound about three inches long and about two and a half inches tall on the outer side of the leg. Then there's this enormous chunk of flesh torn out from the inner side of the leg, which suggests an exit wound, possibly a shrapnel piece from an explosion caused this wound.
@@ -987,7 +987,7 @@ Several feet in diameter, that was torn off in the crash, and all the debris tha
 And nobody's seen this. Is Fox negotiating to get this, or do you think Fox at this point has blown the story up so big that somebody else will end up getting it?
 
 [00:57:47] Bob Shell:  
-Well, Fox has this, this footage of the debris, and they chose not to use it because it, it doesn't tie into the rest of their story. They're trying to make this part of the Roswell incident.
+Well, Fox has this, this footage of the debris, and they chose not to use it because it doesn't tie into the rest of their story. They're trying to make this part of the Roswell incident.
 
 [00:57:59] Art Bell:  
 I see.
@@ -1059,7 +1059,7 @@ There's no out-of-focus sections because the cameraman wasn't wearing protective
 The blood, the blood. You said obviously it's not color film, but with some care, you can look at a grayscale, can you not, and determine something by the relative color of the blood. You know, I'm not a photo expert. You are.
 
 [01:00:41] Bob Shell:  
-There's a team of French researchers right at the moment who are attempting to use a very sophisticated computer program to colorize the film. The way this computer program works is you take things in the scene that you know the colors of, and you, you plug that information into the computer, and it extrapolates the colors of the other things from that.
+There's a team of French researchers right at the moment who are attempting to use a very sophisticated computer program to colorize the film. The way this computer program works is you take things in the scene that you know the colors of, and you plug that information into the computer, and it extrapolates the colors of the other things from that.
 
 [01:01:01] Art Bell:  
 Oh, that's fascinating.
@@ -1356,7 +1356,7 @@ Well, I've just got an insight that I've held on to for about a week, and I have
 All right.
 
 [01:19:36] Caller 7:  
-And I'm sure it's a concern that some people have come up with. They just haven't voiced it yet. I mean, I know deep down in our subconscious, we thought this. These beings are, are awfully intelligent. Do you agree, Art?
+And I'm sure it's a concern that some people have come up with. They just haven't voiced it yet. I mean, I know deep down in our subconscious, we thought this. These beings are awfully intelligent. Do you agree, Art?
 
 [01:19:48] Art Bell:  
 No, I have no way of knowing what their level of intelligence would be at all. Would you, Bob?
@@ -1573,7 +1573,7 @@ Well, it's a little bit outside of the realm of something I can comment on as an
 The numbers would be big in your work with the FBI or any other government agency? Have you had occasion to previously analyze film of a dissection or of medical things?
 
 [01:34:30] Bob Shell:  
-Not, not in connection with any of the government agencies. I have, have done this sort of thing for some police departments and that sort of thing.
+Not, not in connection with any of the government agencies. I have done this sort of thing for some police departments and that sort of thing.
 
 [01:34:36] Art Bell:  
 I see.
@@ -1653,7 +1653,7 @@ Yeah, and it's, it's, it's, it's not that- not as rare as some people think, but
 And from what I could see of the footage, and I know you- you've examined it far more closely than I have, would you describe the sixth digit as in proportion, as opposed to a little stub or something?
 
 [01:38:19] Bob Shell:  
-Oh, yeah, it, it appears to be a fully functional digit, and the articulation of the hand itself is slightly different from a human hand. The digits appear to be roughly the same length, unlike ours where we have varying lengths in our fingers. And if you hold your hand in front of your face with your palm toward you, you will notice that your hand curves down toward- towards your little finger.
+Oh, yeah, it appears to be a fully functional digit, and the articulation of the hand itself is slightly different from a human hand. The digits appear to be roughly the same length, unlike ours where we have varying lengths in our fingers. And if you hold your hand in front of your face with your palm toward you, you will notice that your hand curves down toward- towards your little finger.
 
 [01:38:45] Art Bell:  
 That's right.
@@ -2035,7 +2035,7 @@ Well, there's no way in the world I could know that. I assume that that was done
 Total of four.
 
 [02:01:27] Bob Shell:  
-I would, I would suspect that large portions, if not whole bodies, are, are in cryogenic storage somewhere and have been used over the years a little bit at a time as our technology advanced so we could tell things about them. And I'm sure the DNA sequencing, once that became available, would have been applied to tissue samples.
+I would, I would suspect that large portions, if not whole bodies, are in cryogenic storage somewhere and have been used over the years a little bit at a time as our technology advanced so we could tell things about them. And I'm sure the DNA sequencing, once that became available, would have been applied to tissue samples.
 
 [02:01:46] Art Bell:  
 All right. How about this one? With Mr. Shell's background in zoology, you do have one of those. That is part of your background, right?
@@ -2520,7 +2520,7 @@ I think you're right, and there's been a lot of speculation here by storm expert
 We will- we'll all be praying for you, and I mean that. And I want to thank you. And I suppose there is a high probability of communications going down rather rapidly as it closes in on you.
 
 [02:34:34] Lee Carle:  
-I would think though, Art. I want to just say this that where we may- that may have happened before. I think the lessons we learned in Hugo have, have shored up a lot of those areas.
+I would think though, Art. I want to just say this that where we may- that may have happened before. I think the lessons we learned in Hugo have shored up a lot of those areas.
 
 [02:34:45] Art Bell:  
 Well, when, when I, when I, when I said communications going down, I meant telephone communications and lines probably will go down.
@@ -2943,7 +2943,7 @@ And it was interesting to hear Lee Carle. I know Lee Carle.
 Oh, you do.
 
 [02:54:32] Caller 24 (Diana):  
-Yeah, And, um, I was living in St. Thomas when Hurricane Hugo went by, and I'm sure glad I'm not there now. Except I do have a lot of family there. So my mother was, was removed from her home, and not because she had to be, but my brother wanted her to be with him. And so I spoke to him about 11:30 last night, I guess.
+Yeah, And, um, I was living in St. Thomas when Hurricane Hugo went by, and I'm sure glad I'm not there now. Except I do have a lot of family there. So my mother was removed from her home, and not because she had to be, but my brother wanted her to be with him. And so I spoke to him about 11:30 last night, I guess.
 
 [02:54:54] Art Bell:  
 Yes.
@@ -2961,7 +2961,7 @@ Yeah, because Hurricane Hugo was pretty bad.
 Well, we are very, very fortunate to be able to bring the world together, as you put it.
 
 [02:55:13] Caller 24 (Diana):  
-Oh, you sure did, and that was real. And it was so strange. I, I heard you at 11 o'clock say you were going to be talking to the Virgin Islands, and I fell asleep. And I just happened to wake up just before the first guy called. It was- I kept my radio on, and I and it must have been the vibrations came through to me, and I just woke up when that first gentleman called by the name of Roy, and it was interesting to listen to them, but pretty spooky for them.
+Oh, you sure did, and that was real. And it was so strange. I heard you at 11 o'clock say you were going to be talking to the Virgin Islands, and I fell asleep. And I just happened to wake up just before the first guy called. It was- I kept my radio on, and I and it must have been the vibrations came through to me, and I just woke up when that first gentleman called by the name of Roy, and it was interesting to listen to them, but pretty spooky for them.
 
 [02:55:40] Art Bell:  
 I'll tell you, and I'm- I don't mean to exaggerate this or get over emotional about it, but I've been feeling this, ma'am, for some time. Things are changing. The weather patterns are changing. The storms are going to be a lot worse this year, and this I'm sorry to say is the first really serious example of it.

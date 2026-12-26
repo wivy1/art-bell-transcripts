@@ -1223,7 +1223,7 @@ Yeah, and art, if I could, in the original web bot work, we did get some directi
 In Las Vegas.
 
 [01:15:20] George Ure:  
-In Las Vegas, so so so we you know, needless to say, it was it was mind-boggling to me when I woke up on my sailboat in San Francisco, where I was at the time, my wife and I were were there. I woke up the the morning of 9/11, watched it in the aft cabin of the boat, and called my friends and called Clif and said, " Did you see what happened? Yeah, and we're both sitting back going, " Wow, cool."
+In Las Vegas, so so so we you know, needless to say, it was it was mind-boggling to me when I woke up on my sailboat in San Francisco, where I was at the time, my wife and I were there. I woke up the the morning of 9/11, watched it in the aft cabin of the boat, and called my friends and called Clif and said, " Did you see what happened? Yeah, and we're both sitting back going, " Wow, cool."
 
 [01:15:49] Clif High:  
 Well, I was particularly crushed because I lost my entire legal and patent team in the incident. They worked at Sidley Austin, which was pretty well.
@@ -1856,7 +1856,7 @@ Yeah.
 Wow.
 
 [01:54:37] George Ure:  
-And in fact, it's kind of curious. One of the readers of my website actually sent in the insignia from Fort Lewis, of the particular army group. I mean, we we had things that that were associated with military paratrooper kinds of things, including globes circling above and so forth. And to us, you know, it's like okay, we've been there, we've time stamped, and I think really one of our motivations for being on your show tonight is is to put it out there because we're confident there are other researchers. And and for example, Princeton. I mean, if if you if you took the Princeton Egg Project and married it up with our project, you know, it's like getting a number of different perspectives, and if you can then take all of those, yeah, it's like diversity receivers almost.
+And in fact, it's kind of curious. One of the readers of my website actually sent in the insignia from Fort Lewis, of the particular army group. I mean, we had things that that were associated with military paratrooper kinds of things, including globes circling above and so forth. And to us, you know, it's like okay, we've been there, we've time stamped, and I think really one of our motivations for being on your show tonight is is to put it out there because we're confident there are other researchers. And and for example, Princeton. I mean, if if you if you took the Princeton Egg Project and married it up with our project, you know, it's like getting a number of different perspectives, and if you can then take all of those, yeah, it's like diversity receivers almost.
 
 [01:55:36] Art Bell:  
 Yeah, absolutely, absolutely, and there may be others out there. Who knows what kind of research is is going on? Again, when was that real aha moment? When you when you describe that again, when you realize that instead of just seeing a sort of a return expected on economic data that you were seeking, which is a legitimate reason to have started into all of this, to begin to see these other these other things.
@@ -1889,7 +1889,7 @@ Right.
 There was a tremendous contraction. I think it's a reasonable concern to look at the internet the same way. I mean, right now anybody can put a server up, as both Clif and I have done, and I figure it's probably only a matter of time until government figures out that hey, we really ought to regulate the number of servers because the amount of bandwidth, yada yada.
 
 [01:58:18] Clif High:  
-Well, licensing. But again, we've already seen a huge deterioration in the internet itself, in the sense that when we began the project in the heyday of 1999 with the internet bubble really expanding to its maximum point. Since then, I have have found hundreds, literally hundreds of servers that have been taken offline as companies have gone out of business. And these servers hosted far more than just company information. Frequently, they acted as email servers, routers for news groups, etc.
+Well, licensing. But again, we've already seen a huge deterioration in the internet itself, in the sense that when we began the project in the heyday of 1999 with the internet bubble really expanding to its maximum point. Since then, I have found hundreds, literally hundreds of servers that have been taken offline as companies have gone out of business. And these servers hosted far more than just company information. Frequently, they acted as email servers, routers for news groups, etc.
 
 [01:58:51] Art Bell:  
 So, what what are you trying to tell me? I mean, surely the internet is not in decline.
@@ -2024,7 +2024,7 @@ The run that Clif just did. Yes. One interpretation of the run that was just pos
 Yes.
 
 [02:13:08] George Ure:  
-Was that we will an interpretation is that we could see an attack by a male and female attacker using three explosives to set off some form of respiratory distress weapon in a crowded place, which was approached from a tunnel, and it's very unlikely that that that that's really what's going to happen, but there's something that if if the immediacy reads are correct, might happen over what Clif the next week.
+Was that we will an interpretation is that we could see an attack by a male and female attacker using three explosives to set off some form of respiratory distress weapon in a crowded place, which was approached from a tunnel, and it's very unlikely that that's really what's going to happen, but there's something that if if the immediacy reads are correct, might happen over what Clif the next week.
 
 [02:13:41] Clif High:  
 Timing has always been our real issue. I mean, initially we thought the tipping point was going to be closer to July of 2001. I gave it a lesser probability the further we went away from July, but nonetheless within our boundary of 60 days it came near the end. So I would have to say the our most my most abysmal failure has been in predicting the timing involved. But George is correct. We've got a reading at the moment. It has some details. For instance, it says that the attacking pair, the male and the female, will split. The female will pursue a conservative path. The male will question his I don't know mission or whatever you want to say. We also know that of the three falling fruit, which is how it came out this time, that two will be or one will be saved was the actual wording, and that may be able to be interpreted as three projectiles or bombs or something. One of which would be stopped from exploding might be the reverse because we don't know which viewpoint it has. In other words, is this seeing this from the viewpoint of the attackers or from the defenders?

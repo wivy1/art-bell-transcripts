@@ -226,7 +226,7 @@ He says, "Well, that's only really found in asteroids, and what you should do is
 Certainly.
 
 [00:18:17] John Zajac:  
-And it, it turns out to be somewhere in the order of about three-plus miles in diameter, which fits very nicely with lots of things.
+And it turns out to be somewhere in the order of about three-plus miles in diameter, which fits very nicely with lots of things.
 
 They also could go backwards and check the frequency of great extinctions, which happens, oh, every 35 million years or so, which leads to a theory that there is a black, dark companion to the Sun, about a thousand times out further than Jupiter, perhaps that makes an elliptical path, and once every tens of millions of years comes in close enough to cause a gravitational tug, if you will, through what we would call our expanded solar system.
 
@@ -338,7 +338,7 @@ It is also, though, something that I've been talking about since this comet goin
 
 But, but what is exciting and interesting to me is how real this is.
 
-In the beginning of your program, it was mentioned that the probability of any individual on Earth being killed by some catastrophic event or by even some natural causes, such as snake bite and bear, bear attack, earthquake. I think she mentioned earthquake, but certainly hurricane and lightning and so forth was, was equal to a trip on an airplane. It actually turns out that although air travel is the safest means of travel, it is more likely that anyone will be killed by an impact of a foreign visitor from deep space, namely an asteroid or a comet, than it, than they will be by flying because most people, the average person, takes more than one trip in his lifetime. That is very, very significant.
+In the beginning of your program, it was mentioned that the probability of any individual on Earth being killed by some catastrophic event or by even some natural causes, such as snake bite and bear, bear attack, earthquake. I think she mentioned earthquake, but certainly hurricane and lightning and so forth was equal to a trip on an airplane. It actually turns out that although air travel is the safest means of travel, it is more likely that anyone will be killed by an impact of a foreign visitor from deep space, namely an asteroid or a comet, than it, than they will be by flying because most people, the average person, takes more than one trip in his lifetime. That is very, very significant.
 
 Now, she also mentioned that the - we had this major comet or asteroid fly by the Earth, crossing Earth's path six hours apart from where the Earth would have been, and that happened on March 31, 1989. And indeed, it was close, but it did miss us by something in the order of a half a million miles. It was found only six days after it passed by, because no one was looking for it. It also turns out that 1989 we had two other close encounters, and that's three in one year. I -
 
@@ -580,7 +580,7 @@ Well, there are some who would pick that. I personally think that we're going to
 I do believe I detect some New York in your accent.
 
 [00:53:49] John Zajac:  
-Yes, there's some there that's been trying to be, be tucked away for about twenty-something years.
+Yes, there's some there that's been trying to be tucked away for about twenty-something years.
 
 [00:53:54] Art Bell:  
 Why did you leave New York, John?

@@ -586,7 +586,7 @@ Those things don't relate to Hale-Bopp. There, there are. But I want to set the 
 All right.
 
 [01:03:12] Ed Dames:  
-By revisiting some of these issues, these the the frogs, for instance. We we already we already talked about why the frogs are are mutating and dying, and that's directly attributable to the ozone layer. Any any egg, anything in the any living thing in the developmental stages that is directly exposed to increasingly high levels of short wave ultraviolet UVB is going to die, mutate, and die, and that's happening now. So we talked about that. We talk about a lot of insect pollinators, daytime pollinators, bees and other insects that pollinate our fruit, our fruit trees and other crops. They are dying from increased UV. The weather changes, you see, and that's going to get worse. And what that will do is preclude, as I've mentioned so many times before, growing crops, food crops, the way that we have done in the past. In fact, very, very rapidly this year, beginning this year, food prices are going to skyrocket because there isn't going to be a lot of food because because of these vicissitudes of weather. So we're going to have to start thinking about growing food in a different way, a different fashion.
+By revisiting some of these issues, these the the frogs, for instance. We we already we already talked about why the frogs are mutating and dying, and that's directly attributable to the ozone layer. Any any egg, anything in the any living thing in the developmental stages that is directly exposed to increasingly high levels of short wave ultraviolet UVB is going to die, mutate, and die, and that's happening now. So we talked about that. We talk about a lot of insect pollinators, daytime pollinators, bees and other insects that pollinate our fruit, our fruit trees and other crops. They are dying from increased UV. The weather changes, you see, and that's going to get worse. And what that will do is preclude, as I've mentioned so many times before, growing crops, food crops, the way that we have done in the past. In fact, very, very rapidly this year, beginning this year, food prices are going to skyrocket because there isn't going to be a lot of food because because of these vicissitudes of weather. So we're going to have to start thinking about growing food in a different way, a different fashion.
 
 [01:04:31] Art Bell:  
 Well, we supply a lot of the food to the rest of the world.
@@ -622,7 +622,7 @@ Particles, and those particles are form sort of an organic soup, a brown soup, a
 Yes.
 
 [01:07:16] Ed Dames:  
-You're familiar with the idea that comets produce meteor showers. The comet goes away, and then in the ensuing months, you have meteor showers. The meteor showers are are a result of debris that breaks off from the comet and as it passes through the solar system, and then Earth passes through that debris, and we have meteor showers that are associated with comets.
+You're familiar with the idea that comets produce meteor showers. The comet goes away, and then in the ensuing months, you have meteor showers. The meteor showers are a result of debris that breaks off from the comet and as it passes through the solar system, and then Earth passes through that debris, and we have meteor showers that are associated with comets.
 
 [01:07:38] Art Bell:  
 Correct.
@@ -706,7 +706,7 @@ Let it go fallow.
 That's right.
 
 [01:12:26] Ed Dames:  
-For a while and then you replant it. Well, in this case, I think that it's not just that analogy. I think in this case, the Earth is hurting. The we there are some something on the surface of the Earth. Again, I'm still speculating. That's like a cancer, And it's like the cells have have grown out of control, and the Earth needs some help for a disease that it didn't have enough information immunologically to handle. And I think the help is on its way.
+For a while and then you replant it. Well, in this case, I think that it's not just that analogy. I think in this case, the Earth is hurting. The we there are some something on the surface of the Earth. Again, I'm still speculating. That's like a cancer, And it's like the cells have grown out of control, and the Earth needs some help for a disease that it didn't have enough information immunologically to handle. And I think the help is on its way.
 
 [01:13:05] Art Bell:  
 Well, help is on its way.
@@ -1357,7 +1357,7 @@ Well, my answer to that is, I they no. I mean, look at the arrogance at that lev
 I take it your view is that was from a prior seeding, the face on Mars, so forth.
 
 [02:07:14] Ed Dames:  
-Ah, well, I don't want to get into the long history there. I actually I don't know what that the specific answer is. Let me backtrack a moment. We get scientists and engineers from NASA through the course, and it's an interest. The reasons they come are are interesting. It's not necessarily to solve a space and aerospace engineering problem. It's for spiritual reasons, which was a shocker to me as a technician.
+Ah, well, I don't want to get into the long history there. I actually I don't know what that the specific answer is. Let me backtrack a moment. We get scientists and engineers from NASA through the course, and it's an interest. The reasons they come are interesting. It's not necessarily to solve a space and aerospace engineering problem. It's for spiritual reasons, which was a shocker to me as a technician.
 
 [02:07:40] Art Bell:  
 Not to me, and it's one of the reasons I've contemplated doing it. Interestingly, for spiritual reasons. All right.
@@ -1483,7 +1483,7 @@ Yes, sir.
 I wanted to ask both of you if you're aware that Mr. Shramek happened to be on a worldwide Christian broadcast about two weeks prior to your Courtney Brown show, and that I don't know to call it a hoax or whatever, or his involvement with it, but that may you know help you if you intend to remote view the source of the whatever you want to call it.
 
 [02:12:31] Ed Dames:  
-Sir, when when we actually look a target a specific event or a thing, we go in with no preconceived notions to speak of. Now, as individuals, we may have ideas about what something is. For instance, I truly thought that TWA Flight 800 was was blown up by a bomb until I remote viewed it and saw that a part broke. So we can have predispositions consciously, but in the act of remote viewing, all that goes out. We shunt all our predispositions away. So even if we felt suspicious about someone or something, we adjudicate that in the process. The protocols shunt all our biases away, so it doesn't help us to have names or photos or things like that.
+Sir, when when we actually look a target a specific event or a thing, we go in with no preconceived notions to speak of. Now, as individuals, we may have ideas about what something is. For instance, I truly thought that TWA Flight 800 was blown up by a bomb until I remote viewed it and saw that a part broke. So we can have predispositions consciously, but in the act of remote viewing, all that goes out. We shunt all our predispositions away. So even if we felt suspicious about someone or something, we adjudicate that in the process. The protocols shunt all our biases away, so it doesn't help us to have names or photos or things like that.
 
 [02:13:20] Caller 6 (Clyde):  
 I see. Well, since Shramek was involved there, I thought perhaps that would help you. Well,
@@ -1999,7 +1999,7 @@ Angels are real, and they can edit information. They can shunt you off and slide
 Could it be very effective at times and other times not effective at all?
 
 [02:39:31] Ed Dames:  
-There was something at work there, but we weren't able to discern what it was. If we use technical remote viewing to remote view the mechanics and/or the dynamics involved in that in radionics, we could model it, and if you can model it, you could calibrate it, but we haven't had the time to do that. That would be an interesting thing for people to do in advanced training after they they study the modules that my company is putting out.
+There was something at work there, but we weren't able to discern what it was. If we use technical remote viewing to remote view the mechanics and/or the dynamics involved in that in radionics, we could model it, and if you can model it, you could calibrate it, but we haven't had the time to do that. That would be an interesting thing for people to do in advanced training after they study the modules that my company is putting out.
 
 [02:39:56] Caller 15:  
 Well, and you said that after the pathogen takes its course, you expect ETs to play some type of role. Would they? Would that be more open? And what type of role would that be?
@@ -2338,7 +2338,7 @@ It appears that, unfortunately, I did not want to believe this, nor did I for ma
 Wow!
 
 [02:59:23] Ed Dames:  
-But not from a pistol, from a device. How bizarre! That's sad because, of course, it confirms that there was a conspiracy, and that possibly. Well, let's use a hypothetical example. Suppose why are the records sealed for 99 years? Suppose you're an FBI agent, and suppose hypothetically that that Hoover, J. Edgar Hoover, was was part of this conspiracy. You'd want the records sealed because you'd be ineffective as an agent, flashing that badge anywhere.
+But not from a pistol, from a device. How bizarre! That's sad because, of course, it confirms that there was a conspiracy, and that possibly. Well, let's use a hypothetical example. Suppose why are the records sealed for 99 years? Suppose you're an FBI agent, and suppose hypothetically that that Hoover, J. Edgar Hoover, was part of this conspiracy. You'd want the records sealed because you'd be ineffective as an agent, flashing that badge anywhere.
 
 [02:59:55] Caller 23 (Joe):  
 Certainly.

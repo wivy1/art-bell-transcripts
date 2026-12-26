@@ -944,7 +944,7 @@ No, no, sir. He called me. So if he had some idea that he was being set up, then
 No, no. What I'm saying is, say he got something right back there with the plane crash. He's onto something. We don't. We don't. How would you discredit him? Come up with something.
 
 [01:06:29] Art Bell:  
-Oh, I, I see where you're going. All right, I've got it. In other words, that's conspiracy theory. That is your tapestry. You believe that Courtney had it right about Flight 800, and because of that, somebody went into an act of discrit, disinfo campaign against him, culminating in what happened with Hale-Bopp. Well, that's as good as anybody else's theory, but quite a reach. West of the Rockies, you're on the air. Hi.
+Oh, I see where you're going. All right, I've got it. In other words, that's conspiracy theory. That is your tapestry. You believe that Courtney had it right about Flight 800, and because of that, somebody went into an act of discrit, disinfo campaign against him, culminating in what happened with Hale-Bopp. Well, that's as good as anybody else's theory, but quite a reach. West of the Rockies, you're on the air. Hi.
 
 [01:07:04] Caller 13:  
 Art?
@@ -1564,7 +1564,7 @@ But I also commend Courtney Brown because he said from the beginning that he was
 Well, what he did say was that he thought within a week, or so, that that person would come out and hold a news conference. That's what he said.
 
 [01:39:11] Caller 21 (Dave):  
-Right, but I, but people are calling or questioning his trust, which is he displayed that he wasn't going to name that person. If I was that astronomer, I, I mean, I would commend him for not saying my name, and I think that shows his trust.
+Right, but I, but people are calling or questioning his trust, which is he displayed that he wasn't going to name that person. If I was that astronomer, I mean, I would commend him for not saying my name, and I think that shows his trust.
 
 [01:39:26] Art Bell:  
 Okay, but okay, but one problem, he says that he has photographic evidence.

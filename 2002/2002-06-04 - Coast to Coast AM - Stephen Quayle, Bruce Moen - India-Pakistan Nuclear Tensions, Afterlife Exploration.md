@@ -113,7 +113,7 @@ Well, sure, that attitude though, you know, generally the people that say that w
 Get it." Oh yes. How how did you come up with the? I mean, from twelve million to a hundred and something million. How do you make that jump?
 
 [00:13:52] Stephen Quayle:  
-Well, you make that jump when you figure out that the first twelve million number was was pretty much based on assuming that there was a 10% usage of weapons.
+Well, you make that jump when you figure out that the first twelve million number was pretty much based on assuming that there was a 10% usage of weapons.
 
 [00:14:02] Art Bell:  
 Yeah.
@@ -341,7 +341,7 @@ No, I wouldn't say that. I would say that I have not learned to unconditionally 
 Oh, I thought you had. I'm sorry.
 
 [00:37:21] Bruce Moen:  
-No, in fact, my first reaction was was a little extreme. My first reaction was, if we're going to make the world safe for us, we need to kill everybody else. I mean, that was certainly my first reaction to the towers going down. And
+No, in fact, my first reaction was a little extreme. My first reaction was, if we're going to make the world safe for us, we need to kill everybody else. I mean, that was certainly my first reaction to the towers going down. And
 
 [00:37:35] Art Bell:  
 Well, everybody else might be pushing it a little.
@@ -866,7 +866,7 @@ Yes.
 And give me an example of what kind of a conversation you had. I'd be very curious.
 
 [01:14:35] Bruce Moen:  
-Well, as a matter of fact, we can use the example of Thief's Hell. The dead guy that I interviewed was was someone who had been there and had escaped or had gotten out. He was offered what's called a back door out of hell.
+Well, as a matter of fact, we can use the example of Thief's Hell. The dead guy that I interviewed was someone who had been there and had escaped or had gotten out. He was offered what's called a back door out of hell.
 
 [01:14:52] Art Bell:  
 Really?
@@ -1124,7 +1124,7 @@ There probably are. I have not.
 You haven't run into them.
 
 [01:31:43] Bruce Moen:  
-Well, I run into beings that I would say have have never lived human lives.
+Well, I run into beings that I would say have never lived human lives.
 
 [01:31:48] Art Bell:  
 Oh, well, that's pretty interesting.
@@ -1313,7 +1313,7 @@ I would say that for some people in that condition, they carry at least temporar
 Right.
 
 [01:43:50] Bruce Moen:  
-A place he labeled the Health and Rejuvenation Center, a place where people who carry such habits. You can think of it as a hospital, as a place where the where people are are assisted. An example. In one of my explorations of this place, I stood in a room and and watch as a man was brought in who had died in a fire, and he was in great pain when he died, and he was brought in and set on sort of a table that looked a little like a an operating table. A bunch of people came into the room, sitting in seats like amphitheater seats. A man walked up to the fellow laying on the table who's under a sheet, and addressed the man saying, "I'm Doctor So and So, and I'm here to treat you today. And I'd like you to know that you have a couple choices. You can you can choose to be healed scar free in an instant, or if you'd like, you can you can take a little while with it." The man under the sheet started laughing at how ridiculous it sounded that he could be healed scar free instantly. After all, he thought he was still physically alive. And so he said, "Well, instantly, of course, doc." And when he said that, the doctor stepped back. The other people in the room began to fill. I mean, the room began to fill Art with a feeling of unconditional love so strong it just it makes my heart beat to remember. And. And those people then beamed the energy of unconditional love into that man who's under the sheet. It lasted for several seconds, and then the doctor with great flourish pulled the sheet off the man. And the next thing he knew, he was standing up right in front of the doctor. Instantly. Looking at him.
+A place he labeled the Health and Rejuvenation Center, a place where people who carry such habits. You can think of it as a hospital, as a place where the where people are assisted. An example. In one of my explorations of this place, I stood in a room and and watch as a man was brought in who had died in a fire, and he was in great pain when he died, and he was brought in and set on sort of a table that looked a little like a an operating table. A bunch of people came into the room, sitting in seats like amphitheater seats. A man walked up to the fellow laying on the table who's under a sheet, and addressed the man saying, "I'm Doctor So and So, and I'm here to treat you today. And I'd like you to know that you have a couple choices. You can you can choose to be healed scar free in an instant, or if you'd like, you can you can take a little while with it." The man under the sheet started laughing at how ridiculous it sounded that he could be healed scar free instantly. After all, he thought he was still physically alive. And so he said, "Well, instantly, of course, doc." And when he said that, the doctor stepped back. The other people in the room began to fill. I mean, the room began to fill Art with a feeling of unconditional love so strong it just it makes my heart beat to remember. And. And those people then beamed the energy of unconditional love into that man who's under the sheet. It lasted for several seconds, and then the doctor with great flourish pulled the sheet off the man. And the next thing he knew, he was standing up right in front of the doctor. Instantly. Looking at him.
 
 [01:45:34] Art Bell:  
 Instantly healed.
@@ -1718,7 +1718,7 @@ That's it.
 All right. Well, that that would imply, Bruce, that in some cases we are indeed stuck in places of great import during our lives. We're stuck. I mean, there she was, or at least the smell of perfume.
 
 [02:18:36] Bruce Moen:  
-And yes, some people some people who are stuck do get stuck in places that they are familiar with and comfortable with, have have some strong connection with their physical life.
+And yes, some people some people who are stuck do get stuck in places that they are familiar with and comfortable with, have some strong connection with their physical life.
 
 [02:18:50] Art Bell:  
 When you do your seminars, I suppose you get a disproportionate number of people who do want to talk to the dead, who do want to communicate with the dead, or they wouldn't come to your seminar. But yes, in the general population and the people listening to you tonight, which would number in the millions, what percentage do you think would say no, thank you?
@@ -1787,13 +1787,13 @@ Beings that were never human.
 Yes, in fact, in my third book, Voyages into the Afterlife, there's quite a bit of information about contact with a group of beings that I called 2ndGathGroup.
 
 [02:21:15] Bruce Moen:  
-It's an odd name, but these essentially were a group of beings who claimed to live on a home world, a physical planet within our physical universe, who claimed that they were in an area that Monroe described as the Gathering, an area in which the reason they were were here was that they were observing these Earth changes we talked briefly about, and in communication with them a number of times and over a period of years, sort of following along with their progress. This particular group was a group that I would describe as a telepathic race. And a number of these beings I've encountered, you know, we humans tend to think of ourselves as isolated, separated individuals. This particular group was a group that had a completely different form of consciousness. They were a very large population, but essentially all shared the same mind-a telepathic race, if you will. I've encountered some others, a few others, but none with as much.
+It's an odd name, but these essentially were a group of beings who claimed to live on a home world, a physical planet within our physical universe, who claimed that they were in an area that Monroe described as the Gathering, an area in which the reason they were here was that they were observing these Earth changes we talked briefly about, and in communication with them a number of times and over a period of years, sort of following along with their progress. This particular group was a group that I would describe as a telepathic race. And a number of these beings I've encountered, you know, we humans tend to think of ourselves as isolated, separated individuals. This particular group was a group that had a completely different form of consciousness. They were a very large population, but essentially all shared the same mind-a telepathic race, if you will. I've encountered some others, a few others, but none with as much.
 
 [02:22:34] Art Bell:  
 Would you go as far as say, like a hive mentality?
 
 [02:22:40] Bruce Moen:  
-Yes, and and I would say that that my understanding of what telepathic meant was was very very thin and watery compared to what it's really like. These individuals essentially, because of the evolutionary path of consciousness they chose, essentially all used and had access to the same mind, and it required that their existence be a very cooperative existence in which none of them expressed strong individual thoughts or experiences, they disturb that that mind they all shared. So hive mentality, as long as we keep the Borg out of it, yeah, it's similar.
+Yes, and and I would say that that my understanding of what telepathic meant was very very thin and watery compared to what it's really like. These individuals essentially, because of the evolutionary path of consciousness they chose, essentially all used and had access to the same mind, and it required that their existence be a very cooperative existence in which none of them expressed strong individual thoughts or experiences, they disturb that that mind they all shared. So hive mentality, as long as we keep the Borg out of it, yeah, it's similar.
 
 [02:23:26] Art Bell:  
 There are going to be a lot of people, Bruce, who are going to want to know more about what you do. We have an obvious link on our website to your website. That would be a beginning point. You have books. We also have a link that would take people to like `amazon.com` or whatever, and they can get your books. Or do you have an email address that you would care to give out? Think hard before you do that.

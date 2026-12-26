@@ -1173,7 +1173,7 @@ Well, I thought it was very well done, and they were objective about it. My the 
 That's fine.
 
 [01:16:17] Caller 16 (Rebecca):  
-That is, if the soul has has to leave the body in order for the body to die, wouldn't it remain if a major part of that body was still alive, especially major organs like the heart and lungs?
+That is, if the soul has to leave the body in order for the body to die, wouldn't it remain if a major part of that body was still alive, especially major organs like the heart and lungs?
 
 [01:16:31] Art Bell:  
 Well, that's of course the horrific question you would ask, but and and I'm asking it. I don't know. I don't have that answer. But if if so, then we have a teenage boy trapped inside a 57-year-old woman.
@@ -1575,7 +1575,7 @@ My first name is Randy.
 Randy. Not as in the amazing, just Randy. So, so Randy, I'm going to have to remember your name because one day when it's way up in the lights, I'll know why. We'll all know why.
 
 [01:35:32] Caller 20 (Randy):  
-Wow. Well, if anyone has has experienced that out of body, or something that they could, some tip that they could give me on how I would go about, can you actually ask these people for it when you're out there like that?
+Wow. Well, if anyone has experienced that out of body, or something that they could, some tip that they could give me on how I would go about, can you actually ask these people for it when you're out there like that?
 
 [01:35:47] Art Bell:  
 Beats the hell out of me, Randy. I've never done it. But we'll ask the audience. All right.

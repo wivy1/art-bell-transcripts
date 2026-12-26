@@ -1847,7 +1847,7 @@ Oh, they're not actually saying, but they're saying that the rumor mill is thous
 Thousands.
 
 [02:20:17] Caller 13 (Ross):  
-Yes, thousands. And apparently, after all the great investigations, the government is now advising the media and the people, is that the Sydney water supply people have, have had outbreaks before, but they haven't told anyone.
+Yes, thousands. And apparently, after all the great investigations, the government is now advising the media and the people, is that the Sydney water supply people have had outbreaks before, but they haven't told anyone.
 
 [02:20:32] Art Bell:  
 Really?

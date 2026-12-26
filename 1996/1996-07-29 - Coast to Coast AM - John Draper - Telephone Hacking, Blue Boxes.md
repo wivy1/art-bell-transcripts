@@ -803,7 +803,7 @@ Then you're. In that context, yeah, I guess you're right.
 Yeah.
 
 [00:48:39] John Draper:  
-So, at this point, I was was selling these things. I remember him putting a little note inside the little blue box, saying he he has the whole world in his hands. One of the things that was did with the box was he called the Vatican and asked to talk to the Pope.
+So, at this point, I was selling these things. I remember him putting a little note inside the little blue box, saying he he has the whole world in his hands. One of the things that was did with the box was he called the Vatican and asked to talk to the Pope.
 
 [00:49:09] Art Bell:  
 Really?
@@ -1486,7 +1486,7 @@ Well, the phone company, of course, was using a flawed system to begin with.
 Correct.
 
 [01:09:52] John Draper:  
-And their whole system was was using this in-band signaling technique. Back in the '50s, when they were bragging about how they were using the same wire pair for talking as signaling, they thought it was quite clever and economic.
+And their whole system was using this in-band signaling technique. Back in the '50s, when they were bragging about how they were using the same wire pair for talking as signaling, they thought it was quite clever and economic.
 
 [01:10:06] Art Bell:  
 Yeah,
@@ -2035,7 +2035,7 @@ I put in my views and their views differ in many respects. They have asked me on
 All right. Look, here's a friend of yours, Captain. It says, "God bless you, man. You have my hero, Ma Bell's Antichrist." I'm just 23 years old, but I am a student of hacker and computer history, and they still sell the whistle. Read the magazine, 2600. You find a lot of interesting stuff. And by the way, he says, "Art, you're in the latest Wired magazine." I am in Wired, and They they they want to ask you the following or give you credit for the following and see if you want to take credit for it. Had Captain Crunch not done what he did, it would not have led to Steve Jobs, and we would not have the Mac computer. And as a dedicated Mac user, I'd like to say thanks to Crunch, Bill in Portland. Would you take credit for that?
 
 [01:32:38] John Draper:  
-I don't know that I could really take credit for that because I I admit I've known Steve Jobs and Wozniak long before they started Apple Computer. Jobs was really not into the blue box as much as Woz was.
+I don't know that I could really take credit for that because I admit I've known Steve Jobs and Wozniak long before they started Apple Computer. Jobs was really not into the blue box as much as Woz was.
 
 [01:32:53] Art Bell:  
 Woz was
@@ -3585,7 +3585,7 @@ Well, I don't really see how that could happen.
 I don't either. I've wondered about the same thing, and yet it seems as though people keep saying that it's going on. There's a lot of accusations going on.
 
 [02:18:42] John Draper:  
-But you never can really tell what kind of queries are are taking place on some of these net connections.
+But you never can really tell what kind of queries are taking place on some of these net connections.
 
 [02:18:47] Art Bell:  
 Yeah, that's true. Captain, Captain, Captain, Captain, Captain. Hold on, we're at the bottom here. We'll be right back. All right.
@@ -4735,7 +4735,7 @@ Ah.
 Oh my gosh, really?
 
 [02:56:03] John Draper:  
-Yeah, if you read the book Takedown. `www.takedown.com`, by the way, is the website. Yes. Yeah. Bye. It's a Japanese named Hikaru. Can't pronounce it all from UC San Diego. Roeschek was was the victim of Kevin Mitnick's antics, who went on a rampage trying to hunt him down, and that was how he got busted. He cooperated very well with the FBI. FBI did a very good job of tracking him down.
+Yeah, if you read the book Takedown. `www.takedown.com`, by the way, is the website. Yes. Yeah. Bye. It's a Japanese named Hikaru. Can't pronounce it all from UC San Diego. Roeschek was the victim of Kevin Mitnick's antics, who went on a rampage trying to hunt him down, and that was how he got busted. He cooperated very well with the FBI. FBI did a very good job of tracking him down.
 
 [02:56:36] Art Bell:  
 So, in other words, you you can actually convince.

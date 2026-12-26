@@ -901,7 +901,7 @@ It's possible, but I wouldn't have gone through all of this the last two years a
 Well, you're close enough to know, probably, maybe whether such a thing really exists, such a power structure behind whoever apparently is in charge. Do you tend to dismiss that, or do you embrace that?
 
 [02:02:29] Harry Browne:  
-No, I do tend to dismiss it, and I hope I don't lose a great quantity of our listeners in saying that it is the structure itself that is the conspiracy, not the people behind it. There, there are no people behind the curtain any more than the Wizard of Oz was was a real entity.
+No, I do tend to dismiss it, and I hope I don't lose a great quantity of our listeners in saying that it is the structure itself that is the conspiracy, not the people behind it. There, there are no people behind the curtain any more than the Wizard of Oz was a real entity.
 
 [02:02:47] Art Bell:  
 Again, I agree with you, and I'm sure if you embraced it, you probably wouldn't be running.
@@ -1614,7 +1614,7 @@ So we don't actually pay interest to money that we owe, right?
 Oh, we do pay interest, yes.
 
 [03:12:31] Caller 19 (Brian):  
-Now that's the question I have have for you. Then, when we went from our standard, you know, our gold currency, and we went to a different money currency, I'm not exactly.
+Now that's the question I have for you. Then, when we went from our standard, you know, our gold currency, and we went to a different money currency, I'm not exactly.
 
 [03:12:40] Art Bell:  
 Yes. Yes.

@@ -557,7 +557,7 @@ But whose country is this anyway? Excuse me. Whose country is this anyway? Aren'
 Well, they are in the area where the crime that is alleged is supposed to have been committed, so they should be tried there.
 
 [00:53:30] Caller 9 (Steve):  
-Furthermore, I debate you on the fact that this has been a peaceful impasse. As far as I'm concerned, as a common law-abiding citizen, I feel like I'm being robbed from every day. My tax dollars are are paying the FBI and all the law enforcement officials to sit around and have a barbecue at my expense, and I feel like I'm being stolen from. I don't think that's peaceful. Do you think robbery is peaceful?
+Furthermore, I debate you on the fact that this has been a peaceful impasse. As far as I'm concerned, as a common law-abiding citizen, I feel like I'm being robbed from every day. My tax dollars are paying the FBI and all the law enforcement officials to sit around and have a barbecue at my expense, and I feel like I'm being stolen from. I don't think that's peaceful. Do you think robbery is peaceful?
 
 [00:53:56] Caller 8 (Bob):  
 Burglary, not. And the federal government's been doing it to you for years. You probably don't even know.
@@ -1331,7 +1331,7 @@ Yeah, that's what I was. I was hoping the other guy would say. Well, that that h
 There you are,
 
 [01:36:08] Caller 16:  
-And then too, even if everything that that all of the reasons that they cite were accurate, there is nothing Christian, and there was no moral reason that they can give for holding women and children. I was thinking, even in the here in Texas, we we sort of romanticized the Alamo, which was sort of a standoff type situation.
+And then too, even if everything that that all of the reasons that they cite were accurate, there is nothing Christian, and there was no moral reason that they can give for holding women and children. I was thinking, even in the here in Texas, we sort of romanticized the Alamo, which was sort of a standoff type situation.
 
 [01:36:34] Art Bell:  
 Sure,
@@ -1825,7 +1825,7 @@ Exactly.
 Yes, I'm aware of that.
 
 [02:07:00] Caller 26 (John):  
-So that the point of the Republic of Texas people, whether it's valid or not, is it technically even under U.S. law that the bringing Texas into the union was was illegal?
+So that the point of the Republic of Texas people, whether it's valid or not, is it technically even under U.S. law that the bringing Texas into the union was illegal?
 
 [02:07:12] Art Bell:  
 Well, you know what? I'm betting Texans will want to stay in the union.

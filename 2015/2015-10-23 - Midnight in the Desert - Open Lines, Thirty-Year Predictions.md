@@ -2408,7 +2408,7 @@ Well, that's no mystery. That's a true story.
 It's a true story.
 
 [02:13:05] Art Bell:  
-I know, and they found her after quite a period of time had had passed, and that was the water supply. You know.
+I know, and they found her after quite a period of time had passed, and that was the water supply. You know.
 
 [02:13:13] Caller 32 (Justin):  
 Oh yeah.

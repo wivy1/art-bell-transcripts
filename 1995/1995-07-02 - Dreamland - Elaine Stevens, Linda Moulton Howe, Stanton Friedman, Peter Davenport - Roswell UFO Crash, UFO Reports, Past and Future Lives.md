@@ -265,7 +265,7 @@ Which is very interesting to me. A lot of the people that I have worked with in 
 All right. Well, I'm really curious about that. How do you bump into that? In other words, I assume that normally when you do hypnotherapy, you're doing it for rather mundane reasons, you know, to help them quit smoking or to lose weight or something like that. Happens. Right. How do you suddenly either bump into somebody's past life or, even more interestingly, some sort of contact with ETs?
 
 [00:29:17] Elaine Stevens:  
-Well, what happens is I, I work at very deep intuitive levels with people and teach self-hypnosis and guide clients into memories of past lives specifically on purpose to help them understand the present.
+Well, what happens is I work at very deep intuitive levels with people and teach self-hypnosis and guide clients into memories of past lives specifically on purpose to help them understand the present.
 
 [00:29:34] Art Bell:  
 Also, in other words, you're aware of it and using it as some of my other guests have as, as therapy, past life mistakes for current life improvement.
@@ -1642,7 +1642,7 @@ Tough one, tough one, pushing me to the wall.
 Yeah, that's right. I'm sure.
 
 [01:50:34] Elaine Stevens:  
-Okay, I think that consciousness can mean many things, and I, I have consciousness of a conscious memory of many, many past lives. I know,
+Okay, I think that consciousness can mean many things, and I have consciousness of a conscious memory of many, many past lives. I know,
 
 [01:50:48] Art Bell:  
 I know, but you've dug them out
@@ -1816,7 +1816,7 @@ And I'm curious. Spend
 Your time
 
 [01:56:54] Caller 8 (Bonnie):  
-As to how unusual that is. Is there like a percentage of people that you have worked with that that have have experienced that?
+As to how unusual that is. Is there like a percentage of people that you have worked with that that have experienced that?
 
 [01:57:04] Elaine Stevens:  
 It's very unusual, Bonnie, because what happens is we connect to the past life generally at an emotional level, as opposed to as I said, a historical data level.

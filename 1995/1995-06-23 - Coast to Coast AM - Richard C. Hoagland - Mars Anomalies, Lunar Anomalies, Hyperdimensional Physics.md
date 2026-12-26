@@ -1293,7 +1293,7 @@ Uh huh.
 [01:20:13] Richard C. Hoagland:  
 Anyway, let me continue. When this thing happened, which was the May- in the spring of 1990, when Hubble was launched in April, and a few weeks later they announced that this mirror had this incredible flaw, that they just didn't get around to catching.
 
-I and a number of other people who have worked with amateurs to make telescope mirrors, you know, frankly, didn't buy it because, you know, we we live in an era where every imaginable test was and could have been performed on this mirror. It was the heart of the system.
+I and a number of other people who have worked with amateurs to make telescope mirrors, you know, frankly, didn't buy it because, you know, we live in an era where every imaginable test was and could have been performed on this mirror. It was the heart of the system.
 
 An old colleague of mine, Lyman Spitzer at Princeton, had been the founder of the idea of a space telescope back oh 50 years ago. One of my duties as a consultant to NASA to Goddard was to work on the history of all the observatory programs, the orbiting astronomical observatory programs that NASA has launched. To which there have been three of them. That was my job there, among other things. And I can tell you that the mirror was lavished with the most attention because without a good mirror, you ain't got a project.
 
@@ -1793,7 +1793,7 @@ Well, it's basically spyglass.
 Yeah.
 
 [01:43:37] Richard C. Hoagland:  
-They, they put in a complicated gadget that has a bunch of little mirrors on the end of little like tuning forks that stick out in the optical path.
+They put in a complicated gadget that has a bunch of little mirrors on the end of little like tuning forks that stick out in the optical path.
 
 [01:43:43] Art Bell:  
 Right.
@@ -2952,7 +2952,7 @@ Yeah. Now the places where they landed, you know, we don't think that they reall
 Yes.
 
 [02:40:26] Richard C. Hoagland:  
-Well, for a whole bunch of reasons, and it's too technical to get into here. But the bottom line is, if, as I'm strongly now beginning to suspect, and as if our new NASA friends inside who are leaking us this data are beginning to corroborate, the entire Apollo program, Art, was designed from the beginning to go to the moon to verify what the unmanned missions had had told NASA and bring home the bacon, meaning land and go inside, find the doorways, go in and bring key things home, maybe including something from a library. Then Apollo 13 must be viewed now in a radically different light.
+Well, for a whole bunch of reasons, and it's too technical to get into here. But the bottom line is, if, as I'm strongly now beginning to suspect, and as if our new NASA friends inside who are leaking us this data are beginning to corroborate, the entire Apollo program, Art, was designed from the beginning to go to the moon to verify what the unmanned missions had told NASA and bring home the bacon, meaning land and go inside, find the doorways, go in and bring key things home, maybe including something from a library. Then Apollo 13 must be viewed now in a radically different light.
 
 When everybody in this audience, coast to coast, goes to see the movie, I want you to think of one important possibility: that instead of that being a stunning accident, which NASA in its finest hour, managed to retrieve the valuable lives of three genuine American heroes. Maybe, just maybe, that mission was sabotaged by someone, so NASA could not complete its secret mission and walk in the front door.
 
@@ -3342,7 +3342,7 @@ So are we going to help them?
 I promised. I've got
 
 [02:58:54] Richard C. Hoagland:  
-These people are are prisoners of the system.
+These people are prisoners of the system.
 
 [02:58:56] Art Bell:  
 Stop. You are going to now take a call.

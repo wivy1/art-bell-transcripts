@@ -1695,7 +1695,7 @@ Yes, I know you don't have a book to sell, right?
 Yeah, I don't. I. It's like I've never. That's one. That's my weak thing on the technical side. I'm a math and science guy, but as far as basically the English side of it, when I was in college, I barely passed that.
 
 [01:51:29] Art Bell:  
-All right. Here's what I recommend, Mike. Seriously, there will be a lot of people who would be willing to ghost author for you or co-author for you. So, in other words, you could, in detail, with drawings that. if you can remember, of the equipment, the warehouse, the whole thing, everything that's happened, beginning to end, as you've told it on this story, on this show rather, but in more detail, and write a book. I, I recommend you do it. Now, I'm not sure how we connect.
+All right. Here's what I recommend, Mike. Seriously, there will be a lot of people who would be willing to ghost author for you or co-author for you. So, in other words, you could, in detail, with drawings that. if you can remember, of the equipment, the warehouse, the whole thing, everything that's happened, beginning to end, as you've told it on this story, on this show rather, but in more detail, and write a book. I recommend you do it. Now, I'm not sure how we connect.
 
 [01:52:04] Michael Marcum:  
 I remember Stephen. Well, I did remember Stephen Hawking's publisher said every formula, including you, including this, is going to cut your sales in half.
@@ -2247,7 +2247,7 @@ Yeah, yeah, that was going to be my question because you guys went to break, and
 So your whole call is now useless. Or do you have a do you have another question?
 
 [02:26:33] Caller 12 (Kenny):  
-I have a request. I do definitely have a request. Okay. Is there a way that you can come up with a compilation of all the times JC called you and put it on as a tribute? Because that guy was was awesome. I
+I have a request. I do definitely have a request. Okay. Is there a way that you can come up with a compilation of all the times JC called you and put it on as a tribute? Because that guy was awesome. I
 
 [02:26:47] Art Bell:  
 Mean, okay. Well, maybe like a thank you, like a memorial, because I think he's well. You know, I shouldn't say it because JC. I don't know where JC is. He may be.

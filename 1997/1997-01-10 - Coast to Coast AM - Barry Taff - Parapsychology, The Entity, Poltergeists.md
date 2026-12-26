@@ -1245,7 +1245,7 @@ All right. Well, I'm going to ask you about something that's a shot in the dark 
 Oh yeah.
 
 [01:50:04] Art Bell:  
-However, while there's a lot of laughing that is associated with it, there are also hundreds, maybe thousands, of dead animals, and I watch Telemundo and some of the other Spanish channels, and I'm going to tell you I've seen them. These animals have had all of the blood removed from them, bites in the necks, all the blood gone. Even bats, which are vampires, do not actually suck blood from their victims. They they bite and they lap it up. There is, as far as I know, no known animal that actually drains blood, and there have been hundreds or even thousands so drained. What in the world, or beyond it, could do something like that?
+However, while there's a lot of laughing that is associated with it, there are also hundreds, maybe thousands, of dead animals, and I watch Telemundo and some of the other Spanish channels, and I'm going to tell you I've seen them. These animals have had all of the blood removed from them, bites in the necks, all the blood gone. Even bats, which are vampires, do not actually suck blood from their victims. They bite and they lap it up. There is, as far as I know, no known animal that actually drains blood, and there have been hundreds or even thousands so drained. What in the world, or beyond it, could do something like that?
 
 [01:50:52] Barry Taff:  
 Well, I mean, on the more prosaic level, you could say it could be a very elaborate hoax on the part of who knows whom to stir up fear and anxiety and tension in these, especially in Puerto Rico.

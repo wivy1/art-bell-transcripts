@@ -1396,7 +1396,7 @@ I don't have the answer, but you were talking supply and demand. That's right. T
 And what do you do with them when you bust them?
 
 [01:54:11] Caller 20:  
-Well, hopefully the parents. You know, we got to get the parents involved. But you know, truck drivers have have drug testing. Airplane pilots have drug testing, and you can't tell them not to use it unless you know they're using it.
+Well, hopefully the parents. You know, we got to get the parents involved. But you know, truck drivers have drug testing. Airplane pilots have drug testing, and you can't tell them not to use it unless you know they're using it.
 
 [01:54:27] Art Bell:  
 Well, that's true.

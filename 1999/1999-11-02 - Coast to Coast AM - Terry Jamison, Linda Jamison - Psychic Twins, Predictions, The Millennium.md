@@ -788,7 +788,7 @@ The woo-woo stuff you call it.
 Some people would call it. It's just all fascinating to us. It's just all information. Everything is information.
 
 [01:01:59] Art Bell:  
-Maybe you. Maybe there's another way you could explain this to me. Woo-woo stuff. Do you mean by, for example, talking to people who have have passed on, or what do you mean?
+Maybe you. Maybe there's another way you could explain this to me. Woo-woo stuff. Do you mean by, for example, talking to people who have passed on, or what do you mean?
 
 [01:02:12] Unknown Speaker 2:  
 Yes, talking to discarnate spirits. spirits who have passed on into the third astral entry level plane. That's usually where we communicate to that immediate astral plane, which is right here. It's right here, right in a band around Earth. It's really not way far up in the skies, people think heaven to be. It's really right here on a different vibration. It's vibrating at a much higher rate, and therefore we cannot see the beings on that level. But it's right here, and we and we can't access certain spirits. We don't always want to access certain spirits because you know perhaps they've just died in a traumatic accident. Their spirit has not really recovered and been healed, so we feel sometimes it's an invasion of their privacy, but in certain instances, I think the spirits are happy to come through to loved ones and communicate through us as a conduit.
@@ -2747,7 +2747,7 @@ Yeah. It used to be a lot higher, and also along with that, we you now that that
 Gotcha.
 
 [02:27:01] Caller 34 (Ben):  
-Yeah, and so I told this lady in San Francisco, and she said, "Oh, that sounds like something Ross Perot would come up with." So she she totally discounted it, and I thought, you know, we in Washington came up with it ourselves. It was an initiative, you know, and and it had nothing to do with Ross Perot or some other high roller, you know. We we finally got the bull by the horns, or something else, you know. And I just don't understand why people have to sit here and go, "Oh, Ross Perot, or Democrat, or Republican, or I mean, hey, we got our stuff together, you know."
+Yeah, and so I told this lady in San Francisco, and she said, "Oh, that sounds like something Ross Perot would come up with." So she she totally discounted it, and I thought, you know, we in Washington came up with it ourselves. It was an initiative, you know, and and it had nothing to do with Ross Perot or some other high roller, you know. We finally got the bull by the horns, or something else, you know. And I just don't understand why people have to sit here and go, "Oh, Ross Perot, or Democrat, or Republican, or I mean, hey, we got our stuff together, you know."
 
 [02:27:34] Art Bell:  
 Sure.
@@ -2816,7 +2816,7 @@ Yes.
 And I do enjoy your programs, and keep up the good work.
 
 [02:30:36] Art Bell:  
-Thank you so very much. I, I don't know what to make of Kim Trails. We may have William Thomas on tonight if we can make connections. We've kind of arranged for it, and he's got some very shocking things, which are embargoed until we do the program. So I can't talk about it. But tomorrow night, with a little bit of luck, we'll connect with William Thomas. He was supposed to send me his phone number, and he didn't. Buzz of the Rockies, you're on the air.
+Thank you so very much. I don't know what to make of Kim Trails. We may have William Thomas on tonight if we can make connections. We've kind of arranged for it, and he's got some very shocking things, which are embargoed until we do the program. So I can't talk about it. But tomorrow night, with a little bit of luck, we'll connect with William Thomas. He was supposed to send me his phone number, and he didn't. Buzz of the Rockies, you're on the air.
 
 [02:31:04] Caller 36 (Craig):  
 Hi. Hi, Art. This is Craig Craig in Missoula.
@@ -2849,7 +2849,7 @@ Exactly.
 Oh, it did.
 
 [02:31:51] Caller 36 (Craig):  
-And here, what what's happened is we've gotten rid of some of those legislators now that that turned against the popular vote. So that's the only way to work within the system, on it, I guess.
+And here, what's happened is we've gotten rid of some of those legislators now that that turned against the popular vote. So that's the only way to work within the system, on it, I guess.
 
 [02:32:02] Art Bell:  
 Okay, I appreciate your call.

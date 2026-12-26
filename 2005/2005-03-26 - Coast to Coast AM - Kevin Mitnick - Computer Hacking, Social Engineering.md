@@ -416,7 +416,7 @@ Sure, sure, absolutely. The reason that I chose the title, "The Art of," is real
 Okay. All right. Listen, I promised a caller that I would ask you something. The caller said that when you were arrested, you made some statement, kind of like, "No, no matter what happens, have it be remembered that I'm a patriot." Did you say that when you were arrested?
 
 [00:49:16] Kevin Mitnick:  
-I don't recall saying that. Maybe I did. That was, you know, this was over a decade ago. I remember at the time that the government had bandied about that I had hacked into like computers at the CIA and very sensitive secret computers, which never did happen. So I was I was I was always afraid that they would try to argue this in the court of public opinion. Of course, they didn't do it, and I was never charged nor arrested nor convicted of it. But I was was always afraid that they would have.
+I don't recall saying that. Maybe I did. That was, you know, this was over a decade ago. I remember at the time that the government had bandied about that I had hacked into like computers at the CIA and very sensitive secret computers, which never did happen. So I was I was I was always afraid that they would try to argue this in the court of public opinion. Of course, they didn't do it, and I was never charged nor arrested nor convicted of it. But I was always afraid that they would have.
 
 [00:49:49] Art Bell:  
 So you might have said something like that.
@@ -695,7 +695,7 @@ All for marketing and advertising, and what?
 All right, well, that's fairly mundane. I mean, that's that's not too bad. But you also have the feeling that these data miners or keystroke things or whatever could be a lot more malignant in their intent.
 
 [01:02:50] Kevin Mitnick:  
-Oh, certainly. I mean, the adware, while it's while people don't appreciate being tracked, you know, for privacy purposes, the most insidious type of software is the real spyware, which monitors what you're doing. In fact, there was this guy in New York who went to all the different Kinko's copier establishments out in New York and installed keystroke loggers on all those computers. So anyone that would use their online banking or sign on to sensitive email from Kinko's, all all all their communications were essentially and all their keystrokes were were monitored by the bad guy. And eventually, got caught because what he was doing this was for identity theft.
+Oh, certainly. I mean, the adware, while it's while people don't appreciate being tracked, you know, for privacy purposes, the most insidious type of software is the real spyware, which monitors what you're doing. In fact, there was this guy in New York who went to all the different Kinko's copier establishments out in New York and installed keystroke loggers on all those computers. So anyone that would use their online banking or sign on to sensitive email from Kinko's, all all all their communications were essentially and all their keystrokes were monitored by the bad guy. And eventually, got caught because what he was doing this was for identity theft.
 
 [01:03:31] Art Bell:  
 Oh boy!
@@ -860,7 +860,7 @@ And what they do is they base their they they measure their losses. They call th
 Right.
 
 [01:17:01] Kevin Mitnick:  
-Usually online, you do that through a password. But the problem is, is with all these phishing scams going on on the internet, how do you know? And people are giving up their password through phishing scams by people that are victims of social engineering attacks. So these static passwords are are really dangerous because you never know when somebody else has your password. So stronger forms of authentication are like smart cards, maybe a device you carry on your keychain that the code changes every 60 seconds, maybe a biometric like your like your your thumbprint or you know an eye retina scan. Well, the problem is for banks, credit card companies, and banks to deploy these technologies, it will actually cost them more money to deploy that technology than than what they would then what the losses they were suffering. So what they do is they just choose to accept the loss.
+Usually online, you do that through a password. But the problem is, is with all these phishing scams going on on the internet, how do you know? And people are giving up their password through phishing scams by people that are victims of social engineering attacks. So these static passwords are really dangerous because you never know when somebody else has your password. So stronger forms of authentication are like smart cards, maybe a device you carry on your keychain that the code changes every 60 seconds, maybe a biometric like your like your your thumbprint or you know an eye retina scan. Well, the problem is for banks, credit card companies, and banks to deploy these technologies, it will actually cost them more money to deploy that technology than than what they would then what the losses they were suffering. So what they do is they just choose to accept the loss.
 
 [01:17:54] Art Bell:  
 But again, do you know what percentage they consider to be tolerable and what in fact they are paying-that's probably very secret.
@@ -2405,7 +2405,7 @@ I'm in Southwest New Mexico area, and just to echo the sentiments of the first c
 Los Alamos,
 
 [02:39:24] Caller 14:  
-Yeah, and Sandia and White White Sands, and I have had friends that are in the computer industry. I am too, but that's I'm not working there now. That I've been sort of shocked that you know the earliest level clearance is just credit check, and a lot of those guys get in there, and I'm surprised of what what's going on with some of the servers. I was curious if you had followed that whole scandal that had happened. I guess at one point with scientists walking out with a hard drive and from the hacker.
+Yeah, and Sandia and White White Sands, and I have had friends that are in the computer industry. I am too, but that's I'm not working there now. That I've been sort of shocked that you know the earliest level clearance is just credit check, and a lot of those guys get in there, and I'm surprised of what's going on with some of the servers. I was curious if you had followed that whole scandal that had happened. I guess at one point with scientists walking out with a hard drive and from the hacker.
 
 [02:39:59] Art Bell:  
 Yeah, there was a lot of news about that, Kevin, and you know a lot of stories about leaks and that sort of thing down in that part of the country.

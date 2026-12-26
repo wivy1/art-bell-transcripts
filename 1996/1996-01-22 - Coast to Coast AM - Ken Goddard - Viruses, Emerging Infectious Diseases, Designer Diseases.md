@@ -887,7 +887,7 @@ We will.
 If Ken doesn't do it, then somebody else is going to do it somewhere.
 
 [00:35:35] Ken Goddard:  
-Yeah, it's going to be done for any number of probably good reasons that may have to do with wanting a child free of disease. And I, I go back to my granddaughter. I want her to be happy, healthy, and live forever. Sure,
+Yeah, it's going to be done for any number of probably good reasons that may have to do with wanting a child free of disease. And I go back to my granddaughter. I want her to be happy, healthy, and live forever. Sure,
 
 [00:35:55] Art Bell:  
 But imagine how many of us there would be after a while, either if we became immortal or even anywhere near it, free of disease,
@@ -977,7 +977,7 @@ Okay, I don't think they had a sense of how, of what they had at that time.
 I see. Art, great program. Here's a fax from Scott up in Oregon, where you are as a police officer in Oregon. I often deal with people that have poor hygiene skills, or who by choice expose themselves to dangerous substances, I'm far more terrified of bringing home a dangerous virus or bacteria to my family than a bullet from a crook I might encounter. What can I personally do to protect myself and my loved ones?
 
 [00:39:18] Ken Goddard:  
-If they're talking about giving artificial respiration, they have mouth devices which were were issued so that we can do CPR on somebody and not you know pick up virus bacteria from them. That's a that's a real issue if you have somebody bleeding and you've got a cut. If you're in a combative situation with someone, you're taking that risk.
+If they're talking about giving artificial respiration, they have mouth devices which were issued so that we can do CPR on somebody and not you know pick up virus bacteria from them. That's a that's a real issue if you have somebody bleeding and you've got a cut. If you're in a combative situation with someone, you're taking that risk.
 
 [00:39:47] Art Bell:  
 As a general rule, Ken, is it better for a person to be isolated and not exposed to whatever's running around out there, or is it better for a person to be exposed, constantly getting colds and flu, and building in that way their immune system? Be exposed,

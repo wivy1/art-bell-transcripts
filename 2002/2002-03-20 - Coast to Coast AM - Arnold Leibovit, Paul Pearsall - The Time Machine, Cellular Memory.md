@@ -32,7 +32,7 @@ Yeah, I was pitching this idea, which oddly enough was influenced by George hims
 Oh yes.
 
 [00:05:38] Arnold Leibovit:  
-And and I was very early. I was actually developing that before Alien came out, and I had this project, and one of my friends, Dan O'Bannon, actually who who wrote the Alien movie, and another friend, Jim Danforth, who did the animation for many of the George Pal movies, like Doctor Lao and Seven Faces, the Wonderful World of Brothers Grimm, and many others. Said, "Well, why don't you take the project to George Pal?" And I said, "Is George still alive?" You know, I said it was. You know, I couldn't believe it, and then so you know, I made an appointment to see him in Beverly Hills, and I he was very kind, and he let me show him the project, and you know, to me, as growing up as a kid, Pal was was bigger than life. The name George Pal to me, I always imagined this big booming voice guy, you know, George Pal.
+And and I was very early. I was actually developing that before Alien came out, and I had this project, and one of my friends, Dan O'Bannon, actually who who wrote the Alien movie, and another friend, Jim Danforth, who did the animation for many of the George Pal movies, like Doctor Lao and Seven Faces, the Wonderful World of Brothers Grimm, and many others. Said, "Well, why don't you take the project to George Pal?" And I said, "Is George still alive?" You know, I said it was. You know, I couldn't believe it, and then so you know, I made an appointment to see him in Beverly Hills, and I he was very kind, and he let me show him the project, and you know, to me, as growing up as a kid, Pal was bigger than life. The name George Pal to me, I always imagined this big booming voice guy, you know, George Pal.
 
 [00:06:35] Art Bell:  
 Ah yes.
@@ -806,7 +806,7 @@ I I do I I guess I do want to ask you about being diagnosed with the stage four 
 Certainly, as my guest is Dr. Paul Pearsall. We're talking about some incredibly interesting things that you probably didn't know about yourself. I certainly didn't know about myself. I didn't know all that about the heart, did you? But there's so much more to tell. We'll be right back to tell it. Tell you a very quick little story. I was a medic in the Air Force, and and of course as a result I worked in a hospital. And I worked in one in Amarillo, Texas. And one day a girlfriend of mine. This was when I was 20 years old. I said, " What's this on your shoulder blade? You know, it's a big lump on my shoulder blade. Something you wouldn't notice, right? Your bed partner certainly would. And I said, " Oh my God, I don't know." I went in, and of course I knew the doctors because I worked with them every day, and they knew me. And so I went into this doctor, a captain whose name I will not mention, for his sake. And I said, " Take a look at this, doc." And he said, " Oh my," he said, " We're going to have to go get that right away." Well, turned out it was a great-it was really big, a big tumor. It was a big, nasty old tumor, and they-you know-they took it out and sent it, sent it off for the pathology. And in those days, you had to wait. It took-I forgot two or three days, you know. And at the end of that time, he-oh, he was so somber. He called me into his office, you know, took me off duty, and called me into his office and sat me down and looked me in the face and there was this long silence and he said well you got about six months, you know." So I went totally ashen I turned utterly ashen white and and he took about a two second take of just sitting there and then totally cracked up and fell on the floor and ha ha ha funniest thing he he couldn't stop laughing he was on the floor for five minutes while my color slowly returned and so for a few seconds Dr Pearsall I was I was there and so then what's it like for a physician to be diagnosed with stage 4?
 
 [01:07:33] Paul Pearsall:  
-Well, you know, doctors are are no different than anyone else when it comes to these types of things. What was interesting and pertinent to what we're discussing tonight, Art, is that I wasn't shocked when they told me I had cancer.
+Well, you know, doctors are no different than anyone else when it comes to these types of things. What was interesting and pertinent to what we're discussing tonight, Art, is that I wasn't shocked when they told me I had cancer.
 
 [01:07:46] Art Bell:  
 No.
@@ -1078,7 +1078,7 @@ Not with this case because it's not mine.
 Okay.
 
 [01:20:04] Paul Pearsall:  
-The other ones tonight are are the ones that I wanted to control. That all
+The other ones tonight are the ones that I wanted to control. That all
 
 [01:20:07] Art Bell:  
 Right? That's well,

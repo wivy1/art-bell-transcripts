@@ -472,7 +472,7 @@ Wow! All right, so there we are. We've got one successful test, and then I assum
 Oh yes, yes. The Navy took the project over, assigned headquarters for the operation in the Philadelphia Navy Yard to continue the organization of the test, the preparation for further testing, and for eventually going to full blown systems in the Philadelphia Navy Yard. The theoretical work was still done at the Institute for Advanced Study, so Duncan and I were shuttling back and forth on a regular basis.
 
 [00:30:52] Art Bell:  
-Was was Einstein involved still at this point?
+Was Einstein involved still at this point?
 
 [00:30:58] Al Bielek:  
 Tesla involved. Einstein was involved almost from the beginning when it went to the Institute for Advanced Study because he was what they called the overseer of all the projects ongoing there. He had a nickname called he called him the General. If you had a problem, you went to see the General.

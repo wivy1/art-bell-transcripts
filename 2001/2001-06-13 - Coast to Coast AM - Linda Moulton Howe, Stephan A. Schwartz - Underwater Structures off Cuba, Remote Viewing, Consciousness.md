@@ -1285,7 +1285,7 @@ Okay, and the thing is, on the direction of the shows, and you're talking about 
 What do you mean a conduit?
 
 [02:16:17] Caller 2 (John):  
-Oh, you're talking about the Steve was talking about sensors, as I call them, or people that were were born at a certain time and time and events in space and time come together, and in that that's what we're talking about here for events in space and time. And what I'm talking about is visionaries. I'm working on some projects also.
+Oh, you're talking about the Steve was talking about sensors, as I call them, or people that were born at a certain time and time and events in space and time come together, and in that that's what we're talking about here for events in space and time. And what I'm talking about is visionaries. I'm working on some projects also.
 
 [02:16:45] Art Bell:  
 I'm raising my eyebrows because I don't know what the heck you're talking about.

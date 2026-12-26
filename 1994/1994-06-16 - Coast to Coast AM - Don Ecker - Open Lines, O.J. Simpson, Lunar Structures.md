@@ -1277,7 +1277,7 @@ Yeah,
 Keeps us young. Anyway, I think Paula Jones is probably, oh, as, as honest and true as a real dark Nevada night. Same in Colorado. I think she's right on.
 
 [01:11:39] Art Bell:  
-Well, she gave me more that impression than that of a hustler of some kind who wanted money, or, you know, I think she, she really did give me the impression she wanted her good name back.
+Well, she gave me more that impression than that of a hustler of some kind who wanted money, or, you know, I think she really did give me the impression she wanted her good name back.
 
 [01:11:53] Caller 17 (Coyote):  
 Exactly. I mean that honorable American thing, you know, that the only thing that truly matters is your honor.
@@ -1310,7 +1310,7 @@ Oh, darn.
 I've got it on tape, though. She'll see it. It's very good point.
 
 [01:12:26] Caller 17 (Coyote):  
-You know, I, I, I agree with you. You know, the woman's point of view is, is incredibly insightful.
+You know, I agree with you. You know, the woman's point of view is, is incredibly insightful.
 
 [01:12:31] Art Bell:  
 Well, they can see through things. I mean, for example, when a woman cries, you know, I kind of go soft, and that seems to sort of obliterate anything else that I might have been thinking about and, and worrying about. Anything that-
@@ -1322,13 +1322,13 @@ Your intellect might have been doing.
 That's right.
 
 [01:12:49] Caller 17 (Coyote):  
-Yeah, I, I don't know. I just- there's something about the gal. I mean, she, she seems to be, you know, wholesome farm, farm kind of girl.
+Yeah, I, I don't know. I just- there's something about the gal. I mean, she seems to be, you know, wholesome farm, farm kind of girl.
 
 [01:12:55] Art Bell:  
 Yeah, that's it. Midwestern farm girl.
 
 [01:12:59] Caller 17 (Coyote):  
-And, and, you know, definitely, you know, Bill's type, obviously. But he, he got in trouble.
+And, and, you know, definitely, you know, Bill's type, obviously. But he got in trouble.
 
 [01:13:05] Art Bell:  
 Somebody just called and said that the number one cause of death in Arkansas is suicide. I don't know whether you heard that one.

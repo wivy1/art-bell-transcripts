@@ -983,7 +983,7 @@ I've had several, quite a few experiences with astral projection, in which case 
 Very good. As long as you did not tell them in advance, that's a very important key.
 
 [01:19:26] Caller 6:  
-Okay, but now that's it. Was it was incredible when I found out later, and another friend that I had told that I did this was on the phone with us. The three of us were on the phone, and it came, it sort of unfolded. But what I wanted to ask you, and Art had Richard C. Hoagland on, and I asked him when he was on about the Viking lander on Mars and how specific questions about the arm that was was supposedly jammed.
+Okay, but now that's it. Was it was incredible when I found out later, and another friend that I had told that I did this was on the phone with us. The three of us were on the phone, and it came, it sort of unfolded. But what I wanted to ask you, and Art had Richard C. Hoagland on, and I asked him when he was on about the Viking lander on Mars and how specific questions about the arm that was supposedly jammed.
 
 [01:19:56] Robert Monroe:  
 Yeah,

@@ -2082,7 +2082,7 @@ Yeah.
 Yes.
 
 [02:21:26] Caller 31:  
-Telling about how Paula had had laughed and everything. She told her about what happened right after it happened.
+Telling about how Paula had laughed and everything. She told her about what happened right after it happened.
 
 [02:21:33] Art Bell:  
 But did you get any background to it? I mean, they don't seem like they're very close, do they?

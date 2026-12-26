@@ -800,7 +800,7 @@ Not, not if well. Let me let me turn it to this. All right. Let me. That's a goo
 It is possible.
 
 [01:15:11] Richard C. Hoagland:  
-Yep. And I can do that. Okay. Okay. Good. Anyway, all the space programs of the world began relatively recently, within the last fifty, sixty years, in Germany. All right. They began in the minds of people theoretically in England, the the British Interplanetary Society, with people like Arthur Clarke and and others, you know, at the helm. And then in Germany, they began with people like Werner von Braun, sure, and others. And here they began with people like Robert Goddard. Yep. And of all those efforts, of the English effort and the American effort, the guys that really made it work, that created real rockets and interplanetary spacecraft, were in Germany, and they were funded by a guy named Hitler, and Heinrich Himmler, who got very interested toward the end of the war, in taking over from the German army, the actual cadre of specialists that von Braun and others have had assembled toward the end of the war. At the end of the war, we are told by history books, von Braun led a group of about 115, 120 of these brilliant Nazi engineers, rocket scientists, literally, and others, to a rendezvous with the American forces, and a an official operation called Operation Paperclip was set up to bring this talent, this engineering, this this gem of wisdom from Germany to the United States to put it to use in service to the free world, to basically give us rockets and spacecraft and ballistic missiles and all of that in competition with our arch rivals on this planet, which was the Soviet Union. We also are told that a lesser group was captured by the Russians of these same you know rocket scientists, not you know under von Braun's tutelage, and they wound up going to places in the, you know, far to the east, and they wound up building the foundations of the Russian or Soviet Union rocket program, which then led to the space race and Sputnik and all that we've lived through, and ultimately led to Apollo and the unmanned missions and the last 30 or 40 years of space history under NASA that we in the West have have looked at.
+Yep. And I can do that. Okay. Okay. Good. Anyway, all the space programs of the world began relatively recently, within the last fifty, sixty years, in Germany. All right. They began in the minds of people theoretically in England, the the British Interplanetary Society, with people like Arthur Clarke and and others, you know, at the helm. And then in Germany, they began with people like Werner von Braun, sure, and others. And here they began with people like Robert Goddard. Yep. And of all those efforts, of the English effort and the American effort, the guys that really made it work, that created real rockets and interplanetary spacecraft, were in Germany, and they were funded by a guy named Hitler, and Heinrich Himmler, who got very interested toward the end of the war, in taking over from the German army, the actual cadre of specialists that von Braun and others have had assembled toward the end of the war. At the end of the war, we are told by history books, von Braun led a group of about 115, 120 of these brilliant Nazi engineers, rocket scientists, literally, and others, to a rendezvous with the American forces, and a an official operation called Operation Paperclip was set up to bring this talent, this engineering, this this gem of wisdom from Germany to the United States to put it to use in service to the free world, to basically give us rockets and spacecraft and ballistic missiles and all of that in competition with our arch rivals on this planet, which was the Soviet Union. We also are told that a lesser group was captured by the Russians of these same you know rocket scientists, not you know under von Braun's tutelage, and they wound up going to places in the, you know, far to the east, and they wound up building the foundations of the Russian or Soviet Union rocket program, which then led to the space race and Sputnik and all that we've lived through, and ultimately led to Apollo and the unmanned missions and the last 30 or 40 years of space history under NASA that we in the West have looked at.
 
 [01:17:39] Art Bell:  
 Okay,
@@ -908,7 +908,7 @@ So this is not a secret. What is astonishing, of course, given that we have foun
 The only one. Even all of this, Richard, going back to the Faxon's original contention with the Europeans, the Chinese, the Japanese, others planning Mars missions, at some point, you know, it's going to fall apart. It's going to fall apart.
 
 [01:27:12] Richard C. Hoagland:  
-But but will that point be be when it is too late, when it doesn't matter? In other words, if we're looking at a at a clock ticking,
+But but will that point be when it is too late, when it doesn't matter? In other words, if we're looking at a at a clock ticking,
 
 [01:27:19] Art Bell:  
 Yeah,
@@ -1103,7 +1103,7 @@ Well, she's an engineer.
 Engineer.
 
 [01:40:38] Richard C. Hoagland:  
-We use mathematics and analyses of radio and emission patterns and aircraft systems at Boeing, but the mathematical technologies and techniques are are exportable to all kinds of other analyses.
+We use mathematics and analyses of radio and emission patterns and aircraft systems at Boeing, but the mathematical technologies and techniques are exportable to all kinds of other analyses.
 
 [01:40:51] Art Bell:  
 And her assessment is, give it to them again.
@@ -1661,7 +1661,7 @@ July 20th of 1945.
 Okay. Now here's what I just want to read this real quick. All right, he won the Nobel Prize for that. Right. And as as later it says, he later resigned his master because of disagreements with the fellows. There had been a bitter dispute in the college ever since a group of young fellows, returning after the war, voted many of the old fellows out of the college offices. This also happened with another Nobel Prize winner, Nevill Mott, Sir Nevill Mott. Do you know anything about that? Who these people were that caused caused him to resign?
 
 [02:07:10] Richard C. Hoagland:  
-Not specifically, but this is a pattern where you know young blood takes over old blood. I mean that's not unusual. What would be unusual is if there were any interesting political overtones. Was was Chadwick you know holding a particular position? That was shall we? I mean there were a lot of Germans who were infiltrated in British society before, during, and after World War II, who actually championed the Nazi cause?
+Not specifically, but this is a pattern where you know young blood takes over old blood. I mean that's not unusual. What would be unusual is if there were any interesting political overtones. Was Chadwick you know holding a particular position? That was shall we? I mean there were a lot of Germans who were infiltrated in British society before, during, and after World War II, who actually championed the Nazi cause?
 
 [02:07:35] Art Bell:  
 Somebody will have that answer. West of the Rockies, you're on the air with Richard C. Hoagland.
@@ -1814,7 +1814,7 @@ Well, you know, Art, you tapped on something important here because in any consp
 That's right.
 
 [02:16:27] Richard C. Hoagland:  
-There are other folks that will go along with the program because their objectives are also satisfied. They may not be directly involved in the conspiracy, but they don't speak up and they don't say anything because, as long as it's going along in that direction, their ox is not being gored or their particular view is not being being attacked or or or assaulted. And in this sense, you have a lot of people who I think have suspected there are weird things going on, but they haven't really wanted to blow the whistle because it might turn out not to be too good for their particular paradigm or their particular belief. And let things leave well enough alone.
+There are other folks that will go along with the program because their objectives are also satisfied. They may not be directly involved in the conspiracy, but they don't speak up and they don't say anything because, as long as it's going along in that direction, their ox is not being gored or their particular view is not being attacked or or or assaulted. And in this sense, you have a lot of people who I think have suspected there are weird things going on, but they haven't really wanted to blow the whistle because it might turn out not to be too good for their particular paradigm or their particular belief. And let things leave well enough alone.
 
 [02:17:10] Art Bell:  
 All right, west of the Rockies, you're on the air with Richard C. Hoagland, and not a lot of time. Hello,

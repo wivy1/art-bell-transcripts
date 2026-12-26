@@ -44,7 +44,7 @@ That
 That would make any American wave the white flag and come out.
 
 [00:24:25] Caller 1:  
-Unfortunately, that's probably true. Now, I think what the problem here is is that these gentlemen didn't watch cable TV in the first place, and what they did was they learned about what common law is, and a lot of people don't understand that. That's a lot of what they're talking about is common law, and if they were allowed to show people what the reality of what they were doing, I think there'd probably be be a lot of people that would change their minds about them.
+Unfortunately, that's probably true. Now, I think what the problem here is is that these gentlemen didn't watch cable TV in the first place, and what they did was they learned about what common law is, and a lot of people don't understand that. That's a lot of what they're talking about is common law, and if they were allowed to show people what the reality of what they were doing, I think there'd probably be a lot of people that would change their minds about them.
 
 [00:24:48] Art Bell:  
 I don't. They're calling for a grand jury of their peers, and by that they mean people just like them. They don't mean your average citizen.

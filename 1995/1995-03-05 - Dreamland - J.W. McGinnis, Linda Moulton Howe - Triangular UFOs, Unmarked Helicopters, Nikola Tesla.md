@@ -318,7 +318,7 @@ Is number one. We have the case of our government withholding information from t
 Well, is there any indication that his technology is being used or was developed further based on what was-
 
 [00:29:40] J.W. McGinnis:  
-Oh, yes, I think our government has has exploited his technology from the very beginning, and Tesla developed a relationship with the government early on in this century. Way back in 1917, he met at that time the assistant secretary of the Navy, one each Franklin Delano Roosevelt. and had developed various technologies for the Navy. Now, Tesla has been credited with the discovery of coherent light, or, put simply, laser technology.
+Oh, yes, I think our government has exploited his technology from the very beginning, and Tesla developed a relationship with the government early on in this century. Way back in 1917, he met at that time the assistant secretary of the Navy, one each Franklin Delano Roosevelt. and had developed various technologies for the Navy. Now, Tesla has been credited with the discovery of coherent light, or, put simply, laser technology.
 
 [00:30:13] Art Bell:  
 Okay. Well, again, I don't want to get away from what you were beginning to develop. I just wanted to try to understand it, and so that with some technology that we did, we still don't understand.
@@ -336,7 +336,7 @@ Right.
 And then what?
 
 [00:30:40] J.W. McGinnis:  
-Well, it completes a circuit. We, we have a negative charge coming from the ground plane, and we have a positive charge coming from outer space.
+Well, it completes a circuit. We have a negative charge coming from the ground plane, and we have a positive charge coming from outer space.
 
 [00:30:50] Art Bell:  
 From a ground plane, you mean the Earth, or do you mean right? Simply the Earth or a ground?
@@ -535,7 +535,7 @@ All right, I'll look forward to that, and I'll- I'll make-
 I'll give you those- I'll give you those frequencies because I guess you're right. People ought to know about them. But this is something that we have a number of satellites, for instance, that they're constantly bombarding everything beneath them with a radio signal, and some of it can be harmful and can be persuasive. It can change your behavioral pattern.
 
 [00:47:20] Art Bell:  
-All right, now there there is a great controversy, Mr. McGinnis, in America now about just the regular carriers of electricity, and people are suggesting that it it may cause cancer.
+All right, now there there is a great controversy, Mr. McGinnis, in America now about just the regular carriers of electricity, and people are suggesting that it may cause cancer.
 
 [00:47:34] J.W. McGinnis:  
 Well, absolutely, you're talking about electromagnetic fields.
@@ -765,7 +765,7 @@ I had a friend who made me a Lakhovsky MWO oscillator.
 Yes.
 
 [01:02:39] Caller 1:  
-And I, I had severe allergies all my life. I, you know, I've been to the doctor, allergist, and hundreds and hundreds of dollars in shots and that, but nothing cured it. But this machine, I used its frequencies, and my allergies are completely cured.
+And I had severe allergies all my life. I, you know, I've been to the doctor, allergist, and hundreds and hundreds of dollars in shots and that, but nothing cured it. But this machine, I used its frequencies, and my allergies are completely cured.
 
 [01:02:58] Art Bell:  
 Huh. And how was it applied?
@@ -874,7 +874,7 @@ Well, one of them looked like a tracked vehicle had gone up and through this one
 Buildings, indeed.
 
 [01:09:38] J.W. McGinnis:  
-People had had somehow found a way to get into the soil and had constructed some where they evidently were safe from the environment outside, but this was picked up with some of this early photography, and now it isn't available anymore. But I think I've got one of the original books.
+People had somehow found a way to get into the soil and had constructed some where they evidently were safe from the environment outside, but this was picked up with some of this early photography, and now it isn't available anymore. But I think I've got one of the original books.
 
 [01:09:58] Art Bell:  
 Oh, no, you're right. Richard Hoagland has had much, much the very same thing to say that a number of the photographs that were available now are not available.
@@ -1061,7 +1061,7 @@ What were they trying to do?
 [01:19:30] J.W. McGinnis:  
 Well, the program was billed as the biggest scientific experiment there had ever been undertaken, and it was set up by the Defense Department and the Atomic Energy Department. Its purpose was apparently twofold: it was to assess the impact of high-altitude nuclear explosions on radio traffic and radar operations, electromagnetic pulses (EMP), they call it, and to increase the understanding of the geomagnetic field and the behavior of charged particles therein.
 
-The explosions created new inner radiation belts encompassing almost the entire globe, and injected sufficient electrons and other energetic particles into the ionosphere that the effects are are registered worldwide. They thought this year would be in a small contained area?
+The explosions created new inner radiation belts encompassing almost the entire globe, and injected sufficient electrons and other energetic particles into the ionosphere that the effects are registered worldwide. They thought this year would be in a small contained area?
 
 [01:20:17] Art Bell:  
 And you're saying that these particles are the particles that Project HAARP is trying to manipulate?
@@ -1348,7 +1348,7 @@ There, I'll tell you. I've had the technology involved with the Philadelphia Exp
 [01:40:17] J.W. McGinnis:  
 Well, anything that is dealing, you know, our- when we talk about death, we're always talking about, you know, the higher realm. We're always going up. We're always going up.
 
-And the feeling that I have from some people is that perhaps, you know, what happens with us when we do move on is that we move into a much higher frequency realm, and therefore, we might be sensitive to these higher frequencies, and we might be able to do things with these higher frequencies that we don't really realize we, we know enough about.
+And the feeling that I have from some people is that perhaps, you know, what happens with us when we do move on is that we move into a much higher frequency realm, and therefore, we might be sensitive to these higher frequencies, and we might be able to do things with these higher frequencies that we don't really realize we know enough about.
 
 [01:40:47] Art Bell:  
 Mr. McGinnis, called by some "another dimension."
@@ -1416,7 +1416,7 @@ Okay. Well, that's right. I asked the same exact question, and to that, there is
 [01:42:33] J.W. McGinnis:  
 When we're talking about natural energy, we're talking about the energy withheld, you know, or within the Earth itself, and there's plenty of energy in there. Earthquakes alone, volcanoes, etc.
 
-But even on the exterior of this planet, you know, one of the things that we, we like to observe are these large energy discharges. We call it lightning, and lightning actually works with the Earth in reciprocating this power back and forth between the exterior and the interior.
+But even on the exterior of this planet, you know, one of the things that we like to observe are these large energy discharges. We call it lightning, and lightning actually works with the Earth in reciprocating this power back and forth between the exterior and the interior.
 
 [01:43:01] Art Bell:  
 Makes sense.
@@ -1434,7 +1434,7 @@ Well, right. This magnetic field of ours, it can go both ways. But it is an enor
 Right.
 
 [01:43:58] J.W. McGinnis:  
-And this is energy that strikes the Earth, and the Earth responds to it when it strikes the planet itself. We, we have an exchange of this energy. That's why Tesla knew that we- I mean, there's no reason for us to have any qualms about energy, and it ought to be good, clean electricity is what it ought to be.
+And this is energy that strikes the Earth, and the Earth responds to it when it strikes the planet itself. We have an exchange of this energy. That's why Tesla knew that we- I mean, there's no reason for us to have any qualms about energy, and it ought to be good, clean electricity is what it ought to be.
 
 [01:44:18] Art Bell:  
 Of course, there's always the problem of how you convert instantly discharged large amounts of energy to usable stored energy.

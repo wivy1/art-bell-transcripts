@@ -355,7 +355,7 @@ I called about what's happening on the 50th anniversary recognitions of what hap
 Yes,
 
 [00:39:32] Caller 5 (Jerry):  
-You know our two local papers, very liberal over the weekend, were discussing the explosion at the Trinity site in New Mexico and how horrible it was, and you know how it has changed our world for the worse, and didn't really give a two sided story, but they did bring up one one important point that I noticed, and that was that papers have now been released from the Japanese government that they were ready to kill the 150 thousand plus prisoners of war if we had had invaded Japan. In addition to the estimated two to three million casualties that would have been suffered by both sides, I think that alone warrants the dropping of the bomb.
+You know our two local papers, very liberal over the weekend, were discussing the explosion at the Trinity site in New Mexico and how horrible it was, and you know how it has changed our world for the worse, and didn't really give a two sided story, but they did bring up one one important point that I noticed, and that was that papers have now been released from the Japanese government that they were ready to kill the 150 thousand plus prisoners of war if we had invaded Japan. In addition to the estimated two to three million casualties that would have been suffered by both sides, I think that alone warrants the dropping of the bomb.
 
 [00:40:09] Art Bell:  
 I'm a strong supporter of it today, always have been. I agree. There would have been hundreds of thousands of U.S. casualties. And Jerry, I'll tell you something. I think the psychology then is applicable today under certain conditions, and I'll talk about that after the top of the hour, Jerry. I've got to run. We have news. Thank you very much. That's Jerry in Minneapolis from KSTP. I can't believe we're going to have KSTP and WSTP. That's really pretty cool. Anyway,
@@ -2486,7 +2486,7 @@ Okay, it's my understanding that you have promised the camera person, the person
 Yeah, um, it was a situation where we could only acquire the film by agreeing to certain terms and conditions. And you know, as much as you know, I understand the frustration of many people that have a love for the subject. You know, obviously they want to know who the cameraman is and they want to know you know exactly his details and so forth. It's very difficult when you know the agreement we reached with him was to really respect and guarantee his privacy.
 
 [02:24:38] Art Bell:  
-All right. Well, we, we heard that he was about or in his 80s.
+All right. Well, we heard that he was about or in his 80s.
 
 [02:24:43] Ray Santilli:  
 Yes, he is.
@@ -2501,7 +2501,7 @@ No, I don't think he really cares too much about the story. I mean, we found him
 I heard you were originally after some Elvis Presley early footage or something, and then stumbled into this. Is that what you're saying?
 
 [02:25:27] Ray Santilli:  
-Yeah. Well, firstly, I mean, what happened was that we were doing a documentary based on you know the early movement of rock and roll and the influences that it had and on society and what concern there was in America about rock and the damage rock and roll was was doing to the youth of the day. And we purchased some footage from a guy that was a freelance cameraman in '55, and you know he shot some relevant footage. And you know when we bought the footage from him, he then explained that prior to '52 he worked in the military, and then he relayed the story of Roswell. I mean, at the time we didn't have a clue what Roswell was all about, but you know when someone says to you that they've got an alien autopsy even if you think it's ridiculous, you you know want to go and have a look at it, which is what we did.
+Yeah. Well, firstly, I mean, what happened was that we were doing a documentary based on you know the early movement of rock and roll and the influences that it had and on society and what concern there was in America about rock and the damage rock and roll was doing to the youth of the day. And we purchased some footage from a guy that was a freelance cameraman in '55, and you know he shot some relevant footage. And you know when we bought the footage from him, he then explained that prior to '52 he worked in the military, and then he relayed the story of Roswell. I mean, at the time we didn't have a clue what Roswell was all about, but you know when someone says to you that they've got an alien autopsy even if you think it's ridiculous, you you know want to go and have a look at it, which is what we did.
 
 [02:26:11] Art Bell:  
 You bet.

@@ -1327,7 +1327,7 @@ Actually, that's an interesting question. My fiance asked me that yesterday, and
 Of course,
 
 [01:43:57] Edward A. Dames:  
-If something is wrong with a crew member, then in this case, I know a little about the crew member. This individual was was not balanced, felt very offended at something, and that's as much as I know. I did not go into the individual's mind or backtrack to his home life. It was a male. I think that
+If something is wrong with a crew member, then in this case, I know a little about the crew member. This individual was not balanced, felt very offended at something, and that's as much as I know. I did not go into the individual's mind or backtrack to his home life. It was a male. I think that
 
 [01:44:18] Art Bell:  
 It was a it was a male.
@@ -1390,7 +1390,7 @@ It's actually all around us, and we don't have the slightest hint of it because 
 Either that, or that it has not presented itself to us before. It's not in our experiential database. We could live and die, perhaps, and never have been presented with, let's say, a tornado or something like that. And when it occurs, it would definitely be an anomaly because we haven't seen it before. It would be a discontinuity in our experience.
 
 [01:48:35] Art Bell:  
-Well, all right. There's apparently a lot of that out there. This anomalous phenomena, and you know, it's a big step from a gas canister in Iraq to some sort of being or presence or what's right. What am I searching for here? A ghost, something, UFOs. All of these are are perfect examples of things that are outside of our frame of reference, and yet you ran into them anyway. And I'm just what I'm wondering is how disruptive that was to what you were doing.
+Well, all right. There's apparently a lot of that out there. This anomalous phenomena, and you know, it's a big step from a gas canister in Iraq to some sort of being or presence or what's right. What am I searching for here? A ghost, something, UFOs. All of these are perfect examples of things that are outside of our frame of reference, and yet you ran into them anyway. And I'm just what I'm wondering is how disruptive that was to what you were doing.
 
 [01:49:21] Edward A. Dames:  
 We ran into a lot of things like that, and I don't think that any of it was disruptive. It just personally it got my attention to the point where I was more interested in the Enigma than in my military targets.
@@ -1441,7 +1441,7 @@ In a couple of cases, there's something that I call-I term-transcendental techno
 Right.
 
 [01:54:09] Edward A. Dames:  
-Right. There, the physical security of the depot was was not breached. The locks were not penetrated on the doors of the bunker, the weapon storage bunker. But the codes on the weapons were zeroized. That means there were no targeting codes. In the old days, it took a long time to program the codes in a nuclear weapon.
+Right. There, the physical security of the depot was not breached. The locks were not penetrated on the doors of the bunker, the weapon storage bunker. But the codes on the weapons were zeroized. That means there were no targeting codes. In the old days, it took a long time to program the codes in a nuclear weapon.
 
 [01:54:30] Art Bell:  
 So they could not have been used.
@@ -1634,7 +1634,7 @@ It appears to me from my research on myself, using technical remote viewing as a
 Yes.
 
 [02:10:12] Edward A. Dames:  
-Looking inside at all those shadowy pockets and things like that. Yes. It's a it's in terms of epistemology, the science of knowledge. This is a revelatory tool. It's knowledge by revelation. It it gets you to a point where where you can self realize. You can become self self-realized. You have knowledge of who you are, but that doesn't equal self-actualization because you have to act and choose on that knowledge. You may see true using that remote viewing, but you still have to act, make a choice, and act, and to get you to a new state of being in terms of any destiny potential. So I looked at those things, and I also wanted the perspective instead of looking from this point in my life outward along a timeline to the right, say by convention. I wanted to walk that line all the way to my own physical death, and then look back and have that perspective too to see what it was all about, and what I might have changed. What I and in in terms of a standard, standard being whatever created me or the control system that put me here, however you wish to call it. What what wasn't what was most important to guide me? If I had it to do over again, what would I have done differently? Which means, what would I do differently now?
+Looking inside at all those shadowy pockets and things like that. Yes. It's a it's in terms of epistemology, the science of knowledge. This is a revelatory tool. It's knowledge by revelation. It gets you to a point where where you can self realize. You can become self self-realized. You have knowledge of who you are, but that doesn't equal self-actualization because you have to act and choose on that knowledge. You may see true using that remote viewing, but you still have to act, make a choice, and act, and to get you to a new state of being in terms of any destiny potential. So I looked at those things, and I also wanted the perspective instead of looking from this point in my life outward along a timeline to the right, say by convention. I wanted to walk that line all the way to my own physical death, and then look back and have that perspective too to see what it was all about, and what I might have changed. What I and in in terms of a standard, standard being whatever created me or the control system that put me here, however you wish to call it. What what wasn't what was most important to guide me? If I had it to do over again, what would I have done differently? Which means, what would I do differently now?
 
 [02:11:37] Art Bell:  
 Depending on what you believe, you may do it over again.
@@ -2559,7 +2559,7 @@ You've already identified
 Where it is. You've already told us where
 
 [03:16:57] Edward A. Dames:  
-A a wing. But we also said we want to go after it. That's becoming difficult because Kiribati's where it's at. The off the off the, and you can see the exact site if you go to our website. We we actually have X's on what we say is a wing and an engine on the reefs, just to the west of one of the atolls, Kuria, the atoll that's in this decade called Kuria.
+A a wing. But we also said we want to go after it. That's becoming difficult because Kiribati's where it's at. The off the off the, and you can see the exact site if you go to our website. We actually have X's on what we say is a wing and an engine on the reefs, just to the west of one of the atolls, Kuria, the atoll that's in this decade called Kuria.
 
 [03:17:25] Art Bell:  
 You've got a map up there, then.

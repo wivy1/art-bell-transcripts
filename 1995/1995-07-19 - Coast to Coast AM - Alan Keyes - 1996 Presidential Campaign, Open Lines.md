@@ -210,7 +210,7 @@ I think that's important.
 He wants, he says, a timeout, a period for assimilation.
 
 [00:16:31] Alan Keyes:  
-Yeah, I think that that that's important. We cannot shut the door. We can regulate immigration, but immigration is part of the American heritage, and we do not, I believe, have the right to shut our minds to that heritage or our doors to the hopes that this nation necessarily arouses in the hearts and minds of people around the world. And it would be unfair. I mean, all of us are are but some generations removed from being immigrants of one kind or another ourselves.
+Yeah, I think that that's important. We cannot shut the door. We can regulate immigration, but immigration is part of the American heritage, and we do not, I believe, have the right to shut our minds to that heritage or our doors to the hopes that this nation necessarily arouses in the hearts and minds of people around the world. And it would be unfair. I mean, all of us are but some generations removed from being immigrants of one kind or another ourselves.
 
 And I think it's entirely incongruous. It's also just false to blame this country's problems on immigration. You know, if we have a problem, it is a problem with the corruption of our own character, our own standards, our own sense of our moral identity as a people, and that problem wasn't fomented by foreigners. It was fomented by, I don't know, liberal Harvard professors and others who are quite homegrown products, unfortunately.
 
@@ -407,7 +407,7 @@ Your take on the militias and the investigations?
 You know, I think that's partly a phony issue. If there are people who are involved in real law breaking and real crimes, then investigate those crimes and deal with the law breaking. The mere fact that people are part of the militias and are exercising their Second Amendment rights, if they do so within the law, is not an issue at all. And I don't think that it should be raised. But I think the militias are being demonized as part of the campaign to demonize gun ownership overall.
 
 [00:36:43] Art Bell:  
-The anti-terrorism legislation that's pending. I, I recall seeing a militia fellow stand and look a senator in the eye, and say, "If you pass this, it's not a matter of when, or rather if, but only a matter of when," referring to an armed conflict.
+The anti-terrorism legislation that's pending. I recall seeing a militia fellow stand and look a senator in the eye, and say, "If you pass this, it's not a matter of when, or rather if, but only a matter of when," referring to an armed conflict.
 
 [00:36:59] Alan Keyes:  
 Well, you know, I think that the counterterrorism legislation does have in it a lot of off-the-shelf elements that aren't related to really dealing with the problem of terrorism, in which they are giving powers to the president to determine what terrorist groups are in very broad language. But I can think could be dangerous not just to militias, but to anybody who happens to have a political opinion that's adverse to the government in power at the time. And I think that those kinds of steps are not necessary.
@@ -623,7 +623,7 @@ Thirteen.
 [01:10:26] Art Bell:  
 Thirteen. You tell your mom I said hi, and I'll tell both of you now about Shadow. I have never... You know how I picked Shadow? I went down on this tragic day when Ghost left, and for about an hour after the decision, terrible decision, I just, I really didn't know what to think or do, and so I said, "I'm going to go adopt a cat."
 
-I went down to the animal shelter, and we, we looked at, I guess, hundreds of cats. Oh man, there were cats everywhere, and I, I went through them all. There were many, many pitiful, beautiful, cute little cats, and we got to the final. I wanted to see every single one of them. We got to final little shelter area, packed full of cats, and here comes this little black imp of a sort of a waif of a cat, which immediately climbed up me. You know how cats do that, and nuzzled my neck and started licking my ear, and climbed right up on my shoulder.
+I went down to the animal shelter, and we, we looked at, I guess, hundreds of cats. Oh man, there were cats everywhere, and I went through them all. There were many, many pitiful, beautiful, cute little cats, and we got to the final. I wanted to see every single one of them. We got to final little shelter area, packed full of cats, and here comes this little black imp of a sort of a waif of a cat, which immediately climbed up me. You know how cats do that, and nuzzled my neck and started licking my ear, and climbed right up on my shoulder.
 
 [01:11:42] Art Bell:  
 Never seen anything like it. Now, that hasn't changed. This is a cat that has an unnatural love of human beings. I've never seen anything like it. She is such a love bug that it's you know it's driving my other cat totally to distraction, and she's you know I've got a seventeen-pound cat, right? Big one, really a big one, and this little gal, I don't think she could be more than like two, two, three pounds, maybe at the most. She pushes my seventeen-pound cat around like, like he's so much like a dust bunny on the floor. You know, I mean, she just moves him around the house where she wants him. He's scared of her. I don't get it. So they're going through cat adjustment right now. But in answer to your question about Shadow, she's a human being lover. Boy, oh boy, oh boy, is she a lover!
@@ -1610,7 +1610,7 @@ I think that number should be a lot higher because the people doing the poll wer
 [02:14:03] Art Bell:  
 You're probably right, sir. Thank you. I do. I've got a... It's not a real grenade, of course. Maybe it was once. It's got a hole drilled in the bottom of it, but it still looks to all the world like a real grenade. And I don't think there's anything wrong with grenade casings. It's when they're filled with... Well, I guess you can't really have grenades, live grenades, right? I don't think you can. Sure, you can't.
 
-I remember. I'm hesitant to tell this story, but I will. Back in the days when I worked for KDWN in Las Vegas, one day I brought my grenade in, and they were doing a two-person talk show there, and I, I almost can't even remember who the two were. At any rate, I just slid the studio door open, and I rolled this grenade into the room. You know, kind of went tumbling over and over, and came to rest on the floor right in front of the both of them, and it really did elicit quite a reaction. I, I, I really, of course, you don't play those kind of practical jokes anymore. But I did do that, and I've done actually worse.
+I remember. I'm hesitant to tell this story, but I will. Back in the days when I worked for KDWN in Las Vegas, one day I brought my grenade in, and they were doing a two-person talk show there, and I almost can't even remember who the two were. At any rate, I just slid the studio door open, and I rolled this grenade into the room. You know, kind of went tumbling over and over, and came to rest on the floor right in front of the both of them, and it really did elicit quite a reaction. I, I, I really, of course, you don't play those kind of practical jokes anymore. But I did do that, and I've done actually worse.
 
 I have a sad, sick propensity for enjoying practical jokes, though. Believe me, I've had enough played on me, so there's been proper vengeance. I'm sure. No, I never never will forget that. Actually, the expression on their faces-well, it just can't. There's not a word picture in radio that can convey it properly. But when you're a talk show host and you see a grenade rolling across your floor, it was really pretty dirty trick.
 
@@ -2416,7 +2416,7 @@ So this is coming in a lot stronger. Needless.
 Oh yes, KDXU is coming in well. I couldn't get you on KDon very well. It was in and out from this location.
 
 [02:47:05] Art Bell:  
-Oh, KDXU. Listen, Utah is a very difficult area. We, we have an affiliate, of course, in Salt Lake and some others, but St. George was a big old empty spot, and boy, does it get filled by KDXU.
+Oh, KDXU. Listen, Utah is a very difficult area. We have an affiliate, of course, in Salt Lake and some others, but St. George was a big old empty spot, and boy, does it get filled by KDXU.
 
 [02:47:19] Caller 27 (Big Daddy):  
 I say on the the Waco testimony today.

@@ -2740,7 +2740,7 @@ And oh, there was one other thing, if I could quickly. You were talking the othe
 2012, actually.
 
 [02:31:10] Caller 34 (Mike):  
-Yeah, and now to me that doesn't mean that it's the end of the world. It doesn't even mean the it's the end of this. All it means and this is just speculating, that maybe God, you know, doesn't want anybody to know what what's going to happen beyond that time.
+Yeah, and now to me that doesn't mean that it's the end of the world. It doesn't even mean the it's the end of this. All it means and this is just speculating, that maybe God, you know, doesn't want anybody to know what's going to happen beyond that time.
 
 [02:31:29] Art Bell:  
 Could possibly.

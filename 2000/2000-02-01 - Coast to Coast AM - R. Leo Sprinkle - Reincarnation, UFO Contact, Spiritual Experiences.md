@@ -77,7 +77,7 @@ And the literature has changed from tabloid to more middle class literature, and
 So you don't question the fact of a cover-up? You believe that factions at least of our government know.
 
 [00:10:52] R. Leo Sprinkle:  
-One young man asked me, he said, Leo, do you think there's a cover-up? And I said, yes, I think there's evidence for a cover-up at the ET level. I think there's evidence for cover-up at the governmental level. But I said, I know damn well there's cover-up at the personal level. And he looked at me kind of strangely because he just got to tell me, Leo, don't tell anybody about my sighting. So I said, if we don't talk about our personal sightings, then how can we expect people in governmental circles to talk about what they know. So I, I know a lot of people want it to come from the top down, but I think the push is from the bottom up. I think as we, as a humanity, become more and more aware, then we will almost automatically give encouragement to the authorities to release information.
+One young man asked me, he said, Leo, do you think there's a cover-up? And I said, yes, I think there's evidence for a cover-up at the ET level. I think there's evidence for cover-up at the governmental level. But I said, I know damn well there's cover-up at the personal level. And he looked at me kind of strangely because he just got to tell me, Leo, don't tell anybody about my sighting. So I said, if we don't talk about our personal sightings, then how can we expect people in governmental circles to talk about what they know. So I know a lot of people want it to come from the top down, but I think the push is from the bottom up. I think as we, as a humanity, become more and more aware, then we will almost automatically give encouragement to the authorities to release information.
 
 [00:11:36] Art Bell:  
 Academically, just toying with the idea for a moment, if there is a cover up, let us assume for the sake of this discussion there is. Do you think that it is a widespread piece of information within our government or tightly held, even from presidents? What have you? What do you think about that?
@@ -161,7 +161,7 @@ I was in a panel discussion, a NBC TV program in 1966, and Dr. Jim McDonald and 
 Did you have any private conversations that would confirm that for you with him?
 
 [00:22:10] R. Leo Sprinkle:  
-No, we talked briefly as we were in makeup before the show, but it was more about the program and about things that were going on. But I, I know from people who knew him personally. I worked with one woman who was a UFO contactee who later worked with him as a graduate student, and the impression I had, although I can't confirm it, was that he knew more than he was talking about in terms of ET presence.
+No, we talked briefly as we were in makeup before the show, but it was more about the program and about things that were going on. But I know from people who knew him personally. I worked with one woman who was a UFO contactee who later worked with him as a graduate student, and the impression I had, although I can't confirm it, was that he knew more than he was talking about in terms of ET presence.
 
 [00:22:39] Art Bell:  
 Well, you know, in the last few years, he went through a kind of an interesting metamorphosis. He began to change his publicly stated views, and if you read between the lines, or even not so between the lines in The Demon-Haunted World, he was obviously beginning to change as he as he became.
@@ -188,7 +188,7 @@ What they say.
 Yeah, well, that's what everybody wants is the flying saucer to come down and then to step out and talk to whoever thinks he or she is the more important person in the world. And you know, why isn't it coming to me or the White House or whatever? And of course, the people ignore the fact that flying saucers were seen over White House in '52 and.
 
 [00:25:29] Art Bell:  
-Oh, those are are very startling. That's very startling footage. It's actually footage, and you can see them moving around.
+Oh, those are very startling. That's very startling footage. It's actually footage, and you can see them moving around.
 
 [00:25:35] R. Leo Sprinkle:  
 Yes. The physical evidence is overwhelming.
@@ -284,7 +284,7 @@ Oh, it's very strong. I'll just mention some of the lines, and then if it's of i
 Until it was voted out. I hear
 
 [00:35:37] R. Leo Sprinkle:  
-Until right in 500. Well, the there was a council that was supposed to meet with both the Eastern Pope and the Western Pope, and they were going to consider the possibility of eliminating the philosophy of a guy named Origen, O-R-I-G-E-N, marvelous name. And one of the popes wasn't able to attend, according to the documents, and so Christians were left with kind of a chasm between belief and disbelief. Because some people say that Origen's philosophy was was cast out. Some say that it wasn't, and others didn't know. And so many formal doctrines have been described. Of course, later on, one of the emperors decided that reincarnation was out, and so the Cathars in France and other places were punished, tortured, killed, and that seems to be.
+Until right in 500. Well, the there was a council that was supposed to meet with both the Eastern Pope and the Western Pope, and they were going to consider the possibility of eliminating the philosophy of a guy named Origen, O-R-I-G-E-N, marvelous name. And one of the popes wasn't able to attend, according to the documents, and so Christians were left with kind of a chasm between belief and disbelief. Because some people say that Origen's philosophy was cast out. Some say that it wasn't, and others didn't know. And so many formal doctrines have been described. Of course, later on, one of the emperors decided that reincarnation was out, and so the Cathars in France and other places were punished, tortured, killed, and that seems to be.
 
 [00:36:42] Art Bell:  
 Wouldn't that be an expected act of government? to cast that out. In other words, if there's reincarnation, then there is not the control of the fear of God and the burning pit of hell and all the rest of that. Right.

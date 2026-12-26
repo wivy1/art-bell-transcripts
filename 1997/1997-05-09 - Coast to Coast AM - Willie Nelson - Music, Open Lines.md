@@ -53,7 +53,7 @@ And it was good, by the way. Did you enjoy doing that?
 Oh yeah, I really did. Ed Bradley is a really nice guy, and all the guys who worked on we did about three different sessions. They came to Farm Aid, and they came to a place down in Texas at Helotes, Texas, a place called John T. Floore’s Country Store, and they came down and shot the concert. And yeah, I enjoyed it.
 
 [00:03:50] Art Bell:  
-I, I've got, I'm going to tell you the truth, Willie. I was never my early years in radio, and I've been in it like 30 years, you know, spinning records early on that kind of thing. And I was into rock, and I was never a fan of country. Yeah. And one time, in a little California town, in Santa Barbara, there was no other job available, so I went and took a job as a country jock, and I was like a fish out of water. You know, I didn't know the music, I didn't know anything, and when I first got there, I hated it. I hated it because I, I just didn't know the music. But then a funny thing began to happen. You know, as the months went by, I Slowly, and slowly, and slowly began to say, "You know, this is pretty good." And then, pretty soon, I was really liking some of it, and then I was really enjoying it. And I thought, "Oh God, what's happened to me? I've completely changed." And and so it's just it's like a matter of exposure. After a while, I think it happens with nearly any good music. It's like a fine wine, you know. Once you acquire the taste,
+I, I've got, I'm going to tell you the truth, Willie. I was never my early years in radio, and I've been in it like 30 years, you know, spinning records early on that kind of thing. And I was into rock, and I was never a fan of country. Yeah. And one time, in a little California town, in Santa Barbara, there was no other job available, so I went and took a job as a country jock, and I was like a fish out of water. You know, I didn't know the music, I didn't know anything, and when I first got there, I hated it. I hated it because I just didn't know the music. But then a funny thing began to happen. You know, as the months went by, I Slowly, and slowly, and slowly began to say, "You know, this is pretty good." And then, pretty soon, I was really liking some of it, and then I was really enjoying it. And I thought, "Oh God, what's happened to me? I've completely changed." And and so it's just it's like a matter of exposure. After a while, I think it happens with nearly any good music. It's like a fine wine, you know. Once you acquire the taste,
 
 [00:04:58] Willie Nelson:  
 Yeah, if you're exposed to it over a period of time,
@@ -140,7 +140,7 @@ If you have someone there who feeds his family from the land, who drinks the wat
 Ah, you know you're right about that, and I don't know how much you get a chance to hear, but there's some pretty horrible things going on in a lot of our waterways right now because of mass use of pesticides and other things that appeared to be activating organisms that are eventually not going to be real friendly to people at all.
 
 [00:11:39] Willie Nelson:  
-Most farmers who had to use chemicals and pesticides have have done it because the loaning institutes made them do it so that they would be sure to get enough yield per acre to make their loan payment back. They didn't care that they were ruining the soil. They didn't care anything about that.
+Most farmers who had to use chemicals and pesticides have done it because the loaning institutes made them do it so that they would be sure to get enough yield per acre to make their loan payment back. They didn't care that they were ruining the soil. They didn't care anything about that.
 
 [00:12:00] Art Bell:  
 No, they care about the bottom line.
@@ -292,7 +292,7 @@ We could balance the budget in 20 minutes if we, if you, if you just pass the la
 [00:23:00] Willie Nelson:  
 Yeah.
 
-Even when they did that, they made it illegal, and then nobody could use it. The doctors who had been using it had been calling it cannabis, so they were upset when they heard that marijuana and cannabis was the same thing. When they made marijuana illegal, they also made cannabis illegal. So the doctors who had been prescribing various, you know, medicines using cannabis now had to quit. And then, what did our government do? I'm in what seventh or eighth grade in Abbott in school, and the war is breaking out. And all of a sudden, we're out in the gymnasium making rope out of hemp. They made it legal again, and they encouraged our farmers to grow hemp for the war. And so we do have rather a double standard on the issue. It's all politics. If there wasn't so much competition, if hemp didn't replace so many things that I think are are bad for the country or for the land itself. The petrochemicals that we have, you know, when hemp came, when petrochemicals came along, when plastics came along, they replaced everything that was being made by hemp. Cellophane, the dynamite, the first Levi's in this country was made out of hemp.
+Even when they did that, they made it illegal, and then nobody could use it. The doctors who had been using it had been calling it cannabis, so they were upset when they heard that marijuana and cannabis was the same thing. When they made marijuana illegal, they also made cannabis illegal. So the doctors who had been prescribing various, you know, medicines using cannabis now had to quit. And then, what did our government do? I'm in what seventh or eighth grade in Abbott in school, and the war is breaking out. And all of a sudden, we're out in the gymnasium making rope out of hemp. They made it legal again, and they encouraged our farmers to grow hemp for the war. And so we do have rather a double standard on the issue. It's all politics. If there wasn't so much competition, if hemp didn't replace so many things that I think are bad for the country or for the land itself. The petrochemicals that we have, you know, when hemp came, when petrochemicals came along, when plastics came along, they replaced everything that was being made by hemp. Cellophane, the dynamite, the first Levi's in this country was made out of hemp.
 
 [00:24:23] Art Bell:  
 Is that right?
@@ -310,10 +310,10 @@ The sails on the ships that sailed around the world were made out of cannabis. T
 Well, so then why are we so far out of our minds that we're allowing these industrial interests and politicians, with their agenda, to stop this. I mean, we're really out of our minds.
 
 [00:25:37] Willie Nelson:  
-Of course we are, and I think that there's a few positive things that have been happening. California and Arizona, you know, came with some initiatives that passed, and the people there are are beginning to really snap to what's going on and the big conspiracy over the last 50 years, the wool that they pulled over everyone's eyes, just to protect the petrochemical industry. Everything that was made out of hemp is now being made out of plastic.
+Of course we are, and I think that there's a few positive things that have been happening. California and Arizona, you know, came with some initiatives that passed, and the people there are beginning to really snap to what's going on and the big conspiracy over the last 50 years, the wool that they pulled over everyone's eyes, just to protect the petrochemical industry. Everything that was made out of hemp is now being made out of plastic.
 
 [00:26:07] Art Bell:  
-Yeah, that's right. I guess that's a lot of money. You know, I sort of figured years ago. I remember they sort of toyed with the idea of legalizing marijuana, and then we had several Republican administrations, and marijuana got lumped right back in there with all the other hard drugs. And I, I always thought Willie, that was the most dangerous thing in the world, because some little kid somewhere, twelve, thirteen years old, smokes a joint. He finds out he doesn't go out on a rampage. He finds out his brain is not fried eggs. He finds out he was lied to, and so then this little guy, lied to once, finds it pretty easy to try the next thing up the ladder, and and then he's in trouble.
+Yeah, that's right. I guess that's a lot of money. You know, I sort of figured years ago. I remember they sort of toyed with the idea of legalizing marijuana, and then we had several Republican administrations, and marijuana got lumped right back in there with all the other hard drugs. And I always thought Willie, that was the most dangerous thing in the world, because some little kid somewhere, twelve, thirteen years old, smokes a joint. He finds out he doesn't go out on a rampage. He finds out his brain is not fried eggs. He finds out he was lied to, and so then this little guy, lied to once, finds it pretty easy to try the next thing up the ladder, and and then he's in trouble.
 
 [00:26:50] Willie Nelson:  
 That I'm sure that's happened. Just because he was lied to and he couldn't believe what he'd been told anymore.
@@ -358,7 +358,7 @@ And it's being really dishonest. But so what's new?
 Yeah, that is in fact that's almost worth asking about too. I used to talk about politics, you know, a lot, and I was very involved and very much an activist. And it seems like in the last several years, maybe two or three years. All of a sudden, everything they're talking about in Washington, or most of what they're talking about in Washington, isn't or arguing about in Washington isn't even relevant to our lives. I mean, they're academic, I'm right, you're right, left, right arguments that just aren't relevant to our immediate lives anymore. And so, I kind of stopped talking about politics as much as I used to. It just is not important. I mean, it is important if they ever really did anything important.
 
 [00:30:34] Willie Nelson:  
-Yeah, if if the government acted and worked the way that we all thought it was was doing, well, then it would be a good thing. But the way it is working is that it's working for its own selfish interests and has doesn't have the people's interests at heart, and it doesn't take a real smart guy to figure that one out.
+Yeah, if if the government acted and worked the way that we all thought it was doing, well, then it would be a good thing. But the way it is working is that it's working for its own selfish interests and has doesn't have the people's interests at heart, and it doesn't take a real smart guy to figure that one out.
 
 [00:30:56] Art Bell:  
 Tell me something. This place you live in, this bus. Yeah. What's it like? I mean, it's home. It's home most of the year, right?
@@ -478,7 +478,7 @@ I hope not. Well, there's the you know somewhere out there. There's you know a w
 What do you say to those people? You know, I encounter people wanting to be in my business all the time, and I'm always kind of at a loss to tell them or to advise them. And I'm sure you get a million people ask you that question, so maybe you can answer a million questions at once. Now, somebody who wants to be a Willie Nelson someday, at least from a career point of view, what do you tell them?
 
 [00:35:57] Willie Nelson:  
-Well, I tell them if they really want to be something, they can be be that, and if they really have the talent, then there's nothing that can keep them from being that. And regardless of advice I give them, if they really want to do something, they're going to do it on their own. I believe, you know, the old "if you build a house of quality in the woods, the world will be the path to your door." I really believe in that
+Well, I tell them if they really want to be something, they can be that, and if they really have the talent, then there's nothing that can keep them from being that. And regardless of advice I give them, if they really want to do something, they're going to do it on their own. I believe, you know, the old "if you build a house of quality in the woods, the world will be the path to your door." I really believe in that
 
 [00:36:20] Art Bell:  
 One. Well, to me, I had a passion for what I wanted to do, and I loved doing it. And I never really expected anything to come of it, and I didn't care. If you want to know the truth, you know, money wise, I never figured to make much money. Most people in radio don't. Probably most people singing music, you know, and little places every night. They don't make a lot of money either, and the key is not to care. And then somehow or another, when you don't care, it all works.
@@ -2461,7 +2461,7 @@ You can't.
 I go back to that what we talked about before. Fortunately, we're not in control, so I go about my life, and I figure that other people are taking care of me, and I better have some guardian angels, or I'm, you know, I'm in trouble anyway.
 
 [01:57:04] Art Bell:  
-Yeah, that's right. And you just can't let it bother you. I, I finally came to the same conclusion. Just keep doing what you're doing, having fun, and, you know, if the plan is that you exit early, then that's the plan, and you can't do anything about it.
+Yeah, that's right. And you just can't let it bother you. I finally came to the same conclusion. Just keep doing what you're doing, having fun, and, you know, if the plan is that you exit early, then that's the plan, and you can't do anything about it.
 
 [01:57:16] Willie Nelson:  
 Yeah.

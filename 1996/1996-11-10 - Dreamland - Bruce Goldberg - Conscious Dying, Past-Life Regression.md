@@ -1583,7 +1583,7 @@ Yeah, of course you can. But the problem is that Wilder Penfield did that years 
 But why can you do that with electrical stimulation?
 
 [01:22:13] Bruce Goldberg:  
-Because the synapses are are electrochemical, if you will, and the soul is electromagnetic radiation equivalent to a television or radio signal. Yeah. So electricity, being part of electromagnetic, if you will, what you're doing is simply sort of like like static electricity. You're simply if you do enough shocks and if you
+Because the synapses are electrochemical, if you will, and the soul is electromagnetic radiation equivalent to a television or radio signal. Yeah. So electricity, being part of electromagnetic, if you will, what you're doing is simply sort of like like static electricity. You're simply if you do enough shocks and if you
 
 [01:22:31] Art Bell:  
 Sense. Makes sense. He said, "Father said, nitroglycerin for the soul." How would you respond to that?

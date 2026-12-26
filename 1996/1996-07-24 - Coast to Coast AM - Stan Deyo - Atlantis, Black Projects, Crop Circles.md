@@ -245,13 +245,13 @@ Well, it's kind of hard to say at the moment. The data I've been getting has had
 Yes,
 
 [00:29:06] Stan Deyo:  
-Is that there are a number of thermal increases north and west of the Great Lakes, up near Canada, which are huge thermal increases, and one that seems to just keep going and keep going down in the Baja Bay area. I don't know what is causing that, but certainly the changes are are reaching out from there west to Hawaii. And as you are aware, I'm sure Hawaii has had 1,500 earthquakes in the last week south of the main island.
+Is that there are a number of thermal increases north and west of the Great Lakes, up near Canada, which are huge thermal increases, and one that seems to just keep going and keep going down in the Baja Bay area. I don't know what is causing that, but certainly the changes are reaching out from there west to Hawaii. And as you are aware, I'm sure Hawaii has had 1,500 earthquakes in the last week south of the main island.
 
 [00:29:34] Art Bell:  
 I am aware. Yes, does that that that would be volcanic related stuff, wouldn't it?
 
 [00:29:39] Stan Deyo:  
-That's correct. There's a subsea volcano that's I think it's about 3,000 feet the top of 3,000 feet under or something like that under the ocean surface is apparently about to build again. It may just be a magma flow, or it could be a disruptive explosion. But certainly, my spotters who live On the island and near Kilauea, the Kilauea vent are are keeping a close eye because it's going to rock their boat if it's anything bigger.
+That's correct. There's a subsea volcano that's I think it's about 3,000 feet the top of 3,000 feet under or something like that under the ocean surface is apparently about to build again. It may just be a magma flow, or it could be a disruptive explosion. But certainly, my spotters who live On the island and near Kilauea, the Kilauea vent are keeping a close eye because it's going to rock their boat if it's anything bigger.
 
 [00:30:09] Art Bell:  
 Stan, hey, I've got an idea. What what are you in the middle of right now?
@@ -1024,7 +1024,7 @@ Wow, boy, that's a whoever that is has done his homework. Yes, he's talking abou
 Stan, I've had this material for some time now. Unfortunately, I've managed before it got too public to get it scattered geographically and in various scientific hands, the question I've got for you is: What do you think they in quotes? How do you think they in quotes are going to react to this breaking story as it continues?
 
 [01:19:01] Stan Deyo:  
-Art, I'm not sure that they are going to be that unhappy about it. Really, I've maintained for some time that when the announcement does come of what what's been covered up, it's going to have to be done in a manner to avoid, you know, the the plebs picking up their pitchforks and storming on Washington. It's got to be done in a manner that they will accept the fact that they haven't been told for so long, as whatever excuse put forward is is is acceptable. And I think perhaps they may protest a bit. They may protest loudly, but I think they will let it come out in that respect and let the people think they've won the battle and and feel justified or vindicated from it.
+Art, I'm not sure that they are going to be that unhappy about it. Really, I've maintained for some time that when the announcement does come of what's been covered up, it's going to have to be done in a manner to avoid, you know, the the plebs picking up their pitchforks and storming on Washington. It's got to be done in a manner that they will accept the fact that they haven't been told for so long, as whatever excuse put forward is is is acceptable. And I think perhaps they may protest a bit. They may protest loudly, but I think they will let it come out in that respect and let the people think they've won the battle and and feel justified or vindicated from it.
 
 [01:19:40] Art Bell:  
 Another question, Stan, might be: I wonder if they, in in our quotes, are the ones who sent it to me.
@@ -1854,7 +1854,7 @@ Wow.
 Stan, what is what what could occur with that volcano? I mean, this man obviously wants to know.
 
 [01:55:55] Stan Deyo:  
-Well, gosh, I don't even know what's happening there, other than the earthquakes. Normally, before any volcano, you will get tremors as the magma moves up and starts to push on the plug to release. You can have a nice, gentle magma-not eruption, but like flow, you know, just a pyroclastic flow come up and build higher and higher mountains, and that's a nice way for the pressure to leak. If, however, some water leaks in, or there's a cavity of water down near the pyroclastic flow, you could have have an explosive volcano, which would then make this sudden wave that they're worried about, and could wet a few feet or more.
+Well, gosh, I don't even know what's happening there, other than the earthquakes. Normally, before any volcano, you will get tremors as the magma moves up and starts to push on the plug to release. You can have a nice, gentle magma-not eruption, but like flow, you know, just a pyroclastic flow come up and build higher and higher mountains, and that's a nice way for the pressure to leak. If, however, some water leaks in, or there's a cavity of water down near the pyroclastic flow, you could have an explosive volcano, which would then make this sudden wave that they're worried about, and could wet a few feet or more.
 
 [01:56:41] Art Bell:  
 All right, caller. Well, the best thing to hope for is a new Hawaiian island. Yeah. Thank you very much for the call, and good luck. East of the Rockies, you're on the air with Stan Deyo in Perth, Australia. Hello.
@@ -2670,7 +2670,7 @@ Yay! I hear that. A acquaintance of mine, a friend of mine I work with, also liv
 It is. Right now to be honest with you. You know we're near Death Valley. Right. And without water out here right now, it lives up to its name, and you wouldn't last very long. It's going to like 118 during the day.
 
 [02:34:01] Caller 41 (Jim):  
-Hey, I'm an Arizona desert rat myself. I really am. Listen, Art, I got a couple of comments concerning the the 800 Downing flight, and there's a lot of things that been been said about it, but I think that that if it was a a Stinger missile that brought it down, or a missile,
+Hey, I'm an Arizona desert rat myself. I really am. Listen, Art, I got a couple of comments concerning the the 800 Downing flight, and there's a lot of things that been said about it, but I think that that if it was a a Stinger missile that brought it down, or a missile,
 
 [02:34:31] Art Bell:  
 Yes,
@@ -3078,7 +3078,7 @@ So if it was pinging, how could it suddenly stop?
 There's too many. There's a lot of inconsistencies, and I really, I really feel for those families that are having to go through this. That it's just totally...
 
 [02:47:33] Art Bell:  
-Of course, now they've got the black boxes, so I, I would hope for everybody's sake that if there is information, and there should be important information to glean from them, that we get it quickly.
+Of course, now they've got the black boxes, so I would hope for everybody's sake that if there is information, and there should be important information to glean from them, that we get it quickly.
 
 [02:47:47] Caller 45 (Bob):  
 Okay. Well, it's just the caveat that they threw on the news that they're hoping they can get some stuff out is what it amounts to. So they even leaving themselves an out in the event that they're damaged or to such a point where they can't even.

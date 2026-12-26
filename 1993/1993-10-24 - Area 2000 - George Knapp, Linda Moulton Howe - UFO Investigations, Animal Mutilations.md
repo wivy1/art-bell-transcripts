@@ -1209,7 +1209,7 @@ Well, again, that's put together by some people here in Nevada that I had some b
 Very lengthy. Yes,
 
 [01:37:39] George Knapp:  
-I think it's like a lot of other things in the UFO field that there's- it's a mixture of stuff that can be supported and stuff that's a lot of speculation and it's important for the reader to know the difference between the two. It's- I can't tell you page for page what what's true and what's not because I don't know I have access to all that information. But
+I think it's like a lot of other things in the UFO field that there's- it's a mixture of stuff that can be supported and stuff that's a lot of speculation and it's important for the reader to know the difference between the two. It's- I can't tell you page for page what's true and what's not because I don't know I have access to all that information. But
 
 [01:37:57] Caller 15:  
 Well, was there a place called Paradox out in Nevada?

@@ -1981,7 +1981,7 @@ Right.
 Not so far. Not so far out. You know, one of the original Survivor contestants has sued the show.
 
 [02:00:26] Art Bell:  
-Oh yeah, I've heard about what what's going on there.
+Oh yeah, I've heard about what's going on there.
 
 [02:00:29] Burt Kearns:  
 Well, Stacey Stillman, who actually is an attorney, she was booted from the island in the third episode.

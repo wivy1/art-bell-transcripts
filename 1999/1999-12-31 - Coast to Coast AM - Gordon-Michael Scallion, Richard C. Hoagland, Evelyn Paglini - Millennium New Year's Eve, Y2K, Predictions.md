@@ -317,7 +317,7 @@ And you know.
 The Japanese tried it. I mean, some of the best have tried it. They can't do it. Yeah. No, we know that. That's true. You said you intrigued me to bend time. Toward what end? Why were they doing that?
 
 [00:41:36] Gordon-Michael Scallion:  
-It was a time. It was a time of a spiritual high. Atlantis was was being destroyed. The last time it was destroyed, it was destroyed because the plate that supported the last remaining island, and that island would have been perhaps the size of maybe twice the size of and and it was on kind of a shelf, and there was an upheaval in the earth that caused it to be a huge sinkhole.
+It was a time. It was a time of a spiritual high. Atlantis was being destroyed. The last time it was destroyed, it was destroyed because the plate that supported the last remaining island, and that island would have been perhaps the size of maybe twice the size of and and it was on kind of a shelf, and there was an upheaval in the earth that caused it to be a huge sinkhole.
 
 [00:42:10] Art Bell:  
 They saw this coming.
@@ -527,7 +527,7 @@ There's several levels. One is that the magnetic field itself of the Earth could
 It's unbelievable.
 
 [01:11:57] Gordon-Michael Scallion:  
-Well, that is not caused by global warming. I mean, I mean, it's just-it's just not even physically possible. If you study the satellite photos, you see that that the melt-off is coming beneath it, not above it. So, I believe what's happened is that the Earth's core itself has has shifted its position relative to the mantle of the Earth.
+Well, that is not caused by global warming. I mean, I mean, it's just-it's just not even physically possible. If you study the satellite photos, you see that that the melt-off is coming beneath it, not above it. So, I believe what's happened is that the Earth's core itself has shifted its position relative to the mantle of the Earth.
 
 [01:12:19] Art Bell:  
 Well, now you're right about that because they said the thickness of the ice at the Arctic is 40% less than two decades ago. Now, that-that's incredible. That's an incredible amount of fresh water suddenly going into the the Arctic Ocean. That's just incredible amount. And
@@ -635,7 +635,7 @@ Mhm.
 And that's been going on in the last couple of years.
 
 [01:23:06] Gordon-Michael Scallion:  
-Yeah, in my map, future map of the world, I said things to look for is that we would have these magnetic shifts of about seven, seven to eight degrees, and there would be a series of three of these things that would occur. What that means is is that should that occur, should we have a major, a significant shift? There's two kinds of shift. One is a magnetic shift where the pole shifts, and we have lots of scientific evidence that that's occurred hundreds, if not thousands, of times in the past. We know that through core samples that we that they've drilled deep in the earth, studying magnetite, and they can tell the direction of the magnetic field. So we know it has shifted. We have no evidence whatsoever that the Earth itself has has tumbled in space, which would be a geophysical shift where the whole Earth itself kind of shifts over. So, my information is kind of focused on the magnetic shifts being being triggered by solar activity. So that's been a constant in my information. What it means is that we would immediately change weather patterns in a matter of hours. Hours.
+Yeah, in my map, future map of the world, I said things to look for is that we would have these magnetic shifts of about seven, seven to eight degrees, and there would be a series of three of these things that would occur. What that means is is that should that occur, should we have a major, a significant shift? There's two kinds of shift. One is a magnetic shift where the pole shifts, and we have lots of scientific evidence that that's occurred hundreds, if not thousands, of times in the past. We know that through core samples that we that they've drilled deep in the earth, studying magnetite, and they can tell the direction of the magnetic field. So we know it has shifted. We have no evidence whatsoever that the Earth itself has tumbled in space, which would be a geophysical shift where the whole Earth itself kind of shifts over. So, my information is kind of focused on the magnetic shifts being being triggered by solar activity. So that's been a constant in my information. What it means is that we would immediately change weather patterns in a matter of hours. Hours.
 
 [01:24:23] Gordon-Michael Scallion:  
 We could see a shifting of seasons, for example. It could be that severe.
@@ -6469,7 +6469,7 @@ Yeah. Well, I live on a fly-in remote lake. In fact, there's I don't have anybod
 So you're using what?
 
 [06:15:43] Art Bell:  
-You obviously don't have have a telephone there. No,
+You obviously don't have a telephone there. No,
 
 [06:15:46] Caller 59 (Ron):  
 Actually, you know, I used to have a radio telephone, and I bought this cell phone, and I bounce off of the mountain and pick the signal up from the tower here at Fairbanks.

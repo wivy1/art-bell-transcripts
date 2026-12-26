@@ -101,7 +101,7 @@ This is my information, and I will share exactly politically what is important t
 Yeah, go on, Richard, go on.
 
 [00:16:02] Richard C. Hoagland:  
-Well, now that you have have mentioned his name, this individual turns out to have a very, very important lineage out of Egypt. His father was a renowned Egyptologist. He goes to university in Europe. He then shows up in the United States in the 1960s. He becomes attached to the NASA program. Winds up being pivotal in the site selection of the landing sites on the moon and the landing sites of the unmanned spacecraft on Mars. He then leaves NASA and goes into the private university system. In fact, he's at Boston University, just down the hall from Robert Schoch. I understand. Sorry, I understand that he
+Well, now that you have mentioned his name, this individual turns out to have a very, very important lineage out of Egypt. His father was a renowned Egyptologist. He goes to university in Europe. He then shows up in the United States in the 1960s. He becomes attached to the NASA program. Winds up being pivotal in the site selection of the landing sites on the moon and the landing sites of the unmanned spacecraft on Mars. He then leaves NASA and goes into the private university system. In fact, he's at Boston University, just down the hall from Robert Schoch. I understand. Sorry, I understand that he
 
 [00:16:46] Robert Bauval:  
 Founded the remote sensing institute at Boston. Did yes, yes, he did.

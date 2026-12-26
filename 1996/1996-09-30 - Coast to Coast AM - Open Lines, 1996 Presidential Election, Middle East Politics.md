@@ -1084,7 +1084,7 @@ You? Excuse me. How old are you? I'm 23 years
 Old. 23. have you been invited to these parties? I mean, you're really aware of them.
 
 [01:17:17] Caller 17 (Matt):  
-It's at one time I had went last year, and what I saw there was something that it was just incredible because when I went there, I went there with a group of friends that had had asked me to go, and we received an underground flyer. And when I went in, it seemed like you know everybody was decked out in the punk rock type of look, and the whole party was just completely dark. It had just this one tempo going throughout throughout the party, and everybody was pretty much mesmerized by the beat of the music. I know it sounds sounds off the wall, but And everybody was was popping, you know, their drugs and whatnot, and they seem to be ranging from the ages of fifteen to, at least to even thirty, forty year old people, and it's just like a real big drug mecca.
+It's at one time I had went last year, and what I saw there was something that it was just incredible because when I went there, I went there with a group of friends that had asked me to go, and we received an underground flyer. And when I went in, it seemed like you know everybody was decked out in the punk rock type of look, and the whole party was just completely dark. It had just this one tempo going throughout throughout the party, and everybody was pretty much mesmerized by the beat of the music. I know it sounds sounds off the wall, but And everybody was was popping, you know, their drugs and whatnot, and they seem to be ranging from the ages of fifteen to, at least to even thirty, forty year old people, and it's just like a real big drug mecca.
 
 [01:18:13] Art Bell:  
 Well, nothing has changed. I mean, there may be a new name, but doing drugs is doing drugs. But it sounds to me like you're doing more ranton than raven.
@@ -1636,7 +1636,7 @@ No, that's actually fairly comparable, isn't it?
 Yeah, rent I found is pretty comparable, but food and just daily necessities like gasoline and you know whatever you might need usually is quite a bit more expensive.
 
 [01:51:48] Art Bell:  
-Now you obviously are fluent in Japanese, but I found when I was there, and I attained a fair amount of fluency when I was there, but I, I found that Japanese for the most part think that Americans are crazy.
+Now you obviously are fluent in Japanese, but I found when I was there, and I attained a fair amount of fluency when I was there, but I found that Japanese for the most part think that Americans are crazy.
 
 [01:52:04] Caller 25:  
 Yeah, well, they have a lot of misconceptions about Americans. Like a lot of people often ask me if I have a gun, which I'm sure a lot of Americans do, but not everybody. And I, I often get asked, yeah, do you have a gun, and how many guns do you own, and you know, do you sleep with your shoes on? What
@@ -1663,7 +1663,7 @@ Yeah, some. It's not my favorite food, but I can eat it.
 I got burned out on sushi when I was there, so I don't need it anymore. Well, listen, my friend, is is Sapporo? I've never been to Sapporo. Is it a pretty city?
 
 [01:53:17] Caller 25:  
-Yeah, it's. I've lived in. I've been the most everywhere around Japan, and this is the most unique place in Japan I've ever been. the The streets are are wide, like wider than the streets I'm used to in Portland. The scenery is beautiful, and the trees are really green. The only problem is it starts to snow in November, and I heard it doesn't stop until April. So I'm not really looking forward to that, but it's a really nice place.
+Yeah, it's. I've lived in. I've been the most everywhere around Japan, and this is the most unique place in Japan I've ever been. the The streets are wide, like wider than the streets I'm used to in Portland. The scenery is beautiful, and the trees are really green. The only problem is it starts to snow in November, and I heard it doesn't stop until April. So I'm not really looking forward to that, but it's a really nice place.
 
 [01:53:45] Art Bell:  
 Well, listen. Will you do me a favor? And how much longer are you going to be over there?
@@ -1842,7 +1842,7 @@ Well, that's when it comes on, eh? That's
 Right,
 
 [02:02:17] Caller 28 (Roper):  
-Right on. Great, I'd love to listen to the program, and I did talk to them some time ago about carrying the program because they also affiliated with some Vancouver network and some other Canadian stations. But the reason I'm phoning, I had this-the mysteries of the pyramid and the Sphinx have have been attractive to me for many years, and
+Right on. Great, I'd love to listen to the program, and I did talk to them some time ago about carrying the program because they also affiliated with some Vancouver network and some other Canadian stations. But the reason I'm phoning, I had this-the mysteries of the pyramid and the Sphinx have been attractive to me for many years, and
 
 [02:02:44] Art Bell:  
 Oh yes,

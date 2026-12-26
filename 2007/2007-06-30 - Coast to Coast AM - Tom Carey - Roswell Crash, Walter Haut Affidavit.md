@@ -578,7 +578,7 @@ Yes.
 Huh. And what kind of reaction have you been getting to that last chapter?
 
 [01:04:32] Tom Carey:  
-Well, Don and I have been getting a lot of emails, and all of them are outstanding. I mean, the feedback has been outstanding. But what's interesting is that while the media seems to have latched on to the sealed statement, the emails that we're getting are are more just about the wealth of information, the wealth of new information in the book. The sealed statement we put in there to be the crown jewel of the book, and placing it last for best effect. But
+Well, Don and I have been getting a lot of emails, and all of them are outstanding. I mean, the feedback has been outstanding. But what's interesting is that while the media seems to have latched on to the sealed statement, the emails that we're getting are more just about the wealth of information, the wealth of new information in the book. The sealed statement we put in there to be the crown jewel of the book, and placing it last for best effect. But
 
 [01:05:12] Art Bell:  
 Well, you understand, don't you, why it's such a big deal? I mean,
@@ -1295,7 +1295,7 @@ Oh, absolutely, absolutely. He was a stand-up guy. I mean, none of those men, no
 And is there anything your dad told you you haven't made public?
 
 [02:06:54] Caller 8 (John):  
-Ah, he told me pretty much what Walter Haut had said. Walter and and my dad were were friends, good friends, and and Walter had told my dad about the bodies and about what he had seen, and my dad told me about that.
+Ah, he told me pretty much what Walter Haut had said. Walter and and my dad were friends, good friends, and and Walter had told my dad about the bodies and about what he had seen, and my dad told me about that.
 
 [02:07:09] Art Bell:  
 Wow!

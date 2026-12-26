@@ -236,7 +236,7 @@ Well, not really. If you know, if the energy that you pick up from the ghosts ar
 Well, that's important.
 
 [00:19:58] Sharon Gill:  
-Not at all. We, we would watch to see what was going to happen next. The noises would occur every night in the basement. We would go down the next day to see what had been moved. What it sounded like the place was falling apart at night, and in the morning there wasn't a thing changed, and we never felt intimidated. It was more like a game to see what would happen next. And these are the kinds of stories that we've encountered over the last two years.
+Not at all. We would watch to see what was going to happen next. The noises would occur every night in the basement. We would go down the next day to see what had been moved. What it sounded like the place was falling apart at night, and in the morning there wasn't a thing changed, and we never felt intimidated. It was more like a game to see what would happen next. And these are the kinds of stories that we've encountered over the last two years.
 
 [00:20:25] Art Bell:  
 Well, again, no offense, but in every movie I've ever seen, the basement is not the source of good things.
@@ -531,7 +531,7 @@ I would think so. Now, now sometimes it's hard to confuse. Now, it's not. It's d
 Well, how do you delineate? In other words, how do you know whether you're dealing with residual energy or an absolute entity?
 
 [00:40:08] Dave Oester:  
-From our experiences, but the only way you can tell is if you have poltergeist events take place, if pranks are, are being played, or you notice unusual events taking place, where an imprint of a residual energy is always there. It doesn't go away, and yet, if you have a poltergeist present, almost always it's like they go in cycles. There'll be a period of time when there's no activity whatsoever, dead as a doornail, and then a little while later it gets very, very active, and that dies down and goes dormant.
+From our experiences, but the only way you can tell is if you have poltergeist events take place, if pranks are being played, or you notice unusual events taking place, where an imprint of a residual energy is always there. It doesn't go away, and yet, if you have a poltergeist present, almost always it's like they go in cycles. There'll be a period of time when there's no activity whatsoever, dead as a doornail, and then a little while later it gets very, very active, and that dies down and goes dormant.
 
 [00:40:48] Sharon Gill:  
 That's what's - that's what's happened at the artisan craft store. It has been very quiet for a long period of time, and now the activity is slowly picking up again. And that was why they called us last week to come in.
@@ -592,7 +592,7 @@ In your description of ghosts in the first place, you describe them as confused,
 Not if it doesn't want to go. You know, the belief systems of ghosts and the belief systems of we humans are can be quite a bit different. You know, if someone lived, let's say they were a Chinese and they practiced the, the Buddhist or the Hindu belief system, and they died, practicing some type of a Christian exorcism isn't going to make any difference to them because they don't accept that. Huh? You know, they leave when they want to leave. It's been our experience that a lot of times these that when they're ready to go, they're ready to go, and just by talking to them, they'll leave.
 
 [00:46:30] Art Bell:  
-Well, what about the famous old movie, The Exorcist? Based, by the way, I understand on a true story from St. Louis, or the St. Louis area, and there, of course, it became possession. Have you ever seen an entity move into, or have, have you investigated a case of possession?
+Well, what about the famous old movie, The Exorcist? Based, by the way, I understand on a true story from St. Louis, or the St. Louis area, and there, of course, it became possession. Have you ever seen an entity move into, or have you investigated a case of possession?
 
 [00:46:54] Dave Oester:  
 No, we have not.
@@ -733,7 +733,7 @@ As you go further under the stage, there are tunnels that run like a maze under 
 Okay, Dave.
 
 [00:59:18] Dave Oester:  
-Mine also occurred in the same building. We - I had to take the camera down into the what they call the ice room where they keep the ice machine, and that is the domain that Paul hangs out in. And one of their previous employees had had blocked open the door with a five-gallon paint can, a bucket in actuality, and while she was getting the ice, Paul moved that five-gallon bucket and slammed the door shut on her and locked her in. There's no lights in that room; it's pitch black.
+Mine also occurred in the same building. We - I had to take the camera down into the what they call the ice room where they keep the ice machine, and that is the domain that Paul hangs out in. And one of their previous employees had blocked open the door with a five-gallon paint can, a bucket in actuality, and while she was getting the ice, Paul moved that five-gallon bucket and slammed the door shut on her and locked her in. There's no lights in that room; it's pitch black.
 
 And so that's the room I chose to go into because I had to change the infrared, which as you know, has to be done in total blackness. And so I'd walked in, probably about 15 feet to a table, and then I had the door closed and walked to the table and I unloaded the infrared that was in there and loaded some more. And as I turned to leave, I literally felt a cold air, a breath of cold air, on the back of my neck. My hair on the back of my neck literally stood up, just like you know I'd see in the movies or something. And I was thinking, “My gosh, this can’t be happening.” And I, it was everything I could do to keep from turning around because I did not want to know what was behind me. I couldn't see it, but I didn't want to. I just didn't want to know. I walked as fast as I could to the door because it just really it chilled me to the bones, and I've been to Vietnam. I've been - I've been around. That's the first time that I was literally frightened so deeply of something that I couldn't see.
 
@@ -841,7 +841,7 @@ Exactly.
 Our or here.
 
 [01:08:17] Sharon Gill:  
-Children overall at a young age are able to see into the infrared range where we as adults have, have grown so far past that we've lost the ability. Animals, cats especially, react.
+Children overall at a young age are able to see into the infrared range where we as adults have grown so far past that we've lost the ability. Animals, cats especially, react.
 
 [01:08:37] Art Bell:  
 It is true about cats. Oh yes. Hold on just a moment. We'll be right back to you. I have cats and I can certainly confirm that. Cats are very sensitive to areas and things that we know nothing about. Can't hear, can't feel, can't see. I don't know what that says about cats, but I believe it to be true.
@@ -1007,7 +1007,7 @@ By a major international company, and it was built on sacred Indian burial groun
 Oh no!
 
 [01:16:25] Dave Oester:  
-They hid the fact. Besides the fault line, we'll talk about that. But they, they excavate the bones and artifacts and kept it hid from the public.
+They hid the fact. Besides the fault line, we'll talk about that. But they excavate the bones and artifacts and kept it hid from the public.
 
 That nuclear facility is no longer online. It was plagued from the day one that it was built with problems, substandard material. It just had nothing but problems. It only ran for a couple years before it was finally, you know, I mean, it was always the offline more than it was online, and you know, I never given it much thought to your question there. Perhaps by being built on the sacred burial grounds, there's a lot of restless spirits who really resented what was being done. I mean, you never can tell.
 

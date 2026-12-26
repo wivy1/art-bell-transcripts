@@ -1538,7 +1538,7 @@ It became the county's health and mental services building for, I believe, 25 ye
 Oh. So they thought it was haunted.
 
 [01:30:44] Brendan Cook:  
-Oh yeah yeah. She, she actually at the time thought she was going crazy because she was about the last person that would ever believe in ghosts. But
+Oh yeah yeah. She actually at the time thought she was going crazy because she was about the last person that would ever believe in ghosts. But
 
 [01:30:55] Art Bell:  
 I'm curious. Let's say this particular instance, they invite, they think it's haunted. They invite you. You get these EVPs. No doubt, you go back as a courtesy and you play the EVPs for these people. How do they react?

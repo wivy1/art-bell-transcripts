@@ -459,7 +459,7 @@ I have no idea. I assume not.
 Does he act as though he knows?
 
 [00:36:29] Mike:  
-From the onset, he's a very suspicious individual. He, he, he appears to be soldier-like. He's very wary. He's very cautious where he goes. I don't- I assume he doesn't know he is under surveillance. We've been very careful with that.
+From the onset, he's a very suspicious individual. He appears to be soldier-like. He's very wary. He's very cautious where he goes. I don't- I assume he doesn't know he is under surveillance. We've been very careful with that.
 
 [00:36:45] Art Bell:  
 Well, there must be dual surveillance going on because you are surveilling as you, you say the FBI is.
@@ -1071,10 +1071,10 @@ That's where I think the problem is.
 I see. All right. Let's say I'm Bernard Shaw from CNN, and I come to you and I say, "Look, Mike, we're a big network. We want to run with your story. We need to know what you know. We need to know about your sources. We will keep them as close to the chest as you have. I don't know what kind of promises you've made to your sources. Maybe you can tell us that, and maybe that's why you can't do it." But if I'm Bernie Shaw, what do you tell me?
 
 [01:18:36] Mike:  
-It's this simple. I, we've- not only myself, but Jayna Davis herself has has guaranteed these people absolute no, you know, no, no releasing of any of their information to anybody other than the FBI. Period, and it's unconditional. We cannot waver from that. Our word is, you know, our integrity and our word is all we have.
+It's this simple. I, we've- not only myself, but Jayna Davis herself has guaranteed these people absolute no, you know, no, no releasing of any of their information to anybody other than the FBI. Period, and it's unconditional. We cannot waver from that. Our word is, you know, our integrity and our word is all we have.
 
 [01:18:57] Art Bell:  
-And I, I commend you for standing on that. And then I all of a sudden think I do understand the hesitation of some of the major networks to go because you can't give them, you really can't give them what you've got, can you?
+And I commend you for standing on that. And then I all of a sudden think I do understand the hesitation of some of the major networks to go because you can't give them, you really can't give them what you've got, can you?
 
 [01:19:09] Mike:  
 No, sir. They'd have to be going on our word, and and there's been so much disinformation and misinformation out there from, you know, you know everything out there already that you know has been reported.
@@ -1872,7 +1872,7 @@ All right, I've got to go. I'm sorry. She's just not making her point quickly en
 [02:10:39] Mike:  
 Yes, I do. Basically, just to remember, it's, it's not a- it's not a country issue. It's not a nationality issue. It's an issue of a crime. We're not- not for people not to look at it as, as, you know, you know, somebody from another country possibly you know could be involved in this. It's, it's not that. It's just about justice. Period. And no matter who might be, like I said earlier, Art, if it was my neighbor, it wouldn't matter to me. I mean, it's, it's, it's nothing but, but about the truth.
 
-And I wanted to come on the show because some comments were made and some things were being made that were, were untrue. And I thought, well, if you're going to go ahead and talk about it, you might as well talk about the truth because that's how things get twisted out. And you're the only talk show that we've talked in depth, you know, period, about, and, and I think your listeners would appreciate that.
+And I wanted to come on the show because some comments were made and some things were being made that were untrue. And I thought, well, if you're going to go ahead and talk about it, you might as well talk about the truth because that's how things get twisted out. And you're the only talk show that we've talked in depth, you know, period, about, and, and I think your listeners would appreciate that.
 
 [02:11:28] Art Bell:  
 I do appreciate it. We're going to stay on this story. It's obvious you're going to stay on this story, and Mike, I'll stay in touch with you when more breaks. We'll talk with you again. Wonderful. Thank you, Mike. Thank you for your time. Good morning.
@@ -2055,7 +2055,7 @@ Sure, of course he could be. How am I to know?
 Because that it's an awful inflammatory statement. You know, there's a lot of people. Well, especially from I don't want to pick on a war, but
 
 [02:25:16] Art Bell:  
-All right, but let all right, hold it. Let me stop you there for a second. The whole story is inflammatory. There's no question about it-a foreign connection and all the rest of it. However, he didn't say anything that Channel Four KFOR Television has has not been reporting.
+All right, but let all right, hold it. Let me stop you there for a second. The whole story is inflammatory. There's no question about it-a foreign connection and all the rest of it. However, he didn't say anything that Channel Four KFOR Television has not been reporting.
 
 [02:25:35] Caller 19 (Lloyd):  
 Okay, I was just thinking that there might be still some Vietnam veterans and maybe some people that really got hurt in the Persian Gulf War. That was, you know, in the Air Force, still had access to, I'll just call it high-powered weapons that could possibly go over and say, hey, you know, Baghdad doesn't need to exist anymore.
@@ -2250,7 +2250,7 @@ Fine.
 Art, I have a question. You know, we were talking about the, the guy from Iraq. I suppose- Doesn't he have a- Does- How did he get a visa? Get from Iraq to America?
 
 [02:37:47] Art Bell:  
-Sir. Sir, you're asking me a question I, I don't have the answer to. I, I will tell you this. I believe that at the very beginning of the Desert Storm War, we dropped a lot of leaflets behind the lines of the Iraqi soldiers, telling them-
+Sir. Sir, you're asking me a question I don't have the answer to. I, I will tell you this. I believe that at the very beginning of the Desert Storm War, we dropped a lot of leaflets behind the lines of the Iraqi soldiers, telling them-
 
 [02:38:06] Caller 25 (Charles):  
 Yes.
@@ -2654,7 +2654,7 @@ So I don't know about that. But I'll tell you, I'll tell you this much: he has a
 Yeah, you know, I think that's one of the things that I admire about him is that he does say what he thinks.
 
 [02:58:51] Caller 31 (Charlie Liberal):  
-Yeah, which will get you- which in a political election is something you don't want to do. I think that he, he would not match up well with Bill Clinton.
+Yeah, which will get you- which in a political election is something you don't want to do. I think that he would not match up well with Bill Clinton.
 
 [02:58:58] Art Bell:  
 And never really say what you think of political campaign. You must lie to win, right?
@@ -3058,7 +3058,7 @@ Well, I mean, first of all, it's fair to say that even the FBI, we would hope, s
 Secondly, if you listen, Mike said that they laid it out for the FBI, and the FBI said, “We can't confirm or deny it, but, you know, you go ahead with your report. We're not saying don't run it.” So, you know, you can either draw conclusions from that or not.
 
 [03:18:24] Caller 39:  
-Well, in other words, they, they could go ahead and publish it, but they just were hanging out in the air.
+Well, in other words, they could go ahead and publish it, but they just were hanging out in the air.
 
 [03:18:29] Art Bell:  
 FBI didn't either endorse or say, “Don't run it,” or, you know, took really no position at all.

@@ -293,7 +293,7 @@ Well, it's pretty pretty wild thinking, and it's quite controversial.
 Well, there's another question: How do your colleagues generally accept this?
 
 [00:42:34] John Kierein:  
-Well, you know, it it is it's very foreign to a lot of them. Even though you know there are people like Compton, who's a Nobel Prize winner, who says that the Compton effect red shift was was what caused the red shift on the sun, and-
+Well, you know, it it is it's very foreign to a lot of them. Even though you know there are people like Compton, who's a Nobel Prize winner, who says that the Compton effect red shift was what caused the red shift on the sun, and-
 
 [00:42:49] Art Bell:  
 Right.
@@ -328,7 +328,7 @@ Listen to this. Art, the discovery of the cosmic microwave background radiation 
 Well, you know, he He's a big bang creationist, as far as I'm concerned. You talk about the Christian beliefs and that sort of stuff. I guess you know these creationist people who think that the universe was created in a big bang, or they treat it as a religion, and they won't really look at the facts. If you know the 3 degree Kelvin background, when you extend it out to these long wavelengths that Reber's been measuring, is not 3 degrees at all, but it's 50,000,000 degrees. And I don't know how he explains that. He only wants to look in a very narrow part of the spectrum, in the in the mic in the microwave centimeter wavelengths.
 
 [00:50:36] Art Bell:  
-John, are are you a creationist?
+John, are you a creationist?
 
 [00:50:37] John Kierein:  
 No.
@@ -659,7 +659,7 @@ Hello, Mike.
 I have a question for your guest. What does he think about Sir Frederick Hoyle's steady state theory? And another question: Would the mass of the object being observed affect the light spectrum, the Doppler shift?
 
 [01:13:59] John Kierein:  
-Okay. The first part had to do with Freddie Hoyle's steady state theory, and Fred was on the right track when he introduced that. He really felt what what keyed him on this was what he called the perfect cosmological principle. He felt that the universe ought to be the same at all times and all places. And so, in order to keep the density of the universe constant, he introduced the concept of creating mass from nothing, basically. introduced between space, he believed that the redshift was due to the Doppler effect, so that as the galaxies were were separating from each other, as they sort of space stretched, from nowhere, out popped some mass.
+Okay. The first part had to do with Freddie Hoyle's steady state theory, and Fred was on the right track when he introduced that. He really felt what what keyed him on this was what he called the perfect cosmological principle. He felt that the universe ought to be the same at all times and all places. And so, in order to keep the density of the universe constant, he introduced the concept of creating mass from nothing, basically. introduced between space, he believed that the redshift was due to the Doppler effect, so that as the galaxies were separating from each other, as they sort of space stretched, from nowhere, out popped some mass.
 
 [01:14:45] Caller 9 (Mike):  
 Like a spontaneous generation of hydrogen.
@@ -698,7 +698,7 @@ John.
 Yes.
 
 [01:16:05] Caller 10:  
-Just if you would please imagine that a model of the universe would include concentric spheres, and that on each concentric sphere there are positioned various galaxies in a in let's say a pattern a very like crystalline pattern. If we were in the middle, and and let's say that these concentric spheres are are gradually expanding outwards. If if we were in the middle of near the near the middle of the universe, looking out, would there be any way to determine whether there is a red shift or a blue shift. If if everything from your perspective is is going away from you,
+Just if you would please imagine that a model of the universe would include concentric spheres, and that on each concentric sphere there are positioned various galaxies in a in let's say a pattern a very like crystalline pattern. If we were in the middle, and and let's say that these concentric spheres are gradually expanding outwards. If if we were in the middle of near the near the middle of the universe, looking out, would there be any way to determine whether there is a red shift or a blue shift. If if everything from your perspective is is going away from you,
 
 [01:16:49] John Kierein:  
 No, no, you misunderstand. I don't believe that everything is going away. I believe everything is static. That's not moving, but the light as it travels to us from these distant sources is losing energy to the intervening medium. I believe there are free electrons between galaxies that are picking up energy from distant galaxies, and the more distant galaxy loses more energy than the more nearby galaxy.

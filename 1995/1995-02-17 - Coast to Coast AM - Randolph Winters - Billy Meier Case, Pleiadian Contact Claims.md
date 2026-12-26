@@ -721,7 +721,7 @@ And
 He, he probably caused the current baseball strike, huh?
 
 [00:59:31] Caller 2 (John):  
-Well, he, he made a prediction that the Miami Dolphins would become the most winningest team in the history of football.
+Well, he made a prediction that the Miami Dolphins would become the most winningest team in the history of football.
 
 [00:59:41] Art Bell:  
 And now he lives in Las Vegas, no doubt, and, and makes wagers. All right, on the wild card line, you're on the air with Randolph Winters. Hello.
@@ -874,7 +874,7 @@ The Grays. Yeah, we first came in contact with them in 1947. As far as we know, 
 Eventually, they called in a snake doctor, literally, and his name was Garcia. And this creature from this little gray or EBE took a liking to Doctor Garcia and started communicating with him telepathically. And because of that, he lived for about a year, by the way. And because of that, some knowledge was gained about their race and who they are and why they were coming from here. And a book was put together and that's kept, of course, by the military. And the code name for that information, that book, is called the Yellow Pages, and which I thought was kind of cute.
 
 [01:11:17] Art Bell:  
-All right, all right. He, he also asked about the Talmud of Jmmanuel.
+All right, all right. He also asked about the Talmud of Jmmanuel.
 
 [01:11:22] Randolph Winters:  
 Yeah, a very fascinating little book, and gets us back to the Pleiadian information. Among the things that Meier was asking the Pleiadians, of course, was about God and Jesus and what information they may have on that. And the Talmud of Jmmanuel is the translation of some Aramaic scrolls that the Pleiadians caused to be dug up in 1963, Art. They say these were among the original writings of Jmmanuel, known to the rest of us as Jesus, during his lifetime while he was still alive. Actual writings that he wrote and that had been buried, and they led a Greek Orthodox minister to dig them up. He translated them from Aramaic into Greek. They eventually made their way into German, and now they're available in English in this little book called The Talmud of Jmmanuel. 
@@ -936,7 +936,7 @@ I saw a triangle craft. I saw one up close. It scared the hell out of me.
 Did it?
 
 [01:16:32] Art Bell:  
-Randolph? Yes, I saw it here in Nevada, not far from where I live. My wife saw it as well. Mhm. It was without question something that either we have and we haven't told anybody about, or it was from elsewhere. It did not fly. It floated. Mhm. It floated about 150 feet above me. It was close enough on a full, near- nearly a full-moon night that I could see the substance of the craft. Mhm. And I watched it float right over me, and I watched it float right out across the valley. It's the only sighting I've ever had, and I'd swear on a stack of Bibles that it was true. I saw one of those, Randolph. I don't know what the hell it was, but it was nothing we, we presently have that I know about.
+Randolph? Yes, I saw it here in Nevada, not far from where I live. My wife saw it as well. Mhm. It was without question something that either we have and we haven't told anybody about, or it was from elsewhere. It did not fly. It floated. Mhm. It floated about 150 feet above me. It was close enough on a full, near- nearly a full-moon night that I could see the substance of the craft. Mhm. And I watched it float right over me, and I watched it float right out across the valley. It's the only sighting I've ever had, and I'd swear on a stack of Bibles that it was true. I saw one of those, Randolph. I don't know what the hell it was, but it was nothing we presently have that I know about.
 
 [01:17:14] Randolph Winters:  
 Well, know that, you know, in your neck of the woods out there we've got Dreamland and we are experimenting with some things. And I don't know the shape of the aurora and the craft, but we're playing with. It might have been a gray device.
@@ -960,7 +960,7 @@ Linda Howe, who was on my Dreamland program last week, Randolph, did you happen 
 No, I can't get your Dreamland in my area.
 
 [01:18:29] Art Bell:  
-I see. You, you should be able to get it on KOGO, K-O-G-O, San Diego, 600 on the dial.
+I see. You should be able to get it on KOGO, K-O-G-O, San Diego, 600 on the dial.
 
 [01:18:36] Randolph Winters:  
 All right, I'll give that another try.

@@ -1672,7 +1672,7 @@ Well, most of the people don't have access to the information, and I'm part of t
 So without the information, they tend to make some of it up, probably.
 
 [02:24:50] Bob Lazar:  
-Well, so some of the information has come out, especially in George Knapp's special. I, you know, that's where I essentially spilled my guts, said everything that happened to me, and kind of wanna or wanted to really leave it at that. The technical information I made a tape about for the people that really wanted to know the nitty gritty, and left it at that, and that was it. And you know, people would look through those two things, you know, everything essentially that I experienced and happened was was contained within those two things.
+Well, so some of the information has come out, especially in George Knapp's special. I, you know, that's where I essentially spilled my guts, said everything that happened to me, and kind of wanna or wanted to really leave it at that. The technical information I made a tape about for the people that really wanted to know the nitty gritty, and left it at that, and that was it. And you know, people would look through those two things, you know, everything essentially that I experienced and happened was contained within those two things.
 
 But you know inevitably things get screwed up and a lot of hearsay and there's an awful 99.9% of the UFO community is are crazy. These people are just absolutely out of their minds and I really want to have nothing to do with them. And they're tied in with I mean all kinds of strange factions of groups and yeah it's really impossible to weed out any real information coming from most of these sources, these magazines and even the larger groups. So I really have to stay away from it, and that gets people upset and thinks I'm trying to, you know, hide things from them, and I'm called government agents and stuff like that. And it's, you know, the list is never ending.
 
@@ -2041,7 +2041,7 @@ Well, that's certainly one of them. It's kind of useful too. There are a lot of 
 Bob, again, I'm not a, I'm, I'm not a physicist, but I heard also from this astronomer, perhaps a question directed at him earlier, that we are from time to time, able to detect neutrinos from the sun here on Earth. Is that correct?
 
 [02:57:34] Bob Lazar:  
-Well, first of all, our neutrino detectors aren't really worth very much. But yeah, neutrinos, neutrinos are not only produced by the sun, but we can detect them. Neutrinos will go clear through the Earth. In fact, it's theorized that a light year of lead-I mean, somewhere on the order of six trillion miles of lead-would not stop a neutrino. That's why I was interested to see what experiments the Russians were were doing with neutrinos, since it'd be very hard to interact them with any matter.
+Well, first of all, our neutrino detectors aren't really worth very much. But yeah, neutrinos, neutrinos are not only produced by the sun, but we can detect them. Neutrinos will go clear through the Earth. In fact, it's theorized that a light year of lead-I mean, somewhere on the order of six trillion miles of lead-would not stop a neutrino. That's why I was interested to see what experiments the Russians were doing with neutrinos, since it'd be very hard to interact them with any matter.
 
 [02:58:12] Art Bell:  
 Well, the further comment was there was worry that they have not been detecting as many neutrinos as they once did, and this was some sort of source of worry.

@@ -527,13 +527,13 @@ I really was. I really was.
 How quickly with Hale-Bopp there now, the Blue Kachina, how quickly do you feel that the next event might follow?
 
 [00:50:21] Lori Toye:  
-I don't know, but my sense on it, I, I, I'm looking, I'm, I'm still looking for the explosion of Mount Rainier. That is the other thing that I think is very key for us to look for. There, there is the old Indian prophecy that when, when little sister speaks, grandfather will answer. Yep. Little sister, Mount St. Helens. I'm looking for Mount Rainier. I think if we see that, as soon as we see that, then we need to seriously look at these prophecies, and start taking measures. And I I mean, we need to start preparing not only spiritually, but we need to start then with some sort of physical preparation.
+I don't know, but my sense on it, I, I, I'm looking, I'm, I'm still looking for the explosion of Mount Rainier. That is the other thing that I think is very key for us to look for. There, there is the old Indian prophecy that when, when little sister speaks, grandfather will answer. Yep. Little sister, Mount St. Helens. I'm looking for Mount Rainier. I think if we see that, as soon as we see that, then we need to seriously look at these prophecies, and start taking measures. And I mean, we need to start preparing not only spiritually, but we need to start then with some sort of physical preparation.
 
 [00:51:04] Art Bell:  
 Lori, where will be will there be a safe place?
 
 [00:51:08] Lori Toye:  
-Oh yes, oh yes. See, because on the other side of these prophecies in the I Am America map, that was the beauty of the map. Yes, there was the downside of these horrible things happening, but they also gave out five protected areas that they said would be the best places to live during the times of changes. Okay, there's five of them. One is located here in Arizona. Another one is located in Colorado. There's one in Illinois, in Indiana. Another one in Georgia, South Carolina, and another one in Montana and Idaho. So those are the five areas, and on the map those are specifically outlined. They call them a Golden City vortex. They also prophecy that during the times of changes, much like the Mayan prophecies of the electromagnetic centers, that these areas will become places of dimensional shifting, and that people who lived in these areas would accelerate to a high vibration, and that they would be be part of the spiritual awakening that is prophesied during the golden age. So their purpose is is very important in the overall prophecies of I Am America. And also, I think that they provide for people, you know, another dimension to understanding the prophecies.
+Oh yes, oh yes. See, because on the other side of these prophecies in the I Am America map, that was the beauty of the map. Yes, there was the downside of these horrible things happening, but they also gave out five protected areas that they said would be the best places to live during the times of changes. Okay, there's five of them. One is located here in Arizona. Another one is located in Colorado. There's one in Illinois, in Indiana. Another one in Georgia, South Carolina, and another one in Montana and Idaho. So those are the five areas, and on the map those are specifically outlined. They call them a Golden City vortex. They also prophecy that during the times of changes, much like the Mayan prophecies of the electromagnetic centers, that these areas will become places of dimensional shifting, and that people who lived in these areas would accelerate to a high vibration, and that they would be part of the spiritual awakening that is prophesied during the golden age. So their purpose is is very important in the overall prophecies of I Am America. And also, I think that they provide for people, you know, another dimension to understanding the prophecies.
 
 [00:52:34] Art Bell:  
 Okay. I begin to have a hard time grasping why the people in those areas. Why should those areas be safe? Why are those people of any higher spiritual apparent value?
@@ -722,7 +722,7 @@ I think that I think we need to know what is happening. I think that, particular
 What about the East Coast, Lori?
 
 [01:03:54] Lori Toye:  
-The prophecies for the East Coast are are frightening. Hurricane winds, primarily, pelt and beat the East Coast into a series of islands. You're going to see New York City underwater. You're going to see much of Maryland and Washington D.C. underwater. We'll have a new capital, by the way. That's in the prophecies.
+The prophecies for the East Coast are frightening. Hurricane winds, primarily, pelt and beat the East Coast into a series of islands. You're going to see New York City underwater. You're going to see much of Maryland and Washington D.C. underwater. We'll have a new capital, by the way. That's in the prophecies.
 
 [01:04:17] Art Bell:  
 Any idea where?
@@ -2303,7 +2303,7 @@ The Mormons have a church in Independence, Missouri, that they call New Jerusale
 Well, look after the movie asteroid with what happened to Kansas City, Lori had nothing but good news for you.
 
 [02:36:05] Lori Toye:  
-No, I didn't see asteroids. That's an interesting correlating prophecy, though. You know, this has been my experience. You know, with working with the maps from the teachers, is that there often are are hundreds of correlating prophecies. You know, Native American indigenous cultures, and in this case, the Mormon Church. Very interesting.
+No, I didn't see asteroids. That's an interesting correlating prophecy, though. You know, this has been my experience. You know, with working with the maps from the teachers, is that there often are hundreds of correlating prophecies. You know, Native American indigenous cultures, and in this case, the Mormon Church. Very interesting.
 
 [02:36:29] Art Bell:  
 It is what strikes me the hardest about all of this, Lori, is the correlating prophecies.

@@ -1471,7 +1471,7 @@ Yeah. It was a purplish color, and it was right near the sun, in that direction,
 Well, I've never, I, I, I have never seen a purple contrail.
 
 [02:59:25] Caller 7 (Anna):  
-Well, this one was was dark and it was purplish and it was a little wide, and it was just hanging there.
+Well, this one was dark and it was purplish and it was a little wide, and it was just hanging there.
 
 [02:59:33] Art Bell:  
 William,

@@ -586,7 +586,7 @@ That
 That Kerry carries around.
 
 [00:54:09] Ken Johnston:  
-Right, and you, you could actually see some of these right there. In fact, my wife discovered one of the first ones, and that, that set us all off, kind of like an Easter egg hunt almost.
+Right, and you could actually see some of these right there. In fact, my wife discovered one of the first ones, and that, that set us all off, kind of like an Easter egg hunt almost.
 
 [00:54:20] Richard C. Hoagland:  
 There's something else, Art. All right?
@@ -595,7 +595,7 @@ There's something else, Art. All right?
 Yes? Yes?
 
 [00:54:23] Richard C. Hoagland:  
-Two years ago, when Alan Bean, and it's interesting that Alan Bean has, has been picked, you know, obviously he's been picked because we cited him at the press conference this morning as one of the guys that we've got photographs of standing in front of these things. We also have the lunar module parked right in front of one of these step-tiered buttresses, which is identical to the same kind of buttressing we see on the Apollo 14 data, 122 miles away, but at a greater distance. In other words, we got convergent data on two different data sets: the NASA film and the prints that Ken, you know, put away in the archive. And they're two different sources, and they're showing us the same stuff. That's called science. But let me get back to Bean. All right?
+Two years ago, when Alan Bean, and it's interesting that Alan Bean has been picked, you know, obviously he's been picked because we cited him at the press conference this morning as one of the guys that we've got photographs of standing in front of these things. We also have the lunar module parked right in front of one of these step-tiered buttresses, which is identical to the same kind of buttressing we see on the Apollo 14 data, 122 miles away, but at a greater distance. In other words, we got convergent data on two different data sets: the NASA film and the prints that Ken, you know, put away in the archive. And they're two different sources, and they're showing us the same stuff. That's called science. But let me get back to Bean. All right?
 
 [00:55:02] Art Bell:  
 Sure.
@@ -655,7 +655,7 @@ Okay. The same thing is that we discussed how to present this material, and beca
 Yes.
 
 [00:58:41] Ken Johnston:  
-And seeing it, and we wanted to present it in such a way to building up to a climax to show this, the items of glass, which were so blatant. So we, we were in a process of getting there, and then we got cut short.
+And seeing it, and we wanted to present it in such a way to building up to a climax to show this, the items of glass, which were so blatant. So we were in a process of getting there, and then we got cut short.
 
 [00:58:53] Art Bell:  
 Oh, brother!
@@ -2477,7 +2477,7 @@ It's because you're a generally disturbed person.
 Well, I think it shows you where the Republicans are going. Anyway,
 
 [03:03:12] Art Bell:  
-No, you know what, Charlie? Representative, since you've brought it up, Representative after Representative has has said on the floor, look, these weapons are no different than any other semi-automatic weapons. The only difference is the way they look.
+No, you know what, Charlie? Representative, since you've brought it up, Representative after Representative has said on the floor, look, these weapons are no different than any other semi-automatic weapons. The only difference is the way they look.
 
 [03:03:28] Caller 25 (Charlie Liberal):  
 Well, let me say this once and for all. Let me get the so Newt Gingrich gets it through a thick thick skull.

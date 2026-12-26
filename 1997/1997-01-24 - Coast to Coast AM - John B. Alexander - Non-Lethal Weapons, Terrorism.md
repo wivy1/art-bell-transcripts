@@ -315,7 +315,7 @@ Yeah, most people think we just knocked down a building and shook up, you know, 
 Do you think that the communications was one of the targets? In other words, that they understood what they would disrupt with that bomb, short of bringing the World Trade Center down?
 
 [00:35:51] John B. Alexander:  
-No, my estimation is that this was strictly a political gesture, and that the real damage was was purely secondary. It was designed to demonstrate, and it certainly did effectively, that terrorism was no longer something that happened over there; it was something that did happen in the United States.
+No, my estimation is that this was strictly a political gesture, and that the real damage was purely secondary. It was designed to demonstrate, and it certainly did effectively, that terrorism was no longer something that happened over there; it was something that did happen in the United States.
 
 [00:36:14] Art Bell:  
 Do you expect us to suffer more at the hands of the terrorists in the next number of years?
@@ -772,7 +772,7 @@ John, no, we're getting a bit far afield from things that I, you know, the
 Yeah, I understand.
 
 [01:35:58] John B. Alexander:  
-My personal experience has has always been that boards and things have tended to be conservative. Having said that, I acknowledge. I mean, you'd be naive if you didn't say there have been abuses.
+My personal experience has always been that boards and things have tended to be conservative. Having said that, I acknowledge. I mean, you'd be naive if you didn't say there have been abuses.
 
 [01:36:13] Art Bell:  
 All right, wild card line. We're on the air with you're on the air actually with Dr. John Alexander in Las Vegas. Hello.

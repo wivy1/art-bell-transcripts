@@ -1039,7 +1039,7 @@ I was as close as you can get to one.
 Well, well, the meteorological officer he said this thing was about 200 feet above the ground and maybe another 200 feet to the side, so it didn't come directly over his head. And a really interesting feature of this case is he said how slow this craft was going to start with.
 
 [01:01:22] Nick Pope:  
-But I'm going to tell you the story, and you may laugh again because I think these are things that you'll recognise Maybe from your own sighting, but certainly from descriptions that some of your other guests have have given. But this is from a military report made to the government's UFO project. Here, he said this thing was going maybe no more than twenty or thirty miles an hour. There was a narrow beam of light, he said, firing down from this craft and just sweeping across the fields.
+But I'm going to tell you the story, and you may laugh again because I think these are things that you'll recognise Maybe from your own sighting, but certainly from descriptions that some of your other guests have given. But this is from a military report made to the government's UFO project. Here, he said this thing was going maybe no more than twenty or thirty miles an hour. There was a narrow beam of light, he said, firing down from this craft and just sweeping across the fields.
 
 [01:01:53] Art Bell:  
 That I didn't see.
@@ -1071,7 +1071,7 @@ So this thing had come back, you know, 3 years later on exactly the same night.
 Oh, isn't that interesting? I don't know why, but it, you know, it's certainly a coincidence. That well,
 
 [01:04:02] Nick Pope:  
-I had a little theory which I, I never put in the official report.
+I had a little theory which I never put in the official report.
 
 [01:04:06] Art Bell:  
 Oh.
@@ -1398,7 +1398,7 @@ So these were the sort of security law enforcement cops, basically.
 Yes. I mean, this something of this magnitude obviously can't be just brushed away. Did they actually do radiation readings?
 
 [01:23:01] Nick Pope:  
-They did, yes. They took a Geiger counter out to the landing site and they got higher than average readings, and the readings peaked. It won't surprise you to learn in the three holes where this thing had had come down. Now, these readings were then sent to the Ministry of Defence, and again the defence intelligence staff looked at them and their assessments. And again, this is now a matter of public knowledge. This is in no way me telling a story that can't be backed up by the officially released papers. They're all out there. The defence intelligence staff said that the readings taken were quote significantly higher than background unquote, and it goes on to talk about the figures and it's higher by a factor of about seven. Now this wasn't high enough to pose a danger to any of the people there, but it's evidentially significant. Most
+They did, yes. They took a Geiger counter out to the landing site and they got higher than average readings, and the readings peaked. It won't surprise you to learn in the three holes where this thing had come down. Now, these readings were then sent to the Ministry of Defence, and again the defence intelligence staff looked at them and their assessments. And again, this is now a matter of public knowledge. This is in no way me telling a story that can't be backed up by the officially released papers. They're all out there. The defence intelligence staff said that the readings taken were quote significantly higher than background unquote, and it goes on to talk about the figures and it's higher by a factor of about seven. Now this wasn't high enough to pose a danger to any of the people there, but it's evidentially significant. Most
 
 [01:24:04] Art Bell:  
 Sure, of course it is. Since you know the details of the story, one obvious question is: when you see something of this magnitude, you see a craft on the ground. My God, don't you immediately call in the cavalry?
@@ -1723,7 +1723,7 @@ Well, there were some comments along the lines of, "I think you've probably spen
 Okay. Of course, there'd be no way of knowing whether that person who had just made that comment to you, which is sort of a suggestion, might have known that you were about to stumble into something gigantic.
 
 [01:48:01] Nick Pope:  
-Yes, I mean I, I can't prove that, but I suspect that had that been the case, I wouldn't have been allowed to start the investigation at all. Because you never know in an investigation when you are going to stumble across the solution.
+Yes, I mean I can't prove that, but I suspect that had that been the case, I wouldn't have been allowed to start the investigation at all. Because you never know in an investigation when you are going to stumble across the solution.
 
 [01:48:18] Nick Pope:  
 And I was, you know, I was never, I was never really obstructed in any way. It's just

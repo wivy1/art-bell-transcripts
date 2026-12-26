@@ -30,7 +30,7 @@ No, no.
 You're not that.
 
 [00:04:58] Morgan:  
-No, we, we have a coven in the state of Kentucky.
+No, we have a coven in the state of Kentucky.
 
 [00:05:01] Art Bell:  
 A coven? I thought that was for witches, but it's vampires too.
@@ -117,7 +117,7 @@ Oh.
 Otherwise, we reincarnate.
 
 [00:07:27] Art Bell:  
-Do you know how many people may have driven in stakes over the years and forgotten the head part? Because I, I had not heard that. So the head has to go too, huh? All right. Well, is being a vampire, is it just something that you have adopted, it sounds like, from the culture? I was going to ask you if it was genetic, but it sounds like you decided in this life to be a vampire.
+Do you know how many people may have driven in stakes over the years and forgotten the head part? Because I had not heard that. So the head has to go too, huh? All right. Well, is being a vampire, is it just something that you have adopted, it sounds like, from the culture? I was going to ask you if it was genetic, but it sounds like you decided in this life to be a vampire.
 
 [00:07:53] Morgan:  
 Well, pretty much so. But I was born with the bloodlust, and when you have the bloodlust, the first time you taste human blood, it unlocks the higher senses.
@@ -1515,7 +1515,7 @@ I think I think it's the mind and the astral body has separated from.
 I know I'm asking you terribly hard questions. That it's hard to get answers for this stuff, but.
 
 [00:50:24] William Buhlman:  
-Well, I think this. So I think it's the real separation is really the astral body, the emotional body has separated, and most people identify with that as being their self. So they, they just assume that the soul has left the body. But the bottom line is there's a big difference between a near-death experience and an out-of-body experience. Out-of-body experiences are much more prevalent because they occur spontaneously during sleep, and you know, of course, you don't have to die.
+Well, I think this. So I think it's the real separation is really the astral body, the emotional body has separated, and most people identify with that as being their self. So they just assume that the soul has left the body. But the bottom line is there's a big difference between a near-death experience and an out-of-body experience. Out-of-body experiences are much more prevalent because they occur spontaneously during sleep, and you know, of course, you don't have to die.
 
 [00:50:56] Art Bell:  
 Right, right. That's a good point. Of course, you don't have to die, but still, you know, I'm going to do what I'm forced to do because I've got to I have to relate to my own experience. This has happened to me, as you know.

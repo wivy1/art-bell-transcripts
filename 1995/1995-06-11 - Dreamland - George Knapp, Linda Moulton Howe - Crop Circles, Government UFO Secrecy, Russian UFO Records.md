@@ -477,7 +477,7 @@ All right. So where do you think they might have gone? Any- is there a best gues
 [00:44:31] George Knapp:  
 A couple of stories that I've been told. You know, the Nevada Test Site is a vast uninhabitable region. There's places in there that very few people ever see. They could just house it in a number of different facilities out there. Just stick it in the ground for a while till things cool down.
 
-Some have suggested to me that we have a National Security Agency facility in Pine Gap, Australia. That's been the subject of a lot of speculation. Some people suggest that maybe the saucers went with the stealth aircraft when they moved from Nevada a year and a half or two years ago to New Mexico. New Mexico, of course, has a long history of UFO activity, a lot of secret bases there, and perhaps when they moved the stealth wing, which was originally tested at Area 51, they could also have have moved the saucers.
+Some have suggested to me that we have a National Security Agency facility in Pine Gap, Australia. That's been the subject of a lot of speculation. Some people suggest that maybe the saucers went with the stealth aircraft when they moved from Nevada a year and a half or two years ago to New Mexico. New Mexico, of course, has a long history of UFO activity, a lot of secret bases there, and perhaps when they moved the stealth wing, which was originally tested at Area 51, they could also have moved the saucers.
 
 [00:45:19] Art Bell:  
 Well, that's in a way sad. Somehow, I like thinking that it's right here next to me.
@@ -630,7 +630,7 @@ George. What do you think about Richard Hoagland's work, and where do you think 
 It sure was, and it was one hell of an address in Ohio too. Familiar with Richard Hoagland's work at all, George?
 
 [00:59:07] George Knapp:  
-I sure am. In fact, I was at a conference in Los Angeles yesterday at which Mr. Hoagland was speaking, and some of the stuff that he's doing right now about the Clementine mission to take photos of the moon is absolutely amazing. Someone has leaked some of those photos to Hoagland, which indicate clear artificial structures on the moon. Where it's going to go, I don't know. I think the work that he's done about Mars is very important. It's very dramatic, and although it has has caused a tidal wave in UFO circles, it doesn't seem to have gone too much further out of that.
+I sure am. In fact, I was at a conference in Los Angeles yesterday at which Mr. Hoagland was speaking, and some of the stuff that he's doing right now about the Clementine mission to take photos of the moon is absolutely amazing. Someone has leaked some of those photos to Hoagland, which indicate clear artificial structures on the moon. Where it's going to go, I don't know. I think the work that he's done about Mars is very important. It's very dramatic, and although it has caused a tidal wave in UFO circles, it doesn't seem to have gone too much further out of that.
 
 It's a similar story with our Russian material. You know, documented proof from a world power, a world government, saying that UFOs are real and they're here and they're not ours and they're not the the Russians and and it doesn't seem to make much of an impact outside this little universe of ufology.
 
@@ -851,7 +851,7 @@ Hi. Yes. Hi, Art and George. I was wondering, have you ever made a connection be
 Yeah, I'm really glad you asked. George, I know everybody always talks about it, does nothing about it, but the weather this year is arguably stranger than it ever has been. Giant reports of hail everywhere, high winds. We've had them here in the desert. We get high winds, but I mean, it's been a crazy year.
 
 [01:09:26] George Knapp:  
-That's true. I don't know that we can tie it into the UFO phenomenon, though. I mean, some people have tried. I just haven't seen any convincing evidence. There there are individual cases of where UFOs have been sighted in areas where earthquakes have have occurred and strange weather occurrences have been reported, but direct connection I haven't seen.
+That's true. I don't know that we can tie it into the UFO phenomenon, though. I mean, some people have tried. I just haven't seen any convincing evidence. There there are individual cases of where UFOs have been sighted in areas where earthquakes have occurred and strange weather occurrences have been reported, but direct connection I haven't seen.
 
 I know that it sure does seem weird, since I haven't been following weather patterns and don't really have data on the frequency of earthquakes and volcanoes dating back over a number of years. I don't know if it's any worse than normal or not.
 

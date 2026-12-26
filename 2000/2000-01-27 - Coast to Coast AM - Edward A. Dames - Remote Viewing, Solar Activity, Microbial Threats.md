@@ -699,7 +699,7 @@ My guest is Major Ed Dames. PSI TECH. Major Ed Dames. Remote viewing is a remark
 Anyway, I wanted to move on to all over the world right now, Ed, and I mean all over the world, not just the U.S. Where right now they're missing forecasts left and right. They're complaining about the new million-dollar computers. We're hearing that 40% of the ice at the Arctic is gone. A little secret they kept kept during the Cold War because they didn't want to indicate where our submarines had been, i.e., where they might go again, but we've lost 40% of the ice at the Arctic over the last two decades. That's amazing and not good. The Antarctic in trouble, on and on and on. I could go through a litany. Storms that have just-they're unheard of in strange places. Tornadoes. There was tornado warning in Texas earlier today. I don't know if they actually had one or not, but it was pretty bad. And they're just missing forecasts like crazy. They're attributing it to-I don't know-all kinds of different things. Whatever it is, they're not getting it right. All of a sudden, something is really, really wrong. And I wonder if you've-I know-I know you've looked at this in some way.
 
 [01:01:34] Edward A. Dames:  
-Well, for at least two and a half years on your program, I have been saying, and before Y2K was was even an issue, that we as technical remote viewers saw nothing connected with Y2K of that was eventful.
+Well, for at least two and a half years on your program, I have been saying, and before Y2K was even an issue, that we as technical remote viewers saw nothing connected with Y2K of that was eventful.
 
 [01:01:52] Art Bell:  
 You have said that absolutely right down the line.
@@ -735,7 +735,7 @@ Well, the sun's going on as predicted, but and this idea of of this of storms, w
 We're getting them, and
 
 [01:03:44] Edward A. Dames:  
-One more thing. So one more thing, the sun and and microbes, disease. Those two things alone, the sun and and and weather as a function of the sun's behavior, in addition to microbes, both plant pathological microbes and and human diseases, are are going to be Thor's hammer.
+One more thing. So one more thing, the sun and and microbes, disease. Those two things alone, the sun and and and weather as a function of the sun's behavior, in addition to microbes, both plant pathological microbes and and human diseases, are going to be Thor's hammer.
 
 That's the kind of intervention that I'm talking about. Why I say intervention? Because it appears there does appear to be, although I'm loath to say it as a professional TRV, there does appear to be an intelligence behind this event, so that this cleansing this cleansing concept appears to be real in terms of those things.
 
@@ -854,7 +854,7 @@ You can see they really don't do that. It's more like give those damn keys back.
 Actually, that appears to be the best analogy. That one right there.
 
 [01:14:53] Edward A. Dames:  
-All right. There's a couple things I'd like to say here before we we go on with this. First of all, as I'm speaking to you from Maui, my vice president is in Beverly Hills right now at a birthday party. Her aunt is 100 years old today.
+All right. There's a couple things I'd like to say here before we go on with this. First of all, as I'm speaking to you from Maui, my vice president is in Beverly Hills right now at a birthday party. Her aunt is 100 years old today.
 
 [01:15:12] Art Bell:  
 100 years old.
@@ -898,7 +898,7 @@ In fact, I am leaving PSI TECH in the next few months. I'm stepping aside. My vi
 So in other words, you're going to you're going to leave the company that you have formed, PSI TECH. You're going to form a new company and you're going to begin teaching again at the master's level. That means in person, right?
 
 [01:18:14] Edward A. Dames:  
-Yes, I missed the classroom. I've had I founded PSI TECH 10 years ago. It's been it's been great. The public has now been been made aware of what remote viewing is and training opportunities available to them. But I want to get back in the classroom with professionals again, Nobel laureates, Rhodes scholars, Pulitzer Prize winners, and and train people in specialty areas.
+Yes, I missed the classroom. I've had I founded PSI TECH 10 years ago. It's been it's been great. The public has now been made aware of what remote viewing is and training opportunities available to them. But I want to get back in the classroom with professionals again, Nobel laureates, Rhodes scholars, Pulitzer Prize winners, and and train people in specialty areas.
 
 [01:18:41] Art Bell:  
 Are you going to do this from Hawaii?
@@ -1166,7 +1166,7 @@ You see how literal the search is?
 I do.
 
 [01:36:29] Edward A. Dames:  
-That it's it's. I don't think it's any accident that the way our libraries are are constructed and the way the internet searches are done is a direct reflection of the way the universe stores the universal mind stores and references information and ideas. Very interesting.
+That it's it's. I don't think it's any accident that the way our libraries are constructed and the way the internet searches are done is a direct reflection of the way the universe stores the universal mind stores and references information and ideas. Very interesting.
 
 [01:36:48] Art Bell:  
 So then, so then, with regard to the source.
@@ -1303,7 +1303,7 @@ We noticed at first. We noticed at first as a military team, 15 years ago, there
 Sort of a collective consciousness hacker.
 
 [01:48:45] Edward A. Dames:  
-More like a gatekeeper. Some agency, and I even turned them an outside it, an outside agency that was was editing. I detected it once, and it very, very much unnerved me and nonplussed me. I thought, what could this be? What could be in our minds, figuratively speaking, that could be doing acting as a gatekeeper? Come to find out that mind is unitary. There's only one mind, and we're all part of it.
+More like a gatekeeper. Some agency, and I even turned them an outside it, an outside agency that was editing. I detected it once, and it very, very much unnerved me and nonplussed me. I thought, what could this be? What could be in our minds, figuratively speaking, that could be doing acting as a gatekeeper? Come to find out that mind is unitary. There's only one mind, and we're all part of it.
 
 [01:49:12] Art Bell:  
 Okay, with regard to the Ark of the Covenant, what do you know?

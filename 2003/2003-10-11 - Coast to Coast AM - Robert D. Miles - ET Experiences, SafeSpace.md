@@ -163,7 +163,7 @@ Oh yes.
 And myself, see a pain specialist for chronic severe pain, and I take narcotics only as prescribed by the doctor. But I wouldn't be able to function normally without it.
 
 [00:30:57] Art Bell:  
-Yeah, I, I really, you know, if if somebody doesn't have the trouble, it's impossible to explain to them how horrible it is. It it really is. People just don't buy it, you know. I guess they, they think of malingerers and insurance scams and crap like that. But I'm telling you, if you really do have severe back problems, you have, they're so intractable. If you didn't have the pain treatment, being dead would be better.
+Yeah, I, I really, you know, if if somebody doesn't have the trouble, it's impossible to explain to them how horrible it is. It it really is. People just don't buy it, you know. I guess they think of malingerers and insurance scams and crap like that. But I'm telling you, if you really do have severe back problems, you have, they're so intractable. If you didn't have the pain treatment, being dead would be better.
 
 [00:31:20] Caller 2:  
 Exactly.
@@ -678,7 +678,7 @@ Well, and I don't think a lot of what we're going to be talking about is logical
 When you say there've been developments in physics and other sciences and areas, did you mean to say that confirm things that you learned?
 
 [01:01:18] Robert D. Miles:  
-Exactly. Yeah, things that I've learned and things that that were told to me, and things that you know people are experiencing out there. Things that to a primitive level society, and I would call Earth that because we haven't even yet reached the point where we can contain and control the energies of our own natural resources, let alone the sun. And these people are are from a class three civilization, which has the power to harness billions of suns.
+Exactly. Yeah, things that I've learned and things that that were told to me, and things that you know people are experiencing out there. Things that to a primitive level society, and I would call Earth that because we haven't even yet reached the point where we can contain and control the energies of our own natural resources, let alone the sun. And these people are from a class three civilization, which has the power to harness billions of suns.
 
 [01:01:53] Art Bell:  
 Now, the class zero to class three civilization thing, as you're well aware, is from Dr. Michio Kaku, who I'm going to have, by the way, back on the 19th, I think. But I'm sure that's where you're drawing this general generality.
@@ -717,7 +717,7 @@ Reach Art Bell in the Kingdom of Nye, from west of the Rockies dial 1-800-618-82
 Robert D. Miles took a ride. In a moment, you're going to hear all about it. I'm Art Bell in the nighttime. This is Coast to Coast AM. When you get people like Robert, you better listen to them because this is happening all over the world. The kind of thing that happened to Robert is happening all over the world. Robert, when you touched this woman, you said she said, "Go ahead and touch me," and and yourself to make sure you're awake and alert and alive, and you know you are. When you touched her, was she, well, did she appear to your eyes to be human?
 
 [01:06:08] Robert D. Miles:  
-Yes, she did. Or, or the energy field was was not human, but the but her physical shape was very human and very very solid.
+Yes, she did. Or, or the energy field was not human, but the but her physical shape was very human and very very solid.
 
 [01:06:22] Art Bell:  
 And when you touched her, yeah. And when you touched her,
@@ -1698,7 +1698,7 @@ Absolutely. Not only considered the possible possibility, but I've you know I've
 Why?
 
 [02:01:33] Robert D. Miles:  
-Because I I felt like I needed to understand the process of what these things that we were going to do as a society we would have to go through, and you know I firmly believe that we first of all there is no shortage of food on the planet. Bucky Fuller in the World Game clear back in the '60s created the model that showed that there was adequate resources and even at that time adequate technology to be able to feed and house and clothe the population of the planet.
+Because I felt like I needed to understand the process of what these things that we were going to do as a society we would have to go through, and you know I firmly believe that we first of all there is no shortage of food on the planet. Bucky Fuller in the World Game clear back in the '60s created the model that showed that there was adequate resources and even at that time adequate technology to be able to feed and house and clothe the population of the planet.
 
 [02:02:15] Art Bell:  
 Where is that technology?
@@ -1728,7 +1728,7 @@ Well, basically, I would invite you to study a little bit about Bucky Fuller. Yo
 And that is?
 
 [02:03:34] Robert D. Miles:  
-The issue is that we need to connect up, and you're doing it. I mean, you you of all people are are the great master Of giving people the opportunity to get the good news out, and I thank you for that.
+The issue is that we need to connect up, and you're doing it. I mean, you you of all people are the great master Of giving people the opportunity to get the good news out, and I thank you for that.
 
 [02:03:52] Art Bell:  
 And that was your mission: get the good news out.
@@ -1898,7 +1898,7 @@ No, but I would say they are under the control
 Of replicants.
 
 [02:13:39] Robert D. Miles:  
-Of replicants. Replicants are are far above the level of the government or the shadow government.
+Of replicants. Replicants are far above the level of the government or the shadow government.
 
 [02:13:47] Art Bell:  
 Wow, that's really up there above the shadow government.
@@ -1931,7 +1931,7 @@ Huh. Yeah. And but I also know that that words are very very powerful and they u
 So you think the basic goodness is something we recognize in ourselves deep down.
 
 [02:14:39] Robert D. Miles:  
-Absolutely, and in others. And I also think we recognize it in our planet and in all of the things that work. I mean, we spend a lot of time talking about things that don't work, but isn't it wonderful when something does work, Art? And there's amazing things that are are happening every day, and there's amazing benefits. Like, ask yourself this question. Like, you're familiar with Zecharia Sitchin. In fact, as I'm sure you've interviewed him.
+Absolutely, and in others. And I also think we recognize it in our planet and in all of the things that work. I mean, we spend a lot of time talking about things that don't work, but isn't it wonderful when something does work, Art? And there's amazing things that are happening every day, and there's amazing benefits. Like, ask yourself this question. Like, you're familiar with Zecharia Sitchin. In fact, as I'm sure you've interviewed him.
 
 [02:15:09] Art Bell:  
 Indeed, so, and basically, his story is about as, to some, would appear as whack as what you've been saying. I mean, Zecharia Sitchin says that there's a planet that comes by every now and then, on which there, which is peopled by a race that, well, frankly, created us human beings on this planet, this prison planet you talk about, to mine gold for aliens. Now, that's not any bit wilder than what you're suggesting, and perhaps the two are related. I mean, you're suggesting Sitchin is correct to some degree, or what?
@@ -2174,7 +2174,7 @@ Well, there's certainly a valid position there, and I understand that. You know,
 That's a fair answer. In other words, you're saying, but but see, you said that you were so fully conscious. Well, maybe in a way you were, but you had to have been, in order for you to not have the natural curiosity that he was talking about and I talk about too, you'd have to be under the influence, which I guess you were in a way of this energy. So were you?
 
 [02:35:38] Robert D. Miles:  
-Well, I would have to say I was almost in a rapture. I mean, the entire experience was was so beyond anything that I could imagine.
+Well, I would have to say I was almost in a rapture. I mean, the entire experience was so beyond anything that I could imagine.
 
 [02:35:46] Art Bell:  
 Okay.
@@ -2434,7 +2434,7 @@ Direct experience where someone has ever come to me and indicated that they're m
 Yes,
 
 [02:43:31] Robert D. Miles:  
-Indirectly, perhaps, but not not to the point that I could say definitely. But I I do believe that the existence of that network exists.
+Indirectly, perhaps, but not not to the point that I could say definitely. But I do believe that the existence of that network exists.
 
 [02:43:45] Art Bell:  
 All right, but what what kind of indirect influence or contact have you had? I mean, was someone following you? Did someone tell you you were being followed?
@@ -2575,7 +2575,7 @@ That's right. But anyway, I met him in San Diego, and I was living on a boat. I'
 Well, he is. That is what he does. He gives visions of hope, and he's a very positive person. A whole lot more positive than I am.
 
 [02:48:54] Caller 13 (Bruce):  
-Okay, right. I I got that from your comments, and it kind of reminded me of the the Pay It Forward movie, and it actually changed my life to the extent that I became more or less cynical, and have been more positive in my approach to society, and maybe that little bit of influence is what he's talking about with his changing of the world.
+Okay, right. I got that from your comments, and it kind of reminded me of the the Pay It Forward movie, and it actually changed my life to the extent that I became more or less cynical, and have been more positive in my approach to society, and maybe that little bit of influence is what he's talking about with his changing of the world.
 
 [02:49:27] Art Bell:  
 Maybe. Well, there you have it. A virtual testimonial for you, Robert.

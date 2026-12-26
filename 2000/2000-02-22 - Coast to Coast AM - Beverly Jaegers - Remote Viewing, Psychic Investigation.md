@@ -2154,7 +2154,7 @@ Okay, it's
 Dot com.
 
 [01:56:30] Art Bell:  
-Dot com. And they can email you there. They can also peruse the books you've written. I think we've got links for those. Are are most of your books or any available on Amazon and so forth?
+Dot com. And they can email you there. They can also peruse the books you've written. I think we've got links for those. Are most of your books or any available on Amazon and so forth?
 
 [01:56:43] Beverly Jaegers:  
 I think five or six of them, maybe maybe a few more. Barnes and Noble, most bookstores.
@@ -2163,7 +2163,7 @@ I think five or six of them, maybe maybe a few more. Barnes and Noble, most book
 Wow.
 
 [01:56:50] Beverly Jaegers:  
-Carry them, and a couple of them are are very hard to get right now because they don't have any, but they will come back hopefully. And they have the address I gave you this mail.
+Carry them, and a couple of them are very hard to get right now because they don't have any, but they will come back hopefully. And they have the address I gave you this mail.
 
 [01:57:04] Art Bell:  
 Yes.

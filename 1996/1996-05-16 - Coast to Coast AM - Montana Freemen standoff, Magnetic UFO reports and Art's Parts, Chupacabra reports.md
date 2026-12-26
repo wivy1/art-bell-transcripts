@@ -202,7 +202,7 @@ Hi, this is Mark in Decatur, Alabama.
 Hi, Mark. How you doing?
 
 [00:30:07] Caller 5 (Mark):  
-Oh, fine. Hey, I heard the report about these M1 Garands that are are supposedly being given away.
+Oh, fine. Hey, I heard the report about these M1 Garands that are supposedly being given away.
 
 [00:30:14] Art Bell:  
 One hundred and seventy-six thousand of them.
@@ -1604,7 +1604,7 @@ Hi. Yeah. Well, first I heard you talking about George Carlin, and
 Yes,
 
 [02:02:05] Caller 29 (Mike):  
-I like his his quickening theory is that us humans were were put on this earth to create plastic and cover the earth with plastic.
+I like his his quickening theory is that us humans were put on this earth to create plastic and cover the earth with plastic.
 
 [02:02:17] Art Bell:  
 That's right.
@@ -2327,7 +2327,7 @@ That's not entirely true.
 And there again, I will say if they truly are innocent, if they haven't done a dang thing wrong, then let them come out, have their day in court. Otherwise, in that you know that dog don't hunt.
 
 [02:44:40] Caller 39 (Kevin):  
-No, because I'll tell you why our courts are are a sham. That's why they know what goes on in court. The fact is that if you can throw mega bucks at the court system, you can maybe get your due process. Okay, but if you don't have mega bucks, you'll be slammed in jail just like Schweitzer is waiting in jail right now. You will not have access to law, not have access to your families, not have access to decent counsel because the lawyers are all all a bunch of whores that'll do whatever the government tells them to do, and they took an oath to that effect. They took an oath to support the Constitution, but to defend the government. Okay, I bet you didn't know about that one.
+No, because I'll tell you why our courts are a sham. That's why they know what goes on in court. The fact is that if you can throw mega bucks at the court system, you can maybe get your due process. Okay, but if you don't have mega bucks, you'll be slammed in jail just like Schweitzer is waiting in jail right now. You will not have access to law, not have access to your families, not have access to decent counsel because the lawyers are all all a bunch of whores that'll do whatever the government tells them to do, and they took an oath to that effect. They took an oath to support the Constitution, but to defend the government. Okay, I bet you didn't know about that one.
 
 [02:45:23] Caller 40 (Matt):  
 Well...
@@ -2575,7 +2575,7 @@ And I believe that's very true. I've seen homeless people in preparation for the
 No, wait a minute. When did the police surround and shoot down homeless people?
 
 [03:06:54] Caller 43:  
-It was by the railroad tracks. The guy was was pretty flipped out, but they could have overpowered him easy. But they just did it with their guns, and there was a memorial service for him by
+It was by the railroad tracks. The guy was pretty flipped out, but they could have overpowered him easy. But they just did it with their guns, and there was a memorial service for him by
 
 [03:07:05] Art Bell:  
 Other colleagues. Did he, sir? Did he? Did he have a weapon?
@@ -2611,7 +2611,7 @@ But we never get enough of it. So what my idea is, why don't you make a a compil
 Well, the problem with that is that each one of those songs is in itself copyrighted, obviously, and it would be a nightmare trying to get releases on all the copyrights. It's not impossible, but it would be quite a you know a job.
 
 [03:08:58] Caller 44 (Joe):  
-Yeah, I can see that. Well, it's too bad. I think it'd be it'd be really nice. Some of them some of them are are easily accessible. I know, but like the one, I think it's a marching band playing Tusk from Fleetwood Mac.
+Yeah, I can see that. Well, it's too bad. I think it'd be it'd be really nice. Some of them some of them are easily accessible. I know, but like the one, I think it's a marching band playing Tusk from Fleetwood Mac.
 
 [03:09:12] Art Bell:  
 That's right.

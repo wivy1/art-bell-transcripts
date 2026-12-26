@@ -236,7 +236,7 @@ And then Father Wingate's prediction. You should get Father Wingate on.
 Why?
 
 [00:35:05] Caller 4:  
-Because he George Noory believes that Father Wingate is a Catholic priest and that he met with Pope John Paul II, and all of his predictions have come true. And George says he will continue to have him on as a guest, regardless if there's some flaws in his prediction. But I, I believe that the Pope is still alive and in exile.
+Because he George Noory believes that Father Wingate is a Catholic priest and that he met with Pope John Paul II, and all of his predictions have come true. And George says he will continue to have him on as a guest, regardless if there's some flaws in his prediction. But I believe that the Pope is still alive and in exile.
 
 [00:35:27] Art Bell:  
 I see. All right. Well, thank you very much for the call. I don't believe that. I think the Pope is indeed passed on. I don't. I can't imagine why there'd be any reason to believe otherwise. I think he has passed, and I think he was a tremendous, tremendous. He really was a tremendous Pope. This was. He was a tremendous man. The world has lost a tremendous man. He really, he really was something. This Pope was something else. A man who was as straightforward as you can be? The you know normally there's so much secrecy from the Vatican, but he stopped that. He just stopped it, and he said, "No, no, no, no." With regard to my suffering, let them see it, and let it all be natural, and let the world see it, and that's exactly what he did. You have to have a lot of respect for that. First-time caller line, you're on the air. Hello.

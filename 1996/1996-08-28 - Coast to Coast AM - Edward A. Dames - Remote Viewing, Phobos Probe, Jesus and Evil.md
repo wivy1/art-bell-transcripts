@@ -107,7 +107,7 @@ There's some very significant events to come in association with Mars. We planne
 Oh!
 
 [00:07:38] Edward A. Dames:  
-Actually, the beginnings of that report were were really started years ago when the Russians actually asked PSI TECH to take a look at the demise of one of their space probes. This was in 1989, and that probe was called the Phobos 2 space probe.
+Actually, the beginnings of that report were really started years ago when the Russians actually asked PSI TECH to take a look at the demise of one of their space probes. This was in 1989, and that probe was called the Phobos 2 space probe.
 
 [00:08:02] Art Bell:  
 Right.
@@ -125,7 +125,7 @@ We were the Russians asked us to in as a tactic a tactic of desperation. Their t
 All right, I'm trying to recall, Major. There, you pointed out, there they had seen something-some object headed toward it, or some object close by. What was the deal?
 
 [00:09:07] Edward A. Dames:  
-It was a- Again, it appeared as an object, an elongated, bright object that was between the spacecraft and and Phobos, allegedly coming up in in over over the planet Mars, between the spacecraft and Mars. What PSI TECH did was to do a full-blown research project on that using that particular photo, that anomalous photo, as a start point and develop all of the details around the demise of the spacecraft. What went wrong? And the results are are what you find in that report, I think I fired you off a draft copy of that the other night.
+It was a- Again, it appeared as an object, an elongated, bright object that was between the spacecraft and and Phobos, allegedly coming up in in over over the planet Mars, between the spacecraft and Mars. What PSI TECH did was to do a full-blown research project on that using that particular photo, that anomalous photo, as a start point and develop all of the details around the demise of the spacecraft. What went wrong? And the results are what you find in that report, I think I fired you off a draft copy of that the other night.
 
 [00:09:52] Art Bell:  
 You did, and said that I couldn't use it because it was not yet released. Do you want to give a synopsis of that now?
@@ -197,7 +197,7 @@ Yes, Courtney was trained by me.
 He has a lot to say about what lies below the surface of Mars, and a lot of it seems to agree with what you are suggesting right now. And sure enough, if there could be a meteorite that shows us there was billions of years ago rudimentary life on Mars, a shocking revelation, then it is reasonable to conclude that more advanced forms of life could easily have followed. And and you are suggesting they did. You don't say there is Martians down there now, but there are at the very least, I guess, what's left of that the technology was developed.
 
 [00:16:31] Edward A. Dames:  
-Art, there is something that appears to be living below the surface. My company has has yet to finger that. We're going to have to devote another project to it. Right now, we're interested in hardware.
+Art, there is something that appears to be living below the surface. My company has yet to finger that. We're going to have to devote another project to it. Right now, we're interested in hardware.
 
 [00:16:46] Art Bell:  
 All right,
@@ -884,7 +884,7 @@ I think that that wouldn't altogether answer Kevin's question. I'll answer the s
 Yeah, but suppose they're stealing your work.
 
 [01:20:32] Edward A. Dames:  
-I, I'm not. Well, they wouldn't be stealing my work. They could go if they were professional remote viewers. They could go to the same collective unconscious from whence we derive our data to get the same data because this is a replicable a tool. That's why the scientific community has has supported it. At least the DoD scientific community.
+I, I'm not. Well, they wouldn't be stealing my work. They could go if they were professional remote viewers. They could go to the same collective unconscious from whence we derive our data to get the same data because this is a replicable a tool. That's why the scientific community has supported it. At least the DoD scientific community.
 
 [01:20:56] Art Bell:  
 So
@@ -1271,7 +1271,7 @@ We have not targeted that as a as an event. We know a lot about that because the
 Have you looked at it enough to know that the near death experience is real?
 
 [01:51:25] Edward A. Dames:  
-Yes, it's real, and it's the descriptions that are generally out there with current books are are pretty close to what we know to be true.
+Yes, it's real, and it's the descriptions that are generally out there with current books are pretty close to what we know to be true.
 
 [01:51:37] Art Bell:  
 Wow, Major, hold tight. This really is good stuff. Major Ed Dames is my guest. I'm Art Bell, and you're listening to the CBC Network, stand by.

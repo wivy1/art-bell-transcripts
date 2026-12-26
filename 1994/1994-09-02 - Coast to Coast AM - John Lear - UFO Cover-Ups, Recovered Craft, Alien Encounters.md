@@ -2848,7 +2848,7 @@ All right, thanks. Well, I again, I say, as far as I know, they have not yet beg
 On the toll-free line, you're on the air with John Lear. Good morning.
 
 [02:56:24] Caller 37:  
-Hello, Mr. Lear. Your aviation credentials are are certainly impeccable, to say the least. But like the previous caller said, your you know, science discussion is kind of strange, to say the least. It doesn't seem to hold a lot of lot of water with any present scientific theory.
+Hello, Mr. Lear. Your aviation credentials are certainly impeccable, to say the least. But like the previous caller said, your you know, science discussion is kind of strange, to say the least. It doesn't seem to hold a lot of lot of water with any present scientific theory.
 
 [02:56:44] John Lear:  
 Okay, well, just just tell me specifically where I went wrong.

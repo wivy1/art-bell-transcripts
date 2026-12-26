@@ -730,7 +730,7 @@ So do you think that we are now 40 years?
 Oh yes.
 
 [00:54:18] Albert Taylor:  
-Think about what some of the things that he was was talking about and or you know illustrated in his movie. We probably have some things that are very much similar to that, and this is something that a lot of people don't realize that we've had a vehicle that was capable of leaving the atmosphere and returning back to the atmosphere for quite a long time, and the first vehicle was the X-15.
+Think about what some of the things that he was talking about and or you know illustrated in his movie. We probably have some things that are very much similar to that, and this is something that a lot of people don't realize that we've had a vehicle that was capable of leaving the atmosphere and returning back to the atmosphere for quite a long time, and the first vehicle was the X-15.
 
 [00:54:41] Art Bell:  
 X-15, yeah.
@@ -1587,7 +1587,7 @@ Okay, but if there is a creator, which you believe, right?
 Mm-hmm.
 
 [01:38:41] Art Bell:  
-And then you have to imagine the possibilities that that these entities that you see, plural, are are angels. As I mean, after all, they were written about extensively, and remember the angels and the Earth Girls and the Nephilim and the Big Flood and all of that. So, I mean, all of that is outlined,
+And then you have to imagine the possibilities that that these entities that you see, plural, are angels. As I mean, after all, they were written about extensively, and remember the angels and the Earth Girls and the Nephilim and the Big Flood and all of that. So, I mean, all of that is outlined,
 
 [01:39:07] Albert Taylor:  
 Right?
@@ -1644,7 +1644,7 @@ That's what you always say. And Dannion is a wonderful friend of mine, and he ha
 Let me return to my question. You are very thankful for what this angel, God, an angel, has done for you in this physical world, right?
 
 [01:40:52] Albert Taylor:  
-Yes, as far as my understanding of why I'm here, yes. Because if I would have remained in the dark, I think that would have promoted hopelessness. But it allowed me to have have a spiritual light at the end of the tunnel, no matter how bad my life got, and that's what this is all about. I still realize that there was something more.
+Yes, as far as my understanding of why I'm here, yes. Because if I would have remained in the dark, I think that would have promoted hopelessness. But it allowed me to have a spiritual light at the end of the tunnel, no matter how bad my life got, and that's what this is all about. I still realize that there was something more.
 
 [01:41:12] Art Bell:  
 Well, you know that thing that you travel with, your soul.
@@ -2651,7 +2651,7 @@ Right. No, that didn't convince me at all. Nothing more. Leaving the body and mo
 But what did apparently do it was the meeting with this entity.
 
 [02:45:35] Albert Taylor:  
-Well, that plus on, like I said, July in July of 1993, I had that, and some people call it the Kundalini experience. I didn't know what it was. All I knew is, all of a sudden, my limited awareness that I thought was really broad was expanded so much and affected me so. I'm so profoundly. I had this. I really, and this is the best way I can describe it. Art. I knew beyond a shadow of a doubt I was home. I knew it, and I still do. That's what really did it for me. I knew that's where I originally came from. And to answer the caller as far as not fearing death, what it has done is I know beyond a shadow of a doubt that when this body dies, I'm going to be accountable for the life that I've lived. So it makes me very very much aware of everything I do. I don't take anything I do for granted because I truly know that I'm going to have to answer to somebody, if not to my higher self, on how I live this life. So it to me, and I wasn't a religious person at all, in any way, shape, or form. This has has really affected me regarding something beyond just me.
+Well, that plus on, like I said, July in July of 1993, I had that, and some people call it the Kundalini experience. I didn't know what it was. All I knew is, all of a sudden, my limited awareness that I thought was really broad was expanded so much and affected me so. I'm so profoundly. I had this. I really, and this is the best way I can describe it. Art. I knew beyond a shadow of a doubt I was home. I knew it, and I still do. That's what really did it for me. I knew that's where I originally came from. And to answer the caller as far as not fearing death, what it has done is I know beyond a shadow of a doubt that when this body dies, I'm going to be accountable for the life that I've lived. So it makes me very very much aware of everything I do. I don't take anything I do for granted because I truly know that I'm going to have to answer to somebody, if not to my higher self, on how I live this life. So it to me, and I wasn't a religious person at all, in any way, shape, or form. This has really affected me regarding something beyond just me.
 
 [02:46:47] Art Bell:  
 All right, I've got one more hour of show ahead of me, and you're welcome to stay on if you're awakened.

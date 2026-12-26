@@ -352,7 +352,7 @@ All right. You know, I'll tell you, John. I'm right in the middle of writing a b
 I don't think there will be a problem.
 
 [00:31:46] Art Bell:  
-All right. Wonderful. I, I mean, I really love being able to get these photographs out, and
+All right. Wonderful. I mean, I really love being able to get these photographs out, and
 
 [00:31:52] John Rhodes:  
 Absolutely.
@@ -1315,7 +1315,7 @@ Sounds like you have not yet taken him up on that.
 No, I didn't.
 
 [01:51:18] Art Bell:  
-All right, well, I, I don't blame you, sir. We don't have much time. We've got to run. John, given an opportunity to actually be abducted by some of the creatures that you suspect exist, or not be abducted, would you be curious enough to say, "Okay, take me. I'm out of here," or would you be more tempted to run like hell?
+All right, well, I don't blame you, sir. We don't have much time. We've got to run. John, given an opportunity to actually be abducted by some of the creatures that you suspect exist, or not be abducted, would you be curious enough to say, "Okay, take me. I'm out of here," or would you be more tempted to run like hell?
 
 [01:51:40] John Rhodes:  
 I think it's one thing talking about an alien species. It's another thing looking at one eye to eye.

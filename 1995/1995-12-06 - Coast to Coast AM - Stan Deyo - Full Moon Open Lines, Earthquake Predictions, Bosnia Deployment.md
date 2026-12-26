@@ -212,7 +212,7 @@ Well, you got it a little wrong. He said, on the contrary, I don't think things 
 Yeah, exactly. Anyway, that kind of hit me as I watched it, as the possibly the way the quickening may turn out.
 
 [00:34:21] Art Bell:  
-I, I think you're going to be interested in Dreamland this coming Sunday. I've got Dr. Brian O'Leary, a former Apollo scientist astronaut, and though he did not go on a mission, he was slated to go on the Mars mission that we canceled. He was indeed a full astronaut, and I think you'll find it fascinating.
+I think you're going to be interested in Dreamland this coming Sunday. I've got Dr. Brian O'Leary, a former Apollo scientist astronaut, and though he did not go on a mission, he was slated to go on the Mars mission that we canceled. He was indeed a full astronaut, and I think you'll find it fascinating.
 
 [00:34:46] Caller 4 (Tim):  
 Terrific. One other quick question: I've ordered your book, so if if you answer in the book, don't tell me because I don't want to know anything about it, and of course I don't want anyone else to know if they haven't read it themselves. But have you ever felt personally led in any direction as far as the guests that you have on or topics you want to cover? When I say led, I mean

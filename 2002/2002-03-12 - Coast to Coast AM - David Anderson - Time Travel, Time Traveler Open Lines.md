@@ -2542,7 +2542,7 @@ I agree.
 Yes.
 
 [02:27:47] David Anderson:  
-Well, actually, actually, you know, it's a good question. But remember, we're talking about, and you mentioned gravity, and when I talk about general, a general relativistic effect, this is a whole theory about how gravity can affect and dilate time. When, if, if, when you have a field like this, or let's take the simple example of the high-speed rocket ship, where you have somebody traveling out in the space, coming back 10 years, and the Earth has has passed 1,000 years.
+Well, actually, actually, you know, it's a good question. But remember, we're talking about, and you mentioned gravity, and when I talk about general, a general relativistic effect, this is a whole theory about how gravity can affect and dilate time. When, if, if, when you have a field like this, or let's take the simple example of the high-speed rocket ship, where you have somebody traveling out in the space, coming back 10 years, and the Earth has passed 1,000 years.
 
 [02:28:15] Art Bell:  
 Right.

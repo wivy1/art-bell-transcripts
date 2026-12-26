@@ -1303,7 +1303,7 @@ Right. Exactly. We're moving from that boundary of stability to the normal. Actu
 When you refer to human beings in the way you did earlier, would you think that that is or the process of acceleration we're now experiencing is a result of so many more human beings being on the planet. In other words, a function of numbers, or our behavior, or I'm reaching here trying to come up with a reason for what seems to be occurring.
 
 [02:02:55] Dr. Rod Lewis:  
-Well, I follow you, and I think it's two things. I think number one, it's numbers. Optimaly, the the number of human beings on Earth has has stayed within a narrow narrow range of between 500 million and 1.5 billion,
+Well, I follow you, and I think it's two things. I think number one, it's numbers. Optimaly, the the number of human beings on Earth has stayed within a narrow narrow range of between 500 million and 1.5 billion,
 
 [02:03:10] Art Bell:  
 Mm-hmm.
@@ -1717,7 +1717,7 @@ Well, he hasn't been there very long. He moved from Albuquerque, from what I und
 That's right.
 
 [02:28:08] Dr. Rod Lewis:  
-He has an office for SciTech. I can't say what his motivation is. Maybe he believes that whatever is going to happen, he may have enough forewarning to take a quick vacation or perhaps his particular area might not be affected, or perhaps something else will happen where he will be be basically made immune to whatever is going on.
+He has an office for SciTech. I can't say what his motivation is. Maybe he believes that whatever is going to happen, he may have enough forewarning to take a quick vacation or perhaps his particular area might not be affected, or perhaps something else will happen where he will be basically made immune to whatever is going on.
 
 [02:28:30] Art Bell:  
 What bothers me about what you've said, what the major has said, Gordon Michael Scallion, Standale-I could run through a whole litany, a whole list of people-is that all of you are saying roughly the same thing, coming at it from different directions: some scientific, some psychic, some pseudo science. But all of them seem to be-all of you seem to be delivering approximately the same message. Even the Hopi Indians,

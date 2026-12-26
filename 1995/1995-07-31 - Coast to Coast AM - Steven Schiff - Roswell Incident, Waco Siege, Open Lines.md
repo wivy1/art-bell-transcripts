@@ -90,7 +90,7 @@ Sure.
 [00:08:48] Steven Schiff:  
 And I thought that this would be just as routine. And so, when I sent my request to Secretary Aspin, I thought that this would be, you know, nothing out of the ordinary. In fact, I thought the explanation be, "We've looked into it over the years, and here's what it is, and please send that to your constituent." Now, that's what I thought was going to happen.
 
-That is not what actually happened. I said that I thought this was a routine request and we do this day in and day out, but the response I got from the military was was anything but routine.
+That is not what actually happened. I said that I thought this was a routine request and we do this day in and day out, but the response I got from the military was anything but routine.
 
 [00:09:18] Art Bell:  
 Can you describe it?
@@ -456,7 +456,7 @@ Well, I think there are suspicions about other branches of government. I don't r
 Yeah, I'm sure they do a lot lately, as a matter of fact. All right, onward. I guess you know it stops where it stops until somebody figures out how to go further with this.
 
 [00:35:26] Steven Schiff:  
-Well, and there's a possibility that could happen. The GAO told me that about 20 members of Congress had registered requests with them for copies of the report when when it was available. And we just therefore a number of members are are already showing interest in it, and they might have a suggestion. And that that brings me to the how to order part, if I can take a second here.
+Well, and there's a possibility that could happen. The GAO told me that about 20 members of Congress had registered requests with them for copies of the report when when it was available. And we just therefore a number of members are already showing interest in it, and they might have a suggestion. And that that brings me to the how to order part, if I can take a second here.
 
 [00:35:51] Art Bell:  
 You certainly may. It's
@@ -544,7 +544,7 @@ Anyway, this is what the film shows, and once again, it's like the GAO report. O
 Sure.
 
 [00:41:10] Steven Schiff:  
-But anyway, it it again they proceeded to be be doing an autopsy in this alien and removing certain organs and examining them, and I only have one conclusion at this time. If if this was a hoax, it took some degree of planning. In other words, this was not a matter of two people having too much to drink at a party and saying, "Let's pull out the video cam,
+But anyway, it it again they proceeded to be doing an autopsy in this alien and removing certain organs and examining them, and I only have one conclusion at this time. If if this was a hoax, it took some degree of planning. In other words, this was not a matter of two people having too much to drink at a party and saying, "Let's pull out the video cam,
 
 [00:41:33] Art Bell:  
 That's right.
@@ -698,7 +698,7 @@ Yes, I'm a member of- actually, I happen to be the only member of the hearings w
 So, would you imagine him to be the kind of man who would make such an accusation with nothing to back it up?
 
 [00:52:44] Steven Schiff:  
-Well, once again, I'm not sure that you know the word accusation has been thrown in. I, I don't understand what the White House feels it's being accused of.
+Well, once again, I'm not sure that you know the word accusation has been thrown in. I don't understand what the White House feels it's being accused of.
 
 [00:52:53] Art Bell:  
 Well, exactly. Virtually, I believe the wording was of actually ordering the gas attack to occur, and then, as you pointed out, the more troubling aspect of it, seemingly denying it. Secretary of State was on a couple of weeks ago, refused to answer whether the president had any involvement or not. So,
@@ -740,7 +740,7 @@ There, there was a a government expert on this said, "Well, this, this fire had 
 Sure.
 
 [00:55:38] Steven Schiff:  
-And is it possible that that either all these vehicles coming at the building at one time, or the ensuing panic? I'm trying to picture what it must have been like inside the building, even if some members inside fired shots at the first vehicle. I think that's a possibility. It doesn't mean everybody inside was was armed and ready to start shooting.
+And is it possible that that either all these vehicles coming at the building at one time, or the ensuing panic? I'm trying to picture what it must have been like inside the building, even if some members inside fired shots at the first vehicle. I think that's a possibility. It doesn't mean everybody inside was armed and ready to start shooting.
 
 [00:56:01] Unknown Speaker 1:  
 Right.
@@ -874,7 +874,7 @@ Well, I think I prefer to take a view in between.
 That's fine.
 
 [01:09:59] Steven Schiff:  
-Between that, I think one does not have to work for the present administration on the one hand, or be a member of a militia on the other to be looking at this situation and meaning Waco and saying what's going on here. And to some extent, I think there's been been too much focus on militias in the news media. I mean, whenever there's something said about Waco or BATF, the news media goes out of its way to bring someone from the militias up to talk about it. I'm not a member of any militia, and actually, except the one that's in the Constitution, and
+Between that, I think one does not have to work for the present administration on the one hand, or be a member of a militia on the other to be looking at this situation and meaning Waco and saying what's going on here. And to some extent, I think there's been too much focus on militias in the news media. I mean, whenever there's something said about Waco or BATF, the news media goes out of its way to bring someone from the militias up to talk about it. I'm not a member of any militia, and actually, except the one that's in the Constitution, and
 
 [01:10:38] Art Bell:  
 You do it, you do acknowledge that one, right?
@@ -1503,7 +1503,7 @@ Hello. Actually, I'm calling on request. I have a near and dear friend of mine w
 I see.
 
 [02:04:46] Caller 12:  
-And I, I live in Westerly, Rhode Island, and I, I, I understand you have a radio show on 1300 now, and I'm up in the evening, of course, as I am right now.
+And I live in Westerly, Rhode Island, and I understand you have a radio show on 1300 now, and I'm up in the evening, of course, as I am right now.
 
 [02:04:57] Art Bell:  
 Actually, it's 1320 in, from Attleboro, Massachusetts, and I would imagine you'll be able to get that no problem. I would think so.
@@ -1703,7 +1703,7 @@ Well, sir, I'll match my military record with yours any day. I'm an ex-marine my
 That's right.
 
 [02:16:17] Caller 13 (Doc Democrat):  
-So that's why the government strategy was, was logical. They figured that most people would run for clear air, and that's why they knocked holes in that building so there would be wide openings so people could escape and not die.
+So that's why the government strategy was logical. They figured that most people would run for clear air, and that's why they knocked holes in that building so there would be wide openings so people could escape and not die.
 
 [02:16:29] Caller 14 (Peter):  
 It is.

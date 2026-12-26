@@ -1076,7 +1076,7 @@ So I went to the casino, came back out, and as I was coming out, I was walking b
 Sure.
 
 [00:52:28] Caller 25 (Roger):  
-And they had one of the one of their slot machines was a progressive quarter machine, and the jackpot was was up to like $72,000.
+And they had one of the one of their slot machines was a progressive quarter machine, and the jackpot was up to like $72,000.
 
 [00:52:39] Art Bell:  
 Wow!
@@ -3079,7 +3079,7 @@ And we have almost control, complete control of the base. And my friend joked an
 That's it.
 
 [02:09:30] Caller 84 (Rich):  
-Well, it was. I wanted to say that this camping ground was was the most beautifully preserved saguaro cactus forest I'd ever seen because nobody goes out there. They say only about 100 people.
+Well, it was. I wanted to say that this camping ground was the most beautifully preserved saguaro cactus forest I'd ever seen because nobody goes out there. They say only about 100 people.
 
 [02:09:42] Art Bell:  
 Okay, Rich, but that is not a story for truth or trash. I thank you, but it's not a story. It's interesting, but not not exactly truth or trash quality, Rich. Most interesting part of it was that your life's dream is to stand next to a nuclear device. You know, when you think about it, that's I don't know if it's a good life's dream, but it's weird. Now it'd be pretty cool to stand next to a hydrogen bomb that was active, with the button, and you could put your finger on the button. Now that would be cool. I'm not saying you'd push it, but it would be kind of cool, wouldn't it? All right, let's see if we can get a truth or trash quality story here. You're on the air. Hello.

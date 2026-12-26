@@ -1437,7 +1437,7 @@ Yeah.
 I can't remember his name.
 
 [01:15:06] Caller 20 (American Observer):  
-Well, he mentioned something about all the three parties getting together and deciding that Dole would be the nominee, but they all knew that that what's his name Buchanan would win the popular vote in the Republican Party. Now I did some polling. It turned out to be here in Houston for Bob Dole, and all the Republicans that we called, most of them were for Buchanan. A lot of people were reluctant. Very few people were were for Bob Dole, and these were hardcore Republicans. Because at first I was kind of skeptical about the whole idea, but when he said that, it made a lot of sense. It made a lot of sense to me.
+Well, he mentioned something about all the three parties getting together and deciding that Dole would be the nominee, but they all knew that that what's his name Buchanan would win the popular vote in the Republican Party. Now I did some polling. It turned out to be here in Houston for Bob Dole, and all the Republicans that we called, most of them were for Buchanan. A lot of people were reluctant. Very few people were for Bob Dole, and these were hardcore Republicans. Because at first I was kind of skeptical about the whole idea, but when he said that, it made a lot of sense. It made a lot of sense to me.
 
 [01:15:48] Art Bell:  
 Bob Dole never misses an opportunity to disappoint.
@@ -2531,7 +2531,7 @@ Well, Powell. Powell. Fortunately, is not a quote unquote politician. I think th
 Charlie, there's been so damn much attrition with the Democrats lately. You're lucky. You're lucky. You've got even a minimal vote you can muster in the House anymore.
 
 [01:57:22] Caller 33 (Charlie Liberal):  
-Well, a, there's the the Republicans right now are are no longer concerned about whether they're going to win the presidency or not. They're worried about whether they're going to keep control of Congress. Well, you are. The bottom line.
+Well, a, there's the the Republicans right now are no longer concerned about whether they're going to win the presidency or not. They're worried about whether they're going to keep control of Congress. Well, you are. The bottom line.
 
 [01:57:33] Art Bell:  
 You are. Yeah, you are right about that. Thanks, Charles. He's right about that. The campaign right now is going so poorly. I mean, I couldn't script it to go any more poorly for Bob Dole. The latest today is that Bob Dole will now no longer seek to reverse the assault weapons ban. He's given up on that one. So there you are, and he weakly says, "Well, a bunch of those guns are now available anyway." So he will not attempt to reverse that that ban. You know, by the time they're done, that is Bill Clinton stealing what few ideas Bob Dole has had, and Bob Dole compromising toward the left. There's going to be absolutely no difference whatsoever between those two guys, except their age. That's going to be all that's left.
@@ -3911,7 +3911,7 @@ Oh yeah.
 And there there are others on the left, reasonable, middle, planted people who actually have an ideology that seems to settle down in one place and not move around like our current presidents. Okay. So I'm just disillusion doesn't even do justice to the way I feel about what's going on right now.
 
 [02:47:38] Caller 51 (Mike):  
-Well, I completely understand you. It's the first presidential election that I have have just been disgusted with.
+Well, I completely understand you. It's the first presidential election that I have just been disgusted with.
 
 [02:47:44] Art Bell:  
 Yeah, I mean Bob Dole by the day is disappointing me. I haven't even seen a campaign from the guy yet. Not what I call one.
@@ -3920,7 +3920,7 @@ Yeah, I mean Bob Dole by the day is disappointing me. I haven't even seen a camp
 No.
 
 [02:47:53] Art Bell:  
-And yesterday he he did it again. You know, with the assault weapons thing. He had promised NRA he was going to try to repeal it because it's dumb, and now he's not going to do it.
+And yesterday he did it again. You know, with the assault weapons thing. He had promised NRA he was going to try to repeal it because it's dumb, and now he's not going to do it.
 
 [02:48:05] Caller 51 (Mike):  
 And the fact that the campaigns on either side are even addressing the tobacco issue when that when that's so.

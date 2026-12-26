@@ -582,7 +582,7 @@ Keith Rowland and Myron McCloud.
 That's right.
 
 [00:52:00] Richard C. Hoagland:  
-Who have have done yeoman service in accommodating our guest privileges on your web page? Did such a sterling job in organizing material, you know, long distance and through extreme, you know, short short time frames.
+Who have done yeoman service in accommodating our guest privileges on your web page? Did such a sterling job in organizing material, you know, long distance and through extreme, you know, short short time frames.
 
 [00:52:16] Art Bell:  
 Yes, Keith is good at that.

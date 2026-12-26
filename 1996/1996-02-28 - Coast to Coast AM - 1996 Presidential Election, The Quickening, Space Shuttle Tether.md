@@ -624,7 +624,7 @@ Yes, Art. I'd like to say I was listening to you the other day about not the oth
 You want to go after Castro?
 
 [00:52:48] Caller 10:  
-No, I'm just saying that we, if we all powered our minds together and went after Castro, the problem is, is that I think that those people already are are super sorcerers in every part of their society. Do you know what I would like to do, sir?
+No, I'm just saying that we, if we all powered our minds together and went after Castro, the problem is, is that I think that those people already are super sorcerers in every part of their society. Do you know what I would like to do, sir?
 
 [00:53:04] Art Bell:  
 Before you go any further, let me tell you something. Maybe you know something about this. I opened a piece of mail earlier today.
@@ -3038,7 +3038,7 @@ Looks like a pretty ordinary man to me. What do I know?
 Well, I think the outside is not what counts for a prophet. It seems so.
 
 [02:53:26] Caller 43 (Ann):  
-It's what what's inside. There was a, excuse me. There was a mammoth found years back. I remember, and it had still had flowers in its mouth.
+It's what's inside. There was a, excuse me. There was a mammoth found years back. I remember, and it had still had flowers in its mouth.
 
 [02:53:41] Art Bell:  
 That's right.

@@ -274,7 +274,7 @@ Well, one of the things we've we we focused our first two or three years of our 
 Right.
 
 [00:30:40] Colm Kelleher:  
-And by and large, they're completely away from the cities and away from the main highways, so that may be a reason. It may be a lack of interest in publicity, where multiple generations are are experiencing these interactions with UFOs.
+And by and large, they're completely away from the cities and away from the main highways, so that may be a reason. It may be a lack of interest in publicity, where multiple generations are experiencing these interactions with UFOs.
 
 [00:31:04] Art Bell:  
 This is such a mystery.
@@ -304,7 +304,7 @@ But in terms of formal kinds of communication that you've just talked about, yes
 Okay. This calls for speculation on your part, Colm, but I'd really like to know, since you're so in the middle of this, and a lot of Americans want to know too. Are we headed toward, in your opinion, in the relatively near future, some sort of disclosure, some sort of announcement, or perhaps revelation, or landing, or event that will suddenly be apparent to all?
 
 [00:34:18] Colm Kelleher:  
-Well, we are definitely seeing an escalation in the reports that we're getting. Certainly, in the last since this 24-hour hotline started, we're getting a real escalation in the number of reports, and it has to be beyond random, a random events. There is a random events, so I can only speculate that if these intensify and intensify, there's going to be a critical mass of people who have have had direct experience with these objects. So it seems to me that it's almost like these objects are interacting with people in the at the individual level. Most of the events that are being reported to us are happening outside population centers, rather than in the big cities where critical masses would be reached more quickly. So therefore, if there is some kind of a contact occurring. It seems to be at the individual level, but maybe from a long-term perspective, it's a critical mass of individuals rather than a group in a city, so to speak,
+Well, we are definitely seeing an escalation in the reports that we're getting. Certainly, in the last since this 24-hour hotline started, we're getting a real escalation in the number of reports, and it has to be beyond random, a random events. There is a random events, so I can only speculate that if these intensify and intensify, there's going to be a critical mass of people who have had direct experience with these objects. So it seems to me that it's almost like these objects are interacting with people in the at the individual level. Most of the events that are being reported to us are happening outside population centers, rather than in the big cities where critical masses would be reached more quickly. So therefore, if there is some kind of a contact occurring. It seems to be at the individual level, but maybe from a long-term perspective, it's a critical mass of individuals rather than a group in a city, so to speak,
 
 [00:35:27] Art Bell:  
 That are

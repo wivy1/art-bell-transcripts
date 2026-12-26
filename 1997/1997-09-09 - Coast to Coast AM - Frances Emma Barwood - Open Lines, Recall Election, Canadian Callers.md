@@ -2285,7 +2285,7 @@ That's right.
 And I understand that.
 
 [02:14:47] Caller 27 (Mike):  
-Yeah. Well, that's pretty good of you. But I hope you don't think that most of us up here in the north are, are like that anyway.
+Yeah. Well, that's pretty good of you. But I hope you don't think that most of us up here in the north are like that anyway.
 
 [02:14:57] Art Bell:  
 No, I don't think that.

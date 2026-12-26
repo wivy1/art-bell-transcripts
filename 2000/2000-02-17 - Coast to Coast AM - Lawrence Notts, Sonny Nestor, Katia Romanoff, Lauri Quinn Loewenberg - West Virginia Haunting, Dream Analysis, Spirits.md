@@ -1082,7 +1082,7 @@ Yeah, he stays awake with lights, folks. We had some people join at the top of t
 Right.
 
 [00:56:52] Art Bell:  
-And if he allows darkness to occur, they they start in on him. Now, I'll tell you something, Lawrence. I was talking to my wife, who knows something about this sort of thing, and she said you're going to have to make peace with these Native Americans, with the spirits. Somehow, she suggested that you do a planting there as a gesture. You know, plant trees. I don't know trees. Something.
+And if he allows darkness to occur, they start in on him. Now, I'll tell you something, Lawrence. I was talking to my wife, who knows something about this sort of thing, and she said you're going to have to make peace with these Native Americans, with the spirits. Somehow, she suggested that you do a planting there as a gesture. You know, plant trees. I don't know trees. Something.
 
 [00:57:24] Lawrence Notts:  
 I did that around the graveyard.
@@ -3056,7 +3056,7 @@ All right. Okay. So.
 Aren't you beginning to get concerned a little? Yeah.
 
 [03:08:39] Caller 9 (Wolfe):  
-Exactly. I, yeah, I've wanted to tell somebody for some time there. Anyways, so I, I go along, and I push a little bit further, a little further, and I'm like right over the lights now, eh, of the front of the truck, eh, and you know,
+Exactly. I, yeah, I've wanted to tell somebody for some time there. Anyways, so I go along, and I push a little bit further, a little further, and I'm like right over the lights now, eh, of the front of the truck, eh, and you know,
 
 [03:08:56] Art Bell:  
 Any any further than that, and the truck is going to go thumping over you.
@@ -3068,7 +3068,7 @@ Well, no, I'm not sure.
 Your astral body, that is.
 
 [03:09:02] Caller 9 (Wolfe):  
-Yeah, but I'm up over the truck, eh? Well, okay. So I, I look down and there's the mist and there's the you know the lines on the road and everything. Okay. That's when I kind of freaked out a little bit, eh? So I go at the back of the in the bed of the truck again, eh? Okay, so I get a little more nerve up, and I try it again. I get up, floating again. I go past the lights. I just figure, well, I'll just follow the road, eh? So I take basically a mental note of all the traffic that I see as long as I'm going along the way. Way off in the distance, I see these transport, or it turns out to be a transport. These lights turn out to be a transport track, and then a motorcycle, and then this, and then that, and you know, taking mental note of the traffic,
+Yeah, but I'm up over the truck, eh? Well, okay. So I look down and there's the mist and there's the you know the lines on the road and everything. Okay. That's when I kind of freaked out a little bit, eh? So I go at the back of the in the bed of the truck again, eh? Okay, so I get a little more nerve up, and I try it again. I get up, floating again. I go past the lights. I just figure, well, I'll just follow the road, eh? So I take basically a mental note of all the traffic that I see as long as I'm going along the way. Way off in the distance, I see these transport, or it turns out to be a transport. These lights turn out to be a transport track, and then a motorcycle, and then this, and then that, and you know, taking mental note of the traffic,
 
 [03:09:48] Art Bell:  
 Right?

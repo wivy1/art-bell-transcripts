@@ -1330,7 +1330,7 @@ In my case,
 Yes.
 
 [01:18:03] Sarah:  
-I think that they represented fear that I had of dying, because I did have a great fear of dying. I was very kind of morbid as a child. I liked horror movies and ghost stories and all that stuff, and I loved scaring myself. But I was really very afraid of death, and also really very ignorant of death. I really knew nothing about it. No one in my immediate circle of family had had really died where I actually had a good experience of death. You know, I was ignorant of death and I was afraid of death, and I think my horrific aspects of my near-death experience represented those things in myself.
+I think that they represented fear that I had of dying, because I did have a great fear of dying. I was very kind of morbid as a child. I liked horror movies and ghost stories and all that stuff, and I loved scaring myself. But I was really very afraid of death, and also really very ignorant of death. I really knew nothing about it. No one in my immediate circle of family had really died where I actually had a good experience of death. You know, I was ignorant of death and I was afraid of death, and I think my horrific aspects of my near-death experience represented those things in myself.
 
 [01:18:39] Art Bell:  
 Dannion Brinkley is now compelled to go to hospices and to help people die.

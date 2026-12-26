@@ -38,7 +38,7 @@ Yeah, I had to go back and actually get some help from a friend of mine to redo 
 Was NASA concerned about that, Doctor? In other words, were they concerned that astronauts would get on the moon, and they would be absolutely overwhelmed with feelings? And so, then, did they train you to suppress those so you might be an accurate observer?
 
 [00:09:20] Edgar Mitchell:  
-No, no, not at all. I don't think we thought too much about it. Most of us, however, were well trained pilots, and many of us test pilots, and we had been in those situations where it was well trained reflex, good logical thought, learning learning how to be be in those situations and function with a rather cool hand, and put the emotions aside. But that-that had been through years and years of training. Not necessarily for going to the moon.
+No, no, not at all. I don't think we thought too much about it. Most of us, however, were well trained pilots, and many of us test pilots, and we had been in those situations where it was well trained reflex, good logical thought, learning learning how to be in those situations and function with a rather cool hand, and put the emotions aside. But that-that had been through years and years of training. Not necessarily for going to the moon.
 
 [00:09:54] Art Bell:  
 When a person is on the moon, this silly, dumb question, and you look at the Earth. How big is the Earth relative to how big the Moon is when we see it full here on Earth?

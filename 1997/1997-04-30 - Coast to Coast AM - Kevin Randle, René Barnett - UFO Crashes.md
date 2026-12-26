@@ -290,7 +290,7 @@ Oh, I think the alien autopsy film that Ray Santilli and the boys has probably a
 Oh, that's a non-committal answer. It's fine. What about this latest footage of an ET supposedly being interviewed at Area 51, I'm sure you've seen that, or seconds of it, or portions of a second.
 
 [00:21:51] Kevin Randle:  
-Oh, that that aired on Strange Universe. Correct. And I think, again, I'm dubious of that sort of thing because once again, the provenance of it hasn't been effectively established. I think we need to take we we need to take a look at all aspects of the UFO phenomena. I think with a very skeptical eye that we're not going to allow our personal beliefs, in fact, how we view these cases, and let the evidence carry us to where it goes. And I don't think on the interrogation of the alien, all the evidence is in yet. We have to. We have to wait until we we can get some more information and some more evidence before we can make a positive call on that.
+Oh, that that aired on Strange Universe. Correct. And I think, again, I'm dubious of that sort of thing because once again, the provenance of it hasn't been effectively established. I think we need to take we we need to take a look at all aspects of the UFO phenomena. I think with a very skeptical eye that we're not going to allow our personal beliefs, in fact, how we view these cases, and let the evidence carry us to where it goes. And I don't think on the interrogation of the alien, all the evidence is in yet. We have to. We have to wait until we can get some more information and some more evidence before we can make a positive call on that.
 
 [00:22:38] Art Bell:  
 All right.
@@ -365,7 +365,7 @@ Problem is, people have been dying for a long time.
 Ah, but particularly from you know the Roswell incident.
 
 [00:29:52] Kevin Randle:  
-Well, but but know what I'm saying? What I'm saying is that that's been a problem we've been having for quite a long time. Jesse Marcel's senior died in 1986, for example, and and I'm appalled by going back to my address book and the numbers of witnesses that we've gotten on either audio or videotape and discovering these people have have since died. Edwin Easley was a major loss. I think we did not properly investigate what he knew. He was somewhat reticent to talk, and had we realized that he was as ill as he was, I think I spoke to him about six months before he was diagnosed with terminal cancer, and had we known known in that six months, we could have gone out of our way to get more information from him.
+Well, but but know what I'm saying? What I'm saying is that that's been a problem we've been having for quite a long time. Jesse Marcel's senior died in 1986, for example, and and I'm appalled by going back to my address book and the numbers of witnesses that we've gotten on either audio or videotape and discovering these people have since died. Edwin Easley was a major loss. I think we did not properly investigate what he knew. He was somewhat reticent to talk, and had we realized that he was as ill as he was, I think I spoke to him about six months before he was diagnosed with terminal cancer, and had we known known in that six months, we could have gone out of our way to get more information from him.
 
 [00:30:40] Art Bell:  
 Who was he?
@@ -556,7 +556,7 @@ And isn't that their job? And if they're not going up to look at it, then we bet
 All right. You wrote the history of UFO crashes. What did you do in the Randle report, the new book that went beyond that, or that differed from that?
 
 [00:50:55] Kevin Randle:  
-Well, the the Randle report is looking at UFO investigations in the 1990s and how it how UFO investigations operate in the 1990s, and that is how we bring in the Shag Harbour crash from 1967, for example. The investigation by ufologists began in the 1990s, and I think Chris Dyle says that he was inspired by the unsolved mysteries segment on the Roswell case and realized that there was a similar event that took place in Nova Scotia and that maybe he could look into that and discover some documentation or talk to some of the witnesses and maybe uncover some evidence about it. So we take a look at what has happened in the 1990s in the way of investigation and how the investigative technique of the ufologists have improved. We used to be a bunch of amateurs out there, kind of bumbling in the dark, just wanting to believe in UFOs and not taking a good, solid look at the evidence, going where the evidence took us. And if you take a look at the investigations done today, those same so-called amateurs are are doing extremely incredible investigations. We've learned, and you alluded to it earlier with Linda Moulton Howe. She may not be competent to analyze the metal, but she's the arts part. But she's certainly competent to find the proper authorities to analyze that metal. Sure, sure. And that and that's well. That's one of the things that we've learned in the last few years is that we're not required to have all the answers. There are experts out there, disinterested experts, who can provide us with some of the answers.
+Well, the the Randle report is looking at UFO investigations in the 1990s and how it how UFO investigations operate in the 1990s, and that is how we bring in the Shag Harbour crash from 1967, for example. The investigation by ufologists began in the 1990s, and I think Chris Dyle says that he was inspired by the unsolved mysteries segment on the Roswell case and realized that there was a similar event that took place in Nova Scotia and that maybe he could look into that and discover some documentation or talk to some of the witnesses and maybe uncover some evidence about it. So we take a look at what has happened in the 1990s in the way of investigation and how the investigative technique of the ufologists have improved. We used to be a bunch of amateurs out there, kind of bumbling in the dark, just wanting to believe in UFOs and not taking a good, solid look at the evidence, going where the evidence took us. And if you take a look at the investigations done today, those same so-called amateurs are doing extremely incredible investigations. We've learned, and you alluded to it earlier with Linda Moulton Howe. She may not be competent to analyze the metal, but she's the arts part. But she's certainly competent to find the proper authorities to analyze that metal. Sure, sure. And that and that's well. That's one of the things that we've learned in the last few years is that we're not required to have all the answers. There are experts out there, disinterested experts, who can provide us with some of the answers.
 
 [00:52:33] Art Bell:  
 Yeah, but what's driving me nuts is they've done the analysis of Art's Parts, and we know enough. I mean, we've been underway with this for over a year now. It went to Carnegie, it re-radiated, and I forget. I'd have to get the report. Sixty times the amount of radiation that should have been coming from it. They at Carnegie in Washington, they've documented that for us. We paid for it, and nobody has been able to duplicate it. Nobody understands it. It's absolutely anomalous. But where have we gone with it? I mean, why hasn't somebody come and said, " My God, you've got something here, some hard physical evidence. It really is but they haven't.
@@ -1129,7 +1129,7 @@ It is an unusual opportunity. I would really prefer have preferred to have Richa
 Well, I can kind of understand where they're coming from too, because you do offer us an opportunity to kind of go at them without them having a chance to respond. That's right. And so program, so it's only fair that they get a program to themselves.
 
 [01:43:58] Art Bell:  
-I agree. I I found that a very compelling argument. Richard was kind of upset about it.
+I agree. I found that a very compelling argument. Richard was kind of upset about it.
 
 [01:44:03] Kevin Randle:  
 I bet he would have loved to confront them.
@@ -1159,7 +1159,7 @@ Hippler?
 H i b l e r. H i p p l e r.
 
 [01:45:06] Caller 9 (Richard):  
-Oh, okay. I'm sorry. And he was a lieutenant colonel in 1967. Okay. Yeah. The the two people I'm referring to are are named Hitler. They're both psychologists. One works for the National Security Agency. The other works for the Office of Special Investigations.
+Oh, okay. I'm sorry. And he was a lieutenant colonel in 1967. Okay. Yeah. The the two people I'm referring to are named Hitler. They're both psychologists. One works for the National Security Agency. The other works for the Office of Special Investigations.
 
 [01:45:24] Art Bell:  
 Okay, but they're obviously not.

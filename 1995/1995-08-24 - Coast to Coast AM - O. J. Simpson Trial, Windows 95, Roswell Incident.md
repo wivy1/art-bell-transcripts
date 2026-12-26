@@ -439,7 +439,7 @@ Well, maybe because the chief criticisms are going to be of China. China is now 
 Well, yeah.
 
 [01:03:44] Art Bell:  
-They'd be be lucky if a bunch of them don't get arrested.
+They'd be lucky if a bunch of them don't get arrested.
 
 [01:03:48] Caller 7 (Crystal):  
 And you know, and the other thing I wanted to say in regards to them becoming an economic power, it may happen, but they're also going to have a huge problem because, because their sexism, of course, baby boys are valued. Families are only allowed to have one child, and they value the baby boy. So all these baby girls are being abandoned in orphanages.
@@ -2565,7 +2565,7 @@ Eight o'clock.
 That's what the lady said. Yeah.
 
 [02:42:39] Caller 36:  
-Oh, I see. Well, anyway, as far as the Gordon Michael Scallion tape that you were were playing the other night,
+Oh, I see. Well, anyway, as far as the Gordon Michael Scallion tape that you were playing the other night,
 
 [02:42:49] Art Bell:  
 Yes,
@@ -2643,7 +2643,7 @@ Well. Also, Charlie called about the Republicans having no good ideas. But you n
 The only people that have been having ideas, in my estimation, are the Republicans. That's right. Democrats, if they fail, are going to fail precisely because they have no new ideas.
 
 [02:46:42] Caller 37:  
-They, they have well, they have some ideas, but they, they all involve the government being more active and taking more of a role in society.
+They, they have well, they have some ideas, but they all involve the government being more active and taking more of a role in society.
 
 [02:46:51] Art Bell:  
 In other words, pandering to the only constituency they've got left-the people utterly dependent on the government.

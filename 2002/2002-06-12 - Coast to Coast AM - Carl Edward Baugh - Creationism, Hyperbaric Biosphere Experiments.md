@@ -794,7 +794,7 @@ It was actually a sentence.
 That the absolute essentials for all the matter, everything that we experience, is latent within the vibratory cycles of light.
 
 [01:13:00] Art Bell:  
-Oh, a single word, light. Okay. Ah, so then, ah, there there was, what was created, and and and there was a world, and this world was populated by you say dinosaurs and man at the same time. Ah, and and then and then I'm trying to get a concept of what was like pre-, pre-flood. In other words, was was it all tropical? Were the climate different? Certainly, you've said and demonstrated, I think, that the pressure, the atmospheric pressure, was different. But what was world like?
+Oh, a single word, light. Okay. Ah, so then, ah, there there was, what was created, and and and there was a world, and this world was populated by you say dinosaurs and man at the same time. Ah, and and then and then I'm trying to get a concept of what was like pre-, pre-flood. In other words, was it all tropical? Were the climate different? Certainly, you've said and demonstrated, I think, that the pressure, the atmospheric pressure, was different. But what was world like?
 
 [01:13:38] Carl Edward Baugh:  
 Well, first of all, the dinosaurs in that world were absolutely necessary. When you take the increments, the parameters of that world, we know that we had additional atmospheric pressure. But when it was something else, NASA admits readily in their technical data that we're losing the Earth's electromagnetic field. The intensity of that field.
@@ -994,7 +994,7 @@ Listen, hold hold on. We're we're here at the top of the hour, so right. Hold on
 My guest is Dr. Carl Edward Baugh. He's a creationist, big time. Man popped here along with the Earth and everything else that is 6,000 years ago. Hardcore, huh? So obviously I'm going to want a lot of you on the other side, and I have feeling I wouldn't have a hard time getting that. We'll get phone lines open as soon as possible because I think it's going to be very interesting, very interesting.
 
 [01:27:35] Art Bell:  
-All right, once again, Dr. Carl Edward Baugh. Dr. Baugh, we have now a revived Hubble telescope, and you know it's our deep space version that we have in orbit that is able to look back in time. You know you mentioned light and God and light and the word light and all that. They can look back. They say 15 billion years and maybe a little better better than that right now with the newly revived telescope. At least that far, 15 billion years. Now you're maintaining that everything was was created 6,000 years ago, and they're saying they can look back 15 billion years. That's a big big difference.
+All right, once again, Dr. Carl Edward Baugh. Dr. Baugh, we have now a revived Hubble telescope, and you know it's our deep space version that we have in orbit that is able to look back in time. You know you mentioned light and God and light and the word light and all that. They can look back. They say 15 billion years and maybe a little better better than that right now with the newly revived telescope. At least that far, 15 billion years. Now you're maintaining that everything was created 6,000 years ago, and they're saying they can look back 15 billion years. That's a big big difference.
 
 [01:28:20] Carl Edward Baugh:  
 Yes, very interesting. Let's explore that.
@@ -1743,7 +1743,7 @@ Yeah, but
 Hard to imagine.
 
 [02:39:31] Caller 13:  
-But that would mean that all everything is created through incest. Wouldn't that mean that that they would be deformed or or have have problems? Like I would see it seem more logical to have used sets of four or something like that, so it wouldn't be. Do you know what I'm? Do you know? Do you understand what I'm saying?
+But that would mean that all everything is created through incest. Wouldn't that mean that that they would be deformed or or have problems? Like I would see it seem more logical to have used sets of four or something like that, so it wouldn't be. Do you know what I'm? Do you know? Do you understand what I'm saying?
 
 [02:39:49] Carl Edward Baugh:  
 Shall we address that?
@@ -1910,7 +1910,7 @@ Well, the geomagnetic reversals are not caused by the approach of other large bo
 Could that be, Doctor?
 
 [02:47:22] Carl Edward Baugh:  
-Well, we're talking apples to oranges here. We're talking about the geomagnetic lines, not the intensity or strength. The strength would have been the same, right side up or upside down. Just apples to oranges. All right. I appreciate the fact that he's questioning. In fact, I think our public school systems, is on a scientific level, not on a religious level, but on a scientific level, should discuss both models. In fact, there are a number of scholars who are avowed evolutionists who believe that our students are are being deprived of a real education because they're not given data, whatever data might be available, so that they can discuss both evolutionary and creation.
+Well, we're talking apples to oranges here. We're talking about the geomagnetic lines, not the intensity or strength. The strength would have been the same, right side up or upside down. Just apples to oranges. All right. I appreciate the fact that he's questioning. In fact, I think our public school systems, is on a scientific level, not on a religious level, but on a scientific level, should discuss both models. In fact, there are a number of scholars who are avowed evolutionists who believe that our students are being deprived of a real education because they're not given data, whatever data might be available, so that they can discuss both evolutionary and creation.
 
 [02:48:08] Art Bell:  
 I'm afraid my time for data is gone. The show's ending. Your book, Why Do Men Believe Evolution Against All Odds? We've got a link on my website to that. If people want to go read more, and Panorama of Creation, we've got a link to that, and of course to your `creationevidence.org` website as well. All those links are on my website, and I want to thank you once again for another tremendous program. It's got to cause people to think out there, Doctor, and that's

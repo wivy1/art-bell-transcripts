@@ -172,7 +172,7 @@ I love it when you're upbeat.
 I love it too.
 
 [00:30:23] Caller 2:  
-I, I wanted to comment on the bus. What happened with the children on the bus today?
+I wanted to comment on the bus. What happened with the children on the bus today?
 
 [00:30:32] Art Bell:  
 Yes.
@@ -271,7 +271,7 @@ Well, it's a pleasure to have had you on the show.
 Well, thank you very much.
 
 [00:33:20] Art Bell:  
-And you take care. Yeah, I looked at that situation with the school bus, and they, they probably had no choice. And as I say, if you do something like that, you pretty well expect to get shot. You don't do that to children, disadvantaged or any other children. You hop on a school bus, threaten, blow it up. You're going to get shot, and I would say deservedly so.
+And you take care. Yeah, I looked at that situation with the school bus, and they probably had no choice. And as I say, if you do something like that, you pretty well expect to get shot. You don't do that to children, disadvantaged or any other children. You hop on a school bus, threaten, blow it up. You're going to get shot, and I would say deservedly so.
 
 [00:34:13] Art Bell:  
 On the first time caller line, you're on the air. Hi. Oh, I can barely hear you.
@@ -681,7 +681,7 @@ Well, it's eclectic.
 And well, I got to ask you one quick question. All right. You mentioned Howard Sterns. Yes. Who I can't really stand myself either. What is your opinion of Don Imus?
 
 [00:54:25] Art Bell:  
-Don Imus is also somewhat irreverent, not like Stern, and he's funny. You know, he's funny. Even Stern, frankly, is funny. But Stern, I mean, you, you can imagine. I'm in a little farming town. All right. Well,
+Don Imus is also somewhat irreverent, not like Stern, and he's funny. You know, he's funny. Even Stern, frankly, is funny. But Stern, I mean, you can imagine. I'm in a little farming town. All right. Well,
 
 [00:54:43] Caller 8:  
 I grew up in Northern Vermont.
@@ -1477,7 +1477,7 @@ Huh.
 I'm sick to death of this.
 
 [01:42:17] Art Bell:  
-Well, I, I have figured out a way to defeat it. Even if they get it through, I know how to defeat it.
+Well, I have figured out a way to defeat it. Even if they get it through, I know how to defeat it.
 
 [01:42:23] Caller 16 (Mark):  
 Okay.
@@ -2086,7 +2086,7 @@ It's very discouraging. Yes.
 It's discouraging, and it's just... it doesn't need to be. But the federal government, the United States Forest Service, protects these minorities that are taking over this business or actually have taken over it.
 
 [02:05:17] Art Bell:  
-Well, that might be a little unfair. I, I doubt that they would condone the shooting of anybody.
+Well, that might be a little unfair. I doubt that they would condone the shooting of anybody.
 
 [02:05:23] Unknown Speaker 5:  
 Absolutely,
@@ -2437,7 +2437,7 @@ Yeah, unless you get some warning.
 Try a little body surfing for a few seconds, and then it's over.
 
 [02:38:07] Caller 26:  
-Well, I, I know something else I wanted to ask you from a long time ago when you first had the alien thing going about the autopsy.
+Well, I know something else I wanted to ask you from a long time ago when you first had the alien thing going about the autopsy.
 
 [02:38:15] Art Bell:  
 Oh yes.

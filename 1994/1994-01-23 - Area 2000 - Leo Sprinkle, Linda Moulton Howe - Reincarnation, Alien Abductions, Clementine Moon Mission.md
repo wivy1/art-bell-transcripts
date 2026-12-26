@@ -185,7 +185,7 @@ Well, for example, a young man asked me if I could help him figure out why he wa
 Sure.
 
 [00:18:21] Leo Sprinkle:  
-And when I gave a suggestion to go back to various events earlier, and nothing was was found, and so I became somewhat impatient, and I gave him the suggestion go back to the earliest time having to do with your fear of dogs, and he went back to what seemed to be a experience as a medieval woodman in Europe who was being chased by wolves, pulled down and eaten alive, and he was groaning and moaning. He was obviously in great discomfort, and I suggested he come back to the normal state. He said, "No, no, leave me alone."
+And when I gave a suggestion to go back to various events earlier, and nothing was found, and so I became somewhat impatient, and I gave him the suggestion go back to the earliest time having to do with your fear of dogs, and he went back to what seemed to be a experience as a medieval woodman in Europe who was being chased by wolves, pulled down and eaten alive, and he was groaning and moaning. He was obviously in great discomfort, and I suggested he come back to the normal state. He said, "No, no, leave me alone."
 
 And he worked it through, and afterwards said, "Thank you very much." Shook my hands, walked out of the office, saying he now understood why he was afraid of dogs.
 
@@ -1174,7 +1174,7 @@ But I have a question. I just finished reading Revelations by Jacques Vallée, a
 All right, thank you, caller. Listen on the air.
 
 [01:42:48] Leo Sprinkle:  
-Thank you. I have an opinion. I don't know whether it's the correct opinion or not. It may well be that the French and the U.S. and Belgium and other governments are are doing this.
+Thank you. I have an opinion. I don't know whether it's the correct opinion or not. It may well be that the French and the U.S. and Belgium and other governments are doing this.
 
 However, it's puzzling to me when I talk with a person like Ida Kannenberg. She's written a book, UFOs and the Psychic Factor, another book, The Alien Book of Truth. She had her UFO experience in 1940, and this was somewhat before it was popular to talk about flying saucers.
 

@@ -322,7 +322,7 @@ Well, I would say just the information is. You know, I've listened to so many th
 Well, you as one of the listeners, you kind of represent the listeners here, and so you've been there, you've done that, you've actually experienced all of this, Dana, as a listener and now as a participant. After you arrived and you really absorbed all of this and seen firsthand the information, are you more of a believer, less of a believer? How do you feel?
 
 [00:36:40] Dana:  
-Well, as far as absorbed it, I am saturated. Definitely more of a believer. I mean, this is this is real. It's time that people, especially the people that are listening, to really start asking questions, really start looking at things, you know, closer, and to do what they can, you know, to promote those that are are bringing this information out, like Richard and Ken, and to really do something, you know, whatever they can to help promote this information coming out. People need to really start asking why and try and to see, you know.
+Well, as far as absorbed it, I am saturated. Definitely more of a believer. I mean, this is this is real. It's time that people, especially the people that are listening, to really start asking questions, really start looking at things, you know, closer, and to do what they can, you know, to promote those that are bringing this information out, like Richard and Ken, and to really do something, you know, whatever they can to help promote this information coming out. People need to really start asking why and try and to see, you know.
 
 [00:37:26] Art Bell:  
 So in other words, the reality of it, you know, in front of your face has not turned you away, but more toward it.

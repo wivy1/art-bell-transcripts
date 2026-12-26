@@ -1027,7 +1027,7 @@ All right, caller. We sure, sure appreciate the call. I don't know. There wasn't
 Oh, very justified in being worried. And I'm so glad that he mentioned the fact that we're not only facing Ebola. There is a multitude of different things out there that have mutated, and the human race is facing them because of the overuse of antibiotics and our weakened immune systems. AIDS. We heard of it prior to 1982.
 
 [01:49:17] Art Bell:  
-Would we be better off, Lindsey, never to have developed antibiotics? I mean, arguably, they saved millions and millions of lives, and with infections that, one time, killed you, are now with antibiotics. Those infections are are treatable, and yet you're saying, at the price of saving many individuals, all of us may eventually die, or most of us.
+Would we be better off, Lindsey, never to have developed antibiotics? I mean, arguably, they saved millions and millions of lives, and with infections that, one time, killed you, are now with antibiotics. Those infections are treatable, and yet you're saying, at the price of saving many individuals, all of us may eventually die, or most of us.
 
 [01:49:47] Lindsey Williams:  
 I think medical science honestly thought they were going to vanquish plagues from the face of the earth for all time. When they developed these magic bullets back 40 to 50 years ago, they really did not know that the bugs someday would- should fight back.

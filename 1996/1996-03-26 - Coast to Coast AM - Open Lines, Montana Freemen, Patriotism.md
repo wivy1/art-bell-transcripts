@@ -1577,7 +1577,7 @@ Yeah, exactly. No, and never, never, ever dreaming that this thing would get thi
 Why do you think it has?
 
 [01:53:33] Caller 20 (Murph):  
-Just like anything, how does anything get out of control? One thing leads to another. Yep. it's but but at this point, it has grown into, I believe, a volatile situation. There was a piece in a paper the other day. They had someone in Indiana, in the Midwest, somewhere, who was a licensed arms dealer, had received an order from these gentlemen For the list was was unbelievable. Hundreds and hundreds of thousands. Well, it was it was $1.4 million worth of arms and armament. And of course, the guy did not fill the order because the money was no good. But he did report it. He was an honest arms dealer, and didn't want to lose his license or anything. So he first thing he did was report it. But the list was was incredible. They had it in the paper, and I wish I had it in front of me because it had you know tens of thousands of rounds of ammunition and anti.
+Just like anything, how does anything get out of control? One thing leads to another. Yep. it's but but at this point, it has grown into, I believe, a volatile situation. There was a piece in a paper the other day. They had someone in Indiana, in the Midwest, somewhere, who was a licensed arms dealer, had received an order from these gentlemen For the list was was unbelievable. Hundreds and hundreds of thousands. Well, it was it was $1.4 million worth of arms and armament. And of course, the guy did not fill the order because the money was no good. But he did report it. He was an honest arms dealer, and didn't want to lose his license or anything. So he first thing he did was report it. But the list was incredible. They had it in the paper, and I wish I had it in front of me because it had you know tens of thousands of rounds of ammunition and anti.
 
 [01:54:33] Art Bell:  
 Okay, well the word is out they are very heavily armed.
@@ -2427,7 +2427,7 @@ Well,
 Government.
 
 [02:28:42] Caller 25 (Jim):  
-I think more people ought to be be angry at the greed of business than they should be at the call it the greed of government.
+I think more people ought to be angry at the greed of business than they should be at the call it the greed of government.
 
 [02:28:50] Caller 24 (Bob):  
 Well, that may yeah, but business doesn't come in and kick your door. It doesn't arrest your kids. It doesn't.
@@ -2582,7 +2582,7 @@ Yeah, I was. This is my name's Kevin. I'm from Magalia, California.
 Yes, Kevin.
 
 [02:35:31] Caller 27 (Kevin):  
-And I wanted to say that first off, are are you a person who would advocate the replacing of a government based on law with one based on force and violence?
+And I wanted to say that first off, are you a person who would advocate the replacing of a government based on law with one based on force and violence?
 
 [02:35:47] Art Bell:  
 No.
@@ -2630,7 +2630,7 @@ On the basis that that what you're advocating is called is called a constitution
 Ah, sir. Well, then you could knock me over with a feather. Here, I thought Congress actually debated and passed laws that then went to the president and became signed and then became laws. You mean that's incorrect?
 
 [02:37:21] Caller 27 (Kevin):  
-Only under enumerated powers, they only have have limited scope of what they can do. That was the whole reason why we had the revolution. There was two gentlemen in Parliament named Pitt and Burke who were trying to come up with the consent theory for the British Parliament around 1775. Okay, and that was that a government was based on voluntary individual consent.
+Only under enumerated powers, they only have limited scope of what they can do. That was the whole reason why we had the revolution. There was two gentlemen in Parliament named Pitt and Burke who were trying to come up with the consent theory for the British Parliament around 1775. Okay, and that was that a government was based on voluntary individual consent.
 
 [02:37:45] Art Bell:  
 Voluntary individual consent.

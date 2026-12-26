@@ -419,7 +419,7 @@ Well, I think that that they are in in especially in related to the abduction ph
 Huh. I suppose to conduct a successful abduction, one has to know something about the target, right?
 
 [00:49:26] David Jacobs:  
-Well, yes, and and of course, people are are abducted throughout the course of their lives from infancy on, as Budd actually first discovered many years ago, and so therefore when when hybrids deal with them, they deal with them for long periods of time.
+Well, yes, and and of course, people are abducted throughout the course of their lives from infancy on, as Budd actually first discovered many years ago, and so therefore when when hybrids deal with them, they deal with them for long periods of time.
 
 [00:49:47] Art Bell:  
 A hybrid. Let's define a hybrid. When you two say hybrids, what do you mean? Either one of you.
@@ -482,7 +482,7 @@ I I everybody has doubts. You can't be human and not have doubts. And but I thin
 Yeah, Art, I've been asked about that same question a number of times, and I realized that it's with some regret that I realize that I no longer have the luxury of disbelief about this. It's such a difficult thing to accept. It's so crazy, and it's so outside what we want to be true, and the realm of the possible is was always imagined. It's outside that, and so to have to accept it is somehow a disadvantage.
 
 [00:57:19] Art Bell:  
-I really do actually agree with that. Prior to the hour, I said, you know, the bar has been kind of passed on the fact that it's occurring for me. That bar is passed, and I'm up to asking and really wanting to know why and what this is all about. So that that one bar is passed for me. It does seem to be happening. So I, I guess I'm sold on that one. The next obvious question is, what's happening to us? Why are they doing it? And hybrids would be a good place to start. I mean, why produce half human, half alien beings, and what purpose would they serve here on Earth? Would they assist in continuing or fostering new abductions, or what?
+I really do actually agree with that. Prior to the hour, I said, you know, the bar has been kind of passed on the fact that it's occurring for me. That bar is passed, and I'm up to asking and really wanting to know why and what this is all about. So that that one bar is passed for me. It does seem to be happening. So I guess I'm sold on that one. The next obvious question is, what's happening to us? Why are they doing it? And hybrids would be a good place to start. I mean, why produce half human, half alien beings, and what purpose would they serve here on Earth? Would they assist in continuing or fostering new abductions, or what?
 
 [00:58:02] David Jacobs:  
 But once again, you
@@ -560,7 +560,7 @@ Well, her her her she was very very strange person and who didn't know certain b
 Yes
 
 [01:08:47] David Jacobs:  
-And my own research has has led to the conclusion that what we're going to be seeing is is a lot more of what Budd has described and and that this ultimately might be a program of integration into the society by the hybrids and not necessarily by the aliens, but almost certainly by the hybrid. So at least that's that's where the evidence seems to.
+And my own research has led to the conclusion that what we're going to be seeing is is a lot more of what Budd has described and and that this ultimately might be a program of integration into the society by the hybrids and not necessarily by the aliens, but almost certainly by the hybrid. So at least that's that's where the evidence seems to.
 
 [01:09:15] Art Bell:  
 But they would they would be serving... Wouldn't it be logical to presume they would be serving the aliens' purpose, whatever that might be?
@@ -955,7 +955,7 @@ And that is that first of all, aliens have no genitals, so having sex with them 
 Yeah.
 
 [01:44:42] David Jacobs:  
-That's a tough one. But hybrids, late stage hybrids, do. And late stage hybrids are are pretty much human. Now, the cycle of taking eggs and and and inserting fetuses and then taking out the fetuses, this goes on and on and on. But you know, with an adult hybrid, you can do the same thing, but bypassing a couple of procedures. You can go. What happens is, if I may backtrack a little bit, if you take an egg and a sperm, and then you fertilize them, so to say, you put them together, and then you take that gamete and you or zygote, and you in some way introduce alien DNA. Let's just say, let's for the purpose of argument, say that that's what's happening. And I'm not exactly sure. Then you have to take that that fertilized egg with the DNA in it and put it back into the female. You know, and ten weeks later, you remove it and then it's gestated in this
+That's a tough one. But hybrids, late stage hybrids, do. And late stage hybrids are pretty much human. Now, the cycle of taking eggs and and and inserting fetuses and then taking out the fetuses, this goes on and on and on. But you know, with an adult hybrid, you can do the same thing, but bypassing a couple of procedures. You can go. What happens is, if I may backtrack a little bit, if you take an egg and a sperm, and then you fertilize them, so to say, you put them together, and then you take that gamete and you or zygote, and you in some way introduce alien DNA. Let's just say, let's for the purpose of argument, say that that's what's happening. And I'm not exactly sure. Then you have to take that that fertilized egg with the DNA in it and put it back into the female. You know, and ten weeks later, you remove it and then it's gestated in this
 
 [01:45:42] Art Bell:  
 Kind of container,
@@ -979,7 +979,7 @@ Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. Eas
 Once upon a time when you were nine, I wonder if you remember in even your wildest dreams, it just sort of fit right in there. Doctor David Jacobs is my guest. We're talking about abductions of human beings, the very strange things that are being done to them, and maybe, maybe why. Guarantee you one thing: you'll never hear a discussion of this sort on the major networks, at least until some of those hybrids begin to get to be made network vice presidents or something. David, I've got a sort of a little fast blast I want to read here from K. and Birmingham, Alabama, who says, " Art, you know, the first place I'd look for any answers would be hybrids from history, the past history. The answer I keep coming back to is the account of the fallen angels recorded in the Bible, compelling evidence, in my opinion. The reason, the reason, is a case of good versus evil. Well, you know, inevitably, David, we're going to get to people with the Bible and God, and when you start talking about aliens and reproduction and manipulating human beings and hybrids, and that's creation, David, of a kind. It's like creation, and you know, people are threatened because of their religious beliefs.
 
 [01:49:58] David Jacobs:  
-Right, and and and the major religions are are big enough to incorporate these kinds of events into them somewhere along the line, and but but actually, there's a way of looking at this that's a little bit different, and one of the ways of doing it is to ask the question: Is how long have abductions been going on?
+Right, and and and the major religions are big enough to incorporate these kinds of events into them somewhere along the line, and but but actually, there's a way of looking at this that's a little bit different, and one of the ways of doing it is to ask the question: Is how long have abductions been going on?
 
 [01:50:19] Art Bell:  
 How long have they been going on?
@@ -1003,7 +1003,7 @@ Well, I'm not sure. We might indeed be, but in terms of how old this situation i
 Well, exactly. In other words, that's what I meant when I said the entire human race may be undergoing a change. You know,
 
 [01:51:19] David Jacobs:  
-Right? But but I don't think that that's that's the case. I think that only a small percentage of humans are are abductees. I think it's probably around 5%, maybe maybe a percent more or less.
+Right? But but I don't think that that's that's the case. I think that only a small percentage of humans are abductees. I think it's probably around 5%, maybe maybe a percent more or less.
 
 [01:51:31] Art Bell:  
 Huh.
@@ -1075,7 +1075,7 @@ And but still, it's obviously very sketchy. But we see, I've seen hybrids in fai
 Suppose somebody were to conclude, Doctor, that what's going on now with the abductions is just perhaps modifying or righting some wrong with regard to the original creation.
 
 [01:56:16] David Jacobs:  
-Well, it's possible, you know, if we could get into their minds more, with that, it might be true. Maybe they're just genetically changing us to become, you know, more like them in some way, so that they we would be more perfect in their eyes. This is all their agenda. Once again, it's not ours. But you know what I think is happening, which which is also disturbing to me, is that if this in fact is an integration program, the point is is that these beings have have abilities and skills that that we do not have, and they have abilities to do things with their minds and and and with their technology that that we just can't do, and that automatically makes us into second-class citizens, and there's a built-in inequality that I I I don't I don't look forward to, to tell you the truth. And so it's not just integrating into the society, it's integrating into the society on their terms. And when when when Budd Hopkins was and I were talking, we were sort of talking about how how they're physically interested in people, and they do this procedure and that procedure, and some of the things they don't do. And one of the interesting things that I found over the years is that they appear to have no interest whatsoever in anything that is political or economic or social, or religious, or anything like that. There's nothing, no interest in human institutions, no interest in how humans lead their lives on an intellectual level.
+Well, it's possible, you know, if we could get into their minds more, with that, it might be true. Maybe they're just genetically changing us to become, you know, more like them in some way, so that they we would be more perfect in their eyes. This is all their agenda. Once again, it's not ours. But you know what I think is happening, which which is also disturbing to me, is that if this in fact is an integration program, the point is is that these beings have abilities and skills that that we do not have, and they have abilities to do things with their minds and and and with their technology that that we just can't do, and that automatically makes us into second-class citizens, and there's a built-in inequality that I I I don't I don't look forward to, to tell you the truth. And so it's not just integrating into the society, it's integrating into the society on their terms. And when when when Budd Hopkins was and I were talking, we were sort of talking about how how they're physically interested in people, and they do this procedure and that procedure, and some of the things they don't do. And one of the interesting things that I found over the years is that they appear to have no interest whatsoever in anything that is political or economic or social, or religious, or anything like that. There's nothing, no interest in human institutions, no interest in how humans lead their lives on an intellectual level.
 
 [01:57:55] Art Bell:  
 That's fascinating. So if they have no interest in any of that, what do they have an interest in?
@@ -1225,7 +1225,7 @@ That that well, yeah, I did it on the controversy over UFOs and didn't address t
 Well, even at that, how how was it received?
 
 [02:12:35] David Jacobs:  
-It was there was a certain amount of resistance to my writing it originally, and then once I finally got it cleared by my major professor, it was okay because it would be only the second dissertation ever published on the subject, and I mean, ever ever written on the subject. Although Mike Schutz in sociology at Northwestern came about with one just a very short time later, but now I think there's gosh, I think there's like fifteen or seventeen dissertations published on the subject in some way or another. But almost all of them are are fairly negative. They all you know think that it's just sociological or psychological, or or they try to they go to the substrata of UFO research and dig down into the soft underbelly of flying the flying saucer world, you know, and write sociological treatises about the gullibility of people. And
+It was there was a certain amount of resistance to my writing it originally, and then once I finally got it cleared by my major professor, it was okay because it would be only the second dissertation ever published on the subject, and I mean, ever ever written on the subject. Although Mike Schutz in sociology at Northwestern came about with one just a very short time later, but now I think there's gosh, I think there's like fifteen or seventeen dissertations published on the subject in some way or another. But almost all of them are fairly negative. They all you know think that it's just sociological or psychological, or or they try to they go to the substrata of UFO research and dig down into the soft underbelly of flying the flying saucer world, you know, and write sociological treatises about the gullibility of people. And
 
 [02:13:24] Art Bell:  
 What about the International Center for Abduction Research?
@@ -1243,7 +1243,7 @@ Right?
 I would think though that the name would imply that they'd be objectively looking at abductions and taking care of those who have experienced them, that sort of thing.
 
 [02:13:50] David Jacobs:  
-The problem is this: everything boils down to financing. I know that the Center for UFO Studies has had trouble in recent years with money, and the Mutual UFO Organization has, and membership has been falling off. And people, I think, have have become saturated, perhaps a little bit, with the subject. And what we need is is really a huge infusion of money and a large people, a large number of people to study this, and and and the people follow the money. If we could, in some way, get a benefactor or the National Institute of Health or or National Science Foundation, whatever it is, to begin to give money in the millions as they do for other public health phenomena, then suddenly you're going to get a lot of interest in the subject by a lot of people in the scientific community, regardless of the...
+The problem is this: everything boils down to financing. I know that the Center for UFO Studies has had trouble in recent years with money, and the Mutual UFO Organization has, and membership has been falling off. And people, I think, have become saturated, perhaps a little bit, with the subject. And what we need is is really a huge infusion of money and a large people, a large number of people to study this, and and and the people follow the money. If we could, in some way, get a benefactor or the National Institute of Health or or National Science Foundation, whatever it is, to begin to give money in the millions as they do for other public health phenomena, then suddenly you're going to get a lot of interest in the subject by a lot of people in the scientific community, regardless of the...
 
 [02:14:39] Art Bell:  
 What do you think might come of such a large scale investigation? What do you think? What kind of conclusions do you think they might come to?
@@ -1255,7 +1255,7 @@ That is an excellent question. There's no doubt that they can come to the conclu
 Yes.
 
 [02:14:55] David Jacobs:  
-That that this that that this has been going on for a long time, and that the first manifestations of it that were were probably the airship wave of 1896 and the Foo Fighters of the 1940s you know and the ghost rockets of 46 and then the UFOs after that and it's all part of the same program and but the ultimate question is what what can you do about it that's still the ultimate question and for the life of me I I cannot figure out a way to do anything about it I keep thinking maybe there might have been a way back in 1947 if people had ever taken the subject more seriously than they did then you know and but now this program is so far advanced and these people are so advanced technologically and all that, I, I just, I, I really am at a loss as to figure out, try to figure out even a strategy for dealing with it, let alone putting something into effect. I, I just don't know. I, I really don't know. I, I, we need help. Budd and I and others are just not enough. We need serious people thinking seriously about all aspects of this subject.
+That that this that that this has been going on for a long time, and that the first manifestations of it that were probably the airship wave of 1896 and the Foo Fighters of the 1940s you know and the ghost rockets of 46 and then the UFOs after that and it's all part of the same program and but the ultimate question is what what can you do about it that's still the ultimate question and for the life of me I I cannot figure out a way to do anything about it I keep thinking maybe there might have been a way back in 1947 if people had ever taken the subject more seriously than they did then you know and but now this program is so far advanced and these people are so advanced technologically and all that, I, I just, I, I really am at a loss as to figure out, try to figure out even a strategy for dealing with it, let alone putting something into effect. I, I just don't know. I, I really don't know. I, I, we need help. Budd and I and others are just not enough. We need serious people thinking seriously about all aspects of this subject.
 
 [02:16:08] Art Bell:  
 And money is the way we, I suppose, get there, right? We...
@@ -1792,7 +1792,7 @@ And we we go to scripture. we
 Got to go to scripture. We clearly understand that you do. That's
 
 [02:47:19] Caller 2 (Mary):  
-That's, and we look we look for what the saints in the past have have brought forth on how to deal with certain situations. And one of the ways that you do is you come to the tradition is is to do a lot of research on this.
+That's, and we look we look for what the saints in the past have brought forth on how to deal with certain situations. And one of the ways that you do is you come to the tradition is is to do a lot of research on this.
 
 [02:47:35] Art Bell:  
 So in the end, though, it's just

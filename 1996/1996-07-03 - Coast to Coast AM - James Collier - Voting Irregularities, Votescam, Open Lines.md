@@ -2014,7 +2014,7 @@ I'm with you. That's what that guy in California just said he had been doing. He
 Exactly. The question is, if it's counted at the precinct level, we still have cards here, the paper. If it's counted, how can they invalidate it when it gets to the county seat and the main election? In other words, how can they invalidate what's already been validated on the precinct level? What does that tell you?
 
 [01:35:30] Caller 15:  
-In other words, if all of the ballots that go in have been been looked at by three people right here in our precinct, right, and yet they get invalidated later or through a recount,
+In other words, if all of the ballots that go in have been looked at by three people right here in our precinct, right, and yet they get invalidated later or through a recount,
 
 [01:35:41] James Collier:  
 Oh yes, okay, yes, they go tamper with them, right?

@@ -2680,7 +2680,7 @@ For this material,
 I think he was talking about cloning the spider to get
 
 [03:13:18] Caller 19:  
-Right, right. But why? You know, these things are are only readily visible from the air.
+Right, right. But why? You know, these things are only readily visible from the air.
 
 [03:13:28] Art Bell:  
 What what's readily visible from the air?

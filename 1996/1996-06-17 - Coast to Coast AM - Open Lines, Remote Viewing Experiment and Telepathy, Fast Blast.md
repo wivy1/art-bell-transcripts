@@ -788,7 +788,7 @@ Stockton, right?
 Yes. I invented a few things, and I don't know nothing about patenting, Art. And I've heard some commercials on TV and on the radio show about patenting, and I was just wondering, could you help me out? what?
 
 [00:50:13] Art Bell:  
-Yes. Are are your inventions potentially worth millions. Oh,
+Yes. Are your inventions potentially worth millions. Oh,
 
 [00:50:16] Caller 11:  
 I hope so.

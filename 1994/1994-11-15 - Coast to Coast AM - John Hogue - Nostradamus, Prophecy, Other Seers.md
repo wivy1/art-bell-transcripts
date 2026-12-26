@@ -80,7 +80,7 @@ I see.
 And the message behind the mystical crypticness of that is that you don't. The point of making a threat is not to have it come true. It's to actually wake up and say, "Oh, well, I, I don't want that to happen." I'm going to make you wrong, Mister Nostradamus.
 
 [00:06:23] Art Bell:  
-Well, John, Tuesday excepted. If you look at the social trends in America with regard to crime and people driving babies into lakes and all the rest of that sort of thing. There are times when I'm not very encouraged about the future. Tuesday was, was encouraging to me, but it- that came from sort of combination of frustration, even anger. And if you look at the social line as it progresses, I think it's more in the down direction than the up direction. I guess I'm a pessimist in this area. How do you feel about it?
+Well, John, Tuesday excepted. If you look at the social trends in America with regard to crime and people driving babies into lakes and all the rest of that sort of thing. There are times when I'm not very encouraged about the future. Tuesday was encouraging to me, but it- that came from sort of combination of frustration, even anger. And if you look at the social line as it progresses, I think it's more in the down direction than the up direction. I guess I'm a pessimist in this area. How do you feel about it?
 
 [00:07:05] John Hogue:  
 Well, there is a collective vision from many different times and many different religious and prophetic disciplines, which indicate that we are in for about 30 years of chaos, but out of those 30 years of chaos, to steal a quote from Nietzsche, stars will be born, and one of those stars will be an entirely new way of looking at politics, an entire new way of looking at religion. The move from a nation-state point of view to a global state point of view. These are unstoppable.
@@ -219,7 +219,7 @@ Well, it's an excellent question. In fact, I've been spending the last year rewr
 Ho ho! No kidding.
 
 [00:24:02] John Hogue:  
-And it is by Element Books, and it will be distributed by Penguin. And tomorrow I embark on a five-city tour to introduce this book, and it is something I've wanted to do for these 7 years because about 60% of my original manuscript, which I wrote in 1986 for Nostradamus and the Revelations, was was considered basically too hot to handle by the publisher at that time. And since that time, a lot of what I said that didn't get into that book has been more pertinent to the mid-'90s than it was in the mid-'80s. And so I have reissued all of that.
+And it is by Element Books, and it will be distributed by Penguin. And tomorrow I embark on a five-city tour to introduce this book, and it is something I've wanted to do for these 7 years because about 60% of my original manuscript, which I wrote in 1986 for Nostradamus and the Revelations, was considered basically too hot to handle by the publisher at that time. And since that time, a lot of what I said that didn't get into that book has been more pertinent to the mid-'90s than it was in the mid-'80s. And so I have reissued all of that.
 
 [00:24:46] Art Bell:  
 Give us a little preview. That sounds too good to let go. Too hot to handle. What was too hot to handle, and what's in there that we should know about?
@@ -1579,7 +1579,7 @@ It's so much anger. There's so much anger out there, isn't it?
 Yeah, because people are afraid. Anger is a kind of an assertive- My experience of anger is that it's an assertive form of fear: fear of the unknown, fear of change. People are scared out there.
 
 [02:19:03] Art Bell:  
-I, I can't blame them for that.
+I can't blame them for that.
 
 [02:19:05] John Hogue:  
 No, I can't either.

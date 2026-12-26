@@ -227,7 +227,7 @@ No, the data has moved on. See, everyone in this game-and I went by game-I mean 
 All right.
 
 [00:18:05] Richard C. Hoagland:  
-As new information comes to light, as new documents are are given to us, as new people come on board, and there have been several key step functions when people within the system have come over to our side and start providing us with evidence and documentation. And you know, Ken Johnston is a critical example. If we had not had his untouched database of thousands of photographs,
+As new information comes to light, as new documents are given to us, as new people come on board, and there have been several key step functions when people within the system have come over to our side and start providing us with evidence and documentation. And you know, Ken Johnston is a critical example. If we had not had his untouched database of thousands of photographs,
 
 [00:18:29] Art Bell:  
 Right,

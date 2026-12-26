@@ -68,7 +68,7 @@ To be to be what?
 No, I called last night, asked about the alien line. This is Owen from Princeton, Minnesota.
 
 [00:22:34] Art Bell:  
-Oh, Owen, yes. Well, remember last night, Owen? I told you that it was a good idea, but then the more I thought about it, I thought, you know, Friday night, Saturday morning is a better time to do that. A. B. The people in L.A. and San Francisco, which come online in about 22 minutes, have never heard it. It will be a very shocking experience for them. And number three, we head into the weekend of the broadcast on Monday, so it, it all fits in.
+Oh, Owen, yes. Well, remember last night, Owen? I told you that it was a good idea, but then the more I thought about it, I thought, you know, Friday night, Saturday morning is a better time to do that. A. B. The people in L.A. and San Francisco, which come online in about 22 minutes, have never heard it. It will be a very shocking experience for them. And number three, we head into the weekend of the broadcast on Monday, so it all fits in.
 
 [00:23:02] Caller 1 (Owen):  
 And also, you're coming in crystal clear tonight.
@@ -739,7 +739,7 @@ If now, let me delve into this. This is very interesting because there are a lot
 Well, you really wouldn't be able to tell by looking. It would have- if you had the equipment to do a DNA analysis, and you might then, you know, if you had a skin sample or something, you might know. Hey, there's something not right here.
 
 [00:49:18] Art Bell:  
-All right. Having criticized our judicial system, now, what, what is to become of us? I mean, are, are your people going to take action? Are you going to just monitor Earth, or what are you going to do?
+All right. Having criticized our judicial system, now, what, what is to become of us? I mean, are your people going to take action? Are you going to just monitor Earth, or what are you going to do?
 
 [00:49:32] Caller 9:  
 Well, right now it's just a just to sit back and watch things and collect. I'm gonna, like I said, when I meant artifacts. I just had some friends of mine went back. They took back a couple.
@@ -1643,7 +1643,7 @@ Art Bell is taking calls on the wild card line at 702-727-1295. That’s 702-727
 [01:18:57] Art Bell:  
 Here again I am. Top of the morning, top o' the morning, everybody. Welcome in. It's Friday night, Saturday morning, and I am not taking first-time callers. Well, in a way, I am actually. I have the alien line open. I promised I would do this yesterday. It is Saturday morning, the weekend ahead of the Roswell release on Monday. Be eight o'clock Pacific time. Check your local listings. The Roswell autopsy film. So I've opened the alien line, and we've had a bunch of aliens so far. I even had about an 11-year-old alien here a little while ago. Anyway, one might ask, how do you prepare for such a show? Well, like this morning show, you don't. Nobody is ever prepared for anything like this.
 
-As you know, Harry Wu is now out of China, but he's making noises and sounding like he might go back in again, again. The Chinese are not amused by this, and I, I think Harry has an awful lot of martyr in him. I, I don't, of course, decry his cause. It's laudable. But if I were Harry Wu, I think at this point I'd stay out. Next time he goes in, there may not be a first lady following on, to help him be ejected, and he could be be there for the rest of his adult life. So Harry, I'd say, stay in your naturalized home now. You've done enough.
+As you know, Harry Wu is now out of China, but he's making noises and sounding like he might go back in again, again. The Chinese are not amused by this, and I, I think Harry has an awful lot of martyr in him. I, I don't, of course, decry his cause. It's laudable. But if I were Harry Wu, I think at this point I'd stay out. Next time he goes in, there may not be a first lady following on, to help him be ejected, and he could be there for the rest of his adult life. So Harry, I'd say, stay in your naturalized home now. You've done enough.
 
 In New York, on Long Island, they thought they had the fire under control. Late word is not very much under control. The O.J. Simpson trial plows forward. Judge Ito yesterday telling the jury it is the longest sequestration of a jury in all of California history.
 
@@ -3267,7 +3267,7 @@ Hi. I'm calling in regards to the meteor that occurred last night.
 Yes, sir.
 
 [02:27:02] Caller 38 (Ron):  
-I, I saw it. I was working third shift at Penn State Erie, and myself and eight other people were out on break, sitting on the steps of a building, and I noticed what appeared to me to be lightning from the northwest in the sky. At first it was like a pulsating light. It was very bright, but then it became constant, and it started to envelop more and more of the sky as time went on. It seemed like a long time, but I know it, it wasn't very long at all. But anyhow, as it came upon us, the light became so bright and intense that it covered the entire sky that we could see.
+I saw it. I was working third shift at Penn State Erie, and myself and eight other people were out on break, sitting on the steps of a building, and I noticed what appeared to me to be lightning from the northwest in the sky. At first it was like a pulsating light. It was very bright, but then it became constant, and it started to envelop more and more of the sky as time went on. It seemed like a long time, but I know it, it wasn't very long at all. But anyhow, as it came upon us, the light became so bright and intense that it covered the entire sky that we could see.
 
 [02:28:05] Art Bell:  
 Wow!

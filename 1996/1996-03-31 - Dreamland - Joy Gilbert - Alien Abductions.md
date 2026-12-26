@@ -1083,7 +1083,7 @@ Yes, I do.
 You do?
 
 [01:00:06] Joy Gilbert:  
-Yeah. I mean, my experience of this is that we, our physical forms are adapted to the environment that we live in. Genetically, our genetic material is made from the same substance. So all, no matter what color, you know, no matter whatever. Now, if you look into some of the Tibetan scripts and some of the Eastern philosophies and even the Indian culture, you see myths about the star beings coming, and and you see myths about the star beings and women and men all, you know, integrating, you know, racially, if you will, and a breed of, you know, children being born, or you know, that are called star beings, and my perception is that that that that's very elitist, you know, for people to think that there are certain group of people that might might have some, you know, better. Which is which is, you know, I mean, it's not a bad thing to think, but I'm just saying that we all come from genetic material. We all come from the same source. We all have the same potential. One being, no matter what color or where they're from, isn't better than another. And each of us have the ability to know that we are all travelers in time and space. So my perception, my view, my knowledge tells me to say, you know, that no, it isn't just some people. It's all people who exist in the human form on this planet are aliens.
+Yeah. I mean, my experience of this is that we, our physical forms are adapted to the environment that we live in. Genetically, our genetic material is made from the same substance. So all, no matter what color, you know, no matter whatever. Now, if you look into some of the Tibetan scripts and some of the Eastern philosophies and even the Indian culture, you see myths about the star beings coming, and and you see myths about the star beings and women and men all, you know, integrating, you know, racially, if you will, and a breed of, you know, children being born, or you know, that are called star beings, and my perception is that that's very elitist, you know, for people to think that there are certain group of people that might might have some, you know, better. Which is which is, you know, I mean, it's not a bad thing to think, but I'm just saying that we all come from genetic material. We all come from the same source. We all have the same potential. One being, no matter what color or where they're from, isn't better than another. And each of us have the ability to know that we are all travelers in time and space. So my perception, my view, my knowledge tells me to say, you know, that no, it isn't just some people. It's all people who exist in the human form on this planet are aliens.
 
 [01:01:36] Art Bell:  
 Okay, wild card line, you're on the air with Joy Gilbert. Hi.
@@ -1238,7 +1238,7 @@ Okay.
 Otherwise, do you do anything about that?
 
 [01:08:24] Joy Gilbert:  
-Well, he's already said everything that you know that that that is true. I mean, that that yes, that's been been happening for a long time. Yeah, that's part of the process, just like the crop circles are. The crop circles, from my percept perception, are like musical instruments being played on the planet. They're like activating the cellular structure of the planet and changing it.
+Well, he's already said everything that you know that that that is true. I mean, that that yes, that's been happening for a long time. Yeah, that's part of the process, just like the crop circles are. The crop circles, from my percept perception, are like musical instruments being played on the planet. They're like activating the cellular structure of the planet and changing it.
 
 [01:08:47] Art Bell:  
 Do you know what they mean?
@@ -1253,7 +1253,7 @@ All right, all right.
 Tell us, tell us what is their effect?
 
 [01:08:59] Joy Gilbert:  
-Their effect is to change the vibratory quality of this planet, you know. And each each sound, each if you go to the center of a crop circle, many people, you know, say that they've heard sounds in the center of the crop circles, you know, and and those sounds are are vibratory. Well,
+Their effect is to change the vibratory quality of this planet, you know. And each each sound, each if you go to the center of a crop circle, many people, you know, say that they've heard sounds in the center of the crop circles, you know, and and those sounds are vibratory. Well,
 
 [01:09:18] Art Bell:  
 There is there certainly is evidence of energy at those points. There's no question about that. What what could be microwave energy, or we think is like microwave energy? They can actually take crops and put put them in a microwave oven and almost, but not quite, almost duplicate the cellular changes that occur to the wheat.

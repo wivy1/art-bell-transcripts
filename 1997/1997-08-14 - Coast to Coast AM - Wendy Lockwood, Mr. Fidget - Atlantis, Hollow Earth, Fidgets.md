@@ -329,7 +329,7 @@ The face on the Sphinx is Thoth face. T-H-O-T-H.
 Okay.
 
 [00:25:55] Wendy Lockwood:  
-Yes, Thoth. Thoth was was Hermes, and he was also Mercury. Okay,
+Yes, Thoth. Thoth was Hermes, and he was also Mercury. Okay,
 
 [00:26:07] Art Bell:  
 I don't. I don't know what that means.
@@ -842,7 +842,7 @@ Yes, it went.
 And there's this mystic mystery that is about Atlantis, and there's a lot of people that put a lot of different things in regards to Atlantis, but all it really is is just a geological thing that happened to Atlantis.
 
 [00:56:40] Wendy Lockwood:  
-Yes, the geological thing seems like a lot of people focus on, but the purpose of Atlantis and the legacy that Atlantis left the world is a lot of it's actually recorded in the biblical teachings in the Old Testament. Melchizedek, for instance, was was an Atlantean. He brought the Kabbalah to the Jewish people, and so we find an awfully lot of it referred to. But the Bible has been so censored, and so depleted, and so deleted, that we really, we really do not have the essence of what was originally there. Not here, but in the great archives of the secret cities of the world and so forth. There are seven secret cities in the world.
+Yes, the geological thing seems like a lot of people focus on, but the purpose of Atlantis and the legacy that Atlantis left the world is a lot of it's actually recorded in the biblical teachings in the Old Testament. Melchizedek, for instance, was an Atlantean. He brought the Kabbalah to the Jewish people, and so we find an awfully lot of it referred to. But the Bible has been so censored, and so depleted, and so deleted, that we really, we really do not have the essence of what was originally there. Not here, but in the great archives of the secret cities of the world and so forth. There are seven secret cities in the world.
 
 [00:57:24] Art Bell:  
 All right, it's a strange thing, Doctor. As I listen to you, one side of me says, "Boy, a lot of this is crazy as hell," and the other side of me says, "I'm I'm hearing something that I am convinced that you believe, and that could be true."

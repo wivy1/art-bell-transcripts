@@ -44,7 +44,7 @@ Ah, something something to do with the Whitewater deal.
 Whitewater. And
 
 [00:28:38] Caller 1 (Ray):  
-There there there there's a there's some sort of stink about the Whitewater, and some of the heavyweights in the Democratic Party are are trying to talk Mr. Clinton into either backing backing out of the nomination or resigning.
+There there there there's a there's some sort of stink about the Whitewater, and some of the heavyweights in the Democratic Party are trying to talk Mr. Clinton into either backing backing out of the nomination or resigning.
 
 [00:28:53] Art Bell:  
 Well, you can't discount anything because anything could be, but I would bet against it right now. What

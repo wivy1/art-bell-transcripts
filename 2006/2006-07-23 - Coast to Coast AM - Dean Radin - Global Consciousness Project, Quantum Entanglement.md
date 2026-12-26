@@ -1170,7 +1170,7 @@ Yes, Mr. Radin, I was wondering if you really knew about the experiments in the 
 
 They did this with animals too, as well. They took a small newborn of one animal, I think, is a rabbit, I believe, and they separate into an animal. And again, the mother that produced that offspring registered on the EEG as feeling inducing a pain, which has been experienced. 
 
-So, with that in mind, I mean, your machines could be picking up not only humans, but maybe a economic disaster and an ocean where maybe animals are are dying in mass numbers. We have mass extinctions happening on this planet in certain areas, and you'd be picking up those vibes too as well. If we have a mass killing of some species due to environmental catastrophes and stuff,
+So, with that in mind, I mean, your machines could be picking up not only humans, but maybe a economic disaster and an ocean where maybe animals are dying in mass numbers. We have mass extinctions happening on this planet in certain areas, and you'd be picking up those vibes too as well. If we have a mass killing of some species due to environmental catastrophes and stuff,
 
 [02:19:23] Art Bell:  
 I suppose it could be, Doctor.

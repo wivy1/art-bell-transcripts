@@ -1367,7 +1367,7 @@ I suspect they're probably sitting there.
 [01:50:09] Lindsey Williams:  
 Well, they have been for a while because they were hoping tonight that we could give this out.
 
-Now, also in the lectures that I give around the country, there are usually doctors that are asked to come to the lectures who are are MDs, but follow the alternative medicine line. And I will be lecturing next weekend in Houston, Texas, and in the audience will be, as far as I know right now, two doctors, very reputable individuals who will be there to answer people's questions. And if you'd like to attend my lecture in Houston, Texas, a week from now, you can call 713-587-2020, and they can tell you the place of the lecture. But we do this all around the country because I don't want to leave people with a feeling of no hope, because it's quite to the contrary.
+Now, also in the lectures that I give around the country, there are usually doctors that are asked to come to the lectures who are MDs, but follow the alternative medicine line. And I will be lecturing next weekend in Houston, Texas, and in the audience will be, as far as I know right now, two doctors, very reputable individuals who will be there to answer people's questions. And if you'd like to attend my lecture in Houston, Texas, a week from now, you can call 713-587-2020, and they can tell you the place of the lecture. But we do this all around the country because I don't want to leave people with a feeling of no hope, because it's quite to the contrary.
 
 [01:50:56] Art Bell:  
 Well, you're offered to have the tape copied. sincere to me, Lindsey. This tells me you want to get the information out instead of just making a bunch of money. That's good. On the wild card line, you're on the air with Lindsey Williams. Hello. Hi.
@@ -1525,7 +1525,7 @@ Hi. Yeah. This is Craig in Chico.
 Yes, Craig.
 
 [02:00:41] Caller 16 (Craig):  
-Hey. This, this sounds like more snake oil to me. I, I have a question. I haven't heard any independent confirmation of your observations.
+Hey. This, this sounds like more snake oil to me. I have a question. I haven't heard any independent confirmation of your observations.
 
 [02:00:49] Art Bell:  
 Well, he's been laying down documentation all along the way.

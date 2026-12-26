@@ -1051,7 +1051,7 @@ And there's also.
 And then the the times two close-up was good. When you get too far in, you know, you get into the pixels, and I think the usefulness is reduced.
 
 [01:45:13] Caller 17 (Scott):  
-Right. Well, well, those photos are are being analyzed by MUFON people right now, and that's that's what that's why the extreme close-ups are there. They're looking for wires and various other types of contraption.
+Right. Well, well, those photos are being analyzed by MUFON people right now, and that's that's what that's why the extreme close-ups are there. They're looking for wires and various other types of contraption.
 
 [01:45:26] Art Bell:  
 Yeah.
@@ -2528,7 +2528,7 @@ Right, and I had a something that happened to me in a men's room at a medical fa
 I was just turning around from the urinal, and there was about a 10-year-old girl in there with her dad and her brother. And I tell you, that was kind of disheartening there.
 
 [02:57:07] Art Bell:  
-Yeah, that that might be something like that. Well, right, but that that occurs. That's disheartening, perhaps. But this new custom-that's why we're talking about this-because there is this threat now, not even so subtle, that women are going to begin actually invading men's rooms. In order to get what God knows what, probably an increase in facilities, whatever it is they're after, they're going to invade men's rooms. Now that's not just unsettling. That's just uncivilized. And I, I don't know what I'd do if I saw some woman come bursting into a men's room.
+Yeah, that that might be something like that. Well, right, but that that occurs. That's disheartening, perhaps. But this new custom-that's why we're talking about this-because there is this threat now, not even so subtle, that women are going to begin actually invading men's rooms. In order to get what God knows what, probably an increase in facilities, whatever it is they're after, they're going to invade men's rooms. Now that's not just unsettling. That's just uncivilized. And I don't know what I'd do if I saw some woman come bursting into a men's room.
 
 So I guess it's getting pretty serious. I mean they're running pieces. 20/20 ran a piece. Was it 20/20 or Dateline last night? I don't know. But a whole piece on this very problem.
 
@@ -3121,7 +3121,7 @@ By properly, I did not string it up as an inverted V, but I did string it up to 
 The eaves of the house.
 
 [03:18:38] Caller 43 (Pat):  
-Well, they, they are not an inverted V. Instead, now they're parallel to the ground. They're running along the underside of my roof.
+Well, they are not an inverted V. Instead, now they're parallel to the ground. They're running along the underside of my roof.
 
 [03:18:46] Art Bell:  
 Well, do you have any trees in your yard?

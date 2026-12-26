@@ -553,7 +553,7 @@ Hi, Art. This is Dave KSMa.
 Yes, sir.
 
 [00:52:13] Caller 8 (Dave):  
-I don't think there's anything wrong with interracial relationships. My children are are interracial. They're beautiful, but as far as the issue about the same sex thing, I don't know. You know, they're not for me. You know, everybody has their own thing.
+I don't think there's anything wrong with interracial relationships. My children are interracial. They're beautiful, but as far as the issue about the same sex thing, I don't know. You know, they're not for me. You know, everybody has their own thing.
 
 [00:52:29] Art Bell:  
 I know, but their argument is, we don't care whether it's for you. We don't. It's not a matter of it being for you. It's a matter of this is America, land of the free, home of the brave, blah blah blah, and it's for me. So who who are you to say that it shouldn't be for me? In other words, why are you legislating my life?
@@ -2596,7 +2596,7 @@ Yes.
 You've asked me a question I don't have the answer to. I honestly don't know. It's a damn good question, though. Yes, it is. Somebody out there will be able to answer it. I'm. I'm. I'm. I guess if they legally are redefined as being of the other sex.
 
 [03:11:00] Caller 37 (Jason):  
-So if okay, so in order for us, if someone I'm gay, and if someone was was gay, and we had to get married, we'd have to change our plumbing, then, huh?
+So if okay, so in order for us, if someone I'm gay, and if someone was gay, and we had to get married, we'd have to change our plumbing, then, huh?
 
 [03:11:12] Art Bell:  
 With the with the well, I don't know. Let me ask the audience. You've asked a very good question. I would tend off the hip to say, if you've had an operation and your plumbing has been rearranged, and you're legally now legally identified as being a female where you were once a male, and you want to marry a male, I would tend to say, probably legally you could do that, but I don't know that for sure, and that's just an off the hip response. So what he's suggesting is that if that is the case, then you are forcing people into a surgical procedure to attain a legal status. West of the Rockies, you're on the air. Hello.

@@ -254,7 +254,7 @@ I'm talking about open sores that don't heal. I'm talking about cognitive impair
 Really,
 
 [00:24:31] Rodney Barker:  
-We're talking into a whole-the very insidious thing about this organism is we don't fully understand all the health effects, and that is a-that is really disgraceful because health officials were informed a number of years ago about the potential, and they have delayed investigating them. But I would say the fourth area, possible a possible infection for people. Infection is probably the poor word, but puffer contamination has to do with seafood. This thing, this toxin, can not only kill fish by boring holes in them and by paralyzing it, but it can contaminate seafood. And they haven't even done studies to be be absolutely sure that a lot of the seafood coming out of North Carolina is not infected with this. So
+We're talking into a whole-the very insidious thing about this organism is we don't fully understand all the health effects, and that is a-that is really disgraceful because health officials were informed a number of years ago about the potential, and they have delayed investigating them. But I would say the fourth area, possible a possible infection for people. Infection is probably the poor word, but puffer contamination has to do with seafood. This thing, this toxin, can not only kill fish by boring holes in them and by paralyzing it, but it can contaminate seafood. And they haven't even done studies to be absolutely sure that a lot of the seafood coming out of North Carolina is not infected with this. So
 
 [00:25:16] Art Bell:  
 You mean not just fish, but other seafood that would be harvested in shellfish.
@@ -944,7 +944,7 @@ They've had it several times. I drove by there not too many years ago. All the f
 Mm-hmm.
 
 [01:24:38] Caller 5 (Robert):  
-The stench was terrible. The people were were sick. The birds were getting sick.
+The stench was terrible. The people were sick. The birds were getting sick.
 
 [01:24:41] Rodney Barker:  
 Yeah, birds are falling out of the air.

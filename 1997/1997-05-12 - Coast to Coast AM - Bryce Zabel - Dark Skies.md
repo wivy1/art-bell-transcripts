@@ -212,7 +212,7 @@ Me too.
 You too?
 
 [00:18:37] Bryce Zabel:  
-Yeah. Well, I mean, let's face it. Nobody owns Alien Invasion and nobody owns UFOs. Although I have have to admit, I know,
+Yeah. Well, I mean, let's face it. Nobody owns Alien Invasion and nobody owns UFOs. Although I have to admit, I know,
 
 [00:18:45] Art Bell:  
 But we're talking Hive here, really.

@@ -270,7 +270,7 @@ Excuse me.
 How, in other words, I guess I'm asking. Others might say they went up there and saw something that was a UFO. You're saying you've classified them as military. How have you done that?
 
 [00:26:51] Glenn Campbell:  
-Well, the most common. There are several common UFOs, but what people interpret as UFOs. Now there there are certainly UFOs, things that I cannot explain. But the things that I can explain are magnesium flares. These are extremely bright orange balls that hang in the sky for five or ten minutes at a time, and then then go out. And people report them as possibly jumping around in very small jumps. But in reality, these are are connected with the bombing exercises and ground exercises on the Nellis Range.
+Well, the most common. There are several common UFOs, but what people interpret as UFOs. Now there there are certainly UFOs, things that I cannot explain. But the things that I can explain are magnesium flares. These are extremely bright orange balls that hang in the sky for five or ten minutes at a time, and then then go out. And people report them as possibly jumping around in very small jumps. But in reality, these are connected with the bombing exercises and ground exercises on the Nellis Range.
 
 [00:27:25] Art Bell:  
 All right, that makes sense.
@@ -770,7 +770,7 @@ Well, in either case, I don't believe that I was chosen specifically. I think I 
 Is he willing to go public beyond his communication with you?
 
 [01:05:41] Glenn Campbell:  
-No, and this is the point where we we give him this name of Jarod. That is not his real name.
+No, and this is the point where we give him this name of Jarod. That is not his real name.
 
 [01:05:47] Art Bell:  
 Oh, okay.
@@ -860,7 +860,7 @@ Well, I don't know. Getting down to the nitty gritty, do you think Freedom Ridge
 [01:10:01] Glenn Campbell:  
 This is always a very delicate issue. There is certainly a need for secrecy in defense. It is probably the most essential element. You don't want to tell your potential adversaries just what you have, just what your troop strength is.
 
-But there is also a need for accountability, and there is this constant push and pull, this balance that has has to be struck. What I am saying is that there has to be another force. The military is always pushing for more secrecy. There has to be another force that is pushing for greater openness.
+But there is also a need for accountability, and there is this constant push and pull, this balance that has to be struck. What I am saying is that there has to be another force. The military is always pushing for more secrecy. There has to be another force that is pushing for greater openness.
 
 [01:10:32] Art Bell:  
 And you, you are the openness force.
@@ -912,7 +912,7 @@ Right, and he refuses. I'm one of the lucky few that has been able to interview 
 [01:12:56] Glenn Campbell:  
 I think I want to stay away, separate what is the evidence from what is the interpretation of the evidence. Bob Lazar's story is evidence. It's either false evidence or true evidence.
 
-But upon this, people have have piled their whole belief systems and piled on their whole baggage that they want to believe the things that they want to believe. And I think Bob is right in just sticking with the facts. But you've got a million different interpretations of those facts that are really muddying the waters more than anything else.
+But upon this, people have piled their whole belief systems and piled on their whole baggage that they want to believe the things that they want to believe. And I think Bob is right in just sticking with the facts. But you've got a million different interpretations of those facts that are really muddying the waters more than anything else.
 
 [01:13:29] Art Bell:  
 It really it really brushes up against almost for some being a religion, doesn't it? In other words, they want to believe in this so much.
@@ -1198,7 +1198,7 @@ Oh, it's a very good question. And and on the Larry King show the other night, o
 [01:25:09] Glenn Campbell:  
 Indeed, I know him. I know him fairly well. We exchange newsletters, in fact, and I find his newsletter very very interesting and very amusing. But Mr. Klass, I don't believe that he is a government agent. I believe that he is pursuing a viewpoint that he believes in, and his viewpoint excludes any human testimony, it's saying that if a human told you that he saw a light in the sky, or a human told you he was abducted by aliens, you have to discount it because humans are unreliable. That is his basic viewpoint, and it has a certain validity.
 
-You have to understand how this man thinks, and I think that intellectually you have to deal with his objections. They are are generally well grounded.
+You have to understand how this man thinks, and I think that intellectually you have to deal with his objections. They are generally well grounded.
 
 [01:25:54] Art Bell:  
 But what about, same category, named Carl Sagan?

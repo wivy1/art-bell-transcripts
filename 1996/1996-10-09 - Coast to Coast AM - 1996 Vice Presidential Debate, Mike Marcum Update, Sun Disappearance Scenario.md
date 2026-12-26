@@ -192,7 +192,7 @@ All right. It was about six months after those floods that they started finding 
 That's possible.
 
 [00:27:45] Caller 3 (Sharon):  
-That's possible. And they figured that this is what was causing the deformity in all the frogs that were being being found. They were finding two headed frogs.
+That's possible. And they figured that this is what was causing the deformity in all the frogs that were being found. They were finding two headed frogs.
 
 [00:27:54] Art Bell:  
 Oh, great!
@@ -1596,7 +1596,7 @@ But I've had, you know, in my years past, I've always had a handgun at home when
 Sure. And
 
 [01:48:26] Caller 21 (Mary):  
-I'm a level-headed school secretary, you know, church-going, normal, you know, everyday American woman. I, I don't really feel like like it's fair for the government to be able to say that we can't have handguns. At this point in my life, I'm driving trucks now with my husband, and we go to and from Canada every night. Awesome. And interesting enough, we can't have the guns with us going in, and yet the East Indian people that are in Canada can carry their crazy huge knives, you know, swatch whatever you call them. Sure. Anyway, and they call it a religion. So I figure the answer for us is evidently we need to have a religion for people that want to be able to still have handguns for protection of their families.
+I'm a level-headed school secretary, you know, church-going, normal, you know, everyday American woman. I don't really feel like like it's fair for the government to be able to say that we can't have handguns. At this point in my life, I'm driving trucks now with my husband, and we go to and from Canada every night. Awesome. And interesting enough, we can't have the guns with us going in, and yet the East Indian people that are in Canada can carry their crazy huge knives, you know, swatch whatever you call them. Sure. Anyway, and they call it a religion. So I figure the answer for us is evidently we need to have a religion for people that want to be able to still have handguns for protection of their families.
 
 [01:49:10] Art Bell:  
 You may be onto it.

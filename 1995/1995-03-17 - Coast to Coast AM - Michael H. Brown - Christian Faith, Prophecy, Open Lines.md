@@ -169,7 +169,7 @@ Not that fast.
 [00:15:28] Michael H. Brown:  
 I was. I may have had a couple drinks that night. I, I went to sleep, and I, I woke up, oh, middle of the night. I, I didn't look at the clock. I don't- or at least I don't remember. It was probably the first time around three o'clock in the morning, and I woke up because I had a very startling dream.
 
-I, I dreamt that I was on this, like a hospital gurney, and there were these luminous entities, for lack of better terminology, around me,
+I dreamt that I was on this, like a hospital gurney, and there were these luminous entities, for lack of better terminology, around me,
 
 [00:15:59] Art Bell:  
 Really?
@@ -648,7 +648,7 @@ And Michael Brown is my guest, and my faxer wants to know if he interprets dream
 Dreams, dreams were a big subject in the O.J. Simpson trial. They came up, in fact, with a witness again the other day, Michael. And your journey, the present forum, was launched with a dream. Do you interpret dreams, or have you attempted to have yours interpreted?
 
 [01:01:59] Michael H. Brown:  
-I, I don't. I'm mainly confused by them. I don't pretend to have a lot of answers that that I wish I did have. I will say that, that the rose petals- There have been cases like in the Philippines where people have have claimed to see the Virgin Mary, and to thousands of people claim to have seen rose petals that fell to the ground with images on them of Jesus or Mary and and kind of Christian symbols.
+I, I don't. I'm mainly confused by them. I don't pretend to have a lot of answers that that I wish I did have. I will say that, that the rose petals- There have been cases like in the Philippines where people have claimed to see the Virgin Mary, and to thousands of people claim to have seen rose petals that fell to the ground with images on them of Jesus or Mary and and kind of Christian symbols.
 
 So I don't know if that's relevant at all, but I don't try to interpret dreams because it's just never worked for me, and it's something that I don't feel comfortable with.
 
@@ -696,7 +696,7 @@ But in fact, that there's not just one spirit. There are millions of forces out 
 Michael, as a matter of interest, how many times or how many cases of possession have there ever been of people who are not believers?
 
 [01:07:14] Michael H. Brown:  
-Well, I think that there's I think there's a lot of cases of that. Whether they're strict atheists or not, I don't know. Agnostics. I think you could argue that a guy like Hitler was was possessed. But I think just calling him a politically evil person or a negative person who created his own reality- well, I mean it's true to a certain extent. But if you look at the Nazis, you will find tremendous occultism in the background of those Nazis. They were practitioners of witchcraft, of astrology, and things of this nature. So there's a running theme here that goes, I think, way beyond something that's just an artifact of our primitive imagination.
+Well, I think that there's I think there's a lot of cases of that. Whether they're strict atheists or not, I don't know. Agnostics. I think you could argue that a guy like Hitler was possessed. But I think just calling him a politically evil person or a negative person who created his own reality- well, I mean it's true to a certain extent. But if you look at the Nazis, you will find tremendous occultism in the background of those Nazis. They were practitioners of witchcraft, of astrology, and things of this nature. So there's a running theme here that goes, I think, way beyond something that's just an artifact of our primitive imagination.
 
 [01:07:55] Art Bell:  
 All right, east of the Rockies, you're on the air with Michael Brown. Good morning.
@@ -1001,7 +1001,7 @@ All right.
 [01:34:34] Michael H. Brown:  
 Well, it's a very good question, and I have to say that. And back, I think in Exodus and Deuteronomy, when we were told about sorcery and enchanters and so forth. Necromancy is is communicating with the dead. We should not consort with mediums and people who allow spirits to talk through them.
 
-But I think you have to draw a distinction between occultic communication with the dead and holy mysticism. You look at Christ. Christ in his Transfiguration spoke to the dead. He was still a in human form when he spoke to Moses and Elijah. He had apparitions of Moses and Elijah, along with a couple of his disciples. So there is a precedent for it, and I think that these appearances of the Virgin Mary are are quite distinct from that type of occultism.
+But I think you have to draw a distinction between occultic communication with the dead and holy mysticism. You look at Christ. Christ in his Transfiguration spoke to the dead. He was still a in human form when he spoke to Moses and Elijah. He had apparitions of Moses and Elijah, along with a couple of his disciples. So there is a precedent for it, and I think that these appearances of the Virgin Mary are quite distinct from that type of occultism.
 
 Although I got to also tell you that there are cases of people reporting the Virgin Mary that that turn out to be either products of imagination or exaggeration or spiritual deception. So that does happen.
 
@@ -1747,7 +1747,7 @@ And it doesn't matter which you have. If they have God and they're trying to sav
 [02:38:37] Art Bell:  
 All right. Well, a lot of us, Leonard, would say that the car is now in the lake and the water is pouring through the windows. And they're knocking on the door in New Orleans. How's that? I could almost go preach on Sunday with some of that.
 
-I don't know what's happening in New Orleans. This is almost getting a little eerie, and I'm sure the people of New Orleans feel about the same way too. How many mornings in a row now have we discussed what's going on in New Orleans? And then something else comes along and fans the fire a little more. Have have the irrational begun to take control there? Is it approaching anarchy? I'm sure the people have had it right up to there and beyond. East of the Rockies, you're on the air.
+I don't know what's happening in New Orleans. This is almost getting a little eerie, and I'm sure the people of New Orleans feel about the same way too. How many mornings in a row now have we discussed what's going on in New Orleans? And then something else comes along and fans the fire a little more. Have the irrational begun to take control there? Is it approaching anarchy? I'm sure the people have had it right up to there and beyond. East of the Rockies, you're on the air.
 
 [02:39:25] Caller 20:  
 Oh, great! How you doing, Art?

@@ -40,7 +40,7 @@ Yes.
 And if you dip it in there for two minutes, it should be a pretty good photograph. If you dip it in there for like two seconds, it'll come out yellowed and almost looking like it's been.
 
 [00:24:30] Art Bell:  
-Well, now wait a minute. I don't know about that because I when when I wrote my book, you know, the art of talk book I wrote, I got a lot of old photographs from my mom and my dad when they were in the Marine Corps, and they they frankly looked exactly like this photograph in terms of the yellowed oldness, almost identical.
+Well, now wait a minute. I don't know about that because I when when I wrote my book, you know, the art of talk book I wrote, I got a lot of old photographs from my mom and my dad when they were in the Marine Corps, and they frankly looked exactly like this photograph in terms of the yellowed oldness, almost identical.
 
 [00:24:51] Caller 1:  
 Putting it in the fixer solution for about two seconds will do almost the same thing. Does does the photograph look like there's any like the gloss on it? Does it look like it's kind of tattered or
@@ -784,7 +784,7 @@ Okay.
 You think about it, and when you want to go completely public, let's do it.
 
 [01:10:14] Dan:  
-Okay, I think the advice that you had given me was was to go public, and I think the time is probably virtually imminent that I need to do that.
+Okay, I think the advice that you had given me was to go public, and I think the time is probably virtually imminent that I need to do that.
 
 [01:10:24] Art Bell:  
 Yeah, so do I.

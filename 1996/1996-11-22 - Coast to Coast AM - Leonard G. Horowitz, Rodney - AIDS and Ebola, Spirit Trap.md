@@ -1603,7 +1603,7 @@ It must not have. What we've done, I got to thinking about this much later becau
 You bought five more of them. Uh huh. Do you have to modify them, by the way, for your use, or do you leave them stock?
 
 [02:00:13] Rodney:  
-Well, at first we we left them just like they come from the manufacturer, and what we done was we set it up in a room. We made a platform in a room,
+Well, at first we left them just like they come from the manufacturer, and what we done was we set it up in a room. We made a platform in a room,
 
 [02:00:22] Art Bell:  
 Yeah,
@@ -3761,7 +3761,7 @@ Hi, Art. I'm Dave from Fort Lauderdale.
 Hi, Dave.
 
 [03:05:46] Caller 32 (Dave):  
-We lose you here at six a.m., so I haven't been been able to listen for the last hour. I'm not sure what's been coming up.
+We lose you here at six a.m., so I haven't been able to listen for the last hour. I'm not sure what's been coming up.
 
 [03:05:51] Art Bell:  
 Well, we've got Rodney on.

@@ -106,7 +106,7 @@ I also feel that some things have emerged on our side that are extremely disturb
 They knew. In other words, they were passing on intentionally disinformation.
 
 [00:10:19] Whitley Strieber:  
-Well, yeah, that they were passing on information that was being generated essentially within the KGB, which is why the United States did not understand that the Soviet Union was falling until and that's the reason that's so disturbing. Is this? It means to me. I mean, I know a fair amount about the intelligence community. James Angleton was was struggling for years to try to find a mole within the CIA. He felt that the CIA had been turned. [unclear: James painted it for babies.] 
+Well, yeah, that they were passing on information that was being generated essentially within the KGB, which is why the United States did not understand that the Soviet Union was falling until and that's the reason that's so disturbing. Is this? It means to me. I mean, I know a fair amount about the intelligence community. James Angleton was struggling for years to try to find a mole within the CIA. He felt that the CIA had been turned. [unclear: James painted it for babies.] 
 
 My problem is this: the people who were who were there are still mostly a lot of them are still there now. If they are knowingly passing information that was that that that was handed to them by the KGB to the administration, not telling the administration that this stuff tainted. Not telling the National Security Agency and the Defense Department that it's no good. Why aren't they KGB agents? Who do they serve?
 
@@ -167,7 +167,7 @@ Would create if there was suddenly someone with the Romanov blood declaring a ne
 All right, and all of that aside, there are also very strong rumors that Iran, possibly others, have obtained old Soviet nuclear devices. What's your best information on that one?
 
 [00:16:32] Whitley Strieber:  
-If they haven't obtained semi-operational nuclear devices or enriched uranium in some quantities, it would be extraordinary. The Soviet system has been hemorrhaging that kind of stuff because the payment that has been offered has been so huge, and it has mostly been gold offered. Where individuals who are presently living in a very, very dismal circumstance are offered the equivalent of four or five million dollars in gold for a relatively easily smuggleable amount of enriched uranium, and I'm sure that that that's been successfully done. I mean, when you look at the condition that the CIA is in and the German intelligence is in, which is also in a very poor state, those are the two primary intelligence organizations that could stop something like that. This, you see, that they're not capable of doing it, and therefore, it's happened and is happening.
+If they haven't obtained semi-operational nuclear devices or enriched uranium in some quantities, it would be extraordinary. The Soviet system has been hemorrhaging that kind of stuff because the payment that has been offered has been so huge, and it has mostly been gold offered. Where individuals who are presently living in a very, very dismal circumstance are offered the equivalent of four or five million dollars in gold for a relatively easily smuggleable amount of enriched uranium, and I'm sure that that's been successfully done. I mean, when you look at the condition that the CIA is in and the German intelligence is in, which is also in a very poor state, those are the two primary intelligence organizations that could stop something like that. This, you see, that they're not capable of doing it, and therefore, it's happened and is happening.
 
 [00:17:44] Art Bell:  
 If a nuclear device were to detonate in an unfriendly manner, would you expect the primary target to be Jerusalem, Tel Aviv, or Washington? Well,
@@ -530,7 +530,7 @@ But yeah. But another thing, though, and don't forget this: there are people wit
 How likely is it that we are confusing altogether beings from another place with beings from another time?
 
 [00:48:25] Whitley Strieber:  
-It's of course possible, and since the visitors have have a completely breathtaking command of movement through time, who knows where they come from in terms of time? However, with regard to this Roswell footage, until the chemicals themselves are not just the film, not just the type of film is identified, but the chemicals are dated to that period. It's not certain that it's genuine. I would say that it's about an 80% chance that it's genuine, but the 20% is a big 20% because there are people out there with the resources and the motivation to go to the trouble of counterfeiting that film on empty celluloid, absolutely counterfeiting it from the get.
+It's of course possible, and since the visitors have a completely breathtaking command of movement through time, who knows where they come from in terms of time? However, with regard to this Roswell footage, until the chemicals themselves are not just the film, not just the type of film is identified, but the chemicals are dated to that period. It's not certain that it's genuine. I would say that it's about an 80% chance that it's genuine, but the 20% is a big 20% because there are people out there with the resources and the motivation to go to the trouble of counterfeiting that film on empty celluloid, absolutely counterfeiting it from the get.
 
 [00:49:22] Art Bell:  
 Right. I will give you without question that they have the resources. Let me question you about the motivation. In other words, why would they do that?
@@ -587,7 +587,7 @@ Well, I met him a few weeks ago, and he turns out to be really brilliant. Oh man
 That's right.
 
 [00:52:29] Whitley Strieber:  
-That that the methodology by which the pyramid of Giza was built is unknown. That the means by which the sarcophagus in that pyramid was was hollowed out, they used a drill press with an 8 ton weight to core that sarcophagus. We've got the cores. The angle of declension on those cores indicates the presence of an 8 ton drill press. There's a big problem with that. This was an early Iron Age thing. They did not know how to make any any kind of metal that could withstand an 8 ton press against granite.
+That that the methodology by which the pyramid of Giza was built is unknown. That the means by which the sarcophagus in that pyramid was hollowed out, they used a drill press with an 8 ton weight to core that sarcophagus. We've got the cores. The angle of declension on those cores indicates the presence of an 8 ton drill press. There's a big problem with that. This was an early Iron Age thing. They did not know how to make any any kind of metal that could withstand an 8 ton press against granite.
 
 [00:53:08] Art Bell:  
 So really, a lot of what he says underscores a lot of what you're saying, and vice versa. Oh
@@ -1022,7 +1022,7 @@ Yeah. Yes.
 And in light of the things on Mars and on the Moon, did you see any correlations between the statement at the end of Transformation and the ancient language thing?
 
 [01:27:22] Whitley Strieber:  
-Oh, at the end of Transformation, there's a statement in. I believe Betty Luca had had uttered some words that she heard the visitors saying, and I discovered that these were Gaelic, in the in the old Gaelic Irish language, and they meant, "Children of the northern peoples, you wander in eternal darkness." And this is a very old, ancient language. I mean, it's a, it's, and and many of the words in it are very prototypical of the. You could be talking about language that's one of the very oldest of human languages. So yeah, there could be some kind of connection.
+Oh, at the end of Transformation, there's a statement in. I believe Betty Luca had uttered some words that she heard the visitors saying, and I discovered that these were Gaelic, in the in the old Gaelic Irish language, and they meant, "Children of the northern peoples, you wander in eternal darkness." And this is a very old, ancient language. I mean, it's a, it's, and and many of the words in it are very prototypical of the. You could be talking about language that's one of the very oldest of human languages. So yeah, there could be some kind of connection.
 
 [01:28:05] Art Bell:  
 Incredible. Well, Whitley, it sounds like Whitley Strieber is really back in top form, and we're glad to have you back.

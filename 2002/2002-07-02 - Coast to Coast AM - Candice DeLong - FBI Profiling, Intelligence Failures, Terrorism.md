@@ -583,7 +583,7 @@ Well, Ashcroft wanted that.
 Yeah.
 
 [01:02:47] Candice DeLong:  
-In the Patriot Act, he didn't get it. What he got was we can only hold people for it used to be 24 hours without charging them. Now it's seven days. You have to charge them. the there have been a lot of people were arrested on INS violations after 9/11. Still, are they just arrested somebody in Florida last week on an INS violation whom they believe was was also involved in this dirty bomb plot?
+In the Patriot Act, he didn't get it. What he got was we can only hold people for it used to be 24 hours without charging them. Now it's seven days. You have to charge them. the there have been a lot of people were arrested on INS violations after 9/11. Still, are they just arrested somebody in Florida last week on an INS violation whom they believe was also involved in this dirty bomb plot?
 
 [01:03:14] Art Bell:  
 That's right. Well, if it's INS related, then you can hold them flat long as you want, right?
@@ -607,7 +607,7 @@ Good morning, I'm Art Bell. Candice DeLong, retired FBI, is here, and it's just 
 Back now to Candice DeLong, and I think we all know Candice that with regard to nine eleven. Now, I've read Coleen Rowley's letter to the director. I guess it was. There's no other way to paint this other than a screw up. I mean, there was information prior to nine eleven. There was pretty serious information. So, did anybody drop the ball? FBI, CIA, NSA. Who messed? Who screwed up?
 
 [01:08:01] Candice DeLong:  
-Well, it looks. It looks to me like all three agencies did. Even Director Mueller admitted, I believe in the congressional hearings, that it appeared not only did the FBI drop the ball, but but that possibly, if the overused expression coming up, dots had been connected, perhaps 9/11 might have been prevented. Then we find out a couple weeks after the Coleen Rowley memo that the CIA was watching two of the terrorists extensively and knew they were Al Qaeda, didn't tell us. And then NSA comes up. I think it was just a couple of weeks ago, some intercept over here that the day before September 10th that should have been a tip off that that something was was amiss. And I must say, are not just those agencies, but I do recall seeing Condoleezza Rice on TV, when she was taking the heat for the White House, and when the finger was being pointed at the White House,
+Well, it looks. It looks to me like all three agencies did. Even Director Mueller admitted, I believe in the congressional hearings, that it appeared not only did the FBI drop the ball, but but that possibly, if the overused expression coming up, dots had been connected, perhaps 9/11 might have been prevented. Then we find out a couple weeks after the Coleen Rowley memo that the CIA was watching two of the terrorists extensively and knew they were Al Qaeda, didn't tell us. And then NSA comes up. I think it was just a couple of weeks ago, some intercept over here that the day before September 10th that should have been a tip off that that something was amiss. And I must say, are not just those agencies, but I do recall seeing Condoleezza Rice on TV, when she was taking the heat for the White House, and when the finger was being pointed at the White House,
 
 [01:09:05] Art Bell:  
 Yes.
@@ -844,7 +844,7 @@ It's got to change.
 Then, then if that hasn't changed, then the whole thing really has not changed. Aside from some proclamation of new new action by the director, nothing has really changed. So then we can't sleep all that well at night, can we?
 
 [01:24:17] Candice DeLong:  
-I think there's some things that have to change that Director Mueller might not even be aware of, unless he's been seeing me shoot my mouth off about it on TV in in at the last part of May, when all of this was was hitting the proverbial fan.
+I think there's some things that have to change that Director Mueller might not even be aware of, unless he's been seeing me shoot my mouth off about it on TV in in at the last part of May, when all of this was hitting the proverbial fan.
 
 [01:24:32] Candice DeLong:  
 And Mueller did not come up through the FBI; he's been in the prosecutor's seat all of his career. There are policies and procedures that management engages in that must stop or must change, must change, if you are going to be able to sleep better at night. And things like, you're going to be shocked when I tell you the three things about FBI management. One of them is, okay, here's I'm hanging, I'm hanging my hat on that management's the problem. If you ask any FBI agent that's been in 20 years or or 20 days, in one word, can you sum up what's wrong with the FBI? You're going to get a one-word answer: management. Why? Why is management such a problem? Here's a few things that I witnessed repeatedly in my 20 years. An FBI agent that wants to be a manager, and many of them do, can throw their hat in the ring to be a supervisor, with only three years experience out of the FBI Academy, Art. That is like having a letting a third year medical student do brain surgery without the attending physician standing there.
@@ -1035,7 +1035,7 @@ Yes.
 Now, now, what does the fact that, as a profiler, what does the fact that it was extremely sophisticated and well done, what does that tell you about who did it?
 
 [01:43:48] Candice DeLong:  
-Well, what it tells me about who did it is, and I, I was back in New York the weekend that the FBI released the profile on the anthrax killer, and I, I was at MSNBC one day. I just all, all day long, I was talking about it, and one of the things that the FBI official profile said was that it was of such a grade that it, somebody could have taken crude anthrax and with a centrifuge and a few chemicals and equipment, totaling no more than twenty five hundred, turned it into weapons grade, in their basement, with the certain chemicals and equipment. Now I don't know, if that's true or not. What it tells me, the, in answer to your question, what does it tell me that it was weapons grade? It tells me that the person who is responsible for this crime probably has at least three initials after his name, PhD, come to mind.
+Well, what it tells me about who did it is, and I, I was back in New York the weekend that the FBI released the profile on the anthrax killer, and I was at MSNBC one day. I just all, all day long, I was talking about it, and one of the things that the FBI official profile said was that it was of such a grade that it, somebody could have taken crude anthrax and with a centrifuge and a few chemicals and equipment, totaling no more than twenty five hundred, turned it into weapons grade, in their basement, with the certain chemicals and equipment. Now I don't know, if that's true or not. What it tells me, the, in answer to your question, what does it tell me that it was weapons grade? It tells me that the person who is responsible for this crime probably has at least three initials after his name, PhD, come to mind.
 
 [01:44:54] Art Bell:  
 Well, that narrows the field quite a bit right away.
@@ -1388,7 +1388,7 @@ In October?
 Yes.
 
 [02:17:27] Candice DeLong:  
-The last thing I read about that was that they had pretty much figured out that it was a rapid movement of the rudder by the pilot, which apparently should never be done. And that was a couple of months ago. I read that. I don't think it went away too soon. Actually, I'm not worried about that plane accident being a part of any terrorist terrorist act at all. Apparently, they've got a lot of structural engineers have have come to the same conclusion.
+The last thing I read about that was that they had pretty much figured out that it was a rapid movement of the rudder by the pilot, which apparently should never be done. And that was a couple of months ago. I read that. I don't think it went away too soon. Actually, I'm not worried about that plane accident being a part of any terrorist terrorist act at all. Apparently, they've got a lot of structural engineers have come to the same conclusion.
 
 [02:18:00] Art Bell:  
 I mean, right now in America, if just one airplane went down and it was clearly a terrorist action, it would devastate our economy. I mean, I mean, oh

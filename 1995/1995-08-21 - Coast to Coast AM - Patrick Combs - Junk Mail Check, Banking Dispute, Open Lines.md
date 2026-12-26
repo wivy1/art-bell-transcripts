@@ -300,7 +300,7 @@ No, I'm not. I don't have a plan for getting a lawyer right now.
 Are you going to keep them? Are you going to try to keep the money?
 
 [00:49:03] Patrick Combs:  
-You know, you know. The here's the way I feel about it. I have have actually always wanted to give the money back. And well,
+You know, you know. The here's the way I feel about it. I have actually always wanted to give the money back. And well,
 
 [00:49:12] Art Bell:  
 Well, you tried, didn't you?
@@ -900,7 +900,7 @@ Can I say something here?
 Yeah. Go ahead.
 
 [01:18:28] Patrick Combs:  
-Yeah. It it begs two questions. My instant response is it's not my money because I didn't earn it at the value and consideration level. I didn't earn the money. It's not mine. But it also begs a very serious question, which is then what is the law for? You know, are you? Why do we have? Why? Why? Why is there? Why are there tomes and court cases on what entitles a person legally to money? And you know, if it's not if if if a bank is supposed to dishonor a check by a certain amount of time in order to save people from hardship, and none and we don't follow the rules when it's in our favor, but the bank wants us to follow it when it's in their favor, then you know what are we talking about?
+Yeah. It begs two questions. My instant response is it's not my money because I didn't earn it at the value and consideration level. I didn't earn the money. It's not mine. But it also begs a very serious question, which is then what is the law for? You know, are you? Why do we have? Why? Why? Why is there? Why are there tomes and court cases on what entitles a person legally to money? And you know, if it's not if if if a bank is supposed to dishonor a check by a certain amount of time in order to save people from hardship, and none and we don't follow the rules when it's in our favor, but the bank wants us to follow it when it's in their favor, then you know what are we talking about?
 
 [01:19:12] Art Bell:  
 Yeah, isn't there a Monopoly card that says bank error in your favor, collect two hundred dollars?
@@ -1772,7 +1772,7 @@ Yes,
 Would he claim it on his taxes at the end of the year? Because I think it'd be a great tax break.
 
 [02:04:15] Art Bell:  
-Ah, it's true. You said your income level was was pretty good. You would be able to claim it then at the end of the year, right?
+Ah, it's true. You said your income level was pretty good. You would be able to claim it then at the end of the year, right?
 
 [02:04:24] Patrick Combs:  
 Yeah, if it was a charitable giveaway, I would have to I have to look. I don't know. I'm not a tax expert either. You know. I don't know. It's an excellent consideration.

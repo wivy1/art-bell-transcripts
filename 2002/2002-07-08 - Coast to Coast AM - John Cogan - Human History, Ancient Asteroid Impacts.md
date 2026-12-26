@@ -284,7 +284,7 @@ If you read, if you read the facts, it doesn't look like that's going to happen.
 Yeah.
 
 [00:37:15] Art Bell:  
-Well, you know, the rest is obvious. But I, I don't think we're going to change. Do I have a lot of listeners in jail?
+Well, you know, the rest is obvious. But I don't think we're going to change. Do I have a lot of listeners in jail?
 
 [00:37:20] Caller 4 (Jacob):  
 You have quite a few. You would be surprised, actually.

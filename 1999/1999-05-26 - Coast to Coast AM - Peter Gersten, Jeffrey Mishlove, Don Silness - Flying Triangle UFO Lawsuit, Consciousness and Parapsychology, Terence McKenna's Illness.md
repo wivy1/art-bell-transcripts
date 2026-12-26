@@ -2058,7 +2058,7 @@ I in favor of cloning?
 Is just the whole idea of cloning. I'm asking.
 
 [02:48:24] Jeffrey Mishlove:  
-Well, I think for sure it's in our future that there there's some thought that we ought to go very slowly and think it through carefully, and I agree with that. But undoubtedly, that technology will be part of the human future, and I think what we'll see is that we will begin to consciously modify our own genetic structure. We will begin to consciously participate in the process of evolution itself, and that is likely to get very strange. Things things are in store for us in the human future that are are very very hard to even imagine right now.
+Well, I think for sure it's in our future that there there's some thought that we ought to go very slowly and think it through carefully, and I agree with that. But undoubtedly, that technology will be part of the human future, and I think what we'll see is that we will begin to consciously modify our own genetic structure. We will begin to consciously participate in the process of evolution itself, and that is likely to get very strange. Things things are in store for us in the human future that are very very hard to even imagine right now.
 
 [02:49:06] Art Bell:  
 You want to hear an interesting story that's just clearing?
@@ -2118,7 +2118,7 @@ We'll talk about that another time because right now you've been in the long. I'
 How, sir. How do you know that?
 
 [02:51:12] Caller 8:  
-Well, I've lived long enough and had plenty of experience, and I've talked. I've got a book I want to mention now. It's called "Hinduism Invades the Church," and the church, of course, was the one that this woman way back. It's been at least 1964, so she must have been it. It must have been much earlier than that, 68, rather. So she was probably born in or going to school in the late '30s here in San Rafael in the convent high school, and she was a brilliant young woman, and she had the Bhagavad Gita. He mentioned under on on top of her history book or something in the back row in the back seat, and the teacher came back one day and took a look and saw it there, kind of snuck up on her, and gave her a kind of an ultimatum that you know you watch this and it'll be so and so. Well, anyway, this girl grew up, married a man who went to India. She was over in India for several years, and she had quite an experience. And so, if I can find these people that published this little newsletter about him, she wrote five letters back to the sisters, and those five letters explain the whole gamut of the whole false religions, but especially of Hinduism. And then she went into the tribes, what they call it, tribes of short people, dwarfs that had still had pretty primitive habits down here in one of the islands in the Pacific, and she said that that that that their whole process of thought and worship was was simply the same as Hinduism. But let's get away from that and get back to the tumor. I I have I have a great heart, a love for young man that was talking about. Isn't he the one that was remote viewing Satan?
+Well, I've lived long enough and had plenty of experience, and I've talked. I've got a book I want to mention now. It's called "Hinduism Invades the Church," and the church, of course, was the one that this woman way back. It's been at least 1964, so she must have been it. It must have been much earlier than that, 68, rather. So she was probably born in or going to school in the late '30s here in San Rafael in the convent high school, and she was a brilliant young woman, and she had the Bhagavad Gita. He mentioned under on on top of her history book or something in the back row in the back seat, and the teacher came back one day and took a look and saw it there, kind of snuck up on her, and gave her a kind of an ultimatum that you know you watch this and it'll be so and so. Well, anyway, this girl grew up, married a man who went to India. She was over in India for several years, and she had quite an experience. And so, if I can find these people that published this little newsletter about him, she wrote five letters back to the sisters, and those five letters explain the whole gamut of the whole false religions, but especially of Hinduism. And then she went into the tribes, what they call it, tribes of short people, dwarfs that had still had pretty primitive habits down here in one of the islands in the Pacific, and she said that that that that their whole process of thought and worship was simply the same as Hinduism. But let's get away from that and get back to the tumor. I I have I have a great heart, a love for young man that was talking about. Isn't he the one that was remote viewing Satan?
 
 [02:53:05] Art Bell:  
 You're talking about Ed Dames.
@@ -2460,13 +2460,13 @@ by the Council of Nicaea at about 300 A.D.
 Voted out, not not by deities but by men. Voted out the whole concept. We don't want it. We can't use it, and I guess the reasoning behind it would be, if people thought they had multiple lives to live, they would not be as controllable in the present life. You think that was the thinking?
 
 [03:14:12] Jeffrey Mishlove:  
-It was done in the context of a time in which the church was was really struggling with the movement that was known as Gnosticism, and the Gnostics are very much like the modern New Age movement, believing that they can have a direct connection with the divine without the need to go through the church or the priesthood.
+It was done in the context of a time in which the church was really struggling with the movement that was known as Gnosticism, and the Gnostics are very much like the modern New Age movement, believing that they can have a direct connection with the divine without the need to go through the church or the priesthood.
 
 [03:14:35] Art Bell:  
 So to hang on to control power based on fear, it had to is that?
 
 [03:14:45] Jeffrey Mishlove:  
-There's quite a suggestion that that many of the teachings in the scriptures having to do with fear were were not the original teachings. But it's far for me to say. I'm certainly not an expert in all of this, and if I misstated something in the Bible, I could be wrong.
+There's quite a suggestion that that many of the teachings in the scriptures having to do with fear were not the original teachings. But it's far for me to say. I'm certainly not an expert in all of this, and if I misstated something in the Bible, I could be wrong.
 
 [03:15:07] Art Bell:  
 I think a lot of Christians, born agains, or just regular Christians, would indeed suggest that it is the only word.

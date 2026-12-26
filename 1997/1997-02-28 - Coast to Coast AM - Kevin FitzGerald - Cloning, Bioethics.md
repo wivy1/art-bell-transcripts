@@ -209,7 +209,7 @@ Right, right. Well, I think the situation. I actually never did know all the det
 Sure.
 
 [00:34:29] Kevin FitzGerald:  
-Now, if let's say, for instance, had worked, and for some, you know, in some amazing way, the baboon cells had taken and had had eradicated the virus from this patient, and the patient recovers. Well, then I'm afraid it would have been interesting to ask this person what they realized they were getting in for, because if they did recover, then of course there would be these questions of when. Oh, wait a minute! We've got to see if this person is carrying anything that could be contagious.
+Now, if let's say, for instance, had worked, and for some, you know, in some amazing way, the baboon cells had taken and had eradicated the virus from this patient, and the patient recovers. Well, then I'm afraid it would have been interesting to ask this person what they realized they were getting in for, because if they did recover, then of course there would be these questions of when. Oh, wait a minute! We've got to see if this person is carrying anything that could be contagious.
 
 [00:35:02] Art Bell:  
 Right. Okay. So that brings me to my point, and that is, I guess, isn't science sometimes beginning to race a little bit ahead of where it perhaps ought to be, and is science doing stuff like this that could result in some sort of tragic occurrence, not just for the individual involved, but for society at large. And if that is the case, should there not be some sort of societal discussion prior to doing it?
@@ -386,7 +386,7 @@ All right, Doctor. I'm going to ask you to stay good and close to the phone. I'm
 Yeah, he's probably pulling away there.
 
 [00:57:44] Art Bell:  
-Yeah. All right, You're right. We have a responsibility as Christians to use this technology in a Christian way. But here's somebody else. Here's a negative aspect of cloning. Now, one clear thing that you could do with cloning, unfortunately, I suppose, would be as you would with animals. You could breed for strength and aggressiveness. And when you you bred properly, you could then clone. And of course, the horrible prospect of coming up with an aggressive group of clones who would be just perfect soldiers, Doctor.
+Yeah. All right, You're right. We have a responsibility as Christians to use this technology in a Christian way. But here's somebody else. Here's a negative aspect of cloning. Now, one clear thing that you could do with cloning, unfortunately, I suppose, would be as you would with animals. You could breed for strength and aggressiveness. And when you bred properly, you could then clone. And of course, the horrible prospect of coming up with an aggressive group of clones who would be just perfect soldiers, Doctor.
 
 [00:58:29] Kevin FitzGerald:  
 Right.
@@ -654,7 +654,7 @@ Right. Right. That's
 Being secreted. Does the blood control aging?
 
 [01:23:01] Kevin FitzGerald:  
-Right. No. No. But there, there, there are factors in the blood, as you just mentioned. Yeah. But you see, again, that those factors have to be provided to go into the bloodstream constantly. Those factors are are constantly broken down and cleaned out of the body, and
+Right. No. No. But there, there, there are factors in the blood, as you just mentioned. Yeah. But you see, again, that those factors have to be provided to go into the bloodstream constantly. Those factors are constantly broken down and cleaned out of the body, and
 
 [01:23:17] Caller 2 (Steve):  
 Then. Right, but you could, if you had the clone there, and that was a slave or a subordinate in the house. Then you know it gets pretty heavy there.

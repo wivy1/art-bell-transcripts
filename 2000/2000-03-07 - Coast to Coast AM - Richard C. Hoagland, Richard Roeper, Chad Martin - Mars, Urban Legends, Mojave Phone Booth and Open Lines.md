@@ -252,7 +252,7 @@ From Viking, from the Viking NASA imagery.
 God, that's it. It's impossible, Richard. Now the only now, what can we imagine might have happened here? Did he confirm that the trailer face matched the movie face?
 
 [00:16:26] Richard C. Hoagland:  
-That we have not yet done. However, tonight we have some some new news. One of our correspondents has has found an article, and I'm trying to get a hard copy, where De Palma was interviewed many months ago.
+That we have not yet done. However, tonight we have some some new news. One of our correspondents has found an article, and I'm trying to get a hard copy, where De Palma was interviewed many months ago.
 
 [00:16:38] Art Bell:  
 Yes,
@@ -1244,7 +1244,7 @@ You know what? There are some copies out there.
 Are there?
 
 [01:28:53] Richard Roeper:  
-Most of them were were caught before. You know, they're in the stores, but hadn't been sold or rented out yet. But you know, again, you go on the internet, you go on somewhere like eBay, and you'll you can find bootleg copies, if you will, of the the original Rescuers with the image in it.
+Most of them were caught before. You know, they're in the stores, but hadn't been sold or rented out yet. But you know, again, you go on the internet, you go on somewhere like eBay, and you'll you can find bootleg copies, if you will, of the the original Rescuers with the image in it.
 
 [01:29:09] Art Bell:  
 But you think the other ones with the subliminal sex messages and the The extra parts on Robert on the Rabbit and so forth. What about those?

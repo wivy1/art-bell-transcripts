@@ -546,7 +546,7 @@ Well, I was going to say they were not sure what they had there.
 [00:57:12] Eugene Mallove:  
 They weren't absolutely sure, and they made that clear in their paper that came out. It was a complicated story how this all came about. There was another university, Brigham Young, that was 45 miles away, and due to some unfortunate aspects of how they when they sought some funding from the Department of Energy, there was a review process, and the two groups got to know each other. There was jealousy involved, and there were suspicions involved. Professor Stephen Jones at Brigham Young University wanted to go out and disclose this whole discovery and his work, which was similar but not related to the heat that they were getting out, and it was a bad scene.
 
-So this forced the public disclosure about 18 months before doctors Pons and Fleischmann really wanted to go public. So in other words, it was indeed a premature discovery because a premature announcement because they really didn't want to announce it. They felt it was nuclear. Jones felt his setup, his cell was was a nuclear kind of thing, producing only neutrons, no heat.
+So this forced the public disclosure about 18 months before doctors Pons and Fleischmann really wanted to go public. So in other words, it was indeed a premature discovery because a premature announcement because they really didn't want to announce it. They felt it was nuclear. Jones felt his setup, his cell was a nuclear kind of thing, producing only neutrons, no heat.
 
 [00:58:16] George Noory:  
 They wanted to hit us big time over the head with this.
@@ -657,7 +657,7 @@ Very realistic. I mean, the very words that Elisabeth Shue uttered, namely, in a
 Oh, fifty-five million miles?
 
 [01:06:19] Eugene Mallove:  
-Yeah, in one cubic kilometer of ocean. That's less than a cubic mile of ocean, of course. Six tenths of a mile on edge. A big cube of our ocean. And by the way, most of that water would not disappear or be dissociated in using it all up. In just one cubic kilometer, there's enough cold fusion energy to equal the energy of all known oil reserves on Earth. That's free energy. Now this discovery has been made, made in the United States, and unfortunately, even though the evidence is now 100% certain that it is a real phenomenon, and that helium can be produced, and that other forms of it are are real as well, related to it, it's a much more complex story than just the original discovery.
+Yeah, in one cubic kilometer of ocean. That's less than a cubic mile of ocean, of course. Six tenths of a mile on edge. A big cube of our ocean. And by the way, most of that water would not disappear or be dissociated in using it all up. In just one cubic kilometer, there's enough cold fusion energy to equal the energy of all known oil reserves on Earth. That's free energy. Now this discovery has been made, made in the United States, and unfortunately, even though the evidence is now 100% certain that it is a real phenomenon, and that helium can be produced, and that other forms of it are real as well, related to it, it's a much more complex story than just the original discovery.
 
 It's ignored, and it's exactly what this world needs.
 
@@ -2250,7 +2250,7 @@ KCMO. KCMO.
 Doctor Eugene Mallove, my guest, Doctor Mallove, are we competitive with other think tanks around the world in terms of physicists and people like that, or are we losing it in our universities?
 
 [03:38:33] Eugene Mallove:  
-Well, I think many universities are are just out to lunch as far as physics goes.
+Well, I think many universities are just out to lunch as far as physics goes.
 
 [03:38:42] George Noory:  
 Really?

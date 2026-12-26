@@ -355,7 +355,7 @@ And I woke up, and there was a bull standing at the front of my door. It was a d
 Well, then I had this really strange dream, and it was very unrelated to what was in front of me. So I dreamt this certain dream, and when I woke up, that bull was still standing there, had horns and everything, and I thought, "No, it's not going away." I was thinking this, and all of a sudden it disappeared, and it had attacked me. I was struggling in bed. I was trying to scream, and the first - the worst thing you can do is you're screaming, and nothing comes out of you. I couldn't breathe. I felt like I was being smothered.
 
 [00:36:18] Art Bell:  
-I understand that feeling. You, you are screaming internally, but nothing will come out.
+I understand that feeling. You are screaming internally, but nothing will come out.
 
 [00:36:23] Caller 6:  
 And I was thinking, "What am I to do? What am I to do? I, I, I'm going to die. It's going to kill me." And sure enough, I said, "Okay, God, you're going to have to take it away because I can't, I can't do anything. I'm going to die, and I don't want to die." And so it let go. It dissipated. It never showed up again.
@@ -982,7 +982,7 @@ And
 I just thought that whatever it was at that time had left, and then these geese, a quarter of a mile from the house, started squawking their heads off. And I, I thought to myself, well, did they hear Angel barking? Or you know, did they? I, I just kind of imagined that whatever this was flew over them. But that's the story.
 
 [01:10:45] Art Bell:  
-All right, sir, I, I thank you.
+All right, sir, I thank you.
 
 And again, it's the sense or the feeling, and another story with regard to a dog. Isn't that interesting? Animals do seem to feel things that, or, or, or feel them earlier than we do, or are more aware of them. And it has to do with the fact that they are closer to nature than are we, even though they may live in homes with us. They don't partake of the 20th century the way we do, and all the noise and the inherent interruption that we have, and so they are faster to sense a presence. There are some people though that are rather sensitive to this sort of thing, and they feel it early and quickly, as an animal would. But for most of us, an animal is a pretty good monitor.
 
@@ -2005,7 +2005,7 @@ It happened to my wife before we got married. She was living in Massachusetts, a
 Sure.
 
 [02:16:36] Caller 30 (Ray):  
-Rocking chair. And she's blind, and she had her guide dog with her. And she reached out. She finally got up enough nerve. She was listening to this for quite a little while, and she got up enough nerve to reach out to touch to see if the chair was- was really there. And the minute she reached out, it stopped and it was gone.
+Rocking chair. And she's blind, and she had her guide dog with her. And she reached out. She finally got up enough nerve. She was listening to this for quite a little while, and she got up enough nerve to reach out to touch to see if the chair was really there. And the minute she reached out, it stopped and it was gone.
 
 [02:16:58] Art Bell:  
 How weird.

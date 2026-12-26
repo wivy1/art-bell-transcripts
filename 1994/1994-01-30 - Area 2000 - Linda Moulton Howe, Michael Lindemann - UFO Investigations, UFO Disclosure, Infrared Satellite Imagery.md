@@ -303,7 +303,7 @@ And the last report came January 21 when a resident of the Rock Creek area calle
 
 This is absolutely another example of exactly the same kind of phenomenon happening in a concentrated period of time: green fireballs, black helicopters, animal mutilations in the San Luis Valley, law enforcement going out after things that aren't there. That happened also in 1967, and the green fireballs were what Lincoln LaPaz, a scientist in the '40s to the '50s, was assigned to study in a project that has now come out in public as being called Project Green.
 
-So, whether something now in '94 is reoccurring that happened in the '40s, we don't know yet. But the same kind of phenomena is now being reported, and I, I will try to keep up on this story because I think it's really quite significant.
+So, whether something now in '94 is reoccurring that happened in the '40s, we don't know yet. But the same kind of phenomena is now being reported, and I will try to keep up on this story because I think it's really quite significant.
 
 [00:26:25] Art Bell:  
 It is,
@@ -1285,7 +1285,7 @@ Yeah.
 Is it not possible that this story could unwind much the same way, and the foot in the door, the break in the building, in effect, is Roswell?
 
 [01:42:34] Michael Lindemann:  
-Yes, that is just possible. If there were any one case that could do it, Roswell would be it, no question. And I, I have great hope that Roswell could do it.
+Yes, that is just possible. If there were any one case that could do it, Roswell would be it, no question. And I have great hope that Roswell could do it.
 
 [01:42:45] Art Bell:  
 Oh, by the way, I don't want to let this one get away. There were connections and stories about Bobby Ray Inman, who was appointed nominee to be the defense secretary, and comments he had made about flying saucers. And I'm curious how you view his very strange, very strange press conference dropping out.

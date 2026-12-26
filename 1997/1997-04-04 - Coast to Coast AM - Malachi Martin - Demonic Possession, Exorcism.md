@@ -485,7 +485,7 @@ No, I can give you the bare bones, and the bare bones are quite interesting as b
 No, I'm not surprised.
 
 [00:45:53] Malachi Martin:  
-Because it's between you and me and the Holy Spirit. Exorcism, possession, and exorcism is a dirty, mucky, inhuman, insalubrious, undignified, filthy event. It dirties everybody and soils everybody, and it draws blood, and it can cause death. What it does to the exorcist in the long run, it deprives them of sleep. After a major exorcism, you never sleep deeply for a couple of weeks. You don't take. You don't participate in a good meal. You know and enjoy the food. No, you can't. You just can't. Something is being cut out of you. And I, I must say, I agree with that old exorcist who told me years ago when I was a young man, of twenty-seven in Cairo, and later on in Rome. Look, young man, a bit of you is going to die every time you do an exorcism. Some portion of you is going to die and go away to God. Wait until you die and go to the other side. And it's true, something does die in you. And there are parallels to that. I mean, any mother or father who really gives to their children and rears them well and invests love and affection and interest in them.
+Because it's between you and me and the Holy Spirit. Exorcism, possession, and exorcism is a dirty, mucky, inhuman, insalubrious, undignified, filthy event. It dirties everybody and soils everybody, and it draws blood, and it can cause death. What it does to the exorcist in the long run, it deprives them of sleep. After a major exorcism, you never sleep deeply for a couple of weeks. You don't take. You don't participate in a good meal. You know and enjoy the food. No, you can't. You just can't. Something is being cut out of you. And I must say, I agree with that old exorcist who told me years ago when I was a young man, of twenty-seven in Cairo, and later on in Rome. Look, young man, a bit of you is going to die every time you do an exorcism. Some portion of you is going to die and go away to God. Wait until you die and go to the other side. And it's true, something does die in you. And there are parallels to that. I mean, any mother or father who really gives to their children and rears them well and invests love and affection and interest in them.
 
 [00:47:16] Art Bell:  
 Yes.
@@ -593,7 +593,7 @@ As such, but the idea was that well, he has become an instrument of real degrada
 Father, how would a psychiatrist delineate between and I certainly understand what you're saying about what the symptoms this man had between a true psychological difficulty and something that goes a step beyond that that required that you be called in.
 
 [00:53:52] Malachi Martin:  
-Yes, and this is where the good psychiatrists, whether they're Christian or Jewish or believers or unbelievers, where they they send patients to us. We get them every week. Letters from a psychiatrist in Illinois, in wherever, saying I have such and such a patient, and he or she wants to come and see you because. And then what they always find is this: that there is a normal pattern for various mental afflictions, mental mental troubles, that are listed in the diagnostic book published by the American Psychiatric Association.
+Yes, and this is where the good psychiatrists, whether they're Christian or Jewish or believers or unbelievers, where they send patients to us. We get them every week. Letters from a psychiatrist in Illinois, in wherever, saying I have such and such a patient, and he or she wants to come and see you because. And then what they always find is this: that there is a normal pattern for various mental afflictions, mental mental troubles, that are listed in the diagnostic book published by the American Psychiatric Association.
 
 [00:54:31] Art Bell:  
 Sure.
@@ -1574,7 +1574,7 @@ Well, no, it shouldn't, Matt. I sympathize. I know. I empathize with you. But th
 Well, I think, yeah, it's the quickening, and I think that it's not the end of the world, Father. But I think there's going to be a change. There's going to be a big event. I don't know when. I don't know what. And I, I don't know from where. I wish I could say I did. I just know it's coming.
 
 [02:26:06] Malachi Martin:  
-Yeah, it is coming. I, I think that you shortly will get some great light on that, Art, especially if you notice events taking place in Rome about a week or ten days from now.
+Yeah, it is coming. I think that you shortly will get some great light on that, Art, especially if you notice events taking place in Rome about a week or ten days from now.
 
 [02:26:26] Art Bell:  
 I'll watch carefully.
@@ -1862,7 +1862,7 @@ Yeah. Oh yes, oh yes. So we will, we will know.
 We will because you see, there's this abiding thing. If the grace of Jesus, our Lord, is with us, He will tell us. He won't use words. We will know in our souls. We will know.
 
 [02:40:47] Art Bell:  
-I believe. I believe. Worldwide statistics show, Father, that attendance at traditional church service has has dropped dramatically. However, dramatically. However, attendance at some of the more radical belief churches has gone up.
+I believe. I believe. Worldwide statistics show, Father, that attendance at traditional church service has dropped dramatically. However, dramatically. However, attendance at some of the more radical belief churches has gone up.
 
 [02:41:11] Malachi Martin:  
 Yes, it has. It has. There's an in-gathering of people collecting together when they find themselves believing the same thing against the current secularism, the current hedonism, the current corruption, and listening. My own churchyard, in the Roman Catholic organization, we now have the spectacle in this country of the underground church.

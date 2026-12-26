@@ -304,7 +304,7 @@ Gosh, you know, not being an expert, it's hard for me to say. I mean, it's very 
 Believe me, believe me. We'll get Whitley's impressions here shortly. But I, you know, you're a television kind of gal, at least, and so, again, I'll try, just generally, compelling. Did you find it? Were you left with questions in your mind about it? Did you tend to think it was the real McCoy or not?
 
 [00:20:52] René Barnett:  
-It's hard for me to say. As I said, it was it was very interesting. It was very compelling, somewhat disturbing, and I think you'll find out more about that from Whitley. The being that was portrayed in the video was seemed somewhat distressed, and you know, to think that possibly that this might be our first glimpse, you know, as a as a nation at a from somewhere else, and to obviously see it in distress and you know in captivity was was very disturbing in some ways.
+It's hard for me to say. As I said, it was it was very interesting. It was very compelling, somewhat disturbing, and I think you'll find out more about that from Whitley. The being that was portrayed in the video was seemed somewhat distressed, and you know, to think that possibly that this might be our first glimpse, you know, as a as a nation at a from somewhere else, and to obviously see it in distress and you know in captivity was very disturbing in some ways.
 
 [00:21:36] Art Bell:  
 All right, René, I'm looking forward to the broadcast. I know a lot of other people are looking forward to the broadcast. Are you going to be in it?
@@ -541,7 +541,7 @@ I think you should have him on on his own, just to talk about his experiences wi
 Right, and that's exactly what I'm going to do. Absolutely, but he believes the original Alien Autopsy is is a genuine article. In fact, more so than the film that you saw and he didn't get to see it. And let me tell you what his comment was. He said, " Look, I didn't see the film, but I did hear some of the audio because I was in an an adjacent room." And he said, " I I heard the being that we have this photograph of on the website referred to as an alien, and he said that hit me because if it was military, they should have referred to it. He thought as an EBE that that would be the military nomenclature used. Would you say there would be anything to that, or I heard not necessarily. I mean military. I've heard a lot of
 
 [00:34:57] Whitley Strieber:  
-Different things in terms of nomenclature. I've heard them called the kids because there's something very childlike about their affect. Fierce children would be one way of describing them. The way they come on at times. I don't know of any official nomenclature. I know extraterrestrial biological entity E was was a type of nomenclature used at one point.
+Different things in terms of nomenclature. I've heard them called the kids because there's something very childlike about their affect. Fierce children would be one way of describing them. The way they come on at times. I don't know of any official nomenclature. I know extraterrestrial biological entity E was a type of nomenclature used at one point.
 
 [00:35:22] Art Bell:  
 All right, Whitley, hold tight. We're at the top of the hour. We'll be right back. Join now. Back quickly to Whitley. Whitley, are you there?
@@ -742,7 +742,7 @@ Absolutely. I think you and I and everyone else involved in this is in the same 
 Guy, is there anything else that you would like to say? I really appreciate you staying up and telling us this story. It's very important. Guy, do you think there is a general? There is reason for general concern among those involved in ufology now.
 
 [00:47:51] Guy Kirkwood:  
-Well, there's an old saying in the Air Force: the flak is heaviest over the target, and is an indicator that you're getting close to the the action source when when you see such things coming about, they apparently are are very tolerant of revealing of data and sharing data with groups of thirty, forty, fifty, a hundred people at a time at the lower level, knowing that there is not going to be any kind of organized threat to their activities. But when when you elicit this type of a reaction now, you know you're starting to hit home.
+Well, there's an old saying in the Air Force: the flak is heaviest over the target, and is an indicator that you're getting close to the the action source when when you see such things coming about, they apparently are very tolerant of revealing of data and sharing data with groups of thirty, forty, fifty, a hundred people at a time at the lower level, knowing that there is not going to be any kind of organized threat to their activities. But when when you elicit this type of a reaction now, you know you're starting to hit home.
 
 [00:48:27] Art Bell:  
 That's a good point. I don't want you to reveal anything. You just heard what Whitley said about the government within one. You think that's a reasonable possibility? I mean, after all, I'm afraid this is a tragic truth. Tragic truth. The reason I say that is because here you are dealing with the FBI, which is the government, the government we see. But obviously, whoever threatened you had to have had motivation that that would have been as Whitley described. So, as the FBI pointed out, they said this is probably one of the most difficult, if not impossible, charges to prove and get a conviction in a court. They said even when they have voice tapes, it becomes very very difficult to convince the jury that the suspect is the actual perpetrator. And they said, irrespective of that, they said normally what they do is when they even when they've ID as such a caller, they'll send agents out to the address and show ID and then read the statute, the violation and the penalties. Said normally this will scare them straight. However, he said you have to understand when it gets to this magnitude that these are only employees. These are people who were only contract people who were carrying out the orders of their so-called bosses, if you will.
@@ -784,7 +784,7 @@ Guy Kirkwood. That's correct. In Shari's case, they missed. They went to the wro
 Yeah, by one place.
 
 [00:51:21] Whitley Strieber:  
-Right. In David's case, they had made an attempt to find his address. This means that they don't have access to official sources of information. Obviously, it means they don't even have access to the telephone company. It means that this that these people are what I have always suspected they were: people in possession of extraordinary information, who are outside of the loop, very essentially outside of the loop, and have got much more limited resources to do this kind of thing, I would guess, than they would like us to believe, and would like especially these people to believe, because they realize how vulnerable they actually are when people who have signed security oaths real come to understand that those oaths were were obtained illegally and are and are not valid. So I think that in one sense, by bullying people, they are exposing a weakness. I think, however, that whoever's back there behind this is extremely dangerous. Extremely dangerous.
+Right. In David's case, they had made an attempt to find his address. This means that they don't have access to official sources of information. Obviously, it means they don't even have access to the telephone company. It means that this that these people are what I have always suspected they were: people in possession of extraordinary information, who are outside of the loop, very essentially outside of the loop, and have got much more limited resources to do this kind of thing, I would guess, than they would like us to believe, and would like especially these people to believe, because they realize how vulnerable they actually are when people who have signed security oaths real come to understand that those oaths were obtained illegally and are and are not valid. So I think that in one sense, by bullying people, they are exposing a weakness. I think, however, that whoever's back there behind this is extremely dangerous. Extremely dangerous.
 
 [00:52:33] Art Bell:  
 Well, I think they've just proven that.
@@ -820,7 +820,7 @@ Well, of course, I think I'm sure that was part of it. I really have to agree wi
 Yes.
 
 [00:53:43] Whitley Strieber:  
-Well, I couldn't agree with that gentleman more. I am ashamed of the fact that this has has happened to our country. That apparently a bunch of idiots and goons are in possession of what is probably the most precious information that mankind has ever possessed, and are and are hiding it out of arrogance and stupidity from the rest of us.
+Well, I couldn't agree with that gentleman more. I am ashamed of the fact that this has happened to our country. That apparently a bunch of idiots and goons are in possession of what is probably the most precious information that mankind has ever possessed, and are and are hiding it out of arrogance and stupidity from the rest of us.
 
 [00:54:11] Art Bell:  
 Tell us what happened in New York, Whitley.
@@ -1006,7 +1006,7 @@ Yes, it is, and there's also a counter reading out along the bottom. Let me get 
 Go ahead.
 
 [01:07:44] Whitley Strieber:  
-After, or as these men come in, the being pitches forward, and this is when one of the more unusual things takes place, in the sense of it being being convincing. And that is when the being pitches forward. You briefly see the top of the head,
+After, or as these men come in, the being pitches forward, and this is when one of the more unusual things takes place, in the sense of it being convincing. And that is when the being pitches forward. You briefly see the top of the head,
 
 [01:08:03] Art Bell:  
 And

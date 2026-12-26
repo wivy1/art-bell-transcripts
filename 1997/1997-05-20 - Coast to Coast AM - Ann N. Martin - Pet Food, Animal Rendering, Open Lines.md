@@ -313,7 +313,7 @@ Yes, because their heads are usually sent to labs for testing to be sure that it
 Huh. What is the actual rendering process? In other words, how do you take a whole animal, bag, tag, fur, and all, and render it into something that can be turned into food? How do you do that? I'm not sure. I really want to know, but I've got to ask.
 
 [00:22:42] Ann N. Martin:  
-No, it is disgusting. But what is done is the animals are are taken to a rendering plant, and these there are quite a few all over Canada and the U. S. The animals are are put in a machine that grinds, I mean grinds everything up. From there, they go down into a cauldron, more or less, where it's cooked at well, I guess it's around 220 Fahrenheit for about 20 minutes, the grease and everything. Now this isn't just dogs and cats; they're combined with all the other garbage. The grease floats to the top, and what goes to the bottom is dried and spun, and there's your meat meal.
+No, it is disgusting. But what is done is the animals are taken to a rendering plant, and these there are quite a few all over Canada and the U. S. The animals are put in a machine that grinds, I mean grinds everything up. From there, they go down into a cauldron, more or less, where it's cooked at well, I guess it's around 220 Fahrenheit for about 20 minutes, the grease and everything. Now this isn't just dogs and cats; they're combined with all the other garbage. The grease floats to the top, and what goes to the bottom is dried and spun, and there's your meat meal.
 
 [00:23:36] Art Bell:  
 What other animals are thrown into this process? I mean, horses?
@@ -457,7 +457,7 @@ He said no. That that wasn't permitted. He would take me to a rendering plant wh
 Well, that's.
 
 [00:32:08] Ann N. Martin:  
-I mean, it's so undercover that it's unbelievable. Everything is done in the dead of night. These places are surrounded by huge fences. The trucks that are dumping off this stuff are are more or less inside to dump off the stuff. Nobody sees what's happening.
+I mean, it's so undercover that it's unbelievable. Everything is done in the dead of night. These places are surrounded by huge fences. The trucks that are dumping off this stuff are more or less inside to dump off the stuff. Nobody sees what's happening.
 
 [00:32:32] Art Bell:  
 And have you involved any friends or professional people in this? I mean, are you out there by yourself?
@@ -493,7 +493,7 @@ Oh well, that's very interesting. The gentleman that did the article did get int
 Good God! You know, I always thought that the reason not-I mean, the reason to spay and neuter was so that animals wouldn't have to be put asleep, not so they could be turned into pet food.
 
 [00:34:11] Ann N. Martin:  
-No, no. His whole point was, have your pets spayed or neutered, or this is how they're going to end up. And I mean, the pictures are are quite vivid.
+No, no. His whole point was, have your pets spayed or neutered, or this is how they're going to end up. And I mean, the pictures are quite vivid.
 
 [00:34:22] Art Bell:  
 And do you know how long this has been going on?
@@ -3094,7 +3094,7 @@ Yeah, but anyway, there's some other points too. I mean, it shows the woman who 
 Yes.
 
 [03:09:38] Caller 36 (Phyllis):  
-That just goes goes to show you that all the way down the line, even our agriculture, the food they should eat, they should not be eating any animal foods. Their stomachs aren't even made to process animal foods. They should be be fed what they're supposed to eat, and it should have the nutrition they need, just like our food.
+That just goes goes to show you that all the way down the line, even our agriculture, the food they should eat, they should not be eating any animal foods. Their stomachs aren't even made to process animal foods. They should be fed what they're supposed to eat, and it should have the nutrition they need, just like our food.
 
 [03:09:55] Art Bell:  
 I think grains is what they ought to be eating. You know, I'm not, but I'm not a farmer. I wrote it up.

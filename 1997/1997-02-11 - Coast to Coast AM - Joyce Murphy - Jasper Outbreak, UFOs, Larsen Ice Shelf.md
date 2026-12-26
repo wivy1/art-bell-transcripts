@@ -870,7 +870,7 @@ Alan.
 All right, Alan. What can you tell us?
 
 [00:53:44] Caller 5 (Alan):  
-Well, I, I think the other caller pretty much covered everything with regards to what the local officials are telling people, but I wanted to refute some of the things that were being said with regards to a military presence here.
+Well, I think the other caller pretty much covered everything with regards to what the local officials are telling people, but I wanted to refute some of the things that were being said with regards to a military presence here.
 
 [00:54:01] Art Bell:  
 All right. Well, now, she said that there had been. All she said was there had been rumors of military aircraft.

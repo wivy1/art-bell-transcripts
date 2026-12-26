@@ -249,7 +249,7 @@ That's absolutely true. The phone company's underground installation. Evidently,
 A lot of what we do that's underground uses that same reasoning, doesn't it?
 
 [00:34:23] Richard Sauder:  
-A certain amount of it, not all of it by any means, but some of it, particularly what the Defense Department is doing, or at least that is what one would gather from the documentation that has been put out for public consumption. The the AT&T facilities, I understand, have have living and survival headquarters. If what I've been told is true, it's a bit on the Spartan side.
+A certain amount of it, not all of it by any means, but some of it, particularly what the Defense Department is doing, or at least that is what one would gather from the documentation that has been put out for public consumption. The the AT&T facilities, I understand, have living and survival headquarters. If what I've been told is true, it's a bit on the Spartan side.
 
 [00:34:52] Art Bell:  
 Figures. If the rest of us fry, at least the phone company survives, huh?
@@ -393,7 +393,7 @@ Okay. This leaves the Navy conspicuously out of the equation. Why? Presumably, t
 
 If there's any truth at all to that, then it may be that the Air Force and the Army feels that the Navy has a secret or two that it is keeping from them that they would like to find out.
 
-See, I don't make the assumption at all when I read this that the Project HAARP's tunnel and underground installation locating capability is designed exclusively to detect such facilities or installations in places like Russia or Russia or Korea, North Korea or or China, for example. Though I'm sure those places are are locations where the Navy and Air Force will look very carefully.
+See, I don't make the assumption at all when I read this that the Project HAARP's tunnel and underground installation locating capability is designed exclusively to detect such facilities or installations in places like Russia or Russia or Korea, North Korea or or China, for example. Though I'm sure those places are locations where the Navy and Air Force will look very carefully.
 
 [00:50:38] Art Bell:  
 Well, I can imagine they would want to know about such things, and that would make such a project understandable. Of course.
@@ -885,7 +885,7 @@ I'm in Ohio.
 All right.
 
 [01:21:10] Caller 4:  
-The question I had was, and this may be a question that you you covered earlier in the show and I didn't catch. On a TV show I saw on NBC, NBC, they had an abductee on there, and he was taken to an underground base. And some information that he got while the abductee was down there is that there the aliens and the military were both getting ready for something, but he did not know what that something was. Could you shed any light on that? No,
+The question I had was, and this may be a question that you covered earlier in the show and I didn't catch. On a TV show I saw on NBC, NBC, they had an abductee on there, and he was taken to an underground base. And some information that he got while the abductee was down there is that there the aliens and the military were both getting ready for something, but he did not know what that something was. Could you shed any light on that? No,
 
 [01:21:53] Art Bell:  
 Doctor Sauder.
@@ -903,7 +903,7 @@ Now, what you have just related about this coming whatever it is that the alien 
 Have you heard any of the same rumors or vibrations?
 
 [01:23:25] Richard Sauder:  
-Oh, sure. I mean, you can even pick this up in Raymond Fowler's books or the one I'm thinking, one in particular called the- The Watchers, where the aliens that this woman Betty Andreasson interacts with intimate that the Earth is fast approaching some some sort of great period of crisis and cataclysm, and it seems that our biological life may not be be viable, and so they are in the process collecting representative samples.
+Oh, sure. I mean, you can even pick this up in Raymond Fowler's books or the one I'm thinking, one in particular called the- The Watchers, where the aliens that this woman Betty Andreasson interacts with intimate that the Earth is fast approaching some some sort of great period of crisis and cataclysm, and it seems that our biological life may not be viable, and so they are in the process collecting representative samples.
 
 [01:24:02] Art Bell:  
 All right, that will bring us to another subject. But again, I want to lay on the phones heavily.
@@ -1110,9 +1110,9 @@ Yeah.
 Would they run to the phone and call the Art Bell show, or would they simply pull a Roswell and say nothing of any significance was found underground? That comes from Santa Barbara.
 
 [01:45:55] Richard Sauder:  
-I'd go for option B. I'm, I'm, I'm not at all inspired by the various cover-ups, not only with respect to Roswell, but other things that we've seen in the post-World War II period. I, I just don't believe that we'd be likely to hear much about it. My guess is that there could easily be other tunnel systems out there, perhaps of very ancient origin, and it's just dismaying.
+I'd go for option B. I'm, I'm, I'm not at all inspired by the various cover-ups, not only with respect to Roswell, but other things that we've seen in the post-World War II period. I just don't believe that we'd be likely to hear much about it. My guess is that there could easily be other tunnel systems out there, perhaps of very ancient origin, and it's just dismaying.
 
-I, I, I hope that you'll have Richard C. Hoagland on soon to talk about his latest findings on the Moon. He's been passed a very high resolution infrared photograph from the Clementine mission, which has now had a very high degree of secrecy clamped on it. But it appears that the Moon is probably riddled with huge artificial structures.
+I hope that you'll have Richard C. Hoagland on soon to talk about his latest findings on the Moon. He's been passed a very high resolution infrared photograph from the Clementine mission, which has now had a very high degree of secrecy clamped on it. But it appears that the Moon is probably riddled with huge artificial structures.
 
 [01:46:55] Art Bell:  
 Not only that,
@@ -1139,7 +1139,7 @@ They actually- and I forget which mission it was. I'm sorry, but they allowed pa
 I remember that.
 
 [01:47:23] Art Bell:  
-Okay, when it did, I'm told reliably that they, they heard geologic vibrations that went on for hours and hours, which could only mean that there's something below the Moon's surface that we don't know about.
+Okay, when it did, I'm told reliably that they heard geologic vibrations that went on for hours and hours, which could only mean that there's something below the Moon's surface that we don't know about.
 
 [01:47:40] Richard Sauder:  
 Yeah, well, it seems that the, the Clementine infrared photograph penetrated the surface, and that indeed I saw Hoagland's presentation in Los Angeles last month, and it seems that there may be level after level after level of artificial construction going down and down and down on the Moon.

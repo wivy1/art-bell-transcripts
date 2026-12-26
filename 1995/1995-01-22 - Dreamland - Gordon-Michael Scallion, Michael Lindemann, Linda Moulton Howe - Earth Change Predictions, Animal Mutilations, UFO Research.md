@@ -67,7 +67,7 @@ Of course.
 [00:06:18] Gordon-Michael Scallion:  
 I wrote down what she had said, and about 20 minutes later, a nurse came through the calls, and, and I asked her if, if there was any kind of equipment being used in the hallway or was anything going on. I'm really afraid to even tell her what had happened. So I stayed up a good part of that night. I did not sleep.
 
-The next morning, my, my-the nurse came in, the doctor came in, asked me how I was, and I was able to speak. I responded, and so he ran through some tests and suggested that I might want to see a different kind of a doctor, and that doctor, of course, was, was a psychiatrist. He thought that maybe I was going through some stress. At which time I was living on a 30-foot sailboat. I didn't think I was.
+The next morning, my, my-the nurse came in, the doctor came in, asked me how I was, and I was able to speak. I responded, and so he ran through some tests and suggested that I might want to see a different kind of a doctor, and that doctor, of course, was a psychiatrist. He thought that maybe I was going through some stress. At which time I was living on a 30-foot sailboat. I didn't think I was.
 
 So after the tests, I, I left the hospital, went outside, and I remember there was an Irish setter dog sitting, waiting for his master, I assume, and I could see all these rainbow colors on this dog. And then I looked at people, and I can also see these various colors and the trees. And so I just shook my head, and I went back inside and I said, "Look at-my voice is okay now, but there's something wrong with my eyes."
 
@@ -75,7 +75,7 @@ So after the tests, I, I left the hospital, went outside, and I remember there w
 Gordon, just back up for a second. What did the psychiatrist say to you? What was his conclusion?
 
 [00:07:39] Gordon-Michael Scallion:  
-I went to him the next day, the day after I got out, and he, he suggested that I go through at least three-a battery of three exams, and then he also thought that I might want to do some other things.
+I went to him the next day, the day after I got out, and he suggested that I go through at least three-a battery of three exams, and then he also thought that I might want to do some other things.
 
 And so after the first exam, he said, he said, "I really don't see anything that would indicate, you know, deep stress in your life." And he said, "But I, I really think you should get a drug test," and stuff like that. He said, "I know you don't take drugs, but I really think you should do that to see if there's something that, you know, maybe on your boat because of the fumes or something."
 
@@ -113,7 +113,7 @@ Yeah. So the next morning he calls me up bright and early. It was like, like sev
 I can imagine.
 
 [00:09:34] Gordon-Michael Scallion:  
-Yeah. So he, he gave me some encouragement, and we, we did a lot of talking for the next week or so, but the phenomena got so strong that I just couldn't deal with it.
+Yeah. So he, he gave me some encouragement, and we did a lot of talking for the next week or so, but the phenomena got so strong that I just couldn't deal with it.
 
 I had a lot of early-life religious background growing up, very strong religious background, and, and I just felt that maybe the problem was that I was having too good a time in life, and, and I-in every guilt feeling in my body started to come out, and I just decided that I just had to leave the area. I just couldn't. I figured if I went-if I moved away, it would-the phenomena would stop, and so I packed up everything and went back to New England, and it did stop for about two months.
 
@@ -141,7 +141,7 @@ I think my experience now, after being in this field for 15 years and meeting so
 Gordon, is it your view that the gift that you have is exactly that and relatively unique to you, or do you think that you've somehow simply developed what all of us may have?
 
 [00:12:08] Gordon-Michael Scallion:  
-I think that the - I think the gift was given to all of us by our creator, and I think what happens is is that depending on how you're wired, we have to get in here to astrology and other belief systems, but in a capsule, I can only explain my rationale from what I've been through, and it was that each of us come wired a certain way, and it's like we all have these abilities. Some of us can do it more easily. I've met people, for example, who are what I would consider extraordinary intuitive. I mean, these people are are so gifted, and yet I know them personally, and they'll never use that that gift because there's some part of their background that just will not let them use that gift. And so I think it has to do with how we're moving through life, and I think once we recognize that that this is not a negative thing, that that this can be used for good and for service to our brothers and sisters, then I think it flourishes. It kind of blossoms.
+I think that the - I think the gift was given to all of us by our creator, and I think what happens is is that depending on how you're wired, we have to get in here to astrology and other belief systems, but in a capsule, I can only explain my rationale from what I've been through, and it was that each of us come wired a certain way, and it's like we all have these abilities. Some of us can do it more easily. I've met people, for example, who are what I would consider extraordinary intuitive. I mean, these people are so gifted, and yet I know them personally, and they'll never use that that gift because there's some part of their background that just will not let them use that gift. And so I think it has to do with how we're moving through life, and I think once we recognize that that this is not a negative thing, that that this can be used for good and for service to our brothers and sisters, then I think it flourishes. It kind of blossoms.
 
 [00:13:18] Art Bell:  
 When did you turn the corner from being frightened of it, which certainly would have been my reaction, to trying to mull over what was happening to you, to the point where you said, "Aha, I guess I've got a gift," and we're going to start using this positively? What? Where did you turn that corner?
@@ -276,7 +276,7 @@ Three seasons?
 [00:25:36] Gordon-Michael Scallion:  
 Like New England, for example, has four seasons. We're only going to have three in '95. The weather is going to change that much. The, the temperatures. One of the predictions I had made back in December 7th was that we were going to see a winter where we were going to break weather records, day after day. That it was just going to be running warmer and warmer and warmer, followed by rains, and so we're going to see that. We're going to see that in the Northeast. We're going to see that in the, the Southeast part of the country as well.
 
-So major weather pattern changes and the keynote, if we were to look at in 1996, looking back, and we were to say, "What was '95 like?" we would say it was the year of the wind, because all I see visions of are are constant rain, driven by by strong winds, massive tornadoes. Whatever we experienced, the total number of tornadoes and cyclones and things of that nature, and in any year in recorded history, '95 will exceed those significantly. So, so we're going to be seeing a lot of wind damage. So the weather elements are are all going to change, and it's going to be a constant thing rather than a sporadic thing.
+So major weather pattern changes and the keynote, if we were to look at in 1996, looking back, and we were to say, "What was '95 like?" we would say it was the year of the wind, because all I see visions of are constant rain, driven by by strong winds, massive tornadoes. Whatever we experienced, the total number of tornadoes and cyclones and things of that nature, and in any year in recorded history, '95 will exceed those significantly. So, so we're going to be seeing a lot of wind damage. So the weather elements are all going to change, and it's going to be a constant thing rather than a sporadic thing.
 
 [00:26:56] Art Bell:  
 Those things have already begun to occur, of course, in the Northwest, in even Southern California and here in the desert where I am, it's been a very strange year, Gordon.
@@ -294,7 +294,7 @@ The other way is I see it as I see it consciously. It'll just snap into my mind 
 
 So, for example, I might be watching a scene that's on a beach, and the second scene might be more colorful, and I might see waves coming in, and then in the third scene I might see waves and wind and everything. You know.
 
-So, what I've learned is that these three visions are are three aspects of the same prediction, and the one that's the most colorful out of the three is usually the one that I pay attention to. I think what it's shown me is that that not everything is a reality that will necessarily happen - is the potential of a reality happening.
+So, what I've learned is that these three visions are three aspects of the same prediction, and the one that's the most colorful out of the three is usually the one that I pay attention to. I think what it's shown me is that that not everything is a reality that will necessarily happen - is the potential of a reality happening.
 
 [00:28:30] Art Bell:  
 Do you interpret then the brightest one as the most probable reality?
@@ -302,7 +302,7 @@ Do you interpret then the brightest one as the most probable reality?
 [00:28:35] Gordon-Michael Scallion:  
 Yes, and and then eventually what happens is that if I see a - I see many visions that I don't see again, and I don't publish those. I only publish the visions that I see at least three times. If I see the same vision three times over a period of weeks or months or even years, then I will publish it.
 
-I've learned. Usually by the time I see it for the third time, it's usually just one screen, and the other two screens are kind of a grayish color, and kind of washed out in less detail. And what that tells me is that the other two probabilities no longer are are there. That, that the - that what I'm seeing is probably going to occur.
+I've learned. Usually by the time I see it for the third time, it's usually just one screen, and the other two screens are kind of a grayish color, and kind of washed out in less detail. And what that tells me is that the other two probabilities no longer are there. That, that the - that what I'm seeing is probably going to occur.
 
 [00:29:14] Art Bell:  
 Can you force it? Can you force seeing something, or does it just come involuntarily?

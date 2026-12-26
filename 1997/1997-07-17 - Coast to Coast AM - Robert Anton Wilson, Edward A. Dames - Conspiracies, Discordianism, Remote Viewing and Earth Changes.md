@@ -809,7 +809,7 @@ Call Art Bell toll free west of the Rockies at 1-800-618-8255 1-800-618-8255 eas
 It sure is. Good morning, everybody. Robert Anton Wilson is here. We'll get right back to him. All right, back now to Robert Anton Wilson. Robert, maybe you'd care to comment, or you wouldn't, on contemporary U.S. politics and our president. I've sort of ceased talking a lot about politics because I perceive that a lot of what they're, even most of what they're talking about, if not all, is not relevant to our lives anymore. That not too many people give a damn how Newt Gingrich pays his fine or whatever. What's your take on it?
 
 [01:02:32] Robert Anton Wilson:  
-Well, I regard governments as sponsored entities. They, they, they are owned by the people who put up the money. It takes $100 million to run a campaign for president. So whoever wins is already in debt to million, multi-millionaires to start with. And so it's not who's the president that really matters. What matters is who has the money. That's really what controls the modern world,
+Well, I regard governments as sponsored entities. They are owned by the people who put up the money. It takes $100 million to run a campaign for president. So whoever wins is already in debt to million, multi-millionaires to start with. And so it's not who's the president that really matters. What matters is who has the money. That's really what controls the modern world,
 
 [01:03:04] Art Bell:  
 Right? I think Senate seats go for about twenty million on average. Also, there's a controversy going on now. This ought to be right down your alley. They just tested the gun that James Earl Ray supposedly used, and at best, it is inconclusive, or maybe it wasn't the gun. What do you think?

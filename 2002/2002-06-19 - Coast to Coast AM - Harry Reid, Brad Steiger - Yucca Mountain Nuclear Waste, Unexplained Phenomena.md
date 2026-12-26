@@ -806,7 +806,7 @@ Right?
 Would these be more genetically close to what once was than are the rest of us, or what?
 
 [01:10:14] Brad Steiger:  
-Well, again, that topic is dealt with in this special. There is the genetic giant, and then what is that? Well, I hate to say disease, but it's in a sense a disease. That you know, the acromegalia. The people grow 9 feet tall, but you know they really they have trouble walking. Their internal organs are are usually not in very good shape.
+Well, again, that topic is dealt with in this special. There is the genetic giant, and then what is that? Well, I hate to say disease, but it's in a sense a disease. That you know, the acromegalia. The people grow 9 feet tall, but you know they really they have trouble walking. Their internal organs are usually not in very good shape.
 
 [01:10:43] Art Bell:  
 Right.
@@ -1737,7 +1737,7 @@ Again. Yeah, I will send it again.
 All right. That's probably why I didn't get it before because it didn't come through as an attachment.
 
 [01:49:56] Caller 5 (John):  
-What what's really strange is the way he made this. It's like he totally constructed it from car parts. He took these batteries and mounted them in like, I can't even describe. You'll know when you see the picture. But like his first experiments was was turning it with a hand crank, and then he went to like compressed air. The structure of the tower had a built-in metal pipe that you could tell that was for compressed air that he disassembled before he died.
+What's really strange is the way he made this. It's like he totally constructed it from car parts. He took these batteries and mounted them in like, I can't even describe. You'll know when you see the picture. But like his first experiments was was turning it with a hand crank, and then he went to like compressed air. The structure of the tower had a built-in metal pipe that you could tell that was for compressed air that he disassembled before he died.
 
 [01:50:25] Brad Steiger:  
 Fascinating. Really strange.
@@ -2436,7 +2436,7 @@ I think that's a little heavy. I think that's a little too much money. I think t
 No, but that is sometimes the way it seems like it works.
 
 [02:43:49] Harry Reid:  
-So I would hope that this will go through the we we did do a number of things I thought were were pretty good in this legislation we drafted. We said that if one part's knocked out, it's not all knocked out. So if they declare one part of unconstitutional, one small part of it or one big part of it, that doesn't mean it's all unconstitutional.
+So I would hope that this will go through the we we did do a number of things I thought were pretty good in this legislation we drafted. We said that if one part's knocked out, it's not all knocked out. So if they declare one part of unconstitutional, one small part of it or one big part of it, that doesn't mean it's all unconstitutional.
 
 [02:44:09] Art Bell:  
 Ah, so in other words, it couldn't be struck down across the board.

@@ -2550,7 +2550,7 @@ And then Art, I've gone crazy. I moved up by the mountain. I lost you for three 
 That's true.
 
 [02:26:35] Caller 28:  
-Oh, all right. Your book, it was was fabulous.
+Oh, all right. Your book, it was fabulous.
 
 [02:26:38] Art Bell:  
 Thank you.
@@ -3057,7 +3057,7 @@ Well, in different places it actually did, but not down not down at the Tom McCa
 In other words, it didn't flood city center.
 
 [02:52:29] Caller 35 (Phil):  
-Well, one side of it it did, and and kind of the northeast side pretty bad. But but downtown Portland proper was was spared. Yeah, right. It was lucky. There was quite a quite a thing going on there, and
+Well, one side of it it did, and and kind of the northeast side pretty bad. But but downtown Portland proper was spared. Yeah, right. It was lucky. There was quite a quite a thing going on there, and
 
 [02:52:43] Art Bell:  
 The Oregon Convention Center, I take it, is intact.

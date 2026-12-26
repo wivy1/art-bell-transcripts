@@ -289,7 +289,7 @@ What I would like to do, I think what's critical is we get a number of experts i
 But I mean, any other questions for Ray Santilli?
 
 [00:17:20] Kevin Randle:  
-I think we we need to establish the precise date, the precise location of the crash, as identified from the materials. Is is President Truman in the film? Those rumors have circulated around that Truman is in the film. He's on he's in part of the autopsy. He's on the debris field. Is he in fact in the film?
+I think we need to establish the precise date, the precise location of the crash, as identified from the materials. Is is President Truman in the film? Those rumors have circulated around that Truman is in the film. He's on he's in part of the autopsy. He's on the debris field. Is he in fact in the film?
 
 [00:17:43] Art Bell:  
 All right, we'll ask.
@@ -1015,7 +1015,7 @@ No, I'd never heard that.
 Oh yeah, and the people who were making the movie actually got kind of spooked while they were doing it.
 
 [01:13:24] Art Bell:  
-Well, I've seen a lot of scary movies in my time, but and maybe it was was because it was the, you know, the first of the genre. Maybe it was because the church was involved. I don't know what it was, but I'll tell you this: it scared the hell out of me. The Exorcist really scared me deeply.
+Well, I've seen a lot of scary movies in my time, but and maybe it was because it was the, you know, the first of the genre. Maybe it was because the church was involved. I don't know what it was, but I'll tell you this: it scared the hell out of me. The Exorcist really scared me deeply.
 
 [01:13:45] James R. Lewis:  
 Well, do you know? Now this is something that's very interesting. Well, then every twentieth frame had some kind of.

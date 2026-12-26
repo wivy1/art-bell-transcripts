@@ -777,7 +777,7 @@ Here's yet one more fax. "Dear Mr. Bell and guest: I must say that you have a in
 [00:57:40] Peter Davenport:  
 Yes, I have indeed. In a number of cases, it's called angel hair, or it has been called angel hair in the literature for the last four or five decades. I've had a number of people report this phenomenon. They think they see wisps of material in the sky that apparently evaporates or disappears through some process before it reaches ground level.
 
-Again, a number of reports of very solid-looking contrails that follow behind the ships, that in some cases are, are seen streaking from horizon to horizon in 10 seconds through 160 degrees over the head of the viewer in 10 seconds.
+Again, a number of reports of very solid-looking contrails that follow behind the ships, that in some cases are seen streaking from horizon to horizon in 10 seconds through 160 degrees over the head of the viewer in 10 seconds.
 
 I alluded earlier during the program to a call I took from Nebraska from a former, either former or current U.S. Navy pilot who saw a gigantic triangle pass overhead. He said it went from horizon to horizon, he estimates, in six seconds, and it was huge.
 
@@ -1012,7 +1012,7 @@ Hello, Peter, and to Rick, who's listening in in Seattle. Good evening. I'm just
 Well, of course, the answer is we don't know, do we, Peter?
 
 [01:09:54] Peter Davenport:  
-No, we don't. And I, I seriously doubt whether our Air Force, our military, or any military on this planet has craft that they are willing to fly over civilian areas that are capable of hovering, that give off the most astonishingly bright lights.
+No, we don't. And I seriously doubt whether our Air Force, our military, or any military on this planet has craft that they are willing to fly over civilian areas that are capable of hovering, that give off the most astonishingly bright lights.
 
 It just doesn't make an ounce of sense to me that if it is our military that is flying these aircraft, that they would be flying them in such a cavalier fashion over populated areas.
 
@@ -1378,7 +1378,7 @@ Good evening.
 Well, my comment, my question is that it doesn't matter what you turn on the TV today, cartoons, regular programming, commercials for tacos. We're just inundated with images of, you know, flying saucers. They're being portrayed in good, bad, just comical situations. I mean, everything.
 
 [01:32:34] Peter Davenport:  
-I've noticed the same. I, I like your observation.
+I've noticed the same. I like your observation.
 
 [01:32:37] Caller 18 (Steve):  
 Are we being conditioned?

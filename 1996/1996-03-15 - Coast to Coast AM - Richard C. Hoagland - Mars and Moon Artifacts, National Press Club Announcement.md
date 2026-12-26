@@ -1206,7 +1206,7 @@ In that context, and I'll close the loop now. In that context, if this is the mo
 No, apparently
 
 [01:32:52] Richard C. Hoagland:  
-The stars were were not the limit.
+The stars were not the limit.
 
 [01:32:54] Art Bell:  
 I know. Apparently, the problem was we saw something nobody had ever seen before.

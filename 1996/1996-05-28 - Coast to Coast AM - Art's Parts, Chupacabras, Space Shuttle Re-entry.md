@@ -2811,7 +2811,7 @@ Okay, I came across something that just totally blew my mind. I'm sitting there 
 Yes.
 
 [02:26:35] Caller 44 (Gary):  
-And then came on the Discovery Channel, and they're showing what what's going on and how they're showing the man the landing of the moon. And as clear as you can see, there's the astronaut is standing there, and in back of him, probably about a mile or two in back of him, you can see so clearly Two domes, one large one, and that's to the right of him, and one over to the left of him, which is a little bit smaller. And it it was totally blew my mind. You can see it so clearly.
+And then came on the Discovery Channel, and they're showing what's going on and how they're showing the man the landing of the moon. And as clear as you can see, there's the astronaut is standing there, and in back of him, probably about a mile or two in back of him, you can see so clearly Two domes, one large one, and that's to the right of him, and one over to the left of him, which is a little bit smaller. And it it was totally blew my mind. You can see it so clearly.
 
 [02:27:14] Art Bell:  
 Well, I would like to see that myself.
@@ -3891,7 +3891,7 @@ First time I've ever called a talk radio program, and I've been listening to you
 That'd be that'd be about when we came on.
 
 [03:15:22] Caller 61 (Kevin):  
-That's right, and you were replaced by someone who was was on the air here in Los Angeles for some time, but he was replaced, and I found you since that time. Your show to be fascinating. I've heard you talk a great deal about what you refer to as the quickening.
+That's right, and you were replaced by someone who was on the air here in Los Angeles for some time, but he was replaced, and I found you since that time. Your show to be fascinating. I've heard you talk a great deal about what you refer to as the quickening.
 
 [03:15:36] Art Bell:  
 Yes.

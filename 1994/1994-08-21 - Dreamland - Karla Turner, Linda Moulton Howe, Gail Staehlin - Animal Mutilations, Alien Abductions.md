@@ -208,7 +208,7 @@ So my address- it's Linda Moulton Howe, and it's Post Office Box 538 in Huntingd
 All right. All right. Well, I hope that if anybody has anything, they'll whip it right off to you. And I've got a couple of things headed your way as well, Linda. All right,
 
 [00:11:16] Linda Moulton Howe:  
-And I am trying to make sure that we're covering a lot of waterfronts. I had mentioned last week about Jupiter, and I do intend to do an update. In fact, there was a meeting in Europe this week with one of the scientists from MIT that I'll be interviewing, and I, I wanted to keep up with the current headlines now, and since they haven't finished this meeting, I think that by next Sunday we should have an even better overview.
+And I am trying to make sure that we're covering a lot of waterfronts. I had mentioned last week about Jupiter, and I do intend to do an update. In fact, there was a meeting in Europe this week with one of the scientists from MIT that I'll be interviewing, and I wanted to keep up with the current headlines now, and since they haven't finished this meeting, I think that by next Sunday we should have an even better overview.
 
 And I'll still keep trying to update on what happens in northern New Mexico, crop circles, and all these other subjects.
 
@@ -440,7 +440,7 @@ Well, the things in my life that we began looking into, I had always remembered 
 What event was that?
 
 [00:32:29] Karla Turner:  
-Waking up in the middle of the night or coming to consciousness. I won't say waking up, but coming to awareness, conscious awareness, in the middle of the backyard in the middle of the night by myself. As far as my family was not there, and this creature that was very tall and very thin, and in my child's way of thinking, I, I called it a giant grasshopper because it was very insectoid-looking, had the hold of my arm and was telling me it was my mother, and I was screaming back at it, "No, you're not." I had remembered that since it happened. That was not something that came up out of a hypnosis session. I had never even delved into it with hypnosis.
+Waking up in the middle of the night or coming to consciousness. I won't say waking up, but coming to awareness, conscious awareness, in the middle of the backyard in the middle of the night by myself. As far as my family was not there, and this creature that was very tall and very thin, and in my child's way of thinking, I called it a giant grasshopper because it was very insectoid-looking, had the hold of my arm and was telling me it was my mother, and I was screaming back at it, "No, you're not." I had remembered that since it happened. That was not something that came up out of a hypnosis session. I had never even delved into it with hypnosis.
 
 [00:33:06] Art Bell:  
 Did you tell your real mother about that?
@@ -513,7 +513,7 @@ Good. All right. So perhaps we are some sort of transitional generation, and we'
 [00:36:27] Karla Turner:  
 Yes, there is. This is part of a lot of people's awareness as they've studied this in the last few years. You know, I think I had a real advantage not knowing anything about the entire field or history of ufology when we were thrust right into the middle of it and being able, having been trained through my academic work, to assess and gather data, to analyze trends and historical perspective and context in different areas of activity, I was able to take in rather quickly, through a great deal of work, the history that, at least, that was in print, of all the different studies and approaches to this field in a fairly short amount of time. So I was able to get an overview.
 
-And one of the things that stood out was this acceleration of change after a certain point in the modern time. There seemed to have been sort of a status quo for centuries. If you look at the work of Jacques Vallée and others who, who've delved into the legends, the myths, the religious lore, the historical records, in fact, from ages before ours, and see that there were these intermittent accounts that fall within the realm of the UFO phenomena.
+And one of the things that stood out was this acceleration of change after a certain point in the modern time. There seemed to have been sort of a status quo for centuries. If you look at the work of Jacques Vallée and others who've delved into the legends, the myths, the religious lore, the historical records, in fact, from ages before ours, and see that there were these intermittent accounts that fall within the realm of the UFO phenomena.
 
 It was fairly static as far as the acceleration of activity until the modern age, and then we see certain kinds of activity beginning and then beginning massively, and then those becoming more and more complex, leading up to the massive numbers of people who I believe are telling the honest truth about what they think has happened to them, reporting honestly on events as they've perceived them, and the numbers are staggering.
 
@@ -523,7 +523,7 @@ What do you think all this is headed toward? This increased awareness, even this
 [00:38:13] Karla Turner:  
 Well, again, I'm having to speak from a fairly educated opinion, but certainly no one in this field can claim to have any hard and fast answers from which to work. So we're all making guesses.
 
-But I think that if you look at studies that show species, species societies or groups, in intense stress situations, go through a metamorphosis. Often, physically, they'll sicken and die. If they don't, they have physical, I mean, mental adaptation processes. They, they get pushed to react and respond in ways that haven't been, been forced to before simply because there was no need for it. And we may well be going through what, what is normal as far as evolutionary processes are occurred and just gaining these perceptive abilities that are now allowing us to see interactions and activity of a certain dimensional nature we weren't able to perceive before.
+But I think that if you look at studies that show species, species societies or groups, in intense stress situations, go through a metamorphosis. Often, physically, they'll sicken and die. If they don't, they have physical, I mean, mental adaptation processes. They get pushed to react and respond in ways that haven't been, been forced to before simply because there was no need for it. And we may well be going through what, what is normal as far as evolutionary processes are occurred and just gaining these perceptive abilities that are now allowing us to see interactions and activity of a certain dimensional nature we weren't able to perceive before.
 
 [00:39:08] Art Bell:  
 I guess what I was asking is, at some point, do you perceive that there may be a kind of a critical mass of awareness?
@@ -1305,7 +1305,7 @@ Hi, Doctor. Why is it- The last caller hit on it a little. Why is it that it's o
 All right.
 
 [01:27:44] Karla Turner:  
-Great questions. I appreciate it. First off, I, I don't mean to imply that I doubt that part of the abductee story. I do not. I know for, you know, very deeply that these people are telling the honest truth, and it's a matter of whether what they saw and thought they experienced is the actuality or if it is something else.
+Great questions. I appreciate it. First off, I don't mean to imply that I doubt that part of the abductee story. I do not. I know for, you know, very deeply that these people are telling the honest truth, and it's a matter of whether what they saw and thought they experienced is the actuality or if it is something else.
 
 One of the things I talk about in Taken and we'll be discussing in more detail in Masquerade of Angels is a capability these creatures have called virtual- what I call virtual reality. I borrow the term. I admit that, where scenarios are created for a particularly- a particular targeted person that feel to all the senses as if it is actually occurring, when in fact it is not. And we've had a couple of cases where it has been witnessed by people outside this targeted person's sphere of activity, who have watched. In fact, I talk about this in the first chapter of Taken. Two people unaffected watching a third person going through an experience that to her was absolutely real, and she was awake while it was happening, and they were in the room with her. But what she was convinced happened was not perceivable to the people unaffected by the energy field that had coalesced around her.
 
@@ -1697,7 +1697,7 @@ Yes, Mark.
 Hi, Dr. Turner. I wanted to talk about an off the wall possibility, and that's the possibility that perhaps maybe the - I don't know how to say spiritual, but perhaps the the mental powers of the collective intelligence of all the people are perhaps creating this that that it that they're bringing it into being.
 
 [01:55:38] Karla Turner:  
-Well, that's a theory that I've heard expressed before. I mean, maybe it is off the wall. I, I think that we would have to then redefine what we call bringing into being because these things are photographed, videotaped, leave landing traces, permanent ones are on radar. They have a real physicality. If we're creating that, then we might as well call ourselves gods.
+Well, that's a theory that I've heard expressed before. I mean, maybe it is off the wall. I think that we would have to then redefine what we call bringing into being because these things are photographed, videotaped, leave landing traces, permanent ones are on radar. They have a real physicality. If we're creating that, then we might as well call ourselves gods.
 
 [01:56:01] Caller 19 (Mark):  
 I wanted to ask a question about what you said. You said that you thought the beings were more concerned with the physical rather than the spiritual or mental. Could you explain that in more detail?

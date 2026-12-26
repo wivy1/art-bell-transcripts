@@ -821,7 +821,7 @@ Goes back to the legend of Quetzalcoatl, the story, the mythology surrounding th
 What is the third secret of Fatima? That that there's going to be contact.
 
 [01:05:30] Aaron C. Donahue:  
-This is very important. This this leads up to the third secret of Fatima. If I just say this, people are are going to think, of course.
+This is very important. This this leads up to the third secret of Fatima. If I just say this, people are going to think, of course.
 
 [01:05:37] Art Bell:  
 Well, they may already be thinking that anyway, so don't worry.
@@ -1223,7 +1223,7 @@ Well, the Catholic Church does know some things. Yeah. Oh,
 Yes.
 
 [01:35:24] Aaron C. Donahue:  
-Yes, and and I'll tell you, I have a friend, who is a Catholic priest. I'm not going to say his name for obvious reasons. I wouldn't say it anyway. But I'll tell you that, that and I also have two Catholic priests that are are waiting for the Luciferian order to become public to the degree that we have temples, and they're going to leave.
+Yes, and and I'll tell you, I have a friend, who is a Catholic priest. I'm not going to say his name for obvious reasons. I wouldn't say it anyway. But I'll tell you that, that and I also have two Catholic priests that are waiting for the Luciferian order to become public to the degree that we have temples, and they're going to leave.
 
 [01:35:45] Art Bell:  
 Oh.
@@ -1415,7 +1415,7 @@ Well, now they're upset because Katrina did not take out our economy, and they'r
 Well, we've been sending a lot of them to the field of virgins, so you know we've been slicing and dicing them pretty well, my friend.
 
 [01:49:36] Aaron C. Donahue:  
-I probably shouldn't laugh because I'm so pro-life. I don't want to think that that that's a bad thing, or a good thing. I want to stay out of that. What I want to do is just say that we can prevent this from happening. And the highest probability is a liquefied natural gas installation. I still feel and feel that right now that's a high probability, and that you have a terrorist that's going to hit this thing this year.
+I probably shouldn't laugh because I'm so pro-life. I don't want to think that that's a bad thing, or a good thing. I want to stay out of that. What I want to do is just say that we can prevent this from happening. And the highest probability is a liquefied natural gas installation. I still feel and feel that right now that's a high probability, and that you have a terrorist that's going to hit this thing this year.
 
 [01:49:58] Art Bell:  
 This year, all right. We've got that down.

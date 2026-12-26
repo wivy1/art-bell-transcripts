@@ -2888,7 +2888,7 @@ So anyway, I was thinking about gun control, and my mother told me something I n
 Right.
 
 [02:57:17] Caller 37:  
-And you know that got me to thinking. Then today with Rodney King was it yesterday? I mean, when the jury came out and said, well, punitive damages, he's not going to get anything. So I was just wondering, what happened is they started rioting again, and the people, I think California had to wait 15 days, you know. And so I was just wondering. Thank God we do have guns, and here in Arizona we, we all pretty much carry guns. Not everyone, but a lot of ranchers. We have a lot of ranchers out here and things like that.
+And you know that got me to thinking. Then today with Rodney King was it yesterday? I mean, when the jury came out and said, well, punitive damages, he's not going to get anything. So I was just wondering, what happened is they started rioting again, and the people, I think California had to wait 15 days, you know. And so I was just wondering. Thank God we do have guns, and here in Arizona we all pretty much carry guns. Not everyone, but a lot of ranchers. We have a lot of ranchers out here and things like that.
 
 [02:57:52] Art Bell:  
 Well, sure, and it's the same all the way across Western America. Guns are just sort of there. They're not. It's not any big deal.

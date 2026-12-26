@@ -2046,7 +2046,7 @@ What I said was that rather than constantly denying it, I simply have decided to
 Okay.
 
 [01:43:58] Art Bell:  
-And and it's people like you that are are going to end up being slaves, and I'm going to be an officer in the New World Order. I mean, they've made me that promise.
+And and it's people like you that are going to end up being slaves, and I'm going to be an officer in the New World Order. I mean, they've made me that promise.
 
 [01:44:08] Caller 31:  
 Well, can I make a statement?

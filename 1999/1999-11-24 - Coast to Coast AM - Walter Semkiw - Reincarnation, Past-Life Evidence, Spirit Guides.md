@@ -453,7 +453,7 @@ Okay. Now this happened to me about I'd say a dozen times in the end of January,
 I thought you were burning the lights out.
 
 [00:37:11] Caller 5 (Roger):  
-That really, I don't. I didn't know what was was happening, you know. So I came home from work one day and I'm in the passing lane, thinking, oh, let's let's see, you know, what happens.
+That really, I don't. I didn't know what was happening, you know. So I came home from work one day and I'm in the passing lane, thinking, oh, let's let's see, you know, what happens.
 
 [00:37:20] Art Bell:  
 Right.
@@ -856,7 +856,7 @@ Sure.
 You said in the beginning we don't really have an ego, and we and that's right. We're babies and we're children and we're innocent and we haven't really built the ego yet. It's a slow, ongoing, continuous process through adulthood. But also at the end of life, we tend to sublimate the ego. So it kind of comes and then goes.
 
 [01:14:46] Walter Semkiw:  
-Right. No, I think you know, and it's an interesting thing in principle in embryology is that I think the term is phylogeny follows ontogeny. That the development of the embryo follows the development of the species. And in the same way, I think that the evolution of a soul over many, many lifetimes is sort of reflected in the individual lifetime of one person. Where, as children, we're all kind of helpless and powerless, and the first thing we have to do is is learn to survive and become powerful. And in the process, a lot of times we do dumb things, and and and you know, people who are most likely to hurt other people are are males between the age of like twenty and thirty.
+Right. No, I think you know, and it's an interesting thing in principle in embryology is that I think the term is phylogeny follows ontogeny. That the development of the embryo follows the development of the species. And in the same way, I think that the evolution of a soul over many, many lifetimes is sort of reflected in the individual lifetime of one person. Where, as children, we're all kind of helpless and powerless, and the first thing we have to do is is learn to survive and become powerful. And in the process, a lot of times we do dumb things, and and and you know, people who are most likely to hurt other people are males between the age of like twenty and thirty.
 
 [01:15:35] Art Bell:  
 Yeah, I had my, you know, I did that. I hurt people. Yeah,

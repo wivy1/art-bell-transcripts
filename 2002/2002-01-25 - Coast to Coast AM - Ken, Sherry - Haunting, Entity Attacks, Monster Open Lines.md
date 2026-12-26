@@ -1618,7 +1618,7 @@ Snakes.
 Snakes.
 
 [01:31:18] Art Bell:  
-And now, were were you the only one seeing these, or were your parents seeing these?
+And now, were you the only one seeing these, or were your parents seeing these?
 
 [01:31:24] Caller 3:  
 I was the only one.
@@ -2375,7 +2375,7 @@ So it climbed out of the bag and into the grass. It made a couple of swoops arou
 [02:04:16] Art Bell:  
 Don't-I don't know if it would be a connection or not. I, you know, who knows about these things? I-I appreciate the story. It was an odd story.
 
-My father, as you probably know, had cancer and was in the final stages of that cancer. And I had booked a flight to be leaving that day. As a matter of fact, to go be with him. I don't know if you all knew this or not. And I was booked on a flight that day, and I got a call in the middle of the night saying my father had had passed away. He'd had a heart attack, and they thought it was quite merciful, as opposed to going through the end stages, the very end stages of cancer. You know, he just had a heart attack and suddenly passed away. And that morning, that same morning, something really, really, really strange happened. I mean, it just doesn't happen. It's never happened before nor since. We went out to the porch, and there on our porch was a bat. This is in the summer here in the desert. Here was a bat on our porch, just sitting there. We thought it was dead, but it wasn't dead. We thought it was sick, but it wasn't even apparently sick. So my wife scooped up the bat, and we took the bat into the causeway, where there was shade because you know it gets very hot here in the summer, the desert, very hot. And the bat just remained in the causeway, and when we got up much later, after dark, the bat was just gone. That bat stayed here all day. It just stayed the day. It was odd. It was really odd. East of the Rockies, you're on the air. Hello.
+My father, as you probably know, had cancer and was in the final stages of that cancer. And I had booked a flight to be leaving that day. As a matter of fact, to go be with him. I don't know if you all knew this or not. And I was booked on a flight that day, and I got a call in the middle of the night saying my father had passed away. He'd had a heart attack, and they thought it was quite merciful, as opposed to going through the end stages, the very end stages of cancer. You know, he just had a heart attack and suddenly passed away. And that morning, that same morning, something really, really, really strange happened. I mean, it just doesn't happen. It's never happened before nor since. We went out to the porch, and there on our porch was a bat. This is in the summer here in the desert. Here was a bat on our porch, just sitting there. We thought it was dead, but it wasn't dead. We thought it was sick, but it wasn't even apparently sick. So my wife scooped up the bat, and we took the bat into the causeway, where there was shade because you know it gets very hot here in the summer, the desert, very hot. And the bat just remained in the causeway, and when we got up much later, after dark, the bat was just gone. That bat stayed here all day. It just stayed the day. It was odd. It was really odd. East of the Rockies, you're on the air. Hello.
 
 [02:06:18] Caller 11:  
 Yeah. First, I was over at my friend's house about two years ago. I was about 15 then. He is petrified going in the woods behind his house after dark. Now I know for good reason. We were going back there, right? I like hiking. I like especially going out during the night.
@@ -2916,7 +2916,7 @@ No, I know I didn't.
 You kept going.
 
 [02:35:57] Caller 14:  
-I kept going. I should have stopped. I should have have said, what was that? But it was just an amazing thing to see, you know. And I thought after that, I really begin to think maybe there really are angels, because there's no way possible, even with good reflexes, that they could have done that.
+I kept going. I should have stopped. I should have said, what was that? But it was just an amazing thing to see, you know. And I thought after that, I really begin to think maybe there really are angels, because there's no way possible, even with good reflexes, that they could have done that.
 
 [02:36:12] Art Bell:  
 I hear you. I appreciate the story. Thank you. Take care. Maybe, maybe angels. I don't know. First-time caller line. You're on the air.
@@ -2934,7 +2934,7 @@ I'm actually right near Chicago.
 Okay.
 
 [02:36:30] Caller 15:  
-A small little town there. Actually, this happened when I was about five years old, and I, I told this to a couple people. It's probably going to make your hair stand on end, even though I know you've heard a thousand crazy things from a thousand different people. My father, when I was younger, he was in the real estate, and bought a lot of property.
+A small little town there. Actually, this happened when I was about five years old, and I told this to a couple people. It's probably going to make your hair stand on end, even though I know you've heard a thousand crazy things from a thousand different people. My father, when I was younger, he was in the real estate, and bought a lot of property.
 
 [02:36:46] Art Bell:  
 Well,

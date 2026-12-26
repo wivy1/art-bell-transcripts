@@ -986,7 +986,7 @@ You're going to buy the transformers.
 Yep.
 
 [00:35:33] Art Bell:  
-What would be the legality of your using them if you bought them? Would that be be perfectly legal?
+What would be the legality of your using them if you bought them? Would that be perfectly legal?
 
 [00:35:41] Michael Marcum:  
 Should be. I mean, as long as I don't like, no, I'm like, might get into EPA violations if I like take them apart and like get oil all over the place and stuff like that. But as long as I don't do anything like that.
@@ -2636,7 +2636,7 @@ You know what a cattle guard is.
 Oh, a cattle guard. Yeah, I know what a cattle guard is. Sure.
 
 [01:53:16] Caller 19:  
-Okay. Well, it, it seems that a report came out of Colorado.
+Okay. Well, it seems that a report came out of Colorado.
 
 [01:53:21] Art Bell:  
 You mean he was unable to cross one? Yeah. Go ahead. I'm sorry. Sorry. God, that was awful. Finish your story.

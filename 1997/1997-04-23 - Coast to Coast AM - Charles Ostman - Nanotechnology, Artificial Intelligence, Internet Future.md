@@ -1618,7 +1618,7 @@ All right. Well,
 Use it collectively as an organism. We can negotiate the test correctly. Right. Deserve the chance to go the next. Okay,
 
 [02:03:55] Art Bell:  
-But using the model that you just used with cloning, and I, I happen to absolutely agree with you. It's just simply the first we were shown.
+But using the model that you just used with cloning, and I happen to absolutely agree with you. It's just simply the first we were shown.
 
 [02:04:03] Charles Ostman:  
 Right.
@@ -2683,7 +2683,7 @@ Just a big coincidence,
 Right? But at least in my world, from the stuff that I'm aware of, that I can theorize and draw charts and graphs, this I can prove because of these theorems. This is the world I'm from, and it just it is interesting that they do coincide. I must admit, I hear these things and go, Well, is there a macro pattern to all this?
 
 [03:12:48] Caller 26 (Chris):  
-Well, you know, as it is, I think people are are bombarded with so much information these days that it's hard for people to process it all. Yes, and that's what I was talking about. It's very overwhelming.
+Well, you know, as it is, I think people are bombarded with so much information these days that it's hard for people to process it all. Yes, and that's what I was talking about. It's very overwhelming.
 
 [03:13:00] Charles Ostman:  
 Well, this is what I was talking about. Hour number three about the concept of synthetic functions becoming a common resource, a strategically necessary resource, because the volume and complexity of knowledge processing will go beyond human capacity. That's precisely why we'll be drawn into a human internet.

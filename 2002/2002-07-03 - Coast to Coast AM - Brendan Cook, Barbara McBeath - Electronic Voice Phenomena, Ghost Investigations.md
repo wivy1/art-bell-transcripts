@@ -2141,7 +2141,7 @@ Uh huh.
 I kind of wondered if that was them contemplating that question before it had been asked.
 
 [02:01:37] Barbara McBeath:  
-We've had occurrences where it seems like they've answered a question. Sometimes there have been on occasions where they have have said something and then one of the members will repeat almost word for word what the EVP said.
+We've had occurrences where it seems like they've answered a question. Sometimes there have been on occasions where they have said something and then one of the members will repeat almost word for word what the EVP said.
 
 [02:01:55] Art Bell:  
 Boy, this is strange stuff. First time caller line. You're on the air with the GIS Group. Hello.

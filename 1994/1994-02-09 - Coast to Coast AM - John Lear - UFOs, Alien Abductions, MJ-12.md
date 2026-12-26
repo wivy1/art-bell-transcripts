@@ -408,7 +408,7 @@ John, if you would please again, because we have a lot of new listeners, give us
 [00:40:13] John Lear:  
 Well, in the summer of 1988, I had given a few lectures at the Clark County Spring Mountain Library, and I got a call from a real estate appraiser asking for copies of the of my tapes and stuff I had written, and I had mentioned that I was out of it, that I'd taken a lot of abuse over this, and he said, Well, if you ever get a, you know, if you ever decide to make copies and stuff, give me a call. I'm an appraiser, and at that time I needed appraisal for my house, so we struck a deal where you know I'd give him the tapes for the appraisal.
 
-Well, he came up with a friend of his who he introduced as a scientist, Bob Lazar, who formerly worked for Los Alamos National Laboratories, and we got to talking, and this scientist thought that both me and the appraiser were were nuts because we believed in flying saucers, and he said there was no possible way that this this could be true because he had worked at Los Alamos on some very very highly classified projects, and that if such a thing was going on, that he would have known or heard about it.
+Well, he came up with a friend of his who he introduced as a scientist, Bob Lazar, who formerly worked for Los Alamos National Laboratories, and we got to talking, and this scientist thought that both me and the appraiser were nuts because we believed in flying saucers, and he said there was no possible way that this this could be true because he had worked at Los Alamos on some very very highly classified projects, and that if such a thing was going on, that he would have known or heard about it.
 
 Well, over the past or over the next three or four months, we got together and we gave this guy the scientist enough information that made him question whether or not it might be true, and enough information was given to him that he decided to find out whether it was true or not, and because of his high education status, he had two master's degrees: one in electrical engineering from Caltech and one in nuclear physics from MIT.
 
@@ -538,7 +538,7 @@ And when I got to Cleveland, I started reading this thing, and I'm telling you, 
 
 So at that time, I was based in New York. I called him; he's in the phone book, and set up a meeting. I went down to Manhattan where he lives, and spent maybe four or five hours with him. He shared some tapes of some of the abductees with me, and I'm telling you, it was it was frightening.
 
-We stopped about halfway through. I said, Budd, how do you live with this? And he said, Well, he said you just get used to it, and I'm telling you, some of those abductee stories were were absolutely horrifying, and that's what really got my interest.
+We stopped about halfway through. I said, Budd, how do you live with this? And he said, Well, he said you just get used to it, and I'm telling you, some of those abductee stories were absolutely horrifying, and that's what really got my interest.
 
 [00:56:25] Art Bell:  
 Well, all right, then the same question applies that did to the cattle mutilations, John. Any idea what is your best guess as to why they are taking people? Why they are interested in us? What is it?
@@ -662,7 +662,7 @@ I don't really understand that question. Certainly, they are using the DNA for s
 It has been suggested again, referring to the Fox program last night. I forget who it was who said it. It was suggested that their own DNA structure is weak and weakening, and that somehow they need something from us in our DNA, or they need to refresh their own. I didn't quite get it, John, but something along those lines.
 
 [01:05:11] John Lear:  
-That was Linda Howe, and that's been a theory that has been been floating around ever since I've been in it.
+That was Linda Howe, and that's been a theory that has been floating around ever since I've been in it.
 
 The fact is, or one of the things that we think is going on, or possibly going on, is that there is a race of extraterrestrials that are on the backside of a bell-shaped evolutionary curve.
 

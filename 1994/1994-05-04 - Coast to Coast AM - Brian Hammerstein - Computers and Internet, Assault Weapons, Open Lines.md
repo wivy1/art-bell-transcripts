@@ -439,7 +439,7 @@ All right, my first question would be, what would be the advantages or disadvant
 All right.
 
 [00:36:23] Brian Hammerstein:  
-The cost differences that I've seen between modems that have fax capability and modems that do not has has been very small, maybe just a few dollars. So the fax capability gives you the ability to send and receive faxes, and the software that that comes with them sometimes is very good. And the new Windows for Workgroups upgrade. for the current version of Windows and the new version of Windows that's coming out has a very nice built-in fax capability, which I use all the time.
+The cost differences that I've seen between modems that have fax capability and modems that do not has been very small, maybe just a few dollars. So the fax capability gives you the ability to send and receive faxes, and the software that that comes with them sometimes is very good. And the new Windows for Workgroups upgrade. for the current version of Windows and the new version of Windows that's coming out has a very nice built-in fax capability, which I use all the time.
 
 [00:36:51] Caller 5:  
 Okay, and my other question would be, which programming language would you suggest would be best to learn as far as what would be upcoming in the future as far as programming?
@@ -574,7 +574,7 @@ No, no, you can't.
 A directory of fax numbers and cellular numbers. God, that's a great idea.
 
 [00:41:29] Caller 7:  
-It is, and people are are really excited about it. I've bought a one eight hundred beep fax phone number, so that it can be used that way, and it's just it's such a new idea though that that people are, you know, they think it's a great idea once they understand what it is, but they're you know kind of hesitant. I guess I'm not sure.
+It is, and people are really excited about it. I've bought a one eight hundred beep fax phone number, so that it can be used that way, and it's just it's such a new idea though that that people are, you know, they think it's a great idea once they understand what it is, but they're you know kind of hesitant. I guess I'm not sure.
 
 [00:41:54] Art Bell:  
 Well, I'm an amateur radio operator, and there is a program called HamBase in which every amateur radio operator in the United States can immediately be his name and address and information about him can be accessed. Boom, just like that. And maybe you could create a database of that sort and sell it. Sell it as people would sell a telephone directory. Is that a good idea, Brian?
@@ -1947,7 +1947,7 @@ And I don't know. You know, I'm not ready to go to D.C. in September and take up
 Well, we don't have it out enough. Not if seven out of ten are convinced this will correct, to a great degree, the crime situation. They're crazy.
 
 [01:50:21] Caller 21 (Denise):  
-Well, absolutely, I agree with you. But the right-thinking people are are staying up really late and listening to your program.
+Well, absolutely, I agree with you. But the right-thinking people are staying up really late and listening to your program.
 
 [01:50:28] Art Bell:  
 All right, all right. Well, thank you, dear. And listen to what I'm going to do next. All right, all right. What I want right now is somebody who thinks the assault ban is a good idea. Now, let me give out let me give out the number for that. All right, it's area code 702-727-1222. The only reason you should call that number right now is if you want to argue in favor of the assault ban. Repeating, if you want to, I'll be as clear as I can. The only reason you should call this number is if you want to argue in favor of the assault ban. If you do, call me right now at area code 702-727-1222.

@@ -2375,7 +2375,7 @@ It's just weird. My brother who studied for the ministry says this thing is a is
 No, maybe it is.
 
 [03:08:44] Caller 39 (Ken):  
-And it ties right in with what that guy was was saying Friday morning.
+And it ties right in with what that guy was saying Friday morning.
 
 [03:08:50] Art Bell:  
 Maybe maybe it's a fallen angel. I mean, who knows? We could speculate till the cows come home. The mutilated cows. It could be from another dimension. It could be a simple product of evolution, or a step back. It could be something from the past. It could be something from who knows. I certainly don't. All I know is there is significant evidence that something really is going on. You can take it from there. First time caller line, you're on the air.

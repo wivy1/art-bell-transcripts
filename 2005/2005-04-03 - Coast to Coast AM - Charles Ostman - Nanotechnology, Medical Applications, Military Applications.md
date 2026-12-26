@@ -726,7 +726,7 @@ Okay. I have spent many years working in government institutions, Lawrence Lab a
 Yeah, I saw the whole streaming thing. It was damn astounding.
 
 [01:00:28] Charles Ostman:  
-It was. That would be good set of words. And so I, I suggest to you, and I offer this to your audience as well, that maybe we're at a point in time where the government bureaucracies are simply too slow, and I use that kind of cautiously, to really match in synchronicity the requirement to get things off the ground, and so if the private sector, through venture capital and through small startup companies, can sort of burst on the scene with their breakthrough versions of whatever entertainment.
+It was. That would be good set of words. And so I suggest to you, and I offer this to your audience as well, that maybe we're at a point in time where the government bureaucracies are simply too slow, and I use that kind of cautiously, to really match in synchronicity the requirement to get things off the ground, and so if the private sector, through venture capital and through small startup companies, can sort of burst on the scene with their breakthrough versions of whatever entertainment.
 
 [01:00:54] Art Bell:  
 Yes, yes, yes, yes, and and for that reason, there need to be patents, is your argument?
@@ -1620,7 +1620,7 @@ Yeah, yeah, it's a good question because it's very complicated. The politics was
 And right.
 
 [01:58:36] Charles Ostman:  
-You know, so, I mean, it's complicated. There, there is no clear answer for that. It's not good, I can say that much. And so should we be looking at something like that here? Well, to take a place like Yucca Mountain, which is right near where you are, I know the area well, and say, okay, this is safe, there's no damage or potential or whatever, is ludicrous. I, I don't know where you could put this stuff that would be safe. You're right. We don't have a ten years in ten thousand year period of history where anything's been stable for that long. That's a question that I'm not sure I have an answer for.
+You know, so, I mean, it's complicated. There, there is no clear answer for that. It's not good, I can say that much. And so should we be looking at something like that here? Well, to take a place like Yucca Mountain, which is right near where you are, I know the area well, and say, okay, this is safe, there's no damage or potential or whatever, is ludicrous. I don't know where you could put this stuff that would be safe. You're right. We don't have a ten years in ten thousand year period of history where anything's been stable for that long. That's a question that I'm not sure I have an answer for.
 
 [01:59:06] Art Bell:  
 Or can give.

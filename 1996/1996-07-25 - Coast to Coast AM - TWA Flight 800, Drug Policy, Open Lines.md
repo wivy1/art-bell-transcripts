@@ -1109,7 +1109,7 @@ Soon.
 Yeah, boy, getting close. I'll tell you, Washington D.C. Come Monday.
 
 [01:15:19] Caller 16:  
-I know. Congratulations. I, I envy the people in Washington.
+I know. Congratulations. I envy the people in Washington.
 
 [01:15:23] Art Bell:  
 But
@@ -3305,7 +3305,7 @@ But come on, they had that art, that that art, bell up all night look.
 Well, a lot of them were stood in line for five or six hours.
 
 [02:40:31] Caller 41 (Kendra):  
-But the camaraderie was was just incredible.
+But the camaraderie was just incredible.
 
 [02:40:33] Art Bell:  
 Oh, it was. I know it was. It it really was. It was amazing.

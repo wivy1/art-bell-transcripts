@@ -1353,7 +1353,7 @@ I just wanted to talk a little bit about what's been going on here in Spokane.
 Oh, fireworks, I would say, eh?
 
 [01:25:07] Caller 23:  
-Just about. We're really pleased, of course, and you know there've been so many there's so many things that have been going on here in Spokane that are are responsible for what's happened here, and we're really thankful for all of the help that we've gotten. A local group sprouted up called Defoliate Congress.
+Just about. We're really pleased, of course, and you know there've been so many there's so many things that have been going on here in Spokane that are responsible for what's happened here, and we're really thankful for all of the help that we've gotten. A local group sprouted up called Defoliate Congress.
 
 [01:25:25] Art Bell:  
 That's right.
@@ -3815,7 +3815,7 @@ Did they?
 They didn't. But I'll tell you another example, though. Nine months ago, Barbara Boxer, who was drugged across the finish line by Dianne Feinstein in the previous election, just ducked out of sight, but we find out nine months ago she fired an aide he'd been working for, for, you know, since she was in the Congress, and they wouldn't publish anything or file the arrest until after the election.
 
 [03:16:46] Art Bell:  
-All right, thank you. Well, look, I, I think you are, on the whole, wrong. In other words, I believe that the media may try to drive things in a certain direction, but in the end, we just finished proving that they really can't do it. That the American people really do have their own mind, believe it or not.
+All right, thank you. Well, look, I think you are, on the whole, wrong. In other words, I believe that the media may try to drive things in a certain direction, but in the end, we just finished proving that they really can't do it. That the American people really do have their own mind, believe it or not.
 
 On the wildcard line, you're on the air. Hi.
 

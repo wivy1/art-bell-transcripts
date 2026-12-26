@@ -78,7 +78,7 @@ I guess maybe that does explain it, Linda.
 [00:07:59] Linda Moulton Howe:  
 And going from the standpoint that we are dealing with hard physical evidence in the crop circles and the animal mutilations and even in the human abduction syndrome, there is also the hard physical science area that was involved with the impact of, on Jupiter, and last week in Europe, a group of astronomers, physicists, and other scientists met in Holland to discuss the latest updates about the comet collision.
 
-And one of the lead investigators, Dr. Heidi Hammel, she's an astronomer at MIT who specializes in high-speed satellite imaging and spectroscopy. And in fact, she was the one who was getting all those first images, and she's the one who took happily that big bottle of champagne right into the first television news conference to present it to Dr. Eugene Shoemaker and his wife and others when they had the very first image of that big black circle at the bottom of Jupiter. And I talked with her Friday about what scientists have been learning so far in the wake of the spectacular explosions from the comet impacts. Because even in that, there have been some mysteries that are are yet not solved. And just a moment, I will hook up here, and we will hear Dr. Hammel.
+And one of the lead investigators, Dr. Heidi Hammel, she's an astronomer at MIT who specializes in high-speed satellite imaging and spectroscopy. And in fact, she was the one who was getting all those first images, and she's the one who took happily that big bottle of champagne right into the first television news conference to present it to Dr. Eugene Shoemaker and his wife and others when they had the very first image of that big black circle at the bottom of Jupiter. And I talked with her Friday about what scientists have been learning so far in the wake of the spectacular explosions from the comet impacts. Because even in that, there have been some mysteries that are yet not solved. And just a moment, I will hook up here, and we will hear Dr. Hammel.
 
 [00:09:16] Art Bell:  
 All right. She may be the one that for a while we called Heidi.
@@ -134,7 +134,7 @@ Yeah, that's right.
 Mysteries about Jupiter are still not all resolved. And at the end of September, there will be another major scientific meeting in Baltimore. There might be more to report then.
 
 [00:14:29] Art Bell:  
-All right. Well, it would be interesting to know A, how deep they really did go, and B, Richard Hoagland, who's been on the program, has, has speculated a number of times that the black spots were carbon, and they seem disinclined to be very interested in talking about the black spots. Have you noticed?
+All right. Well, it would be interesting to know A, how deep they really did go, and B, Richard Hoagland, who's been on the program, has speculated a number of times that the black spots were carbon, and they seem disinclined to be very interested in talking about the black spots. Have you noticed?
 
 [00:14:46] Linda Moulton Howe:  
 Well, he said that they have found some odd elements like lithium and some other really odd ones, which they're going to have more papers presented in September. But in terms of the identity of the black material, at least according to Heidi, so far they do not know what it is.
@@ -324,7 +324,7 @@ Based, based on what we've been able to determine, 35 to 40 miles.
 All right. Well, then that means the craft broke up in the air. It-
 
 [00:26:34] Kevin Randle:  
-The problem we have with that is that it looked like an intact craft was found on the impact site. We have a debris field and, and the debris- the wide range of debris. You don't have the wide range of debris you'd have if the thing broke up in the air. You, you have some metallic debris, you have some wires, things like that. But if an airplane broke up in the air, you'd have a lot of other stuff, and you don't have that on the debris field.
+The problem we have with that is that it looked like an intact craft was found on the impact site. We have a debris field and, and the debris- the wide range of debris. You don't have the wide range of debris you'd have if the thing broke up in the air. You have some metallic debris, you have some wires, things like that. But if an airplane broke up in the air, you'd have a lot of other stuff, and you don't have that on the debris field.
 
 [00:26:58] Art Bell:  
 Yeah, but that was a gigantic debris field, and how much of that kind of stuff could any craft lose and still be basically intact to impact anywhere else?
@@ -696,7 +696,7 @@ And and I think it's sort of the same thing with Don Schmitt and me. We are now 
 
 There was a movie out a number of years ago where the reporter discovered a real live vampire, and he told told the vampire, "I'm going to tell the world you exist." And the vampire said to him, "Go ahead, nobody will believe you anyway." And I think that's kind of where we are in the UFO phenomenon. The government's attitude is, "Well, go ahead, nobody will believe you anyway." But eventually, we will. 
 
-Eventually, eventually, we will convince people because what what's happening now, and it's kind of what I predicted in the UFO Casebook, is we've moved into the libraries and the archives, and we're beginning to find the documentation to support what we've said. 
+Eventually, eventually, we will convince people because what's happening now, and it's kind of what I predicted in the UFO Casebook, is we've moved into the libraries and the archives, and we're beginning to find the documentation to support what we've said. 
 
 For example, we've always maintained there was a secret UFO investigation, not part of Project Blue Book. We can now prove that. In fact, Air Force Regulation 200-2, published in August of 1953, says if you read that as an intelligence officer and and you become involved in a UFO sighting in some fashion, a flight crew reports it to you, whatever. Your obligation is to report it to 4602nd Air Intelligence Service Squad in Fort Belvoir, Virginia. You don't send it to Project Blue Book at Wright-Patterson Air Force Base. And so what this does is demonstrate that there was another investigation going on. There apparently was coordination between Blue Book and the other investigation. But clearly, the important cases were going somewhere else. We can now demonstrate that Project Moon Dust, which we can now demonstrate was a real government project, was involved in UFOs. It was also involved in the retrieval of returning space debris of Soviet origin or something of that nature. Clearly, it had another more more mundane mission.
 
@@ -1062,7 +1062,7 @@ Good evening. My name is Steve, and I'm from San Diego KOGO Radio.
 Excellent, Steve.
 
 [01:19:06] Caller 13 (Steve):  
-I'm wanted to ask him how about the intimidation that seems to go hand in hand with these type of sightings with Roswell, and what, what was the level of government intimidation, and also where- what level of administration, what level have, have people such as yourself advanced the cause, the cause to get this administration to open up the books or Freedom of Information Act.
+I'm wanted to ask him how about the intimidation that seems to go hand in hand with these type of sightings with Roswell, and what, what was the level of government intimidation, and also where- what level of administration, what level have people such as yourself advanced the cause, the cause to get this administration to open up the books or Freedom of Information Act.
 
 [01:19:36] Kevin Randle:  
 All right. Well, what we've done, it was Freedom of Information Act. I just counted up the number of ones I filed myself just yesterday because I was filing a couple more. Freedom of Information gets you to a point, and then the government, if they don't want to answer, they say, "Well, we have no documents." If you feel that this answer is not right, you can appeal. Or, "We can either confirm or deny the existence of these documents," and you have to appeal, and you end up in a court. So they, they can, they can pretty well shut you down if they don't want to talk to you about that.
@@ -1135,7 +1135,7 @@ Okay. My, my question is, I saw the movie and read the book, and in the movie, t
 All right, let's just go with that. Good, Kevin.
 
 [01:24:40] Kevin Randle:  
-We have some testimony, second hand, that one survived, and we, we put that information in the book because we thought it was important for people to hear that testimony that one may have survived the crash. We have since learned from another witness, an eyewitness found by Don Ecker, that he believes one survived the crash. So we're getting a larger body of evidence that one survived.
+We have some testimony, second hand, that one survived, and we put that information in the book because we thought it was important for people to hear that testimony that one may have survived the crash. We have since learned from another witness, an eyewitness found by Don Ecker, that he believes one survived the crash. So we're getting a larger body of evidence that one survived.
 
 Presently, or to be grammatically correct, at the present, we believe that all were killed in the crash. But there is a growing body of testimony that suggests one may have survived, and we're looking into that.
 
@@ -1361,7 +1361,7 @@ There's a number of cases where the military has fired on UFOs. I don't know whe
 This was one some time ago, supposedly in Los Angeles. So you don't know anything specifically about that?
 
 [01:40:39] Kevin Randle:  
-There was a case out of Cannon Air Force Base in New Mexico where two F-4s tried to intercept the UFO and they came back and landed at the base and were were isolated on the flight line and apparently had all kinds of little tiny holes in them.
+There was a case out of Cannon Air Force Base in New Mexico where two F-4s tried to intercept the UFO and they came back and landed at the base and were isolated on the flight line and apparently had all kinds of little tiny holes in them.
 
 [01:40:50] Art Bell:  
 All right, hold it there, hold it there, Kevin. We'll be back. This is Dreamland.
@@ -1487,7 +1487,7 @@ Part one is we don't know that the entire world governments are covering it up. 
 Well, I think Kevin, his question is more general, not just with respect to Roswell, but the whole UFO phenomenon. If it were real, how how could all of these governments worldwide be covering it up?
 
 [01:48:43] Kevin Randle:  
-And then the answer is the Belgians, of course, were were just out with the sightings there in the early early part of this decade, talking about it. They may not be in possession of all the data our government is in possession of, and a lot of the governments, the French government, takes a much more serious look at the UFO phenomenon.
+And then the answer is the Belgians, of course, were just out with the sightings there in the early early part of this decade, talking about it. They may not be in possession of all the data our government is in possession of, and a lot of the governments, the French government, takes a much more serious look at the UFO phenomenon.
 
 [01:49:04] Art Bell:  
 By the way, while we're on the subject, there was an Associated Press report in the last week or two, Kevin, that the Chinese government called for an investigation into the whole UFO phenomenon. Had you heard anything about that?

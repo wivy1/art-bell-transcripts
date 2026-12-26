@@ -130,7 +130,7 @@ Well, he was. I'm sure I was. I was stressful when I first came in. When I first
 Well, I would think if you couldn't speak, you know, if no sounds would come out, the last thing you would suspect would be mental, because it would seem absolutely physical, whether or not it was mental. It would certainly seem physical. So, you know, they did the test. They didn't find anything. I guess then what? They slammed you in the hospital for observation.
 
 [00:10:28] Gordon-Michael Scallion:  
-They they hooked me up, put a couple of IVs in each arm, put some kind of a monitor on me, and set me up in a bed and turn the TV on. And so it was there, and so I was being monitored. I had these two IVs attached to either arm on either side of the bed, and some other cables on me. And you know, by this time it's probably 11 o'clock or so p.m. in the evening, and I'm just sitting sitting up in bed. And and I don't think I thought that I was having. I mean, it wasn't an original thought that I was going off the deep end until he until the doctor actually started asking questions about my background, my family, and whether or not I've ever had depression, and you know, and all these questions, you know,
+They hooked me up, put a couple of IVs in each arm, put some kind of a monitor on me, and set me up in a bed and turn the TV on. And so it was there, and so I was being monitored. I had these two IVs attached to either arm on either side of the bed, and some other cables on me. And you know, by this time it's probably 11 o'clock or so p.m. in the evening, and I'm just sitting sitting up in bed. And and I don't think I thought that I was having. I mean, it wasn't an original thought that I was going off the deep end until he until the doctor actually started asking questions about my background, my family, and whether or not I've ever had depression, and you know, and all these questions, you know,
 
 [00:11:22] Art Bell:  
 Had, had you, by the way?
@@ -154,7 +154,7 @@ So I would have to say no.
 All right. So, so then they begin asking you questions. They're trying to figure out what's wrong, ranging from the physical to the mental. Nothing seems to be showing up. I mean, there you are. You're in the hospital, and there's no found cause.
 
 [00:11:50] Gordon-Michael Scallion:  
-And at this time, everybody has has left, so I'm in this room by myself. You know, they've done all the questions. They've left, and in the morning they're going to do a series of tests. They're going to do whatever, and I have absolutely no idea what they're going to do. Other than he said they're going to do a lot of tests, and he mentions a couple of doctors' names that he'll call in that I'll meet. Still not knowing who these people are or what they're going to do.
+And at this time, everybody has left, so I'm in this room by myself. You know, they've done all the questions. They've left, and in the morning they're going to do a series of tests. They're going to do whatever, and I have absolutely no idea what they're going to do. Other than he said they're going to do a lot of tests, and he mentions a couple of doctors' names that he'll call in that I'll meet. Still not knowing who these people are or what they're going to do.
 
 [00:12:16] Art Bell:  
 Sure.
@@ -162,7 +162,7 @@ Sure.
 [00:12:16] Gordon-Michael Scallion:  
 And and then I remember, you know, the news was on 11 p.m. and and it was at that moment that phenomena started occurring. The first thing that occurred is that I started observing light. They were more of a purple glowish light that seemed to be coming from outside of the from the hallway. The doors had swinging doors with glass windows. I started to observe it, and at first I looked at it and I thought that maybe it was some kind of equipment that they had out in the hallway that they were doing, and it was just light reflecting.
 
-And so I, I continued watching the news, and I was making notes, trying to figure out. In fact, I think I began to try to compose a letter to the client just to apologize for what was going on. So that was one of the things I had started. I had a pad and pencil there, which I had been using for notes.
+And so I continued watching the news, and I was making notes, trying to figure out. In fact, I think I began to try to compose a letter to the client just to apologize for what was going on. So that was one of the things I had started. I had a pad and pencil there, which I had been using for notes.
 
 [00:13:15] Art Bell:  
 Sure. Sure.
@@ -201,7 +201,7 @@ Maybe from a- you know, something the hospital was doing. I could imagine that y
 [00:15:07] Gordon-Michael Scallion:  
 Yeah. The a few minutes passed by and I just kind of was observing it. At this stage, I was nervous. But I wasn't panicky. But I was nervous. It was just the amount of mist.
 
-The next thing that happened is that where the mist had been created in the room, all of a sudden symbols seemed to float. It was like would be like balloons floating in the air, and on these balloons would be symbols, and some of these symbols were were symbols of like pyramids, and some of these were were really strange a strange language, similar to hieroglyphic, but much different. And they were just floating.
+The next thing that happened is that where the mist had been created in the room, all of a sudden symbols seemed to float. It was like would be like balloons floating in the air, and on these balloons would be symbols, and some of these symbols were symbols of like pyramids, and some of these were were really strange a strange language, similar to hieroglyphic, but much different. And they were just floating.
 
 And then a series of shafts of light seemed to disappear beneath the floor and go up through the ceiling. And at this time, I began to lose it. I really began to-
 
@@ -219,7 +219,7 @@ Right.
 [00:16:55] Gordon-Michael Scallion:  
 And and when I had reached over to get that bottle, I had jerked so hard that I had dislodged a pillow and the nurse call button. So the nurse call button cable is now down on the floor.
 
-The two IV bottles are swinging back and forth, and these symbols now are are just filling the room, and they seem to be moving closer to me. They're still pretty much at a perimeter around the bed, at the end of the bed, but they're not. They're not close to me. They're still like six feet away.
+The two IV bottles are swinging back and forth, and these symbols now are just filling the room, and they seem to be moving closer to me. They're still pretty much at a perimeter around the bed, at the end of the bed, but they're not. They're not close to me. They're still like six feet away.
 
 [00:17:28] Art Bell:  
 You, you remember all this, Gordon, in such remarkable detail. Did you have to sit down and reconstruct this, or is this one of those things that, as it occurred, was being indelibly imprinted on your mind?
@@ -308,7 +308,7 @@ Maybe to throw some kind of switch.
 Yeah, but I don't know. You know, I I thought, is this a, this kind of spirit that came to guide me? Is this somebody who came to warn me about something? But the things that she was saying really scared me. I mean, the things she was showing me and telling me really really disturbed me. And
 
 [00:26:03] Art Bell:  
-Well, are, are these things that you likely would have conjured up yourself under any other circumstance, Michael?
+Well, are these things that you likely would have conjured up yourself under any other circumstance, Michael?
 
 [00:26:14] Gordon-Michael Scallion:  
 I don't think so. Think if I was going to conjure up anything, it might be a you know a destructive thing for me would be you know I'd be out sailing and I hit a bad storm, which you know I I did I did sail through a tropical storm once with hurricane velocity winds and I know what that was like. That might be you know something that would sure
@@ -361,10 +361,10 @@ I just don't know.
 Okay, the progression then was to healing, and if you would again tell that story, you know, I guess that's is that the first thing, other than the initial visions that were shown to you, that began to manifest itself after all of this, this ability seemingly to diagnose or heal.
 
 [00:29:50] Gordon-Michael Scallion:  
-Yeah, for for the very next day was probably my first experience with healing, though I didn't know it for several months, and that's when I left the hospital. I saw a man who was going into the hospital, obviously for some kind of treatment, and and a man was was standing outside who had a dog. I remember was an Irish setter dog, and I remember seeing colors around the man that that were very muted colors, very very muted, and not a lot of life around these guys. And yet the dog was full of bright colors, and his owner, I remember, was full of bright colors. And I said, "My God, I lost my voice. Now I'm losing my vision."
+Yeah, for for the very next day was probably my first experience with healing, though I didn't know it for several months, and that's when I left the hospital. I saw a man who was going into the hospital, obviously for some kind of treatment, and and a man was standing outside who had a dog. I remember was an Irish setter dog, and I remember seeing colors around the man that that were very muted colors, very very muted, and not a lot of life around these guys. And yet the dog was full of bright colors, and his owner, I remember, was full of bright colors. And I said, "My God, I lost my voice. Now I'm losing my vision."
 
 [00:30:33] Gordon-Michael Scallion:  
-So that was the first first kind of you know thing that indicated to me that there was something else. And I learned a couple years later that when that that ability was was there all the time, it wasn't there now and then. Like the visions would come and go, but the ability to see auras happened at that time and just stayed. And after a period of time, I learned what that was about, and that my very first experience with all of the phenomena that was going on was with healing.
+So that was the first first kind of you know thing that indicated to me that there was something else. And I learned a couple years later that when that that ability was there all the time, it wasn't there now and then. Like the visions would come and go, but the ability to see auras happened at that time and just stayed. And after a period of time, I learned what that was about, and that my very first experience with all of the phenomena that was going on was with healing.
 
 [00:31:03] Art Bell:  
 How did you begin to relate auras that you would see or things that you were able to diagnose? In other words, that ability that now apparently existed in you. How other than what you know at the hospital? How did you start to put it all together?
@@ -426,7 +426,7 @@ And it also was helping me because what it was saying is that this thing that I 
 Had positive applications. Yeah, and so
 
 [00:37:14] Gordon-Michael Scallion:  
-I immediately changed a lot of my religious thoughts and beliefs about about negativity. Just kind of vanished because we we literally saw thousands of people, thousands of them, and perhaps two-thirds of them we were able to help and improve their life, and, and some actually not only prolonged their lives, but probably saved their lives. And about a third were not successful, or for one reason or another. I have some viewpoints on why that that was, but, so anyways, it changed.
+I immediately changed a lot of my religious thoughts and beliefs about about negativity. Just kind of vanished because we literally saw thousands of people, thousands of them, and perhaps two-thirds of them we were able to help and improve their life, and, and some actually not only prolonged their lives, but probably saved their lives. And about a third were not successful, or for one reason or another. I have some viewpoints on why that that was, but, so anyways, it changed.
 
 I then started looking at things and saying, "This is not a curse. That this this is this maybe can be a blessing, and and I just need to develop it. I need to learn how to work with it."
 
@@ -594,7 +594,7 @@ Having said that, can you relate those golden aura areas to changes in the map?
 [00:53:24] Gordon-Michael Scallion:  
 They, I believe that that they are. There's a variable in the map of about fifty to a hundred miles of where these lines draw, and I never could figure out you know what that variable was.
 
-And I realized more recently that it has to do with with consciousness, how things are are happening. There are many people who who write me and say that these things aren't going to happen, or we can change all these things. And and I would like to to truly believe that, but I have also learned to be a true futurist that I really need to share what I see and not candy-coat it or modify it in any way, but simply to put it out, what I see and let time and history be a judge of its value.
+And I realized more recently that it has to do with with consciousness, how things are happening. There are many people who who write me and say that these things aren't going to happen, or we can change all these things. And and I would like to to truly believe that, but I have also learned to be a true futurist that I really need to share what I see and not candy-coat it or modify it in any way, but simply to put it out, what I see and let time and history be a judge of its value.
 
 It's a tough thing to do because my tendency is to want to heal everything and make everything right. Yet, what I am seeing currently is that these changes are set in motion, and that these little auras I see can modify these changes somewhat. And I do believe that we will see modifications of the map. What I would love to see is the whole map be totally modified. It would require such an incredible act now for that to happen. Would love nothing better than to wake up in the morning and see a vision where all of a sudden I see two screens again. Currently, that's not the case. Another-
 
@@ -716,7 +716,7 @@ Correct. The scenario for people who are first-time listeners is that four quake
 Yes, sir.
 
 [01:07:27] Gordon-Michael Scallion:  
-And so that completed the cycle. Now the next major cycle begins in May, June. That's the window that I believe it will begin in. And so we haven't. And this next cycle that I see is the magnitude will be greater than seven. Now what has happened is that the that the a smaller scenario has has began earlier than I predicted. It actually started several weeks ago with Japan, as you stated. And the Philippines, of course, are are being hit in the last two days.
+And so that completed the cycle. Now the next major cycle begins in May, June. That's the window that I believe it will begin in. And so we haven't. And this next cycle that I see is the magnitude will be greater than seven. Now what has happened is that the that the a smaller scenario has has began earlier than I predicted. It actually started several weeks ago with Japan, as you stated. And the Philippines, of course, are being hit in the last two days.
 
 [01:07:59] Art Bell:  
 Almost constantly.
@@ -752,7 +752,7 @@ Yeah,
 You're not- I know you're not an expert, but I know you talk to geologists. Briefly, how would that affect Los Angeles?
 
 [01:09:55] Gordon-Michael Scallion:  
-A quake of between eight and nine. In in it, you know, the visions have shown me that there will be quakes greater than nine. In fact, in the West Coast by '98, and that could happen any time from now. '98, even, even conventional geologists now are are forecasting quakes this year.
+A quake of between eight and nine. In in it, you know, the visions have shown me that there will be quakes greater than nine. In fact, in the West Coast by '98, and that could happen any time from now. '98, even, even conventional geologists now are forecasting quakes this year.
 
 [01:10:17] Art Bell:  
 And that we ought to spend a second with that. It's true. You sent me a story, and so have several other people, conventional geologists have begun to make predictions, also about I believe this year.
@@ -977,7 +977,7 @@ Is it like a return to Native American beliefs? In other words, this consciousne
 [01:33:16] Gordon-Michael Scallion:  
 I believe so, and I believe that what we're seeing is the Native American tradition, and we'd have to look in other countries too - the Aborigines and the Maya - and what we're seeing is that that many of them are teachers. They're establishing some groundwork, some structure that we can follow. Their tradition, and it's been preserved through their prophecies, and that's emerging right now.
 
-We're seeing- I'm seeing personally a lot of that, and and more and more people are coming. And we, if we look at it, we look at the recycling movement, and we look at the people who are are trying to clean up the environment. There's a large movement out there,
+We're seeing- I'm seeing personally a lot of that, and and more and more people are coming. And we, if we look at it, we look at the recycling movement, and we look at the people who are trying to clean up the environment. There's a large movement out there,
 
 [01:33:57] Art Bell:  
 Yes.
@@ -1478,9 +1478,9 @@ Okay.
 [02:18:59] Gordon-Michael Scallion:  
 In in what it did, however, is it immediately started, and and other things have happened, like major quakes have been forecasted, and so the plants across the country begin to shut down like dominoes, literally shut down.
 
-Most of the plants are old and are are in trouble right now, anyways. But this kind of does it, and there's an amazing breakthrough in technology that I believe is already been is already been developed, and I think it's being used, but I think it will service for general use, and that's the way to take our nuclear stockpile, and it neutralizes it. It's an incredible technology, and I've seen a vision of that. So the nuclear waste gets gets cleaned up very very quickly as a result of this plant that they built to do that, and they've they built several of them.
+Most of the plants are old and are in trouble right now, anyways. But this kind of does it, and there's an amazing breakthrough in technology that I believe is already been is already been developed, and I think it's being used, but I think it will service for general use, and that's the way to take our nuclear stockpile, and it neutralizes it. It's an incredible technology, and I've seen a vision of that. So the nuclear waste gets gets cleaned up very very quickly as a result of this plant that they built to do that, and they've they built several of them.
 
-The the chemicals and many of those things that's another story. I see much of the water being being tainted. Most of the problems I see is that salt water leaches into freshwater systems. The water is is going to be the the number one prime problem. It will be the price of gold currently, and that's what we're going to see here.
+The the chemicals and many of those things that's another story. I see much of the water being tainted. Most of the problems I see is that salt water leaches into freshwater systems. The water is is going to be the the number one prime problem. It will be the price of gold currently, and that's what we're going to see here.
 
 [02:20:14] Art Bell:  
 Water water, worth the price of gold.

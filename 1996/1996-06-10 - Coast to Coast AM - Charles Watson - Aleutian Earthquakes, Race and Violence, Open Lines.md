@@ -102,7 +102,7 @@ Whew!
 Yeah, that's a big quake.
 
 [00:08:29] Art Bell:  
-I, I know a little bit about the Richter scale and how the magnitude increases, and anything over nine. It's like a hydrogen bomb going off.
+I know a little bit about the Richter scale and how the magnitude increases, and anything over nine. It's like a hydrogen bomb going off.
 
 [00:08:40] Charles Watson:  
 Anything over an eight's really pretty large, Art. So we're with the Andreanof quake. We're pushing, you know, the envelope here.
@@ -3104,7 +3104,7 @@ I don't believe that those tests are exactly.
 So you believe them when they show whites outscoring blacks, but not when they show Asians outscoring whites. Interesting.
 
 [02:54:25] Caller 38 (Steve):  
-Well, I don't know what your data is on? I think mathematically the Asians are are trained harder and they're more disciplined.
+Well, I don't know what your data is on? I think mathematically the Asians are trained harder and they're more disciplined.
 
 [02:54:35] Art Bell:  
 These are general intelligence tests, sir.
@@ -3221,7 +3221,7 @@ Oh, no doubt. But you, you don't honestly embrace the concept. The blacks are ju
 No, I don't, and I don't think that every anti-abortionist is a doctor killer either.
 
 [02:56:58] Art Bell:  
-Do you think that that most of the or even majority, bare majority of the church burnings are are done by blacks?
+Do you think that that most of the or even majority, bare majority of the church burnings are done by blacks?
 
 [02:57:06] Caller 38 (Steve):  
 I, I don't know. I don't done by blacks. You mean?

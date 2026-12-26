@@ -46,7 +46,7 @@ Well, that's a pretty strong statement, isn't it? That the information may force
 Yeah, I think, and and you know, you mentioned right after that that it sort of got you to think about God, you know, and I, you know, that's kind of what it makes me think about too.
 
 [00:28:27] Art Bell:  
-Well, you know, yeah, sure, of course. I mean, it certainly we can't do it, can we? We can't create. It takes God or something, and I think God. And you know, there's always this great argument between evolution and creation, and how it was done. And I, I see the possibility of God, a supreme being, simply saying more or less create, and then allowing the process to ensue without being involved in every little tiny detail of the creation, as He was not involved in every little tiny detail, or is not of our lives at the moment.
+Well, you know, yeah, sure, of course. I mean, it certainly we can't do it, can we? We can't create. It takes God or something, and I think God. And you know, there's always this great argument between evolution and creation, and how it was done. And I see the possibility of God, a supreme being, simply saying more or less create, and then allowing the process to ensue without being involved in every little tiny detail of the creation, as He was not involved in every little tiny detail, or is not of our lives at the moment.
 
 [00:29:08] Caller 1 (Mark):  
 Right, right. I just, I sort of agree that that whole process is a little bit of a mystery, and we shouldn't try to figure it out too much.

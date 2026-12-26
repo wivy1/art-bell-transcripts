@@ -337,7 +337,7 @@ You know, don't know how they arrived at the reduction by ten percent.
 Now, is that every week they reduce it that much?
 
 [00:22:36] James Hughes:  
-No, they don't. They've been very honest so far. They they just keep running it.
+No, they don't. They've been very honest so far. They just keep running it.
 
 [00:22:42] Art Bell:  
 And it's been running for how long?
@@ -1135,7 +1135,7 @@ Right? Yes, yes. There were several science fiction novels, and also LL Airlines
 That's right.
 
 [01:02:57] David Brin:  
-The old doctrine was was right. They did resist, and the airplane plowed into the ground. But the new doctrine is that it's better to have an airplane plowed into the ground than have it plowed into a giant skyscraper. That's right. Now, what's very interesting to me is all this emphasis on security breakdowns. And mind you, I think we should spend billions on learning how to get more security at airports. But I think we're overreacting to the actual event. Specifically, nine eleven, there were almost no failures of security. It was a failure of doctrine. And here's the interesting thing.
+The old doctrine was right. They did resist, and the airplane plowed into the ground. But the new doctrine is that it's better to have an airplane plowed into the ground than have it plowed into a giant skyscraper. That's right. Now, what's very interesting to me is all this emphasis on security breakdowns. And mind you, I think we should spend billions on learning how to get more security at airports. But I think we're overreacting to the actual event. Specifically, nine eleven, there were almost no failures of security. It was a failure of doctrine. And here's the interesting thing.
 
 [01:03:38] Art Bell:  
 That's fair.
@@ -2105,7 +2105,7 @@ Well, no, I didn't. I didn't say that I believed it, but what I say is that it's
 Yes. Well, if you had been in my place and you had seen this, would it have made any sort of attitude adjustment? Do you think in the way your presentation is unfolding tonight?
 
 [02:08:48] David Brin:  
-I am open-minded enough to say that your own testimony about this has has tweaked my opinions. I have probably after this evening notched up a couple of notches. My belief that there's stuff going on in area that there is some very interesting new developments waiting to come out of Area 51. I urge all engineers and scientists within hearing range of this to always consider whether or not this is the year to blow the whistle on whatever secret you've got, because the rest of us will defend you. We're out here. Art Bell will drum up the public opinion. So that all leads into what I talk about in the transparent society, where the only secrets that that can be kept or should be kept are temporary ones, not ones that stand in the way of governments or corporations or anybody being held accountable.
+I am open-minded enough to say that your own testimony about this has tweaked my opinions. I have probably after this evening notched up a couple of notches. My belief that there's stuff going on in area that there is some very interesting new developments waiting to come out of Area 51. I urge all engineers and scientists within hearing range of this to always consider whether or not this is the year to blow the whistle on whatever secret you've got, because the rest of us will defend you. We're out here. Art Bell will drum up the public opinion. So that all leads into what I talk about in the transparent society, where the only secrets that that can be kept or should be kept are temporary ones, not ones that stand in the way of governments or corporations or anybody being held accountable.
 
 [02:09:46] Art Bell:  
 Well, surely this kind of secret anti-gravity would fit well within that category-one that shouldn't be kept. You could make a military, a million military good reasons, I suppose, for keeping it secret. But it would be technology that would free us from the environmental nightmare that we're in right now. It would do so many things to change the world that it's hard for me to believe that a majority of scientists would agree to keep such a massive secret.

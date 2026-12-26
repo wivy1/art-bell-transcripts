@@ -1987,7 +1987,7 @@ Right. I've got a couple of things to talk about if you've got time, but I'm int
 Yes.
 
 [02:14:22] Caller 43:  
-Have have you looked into the possibility that the reports are not confined just to this hemisphere?
+Have you looked into the possibility that the reports are not confined just to this hemisphere?
 
 [02:14:30] Art Bell:  
 No, well, I have not heard any reports that have come from another hemisphere, if that's what you're asking.

@@ -155,7 +155,7 @@ I'm going to give you a very cynical point of view, and I'm going to ask you to 
 Well, it won't change until we change. We have the power to cause government to be different, because government is only the collective reflection of all of us in this nation, and it is our apathy and alienation that lets them continue their game that they've been playing for decades. And you're right; it won't make a difference if we do nothing differently.
 
 [00:20:48] Art Bell:  
-With the money involved, Doctor, I, I mean, I've talked to you, and I really like what you're all about. But without enough money in America, how does somebody like yourself have a real chance? Being brutally honest.
+With the money involved, Doctor, I mean, I've talked to you, and I really like what you're all about. But without enough money in America, how does somebody like yourself have a real chance? Being brutally honest.
 
 [00:21:09] Heather Anne Harder:  
 Well, it's the concept that it's about money that causes the game to be continued to be played the same way. Our campaign has thousands of citizen participation participants across this country, and those people are doing the jobs that otherwise money would be paying for. Certainly, it's easier perhaps if you have the millions and millions of dollars of George W. But it's the citizens of this country. 65 to 75% of the people of this country are not involved with politics at the most basic level. It is those numbers that that mute majority that have the power to overthrow the current system of in order to change the system, but it is through activation, not alienation, that will bring about the changes.
@@ -401,7 +401,7 @@ That's pathetic. That is pathetic. You're absolutely right, Stephen. Anything we
 [00:47:38] Stephen Bassett:  
 Well, certainly that her political campaign is on her website at `harder2000.com`. Positions are right there. They are. There are a number of positions there which are not in the debate at all. Point number one.
 
-Point number two. The amount of money necessary to get a debate is really small. Point number three. I am deeply troubled that at the beginning of the third millennium and the 21st century, given what's happened the last 30 years, that we are seeing all of these debates going on for the president in the next millennium, and there is not a woman in sight. This deeply bothers me. 52% of this country are women. It is time that they were represented in the mainstream of the political debates and issues and the marketplace of ideas at the presidential level. I don't know why Elizabeth Dole dropped out. I regret it. I think she should have stayed the course, if only because it was was going to affect the nation in a positive way. Dr. Harder has stayed the course. She's been running for six years.
+Point number two. The amount of money necessary to get a debate is really small. Point number three. I am deeply troubled that at the beginning of the third millennium and the 21st century, given what's happened the last 30 years, that we are seeing all of these debates going on for the president in the next millennium, and there is not a woman in sight. This deeply bothers me. 52% of this country are women. It is time that they were represented in the mainstream of the political debates and issues and the marketplace of ideas at the presidential level. I don't know why Elizabeth Dole dropped out. I regret it. I think she should have stayed the course, if only because it was going to affect the nation in a positive way. Dr. Harder has stayed the course. She's been running for six years.
 
 [00:48:39] Art Bell:  
 You know, Stephen, it's my understanding. Forget the presidency for a second. That even down here at the grassroots level, women in America, I believe it is true, only earn 75% of what men earn for the same jobs, all across the nation, coast to coast. They make make that much less than men.
@@ -413,7 +413,7 @@ Well, certainly that's that. There's a money issue there that any woman could re
 Okay, well, let's ask her about this, Dr. Harder. In what way do you think a woman's worldview differs from that of a man?
 
 [00:50:03] Heather Anne Harder:  
-Oh, I think in almost every capacity. I think we look at issues differently. We've been cultured differently. I think our priorities are different. I agree with Stephen that I think that women are are just prepared in life to handle things differently. It's been shown in just the brain research and how we think and how we react to things. It's been shown in just the priorities we have in the world. I think we're much more people centered. I think there's much less, much more cooperation and intuition and nurturing built into a woman than there are men, which are much more competitive in nature, much more aggressive, much more outwardly dominating. I mean, I think that the whole way we've been reared affects the way we handle the world.
+Oh, I think in almost every capacity. I think we look at issues differently. We've been cultured differently. I think our priorities are different. I agree with Stephen that I think that women are just prepared in life to handle things differently. It's been shown in just the brain research and how we think and how we react to things. It's been shown in just the priorities we have in the world. I think we're much more people centered. I think there's much less, much more cooperation and intuition and nurturing built into a woman than there are men, which are much more competitive in nature, much more aggressive, much more outwardly dominating. I mean, I think that the whole way we've been reared affects the way we handle the world.
 
 [00:50:51] Art Bell:  
 Do you think a woman president would be less likely to get us into a war?
@@ -641,7 +641,7 @@ All right,
 I think we're exactly. Well,
 
 [01:14:24] Art Bell:  
-I'm not. I'm not sure his pessimism was was completely stated. Was it, Peter?
+I'm not. I'm not sure his pessimism was completely stated. Was it, Peter?
 
 [01:14:29] Peter Gersten:  
 Well, I'm not really pessimistic. I'm a little frustrated. I don't think it's too late.
@@ -686,7 +686,7 @@ Where we have had extraordinary success is in appealing through this program, co
 [01:17:14] Stephen Bassett:  
 One other thing is that that you know Peter and and Richard and myself are so busy that sometimes we forget to keep each other kind of abreast of what we're doing. And the fact is is that that for the last two months I have been gearing up to make this campaign the focus of X-PPAC, and the Get Out the Questions campaign 2000 is in fact going to be X-PPAC's chief program.
 
-And I've already sent. I'm in the process of sending a fax to every single office of the House and Senate members, including their home district offices, which number approximately 1500, as well as the 535 offices in Warren's 2000, telling them. I actually sent these questions to them, telling them to expect to be asked these questions. There is already a site up on the X-PPAC site about this. There's going to be a lot more. It's going to be talked about in the radio. So, in fact, there is going to be, and is starting right now, an effort to try to organize this into a cohesive concept that people can get involved. But I also want to point out that a number of organizations that are high on a single issue, in fact, do hire people to stalk candidates. They they follow them around and they ask them certain questions, and that could be done here if the money was there. But yet, there's something about this issue I think really requires that people, without being part of say a specific organization and certainly being paid, go and get up on and take these microphones and finally put these issues to the candidates, which who have not had to respond for virtually the last 50 years.
+And I've already sent. I'm in the process of sending a fax to every single office of the House and Senate members, including their home district offices, which number approximately 1500, as well as the 535 offices in Warren's 2000, telling them. I actually sent these questions to them, telling them to expect to be asked these questions. There is already a site up on the X-PPAC site about this. There's going to be a lot more. It's going to be talked about in the radio. So, in fact, there is going to be, and is starting right now, an effort to try to organize this into a cohesive concept that people can get involved. But I also want to point out that a number of organizations that are high on a single issue, in fact, do hire people to stalk candidates. They follow them around and they ask them certain questions, and that could be done here if the money was there. But yet, there's something about this issue I think really requires that people, without being part of say a specific organization and certainly being paid, go and get up on and take these microphones and finally put these issues to the candidates, which who have not had to respond for virtually the last 50 years.
 
 [01:18:44] Richard C. Hoagland:  
 Well, given that Art has 500 affiliates all over the country, well represented now east of the Mississippi, big stations out of Boston and New York and Springfield and you know where I used to hang my hat, and given the commitment of the Bell audience to asking good questions, I have no doubt that in the next seven days, six days, a lot of people are going to go to these town meetings. You're going to see by simply watching NBC, CBS, or ABC or CNN, you're going to see some very baffled reporters as to why questions are suddenly being aimed at important things like secrecy, national security, the military-industrial complex, leveling with the American people on major sightings. Whereas Harder said a few minutes ago, more people in a Gallup poll think that UFOs exist than think they're going to get a social security check.
@@ -1014,7 +1014,7 @@ And and possibly, and this is where it gets interesting. If it's possible to use
 Well, NASA, go ahead, Peter.
 
 [01:47:25] Peter Gersten:  
-Richard's idea last year to take a look at NASA was was the inspiration to bring the lawsuit under Article Four, Section Four, because basically Richard said to me, Peter, you have to think creatively, and and unfortunately at that time my focus wasn't with NASA; it was with the Department of Defense and alien abductions and so forth. But I think now I'm getting several emails from some of the CAUS members saying, why don't we take a look at NASA? You know, what's going on with all these missions to Mars that are failing?
+Richard's idea last year to take a look at NASA was the inspiration to bring the lawsuit under Article Four, Section Four, because basically Richard said to me, Peter, you have to think creatively, and and unfortunately at that time my focus wasn't with NASA; it was with the Department of Defense and alien abductions and so forth. But I think now I'm getting several emails from some of the CAUS members saying, why don't we take a look at NASA? You know, what's going on with all these missions to Mars that are failing?
 
 [01:47:57] Art Bell:  
 All right, listen, you guys, hold it, hold it, hold it. Top of the hour. Who's staying? Who's going?
@@ -1346,7 +1346,7 @@ To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-61
 [02:07:54] Art Bell:  
 All right, we're going to finish up what Richard is dropping on us about the Polar Lander, the lost Polar Lander, or is it the found Polar Lander? We don't know yet, I guess.
 
-And then he has graciously consented to stick around and take phone calls if you want to ask Richard C. Hoagland a question. We're going to get to that shortly. So stay right where you are. Richard C. Hoagland. Richard, Okay, so we've got the Mars, the Mars Lander spacecraft that was was declared lost officially by NASA on January 17th.
+And then he has graciously consented to stick around and take phone calls if you want to ask Richard C. Hoagland a question. We're going to get to that shortly. So stay right where you are. Richard C. Hoagland. Richard, Okay, so we've got the Mars, the Mars Lander spacecraft that was declared lost officially by NASA on January 17th.
 
 [02:08:35] Art Bell:  
 Now, now we have a private company that thinks it's received signals.
@@ -1763,7 +1763,7 @@ Right.
 Okay. All right. Well,
 
 [02:31:14] Richard C. Hoagland:  
-The answer to that one is again you have to differentiate between the official policy and the sneaky manipulations of a tiny group who are are manipulating everybody, including the rest of NASA. This is not official policy. This is a small handful of people who just change frequencies and computer codes so that even the honest folks that they are dealing with don't know that they're the ones behind the cover-up.
+The answer to that one is again you have to differentiate between the official policy and the sneaky manipulations of a tiny group who are manipulating everybody, including the rest of NASA. This is not official policy. This is a small handful of people who just change frequencies and computer codes so that even the honest folks that they are dealing with don't know that they're the ones behind the cover-up.
 
 [02:31:41] Art Bell:  
 All right, we're

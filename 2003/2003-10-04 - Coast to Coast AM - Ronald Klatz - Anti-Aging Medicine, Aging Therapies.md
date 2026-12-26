@@ -2073,7 +2073,7 @@ Well, you really are right.
 You know, so, so, you know, I think it's, I think it's, you know, it loses the point if you look at anti-aging medicine in terms of immortality. Let's look at anti-aging medicine in terms of eliminating the diseases of aging, and let's live healthy and happy and youthful and productive right up to the very end. And if you want that very end to be age eighty, God bless you. If you want that that very end to be age one hundred and eighty, well, you know, you got my vote.
 
 [02:35:11] Art Bell:  
-And your research, or as much as you're going to be able to do with a limited resources you have. I, I really would have thought there would have been much more in the way of resources thrown into this, considering the interest that you know older people would have.
+And your research, or as much as you're going to be able to do with a limited resources you have. I really would have thought there would have been much more in the way of resources thrown into this, considering the interest that you know older people would have.
 
 [02:35:27] Ronald Klatz:  
 You know, Art, I did too.
@@ -2127,7 +2127,7 @@ Society will change. I mean, imagine that you had to plan your life like I did w
 Doctor, trust me, you're unusual. Most 15 year olds, you ask, hey, what do you want to be when you grow up? I don't know.
 
 [02:38:50] Ronald Klatz:  
-Well, okay, I'm unusual, but you know, let's face it. You know, we lived in an age. All of us have lived in an age where life was was more or less linear. You know, you were born, you go to school, you go to work.
+Well, okay, I'm unusual, but you know, let's face it. You know, we lived in an age. All of us have lived in an age where life was more or less linear. You know, you were born, you go to school, you go to work.
 
 [02:39:03] Art Bell:  
 Yes.
@@ -2244,7 +2244,7 @@ Quite correct.
 And so that's a function not of wisdom or of experience, but it's a function, a physiologic function, where they are not, where they're losing mental capacity, where they're losing the ability to learn new things. Well, under an anti-aging scenario, people would not lose their capacity for new learning.
 
 [02:43:10] Art Bell:  
-So since they, they can't assimilate it, they reject it as ridiculous nonsense that they won't have anything to do with.
+So since they can't assimilate it, they reject it as ridiculous nonsense that they won't have anything to do with.
 
 [02:43:17] Ronald Klatz:  
 Well, it becomes uncomfortable for them to address new issues. That's why people with Alzheimer's disease,

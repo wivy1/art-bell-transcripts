@@ -210,7 +210,7 @@ Giving clothes to the nude,
 To the people who need clothing, people who need food, people who need water.
 
 [00:26:54] Art Bell:  
-In other words, being being a very giving person, right?
+In other words, being a very giving person, right?
 
 [00:26:57] Caller 2 (The Prophet):  
 The specifically the charities that are outlined by Jesus in the New Testament.
@@ -2388,7 +2388,7 @@ Yes. The question that I had was about your dating methods.
 Dating. You're interested in geochronology.
 
 [02:36:40] Caller 11:  
-Yes. Yes. I've had people tell me that to know if the methods are are accurate or not, we have to know how much of the C-14 there is at the beginning when when they first date the wood and everything. They have to know how much is in the wood, you know, when it's first I guess made, basically. And my question was, how do we know how to answer that question? Then,
+Yes. Yes. I've had people tell me that to know if the methods are accurate or not, we have to know how much of the C-14 there is at the beginning when when they first date the wood and everything. They have to know how much is in the wood, you know, when it's first I guess made, basically. And my question was, how do we know how to answer that question? Then,
 
 [02:37:15] Hank Wesselman:  
 Well, geochronology. You know, we're getting into an area here which is extremely technical and very well known in the scientific world. There's an extensive literature. There's an extensive methodology now for doing geochronology, which is very sophisticated. lot of it, you know, if you're doing carbon-14 work, that was sort of the preliminary, the precursor to all of the very sophisticated dating techniques we have today, which are carried out in very powerful labs with grants and machinery and vacuum tubes and the whole thing. Part of the key is collecting the samples in the field and making sure that you get good samples from inside rocks from which have not been contaminated on the outside. And geologists are trained to do this. Geologists are very highly trained scientists.

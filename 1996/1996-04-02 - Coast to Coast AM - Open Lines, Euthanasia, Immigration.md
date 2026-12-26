@@ -1695,7 +1695,7 @@ I tell you what. These are juries of 12 men and women, American citizens, who ha
 Like you say, so far, but there's other cases.
 
 [01:57:46] Caller 23 (John):  
-The people who have have been asked to sit in judgment on this man has been that it is an individual's conscience and an individual's understanding of his or her own relationship with the God of their understanding, and not with the God of your Bible, sir, or the God of your Bible as you understand.
+The people who have been asked to sit in judgment on this man has been that it is an individual's conscience and an individual's understanding of his or her own relationship with the God of their understanding, and not with the God of your Bible, sir, or the God of your Bible as you understand.
 
 [01:58:10] Caller 22 (Dave):  
 Well, you made a misstatement. You said that Kevorkian didn't aid in the death of it. He set up the medicine.

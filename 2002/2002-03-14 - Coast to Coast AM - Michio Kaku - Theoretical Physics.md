@@ -1019,7 +1019,7 @@ You wouldn't feel yourself slipping, slipping, and slipping away.
 No, you don't feel a thing, and your consciousness is just as sharp as ever. Your thinking process is identical to your normal thinking process because neuron for neuron, every neuron that is deleted from your brain is then transferred into silicon on the other table.
 
 [01:05:46] Art Bell:  
-Wouldn't every neuron then, once transferred, be be saying you still have a physical body? Wouldn't you feel every part of that physical body?
+Wouldn't every neuron then, once transferred, be saying you still have a physical body? Wouldn't you feel every part of that physical body?
 
 [01:05:57] Michio Kaku:  
 Well, all your neurons are connected to your central nervous system, so you would still feel everything.

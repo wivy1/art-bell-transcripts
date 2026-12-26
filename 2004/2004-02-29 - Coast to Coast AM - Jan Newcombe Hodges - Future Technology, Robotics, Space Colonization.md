@@ -366,7 +366,7 @@ Yes. I'll give you a hypothetical, though probably a little bit extreme and abst
 Okay.
 
 [00:33:44] Caller 9 (Jack):  
-My older sister had her tubes tied. Her and I are are madly in love with each other. Do you think we should be able to get married?
+My older sister had her tubes tied. Her and I are madly in love with each other. Do you think we should be able to get married?
 
 [00:33:52] Art Bell:  
 No, of course not.
@@ -1149,7 +1149,7 @@ Yeah. The problem is, Art, that most of this technology has not been actually in
 That's how a lot of inventions are perfected or discovered. I guess you know with people like yourself in very small labs, that sort of thing. And sometimes maybe in this modern world, it's pretty difficult to get someone to believe and understand that you have something that's real. And I just don't know how you do that. What have you done, Jan? Have you approached people?
 
 [01:10:14] Jan Newcombe Hodges:  
-Yeah, I, I have a number of concerns. Lots of investors and a lot of applications, a lot of companies and in all the areas of my development, the desalination, the medical systems, the power systems, the generators, it's waiting for the next step in technology to kick this all off. I can't sit around and invent everything, even the test tools. I have to invent. It's a very, very slow process.
+Yeah, I have a number of concerns. Lots of investors and a lot of applications, a lot of companies and in all the areas of my development, the desalination, the medical systems, the power systems, the generators, it's waiting for the next step in technology to kick this all off. I can't sit around and invent everything, even the test tools. I have to invent. It's a very, very slow process.
 
 [01:10:48] Art Bell:  
 So let's hit one of the other ones. My gosh! For example, teleportation. I mean, we've all seen it on Star Trek, where you can move something or somebody from point A to point B, boom, like that.
@@ -1209,7 +1209,7 @@ And I record the entire the din of that crowd. Tuesday night, cloudless, 62 degr
 Right.
 
 [01:12:43] Jan Newcombe Hodges:  
-All the conditions are are controlled. I then, from that combined signal, get one signature, one frequency. The next night, I bring in 50,000 more people, some maybe more women, maybe more children, exact same conditions, and I put the microphone. I check it again. Both of those signatures are going to be different. Okay.
+All the conditions are controlled. I then, from that combined signal, get one signature, one frequency. The next night, I bring in 50,000 more people, some maybe more women, maybe more children, exact same conditions, and I put the microphone. I check it again. Both of those signatures are going to be different. Okay.
 
 [01:13:06] Art Bell:  
 Yes.

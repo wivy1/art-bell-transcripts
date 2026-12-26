@@ -248,7 +248,7 @@ Yeah, you got to have encounters, you know, to keep to react to these encounters
 Well, then usually you have a war.
 
 [00:15:21] Fred Bell:  
-Yeah, you usually have a war, but it's true. I mean, if you think about what's wrong with the earth, you know, well, one of the things of the earth right now, it's got literally billions of people on it, and these billions of people, their summing, summing aura field, the summation aura frequency of all of them, is in direct conflict with nature. That's why we we have all this violence and all this stuff. Until we start addressing these racial situations, we're not going to be able to balance the energy properly on this planet. You know.
+Yeah, you usually have a war, but it's true. I mean, if you think about what's wrong with the earth, you know, well, one of the things of the earth right now, it's got literally billions of people on it, and these billions of people, their summing, summing aura field, the summation aura frequency of all of them, is in direct conflict with nature. That's why we have all this violence and all this stuff. Until we start addressing these racial situations, we're not going to be able to balance the energy properly on this planet. You know.
 
 [00:15:49] Art Bell:  
 All right. Well. Right. So
@@ -681,7 +681,7 @@ It is legend or it is said that people were affected very much in the same way, 
 Right, right. Well, the for example, if in this type of pie machine, I plan to build another one one of these days, the next one will actually fly because you would have to lift if you were going to go back into the path. For example, you might end up inside of a mountain if you don't get get some altitude above the surface of the earth. And the Philadelphia experiment, they weren't really knowing what they were doing. It started out as radar invisibility.
 
 [00:39:03] Art Bell:  
-Well, it sounds a lot like your experiment, even though fairly sophisticated, was was still kind of a blunderbuss approach compared to, perhaps, what it ought to be.
+Well, it sounds a lot like your experiment, even though fairly sophisticated, was still kind of a blunderbuss approach compared to, perhaps, what it ought to be.
 
 [00:39:14] Fred Bell:  
 Oh, hey, I agree 100%. And this is back in the '80s when I did this. I've learned a whole lot more since then. I've conditioned myself through holistic practices, keeping my system clear. To the DNA is definitely affected. I've done a tremendous work with human DNA on this stuff, and it's definitely affected. And you know, it really affects. Are you familiar with how the Philadelphia experiment originally started?
@@ -1239,7 +1239,7 @@ Thank you, Art and Doctor Bell. Nice to meet you.
 Hi.
 
 [01:11:11] Caller 4:  
-How you doing? My question I have have is directly orientated towards the Great Pyramid on the Giza Plateau.
+How you doing? My question I have is directly orientated towards the Great Pyramid on the Giza Plateau.
 
 [01:11:20] Art Bell:  
 All right,
@@ -2611,7 +2611,7 @@ I don't know anybody that doesn't listen to you. To be honest with you.
 What about all these truckers' networks? Oh,
 
 [02:22:11] Caller 19:  
-The TRM. You know, some of the old fogies listen to that stuff. But, I'm, you know, I run down the road at night, and and I, somebody hollers on the CB and says, "Did you hear what he just said?" And they're always talking about, you know, whoever you have have on tonight.
+The TRM. You know, some of the old fogies listen to that stuff. But, I'm, you know, I run down the road at night, and and I, somebody hollers on the CB and says, "Did you hear what he just said?" And they're always talking about, you know, whoever you have on tonight.
 
 [02:22:26] Art Bell:  
 Right. I'm trying to prove a point, and you're really helping me. I appreciate it, Thank you for the next 30 minutes, truckers only. From the High Desert, this is CBC.

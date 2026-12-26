@@ -774,7 +774,7 @@ Yes.
 And you know, you this is a game of high stakes. I don't want to minimize that at all. It's very high stakes. What I would propose is that the power of the courts is also defined by the Constitution, and you may simply ignore their rulings. I know that comes as it sort of rocks the mind a little bit that you really don't have to listen to them, but you can let them sit there and rant and rave and you know stamp their feet and hold their breath until they turn red in the face, and you know it really doesn't matter. You're a sovereign state; you don't have to listen to the feds. Do that, my opinion,
 
 [01:14:08] Caller 7:  
-And and I hope you're right, but I'm old enough to remember the the Little Rock, Arkansas, as a matter of fact, and the schoolhouse door, now the motives were were in my mind very evil and unfortunately really tarnished states' rights and the image of states' rights. But for
+And and I hope you're right, but I'm old enough to remember the the Little Rock, Arkansas, as a matter of fact, and the schoolhouse door, now the motives were in my mind very evil and unfortunately really tarnished states' rights and the image of states' rights. But for
 
 [01:14:24] Art Bell:  
 Sure,
@@ -1385,7 +1385,7 @@ Hi. I applaud Representative Duke trying to get back our Constitution, the form 
 Oh, I completely agree, and I think you do as well, Representative. correct?
 
 [01:52:30] Charles Duke:  
-Absolutely, I, I think that would be a disaster. You know, you just have to imagine the same people who are designing healthcare systems and that sort of thing are the ones who would be running that convention. And I do not trust those people, and I do not wish to give them the authority to change something that has been fairly useful for 150 years.
+Absolutely, I think that would be a disaster. You know, you just have to imagine the same people who are designing healthcare systems and that sort of thing are the ones who would be running that convention. And I do not trust those people, and I do not wish to give them the authority to change something that has been fairly useful for 150 years.
 
 And it's only in the last 50 years that we, as the people, have let have become complacent and allowed them to usurp it. And we don't have to do that. We can reassert it.
 
@@ -1446,7 +1446,7 @@ Well, I have been in touch with some people there in Colorado concerning some of
 All right.
 
 [01:56:36] Charles Duke:  
-Well, you know, I hear different reactions from other representatives who are are not in Colorado, and some say, "Oh my God, no! I do not wish to take on the federal government. I'm not that strong. You know, I'm not that bold. And you know, where's my box that I can crawl in and suck my thumb?
+Well, you know, I hear different reactions from other representatives who are not in Colorado, and some say, "Oh my God, no! I do not wish to take on the federal government. I'm not that strong. You know, I'm not that bold. And you know, where's my box that I can crawl in and suck my thumb?
 
 And you know, I'm making fun of them a little bit, but it is not necessarily a timid thing that we do here. I think we're really trying to we're trying to assert something that is very fundamental and almost primal in nature.
 
@@ -1786,7 +1786,7 @@ It wouldn't work because incorporated in the ten and ten plan, and obviously I h
 The only negative aspect would be rent control, and in my plans, going along with similar with Representative Duke, would be a delegation of authority of the presidency down through the house, down through the senate to our congressmen and state legislatures, and through that delegating that authority, that is giving our states more responsibility to come up with their own incentives, and also this whole healthcare plan that Clinton is proposing could be simplified and reduced to just simply you and I paying for our own healthcare.
 
 [02:18:14] Art Bell:  
-All right, sir. Thank you very much for the call. A lot of that sounds idyllic to me, and it seems to me that when you mandate, mandate again, you're doing what Representative Duke doesn't want. You're mandating things, and you're mandating something particularly stressful for a small business, because how do you mandate that a small business that only makes a certain percentage of profit would have to start paying this $10 per hour for jobs that are only arguably worth $5 or $4 or whatever the minimum wage currently is, and really aren't. Some of them arguably are are just barely worth that. So, I don't understand. You'd be mandating a lot of business to either lay people off and kill jobs, or go out of business altogether. And I don't, I don't know what you would achieve by that. On the first time caller line, you're on the air. Hello.
+All right, sir. Thank you very much for the call. A lot of that sounds idyllic to me, and it seems to me that when you mandate, mandate again, you're doing what Representative Duke doesn't want. You're mandating things, and you're mandating something particularly stressful for a small business, because how do you mandate that a small business that only makes a certain percentage of profit would have to start paying this $10 per hour for jobs that are only arguably worth $5 or $4 or whatever the minimum wage currently is, and really aren't. Some of them arguably are just barely worth that. So, I don't understand. You'd be mandating a lot of business to either lay people off and kill jobs, or go out of business altogether. And I don't, I don't know what you would achieve by that. On the first time caller line, you're on the air. Hello.
 
 [02:19:12] Caller 26:  
 This is Denver, KNUS.
@@ -2550,7 +2550,7 @@ The other telephone numbers, first-time callers at area code 702-727-1222, and t
 Yeah, see, I'd like to talk to Art Bell about Representative Duke and its implications for Clinton's health plan.
 
 [02:48:57] Art Bell:  
-Okay, Representative Duke was was here with us earlier. Did a two hour interview. He has rewritten the Tenth Amendment for Colorado and basically is declaring the sovereignty of Colorado. What about what?
+Okay, Representative Duke was here with us earlier. Did a two hour interview. He has rewritten the Tenth Amendment for Colorado and basically is declaring the sovereignty of Colorado. What about what?
 
 [02:49:10] Caller 35:  
 No, you know what I'm saying is, if they come up with all these health alliances, what's going to happen if if swing states like California, Texas, or New Jersey say, "Yeah, sorry, we're out."
@@ -3152,7 +3152,7 @@ Wow!
 [03:14:17] Caller 47 (Texas Bob):  
 Wow! And the problems that come with that are are they're they're weird. They're different. They only occur to those people that make that kind of money in that shorter period of time.
 
-And the kinds of things that he was facing every day are are problems that I guess we would all dream to have. Those problems certainly, but they're for instance, they are things like how you can plan your personal security during the day because all of a sudden there is no more personal life. It disappears. It's gone, and you need to have people that take care of those things.
+And the kinds of things that he was facing every day are problems that I guess we would all dream to have. Those problems certainly, but they're for instance, they are things like how you can plan your personal security during the day because all of a sudden there is no more personal life. It disappears. It's gone, and you need to have people that take care of those things.
 
 [03:14:50] Art Bell:  
 All right, sir. I've got to run. We're out of time. Thank you very much for the call. You would think though that kind of money could buy you privacy, isolation, and security, and why couldn't it? You say you have no more personal life. Well, I suppose in a sense you don't, but I think people can pretty much get what they go after. And with that much money, why couldn't you buy the privacy, buy the isolation, and buy the security if you wanted to?

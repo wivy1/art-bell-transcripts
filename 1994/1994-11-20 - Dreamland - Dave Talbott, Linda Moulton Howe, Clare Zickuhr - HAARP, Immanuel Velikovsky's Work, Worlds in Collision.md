@@ -217,7 +217,7 @@ Precisely, because that would be the age of of that of that myth. So that was no
 [00:25:16] Dave Talbott:  
 Oh, I would say. Well, Velikovsky. Let's start with his own thesis. He claimed in 1500 BC there was a near collision of the Earth with a comet-like Venus, and he also postulated a couple of subsequent catastrophes involving the planet Mars.
 
-There are issues among catastrophists relative to chronology and dating. I personally have my doubts about the more recent catastrophes claimed by Velikovsky. I tend to think that the catastrophes with which the ancient mythical traditions are concerned were immediately prehistoric. That means they occurred just prior to the rise of civilization, and the primary activity of the builders of civilization really was was a reflection of these events in many many different ways that we can talk about.
+There are issues among catastrophists relative to chronology and dating. I personally have my doubts about the more recent catastrophes claimed by Velikovsky. I tend to think that the catastrophes with which the ancient mythical traditions are concerned were immediately prehistoric. That means they occurred just prior to the rise of civilization, and the primary activity of the builders of civilization really was a reflection of these events in many many different ways that we can talk about.
 
 [00:26:18] Art Bell:  
 All right, let me ask you this: I've had a couple of recent guests on Dreamland who have felt that there are- that there is one, perhaps two, rogue planets that from time to time return and will come very close to Earth, causing a terrible catastrophe, a reversal, well, if not a reversal, at least a pole change, on which we would move- the pole would move several degrees, and in other words, a polar shift. And I wonder if that fits into any of his theories, Velikovsky.
@@ -295,7 +295,7 @@ Now it's one thing to begin assimilating that evidence and to see that there's a
 That is, that's an absolutely terrifying thought. Dave, hold on just one moment. My guest is Dave Talbott. We'll get right back to him.
 
 [00:34:37] Dave Talbott:  
-[unclear: Many of us, for this episode of cometary catastrophes] and so on, that evidence doesn't answer the physics question. Therefore, it takes more than just those of us who are are sifting through the historical material and so on to answer the questions.
+[unclear: Many of us, for this episode of cometary catastrophes] and so on, that evidence doesn't answer the physics question. Therefore, it takes more than just those of us who are sifting through the historical material and so on to answer the questions.
 
 I have found that this has evolved into a lifelong research just to collate the various mythical traditions and to draw dependable conclusions from those. And I do believe you can do that, but it takes a great deal of work. The conclusions are really quite extraordinary, and they're quite they're quite profound, and I think they can even be convincing, Art, if we simply take the time to examine these themes one at a time.
 
@@ -666,7 +666,7 @@ And it would be so big, it would be visible from the to the north, even from the
 [01:09:35] Dave Talbott:  
 No, no, I'm saying that they wouldn't have seen it from the southern hemisphere. The accounts, the mythology, the symbolism would have originated in that hemisphere where it was visible, but there was apparently substantial migration southward of those images and symbols.
 
-For example, at Cusco, in, I think, in Peru, the temple to the former superior sun god has an opening to the north, which was noted by Zelia Nuttall in her pioneering work on the origins of civilization, and she claimed that that myth of the former polar luminary was carried southward. In other words, the myth originated in the northern hemisphere. That's very interesting. This is why we, we have such extraordinary parallels in the myths of this ancient sun god, the cultural hero, and so on, from Alaska to Peru.
+For example, at Cusco, in, I think, in Peru, the temple to the former superior sun god has an opening to the north, which was noted by Zelia Nuttall in her pioneering work on the origins of civilization, and she claimed that that myth of the former polar luminary was carried southward. In other words, the myth originated in the northern hemisphere. That's very interesting. This is why we have such extraordinary parallels in the myths of this ancient sun god, the cultural hero, and so on, from Alaska to Peru.
 
 [01:10:39] Caller 7 (Andrew):  
 Is this the same then Venus perturbation that Velikovsky talks about in 1500 BC, associated with the Jewish people leaving Egypt and the polar shift that caused the Red Sea to split and the amount of carbon dioxide in the air leading to the creation of manna? Carbon- what he considered to be a reaction between lightning and the carbon in the sky. Could you elaborate?
@@ -795,7 +795,7 @@ All right, on that note, we've got a pause. Top of the hour. You're listening to
 Back now to Dave Talbott. Dave, we were talking about the vilification of Velikovsky, and when did- do you think that regular science and scientists vilified Velikovsky because his theories seemed to validate biblical explanations?
 
 [01:17:00] Dave Talbott:  
-I do think that that was one of the reasons, and they said so explicitly. I think there were other reasons as well. I think every leading scientist of the day was entrenched in a framework that had had existed by inertia for many many decades, and life's work was invested in those theoretical frameworks. Textbooks were written, classes were taught, with these theoretical frameworks leading the way.
+I do think that that was one of the reasons, and they said so explicitly. I think there were other reasons as well. I think every leading scientist of the day was entrenched in a framework that had existed by inertia for many many decades, and life's work was invested in those theoretical frameworks. Textbooks were written, classes were taught, with these theoretical frameworks leading the way.
 
 Velikovsky was proposing to remove the rug entirely, and they just felt that that was completely untenable, and it was just too preposterous to even take the time to read. So the denunciations of Velikovsky generally were written by scientists who had not even read his book. That's how horrendous that controversy really was.
 

@@ -1034,7 +1034,7 @@ Now imagine when all of a sudden you get a solar flare, and the increased pressu
 Right.
 
 [01:37:08] James McCanney:  
-So that's when you get storm activity, and you can see this. So I look at the sun at SOHO, and by the way, when we we had a short conversation before the show about your ham radio operation there in the last few weeks, I took a close look at the solar conditions.
+So that's when you get storm activity, and you can see this. So I look at the sun at SOHO, and by the way, when we had a short conversation before the show about your ham radio operation there in the last few weeks, I took a close look at the solar conditions.
 
 [01:37:27] Art Bell:  
 Oh, let me tell you, brother, it's brutal.
@@ -1540,7 +1540,7 @@ Right, exactly. But where were the fern forests that grew under the oceans? We h
 All right. Having said that, you still haven't told us how it came from.
 
 [02:20:23] James McCanney:  
-Okay. Yes, but the situation is that hydrocarbons are very much a part of comet tails, and the big comets, not the little poufy ones like Halley's or Hale-Bopp, was a significant comet and would have had significant amount of hydrocarbons in the tail. But the really big comets, which have frequented this solar system and which have encountered Earth on past occasions, and in fact have have been the source of the oil. In fact, are if you listen to any account of the ancient texts, including many people believe in the Bible, the Old Testament, the rain of brimstone and fire, the naphtha-that's where the word naphtha originally came from-pouring in from outside the planet and being ignited by the rocks, the meteor streams that came in at the same time. And so, literally, the hydrocarbons came in from outer space. They form from the hydrogen and carbon atoms, which are freely floating throughout our solar system, and are part of my comet model, which says that the material in the comet tail is being attracted to the comet nucleus. See, what we have not experienced in this solar system is a really big comet, and frankly, I hope we don't. But if we do, you will see this kind of thing.
+Okay. Yes, but the situation is that hydrocarbons are very much a part of comet tails, and the big comets, not the little poufy ones like Halley's or Hale-Bopp, was a significant comet and would have had significant amount of hydrocarbons in the tail. But the really big comets, which have frequented this solar system and which have encountered Earth on past occasions, and in fact have been the source of the oil. In fact, are if you listen to any account of the ancient texts, including many people believe in the Bible, the Old Testament, the rain of brimstone and fire, the naphtha-that's where the word naphtha originally came from-pouring in from outside the planet and being ignited by the rocks, the meteor streams that came in at the same time. And so, literally, the hydrocarbons came in from outer space. They form from the hydrogen and carbon atoms, which are freely floating throughout our solar system, and are part of my comet model, which says that the material in the comet tail is being attracted to the comet nucleus. See, what we have not experienced in this solar system is a really big comet, and frankly, I hope we don't. But if we do, you will see this kind of thing.
 
 [02:21:54] Art Bell:  
 So you are contending then that oil, petroleum, got in our ground as a result of cometary comets impacting Earth.
@@ -1694,7 +1694,7 @@ Yes, sir.
 All right. My question is this: This is going back to the beginning of your program. It has to do with Tesla and broadcast power. What do you, or possibly your guest, think about the fact that maybe I see this on television on the network news? The guys walking around with these floppy antennas on their backs. Do you think that perhaps there might be some broadcast power at like 30 cycles per second that is powering those devices that they're working with?
 
 [02:27:44] Art Bell:  
-What guys are are you talking about?
+What guys are you talking about?
 
 [02:27:46] Caller 9 (Jamie):  
 Well, the gentlemen they're walking around. They're communication specialists, and they have these floppy antennas on their backs.

@@ -920,7 +920,7 @@ It's a it's a shocking amount that they develop every every year. First of all, 
 See, that's good. You just stopped a bunch of 18-year-olds from packing from your earlier statement.
 
 [01:08:06] Bryce Zabel:  
-Well, first of all, you know, you sort of have to get in the club to be one of the people that they want to sort of trust, you know, writing a pilot for a TV series because it's a very it's a it requires a whole list of skills that are are learned skills about what it takes to meet these crushing deadlines and to keep the thing on and the networks are investing so and sort of the studios investing so much money in television especially our television can we can't afford to take too many chances.
+Well, first of all, you know, you sort of have to get in the club to be one of the people that they want to sort of trust, you know, writing a pilot for a TV series because it's a very it's a it requires a whole list of skills that are learned skills about what it takes to meet these crushing deadlines and to keep the thing on and the networks are investing so and sort of the studios investing so much money in television especially our television can we can't afford to take too many chances.
 
 [01:08:35] Art Bell:  
 Yeah, can we ask about that?

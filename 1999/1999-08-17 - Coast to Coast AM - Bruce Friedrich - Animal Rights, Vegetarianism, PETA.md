@@ -3604,7 +3604,7 @@ Good evening, Art.
 Good evening.
 
 [03:24:02] Caller 21:  
-It's interesting catching the last few hours. I think that you know moderation hydrogenated fat. How essentially that I'm sorry that that can maintain its viscosity in the bloodstream. This is something I think we ought to be more concerned about. I mean, you see, essentially a lot of our blood vessel and cardiovascular problems have have come up as we have increased our intake of hydrogenated fats.
+It's interesting catching the last few hours. I think that you know moderation hydrogenated fat. How essentially that I'm sorry that that can maintain its viscosity in the bloodstream. This is something I think we ought to be more concerned about. I mean, you see, essentially a lot of our blood vessel and cardiovascular problems have come up as we have increased our intake of hydrogenated fats.
 
 [03:24:32] Art Bell:  
 Yeah, I know.

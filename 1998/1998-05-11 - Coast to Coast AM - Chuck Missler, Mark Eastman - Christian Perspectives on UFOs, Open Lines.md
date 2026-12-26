@@ -1912,7 +1912,7 @@ But he said that we could become perfect. We could go be like him.
 Well, I'm not there yet. Maybe you are.
 
 [02:36:43] Caller 11:  
-No, but okay. But this is tying into what the doctors I believe are are talking about, and I don't even know if they've even gotten it to this point. I have never seen a UFO. I've
+No, but okay. But this is tying into what the doctors I believe are talking about, and I don't even know if they've even gotten it to this point. I have never seen a UFO. I've
 
 [02:36:56] Art Bell:  
 Well, I'm not sure of the. I'm not grasping the nature of your question.

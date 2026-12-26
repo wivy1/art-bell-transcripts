@@ -318,7 +318,7 @@ All right, Budd. Listen, point is we're at the bottom of the hour right now, so 
 From the Kingdom of Nye, this is Dreamland with Art Bell on the CBC Radio Network.
 
 [00:24:36] Art Bell:  
-Another Sunday night, another Dreamland. My guest is Bob Budd Hopkins, and he really ought not need anybody's introduction, and really doesn't. He is the nation's premier UFO investigator, author of Intruders and Missing Time, and talks about all that sort of thing. And he's telling us now about a fascinating case, actually, involving somebody up high who's had an experience, an apparent abduction, and has been interviewed recently by 48 Hours. And Budd, I want to ask you about 48 Hours. Have you noticed any sort of sea change, Budd, in the way 48 Hours and other programs are are coming at you? In other words, are they more serious about the subject?
+Another Sunday night, another Dreamland. My guest is Bob Budd Hopkins, and he really ought not need anybody's introduction, and really doesn't. He is the nation's premier UFO investigator, author of Intruders and Missing Time, and talks about all that sort of thing. And he's telling us now about a fascinating case, actually, involving somebody up high who's had an experience, an apparent abduction, and has been interviewed recently by 48 Hours. And Budd, I want to ask you about 48 Hours. Have you noticed any sort of sea change, Budd, in the way 48 Hours and other programs are coming at you? In other words, are they more serious about the subject?
 
 [00:25:21] Budd Hopkins:  
 Absolutely, Budd. I don't think there's any doubt about it. And I believe that this really began. The change began back in '87, because it was the simultaneous appearance of my book *Intruders* through Random House, Whitley Strieber's book *Communion* through Morrow, and *Light Years* by Gary Kinder. I've forgotten the publication, the publisher, but it was a major publisher. Three books came out at the same time, taking the subject very seriously, and they were published by major publishing houses. And at that point, there was just no way that the press could totally ignore this. And things began to change at that time. I was favorably reviewed in the New York Times, in the Washington Post, in places like that. 20/20 did a piece, and so forth. Plus, you know, lots of other things.
@@ -1361,7 +1361,7 @@ And the very next shot, she was all she was back in bed with the two children, b
 That gives me the heebie-jeebies.
 
 [01:41:02] Budd Hopkins:  
-Now that means that that camera had stopped. Whether this was, but it was shut off at the source, or whether the power was was interrupted, and it was off for the time that the abduction evidently took place, and so when she was placed back in bed-this is all speculation-but when she was placed back in bed with the children, and the UFO left and the power resumed, the camera just started going again.
+Now that means that that camera had stopped. Whether this was, but it was shut off at the source, or whether the power was interrupted, and it was off for the time that the abduction evidently took place, and so when she was placed back in bed-this is all speculation-but when she was placed back in bed with the children, and the UFO left and the power resumed, the camera just started going again.
 
 But here you have an impossibility. There was no way that the film could have stopped and started this way without somebody doing it or some interruption to the power supply. All right. Otherwise, she would have filmed herself getting in bed.
 
@@ -1544,7 +1544,7 @@ But you send me a letter and with your name, address, and maybe I can give you a
 All right, good. Thanks very much. Please do that, caller. And Budd, there are a lot of plane crashes-not a lot, but a significant number-and of course, car crashes. And I guess I want to ask: Could some of them be the result of some sort of time loss and improper recovery?
 
 [01:50:33] Budd Hopkins:  
-Well, things like that could happen. You know, I obviously the aftereffects of these experiences are are unfortunate enough just psychologically that I hate to suggest even more possible problems to people, but things have happened.
+Well, things like that could happen. You know, I obviously the aftereffects of these experiences are unfortunate enough just psychologically that I hate to suggest even more possible problems to people, but things have happened.
 
 I did look into an automobile accident once that seems to actually a couple of that seem to have had causes related to this, where it would seem nothing was done deliberately, but in one case it seems the car was stopped and the people were switched off or taken, and then the car was started up before the people were fully conscious and an accident occurred.
 

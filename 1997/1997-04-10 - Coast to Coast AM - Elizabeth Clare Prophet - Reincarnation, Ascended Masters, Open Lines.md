@@ -35,7 +35,7 @@ Egypt.
 In Egypt, and there I was, four years old, still. But I was in a different life, and I knew was I was in a different life. And there were people around me. There was a governess or an attendant, and I was flipping the sand through my fingers. And after I was there for a while and got a hold of where I was and what I was doing, I came back, almost on those clouds, back to my play yard, back to my sandbox. And when I collected myself, I ran up to the back door and I called my mother and I said, "This is what has happened to me. Please explain it to me. What did happen to me?" And because I had a wise mother, she did not deny me. She told me, in very simple terms, that I had remembered a past life. So that was the beginning of my understanding that I had a mission. Thirty three hundred years before, I had lived in Egypt. In that life, at the time of Echnaton, and I recalled it, and I also saw very clearly, in Mark Prophet, my late husband, the very same profile of Echnaton.
 
 [00:05:13] Art Bell:  
-Elizabeth, can you recall when you were in Egypt? Can you recall a physical form? Can you recall, in other words, was was it with the clarity of a conscious experience in the here and now, or was there something different about it?
+Elizabeth, can you recall when you were in Egypt? Can you recall a physical form? Can you recall, in other words, was it with the clarity of a conscious experience in the here and now, or was there something different about it?
 
 [00:05:30] Elizabeth Clare Prophet:  
 It was very concrete. It was as simple as sand flowing between your fingers. I was just as real and concrete and physical in my own sense of it, at least. And there there was just nothing to it. It was as easy as it was soul travel when I knew nothing about soul travel and the word hadn't even been coined.
@@ -110,13 +110,13 @@ It is not endless. We come to this world, and this world is a schoolroom. We lea
 There are a lot of obvious questions about reincarnation, and I guess they're answered by karma. But I've never fully understood them. For example, it seems as though people in this life, a lot of them, the bad guys, get to live long, luxurious, wealthy lives and a lot of poor people who are do-gooders seem to suffer, and they are the poor and the starving all over the world. It just sort of doesn't make sense to me.
 
 [00:12:15] Elizabeth Clare Prophet:  
-Well, Paul says, "God is not mocked; whatsoever a man soweth, that shall he also reap." And what we are doing and what we are seeing is, we are reaping the good and the bad of our past lives, and we are sowing again, hopefully for a better harvest. And because we do not see that these power people are Themselves have a tremendously heavy karma, and that God is dealing with them, then we begin to feel well. God is unjust. Whereas, if you take the poor people in the world who have nothing, they have a certain karma that they are working through also, and we can help them by our love, by sending them food, clothing, and so forth. I mean, we are here to help the poor, and we have to realize that this power elite, a certain part of it, is is not even the type of people that that most people are on Earth. These these are are powerful beings that are fallen angels that move on the left side, the left side of the coin, if you will have it.
+Well, Paul says, "God is not mocked; whatsoever a man soweth, that shall he also reap." And what we are doing and what we are seeing is, we are reaping the good and the bad of our past lives, and we are sowing again, hopefully for a better harvest. And because we do not see that these power people are Themselves have a tremendously heavy karma, and that God is dealing with them, then we begin to feel well. God is unjust. Whereas, if you take the poor people in the world who have nothing, they have a certain karma that they are working through also, and we can help them by our love, by sending them food, clothing, and so forth. I mean, we are here to help the poor, and we have to realize that this power elite, a certain part of it, is is not even the type of people that that most people are on Earth. These these are powerful beings that are fallen angels that move on the left side, the left side of the coin, if you will have it.
 
 [00:13:27] Art Bell:  
 Oh,
 
 [00:13:27] Elizabeth Clare Prophet:  
-And they come to an end, and that's why John the Baptist went out into the wilderness and and called them a generation of vipers. Who hath warned you, you know, to to come out here when you have done all these these evil wrongs? So John the Baptist was was challenging them all the way. But what what the children of God have to become is sons of God, and to look for the empowerment of God to ultimately challenge these fallen ones who move in our midst to control the monies of our institutions of our countries and do manipulate society.
+And they come to an end, and that's why John the Baptist went out into the wilderness and and called them a generation of vipers. Who hath warned you, you know, to to come out here when you have done all these these evil wrongs? So John the Baptist was challenging them all the way. But what what the children of God have to become is sons of God, and to look for the empowerment of God to ultimately challenge these fallen ones who move in our midst to control the monies of our institutions of our countries and do manipulate society.
 
 [00:14:06] Art Bell:  
 Is there a war going on now?
@@ -1559,7 +1559,7 @@ Reincarnation has made sense to me for a long time, sir. A long time prior to ta
 Right.
 
 [02:03:19] Art Bell:  
-But I, I think reincarnation is certainly a possibility. What about you?
+But I think reincarnation is certainly a possibility. What about you?
 
 [02:03:25] Caller 16:  
 Well, I mean, I'm convinced there's reincarnation. I've had some interesting experiences, like with memories and, and especially other countries. You know, I had this vision, a waking vision, laying in bed, of a scene in India, and there was sitar music in my ears. You have to remember, I'm not asleep here; I'm meditating, and I see a scene in a restaurant. And I know nothing about India, but I know where I am, and I've never eaten in an Indian restaurant. That weekend, I made sure to go to one.
@@ -1661,7 +1661,7 @@ Well, I just wanted to set that straight. But in any case, you know, their freed
 That's right
 
 [02:14:44] Caller 18 (Bob):  
-And she has this common belief but anyway on the visit to the ranch we my wife and I were were especially impressed by their teaching of the children they had they're making do the best they can with you know the resources they have and we had an opportunity to visit there. There, they had converted some mobile homes into classrooms, and we visited several grades. And they use a Montessori instruction system. Right.
+And she has this common belief but anyway on the visit to the ranch we my wife and I were especially impressed by their teaching of the children they had they're making do the best they can with you know the resources they have and we had an opportunity to visit there. There, they had converted some mobile homes into classrooms, and we visited several grades. And they use a Montessori instruction system. Right.
 
 [02:15:18] Art Bell:  
 So you really got a pretty good look.

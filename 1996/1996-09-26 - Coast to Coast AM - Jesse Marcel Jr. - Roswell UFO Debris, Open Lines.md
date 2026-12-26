@@ -380,7 +380,7 @@ Yeah, those were his words, and that was when I was talking to him. I know it wa
 Yeah, November, December, 1980.
 
 [00:20:41] Art Bell:  
-Did he ever tell you how many had had been involved in that cleanup?
+Did he ever tell you how many had been involved in that cleanup?
 
 [00:20:44] Jesse Marcel Jr.:  
 No, I'm not sure he knew.
@@ -950,7 +950,7 @@ As Matter of fact, I want to communicate with him.
 All right. Well, he'll be here tomorrow night, so call in. Yeah, but
 
 [01:08:37] Caller 4 (Mallory Cross):  
-I've been calling you for one hour and one half every few seconds to get through, and that's why I called you. That's why I want you at least or somebody to have have a way that Hancock can can can contact me because I have another book about the. Okay. Well, you heard about the stones in Ica, Peru, that have engravings on them from the time of the dinosaurs?
+I've been calling you for one hour and one half every few seconds to get through, and that's why I called you. That's why I want you at least or somebody to have a way that Hancock can can can contact me because I have another book about the. Okay. Well, you heard about the stones in Ica, Peru, that have engravings on them from the time of the dinosaurs?
 
 [01:08:59] Art Bell:  
 Yes. Yes, I have.

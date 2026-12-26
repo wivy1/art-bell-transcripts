@@ -1751,7 +1751,7 @@ And I think that we have a situation now where there's too much specialization. 
 And you know, sir, it just occurred to me. I've been around now as long as a quarter as long as the country.
 
 [01:47:41] Caller 21 (Mike):  
-Yeah, well, I'm 10 years behind you, and before you move on to your next caller, I kind of wanted to know what what's going to happen to me in my 40s, based on what happened to you in your 40s. How did you change between 40 and 50?
+Yeah, well, I'm 10 years behind you, and before you move on to your next caller, I kind of wanted to know what's going to happen to me in my 40s, based on what happened to you in your 40s. How did you change between 40 and 50?
 
 [01:47:55] Art Bell:  
 Oh, now that is a deep question, and the answer is that I'm a much better person than I was at forty, and a much better person than I was at twenty. And when I was sixteen, I was just pure hell. So I am getting a little better in a lot of ways.

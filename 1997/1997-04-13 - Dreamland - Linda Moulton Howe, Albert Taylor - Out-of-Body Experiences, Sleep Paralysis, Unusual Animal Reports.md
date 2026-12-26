@@ -427,7 +427,7 @@ Somewhat, yes.
 Is this the kind of thing we're talking about?
 
 [00:50:18] Albert Taylor:  
-I would say so, yes, yes, and and I would say that each one of us are are in the process of becoming this particular type of guide and and even more. Some of us, all of us, will experience this type of thing
+I would say so, yes, yes, and and I would say that each one of us are in the process of becoming this particular type of guide and and even more. Some of us, all of us, will experience this type of thing
 
 [00:50:31] Art Bell:  
 Eventually. Eventually, some
@@ -1393,7 +1393,7 @@ You would have to know her personally, and she would have to have left some kind
 All right, that's a good answer. That's a good answer. I just had to ask. And there's one other question. This comes from Daryl in Los Angeles.
 
 [02:05:27] Art Bell:  
-Huh. Has has Albert ever been tempted not to come back?
+Huh. Has Albert ever been tempted not to come back?
 
 [02:05:36] Albert Taylor:  
 Well, I have. I have. You mean permanently? No. I have definitely tried to stay out longer than was allotted to me. But even though I wanted to stay out longer because it was it's the most fun you could possibly ever imagine, my body still recalled me. Your body's going to call you back after a certain amount of time, no matter what you want to do.

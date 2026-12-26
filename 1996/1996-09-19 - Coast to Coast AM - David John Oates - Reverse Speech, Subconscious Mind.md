@@ -1667,7 +1667,7 @@ Let's take the word kook. You know, that's what that caller said. Sometimes you 
 Amazing.
 
 [01:50:51] Art Bell:  
-I wouldn't know how to respond to that. Then he goes on to say, or maybe he's just about to declare Mars. a national monument. I think about it was Charles Watson. That is right, isn't it? Turner Diary. Somebody else helped me out there. Charles Watson, I think, was was correct. A very provocative interview and worth doing because it did reveal the nature of the man. Now I would not attempt to render to you my impression. I just it wasn't necessary. If you heard the interview, which unfortunately you obviously did not, you would have garnered some knowledge on the subject of that man. Wildcard line, you're on the air. Hi.
+I wouldn't know how to respond to that. Then he goes on to say, or maybe he's just about to declare Mars. a national monument. I think about it was Charles Watson. That is right, isn't it? Turner Diary. Somebody else helped me out there. Charles Watson, I think, was correct. A very provocative interview and worth doing because it did reveal the nature of the man. Now I would not attempt to render to you my impression. I just it wasn't necessary. If you heard the interview, which unfortunately you obviously did not, you would have garnered some knowledge on the subject of that man. Wildcard line, you're on the air. Hi.
 
 [01:51:42] Caller 3 (Bennett):  
 Good morning. My name is Bennett. I'm calling from Warner Robins, Georgia.

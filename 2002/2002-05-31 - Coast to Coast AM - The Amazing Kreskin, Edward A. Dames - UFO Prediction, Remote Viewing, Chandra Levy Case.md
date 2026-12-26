@@ -515,7 +515,7 @@ Well, when when it was first discovered, I said, Hey, look at this. Major Dames 
 Right.
 
 [00:36:46] Art Bell:  
-But then the chief of police there started talking about, well, how did the body get here? And he he suggested himself the possibility that the body had been moved because they just couldn't miss it. That many times going over it with dogs that look for human remains, it just isn't probable that they missed it.
+But then the chief of police there started talking about, well, how did the body get here? And he suggested himself the possibility that the body had been moved because they just couldn't miss it. That many times going over it with dogs that look for human remains, it just isn't probable that they missed it.
 
 [00:37:06] Caller 7:  
 But later they suggested that it was moved. It was not moved.
@@ -988,7 +988,7 @@ No nuclear war. Yeah.
 You don't happen to know, Ed, do you? I've been asking everybody if all of the nuclear weapons, supposing your scenario didn't play out and all the worst happened, and all these nuclear weapons were exchanged, how much dirty radiation would get into the jet stream, and how serious would it be? What would be delivered here in North America? How potentially serious it could be for us? Selfish, selfish question, I know, but a lot of Americans would like to know.
 
 [01:17:05] Edward A. Dames:  
-I don't have the that kind of calculation. I don't know. That's the kind of stuff that Carl Sagan used to do, and others like him and I. I don't have the, but I know it would be. It would be very, it would be extremely damaging to Asia and to East Asia. Extremely damaging because the plume from all that radiation, even even if a couple of large weapons were, were detonated, would would do a lot of damage. I don't think if we had two weapon, two or three weapons that were were detonated that we'd really suffer any real long term, heavy consequences in North America. Right. But but they certainly wouldn't stop Asia.
+I don't have the that kind of calculation. I don't know. That's the kind of stuff that Carl Sagan used to do, and others like him and I. I don't have the, but I know it would be. It would be very, it would be extremely damaging to Asia and to East Asia. Extremely damaging because the plume from all that radiation, even even if a couple of large weapons were, were detonated, would would do a lot of damage. I don't think if we had two weapon, two or three weapons that were detonated that we'd really suffer any real long term, heavy consequences in North America. Right. But but they certainly wouldn't stop Asia.
 
 [01:17:48] Art Bell:  
 Well, I hear numbers ranging up to 150 on one side and quite a lower number on the Pakistani side. But that's still a lot of weapons.
@@ -1420,7 +1420,7 @@ Yeah, it's going to make a lot. It's dicey. It's dicey because you know lots of 
 Here's the one good thing. I mean, if something as horrible as this happened, and our atmosphere would survive, and we could survive by being underground, and we had three months, a warning, we could dig lots of holes.
 
 [01:47:00] Edward A. Dames:  
-Yeah, you could, but remember, it's going to take a while to rebuild infrastructure, and a lot of the places that are are hit by those kinds of winds, and you've got a Mad Max scenario in a lot of spots. So it's important to have a lot of fresh water.
+Yeah, you could, but remember, it's going to take a while to rebuild infrastructure, and a lot of the places that are hit by those kinds of winds, and you've got a Mad Max scenario in a lot of spots. So it's important to have a lot of fresh water.
 
 [01:47:15] Art Bell:  
 Boy, there goes my tower.
@@ -1822,7 +1822,7 @@ No, no, I don't think's going to pull anything with it because what we're seeing
 You know though, Ed, it's it is interesting, Ed, because I think late science news tells us that relatively small objects like asteroids, a high percentage of the time, have companions that are orbiting them. So what he's suggesting is something that mass that magnitude would probably carry with it a lot of stuff.
 
 [02:11:39] Edward A. Dames:  
-Yeah, we're just not picking that up. Art, it's clean. It's clean. It's like radiation. When CIA used to ask us to go and check out a place that they wanted to go into and see how hot it was, and it's the way a remote viewer perceives radiation. You know, there's something dangerous there, but you can't put your finger on it. It's sort of like a green pressure or whatever. Same thing here. When we're not picking up any any physical particles, and and just this big gravitational pressure wave. And on the first question, our instruments now are are increasingly sophisticated, so we pick up things we've never seen before, too. A good example is this soft X ray emitter, periodic emitter on Jupiter that you asked us to look at. Oh,
+Yeah, we're just not picking that up. Art, it's clean. It's clean. It's like radiation. When CIA used to ask us to go and check out a place that they wanted to go into and see how hot it was, and it's the way a remote viewer perceives radiation. You know, there's something dangerous there, but you can't put your finger on it. It's sort of like a green pressure or whatever. Same thing here. When we're not picking up any any physical particles, and and just this big gravitational pressure wave. And on the first question, our instruments now are increasingly sophisticated, so we pick up things we've never seen before, too. A good example is this soft X ray emitter, periodic emitter on Jupiter that you asked us to look at. Oh,
 
 [02:12:19] Art Bell:  
 Oh yes, yes, yes, yes.

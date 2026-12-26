@@ -1094,7 +1094,7 @@ Yes, it is.
 I witnessed the birth of my son as well. Huh. And it's there's nothing to compare to it, is there?
 
 [01:27:33] Caller 14 (Mike):  
-No, there isn't actually, and there's no nobody can tell you what it's like, and nobody can prepare you for what what's there to come. I just thought I'd spread some good news. One question I'd like to ask you, though.
+No, there isn't actually, and there's no nobody can tell you what it's like, and nobody can prepare you for what's there to come. I just thought I'd spread some good news. One question I'd like to ask you, though.
 
 [01:27:45] Art Bell:  
 Sure.

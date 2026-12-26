@@ -412,7 +412,7 @@ Yes.
 What what did they what did they tell you? In other words, did they say, "Look here, keep your mouth shut," or the equivalent thereof, or what did they say?
 
 [00:22:28] Robert Salas:  
-Yes, it was classified. The, the by the way, the when we debriefed to our commander, he was just as shocked as we are. We were at the incident. So I know it was not a an exercise of any kind. We lost to alert at least 15 weapons. And that would not have and that would not have been an exercise. I mean, we would not have have deliberately been unable to launch ten of our nuclear missiles just for some exercise. So, and we were never we never briefed or debriefed actually on anything that happened after that regarding this incident. But yes, it was classified.
+Yes, it was classified. The, the by the way, the when we debriefed to our commander, he was just as shocked as we are. We were at the incident. So I know it was not a an exercise of any kind. We lost to alert at least 15 weapons. And that would not have and that would not have been an exercise. I mean, we would not have deliberately been unable to launch ten of our nuclear missiles just for some exercise. So, and we were never we never briefed or debriefed actually on anything that happened after that regarding this incident. But yes, it was classified.
 
 [00:23:24] Art Bell:  
 So the great cone of silence descended after your debriefing.
@@ -520,7 +520,7 @@ Well, I've also done one with Sightings.
 Sightings.
 
 [00:32:12] Robert Salas:  
-And that should be be aired. probably around the first part of next year.
+And that should be aired. probably around the first part of next year.
 
 [00:32:18] Art Bell:  
 Ah, so we're out ahead of Sightings. Good. Listen, the documents that you got back from the Freedom of Information request that you made-right-are those available?
@@ -556,7 +556,7 @@ Yeah. This is the just one paragraph, the only paragraph that mentions anything 
 Well, how do you account for that? In other words, people did see them.
 
 [00:33:40] Robert Salas:  
-Absolutely. And so this is just a plain indication that the Air Force was covering this whole thing up, even even in it. And this document was classified, and even in this classified document, they were covering up the fact that many many airmen saw these UFOs, and these UFOs were reported to us officers in the capsules, and we reported them to our commanders, and at no time were were our stories disproven in any way. So, what else can I say?
+Absolutely. And so this is just a plain indication that the Air Force was covering this whole thing up, even even in it. And this document was classified, and even in this classified document, they were covering up the fact that many many airmen saw these UFOs, and these UFOs were reported to us officers in the capsules, and we reported them to our commanders, and at no time were our stories disproven in any way. So, what else can I say?
 
 [00:34:20] Art Bell:  
 Yeah. All right. Another avenue of underlining what you've said here would be to get some of the others to come forward.

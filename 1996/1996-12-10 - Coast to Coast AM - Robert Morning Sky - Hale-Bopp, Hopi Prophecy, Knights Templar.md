@@ -338,7 +338,7 @@ Exactly.
 Clearly, other photographs, many now, have shown something else there. So it's dueling photographs. That's what it's come down to.
 
 [00:48:19] Robert Morning Sky:  
-Let me, if I may, I'm going to interrupt the progression here of the Hopi prophecies, and I want to present to you very briefly a scenario, a model that has been presented to us by a gentleman who, at the moment, will remain unnamed, but presented a model to us that suggests how several of the possible anomalies and mysteries around Hale-Bopp are are being handled by this model, they answer it very clearly.
+Let me, if I may, I'm going to interrupt the progression here of the Hopi prophecies, and I want to present to you very briefly a scenario, a model that has been presented to us by a gentleman who, at the moment, will remain unnamed, but presented a model to us that suggests how several of the possible anomalies and mysteries around Hale-Bopp are being handled by this model, they answer it very clearly.
 
 [00:48:47] Art Bell:  
 All right.
@@ -533,7 +533,7 @@ Well, when you unwind all this, as you have this evening, people have a tendency
 We're ignoring the lessons of history, and it's sad to say that that's probably true. I know that I am just turning the half century mark here, and I'm finding that even the two or three generations of young folks that are here are ignoring the history, the lessons that we learned in World War II, and even in Vietnam. There there are young folks out there who are voting, who have families, who are trying to conduct their lives, who truly have, if any, they have a vague memory of what occurred in Vietnam. Most of them don't know what happened in World War II, and so even in our own brief lifetimes, we can see that the lessons of history are either being ignored or they're just not valid. They're just not important enough. And there's that old cliche that those who ignore history are doomed to repeat it. And that's precisely why I am hoping that we can put this information out and say, look, these are what the documents tell us. These are what the records say. You make the choice, folks, because my family and I we're preparing. We have some ideas of what's going to happen. We could probably, as I say, go on for hours.
 
 [01:24:02] Art Bell:  
-Well, maybe we will. But I, I want to say this to you. I'm in a chat room right now, on America Online, in their Grassy Knoll chat room in the ParaScope area, and somebody typed a little while ago, all this stuff that you're, Robert Morning Sky, is saying, probably get you killed.
+Well, maybe we will. But I want to say this to you. I'm in a chat room right now, on America Online, in their Grassy Knoll chat room in the ParaScope area, and somebody typed a little while ago, all this stuff that you're, Robert Morning Sky, is saying, probably get you killed.
 
 [01:24:17] Robert Morning Sky:  
 Well, I, I don't intend to go out for an evening jog again like I did last summer. I'm not going to get into any arguments with any automobiles. Certainly, there are some topics that I will not discuss.

@@ -3084,7 +3084,7 @@ Why? I mean, as far as Courtney Brown's credibility goes.
 Well, a lot of people are lazy, and they'll probably just get it because it's free and not want to spend a hundred or so, one hundred and fifty or so dollars for video from Ed Dames.
 
 [03:07:52] Art Bell:  
-Well, according to Ed Dames, Courtney Brown's protocols are flawed, and according to Courtney Brown, Courtney Brown's protocols are are flawed.
+Well, according to Ed Dames, Courtney Brown's protocols are flawed, and according to Courtney Brown, Courtney Brown's protocols are flawed.
 
 [03:08:02] Caller 46:  
 That's true. I was just wondering if you were going to have him back on the show, and I think you should have.

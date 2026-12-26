@@ -2004,7 +2004,7 @@ I know. I've had several faxes, and
 Oh,
 
 [03:07:46] Art Bell:  
-I've been sort of trying to get enough of them to be sure that I've got something going here. But I am hearing that the chupacabra stories are are coming out again.
+I've been sort of trying to get enough of them to be sure that I've got something going here. But I am hearing that the chupacabra stories are coming out again.
 
 [03:07:54] Caller 13 (Sandy):  
 Well, in this case, in this particular case, the man was in the front part of his yard, and he heard something screaming, and he knew it was a sheep. So he ran to the backyard and saw one of his sheep on the ground. Chupacabra had the other sheep in his hand; he was drilling them, boring a hole in it. And the man went after him with a saber.

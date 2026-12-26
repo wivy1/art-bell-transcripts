@@ -1229,7 +1229,7 @@ True, but
 I have no problem.
 
 [01:25:40] Caller 7:  
-If you knew the person had had taken a life.
+If you knew the person had taken a life.
 
 [01:25:45] Art Bell:  
 This is always a terrible question for an attorney. Let me ask you, Debbie. Would you say that you have more ethics as a witch than you do as an attorney?
@@ -1609,7 +1609,7 @@ Oh dear goddess. Dear goddess. I think I'm probably not quite that bad, Matthew.
 Well, I sort of like you, but I wished you would come to the truth. Come to the Lord; it is not too late.
 
 [01:42:50] Debbie Anderson:  
-I come to the Lord and the lady. I play both sides of the street. I don't see deity as only masculine or only feminine. So I, I think I have the best of both worlds, really.
+I come to the Lord and the lady. I play both sides of the street. I don't see deity as only masculine or only feminine. So I think I have the best of both worlds, really.
 
 [01:43:04] Art Bell:  
 How about that, Matthew?

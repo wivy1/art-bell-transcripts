@@ -710,7 +710,7 @@ Hello. Hi, Art. Hi. Come to Mesa, Frances. So I'll vote for mayor for you over t
 You're in Mesa, huh?
 
 [00:51:33] Caller 2:  
-Right. I, I saw the lights, and at the time I didn't think anything of them much. It wasn't seven, ten days later when I saw something on the news-a clip talking about it-and I thought, well, that must have been those lights I saw, and but at the time I didn't think anything about it. The only unusual thing was I didn't hear any noise. What I thought it was, I'd stepped outside in the backyard to check out Hale-Bopp for the last one of the last times, because it was starting to fade away at that time. In the northwest sky where I was looking for the comet, I saw the lights about five to seven. And at the time, it appeared to me as National Guard copters, which usually fly on the weekends, which we see all the time in a formation. So that's what I thought it was. The unusual thing for me was that it was at night, which I usually don't see them at night, and there was no noise at all. But it wasn't odd enough for me to even tell anybody about it.
+Right. I saw the lights, and at the time I didn't think anything of them much. It wasn't seven, ten days later when I saw something on the news-a clip talking about it-and I thought, well, that must have been those lights I saw, and but at the time I didn't think anything about it. The only unusual thing was I didn't hear any noise. What I thought it was, I'd stepped outside in the backyard to check out Hale-Bopp for the last one of the last times, because it was starting to fade away at that time. In the northwest sky where I was looking for the comet, I saw the lights about five to seven. And at the time, it appeared to me as National Guard copters, which usually fly on the weekends, which we see all the time in a formation. So that's what I thought it was. The unusual thing for me was that it was at night, which I usually don't see them at night, and there was no noise at all. But it wasn't odd enough for me to even tell anybody about it.
 
 [00:52:32] Art Bell:  
 Let me ask you this, caller.
@@ -934,7 +934,7 @@ Absolutely not. And where I've seen in the sky moving airplanes, things of that 
 Okay? Well, this is a major sighting. Does it bother you that the mayor of your city, and the air force base adjacent to where you live, don't seem to be interested?
 
 [01:07:56] Caller 4 (Kurt):  
-Well, my feeling on the whole thing was was astonishment because I really did not hear any hubbub about it the next day. My work, my colleagues at work, had not heard about it, and then I brought it to their attention after I heard your conversation with Mr. Davenport, and no one at work had heard about this. And then all of a sudden, and I recently wrote my father a letter, and I told him. I said, "It really bugs me that I just did not drive directly towards those lights to find out what the hell they were, because I was actually too far south of the lights. They were not immediately above me."
+Well, my feeling on the whole thing was astonishment because I really did not hear any hubbub about it the next day. My work, my colleagues at work, had not heard about it, and then I brought it to their attention after I heard your conversation with Mr. Davenport, and no one at work had heard about this. And then all of a sudden, and I recently wrote my father a letter, and I told him. I said, "It really bugs me that I just did not drive directly towards those lights to find out what the hell they were, because I was actually too far south of the lights. They were not immediately above me."
 
 [01:08:33] Art Bell:  
 Well, do us all a favor and contact Frances Barwood. She's in the Phoenix directory.
@@ -1679,13 +1679,13 @@ Yeah, but taxpayers supported public building.
 Okay, well then they should take the entire exhibit out, not just that one which seems to offend Frances, but maybe all of them because maybe all of them would offend some people. Let's not have any exhibits in there. Let's just have an empty room, and that'll be the exhibit: nihilism in the '90s, empty room.
 
 [01:58:45] Art Bell:  
-Well, okay, so then I, I take you back then to Christmas, a cross on a mountain, a nativity scene on public property.
+Well, okay, so then I take you back then to Christmas, a cross on a mountain, a nativity scene on public property.
 
 [01:58:57] Caller 15:  
 Right.
 
 [01:58:58] Art Bell:  
-And I, I know that to remain consistent, you're probably going to tell me that it ought to be allowed on public property, but I'll bet you you've been one of the ones arguing it ought to be removed if, if you're absolutely honest.
+And I know that to remain consistent, you're probably going to tell me that it ought to be allowed on public property, but I'll bet you you've been one of the ones arguing it ought to be removed if, if you're absolutely honest.
 
 [01:59:10] Caller 15:  
 No, I'd be honest with you, Art. You know, sometimes I just look at things like that and I say, you know, it's kind of pretty. I don't have to necessarily read into it as a religious symbol. It's just a series of lights. And speaking of a series of lights,
@@ -3249,7 +3249,7 @@ Mhm.
 And I just darn well know that I am in some form of communication. He note I can noticeably see him relax, his ears come forward, his muscles relax. I just know it. I mean, I just know it. People will think I'm crazy, and I don't care.
 
 [03:15:59] Caller 31:  
-Oh, I agree 100% with you. The other thing I wanted to to be on a more serious note, Art, I haven't been able to listen to you all the time because I, I honestly can't stay awake all night. Has anybody been calling or saying anything about the aura of the planet? I, you know how we have auras and all plant life has auras.
+Oh, I agree 100% with you. The other thing I wanted to to be on a more serious note, Art, I haven't been able to listen to you all the time because I honestly can't stay awake all night. Has anybody been calling or saying anything about the aura of the planet? I, you know how we have auras and all plant life has auras.
 
 [03:16:27] Art Bell:  
 Right.

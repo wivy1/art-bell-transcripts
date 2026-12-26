@@ -451,7 +451,7 @@ At that time, we had been studying these things for many years already, 15 or 17
 
 That was about the same time that Betty and Barney Hill were abducted in New Hampshire, and Betty asked her captors where they were from, and they showed her a star map. And Marjorie Fish, of course, compared the stars' positions in that map. Betty drew a representation of it under hypnosis, and Marjorie compared those with known star patterns, and she thought that maybe they came from the reticulum system, Zeta One or Zeta Two Reticuli.
 
-Well, that explained that particular sighting quite well, but it didn't answer a whole lot of the other questions. For instance, how is it that these people are able to interbreed with us, as they appear to do? Now, why do so many of them look like this? How could there be so many? You know, Jacques Vallée has has estimated that they may have landed here as many as three million times. And if they're all coming from 37 light years away at that other star system, how could that possibly be? And there are lots of other things that it didn't explain, like why do they come more often on Wednesdays than other days, and so forth.
+Well, that explained that particular sighting quite well, but it didn't answer a whole lot of the other questions. For instance, how is it that these people are able to interbreed with us, as they appear to do? Now, why do so many of them look like this? How could there be so many? You know, Jacques Vallée has estimated that they may have landed here as many as three million times. And if they're all coming from 37 light years away at that other star system, how could that possibly be? And there are lots of other things that it didn't explain, like why do they come more often on Wednesdays than other days, and so forth.
 
 [00:44:07] Art Bell:  
 Is that so? They do.
@@ -673,7 +673,7 @@ The second, and of course, the Roswell crash has now been almost a hundred perce
 And though, even though it's sort of an open secret, the fact of the matter is they still don't admit it, and they still laugh it off, and they still deride people who say the kind of things you're saying. So there is a cover-up that continues, even though everybody knows.
 
 [01:02:32] Marc Davenport:  
-Oh, absolutely. But it's interesting, you know, the U-2 spy plane did not exist according to the government years after the thing was was flown and even been captured. The X-71 Blackbird did not exist officially, and in fact, Area 51 does not exist officially. If you try to delve into the official records and find out about that area in Nevada, where these planes were developed, and where now we're talking about the Aurora plane that's Mach seven or something like that is supposedly being developed. They don't even admit that the facility exists.
+Oh, absolutely. But it's interesting, you know, the U-2 spy plane did not exist according to the government years after the thing was flown and even been captured. The X-71 Blackbird did not exist officially, and in fact, Area 51 does not exist officially. If you try to delve into the official records and find out about that area in Nevada, where these planes were developed, and where now we're talking about the Aurora plane that's Mach seven or something like that is supposedly being developed. They don't even admit that the facility exists.
 
 So it is a standard government procedure to lie about things like this. It's standard procedure, and of course you're talking about the people who are injected with radiation. It's common knowledge that the CIA for years gave people LSD. They have our government has
 
@@ -941,7 +941,7 @@ Now that's been seen in that area by many many people. As far as why it's shaped
 Oh yes,
 
 [01:31:09] Marc Davenport:  
-Could be something of our own. You know, if Lazar and others are are telling the truth about the fact that we are reverse engineering these things, then it's very possible that we could have figured out how they work and how to get them to stay in the air, and we could have built our own. Or it could be that these are simply from some different place, as I said once again, millions of different places they could be coming from, or as Carl Sagan would say, billions of different places.
+Could be something of our own. You know, if Lazar and others are telling the truth about the fact that we are reverse engineering these things, then it's very possible that we could have figured out how they work and how to get them to stay in the air, and we could have built our own. Or it could be that these are simply from some different place, as I said once again, millions of different places they could be coming from, or as Carl Sagan would say, billions of different places.
 
 [01:31:39] Art Bell:  
 Do you, by the way, do you have any? I ask a lot of people about Carl Sagan when they mention him. He, of course, has kind of turned, as it were. And what do you think about Mr. Sagan?

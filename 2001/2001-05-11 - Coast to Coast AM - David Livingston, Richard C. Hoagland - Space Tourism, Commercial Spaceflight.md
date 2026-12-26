@@ -824,7 +824,7 @@ Richard.
 Yeah, I guess the two of you go back a ways now.
 
 [01:21:43] Richard C. Hoagland:  
-A little bit. You know, I had really forgotten, David, how that early conversation had had started, and I'm sitting here and I'm thinking, you know, you have to be careful what you do because it might have effects.
+A little bit. You know, I had really forgotten, David, how that early conversation had started, and I'm sitting here and I'm thinking, you know, you have to be careful what you do because it might have effects.
 
 [01:21:58] David Livingston:  
 It sure does. And when we actually met for lunch at that hotel at the UFO conference, and you talked to my kids about creative thinking, and how to analyze and look at things, they got a better education in one hour at lunch with you than they've ever had in school, and you opened their minds to a way of looking at what they're being taught and what they read and what they see. And my kids were pretty young at the time, and I remember telling you, "You should be a teacher because you really can open people's minds to whatever the topic is."

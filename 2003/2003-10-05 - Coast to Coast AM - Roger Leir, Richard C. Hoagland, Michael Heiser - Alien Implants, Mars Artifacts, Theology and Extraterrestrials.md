@@ -11,7 +11,7 @@ From the high desert and the great American Southwest, I bid you all good evenin
 Nice to be with you again, Art.
 
 [00:03:59] Art Bell:  
-Great to have you. We're going to have to treat this, though. I know the claw has been under investigation for a long time. Really, this is going to be more the story of how things are are investigated the real way. When when something anomalous shows up, it doesn't happen frequently enough. You know, they go in drawers and closets, and they're forgotten, and they're never investigated properly. So let's tell the story of the claw.
+Great to have you. We're going to have to treat this, though. I know the claw has been under investigation for a long time. Really, this is going to be more the story of how things are investigated the real way. When when something anomalous shows up, it doesn't happen frequently enough. You know, they go in drawers and closets, and they're forgotten, and they're never investigated properly. So let's tell the story of the claw.
 
 [00:04:24] Roger Leir:  
 Well, Art, this is a non implant case that we've been investigating for some years now, and as far as abduction cases go, it probably has more physical evidence than any case in the books that are on record, and that's why I got interested in it. And I don't mind to say the name because people will recognize it if they've been following so long. So this we're talking about the Gary Lowrey case.
@@ -1907,7 +1907,7 @@ Now, for those who are not going to make it because they're going to delay and d
 Well, all right, I can play a part here, Richard, very easily. You say I look at this. You've put all of this in front of me, and as a fundamentalist, what do I think? I think it's the devil's work. I think you're being led down the path. You're being lied to because that is what Lucifer does. That's what he does, and you're going to be led down the path into worshiping false gods. You're led away from God's path. It's the devil's work.
 
 [01:54:11] Michael Heiser:  
-You know what, Art? When we when you came back on the air, you were expressed a little concern about us using the conference time to teach people something different. That isn't actually what what's going to take place at the conference.
+You know what, Art? When we when you came back on the air, you were expressed a little concern about us using the conference time to teach people something different. That isn't actually what's going to take place at the conference.
 
 [01:54:23] Art Bell:  
 Well, no, I was just saying that we

@@ -2197,7 +2197,7 @@ Oh, that's great.
 Okay.
 
 [01:42:29] Caller 33 (Dave):  
-Hey, Ma, is was Art a good kid when he was growing up, or was was he really that big of a troublemaker?
+Hey, Ma, is was Art a good kid when he was growing up, or was he really that big of a troublemaker?
 
 [01:42:39] Jane Bell:  
 Well, I think he was a typical American boy. I mean, he certainly wasn't good all the time, and I don't think I would have wanted him to be. I would have felt that he was a little.

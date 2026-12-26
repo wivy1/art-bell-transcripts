@@ -124,7 +124,7 @@ Well, it's ongoing. What we do first is ascertain whether or not the target is d
 All right, I take it then. The details beyond that get significantly more difficult because you're looking and trying to identify a physical area.
 
 [00:16:47] Edward A. Dames:  
-Some some of the details are not that difficult, but the locational data, if we're dealing with a homogeneous area, yes, it can be quite difficult. That was the case when we did work for the FBI in the Unabomber. There is another set of individuals that are involved in the Unabomber cases, as I've mentioned, and locating them in a city in the Midwest was was very difficult because there's very many cities that are homogeneous in nature. They all look and feel the same, and it took a matter of a few weeks to locate the other individuals. It's the same with the Kramer case. We're dealing with a site, a burial site, and now we are dealing with a murder. So it's
+Some some of the details are not that difficult, but the locational data, if we're dealing with a homogeneous area, yes, it can be quite difficult. That was the case when we did work for the FBI in the Unabomber. There is another set of individuals that are involved in the Unabomber cases, as I've mentioned, and locating them in a city in the Midwest was very difficult because there's very many cities that are homogeneous in nature. They all look and feel the same, and it took a matter of a few weeks to locate the other individuals. It's the same with the Kramer case. We're dealing with a site, a burial site, and now we are dealing with a murder. So it's
 
 [00:17:28] Art Bell:  
 Our was this the Taylor case more or less difficult than other missing persons that you've had to go look for or have gone look to look for?
@@ -298,7 +298,7 @@ Business involvements, you know, different things.
 Yeah, yeah, that kind of thing.
 
 [00:28:51] Edward A. Dames:  
-That is the kind of thing I mean, as well as others, and that I don't want to go into. But very very pertinent to solving the case. There's something that's also important that I that I need to make clear, dear Miss Kramer. I know that you believe that your brother should have been subject to an all points bulletin by virtue of the work he was doing. I used to hire people like your brother. I employed them in technology operations. So let me explain to you why, if if you if you desire, why your brother was not, why the the FBI and other agencies were not hot on the trail of your brother when he turned up missing. It's because of his clearance levels. He did not have a high enough clearance. Although he was involved in an extremely important science to the military industrial community, the community that I used to belong to, very important science. He was not privy to how that science was applied at the technology levels in a program. You might have deduced how his science was was engineered into certain technologies, but he was never privy to the actual weapon systems, which are very very secret. And your brother did not have access to that. If he did, within 24 hours, the FBI would have been looking for him as well as other agencies. And that's the reason that they did not pursue him more forcefully.
+That is the kind of thing I mean, as well as others, and that I don't want to go into. But very very pertinent to solving the case. There's something that's also important that I that I need to make clear, dear Miss Kramer. I know that you believe that your brother should have been subject to an all points bulletin by virtue of the work he was doing. I used to hire people like your brother. I employed them in technology operations. So let me explain to you why, if if you if you desire, why your brother was not, why the the FBI and other agencies were not hot on the trail of your brother when he turned up missing. It's because of his clearance levels. He did not have a high enough clearance. Although he was involved in an extremely important science to the military industrial community, the community that I used to belong to, very important science. He was not privy to how that science was applied at the technology levels in a program. You might have deduced how his science was engineered into certain technologies, but he was never privy to the actual weapon systems, which are very very secret. And your brother did not have access to that. If he did, within 24 hours, the FBI would have been looking for him as well as other agencies. And that's the reason that they did not pursue him more forcefully.
 
 [00:30:28] Art Bell:  
 That makes sense, Kathy.
@@ -421,7 +421,7 @@ I'd love to respond. In fact, I've been trying to get a hold of Mr. Amazing Rand
 And a lot of money. It's a lot of money.
 
 [00:45:08] Edward A. Dames:  
-Well, yeah, it's a lot of money, but I mean, you know, very frankly, we could turn this into a media event and make as much money off off of the media as we could, you know, relieving Mr. Randi of his mill. So it's not just the money. It's proving this is a very very important technology. If PSI TECH fails and technical remote viewing is found to be ineffective, we've set back our cause probably another hundred years, and we don't have 100 years left. So we we do it for the fun and for the validation. So I would love to talk with Mr. Randi. Can you call him up right now and we'll talk with him?
+Well, yeah, it's a lot of money, but I mean, you know, very frankly, we could turn this into a media event and make as much money off off of the media as we could, you know, relieving Mr. Randi of his mill. So it's not just the money. It's proving this is a very very important technology. If PSI TECH fails and technical remote viewing is found to be ineffective, we've set back our cause probably another hundred years, and we don't have 100 years left. So we do it for the fun and for the validation. So I would love to talk with Mr. Randi. Can you call him up right now and we'll talk with him?
 
 [00:45:48] Art Bell:  
 Well, does he want to do that? No, he doesn't want to do that, Ed. He's he's in I think he's in Florida.
@@ -880,7 +880,7 @@ And mineralize water, and it's off and running.
 So under the conditions that you foresee, and that would be a far more depleted ozone layer and a lot of other weather problems and so forth and so on. Chlorella would grow. It will flourish.
 
 [01:39:10] Edward A. Dames:  
-Chlorella will flourish. We will not be able to spend a lot of time on the surface while the ozone problems are are so severe because at 15 minutes in that kind of sunlight, you're going to damage your skin.
+Chlorella will flourish. We will not be able to spend a lot of time on the surface while the ozone problems are so severe because at 15 minutes in that kind of sunlight, you're going to damage your skin.
 
 [01:39:24] Art Bell:  
 All right, Ed, hold it right there. Yikes! One of my new favorite words.
@@ -973,13 +973,13 @@ There is not.
 Very clear statement. Somebody writes and wants to know. You will frequently actually for a long time, you didn't comment on other remote viewers. The the Courtney Brown situation forced it. There is one other remote viewer somebody would like your comment on, and that's David Morehouse.
 
 [01:46:42] Edward A. Dames:  
-David Morehouse was was with the remote viewing unit for about a year, little over a year.
+David Morehouse was with the remote viewing unit for about a year, little over a year.
 
 [01:46:47] Art Bell:  
 Okay.
 
 [01:46:48] Edward A. Dames:  
-And he was taught through the upper intermediate stages of what then was called coordinate remote viewing. Dave was discharged from the army for less than honorable conditions, and some of your listeners who care to familiarize themselves with Dave's case know that he wrote a book, Psychic warrior, and Dave has been been in trouble both in the military and and and has been accused of prevarication in a lot of his public works. And I think the best assessment that a reader or someone who cared to inquire about David Morehouse could could make would be simply to go out and listen to what he see what he's done and see what he said and and to and to judge them themselves. I'm not going to do that.
+And he was taught through the upper intermediate stages of what then was called coordinate remote viewing. Dave was discharged from the army for less than honorable conditions, and some of your listeners who care to familiarize themselves with Dave's case know that he wrote a book, Psychic warrior, and Dave has been in trouble both in the military and and and has been accused of prevarication in a lot of his public works. And I think the best assessment that a reader or someone who cared to inquire about David Morehouse could could make would be simply to go out and listen to what he see what he's done and see what he said and and to and to judge them themselves. I'm not going to do that.
 
 [01:47:50] Art Bell:  
 All right, Buchanan, Courtney Brown, others, remote viewers are all at each other's throats.
@@ -1701,7 +1701,7 @@ That's right. I mean, I we'd probably be strangling each other if they don't do 
 Well, if you maybe they can get it up to where it tastes like quarter pounder, there'd be no problem.
 
 [02:36:40] Edward A. Dames:  
-But I'm very serious about. I know you are many years. I know you are to identify this particular food source, and because it is so cheap and it's so readily available, and it's already it's it was recognized as a potential food source 20 years ago, and it's just there were so many things that are are much more tasty that we don't turn to it as a food, but it does. It is extremely healthy.
+But I'm very serious about. I know you are many years. I know you are to identify this particular food source, and because it is so cheap and it's so readily available, and it's already it's it was recognized as a potential food source 20 years ago, and it's just there were so many things that are much more tasty that we don't turn to it as a food, but it does. It is extremely healthy.
 
 [02:37:05] Art Bell:  
 Well, I just I thought it was worth reading from the professor. Basically, you know, he was shocked and decided to back you up right away, saying you're absolutely right. Under those conditions, that would be the food source that would work. So you apparently are right about that.

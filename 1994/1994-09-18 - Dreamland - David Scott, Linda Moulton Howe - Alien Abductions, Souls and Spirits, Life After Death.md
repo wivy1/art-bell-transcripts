@@ -1165,7 +1165,7 @@ Right. Thank you for that story, and David, what about these creatures? Now, I- 
 [01:25:51] David Scott:  
 Well, there are people who come or coming into this Earth right now who are very powerful spiritual beings that the adversary truly would like to destroy.
 
-The work that they, they came to do would be the direct opposite of the work that the adversary would want to have happen, and so it wouldn't surprise me a bit that the adversary would destroy this individual, or in some way intimidate him, scare him, or in some way cause him to fear, because fear is the direct opposite of faith. It's the direct opposite of power.
+The work that they came to do would be the direct opposite of the work that the adversary would want to have happen, and so it wouldn't surprise me a bit that the adversary would destroy this individual, or in some way intimidate him, scare him, or in some way cause him to fear, because fear is the direct opposite of faith. It's the direct opposite of power.
 
 [01:26:27] Art Bell:  
 Mm-hmm. That's like a discussion we were having a little while ago about choices that you must make, and faith is one. And I guess fear is the result of not making the first choice.

@@ -787,7 +787,7 @@ Yeah, you can because your brain is is capacity constrained. If you think of a c
 All right. Now, with regard to your percentage of hits, this is to some degree controlled by the level of remote viewing. In other words, is it not? If you have several remote viewers independently assigned the same project and they come up with the same result, numerically at some point the same result from x number of people indicates a 100% probability of this being accurate. Is that correct?
 
 [00:55:08] Edward A. Dames:  
-Yeah, correct. A 100% likelihood. If two or more remote viewers, especially if you're using controls against blind targets, the way I use them and my teams, then the mutually corroborating data from remote viewers produce as independent, independent from each other. That's 100%. In other words, the narrative descriptions of a target or the sketches of a target. If they if they if they if they're mutually corroborating, that's that's 100. We know that empirically. Are are a really a really good example of what we can do. You know, I I do a lot of missing children work, especially in Japan, and we have a fugitive and a missing child in the mainland U.S. too. I say mainland because I'm in Polynesia right now.
+Yeah, correct. A 100% likelihood. If two or more remote viewers, especially if you're using controls against blind targets, the way I use them and my teams, then the mutually corroborating data from remote viewers produce as independent, independent from each other. That's 100%. In other words, the narrative descriptions of a target or the sketches of a target. If they if they if they if they're mutually corroborating, that's that's 100. We know that empirically. Are are a really a really good example of what we can do. You know, I do a lot of missing children work, especially in Japan, and we have a fugitive and a missing child in the mainland U.S. too. I say mainland because I'm in Polynesia right now.
 
 [00:55:52] Art Bell:  
 Right.
@@ -825,7 +825,7 @@ Art the not all of those UFO related targets were initiative on my part. Many ti
 You're telling me the NRO assigned you tasks in that area.
 
 [00:58:04] Edward A. Dames:  
-The way they did it was to hand off hand off enigmatic photographic evidence to scientists. One of them was was Dr. Hal Puthoff. I would meet Hal Puthoff off campus,
+The way they did it was to hand off hand off enigmatic photographic evidence to scientists. One of them was Dr. Hal Puthoff. I would meet Hal Puthoff off campus,
 
 [00:58:17] Art Bell:  
 Really
@@ -1463,7 +1463,7 @@ You don't. You don't think they're aware?
 No, they are not. They're aware of the possibility. But even if they're aware of the possibility, they would never be able to have chain of custody if it really happened, Art. That's why it's so classified. That's why clandestine special operations-you never know what hits you. Who was that masked man? You don't know what country it was.
 
 [01:46:18] Edward A. Dames:  
-Our CIA guys, who you know, were hired guns. They're not allowed to have any identifying characteristics, including tattoos. All their weapons are marked. You know, they're from Bulgaria and Sweden or wherever the heck. You don't have have chain of custody tracked back to the United States. What it's all about.
+Our CIA guys, who you know, were hired guns. They're not allowed to have any identifying characteristics, including tattoos. All their weapons are marked. You know, they're from Bulgaria and Sweden or wherever the heck. You don't have chain of custody tracked back to the United States. What it's all about.
 
 [01:46:35] Art Bell:  
 Gotcha, Ed. All right, stand by. We've got a lot of territory to cover. To be sure. Can you imagine letting a weapon of that nature go? No matter who it was who let it go, and suddenly all the wheat everywhere simply began to die, and pretty quickly at that. From the high desert in the middle of the night. This is Coast to Coast AM.

@@ -235,7 +235,7 @@ I think-
 Be honest now.
 
 [00:30:01] Caller 3 (American Observer):  
-I think you're correct, but you know the Republicans seem to be be willing to go to any lengths, including this thing with Mrs. Clinton consulting a guru. They seem to be willing to go to any lengths to discredit this presidency. I remember-
+I think you're correct, but you know the Republicans seem to be willing to go to any lengths, including this thing with Mrs. Clinton consulting a guru. They seem to be willing to go to any lengths to discredit this presidency. I remember-
 
 [00:30:21] Art Bell:  
 Now let me let me try and remember back to the business about the astrologer and Nancy Reagan. There's something about that, wasn't there?
@@ -626,7 +626,7 @@ Right here.
 Frankly, frankly, I don't. You know, I think the answer is a kind of a depressing. I'm sorry, without bucks, you're dead duck.
 
 [00:51:39] Caller 9:  
-Well, I believe that, but I believe in providence too. You know, a lot of people call this America an experiment, and I don't think it's an experiment. I think it's, I think it's providence, and I think that that that's going to be the solution in our country. One of the solutions is that we need to get common people in the government. And I mean, for as a real radical example, I think we ought to have politicians and all government employees be like jury duty, where that you go and you serve your four years and get out and get get rid of this cronyism that's going on in there. I mean, for a real quick example to you, I think there's a crimes that are going on in America that a lot of people are not aware of, and one of them has to do with secretaries and clerks and people that are next to people in positions of power that have been in there for 30, 40 years, and they have their own little clique of you know who they let in, who they don't, how they treat who they treat fairly, and who they don't. Yep. And and I think we've got to we've got to stop.
+Well, I believe that, but I believe in providence too. You know, a lot of people call this America an experiment, and I don't think it's an experiment. I think it's, I think it's providence, and I think that that's going to be the solution in our country. One of the solutions is that we need to get common people in the government. And I mean, for as a real radical example, I think we ought to have politicians and all government employees be like jury duty, where that you go and you serve your four years and get out and get get rid of this cronyism that's going on in there. I mean, for a real quick example to you, I think there's a crimes that are going on in America that a lot of people are not aware of, and one of them has to do with secretaries and clerks and people that are next to people in positions of power that have been in there for 30, 40 years, and they have their own little clique of you know who they let in, who they don't, how they treat who they treat fairly, and who they don't. Yep. And and I think we've got to we've got to stop.
 
 [00:52:41] Art Bell:  
 All right. Thank you very much for the call. But that's like calling for motherhood and apple pie, and I see no realistic way to do it. I don't disagree. I'm fully aware of the entrenched bureaucrats that really run things, staffs that really run things. But that's going to be about as easy to change as the money, the mother's milk. You know, it is. It is the mother's milk of politics, and always will be, unless we want to change America into the kind of country that none of us really want. Think about it. East of the Rockies, you're on the air.
@@ -1009,7 +1009,7 @@ I believe that. Do you believe that they were up to dirty tricks?
 No, no, no, no, no, no. Do you believe the poll result that says almost seven out of ten believe the Democrats were up to no good? Hello.
 
 [01:16:30] Caller 16 (Don):  
-Seven out of ten Democrats were were up to no good.
+Seven out of ten Democrats were up to no good.
 
 [01:16:33] Art Bell:  
 No, no, no. Seven out of ten Americans say the Democrats were up to no good. Do you believe that poll?
@@ -1453,7 +1453,7 @@ All right, stay right there. We're talking to a guy who's seen Independence Day.
 Once again, here I am, and here's the man who's seen Independence Day back on the air again, sir. Okay. Thank you for holding. I I'm so jealous. Okay. I love to see that movie, and it was you're saying it will not disappoint us.
 
 [01:45:00] Caller 22 (Joe):  
-Absolutely not. The characterizations were were just fabulous. Will Smith, known to most of your audience as the Fresh Prince of Bel-Air, does a star turn as a Marine Corps fighter pilot who is one of the heroes in the story. Jeff Goldblum, right? Another one of the main characters and a hero in the story.
+Absolutely not. The characterizations were just fabulous. Will Smith, known to most of your audience as the Fresh Prince of Bel-Air, does a star turn as a Marine Corps fighter pilot who is one of the heroes in the story. Jeff Goldblum, right? Another one of the main characters and a hero in the story.
 
 [01:45:25] Art Bell:  
 I've got to ask you this: How how satisfying is it seeing the White House blown into little matchstick-sized pieces on the big screen?
@@ -1851,7 +1851,7 @@ And if there's a candidate in the Republican Party that turns me on, then away I
 Well, I think that I know there isn't much to get excited about right now. But again, the campaign has not started. They've talked about candidates peaking too soon, and I am going to be hopeful, but the last thing that I want to do is see another four years of Bill Clinton. So I'm not going to continue to bash Bob Dole.
 
 [02:04:37] Art Bell:  
-Well, I I agree with you on that. That's the last thing I want to see too. And I'm not bashing Bob Dole. I'm just telling you what I honestly feel. And I'm going to continue to do that. If it changes, I'll let you know. But as of this morning, one word: disgust. Both sides. We'll be back.
+Well, I agree with you on that. That's the last thing I want to see too. And I'm not bashing Bob Dole. I'm just telling you what I honestly feel. And I'm going to continue to do that. If it changes, I'll let you know. But as of this morning, one word: disgust. Both sides. We'll be back.
 
 [02:05:37] Art Bell:  
 Disgusted-that is the key word this morning. I am disgusted with politics, the whole political process, both sides right now. Disgusted. Now, what could revive me? Well, I don't know. I suppose polls showing the American people-they're disgusted too. They're upset. They don't like what's going on, but that isn't what I see. What I see is the American people knowing what's going on, as reflected by 68 saying that the Clinton administration is using these files for political ends, personal FBI files for political ends. That's what they said. The poll, same poll, 17 point lead for Bill Clinton over Bob Dole. If you, you know, I'll tell you something. If you run into somebody who's not disgusted over this, you should suspect their motives. That's what I think. 
@@ -1890,7 +1890,7 @@ Yes.
 And I remember when I was younger, I was not a real radical, but a lot of the radical people. I'm Hispanic, by the way, here in Denver, fought a lot for the racial rights and things like that. And it seemed back then that it was a kind of an attitude of prejudice that I lived under here in Denver, a lot of problems. I think it was kind of around the country the same way, but it's really changed now. I'm I have a master's degree and I've worked my way through the system, but it's almost the racism and comments about my heritage and things that I get now is more of almost these young people and people who live now think they have the right toward racism, and it's a whole different attitude. And I kind of agree that things have really changed. And one one other comment is that you know nowadays I see the blacks and young blacks and Hispanic Americans who are you know in gangs and all that they're used to shooting each other and firing guns. It's the way of life for them. And if a race war does come, I don't see, you know, the white communities firing at each other and things like that. That it's almost kind of like we're prepared for a race war, and I'm kind of scared that if something does happen and triggers a race war, that it could really happen very easily.
 
 [02:13:51] Art Bell:  
-All right, sir. I, I of course agree with you. It could happen. Yeah, it's different today. There's just something different about it. It's this terrible hatred. I don't understand it. It's such a waste of energy and time. I'll tell you a little story. Here in little Pahrump. My wife went into an establishment, which I won't name. I guess only because I'm going to try to be reasonable to them. My wife is a minority. She's born in Hawaii, part Puerto Rican, part Filipino, Chinese, French, Indian. She's all kinds of things, and dark skinned. And she walked into an establishment here in Pahrump, and the clerk in the establishment wouldn't serve her, and there was a parade. There were a whole there was a whole parade. She was waiting to be served, you know, standing there by the counter, and there was a whole parade of white people that came in and got served and left, and came in and got served and left, and she finally got angry, and she went out into the aisles to try to find the items that she was looking for herself, and you know, in frustration, finally just went and looked for the items herself. 
+All right, sir. I of course agree with you. It could happen. Yeah, it's different today. There's just something different about it. It's this terrible hatred. I don't understand it. It's such a waste of energy and time. I'll tell you a little story. Here in little Pahrump. My wife went into an establishment, which I won't name. I guess only because I'm going to try to be reasonable to them. My wife is a minority. She's born in Hawaii, part Puerto Rican, part Filipino, Chinese, French, Indian. She's all kinds of things, and dark skinned. And she walked into an establishment here in Pahrump, and the clerk in the establishment wouldn't serve her, and there was a parade. There were a whole there was a whole parade. She was waiting to be served, you know, standing there by the counter, and there was a whole parade of white people that came in and got served and left, and came in and got served and left, and she finally got angry, and she went out into the aisles to try to find the items that she was looking for herself, and you know, in frustration, finally just went and looked for the items herself. 
 
 At this point, the clerk said, "Ma'am, if you're not going to buy something, I'm going to have to ask you to leave this store," and that's when she blew her cookies and just took off at this guy, and as she did, the owner of the store came in, and she told him what happened, and of course he was very apologetic and so forth and so on. But that is the kind of thing that goes on here, and to a greater or lesser degree in many places. Here, it's generally not bad because there is a mixture here, but it goes on all over the country, and it's still there. Don't doubt it. 
 
@@ -2054,7 +2054,7 @@ Too too long an acronym. There's a problem with it right there.
 Well, how about the United Earth Committee? That's better. Okay, United Earth Committee. Well, I figure there's four laws.
 
 [02:23:11] Art Bell:  
-See, the liberals have a way of coming up with good acronyms like Earth First. You know, I mean that has a real ring to it. Even though it it politically is off the left bank, it has a good ring. They're good with acronyms. Earth First. It has kind of a ring to it. Everybody would say that. It's like saying Motherhood First, right? Earth First. It sounds so good. West of the Rockies, you're on the air.
+See, the liberals have a way of coming up with good acronyms like Earth First. You know, I mean that has a real ring to it. Even though it politically is off the left bank, it has a good ring. They're good with acronyms. Earth First. It has kind of a ring to it. Everybody would say that. It's like saying Motherhood First, right? Earth First. It sounds so good. West of the Rockies, you're on the air.
 
 [02:23:37] Caller 32 (Clyde):  
 Hi, Art. This is Clyde over here in Las Vegas.

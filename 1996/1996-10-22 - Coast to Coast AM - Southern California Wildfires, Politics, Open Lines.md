@@ -2892,7 +2892,7 @@ Yeah. Well.
 See, I want a real. I know I'm going to catch a lot of flack for this. Every time I say it, I want a real, wicked broom riding, house crunched, serious witch.
 
 [02:09:01] Caller 42 (Kevin):  
-Well, see this lady here. She was the queen of all the witches involved in black witchcraft in Europe for several years there. So she was heavily involved in it several years ago, and I, I just thought I'd mention that to you.
+Well, see this lady here. She was the queen of all the witches involved in black witchcraft in Europe for several years there. So she was heavily involved in it several years ago, and I just thought I'd mention that to you.
 
 [02:09:17] Art Bell:  
 All right. Well, I'm glad you did. Thank you very much. And I will now immediately get faxes saying there is no such thing. There is Wicca, but we're nice witches, and I, I know, I know. I am convinced, nevertheless, that if I keep looking, eventually I will find a real broom riding wicked witch of the north, and I'm going to interview one if it kills me. Well, it just might. First time caller line, you're on the air. Hello.

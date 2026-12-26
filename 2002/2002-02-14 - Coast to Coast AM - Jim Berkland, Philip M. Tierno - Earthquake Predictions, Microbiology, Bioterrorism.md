@@ -1228,7 +1228,7 @@ Well, when you consider the fact that organisms, like I say, have been around fo
 Oh yes.
 
 [02:09:18] Philip M. Tierno:  
-Man is the interloper who's appeared in an imaginary day, let's say, to depict the appearance of various species. We appeared a few minutes before midnight or a few seconds before midnight, depends on who you read. I, I, I don't think that's a likelihood. It's a possibility. There are many plagues and many organisms in the past that probably disappeared, at least the different strains.
+Man is the interloper who's appeared in an imaginary day, let's say, to depict the appearance of various species. We appeared a few minutes before midnight or a few seconds before midnight, depends on who you read. I don't think that's a likelihood. It's a possibility. There are many plagues and many organisms in the past that probably disappeared, at least the different strains.
 
 [02:09:52] Art Bell:  
 Sure.

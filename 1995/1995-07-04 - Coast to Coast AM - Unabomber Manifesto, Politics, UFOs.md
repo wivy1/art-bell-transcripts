@@ -1444,7 +1444,7 @@ It's my belief. Twenty-seven. It's my belief that that the technology has made i
 
 In other words, you live in your little well-insulated box. It's air conditioned. You don't know there's a desert out there. Everybody's gotten soft because the technology has made it so possible to be soft.
 
-And the medical world has made it possible for us to survive possibly longer than we should. We're not even genetically, you know, choosing the best people to survive anymore because some people who are basically sickly all their lives are still reproducing, adding to the gene pool, etc. So I think technology, in a way, is enabling us to become such a weaker species that we are are basically blind to the realities of life.
+And the medical world has made it possible for us to survive possibly longer than we should. We're not even genetically, you know, choosing the best people to survive anymore because some people who are basically sickly all their lives are still reproducing, adding to the gene pool, etc. So I think technology, in a way, is enabling us to become such a weaker species that we are basically blind to the realities of life.
 
 [02:14:37] Art Bell:  
 So then, Herr Doktor, what is your prescription?
@@ -1896,7 +1896,7 @@ That's right.
 Our national security is going to be completely screwed if they start making moves into Southeast Asia.
 
 [03:04:24] Art Bell:  
-Well, that's exactly right. And so, what you try to do is you hold it, sir. You try to walk a fine line, and you try to prevent that by allowing them to expand dramatically economically, and you try and sort of keep them on that fine line and say, don't do this and don't do that, or you're going to ruin your chances economically. And you try to hope that will have an influence on them. I, I don't see what else you do. What would you do?
+Well, that's exactly right. And so, what you try to do is you hold it, sir. You try to walk a fine line, and you try to prevent that by allowing them to expand dramatically economically, and you try and sort of keep them on that fine line and say, don't do this and don't do that, or you're going to ruin your chances economically. And you try to hope that will have an influence on them. I don't see what else you do. What would you do?
 
 [03:04:55] Caller 26:  
 Well, goodness. I mean, I'm a rather hawkish dove, a hawkish left winger, but I'm no fan of China. But I, I personally, I'd have withdrawn their most favored nation trading status long ago.
@@ -2140,7 +2140,7 @@ Over the base or over Pakistan? I think Pakistan is, is the more, more dangerous
 Well, you're right. Actually, it's the same kind of decision in a lot of ways. No matter which way you go, your goose is cooked.
 
 [03:16:14] Caller 28:  
-Well, I, I don't think he has the testicular fortitude to make a proper decision either way. I think he'll waffle and, and slide back and forth, trying to make everybody happy.
+Well, I don't think he has the testicular fortitude to make a proper decision either way. I think he'll waffle and, and slide back and forth, trying to make everybody happy.
 
 [03:16:25] Art Bell:  
 All right. So then, what, one day, 10 or 20 years from now, when Iran has lobbed an atomic weapon onto the East Coast somewhere, somebody will reach back and remember and blame Clinton for ignoring it.

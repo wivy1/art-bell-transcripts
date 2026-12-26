@@ -332,7 +332,7 @@ You know, all he can do is he can rely on the blood of Christ and the forgivenes
 Forgiveness, yes, there is always that. But the very process of politics, the very process itself, necessitates compromise.
 
 [00:35:31] Malachi Martin:  
-That's right, it does exactly. That's where the difficulty arises. That's exactly where the difficulty arises. And sometimes both the present Pope and his big mentor, Cardinal Stefan Wyszyński, who's now dead, who's called the Fox of Europe, and who drew circles around the Soviets in his day, by the way, and they never caught him and they tried to do anything to him, including kill him. But he and the present Pope, as cardinals in Poland long before he became Pope, had to make compromises with the Marxists, otherwise they couldn't have have survived.
+That's right, it does exactly. That's where the difficulty arises. That's exactly where the difficulty arises. And sometimes both the present Pope and his big mentor, Cardinal Stefan Wyszyński, who's now dead, who's called the Fox of Europe, and who drew circles around the Soviets in his day, by the way, and they never caught him and they tried to do anything to him, including kill him. But he and the present Pope, as cardinals in Poland long before he became Pope, had to make compromises with the Marxists, otherwise they couldn't have survived.
 
 [00:36:02] Art Bell:  
 That must have been a very sad personal time for the Pope.
@@ -704,7 +704,7 @@ I agree. And when these individuals start to give up their decision-making abili
 Well, that's the beginning of what is called, from my point of view, from my side, possession.
 
 [01:06:49] Edward A. Dames:  
-I'm not familiar that much with possession. I have only seen it once or twice in my career. I do want to reiterate one thing, though. The we the majority of people who come to me to learn technical remote viewing are are commonplace individuals that are balanced. They're very interested and enthusiastic, and we can spot individuals who are nowadays. We have to because we've had so many disasters, not so many, but when the disasters occurred in the past, whether on the military team or in the case of one or two civilians, former students, they were real disasters.
+I'm not familiar that much with possession. I have only seen it once or twice in my career. I do want to reiterate one thing, though. The we the majority of people who come to me to learn technical remote viewing are commonplace individuals that are balanced. They're very interested and enthusiastic, and we can spot individuals who are nowadays. We have to because we've had so many disasters, not so many, but when the disasters occurred in the past, whether on the military team or in the case of one or two civilians, former students, they were real disasters.
 
 [01:07:32] Malachi Martin:  
 So that taught you
@@ -1408,7 +1408,7 @@ May I run a theory of life by you, Doctor?
 Please do. Please do. I want to hear it.
 
 [02:04:43] Art Bell:  
-And I, I bet it applies to your situation as well as mine. And it is that I watch the change. I'm only 51.
+And I bet it applies to your situation as well as mine. And it is that I watch the change. I'm only 51.
 
 [02:04:52] Malachi Martin:  
 Huh. Good heavens.
@@ -1648,7 +1648,7 @@ The archives are now under the care of a man called the Bibliothecarius, the Pap
 Oh, you would think that a place you wouldn't want to steal. If there was any place where you wouldn't want to steal, that would be that would be the place.
 
 [02:12:40] Malachi Martin:  
-Well, there was a case in my time there where a very very rich Brazilian. wanted a certain document referring back to a papal prescription in the 16th century or the 17th century, and he paid somebody and I arranged the ID and everything else so they would be be accepted, and he did get in and he did attempt to steal it. He was caught. There are such things as that, but there are invaluable things there and things that have never been unearthed.
+Well, there was a case in my time there where a very very rich Brazilian. wanted a certain document referring back to a papal prescription in the 16th century or the 17th century, and he paid somebody and I arranged the ID and everything else so they would be accepted, and he did get in and he did attempt to steal it. He was caught. There are such things as that, but there are invaluable things there and things that have never been unearthed.
 
 [02:13:13] Art Bell:  
 Ah, one can only wonder.

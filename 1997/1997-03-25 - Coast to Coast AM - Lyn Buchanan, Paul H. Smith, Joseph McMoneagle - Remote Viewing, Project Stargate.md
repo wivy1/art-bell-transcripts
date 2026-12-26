@@ -29,7 +29,7 @@ Generally not violated. All three of you have gone from the military Stargate pr
 This is Lyn. Let me answer that. When I was in the service working there as database manager, the Ingo Swann technique is largely intuitive, and in several spots it's not at all logical. And as a result, I've seen many, many times when people will improve on it, and watching the database each time, I've seen the results go down. I have kept as strictly as possible to the Ingo Swann technology. Now I've added a few things that take the information. and and expound upon it. But as far as the, excuse me, as far as the basic technology itself, I wouldn't change it for the world.
 
 [00:11:29] Paul H. Smith:  
-This is Paul. It might be useful to clarify something here. We're actually dealing with a couple of different approaches to remote viewing. Joe uses one approach. Lyn and I use another. We learned ours essentially from Ingo Swann. It's called controlled remote viewing. It used to be called coordinate remote viewing. Joe uses another technique, which I don't know what he calls it. We tended to call it back in the unit ERV or extended remote viewing. The goal of both approaches is to essentially control the process. In fact, I call it essentially remote viewing, in a very kind of flip way. Saying is is disciplined clairvoyance in a way. You have a set of protocols, as as Joe has expressed, which help exclude mental noise, help direct or focus your attention, so that you you have a far better chance than you would otherwise of getting specific information that is related to the target you're trying to address.
+This is Paul. It might be useful to clarify something here. We're actually dealing with a couple of different approaches to remote viewing. Joe uses one approach. Lyn and I use another. We learned ours essentially from Ingo Swann. It's called controlled remote viewing. It used to be called coordinate remote viewing. Joe uses another technique, which I don't know what he calls it. We tended to call it back in the unit ERV or extended remote viewing. The goal of both approaches is to essentially control the process. In fact, I call it essentially remote viewing, in a very kind of flip way. Saying is is disciplined clairvoyance in a way. You have a set of protocols, as as Joe has expressed, which help exclude mental noise, help direct or focus your attention, so that you have a far better chance than you would otherwise of getting specific information that is related to the target you're trying to address.
 
 [00:12:37] Art Bell:  
 All right, I take it in Stargate, all the targets were of a military or national security nature.
@@ -80,7 +80,7 @@ Let me interrupt. You said plans. That that would really imply a fairly direct r
 That's right, and it can be done, but it's a very it's an advanced level, and it's not like Paul says it's not something you just sit down and scribble off.
 
 [00:16:43] Joseph McMoneagle:  
-Maybe I can add something here that will clarify. This is Joe. One of the things that you have to understand is that in the function of remote viewing, it's not the attenuated protocol that you that might exist for say studying telepathy. What happens in remote viewing is you're actually opening to all of the possible delivery systems. Everything from Clairaudience to Claircognition, Clairvoyance, telepathy, premoniment. All those things are are delivering bits of information. So there's an entire realm or wealth of information that's available, depending on how you set up the specific targeting mechanisms.
+Maybe I can add something here that will clarify. This is Joe. One of the things that you have to understand is that in the function of remote viewing, it's not the attenuated protocol that you that might exist for say studying telepathy. What happens in remote viewing is you're actually opening to all of the possible delivery systems. Everything from Clairaudience to Claircognition, Clairvoyance, telepathy, premoniment. All those things are delivering bits of information. So there's an entire realm or wealth of information that's available, depending on how you set up the specific targeting mechanisms.
 
 [00:17:27] Art Bell:  
 Would the three of you agree that it is the end of secrets as we have known them?
@@ -194,7 +194,7 @@ The eight won't be. All right. Our government, at least according to the Nightli
 Is Paul. No, it was far from being a failure. In fact, I back while I was still on active duty, I wrote a review of the CIA report on that, which I discussed many of the problems with that report. It, you know, it's hard to say for sure, but it almost looked like it was consciously intended to prove that the program was faulty, and yet they did not consider anywhere near all of the evidence available to make that determination. From my own experience, and I think the other two will agree, while there were times when we fell flat on our faces, there, there were times when we were unbelievably successful as well. That kind of holds true of any of the various intelligence disciplines. None of them are 100%. None of them are even close to 100%. Sometimes they're very successful, and sometimes they're not. So I would say we were at least as successful as any of the other intelligence disciplines, and sometimes perhaps more so.
 
 [00:27:55] Art Bell:  
-Well, if that's true, then the declaration that it was a failure was was an intentional piece of disinformation, or otherwise known as a lie.
+Well, if that's true, then the declaration that it was a failure was an intentional piece of disinformation, or otherwise known as a lie.
 
 [00:28:06] Paul H. Smith:  
 Well, perhaps you could say it that way. You have to remember, there's a lot more involved than just a bottom line as to whether it works or doesn't work. There are a lot of political agendas involved. There are a lot of personal belief systems. You know, we live in, of course, in the in the scientific in a scientific paradigm that doesn't want to accept the fact that there's things that happen that they can't explain in a cause and effect relationship, so far no one's been able to explain what it is that makes remote viewing work, and so there are a lot of people who have real problems with that.
@@ -500,7 +500,7 @@ Is Paul. course, being as close as we are to the turn of the millennium, just li
 That. I'm not. I'm not sure that's an answer to the question. Is there a point past which? Oh well,
 
 [01:00:18] Paul H. Smith:  
-Okay. I'm sorry. I have not experienced that. All right. And and nobody I've talked to has has had that experience that Ed is claiming. Right. Doesn't mean he's wrong, but I myself am rather dubious. Oh,
+Okay. I'm sorry. I have not experienced that. All right. And and nobody I've talked to has had that experience that Ed is claiming. Right. Doesn't mean he's wrong, but I myself am rather dubious. Oh,
 
 [01:00:32] Lyn Buchanan:  
 This is Lyn. I heard that you know by the year 2000 the entire British Isles will be wiped clean of life and so forth, and that sort of surprised me because I had done a session for a series of sessions for a company, and it involved looking into the year 2005. And at that time, it was generally life as usual in the British Isles.
@@ -545,7 +545,7 @@ Lyn.
 Yes, Lyn.
 
 [01:09:50] Lyn Buchanan:  
-I had started an old war story here. I had been doing the bad guys for for weeks and weeks, and I went into the director and I said, "Look, just once, give me Mother Teresa or Bozo the Clown or something. These these targets are killing me." And the answer was, "Your soldier, suck it up, do your job." However, a couple of days later, I went in and the monitor took the sealed envelope and said the target is a person. I started the session, and my first comment was, "Whatever you think this guy did, he didn't do it." And. session went on, I just got this glow from being in contact with this person. And at the end of the session, the monitor opened up the envelope, and there was one word in the middle of the page, and it said Jesus. I didn't establish in that session whether or not Jesus was the Son of God or or whatever, but in that way, I feel honored to have met the most holy person I have ever met in my entire life, and one the meeting of whom I think I think changed. parts of my life. That that one session, I think, was was a turning point for certain parts of my life.
+I had started an old war story here. I had been doing the bad guys for for weeks and weeks, and I went into the director and I said, "Look, just once, give me Mother Teresa or Bozo the Clown or something. These these targets are killing me." And the answer was, "Your soldier, suck it up, do your job." However, a couple of days later, I went in and the monitor took the sealed envelope and said the target is a person. I started the session, and my first comment was, "Whatever you think this guy did, he didn't do it." And. session went on, I just got this glow from being in contact with this person. And at the end of the session, the monitor opened up the envelope, and there was one word in the middle of the page, and it said Jesus. I didn't establish in that session whether or not Jesus was the Son of God or or whatever, but in that way, I feel honored to have met the most holy person I have ever met in my entire life, and one the meeting of whom I think I think changed. parts of my life. That that one session, I think, was a turning point for certain parts of my life.
 
 [01:11:30] Art Bell:  
 Wow, it's very significant. So, you established that there was such a person. Would you say that much?
@@ -971,7 +971,7 @@ I will add to that. This is Joe. One one of the one of the normal procedures for
 Yeah, I'd like to kind of weigh in a little bit on Ed's defense here. I think treason is too strong a term here. Treason implies that you're providing Damaging information to a known enemy. Ed didn't do that. He was, you know, in the various venues in which he released whatever information he did. He was, and perhaps you know, I don't know what his motivation was, but he didn't intend for that information necessarily to be used by an enemy or or or someone who wished to harm the United States. You know, of course, by releasing it publicly, you lose control of that information, and you don't know what use it will be put to. But that still doesn't constitute treason in the...
 
 [01:55:10] Lyn Buchanan:  
-Oh, let me ask you something. Do you know of any country in the world that doesn't have a open source literature office? I mean, San Marino has has a little guy that sits in the building. You know.
+Oh, let me ask you something. Do you know of any country in the world that doesn't have a open source literature office? I mean, San Marino has a little guy that sits in the building. You know.
 
 [01:55:28] Paul H. Smith:  
 Right. And and your and and the point I made was once you've said it, you don't know who's going to hear it. But intent is part of the the definition of treason. If you intend to release information to a known enemy, that's treason. If you're just spewing it out, maybe that's stupidity or maybe that's lack of care or something else, but it's not treason.
@@ -1025,7 +1025,7 @@ I, as far as this is Lyn, as far as learning to connect, to get a conscious conn
 Space. All right, you all have moved from the military program to the civilian program, and I've not really asked you about specifics that you have targets that you have done as civilians. So let me ask about a couple. Has anybody remote viewed Flight Eight Hundred?
 
 [02:02:08] Paul H. Smith:  
-Well, this is Paul. I have, in fact, I did it did that in support of a project that Ed Dames had. I've done some freelance remote viewing for SciTech, and in fact, the drawings that I forget what program Ed was on, but the ones he showed to the camera were were sketches that I had made in the course of my sessions.
+Well, this is Paul. I have, in fact, I did it did that in support of a project that Ed Dames had. I've done some freelance remote viewing for SciTech, and in fact, the drawings that I forget what program Ed was on, but the ones he showed to the camera were sketches that I had made in the course of my sessions.
 
 [02:02:31] Art Bell:  
 Oh, they were. Oh, that was of the the. I think it was a fuel pump assembly or some
@@ -1175,7 +1175,7 @@ This is Joe. Can I? I just want to add one thing before I get off here. I would 
 Well, you know, somebody might likely say, and we've only got a few seconds. All right, I want an instant demonstration. You know, Art's holding up something. Tell us what it is. That is not the kind of thing that remote viewing lends itself toward, is it?
 
 [02:11:40] Joseph McMoneagle:  
-That's that's correct. This is Joe. I've actually done six live remote viewings on camera for national national television in England and America, and one of the requirements has been that they establish and follow very closely the protocols, and those performances have have been open to review and criticism.
+That's that's correct. This is Joe. I've actually done six live remote viewings on camera for national national television in England and America, and one of the requirements has been that they establish and follow very closely the protocols, and those performances have been open to review and criticism.
 
 [02:12:02] Art Bell:  
 All right, Joe, we're out of time. Joe and Paul, thank you both. We'll continue with Lyn Buchanan. Good night, gentlemen.
@@ -2017,7 +2017,7 @@ And you earlier mentioned positive feelings of Christ and the great prophets. So
 Oh, good one. Sure. If we talked about the presence of Jesus, and that that was fascinating. What about the opposite? Do you know of anybody? Have you, or has anybody ever run into what we would think of or know of as the devil?
 
 [03:07:54] Lyn Buchanan:  
-Absolutely. Oh, there have been times I know in my viewing when there has been just a presence of evil, but generally, the evil that I've found has been, and the people we were tasked with, the rogues gallery of our targets was was pretty severe.
+Absolutely. Oh, there have been times I know in my viewing when there has been just a presence of evil, but generally, the evil that I've found has been, and the people we were tasked with, the rogues gallery of our targets was pretty severe.
 
 [03:08:20] Art Bell:  
 Did that get really tiresome?

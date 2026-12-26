@@ -2740,7 +2740,7 @@ I couldn't understand.
 Yeah, he was asking whether there's any evidence that a little child who has died continues in the afterlife to grow. It's an interesting question.
 
 [02:21:29] Brendan Cook:  
-It is definitely, and I, I guess I just don't see how you could find that out, short of you know a child telling you his name, and then
+It is definitely, and I guess I just don't see how you could find that out, short of you know a child telling you his name, and then
 
 [02:21:42] Art Bell:  
 Growing up
@@ -2860,7 +2860,7 @@ Right.
 So that maybe when a child dies, it's more of a traumatic thing or more of a shock to the child. It's more likely that a child would stay around in that as an earthbound spirit. Whereas an adult who passes away, it's not as much of a shock or a traumatic event.
 
 [02:25:58] Brendan Cook:  
-Well, and that's definitely the case. I, I mean, children don't seem to have this concept of mortality. I mean, they really, especially if you look at the what sounds like the ages of the children that we record, they're young enough that they really wouldn't understand death. I mean, they don't understand that you know you go to sleep and you're not going to wake up.
+Well, and that's definitely the case. I mean, children don't seem to have this concept of mortality. I mean, they really, especially if you look at the what sounds like the ages of the children that we record, they're young enough that they really wouldn't understand death. I mean, they don't understand that you know you go to sleep and you're not going to wake up.
 
 [02:26:20] Art Bell:  
 Do you believe that you have to understand you're dead before you move on?

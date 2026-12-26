@@ -227,7 +227,7 @@ Oh gee, that is really a stuffed question, if you will, because a lot of my reco
 Yeah, but I'm not after that. I'm after your story.
 
 [00:19:13] Michelle LaVigne:  
-Okay, let me think. On in general, I'm usually picked up from my home, usually in my bedroom. Generally, I'm woken up somehow. Sometimes they they like to pull my hair or say my name, and I wake up and I find that the room has usually there's a bluish, like a almost an electric powder blue. I know it's hard to explain the color light in the room.
+Okay, let me think. On in general, I'm usually picked up from my home, usually in my bedroom. Generally, I'm woken up somehow. Sometimes they like to pull my hair or say my name, and I wake up and I find that the room has usually there's a bluish, like a almost an electric powder blue. I know it's hard to explain the color light in the room.
 
 [00:19:39] Art Bell:  
 And are you married, Michelle?
@@ -742,7 +742,7 @@ I guess so.
 I guess so. All right. These are kind of silly questions. I wouldn't think to ask, but two of my faxers have. Michelle, what if you wanted to be abducted? What if you've never been abducted? You feel left out. You want the scientific adventure. You want the thrill, the scare. Is there any way to actually go about inviting abduction?
 
 [00:49:58] Michelle LaVigne:  
-I really couldn't tell you. I, I never really had to give it much thought, to be honest with you. And I don't really know anyone who has found a way. Aside from the occasional people who happen to be in the wrong place at the wrong time, if you will, it seems that abductees generally are from genetic lines of abductees, or sometimes people who marry into a genetic line that has abductions going on with it will start being abducted by association.
+I really couldn't tell you. I never really had to give it much thought, to be honest with you. And I don't really know anyone who has found a way. Aside from the occasional people who happen to be in the wrong place at the wrong time, if you will, it seems that abductees generally are from genetic lines of abductees, or sometimes people who marry into a genetic line that has abductions going on with it will start being abducted by association.
 
 [00:50:30] Art Bell:  
 Has it ever been an official cause for divorce that you know of?
@@ -1303,7 +1303,7 @@ All right, good. A lot of, or if not most of the photo or the drawings that you 
 Make it sound like it's really a nasty picture.
 
 [01:25:08] Art Bell:  
-No, no. As a matter of fact, they're very well formed naked women. That wasn't where I was going with this. I was going even a little further. You talk of children that have have come from you, and certainly other abductees that have the same sort of story to tell.
+No, no. As a matter of fact, they're very well formed naked women. That wasn't where I was going with this. I was going even a little further. You talk of children that have come from you, and certainly other abductees that have the same sort of story to tell.
 
 [01:25:26] Art Bell:  
 Huh. Is impregnation always? Do you think an antiseptic sort of medical procedure, or is there ever sex involved?

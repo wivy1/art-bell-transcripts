@@ -3694,7 +3694,7 @@ Well, I have a ghost story from the early '70s when my husband and I had bought 
 Yes.
 
 [03:28:40] Caller 36 (Nancy):  
-And you know sometimes you can when someone walks in the door you can feel if you're not looking you can feel somebody came into the room. So I thought my husband had had come home and he was trying to scare me and I turned around and I saw this extremely huge. I mean it was like he was so big. This man and I just saw it for just a second.
+And you know sometimes you can when someone walks in the door you can feel if you're not looking you can feel somebody came into the room. So I thought my husband had come home and he was trying to scare me and I turned around and I saw this extremely huge. I mean it was like he was so big. This man and I just saw it for just a second.
 
 [03:29:06] Art Bell:  
 Yes.

@@ -421,7 +421,7 @@ I am not. I got into administrative medicine, basically working for insurance co
 What made you decide to write a book?
 
 [00:43:30] T. Lee Baumann:  
-Well, it was quite serendipitous. What happened back in the 1970s, and this was when I was actively practicing. I considered myself a religious skeptic, and I developed an interest because of Raymond Moody, who was another physician and philosopher who came out with the first book, first published book on the near-death experience. Obviously, being a physician, that interest interested me. I, both my wife, who was also a physician, and myself, found ourselves unfortunately resuscitating people, and we always wondered, you know, what exactly was going on during the resuscitative process. We, we had a good idea what was going on from the medical and physiologic standpoint, but from the spiritual standpoint, of course, you learn absolutely nothing. And I guess that's because there's really nothing to learn. Nothing can be proven from that standpoint.
+Well, it was quite serendipitous. What happened back in the 1970s, and this was when I was actively practicing. I considered myself a religious skeptic, and I developed an interest because of Raymond Moody, who was another physician and philosopher who came out with the first book, first published book on the near-death experience. Obviously, being a physician, that interest interested me. I, both my wife, who was also a physician, and myself, found ourselves unfortunately resuscitating people, and we always wondered, you know, what exactly was going on during the resuscitative process. We had a good idea what was going on from the medical and physiologic standpoint, but from the spiritual standpoint, of course, you learn absolutely nothing. And I guess that's because there's really nothing to learn. Nothing can be proven from that standpoint.
 
 [00:44:31] Art Bell:  
 Well, no, no, no. But there there are things to learn. I mean,
@@ -1242,7 +1242,7 @@ I have a question about once when I was ill, and right before I didn't pass out,
 I wasn't clear. I'm sorry, doctor.
 
 [02:20:17] T. Lee Baumann:  
-Not familiar with the grid. Certainly, I've heard various scenarios for different type of near death like experiences. The grid, I, I cannot give or even give an opinion on. I'm not familiar with it.
+Not familiar with the grid. Certainly, I've heard various scenarios for different type of near death like experiences. The grid, I cannot give or even give an opinion on. I'm not familiar with it.
 
 [02:20:37] Art Bell:  
 Okay. Can you describe what you mean by the a grid?

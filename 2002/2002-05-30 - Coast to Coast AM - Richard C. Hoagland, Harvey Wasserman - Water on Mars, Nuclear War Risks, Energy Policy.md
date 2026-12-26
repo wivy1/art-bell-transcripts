@@ -802,7 +802,7 @@ Ago. The way things are going, Richard, we better get somebody to Mars.
 Well, if going to Mars means we can divert people's attentions from their navels, from how to kill each other.
 
 [00:41:19] Art Bell:  
-No, I mean, so there's some humans left. Listen, our show is over. Our hour is over. I got to go. Listen, I will have have you on as often as it is important to have you on on this story. Okay.
+No, I mean, so there's some humans left. Listen, our show is over. Our hour is over. I got to go. Listen, I will have you on as often as it is important to have you on on this story. Okay.
 
 [00:41:32] Richard C. Hoagland:  
 We're working on new stuff. Look at the website enterprisemission dot com.
@@ -1617,7 +1617,7 @@ Well, you know I've got a really interesting article I was showing Harvey about.
 I didn't see it, but I know what you're talking about. These wind machines are just going to be enormous. The really big ones are going to go offshore all over the world. I mean, we'll have them along the west coast up from California. We'll have them on the East Coast, probably not much further south than say Virginia, but they'll go a couple miles offshore, and there will be ways to transmit the power, largely, I think, in the future by hydrogen back to the mainland, and that's going to be those will get the nuclear plants will just be gone when that era comes in, and it's not far off. Those.
 
 [01:43:07] Art Bell:  
-Well, what do you think is the key that will force this? I mean, right now the nuclear plants are cranking away and getting close to disaster several times, as you pointed out, and none of this is changing. And England, yes, they're moving, and other countries are are moving, but we're really, as a matter of fact, you know, Harvey, a lot of the smaller windmill companies, wind companies that produce smaller turbines. They're going broke.
+Well, what do you think is the key that will force this? I mean, right now the nuclear plants are cranking away and getting close to disaster several times, as you pointed out, and none of this is changing. And England, yes, they're moving, and other countries are moving, but we're really, as a matter of fact, you know, Harvey, a lot of the smaller windmill companies, wind companies that produce smaller turbines. They're going broke.
 
 [01:43:31] Harvey Wasserman:  
 Yeah, well, it's you know it's corporate. Actually, the big conflict inside the wind industry now is how corporate it's going. I mean, you've got four big producers in Denmark making wind machines. You've got two big utilities in the United States that are pushing them very hard: American Electric Power, based in Columbus, Ohio, where I live, and Florida Power and Light, of all people, from the south. But the industry is really becoming a very large player, and you will see in the next few years that it's actually going to start lobbying. You are going to see wind wind money buying Congress people, just like like the oil industry has done. And it is a well, right now there are nine ten thousand people working in the wind industry in Denmark alone, and it's a ten billion dollar year industry in the United States.
@@ -1680,7 +1680,7 @@ It was really weird, and you know, it was kind of the right wing got bored after
 Could be.
 
 [01:48:16] Harvey Wasserman:  
-Yeah, it could be. And of course, the joke about that is that the original Declaration of Independence was was actually written on hemp paper, and then they tore it up and smoked it and wrote a better version.
+Yeah, it could be. And of course, the joke about that is that the original Declaration of Independence was actually written on hemp paper, and then they tore it up and smoked it and wrote a better version.
 
 [01:48:29] Art Bell:  
 So, so it's one alternative along with wind. Yes, but again, what is the likelihood, Harvey, that there'd be a big national move to hemp any more than there's going to be a big national move to I don't know wind or solar or anything else. There's not one sign that the government is encouraging this. Not one. Well,
@@ -2166,7 +2166,7 @@ Oh, really, really?
 Okay. And with all due respect to the gentleman, you had a strong argument with a couple callers ago. He ought to try and come here to Middletown, Pennsylvania, and talk to the people around here, who I've seen a number of people between the ages of thirty and fifty who have died from cancer because, God knows how long that damn plant was leaking before they actually even told us. Okay, for one, my mother had contracted a mass of cancer in her neck from it. Another relative of mine had lymph node cancer from it. Of course, it can't be proven, but the doctor knows better.
 
 [02:18:47] Harvey Wasserman:  
-Well, let me let me say something real quick, and I want to support you in this. One of the biggest lies ever told in the United States is that no one died at Three Mile Island, and they continue to say this in the media. In fact, the New York Times magazine article this past week on nuclear terrorism again repeated this lie that no one was killed at Three Mile Island. The reality is, I spent a lot of time there after the accident, and there are twenty four hundred people from central Pennsylvania who have been suing on behalf of themselves and their families against the owners of Three Mile Island in federal court, trying to get a jury trial to decide whether or not people were harmed by radiation escaped from Three Mile Island. And do you know that this accident occurred in 1979? It's now 2002, and these people have been unable to get a hearing in federal court in all these years. And this caller has it exactly right. We do not know how much radiation was was released at Three Mile Island. We do not know where it went, but we do know that at least 2,400 families in Central Pennsylvania believe they were harmed, and yet they cannot get a hearing in federal court. It's a terrible travesty.
+Well, let me let me say something real quick, and I want to support you in this. One of the biggest lies ever told in the United States is that no one died at Three Mile Island, and they continue to say this in the media. In fact, the New York Times magazine article this past week on nuclear terrorism again repeated this lie that no one was killed at Three Mile Island. The reality is, I spent a lot of time there after the accident, and there are twenty four hundred people from central Pennsylvania who have been suing on behalf of themselves and their families against the owners of Three Mile Island in federal court, trying to get a jury trial to decide whether or not people were harmed by radiation escaped from Three Mile Island. And do you know that this accident occurred in 1979? It's now 2002, and these people have been unable to get a hearing in federal court in all these years. And this caller has it exactly right. We do not know how much radiation was released at Three Mile Island. We do not know where it went, but we do know that at least 2,400 families in Central Pennsylvania believe they were harmed, and yet they cannot get a hearing in federal court. It's a terrible travesty.
 
 [02:19:53] Art Bell:  
 Caller, how old are you?
@@ -2426,7 +2426,7 @@ But it could also be true, Harvey, that the sane, rational response to a mass at
 Well, but I don't think it's going to work that way, Art. I mean, that's a twentieth century model. The attacks that are going to come on us, and I don't think, are going to come from nations that we can easily re-attack or counter-attack. I mean, they're coming from these small groups, and God knows what to do with them. I don't have an answer. All I can say is remove some of the targets and shut the reactors and get rid of some of the other places that can.
 
 [02:35:59] Art Bell:  
-Yeah, that idea has has merit certainly with regard to the reactors. East of the Rockies, East of the Rockies. You're on the air with Harvey Wasserman. Hello.
+Yeah, that idea has merit certainly with regard to the reactors. East of the Rockies, East of the Rockies. You're on the air with Harvey Wasserman. Hello.
 
 [02:36:06] Caller 7:  
 Hi, Art Harvey.

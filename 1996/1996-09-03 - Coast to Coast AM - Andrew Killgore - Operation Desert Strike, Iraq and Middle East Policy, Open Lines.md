@@ -104,7 +104,7 @@ Well, I think that I don't think it really will weaken Saddam Hussein. The move 
 Right.
 
 [00:17:54] Andrew Killgore:  
-And I don't know how long we'll hold that. I don't think we're going to say we're going to hold it as long as Saddam Hussein is alive. I don't think we'll do that. I think there's people are uneasy a bit and feel bad about the suffering that the Iraqi people have have been undergoing for all this all these years with reduced medicine, reduced food, and Saddam Hussein with a apparently an air tight security enforced by an utter ruthlessness on his part to kill anyone who fooled around with him.
+And I don't know how long we'll hold that. I don't think we're going to say we're going to hold it as long as Saddam Hussein is alive. I don't think we'll do that. I think there's people are uneasy a bit and feel bad about the suffering that the Iraqi people have been undergoing for all this all these years with reduced medicine, reduced food, and Saddam Hussein with a apparently an air tight security enforced by an utter ruthlessness on his part to kill anyone who fooled around with him.
 
 [00:18:34] Art Bell:  
 All right, are we, Ambassador? Then are we picking a fight? In other words, is this the first step to put to make him so angry that he'll strike at us so we can go back at him and literally take Baghdad. Is that what our objective is? Do you believe?
@@ -239,7 +239,7 @@ Well, that's right. You see, you could contemplate, and I think some people have
 Right?
 
 [00:31:35] Andrew Killgore:  
-And we have the Iraqi army. We've damaged them very severely. I don't know how many would how much an awful lot of equipment was was destroyed. We can't go. We can't go further and take our allies with us in this coalition. So let's let's stop and hope that Saddam Hussein falls. And I think that was the general view at the time. Is we just said earlier, Saddam didn't fall. Somehow he's still there, and he's still capable of mischief.
+And we have the Iraqi army. We've damaged them very severely. I don't know how many would how much an awful lot of equipment was destroyed. We can't go. We can't go further and take our allies with us in this coalition. So let's let's stop and hope that Saddam Hussein falls. And I think that was the general view at the time. Is we just said earlier, Saddam didn't fall. Somehow he's still there, and he's still capable of mischief.
 
 [00:32:11] Art Bell:  
 Well, we know that now, and we know he will continue and worse, and so that's why I can't quite calculate what we're doing this time. We're either trying to make him very angry, or we are preparing the skies above Iraq for a more general invasion. And it seems to me that we should have done that first time because now we've got a gaping hole. No, make that holes in what used to be the coalition. In other words, politically, we can. I'm not so sure we could get away with going in and virtually taking Iraq and dividing it up as you suggested. We could have done that once, but not now.
@@ -524,7 +524,7 @@ What what way he's leaning, and that's the way they're going to say they lean. P
 It's true.
 
 [00:54:30] Andrew Killgore:  
-He's he's a he's a he is a very serious killer. I've talked to Iraqis. He's a an Iraqi fellow down in Qatar when I was ambassador there. Said I've got a video which I'll show you if you want to see it, of a meeting of the bot of the the ruling group in Baghdad. This is when the war was was going on between Iraq and Iran, and the Iranians were saying, "Well, if Saddam Hussein would step aside, maybe we could come to we could make peace." And Saddam Hussein said to this group, "You know, maybe there's something to that." And the minister of health and maybe another couple ministers said, "Well, you know, that's an idea worth considering." Well, pun, Saddam Hussein, according to this man, I didn't see the video myself, pulled out a gun and shot them both dead.
+He's he's a he's a he is a very serious killer. I've talked to Iraqis. He's a an Iraqi fellow down in Qatar when I was ambassador there. Said I've got a video which I'll show you if you want to see it, of a meeting of the bot of the the ruling group in Baghdad. This is when the war was going on between Iraq and Iran, and the Iranians were saying, "Well, if Saddam Hussein would step aside, maybe we could come to we could make peace." And Saddam Hussein said to this group, "You know, maybe there's something to that." And the minister of health and maybe another couple ministers said, "Well, you know, that's an idea worth considering." Well, pun, Saddam Hussein, according to this man, I didn't see the video myself, pulled out a gun and shot them both dead.
 
 [00:55:24] Art Bell:  
 Yes.
@@ -1007,7 +1007,7 @@ Okay. Hello, sir. This is San Diego, California, and I'm just calling to, oh, po
 Yeah.
 
 [01:33:19] Caller 8:  
-I I I sort of feel that it would, you know, carry through with the president having his political reasons because I think the possibility of maybe cleaning up the embarrassment of like two missiles missing from, you know, the flight 800. I think that would kind of, you know, erase all the bad publicity around that. At least that's sort of what I feel.
+I sort of feel that it would, you know, carry through with the president having his political reasons because I think the possibility of maybe cleaning up the embarrassment of like two missiles missing from, you know, the flight 800. I think that would kind of, you know, erase all the bad publicity around that. At least that's sort of what I feel.
 
 [01:33:49] Art Bell:  
 Well, I have not heard one public utterance that would a affirm that it was a missile or even an act a bomb or a missile. They haven't made that determination. Number two, they're not even close to naming who might be responsible. And number three, they they've not said publicly that it has a thing to do with flight 800. Not a thing.
@@ -1109,7 +1109,7 @@ Yeah, I know.
 They do not.
 
 [01:43:22] Art Bell:  
-I, I, I don't think so either. And I, I can't discern what the mission is because I don't know what the objective is. You know, you got to have an objective, and then you have a mission to accomplish that objective. And I really can't, honestly, I can't discern what it is here.
+I don't think so either. And I can't discern what the mission is because I don't know what the objective is. You know, you got to have an objective, and then you have a mission to accomplish that objective. And I really can't, honestly, I can't discern what it is here.
 
 [01:43:36] Caller 10 (Steve):  
 It's kind of weird, isn't it?
@@ -1253,7 +1253,7 @@ Well, terrorism is something that that we always risk any time we go after an ag
 That's true.
 
 [01:51:01] Caller 12:  
-Saddam is testing us again, and he's going to test us again and again. But the thing about it is, whenever innocent people or defenseless people are being being killed and destroyed by this, and everybody agrees that he's a terrorist and he's a madman.
+Saddam is testing us again, and he's going to test us again and again. But the thing about it is, whenever innocent people or defenseless people are being killed and destroyed by this, and everybody agrees that he's a terrorist and he's a madman.
 
 [01:51:15] Art Bell:  
 Sure.
@@ -1958,7 +1958,7 @@ Ahead. But the last caller, I think you misunderstood him. He wasn't talking abo
 Well, then I misheard it certainly.
 
 [02:29:01] Caller 22:  
-And I want to kind of talk about your or the Montana rat story a little bit. No. You started talking when that story was was hot. You was talking about kissing a snake. There was a story on Paul Harvey, I think it was about two, three weeks ago. About a couple that took their python into bed with them, and snakes started biting her on the leg and started squeezing her. He tried to save her. It started wrapping around him, and they had to call nine one one and ended up cutting the snake's head off.
+And I want to kind of talk about your or the Montana rat story a little bit. No. You started talking when that story was hot. You was talking about kissing a snake. There was a story on Paul Harvey, I think it was about two, three weeks ago. About a couple that took their python into bed with them, and snakes started biting her on the leg and started squeezing her. He tried to save her. It started wrapping around him, and they had to call nine one one and ended up cutting the snake's head off.
 
 [02:29:31] Art Bell:  
 Are you serious?
@@ -2267,7 +2267,7 @@ All right. Well, so
 If if you can see that, I checked NBC and ABC, no interruption. They're just regular programming. But CBS, who's carrying Dick Morris's smooching and what have you, is blocked out. And the whole thing lasted for the period of time that it was on.
 
 [02:39:31] Art Bell:  
-All right. Well, yeah. But thank you, Ed. Look, I'm sorry. I regard that as some political paranoia, Ed. I really do. For one thing, that may be when they got wind of it, and they had every every right to preempt. And I understand that you think it's for political reasons. Let me tell you something, Ed. I'm in a business where there are technical problems. Okay, every now and then an affiliate will lose the satellite signal of my show. Every now and then something will go wrong, and a little piece of something or another will be lost somewhere, or a listener won't be able to hear something, or there'll be a show not archived up on the internet. And inevitably, Ed, when that happens, I get a million faxes and telephone calls, and people say it was an agenda. Now, why wasn't that particular show available? Why wasn't I able to hear that? Why did they do their transmitter maintenance on this certain night? It's obviously because you had a hot show, and they didn't want the information out. I don't, I don't, I don't think so, Ed. I think that that there was every justification for a bulletin, for breaking into regular programming, and that you just saw it that way because you're seeing things through ideological, ideologically tinted glasses, Ed. So I, I would say you're probably wrong, and that there was plenty of justification for breaking into programming to report the U.S. is dropping, not dropping, firing more missiles at Iraq. That is a legitimate break-in. Let's stop the press's kind of story. First-time caller line, you're on the air. Hi.
+All right. Well, yeah. But thank you, Ed. Look, I'm sorry. I regard that as some political paranoia, Ed. I really do. For one thing, that may be when they got wind of it, and they had every every right to preempt. And I understand that you think it's for political reasons. Let me tell you something, Ed. I'm in a business where there are technical problems. Okay, every now and then an affiliate will lose the satellite signal of my show. Every now and then something will go wrong, and a little piece of something or another will be lost somewhere, or a listener won't be able to hear something, or there'll be a show not archived up on the internet. And inevitably, Ed, when that happens, I get a million faxes and telephone calls, and people say it was an agenda. Now, why wasn't that particular show available? Why wasn't I able to hear that? Why did they do their transmitter maintenance on this certain night? It's obviously because you had a hot show, and they didn't want the information out. I don't, I don't, I don't think so, Ed. I think that that there was every justification for a bulletin, for breaking into regular programming, and that you just saw it that way because you're seeing things through ideological, ideologically tinted glasses, Ed. So I would say you're probably wrong, and that there was plenty of justification for breaking into programming to report the U.S. is dropping, not dropping, firing more missiles at Iraq. That is a legitimate break-in. Let's stop the press's kind of story. First-time caller line, you're on the air. Hi.
 
 [02:41:33] Caller 26:  
 My God! Don't tell me I finally made it. The great Art Bell.

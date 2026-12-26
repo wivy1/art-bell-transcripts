@@ -62,7 +62,7 @@ Yes, I can in both a general and a specific way, but the specifics aren't aren't
 All right, I saw Stansfield Turner, former CIA head, affirm on a videotape that you sent. It was a Seattle story, I think. He affirmed, "Yes, this works." Yes, he said. We had one psychic, for example, that described specific military installations inside the Soviet Union, information that turned out to be in detail correct. So, so he said it works. And then there was the head of the Navy, at the time they interviewed as well, and he said, "Yes, there is such an operation underway. No, I won't talk about it, and I can't talk about it." So everybody way up is affirming that all this went on, but they still won't talk about it, will they?
 
 [00:10:13] Edward A. Dames:  
-It's. I never have I seen a black program, and this was very classified at the time. Only a handful of people in America were read on or briefed on the project. Never have I seen a intelligence program Subject is such ostracism and revulsion by so many officials, and yet so attractive to so many others. We often called ourselves. I was the operations and training officer for the United States training officer because there were breakthrough techniques that were developed. I can talk about if you'd like. This program was was connected in some people's minds with the occult. For instance, most some people are familiar with something called the the Presidential Foreign Intelligence Board, the PFIAD. And this the head of this group in the early 1980s was approached by a colleague of mine and was briefed on the existence of my unit, this man went sheet white and said that man should not know these things until he dies. And at that time, we closed the books up and said, "Well, that's all we have, sir. We're out of here."
+It's. I never have I seen a black program, and this was very classified at the time. Only a handful of people in America were read on or briefed on the project. Never have I seen a intelligence program Subject is such ostracism and revulsion by so many officials, and yet so attractive to so many others. We often called ourselves. I was the operations and training officer for the United States training officer because there were breakthrough techniques that were developed. I can talk about if you'd like. This program was connected in some people's minds with the occult. For instance, most some people are familiar with something called the the Presidential Foreign Intelligence Board, the PFIAD. And this the head of this group in the early 1980s was approached by a colleague of mine and was briefed on the existence of my unit, this man went sheet white and said that man should not know these things until he dies. And at that time, we closed the books up and said, "Well, that's all we have, sir. We're out of here."
 
 [00:11:29] Art Bell:  
 I would you say the military and the Pentagon and so forth keep all of this secret and won't talk about it because of its sensitive nature or because it is to them an embarrassment?
@@ -418,7 +418,7 @@ So they hold on to it until one day somebody notices that a design is a certain 
 The
 
 [00:49:37] Edward A. Dames:  
-Metallurgical processes that you see in front of you and on the screen are really not that far from what we can do now. If we really wanted to put the money into it, we could produce the kinds of pressures that would be necessary to produce the kind of density and those kinds of alloys. It could be done, and I'm sure technicians have have said as much. But they're not here yet. It slipped back.
+Metallurgical processes that you see in front of you and on the screen are really not that far from what we can do now. If we really wanted to put the money into it, we could produce the kinds of pressures that would be necessary to produce the kind of density and those kinds of alloys. It could be done, and I'm sure technicians have said as much. But they're not here yet. It slipped back.
 
 [00:50:00] Art Bell:  
 Well, this bismuth piece of the supposed skin of the craft, whatever kind of craft it is, while it could be done, I don't think it has been done. We've had people checking very carefully. Nobody's done it. They don't know what it could be-some sort of a superconductor or collector of energy on the skin of a craft of some kind. So what you say could be-it's
@@ -798,7 +798,7 @@ Again, disposed of effectively.
 Again, there's something there because there is a lawsuit underway right now, by a number of people who have worked at Area 51.
 
 [01:29:59] Edward A. Dames:  
-Yes, my vice president Jonina Dourif has has informed me of that a couple weeks ago.
+Yes, my vice president Jonina Dourif has informed me of that a couple weeks ago.
 
 [01:30:05] Art Bell:  
 So it's underway, and that they claim they were toxically poisoned.
@@ -1062,7 +1062,7 @@ You'll recall that we've both the the Russians and the Americans have lost their
 I recall.
 
 [01:48:20] Edward A. Dames:  
-And PSI TECH has has published a report. We actually did a contract for the Russians. The Russians approached PSI TECH asking what happened to Phobos Two in 1989. What that this was a spacecraft the Russians launched called Phobos Two, second in a series, and it was it met its demise shortly after entering Martian. orbit in the spring of 1989, and PSI TECH was contracted to look at and see what happened to that spacecraft.
+And PSI TECH has published a report. We actually did a contract for the Russians. The Russians approached PSI TECH asking what happened to Phobos Two in 1989. What that this was a spacecraft the Russians launched called Phobos Two, second in a series, and it was it met its demise shortly after entering Martian. orbit in the spring of 1989, and PSI TECH was contracted to look at and see what happened to that spacecraft.
 
 [01:48:55] Art Bell:  
 And what did you see?

@@ -247,7 +247,7 @@ It's and about 90,000 children are disappeared.
 Yes, of course.
 
 [00:29:59] Luba Brezhneva:  
-So about 19,000 children, like like Polly Klaas, are disappeared. Some of them are are sold to different countries as a young prostitute, and some of them are just killed.
+So about 19,000 children, like like Polly Klaas, are disappeared. Some of them are sold to different countries as a young prostitute, and some of them are just killed.
 
 [00:30:16] Art Bell:  
 I saw on sixty minutes, and I'm sure you saw it a couple of weeks ago, I think, two or three weeks ago, a story about Russia and how really bad it is, and they were saying this is a country that is dying.
@@ -1171,7 +1171,7 @@ Boy, I'm really cynical tonight. You know what's going on over in Russia with th
 Yes.
 
 [01:53:05] Caller 16 (Nonpartisan Tim):  
-If that were to happen here, if if things were to get so bad that a lot of the American people were were going hungry, we would take any solution that was handed to us. I know it. To hear these people talk and to just you know watch people how they support Clinton after all of his. I know. Blows me away. American people walk around, you know.
+If that were to happen here, if if things were to get so bad that a lot of the American people were going hungry, we would take any solution that was handed to us. I know it. To hear these people talk and to just you know watch people how they support Clinton after all of his. I know. Blows me away. American people walk around, you know.
 
 [01:53:30] Art Bell:  
 If you listen carefully to Luba Brezhnev in that interview, it's not really going to much matter how the election turns out because that country is split down the middle, and that is the prescription in the shape they're in for a civil war, and that's what's going to come.
@@ -1552,7 +1552,7 @@ Well, they could.
 And so all we have to do is make individuals.
 
 [02:16:40] Art Bell:  
-Do you think there is more conscience in America now? Do you think people are are more likely to have this pure moment of insight, or less likely than when that headline was printed oh so long ago?
+Do you think there is more conscience in America now? Do you think people are more likely to have this pure moment of insight, or less likely than when that headline was printed oh so long ago?
 
 [02:16:58] Caller 24 (Barb):  
 I think there's.

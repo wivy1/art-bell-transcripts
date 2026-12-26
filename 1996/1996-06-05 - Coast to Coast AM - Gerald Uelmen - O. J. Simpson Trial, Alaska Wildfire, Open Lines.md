@@ -53,7 +53,7 @@ Well, I certainly anticipated a longer wait for the verdict, but because it's, i
 How do you answer the charges that some jurors were intentionally targeted and eliminated the famous letter, and so forth, that resulted in Judge Ito dismissing a juror who might have held out for conviction?
 
 [00:08:01] Gerald Uelmen:  
-Well, we were actually concerned from the opposite standpoint that we were losing jurors who we thought would favor acquittal, and the question of whether jurors were were targeted is a question that was raised by the defense actually in the midst of the trial. The one juror whose dismissal has been questioned after the trial,
+Well, we were actually concerned from the opposite standpoint that we were losing jurors who we thought would favor acquittal, and the question of whether jurors were targeted is a question that was raised by the defense actually in the midst of the trial. The one juror whose dismissal has been questioned after the trial,
 
 [00:08:27] Art Bell:  
 Yes,
@@ -107,7 +107,7 @@ Well, all the lawyers I think are being consulted from time to time as the lawye
 Well, I'm going to try a question on you, and maybe you can and can't answer it. NBC, it was several days ago, reported that in deposition, Marcus Allen said that O.J. had called him and asked him to lie for him in suggesting that Marcus had had a an affair with Nicole, and that O.J. was trying to show that, in fact, he was not wildly jealous and had hosted Marcus's wedding and all the rest of it. Marcus denied all this and said O.J. lied. Well,
 
 [00:14:40] Gerald Uelmen:  
-I think we'll have to see who's lying about that. You have to bear in mind that there's lots of motivation to conceal the relationship, if it existed, on Marcus Allen's part too, and Marcus was a very very reluctant witness. He fought the subpoena when when he was subpoenaed at trial. So we'll see how that how that all shakes out. I would be very careful about what what stock you put into these leaks of what's coming out of the depositions. It's a it's really a replay of what happened at the trial where the the plaintiffs' lawyers have have motives in terms of trying to shape public opinion by leaking selected true portions of the evidence without the whole thing coming out, and that's what was going on prior to the criminal trial with the LAPD leaking a lot of information.
+I think we'll have to see who's lying about that. You have to bear in mind that there's lots of motivation to conceal the relationship, if it existed, on Marcus Allen's part too, and Marcus was a very very reluctant witness. He fought the subpoena when when he was subpoenaed at trial. So we'll see how that how that all shakes out. I would be very careful about what what stock you put into these leaks of what's coming out of the depositions. It's a it's really a replay of what happened at the trial where the the plaintiffs' lawyers have motives in terms of trying to shape public opinion by leaking selected true portions of the evidence without the whole thing coming out, and that's what was going on prior to the criminal trial with the LAPD leaking a lot of information.
 
 [00:15:49] Art Bell:  
 Speaking of reluctance, did did your defense team have a terrible time trying to get witnesses to testify because of the you know the public nature of this whole thing? A lot of reluctance.
@@ -131,7 +131,7 @@ Well, I think most criminal lawyers have faced similar kinds of problems. The li
 Well, that was going to be the next question. In your heart, any any doubts, nagging doubts? Now,
 
 [00:18:37] Gerald Uelmen:  
-Not really. I am still convinced that this was the right verdict, and that OJ truly is innocent. I I found myself persuaded by my assessment of O.J. the man. You know, in the course of representing him, I I concluded this man is not a sociopath and he's not a very good actor. And I think you'd have to believe he's one or the other to have have performed according to the prosecution scenario.
+Not really. I am still convinced that this was the right verdict, and that OJ truly is innocent. I I found myself persuaded by my assessment of O.J. the man. You know, in the course of representing him, I I concluded this man is not a sociopath and he's not a very good actor. And I think you'd have to believe he's one or the other to have performed according to the prosecution scenario.
 
 [00:19:15] Art Bell:  
 How close did the defense team come to putting O.J. Simpson on the stand?
@@ -175,7 +175,7 @@ Yeah, sort of talk show hosts, believe me.
 Listen, there was a big brouhaha over the use of the so-called race card, and it was said that Robert Shapiro got very upset, nearly left the team as a result of it. Any truth to that? Is that something you can talk about, or want to talk about, or don't?
 
 [00:23:54] Gerald Uelmen:  
-Well, there was never really any explosive blow up within the team. I think that all happened after the trial was over, and I think Bob stands alone on that issue. I certainly disagree in terms of the criticism of Cochran's closing argument. I thought the argument was was right right on point, and what was being played was was not a race card. It was a credibility card that the racial attitudes of Detective Fuhrman were an issue that had to be confronted. It had to be talked about. It had to be squarely faced.
+Well, there was never really any explosive blow up within the team. I think that all happened after the trial was over, and I think Bob stands alone on that issue. I certainly disagree in terms of the criticism of Cochran's closing argument. I thought the argument was right right on point, and what was being played was was not a race card. It was a credibility card that the racial attitudes of Detective Fuhrman were an issue that had to be confronted. It had to be talked about. It had to be squarely faced.
 
 [00:24:39] Art Bell:  
 The burden of proof in a civil trial is is quite a bit less. Do you have any predictions regarding the outcome of that ongoing,
@@ -223,7 +223,7 @@ You know, I in the book give Judge Ito an A plus for the jury selection. I thoug
 In Mm. In fact, for me as a viewer, my heart skipped a beat when the day he was prepared to throw television cameras out, and in fact, really had done so, and then reversed himself. Why do you think he did that?
 
 [00:31:45] Gerald Uelmen:  
-Well, actually, the arguments in favor of keeping the cameras at that point were were quite persuasive arguments. I thought the lawyers representing the media did a wonderful job of really stressing the the level of public interest and public concern with this case. Ultimately, though, I think the cameras were a mistake. But I have to admit we had some benefits from the camera too. People tend to overlook the fact that, but for the television cameras, there's testimony and witnesses that never would have been found in this case. The best example of that from the defense side is is Kathleen Bell, a key witness in impeaching Detective Fuhrman, who recognized him when he was testifying on television and said, "Hey, that's that's the same cop I heard making all those racist comments five years ago."
+Well, actually, the arguments in favor of keeping the cameras at that point were quite persuasive arguments. I thought the lawyers representing the media did a wonderful job of really stressing the the level of public interest and public concern with this case. Ultimately, though, I think the cameras were a mistake. But I have to admit we had some benefits from the camera too. People tend to overlook the fact that, but for the television cameras, there's testimony and witnesses that never would have been found in this case. The best example of that from the defense side is is Kathleen Bell, a key witness in impeaching Detective Fuhrman, who recognized him when he was testifying on television and said, "Hey, that's that's the same cop I heard making all those racist comments five years ago."
 
 [00:32:51] Art Bell:  
 Post trial, there's been a zillion interviews. Most recently with Chris Darden, who was on with Howard Stern and sort of actively not denying an allegation that he had had a relationship with Marcia Clark, an intimate relationship with Marcia Clark, and laughing it off and suggesting that it well yeah might have happened. What would you say about the professional level of two prosecutors who would become personally involved during the course of the case?
@@ -307,7 +307,7 @@ That
 That
 
 [00:35:17] Gerald Uelmen:  
-Blood was removed from the gate three weeks after the murder, after the crime scene had been washed down, and and it's what's most interesting is that the concentration of DNA in that blood spot was was higher than any other blood sample that that they found, and there was traces of EDTA in that blood spot. So that was a very very suspicious.
+Blood was removed from the gate three weeks after the murder, after the crime scene had been washed down, and and it's what's most interesting is that the concentration of DNA in that blood spot was higher than any other blood sample that that they found, and there was traces of EDTA in that blood spot. So that was a very very suspicious.
 
 [00:35:49] Art Bell:  
 You think it was planted?
@@ -1143,7 +1143,7 @@ Well, it doesn't sound like its normal self. No, it's it's
 The winds. If the winds die down, which doesn't look like, it's pretty unbelievable.
 
 [01:51:50] Art Bell:  
-Well, what what's really scary is it's so early in the season.
+Well, what's really scary is it's so early in the season.
 
 [01:51:55] Caller 16:  
 Well, it's been the weather's been screwed up all year long.

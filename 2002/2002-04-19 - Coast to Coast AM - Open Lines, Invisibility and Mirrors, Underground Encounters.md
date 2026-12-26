@@ -2187,7 +2187,7 @@ Yeah.
 About same thing, isn't it? Yeah. You get a stranger in the mirror, and you really don't know what you've got on your hands.
 
 [02:21:15] Caller 26:  
-Right, but you know, I've only did that once, and where I called and someone volunteered and told me their name, and I, I told them, you know, to take care of this problem for me, but not to hurt anyone.
+Right, but you know, I've only did that once, and where I called and someone volunteered and told me their name, and I told them, you know, to take care of this problem for me, but not to hurt anyone.
 
 [02:21:27] Art Bell:  
 And.
@@ -2997,7 +2997,7 @@ You know, and I've heard this before. People try to say hieroglyphics and and al
 But well,
 
 [03:03:45] Caller 31 (Mark):  
-I'll say hieroglyphic-like, but more geometric patterns. There weren't large walking individuals with bird heads, and you know, when I think of hieroglyphics, I think of individuals with a head like a bird or a wolf, and then human body. This didn't have have those type of patterns. It was more geometric shapes, but but you could tell some of the actual characters repeated. Quite a bit of it was in mud, and then there would be gaps were out of mud, but you could see some repeating of the character.
+I'll say hieroglyphic-like, but more geometric patterns. There weren't large walking individuals with bird heads, and you know, when I think of hieroglyphics, I think of individuals with a head like a bird or a wolf, and then human body. This didn't have those type of patterns. It was more geometric shapes, but but you could tell some of the actual characters repeated. Quite a bit of it was in mud, and then there would be gaps were out of mud, but you could see some repeating of the character.
 
 [03:04:22] Art Bell:  
 At some point in in this much observation, at some point here, somebody must have begun to think not of this earth.

@@ -971,7 +971,7 @@ Hi. I wanted to talk to the guest.
 Oh, you are.
 
 [01:20:50] Caller 5:  
-Don't you think if you're talking about it on the talk show and you're laughing because you like it, that you're putting it in danger because there are always going to be be people out there that want to kill it
+Don't you think if you're talking about it on the talk show and you're laughing because you like it, that you're putting it in danger because there are always going to be people out there that want to kill it
 
 [01:21:00] Art Bell:  
 Number one, we haven't identified the town she's in. We've only said East Texas, and we haven't given a name that would lead anybody to her. So, we're trying to be careful about that.

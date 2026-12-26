@@ -1533,7 +1533,7 @@ You know, the press was.
 He's giving it to you right now.
 
 [02:03:10] Art Bell:  
-Oh, I see. All right. Well, maybe he is. Who knows? That is a true story, though. During that period of time, the press was gathered out there. It was was a zoo. It was incredible. It really was incredible. In fact, it's hard to even think about that time, that I was off the air. It was just-it was-you-you would have to have seen it to believe it. The press was everywhere; every manner of press and network and television and radio station-they were doing live remotes. Oh my God, it was incredible. I-it was-it was just-it was surreal, actually. And there was a guy out there in a red car with a dog on his lap, as she described, who said he had a message from me, for me rather, from God, for only me. He never got to give it. Well, she says I'm getting it now. Wildcard line, you're on the air. Hello.
+Oh, I see. All right. Well, maybe he is. Who knows? That is a true story, though. During that period of time, the press was gathered out there. It was a zoo. It was incredible. It really was incredible. In fact, it's hard to even think about that time, that I was off the air. It was just-it was-you-you would have to have seen it to believe it. The press was everywhere; every manner of press and network and television and radio station-they were doing live remotes. Oh my God, it was incredible. I-it was-it was just-it was surreal, actually. And there was a guy out there in a red car with a dog on his lap, as she described, who said he had a message from me, for me rather, from God, for only me. He never got to give it. Well, she says I'm getting it now. Wildcard line, you're on the air. Hello.
 
 [02:04:01] Caller 13:  
 Hi, Art.
