@@ -1462,7 +1462,25 @@ Yes, sir.
 Give me the phone numbers, please, one more time, where people can get those, and the best time to call, folks, is between 8 in the morning and midnight.
 
 [02:35:11] Robert Morning Sky:  
-Right. We keep horribly long hours. Thank you. Yes, they can reach us at area code six zero two four zero four eight zero five zero or area code six zero two four zero four eight zero nine four.
+Right. We keep horribly long hours. Thank you. Yes, they can reach us at area code 602.
+
+[02:35:16] Art Bell:  
+Right.
+
+[02:35:17] Robert Morning Sky:  
+404.
+
+[02:35:18] Art Bell:  
+Right.
+
+[02:35:19] Robert Morning Sky:  
+8050.
+
+[02:35:21] Art Bell:  
+Eight zero-
+
+[02:35:21] Robert Morning Sky:  
+Or area code 602-404-8094.
 
 [02:35:28] Art Bell:  
 Okay, I'm going to repeat those because otherwise I go crazy trying to give them to everybody. It's area code 602-404-8050 or area code 602-404-8094. Is there anything else that you want to get out real quick before we end all this?

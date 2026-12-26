@@ -317,7 +317,13 @@ Did you just get out of the military?
 No, sir.
 
 [00:30:41] Art Bell:  
-Why do you say, sir, so much? I did. I did that after I got out of the Air Force for a long time. I couldn't stop myself. I finally stopped myself.
+Why do you say, sir, so much?
+
+[00:30:43] Caller 1:  
+Well, twenty years-
+
+[00:30:43] Art Bell:  
+I did. I did that after I got out of the Air Force for a long time. I couldn't stop myself. I finally stopped myself.
 
 [00:30:48] Caller 1:  
 Well, it's funny you say that because I've done quite a few talk shows, and it's interesting the reaction I get. A lot of people. Some people don't like it because it makes them feel old. Some people like it because they like the fact that it shows respect. But it's what my parents taught me. In fact, and it's just something I've always been instilled with.
