@@ -254,10 +254,52 @@ Yeah, just such a gorgeous reversal, you know. And I just love the kids stuff. T
 Mine too.
 
 [00:21:19] David John Oates:  
-Yeah. Let's see what else I've got on kids. I mean, I'm just trying to pick up one off the top of my head. Gee, was the one I was looking for. I can't hear it right now. Oh yeah, here we go. This is a really neat one. This is from Australia. Two Australian kids chatting away about a inoculation mark. You'll notice right at the very end, one of the children says, Do you have an injection? She just noticed an inoculation mark on the other kid's arm. Sure. Anyway, she says to make you better reverses to I hated them. I hated them. And again, I mean, you know exactly what you would expect a young kid to say.
+Yeah. Let's see what else I've got on kids. I mean, I'm just trying to pick up one off the top of my head. Gee, was the one I was looking for. I can't hear it right now. Oh yeah, here we go. This is a really neat one. This is from Australia. Two Australian kids chatting away about a inoculation mark. You'll notice right at the very end, one of the children says, Do you have an injection? She just noticed an inoculation mark on the other kid's arm.
+
+[00:21:49] Art Bell:  
+Sure.
+
+[00:21:49] Unknown Speaker 1 (recording):  
+... an injection?
+
+[00:21:51] Unknown Speaker 2 (recording):  
+But what's it mean?
+
+[00:21:54] Unknown Speaker 1 (recording):  
+To make you better.
+
+[00:21:55] David John Oates:  
+Anyway, she says "To make you better" reverses to "I hated them."
+
+[00:22:00] Unknown Speaker 1 (reversed recording):  
+I hated them.
+
+[00:22:02] David John Oates:  
+And again.
+
+[00:22:02] Unknown Speaker 1 (reversed recording):  
+I hated them.
+
+[00:22:04] David John Oates:  
+I mean, you know exactly what you would expect a young kid to say. You know.
 
 [00:22:07] Art Bell:  
-You know, as a matter of fact, I recall thinking that myself. An inoculation. I hated them. You tell me a kid who doesn't hate them, you know? Yeah, that's right.
+Yeah, as a matter of fact, I recall thinking that myself. An inoculation.
+
+[00:22:12] Unknown Speaker 1 (reversed recording):  
+I hated them.
+
+[00:22:13] David John Oates:  
+Right.
+
+[00:22:15] Art Bell:  
+That's exactly right.
+
+[00:22:15] David John Oates:  
+You tell me a kid who doesn't hate them, you know?
+
+[00:22:17] Art Bell:  
+Yep, that's right.
 
 [00:22:18] David John Oates:  
 Yeah.
@@ -433,7 +475,7 @@ Okey-dokey.
 [00:31:01] David John Oates:  
 And here we have John Ramsey committing his life to finding the killer of the of his daughter. And we're just loading this one up right now. And I'll play another one on John after this that will really chill you to the bone.
 
-[00:31:19] Unknown Speaker 1 (recording):  
+[00:31:19] Unknown Speaker 3 (recording):  
 Mr. Mrs. Ramsey, what do you want to say to the killer of your daughter?
 
 [00:31:23] John Ramsey (recording):  
@@ -622,7 +664,7 @@ So do I.
 [00:48:32] David John Oates:  
 And I'm sure many other people would like to know the answer to that question too. And here we have with the next one coming up, and this is a different speaker now, and we're running this forwards right now.
 
-[00:48:45] Unknown Speaker 2 (recording):  
+[00:48:45] Unknown Speaker 4 (recording):  
 Operational or procedural questions inevitably arise, but due in no small measure to the leadership of Director Freeh and Jim Kallstrom.
 
 [00:48:58] David John Oates:  
@@ -637,7 +679,7 @@ Right, that is correct. Yeah, yeah. There's nothing sort of really sinister in t
 [00:49:38] Art Bell:  
 All right.
 
-[00:49:39] Unknown Speaker 3 (recording):  
+[00:49:39] Unknown Speaker 5 (recording):  
 It will demonstrate the extraordinary effort being made to conduct an objective and far-reaching examination.
 
 [00:49:46] David John Oates:  
@@ -655,7 +697,7 @@ All right,
 [00:50:30] David John Oates:  
 And here we go.
 
-[00:50:33] Unknown Speaker 4 (recording):  
+[00:50:33] Unknown Speaker 6 (recording):  
 All of us wanting to be here today to thank the men and women of the FBI.
 
 [00:50:38] David John Oates:  
@@ -673,7 +715,7 @@ Oh my, my, my.
 [00:50:54] David John Oates:  
 It's the trend that's building in this whole TWA reversal is really quite worrying. Me talking about spying, the agents being lame, we have the killer, records being erased, we don't serve the law. Now we're coming on to this one.
 
-[00:51:11] Unknown Speaker 5 (recording):  
+[00:51:11] Unknown Speaker 7 (recording):  
 The men and women of the various organisations here in New York that have worked so hard on this investigation, and again to assure the American people that our investigation continues.
 
 [00:51:24] David John Oates:  
@@ -1895,19 +1937,43 @@ I have a hard time taking it to that point and saying well this is actually proo
 Well, there's nothing wrong with healthy skepticism unless we constantly question, we can never learn and grow, you know.
 
 [02:15:01] Caller 9 (Aaron):  
-Mhm. My question actually is kind of involves Art a little bit to help me dig up the exact incident here. But I was kind of drifting in and out of sleep the other night, and you were having a weird occurrence, wine or something like that. Oh yes, huh? Uh huh. And somebody called, and I don't remember exactly what he was dealing with. I think he was saying something about Area 51. He used to work there or something. Yes. And you commented that this is the only thing I really remember, other than his voice, that he was pretty much saying and corroborating something that Colonel Corso. That's right. Said. Do you remember that guy? Yes, I do. Well, I would just wanted to say that his voice sounded to me almost exactly like the guy who got you knocked off the air, like the quality of his voice. I just thought that might be kind of important if anybody else thought that, and if you wanted to reverse that to see what was up with that.
+Mhm. My question actually is kind of involves Art a little bit to help me dig up the exact incident here. But I was kind of drifting in and out of sleep the other night, and you were having a weird occurrence line or something like that.
+
+[02:15:19] Art Bell:  
+Oh yes, uh-huh. Uh-huh.
+
+[02:15:22] Caller 9 (Aaron):  
+And somebody called, and I don't remember exactly what he was dealing with. I think he was saying something about Area 51. He used to work there or something.
+
+[02:15:30] Art Bell:  
+Yes.
+
+[02:15:31] Caller 9 (Aaron):  
+And you commented that this is the only thing I really remember, other than his voice, that he was pretty much saying and corroborating something that Colonel Corso. That's right. Said. Do you remember that guy? Yes, I do. Well, I would just wanted to say that his voice sounded to me almost exactly like the guy who got you knocked off the air, like the quality of his voice. I just thought that might be kind of important if anybody else thought that, and if you wanted to reverse that to see what was up with that.
 
 [02:16:10] Art Bell:  
 All right. Appreciate it. Thank you very much. There are a lot of people who have thought they've heard that voice. Those high tonal qualities are pretty distinctive. Wildcard line, you're on the air with David Oates. Hi.
 
 [02:16:23] Caller 10 (Steve):  
-Hello. This is your man in black, Area 51 time traveler by the name of Steve. I'm back. How y'all doing, Steve? Oh yeah, the last guy was talking about me, but I can assure you, I don't know Brian of Philadelphia. We have never met, but I know a lot more about that.
+Hello. This is your man in black, Area 51 time traveler by the name of Steve. I'm back. How y'all doing?
 
-[02:16:41] Art Bell:  
-Hi, Steve.
+[02:16:30] Art Bell:  
+Steve!
 
-[02:16:41] Caller 10 (Steve):  
-I've listened to you both forwards and backwards. Yes, I have something to say to you, very important, there, Mr. Oates. I don't hold anything against you for anything that you've ever reversed. I want you to know that first of all.
+[02:16:31] Caller 10 (Steve):  
+Oh yeah, the last guy was talking about me, but I can assure you, I don't know Brian of Philadelphia. We have never met, but I know a lot more about that.
+
+[02:16:41] David John Oates:  
+Hi, Steve. I've listened to you both forwards and backwards.
+
+[02:16:44] Caller 10 (Steve):  
+Yes, I have something to say to you, very important, there, Mr. Oates.
+
+[02:16:49] David John Oates:  
+Yes.
+
+[02:16:50] Caller 10 (Steve):  
+I don't hold anything against you for anything that you've ever reversed. I want you to know that first of all.
 
 [02:16:55] David John Oates:  
 Okay, thank you.

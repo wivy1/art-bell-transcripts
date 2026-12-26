@@ -1107,7 +1107,13 @@ I can see your soul.
 Oh, that was, you know, the regular speed reverse was the best.
 
 [01:03:32] David John Oates:  
-Okay. Do you want me to run that back at Reg again? Please. You know what it is, Art. Of course, you're getting an ear for it too. I mean, you've heard this for two hours the previous week, and now we're onto our second hour. Now
+Okay. Do you want me to run that back at regular again?
+
+[01:03:35] Art Bell:  
+Uh, yeah. Please.
+
+[01:03:36] David John Oates:  
+You know what it is, Art. Of course, you're getting an ear for it too. I mean, you've heard this for two hours the previous week, and now we're onto our second hour. Now
 
 [01:03:45] Art Bell:  
 That's true.

@@ -2750,13 +2750,37 @@ Really? Where are you?
 In Portland.
 
 [02:40:59] Art Bell:  
-Portland. And you have elk meat there? Yeah, I see. Yeah, no, that's all right I appreciate the offer but I'm pretty much a hamburger guy steak beef beef in general some pork product.
+Portland. And you have elk meat there?
+
+[02:41:01] Caller 28:  
+Yeah.
+
+[02:41:01] Art Bell:  
+I see.
+
+[02:41:02] Caller 28:  
+Yeah.
+
+[02:41:02] Art Bell:  
+No, that's all right. I appreciate the offer, but I'm pretty much a hamburger guy, steak-
+
+[02:41:13] Caller 28:  
+Okay.
+
+[02:41:13] Art Bell:  
+Beef, beef in general some pork product.
 
 [02:41:17] Caller 28:  
 Oh, I see. Also, one other question: When is Hale-Bopp supposed to be coming through?
 
 [02:41:23] Art Bell:  
-Well, it's about a year away. Okay. In early April of in about a year. So we're going to. It's going to be lots of comet visitation here, east of the Rockies. You're on the air. Good morning.
+Well, it's about a year away.
+
+[02:41:26] Caller 28:  
+Oh, okay.
+
+[02:41:27] Art Bell:  
+In early April of in about a year. So we're going to. It's going to be lots of comet visitation here, east of the Rockies. You're on the air. Good morning.
 
 [02:41:36] Caller 29 (Sky):  
 Good morning, Arthur. Sky, New Orleans.

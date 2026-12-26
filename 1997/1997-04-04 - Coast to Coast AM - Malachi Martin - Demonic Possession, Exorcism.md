@@ -443,7 +443,13 @@ They brought in psychologists who analysed and pointed out to them that they wer
 That's absolutely incredible.
 
 [00:40:11] Malachi Martin:  
-It is, and the psychologists who brought that around have written it up recently in a report and said we are to blame for that. To blame? Yeah, we are to blame because we we we we went in, we treated them in such a way that they were too weak, too uneducated. They fell for what we said as a solution, and they walked away from all religious life.
+It is, and the psychologists who brought that around have written it up recently in a report and said we are to blame for that. We-
+
+[00:40:20] Art Bell:  
+To blame?
+
+[00:40:21] Malachi Martin:  
+Yeah, we are to blame because we we we we went in, we treated them in such a way that they were too weak, too uneducated. They fell for what we said as a solution, and they walked away from all religious life.
 
 [00:40:37] Art Bell:  
 That implies that their motivation was not pure; that they were just doing this as a test to see if they could destroy their faith.
@@ -2231,10 +2237,22 @@ Because first of all, he is now a prisoner of God. Secondly, he only knows what 
 So, so then Lucifer is a tool of God.
 
 [02:55:50] Malachi Martin:  
-Yep. Listen, when you have a moment, Art, open the Book of Job, the first page, first chapter. God is talking with his children, and Lucifer, Satan, as it's called there, passes by, and God says, "How goes it?" And he says, "Fine." And Satan says, "Well, you know, test yourself on Job. Oh, he serves you well because he's got bees and cattle and pigs and farms and children and he's prosperous. But you let me just touch him, and I'll show you how faithless he will be. And God says, "Okay, he's yours if you can take him." And it's a. By the way, most people don't know it. The Book of Job is a play. It was written as a play in South Semitic language, and it's and the Job's name, Job, the name itself means God loves him, Yahab, as they say in the South Semitic. Now, but that's the that's the way God uses him. Does God use him as a tool? Yes, he does. He he does because that's God's peculiar world. He wanted a world in which he could exercise mercy, and which he would be loved for himself, freely, by people who weren't robots and weren't slaves.
+Yep. Listen, when you have a moment, Art, open the Book of Job, the first page, first chapter. God is talking with his children, and Lucifer, Satan, as it's called there, passes by, and God says, "How goes it?" And he says, "Fine." And Satan says, "Well, you know, test yourself on Job. Oh, he serves you well because he's got bees and cattle and pigs and farms and children and he's prosperous. But you let me just touch him, and I'll show you how faithless he will be. And God says, "Okay, he's yours if you can take him." And it's a. By the way, most people don't know it. The Book of Job is a play. It was written as a play in South Semitic language, and it's and the Job's name, Job, the name itself means God loves him, Yahab, as they say in the South Semitic. Now, but that's the that's the way God uses him. Does God use him as a tool? Yes, he does. He does. He does, because that's God's peculiar world. He wanted a world in which he could exercise mercy, and which he would be loved for himself, freely, by people who weren't robots and weren't slaves.
 
 [02:57:16] Art Bell:  
-All right, here's something I want to ask you. I've always wanted to ask a priestess, and since here you are, I'm going to ask. I think it relates to the life of people like yourself, and it relates certainly to the lives of young women who are in Catholic schools. There's a joke that goes around that there is no young lady wilder than a young Catholic lady, fresh out of Catholic school, or even still in Catholic school, and it's this very strict religious life, and of course, young people rebel.
+All right, here's something I want to ask you. I've always wanted to ask a priest this, and-
+
+[02:57:20] Malachi Martin:  
+Mm-hmm.
+
+[02:57:21] Art Bell:  
+Since here you are, I'm going to ask.
+
+[02:57:23] Malachi Martin:  
+Mm-hmm.
+
+[02:57:24] Art Bell:  
+I think it relates to the life of people like yourself, and it relates certainly to the lives of young women who are in Catholic schools. There's a joke that goes around that there is no young lady wilder than a young Catholic lady, fresh out of Catholic school, or even still in Catholic school, and it's this very strict religious life, and of course, young people rebel.
 
 [02:57:52] Malachi Martin:  
 Of course, they do.

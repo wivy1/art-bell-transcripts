@@ -1338,10 +1338,10 @@ Yeah.
 Yeah, and we both have things buried in the desert too.
 
 [02:43:44] Caller 4:  
-Yeah.
+Yeah. Yes, in the sense, right?
 
-[02:43:45] Art Bell:  
-Yes, in the sense, right? Yes, I know. Well, it's great. You know, it's great to hear from Israel on this night, and I watched the Middle East celebrations, and thank God, or Allah, or whoever you want to thank, it all seemed to go peacefully well.
+[02:43:48] Art Bell:  
+Yes, I know. Well, it's great. You know, it's great to hear from Israel on this night, and I watched the Middle East celebrations, and thank God, or Allah, or whoever you want to thank, it all seemed to go peacefully well.
 
 [02:44:06] Caller 4:  
 Yes, I prepared for Y2K. I was one of the only people I knew who was preparing. Although it turns out, reading the newspaper the past day or two, a lot of other people have been secretly preparing as well, and I had neighbors over. The clock struck midnight. The lights stayed on. They all turned and looked at me like, "You chicken little, you!" The sky did not fall. But we'll see. Another couple of days, we'll see if I was right or not.
@@ -5339,10 +5339,10 @@ Actually, a lot of people don't know this, but Anchorage is not, except for a co
 Yes, you do.
 
 [05:18:51] Art Bell:  
-And on average, it might even be colder. But I have seen it just about well between now and about the middle of February, it can get down to 50 below in Anchorage.
+And on average, it might even be colder. But I have seen it just about well between now and about the middle of February, it can get down to 50 below in Anchorage. I've seen that.
 
 [05:19:03] Caller 45 (Bill):  
-I've seen that. Well, it hasn't the last 15, 20 years. I've lived in Anchorage since '67. February is the coldest. It's I can remember back in all the early '80s. It got down to 25 below in Anchorage. I remember 54 degrees below. Now I was outside of Anchorage, but why? Yes, not that far out. Just on the. You were at Eagle River or down in Girdwood, yes, you get. Yeah, well, that's not very far out of town. No.
+Mm. Well, it hasn't the last 15, 20 years. I've lived in Anchorage since '67. February is the coldest. It's I can remember back in all the early '80s. It got down to 25 below in Anchorage. I remember 54 degrees below. Now I was outside of Anchorage, but why? Yes, not that far out. Just on the. You were at Eagle River or down in Girdwood, yes, you get. Yeah, well, that's not very far out of town. No.
 
 [05:19:35] Art Bell:  
 All right. Well, listen. Do you have a prediction for us?
@@ -6449,16 +6449,34 @@ I prediction. I predict that there is going to be more and more UFO sightings an
 Well, I'd agree with that. More UFO sightings and maybe a landing, huh?
 
 [06:10:07] Caller 56 (Sean):  
-Yeah, I'm just a technician right now, but I'm working on the upgrade. Well, they just I heard about that. You heard about that, huh? Yeah, they're resetting words per minute.
+Yeah, I'm just a technician right now, but I'm working on the upgrade.
+
+[06:10:11] Art Bell:  
+Well, they just-
+
+[06:10:13] Caller 56 (Sean):  
+I heard about that.
+
+[06:10:14] Art Bell:  
+You heard about that, huh? Yeah, they restructured.
+
+[06:10:16] Caller 56 (Sean):  
+Yeah, five words per minute.
 
 [06:10:17] Art Bell:  
-Yeah,
+Yeah.
 
 [06:10:17] Caller 56 (Sean):  
-I know to go, but I just haven't had time to go up there and take the darn test.
+I know the code, but I just haven't had time to go up there and take the darn test.
 
 [06:10:21] Art Bell:  
-A lot of older hams are going to really raise hell about that. Yeah, I know. You know what? They're wrong. They're wrong, and I appreciate your calls, sir. What the commission has done is to reduce the code requirement for all classes of license, including the highest, to five words per minute, which is very, very slow and very easy to obtain. And I'm glad they've done it. It will increase the number of hams, and I don't think the fear of the quality of the people obtaining licenses will be justified. I think that you'll find that we'll still get a good group of people, and the technical test is still there, so they've got to know what they're doing. Once to the Rockies, you're on the air, huh?
+A lot of older hams are going to really raise hell about that.
+
+[06:10:24] Caller 56 (Sean):  
+Yeah, I know.
+
+[06:10:24] Art Bell:  
+But you know what? They're wrong. They're wrong, and I appreciate your calls, sir. What the commission has done is to reduce the code requirement for all classes of license, including the highest, to five words per minute, which is very, very slow and very easy to obtain. And I'm glad they've done it. It will increase the number of hams, and I don't think the fear of the quality of the people obtaining licenses will be justified. I think that you'll find that we'll still get a good group of people, and the technical test is still there, so they've got to know what they're doing. Once to the Rockies, you're on the air, huh?
 
 [06:11:19] Caller 57 (Olan):  
 Hi there, this is Olan in Culver City.
@@ -6518,19 +6536,37 @@ Prince Charles becomes king.
 Yeah. And I'm not going to call him the antichrist.
 
 [06:13:49] Art Bell:  
-With a cup of tea or something. No, no. I think he's a false prophet. Really? Not the antichrist. Yeah. Yeah. I don't think he's the antichrist either. No.
+With a cup of tea or something.
+
+[06:13:50] Caller 58:  
+No, no. I think he's a false prophet.
+
+[06:13:52] Art Bell:  
+Really?
+
+[06:13:52] Caller 58:  
+Not the antichrist. Yep. Yep.
+
+[06:13:54] Art Bell:  
+Yeah, I don't think he's the antichrist either.
 
 [06:13:56] Caller 58:  
-But
+No. But you know, like, you remember the Brookings report?
 
-[06:13:56] Art Bell:  
-You know, like,
+[06:13:59] Art Bell:  
+Of course.
 
-[06:13:58] Caller 58:  
-You remember the Brookings report? Of course. Well, I think the problems still exist. You know, like, look at how people have started freaking out about Y2K.
+[06:14:00] Caller 58:  
+Well, I think the problems still exist. You know, like, look at how people have started freaking out about Y2K.
 
 [06:14:07] Art Bell:  
-Actually, actually, people, by and large, really didn't freak out about Y2K. It was done rather smoothly, I thought, and you've got to give the authorities some marks, good marks for that. Yeah, around the world they did pretty well.
+Actually, actually, people, by and large, really didn't freak out about Y2K. It was done rather smoothly, I thought, and you've got to give the authorities some marks, good marks for that.
+
+[06:14:21] Caller 58:  
+Yeah.
+
+[06:14:21] Art Bell:  
+Around the world they did pretty well.
 
 [06:14:23] Caller 58:  
 Yeah, they handled it pretty good. And so, what about the landing? What better person to tell the world that the aliens aren't that bad than a non-threatening person like the King of England? A lot of people respect him.

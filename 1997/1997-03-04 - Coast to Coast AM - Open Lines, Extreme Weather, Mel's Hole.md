@@ -495,7 +495,13 @@ Yeah. Have you ever heard of Marilyn Ferguson, who's heading up the Prophets Con
 I've heard certainly of the Prophets Conference. You know,
 
 [00:27:12] Caller 6 (Michael):  
-She had a book called The Aquarian Conspiracy, in which she states emphatically that she they have New Agers from the White House to teach your kids in public school, and on her book is none other than six six six. Really? Yeah, I think you need to open your eyes, Art. I've been dealing with you. I've been sending you.
+She had a book called The Aquarian Conspiracy, in which she states emphatically that she they have New Agers from the White House to teach your kids in public school, and on her book is none other than six six six.
+
+[00:27:24] Art Bell:  
+Really?
+
+[00:27:25] Caller 6 (Michael):  
+I think- yeah, I think you need to open your eyes, Art. I've been dealing with you. I've been sending you.
 
 [00:27:29] Art Bell:  
 I need to see sixes, in other words. Excuse me. I need to see more sixes.
@@ -4468,10 +4474,10 @@ Well, I don't know. I think nutrition and bad nutrition is at the heart of every
 Really?
 
 [02:58:48] Caller 64 (Chris):  
-Wait. Earlier you talked about call in if you have a suggestion why drug problems have. Why
+Wait. Earlier you talked about call in if you have a suggestion why drug problems have increased.
 
 [02:58:58] Art Bell:  
-People are turning to drugs? Yes, and you think it is nutrition.
+Why people are turning to drugs? Yes, and you think it is nutrition.
 
 [02:59:02] Caller 64 (Chris):  
 Well, I just think that people are getting depressed because they're not getting the proper nutrients.

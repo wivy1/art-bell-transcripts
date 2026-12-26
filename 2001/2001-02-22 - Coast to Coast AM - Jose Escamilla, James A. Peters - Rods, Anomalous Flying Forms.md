@@ -218,7 +218,19 @@ Yes, that's what I think.
 All right. Well, maybe you were seeing rods, but you've got to know that your little preamble here to how you saw them is going to cause a lot of people to say-
 
 [00:31:36] Caller 2 (Al):  
-I was hallucinating, right? Yeah, I was stoned. Yeah, but here's the funny thing.
+I was hallucinating, right? Yeah.
+
+[00:31:38] Art Bell:  
+Mm.
+
+[00:31:38] Caller 2 (Al):  
+I was stoned.
+
+[00:31:39] Art Bell:  
+Mm-hmm.
+
+[00:31:40] Caller 2 (Al):  
+Yeah, but here's the funny thing.
 
 [00:31:41] Art Bell:  
 No flying elephants, just rods.

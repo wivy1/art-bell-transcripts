@@ -1058,7 +1058,13 @@ Yeah. A lot of us have. Does that make me a bad person? No.
 No.
 
 [01:21:26] Pete Shipley:  
-Now, if I had now, if the internet existed back then, and I blew a few firecrackers on somebody's website, does that make me a bad person or an evil hacker? No, it makes me just a immature, semi-malicious child. Let me explain a little bit. And the majority of people are seeing these malicious children on the net and are basically labeling the entire society as being a malicious child.
+Now, if I had now, if the internet existed back then, and I blew a few firecrackers on somebody's website, does that make me a bad person or an evil hacker? No, it makes me just a immature, semi-malicious child.
+
+[01:21:41] Garph:  
+Let me explain a little bit of where-
+
+[01:21:41] Pete Shipley:  
+And the majority of people are seeing these malicious children on the net and are basically labeling the entire society as being a malicious child.
 
 [01:21:52] Garph:  
 I wanted to clarify a little bit of what, why I think a lot of this fear of hackers is going on.
@@ -2900,13 +2906,31 @@ The Office of the Inspector General apparently does, but NASA themselves do not.
 I see. How many hackers get caught?
 
 [02:48:47] Disorder:  
-Well, real quick, define "get caught." I mean, define hacker. Well, before that, if you're talking about someone is discovered and mail was sent to their admin saying "cut it out," no,
+Well, real quick, define "get caught." I mean, define hacker. Well, before that, if you're talking about someone is discovered and mail was sent to their admin saying "cut it out," a lot of them get caught.
 
 [02:48:59] Art Bell:  
-No, that is no, that isn't what I mean. I mean, how many hackers arrested? Yeah, have somebody come break down their door, that kind of thing.
+No, no, that is- no, that isn't what I mean. I mean, how many hackers have-
+
+[02:49:03] Disorder:  
+Are arrested?
+
+[02:49:03] Art Bell:  
+Yeah, have somebody come break down their door, that kind of thing.
 
 [02:49:06] Disorder:  
-Good question. Well, how many of them are actually hackers? Yeah, that's the other question. If it's some script kiddie running, you know, the script of the day, they got off of some lame website. Just kids in California. That doesn't count.
+Good question.
+
+[02:49:08] Pete Shipley:  
+Well, how many of them are actually hackers?
+
+[02:49:10] Disorder:  
+Yeah, that's the other question. If it's some script kiddie running, you know, the script of the day, they got off of some lame website.
+
+[02:49:16] Pete Shipley:  
+Like those kids in California.
+
+[02:49:19] Disorder:  
+That doesn't count.
 
 [02:49:23] Art Bell:  
 Okay.
@@ -2918,7 +2942,10 @@ Art, I'll give you a hint. 90% of the people you see in news articles being arre
 Yes,
 
 [02:49:29] Disorder:  
-They are not hackers. They are just they picked up a couple scripts. They ran it against the site. They were stupid. They got caught. They prank call the FBI.
+They are not hackers. They are just they picked up a couple scripts. They ran it against the site. They were stupid. They got caught.
+
+[02:49:36] Pete Shipley:  
+They prank called the FBI.
 
 [02:49:39] Art Bell:  
 Huh. Do any of you guys worry about the FBI?
@@ -4238,12 +4265,15 @@ In London, Ontario, CJBK 1290.
 London, Ontario, Canada. Okay.
 
 [03:49:33] Caller 33:  
-I have a question. I have a friend of mine received an email called Win Lizard Virus, and it seemed to trash the partition table. Can you tell me how? And reading an email can trash a partition table or wreck your hard drive? Yeah.
+I have a question. I have a friend of mine received an email called Win Lizard Virus, and it seemed to trash the partition table. Can you tell me how an- reading an email can trash a partition table or wreck your hard drive?
+
+[03:49:52] Pete Shipley:  
+Yeah.
 
 [03:49:53] Art Bell:  
 Oh, really?
 
-[03:49:53] Garph:  
+[03:49:53] Pete Shipley:  
 The software is configured to automatically run programs that are downloaded into it.
 
 [03:49:58] Art Bell:  
@@ -4253,10 +4283,16 @@ I thought that was impossible.
 This is typical of Microsoft's offerings.
 
 [03:50:01] Art Bell:  
-You're telling me that just reading email? I always thought these viruses could not be transmitted through email. That's okay.
+You're telling me that just reading email? I always thought these viruses could not be transmitted through email. That's-
 
-[03:50:07] Garph:  
-We're talking we're talking lectorial comment here. You're saying reading an email will not hurt you, but if your email is configured to automatically accept downloaded programs that I send you and automatically execute these programs that are arbitrarily mailed to you. Then you're in trouble. That's like you swallowing any pill that you receive in the via postal mail. This sort of thing is typical of Microsoft. Yeah, but Microsoft says, well, instead of asking the user and bothering the user, why don't we just do it?
+[03:50:07] Pete Shipley:  
+Okay, we're talking- we're talking lectorial comment here. You're saying reading an email will not hurt you, but if your email is configured to automatically accept downloaded programs that I send you and automatically execute these programs that are arbitrarily mailed to you. Then you're in trouble. That's like you swallowing any pill that you receive in the via postal mail.
+
+[03:50:29] Garph:  
+This sort of thing is typical of Microsoft.
+
+[03:50:30] Pete Shipley:  
+You know better. Yeah, but Microsoft says, well, instead of asking the user and bothering the user, why don't we just do it?
 
 [03:50:38] Art Bell:  
 Huh?
