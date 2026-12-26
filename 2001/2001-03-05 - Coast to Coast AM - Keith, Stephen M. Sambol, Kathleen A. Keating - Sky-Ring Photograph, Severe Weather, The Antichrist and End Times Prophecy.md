@@ -3827,7 +3827,7 @@ And John the Revelator.
 And this will be, they say, the next biggest thing to Hale-Bopp, and it will come at Christmas.
 
 [03:22:24] Caller 28 (Lady of Knik):  
-But Art, you know what's really interesting about this thing is if you think back in 1997, Rosh Hashanah, September. Okay, back in March of '97, it was when they had the peak of Hale-Bopp, and that was March the 29th. And if you and in your Zondervan, you read it, and it'll tell you that 97 AD is when John the Revelator wrote the book of Revelation, and that would mark 1900 years to the day. And if you go from September Rosh Hashanah '97 till this here coming Easter, which is supposed to be the first after the first Sunday after the first full moon after March the 21st, is supposed to be that would be making around the eighth. Okay.
+But Art, you know what's really interesting about this thing is if you think back in 1997, Rosh Hashanah, September. Okay, back in March of '97, it was when they had the peak of Hale-Bopp, and that was March the 29th. And if you and in your Zondervan, you read it, and it'll tell you that 97 AD is when John the Revelator wrote the book of Revelation, and that would mark 1,900 years to the day. And if you go from September Rosh Hashanah '97 till this here coming Easter, which is supposed to be the first after the first Sunday after the first full moon after March the 21st, is supposed to be that would be making around the eighth. Okay.
 
 [03:23:04] Art Bell:  
 Yes, I understand. So in other words, you're fixing the date this spring. You don't necessarily disagree with that, Kathleen.

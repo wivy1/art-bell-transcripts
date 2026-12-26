@@ -2380,7 +2380,7 @@ Well, you know, I was a security guard and I had the same thing happen once with
 and circling back, your first question.
 
 [03:28:33] Caller 20:  
-Okay, my first question was on the religious background of the year 2000 being 2000 years after the death of Christ. I'm just trying to figure out on the actual prophecy if in this next millennium here, this next century here.
+Okay, my first question was on the religious background of the year 2000 being 2,000 years after the death of Christ. I'm just trying to figure out on the actual prophecy if in this next millennium here, this next century here.
 
 [03:28:52] John Hogue:  
 Well, if you look at it, it's got to be you're talking about the crucifixion, so it's not in the year 2000. It's more like in the 2020s, 2030s,

@@ -1871,7 +1871,7 @@ Well, I did. I included- if the listener or listeners, if they have never seen o
 Yes.
 
 [02:34:03] Gregg Braden:  
-So, so what Isaiah is saying is there is this internal technology that we have within us. It's non-religious. There's no outer expression. There's nothing. There are no words. It says that what we feel, not what we think. What we feel in our body is the language. Now that quantum science recognizes that speaks to those forces of creation. So we're praying peace in our world. We feel peace in our hearts, we give gratitude and thanks for the peace that already exists. If we're praying about loved ones, feel as if the prayer has already been answered. Feel as if the healing has already occurred, and as valid as every other mode of prayer is, this is a mode that is so empowering. It was actually taken from the text 1700 years ago.
+So, so what Isaiah is saying is there is this internal technology that we have within us. It's non-religious. There's no outer expression. There's nothing. There are no words. It says that what we feel, not what we think. What we feel in our body is the language. Now that quantum science recognizes that speaks to those forces of creation. So we're praying peace in our world. We feel peace in our hearts, we give gratitude and thanks for the peace that already exists. If we're praying about loved ones, feel as if the prayer has already been answered. Feel as if the healing has already occurred, and as valid as every other mode of prayer is, this is a mode that is so empowering. It was actually taken from the text 1,700 years ago.
 
 [02:34:50] Art Bell:  
 All right, I do have a lot of people who want to speak to you, so let's do that while we have time. First-time caller line, you're on the air with Gregg Braden. Hi,
@@ -1922,7 +1922,7 @@ Well, what I can again I'm gonna do this very quickly. We can add to that. We've
 Well, the wires will demonstrate it with the equipment to the non-believers. I don't need that. I'm telling you, I can do it again and again, any time of the day or night. I can do it. Period.
 
 [02:39:20] Gregg Braden:  
-And, Art, isn't this interesting that human emotion is a language that we lost in the West 1700 years ago. We're just beginning to find out how empowering that language is. Although ancient indigenous people, they didn't need to prove it either. They accepted it, and then they took it one step further. They applied it in their lives, and I think that's what we can learn from studying the Tibetan cultures and indigenous Native American, as well as the Essenes, the authors of the Dead Sea Scrolls.
+And, Art, isn't this interesting that human emotion is a language that we lost in the West 1,700 years ago. We're just beginning to find out how empowering that language is. Although ancient indigenous people, they didn't need to prove it either. They accepted it, and then they took it one step further. They applied it in their lives, and I think that's what we can learn from studying the Tibetan cultures and indigenous Native American, as well as the Essenes, the authors of the Dead Sea Scrolls.
 
 [02:39:47] Art Bell:  
 All right, wild card line. You are now on the air with Gregg Braden and Art Bell. Good morning.

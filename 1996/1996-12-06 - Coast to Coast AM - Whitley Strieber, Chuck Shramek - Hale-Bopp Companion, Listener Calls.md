@@ -559,7 +559,7 @@ Exactly, can't hide it. Anybody can see it. Can't be hidden. And if they end up 
 Okay, Whitley, you were discussing biblical references to comets. That's certainly touching thing. Yeah, just didn't claim that Hale-Bopp is on a 3,000 to 4,000 year elliptical retrograde orbit.
 
 [00:32:11] Whitley Strieber:  
-Right, the same orbit that that the same timeline. that Zecharia Sitchin's 12th Planet is on. It's Nibiru.
+Right, the same orbit that that the same timeline that Zecharia Sitchin's 12th Planet is on. It's Nibiru.
 
 [00:32:19] Caller 4 (Mark):  
 Okay, now let's average that down to 35,000 years for the fun of it, and that would put its last appearance in the time frame of 1500 BC.
@@ -829,7 +829,7 @@ But what we mustn't let the scientific community do is hide its head in the sand
 That's exactly what they're doing right now.
 
 [00:50:00] Whitley Strieber:  
-They're trying to, but the public's got to keep the pressure up. I mean, that's why I went on in the first place. I thought to myself, I'm going to be accused by my friends in the scientific community of taking this out in the wrong way and causing and causing it causing being counterproductive, and those accusations have come. But I keep saying back to these people, there's data in the public record now. It's there. It's there. Art has brought it out, and it's there. You can't get away from it now. It's there, and that is what we're doing here. And we have to keep that pressure up. When the committee's finished, we come back on. We show the. We talk about the results. We make sure that the astronomical community, the scientific community, know that the public is out there. That we are aware of this, and that we have substantial, effective reasons to believe that there is something going on. In other words, we're looking at sensible data. We're not just. We're not just. dreaming.
+They're trying to, but the public's got to keep the pressure up. I mean, that's why I went on in the first place. I thought to myself, I'm going to be accused by my friends in the scientific community of taking this out in the wrong way and causing and causing it causing being counterproductive, and those accusations have come. But I keep saying back to these people, there's data in the public record now. It's there. It's there. Art has brought it out, and it's there. You can't get away from it now. It's there, and that is what we're doing here. And we have to keep that pressure up. When the committee's finished, we come back on. We show the. We talk about the results. We make sure that the astronomical community, the scientific community, know that the public is out there. That we are aware of this, and that we have substantial, effective reasons to believe that there is something going on. In other words, we're looking at sensible data. We're not just. We're not just dreaming.
 
 [00:51:01] Art Bell:  
 All right, east of the Rockies, you're on the air with Whitley Strieber and Art Bell.

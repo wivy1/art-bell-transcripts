@@ -554,7 +554,7 @@ Well, let's do a segue here. Let's connect the dots between Egypt and a place ab
 Yes.
 
 [00:52:35] Richard C. Hoagland:  
-And one of the things that we pointed out is that this is a very special time in the Egyptian mythos because literally tonight, tomorrow morning now in Egypt already is the end of a 1400 plus year cycle, the so-called Sothic cycle, which is when Sirius, the bright dog star, the brightest star in the sky, 8.7 light years away, the central star in the Egyptian pantheon, representing the goddess Isis, rises just before sunrise, and in a fashion termed the heliacal rising, just before dawn.
+And one of the things that we pointed out is that this is a very special time in the Egyptian mythos because literally tonight, tomorrow morning now in Egypt already is the end of a 1,400 plus year cycle, the so-called Sothic cycle, which is when Sirius, the bright dog star, the brightest star in the sky, 8.7 light years away, the central star in the Egyptian pantheon, representing the goddess Isis, rises just before sunrise, and in a fashion termed the heliacal rising, just before dawn.
 
 [00:53:14] Art Bell:  
 Yes.

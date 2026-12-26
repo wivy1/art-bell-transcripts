@@ -392,7 +392,7 @@ Well, today they were attempting to take. Malin was attempting to take a strip, 
 Actually, I should say you can look at the raw strip image, the one that I was bitching about so much last week, and you can look at the one they have taken yesterday now, and you can actually see data in the raw image. It's a whole different world than last week's photograph.
 
 [01:10:35] Richard C. Hoagland:  
-It's pretty comparable to a posting I put up tonight under the heading "Honey, I Shrunk the Face," which is a response to Dr. Malin's response to why we only got 1024 pixels on the original image.
+It's pretty comparable to a posting I put up tonight under the heading "Honey, I Shrunk the Face," which is a response to Dr. Malin's response to why we only got 1,024 pixels on the original image.
 
 [01:10:49] Art Bell:  
 Yes.

@@ -38,7 +38,7 @@ Yes, and what listeners will find surprising is that I'm now going to do a repor
 All right, here it comes.
 
 [00:07:07] Mark J. Carlotto (recording):  
-Okay, like your home computer, the Global Surveyor has just so much memory, and what they wanted to do was take a long strip so that they didn't miss the face. And so, in order to take this long strip, they had to give up something because they just had so much memory. And what they gave up was the number of picture elements or pixels per line. They went from 2048 to half that, to 1024. It still covers the same amount of terrain, the same number of kilometers on the ground, but the resolution wasn't as high. It was only half of what the camera could have done. But it still, it was still good enough.
+Okay, like your home computer, the Global Surveyor has just so much memory, and what they wanted to do was take a long strip so that they didn't miss the face. And so, in order to take this long strip, they had to give up something because they just had so much memory. And what they gave up was the number of picture elements or pixels per line. They went from 2,048 to half that, to 1,024. It still covers the same amount of terrain, the same number of kilometers on the ground, but the resolution wasn't as high. It was only half of what the camera could have done. But it still, it was still good enough.
 
 [00:07:46] Linda Moulton Howe (recording):  
 From your point of view, it's still good enough.
@@ -47,7 +47,7 @@ From your point of view, it's still good enough.
 Absolutely.
 
 [00:07:49] Linda Moulton Howe (recording):  
-So you don't have any real argument with Dr. Malin's choice to save on memory and use 1024 pixels per line instead of the 2048.
+So you don't have any real argument with Dr. Malin's choice to save on memory and use 1,024 pixels per line instead of the 2,048.
 
 [00:08:00] Mark J. Carlotto (recording):  
 No argument.

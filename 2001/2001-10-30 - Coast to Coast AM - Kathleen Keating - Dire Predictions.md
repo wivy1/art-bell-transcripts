@@ -2111,7 +2111,7 @@ Thank you.
 An answer to many prayers, I'm sure. Two things, Kathleen. I was wondering. I've also made something of a study of Catholic prophecy and mystics over the centuries, and also of the early fathers. And you're, of course, you're discussing. You're basically presenting their scenario. But there's also this period of peace, and I wondered if you had come across that promise at Fatima, and also in some of the other prophecies that comes after the great king or the great monarch, after these tumultuous times, right?
 
 [01:56:18] Kathleen Keating:  
-Right. I believe that there's we're going to have a brief period of peace, but the lasting peace, the 1500 years of the reign of peace, will come after the great, the warning, and the great chastisement. And yes, there will be 1500 years of absolute bliss.
+Right. I believe that there's we're going to have a brief period of peace, but the lasting peace, the 1,500 years of the reign of peace, will come after the great, the warning, and the great chastisement. And yes, there will be 1,500 years of absolute bliss.
 
 [01:56:37] Caller 21 (Father Frank):  
 I see. So, and that's. But you think that's after the Antichrist comes?

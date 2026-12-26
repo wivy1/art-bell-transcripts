@@ -939,7 +939,7 @@ Is that so?
 That's just a guess.
 
 [00:44:19] Caller 12:  
-Okay. Well, it just seemed unfair to me. that they would do it to the young folks and not others, because there's a lot of young adults that.
+Okay. Well, it just seemed unfair to me that they would do it to the young folks and not others, because there's a lot of young adults that.
 
 [00:44:29] Art Bell:  
 Well, all right. Let me try this out on you. If they were to test everybody, everybody who went to get a driver's license, how many drivers, percentage-wise, do you think would immediately be off the road?

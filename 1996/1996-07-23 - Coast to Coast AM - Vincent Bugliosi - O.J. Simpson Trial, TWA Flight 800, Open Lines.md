@@ -1680,7 +1680,7 @@ Take care, sir.
 All right. Thanks a lot.
 
 [02:14:41] Art Bell:  
-See you later. Yeah. Whatever it is. You know, there's something out there. I mean, there really is something out there. much as we might laugh and concoct T-shirts and chupa pops and all the rest of the kind of thing that's going around, there is something out there, and I don't want a thing to do with it. First-time caller line, you're on the air.
+See you later. Yeah. Whatever it is. You know, there's something out there. I mean, there really is something out there. Much as we might laugh and concoct T-shirts and chupa pops and all the rest of the kind of thing that's going around, there is something out there, and I don't want a thing to do with it. First-time caller line, you're on the air.
 
 [02:15:03] Caller 20 (Alicia):  
 Yes, this is Alicia from the U.S. Virgin Islands.
@@ -2355,7 +2355,7 @@ Well, I have a couple of observations about that. The first is that most of our 
 That's true.
 
 [02:42:09] Caller 28:  
-And we're being hit on the ground rather than the air. So I don't know why we should spend. billions of dollars on an air defense missile system, which we do not know will work anyway. When our enemies know that they can just walk into any city with a nuclear device on their backs and detonate it, no,
+And we're being hit on the ground rather than the air. So I don't know why we should spend billions of dollars on an air defense missile system, which we do not know will work anyway. When our enemies know that they can just walk into any city with a nuclear device on their backs and detonate it, no,
 
 [02:42:29] Art Bell:  
 it's not quite that simple.
@@ -3227,7 +3227,7 @@ Well, that's broadcasting, my friend. It, you know, it's a career that I did it 
 So I'd be worried about getting zapped by all the EMFs too.
 
 [03:28:14] Art Bell:  
-Yeah, worry more about your job. Yeah. All right. Have a good morning, sir. I don't know how to advise you except broadcasting is a rough business. You know, it's like acting. There's a million for every person who does well. There are. probably hundreds who are starving. And listen, I'm not telling you not to get into it because if it's your passion, go for it. But I'm just issuing you that warning. I know I've been there, I've done that for a lot of my life, hand to mouth, and it's the nature of broadcasting. Still, though, I wouldn't change it in the world. But you've got to have that passion inculcated in you. If not, then go do something and make some real money. Wildcard line, you're on the air. Hello.
+Yeah, worry more about your job. Yeah. All right. Have a good morning, sir. I don't know how to advise you except broadcasting is a rough business. You know, it's like acting. There's a million for every person who does well. There are probably hundreds who are starving. And listen, I'm not telling you not to get into it because if it's your passion, go for it. But I'm just issuing you that warning. I know I've been there, I've done that for a lot of my life, hand to mouth, and it's the nature of broadcasting. Still, though, I wouldn't change it in the world. But you've got to have that passion inculcated in you. If not, then go do something and make some real money. Wildcard line, you're on the air. Hello.
 
 [03:29:10] Caller 42 (Victoria):  
 Hi, this is Victoria in Fairbanks.
