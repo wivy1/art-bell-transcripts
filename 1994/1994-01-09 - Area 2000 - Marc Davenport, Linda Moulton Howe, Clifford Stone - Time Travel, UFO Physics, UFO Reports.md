@@ -421,7 +421,7 @@ And what I've learned is that ufologists don't know about quantum physics. Physi
 Well, then it seems to me we could perhaps yield a very great deal by getting these groups together for sort of a let's talk about it sort of session. Has anybody done that, or is that underway now? Or
 
 [00:40:04] Marc Davenport:  
-Well, I think yeah, that is being done to more of an extent now than it was in the past. I, for instance, have started a newsletter called Contact Forum, and the whole point of the newsletter is to get people to communicate with one another. You know, we have in ufology we have a bunch of factions. We have channelers who say that they're getting information from somewhere out there, and it's they're telepathically. receiving this information and writing it down, and they're sharing it with each other with other channelers. But the nuts and bolts ufologists, up until very, very recently, have not even looked at this information because they consider it to be unvalid because it's not you know they can't put it in a jar, put it on a shelf.
+Well, I think yeah, that is being done to more of an extent now than it was in the past. I, for instance, have started a newsletter called Contact Forum, and the whole point of the newsletter is to get people to communicate with one another. You know, we have in ufology we have a bunch of factions. We have channelers who say that they're getting information from somewhere out there, and it's they're telepathically receiving this information and writing it down, and they're sharing it with each other with other channelers. But the nuts and bolts ufologists, up until very, very recently, have not even looked at this information because they consider it to be unvalid because it's not you know they can't put it in a jar, put it on a shelf.
 
 [00:40:51] Art Bell:  
 I know, but you know, Marc, more and more with the people that I've interviewed, like yourself, in the last couple of months, I've found people turning to this same sort of area. So there is a movement underway in the UFO community, and not by everybody, but by now I think more significant numbers than ever. And you're about the fourth or fifth guest I've had that's talked about this sort of area. So you're beginning to get some company.
@@ -457,7 +457,7 @@ Well, that explained that particular sighting quite well, but it didn't answer a
 Is that so? They do.
 
 [00:44:09] Marc Davenport:  
-Well, if you study large statistical studies of these things, large statistical. segments of data, you find out that if you plot these on a graph, you find out that there are more seen on Wednesday than any other day. There are more seen on Tuesday and Thursday than there are on Monday and Friday, and so forth. And that wouldn't make any sense to me if they're coming from light years away. There probably aren't any Wednesdays in that other star system.
+Well, if you study large statistical studies of these things, large statistical segments of data, you find out that if you plot these on a graph, you find out that there are more seen on Wednesday than any other day. There are more seen on Tuesday and Thursday than there are on Monday and Friday, and so forth. And that wouldn't make any sense to me if they're coming from light years away. There probably aren't any Wednesdays in that other star system.
 
 [00:44:38] Art Bell:  
 No, but there may be a parallel reference of time of some sort.

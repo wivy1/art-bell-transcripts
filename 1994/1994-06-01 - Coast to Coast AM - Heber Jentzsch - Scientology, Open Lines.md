@@ -1479,7 +1479,7 @@ At the St. James, it won't disappear on you if you want to see something.
 But I mean, how can you dependably know the ghost is going to show?
 
 [02:03:43] Caller 22 (Mike):  
-Because it shows up dependably. it shows up to to be. It's not it. They, strange phenomenon, take place in that hotel all the time. In fact, there's one room, room number 19. No one is allowed to stay in the room. They haven't turned it off.
+Because it shows up dependably. It shows up to to be. It's not it. They, strange phenomenon, take place in that hotel all the time. In fact, there's one room, room number 19. No one is allowed to stay in the room. They haven't turned it off.
 
 [02:04:00] Art Bell:  
 Really?
@@ -3181,7 +3181,7 @@ Well, there is, but I can't give it out here. I'd be glad to give it to you priv
 Okay.
 
 [03:07:23] Art Bell:  
-So I'd be glad to do that. And yes, I'm sure that is the case. Maybe some of it is my fault. because I was fairly hard in my position that I wanted Wayne LaPierre, and I know it got them angry. Well, that's the way it goes.
+So I'd be glad to do that. And yes, I'm sure that is the case. Maybe some of it is my fault because I was fairly hard in my position that I wanted Wayne LaPierre, and I know it got them angry. Well, that's the way it goes.
 
 [03:07:39] Caller 40:  
 Well, when you get him on, I hope I can get through because I want to talk to him personally myself. I've got a few complaints of my own.

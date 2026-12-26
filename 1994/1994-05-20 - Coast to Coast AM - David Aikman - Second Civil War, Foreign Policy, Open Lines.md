@@ -180,7 +180,7 @@ And of course
 We know what the consequences would be.
 
 [00:14:12] Art Bell:  
-Yes, and so. there is that aspect. Then there is the financial aspect. I believe this country is headed towards some sort of a fall off the cliff somewhere down the line economically if we don't begin really doing something about the debt. And we have reduced, of course, the percentage of growth of the deficit. But people don't really understand. We're just reducing the growth of it, and perhaps pushing the date back a little bit by which collapse would occur. But we have not yet solved the problem by a long shot.
+Yes, and so there is that aspect. Then there is the financial aspect. I believe this country is headed towards some sort of a fall off the cliff somewhere down the line economically if we don't begin really doing something about the debt. And we have reduced, of course, the percentage of growth of the deficit. But people don't really understand. We're just reducing the growth of it, and perhaps pushing the date back a little bit by which collapse would occur. But we have not yet solved the problem by a long shot.
 
 [00:14:48] David Aikman:  
 Well, you're absolutely right, Art. And of course, many quite sober people-not talking about novelists or screenplay writers here-have written books suggesting that the entire economic edifice very very vulnerable to something like a collapse in the Japanese banking system or the Japanese stock market, which would have a ripple effect across the entire globe.
@@ -513,7 +513,7 @@ Right.
 Its effect on the presidency. What do you think about his seeking immunity? If he gets it, how's that going to look?
 
 [00:43:34] David Aikman:  
-Well, actually, immunity is virtually implicit in the constitutional definition of the presidency. In fact, there was a very interesting case that came up in 1982 when President Bush was the vice president. I think it was 82, maybe it was 92. I'm sorry, it would have been when Bush was president. Whether or not a president could be sued in office for offenses committed when he was not in office, and the verdict of a court judge in Washington was, it was perfectly all right to apply charges for offenses. before the president came in office, when the president had stepped down, but it would be inappropriate when he was still in office.
+Well, actually, immunity is virtually implicit in the constitutional definition of the presidency. In fact, there was a very interesting case that came up in 1982 when President Bush was the vice president. I think it was 82, maybe it was 92. I'm sorry, it would have been when Bush was president. Whether or not a president could be sued in office for offenses committed when he was not in office, and the verdict of a court judge in Washington was, it was perfectly all right to apply charges for offenses before the president came in office, when the president had stepped down, but it would be inappropriate when he was still in office.
 
 [00:44:22] Art Bell:  
 All right, David. Again, I'm going to ask you to stand by. You can relax for a few moments, and we'll be right back after the top of the hour.
@@ -551,7 +551,7 @@ You're very gracious to say that, Art. I think there are various reasons. First 
 Or it's politically unpopular.
 
 [00:47:51] David Aikman:  
-Well, I'm glad you raised that. I know for a fact that in sort of some of the mainstream. book review segment. My book was not popular because there is a chapter in it. I don't know what you've got there, where I really make fun of political correctness, and that doesn't go down too well in some circles.
+Well, I'm glad you raised that. I know for a fact that in sort of some of the mainstream book review segment. My book was not popular because there is a chapter in it. I don't know what you've got there, where I really make fun of political correctness, and that doesn't go down too well in some circles.
 
 [00:48:16] Art Bell:  
 I know. All right, let's go back to the telephones, David. A lot of people want to speak with you, and I'll kind of fit my own questions in on the toll-free line. You're on the air with David Aikman. Good evening.
@@ -971,7 +971,7 @@ For your guest, if he'd listen, he seems at times, you know, he said that he doe
 [01:12:25] David Aikman:  
 Well, I absolutely understand that. I think many Americans, particularly very strong gun control advocates, don't recall that the right to bear arms was intimately related to the mustering of the militia, and the mustering of the militia was considered Bear in mind that the Constitution was written within less than two decades of the War of Independence, a vital source of protection of the political rights very recently acquired of Americans.
 
-And so, what you have is with gun control advocacy, you have people who are genuinely concerned at the anarchy in the streets of the big cities, with youngsters as young as nine years old being able to buy these things and use them indiscriminately. And you have people out in the hinterland who have owned and used guns for years, in most cases entirely peacefully. but who are very concerned with the constitutional antecedents of the Second Amendment being infringed upon.
+And so, what you have is with gun control advocacy, you have people who are genuinely concerned at the anarchy in the streets of the big cities, with youngsters as young as nine years old being able to buy these things and use them indiscriminately. And you have people out in the hinterland who have owned and used guns for years, in most cases entirely peacefully, but who are very concerned with the constitutional antecedents of the Second Amendment being infringed upon.
 
 [01:13:38] Art Bell:  
 So tell me, David, how far do you think it's going to go? I mean, we've got Brady. Now we've got the assault ban. I heard there was a survey released the other day about the increase in the percentage of handgun violence. Right. To a lot of us who have been watching the handgun business or the gun control business closely. Yeah. This would seem to be a kind of a warning, if you will, that the next object is going to be handguns, and they're going to go after handguns. So, how far is this going to go?
@@ -1271,7 +1271,7 @@ No, I think we managed it without a great deal of help from the multinationals. 
 There have been a lot of books written recently. Bankruptcy 1995, for example, how probable is that?
 
 [01:30:49] David Aikman:  
-Well, I think there are certain facts in the economic system, particularly in global liquidity, which are very, very troubling. When you add those, the basic areas of vulnerability of the global economy, and you add that to the particular vulnerability of the United States with its huge national indebtedness, you have a situation which will only get better if we have a virtually uninterrupted process of economic expansion globally. If there is any really serious recession, not to mention a depression. then the whole pack of cards could come tumbling down.
+Well, I think there are certain facts in the economic system, particularly in global liquidity, which are very, very troubling. When you add those, the basic areas of vulnerability of the global economy, and you add that to the particular vulnerability of the United States with its huge national indebtedness, you have a situation which will only get better if we have a virtually uninterrupted process of economic expansion globally. If there is any really serious recession, not to mention a depression, then the whole pack of cards could come tumbling down.
 
 [01:31:34] Art Bell:  
 Right. How tough are the American people, David? I mean, if times got tough, really tough, if we had another depression, economic depression, and if you look back on the cycle of everything, it seems inevitable. How well? I mean, will there be the stiff upper chin and all that, or will the American people basically break down?

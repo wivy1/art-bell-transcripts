@@ -1248,7 +1248,7 @@ Yeah, that's the glass-like object. We don't know much about. I mean, I've held 
 
 However, this is the big problem: the objects that have been recovered so far, unlike these metallic objects we have not recovered, are made of enough familiar elements, especially, as I said, silicon, carbon, and so forth, that no scientist is going to say there's no way that this object couldn't have originated on Earth. Sure.
 
-Might be a bit of a problem to imagine how an object lodges on the underside of the under the skin on the underside of a man's penis, but nevertheless. it's possible to imagine an alien implant which is made of fairly neutral materials, but which is charged in such a way that it does what they needed to do. We really have no way of knowing what these objects do, why they're there, and I always use the example to show how complicated it would be to guess alien motivations.
+Might be a bit of a problem to imagine how an object lodges on the underside of the under the skin on the underside of a man's penis, but nevertheless, it's possible to imagine an alien implant which is made of fairly neutral materials, but which is charged in such a way that it does what they needed to do. We really have no way of knowing what these objects do, why they're there, and I always use the example to show how complicated it would be to guess alien motivations.
 
 [01:34:07] Art Bell:  
 All right. Well, what about this, Budd? In the case of the ones you talked about, where they have it in a portion of the brain, is anybody talking to these people about signing a release for when they die?

@@ -451,7 +451,7 @@ All right, my first question would be, what would be the advantages or disadvant
 All right.
 
 [00:36:23] Brian Hammerstein:  
-The cost differences that I've seen between modems that have fax capability and modems that do not has been very small, maybe just a few dollars. So the fax capability gives you the ability to send and receive faxes, and the software that that comes with them sometimes is very good. And the new Windows for Workgroups upgrade. for the current version of Windows and the new version of Windows that's coming out has a very nice built-in fax capability, which I use all the time.
+The cost differences that I've seen between modems that have fax capability and modems that do not has been very small, maybe just a few dollars. So the fax capability gives you the ability to send and receive faxes, and the software that that comes with them sometimes is very good. And the new Windows for Workgroups upgrade for the current version of Windows and the new version of Windows that's coming out has a very nice built-in fax capability, which I use all the time.
 
 [00:36:51] Caller 5:  
 Okay, and my other question would be, which programming language would you suggest would be best to learn as far as what would be upcoming in the future as far as programming?

@@ -633,7 +633,7 @@ All right, hang tough. We've got news at the top of the hour. We'll be right bac
 From Jackie Gaughan's Plaza downtown. This is KDWN Las Vegas.
 
 [00:53:47] Art Bell:  
-Good evening, everybody. Welcome back to the second to the last Area 2000, the series. We will begin beginning February 27th. brand new series of programs. this time syndicated to be called Dreamland, and we're all very much looking forward to the beginning of that.
+Good evening, everybody. Welcome back to the second to the last Area 2000, the series. We will begin beginning February 27th. brand new series of programs, this time syndicated to be called Dreamland, and we're all very much looking forward to the beginning of that.
 
 I want to remind everybody that Linda Moulton Howe's book is going to be up for grabs in the morning, beginning at 9 o'clock, 9 a.m. sharp. And if you call the Bigelow Foundation and you're one of the first fifty, you walk away with a $39.95 beautiful copy of Glimpses of Other Realities by Linda Moulton Howe.
 

@@ -602,7 +602,7 @@ I think it's the only way it differs, Art, is that it's another language present
 
 Everyone's saying the same thing. It's just how it's said.
 
-You know, everyone has an ear that can only hear things a certain way. and and with New Age, it's just said to reach a group of people, and it seems like right now it's enjoying a time where people can hear hear it that way, whereas before, like you know, in the year one thousand, people were hearing the message of the Crusade.
+You know, everyone has an ear that can only hear things a certain way. And and with New Age, it's just said to reach a group of people, and it seems like right now it's enjoying a time where people can hear hear it that way, whereas before, like you know, in the year one thousand, people were hearing the message of the Crusade.
 
 it just depends on the it's the language it's whatever it is, and what we're talking about there, and I'm gonna put some more New Age stuff out there.
 

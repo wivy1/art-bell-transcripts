@@ -463,7 +463,7 @@ I don't know how we would make one of those, frankly. But just because I don't k
 Right,
 
 [00:45:36] Don Berliner:  
-And is twenty-five, twenty-eight year old technology, and Lockheed's stealth fighter. which has been around for quite a few years, so we have to have more advanced types of aircraft. And who knows what we've learned in the past couple of decades that has been kept secret.
+And is twenty-five, twenty-eight year old technology, and Lockheed's stealth fighter, which has been around for quite a few years, so we have to have more advanced types of aircraft. And who knows what we've learned in the past couple of decades that has been kept secret.
 
 [00:46:02] Art Bell:  
 Well, is it your view that we are privy to some alien technology?

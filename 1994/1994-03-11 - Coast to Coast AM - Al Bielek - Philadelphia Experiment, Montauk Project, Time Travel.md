@@ -780,7 +780,7 @@ They still classify it as secret. There's no information available from the Navy
 But they were trying. They were researching it and spending money on it.
 
 [00:55:16] Al Bielek:  
-Yes. Now, in 1933, one of the things that happened of course was Franklin Delano Roosevelt was elected the 32nd president of the United States, and he already knew Tesla from 1917 because in the period of World War One, when we became involved. he was undersecretary of the Navy. That is Roosevelt, and he invited Tesla to Washington and asked me if we would do some work for the Navy Department, for the government, to advance the progress of the war. And Tesla readily agreed. So the two were friends from that period of 1917.
+Yes. Now, in 1933, one of the things that happened of course was Franklin Delano Roosevelt was elected the 32nd president of the United States, and he already knew Tesla from 1917 because in the period of World War One, when we became involved, he was undersecretary of the Navy. That is Roosevelt, and he invited Tesla to Washington and asked me if we would do some work for the Navy Department, for the government, to advance the progress of the war. And Tesla readily agreed. So the two were friends from that period of 1917.
 
 Roosevelt becomes president in 1933, invites Tesla to Washington, and exchange mementos and basically asks him, Would you like to be director of the project you are working on? And he says that's fine with me. So Roosevelt named him director of the project.
 
@@ -1973,7 +1973,7 @@ One last question. I think I heard this was from Preston. Also, it could have be
 All right, we'll hold it there. Any little green guys now?
 
 [02:31:26] Al Bielek:  
-Little green guys, big green guys. There were a lot of aliens there. reptilians, leviathans, greys, and a number of other types who were there strictly as observers.
+Little green guys, big green guys. There were a lot of aliens there, reptilians, leviathans, greys, and a number of other types who were there strictly as observers.
 
 [02:31:37] Art Bell:  
 Holy mackerel!

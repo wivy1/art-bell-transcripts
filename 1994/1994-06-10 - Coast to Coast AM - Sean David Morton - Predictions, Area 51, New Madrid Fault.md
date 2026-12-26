@@ -2347,7 +2347,7 @@ Yes, Debbie.
 KFYI. Hi, Sean. A couple of questions. First one is: Is Clinton intentionally trying to head this country towards a totalitarian government?
 
 [02:58:36] Sean David Morton:  
-I think you know he's certainly heading that way. I think that there are certain forces. Him being a Democratic president, and I mean that the loosest of political term, you're seeing the same pattern going with I think Clinton that happened with Jimmy Carter. When Jimmy Carter was elected, it was my belief that Jimmy Carter was primarily only put into office just to do one thing, and that was to pass the Panama Canal treaties, make sure we gave away the Panama Canal, gave the Panamanians $2 billion to take it off our hands, and provide a totally free country. so that the very big moneyed interest in this country could actually move drugs through the Panama Canal very easily.
+I think you know he's certainly heading that way. I think that there are certain forces. Him being a Democratic president, and I mean that the loosest of political term, you're seeing the same pattern going with I think Clinton that happened with Jimmy Carter. When Jimmy Carter was elected, it was my belief that Jimmy Carter was primarily only put into office just to do one thing, and that was to pass the Panama Canal treaties, make sure we gave away the Panama Canal, gave the Panamanians $2 billion to take it off our hands, and provide a totally free country so that the very big moneyed interest in this country could actually move drugs through the Panama Canal very easily.
 
 I think Clinton was primarily put in specifically to get NAFTA and GATT passed. They have a lot of wars planned. I think the one problem that they may have with Clinton is the fact that you might want to say a lot of bad things about him. However, he does seem to be a pacifist. He is not primarily pro military and never has been. And there's a question of whether or not the military would actually follow him if he got us into a number of campaigns.
 
@@ -2884,7 +2884,7 @@ Okay. Could be wrong. And then in your psyche, do you see what the heck is going
 All right, thank you. Good question. Congress.
 
 [03:24:35] Sean David Morton:  
-Much of the federal federal jurisdictions will be disbanded. they'll we'll we'll fight a war against them for a period of time during the civil war period. But remember that the states themselves begin become independent republics once again, and one by one, they begin to break away from the federal union, primarily due to the idiocy of the federal government.
+Much of the federal federal jurisdictions will be disbanded. They'll we'll we'll fight a war against them for a period of time during the civil war period. But remember that the states themselves begin become independent republics once again, and one by one, they begin to break away from the federal union, primarily due to the idiocy of the federal government.
 
 [03:24:54] Art Bell:  
 All right, Johnny wanted to comment on Waco.

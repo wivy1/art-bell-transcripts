@@ -318,7 +318,7 @@ Is number one. We have the case of our government withholding information from t
 Well, is there any indication that his technology is being used or was developed further based on what was-
 
 [00:29:40] J.W. McGinnis:  
-Oh, yes, I think our government has exploited his technology from the very beginning, and Tesla developed a relationship with the government early on in this century. Way back in 1917, he met at that time the assistant secretary of the Navy, one each Franklin Delano Roosevelt. and had developed various technologies for the Navy. Now, Tesla has been credited with the discovery of coherent light, or, put simply, laser technology.
+Oh, yes, I think our government has exploited his technology from the very beginning, and Tesla developed a relationship with the government early on in this century. Way back in 1917, he met at that time the assistant secretary of the Navy, one each Franklin Delano Roosevelt, and had developed various technologies for the Navy. Now, Tesla has been credited with the discovery of coherent light, or, put simply, laser technology.
 
 [00:30:13] Art Bell:  
 Okay. Well, again, I don't want to get away from what you were beginning to develop. I just wanted to try to understand it, and so that with some technology that we did, we still don't understand.

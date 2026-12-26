@@ -1438,7 +1438,7 @@ Well, you know, I think the mind really boggles if you think about, if we could 
 What would you say did make this country great, Representative?
 
 [01:54:38] Charles Duke:  
-Oh gosh, no doubt about it. It was the ability to make your own decisions. the ability to suffer the consequences of those decisions, and that second part we have gotten away from.
+Oh gosh, no doubt about it. It was the ability to make your own decisions, the ability to suffer the consequences of those decisions, and that second part we have gotten away from.
 
 [01:54:53] Art Bell:  
 I'm not sure who said it, but somebody great said, "Our most profound right is the right to be left alone."
@@ -1656,7 +1656,7 @@ Hi, Mike.
 [02:06:14] Caller 22 (Mike Clark):  
 I was really concerned about some of the callers that were, you know, asking, "Is this some? Is this particular area going to be covered by the federal? Are you going to take it over?" It's really quite clear. If you have a look at the United States Code, there are portions of the code, specific titles, that were enacted as positive law. Those things have effect over all of the United States, to include all the states and the internal parts of the states.
 
-The United States Code that was not enacted in such way, which includes such things as the Internal Revenue Code, by the way. and Title 27, which has to do with the gun control stuff, that only pertains actually to the federal zone, District of Columbia, and non-state entities within the United States of America. And that's probably one way that you can get out of this without having to worry so much about, you know, what's in our jurisdiction, what's in the federal jurisdiction.
+The United States Code that was not enacted in such way, which includes such things as the Internal Revenue Code, by the way, and Title 27, which has to do with the gun control stuff, that only pertains actually to the federal zone, District of Columbia, and non-state entities within the United States of America. And that's probably one way that you can get out of this without having to worry so much about, you know, what's in our jurisdiction, what's in the federal jurisdiction.
 
 [02:07:10] Charles Duke:  
 Well, you're certainly right. That is sort of a halfway point. I had in mind that the states would assume total sovereignty over all other powers, and essentially laws that are outside the span of their authority are, for all intents and purposes, invalid.
@@ -1686,9 +1686,9 @@ A lot of times, when you want to really know what's going on, you go directly to
 
 All right, the telephone lines are now going to be open for whatever suits your fancy. I opened up earlier and gave a number of topics, though you may speak on any subject not specifically enumerated in my open. That is to say, about Japan, South Africa, where now a full civil war looks very much more likely than not. We talked about assault on the mail, a 20/20 piece they did that kind of bolstered what I had to say about the mail the other day. Prayer in school, Mississippi, state number four to allow prayer in school as long as it is originates with the students and not the faculty or the school board or anybody else.
 
-Kurt Cobain. Would anybody like to? I have a couple of questions with regard to this apparent suicide. One, what please is grunge style music or fashion? What is grunge? I don't have the slightest idea. why somebody his age, with that much going for him, that much money, would commit suicide is a puzzle. Maybe the answer is when you have too much going for you too early, it overloads the system. But there are so many young rock stars who have done as this apparent, apparently this man has done. It's just you know it's sort of a headshaker. Millions of dollars, you're rich, you've got it all, and you put a shotgun to your head and blow your own brains out. It is to me something of a mystery. And maybe it means that too much success too early is not good.
+Kurt Cobain. Would anybody like to? I have a couple of questions with regard to this apparent suicide. One, what please is grunge style music or fashion? What is grunge? I don't have the slightest idea. Why somebody his age, with that much going for him, that much money, would commit suicide is a puzzle. Maybe the answer is when you have too much going for you too early, it overloads the system. But there are so many young rock stars who have done as this apparent, apparently this man has done. It's just you know it's sort of a headshaker. Millions of dollars, you're rich, you've got it all, and you put a shotgun to your head and blow your own brains out. It is to me something of a mystery. And maybe it means that too much success too early is not good.
 
-At any rate, it is a weekend. It's Saturday morning, and any subject that is on your mind is fair game. Anything at all. Let's rock. on the wild card line. You're on the air. Good morning.
+At any rate, it is a weekend. It's Saturday morning, and any subject that is on your mind is fair game. Anything at all. Let's rock. On the wild card line. You're on the air. Good morning.
 
 [02:11:19] Caller 23 (Sean):  
 Good morning, Art. This is Sean up in the last best place.
@@ -2159,7 +2159,7 @@ Now, I can see surface markings on it at night. And of course, when July comes a
 Right.
 
 [02:30:44] Caller 29:  
-So. the impact of this comet is going to be on the opposite side of the planet.
+So, the impact of this comet is going to be on the opposite side of the planet.
 
 [02:30:51] Art Bell:  
 But we will then see the effects a few hours later. The NBC piece I saw said it will cause ripples that will actually be visible at or shortly after the moment of impact.

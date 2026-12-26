@@ -734,7 +734,7 @@ For example, doing what we refer to as loop procedures that are relatively new i
 Laser that is used in human surgery a great deal today, in fact very, very commonly has a signature of its own in terms of changes that are identified microscopically and these are not found in the animals. These changes are very different because it's a different kind of heat and it over a shorter period of time apparently and at a significantly higher temperature very likely.
 
 [01:13:59] Art Bell:  
-Also, I wanted to follow up. You mentioned that you took photographs of the original 1967 incident that got you involved in all this, and then did not have them developed, but alluded to the fact that years later you may have. you may have retrieved them. Is that the case?
+Also, I wanted to follow up. You mentioned that you took photographs of the original 1967 incident that got you involved in all this, and then did not have them developed, but alluded to the fact that years later you may have, you may have retrieved them. Is that the case?
 
 [01:14:19] John Altshuler:  
 Correct.
