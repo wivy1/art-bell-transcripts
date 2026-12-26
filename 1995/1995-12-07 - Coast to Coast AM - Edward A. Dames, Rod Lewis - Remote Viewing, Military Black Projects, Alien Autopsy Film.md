@@ -307,14 +307,23 @@ Hello, Dan. You're on the wrong line. You're not east of the Rockies.
 [00:39:27] Caller 5 (Dan):  
 Yeah, I'm calling.
 
-[00:39:28] Art Bell:  
-Call us toll free at 1-800-618-8255. You're not allowed to put your last name on the air. Sorry. Anyway, let's just suffice to say you're Dan in Detroit. How's that?
+[00:39:28] Unknown Speaker 1 (recording):  
+Call us toll free at 1-800-618-8255.
+
+[00:39:34] Art Bell:  
+You're not allowed to put your last name on the air.
+
+[00:39:38] Caller 5 (Dan):  
+Oh, sorry.
+
+[00:39:39] Art Bell:  
+Anyway, let's just suffice to say you're Dan in Detroit. How's that?
 
 [00:39:44] Caller 5 (Dan):  
 Okay.
 
 [00:39:44] Art Bell:  
-All right, Dan. What's on your mind? Young. First time caller line, you're on the air.
+All right, Dan. What's on your mind? He hung up. First time caller line, you're on the air.
 
 [00:39:52] Caller 6 (Jack):  
 Good evening, Mr. Bell.
@@ -325,7 +334,11 @@ Hello.
 [00:39:53] Caller 6 (Jack):  
 Finally, glad to get hold of you.
 
-Yes. I wanted to say thank you very much for finally admitting on the air that you're a selfish pig. I've been waiting for years to call you.
+[00:39:55] Art Bell:  
+Yes.
+
+[00:39:55] Caller 6 (Jack):  
+And I wanted to say thank you very much for finally admitting on the air that you're a selfish pig. I've been waiting for years to call you.
 
 [00:40:01] Art Bell:  
 Well, sir, it was just you I had in mind when I said it. I knew it would please you, and

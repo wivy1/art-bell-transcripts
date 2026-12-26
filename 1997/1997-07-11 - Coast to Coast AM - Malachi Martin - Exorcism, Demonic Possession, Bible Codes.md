@@ -2372,7 +2372,16 @@ Yes.
 The others say no, no, no. The best punishment is life without parole in prison. But the others respond, No. I'm sorry, you still are alive. You don't deserve to be alive. You've killed. You've deprived somebody of their life, and the debate goes on.
 
 [02:52:45] Art Bell:  
-All right, call us toll free at 1-800-618-8255. Desert of California, Gary. We're going to have to start all over again. The only thing we don't let you do on this program is give your last name.
+All right, West-
+
+[02:52:47] Unknown Speaker 1 (recording):  
+Call us toll free at 1-800-618-8255.
+
+[02:52:52] Caller 14 (Garrett):  
+Desert of California.
+
+[02:52:53] Art Bell:  
+Gary, we're going to have to start all over again. The only thing we don't let you do on this program is give your last name.
 
 [02:52:58] Caller 14 (Garrett):  
 Oh, I'm sorry.
@@ -2381,10 +2390,10 @@ Oh, I'm sorry.
 So let's begin again.
 
 [02:53:01] Caller 14 (Garrett):  
-Garrett
+Garrett from Mojave Desert.
 
-[02:53:02] Art Bell:  
-From Mojave Desert. That's the way to do it.
+[02:53:03] Art Bell:  
+That's the way to do it.
 
 [02:53:03] Caller 14 (Garrett):  
 Alrighty.
