@@ -2270,7 +2270,7 @@ Okay.
 And I'm wondering about that.
 
 [04:22:26] Sean David Morton:  
-All of Western Canada. All of Western Canada is going to be fine. As a matter of fact, the whole western area of Canada actually gets warmer as the central part of the United States actually gets colder during the winter times. And as I said, the western I believe politically that the western part of Canada eventually, when the major collapse of the Canadian economy occurs, is going to become well economically and politically a portion of what's called the North American Union or a state of the United States or what's called the.
+All of Western Canada. All of Western Canada is going to be fine. As a matter of fact, the whole western area of Canada actually gets warmer as the central part of the United States actually gets colder during the winter times. And as I said, the western I believe politically that the western part of Canada eventually, when the major collapse of the Canadian economy occurs, is going to become well economically and politically a portion of what's called the North American Union or a state of the United States or what's called the-
 
 [04:23:01] Caller 13:  
 When will that happen, though? What year? Is this after 2000 or before?

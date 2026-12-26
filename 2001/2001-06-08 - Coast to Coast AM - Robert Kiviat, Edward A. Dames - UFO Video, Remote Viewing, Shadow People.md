@@ -53,7 +53,7 @@ Sure.
 But still, we in the media and especially journalists tend to look kind of down our noses at cases like these, and then we, you know, I'm not saying myself, by the way. I'm saying in general, I kind of tend to go the other direction, and my staff does as well.
 
 [00:11:19] Art Bell:  
-Actually, I look down my nose at most. 99% of what's sent to me never sees my website. The only ones that I put up are the ones where, and still I don't know. It could be a total fake. But the ones where I go, oh my God, when I do that, I know it has to be a.
+Actually, I look down my nose at most. 99% of what's sent to me never sees my website. The only ones that I put up are the ones where, and still I don't know. It could be a total fake. But the ones where I go, oh my God, when I do that, I know it has to be a-
 
 [00:11:35] Robert Kiviat:  
 And usually the ones we've noticed that we go oh my God about are the ones that come in anonymously that nobody wants to stand behind. And let's face it, if you shot a video of what might be a an you know extraterrestrial spacecraft from God knows where, you're not going to be silent and anonymous about it. I mean, if you happen to get one like this, woman shot it.
@@ -1225,7 +1225,7 @@ And they were picking up on a couple of frames these glowing objects,
 UFOs. Oh really?
 
 [01:55:38] Ed Dames:  
-Yes. Now the reason the American public is not privy to those objects are mostly because it shows it would show what we're interested in terms of a military target, and it would give away. Although it's kind of antiquated now, it's still classified. It would give away the operational capabilities of the cameras in those days. We have much more sophisticated systems now. Nevertheless, the most that the American public could get would be a sketch, an artist's rendition of what one of those things looked like that was captured on a.
+Yes. Now the reason the American public is not privy to those objects are mostly because it shows it would show what we're interested in terms of a military target, and it would give away. Although it's kind of antiquated now, it's still classified. It would give away the operational capabilities of the cameras in those days. We have much more sophisticated systems now. Nevertheless, the most that the American public could get would be a sketch, an artist's rendition of what one of those things looked like that was captured on a-
 
 [01:56:12] Art Bell:  
 I still, I'm not clear though, Ed, on how something without form produces what you call a real shadow. It's energy that is at a frequency that we're not seeing. This in quotes ghost that's producing the shadow.

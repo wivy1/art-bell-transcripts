@@ -1024,7 +1024,7 @@ Yes.
 So what do you expect?
 
 [01:23:45] Caller 5:  
-Okay. Also, I just like to say that I am in the.
+Okay. Also, I just like to say that I am in the-
 
 [01:23:48] Art Bell:  
 I think I'm scaring my caller more than my caller scaring me.

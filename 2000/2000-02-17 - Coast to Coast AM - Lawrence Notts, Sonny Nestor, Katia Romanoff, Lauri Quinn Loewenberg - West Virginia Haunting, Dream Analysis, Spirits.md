@@ -2702,7 +2702,7 @@ And everybody's got to be patient because you're having a few troubles with it.
 Yes.
 
 [02:39:06] Lauri Quinn Loewenberg:  
-Yeah, there's some glitches going on there, and some images aren't coming up, and the.
+Yeah, there's some glitches going on there, and some images aren't coming up, and the-
 
 [02:39:10] Art Bell:  
 Is there any other way? Email or address that people can get hold of you?

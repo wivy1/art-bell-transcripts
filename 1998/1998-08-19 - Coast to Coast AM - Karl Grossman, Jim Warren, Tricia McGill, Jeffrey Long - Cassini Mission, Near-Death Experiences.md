@@ -1142,7 +1142,7 @@ Hi, Tricia.
 Hi.
 
 [01:37:55] Art Bell:  
-Welcome back. I'm sorry we got reduced to one phone, but such is the.
+Welcome back. I'm sorry we got reduced to one phone, but such is the-
 
 [01:37:59] Tricia McGill:  
 Actually, we've got another phone now. We dug it out real fast and plugged it in. If you want to call on that other number, the three nine five number,

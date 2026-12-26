@@ -2153,7 +2153,7 @@ Yeah. Well, what the point I was going to bring up is if you notice they kind of
 Yes. Richard also complains mightily about the resolution of the 3D imaging done by laser.
 
 [02:14:29] Caller 11:  
-Well, the thing that's interesting about it is if you notice they didn't give you the whole image. They only want to show you like a little part of the.
+Well, the thing that's interesting about it is if you notice they didn't give you the whole image. They only want to show you like a little part of the-
 
 [02:14:36] Art Bell:  
 A little strip, yeah.

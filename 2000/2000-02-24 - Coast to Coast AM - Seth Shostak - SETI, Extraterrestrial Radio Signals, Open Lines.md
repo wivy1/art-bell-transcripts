@@ -764,7 +764,7 @@ Right, that's right, exactly right.
 Wow, that is really impressive. So if you were to put a serious transmitter up with oh I don't know about 100,000 watts say, you would have a really strong signal, wouldn't you?
 
 [00:55:32] Seth Shostak:  
-Well, that'd be the equivalent of 10 billion watts. But in fact, there is a transmitter here, because one of the reasons they built this antenna was not just to listen, but also to broadcast. Now, not to broadcast to aliens, although that's been done on one occasion, but to do radar mapping of Venus, to do studies of the upper atmosphere and so forth. So they they have a.
+Well, that'd be the equivalent of 10 billion watts. But in fact, there is a transmitter here, because one of the reasons they built this antenna was not just to listen, but also to broadcast. Now, not to broadcast to aliens, although that's been done on one occasion, but to do radar mapping of Venus, to do studies of the upper atmosphere and so forth. So they they have a-
 
 [00:55:56] Art Bell:  
 You can actually, you can actually, you can actually radar map Venus.

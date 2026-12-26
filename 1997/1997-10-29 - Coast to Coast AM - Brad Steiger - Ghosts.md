@@ -1046,7 +1046,7 @@ Oh, okay.
 In my near death experience and my first my ministry, so to speak, began in that hospital when the nuns asked me to testify or to help the grieving parents at the deathbed side of their daughter.
 
 [02:03:41] Caller 3:  
-Oh, okay. Because I was kind of wondering because I was, you know, kind of wanting to know a couple things, you know, about biblical things about the abominable church sitting upon seven hills and the.
+Oh, okay. Because I was kind of wondering because I was, you know, kind of wanting to know a couple things, you know, about biblical things about the abominable church sitting upon seven hills and the-
 
 [02:03:59] Art Bell:  
 Must be talking about the Vatican, huh?

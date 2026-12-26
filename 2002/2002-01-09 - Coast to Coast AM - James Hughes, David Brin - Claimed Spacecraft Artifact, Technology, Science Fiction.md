@@ -2498,7 +2498,7 @@ Okay. Ah, apologize. The reason I called mainly is just to thank you for such a 
 Okay.
 
 [02:34:01] Caller 6:  
-And it's really just a great thing to be able to listen and keep your mind focused on something other than driving all the time. And I really enjoy your show and your your.
+And it's really just a great thing to be able to listen and keep your mind focused on something other than driving all the time. And I really enjoy your show and your your-
 
 [02:34:12] Art Bell:  
 It's very kind. I agree with you. Driving all night is the only way to do it. Music will never cut it. You'll fall asleep eventually. Do you have a question for David?

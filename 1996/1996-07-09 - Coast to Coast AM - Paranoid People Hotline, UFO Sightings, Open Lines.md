@@ -3093,7 +3093,7 @@ You have 39 cats.
 39 cats.
 
 [02:14:50] Art Bell:  
-You belong on my.
+You belong on my-
 
 [02:14:51] Caller 39 (Kevin):  
 Seven dogs.

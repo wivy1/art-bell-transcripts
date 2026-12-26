@@ -833,7 +833,7 @@ Well, I know that a lot of people do think that.
 Well, sure, and why shouldn't they? It would be a matter of national security.
 
 [00:58:13] Seth Shostak:  
-Possibly, but you know the fact that possibly. I mean, the fact that I pick up, you know, Art Bell on the radio, for example, if I'm driving in my car, doesn't mean that I've got something to fear from Art Bell. He's going to jump into the back seat of my car. I mean, he doesn't know I picked him up. So it's not really a.
+Possibly, but you know the fact that possibly. I mean, the fact that I pick up, you know, Art Bell on the radio, for example, if I'm driving in my car, doesn't mean that I've got something to fear from Art Bell. He's going to jump into the back seat of my car. I mean, he doesn't know I picked him up. So it's not really a-
 
 [00:58:26] Art Bell:  
 Not all my listeners feel that way.

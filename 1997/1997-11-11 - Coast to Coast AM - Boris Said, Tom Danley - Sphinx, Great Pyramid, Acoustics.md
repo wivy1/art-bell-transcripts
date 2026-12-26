@@ -1466,7 +1466,7 @@ That's what he said.
 He said rubble. My question was: It was the radar really definitive enough to be an absolute surety that it was rubble?
 
 [02:35:40] Boris Said:  
-No, Dobecki said that his interpretation was that the chamber. He said there was definitely a different consistency of the rock, leading him to believe that it had been excavated, and he felt that perhaps the ceilings had collapsed or stuff like that. He felt that he was getting the kind of reading he sometimes got from an incomplete landfill. That was his original statement in 1991. Now there is no clear way of knowing, short of drilling a hole down there to find out what's really there. There is no valid reason not to drill that hole, given the.
+No, Dobecki said that his interpretation was that the chamber. He said there was definitely a different consistency of the rock, leading him to believe that it had been excavated, and he felt that perhaps the ceilings had collapsed or stuff like that. He felt that he was getting the kind of reading he sometimes got from an incomplete landfill. That was his original statement in 1991. Now there is no clear way of knowing, short of drilling a hole down there to find out what's really there. There is no valid reason not to drill that hole, given the-
 
 [02:36:15] Art Bell:  
 So then the statement about rubble is at least in part conjecture.

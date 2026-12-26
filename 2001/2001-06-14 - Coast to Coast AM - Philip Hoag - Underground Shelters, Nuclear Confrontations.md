@@ -203,7 +203,7 @@ No, I've been notified.
 You, hello. You've been notified.
 
 [00:30:05] Caller 3 (Dan):  
-You see, there was a.
+You see, there was a-
 
 [00:30:06] Art Bell:  
 Who notified you?

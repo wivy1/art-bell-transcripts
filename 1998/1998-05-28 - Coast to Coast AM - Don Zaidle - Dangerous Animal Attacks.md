@@ -876,7 +876,7 @@ Wait a minute! I don't have an autographed copy.
 Well, yeah, but Art, I mean, you know, autographs are for really special people.
 
 [01:04:43] Art Bell:  
-All right, so they can get an.
+All right, so they can get an-
 
 [01:04:48] Don Zaidle:  
 Depending on how well you treat me, I'll think about it.

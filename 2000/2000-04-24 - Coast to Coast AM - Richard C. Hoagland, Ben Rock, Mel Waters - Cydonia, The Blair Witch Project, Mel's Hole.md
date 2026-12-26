@@ -368,7 +368,7 @@ Oh yeah, at that distance, you can actually move the line. You could you know yo
 And as you let it down, you didn't feel any turns or twists or
 
 [00:14:56] Mel Waters:  
-No twist, no obstruction. The basically I let the line go down freely with the weight on. I had a 1-pound fishing weight at the end of this line, and basically it went down and down and down and down and down on. You know, it's at the same pace basically. And so, yeah, that's that. That's at that point there when I got the line. You know, when I got all the line up there, I looked at my.
+No twist, no obstruction. The basically I let the line go down freely with the weight on. I had a 1-pound fishing weight at the end of this line, and basically it went down and down and down and down and down on. You know, it's at the same pace basically. And so, yeah, that's that. That's at that point there when I got the line. You know, when I got all the line up there, I looked at my-
 
 [00:15:22] Art Bell:  
 You must have been scratching your head, saying, "How many feet was that again?"

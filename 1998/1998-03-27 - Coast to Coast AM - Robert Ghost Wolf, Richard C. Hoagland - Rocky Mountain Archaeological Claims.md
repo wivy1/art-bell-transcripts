@@ -1615,7 +1615,7 @@ Yeah, I'm really impressed with the angel Gabriel, also the hair and the wings, 
 Thanks.
 
 [02:37:26] Caller 16 (Ian):  
-And is I have a couple of questions for you. One is this in the San Luis Valley area of the.
+And is I have a couple of questions for you. One is this in the San Luis Valley area of the-
 
 [02:37:34] Robert Ghost Wolf:  
 I'm not going to say.

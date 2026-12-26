@@ -1712,7 +1712,7 @@ Well, a means to an end. Yes, it was. It was an enforcement of discipline with t
 Agriculture,
 
 [02:02:15] Charles Ostman:  
-Agriculture, etc. No, you're right. Everything is interconnected. So in that context, yes, there could be a parental kind of mechanism saying, "For your own good, I am now going to implement policy X." And this is what I was trying to lead to a few minutes ago. Right now, I will tend to support this argument until I go to the grave. That we're at a horizon line where, once again, knowledge velocity, volume, and complexity is exceeding in most cases human capacity to render decisions in an ever more shorter timescale. Therefore, people are, in sense, being trained to surrender their belief barriers, if you will, to this external intelligence. Not just as a matter of as an option, but as a strategic requirement to remain functional in an.
+Agriculture, etc. No, you're right. Everything is interconnected. So in that context, yes, there could be a parental kind of mechanism saying, "For your own good, I am now going to implement policy X." And this is what I was trying to lead to a few minutes ago. Right now, I will tend to support this argument until I go to the grave. That we're at a horizon line where, once again, knowledge velocity, volume, and complexity is exceeding in most cases human capacity to render decisions in an ever more shorter timescale. Therefore, people are, in sense, being trained to surrender their belief barriers, if you will, to this external intelligence. Not just as a matter of as an option, but as a strategic requirement to remain functional in an-
 
 [02:03:01] Art Bell:  
 You know who you remind me of. The guy in Jurassic Park.

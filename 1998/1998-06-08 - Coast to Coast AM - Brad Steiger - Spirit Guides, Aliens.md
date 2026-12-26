@@ -1306,7 +1306,7 @@ But I'm actually calling in because I had a question about time.
 Time?
 
 [01:55:13] Caller 7 (Diesel):  
-Mr. Bell, I do listen to your show frequently. In fact, I've become sort of attached to it. Lost a lot of sleep, so I do think of that. But I enjoy the.
+Mr. Bell, I do listen to your show frequently. In fact, I've become sort of attached to it. Lost a lot of sleep, so I do think of that. But I enjoy the-
 
 [01:55:21] Art Bell:  
 Is that the time? Is that the time question?

@@ -1851,7 +1851,7 @@ All right. West of the Rockies, you're on the air with Alex Jason. Good morning.
 Yeah, actually, I was going to plug his tape. I actually saw it 10 years ago, and nobody's called. I know you're kind of pushing this tape.
 
 [02:23:41] Art Bell:  
-Oh, you saw the.
+Oh, you saw the-
 
 [02:23:42] Caller 14:  
 I've seen this tape.

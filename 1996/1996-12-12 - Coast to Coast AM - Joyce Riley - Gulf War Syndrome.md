@@ -2301,7 +2301,7 @@ Well, I was sitting there counting. While while he was saying that, I was sittin
 Yep.
 
 [03:09:38] Caller 40 (Ed):  
-And the other observation was when Morning Star was saying the.
+And the other observation was when Morning Star was saying the-
 
 [03:09:42] Art Bell:  
 Sir, it's Morning Sky.

@@ -839,7 +839,7 @@ Yeah, so I was studying mainstream psychology, and then I got into Jungian dream
 Well, we haven't talked about that.
 
 [01:22:32] Katia Romanoff:  
-All religion is repressed sex. All sex is repressed religion. And he pulled away from that, and it's a.
+All religion is repressed sex. All sex is repressed religion. And he pulled away from that, and it's a-
 
 [01:22:41] Art Bell:  
 Doesn't it depend on your age? Now, that description of sex and everything relating to sex probably applied to me, 18 through 25 years of age, maybe 30. I could see that possibly being true. I spent a lot of my day thinking about sex, more than I probably should admit. But then, as I got older, I began to think of other things as well.

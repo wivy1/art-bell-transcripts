@@ -812,7 +812,7 @@ And here's the paradox that Art is bringing up. Here, here is the paradox that A
 Richard, I'm sorry. Richard, I'm sorry. I've got to break in we're at the bottom of the hour so Mark we'll break this up, put a bookmark there and we'll be right back all right Richard C. Hoagland Dr Edgar Mitchell Apollo fourteen astronaut back in a moment to get a taped copy of this program you call 1-800-917-4278. We'll be right back.
 
 [01:24:04] Art Bell:  
-Now. Richard, you were developing a.
+Now. Richard, you were developing a-
 
 [01:24:06] Richard C. Hoagland:  
 We're also going to have a copy of the transcript of tonight's program posted at the Enterprise Mission web site within the next day or two.

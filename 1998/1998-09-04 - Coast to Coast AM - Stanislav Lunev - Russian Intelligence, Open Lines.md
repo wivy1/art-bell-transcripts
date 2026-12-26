@@ -2108,7 +2108,7 @@ Well, I've been. I mean, this is just on what this is hearsay. What I'm saying, 
 No, I know we've got.
 
 [03:06:35] Caller 16:  
-I had a. I have a.
+I had a. I have a-
 
 [03:06:36] Art Bell:  
 Which one? Which one? Which one are you assigned to go to in the case of war?

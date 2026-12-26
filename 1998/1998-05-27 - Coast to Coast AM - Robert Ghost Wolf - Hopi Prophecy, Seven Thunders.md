@@ -2522,7 +2522,7 @@ I was curious earlier in the show. I wanted to make sure I didn't misunderstand 
 No, I'm talking about August 22nd.
 
 [03:10:27] Caller 21:  
-Uh huh. And that was for the.
+Uh huh. And that was for the-
 
 [03:10:28] Robert Ghost Wolf:  
 There's to be a major eclipse that could last up to 52 hours, maybe longer. And you've got at least five planets coming into alignment. I don't have the map sitting in front of me.

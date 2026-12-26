@@ -539,7 +539,7 @@ Could that have been somebody who was a subhost while I was gone?
 It could have been.
 
 [00:25:11] Art Bell:  
-That would account for my not recalling it. A cylindrical metal object in the.
+That would account for my not recalling it. A cylindrical metal object in the-
 
 [00:25:15] Caller 7:  
 They found a big cylindrical metal object in a mountain somewhere in Kentucky or Ohio, and they believe it to either be a buried UFO or a undiscovered missile silo.
@@ -1151,7 +1151,7 @@ And they are bombarding not only the Earth but other planets.
 Sure.
 
 [00:54:28] Richard C. Hoagland:  
-There are huge problems with that model, and we don't have time to get into them tonight. But there is a possible way to salvage the model if they're not solid chunks, but dust clouds of ice crystals, so they have no mass, but they have enough water to feed the second theory, which is a report from a British astrophysicist, actually he's Indian, named Wickramasinghe. I just love saying his name. He's a friend of Fred Hoyle's, who was a very brilliant British astrophysicist who, you know, propounded the steady state model of the universe back in the '50s and '60s. And Wickramasinghe and Hoyle together have worked for years on the idea of panspermia, that life exists in interplanetary space between the planets, even interstellar space, and that from time to time we are bombarded by comets or cometary stuff that seeds the Earth with viruses and other, you know, small life forms that, in fact, life on Earth began because it was seeded from outer space, and he at a conference in England recently, in the last couple three days, stood up and pointed to an experiment that I guess he was involved in, involving a stratospheric balloon that was lofted up to like 40, 45 miles, something like that. And up to such an altitude where there should not be any living anything from the ground, not get up above the.
+There are huge problems with that model, and we don't have time to get into them tonight. But there is a possible way to salvage the model if they're not solid chunks, but dust clouds of ice crystals, so they have no mass, but they have enough water to feed the second theory, which is a report from a British astrophysicist, actually he's Indian, named Wickramasinghe. I just love saying his name. He's a friend of Fred Hoyle's, who was a very brilliant British astrophysicist who, you know, propounded the steady state model of the universe back in the '50s and '60s. And Wickramasinghe and Hoyle together have worked for years on the idea of panspermia, that life exists in interplanetary space between the planets, even interstellar space, and that from time to time we are bombarded by comets or cometary stuff that seeds the Earth with viruses and other, you know, small life forms that, in fact, life on Earth began because it was seeded from outer space, and he at a conference in England recently, in the last couple three days, stood up and pointed to an experiment that I guess he was involved in, involving a stratospheric balloon that was lofted up to like 40, 45 miles, something like that. And up to such an altitude where there should not be any living anything from the ground, not get up above the-
 
 [00:55:53] Art Bell:  
 Is that a reasonable tenet?

@@ -476,7 +476,7 @@ Yeah, that's true. But I mean, I didn't know him well enough. As far as my scien
 Maybe they assumed you did have the right background. Maybe they didn't really know what they had on their hands.
 
 [00:46:30] Bob Lazar:  
-Well, one of the.
+Well, one of the-
 
 [00:46:32] Art Bell:  
 I tell you, we're coming up on a break and we'll pick up on this point when we get back. Everybody relax, it'll be a good one. Bob Lazar and Gene Huff are my guests. Belt in, it's gonna be a good one.

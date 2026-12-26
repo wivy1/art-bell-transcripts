@@ -739,7 +739,7 @@ No, I actually don't know what it is.
 Oh, you don't have a Mac up there, do you?
 
 [00:50:18] Caller 6:  
-No, I have a some kind of computer implant. I had a.
+No, I have a some kind of computer implant. I had a-
 
 [00:50:23] Art Bell:  
 So I suppose when you finally do die, it's going to be the blue screen of death, and you're gone, right?
@@ -2344,7 +2344,7 @@ The prions.
 That I call the prions of death.
 
 [01:52:44] Caller 17:  
-The madness is coming on, but the United States can still save the world. There has been the disturbance of the.
+The madness is coming on, but the United States can still save the world. There has been the disturbance of the-
 
 [01:52:53] Art Bell:  
 Why does it always come down to us having to save the world? I'm a little fed up with that. Can't somebody else do it for a change?

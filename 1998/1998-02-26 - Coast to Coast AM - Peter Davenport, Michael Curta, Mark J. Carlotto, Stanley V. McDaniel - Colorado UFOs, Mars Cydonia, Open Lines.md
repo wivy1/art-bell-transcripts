@@ -671,7 +671,7 @@ So, so there was that, and then I began thinking there are a lot of contracts go
 Oh, really?
 
 [01:06:39] Stanley V. McDaniel:  
-One of the worst ones is the.
+One of the worst ones is the-
 
 [01:06:41] Art Bell:  
 You see, this is why I have a problem. In other words, you have definite doubts about NASA. I could document them in the past. You wrote them, so you know what they are.

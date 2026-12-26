@@ -3554,7 +3554,7 @@ Oh my God!
 So, if each person has eaten about 50 plates in an average lifespan so far, we're all going to get it.
 
 [02:50:19] Art Bell:  
-And they, I suppose the.
+And they, I suppose the-
 
 [02:50:22] Caller 33 (Gary):  
 And that was about three or four years ago.

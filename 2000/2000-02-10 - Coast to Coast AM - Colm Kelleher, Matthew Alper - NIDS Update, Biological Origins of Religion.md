@@ -196,7 +196,7 @@ The alternative is definitely pretty interesting.
 Yeah, it's either got to be. I've gone over this a million times. Somebody or somebodies from elsewhere, or else when, or some other dimension. Any one of the above would be really interesting. Yeah.
 
 [00:24:12] Colm Kelleher:  
-Well, we had a really going from the very, very large to the very, very small. We had another interesting case that we came up with recently, and it was in Utah, in that same area where the infamous ranch is. But this was not actually on the ranch; it was in the same area, because the ranch is located in an area that has probably for the last 50 years has had literally hundreds and possibly thousands of different different sightings. But this one happened in the morning on in November, 11 a.m. in the morning, when the rancher was just beside a water trough, he was just filling it with his hose when he noticed something brightly lit in the sky. It was moving pretty quickly down towards where he was sitting, right on the.
+Well, we had a really going from the very, very large to the very, very small. We had another interesting case that we came up with recently, and it was in Utah, in that same area where the infamous ranch is. But this was not actually on the ranch; it was in the same area, because the ranch is located in an area that has probably for the last 50 years has had literally hundreds and possibly thousands of different different sightings. But this one happened in the morning on in November, 11 a.m. in the morning, when the rancher was just beside a water trough, he was just filling it with his hose when he noticed something brightly lit in the sky. It was moving pretty quickly down towards where he was sitting, right on the-
 
 [00:25:00] Art Bell:  
 Since we have not identified where this is, Colm, how far from the ranch?
@@ -525,7 +525,7 @@ I was a fifth grade teacher at the time, and I decided that I needed to get away
 I know tourists stink.
 
 [01:02:23] Matthew Alper:  
-Yeah. So, and I had a.
+Yeah. So, and I had a-
 
 [01:02:28] Art Bell:  
 So you had to finance it, right?

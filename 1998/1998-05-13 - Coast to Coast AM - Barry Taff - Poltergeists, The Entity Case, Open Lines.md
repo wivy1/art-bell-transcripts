@@ -353,7 +353,7 @@ Okay, well, I just sent you something in the mail today, and I really don't know
 Ah, that's always the problem.
 
 [00:37:59] Caller 5:  
-But I do know that he in the book he mentioned that he was in contact with Steve Dunleavy of the New York Post and several other news people, and I wrote that down in my.
+But I do know that he in the book he mentioned that he was in contact with Steve Dunleavy of the New York Post and several other news people, and I wrote that down in my-
 
 [00:38:12] Art Bell:  
 I could probably get hold of Steve. That I could do. All right, sir. Thank you very much. And I would like to urge any of you who want me to have a guest on to take pity on me and try and include some kind of contact information. I book all my own guests. Nobody does that for me. I book my own because it's really. I often wonder about other talk show hosts and how they do that. You know, they have some producer who's booking guests for them, and how does the producer really know what the talk show host wants to do? I've frequently wondered about that. I don't do it that way, and maybe there is some sort of camaraderie that develops between the host and the producer, and the producer anticipates what the host wants. But I've just never been comfortable with letting anybody else do that kind of thing for me. So I usually talk to my guests beforehand and see if they're the kind of people that you would enjoy. That gives you about an 80% success rate, and then about 20% of them get on the air and are total bombs. But at least when you do it yourself, you know most of the time it works out. West of the Rockies, you're on the air. Hi.
@@ -1205,7 +1205,7 @@ Okay.
 And it's a little spooky, and I'm not going to play the entire tape because it's far too lengthy. But I'll play an excerpt from it here, and you can hopefully hear it well enough to sort of get a grasp of what we dealt with.
 
 [02:03:44] Art Bell:  
-Okay, this was done as the man was collapsed on the.
+Okay, this was done as the man was collapsed on the-
 
 [02:03:46] Barry Taff:  
 This is as the man passed out, and he was laying face down on the desk and we kind of turned him over because he was you know we couldn't hear him and we put the mic up to his mouth and he was sort of in a trance.

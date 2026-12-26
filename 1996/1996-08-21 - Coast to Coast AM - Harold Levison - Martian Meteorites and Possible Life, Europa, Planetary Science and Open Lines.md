@@ -1387,7 +1387,7 @@ Oh, and another question concerning the impact on Mars of a meteor: Would the am
 It depends on the speed of the object, and it also depends a lot on the actual dynamics of the impact. But in general, the amount of stuff leaving is going to be very small compared to the mass of the impactor.
 
 [02:01:25] Caller 6 (Virgil):  
-Like if the angle was a certain amount, that would also affect the.
+Like if the angle was a certain amount, that would also affect the-
 
 [02:01:29] Harold Levison:  
 It turns out the angle doesn't have a large effect.

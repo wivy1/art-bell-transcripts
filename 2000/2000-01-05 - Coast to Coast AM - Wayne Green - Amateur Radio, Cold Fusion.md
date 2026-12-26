@@ -3470,7 +3470,7 @@ I don't have a computer. I'm not computer literate, unfortunately, because every
 You're going to jump on it?
 
 [03:11:56] Caller 28:  
-Oh, I've flunked three times at five. CW is not my.
+Oh, I've flunked three times at five. CW is not my-
 
 [03:12:02] Art Bell:  
 I was. You know, I was trying to explain that to Wayne, and there are some people who just cannot assimilate learning the code. It's true. Wayne doesn't believe it, but it's true.

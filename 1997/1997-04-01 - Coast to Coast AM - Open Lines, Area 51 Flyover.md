@@ -154,7 +154,7 @@ I wouldn't be surprised.
 Oh, he's gonna be up here right directly because he's in F sixteen, sure as hell. He's coming to hold on here.
 
 [00:07:11] Art Bell:  
-I would advise you to turn your.
+I would advise you to turn your-
 
 [00:07:14] Caller 1 (Jimmy Joe):  
 Come on, baby. We get to this.

@@ -953,7 +953,7 @@ Yeah, they cycle and a cleaning cycle, and they we run 24-hour production.
 Wow.
 
 [02:00:30] Caller 5:  
-And this is the.
+And this is the-
 
 [02:00:32] Art Bell:  
 And so you've personally talked to some of the security guards.

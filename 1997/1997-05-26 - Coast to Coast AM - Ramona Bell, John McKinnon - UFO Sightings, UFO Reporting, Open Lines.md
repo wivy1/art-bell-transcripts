@@ -2099,7 +2099,7 @@ No, I didn't. I never said that. I've read it several times. I see. I don't know
 No, you you said on the-
 
 [01:57:53] Art Bell:  
-No, sir. I never said that. I read the.
+No, sir. I never said that. I read the-
 
 [01:57:56] Caller 28:  
 You said you never read the Bible.

@@ -214,7 +214,7 @@ Yep.
 [00:27:33] Caller 3 (Charlie Liberal):  
 And so he's got to buck. Bob Dole has to buck up against that, and then there's something strange out there. The two president, the two Republicans that were defeated in the last 20 years for the presidency, Ford and Bush, their last names had four letters in them.
 
-Dole's last name has four letters in it, so it's kind of just a.
+Dole's last name has four letters in it, so it's kind of just a-
 
 [00:27:53] Art Bell:  
 Are we into a little political political numerology now, Charles?

@@ -241,7 +241,7 @@ Hello. How are you?
 I'm reasonably all right.
 
 [00:36:48] Caller 4:  
-You guys changed your format. There's a.
+You guys changed your format. There's a-
 
 [00:36:51] Art Bell:  
 Turn your radio off.

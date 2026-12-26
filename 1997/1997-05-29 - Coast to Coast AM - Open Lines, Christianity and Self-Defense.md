@@ -1683,7 +1683,7 @@ That is more prominent than I've heard before.
 A lilt?
 
 [01:42:09] Caller 23:  
-A lilt. Well, for lack of a better word, that may not be the.
+A lilt. Well, for lack of a better word, that may not be the-
 
 [01:42:14] Art Bell:  
 As in, I'm lilting?

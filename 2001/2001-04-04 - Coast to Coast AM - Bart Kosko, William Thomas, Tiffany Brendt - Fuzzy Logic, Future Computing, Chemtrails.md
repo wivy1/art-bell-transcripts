@@ -1520,7 +1520,7 @@ Right, and even inspired an episode of L.A. Law that turned out far more favorab
 You know him personally?
 
 [01:29:36] Bart Kosko:  
-Professionally, through our.
+Professionally, through our-
 
 [01:29:37] Art Bell:  
 Professionally, all right. If you were faced with his situation, would you make the fight to be frozen early?
@@ -1610,7 +1610,7 @@ Or if I say one other thing about cloning, because the media I think gets this w
 True.
 
 [01:33:39] Bart Kosko:  
-And we've been doing this for a long time. All of our food is genetically modified. The chromosomes of an ear of corn are really a Frankenstein nightmare if you think about it, but this has been going on for a very long time. It's quite natural to extend it from the animal kingdom to the.
+And we've been doing this for a long time. All of our food is genetically modified. The chromosomes of an ear of corn are really a Frankenstein nightmare if you think about it, but this has been going on for a very long time. It's quite natural to extend it from the animal kingdom to the-
 
 [01:33:54] Art Bell:  
 Have you been hearing, just incidentally, the story yesterday that several of the cloned animals are beginning to die, and they're dying from diseases of the immune system? You've been hearing about that.

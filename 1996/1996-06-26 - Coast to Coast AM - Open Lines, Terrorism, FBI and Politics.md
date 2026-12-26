@@ -514,7 +514,7 @@ Well, thank you. That's really what I wanted to call about initially. I think th
 You betcha.
 
 [00:40:48] Caller 8:  
-Yeah, there's so much of a.
+Yeah, there's so much of a-
 
 [00:40:50] Art Bell:  
 In other words, that's politics. Everybody does it. Might as well keep Bill Clinton as anybody else. I've got to run the hour. I'm at the top of the hour. Thank you very much for the call. You said it very well.

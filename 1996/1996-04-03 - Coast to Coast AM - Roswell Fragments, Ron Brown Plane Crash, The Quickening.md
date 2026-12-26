@@ -2249,7 +2249,7 @@ I bought it at a garage sale with a D one hundred and four microphone.
 Now the CB police will get you.
 
 [02:37:25] Caller 28 (Rod):  
-Oh well, I sold it. I bought it for like 45 bucks. Sold it some guy channel CB channel eleven for he gave me 125 bucks for it. It kept the tuner kept. You know what happened to me was between the tuner and the.
+Oh well, I sold it. I bought it for like 45 bucks. Sold it some guy channel CB channel eleven for he gave me 125 bucks for it. It kept the tuner kept. You know what happened to me was between the tuner and the-
 
 [02:37:40] Art Bell:  
 You had to pay a windfall tax profit on that.

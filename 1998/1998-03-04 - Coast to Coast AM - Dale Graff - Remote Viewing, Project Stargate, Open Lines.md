@@ -425,7 +425,7 @@ Well, it causes like it's extremely serious. Like another, and that's partly why
 We have fuel cells. Listen, listen.
 
 [00:36:07] Caller 5:  
-Oh, okay, but anyway, I'll just finish the, I'll just finish the.
+Oh, okay, but anyway, I'll just finish the, I'll just finish the-
 
 [00:36:10] Art Bell:  
 Don't start me on that because there's no reasonable, current, free energy device that you can go out and get until there is.

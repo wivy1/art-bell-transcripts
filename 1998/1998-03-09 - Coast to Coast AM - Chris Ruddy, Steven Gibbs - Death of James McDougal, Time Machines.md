@@ -1481,7 +1481,7 @@ Yeah, there is a between here and Las Vegas.
 Yeah, and now Pahrump, I don't know.
 
 [01:30:05] Art Bell:  
-Well, it's in between. It's in the.
+Well, it's in between. It's in the-
 
 [01:30:07] Steven Gibbs:  
 A grid line goes through Pahrump.

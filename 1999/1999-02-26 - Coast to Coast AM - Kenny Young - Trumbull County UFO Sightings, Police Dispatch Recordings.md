@@ -236,7 +236,7 @@ Well, it's kind of like you're, you know, not a runaround, but just basically a 
 What?
 
 [00:16:51] Kenny Young:  
-That's usually the.
+That's usually the-
 
 [00:16:52] Art Bell:  
 That many sightings by police officers and others, and nothing, no story. What?

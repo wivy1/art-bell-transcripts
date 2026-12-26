@@ -2288,7 +2288,7 @@ And I started thinking, "Well, what do they mean about phased array and unphased
 No, I wouldn't do that. But this is really interesting. Do you realize the size of the electromagnetic field around an MRI machine?
 
 [02:58:49] Caller 8 (Joy):  
-Yeah, it's a.
+Yeah, it's a-
 
 [02:58:50] Art Bell:  
 I had an MRI, and the technician said, "You want to see something?" And he opened up the front of it, and he took a steel bar, and he turned on the machine, and put the steel bar up against the electromagnet, and said, "Try and pull it off." No way.

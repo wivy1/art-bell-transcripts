@@ -2567,7 +2567,7 @@ Just I just want to know if anybody else has problems because just these couple 
 You're not a hacker, are you? Yes, you are.
 
 [02:23:07] Caller 13:  
-No, I wouldn't call myself a.
+No, I wouldn't call myself a-
 
 [02:23:08] Art Bell:  
 You're a hacker.

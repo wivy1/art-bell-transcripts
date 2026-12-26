@@ -4443,7 +4443,7 @@ It's like a generator constantly going.
 Well, I don't know what to say about that. That is intriguing. I will try and follow up. Was there anything written in the local newspaper about it?
 
 [02:57:01] Caller 68 (Bill):  
-Not in the *Rocky Mountain News*. I don't read the *Denver Post*, but not in the news. But I'm listening to it right now. It's just a hum. Just mmm mmm. But it's like a.
+Not in the *Rocky Mountain News*. I don't read the *Denver Post*, but not in the news. But I'm listening to it right now. It's just a hum. Just mmm mmm. But it's like a-
 
 [02:57:12] Art Bell:  
 Can you tell the direction that it appears coming from?

@@ -3404,7 +3404,7 @@ Hello, this is Mike from the Big Island of Hawaii.
 Are you an alien, Mike?
 
 [02:53:20] Caller 40 (Mike):  
-No, but I saw a.
+No, but I saw a-
 
 [02:53:22] Art Bell:  
 Mike.
@@ -4262,7 +4262,7 @@ Who needs an alien to do that? East of the Rockies, you're on the air.
 Yeah.
 
 [03:19:55] Art Bell:  
-Hello. Turn your.
+Hello. Turn your-
 
 [03:19:57] Caller 54:  
 Am I on the air?

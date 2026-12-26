@@ -159,7 +159,7 @@ Doesn't matter where you get on. When you pass that and the elevator, it's just 
 Well, now this is fairly cool. Now, have you ever experienced the ultimate elevator ride to floor two? All right, let's hear about it. What happened?
 
 [00:23:00] Caller 2 (Joyce):  
-I experienced it, and I didn't know that this was going on. I'd worked in the hospital for about three years, and I was sent up to intensive care. I worked in medical records. I was sent to intensive care to pick up some records. I got on the elevator, pushed the button, and the doors opened. And I stepped out of the elevator and walked over. And there's a palm button on the wall. You press the.
+I experienced it, and I didn't know that this was going on. I'd worked in the hospital for about three years, and I was sent up to intensive care. I worked in medical records. I was sent to intensive care to pick up some records. I got on the elevator, pushed the button, and the doors opened. And I stepped out of the elevator and walked over. And there's a palm button on the wall. You press the-
 
 [00:23:28] Art Bell:  
 A what? Wait a minute. A palm button?
@@ -3076,7 +3076,7 @@ It's amazing, I tell you.
 Well, it shows what you can stumble into, eh? I just, I'm going to have to obviously do it again. I mean, I have not even scratched the surface of the timeline.
 
 [02:53:22] Caller 32 (Curtis):  
-I tell you, hey, I don't want to talk about that. I wanted to talk about Timothy McVeigh. I don't understand. What pisses me off really bad is why do we have to go through like a five-year appeals process to finally put him to death? When like in '90, I was watching a History Channel today, and they did a.
+I tell you, hey, I don't want to talk about that. I wanted to talk about Timothy McVeigh. I don't understand. What pisses me off really bad is why do we have to go through like a five-year appeals process to finally put him to death? When like in '90, I was watching a History Channel today, and they did a-
 
 [02:53:45] Art Bell:  
 You got to give him some appeal rights.

@@ -1726,7 +1726,7 @@ I'm not anymore, but I used to be.
 And well, all right then, that sort of qualifies you, I guess. What would your comment be? I mean, were you?
 
 [01:35:41] Caller 10 (Scott Nourse):  
-Well, actually, I mean, at the time, I was doing a sci-fi show on the internet called Eon-4, which was basically about a conspiracy. You know, it was the idea was a.
+Well, actually, I mean, at the time, I was doing a sci-fi show on the internet called Eon-4, which was basically about a conspiracy. You know, it was the idea was a-
 
 [01:35:52] Art Bell:  
 I remember it.

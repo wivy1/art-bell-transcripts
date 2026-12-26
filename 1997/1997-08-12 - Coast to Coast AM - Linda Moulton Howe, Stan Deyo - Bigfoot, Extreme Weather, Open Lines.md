@@ -740,7 +740,7 @@ Okay.
 I picked up ham radio operations today on my stereo, and I can't figure out how I could have done that.
 
 [01:11:53] Art Bell:  
-Well, it's simple. What kind of stereo do you have? You have a.
+Well, it's simple. What kind of stereo do you have? You have a-
 
 [01:11:56] Caller 9:  
 It's just you know, it's a receiver. I have an equalizer.

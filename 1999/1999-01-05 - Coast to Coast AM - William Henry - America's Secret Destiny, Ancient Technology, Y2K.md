@@ -519,7 +519,7 @@ Can't. If I can't pay the rent, I can't feed my kid. All my morality will kick i
 No, no, come on. What will you do later in the week?
 
 [00:38:57] Caller 6 (Jessie):  
-Ah, well, when I get my.
+Ah, well, when I get my-
 
 [00:38:58] Art Bell:  
 Are you trying to tell me you'll go down to the bank and you'll say, listen?
@@ -2064,7 +2064,7 @@ Probably, possibly, yeah, July, and they will be constructing another holy city,
 And you believe that all of this will culminate in July of '99, or very likely in July of '99, and this great ascension, this great joining will begin.
 
 [02:27:22] William Henry:  
-It'll begin then. Yeah, it's a process that goes from now until probably sometime around 2012 at least, and then beyond. The Mayans get into this picture where they have their say in terms of the.
+It'll begin then. Yeah, it's a process that goes from now until probably sometime around 2012 at least, and then beyond. The Mayans get into this picture where they have their say in terms of the-
 
 [02:27:35] Art Bell:  
 In other words, one age ends and another begins at the end of the Mayan calendar.

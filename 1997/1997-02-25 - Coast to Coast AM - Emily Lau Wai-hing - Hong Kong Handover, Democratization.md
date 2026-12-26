@@ -1712,7 +1712,7 @@ Oh, that'll be great if you could schedule that. Anyway, I'm thinking maybe thes
 Ah, you've got a good point there. Ah, the only problem with your theory is the dog that was tossed in and came back out alive.
 
 [02:38:50] Caller 21 (Arnie):  
-Oh my God! Yeah, that's the.
+Oh my God! Yeah, that's the-
 
 [02:38:51] Art Bell:  
 So you've got to think about that. I mean, what if you began tossing politicians in, and you know, multiples of them came back out, or they came back out more powerful than ever. You, I mean, it's no wonder the government may have confiscated the damn thing.
