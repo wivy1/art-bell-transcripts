@@ -1110,7 +1110,7 @@ Oh boy!
 And so I run into the back, call the police. Oh, and as I was coming over, I saw someone run past, like out in front. So I figure we scared him off. So I call the police to let them know there was a prowler and all that. And as I walk out to wake up my roommate, I look over and the guy's sticking his head through the window. Again, I'm like, hey. He sort of looks at me and took off. I went up, woke up my roommate. About a minute later, the cops showed up, and then so I gave them my statement. And after you know they're you know checking out the scene or whatever, one of them tells me they've got somebody they want me to ID. So they drive me over there in the back of the car.
 
 [01:19:04] Art Bell:  
-And you and you ID'd the guy.
+And you ID'd the guy.
 
 [01:19:06] Caller 24 (Andrew):  
 Yep.

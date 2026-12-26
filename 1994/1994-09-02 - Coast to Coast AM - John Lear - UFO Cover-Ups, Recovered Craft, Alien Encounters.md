@@ -303,7 +303,7 @@ That supposedly crashed, and we sent one of our. They have the recovery teams wi
 All right, and then the first official meeting in 1954, supposedly between Eisenhower and the aliens at Muroc Dry Lake, is that correct?
 
 [00:27:33] John Lear:  
-Yeah, and as ridiculous as this may sound, there's very good evidence that that did occur, and Muroc was the original name of Edwards Air Force Base. It was later named after Edwards, who I think crashed in a flying wing there, but it was called Muroc. And Eisenhower was vacationing at the time at Palm Springs, and he was called to Edwards by the military. And the press was given the story that he had to attend a an emergency session with a dentist as the cover, but in fact this is when the meeting occurred, and Eisenhower essentially told these people that the world was not ready to see them or be aware of them, and that's where that's where it stood until the Holloman encounter of 1964.
+Yeah, and as ridiculous as this may sound, there's very good evidence that that did occur, and Muroc was the original name of Edwards Air Force Base. It was later named after Edwards, who I think crashed in a flying wing there, but it was called Muroc. And Eisenhower was vacationing at the time at Palm Springs, and he was called to Edwards by the military. And the press was given the story that he had to attend a an emergency session with a dentist as the cover, but in fact this is when the meeting occurred, and Eisenhower essentially told these people that the world was not ready to see them or be aware of them, and that's where it stood until the Holloman encounter of 1964.
 
 But later the dentist was interviewed and said no, he didn't have an appointment with me. So the cover story was started to unravel.
 

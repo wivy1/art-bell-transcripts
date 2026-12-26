@@ -1370,7 +1370,7 @@ An older man hid some gold bars and then died, and nobody knows where they are. 
 This sounds almost like a letter from Nigeria. That's a joke, Ed.
 
 [01:59:45] Edward A. Dames:  
-Yeah, yeah, yeah. I got it. But as soon as they as soon as they do that and we split the earnings, then we're going to run. We're going to run the BTK strangler. The bind them, torture them, kill them, strangler in Wichita, who's been on the lam, who's been taunting police for almost three decades.
+Yeah, yeah, yeah. I got it. But as soon as they do that and we split the earnings, then we're going to run. We're going to run the BTK strangler. The bind them, torture them, kill them, strangler in Wichita, who's been on the lam, who's been taunting police for almost three decades.
 
 [02:00:05] Art Bell:  
 That's right.

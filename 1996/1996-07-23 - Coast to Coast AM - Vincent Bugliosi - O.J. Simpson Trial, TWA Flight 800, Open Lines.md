@@ -2265,7 +2265,7 @@ Anyways, my mom and I were talking about it, and apparently she read somewhere t
 Doesn't look human at all.
 
 [02:39:30] Caller 27:  
-Well, that's what that's what I thought. But she said that Microsoft or someone who, you know,
+Well, that's what I thought. But she said that Microsoft or someone who, you know,
 
 [02:39:35] Art Bell:  
 I mean, who knows what it is? I. There's two photographs. One I think is fakie myself, but the other one I'm not so sure about. So it, I don't see the human part of it. I've had a couple people say lips.

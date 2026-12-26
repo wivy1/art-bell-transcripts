@@ -620,7 +620,7 @@ All right. Yes, I can certainly tell you how to spell it. It's H Y D R A Z I N E
 Playhouse.
 
 [00:29:12] Art Bell:  
-Sheesh. Wow. And you'll be able to you'll be able to get the whole story. That's the one on the stands now. So there you are. East of the Rockies, you're on the air. Hello.
+Sheesh. Wow. And you'll be able to get the whole story. That's the one on the stands now. So there you are. East of the Rockies, you're on the air. Hello.
 
 [00:29:24] Caller 3:  
 Hey, Art, you know your St. Louis audience has pretty much been wiped out.

@@ -2349,7 +2349,7 @@ And I'd like to comment a little bit about. Well, first of all, real quick, if I
 What do you mean?
 
 [02:06:49] Caller 34 (Patriot Mark):  
-So where the callers, when they call up, they would know that they're on hold and they'd be- they'd be given a number, say you're you know fifteen or sixteen, and then instead of being hung up on and having to keep calling back, which only helps speed dialers, you know, then at least we could hold on and we'd know eventually we might get on.
+So where the callers, when they call up, they would know that they're on hold and they'd be given a number, say you're you know fifteen or sixteen, and then instead of being hung up on and having to keep calling back, which only helps speed dialers, you know, then at least we could hold on and we'd know eventually we might get on.
 
 [02:07:06] Art Bell:  
 I could do that, but say from where you are there in Honolulu, that would cost you a fortune.

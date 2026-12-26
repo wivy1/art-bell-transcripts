@@ -362,7 +362,7 @@ Sure.
 Sure. Until the Monday after I asked the question, and it had appeared in the paper on that Saturday.
 
 [00:28:09] Art Bell:  
-All right. Has your experience with politics, Frances, made you made you cynical?
+All right. Has your experience with politics, Frances, made you cynical?
 
 [00:28:18] Frances Emma Barwood:  
 It's made me aware that you know, I've got a sign in my kitchen that says, "I love my country, but I fear my government."

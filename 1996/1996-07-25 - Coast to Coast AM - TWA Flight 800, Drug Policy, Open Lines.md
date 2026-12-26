@@ -1801,7 +1801,7 @@ Harry Browne’s home.
 Ah, yes, indeed.
 
 [01:44:25] Caller 24:  
-And and I hope they try the experiment somewhere besides Tennessee, as far as as far as legalizing drugs. I'm a conservative libertarian. Sounds like military intelligence.
+And and I hope they try the experiment somewhere besides Tennessee, as far as legalizing drugs. I'm a conservative libertarian. Sounds like military intelligence.
 
 [01:44:36] Art Bell:  
 Well, and so am I in a way. I mean, there's a lot of libertarian in me, just not quite that much. And but I've got a lot of respect for Harry Browne. I mean, he's got a lot of good common sense ideas. At least the guy, you can bring him on the air. You can pummel him. Probably a bad word. I didn't really pummel him. I just asked some hard questions over five hours and get straight answers back. And I've got a ton of respect for him for that.

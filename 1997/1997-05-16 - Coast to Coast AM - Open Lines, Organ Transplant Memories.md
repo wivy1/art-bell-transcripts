@@ -1662,7 +1662,7 @@ Well, it's a Bible verse. We used to used to be part of a CB group in Long Islan
 York. I've never I've never read anything in the Bible. Eagle eagle seventeen.
 
 [01:36:57] Caller 21 (Ken):  
-Well, you know what? It's from it's from a verse where it says, "Those who wait patiently upon the Lord shall mount wings like eagles. They should run and not grow weary." We had a group of CBers back on Long Island known as the Eagles. I was born in I was born raised in.
+Well, you know what? It's from a verse where it says, "Those who wait patiently upon the Lord shall mount wings like eagles. They should run and not grow weary." We had a group of CBers back on Long Island known as the Eagles. I was born in I was born raised in.
 
 [01:37:13] Art Bell:  
 Sounds like that or a baseball team.

@@ -328,7 +328,7 @@ Our best evidence is that the material originally went to Wright-Patterson Air F
 Well, as you know, I- maybe you don't know. I'm literally almost at Dreamland, not quite at Dreamland. It's just over the hill from me here, and we see a lot of things flying in the skies and for a long time there were very persistent reports, even some eyewitness testimony, of there being discs at an area called S-4, which is a very- just a sort of an adjacent area to Dreamland. Could it have been those?
 
 [00:30:07] Kevin Randle:  
-What- the one thing we have to keep in, keep in mind is that area referring to, of course, is also an area where there's a lot of legitimate experimental aircraft being tested.
+What- the one thing we have to keep in mind is that area referring to, of course, is also an area where there's a lot of legitimate experimental aircraft being tested.
 
 [00:30:17] Art Bell:  
 That's right. That's right.

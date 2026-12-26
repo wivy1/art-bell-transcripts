@@ -1773,7 +1773,7 @@ Yeah, sounds that way. That's Cody calling from Denver.
 Yes, sir.
 
 [02:55:02] Caller 20 (Cody):  
-I just got just got off of work, of course, and I had talked to you a while back. It was about a picture that I had snapped. I remember who you had talked to on the radio, of course. It was about the Aurora aircraft.
+I just got off of work, of course, and I had talked to you a while back. It was about a picture that I had snapped. I remember who you had talked to on the radio, of course. It was about the Aurora aircraft.
 
 [02:55:20] Art Bell:  
 Oh, the Aurora aircraft. Yes. Oh, yes, yes, yes.

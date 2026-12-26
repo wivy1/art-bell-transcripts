@@ -2222,7 +2222,7 @@ Ah, survived the Great Blackout of '96.
 Right.
 
 [02:12:29] Caller 40:  
-There were some rumors going around before anybody kind of knew what was going on. Things like power plants exploding and things like that. So things were things were up in the air for a second there, with none of the stations on the air for a little while. It was- and no- and no phones. It was it was kind of disquieting.
+There were some rumors going around before anybody kind of knew what was going on. Things like power plants exploding and things like that. So things were up in the air for a second there, with none of the stations on the air for a little while. It was- and no- and no phones. It was it was kind of disquieting.
 
 [02:12:48] Art Bell:  
 I actually heard that Idaho took about the biggest hit.

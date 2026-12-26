@@ -2271,7 +2271,7 @@ It had particulation, which said that it had not been to this solar system previ
 [02:27:58] Richard C. Hoagland:  
 No, not quite.
 
-What I said was that the that the reports of course corrections, as far as I can determine, are totally erroneous.
+What I said was that the reports of course corrections, as far as I can determine, are totally erroneous.
 
 [02:28:07] Caller 6:  
 Right. Okay.

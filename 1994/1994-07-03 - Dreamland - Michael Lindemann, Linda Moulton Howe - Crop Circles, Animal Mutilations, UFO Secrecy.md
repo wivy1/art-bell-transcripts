@@ -863,7 +863,7 @@ North Korea is one of the final bastions of old-line communism. As such, they ar
 But I think that's where the threat of the weapons comes from: is that these states need them to buttress their own legitimacy with their own people. And in that respect, no, the crisis is not over because Korea, North Korea, is on the verge of a social catastrophe.
 
 [01:18:39] Art Bell:  
-Right. In other words, are they actually giving up the idea of nuclear weapons, ready to negotiate them away? Or are they just stalling for time while the fuel rods they have cool? They cannot yet extract plutonium from plutonium from them. And surely the one thing they needed was time. Is that what Jimmy Carter and this administration have now given them? Time?
+Right. In other words, are they actually giving up the idea of nuclear weapons, ready to negotiate them away? Or are they just stalling for time while the fuel rods they have cool? They cannot yet extract plutonium from them. And surely the one thing they needed was time. Is that what Jimmy Carter and this administration have now given them? Time?
 
 [01:19:02] Michael Lindemann:  
 Not necessarily. They may have given them time, yes, but what is more important? What North Korea needs more than time is legitimacy. North Korea needs to feel that it is not the odd man out in a world ringed by enemies.

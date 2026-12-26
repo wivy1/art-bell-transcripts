@@ -257,7 +257,7 @@ Well, Paul here. Just like any unit or any organization that's in flux with peop
 All right. Even given what you said about the politics of remote viewing, and you know, religious paradigms and all the rest of it being challenged in the nature of the military people, Fact is, if you guys really were able to do what you say you were able to do, you would be such a national asset that it's almost impossible for me to believe that the government would just say, "Okay, that's it. We quit. We're not going to do it anymore. We don't care what what Muammar Gaddafi is doing, or at least care to find out this way what he's doing, or any other bad hot spot in the world. We give up. Goodbye." It's hard to believe. I mean, it's just not like our government. They're hard bitten or pragmatic, but you all should know that.
 
 [00:35:50] Joseph McMoneagle:  
-This is Joe. I'd like to respond to that directly. It that's true. That's one that's one perception that that one might have about the government. However, a lot of the politics involved the managerial responsibilities for these for this program, and as the media has you know blatantly shown since the November '95 exposure of the project, the giggle factor goes up when someone starts talking about psychics.
+This is Joe. I'd like to respond to that directly. It that's true. That's one perception that that one might have about the government. However, a lot of the politics involved the managerial responsibilities for these for this program, and as the media has you know blatantly shown since the November '95 exposure of the project, the giggle factor goes up when someone starts talking about psychics.
 
 [00:36:24] Art Bell:  
 Sure.

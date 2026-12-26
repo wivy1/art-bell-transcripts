@@ -1697,7 +1697,7 @@ Okay, she'll know what I'm talking about.
 In other words, it will then lead you into my web page.
 
 [02:09:53] Caller 25:  
-Okay, just just punch in Art Bell, and it'll and it'll find itself?
+Okay, just just punch in Art Bell, and it'll find itself?
 
 [02:09:58] Art Bell:  
 Yes, sort of. Mm-hmm.

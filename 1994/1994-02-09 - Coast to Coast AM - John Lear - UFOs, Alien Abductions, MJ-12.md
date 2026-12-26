@@ -2067,7 +2067,7 @@ All right, good. On the toll-free line, you're on the air. Good morning.
 Hi, Vancouver, Canada, calling. Art, great show. Hello, John. I don't really know too much about UFOs, so I might this might be a real basic question, but can you tell me about navigation of these crafts and what they'd be built of, what kind of compounds are?
 
 [02:06:50] John Lear:  
-It's my understanding that the that the material that they're made out of is more or less a grown material. They've been able to compact and compact the atom to such a tight state that it's almost indestructible.
+It's my understanding that the material that they're made out of is more or less a grown material. They've been able to compact and compact the atom to such a tight state that it's almost indestructible.
 
 We've seen that many times where a saucer will crash into sand and be at a 45-degree angle impact, but there's little or no damage at all.
 

@@ -3256,7 +3256,7 @@ Exactly.
 What are your feelings? It would depend on what I suppose what the scientists were telling me, Charles. But the bottom line, of course, would be if there was a near sure Result that the general population would be infected, that 90% would die, then you would be weighing the rights of the many versus the rights of the few, and I think that gives you your answer. But it would be very hard, Charles.
 
 [03:10:14] Caller 50 (Charlie Liberal):  
-Well, yeah, I would agree with that to an extent, and I think unfortunately there are people out there who do not understand that people in the government, sometimes, including the president on down, sometimes have to make decisions between two evils: one being one being terribly evil, the other one being not as evil. And sometimes you have to make that decision. It's not a good decision.
+Well, yeah, I would agree with that to an extent, and I think unfortunately there are people out there who do not understand that people in the government, sometimes, including the president on down, sometimes have to make decisions between two evils: one being terribly evil, the other one being not as evil. And sometimes you have to make that decision. It's not a good decision.
 
 [03:10:42] Art Bell:  
 Well, some some sometimes, Charles, people in the government view as evil things that you, well, I, for example, might not.

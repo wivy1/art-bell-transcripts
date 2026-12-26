@@ -938,7 +938,7 @@ Would you endeavor to do it if you had the chance?
 Well, I certainly need a lot more training than I have now. But that really takes airmanship is to land those jets on the pitching deck at night in extremely low visibility.
 
 [01:31:57] Art Bell:  
-Yeah, John, I'm told that what that what you have just described is one of the most terrifying things any pilot can ever do.
+Yeah, John, I'm told that what you have just described is one of the most terrifying things any pilot can ever do.
 
 [01:32:04] John Lear:  
 Oh, you can imagine because you know they don't have all that much fuel. It's not like they can say, "Well, if I miss, you know, I'll just go back to shore." You know, sometimes they're quite a ways from shore. You know,

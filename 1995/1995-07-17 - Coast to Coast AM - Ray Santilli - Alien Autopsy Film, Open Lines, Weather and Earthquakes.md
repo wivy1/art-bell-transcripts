@@ -2590,7 +2590,7 @@ Yeah, maybe. I mean, you know, it's an interesting thing because you know you lo
 All right, what about the clock in the film? There were questions, I believe, about the clock as well.
 
 [02:29:33] Ray Santilli:  
-Yeah, I, you know, to be honest, I can't. I'm not an expert on clocks or telephones. The only thing I can tell you is that the, you know, the footage comes from 1947 as far as as far as we're aware, and therefore everything on it has to be 1947.
+Yeah, I, you know, to be honest, I can't. I'm not an expert on clocks or telephones. The only thing I can tell you is that the, you know, the footage comes from 1947 as far as we're aware, and therefore everything on it has to be 1947.
 
 You know, people say to me, well, you know, do we think the film is a hoax? And the only thing I can say is that when we first got this footage and first acquired it here in January of this year, you know we could have sold it a hundred times over, taken some money and walked away in January, and with no further commitment at all. The only reason that we still have the film and that we're working with the film is is just a show of our confidence in the fact that it's genuine, and you know we will work with it because hopefully we will have something that will last a good few years and that will be of benefit to everyone.
 

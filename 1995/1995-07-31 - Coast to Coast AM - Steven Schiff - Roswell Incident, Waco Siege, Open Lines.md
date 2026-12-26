@@ -354,7 +354,7 @@ And I just thought that'd be a good place to look.
 Sure.
 
 [00:26:11] Steven Schiff:  
-Or particularly, I have a military background in another life, and the GAO reported that those records had been destroyed, and they said that they that they were destroyed without proper authority. Now, without proper authority means the military can't tell you who destroyed them or why.
+Or particularly, I have a military background in another life, and the GAO reported that those records had been destroyed, and they said that they were destroyed without proper authority. Now, without proper authority means the military can't tell you who destroyed them or why.
 
 The military's response on that is essentially that other records were destroyed too. In other words, the military can't offer any explanation as to why these messages don't exist. But they said, "Well, the 1950 year outgoing messages from Roswell Army Air Field have were also destroyed, and they were also destroyed without proper entries being made as to who destroyed them and under what authority."
 

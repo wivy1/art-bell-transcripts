@@ -508,7 +508,7 @@ You bet. You know, we're not going to hold these photos back. We want everybody 
 [00:43:25] Art Bell:  
 All right.
 
-What's your, what's your 800 number?
+What's your 800 number?
 
 [00:43:27] Randolph Winters:  
 My 800 number is 800-934-6423, and anybody's welcome to call in there. They can also, you know, they can get the book or the videotape. But we'll get the pictures out to people, and they can send us a check or use their Visa or Master Charge right there on the line, and we'll send them these photos, and you know they can have a look at them before, because it's going to be a few months before we get a videotape together.

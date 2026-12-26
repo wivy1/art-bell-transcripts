@@ -252,7 +252,7 @@ You know, our prime one came in. She had all big models of DNA and charts and gr
 Same, just like the OJ trial.
 
 [00:28:15] Ray Crowe:  
-And the other the other one came in and says, "Well, more or less, like with the OJ type thing, that hey, these tests were all proven to be invalid from that one place. Consequently, these are all in doubt too." Which completely threw our other prosecutor, or prosecutor for Luke. Speaking of which, she was a very attractive young lady that flew up from Los Angeles to be our prosecuting attorney.
+And the other one came in and says, "Well, more or less, like with the OJ type thing, that hey, these tests were all proven to be invalid from that one place. Consequently, these are all in doubt too." Which completely threw our other prosecutor, or prosecutor for Luke. Speaking of which, she was a very attractive young lady that flew up from Los Angeles to be our prosecuting attorney.
 
 [00:28:38] Art Bell:  
 Wasn't Marcia?
@@ -1658,7 +1658,7 @@ Scene. Yeah, they're crawling all over everybody that's have anybody that had an
 Well, second major one that's caught the press is
 
 [02:25:21] Caller 19 (Dave):  
-In the last two weeks, right? And this it has been confirmed that they're just trying to figure out the reasons why. Now they're trying to track it down to maybe someone that worked with worked with the railroad, or maybe someone that had a vengeance against one of the employees, or someone in higher up in the management. That's what they're trying to lean towards right now. That's what they're trying to ask everybody. And of course, everybody doesn't have a whole lot of whole lot to say, but it hit hit hit everybody's devices. That's a surprise.
+In the last two weeks, right? And this it has been confirmed that they're just trying to figure out the reasons why. Now they're trying to track it down to maybe someone that worked with the railroad, or maybe someone that had a vengeance against one of the employees, or someone in higher up in the management. That's what they're trying to lean towards right now. That's what they're trying to ask everybody. And of course, everybody doesn't have a whole lot of whole lot to say, but it hit hit hit everybody's devices. That's a surprise.
 
 [02:25:59] Art Bell:  
 Sure.

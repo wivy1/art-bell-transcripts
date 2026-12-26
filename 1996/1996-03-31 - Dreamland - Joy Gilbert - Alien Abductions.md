@@ -702,7 +702,7 @@ All right, you agree with that, Joy?
 Oh, absolutely, absolutely. I think scientists run around in circles looking looking looking at the wrong thing.
 
 [00:44:05] Art Bell:  
-Do you think, Joy, that hard sciences are a waste of, waste of time?
+Do you think, Joy, that hard sciences are a waste of time?
 
 [00:44:11] Joy Gilbert:  
 No, I think they fulfill a purpose. But I think that you know that even, Art, science is moving into... Dina. Is that her name, Dina?

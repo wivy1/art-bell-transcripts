@@ -254,7 +254,7 @@ Ah, well then the British then could have put in keywords Boeing and McDonnell D
 Oh, oh, oh! So you're trying to see if maybe sort of we skirted the law by allowing the collect for us?
 
 [00:39:04] Art Bell:  
-Well, no, but if the Brits are entitled because they have facilities there, right, they're entitled to the information themselves and they can put in keywords themselves, then they could be looking at Boeing and McDonnell Douglas as we looked at as we looked at their effort. So
+Well, no, but if the Brits are entitled because they have facilities there, right, they're entitled to the information themselves and they can put in keywords themselves, then they could be looking at Boeing and McDonnell Douglas as we looked at their effort. So
 
 [00:39:18] David Ruppe:  
 Well, yeah, there have been allegations in the press, or critics of Echelon have said, well, you know, you can sort of get around the legal restrictions by, you know, simply having your, you know, the Brits spying on U.S. citizens and then, oh, you know, happen to pass it back to the U.S. But, you know, whether that's happening or not, I can't speak to it. What I can speak to is, you know, the NSA's position that's absolutely forbidden and we don't do it. But once again, it comes down to this issue of trust. I mean, we're not privy to the system. You know, the general public doesn't. You know, can't get any information from the government about it. The government doesn't deny the system exists. It simply will refuse to comment on whether it exists or not, or you know what's involved in it at all.

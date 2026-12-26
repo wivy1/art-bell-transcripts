@@ -542,7 +542,7 @@ If you were in charge of a military non-lethal weapons division, would that be p
 No. The reason I say that is that not because of any belief of how effective it is. I think that the remote viewing is an appropriate intelligence gathering tool. I do think that, and we haven't discussed in non-lethal weapons. They have tremendous implications for intelligence, both before and after. But I do think it's a viable tool that should be used in conjunction with other tools. I think one of the big problems that the military had is that remote viewing units were used as a court of last resort if there were just no other way to get the information they needed, and then they wanted to know who, what, when, why, where, and no other system they had would give them that. So you would not expect a fledgling system such as remote viewing to provide those kind of data.
 
 [01:07:40] Art Bell:  
-All right, let's come back to where we were before the break. Now I was about to ask you biologically. Take the take the situation at Waco for example.
+All right, let's come back to where we were before the break. Now I was about to ask you biologically. Take the situation at Waco for example.
 
 [01:07:53] John B. Alexander:  
 Okay.

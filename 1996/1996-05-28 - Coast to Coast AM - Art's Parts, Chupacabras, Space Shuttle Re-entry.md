@@ -3900,7 +3900,7 @@ Hi, Kevin.
 First time I've ever called a talk radio program, and I've been listening to you since last year, about last September.
 
 [03:15:20] Art Bell:  
-That'd be that'd be about when we came on.
+That'd be about when we came on.
 
 [03:15:22] Caller 61 (Kevin):  
 That's right, and you were replaced by someone who was on the air here in Los Angeles for some time, but he was replaced, and I found you since that time. Your show to be fascinating. I've heard you talk a great deal about what you refer to as the quickening.

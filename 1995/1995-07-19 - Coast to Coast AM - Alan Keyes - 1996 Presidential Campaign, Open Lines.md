@@ -2952,7 +2952,7 @@ So I called up to find out, you know, the price, and they said it was $29.95. Pl
 Of course, CDs though. You're buying CDs. CDs.
 
 [03:08:54] Caller 36:  
-Yeah. And I can get the CDs for $15.95 plus tax, and then when you, by time you pay the, pay the shipping and handling, for the pair through off the special you're running, it costs more.
+Yeah. And I can get the CDs for $15.95 plus tax, and then when you, by time you pay the shipping and handling, for the pair through off the special you're running, it costs more.
 
 [03:09:10] Art Bell:  
 Well, that shouldn't be.

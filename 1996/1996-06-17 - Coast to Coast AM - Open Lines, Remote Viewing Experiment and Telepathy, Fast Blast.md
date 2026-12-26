@@ -2814,7 +2814,7 @@ So did he invent it? I don't know. He trains in it. So a sort of yes.
 Yeah, because I was kind of getting interested, I thought, well, maybe in the years, though, if I had the money, I'd go and go down and give it a shot.
 
 [02:08:02] Art Bell:  
-Yeah, wouldn't that wouldn't that be something? Thank you very much for the call. What do you say that to go through the course is about 4,500 bucks or something? West of the Rockies, you're on the air.
+Yeah, wouldn't that be something? Thank you very much for the call. What do you say that to go through the course is about 4,500 bucks or something? West of the Rockies, you're on the air.
 
 [02:08:11] Caller 42 (Terry):  
 Is this Art?

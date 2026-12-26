@@ -2308,7 +2308,7 @@ Okay.
 And I guess you've got a number where he can do that, right?
 
 [02:57:10] Sean David Morton:  
-Yeah, here's a here's a number for people to call for information or leave a message. It's once again area code 310-217-7579. That's 310-217-7579. You can call that for information about ordering my newsletter, The Delphi Associates.
+Yeah, here's a number for people to call for information or leave a message. It's once again area code 310-217-7579. That's 310-217-7579. You can call that for information about ordering my newsletter, The Delphi Associates.
 
 [02:57:33] Art Bell:  
 And he can also get hold of you at that number, right?
