@@ -582,7 +582,7 @@ Well, part of what I think that we need to include in you know programs like the
 They sure are.
 
 [01:31:25] Kevin Ryerson:  
-And one of the hopeful trends that I point out is that one of the most one of the most advanced spiritually, in my opinion, one of the most rapidly growing schools of thought in the world is the private school movement of the Waldorf schools that have been founded by Rudolf Steiner, who was sort of a Judeo Christian mystic contemporary of Edgar Cayce. And people who find that when they put their children in either these schools or open them very early up to the to their fundamental spirituality.
+And one of the hopeful trends that I point out is that one of the most advanced spiritually, in my opinion, one of the most rapidly growing schools of thought in the world is the private school movement of the Waldorf schools that have been founded by Rudolf Steiner, who was sort of a Judeo Christian mystic contemporary of Edgar Cayce. And people who find that when they put their children in either these schools or open them very early up to the to their fundamental spirituality.
 
 [01:32:03] Art Bell:  
 Yes,

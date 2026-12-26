@@ -821,7 +821,7 @@ No, no, absolutely not. Because that's along the notions that life is limited to
 Could it be a great jump from the smart brick to the smart spaceship? The spaceship created from seawater?
 
 [01:02:10] Elton Elliott:  
-No, absolutely, absolutely not. I think that I think one of the things one of the things that I've written about is nanovascular spacecraft, and these are.
+No, absolutely, absolutely not. I think that I think one of the things that I've written about is nanovascular spacecraft, and these are.
 
 [01:02:21] Art Bell:  
 Well, explain that.

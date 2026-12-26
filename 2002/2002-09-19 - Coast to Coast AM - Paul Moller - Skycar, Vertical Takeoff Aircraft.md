@@ -173,7 +173,7 @@ Well, you're exactly right. It was at 7:36, actually, Josh. And it was a Minutem
 Yeah, because we've seen it burst into two.
 
 [00:36:54] Art Bell:  
-That was the second stage you saw going. And if you want to see, if you want to see really good pictures of it, Josh, you go to my website, `artbell.com`, under What's New. First item, we've got a whole collage of pictures of people who saw it all over the Southwest, and they went and got their cameras. So compare that to what you saw.
+That was the second stage you saw going. And if you want to see really good pictures of it, Josh, you go to my website, `artbell.com`, under What's New. First item, we've got a whole collage of pictures of people who saw it all over the Southwest, and they went and got their cameras. So compare that to what you saw.
 
 [00:37:14] Caller 4 (Josh):  
 All right, I appreciate it.

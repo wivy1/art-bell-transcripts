@@ -2105,7 +2105,7 @@ Well, and I think that's why we need the demonstrations. We need the communities
 Yes.
 
 [02:27:07] Robert D. Miles:  
-I mean, look at the miracles that occur every day, and you know those are you know those are the things that we need to hear about, and those are the things we need to experience personally in our own personal lives, of course.
+I mean, look at the miracles that occur every day, and you know those are the things that we need to hear about, and those are the things we need to experience personally in our own personal lives, of course.
 
 [02:27:21] Art Bell:  
 I don't know if I see miracles every day, Robert. Point one out to me.

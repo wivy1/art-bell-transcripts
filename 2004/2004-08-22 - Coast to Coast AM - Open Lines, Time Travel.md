@@ -2137,7 +2137,7 @@ It's called accelerated time. The government has been watching it. It's a phenom
 And you're saying in those areas in which you traveled in, that's where the experimentation is being done.
 
 [02:38:41] Caller 25:  
-Yes, experimentation with special aircraft with magnetic fields and everything else. There's a lot of there's a lot of information misinformation flowing around to keep people out of the areas and that stuff. Believe me, if anybody wants to go out there and even I, you know, think that they can get close.
+Yes, experimentation with special aircraft with magnetic fields and everything else. There's a lot of information misinformation flowing around to keep people out of the areas and that stuff. Believe me, if anybody wants to go out there and even I, you know, think that they can get close.
 
 [02:39:03] Art Bell:  
 They can. And it's a very good. It's a very good. Yeah, I know. It's a very good way to end up either shot or in jail. Most likely in jail. That's the first order. And you just don't try to get close to these areas out in the desert. There are signs that say "deadly force authorized," and they are serious about that. Now, can you imagine that what he just said could be true? Yes. That they're experimenting with Tesla-like devices, perhaps that alter realities, alter time, alter our present circumstance in some manner. Sure, I can imagine that. East of the Rockies, you're on the air.

@@ -206,7 +206,7 @@ A spiritual potion.
 Well, maybe that's it.
 
 [00:34:39] Caller 2 (Lynn):  
-In touch with the in touch with the spirit, in touch with the body. You know.
+In touch with the spirit, in touch with the body. You know.
 
 [00:34:42] Art Bell:  
 Yep. Maybe. All right. Thank you very much for the call. And then other celebrities that don't know this, I guess, correct person with the potion. They seem to age like the rest of us. But there are certain celebrities. Have you noticed that just don't age? Stevie Nicks doesn't age. You look at her, and she still looks like she's in her twenties or something. It's amazing, absolutely amazing. East of the Rockies, you're on the air. Good morning.

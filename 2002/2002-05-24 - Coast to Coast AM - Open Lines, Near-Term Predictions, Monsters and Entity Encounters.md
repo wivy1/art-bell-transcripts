@@ -1057,7 +1057,7 @@ Oh, I you know that's hard to kind of put into words. It's just
 Okay. A news story the other day said a lot of people were likening the sound to an idling diesel engine. You know, like on a big rig.
 
 [01:12:26] Caller 11 (Mark):  
-Right. Yes. Yeah. That's probably that's exactly right. That's you know that's what I kind of that's what I kind of hear.
+Right. Yes. Yeah. That's probably that's exactly right. That's you know that's what I kind of hear.
 
 [01:12:34] Art Bell:  
 Is it enough to keep you awake at times?
