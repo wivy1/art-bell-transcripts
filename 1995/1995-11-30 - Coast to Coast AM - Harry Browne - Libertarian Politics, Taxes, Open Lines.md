@@ -257,7 +257,19 @@ He knew in fact that there were no Medicare cuts like the rest of them. But I do
 You would not seek a second term.
 
 [00:38:35] Harry Browne:  
-I won't say now that I won't seek a second term, but my hope is that I could do it all in four years because I'm 62 years old. I don't want to spend the rest of my life in politics. I don't want to get this thing done and get back and enjoy the last 20, 30 years of my life, maybe 40 years if we get rid of the FDA, and enjoy that without the income tax, without the kind of big government that we have today.
+I won't say now that I won't seek a second term, but-
+
+[00:38:39] Art Bell:  
+That's like saying I wo-
+
+[00:38:39] Harry Browne:  
+My hope is that I could do it all in four years because I'm 62 years old.
+
+[00:38:43] Art Bell:  
+Yeah.
+
+[00:38:43] Harry Browne:  
+I don't want to spend the rest of my life in politics. I want to get this thing done and get back and enjoy the last 20, 30 years of my life, maybe 40 years if we get rid of the FDA, and enjoy that without the income tax, without the kind of big government that we have today.
 
 [00:38:57] Art Bell:  
 All right. Why is the FDA not a needed agency? In other words, certainly it is possible that drugs get out on the market that make claims that are fraudulent and untrue and/or dangerous. Why is there not some agency needed to protect those who don't have the science to protect themselves?

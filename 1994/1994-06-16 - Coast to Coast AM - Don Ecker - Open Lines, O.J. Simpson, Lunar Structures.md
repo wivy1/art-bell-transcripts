@@ -2595,7 +2595,13 @@ Oh, it is not.
 Oh, it is too.
 
 [02:13:40] Art Bell:  
-Oh, not it is not. And you know, not such a bunch of garbage.
+Oh, not- It is not.
+
+[02:13:42] Caller 30:  
+And you know, these-
+
+[02:13:42] Art Bell:  
+Not such a bunch of garbage.
 
 [02:13:44] Caller 30:  
 These reporters that are dedicated to their profession, they try to be- be partial. I believe they do, but they're influenced by the paycheck. They know who's paying the bills, and they write for them, just like they write for the advertisers. You know, advertisers, a Goodyear or Standard Oil or something. They aren't going to put up with-

@@ -1483,28 +1483,34 @@ Yes, it is, and it's been underway for a while. I spoke with Linda Moulton Howe 
 Well, this stuff is no no doubt. This as opposed to the aluminum pieces, which is another matter entirely. This stuff is undoubtedly curiouser and curiouser. It's weird. It's strange. It's different. That doesn't yet make it extraterrestrial, but certainly puts it at center stage to say what in the world is this? In other words, nobody running to the junkyard could come up with this, as far as I know.
 
 [02:26:02] Art Bell:  
-All right. What what application can you imagine if you were to conjecture a bismuth magnesium layered substance? And there are many many layers. Have you seen the electron scanning no photograph? Oh, it's amazing, Stan. Somebody said
+All right. What what application can you imagine if you were to conjecture a bismuth magnesium layered substance? And there are many many layers. Have you seen the electron scanning-
+
+[02:26:15] Stanton Friedman:  
+No.
+
+[02:26:15] Art Bell:  
+Photograph? Oh, it's amazing, Stan. Amazing.
 
 [02:26:17] Stanton Friedman:  
-15 layers.
+Somebody said 15 layers?
 
 [02:26:18] Art Bell:  
-Yeah, something like that. 15 layers at the micron level, yeah,
+Yeah, something like that. 15 layers at the micron level. And-
 
 [02:26:22] Stanton Friedman:  
-And that's not easy to do, evidently.
+Yeah, and that's not easy to do, incidentally.
 
 [02:26:25] Art Bell:  
 Right,
 
 [02:26:25] Stanton Friedman:  
-I won't tell anybody who says, "Oh, I can make that." Yeah, go ahead, show me.
+I will tell anybody who says, "Oh, I can make that." Yeah, go ahead, show me.
 
 [02:26:31] Art Bell:  
-All right, there are several
+All right. What, what app-
 
 [02:26:33] Stanton Friedman:  
-Possibilities here. If it really was from skin, and if this device used not jet engines, obviously, or internal combustion engines, if there was, say, an electromagnetic or magneto aerodynamic system, and I've been talking about such systems since the late '60s in my congressional testimony, because there is work that points in that direction. If there were, then it may have very peculiar electrical and magnetic properties. one major possibility. There's a lot of work showing if you can create electric and magnetic fields at the right orientation to each other, you can control heating, drag, lift, radar profile, a whole bunch of other things by running a current through the outer boundary of whatever you got going up there. So that's one possibility. Another is that it may fulfill one of the objectives that you need. For example, heat protection. It could be. I don't know of any superconductor made out of just those two metals, but there are special superconducting materials which allow for the passage of a very high current, the creation of a big magnetic field, etc., that are made out of bismuth compounds, but that these aren't compounds as far as we can tell.
+There are several possibilities here. If it really was from skin, and if this device used not jet engines, obviously, or internal combustion engines, if there was, say, an electromagnetic or magneto aerodynamic system, and I've been talking about such systems since the late '60s in my congressional testimony, because there is work that points in that direction. If there were, then it may have very peculiar electrical and magnetic properties. one major possibility. There's a lot of work showing if you can create electric and magnetic fields at the right orientation to each other, you can control heating, drag, lift, radar profile, a whole bunch of other things by running a current through the outer boundary of whatever you got going up there. So that's one possibility. Another is that it may fulfill one of the objectives that you need. For example, heat protection. It could be. I don't know of any superconductor made out of just those two metals, but there are special superconducting materials which allow for the passage of a very high current, the creation of a big magnetic field, etc., that are made out of bismuth compounds, but that these aren't compounds as far as we can tell.
 
 [02:27:58] Art Bell:  
 Where is bismuth in the elemental table? Do you know?

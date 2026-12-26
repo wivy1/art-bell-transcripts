@@ -2060,10 +2060,28 @@ And our lands. Yes.
 Correct.
 
 [02:05:27] Art Bell:  
-Well, you see now you're probably onto it. But the other fellow was kind of trying to sell us the story that you know the Vatican's no different than any other astronomer, and they're just sort of looking to see what's out there. Hogwash.
+Well, you see now you're probably onto it. But the other fellow was kind of trying to sell us the story that you know the Vatican's no different than any other astronomer, and they're just sort of looking-
+
+[02:05:37] Caller 21:  
+Oh, no.
+
+[02:05:38] Art Bell:  
+To see what's out there. Hogwash.
 
 [02:05:40] Caller 21:  
-No, not only that, but they have no nothing against aliens from other planets. They have no position on that one way or the other. They wouldn't have any reason to be afraid of that. If God could create this, He could create somebody else.
+No.
+
+[02:05:40] Art Bell:  
+They're looking-
+
+[02:05:40] Caller 21:  
+And not only that, but they have no, nothing against aliens from other planets. They have no position on that one way or the other. They wouldn't have any reason to be afraid of that. If God could create this,
+
+[02:05:50] Art Bell:  
+Unless-
+
+[02:05:51] Caller 21:  
+He could create somebody else.
 
 [02:05:52] Art Bell:  
 Unless, unless, unless there became evidence that the others that that not only are we not alone, but that the others, rather than the traditional God of the Bible, are our creators. Now that would be a significant problem for them.

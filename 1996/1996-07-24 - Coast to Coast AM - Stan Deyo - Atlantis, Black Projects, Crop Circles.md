@@ -3795,7 +3795,13 @@ Oh, you know, keeping labor, the cost of wages down. One, that's one big strong 
 Have you ever heard the expression "take this"? Have you Have you ever heard the expression "take this job and shove it"?
 
 [03:11:44] Caller 55:  
-Not, not just that. You can't if you're in a position of having no nothing to put on your table. You can't just shove the job.
+Not, not just that. You can't if you're in a position of having-
+
+[03:11:47] Art Bell:  
+Oh, yes, you can.
+
+[03:11:47] Caller 55:  
+No, nothing to put on your table. You can't just shove the job.
 
 [03:11:50] Art Bell:  
 Oh, yes, you can.
@@ -3810,16 +3816,22 @@ I've done it more times than I can count.
 But you, you can't use yourself as an example. You have to look at the statistics.
 
 [03:11:57] Art Bell:  
-Why can't I use myself as an example? No,
+Why can't I use myself as an example?
 
 [03:11:59] Caller 55:  
-You can't just take a one incidental case and apply that to the whole country. You have to look at the statistics.
+No, you can't just take a one incidental case and apply that to the whole country. You have to look at the statistics.
 
 [03:12:05] Art Bell:  
 Have you got a job?
 
 [03:12:07] Caller 55:  
-Have I got a job? Yep. Yes.
+Have I got a job?
+
+[03:12:08] Art Bell:  
+Yep.
+
+[03:12:08] Caller 55:  
+Yes.
 
 [03:12:08] Art Bell:  
 Could you tell them to shove it tomorrow?
@@ -3828,7 +3840,13 @@ Could you tell them to shove it tomorrow?
 No, no, no way.
 
 [03:12:13] Art Bell:  
-No, most people don't have that flexibility. Now you mean to say you're a slave?
+No, what do you-
+
+[03:12:14] Caller 55:  
+Most people don't have that flexibility.
+
+[03:12:15] Art Bell:  
+Oh, you mean- Oh, now you mean to say you're a slave?
 
 [03:12:19] Caller 55:  
 It's to me, it's the same thing.
@@ -3843,10 +3861,10 @@ Modern slavery.
 A modern slavery.
 
 [03:12:24] Caller 55:  
-If
+It is! If you look at-
 
 [03:12:24] Art Bell:  
-You the hell it is. Slavery is when they used to have chains around your feet.
+The hell it is. Slavery is when they used to have chains around your feet.
 
 [03:12:28] Caller 55:  
 Okay, but I can't believe that you're not looking at this whole picture like this. You're just looking at yourself and saying that if I could do it, then anybody can do it. It

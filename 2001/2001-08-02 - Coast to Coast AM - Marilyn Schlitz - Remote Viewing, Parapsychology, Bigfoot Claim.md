@@ -422,7 +422,7 @@ And there was a little steam.
 A little steam
 
 [00:11:13] Caller 1 (Rob):  
-On the mirror. So I'm not. That's. I don't know if it's in a coma or we just knocked it out real hard or what.
+You know, on the mirror. So I'm not. That's. I don't know if it's in a coma or we just knocked it out real hard or what.
 
 [00:11:21] Art Bell:  
 Holy smokes! Wow.

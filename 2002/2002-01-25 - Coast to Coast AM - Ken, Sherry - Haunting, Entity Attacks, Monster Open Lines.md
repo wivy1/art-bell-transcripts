@@ -1046,7 +1046,7 @@ Oh yeah, that just that already made it out of the house.
 So, at what point did you two say, "That's it"? That must have been the point.
 
 [00:56:53] Ken:  
-Well, this this is anyway. So I, that was later. Well, actually, the next day or later that night. That that was it, because I look out out there and there was no nothing there. And I turn around and she's back pedaling towards the windows,
+Well, this this is anyway. So I, that was later. Well, actually, the next day or later that night. That that was it, because I look up out there and there was no, nothing there. And I turn around and she's back pedaling towards the windows,
 
 [00:57:10] Art Bell:  
 Right?

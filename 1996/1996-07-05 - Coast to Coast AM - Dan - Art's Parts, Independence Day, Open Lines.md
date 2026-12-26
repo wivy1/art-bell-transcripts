@@ -1233,7 +1233,13 @@ Yeah.
 I just kind of in half-hearted chuckle just said, No, we have no idea, but go ask the local chupacabra.
 
 [01:34:08] Art Bell:  
-I knew it had something. I knew it had something to do with the chupacabra. I knew it. I knew it.
+I knew it had something-
+
+[01:34:08] Caller 11 (Jeremy):  
+They looked at me in terror-
+
+[01:34:10] Art Bell:  
+I knew it had something to do with the chupacabra. I knew it. I knew it.
 
 [01:34:14] Caller 11 (Jeremy):  
 They looked at me in terror and just never said a word and left. I thought you might get a kick out of it, but also I understand that you did serve in the Vietnam War.
