@@ -629,7 +629,7 @@ And we try to do as best for her as we can. I don't think we should. We don't. W
 Okay, so I've got a lot of experience, Debbie, with groups, right? Groups like church groups, or oh, I don't know, baseball fans with you know kids playing softball and stuff, little league, internet groups, groups of all kinds, and and you know a coven is a group, and you're in a coven. Now, groups have this way of-I don't know-sort of deteriorating into political infighting, and I would imagine that that would be true even in a coven. Would I be right?
 
 [00:45:19] Debbie Anderson:  
-You would be absolutely right. That's why there-it's a very fluid nature of a coven. I know that Christian churches generally have a stable population. People come and go from covens, and there may be a core group that have learned to work together and work well, and can bring those energies up. And then there are people who come and go, and you know, are there for a couple of months or a couple of years, and and decide it's not for them.
+You would be absolutely right. That's why there-it's a very fluid nature of a coven. I know that Christian churches generally have a stable population. People come and go from covens, and there may be a core group that have learned to work together and work well, and can bring those energies up. And then there are people who come and go, and you know, are there for a couple of months or a couple of years, and decide it's not for them.
 
 [00:45:56] Art Bell:  
 But I mean, there there are jealousies. There's egos involved, like any group, right?

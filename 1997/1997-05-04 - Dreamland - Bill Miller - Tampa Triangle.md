@@ -1213,7 +1213,7 @@ Area 51 or whatever that.
 No, Area 51 is here in the desert. But oh, the building. Wright-Patterson is indeed a very unusual area.
 
 [01:16:22] Caller 11:  
-Okay. Well, my dad was-he was kind of high up in Secret Service, so I can't say a whole lot. But he's retired and moved to West Virginia. And I had the privilege to live in West Virginia for three years with Dad and and Mom in a remote area.
+Okay. Well, my dad was-he was kind of high up in Secret Service, so I can't say a whole lot. But he's retired and moved to West Virginia. And I had the privilege to live in West Virginia for three years with Dad and Mom in a remote area.
 
 [01:16:41] Art Bell:  
 Yes.

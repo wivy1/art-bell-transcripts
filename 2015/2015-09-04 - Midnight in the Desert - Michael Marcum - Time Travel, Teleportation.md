@@ -2088,7 +2088,7 @@ Well, you know, the answer to that is all that stuff. The recording of all this 
 Yeah, a camcorder, several hours of footage, and my personal journal, basically where I'm more or less write down the date and basically the experiments a day that that day I did. So,
 
 [02:13:45] Art Bell:  
-Including, I would imagine, your ID and and anything metal you had that you were carrying.
+Including, I would imagine, your ID and anything metal you had that you were carrying.
 
 [02:13:50] Michael Marcum:  
 Yeah, well, yeah. I mean, I mostly I usually had that on me unless until until the day I was actually going to jump in because I didn't want that basically erasing. So, because there's that magnetic stripe on the back, and if you erase that, well, yeah, you can't. So it doesn't work anymore. So,

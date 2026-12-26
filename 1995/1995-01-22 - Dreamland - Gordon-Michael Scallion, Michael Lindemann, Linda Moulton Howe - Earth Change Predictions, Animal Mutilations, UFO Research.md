@@ -288,7 +288,7 @@ Yeah.
 Yeah. When you see these things, when you see wind and rain and flooding and tornadoes, do you see them vividly as one of us would observe a movie, or in what manner do they, do they be apparent - become apparent to you?
 
 [00:27:24] Gordon-Michael Scallion:  
-They they come one of three ways. One is that it'll occur in a dream state, which is a lucid dream, and I can see it in full detail and and because it's lucid, I can actually interact with it.
+They they come one of three ways. One is that it'll occur in a dream state, which is a lucid dream, and I can see it in full detail and because it's lucid, I can actually interact with it.
 
 The other way is I see it as I see it consciously. It'll just snap into my mind wherever I happen to be, and it's kind of like watching three television screens. There's usually three three visions showing some aspects of the same scene.
 

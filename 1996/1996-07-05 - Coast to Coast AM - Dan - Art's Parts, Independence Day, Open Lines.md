@@ -340,7 +340,7 @@ Well, this is wonderful. I've enjoyed you for about a year. My name is Dan, and 
 All right, Dan.
 
 [00:33:36] Caller 5 (Dan):  
-And I have a little offer for your audience here. I would like. I'm one of the people out here that has been working with pyramid power and and Mobius figure eights and those sorts of matters, and I would like to hear from some various people.
+And I have a little offer for your audience here. I would like. I'm one of the people out here that has been working with pyramid power and Mobius figure eights and those sorts of matters, and I would like to hear from some various people.
 
 [00:33:58] Art Bell:  
 What's a what's a Mobius Mobius figure eight?

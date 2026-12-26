@@ -1190,7 +1190,7 @@ They don't want us there. Why are we spending?
 I definitely don't feel welcome there, and I don't think most of the listeners think that we're welcome there. We're not welcome there. It's obvious.
 
 [01:55:33] Craig Winn:  
-And you know what's interesting is is yesterday the former Secretary of the Army was on a number of the network television shows, and he was talking about the reaction of George Bush and and Cheney as to how this war would be fought, and that it would be very quick. We would liberate Iraq, and that the Iraqi people would throw flowers at the Americans and be so excited that we had liberated them. That as soon as we had taken out the Ba'ath Party regime, that it would be over. We would be able to leave, and they would be ecstatic.
+And you know what's interesting is is yesterday the former Secretary of the Army was on a number of the network television shows, and he was talking about the reaction of George Bush and Cheney as to how this war would be fought, and that it would be very quick. We would liberate Iraq, and that the Iraqi people would throw flowers at the Americans and be so excited that we had liberated them. That as soon as we had taken out the Ba'ath Party regime, that it would be over. We would be able to leave, and they would be ecstatic.
 
 [01:56:06] Art Bell:  
 That was absolutely my impression. That we were going to go in and liberate it. Then there'd be a little period of time, and then we'd say, here you go, have democracy or whatever you want. See you later.

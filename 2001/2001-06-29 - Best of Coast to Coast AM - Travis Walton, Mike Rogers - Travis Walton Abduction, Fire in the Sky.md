@@ -2068,7 +2068,7 @@ I see.
 All right. So anyway, there you were all in the truck. You got back to the scene. You knew where Travis roughly where his body, where you had last seen it. So obviously you rushed over there.
 
 [02:03:36] Mike Rogers:  
-Yeah, there was a little concern right at first as we're driving back into the into it exactly which little clearing it was because there was like three in a row and it turned out to be the very last one, or the first one we'd come into from the other direction, and and what ascertained the exact location was the fact that with the flashlight I was able to find Travis's tracks, his heel print there on the side of the road where he jumped out, and I could see them intermittently through the sticky pine needles laying on the ground there.
+Yeah, there was a little concern right at first as we're driving back into the into it exactly which little clearing it was because there was like three in a row and it turned out to be the very last one, or the first one we'd come into from the other direction, and what ascertained the exact location was the fact that with the flashlight I was able to find Travis's tracks, his heel print there on the side of the road where he jumped out, and I could see them intermittently through the sticky pine needles laying on the ground there.
 
 [02:04:02] Art Bell:  
 So you knew you were in the right place.

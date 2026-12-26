@@ -847,7 +847,7 @@ Question for Greg Long. Yes, or not a question. You were talking about ghost lig
 Back in the late '50s, down around Carthage, Joplin, Missouri, they had some ghost lights out in the hinterlands. Even had a little telescope set up. You can put a quarter in and view them. And we had a kid there in high school named Bill Underwood who made that his science project, and he studied them and used very powerful refractive optics and resolved the images of the ghost lights. And it turned out that they were made by headlights on a highway, some miles away.
 
 [01:33:04] Greg Long:  
-Yeah, I'm familiar with that study. The Marfa lights in Texas. People have been looking at those as well, and and are looking at the idea that headlights are actually being observed at some distance and being distorted through haze or or simply distance and are being resolved with the human eye as balls of light. So there are some explanations for these things. That might not explain everything.
+Yeah, I'm familiar with that study. The Marfa lights in Texas. People have been looking at those as well, and and are looking at the idea that headlights are actually being observed at some distance and being distorted through haze or simply distance and are being resolved with the human eye as balls of light. So there are some explanations for these things. That might not explain everything.
 
 [01:33:26] Unknown Speaker 4:  
 Excuse me.

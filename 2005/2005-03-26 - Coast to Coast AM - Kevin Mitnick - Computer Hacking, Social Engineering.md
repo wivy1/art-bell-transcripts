@@ -2009,7 +2009,7 @@ Yes.
 And I was wondering if all this rain has helped that out at all.
 
 [02:20:08] Art Bell:  
-You know, we're all wondering that, sir. I appreciate the call, and and the answer to that is I wonder too. I saw a website recently that showed the reservoirs in Arizona a couple of years ago versus right now, and they're in the high nineties. So I think all the water that we've received has, I guess, done good. And that-that was his question. That's as much as I know. So the Southwest has had amazing rain this year. East of the Rockies, you're on the air with Kevin Mitnick. Hi. Hello.
+You know, we're all wondering that, sir. I appreciate the call, and the answer to that is I wonder too. I saw a website recently that showed the reservoirs in Arizona a couple of years ago versus right now, and they're in the high nineties. So I think all the water that we've received has, I guess, done good. And that-that was his question. That's as much as I know. So the Southwest has had amazing rain this year. East of the Rockies, you're on the air with Kevin Mitnick. Hi. Hello.
 
 [02:20:41] Caller 9:  
 Okay. Hello.

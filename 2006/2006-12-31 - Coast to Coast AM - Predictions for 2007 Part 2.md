@@ -1203,7 +1203,7 @@ Yeah.
 All right, what have you got?
 
 [01:28:05] Caller 30 (John):  
-Okay, I see a new unexpected nuclear power someplace in a small country with mountains somewhere around the world. So something unexpected, not like you know, like some group in Afghanistan or or Pakistan getting nukes or one of the Soviet republics. I see something like unexpected, like Nepal or Paraguay or Ethiopia. That's not necessarily a you know like a threat to the United States, a small country, getting nuclear.
+Okay, I see a new unexpected nuclear power someplace in a small country with mountains somewhere around the world. So something unexpected, not like you know, like some group in Afghanistan or Pakistan getting nukes or one of the Soviet republics. I see something like unexpected, like Nepal or Paraguay or Ethiopia. That's not necessarily a you know like a threat to the United States, a small country, getting nuclear.
 
 [01:28:34] Art Bell:  
 That's very interesting, and

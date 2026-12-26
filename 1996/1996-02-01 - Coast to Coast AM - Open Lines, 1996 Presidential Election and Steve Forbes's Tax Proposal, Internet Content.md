@@ -1275,7 +1275,7 @@ Right.
 And apparently, you find commonality.
 
 [01:11:43] Caller 12 (Glenn):  
-Exactly. Some of the things that you admit that were talked about with the United Nations kind of taking over control of things. The Bible predicts that there will be a one-world government in the last days. You've talked about earthquakes and and pestilence or disease.
+Exactly. Some of the things that you admit that were talked about with the United Nations kind of taking over control of things. The Bible predicts that there will be a one-world government in the last days. You've talked about earthquakes and pestilence or disease.
 
 [01:12:04] Art Bell:  
 Yes.

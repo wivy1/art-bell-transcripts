@@ -1253,7 +1253,7 @@ It appears that there are because they have to govern themselves through time. I
 Can remote viewing be used as a form of communication to them?
 
 [01:48:42] Edward A. Dames:  
-It cannot. Remote viewing is a passive act, just like pulling a book off a library shelf. Allegorically, it is not two-way communications. Anything other than that is channeling, and and channeling is not scientifically replicable.
+It cannot. Remote viewing is a passive act, just like pulling a book off a library shelf. Allegorically, it is not two-way communications. Anything other than that is channeling, and channeling is not scientifically replicable.
 
 [01:48:56] Art Bell:  
 There is no way you can cause any physical manifestation. You can't cause me to have a heart attack, an aneurysm.
@@ -1826,7 +1826,7 @@ Yes, yeah, it it is happening, and there seems to be not if it's not an exponent
 Fascinating, Major. We're out of time, utterly out of time. As always, it has been an absolute pleasure, and I will not say goodbye, but to be continued. I'm sure we'll have you back again, my friend. Thank you.
 
 [02:27:41] Edward A. Dames:  
-Pleasure's mine. I love my job, and and my job is people too.
+Pleasure's mine. I love my job, and my job is people too.
 
 [02:27:44] Art Bell:  
 Major Ed Dames, thank you, sir. Have a good night. Get some sleep.

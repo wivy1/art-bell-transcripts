@@ -2242,7 +2242,7 @@ And this is the reason that even you when you make contact with people in your l
 Yes, I am black.
 
 [02:31:43] Emmanuel McLittle:  
-If you sit down and talk to the average white man, guess what you'll find? He has the same fears, the same struggles, and life has an opposing wind against his face as it does to yours. And you'll find yourself easy to make friends and identify with people, and and not even see their color anymore.
+If you sit down and talk to the average white man, guess what you'll find? He has the same fears, the same struggles, and life has an opposing wind against his face as it does to yours. And you'll find yourself easy to make friends and identify with people, and not even see their color anymore.
 
 [02:32:06] Art Bell:  
 All right, Emanuel, we've got to hold it there. Clock says bottom of the hour. We'll be right back. Emmanuel McLittle is my guest. I'm Art Bell. This is Coast to Coast AM.
