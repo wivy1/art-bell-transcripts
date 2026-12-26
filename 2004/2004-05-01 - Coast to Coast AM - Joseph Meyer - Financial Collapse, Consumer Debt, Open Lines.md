@@ -473,7 +473,19 @@ You like the show?
 Yes.
 
 [00:41:13] Art Bell:  
-Oh, excellent. All right. Well, thank you. Okay. Take care. That was easy. West of the Rockies, you're on the air. Hello. Hi. Hi. Turn your radio off, please. Excellent. And proceed.
+Oh, excellent. All right. Well, thank you.
+
+[00:41:16] Caller 7:  
+Okay.
+
+[00:41:16] Art Bell:  
+Take care. That was easy. West of the Rockies, you're on the air. Hello.
+
+[00:41:20] Caller 8:  
+Hi.
+
+[00:41:20] Art Bell:  
+Hi. Turn your radio off, please. Excellent. And proceed.
 
 [00:41:24] Caller 8:  
 Well, good evening, Art.

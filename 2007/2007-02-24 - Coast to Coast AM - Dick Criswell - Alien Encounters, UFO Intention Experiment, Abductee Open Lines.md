@@ -1160,10 +1160,10 @@ Yes, this is Art Bell.
 Art, I was wondering a long time ago, I saw a black triangle. I was wondering what you think these things are. I would just like to have your opinion or best guess.
 
 [01:28:37] Art Bell:  
-Okay, here it comes. I also saw a large black triangle with Ramona. A story I've told, we both told over the years. Now, what is it? I don't know. Is it a government project of some sort, a lighter-than-air craft? Certainly, that is one possibility, but that isn't what I would attach to what I saw. It was large. It showed every sign of being metallic. It was deadly silent. So silent, you could hear crickets a quarter of a mile away. It floated. It did not fly over our location, as I've said many times. An aircraft takes, you know, it has to fly. It has to be going fast enough to provide lift for whatever lifting surfaces are on the aircraft. So I have no idea what it is, unless it's a lighter-than-aircraft experimental aircraft of the U.S. Air Force or whoever. Then it's something from elsewhere. How's that? International line, you're on the air. Hello. Yes, you are. Turn your radio off.
+Okay, here it comes. I also saw a large black triangle with Ramona. A story I've told, we both told over the years. Now, what is it? I don't know. Is it a government project of some sort, a lighter-than-air craft? Certainly, that is one possibility, but that isn't what I would attach to what I saw. It was large. It showed every sign of being metallic. It was deadly silent. So silent, you could hear crickets a quarter of a mile away. It floated. It did not fly over our location, as I've said many times. An aircraft takes, you know, it has to fly. It has to be going fast enough to provide lift for whatever lifting surfaces are on the aircraft. So I have no idea what it is, unless it's a lighter-than-air craft, experimental aircraft of the U.S. Air Force or whoever. Then it's something from elsewhere. How's that? International line, you're on the air. Hello. Yes, you are. Turn your radio off.
 
 [01:29:44] Caller 15:  
-Oh, sorry. Yes, I'm wondering. I got a weird phone call the other day.
+Oh, sorry. Yes, I'm wondering. I got a weird phone call the other day. The area code-
 
 [01:29:51] Art Bell:  
 Okay, sir, you didn't turn your radio off. I appreciate the call, but we're moving on. Wildcard line, you're on the air.

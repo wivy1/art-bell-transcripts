@@ -103,7 +103,10 @@ All right. Go ahead.
 Are we on?
 
 [00:12:00] Art Bell:  
-Yeah, yeah, we're right on the air. Yes. Okay.
+Yeah, yeah, we're right on the air. Yes. Mm-hmm.
+
+[00:12:03] Caller 3:  
+Okay.
 
 [00:12:04] Caller 3:  
 This is why I believe in ghosts. For 10 years, I was stationed at F. E. Warren Air Force Base, Cheyenne, Wyoming.
@@ -520,7 +523,13 @@ Poof gone. All right. Well, poof gone is what we have to be right now. This is G
 The following is from Bill in Rockford, Illinois. There's a house here in North Central Illinois known to the locals simply as the Penfield Place. The house's eerie legacy began back around the turn of the century when a kitchen fire took the lives of two small children and a servant. Next, an undertaker took up residence, whose wife fell headlong down the main staircase there, breaking her back and her neck, killing her instantly. The funeral director's body was discovered a few months later in his own backyard, swaying from the branches of a maple tree where he had hanged himself in despair. Then the real tragedy commenced. A newlywed couple by the name of Penfield bought the place, moved in, and one night, not long after, the young bride Mara Penfield went missing. The jealous husband was always suspected in her disappearance, but nothing ever came of it. Not until a decade later, in the 1940s, when 17-year-old Mara Penfield was finally found again. Her sad remains were unearthed by some workmen in the backyard of her former home, buried beneath that infamous maple. She'd been stabbed, rolled up inside an Oriental carpet, appendages dismembered and removed to only God and the killer knows where. Her missing limbs were never found. After that, the house went really bad. Future tenants would experience a frightening presence there, one which loomed over them as they slept and circled the bed, sometimes even touching their extremities inquisitively. A soft voice could be heard whispering, "Am I dead? Am I dead?" And once an abomination was witnessed by a group of New Year's Eve revellers-a hideous shape crawling across the second-floor stair landing in the darkness, as if searching blind for something. When somebody let out a scream, the form raised up suddenly and glided away, nightmarish and black, with no face to speak of. The large dwelling eventually fell victim to neglect and was converted into a tenement room and boarding. But I can distinctly remember once in the 1970s when a young expectant mother living there broke out in a high fever one night and miscarried inside that same shuttered house, giving birth afterward to a stillborn boy at a nearby hospital-a stillborn baby boy, extremely misshapen and underdeveloped, no legs, no arms. The rambling old Penfield Place still stands today, decaying and in ruins, a monument to all our very worst fears as human beings. First-time caller line, you're on the air. Hello. Yes, hello. Turn your radio off, please.
 
 [00:43:29] Caller 10 (Judy):  
-Hello. Hi. Is this Art?
+Hello.
+
+[00:43:30] Art Bell:  
+Hi.
+
+[00:43:31] Caller 10 (Judy):  
+Is this Art?
 
 [00:43:32] Art Bell:  
 It is.

@@ -2648,13 +2648,22 @@ I think it's likely.
 Art, how do you feel?
 
 [02:46:16] Art Bell:  
-I just told you. I think it's likely if time travel is ever going to be a reality, and I believe that it will be. In fact, we're getting closer and closer with quantum entanglement and quantum computers and all the rest of it. If it's ever going to happen, and I believe it's likely that someday it will, and it is possible, then they would either be here now or have flitted through from time to time. So it's logical to me. Does that answer your question? Caller, I guess he's not there. East of the Rockies, you're on the air. Hello. Hi. Turn your radio off, please.
+I just told you. I think it's likely if time travel is ever going to be a reality, and I believe that it will be. In fact, we're getting closer and closer with quantum entanglement and quantum computers and all the rest of it. If it's ever going to happen, and I believe it's likely that someday it will, and it is possible, then they would either be here now or have flitted through from time to time. So it's logical to me. Does that answer your question? Caller, I guess he's not there. East of the Rockies, you're on the air. Hello.
+
+[02:46:51] Caller 26:  
+Hi.
+
+[02:46:51] Art Bell:  
+Turn your radio off, please.
 
 [02:46:53] Caller 26:  
 All right.
 
+[02:46:55] Caller 26:  
+Hi.
+
 [02:46:55] Art Bell:  
-Hi. Hi. Real quick question, because we're almost out of time.
+Hi. Real quick question, because we're almost out of time.
 
 [02:47:00] Caller 26:  
 Okay. Keeping with the Christian theme, what about the possibility that Mars could have been the Garden of Eden, and when Adam and Eve were cast out, they were cast down here to Earth?

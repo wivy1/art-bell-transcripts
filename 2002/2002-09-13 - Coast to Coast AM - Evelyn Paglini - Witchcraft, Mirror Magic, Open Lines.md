@@ -2138,7 +2138,7 @@ Hi.
 Where are you?
 
 [02:37:50] Caller 14:  
-I'm on the air. Okay, I'm in Florida.
+Oh, I'm on the air. Okay, I'm in Florida.
 
 [02:37:52] Art Bell:  
 Florida.

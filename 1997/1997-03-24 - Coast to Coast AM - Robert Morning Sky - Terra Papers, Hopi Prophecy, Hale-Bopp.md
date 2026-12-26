@@ -2143,10 +2143,10 @@ Linda Moulton Howe said, "You know, I once had an alien described to me that was
 Right. Well, I mean, I was at work and me and some friends of mine were just looking through a magazine and the guy comes says, "Hey, look at this!" And we were like, "What the hell is it?" And then we, I mean, it was, it looked like a creature, but it looked humanoid. But but it's crazy, and we were just freaked out by it that they were putting in a basically a magazine.
 
 [03:05:19] Art Bell:  
-Oh, yeah. All right. Thank you very much. He raises a very good point. If you want to see a photograph, a world exclusive photograph, nobody else has it, of an alien that was being interrogated. It's from a videotape, and it's a snappy, you know, a still photograph taken from that videotape. So the quality is not what we would have it be, but it's not bad. It's on the website right now. Go take a look. It's worth seeing. Believe me. East of the Rockies, you're on the air. Hi. Hi,
+Oh, yeah. All right. Thank you very much. He raises a very good point. If you want to see a photograph, a world exclusive photograph, nobody else has it, of an alien that was being interrogated. It's from a videotape, and it's a snappy, you know, a still photograph taken from that videotape. So the quality is not what we would have it be, but it's not bad. It's on the website right now. Go take a look. It's worth seeing. Believe me. East of the Rockies, you're on the air. Hi.
 
 [03:05:55] Caller 30:  
-Art. I like your show.
+Hi, Art. I like your show.
 
 [03:05:56] Art Bell:  
 Thank you.

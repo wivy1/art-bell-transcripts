@@ -1937,7 +1937,19 @@ Yo yo.
 Who has—who has gone on every day in L.A. and he has he acts like he was dating Nicole Simpson. When you actually think about it, Art, how many of the people who are angry about the decision actually knew Nicole? If she wasn't married to O.J. Simpson, who would really care?
 
 [02:04:20] Art Bell:  
-All right, thanks for the call. But you know, you should have taken the opportunity I gave you. You thought O.J. was innocent. You argued incessantly that he was innocent. So when he finally walked, I would think you'd want the opportunity to thank the wonderful, fair, just American judicial system for doing its constitutional job. And I tried very hard to give you that opportunity. And I'm just, I'm shocked that you wouldn't want to take that that moment to applaud the wonderful, just, properly weighted judicial system, but you just you fluffed right by that. I can't believe it. So disappointed. On the first-time caller line, you're on the air. Hello. Hello. Hello. Yes.
+All right, thanks for the call. But you know, you should have taken the opportunity I gave you. You thought O.J. was innocent. You argued incessantly that he was innocent. So when he finally walked, I would think you'd want the opportunity to thank the wonderful, fair, just American judicial system for doing its constitutional job. And I tried very hard to give you that opportunity. And I'm just, I'm shocked that you wouldn't want to take that that moment to applaud the wonderful, just, properly weighted judicial system, but you just you fluffed right by that. I can't believe it. So disappointed. On the first-time caller line, you're on the air. Hello.
+
+[02:05:12] Caller 27 (Doug):  
+Hello.
+
+[02:05:13] Art Bell:  
+Hello.
+
+[02:05:13] Caller 27 (Doug):  
+Art?
+
+[02:05:14] Art Bell:  
+Yes.
 
 [02:05:14] Caller 27 (Doug):  
 This is Doug in Woodburn.
@@ -1958,22 +1970,25 @@ Yeah. I just wanted to let you know I enjoy your program.
 Thank you.
 
 [02:05:29] Caller 27 (Doug):  
-I've been listening now for about a year. It's the first time I've called. Know some friends and I at work have sent you some email.
+And I've been listening now for about a year. It's the first time I've called. Know some friends and I at work have sent you some email.
 
 [02:05:37] Art Bell:  
-I get a lot of email. Well,
+I get a lot of email.
 
 [02:05:40] Caller 27 (Doug):  
-We sent you kind of a silly one about the Leaning Tower of Pisa here. About
+Well, we sent you kind of a silly one about the Leaning Tower of Pisa here. About
 
 [02:05:44] Art Bell:  
 I remember that one. I get a lot of silly email.
 
 [02:05:48] Caller 27 (Doug):  
-Yeah, that was one of my thoughts. But want to let you know that I hope I get a chance to come up and see you in Portland. There, could you make it?
+Yeah, that was one of my thoughts. But want to let you know that I hope I get a chance to come up and see you in Portland there.
+
+[02:06:00] Art Bell:  
+Portland? Could you make it?
 
 [02:06:02] Art Bell:  
-You think you could make? How far is it from Woodland to Portland?
+You think you could make- How far is it from Woodland to Portland?
 
 [02:06:05] Caller 27 (Doug):  
 Woodburn.
@@ -1985,7 +2000,19 @@ I'm sorry, Woodburn.
 Well, we're about 30 miles south.
 
 [02:06:10] Art Bell:  
-Oh, that's not bad. Yeah, that's not bad. You could do that. Yeah. Well, I will be there. Saggie eyed a little bit because I will have been up all night, but I'm going to be there.
+Oh, that's not bad.
+
+[02:06:11] Caller 27 (Doug):  
+Yeah.
+
+[02:06:12] Art Bell:  
+That's not bad. You could do that.
+
+[02:06:14] Caller 27 (Doug):  
+Yeah.
+
+[02:06:15] Art Bell:  
+Well, I will be there. Saggie eyed a little bit because I will have been up all night, but I'm going to be there.
 
 [02:06:20] Caller 27 (Doug):  
 Yeah. I know.
@@ -2090,7 +2117,13 @@ And they stacked them, stacked them up, and what they noticed several days later
 Oh, now that thank you very much. That is interesting. Not exactly sure what it means, but it's interesting.
 
 [02:11:19] Art Bell:  
-West of the Rockies, you're on the air. Hello. Yes, hello. Turn your radio off.
+West of the Rockies, you're on the air. Hello.
+
+[02:11:23] Caller 29 (Stan):  
+Hello.
+
+[02:11:24] Art Bell:  
+Yes, hello. Turn your radio off.
 
 [02:11:26] Caller 29 (Stan):  
 Okay, let me get to it.
@@ -2099,7 +2132,7 @@ Okay, let me get to it.
 That's good.
 
 [02:11:29] Caller 29 (Stan):  
-Hi, this is Stan, Reno.
+Hi, this is Stan in Reno.
 
 [02:11:30] Art Bell:  
 Yes, sir.

@@ -962,16 +962,22 @@ Yeah, I would have guessed that. Actually, I thought it was pretty good. Well, l
 Well, yeah, but if you put sideburns on her and make her take that stance, there is a similarity there.
 
 [01:17:32] Art Bell:  
-None that I see. Thanks very much for the call. Yeah, I'm not doing anything on Elvis. And I've had a lot of people come to me that do Elvis. You know, I won't mention the groups that are big time. And I just I've never really been interested in this whole Elvis thing. Elvis was cool. There were a bunch of songs he did I like, but I don't understand the hysteria behind it. Particularly the Elvis is still alive thing. No, he's not. He's dead as a doornail, and he's so. That's my view, and I just I don't jump on it when it comes along. Every year, west of the Rockies, you're on the air.
+None that I see. Thanks very much for the call. Yeah, I'm not doing anything on Elvis. And I've had a lot of people come to me that do Elvis. You know, I won't mention the groups that are big time. And I just I've never really been interested in this whole Elvis thing. Elvis was cool. There were a bunch of songs he did I like, but I don't understand the hysteria behind it. Particularly the Elvis is still alive thing. No, he's not. He's dead as a doornail, and he's so. That's my view, and I just I don't jump on it when it comes along every year. West of the Rockies, you're on the air. Hello.
 
 [01:18:23] Caller 12 (Mr. Fidget):  
-Hello, on the air. Yes, this is the founder, Mister Fidget.
+On the air.
+
+[01:18:25] Art Bell:  
+Yes.
+
+[01:18:26] Caller 12 (Mr. Fidget):  
+This is the founder, Mister Fidget.
 
 [01:18:28] Art Bell:  
 Oh my God,
 
 [01:18:28] Caller 12 (Mr. Fidget):  
-How are you? I told you I could get through every day if need be, but I...
+How are you? I told you I could get through every day if need be, but I gave you...
 
 [01:18:32] Art Bell:  
 You know what really is. You know how many emails I had as a result of you and your stupid fidgets.
@@ -1364,10 +1370,22 @@ I mean, I can imagine your voice suddenly changing. Hey, beginning to relate whe
 I would. I'll tell you what. I would love to be regressed on the air.
 
 [01:43:09] Art Bell:  
-All right. Well. All right. I'll bear that in mind. Thank you very much for the call. If I can find somebody who's capable of doing that, that would be kind of a kick, wouldn't it? Hello, Art. When I saw the movie Contact today, what an eye opener! The first scene that started from a Earth sunrise and traveled out to who knows where in the vast universe. The scene evoked such an emotional response in me. I just wasn't ready for it. I'm still trying to figure out all the questions and emotions I felt watching the movie. People need to ask the greater questions that were hidden in the movie. I agree. And I liked Contact a lot. I want my own copy of Contact. I might even want to go back and see it again. And I'm not the kind of person, even though I collect movies, and I do, I rarely watch them twice. Contact is one I must see again. I loved it. East of the Rockies, you're on the air. Hi. Hello there. Hello. Yes, you're on the air.
+All right. Well. All right. I'll bear that in mind. Thank you very much for the call. If I can find somebody who's capable of doing that, that would be kind of a kick, wouldn't it? Hello, Art. When I saw the movie Contact today, what an eye opener! The first scene that started from a Earth sunrise and traveled out to who knows where in the vast universe. The scene evoked such an emotional response in me. I just wasn't ready for it. I'm still trying to figure out all the questions and emotions I felt watching the movie. People need to ask the greater questions that were hidden in the movie. I agree. And I liked Contact a lot. I want my own copy of Contact. I might even want to go back and see it again. And I'm not the kind of person, even though I collect movies, and I do, I rarely watch them twice. Contact is one I must see again. I loved it. East of the Rockies, you're on the air. Hi. Hello there.
+
+[01:44:12] Caller 15:  
+Hello.
+
+[01:44:13] Art Bell:  
+Yes, you're on the air.
 
 [01:44:14] Caller 15:  
-Hey, Ardell. That's me. How you doing, sir? I'm a tugboat captain in Louisiana, and I've been entertained by you for several years since you've been down here on this and then between the New Orleans and Baton Rouge Harbor.
+Hey, Art Bell?
+
+[01:44:16] Art Bell:  
+That's me.
+
+[01:44:17] Caller 15:  
+How you doing, sir? I'm a tugboat captain in Louisiana, and I've been entertained by you for several years since you've been down here on this and then between the New Orleans and Baton Rouge Harbor.
 
 [01:44:27] Art Bell:  
 Are you on a tugboat right now?

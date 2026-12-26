@@ -2570,7 +2570,13 @@ So that incident, no matter which side of the aisle you're on, your side or that
 I think it did, and I think it certainly changed the way certain people look at the FBI. But what I also believe is that you know, in my, you know, thirty plus years as an adult, 10 years in mental health, and 20 years with the federal government in a law enforcement agency, you know, there are certain people who hold attitudes that the facts don't matter, you know, and there are certainly people in law enforcement who the facts don't matter, and you're never going to have a meeting of the minds. You're never going to have a meeting of the minds.
 
 [02:36:40] Art Bell:  
-Okay, let's keep going. West of the Rockies, you're on the air with Candice DeLong. Hello. Hello there. No, first time caller line. You're on the air. Hello. Okay, turn your radio off, please. Okay. Okay, you're on the air, sir.
+Okay, let's keep going. West of the Rockies, you're on the air with Candice DeLong. Hello. Hello there. No, first time caller line. You're on the air. Hello. Okay, turn your radio off, please.
+
+[02:36:53] Caller 11 (Sam):  
+Okay.
+
+[02:36:53] Art Bell:  
+Okay, you're on the air, sir.
 
 [02:36:55] Caller 11 (Sam):  
 Hi, Art. It's a pleasure to speak to you. I'm a truck driver, and I live in Huntington Beach. My name is Sam.

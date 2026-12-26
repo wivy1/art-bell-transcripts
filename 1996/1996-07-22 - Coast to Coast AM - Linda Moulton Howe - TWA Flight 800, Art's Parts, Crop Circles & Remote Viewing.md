@@ -3824,7 +3824,19 @@ Right,
 That you will levitate it. And I've done it a couple of times, but it's very difficult.
 
 [03:02:13] Art Bell:  
-It is. I. It is the eeriest thing in the whole world, folks. To sit there and watch this thing for minutes on end. I mean, without a fan, just for minutes on end, sitting there in midair, spinning about. Oh, I don't know, two or three inches above the base, just sitting in midair. You can pass your hand under it. You can pass anything under it you want. It's sitting there, levitating. It is magnetic levitation. We're advertising that on the weekend. For those of you that want the Levitron, one of these nights I had to run. Well, I guess I can't just run ads. But you listen on Dreamland. We're advertising Levitron on Dreamland. It's amazing. Wildcard line, you're on the air. Hi. Hi. Turn your turn your radio off.
+It is. I. It is the eeriest thing in the whole world, folks. To sit there and watch this thing for minutes on end. I mean, without a fan, just for minutes on end, sitting there in midair, spinning about. Oh, I don't know, two or three inches above the base, just sitting in midair. You can pass your hand under it. You can pass anything under it you want. It's sitting there, levitating. It is magnetic levitation. We're advertising that on the weekend. For those of you that want the Levitron, one of these nights I had to run. Well, I guess I can't just run ads. But you listen on Dreamland. We're advertising Levitron on Dreamland. It's amazing. Wildcard line, you're on the air.
+
+[03:03:01] Caller 53:  
+Hi.
+
+[03:03:02] Art Bell:  
+Hi.
+
+[03:03:03] Caller 53:  
+Hello?
+
+[03:03:03] Art Bell:  
+Turn your turn your radio off.
 
 [03:03:05] Caller 53:  
 It's off.
@@ -3839,10 +3851,16 @@ L.A.
 L.A. Well, good.
 
 [03:03:12] Caller 53:  
-Is this art? Sure. Okay.
+Is this Art?
+
+[03:03:13] Art Bell:  
+Sure.
+
+[03:03:14] Caller 53:  
+Okay.
 
 [03:03:14] Art Bell:  
-I told you.
+I told you we don't give-
 
 [03:03:15] Caller 53:  
 My father and I are having a real disagreement, and I'm so tactful that I don't tell him how I disagree. He flies a great deal. He was in New York, and he was playing concerts on the beach in Long Island for five days, and he had a lot of time he and the artist to think about it. He said that the flight left late, eight hundred, and that it it went into L.L. had a flight that was supposed to leave at the time when it was leaving.
