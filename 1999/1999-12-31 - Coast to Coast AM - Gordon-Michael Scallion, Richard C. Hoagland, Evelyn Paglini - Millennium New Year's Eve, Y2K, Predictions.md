@@ -1698,7 +1698,13 @@ Oh, come on!
 Oh, what a bunch of crap! Now, I was at the pyramid. They weren't going to damage the pyramid, and if they did, they would have fixed it.
 
 [03:04:14] Richard C. Hoagland:  
-Well, but you can't really damage it because there is, as you know, this big iron spike sticks, you know, tripod up in the center, yeah, which goes to the presumed height. It kind of is a lightning rod that sticks up to where the the the four hundred and eighty seat pyramid would come to an apex to a point.
+Well, but you can't really damage it because there is, as you know, this big iron spike sticks, you know, tripod up in the center,
+
+[03:04:21] Art Bell:  
+Yeah.
+
+[03:04:22] Richard C. Hoagland:  
+which goes to the presumed height. It kind of is a lightning rod that sticks up to where the the the 480-some-feet pyramid would come to an apex to a point.
 
 [03:04:32] Art Bell:  
 Yes.

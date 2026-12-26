@@ -1607,16 +1607,19 @@ I'm in Charleston, South Carolina.
 All right.
 
 [01:55:03] Caller 9:  
-Ah, hey, yeah, I always like to like when you come on. I have one question. I hate to keep making you go back there, but I feel like maybe you're coming across wrong, and I wish you'd put me straight on this. And that concerns, you know, this experience where you're looking back on your life. I know in previous shows you you you know said that you were Christian and all, and and and what it sounds like know you you found the secret to life and and I can imagine like Jesus you know telling his followers and disciples the same thing and then say well but I'm not going to tell you because you got to buy my tapes and do your own
+Ah, hey, yeah, I always like to like when you come on. I have one question. I hate to keep making you go back there, but I feel like maybe you're coming across wrong, and I wish you'd put me straight on this. And that concerns, you know, this experience where you're looking back on your life. I know in previous shows you you you know said that you were Christian and all, and and and what it sounds like know you you found the secret to life and and I can imagine like Jesus you know telling his followers and disciples the same thing and then say well but I'm not going to tell you because you got to buy my tapes and do your own work.
 
-[01:55:42] Edward A. Dames:  
-Work. No, that's not what I'm
+[01:55:43] Edward A. Dames:  
+No, that's not what I'm saying.
 
-[01:55:44] Caller 9:  
-Saying. No, that isn't what he said. No, I
+[01:55:44] Art Bell:  
+No, that isn't what he said.
 
-[01:55:48] Art Bell:  
-Didn't think so, but but I don't know why it is that you leave us hanging. Well, first of all, Ed looking back on his own life and or the potential of Ed's life is not the same as you looking back on yours. So in a sense, so I guess in a sense, if you want to look back on yours using TRV and buying the tapes, yeah, be a good idea, right? But that isn't that is not at all.
+[01:55:45] Caller 9:  
+No, I didn't think so, but but I don't know why it is that you leave us hanging.
+
+[01:55:50] Art Bell:  
+Well, first of all, Ed looking back on his own life and or the potential of Ed's life is not the same as you looking back on yours. So in a sense, so I guess in a sense, if you want to look back on yours using TRV and buying the tapes, yeah, be a good idea, right? But that isn't that is not at all.
 
 [01:56:08] Caller 9:  
 No, he indicated a higher that this would you know he found something that we would be good for all of us. I did.

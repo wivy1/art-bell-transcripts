@@ -1320,7 +1320,19 @@ I'm sure. All right, Matt in Rock Island, Illinois asks: Do animals? And it's a 
 Generally, again, you know, individual cases are different. When animals have been really abused, oftentimes they don't want anything to do with people. But most of the time, most animals will let go. Say a person does something out of anger, an animal will be over it pretty soon if they realize when they realize, which they usually, you know, get their people's feelings pretty fast. If the person isn't going to do it again, and they're over it. But if a person, if an animal knows they're going to get abused again and again, I don't generally find them holding like heavy grudges, like they're going to kill a person or something like that. But they don't want it to happen again, and they certainly hurt from it, and they certainly have trauma from it.
 
 [01:50:25] Art Bell:  
-Penelope, let me try this one. If your cat is angry with you, are they capable of anger? By the way, yes, yes, okay, definitely. If your cat is angry at you, and you leave the house, is a cat capable of thinking to this degree that, ah ha, I know where a favorite thing of this person's is, and I know how to totally wreck it before they get home. Now, now, I've seen this happen, Penelope. So I'm just asking, you know, it could of course be coincidence or synchronicity or you know something or another. But cats do this; they find your favorite thing and they rip it up.
+Penelope, let me try this one. If your cat is angry with you, are they capable of anger, by the way?
+
+[01:50:33] Penelope Smith:  
+Yes.
+
+[01:50:33] Art Bell:  
+Yes, okay.
+
+[01:50:34] Penelope Smith:  
+Definitely.
+
+[01:50:34] Art Bell:  
+If your cat is angry at you, and you leave the house, is a cat capable of thinking to this degree that, ah ha, I know where a favorite thing of this person's is, and I know how to totally wreck it before they get home. Now, now, I've seen this happen, Penelope. So I'm just asking, you know, it could of course be coincidence or synchronicity or you know something or another. But cats do this; they find your favorite thing and they rip it up.
 
 [01:51:12] Penelope Smith:  
 Well, let me just tell you how I would express it from having heard cats communicate about it and about their feelings.

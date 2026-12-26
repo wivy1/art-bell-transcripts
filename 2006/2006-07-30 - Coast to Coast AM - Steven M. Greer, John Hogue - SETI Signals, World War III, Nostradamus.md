@@ -955,7 +955,13 @@ And and the blue helmet of the United Nations. And I have always felt that soone
 All right, on the international line, you're on the air with John Hogue and Art Bell. Howdy.
 
 [02:35:57] Caller 11 (Tony):  
-Hi there. This is Tony from Toronto.
+Hi there. This is-
+
+[02:35:58] Art Bell:  
+Hello.
+
+[02:35:58] Caller 11 (Tony):  
+Tony from Toronto.
 
 [02:36:00] Art Bell:  
 Toronto, yes, Tony.
@@ -967,7 +973,13 @@ How are you doing, Art? And hi, John.
 Hello.
 
 [02:36:04] Caller 11 (Tony):  
-Hi. I prophesize the next commercial is going to be like six minutes long, but that's not why I'm calling anyway. But listen, my question to you, like I don't claim to be any expert on Nostradamus or whatever, but is there a possibility that maybe that you know people just interpret the what he says or what he writes, you know, in their own way, and you know, to benefit their own you know acknowledgement or whatever. I don't know. I mean, oh sure. I think it's all to me. It's all interpretation, and what we're doing basically, what everybody is doing, is basically playing the the the the Vatican's hand, basically. Because to me, I don't believe in the Vatican. I believe, as far as I'm concerned, they were back when they first originated. They were all criminals anyway, and there were thieves, and there were murders, and whatever.
+Hi. I prophesize the next commercial is going to be like six minutes long, but that's not why I'm calling anyway. But listen, my question to you, like I don't claim to be any expert on Nostradamus or whatever, but is there a possibility that maybe that you know people just interpret the what he says or what he writes, you know, in their own way, and you know, to benefit their own you know acknowledgement or whatever. I don't know. I mean-
+
+[02:36:32] John Hogue:  
+Oh, sure.
+
+[02:36:32] Caller 11 (Tony):  
+I think it's all to me. It's all interpretation, and what we're doing basically, what everybody is doing, is basically playing the the the the Vatican's hand, basically. Because to me, I don't believe in the Vatican. I believe, as far as I'm concerned, they were back when they first originated. They were all criminals anyway, and there were thieves, and there were murders, and whatever.
 
 [02:36:52] John Hogue:  
 But on the point of prophecy, at the least, I could say yes. There's a lot of things that are open to interpretation. However, there are enough things in Nostradamus that show that sometimes you can document a prediction and have it happen. I mean, I was back in 2000, the year 2000, on the 12th of November, when it wasn't clear who was going to end up being president of the United States, whether it was going to be Gore or Bush. I was on Coast to Coast with the Ian Punnett, and it's all documented that I said, "Well, if it is Bush, I'm looking into this astrology, just calculating what I can see in it by the middle of his term, we will be in a war, a new Vietnam in Iraq. After 2002, we'll he'll depose Saddam Hussein, and then we'll that'll be the easy part, and then he'll get the United States Army bogged down in a new Vietnam."
