@@ -1550,7 +1550,7 @@ Yeah, and there's a shot, and it's on DVD, it's on video cassette, where a rod f
 Yeah, the close-up image of a cave rod is incredible, folks. You've got to see that one. You've got to see it. It's undeniable. It's there. This is absolutely undeniable. I mean, I think you have conclusively proven your case that they're here. How did you hook up with James Peters?
 
 [01:39:43] Jose Escamilla:  
-Well, James Peters has been the biggest asset that I've had, man, because he has brought out actually the way they fly. He's the one that formulated. Look, they do an undulatory thing. It's not a series of little winglets and.
+Well, James Peters has been the biggest asset that I've had, man, because he has brought out actually the way they fly. He's the one that formulated. Look, they do an undulatory thing. It's not a series of little winglets and-
 
 [01:39:53] Art Bell:  
 Yeah, but how did you meet him?

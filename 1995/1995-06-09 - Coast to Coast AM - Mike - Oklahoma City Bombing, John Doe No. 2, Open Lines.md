@@ -2142,7 +2142,7 @@ You have a great show. Gary in San Diego, listening on KOGO.
 Yes, Gary.
 
 [02:29:10] Caller 23 (Gary):  
-I'm not convinced yet. As far as this quote, Arab accent, I do not believe that any layperson can be can distinguish between an Arab accent and.
+I'm not convinced yet. As far as this quote, Arab accent, I do not believe that any layperson can be can distinguish between an Arab accent and-
 
 [02:29:25] Art Bell:  
 Okay, then you again. You weren't listening closely because I said that that was in the original fax. But according to Mike, the private investigator we had on, it was a foreign language or foreign sounding, but not necessarily specifically identified as Arabic.

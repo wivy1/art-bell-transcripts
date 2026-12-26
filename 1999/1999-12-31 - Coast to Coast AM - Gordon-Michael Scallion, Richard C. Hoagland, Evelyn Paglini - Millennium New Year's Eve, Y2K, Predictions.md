@@ -3047,7 +3047,7 @@ Ah, I don't know. Probably kind of both.
 What is it that the truck drivers want?
 
 [03:59:32] Caller 22 (Todd):  
-Ah, I don't know. Quite a bit. I don't know. It's kind of seems like they're just kind of everybody is starting to go against us a little bit, and.
+Ah, I don't know. Quite a bit. I don't know. It's kind of seems like they're just kind of everybody is starting to go against us a little bit, and-
 
 [03:59:42] Art Bell:  
 Oh, no, no. We we we love truck drivers. I live out here in the middle of the desert. If it wasn't for truck drivers, I wouldn't have a damn thing out here. Even toilet paper. We need you. Yes.

@@ -1099,7 +1099,7 @@ It really - it's almost like talking about aliens.
 Yeah.
 
 [01:20:45] Dave Oester:  
-You know, you have the different races you hear about, and you know, and some are good, some are bad, some are helpful, and.
+You know, you have the different races you hear about, and you know, and some are good, some are bad, some are helpful, and-
 
 [01:20:51] Art Bell:  
 Well, Dave, I'm not even sure, and Sharon, that there is a difference between what we're calling aliens and what you're calling ghosts.

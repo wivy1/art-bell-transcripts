@@ -387,7 +387,7 @@ With alcohol, I believe it's about a hundred thousand. Let me get this number fo
 One hundred fifty thousand.
 
 [00:48:56] Chris Conrad:  
-But that doesn't include highway deaths and.
+But that doesn't include highway deaths and-
 
 [00:48:59] Art Bell:  
 Oh, that doesn't. That doesn't even include drunk driving.

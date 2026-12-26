@@ -2275,7 +2275,7 @@ Mm-hmm.
 All right, my friend.
 
 [01:51:41] Caller 30 (Sergio):  
-I know it's kind of crazy, you know, but.
+I know it's kind of crazy, you know, but-
 
 [01:51:43] Art Bell:  
 No, no, no, no. That's unlikely, I guess. Well, no, no, it's not crazy. Look, we're here to do exactly the kind of thing that you just did, and so not crazy at all. I appreciate your call and your thought. Thank you.

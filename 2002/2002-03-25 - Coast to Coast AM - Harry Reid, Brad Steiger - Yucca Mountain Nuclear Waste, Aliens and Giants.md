@@ -347,7 +347,7 @@ I don't know, but it's certainly as you say, these things go in waves because I 
 Yeah, there you are.
 
 [00:51:59] Brad Steiger:  
-And gave me the complete outline for my book, Revelation: The Divine Fire, which you know is Book-of-the-Month and Literary Guild and.
+And gave me the complete outline for my book, Revelation: The Divine Fire, which you know is Book-of-the-Month and Literary Guild and-
 
 [00:52:08] Art Bell:  
 No, no, no. You see, I hadn't heard all this now.

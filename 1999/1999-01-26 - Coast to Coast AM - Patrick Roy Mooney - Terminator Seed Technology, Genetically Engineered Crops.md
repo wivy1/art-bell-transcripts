@@ -489,7 +489,7 @@ And it also has medicinal purposes beyond that, which are very carefully governe
 Even an engineered fungus?
 
 [00:51:36] Patrick Roy Mooney:  
-Absolutely, an engineered or otherwise. You know, it's tough to deal with the fact it has to survive a winter here in Canada before spring comes around and there’s anything for it to eat, and that's it's not so straightforward as saying that you can launch a fungus into the planet somewhere and.
+Absolutely, an engineered or otherwise. You know, it's tough to deal with the fact it has to survive a winter here in Canada before spring comes around and there’s anything for it to eat, and that's it's not so straightforward as saying that you can launch a fungus into the planet somewhere and-
 
 [00:51:54] Art Bell:  
 But that is their goal, and let's say that it could be done.

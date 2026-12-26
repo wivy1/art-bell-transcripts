@@ -2534,7 +2534,7 @@ Pretty remarkable story, actually.
 Really remarkable. I mean, there could be something like in the Betty Cash case, you had a UFO that was very hot and caused severe radiation burns. If you have heat on your cheek, do you have any like rashes or anything unnoticed? I mean, different on your body.
 
 [02:41:39] Art Bell:  
-Well, she's now gone, but.
+Well, she's now gone, but-
 
 [02:41:41] David B. Sereda:  
 Oh okay.

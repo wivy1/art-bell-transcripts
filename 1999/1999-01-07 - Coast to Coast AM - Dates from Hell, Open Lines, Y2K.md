@@ -673,7 +673,7 @@ I were cute.
 You were cute.
 
 [00:44:46] Caller 8 (Philip):  
-Back in my 20s, when I were cute, oh, I dated like these. I went out with these really attractive and spoiled women, like you know pretty much equally separated within a six-week period, and they wanted to go out with me because I was cute. So we went out and.
+Back in my 20s, when I were cute, oh, I dated like these. I went out with these really attractive and spoiled women, like you know pretty much equally separated within a six-week period, and they wanted to go out with me because I was cute. So we went out and-
 
 [00:45:02] Art Bell:  
 Did you feel like a piece of meat?

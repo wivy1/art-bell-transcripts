@@ -1471,7 +1471,7 @@ Oh, there's no doubt in me. See, Art, from being able to sit in this pyramid, an
 I know.
 
 [01:47:25] Dannion Brinkley:  
-So I use it for tools. You know, I've solved murders. I've, you know, found you know I've found things and.
+So I use it for tools. You know, I've solved murders. I've, you know, found you know I've found things and-
 
 [01:47:31] Art Bell:  
 I know what you've done.

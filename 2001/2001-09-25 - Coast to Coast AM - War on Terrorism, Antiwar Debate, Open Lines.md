@@ -1746,7 +1746,7 @@ Well, I mean, if it's the same freedom that has allowed us to have this, everyon
 Maybe people have begun to conclude that freedom is essentially free.
 
 [01:21:57] Caller 16 (Bill):  
-Yeah, right. I mean, it used to be give me freedom or give me death. Now it's give me freedom as long as I don't offend anyone. I just don't understand that. I'm a little bit. I'm hoping that some other people are going to come through here and.
+Yeah, right. I mean, it used to be give me freedom or give me death. Now it's give me freedom as long as I don't offend anyone. I just don't understand that. I'm a little bit. I'm hoping that some other people are going to come through here and-
 
 [01:22:17] Art Bell:  
 All right. I'll tell you what. Let me just take one of the lines. Stay right there. All right.

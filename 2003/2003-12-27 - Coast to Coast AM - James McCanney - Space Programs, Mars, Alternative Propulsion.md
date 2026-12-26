@@ -605,7 +605,7 @@ Okay, the first one is an artist's conception, of the of a shuttle-like craft th
 I remember that they built a copy of our shuttle that never flew, right?
 
 [00:52:52] James McCanney:  
-Right. Well, some people think that we built a copy of theirs, but.
+Right. Well, some people think that we built a copy of theirs, but-
 
 [00:52:55] Art Bell:  
 But what I want to see is the Cosmos.

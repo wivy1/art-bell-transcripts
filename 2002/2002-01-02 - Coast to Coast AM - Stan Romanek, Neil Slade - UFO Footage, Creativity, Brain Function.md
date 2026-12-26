@@ -716,7 +716,7 @@ Not yet, that I can tell. Not really anything that I'd really want to talk about
 Well, no,
 
 [00:38:47] Stan Romanek:  
-No, wait. There's a few unusual things, but.
+No, wait. There's a few unusual things, but-
 
 [00:38:51] Art Bell:  
 What do you mean that you don't want to talk about? Do you mean there isn't anything, or there might be something, but you'd rather not?

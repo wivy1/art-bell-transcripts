@@ -661,7 +661,7 @@ That's how it works. You get on the air. You call. You get on the air.
 I know. It's like I was listening to the radio, and I couldn't tell I was on the air. I guess.
 
 [01:13:09] Art Bell:  
-Okay. Well, turn that off and.
+Okay. Well, turn that off and-
 
 [01:13:11] Caller 10:  
 Yeah, I got it off.

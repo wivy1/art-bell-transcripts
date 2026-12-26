@@ -1001,7 +1001,7 @@ Well, yeah, but I mean they've got it coming. Let's face it, they've been chasin
 Not as until they know a direct cause of this accident. Right now, it looks more like alcohol than paparazzi to me.
 
 [01:21:45] Caller 15:  
-That it could go either way, but really I haven't driven people who want to who are in a hurry, want to get home, want to get away, let's get the hell out of here, kind of thing. I just I feel that the guy was just trying to do his job and.
+That it could go either way, but really I haven't driven people who want to who are in a hurry, want to get home, want to get away, let's get the hell out of here, kind of thing. I just I feel that the guy was just trying to do his job and-
 
 [01:22:00] Art Bell:  
 Yeah, but 121 miles an hour is not in the realm of step on it.

@@ -2549,7 +2549,7 @@ I've seen it happen.
 Ah, come on.
 
 [01:49:37] Caller 74:  
-Oh well, not with the catfish, but I've seen the bettas fight with sharks and.
+Oh well, not with the catfish, but I've seen the bettas fight with sharks and-
 
 [01:49:41] Art Bell:  
 But have you ever seen a fish eat its way out of another fish's belly?

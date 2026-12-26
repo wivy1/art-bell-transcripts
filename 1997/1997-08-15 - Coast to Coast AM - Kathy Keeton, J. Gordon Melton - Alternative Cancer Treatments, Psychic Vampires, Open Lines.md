@@ -3094,7 +3094,7 @@ Yeah, I would. As long as it wouldn't, I wouldn't kill. I don't think. I don't t
 Willingly.
 
 [02:31:07] Caller 28:  
-Yeah, if they would let me, yeah, I would. I mean, if they were okay with it, and.
+Yeah, if they would let me, yeah, I would. I mean, if they were okay with it, and-
 
 [02:31:12] Art Bell:  
 Well, but how many people are going to be okay with that? Yeah, I mean, you go, you get to know somebody-

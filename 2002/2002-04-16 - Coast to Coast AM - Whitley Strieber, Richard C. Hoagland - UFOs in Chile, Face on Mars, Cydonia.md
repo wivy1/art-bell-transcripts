@@ -2354,7 +2354,7 @@ Well, I've actually not sent it to you.
 I know. I noticed
 
 [02:39:19] Richard C. Hoagland:  
-Because I'm a perfectionist, and I've got you know. Look, I promised on your show when I was on with Paul Davids you know a few months ago that we would do this in a transparent fashion that we would lay out what goes on with movies and movie making and.
+Because I'm a perfectionist, and I've got you know. Look, I promised on your show when I was on with Paul Davids you know a few months ago that we would do this in a transparent fashion that we would lay out what goes on with movies and movie making and-
 
 [02:39:33] Art Bell:  
 But you called me and said you're sending.

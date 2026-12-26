@@ -2651,7 +2651,7 @@ Now, about ancient Egypt. Ancient Egypt. Did you see any mummies when you were i
 No.
 
 [02:55:18] Caller 23:  
-Oh, I'm sorry about that, because without a doubt, every one of them would have been white people. For some reason, the only black people that were in ancient Egypt were the Nubian slaves that are talked about by Herodotus and.
+Oh, I'm sorry about that, because without a doubt, every one of them would have been white people. For some reason, the only black people that were in ancient Egypt were the Nubian slaves that are talked about by Herodotus and-
 
 [02:55:33] Art Bell:  
 Well, I see. Okay, I fully see where we're going here, and I'm not going there with you. Sorry. Don't you doubt for a second that God could appear in any form? If you think that God's coming back as a blond-haired, blue-eyed, white guy, God could come back in any form. And I don't know what makes you think that He's going to come to where there's air conditioning and all the convenience of life, including satellite TV or whatever else you might consider to be convenient. In fact, if there's anything that can be revealed from a casual reading of the Bible, it's that He's more likely to show up among the downtrodden than He is the air conditioned.

@@ -1033,7 +1033,7 @@ And I had a question. I really want to commend you on a great show, and for you 
 All right.
 
 [02:19:46] Caller 11 (Christopher):  
-And I was wondering what he thought, like as far as if you can collaborate, maybe like on what maybe the messages from Garabandal, Spain, and how Father Malachi believes in those, I guess, visionaries that had, and that there will be a celestial worldwide warning, and it would be coming around April, I guess. And also another question is that it'd be great to get Father Malachi Martin and.
+And I was wondering what he thought, like as far as if you can collaborate, maybe like on what maybe the messages from Garabandal, Spain, and how Father Malachi believes in those, I guess, visionaries that had, and that there will be a celestial worldwide warning, and it would be coming around April, I guess. And also another question is that it'd be great to get Father Malachi Martin and-
 
 [02:20:13] Art Bell:  
 Well, you well know what Malachi said, and I'll just leave it there.

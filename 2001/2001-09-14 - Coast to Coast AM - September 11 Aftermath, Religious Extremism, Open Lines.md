@@ -1113,7 +1113,7 @@ And they've been turned away by the volunteer by the emergency services that are
 Why?
 
 [01:15:05] Caller 19 (Joe):  
-I'm not too sure. I guess right now they have a lot of people down there, specialized units that are down there working at the scene, and.
+I'm not too sure. I guess right now they have a lot of people down there, specialized units that are down there working at the scene, and-
 
 [01:15:17] Art Bell:  
 Yeah, but I'm hearing that stockbrokers and numbers crunchers guys are going down and volunteering, and they're being accepted.

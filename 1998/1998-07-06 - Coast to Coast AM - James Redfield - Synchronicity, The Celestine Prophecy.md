@@ -2282,7 +2282,7 @@ One question or even suggestion for a future show.
 Sure.
 
 [02:50:16] Caller 27 (Ken):  
-With all the talk of the increase of ultraviolet rays due to the pathogens and.
+With all the talk of the increase of ultraviolet rays due to the pathogens and-
 
 [02:50:23] Art Bell:  
 Well, no, the ultraviolet rays are due to the diminution of the ozone.

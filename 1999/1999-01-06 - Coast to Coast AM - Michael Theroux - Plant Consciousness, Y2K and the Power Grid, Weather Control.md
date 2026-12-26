@@ -2500,7 +2500,7 @@ Basically, I got a lot of questions. I got a couple questions about the El Niño
 What do you mean?
 
 [03:07:14] Caller 16 (Dave):  
-Doesn't all that isn't all that relative? The frogs in Minnesota that have got two legs or one leg and.
+Doesn't all that isn't all that relative? The frogs in Minnesota that have got two legs or one leg and-
 
 [03:07:21] Art Bell:  
 Oh, you mean is it all connected?

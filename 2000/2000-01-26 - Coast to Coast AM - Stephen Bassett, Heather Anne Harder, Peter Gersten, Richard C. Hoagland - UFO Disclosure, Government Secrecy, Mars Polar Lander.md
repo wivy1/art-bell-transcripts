@@ -1857,7 +1857,7 @@ Well, it's Northern Alberta. It's not the Arctic, but the weather is pretty darn
 But why are they doing it?
 
 [02:34:09] Caller 2 (Missing Learjet Tim):  
-Cold weather survival, cold winter. It's for you know pilots get it. I guess air crews and.
+Cold weather survival, cold winter. It's for you know pilots get it. I guess air crews and-
 
 [02:34:12] Richard C. Hoagland:  
 Yeah, but wait, wait, wait! The shuttle cannot get to those latitudes. There's never a shuttle mission that will ever come down in those latitudes.

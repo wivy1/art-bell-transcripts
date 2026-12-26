@@ -3758,7 +3758,7 @@ Now? The lava rocks from Hawaii.
 Oh, yeah. I'm told that you cannot take them off the island if you do bad, very, very bad luck.
 
 [03:40:53] Caller 35:  
-Yeah, I actually had a friend bring me one once, and.
+Yeah, I actually had a friend bring me one once, and-
 
 [03:40:56] Art Bell:  
 What kind of friend is that?

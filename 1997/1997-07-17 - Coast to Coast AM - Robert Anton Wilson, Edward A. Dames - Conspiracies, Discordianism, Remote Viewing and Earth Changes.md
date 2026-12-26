@@ -1837,7 +1837,7 @@ No, no, no, no, no. He talks about a lot of different things.
 He does?
 
 [01:56:05] Caller 24:  
-Yeah, and he wanted, and he told me to give you a message and.
+Yeah, and he wanted, and he told me to give you a message and-
 
 [01:56:08] Art Bell:  
 What's the message?

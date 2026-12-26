@@ -2710,7 +2710,7 @@ Yes.
 And so then, how would you pay for armies and stuff like that?
 
 [02:47:33] Caller 45:  
-Armies would be volunteer, and.
+Armies would be volunteer, and-
 
 [02:47:35] Art Bell:  
 Well, you mean utterly volunteer, like they don't get any pay at all?

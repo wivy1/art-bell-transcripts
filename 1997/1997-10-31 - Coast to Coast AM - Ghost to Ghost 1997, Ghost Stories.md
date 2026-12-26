@@ -379,7 +379,7 @@ Okay, this is Lady of Knik. I'm in Knik, Alaska.
 Oh, no kidding! Oh, wonderful. Okay.
 
 [00:45:48] Caller 5 (Lady of Knik):  
-And this happened back when I wasn't living right, and.
+And this happened back when I wasn't living right, and-
 
 [00:45:53] Art Bell:  
 You mean you were?

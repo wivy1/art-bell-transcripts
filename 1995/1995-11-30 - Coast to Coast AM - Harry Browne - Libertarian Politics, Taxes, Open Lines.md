@@ -1675,7 +1675,7 @@ Yeah, I agree with you too. We do need things like the FDA, the FDC. I do believ
 But I wanted the audience to get a good, fair rendition of what it is Mr. Browne has to say. He is arguably one of the better spokesmen for libertarianism, and he delivered the real thing. So the audience got the real thing. Now, if I'd have sat here as a lot of talk show hosts do, and just beating the guy to death over each issue, the audience in the end would not have heard a good rendition of that philosophy, that ideology, and that's why I don't do that.
 
 [02:45:01] Caller 18 (Steve):  
-I know, and I'm really glad about that too. That's real good. And anyways, I really appreciate you taking my call. And on that evolution thing, I would really like to send you a book titled by a doctor of biology who used to teach evolution and then changed to creation. And and.
+I know, and I'm really glad about that too. That's real good. And anyways, I really appreciate you taking my call. And on that evolution thing, I would really like to send you a book titled by a doctor of biology who used to teach evolution and then changed to creation. And and-
 
 [02:45:25] Art Bell:  
 You mean he got religion?

@@ -2525,7 +2525,7 @@ Correct. I'm affected by. I guess the best way to describe it would be to have. 
 You can do that. And then, well, okay,
 
 [01:57:18] Caller 21 (Brian):  
-So on very rare occasions, been able to actually make it happen, but.
+So on very rare occasions, been able to actually make it happen, but-
 
 [01:57:23] Art Bell:  
 Yeah, but what I'm saying is, when you freeze everything around you, you can then continue to move around and interact if you wanted with the frozen objects.

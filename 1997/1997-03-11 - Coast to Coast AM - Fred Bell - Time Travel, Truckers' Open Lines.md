@@ -3947,7 +3947,7 @@ Do you make trips around the area?
 Absolutely not.
 
 [03:02:42] Caller 51:  
-Because I've been down there and.
+Because I've been down there and-
 
 [03:02:45] Art Bell:  
 No, no. The word is do not drive down there because no, no, no.

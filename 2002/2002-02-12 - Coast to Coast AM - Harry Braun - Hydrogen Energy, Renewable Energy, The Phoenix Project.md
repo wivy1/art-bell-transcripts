@@ -396,7 +396,7 @@ Hi, is this Art Bell?
 It sure is.
 
 [00:32:18] Caller 8:  
-Hi, I'm calling because I had an experience back in Rome. And what happened was I was in the hotel room and.
+Hi, I'm calling because I had an experience back in Rome. And what happened was I was in the hotel room and-
 
 [00:32:27] Art Bell:  
 Did you say in Rome?

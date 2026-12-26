@@ -529,7 +529,7 @@ I'm in Alaska.
 Alaska. All right.
 
 [00:51:35] Caller 9:  
-I was in the United States Marine Corps, and I was a sniper, and I was state. I went to Grenada, and I got hit in the knee with a bullet, and my from pictures in the family, it was my great-great-grandfather in a Civil War uniform that sat down and froze my leg, and the Grenada is a jungle, and he said everything will be okay, boy, everything will be okay. And this first time I've talked about it, other than to the military psychologist and.
+I was in the United States Marine Corps, and I was a sniper, and I was state. I went to Grenada, and I got hit in the knee with a bullet, and my from pictures in the family, it was my great-great-grandfather in a Civil War uniform that sat down and froze my leg, and the Grenada is a jungle, and he said everything will be okay, boy, everything will be okay. And this first time I've talked about it, other than to the military psychologist and-
 
 [00:52:12] Art Bell:  
 All right, let's. If you don't mind, I want to be sure I understand. You were part of the invasion force. You were a sniper. You were in Grenada.

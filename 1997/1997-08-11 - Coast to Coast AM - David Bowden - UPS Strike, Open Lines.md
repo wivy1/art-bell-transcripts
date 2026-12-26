@@ -731,7 +731,7 @@ Honestly, I don't know. I'd be upset, you know, because that's my job, and I don
 If the vote were held today, how do you think it would go?
 
 [00:56:36] Caller 7:  
-Just based on from what I hear from my coworkers, it might go, it might pass because that's what I was asking a lot of the full timers and.
+Just based on from what I hear from my coworkers, it might go, it might pass because that's what I was asking a lot of the full timers and-
 
 [00:56:46] Art Bell:  
 Well, what do you mean when you say pass? You mean

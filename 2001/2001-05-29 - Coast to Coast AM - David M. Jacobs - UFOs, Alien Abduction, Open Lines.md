@@ -53,7 +53,7 @@ Well, there has been in terms of my personal opinion about this subject. I tend 
 Why you? Why are you embarrassed by it?
 
 [00:12:02] David M. Jacobs:  
-Well, I say absolutely insane things, and you know, obviously, for an academic to come out and.
+Well, I say absolutely insane things, and you know, obviously, for an academic to come out and-
 
 [00:12:10] Art Bell:  
 What do you think you said in The Threat that's insane?
