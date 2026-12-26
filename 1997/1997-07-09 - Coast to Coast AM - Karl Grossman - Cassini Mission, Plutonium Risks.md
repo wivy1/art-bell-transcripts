@@ -716,7 +716,13 @@ A dimensional door.
 Dimensional door.
 
 [01:11:50] Art Bell:  
-That's right. Well. There must have been a gigantic electromagnetic flux that occurred instantaneously, zapping your phone and power,
+That's right.
+
+[01:11:52] Caller 4:  
+Well.
+
+[01:11:53] Art Bell:  
+There must have been a gigantic electromagnetic flux that occurred instantaneously, zapping your phone and power,
 
 [01:12:01] Caller 4:  
 And everybody else in the whole area. I mean,
@@ -1532,7 +1538,13 @@ A dimensional door.
 Dimensional door.
 
 [01:54:00] Art Bell:  
-That's right. Well, there must have been a gigantic electromagnetic flux that occurred instantaneously, zapping your phone and power,
+That's right.
+
+[01:54:03] Caller 14:  
+Well.
+
+[01:54:04] Art Bell:  
+There must have been a gigantic electromagnetic flux that occurred instantaneously, zapping your phone and power,
 
 [01:54:11] Caller 14:  
 And everybody else in the whole area. I mean,

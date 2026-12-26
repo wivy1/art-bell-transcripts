@@ -4679,7 +4679,13 @@ Okay. Okay, we'll have an officer check the area.
 Will you please?
 
 [02:13:52] Unknown Speaker 66 (recording):  
-Okay, and it's still alive, correct?
+Okay, and it's-
+
+[02:13:53] Unknown Speaker 67 (recording):  
+Thank you.
+
+[02:13:53] Unknown Speaker 66 (recording):  
+It's still alive, correct?
 
 [02:13:54] Unknown Speaker 67 (recording):  
 Yeah, yeah.
