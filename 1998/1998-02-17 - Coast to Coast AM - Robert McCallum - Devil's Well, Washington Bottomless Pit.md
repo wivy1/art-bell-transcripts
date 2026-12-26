@@ -260,10 +260,10 @@ Yeah.
 And the dye that went in didn't come out in the lake.
 
 [00:09:27] Robert McCallum:  
-Nope.
+Nope. Did not.
 
 [00:09:28] Art Bell:  
-Didn't. Very very strange.
+Mm-hmm. Very, very strange.
 
 [00:09:32] Robert McCallum:  
 There's all sorts of stories as to where the water comes from.
@@ -275,7 +275,7 @@ Like what?
 Well, the logs floating on the top of it were rumored at one time to have had tags on them from the Priest River Logging Company.
 
 [00:09:50] Art Bell:  
-And what would that mean? Where?
+And what would that mean? Where-
 
 [00:09:51] Robert McCallum:  
 Well, the Priest River Logging Company, as far as I can tell, has never logged in that area, and the Priest River is approximately 20 miles from anywhere near the hole or the lake.
@@ -284,16 +284,28 @@ Well, the Priest River Logging Company, as far as I can tell, has never logged i
 That's impossible. I mean, I guess maybe it-
 
 [00:10:08] Robert McCallum:  
-I mean, I can't. I can't. You know, I can't substantiate any of that. But you know, that's just one of the many stories surrounding the hole. I would. I would have to say that there's an underwater flow or an underground flow of water somewhere.
+I mean, I can't. I can't. You know, I can't substantiate any of that. But you know, that's just one of the many stories surrounding the hole. I would. I would have to say that there's an underwater flow or an underground flow of water somewhere that's feeding the hole.
 
 [00:10:25] Art Bell:  
-Yeah, but what? Yeah, but what could get it 100 feet higher than the adjacent water table at the lake. I don't know. That really doesn't make sense. And they got the line down how far again without ever hitting bottom?
+Yeah, but what could- Yeah, but what could get it 100 feet higher than the adjacent water table at the lake?
+
+[00:10:33] Robert McCallum:  
+I don't know.
+
+[00:10:34] Art Bell:  
+That really doesn't make sense. And they got the line down how far again without ever hitting bottom?
 
 [00:10:41] Robert McCallum:  
 Down to sea level, which is above 1,800 feet.
 
 [00:10:47] Art Bell:  
-God. How do you know how they did that offhand? Did they attach a weight to- you know, in Mel's hole they used a monofilament line, a fishing line with a weight on it.
+God. How- do you know how they did that offhand? Did they attach a weight to- you know, in Mel's hole they used a monofilament line, a fishing line-
+
+[00:10:56] Robert McCallum:  
+Right.
+
+[00:10:56] Art Bell:  
+with a weight on it.
 
 [00:10:57] Robert McCallum:  
 I really don't know. I'm still trying to find the reports from the USGS. When I do, I'll fax them to you. But I don't know how they did it.
