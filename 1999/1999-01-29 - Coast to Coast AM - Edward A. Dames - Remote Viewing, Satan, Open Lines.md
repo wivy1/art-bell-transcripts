@@ -791,7 +791,7 @@ All right, and if they go on to the full package, then it's a it's so that every
 Charged about $5,000,
 
 [01:38:05] Art Bell:  
-About five thousand bucks. Yeah, I know, and there was such a long waiting list you couldn't get in anyway, and so Ed about a year ago dropped the bomb by releasing these tapes, which will teach you to remote view
+About 5,000 bucks. Yeah, I know, and there was such a long waiting list you couldn't get in anyway, and so Ed about a year ago dropped the bomb by releasing these tapes, which will teach you to remote view
 
 [01:38:20] Edward A. Dames:  
 More effectively than the intensive course because there was so much to learn in the intensive course. It was information overload. It was only 10 days, and the tapes that we recommend that that both module one and two people take four months to absorb to work. Then and that's how long you can spread the training out. So our tape trainees, ironically, have become better than our intensive course graduates.
