@@ -176,7 +176,7 @@ That to the whole world, Art.
 Well, that's true. Yeah, that's true.
 
 [00:10:32] Dannion Brinkley:  
-You know, I can include the whole world because, as I watch this, the same way you watch it, and the same way so many other people out there who listen to this show are looking, I get the opportunity that I can go literally anywhere I want to go there because I'm I care about the preservation of a certain perspective of the culture of Egypt and the preservation of how it's done. And I look at they have the procedures that they use. Some are bureaucratic handicaps, but others are really surrounding protection. But I look at the work of Graham and I look at the work of Robert and John Anthony West, and I look at this work and I walk the ground. I go over there and I can feel that there is something happening. A lot of things that I don't really understand about myself, Art. Things that I sense and feel since I've been through these near death experiences and the things that go on that that literally let them walking through different levels of time and the things that I sense. I know something's happening.
+You know, I can include the whole world because, as I watch this, the same way you watch it, and the same way so many other people out there who listen to this show are looking, I get the opportunity that I can go literally anywhere I want to go there because I'm I care about the preservation of a certain perspective of the culture of Egypt and the preservation of how it's done. And I look at they have the procedures that they use. Some are bureaucratic handicaps, but others are really surrounding protection. But I look at the work of Graham and I look at the work of Robert and John Anthony West, and I look at this work and I walk the ground. I go over there and I can feel that there is something happening. A lot of things that I don't really understand about myself, Art. Things that I sense and feel since I've been through these near-death experiences and the things that go on that that literally let them walking through different levels of time and the things that I sense. I know something's happening.
 
 [00:11:34] Art Bell:  
 I had occasion recently to interview Edgar Cayce's son, who is now in his eighties. Dannion, do you think that Mister Cayce's predictions with regard to the Hall of Records below the Sphinx will come down about as scheduled? And it's we're coming up on it, of course.
@@ -320,7 +320,7 @@ Remember that? That's why you didn't meet.
 Well, it's easy because there are a lot of people who, I mean, who see us as in the forefront of this and really pushing what we think and really trying to help people understand it so that they can better care about the quality of life.
 
 [00:29:57] Art Bell:  
-Dannion, you know there are scientists now that are that they can simulate the near death experience, they can wire you up with electrodes, they can stimulate a certain place in your brain, and people will come back and report an NDE.
+Dannion, you know there are scientists now that are that they can simulate the near-death experience, they can wire you up with electrodes, they can stimulate a certain place in your brain, and people will come back and report an NDE.
 
 [00:30:15] Dannion Brinkley:  
 Well, I can I have an answer for that, Art. I've had three near-death experiences, but in the course of this last one, when you were there with me, remember I came through the near-death experience doing the surgery.

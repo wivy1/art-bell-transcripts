@@ -1286,7 +1286,7 @@ Oh, in Russia you might be able to do it. That's right. In Russia you could prob
 Yes, he has been working. I think he wrote a book called Light After Life. It's a very hard read. It's not easy to get through, but this is what he has been investigating.
 
 [01:36:31] Art Bell:  
-Do you have the actual details of the follow up experiment?
+Do you have the actual details of the follow-up experiment?
 
 [01:36:36] Carla Wills-Brandon:  
 Yes, and it's in here somewhere.
@@ -1298,7 +1298,7 @@ All right, you know we're going to be coming to a break at the bottom of the hou
 Yes, don't give me time to run through my book.
 
 [01:36:48] Art Bell:  
-So eventually you'll find it, maybe in a break when you're relaxed. I don't care, but before the show is over, I definitely want to hear that. I had no idea there'd been a follow up, but if there's been one in Russia, I really, really, really want the details.
+So eventually you'll find it, maybe in a break when you're relaxed. I don't care, but before the show is over, I definitely want to hear that. I had no idea there'd been a follow-up, but if there's been one in Russia, I really, really, really want the details.
 
 [01:37:01] Carla Wills-Brandon:  
 Oh no, outside of Russia, okay? There was another one besides this one that's being done in Russia right now.

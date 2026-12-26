@@ -897,7 +897,7 @@ As a matter of fact, there were phrases from my book used in that article, and j
 Oh boy!
 
 [01:10:51] Matthew Alper:  
-So what happened was one of these well known academics who I sent the book to, a day after he read it. This was 4 years ago. He wrote an article online about his groundbreaking new theory about humans being wired to believe in God. He just took my book and rewrote it into an article online and called it his theory because he's a big shot and he's a Ph.D. and an MD, and he very smugly claimed all of this stuff as his own.
+So what happened was one of these well-known academics who I sent the book to, a day after he read it. This was 4 years ago. He wrote an article online about his groundbreaking new theory about humans being wired to believe in God. He just took my book and rewrote it into an article online and called it his theory because he's a big shot and he's a Ph.D. and an MD, and he very smugly claimed all of this stuff as his own.
 
 [01:11:21] Art Bell:  
 Yeah.

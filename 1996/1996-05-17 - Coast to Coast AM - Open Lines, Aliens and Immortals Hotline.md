@@ -739,7 +739,7 @@ Oh, it was, it was. There was something about that, though. It was almost frustr
 Yes,
 
 [00:48:05] Caller 11 (Mitch):  
-And boy, you need to set up a follow up for that because I believe that by his he he started slowing down too. That is Richard Hoagland.
+And boy, you need to set up a follow-up for that because I believe that by his he he started slowing down too. That is Richard Hoagland.
 
 [00:48:14] Art Bell:  
 Yes, he did

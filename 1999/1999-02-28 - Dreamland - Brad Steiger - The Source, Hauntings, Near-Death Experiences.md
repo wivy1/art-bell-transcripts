@@ -1405,7 +1405,7 @@ Oh boy!
 Let me hang up so I can listen, okay?
 
 [02:38:07] Art Bell:  
-All right, all right. It's kind of in a way, it's kind of a follow up.
+All right, all right. It's kind of in a way, it's kind of a follow-up.
 
 [02:38:12] Brad Steiger:  
 Yes,

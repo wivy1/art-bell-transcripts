@@ -700,7 +700,7 @@ Which are very, very similar to some of the descriptions that we've been getting
 Burning garbage bags.
 
 [00:51:04] Colm A. Kelleher:  
-Burning garbage bags. Now we did some tracking on this, and apparently there is a well known hobby called fire balloons, where you actually you manufacture an actual balloon using a transparent garbage bag with candles, and these things can fly at up to 2,000 feet. There are websites all over describing these. Now we're not saying that the New Jersey sightings is way too early to start speculating because we still have a lot of background to do on the eyewitnesses, but the Rockford, Illinois, some of the Rockford, Illinois sightings are striking in that these objects have actually been seen dropping into you know parking lots around the same time as the lights have been seen.
+Burning garbage bags. Now we did some tracking on this, and apparently there is a well-known hobby called fire balloons, where you actually you manufacture an actual balloon using a transparent garbage bag with candles, and these things can fly at up to 2,000 feet. There are websites all over describing these. Now we're not saying that the New Jersey sightings is way too early to start speculating because we still have a lot of background to do on the eyewitnesses, but the Rockford, Illinois, some of the Rockford, Illinois sightings are striking in that these objects have actually been seen dropping into you know parking lots around the same time as the lights have been seen.
 
 [00:51:53] Art Bell:  
 All right,

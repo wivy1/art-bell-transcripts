@@ -1605,7 +1605,7 @@ Well, not storming in. I mean, we were going to take him on top of the hill, may
 So you're saying he whimped out?
 
 [02:06:15] Sean David Morton:  
-Yeah, yeah. I don't know why, but he just basically he swore on the show that he'd go to Fifty One, and we had a follow up episode planned where the first part was going to be Area 51, and the second part was going to be about alien abductions and the whole thing. And, poof, they just canceled.
+Yeah, yeah. I don't know why, but he just basically he swore on the show that he'd go to Fifty One, and we had a follow-up episode planned where the first part was going to be Area 51, and the second part was going to be about alien abductions and the whole thing. And, poof, they just canceled.
 
 [02:06:30] Art Bell:  
 There there you go.

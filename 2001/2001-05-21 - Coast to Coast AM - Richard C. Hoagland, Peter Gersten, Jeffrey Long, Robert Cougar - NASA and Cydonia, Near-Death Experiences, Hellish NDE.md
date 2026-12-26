@@ -1124,7 +1124,7 @@ Yes, it was like with spiritual eyes, I can see in the darkness, much as in a he
 All right, Doctor. Most NDEs involve a cessation of vital signs to some degree or another. Was that not the case here?
 
 [01:23:11] Jeffrey Long:  
-Cougar knows what it's like to die. He's had this was his third near death experience, and this had the flavor of all his prior two experiences, actually in the initial feb- and I went through all these questions of course with him too. In his initial febrile episode, he had as a child, you know, he was 105 degrees. Fever is life threatening, and yet he really didn't. He hallucinated, but didn't really go on to basically have cessation of vital signs. At this point, he was sick enough that he was clearly not only unconscious but in a completely different realm. So this was of the flavor and of consistency with his prior two near-death experiences.
+Cougar knows what it's like to die. He's had this was his third near-death experience, and this had the flavor of all his prior two experiences, actually in the initial feb- and I went through all these questions of course with him too. In his initial febrile episode, he had as a child, you know, he was 105 degrees. Fever is life threatening, and yet he really didn't. He hallucinated, but didn't really go on to basically have cessation of vital signs. At this point, he was sick enough that he was clearly not only unconscious but in a completely different realm. So this was of the flavor and of consistency with his prior two near-death experiences.
 
 [01:23:52] Art Bell:  
 So once again, Cougar, you had a temperature probably right up there around 105 or worse equivalent, life threatening. You were on a you said you're a very narrow bridge.
@@ -2560,7 +2560,7 @@ Okay, sure. I enjoy your website very much, and I want to say that I think it's 
 Thank you.
 
 [03:10:04] Caller 16 (Dana):  
-I've had a near death experience. Maybe not so near as others. I've had situations where I could have lost my life very easily. I kind of question why sometimes that I did live. In one sense, and in another deeper sense, I realize a sense of purpose, not just for my life, but for all life. And one thing I heard you mention just most recently is that something didn't click with you. Now, I just want to touch on that briefly.
+I've had a near-death experience. Maybe not so near as others. I've had situations where I could have lost my life very easily. I kind of question why sometimes that I did live. In one sense, and in another deeper sense, I realize a sense of purpose, not just for my life, but for all life. And one thing I heard you mention just most recently is that something didn't click with you. Now, I just want to touch on that briefly.
 
 [03:10:34] Art Bell:  
 Well, the lady gave me the standard. You know, we had paradise, and then we had free will, and then they took the big bite of the apple, and then we tossed out and all that.

@@ -2925,7 +2925,7 @@ My name's Tanner.
 Yes, sir.
 
 [02:53:34] Caller 17 (Tanner):  
-Just kind of a follow up question on the open line here. To what got me started into your show?
+Just kind of a follow-up question on the open line here. To what got me started into your show?
 
 [02:53:41] Art Bell:  
 Sure.
@@ -2937,7 +2937,7 @@ Was Mel's Hole.
 Oh yes.
 
 [02:53:44] Caller 17 (Tanner):  
-And I'm just really curious to know if you've got any updates on that, or is there a follow up on that? Or-
+And I'm just really curious to know if you've got any updates on that, or is there a follow-up on that? Or-
 
 [02:53:51] Art Bell:  
 Well, before I left the air last spring, I did an interview with Mel, of Mel's Hole fame, and he gave us what was the follow-up to that point. Now, what's happened since then? I don't know because they've been running this man around like there's no tomorrow. And if they catch him, I guess there will be no tomorrow. But he's on the lam. He's on the run.

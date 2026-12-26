@@ -1454,7 +1454,7 @@ Happy, happy, joy, joy. She was very much enjoying her experience.
 Yeah, yeah. She's a very articulate person. Hey, and
 
 [01:38:25] Art Bell:  
-There was-it was very interesting. There was more reaction to that on both sides, and of course, I get a lot of follow up after any guest on Dreamland or even here, but on Dreamland, it's very intense. And I noticed that it was broken in half. The reaction: half the people like you absolutely loved her, and the other half thought she was a total fruitcake. Well,
+There was-it was very interesting. There was more reaction to that on both sides, and of course, I get a lot of follow-up after any guest on Dreamland or even here, but on Dreamland, it's very intense. And I noticed that it was broken in half. The reaction: half the people like you absolutely loved her, and the other half thought she was a total fruitcake. Well,
 
 [01:38:46] Caller 19:  
 Well, that's-well, yeah, well, that's one part of me. I thought she was very articulate, articulate, and very interesting. The only thing I wanted to mention: there's just some things to her beliefs and what she was saying, they just kind of really shocked me and

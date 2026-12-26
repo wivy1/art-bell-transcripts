@@ -947,7 +947,7 @@ Back now to Budd Hopkins. Budd, are you there?
 I am.
 
 [01:20:09] Art Bell:  
-All right. I'll be interested in the follow up on that one. Any time there is physical evidence, pretty exciting.
+All right. I'll be interested in the follow-up on that one. Any time there is physical evidence, pretty exciting.
 
 [01:20:16] Budd Hopkins:  
 Makes a difference.

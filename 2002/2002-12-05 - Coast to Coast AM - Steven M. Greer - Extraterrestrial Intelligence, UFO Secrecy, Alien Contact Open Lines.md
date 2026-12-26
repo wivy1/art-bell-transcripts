@@ -1995,7 +1995,7 @@ Yeah, but you know, Art, the one thing that I would like for your listeners to r
 That one thing would be what?
 
 [02:19:13] Caller 17:  
-Is that the experience? It's like a near death experience, going to the dentist, and also being in a firefight in a battle.
+Is that the experience? It's like a near-death experience, going to the dentist, and also being in a firefight in a battle.
 
 [02:19:25] Art Bell:  
 All right. Well, there's no way I wouldn't even bother to ask. I mean, going to the dentist, being in a firefight, in a battle-all of the very worst human experiences you could imagine.

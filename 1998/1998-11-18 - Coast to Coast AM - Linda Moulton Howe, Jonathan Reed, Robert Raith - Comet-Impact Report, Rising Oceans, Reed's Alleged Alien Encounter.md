@@ -3552,7 +3552,7 @@ What surprises me is that Dr. Yeomans, the Harvard-Smithsonian Astrophysical Obs
 And did you say he said that nobody called but you?
 
 [04:46:03] Linda Moulton Howe:  
-Well, yes, yeah. In terms of doing a follow up on the UPI story, and what I think to me is possibly a comment on-I'll just use the word-perhaps a possible laziness today on the part of some of the media is that the story apparently originated in Thailand.
+Well, yes, yeah. In terms of doing a follow-up on the UPI story, and what I think to me is possibly a comment on-I'll just use the word-perhaps a possible laziness today on the part of some of the media is that the story apparently originated in Thailand.
 
 [04:46:24] Art Bell:  
 Right?

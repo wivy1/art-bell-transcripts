@@ -1619,7 +1619,7 @@ Oh, very good.
 Oh, yeah, that is a good question.
 
 [01:19:47] Bruce Goldberg:  
-You're blind. Let me show you the evidence of the of near death experiences. Ray Moody reports a case in one of his books about a woman who was blind for 50 years. She not only described the mechanics of the operation of the o room where she died clinically, but she described the colors of the instruments on the table in order. And she had been blind for 50 years.
+You're blind. Let me show you the evidence of the of near-death experiences. Ray Moody reports a case in one of his books about a woman who was blind for 50 years. She not only described the mechanics of the operation of the o room where she died clinically, but she described the colors of the instruments on the table in order. And she had been blind for 50 years.
 
 [01:20:05] Art Bell:  
 Now that is impressive.

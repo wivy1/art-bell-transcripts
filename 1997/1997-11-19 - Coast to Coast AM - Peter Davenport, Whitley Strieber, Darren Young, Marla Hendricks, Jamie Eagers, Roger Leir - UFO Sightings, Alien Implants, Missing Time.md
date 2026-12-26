@@ -305,7 +305,7 @@ Correct, entirely reasonable. If people have specific video stills or informatio
 Area code 206 in Seattle, 722-3000. 206-722-3000, or they can go to our website, which one word, `ufocenter.com`, and let me just throw out, Art, that we do not take commercial advantage of anybody's photographs. We'd be happy to share them with you for your website because you have such exposure there. We'd like permission to put them on our website too. But if anybody got pictures or videotape of the objects, we'd certainly like an opportunity to take a look at them if they permit us.
 
 [00:36:24] Art Bell:  
-My friend, I thank you. You are an invaluable resource, and I appreciate the follow up. And I'll look forward to hearing anything else that comes your way about this incident.
+My friend, I thank you. You are an invaluable resource, and I appreciate the follow-up. And I'll look forward to hearing anything else that comes your way about this incident.
 
 [00:36:34] Peter Davenport:  
 Well, I thank you, and thanks most of all to for the opportunity, Art. This is the best way I know of to get the word out to the American people, and they're the ones who deserve this story.

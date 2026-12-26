@@ -2495,7 +2495,7 @@ Unknowing of the afterlife.
 Agreed.
 
 [02:43:27] Caller 13:  
-Supposedly, and those who were in power by uses of subtle magic back in the ancient days, or whatever, were priests, and that's you know they were the religious leaders, and it's just carried on so forth and so forth. And since not too many of us have near death experiences,
+Supposedly, and those who were in power by uses of subtle magic back in the ancient days, or whatever, were priests, and that's you know they were the religious leaders, and it's just carried on so forth and so forth. And since not too many of us have near-death experiences,
 
 [02:43:51] Art Bell:  
 That's right.

@@ -41,7 +41,7 @@ I don't know. I don't know him.
 You don't know him.
 
 [00:03:43] Stan Tenen:  
-I know he's a well known author, but I have never met him.
+I know he's a well-known author, but I have never met him.
 
 [00:03:46] Art Bell:  
 Wrote a book called The Bible Code.

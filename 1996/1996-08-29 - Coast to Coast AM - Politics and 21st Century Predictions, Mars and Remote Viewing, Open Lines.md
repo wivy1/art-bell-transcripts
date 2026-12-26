@@ -2100,7 +2100,7 @@ Once again, here I am. Well, go figure. I'm always inevitably going to be wrong.
 All right, here we go again. Prepare thyself, east of the Rockies. You're on the air.
 
 [02:18:15] Caller 43:  
-Yes, a little follow up on what Charlie was talking about a little while ago.
+Yes, a little follow-up on what Charlie was talking about a little while ago.
 
 [02:18:20] Art Bell:  
 When you say Charlie, you mean Charlie that calls the show, or Charlie

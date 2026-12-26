@@ -1789,7 +1789,7 @@ Oh, of course.
 Did you hear anything better about that?
 
 [02:38:18] Art Bell:  
-No follow up. I tried to get a hold of him. He gave me a number, and I called it numerous times and was unable to get any answer.
+No follow-up. I tried to get a hold of him. He gave me a number, and I called it numerous times and was unable to get any answer.
 
 [02:38:28] Caller 22 (Charlie):  
 Yeah, we heard that he got beat up and all that.

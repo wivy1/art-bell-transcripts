@@ -478,7 +478,7 @@ Oh no,
 You don't.
 
 [00:43:34] Dannion Brinkley:  
-I'm going to move into the high tech age after this last episode. But you know, Art, I have lived here for 22 years, looking at something that happened that started 22 years ago. That went through two near death experiences. It went through another surgery where nothing happened. It went through all the way to September 17th at 7:05 a.m. And the surgery was at 12 o'clock to the damn same day, the same minute, the same place.
+I'm going to move into the high tech age after this last episode. But you know, Art, I have lived here for 22 years, looking at something that happened that started 22 years ago. That went through two near-death experiences. It went through another surgery where nothing happened. It went through all the way to September 17th at 7:05 a.m. And the surgery was at 12 o'clock to the damn same day, the same minute, the same place.
 
 [00:44:03] Art Bell:  
 Now you're talking about this last September 17th.

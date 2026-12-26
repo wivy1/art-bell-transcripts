@@ -1019,7 +1019,7 @@ Me? You want me to go ahead? Because they have been there for so long that you c
 Okay, okay, but you guys can't. But you can't use anecdotal, no matter how, in no matter in what quantity, to prove to a scientist, and if you have proven to a scientist, you might give me his name because they require repeatability, not anecdotally repeating stuff, but real repeating stuff that they can observe and test.
 
 [01:32:31] Joel Martin:  
-It stops being anecdotal when there are millions and millions of these cases, and we're talking in the millions. It's a good question that you ask, but it's not anecdotal when it happens so much that, for example, the near death experience is an analogy. When you have so nobody considers the near death experience anecdotal anymore.
+It stops being anecdotal when there are millions and millions of these cases, and we're talking in the millions. It's a good question that you ask, but it's not anecdotal when it happens so much that, for example, the near-death experience is an analogy. When you have so nobody considers the near-death experience anecdotal anymore.
 
 [01:32:51] Art Bell:  
 I don't want to be on the wrong side of this argument because I sort of agree with these things and investigate them, look into them myself. But I'm not ready to jump to scientific evidence, that's you know that's a bar that we haven't reached. I don't care how many anecdotal stories you've got,

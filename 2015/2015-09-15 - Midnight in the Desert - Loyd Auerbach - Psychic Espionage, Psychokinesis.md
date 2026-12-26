@@ -140,7 +140,7 @@ Yeah, yeah.
 I don't know. This whole thing was on Reddit, and it really was there. He apparently had two NDEs, and he says, "Yes, the truth is, both times I was simply not there. It was just black. I describe it as when you take a nap." Well, I don't know about that. I dream. A short nap, no dream. He says, "Ah, you wake up, and it feels like you've been sleeping a long time, when in reality it's only been about 15 minutes." So, you know he got exactly apparently what he expected.
 
 [00:17:18] Loyd Auerbach:  
-Well, and he got what a lot of people get because it's only a small, you know, it's a smaller segment of people who have either flatlined or their hearts have stopped. Remember, it is a near death experience, not a death experience. So, not everyone has the experience.
+Well, and he got what a lot of people get because it's only a small, you know, it's a smaller segment of people who have either flatlined or their hearts have stopped. Remember, it is a near-death experience, not a death experience. So, not everyone has the experience.
 
 [00:17:34] Art Bell:  
 Well, then, if it's not a death experience, how do we define death?

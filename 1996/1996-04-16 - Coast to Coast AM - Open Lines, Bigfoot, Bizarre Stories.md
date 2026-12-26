@@ -2795,7 +2795,7 @@ Yes, I've seen that many times.
 You ever ask him if these creatures look something like that?
 
 [02:39:10] Art Bell:  
-I didn't ask him in the interview, but I'm now presuming we'll have an opportunity to do a follow up interview, and I will ask.
+I didn't ask him in the interview, but I'm now presuming we'll have an opportunity to do a follow-up interview, and I will ask.
 
 [02:39:17] Caller 41:  
 Yeah.

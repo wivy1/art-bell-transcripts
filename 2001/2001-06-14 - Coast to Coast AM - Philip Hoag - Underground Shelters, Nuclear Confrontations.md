@@ -38,13 +38,13 @@ Yes.
 Whatever happened to him?
 
 [00:25:29] Art Bell:  
-Well, I don't know is the answer. I have no idea. I have not done a follow up to know.
+Well, I don't know is the answer. I have no idea. I have not done a follow-up to know.
 
 [00:25:34] Caller 1 (Laura):  
 Oh no!
 
 [00:25:36] Art Bell:  
-So we don't know if Everett left. Well, I, you know, I'm thinking back, and that was a long time ago. But you know what? I think, if I remember correctly, we did a follow up broadcast. And I think Everett did get released.
+So we don't know if Everett left. Well, I, you know, I'm thinking back, and that was a long time ago. But you know what? I think, if I remember correctly, we did a follow-up broadcast. And I think Everett did get released.
 
 [00:25:53] Caller 1 (Laura):  
 Ah, well, that's good. Yeah,

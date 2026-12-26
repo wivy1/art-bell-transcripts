@@ -2384,7 +2384,7 @@ That's right. It was a Lexus.
 Yes. Did you hear anything else about that?
 
 [02:03:58] Art Bell:  
-No. The attack occurred. They had a photograph in the newspaper of the scratch marks on the Lexus. So it really did occur, but no follow up.
+No. The attack occurred. They had a photograph in the newspaper of the scratch marks on the Lexus. So it really did occur, but no follow-up.
 
 [02:04:11] Caller 32 (Ken):  
 Oh, okay. That's what I wanted to know. Okay, thanks a lot. Thank you.

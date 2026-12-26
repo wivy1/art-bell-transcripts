@@ -3297,7 +3297,7 @@ That's right.
 Whatever happened to that? I miss your show from time to time on the security.
 
 [02:29:41] Art Bell:  
-There was no follow up, and you wouldn't expect there to be. You can view that as a fraud, a joke, or the real thing.
+There was no follow-up, and you wouldn't expect there to be. You can view that as a fraud, a joke, or the real thing.
 
 [02:29:50] Caller 14 (Sean):  
 Wow.

@@ -1485,7 +1485,7 @@ Is that what it is?
 Yes, they saw the ghost of someone who's alive.
 
 [01:31:43] Art Bell:  
-Yeah. And projected that Barb. That kind of depression that he described, combined with you know, near death experience or a death experience, depending on how you want to look at it, I guess. Could project some pretty strong stuff, right?
+Yeah. And projected that Barb. That kind of depression that he described, combined with you know, near-death experience or a death experience, depending on how you want to look at it, I guess. Could project some pretty strong stuff, right?
 
 [01:32:02] Barbara McBeath:  
 Well, yes, that could be residual experience that from just the emotion that this young man was going through at that time in his life burned something in that room, that atmosphere.

@@ -1196,7 +1196,7 @@ And I think there's a scientific explanation for that. They are having oxygen de
 You know, people study these things and interview people who do appear to have sometimes incontrovertible evidence, things they just could not possibly have known. And they talk, of course, about what about all the people who talk about floating up out of their body and seeing the resuscitation work and being able to repeat things that the nurses and the emergency care people said.
 
 [01:23:48] Tess Gerritsen:  
-Yes, they were not dead. They their brains were on some level functioning, and they were able to listen to things. It's like people who are comatose can sometimes hear conversations in the room and recount them, so I wouldn't really call that necessarily a near death experience.
+Yes, they were not dead. They their brains were on some level functioning, and they were able to listen to things. It's like people who are comatose can sometimes hear conversations in the room and recount them, so I wouldn't really call that necessarily a near-death experience.
 
 [01:24:04] Art Bell:  
 Well, then shouldn't workers in that area say nicer things like, not, you know, like, "Oh my God, he's goner for sure," or-

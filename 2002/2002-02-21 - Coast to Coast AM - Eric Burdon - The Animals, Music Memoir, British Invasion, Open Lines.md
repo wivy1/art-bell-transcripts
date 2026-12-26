@@ -869,7 +869,7 @@ Well, yeah, I would follow them down to Manchester and get into a full-blown ghe
 Oh, was she?
 
 [00:49:05] Eric Burdon:  
-Yeah, and her brother was quite a well known wrestler. He was the welterweight champion of England.
+Yeah, and her brother was quite a well-known wrestler. He was the welterweight champion of England.
 
 [00:49:15] Art Bell:  
 No.

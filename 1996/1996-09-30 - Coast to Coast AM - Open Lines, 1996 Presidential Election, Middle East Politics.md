@@ -346,7 +346,7 @@ Remember that?
 Yeah, I do vaguely. Yes, sir. I
 
 [00:36:47] Caller 6 (Nick):  
-Just wondered if you ever got any follow up on that.
+Just wondered if you ever got any follow-up on that.
 
 [00:36:50] Art Bell:  
 None, as far as I know, he's still rotting in jail.

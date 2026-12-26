@@ -3128,7 +3128,7 @@ And I'm taking that in consideration, and I'm thinking about it. Yeah, I am. And
 Where did you see the hole?
 
 [02:10:30] Dallas Thompson:  
-I in my near death experience, I basically that's when I made the connection that there was the holes on the pole, and that's why I want to fly just to verify they're there.
+I in my near-death experience, I basically that's when I made the connection that there was the holes on the pole, and that's why I want to fly just to verify they're there.
 
 [02:10:39] Art Bell:  
 Yeah,

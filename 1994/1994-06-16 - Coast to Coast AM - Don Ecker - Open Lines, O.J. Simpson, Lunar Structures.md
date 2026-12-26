@@ -1852,7 +1852,7 @@ I’m sure they will. I’m sure they will.
 Gonna be a big one … we don’t find her.
 
 [01:34:08] Art Bell:  
-Thank you for the news, sir. There's a there's some breaking news for all of you. That will be a national story. If a three-and-a-half-year-old has been taken from her home in Reno while her mother was taking a shower. Sick. This is really, really a sick, sick society. Sometimes. This will be a follow up to the awful case, of course, in California. And I'm sure it will have national coverage. Really sick. Hi, on the wild card line, you're on the air. Hello.
+Thank you for the news, sir. There's a there's some breaking news for all of you. That will be a national story. If a three-and-a-half-year-old has been taken from her home in Reno while her mother was taking a shower. Sick. This is really, really a sick, sick society. Sometimes. This will be a follow-up to the awful case, of course, in California. And I'm sure it will have national coverage. Really sick. Hi, on the wild card line, you're on the air. Hello.
 
 [01:34:50] Caller 22:  
 Good morning, Art.

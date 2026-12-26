@@ -316,7 +316,7 @@ And there was a woman that was going to take over the studies over there, Univer
 Right.
 
 [00:36:48] Caller 7 (Chipmunk):  
-Are you planning, or have you ever done a follow up on that to find out what she has found out about them, or any more information on it?
+Are you planning, or have you ever done a follow-up on that to find out what she has found out about them, or any more information on it?
 
 [00:36:57] Art Bell:  
 Let's see. What did we do on that? That you know what? I don't remember myself what the end result of that was. I guess it was an ongoing investigation. I guess they never really, you know, they never put the label of solved on that. And to some degree, I guess it's still going on.

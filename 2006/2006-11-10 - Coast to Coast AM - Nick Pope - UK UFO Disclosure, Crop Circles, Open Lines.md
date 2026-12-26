@@ -555,7 +555,7 @@ So I don't know where we go with this, but it may be something through the scien
 All right. In all the years that here's a response from a listener, Lexi in Seattle says, "In defense of New Agers, at least some of us are abductees, and I doubt very much they regard aliens as warm and fuzzy." Well, actually, in fact, many abductees do regard them as warm and fuzzy, and I've had a number of people on the show saying, "Well, their memory, the memory of those many of those who have been abducted, is kind of a screen memory, and they have this memory that they had a good experience, but if you dig a little deeper, you find something else." Any comments?
 
 [01:26:47] Nick Pope:  
-Yes, that could well be the case. Also, you could be dealing with I guess, and it's a well known condition, Stockholm syndrome, where a kidnapped victim, and let's not, you know, be afraid to use that analogy. Feels a bond of some sort with the kidnapper. Well, that's a well-known and proven phenomenon. So it may well apply to the UFO alien contact scenario.
+Yes, that could well be the case. Also, you could be dealing with I guess, and it's a well-known condition, Stockholm syndrome, where a kidnapped victim, and let's not, you know, be afraid to use that analogy. Feels a bond of some sort with the kidnapper. Well, that's a well-known and proven phenomenon. So it may well apply to the UFO alien contact scenario.
 
 [01:27:16] Art Bell:  
 All right. In your years with the Ministry of Defence, Nick, did you give much weight to the abduction phenomena or to the crop circle phenomena or any of the other associated phenomena? I suppose you looked one way or the other at most of them, right?

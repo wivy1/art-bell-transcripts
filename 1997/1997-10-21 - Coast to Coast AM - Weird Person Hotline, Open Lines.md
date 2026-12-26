@@ -2875,7 +2875,7 @@ All right,
 All right, Art.
 
 [02:19:19] Art Bell:  
-That's cool. Thank you very much. Sure, of course, I would interview somebody like that, or a pair of somebody's like that. But I fear for their safety, particularly in view of the fact that there has been no follow up. First-time caller line, no, actually weird line. You're on the air. Hello.
+That's cool. Thank you very much. Sure, of course, I would interview somebody like that, or a pair of somebody's like that. But I fear for their safety, particularly in view of the fact that there has been no follow-up. First-time caller line, no, actually weird line. You're on the air. Hello.
 
 [02:19:39] Caller 24:  
 Well, hello, Art. Let me turn off the radio.

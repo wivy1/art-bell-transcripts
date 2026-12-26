@@ -2132,7 +2132,7 @@ Amazing. I'm basically calling in reference to last night with Major Dames.
 Yes.
 
 [02:53:55] Caller 33:  
-I take position with what all he had to say, and actually, there anything he had to say. There was uncontent of it. There was no original thought there. Everything he said is well known knowledge.
+I take position with what all he had to say, and actually, there anything he had to say. There was uncontent of it. There was no original thought there. Everything he said is well-known knowledge.
 
 [02:54:06] Art Bell:  
 Oh, it is.

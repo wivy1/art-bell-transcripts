@@ -3665,7 +3665,7 @@ Good morning, Art. Bill from Gardnerville.
 Hello, Bill.
 
 [03:10:07] Caller 20 (Bill):  
-One of your most fascinating guests you had was the fellow that had the hole in the earth that apparently went down forever. Is there any follow up on that?
+One of your most fascinating guests you had was the fellow that had the hole in the earth that apparently went down forever. Is there any follow-up on that?
 
 [03:10:14] Art Bell:  
 Mel, yeah, sure there was, and here it is. Mel sent me email and said he was here in the states, and he wanted to come on and give us all an update. He said that he actually he sent me one from Australia first, and then one when he actually got here, and I called Mel, and he was supposed to be on the air that night. And when I called his phone, I couldn't get Mel. And so we're supposed to have an update from Mel. And Mel, if you're out there, come on, buddy. You promised and bailed out on me. So one can only imagine that the forces moved. I mean, my phones are monitored.

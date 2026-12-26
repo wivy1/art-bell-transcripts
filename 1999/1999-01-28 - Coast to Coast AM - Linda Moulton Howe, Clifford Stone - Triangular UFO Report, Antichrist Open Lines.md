@@ -2800,7 +2800,7 @@ Very long without telling us.
 If you knew how much communication I had after that show, you would be shocked. I mean, you honestly would be shocked.
 
 [02:13:20] Caller 21 (Larry):  
-Well, I hope there's some follow up to it, and I think that you know, just demanding from our congressmen, you know, what are they doing if they're testing the way the winds are going and they think they're dumping something mundane on us. Fine, but we want to know about it, and I think that there's enough paper trails out there to where they can't hide something that is documented. When you had people calling in from all of the country with their same stories, that tends to certify, you know what the call what your guest was saying.
+Well, I hope there's some follow-up to it, and I think that you know, just demanding from our congressmen, you know, what are they doing if they're testing the way the winds are going and they think they're dumping something mundane on us. Fine, but we want to know about it, and I think that there's enough paper trails out there to where they can't hide something that is documented. When you had people calling in from all of the country with their same stories, that tends to certify, you know what the call what your guest was saying.
 
 [02:13:47] Art Bell:  
 I know.

@@ -796,7 +796,7 @@ Of the people. Well, first of all, the life review actually tends to occur at th
 Have you ever had an experience yourself?
 
 [00:59:44] Peter Novak:  
-Have I had a near-death experience? Not to my knowledge. Although I am under the impression that an awful lot of people, in the modern age, had have had near death experiences as young children experiencing fevers and whatnot that they don't remember consciously.
+Have I had a near-death experience? Not to my knowledge. Although I am under the impression that an awful lot of people, in the modern age, had have had near-death experiences as young children experiencing fevers and whatnot that they don't remember consciously.
 
 [01:00:06] Art Bell:  
 Well, I remember fevers as a youngster. Most young people go through that, 103, and I began to see things and imagine things. But gee, Peter, you know that seems to me if you're going to count that as an after-death experience, it to me it lessens the.
@@ -2128,7 +2128,7 @@ Disconnection, and detachment.
 That's right.
 
 [02:45:43] Peter Novak:  
-And disrelation. That changes, of course, in the light phase. But what's interesting to me is that the two phases of the near-death experience suggests to me that the mind is in the process of dividing apart. However, you know, the person it's a near death experience they do come back, and I believe that when they come back, the two halves of the mind they were dividing apart they kind of snap back together, kind of like a rubber band that was stretched apart and snaps back. I think that that snap back actually ends up making the mind more whole, more complete, more integrated than it was before, and that increased wholeness, that increased health of the mind after the near-death experience, I believe explains a lot of the psychic abilities and psychic phenomena that people very commonly report after going through a near-death experience.
+And disrelation. That changes, of course, in the light phase. But what's interesting to me is that the two phases of the near-death experience suggests to me that the mind is in the process of dividing apart. However, you know, the person it's a near-death experience they do come back, and I believe that when they come back, the two halves of the mind they were dividing apart they kind of snap back together, kind of like a rubber band that was stretched apart and snaps back. I think that that snap back actually ends up making the mind more whole, more complete, more integrated than it was before, and that increased wholeness, that increased health of the mind after the near-death experience, I believe explains a lot of the psychic abilities and psychic phenomena that people very commonly report after going through a near-death experience.
 
 [02:46:45] Art Bell:  
 Well, that certainly is true.

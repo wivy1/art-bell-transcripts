@@ -3061,7 +3061,7 @@ And I'm kind of nervous. I'm sorry.
 I can tell. That's all right.
 
 [02:58:24] Caller 32:  
-Yeah, I can feel his presence now. When he was younger, he had a near death experience, and it's. I think he, and since he lived, I always thought it was special. But he always said, like you know, his his is not special. He thought that like everybody had the power.
+Yeah, I can feel his presence now. When he was younger, he had a near-death experience, and it's. I think he, and since he lived, I always thought it was special. But he always said, like you know, his his is not special. He thought that like everybody had the power.
 
 [02:58:48] Art Bell:  
 Well, why did you think he was special?

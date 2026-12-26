@@ -1508,7 +1508,7 @@ I'm in Texas, and my name is Mike.
 Okay, Mike.
 
 [02:25:47] Caller 7 (Mike):  
-And I had a question about nine years ago. I had a it wasn't a near death experience. It was sort of like that. But what had happened was I went to a place I don't know where it was, but and I mean it was so it was like you know complete peace and everything that you know you can't experience what I experienced here living while you're alive.
+And I had a question about nine years ago. I had a it wasn't a near-death experience. It was sort of like that. But what had happened was I went to a place I don't know where it was, but and I mean it was so it was like you know complete peace and everything that you know you can't experience what I experienced here living while you're alive.
 
 [02:26:11] J. Timothy Green:  
 Right.

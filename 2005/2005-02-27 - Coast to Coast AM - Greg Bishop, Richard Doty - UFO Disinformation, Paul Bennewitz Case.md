@@ -71,7 +71,7 @@ Yeah. Anyway, my name's John. I'm calling from Aberdeen, Washington.
 Yes, John.
 
 [00:10:45] Caller 2 (John):  
-Yeah, I just wanted to talk about a I think might have been a near death experience my grandson had that was in a car wreck.
+Yeah, I just wanted to talk about a I think might have been a near-death experience my grandson had that was in a car wreck.
 
 [00:10:55] Art Bell:  
 That he had.

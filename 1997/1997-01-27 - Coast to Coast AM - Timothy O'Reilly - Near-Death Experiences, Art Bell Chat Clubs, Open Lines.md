@@ -1492,7 +1492,7 @@ The only difference-
 I'm driving right now.
 
 [02:12:14] Art Bell:  
-I understand. All right, my friend. Thank you very much for the call. Look, the only difference between 1907, with regard to the documentation of the weight loss, and today would be digital scales that are available today. The documentation was quite good then, and there should have been by now all kinds of follow up. Or are we afraid to follow up on this kind of thing? Are we afraid to know what the truth might be? Read the article. I'm telling you, it's on my website now. Glad to share it with you. `www.artbell.com`. `www.artbell.com`. East of the Rockies, you're on the air. Hi.
+I understand. All right, my friend. Thank you very much for the call. Look, the only difference between 1907, with regard to the documentation of the weight loss, and today would be digital scales that are available today. The documentation was quite good then, and there should have been by now all kinds of follow-up. Or are we afraid to follow up on this kind of thing? Are we afraid to know what the truth might be? Read the article. I'm telling you, it's on my website now. Glad to share it with you. `www.artbell.com`. `www.artbell.com`. East of the Rockies, you're on the air. Hi.
 
 [02:13:03] Caller 16 (Susan):  
 Good morning, Art.

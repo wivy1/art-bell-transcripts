@@ -1829,7 +1829,7 @@ Well, I've got them right here on my computer, but.
 Oh, okay. Waiting to be then.
 
 [02:43:17] Caller 7 (Mike):  
-Yeah, right. So, what my question is on the pyramids, primarily this one. I would like a follow up also on the spirits, if it's all right. My father was a mason and gave me what he thought were secrets of masonry, and that was that the pyramids represent a lot of biblical correctness. For instance, there's 144,000 stones in the pyramids, and that these 144,000 stones represent the 144,000 lives that we go through, and that each stone compares to our DNA, and that it, as each life is sealed, the ram, the memories of that life then become raw and become a part of you. Once you have completed your pyramid, then you ascend to the celestial kingdom. He further stated that each corner of the pyramid represents one of the four archangels: Jesus, Michael, Satan, and Lucifer. And on each side, each corner, of course, you have the two sides of everyone. You've got the Christ, the Antichrist, the Lucifer, the Anti-Lucifer.
+Yeah, right. So, what my question is on the pyramids, primarily this one. I would like a follow-up also on the spirits, if it's all right. My father was a mason and gave me what he thought were secrets of masonry, and that was that the pyramids represent a lot of biblical correctness. For instance, there's 144,000 stones in the pyramids, and that these 144,000 stones represent the 144,000 lives that we go through, and that each stone compares to our DNA, and that it, as each life is sealed, the ram, the memories of that life then become raw and become a part of you. Once you have completed your pyramid, then you ascend to the celestial kingdom. He further stated that each corner of the pyramid represents one of the four archangels: Jesus, Michael, Satan, and Lucifer. And on each side, each corner, of course, you have the two sides of everyone. You've got the Christ, the Antichrist, the Lucifer, the Anti-Lucifer.
 
 [02:44:54] Art Bell:  
 Without going too much further, Stuart, does this sound like Masonic secret stuff to you?
@@ -1844,7 +1844,7 @@ Interestingly. There are a number of people who think that NASA has derived some
 I would agree with that 100%.
 
 [02:45:41] Art Bell:  
-Oh, you would? All right. You had a follow up question, sir?
+Oh, you would? All right. You had a follow-up question, sir?
 
 [02:45:44] Caller 7 (Mike):  
 Yes. With respect, well, first of all, to the pyramids, I understand that there are three of them around the world at 120-degree increments, and that they are directly placed over our grid lines.

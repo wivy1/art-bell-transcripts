@@ -567,7 +567,7 @@ And they, one peeled off, and he was speaking on a cellular phone in the backgro
 Was that the only interview the FBI held with you, or did they come back?
 
 [01:15:33] Richard Goss:  
-They came back a second time, and then very little excitement this time. It was just sort of a follow up, and they looked. So
+They came back a second time, and then very little excitement this time. It was just sort of a follow-up, and they looked. So
 
 [01:15:47] Art Bell:  
 Something. It was like something had changed.

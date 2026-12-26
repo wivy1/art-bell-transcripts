@@ -2546,7 +2546,7 @@ Okay.
 And the zip code is 89133.
 
 [02:55:49] Caller 5 (Sharon):  
-Correct. Okay, I'd be very interested in talking with them, and I won't take a lot of time on the air. I had an experience, a near death experience, when I was about thirteen, and was very different from anything that I've heard discussed, and I've never really been able to talk with anyone that's had an experience.
+Correct. Okay, I'd be very interested in talking with them, and I won't take a lot of time on the air. I had an experience, a near-death experience, when I was about thirteen, and was very different from anything that I've heard discussed, and I've never really been able to talk with anyone that's had an experience.
 
 [02:56:07] Art Bell:  
 Okay, different in what respect? We don't have a lot of time. How different?

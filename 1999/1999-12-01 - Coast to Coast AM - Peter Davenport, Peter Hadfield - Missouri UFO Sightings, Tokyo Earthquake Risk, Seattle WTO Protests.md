@@ -2106,7 +2106,7 @@ I haven't heard anybody talk about it, but have you been following the story of 
 Oh yes, yes indeed. In fact, tomorrow night in the first hour, Linda Moulton Howe is going to be talking about that because it'll be happening.
 
 [03:09:10] Caller 21 (Anthony):  
-Oh okay. And then my second question was, you mentioned again that you were going to have a follow up from that doctor who had his dog killed by an alien.
+Oh okay. And then my second question was, you mentioned again that you were going to have a follow-up from that doctor who had his dog killed by an alien.
 
 [03:09:20] Art Bell:  
 December ninth.

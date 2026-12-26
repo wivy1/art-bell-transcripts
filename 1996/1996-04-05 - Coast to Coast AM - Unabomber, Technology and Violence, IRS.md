@@ -1432,7 +1432,7 @@ I'm not exactly sure who you mean. I've had many people on with.
 Well, he said he was going to do an autopsy or something.
 
 [01:47:01] Art Bell:  
-Oh, yes, yes, yes. No follow up. I, I don't know. I don't know what the results are. I don't have any news for you. Have not talked with him since.
+Oh, yes, yes, yes. No follow-up. I, I don't know. I don't know what the results are. I don't have any news for you. Have not talked with him since.
 
 [01:47:11] Caller 25 (Mac):  
 Well, have a happy Easter anyway, then.

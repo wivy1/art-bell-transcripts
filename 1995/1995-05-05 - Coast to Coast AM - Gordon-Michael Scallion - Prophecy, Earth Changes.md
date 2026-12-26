@@ -1639,7 +1639,7 @@ They're afraid to even admit it to themselves. Yes. They can call this in, and t
 Oh, that's fascinating.
 
 [02:31:40] Gordon-Michael Scallion:  
-And that will include the people who are well known futurists as well as novices. Anybody can participate. The more people who participate, the more data that we're going to get.
+And that will include the people who are well-known futurists as well as novices. Anybody can participate. The more people who participate, the more data that we're going to get.
 
 [02:31:51] Art Bell:  
 Well, you say we're all in the same playbook now. Obviously, you've already begun this. How do what you get from that when there is a consensus? How does that seem to compare to what you see?

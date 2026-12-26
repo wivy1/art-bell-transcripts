@@ -776,7 +776,7 @@ No, if your heart has stopped, and doctors are very good at determining if there
 And your colleagues, Doctor, obviously, since you talk about this so much, you must be a topic of conversation among your colleagues. How do they, when you discuss this with them, how do they process this information?
 
 [00:58:02] Jeffrey Long:  
-Well, like other doctors, they really aren't exposed to near-death experience because they're so focused on their medical knowledge, which isn't all bad. They need that to help save lives. But when I talk to my colleagues, if I have a chance to sit down and it's quiet and it's over a supper and they become aware of what I do, by the time you actually start talking to doctors and they lower their initial resistance to near death experience, it's amazing how many doctors are open to this. I haven't had a single doctor yet, after explaining all the details of near-death experience and what happens, not one doctor who's carefully listened to all the evidence believes it's medically explicable.
+Well, like other doctors, they really aren't exposed to near-death experience because they're so focused on their medical knowledge, which isn't all bad. They need that to help save lives. But when I talk to my colleagues, if I have a chance to sit down and it's quiet and it's over a supper and they become aware of what I do, by the time you actually start talking to doctors and they lower their initial resistance to near-death experience, it's amazing how many doctors are open to this. I haven't had a single doctor yet, after explaining all the details of near-death experience and what happens, not one doctor who's carefully listened to all the evidence believes it's medically explicable.
 
 [00:58:38] Jeffrey Long:  
 That's really sat down and listened. So it's really quite rewarding.
@@ -2207,7 +2207,7 @@ Well, that's important, Art, because that understanding that near-death experien
 Are you looking? You mentioned communication. Communication. Well, I do shows with people who do electronic voice phenomena and other things that are very unnerving and not easily cannot easily be explained. And I've been absolutely intrigued with that. How much have you looked at?
 
 [02:47:37] Jeffrey Long:  
-Yeah, very little. I sure don't know a whole. My plate is so full with my very busy full time practice and the you know near death experience, after death communication, out of body experience thing. I just really wouldn't be able to comment much on some of these other phenomena. You know, I've heard of them, of course, and I think they're very important and significant. I'd love to have more time to learn about them, but gosh, Art, I just don't.
+Yeah, very little. I sure don't know a whole. My plate is so full with my very busy full time practice and the you know near-death experience, after death communication, out of body experience thing. I just really wouldn't be able to comment much on some of these other phenomena. You know, I've heard of them, of course, and I think they're very important and significant. I'd love to have more time to learn about them, but gosh, Art, I just don't.
 
 [02:47:59] Art Bell:  
 Right. Okay. What about follow-ups to NDE patients? Five years, eight years, 10 years down from their experience, what do you find?

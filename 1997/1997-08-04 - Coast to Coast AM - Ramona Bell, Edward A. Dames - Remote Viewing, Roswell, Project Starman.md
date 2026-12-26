@@ -521,7 +521,7 @@ And that is the and we put 100 probability that is 100 likelihood on the data th
 Indeed, I recall you were saying that the location was at about 90%.
 
 [00:47:01] Ed Dames:  
-That's right, and we qualify all the data that we put out in reports. We recently worked a follow up report on JonBenet Ramsey murder, as well as the disappearance of a Hollywood screenwriter, Gary DeVore, and we put likelihoods on all of the data. What if a hundred percent likelihood is is is placed most of the time on life or death, whether or not a person is dead or alive? That's fairly easy for us to do fairly quickly.
+That's right, and we qualify all the data that we put out in reports. We recently worked a follow-up report on JonBenet Ramsey murder, as well as the disappearance of a Hollywood screenwriter, Gary DeVore, and we put likelihoods on all of the data. What if a hundred percent likelihood is is is placed most of the time on life or death, whether or not a person is dead or alive? That's fairly easy for us to do fairly quickly.
 
 [00:47:33] Art Bell:  
 There are so many things that a remote viewer could target out there, Ed. How do you wait a minute before we even launch into that aspect of it. Maybe we ought to. I gave a brief explanation which I lifted from your tape. Which, by the way, I should tell everybody, I've got your tape, and it is a remarkably slick, well done production. Ed, congratulations! It's really, really a good tape. Somebody obviously spent a very great deal of time in production. Boy, is it well done.

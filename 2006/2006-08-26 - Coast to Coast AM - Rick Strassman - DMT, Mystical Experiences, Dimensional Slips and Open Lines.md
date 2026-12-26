@@ -858,7 +858,7 @@ My name is Corey. I'm calling from Las Cruces, New Mexico.
 Yes.
 
 [01:26:55] Caller 15 (Corey):  
-I just wanted to, I guess, somebody or just with Dr. Strassman earlier, and just talking about drug induced experiences. I had a pretty crazy. I would almost call it a near death experience, maybe with Salvia divinorum. I guess it's probably lesser known, but
+I just wanted to, I guess, somebody or just with Dr. Strassman earlier, and just talking about drug induced experiences. I had a pretty crazy. I would almost call it a near-death experience, maybe with Salvia divinorum. I guess it's probably lesser known, but
 
 [01:27:14] Art Bell:  
 Well, it's so much lesser known. I've never heard of it. What is it?

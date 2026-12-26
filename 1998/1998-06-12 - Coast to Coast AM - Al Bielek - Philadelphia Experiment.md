@@ -1979,7 +1979,7 @@ Oh my!
 The reason we know this, and this sort of cuts to what Bob Dean has said on your programs in the past with regard to an incident that occurred, I think, sometime back in the 1960s, when allegedly a disc was reported above a missile silo. I think it was somewhere out in Montana, maybe out of Malmstrom Air Force Base.
 
 [02:07:26] Art Bell:  
-This is not allegedly, because I have interviewed the people who were there. Yeah, I have interviewed the people who actually did the report and the follow up investigation. There's nothing alleged about this. Yes, they shut those missiles down.
+This is not allegedly, because I have interviewed the people who were there. Yeah, I have interviewed the people who actually did the report and the follow-up investigation. There's nothing alleged about this. Yes, they shut those missiles down.
 
 [02:07:41] Peter Davenport:  
 I agree, and one of those gentlemen is from up here in Bellevue, Washington, just very across the lake from Seattle. I've met him. He's a very, very, very impressive guy, and when he says something, you just have the impression that he's telling the truth.

@@ -1493,7 +1493,7 @@ And maybe other people have and know something about it. I just have to say, you
 Well, let's try this out. Other than those colleagues of yours that you have worked with, you know, in this procedure, teaching this procedure to or explaining to them, but in the larger medical community, doctor, how are you being received? Or have you published? Have you? I mean, where are you with this?
 
 [01:53:38] Allan L. Botkin:  
-Well, my original study, which describes the technique and has a few cases in it and so on, appeared in the spring 2000 edition of the Journal of Near-Death Studies. And I put it in that journal because of the similarity I believed at the time between after death communications and NDEs or near death experience, I believe that I soon came to believe that they're really essentially the same phenomenon, experienced from you know somewhat different perspectives, of course.
+Well, my original study, which describes the technique and has a few cases in it and so on, appeared in the spring 2000 edition of the Journal of Near-Death Studies. And I put it in that journal because of the similarity I believed at the time between after death communications and NDEs or near-death experience, I believe that I soon came to believe that they're really essentially the same phenomenon, experienced from you know somewhat different perspectives, of course.
 
 [01:54:10] Art Bell:  
 Yes.

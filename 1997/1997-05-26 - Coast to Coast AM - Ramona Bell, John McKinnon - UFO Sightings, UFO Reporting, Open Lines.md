@@ -2987,7 +2987,7 @@ Correct.
 What was the outcome of that? I didn't get to listen to the rest of the program.
 
 [02:37:51] Art Bell:  
-Well, there of course the initial report was on Dreamland, and Peter Davenport came on and explained what he was getting. I had a follow up today that indicated the Palm Beach Sheriff's Department was evacuated due to a halon activation. Completely evacuated within hours of all those sightings. So I have no more for you right now. When I do, it'll be on the air.
+Well, there of course the initial report was on Dreamland, and Peter Davenport came on and explained what he was getting. I had a follow-up today that indicated the Palm Beach Sheriff's Department was evacuated due to a halon activation. Completely evacuated within hours of all those sightings. So I have no more for you right now. When I do, it'll be on the air.
 
 [02:38:18] Caller 42 (Ron):  
 Oh, okay, that's very good. Also, here in Tampa, you were talking about the weather.

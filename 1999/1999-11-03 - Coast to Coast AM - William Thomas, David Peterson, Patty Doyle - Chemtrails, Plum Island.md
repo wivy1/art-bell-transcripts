@@ -417,7 +417,7 @@ I'll tell you that's the appeal I'd try. I mean, I know that you take a risk whe
 Right, and how can he sleep knowing this information and not coming forward with it fully and disclosing everything, you know, apparently has documentation, but this may be a missed opportunity for us.
 
 [00:44:24] Art Bell:  
-All right, David, I want to thank you for coming on the program and giving us this information. If you get any follow up at all, you get to me right away. All right?
+All right, David, I want to thank you for coming on the program and giving us this information. If you get any follow-up at all, you get to me right away. All right?
 
 [00:44:33] David Peterson:  
 Yeah, thanks for having me, Art.

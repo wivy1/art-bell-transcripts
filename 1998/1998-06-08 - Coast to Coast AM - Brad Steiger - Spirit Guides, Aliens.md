@@ -488,7 +488,7 @@ It did freak me out, and I said, especially in three dimensions in a statue. He 
 That's incredible. What do you think that entity wanted? What do you think that its purpose was?
 
 [00:48:44] Brad Steiger:  
-Boy, I've had all kinds of theories presented to me, like checking up on certain little children that were growing. You know, I don't know. It would only be conjecture, but that and then my near death experience when I died at age 11. You know, having those two experiences happen at age five and age 11, you know, just again
+Boy, I've had all kinds of theories presented to me, like checking up on certain little children that were growing. You know, I don't know. It would only be conjecture, but that and then my near-death experience when I died at age 11. You know, having those two experiences happen at age five and age 11, you know, just again
 
 [00:49:11] Art Bell:  
 Set you on a course.

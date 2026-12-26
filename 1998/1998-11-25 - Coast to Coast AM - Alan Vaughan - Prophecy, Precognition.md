@@ -319,7 +319,7 @@ Ah, yes, and I didn't hear it, but of course
 I didn't either.
 
 [00:32:40] Art Bell:  
-I got rather occupied, so I will contact Steven Greer, and we'll see if we can get a follow up.
+I got rather occupied, so I will contact Steven Greer, and we'll see if we can get a follow-up.
 
 [00:32:45] Caller 4:  
 Okay.

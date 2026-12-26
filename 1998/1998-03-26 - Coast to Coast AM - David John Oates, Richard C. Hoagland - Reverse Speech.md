@@ -2574,7 +2574,7 @@ Definitely, definitely not what it means because that's out of. I think that's o
 All right, thank you from Boston. I tend to agree with that. Now, if David does not tell us what we are about to hear, most of us will not hear it. The critics of reverse speech will say, "Well, then that means there's nothing to it." No, it doesn't. No, it does not. The ear takes quite a while to calibrate itself to be able to hear reverse speech. I know that's true. I was a dispatcher for a 911 system, and before they would ever let me sit there and do my job by myself, I spent six weeks with headphones on, just listening to the rapid traffic, radio traffic, before I was able to hear it, and that was all in forward speech, by the way. And there was a requirement that everybody who was going to do that job would do it because your ear simply wasn't calibrated; you could not hear what was being said. After about, well, I don't know, six weeks, maybe into the third or fourth week, all of a sudden the light bulb went on and you began to hear it. So I don't have a problem with David telling us what we are going to hear. Otherwise, it would not work at all. Or very rarely, I do have a problem, as the young lady from Boston said, with being told what the interpretation is of a metaphoric statement, which, in my opinion, to the general public, shouldn't be played anyway. West of the Rockies, you're on the air.
 
 [02:37:53] Caller 8:  
-Yeah. Is anybody doing a follow up about that religious leader who, the phony guy, recently with the Taiwanese?
+Yeah. Is anybody doing a follow-up about that religious leader who, the phony guy, recently with the Taiwanese?
 
 [02:38:01] Art Bell:  
 I don't know if he was a phony guy. God didn't show up on Channel 18.

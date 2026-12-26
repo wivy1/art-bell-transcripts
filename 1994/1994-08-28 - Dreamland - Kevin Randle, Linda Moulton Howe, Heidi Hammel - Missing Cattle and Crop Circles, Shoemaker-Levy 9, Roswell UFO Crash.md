@@ -140,7 +140,7 @@ All right. Well, it would be interesting to know A, how deep they really did go,
 Well, he said that they have found some odd elements like lithium and some other really odd ones, which they're going to have more papers presented in September. But in terms of the identity of the black material, at least according to Heidi, so far they do not know what it is.
 
 [00:15:08] Art Bell:  
-All right, well, Linda, gee, a wonderful report, and I was hoping to get some follow up, and I hope there'll be more on the collisions. I've been fascinated by that.
+All right, well, Linda, gee, a wonderful report, and I was hoping to get some follow-up, and I hope there'll be more on the collisions. I've been fascinated by that.
 
 [00:15:16] Linda Moulton Howe:  
 Right, I plan to talk with her and Dr. Shoemaker again after the September meeting in Baltimore.

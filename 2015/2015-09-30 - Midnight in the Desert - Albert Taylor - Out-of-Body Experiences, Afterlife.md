@@ -333,7 +333,7 @@ Oh no, no! Let me back up.
 Okay,
 
 [00:39:15] Albert Taylor:  
-She was teaching a class at the college, and I and because she had had a near death experience, she was teaching a class on that kind of thing.
+She was teaching a class at the college, and I and because she had had a near-death experience, she was teaching a class on that kind of thing.
 
 [00:39:22] Art Bell:  
 Okay, okay.
@@ -1180,7 +1180,7 @@ It's more intense than a physical experience.
 Really?
 
 [01:53:36] Albert Taylor:  
-But let me share this with you because it's something greater than what you think it is. My a friend of mine had a near death experience. She drowned and on a scuba accident off the coast of Catalina.
+But let me share this with you because it's something greater than what you think it is. My a friend of mine had a near-death experience. She drowned and on a scuba accident off the coast of Catalina.
 
 [01:53:50] Art Bell:  
 Yes.

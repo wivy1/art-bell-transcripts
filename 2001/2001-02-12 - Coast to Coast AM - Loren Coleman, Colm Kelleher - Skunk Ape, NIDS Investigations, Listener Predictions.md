@@ -1943,7 +1943,7 @@ I get the whole program that way.
 It's a good way to do it.
 
 [03:16:26] Caller 9 (Art):  
-All right, now this isn't my prediction, but I've heard this within the last three months. This is from someone who had a near death experience, and they have these meetings up in Salt Lake once a month.
+All right, now this isn't my prediction, but I've heard this within the last three months. This is from someone who had a near-death experience, and they have these meetings up in Salt Lake once a month.
 
 [03:16:35] Art Bell:  
 Yeah.

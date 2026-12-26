@@ -439,7 +439,7 @@ Are you referring to the alien in the freezer story?
 That would be the one.
 
 [00:39:24] Art Bell:  
-Yes, I've heard recently. Yes, there will be a follow up pretty soon. They're going to be coming on the air with some more details that we have not heard yet.
+Yes, I've heard recently. Yes, there will be a follow-up pretty soon. They're going to be coming on the air with some more details that we have not heard yet.
 
 [00:39:33] Caller 4 (Wade):  
 Really?

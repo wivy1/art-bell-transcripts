@@ -364,7 +364,7 @@ Oh yes. Oh yes. Okay.
 Uh huh. And you had a good program. I thought the fellow was real interesting that you had on that night. What I wanted to discuss with you was, and you can stop me when I shouldn't mention something, but we had a here in Modesto a fellow that had a death experience. This was years ago, and if people would like to read about it, they can go on the computer to "Not Afraid to Die." And his name was Jim Sapulvira. He went to a Chester Smith meeting in Stockton when Chester was out of. He was not doing his music. He was doing. Okay,
 
 [00:31:09] Art Bell:  
-Well, what he had was a near death experience, right? Because
+Well, what he had was a near-death experience, right? Because
 
 [00:31:12] Caller 6 (Cat Lady):  
 Thank you. Yes, a near-death experience. Yes, and he wasn't a church goer. In fact, everything that I know about Jim is what he told me first person. It's not third person. But this experience completely changed his life when he went to that service that night, he had a healing there. Threw away his medicine. The doctor thought he was doubling up on his medicine. So to show the doc, to prove to the doctor, that he was that he was not, he agreed to undergo. I guess it's called a catheterization when you go through the groin up into take a picture of your heart.

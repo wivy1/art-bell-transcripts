@@ -536,7 +536,7 @@ This is what neuroscience can't quite explain yet.
 All right. When the brain waves go flat and there's no heartbeat and there's no respiration and the body grows cold, is there, in your estimation, the possibility of anything continuing in terms of what we would think of as consciousness?
 
 [01:01:17] Dennis McKenna:  
-You know, honestly, I can't answer that question, and I don't think any honest anybody who assesses it honestly can say. You know, I mean, you're talking about, you know, consciousness in some form is an energy state, right? It's a stable energy state. It's associated with the brain. It's associated with neuroactivity. It's you know, and you would think that it's dependent on that physical substrate to keep going, right? But just maybe there's a way that it doesn't depend on those things. This is what we don't know, you know, because nobody we've had people who have had near death experiences and they've come back and reported on what happened.
+You know, honestly, I can't answer that question, and I don't think any honest anybody who assesses it honestly can say. You know, I mean, you're talking about, you know, consciousness in some form is an energy state, right? It's a stable energy state. It's associated with the brain. It's associated with neuroactivity. It's you know, and you would think that it's dependent on that physical substrate to keep going, right? But just maybe there's a way that it doesn't depend on those things. This is what we don't know, you know, because nobody we've had people who have had near-death experiences and they've come back and reported on what happened.
 
 [01:02:03] Art Bell:  
 That's right.

@@ -975,7 +975,7 @@ Australia. Yes, sir. Welcome to the program.
 Is that a question about the Bigfoot that the guy found in Michigan?
 
 [02:01:22] Art Bell:  
-Oh yes. Well, that absolutely has not panned out. In order to answer your question bluntly, and that of others who didn't hear the follow up to that, which we did have a couple of weeks ago, it simply hasn't panned out. We've had Linda Moulton Howe. I will tell you straight up, was one of the people in contact with this man, and we got all kinds of excuses and hemming and hawing and everything else, and we just don't. Either one of two things is true, sir. Either after the broadcast, the man changed his mind, or he was full of it all the time. We're not sure which. Could be either one, I suppose.
+Oh yes. Well, that absolutely has not panned out. In order to answer your question bluntly, and that of others who didn't hear the follow-up to that, which we did have a couple of weeks ago, it simply hasn't panned out. We've had Linda Moulton Howe. I will tell you straight up, was one of the people in contact with this man, and we got all kinds of excuses and hemming and hawing and everything else, and we just don't. Either one of two things is true, sir. Either after the broadcast, the man changed his mind, or he was full of it all the time. We're not sure which. Could be either one, I suppose.
 
 [02:02:03] Caller 4:  
 But he had no trace of the samples or anything.
@@ -1515,7 +1515,7 @@ That developed the Fountain of Youth drug.
 Yes.
 
 [02:34:09] Caller 12:  
-Was there any? Did you do any follow up on that, or?
+Was there any? Did you do any follow-up on that, or?
 
 [02:34:12] Art Bell:  
 Yes, secret follow up.

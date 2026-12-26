@@ -797,7 +797,7 @@ I thought that was one of the most fascinating parts of his book. And they were 
 That's right. Now, also many times associated with these conscious things that occur, as we just discussed, there will be a green flash or a flash that will occur, and suddenly you're somewhere else.
 
 [01:08:36] Barbie Taylor:  
-I had not heard of that particular flash of light, especially that color. I certainly heard of people going into light that I had, you know, especially with the near death experiences. But that's interesting. Where did that come from, in terms of the green flash of light?
+I had not heard of that particular flash of light, especially that color. I certainly heard of people going into light that I had, you know, especially with the near-death experiences. But that's interesting. Where did that come from, in terms of the green flash of light?
 
 [01:08:51] Art Bell:  
 He has experienced that. That was one of the, or several of the stories were told, in which people were suddenly in utterly and completely different places, or even more interestingly, in the same place, without the modern buildings there. In other words, as the same area would have been, minus the way things are in the world right now.

@@ -140,7 +140,7 @@ Yes, I would definitely like Barbara to contact me because there's a couple of t
 Oh, really?
 
 [00:27:23] Butch Witkowski:  
-Yes. It's a well known case. Peter Davenport, if you're familiar with him,
+Yes. It's a well-known case. Peter Davenport, if you're familiar with him,
 
 [00:27:33] Art Bell:  
 Of course, yes.

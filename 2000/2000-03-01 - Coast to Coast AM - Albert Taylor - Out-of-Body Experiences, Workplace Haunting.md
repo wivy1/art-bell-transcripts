@@ -1656,7 +1656,7 @@ Time spent with this.
 But again,
 
 [01:40:14] Albert Taylor:  
-Like for instance, when Dannion had his near death experience,
+Like for instance, when Dannion had his near-death experience,
 
 [01:40:17] Art Bell:  
 Yes,

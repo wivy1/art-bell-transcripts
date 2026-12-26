@@ -26,7 +26,7 @@ It's kind of hot here, but still alive.
 Yeah, been a pretty good heat wave, huh?
 
 [00:07:41] Caller 1:  
-Listen, I want to do a follow up on that story you did about the guy that hooked himself up to his lawn furniture and took off with balloons.
+Listen, I want to do a follow-up on that story you did about the guy that hooked himself up to his lawn furniture and took off with balloons.
 
 [00:07:49] Art Bell:  
 Oh yes.

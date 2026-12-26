@@ -2116,7 +2116,7 @@ Oh sure. Yeah. Let's go for it. I'd like to do that. I've had a bit of a chuckle
 Oh yes.
 
 [02:28:53] David John Oates:  
-We will look at that. Sure. Okay. This is a reversal that got me into a lot of trouble in Australia, and I'm playing this because the Australian media have just started to take notice of me again, and I was asked this week to appear on the equivalent of Australia's 60 Minutes, and they're sending a team out in September, I believe, to film. Okay. So that was a great coup for me. And this is the Prime Minister of Australia back in 1987. He just won the election, and this man had a very had quite a dark reputation. He was he's in the Guinness Book of Records as winning the world's beer drinking championships. He was a well known womaniser, confessed to adultery on TV a couple of times, and he actually and so he ran.
+We will look at that. Sure. Okay. This is a reversal that got me into a lot of trouble in Australia, and I'm playing this because the Australian media have just started to take notice of me again, and I was asked this week to appear on the equivalent of Australia's 60 Minutes, and they're sending a team out in September, I believe, to film. Okay. So that was a great coup for me. And this is the Prime Minister of Australia back in 1987. He just won the election, and this man had a very had quite a dark reputation. He was he's in the Guinness Book of Records as winning the world's beer drinking championships. He was a well-known womaniser, confessed to adultery on TV a couple of times, and he actually and so he ran.
 
 [02:29:44] Art Bell:  
 Oh, we've had people in this country do that.

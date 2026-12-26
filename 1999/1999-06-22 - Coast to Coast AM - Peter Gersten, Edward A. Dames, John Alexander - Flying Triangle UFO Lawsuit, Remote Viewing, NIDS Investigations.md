@@ -1973,7 +1973,7 @@ Ignorance is sometimes really bliss.
 Well, sometimes it is.
 
 [02:16:15] Edward A. Dames:  
-It is, and but there's more to the flare than you might think. One or two flares of that magnitude, is- it isn't just the idea of power grids eclipsing or making the Y2K problem moot, at approximately the same time. It is the weather. We're dealing with severe weather as a follow up to this very increased solar activity. Very severe weather, parched earth, a lot of extreme weather effects that will kill a lot of people directly and specifically, indirectly, particularly famine. And I have more to say about that too.
+It is, and but there's more to the flare than you might think. One or two flares of that magnitude, is- it isn't just the idea of power grids eclipsing or making the Y2K problem moot, at approximately the same time. It is the weather. We're dealing with severe weather as a follow-up to this very increased solar activity. Very severe weather, parched earth, a lot of extreme weather effects that will kill a lot of people directly and specifically, indirectly, particularly famine. And I have more to say about that too.
 
 [02:16:56] Art Bell:  
 All right, look, we're already here at the bottom of the hour, so

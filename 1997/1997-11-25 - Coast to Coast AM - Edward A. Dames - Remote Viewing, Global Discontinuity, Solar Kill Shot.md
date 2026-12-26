@@ -416,7 +416,7 @@ I've been following very close. Are you planning on having Robert Morning Sky ba
 Yes. I'll soon. No, no, no.
 
 [00:34:18] Caller 6 (Mark):  
-Soon. Soon. And one more thing. How about Thomas Van Flandern? He made this comment about Hale-Bopp, the third tail, having sodium or ocean water. There was no follow up on that. Very interesting.
+Soon. Soon. And one more thing. How about Thomas Van Flandern? He made this comment about Hale-Bopp, the third tail, having sodium or ocean water. There was no follow-up on that. Very interesting.
 
 [00:34:30] Art Bell:  
 Ah, he will probably come back in conjunction, I would imagine, with Richard Hoagland, who will be on soon.

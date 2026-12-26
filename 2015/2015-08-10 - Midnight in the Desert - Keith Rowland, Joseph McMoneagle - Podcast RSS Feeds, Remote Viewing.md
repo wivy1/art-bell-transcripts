@@ -630,7 +630,7 @@ I agree with that. I have been out of body as a problem solver. In other words, 
 I hope so, Joe. The people that I've talked to about OBEs before, I've always challenged them with this, and that is, as we all know, a lot of people die in their sleep, natural causes. And I always wondered how many people doing OBEs could have possibly, you know, kicked off during the OBE or because of.
 
 [00:52:40] Joseph McMoneagle:  
-I would suspect that there's probably some small percentage that that's happened with, and it's I and I can understand where someone would be very confused if that were to happen, not being able to go back to a body. But that confusion, I think, goes away very rapidly because in the processes of actually dying, you're out of body anyway. I mean, your consciousness leaves the body, and it is introduced into whatever that next phase is going to be, vis a vis the near death experience, or at least part of the near death experience. So it's sort of an introduction to the light. I don't think the light is God anymore. I've had a second near-death experience, and was not allowed to go to the light, but I was allowed to see it. And the problem with that is, in seeing it, I could see it had edges, and unfortunately, my definition of the what God is, God cannot have edges. It's an infinite being. So I had to reorganize my thoughts concerning the light in some of the events of my first near-death experience.
+I would suspect that there's probably some small percentage that that's happened with, and it's I and I can understand where someone would be very confused if that were to happen, not being able to go back to a body. But that confusion, I think, goes away very rapidly because in the processes of actually dying, you're out of body anyway. I mean, your consciousness leaves the body, and it is introduced into whatever that next phase is going to be, vis a vis the near-death experience, or at least part of the near-death experience. So it's sort of an introduction to the light. I don't think the light is God anymore. I've had a second near-death experience, and was not allowed to go to the light, but I was allowed to see it. And the problem with that is, in seeing it, I could see it had edges, and unfortunately, my definition of the what God is, God cannot have edges. It's an infinite being. So I had to reorganize my thoughts concerning the light in some of the events of my first near-death experience.
 
 [00:54:04] Art Bell:  
 Maybe you can help me out with something that really has been driving me nuts. A friend of mine, John Lear, you know that name, I'm sure.
@@ -729,7 +729,7 @@ I mean, were you seeing people in agony?
 I was seeing people in certainly in emotional pain, wanting help because they were grabbing at me and asking for help, and I there was nothing I could do to help them. It's such an individual.
 
 [01:00:45] Art Bell:  
-Joe, not that individual. I've interviewed people with near death experiences who have described. Trust me when I say this. Just about what you're saying. Even the people along the way. All of that. It really was about the same, frankly.
+Joe, not that individual. I've interviewed people with near-death experiences who have described. Trust me when I say this. Just about what you're saying. Even the people along the way. All of that. It really was about the same, frankly.
 
 [01:01:06] Joseph McMoneagle:  
 Yeah, and that in itself is humbling. I mean, you can't come back from that experience and not want to have empathy for others, and understanding for others, especially for those that aren't doing the right thing. It's kind of a funny way of looking at it, but it you start looking at your enemies differently, looking at people you don't like differently, and wishing that there was something you could do for them.
@@ -928,7 +928,7 @@ Yeah. And it turned out that I wound up leaving Vietnam on one of the first Bran
 Yes, oh, I do.
 
 [01:22:02] Joseph McMoneagle:  
-Braniff was pastel colored planes, and the plane I left Vietnam on was bright yellow, and it was called the Freedom Bird, and so that at least came true. Now, I have to tell you that I carried that image of dying in a flash of white light for many years until I had my near death experience in 1970, and
+Braniff was pastel colored planes, and the plane I left Vietnam on was bright yellow, and it was called the Freedom Bird, and so that at least came true. Now, I have to tell you that I carried that image of dying in a flash of white light for many years until I had my near-death experience in 1970, and
 
 [01:22:27] Art Bell:  
 That's probably what it was.
