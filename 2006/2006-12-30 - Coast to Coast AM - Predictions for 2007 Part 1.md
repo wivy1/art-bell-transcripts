@@ -1735,7 +1735,7 @@ Hi, Art. Happy New Year to you, your wife, and your whole family. Glad to have y
 Thank you.
 
 [02:07:08] Caller 39 (Richard):  
-There's been a void in that area of Pahrump. You could see like the pyramid. Everything was like like the Twilight Zone, and now that piece of the puzzle is back in place. Welcome home.
+There's been a void in that area of Pahrump. You could see like the pyramid. Everything was like the Twilight Zone, and now that piece of the puzzle is back in place. Welcome home.
 
 [02:07:23] Art Bell:  
 Thank you.

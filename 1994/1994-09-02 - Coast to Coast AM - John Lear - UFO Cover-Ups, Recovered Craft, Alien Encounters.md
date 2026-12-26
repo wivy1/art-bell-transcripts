@@ -1104,7 +1104,7 @@ All right.
 I was wanting to find out whether it's still being researched or if you've even heard of it.
 
 [01:33:15] Art Bell:  
-Well, of course we've heard of it, John. Any any comments on Blue Book? It was it is no more, or is it now going on below the surface?
+Well, of course we've heard of it, John. Any comments on Blue Book? It was it is no more, or is it now going on below the surface?
 
 [01:33:25] John Lear:  
 It was, it was established in 1948 or '49, and it was brought to a halt in 1969 by the Condon Committee. And what they said is based on all their research: flying saucers did not represent a threat to national security. Now they didn't go as far to say as they didn't exist. What they said was

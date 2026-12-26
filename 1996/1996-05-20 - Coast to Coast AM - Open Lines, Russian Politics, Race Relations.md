@@ -1527,7 +1527,7 @@ I've already answered that. You mistook the question. Nobody said we couldn't. Y
 Answer it.
 
 [01:32:36] Art Bell:  
-Well, let's try another another question. Why is it that you believe the white race is superior?
+Well, let's try another question. Why is it that you believe the white race is superior?
 
 [01:32:42] Caller 24 (Curtis):  
 That's what I Want to know.

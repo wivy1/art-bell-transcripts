@@ -537,7 +537,7 @@ Well, I've also had children that are, look like you and me.
 Are both?
 
 [00:34:52] Joy Gilbert:  
-Yeah. Oh. My genetic material has been used to manufacture other other bodies.
+Yeah. Oh. My genetic material has been used to manufacture other bodies.
 
 [00:35:03] Art Bell:  
 Those that are not human, as you and I are, Joy, those children that you've had in that category. What was the manner of impregnation? Was it clinical?
@@ -1167,7 +1167,7 @@ I don't think it's one one or the other. I think that each of us have an agreed 
 They have told you many things, haven't they? How do you know they're not lying?
 
 [01:05:17] Joy Gilbert:  
-I don't care. I don't think about it on that way. It's more a sense of knowing than a telling. It's not like like we sit in a room and they tell me things. It's as if knowing is just exploded inside my cellular structure. It's literally on a cellular level is how I experience the knowledge that comes through me.
+I don't care. I don't think about it on that way. It's more a sense of knowing than a telling. It's not like we sit in a room and they tell me things. It's as if knowing is just exploded inside my cellular structure. It's literally on a cellular level is how I experience the knowledge that comes through me.
 
 [01:05:41] Art Bell:  
 Well, I remember a Star Trek, Joy.

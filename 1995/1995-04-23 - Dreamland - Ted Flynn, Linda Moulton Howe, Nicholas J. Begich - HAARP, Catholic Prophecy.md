@@ -311,7 +311,7 @@ That basically, the moral state of the world is in the East. It's as bad as in t
 So collectively, we are principally right now a lost world, and that is the reason why some of these things seem to be happening. These are the signs of the times around us.
 
 [00:31:25] Art Bell:  
-And America is the greater violator because of its affluence, because of its its ability to choose its freedom.
+And America is the greater violator because of its affluence, because of its ability to choose its freedom.
 
 [00:31:35] Ted Flynn:  
 Well, you know, America and the West. I don't think you could separate a lot of other places. You know, especially Europe, where you have such a high standard of living. But you know, you speak about things of biblical proportions, like you know, this hail. Nations all through history, if you've looked at Toynbee, who have traced the story of civilizations, the historian Arnold Toynbee. As a nation has reached affluence, it has, by and large, lost its sense of divinity and spirituality because, in its own mind, it doesn't think it needs that because it's become independent through its affluence.

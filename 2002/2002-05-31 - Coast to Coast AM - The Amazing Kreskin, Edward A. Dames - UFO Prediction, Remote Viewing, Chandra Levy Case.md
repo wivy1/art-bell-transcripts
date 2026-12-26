@@ -1687,7 +1687,7 @@ Not anymore. We're all. We're all. We're all of us are in training now. We train
 But isn't that turning down an awful lot of money?
 
 [02:03:10] Edward A. Dames:  
-Yeah, it is our. But you know this. How much money does a person need? I mean, you know, we all have our individual interests as well. Now the individual interests are very different. For instance, my primary hobby is the nature of the soul, and others like Aaron Donahue who is very very professional. His is analytics and exploring other metaphysical and esoteric things. But so we have hobbies of ours. F. M. Bonsall III is on associative remote viewing and other other things.
+Yeah, it is our. But you know this. How much money does a person need? I mean, you know, we all have our individual interests as well. Now the individual interests are very different. For instance, my primary hobby is the nature of the soul, and others like Aaron Donahue who is very very professional. His is analytics and exploring other metaphysical and esoteric things. But so we have hobbies of ours. F. M. Bonsall III is on associative remote viewing and other things.
 
 [02:03:45] Art Bell:  
 Yeah, you certainly have taken your remote viewing abilities down a very different road than the rest of the team. And I don't hear the rest of the team criticizing you. They just, you know, there are inevitable questions when I have these other remote viewers on, and you know they'll ask people ask about you, and they don't criticize you. They really just sort of suggest that they don't look at those things.
@@ -1822,7 +1822,7 @@ No, no, I don't think's going to pull anything with it because what we're seeing
 You know though, Ed, it's it is interesting, Ed, because I think late science news tells us that relatively small objects like asteroids, a high percentage of the time, have companions that are orbiting them. So what he's suggesting is something that mass that magnitude would probably carry with it a lot of stuff.
 
 [02:11:39] Edward A. Dames:  
-Yeah, we're just not picking that up. Art, it's clean. It's clean. It's like radiation. When CIA used to ask us to go and check out a place that they wanted to go into and see how hot it was, and it's the way a remote viewer perceives radiation. You know, there's something dangerous there, but you can't put your finger on it. It's sort of like a green pressure or whatever. Same thing here. When we're not picking up any any physical particles, and and just this big gravitational pressure wave. And on the first question, our instruments now are increasingly sophisticated, so we pick up things we've never seen before, too. A good example is this soft X ray emitter, periodic emitter on Jupiter that you asked us to look at. Oh,
+Yeah, we're just not picking that up. Art, it's clean. It's clean. It's like radiation. When CIA used to ask us to go and check out a place that they wanted to go into and see how hot it was, and it's the way a remote viewer perceives radiation. You know, there's something dangerous there, but you can't put your finger on it. It's sort of like a green pressure or whatever. Same thing here. When we're not picking up any physical particles, and and just this big gravitational pressure wave. And on the first question, our instruments now are increasingly sophisticated, so we pick up things we've never seen before, too. A good example is this soft X ray emitter, periodic emitter on Jupiter that you asked us to look at. Oh,
 
 [02:12:19] Art Bell:  
 Oh yes, yes, yes, yes.

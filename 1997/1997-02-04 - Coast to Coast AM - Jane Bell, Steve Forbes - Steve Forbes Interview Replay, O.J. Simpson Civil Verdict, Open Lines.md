@@ -4587,7 +4587,7 @@ Yes, sir. I was thinking you had a lady on a little while back talking about a d
 Yes.
 
 [03:01:28] Caller 71:  
-Okay. Have they looked into the people that came after, like like the oil riggers? They cleaned all that mess up over there.
+Okay. Have they looked into the people that came after, like the oil riggers? They cleaned all that mess up over there.
 
 [03:01:37] Art Bell:  
 That's right.

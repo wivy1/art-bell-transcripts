@@ -1903,7 +1903,7 @@ Well, the only thing I agree with you so far on academically is your first state
 I understand.
 
 [02:31:48] Art Bell:  
-Then there are other issues: social security, insurance, right, taxes, and I can't really think of any reason why people involved in a same-sex relationship shouldn't be entitled to the same benefits as as everybody else is. But, but, but you're right; the country's not ready.
+Then there are other issues: social security, insurance, right, taxes, and I can't really think of any reason why people involved in a same-sex relationship shouldn't be entitled to the same benefits as everybody else is. But, but, but you're right; the country's not ready.
 
 [02:32:10] Caller 26:  
 Also, also, I want to make a statement about the country's acceptance, and that is, I think, gays should be thankful they live in a country such as ours. God bless this country for the opportunity they give us now, and that is basically we have places where we can go, we have things where we can do as groups, we have nonprofit organizations set up, we have churches, we have all kinds of things that would not be tolerated for a moment.

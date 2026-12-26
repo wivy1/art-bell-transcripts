@@ -333,7 +333,7 @@ You know, you would get an acknowledgement that the object exists at least, but 
 Yeah, I noticed also the president just the other day, without referring to Area 51 by name, said the military facility or secret facility near Groom Lake, and he signed another document holding that as secret.
 
 [00:30:26] Peter Gersten:  
-Yeah, of course they would withhold the documents. National security. It might get some attention in the beginning, and then it would blow over like like it always does.
+Yeah, of course they would withhold the documents. National security. It might get some attention in the beginning, and then it would blow over like it always does.
 
 [00:30:34] Art Bell:  
 Sure. So okay. So how do you most effectively use the time you've got?
@@ -351,7 +351,7 @@ My time won't start until he decides.
 Yeah, but but then what?
 
 [00:30:55] Peter Gersten:  
-If he's going to give me, well, then I'm going to sit down and I'm going to you know speak to some of my associates and I'm going to put out some queries on my website and and and we're going to go forward. We're going to you know like we would in any any kind of case. We would plan strategy. We would decide who we're going to subpoena, when we're going to subpoena them. I would speak to the U.S. attorney and try to do it.
+If he's going to give me, well, then I'm going to sit down and I'm going to you know speak to some of my associates and I'm going to put out some queries on my website and and and we're going to go forward. We're going to you know like we would in any kind of case. We would plan strategy. We would decide who we're going to subpoena, when we're going to subpoena them. I would speak to the U.S. attorney and try to do it.
 
 [00:31:19] Art Bell:  
 What kind of positions would you subpoena?

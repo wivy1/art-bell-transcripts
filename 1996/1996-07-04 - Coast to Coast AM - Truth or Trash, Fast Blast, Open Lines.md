@@ -600,7 +600,7 @@ And I, you know, I never heard it before. I couldn't figure out what was wrong. 
 What kind of a noise? Can you can you make a sound that?
 
 [00:36:26] Caller 13 (Teresa):  
-Like like an explosion type of noise.
+Like an explosion type of noise.
 
 [00:36:28] Art Bell:  
 An explosion.
@@ -2297,7 +2297,7 @@ And you never ended up getting a guest house.
 We did not get a guest house, not yet. But if there's anyone out there,
 
 [01:40:38] Art Bell:  
-So you were trying to be sort of a house guest, like like our friend from the O.J. Simpson trial.
+So you were trying to be sort of a house guest, like our friend from the O.J. Simpson trial.
 
 [01:40:45] Caller 65 (Eric):  
 You're right.

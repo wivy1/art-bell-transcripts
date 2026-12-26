@@ -232,7 +232,7 @@ The other animals were very restless, very nervous. The two the cattle and the h
 Holy smokes!
 
 [00:26:57] Colm Kelleher:  
-The rancher Decided to contact his wife so that he could get another another opinion.
+The rancher Decided to contact his wife so that he could get another opinion.
 
 [00:27:05] Art Bell:  
 Right.

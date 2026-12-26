@@ -983,7 +983,7 @@ That's a point I hadn't considered. You always think up. Most people always thin
 I think actually it's interesting. Max Mueller, who mistranslated a passage, talked about being reincarnated as a cockroach.
 
 [01:04:44] Art Bell:  
-Well, the last survivors, they say. So, when you write about something as as controversial as The Destruction of the Christian Tradition, how do your colleagues respond? What kind of response have you had?
+Well, the last survivors, they say. So, when you write about something as controversial as The Destruction of the Christian Tradition, how do your colleagues respond? What kind of response have you had?
 
 [01:05:03] Rama P. Coomaraswamy:  
 Well, I can tell you that the first edition, which I put out, oh, must be twenty twenty five years ago. I was told by the bishop's associate that they were going to put me under interdict.

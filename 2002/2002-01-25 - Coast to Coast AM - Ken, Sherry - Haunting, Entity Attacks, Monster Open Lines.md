@@ -1756,7 +1756,7 @@ I've been trying to call you for months. We've actually been contacted. It happe
 Who has been contacted?
 
 [01:36:04] Caller 5 (Jason):  
-Me and two friends of mine. The Anunnaki actually communicated with us mentally from three spacecrafts, two silver discs, and one large octagonal. It was gigantic. It flew right above our car, and as it was flying right above our car, it stopped and it hovered. It didn't make any sound, and we all felt our minds being lifted. And as as our minds were being lifted, we could understand what they were trying to say, and I could actually know what my friends were thinking, and that was like the most mind-boggling thing. I could actually, but
+Me and two friends of mine. The Anunnaki actually communicated with us mentally from three spacecrafts, two silver discs, and one large octagonal. It was gigantic. It flew right above our car, and as it was flying right above our car, it stopped and it hovered. It didn't make any sound, and we all felt our minds being lifted. And as our minds were being lifted, we could understand what they were trying to say, and I could actually know what my friends were thinking, and that was like the most mind-boggling thing. I could actually, but
 
 [01:36:37] Art Bell:  
 You were all sharing a mind.
@@ -2274,7 +2274,7 @@ Exactly. Either my antennas or somebody was out there to do something to him. Yo
 Right.
 
 [01:57:33] Caller 9 (Albert):  
-And what I saw are is something that was so incredible that to this day I'm still freaked out over it. I can't understand what I saw, but basically it comes in line with what you guys have been talking about. It's it was like a black figure. It was tall. This thing was tall. It was at least six and a half feet tall, and it was totally black. It seemed like like it just was a figure of a person, but not quite. And again, the same thing, like almost like it had red eyes, and it just stood there and stared back at me. And I said, "God, this must be somebody wearing a disguise or something," you know?
+And what I saw are is something that was so incredible that to this day I'm still freaked out over it. I can't understand what I saw, but basically it comes in line with what you guys have been talking about. It's it was like a black figure. It was tall. This thing was tall. It was at least six and a half feet tall, and it was totally black. It seemed like it just was a figure of a person, but not quite. And again, the same thing, like almost like it had red eyes, and it just stood there and stared back at me. And I said, "God, this must be somebody wearing a disguise or something," you know?
 
 [01:58:18] Art Bell:  
 Right. That the mind tries to make it into something we understand.

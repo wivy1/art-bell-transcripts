@@ -6031,7 +6031,7 @@ And by the way, my daughter, the one that that referred you to the the like, wha
 Oh yes.
 
 [05:52:39] Caller 50:  
-As as to you living in the desert, she assumed that you had like dunebuggies and stuff.
+As to you living in the desert, she assumed that you had like dunebuggies and stuff.
 
 [05:52:46] Caller 50:  
 She laughed. She she quite frankly laughed a lot about the fact that you were going to send this Daryl guy from the TV station home. That's what she was telling all her friends. She says he could kick a toolbox clear across the floor, and he was going to send this guy home.

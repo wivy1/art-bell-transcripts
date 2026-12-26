@@ -1602,7 +1602,7 @@ Now, have you heard of Dr. Robert Eisenman?
 I have. Yes.
 
 [02:08:24] Caller 14:  
-Do you have any any plans on bringing him on the show in the near future?
+Do you have any plans on bringing him on the show in the near future?
 
 [02:08:30] Art Bell:  
 Well, I can certainly put him down if you like.

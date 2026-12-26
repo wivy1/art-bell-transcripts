@@ -2119,7 +2119,7 @@ I don't know where they are.
 Can you put— You, you don't know where they are?
 
 [02:05:31] Caller 27:  
-They're no longer enrolled as, as psychology students, and after that, we have no records.
+They're no longer enrolled as psychology students, and after that, we have no records.
 
 [02:05:37] Art Bell:  
 Oh man, what a story! How many times have you lost time?

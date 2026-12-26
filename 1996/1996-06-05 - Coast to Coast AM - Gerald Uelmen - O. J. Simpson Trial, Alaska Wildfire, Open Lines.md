@@ -83,7 +83,7 @@ Well, it was compelling only if you actually believed that each exhibit came fro
 Professor, you-if you had to do all over again from the day you got the call from Robert Shapiro, would you do it all over again?
 
 [00:11:26] Gerald Uelmen:  
-You bet. I wouldn't hesitate for a moment. As a defense lawyer, you know going in that people will regard you as as some sort of sleaze, and you'll have to put up with a lot of the dislike of your client. It always rubs off on the lawyer. But as a law professor, I realized going in that this is a case we're going to talk about for the next 20 years,
+You bet. I wouldn't hesitate for a moment. As a defense lawyer, you know going in that people will regard you as some sort of sleaze, and you'll have to put up with a lot of the dislike of your client. It always rubs off on the lawyer. But as a law professor, I realized going in that this is a case we're going to talk about for the next 20 years,
 
 [00:12:00] Unknown Speaker 1:  
 True.
@@ -113,7 +113,7 @@ I think we'll have to see who's lying about that. You have to bear in mind that 
 Speaking of reluctance, did your defense team have a terrible time trying to get witnesses to testify because of the you know the public nature of this whole thing? A lot of reluctance.
 
 [00:16:03] Gerald Uelmen:  
-That's one reason I ultimately concluded that the television cameras were a mistake. It really affected the willingness of witnesses to come in and testify for fear of the notoriety that would accompany their testimony, and other witnesses testified like like they were doing a gig. I think when the cameras start to have that impact on what actually is going on in the courtroom, that's the time that the cameras should be put out.
+That's one reason I ultimately concluded that the television cameras were a mistake. It really affected the willingness of witnesses to come in and testify for fear of the notoriety that would accompany their testimony, and other witnesses testified like they were doing a gig. I think when the cameras start to have that impact on what actually is going on in the courtroom, that's the time that the cameras should be put out.
 
 [00:16:36] Art Bell:  
 Well, we've got Court TV, but I've noticed in a lot of high-profile cases since judges have chosen to not allow TV cameras in. Is that a trend that will continue?

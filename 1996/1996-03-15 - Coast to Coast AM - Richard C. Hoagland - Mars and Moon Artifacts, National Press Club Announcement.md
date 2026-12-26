@@ -2166,7 +2166,7 @@ Now, here's what's really interesting, though. There should be no cloud of rocks
 Right.
 
 [02:29:28] Richard C. Hoagland:  
-What caused the rocks in the first place? Why haven't they all disappeared? If Phobos is billions of years old, why are there still rocks floating around it, like like gnats floating around a lamp?
+What caused the rocks in the first place? Why haven't they all disappeared? If Phobos is billions of years old, why are there still rocks floating around it, like gnats floating around a lamp?
 
 [02:29:39] Art Bell:  
 Good question.

@@ -2540,7 +2540,7 @@ He said everyone around Claxton knew about this story of a couple, a black coupl
 Yes.
 
 [02:10:59] Caller 28 (Mike):  
-And we- here's the tricky part, Art. We had to walk across the bridge with our heads down, as as though we had been lynched. And we walked across the bridge all the way across. And then we walked back to the center, and we looked up, and across the road, it was a little hill and a lot of trees, and we just waited, and all at the same time we said, "I see it." We saw her come out of the woods.
+And we- here's the tricky part, Art. We had to walk across the bridge with our heads down, as though we had been lynched. And we walked across the bridge all the way across. And then we walked back to the center, and we looked up, and across the road, it was a little hill and a lot of trees, and we just waited, and all at the same time we said, "I see it." We saw her come out of the woods.
 
 [02:11:31] Art Bell:  
 Her?

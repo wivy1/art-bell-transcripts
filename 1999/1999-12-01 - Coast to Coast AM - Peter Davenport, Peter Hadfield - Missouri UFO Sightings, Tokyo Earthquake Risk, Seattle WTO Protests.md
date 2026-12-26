@@ -341,7 +341,7 @@ Yeah, when it was gone, I remember thinking, "Is this really happening?" I was l
 So you turn to each other and you begin to relate what you saw.
 
 [00:32:31] David Palmer:  
-Well, we was all freaking out. It's like, oh my god! Yes. You know, yeah, we seen it too. I mean, I'm still. I mean, I'm. I've had this tingling feeling ever since it happened. I mean, they don't believe I'm scared, you know, because I'm supposed to be the man. But I mean, it's not a shaking feeling, but it's like a tingling feeling, like like some kind of rush.
+Well, we was all freaking out. It's like, oh my god! Yes. You know, yeah, we seen it too. I mean, I'm still. I mean, I'm. I've had this tingling feeling ever since it happened. I mean, they don't believe I'm scared, you know, because I'm supposed to be the man. But I mean, it's not a shaking feeling, but it's like a tingling feeling, like some kind of rush.
 
 [00:32:52] Art Bell:  
 Could you blink your eyes or move your eyes when you were looking at this, David?

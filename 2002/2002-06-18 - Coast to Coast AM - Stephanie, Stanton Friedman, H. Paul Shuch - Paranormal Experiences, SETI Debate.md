@@ -637,7 +637,7 @@ Yes,
 But but there's been there's been no hello there on this line, fault line since the 1800s.
 
 [00:31:18] Caller 4 (Colin):  
-Yes, that's right. We've had a few tremors here and there, but that's about it until today. Was wondering if the gentleman that predicted this had predicted any any major quake on the on this fault.
+Yes, that's right. We've had a few tremors here and there, but that's about it until today. Was wondering if the gentleman that predicted this had predicted any major quake on the on this fault.
 
 [00:31:31] Art Bell:  
 Well, you know, I hate to be the bearer of bad news. What I would recommend you do is you go back and listen to the program with Gordon-Michael Scallion. And I really don't want to speak his words. And I just want to advise you to go back and listen to that program.

@@ -1635,7 +1635,7 @@ Hi, Art. How are you tonight?
 Fine.
 
 [02:32:32] Caller 17:  
-I heard a call back before Christmas, and I never did hear any, any response to it. But somebody called and said that there was someone that was connected with the present administration that had been shot, like in Texas or somewhere, and it was all hush-hush. It was the financial secretary, or I don't even remember the-
+I heard a call back before Christmas, and I never did hear any response to it. But somebody called and said that there was someone that was connected with the present administration that had been shot, like in Texas or somewhere, and it was all hush-hush. It was the financial secretary, or I don't even remember the-
 
 [02:32:54] Art Bell:  
 I vaguely recall.

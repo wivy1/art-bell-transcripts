@@ -1952,7 +1952,7 @@ Oh, thank you.
 And it should it shows Travis being struck, his arms outstretched with this beam of whatever it was, and you actually and others actually saw Travis fly through the air.
 
 [01:55:14] Mike Rogers:  
-Yeah, as I turned my glance back back towards him, he I caught him like just right, barely after this thing hitting because he was still like lit up, and and he and he was blown backwards. It was like a like an explosion going off in front of him and blew him backwards, and he was flying through the air with his arms outstretched. And I could tell that he was unconscious, flying through the air. There, I mean, he wasn't wiggling his arms like to catch his balance or like that. He was just limp. I mean, he flew through the air like like he wasn't conscious at all. And he landed on the ground without breaking his fall at all. He just landed sort of to one side and mostly on his back, and he just bounced off the ground.
+Yeah, as I turned my glance back back towards him, he I caught him like just right, barely after this thing hitting because he was still like lit up, and and he and he was blown backwards. It was like a like an explosion going off in front of him and blew him backwards, and he was flying through the air with his arms outstretched. And I could tell that he was unconscious, flying through the air. There, I mean, he wasn't wiggling his arms like to catch his balance or like that. He was just limp. I mean, he flew through the air like he wasn't conscious at all. And he landed on the ground without breaking his fall at all. He just landed sort of to one side and mostly on his back, and he just bounced off the ground.
 
 [01:55:53] Art Bell:  
 All right. Well, at this point, you've probably got the engine going, and you're ready to get the hell out of there, I assume.
@@ -2471,7 +2471,7 @@ Where am I? Who the hell are you?
 [02:34:43] Travis Walton:  
 Yeah, where? Yeah, sure. What are these things in here? You know, get me out of here, kind of a basically. It was just babbling, really, but he didn't respond to me. But I thought maybe because of the helmet he was wearing, he couldn't really hear me, or maybe couldn't speak because of that. So when he wanted to take me with him and and and took me by the arm and led me out of there, I went with him. You know, I was only too eager. He took me on down the hallway in the direction I had been going, and to a small room or passage, I, you know, take to be some kind of an airlock thing, to the left, and when we got outside of that, at this point, we were inside of a large room, a huge domed, curved ceiling room. It was very much easier to breathe outside there. The air was much fresher and cooler, and the light was brighter, and it was a lot like sunlight in a way.
 
-Anyway, he took me down the ramp onto floor below, and I tried to look around because there were other other craft, disc-shaped object, large ones inside of here that were sort of different than the one we came out of. But he just hurried me on out of this room, and you know while we were moving quickly, I didn't. I keep trying to ask questions, but he took me down this hallway, out out of this room, down a hallway to another room, and there were some people in there who looked. They were dressed like him,
+Anyway, he took me down the ramp onto floor below, and I tried to look around because there were other craft, disc-shaped object, large ones inside of here that were sort of different than the one we came out of. But he just hurried me on out of this room, and you know while we were moving quickly, I didn't. I keep trying to ask questions, but he took me down this hallway, out out of this room, down a hallway to another room, and there were some people in there who looked. They were dressed like him,
 
 [02:36:41] Art Bell:  
 Right?
@@ -2570,7 +2570,7 @@ Right. Well, even though I didn't hear for almost a day after he'd actually been
 You too have been the vocal ones about this whole incident, but there were several several other guys involved. They took a lie detector test. Except for Dalis, they passed. What have they had to say publicly in all these years?
 
 [02:41:21] Mike Rogers:  
-Well, they exactly the same thing they've always said. Yeah, it's not like like they don't have anything to say whenever they're given the opportunity. They speak freely, but it's just that you know whenever they do these TV things or a radio thing, they don't they only have so much room. Travis and I still live in the same area, and the other guys are all scattered out.
+Well, they exactly the same thing they've always said. Yeah, it's not like they don't have anything to say whenever they're given the opportunity. They speak freely, but it's just that you know whenever they do these TV things or a radio thing, they don't they only have so much room. Travis and I still live in the same area, and the other guys are all scattered out.
 
 [02:41:41] Art Bell:  
 I see.
@@ -3039,7 +3039,7 @@ Yeah, more than once by people that I feel represented, probably a government ag
 All right, Travis. Somebody else wants to know what sense of these creatures, the two types, did you have? Did you have any sense that they were not wanting to harm you? In other words, trying to relax you, or did you think they were demonic, or evil? What sense did you? Well,
 
 [03:14:47] Travis Walton:  
-You know, I guess I would have to describe two separate impressions. One would be the one that I had right when I was encountering them, and the other one would be one that I have now after time to reflect and you know adjust better to the experience, the emotion of it. At the time, the human beings appeared to be rescuers to me, and I was very reassured, you know, by their their by their form, the similarity to myself. And the alien-looking creatures were. It was just so traumatic to me that you know I viewed them at the time as the most monstrous, hideously formidable thing that I'd ever encountered in my life. But now, you know, in looking back, you know, I have to ask this question: What what actual hard evidence do I have to regard these things as, as hostile?
+You know, I guess I would have to describe two separate impressions. One would be the one that I had right when I was encountering them, and the other one would be one that I have now after time to reflect and you know adjust better to the experience, the emotion of it. At the time, the human beings appeared to be rescuers to me, and I was very reassured, you know, by their their by their form, the similarity to myself. And the alien-looking creatures were. It was just so traumatic to me that you know I viewed them at the time as the most monstrous, hideously formidable thing that I'd ever encountered in my life. But now, you know, in looking back, you know, I have to ask this question: What what actual hard evidence do I have to regard these things as hostile?
 
 [03:15:48] Art Bell:  
 Right.

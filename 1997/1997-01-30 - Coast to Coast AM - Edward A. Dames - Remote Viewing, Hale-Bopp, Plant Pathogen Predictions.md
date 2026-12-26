@@ -413,7 +413,7 @@ Then the same thing, the same technology that they used for evil can be turned a
 In other words.
 
 [00:46:03] Ed Dames:  
-In other words, if someone uses it to commit a crime or to discern information to commit a crime, other other remote viewers can very quickly turn the spotlight, so to speak, on who the perpetrator of the crime was.
+In other words, if someone uses it to commit a crime or to discern information to commit a crime, other remote viewers can very quickly turn the spotlight, so to speak, on who the perpetrator of the crime was.
 
 [00:46:17] Art Bell:  
 What if they want to use it for profit?
@@ -425,7 +425,7 @@ It can be done, Art. It can be done. I am not. Look at the position I'm in. This
 I I don't know. I I don't have that answer. I I I I kind of think you're right. In a way, it's going to eventually put you out of business.
 
 [00:46:43] Ed Dames:  
-It's a world without secrets eventually, and not everyone's going to want to commit to learning. Some people will just want want to take the introductory module and say, "Oh my God, it works," and leave it at that. Others will want to do the full blown home study course, the four tapes set, and and move on. And others will want to turn this into a vocation, as as my employees have.
+It's a world without secrets eventually, and not everyone's going to want to commit to learning. Some people will just want want to take the introductory module and say, "Oh my God, it works," and leave it at that. Others will want to do the full blown home study course, the four tapes set, and and move on. And others will want to turn this into a vocation, as my employees have.
 
 [00:47:04] Art Bell:  
 I'm sure all the other remote viewers out there are going. Oh my God, what's he doing?
@@ -736,7 +736,7 @@ Now, luckily, luckily it does not attack phytoplankton in the ocean. Otherwise, 
 Will some survive?
 
 [01:15:02] Ed Dames:  
-Yes, there will be some people survive. So what I, especially in developed countries where we have some wealth, but as as food stocks go down, you're going to find some hard times, and the streets will be increasingly unsafe. Much less products on the shelves, and we're going to need to protect food crops. We're going to need to look at technologies that isolate growing plants from airborne particulate matter. That's not a hard technology to do. Thank goodness, it isn't. It doesn't mean that it has to be closed system.
+Yes, there will be some people survive. So what I, especially in developed countries where we have some wealth, but as food stocks go down, you're going to find some hard times, and the streets will be increasingly unsafe. Much less products on the shelves, and we're going to need to protect food crops. We're going to need to look at technologies that isolate growing plants from airborne particulate matter. That's not a hard technology to do. Thank goodness, it isn't. It doesn't mean that it has to be closed system.
 
 [01:15:38] Art Bell:  
 What are we talking about?

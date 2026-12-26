@@ -649,7 +649,7 @@ Yeah, it's the common it's the commonality that is utterly convincing. And what 
 Is all of this somehow encoded in our DNA?
 
 [01:48:39] Graham Hancock:  
-Well, this is an interesting mystery, and again, I explore this at length in Supernatural, much more at length than we can go into here. And can I just take the opportunity, since we're roughly midway through, just to say that I am, just to remind listeners, I am on a lecture tour. I will be talking tomorrow at the Bodhi Tree in Los Angeles. I'm travelling all over the United States. The details of the tour are on my website, which is `www.grahamhancock.com`. Go to the talks, workshops, and events page, and every every event that I'm doing and the location is listed there. And of course, there's much more details about my book, Supernatural, there as as well.
+Well, this is an interesting mystery, and again, I explore this at length in Supernatural, much more at length than we can go into here. And can I just take the opportunity, since we're roughly midway through, just to say that I am, just to remind listeners, I am on a lecture tour. I will be talking tomorrow at the Bodhi Tree in Los Angeles. I'm travelling all over the United States. The details of the tour are on my website, which is `www.grahamhancock.com`. Go to the talks, workshops, and events page, and every event that I'm doing and the location is listed there. And of course, there's much more details about my book, Supernatural, there as as well.
 
 [01:49:21] Art Bell:  
 Well, we're glad to have you here in the country, and I imagine you're going to do very well on the tour.
@@ -805,7 +805,7 @@ Yes. Well, there's another extremely damaging drug, which is extremely dangerous
 Oh, indeed. Indeed.
 
 [02:13:25] Graham Hancock:  
-What about the motor car? What about the tens of thousands of people who are killed every year on the roads? What about painkillers like like paracetamol, which are entirely legal and yet are responsible for thousands of deaths every year? Take it further. What about you know? What about knives? I mean, people get killed by knives. What about fires? Why aren't fires illegal?
+What about the motor car? What about the tens of thousands of people who are killed every year on the roads? What about painkillers like paracetamol, which are entirely legal and yet are responsible for thousands of deaths every year? Take it further. What about you know? What about knives? I mean, people get killed by knives. What about fires? Why aren't fires illegal?
 
 [02:13:49] Art Bell:  
 But if you just stay in the realm of drugs, Graham, alcohol is—

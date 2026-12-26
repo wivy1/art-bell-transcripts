@@ -951,7 +951,7 @@ And you know what that march of technology is going to be? There's something in 
 And so it seems to.
 
 [01:24:45] Seth Shostak:  
-It does. You keep throwing out those computers every every couple of years. You got to throw out your computer and buy a new one because the technology has marched on. Well, that technology affects what we're doing, and on the basis of this march of technology, you can kind of estimate how many stars you're going to be able to look at, say, 10 years from now or 20 years from now. And it's not going to be another 600 stars. It's going to be 600,000 stars.
+It does. You keep throwing out those computers every couple of years. You got to throw out your computer and buy a new one because the technology has marched on. Well, that technology affects what we're doing, and on the basis of this march of technology, you can kind of estimate how many stars you're going to be able to look at, say, 10 years from now or 20 years from now. And it's not going to be another 600 stars. It's going to be 600,000 stars.
 
 [01:25:08] Art Bell:  
 Wow.
@@ -1919,7 +1919,7 @@ Hello, Dr. Shostak. I'm sorry. Hello. This is actually my name is Lily. This is 
 Ah, okay. That's actually a very good question. Not so much a separate frequency, but there are many people now saying that why are we looking at all in the radio spectrum? It might well not be radio. It might be laser. It might be light. It could be, I guess, even X rays or you know who knows what it might be. It might not be radio, Doctor.
 
 [02:37:14] Seth Shostak:  
-Yeah. Well, Marie, actually, as far as radio goes, by the way, that's really a good point. I mean, we may be just on the wrong channel, as it were, the wrong frequency in the radio. We try to minimize that possibility by checking out as much of the dial as we can. The receivers here cover almost 2,000 million channels for each each star we look at. So we try and cover those bases as best we can. But the other point that well maybe radio isn't where the signal is. I mean that's possible. Radio is pretty good because it's easy to make radio waves and they go right through the gas and dust between the stars. But the SETI Institute also has an optical SETI project, which is to say, looking for flashing laser beams that might be headed our way, that might be deliberately sent our way.
+Yeah. Well, Marie, actually, as far as radio goes, by the way, that's really a good point. I mean, we may be just on the wrong channel, as it were, the wrong frequency in the radio. We try to minimize that possibility by checking out as much of the dial as we can. The receivers here cover almost 2,000 million channels for each star we look at. So we try and cover those bases as best we can. But the other point that well maybe radio isn't where the signal is. I mean that's possible. Radio is pretty good because it's easy to make radio waves and they go right through the gas and dust between the stars. But the SETI Institute also has an optical SETI project, which is to say, looking for flashing laser beams that might be headed our way, that might be deliberately sent our way.
 
 [02:38:00] Art Bell:  
 Where is that taking place, or where will it take place?

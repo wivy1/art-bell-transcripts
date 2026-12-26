@@ -2996,7 +2996,7 @@ Right.
 And for the for I guess for three years, I wound up where I've made less, I pay less taxes, but yet I have more than I had three years ago, and it and there's nothing illegal about it. I mean, I'm claiming all the things, doing everything. It's just that I have professional help. I have people that are saying this is how you do it, and this is what you need to pay and don't pay. And you know, I think it's a
 
 [02:49:03] Art Bell:  
-People can do what they want to do if they think they can claim that it's not constitutional or that they are now citizens of some other sovereign entity and therefore they don't have to and they're not going to pay taxes and they're going to drive on the roads with their trucks. But to hell with taxes. Well, that's fine. But once the IRS gets after you, you're sort of a marked person. And as as you're pointing out, you there are lots of legal ways to do it and to pay less tax or very little tax, and all you've got to do is go get a person who knows what they're doing.
+People can do what they want to do if they think they can claim that it's not constitutional or that they are now citizens of some other sovereign entity and therefore they don't have to and they're not going to pay taxes and they're going to drive on the roads with their trucks. But to hell with taxes. Well, that's fine. But once the IRS gets after you, you're sort of a marked person. And as you're pointing out, you there are lots of legal ways to do it and to pay less tax or very little tax, and all you've got to do is go get a person who knows what they're doing.
 
 [02:49:36] Caller 39 (Kenny):  
 And it's a way of raising yourself in status too. I mean, economically, so that you're better off economically.

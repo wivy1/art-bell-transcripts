@@ -1186,7 +1186,7 @@ Yeah, because I mean, there's no access there. You can describe it, but I want t
 All right, it's something called Vanguard ET contact attempt, and that's coming what in August in North America.
 
 [01:54:28] Edward A. Dames:  
-It is, in fact, if that's successful, and there's every every reason to believe that it should be, after doing this for 20 years, and if that's successful, I'm going to bring back a very prominent person to do the filming, and then I'm going to invite you to be there as a witness too.
+It is, in fact, if that's successful, and there's every reason to believe that it should be, after doing this for 20 years, and if that's successful, I'm going to bring back a very prominent person to do the filming, and then I'm going to invite you to be there as a witness too.
 
 [01:54:45] Art Bell:  
 What exactly is involved?

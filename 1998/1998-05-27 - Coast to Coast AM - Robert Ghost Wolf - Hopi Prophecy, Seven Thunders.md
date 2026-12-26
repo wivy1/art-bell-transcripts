@@ -1802,7 +1802,7 @@ Well, right now where you're at is a very bad place to breathe air.
 Yes,
 
 [02:36:58] Robert Ghost Wolf:  
-And that's not going to go away for a while. And as these volcanoes begin to increase in activity, I mean they're already erupting, but as as they begin to explode and move around, things are going to get very volatile down there, and you're going to see a lot of flooding in around the delta areas because you're going to have that whole Mississippi Valley, that whole Mississippi River is going to be very strongly affected, and so will the Great Lakes, because as as the volcanoes start to increase in their activity, the temperature is going to like really go up. We're already, I mean, the ice is receding at such a rate you can almost watch it.
+And that's not going to go away for a while. And as these volcanoes begin to increase in activity, I mean they're already erupting, but as they begin to explode and move around, things are going to get very volatile down there, and you're going to see a lot of flooding in around the delta areas because you're going to have that whole Mississippi Valley, that whole Mississippi River is going to be very strongly affected, and so will the Great Lakes, because as the volcanoes start to increase in their activity, the temperature is going to like really go up. We're already, I mean, the ice is receding at such a rate you can almost watch it.
 
 [02:37:39] Art Bell:  
 Oh, it's true. You

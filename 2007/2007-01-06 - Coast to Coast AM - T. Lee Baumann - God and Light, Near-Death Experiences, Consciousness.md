@@ -1153,7 +1153,7 @@ Wasn't that the very same council where the whole concept of reincarnation was b
 Yes, I believe that is correct. I think that is the council where they said that any thought of reincarnation was anathema.
 
 [02:06:58] Art Bell:  
-And doesn't that have to do with control? If if you're coming back again and again, then any any control in this lifetime is off the table almost.
+And doesn't that have to do with control? If if you're coming back again and again, then any control in this lifetime is off the table almost.
 
 [02:07:14] T. Lee Baumann:  
 I would have to agree with that. I think people do often try to control religion and our minds by statements, and we have the power as humans to either accept or refute, you know, those type of demands and even creeds, for that matter.

@@ -974,7 +974,7 @@ On KEX.
 Yes, sir.
 
 [01:11:18] Caller 7 (Pat):  
-Yeah, I'm glad I got through, and hope I speak for a few other listeners with my question regarding the JFK Roswell connection. Sure. A question that I have goes to your research into that. I don't know how much you did, but there's obviously been a lot of speculation out there that you find about the potential for a connection there. And it seems like a natural enough thing to wonder about if you accept, you know, a Roswell scenario and something like majestic as as having been real. Wondering if you're going to develop a character. You don't have to give this away if you don't want to, of course. But a character based on Dorothy Kilgallen.
+Yeah, I'm glad I got through, and hope I speak for a few other listeners with my question regarding the JFK Roswell connection. Sure. A question that I have goes to your research into that. I don't know how much you did, but there's obviously been a lot of speculation out there that you find about the potential for a connection there. And it seems like a natural enough thing to wonder about if you accept, you know, a Roswell scenario and something like majestic as having been real. Wondering if you're going to develop a character. You don't have to give this away if you don't want to, of course. But a character based on Dorothy Kilgallen.
 
 [01:11:59] Bryce Zabel:  
 Oh boy!

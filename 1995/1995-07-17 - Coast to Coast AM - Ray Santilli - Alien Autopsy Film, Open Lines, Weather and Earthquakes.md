@@ -811,7 +811,7 @@ Or it might take over completely.
 Yeah, I don't want to see that day actually.
 
 [01:05:00] Art Bell:  
-I do understand. Thank you very much. Boy, that's weird. My sister was a sleepwalker, and it is eerie. I mean, she would get up in the middle of the night and just wander off, or wander around the house like like a ghost in the night. Maybe go into a closet and just stand there. It's really weird, really freaky. And what he just described is also very weird. Time to get the priest.
+I do understand. Thank you very much. Boy, that's weird. My sister was a sleepwalker, and it is eerie. I mean, she would get up in the middle of the night and just wander off, or wander around the house like a ghost in the night. Maybe go into a closet and just stand there. It's really weird, really freaky. And what he just described is also very weird. Time to get the priest.
 
 East of the Rockies, you're on the air. Hello.
 

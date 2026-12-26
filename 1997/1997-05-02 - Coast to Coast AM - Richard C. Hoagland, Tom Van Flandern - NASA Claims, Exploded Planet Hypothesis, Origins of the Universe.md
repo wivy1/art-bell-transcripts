@@ -303,7 +303,7 @@ I was just going to amplify what you were saying before we to pick up on Europa.
 In other words, they just say it doesn't make the cut. And it doesn't
 
 [00:31:21] Tom Van Flandern:  
-Make the cut, so that means the basic doesn't cut anymore. And you get all this inertia buildup. The astronomers who propose an idea like Whipple, and I don't want to slight Whipple here. He's an excellent astronomer, and he is very open-minded. But many of his followers, and the dirty snowball proponents, attach his name to this, and they consider challenging his model as as almost a slight to the man himself, which isn't really reasonable. He's a great astronomer, and his legacy will be what it is, no matter what.
+Make the cut, so that means the basic doesn't cut anymore. And you get all this inertia buildup. The astronomers who propose an idea like Whipple, and I don't want to slight Whipple here. He's an excellent astronomer, and he is very open-minded. But many of his followers, and the dirty snowball proponents, attach his name to this, and they consider challenging his model as almost a slight to the man himself, which isn't really reasonable. He's a great astronomer, and his legacy will be what it is, no matter what.
 
 [00:31:54] Art Bell:  
 All right, let's try and bring this home to the people a little bit, because a lot of people are going to sit out there and they say, who cares whether it's a solid snowball or a bunch of orbiting pieces? Why should we care? What is it or even in the larger picture, science at all? What what? Why should the American people care?

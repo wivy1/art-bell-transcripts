@@ -2525,7 +2525,7 @@ Even you know, even even as schoolchildren, we didn't understand what we were be
 Yes.
 
 [03:14:14] Caller 16 (Marius):  
-Things have changed radically. South Africa is basically the main idea about South Africa is that if you have a thought, you speak it. It's a lot like like America. You are totally allowed to say what you want, as long as you're not going to go right into someone's face and you know tell lies about him or something like that. You are totally free to say what you wish. Also, a very interesting thing that I think you should you know maybe look at at some stage, Art, is to look at all the stories that's been coming out of Africa, especially from the old people, the blacks. There's a lot of stories about weird creatures, about
+Things have changed radically. South Africa is basically the main idea about South Africa is that if you have a thought, you speak it. It's a lot like America. You are totally allowed to say what you want, as long as you're not going to go right into someone's face and you know tell lies about him or something like that. You are totally free to say what you wish. Also, a very interesting thing that I think you should you know maybe look at at some stage, Art, is to look at all the stories that's been coming out of Africa, especially from the old people, the blacks. There's a lot of stories about weird creatures, about
 
 [03:14:55] Art Bell:  
 I know

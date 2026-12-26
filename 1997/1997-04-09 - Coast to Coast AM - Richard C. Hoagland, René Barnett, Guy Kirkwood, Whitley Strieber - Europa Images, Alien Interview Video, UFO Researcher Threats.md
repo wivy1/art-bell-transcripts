@@ -415,7 +415,7 @@ So, in other words, they went and shopped the networks and that sort of thing?
 Yeah, I think they probably did. In any case, that that was not to be. Whether for what reason, I have no idea. I think it would have probably been a very successful special. But and anyone who tries to get television films and books and so forth out in this area knows that it gets special treatment. So goodness only knows why they didn't succeed.
 
 [00:26:56] Whitley Strieber:  
-In any case, I would also like to talk a little bit about the poor people who were there because two of them were quite unique people in the world. It wasn't just an ordinary sort of garden variety group of witnesses like like me. I mean, I don't have any. There's no physical evidence connected with my case, at least not yet. But with the case of Alice Leavy and Jesse Long, they are unique people because their cases are substantiated by remarkable physical evidence.
+In any case, I would also like to talk a little bit about the poor people who were there because two of them were quite unique people in the world. It wasn't just an ordinary sort of garden variety group of witnesses like me. I mean, I don't have any. There's no physical evidence connected with my case, at least not yet. But with the case of Alice Leavy and Jesse Long, they are unique people because their cases are substantiated by remarkable physical evidence.
 
 [00:27:35] Art Bell:  
 What kind of physical evidence?

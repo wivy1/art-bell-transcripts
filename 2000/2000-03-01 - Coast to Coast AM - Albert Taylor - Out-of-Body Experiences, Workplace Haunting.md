@@ -3277,7 +3277,7 @@ Albert, I have had two partial out-of-body experiences. First time was during th
 Right,
 
 [03:21:46] Caller 17 (Leonard):  
-And but it was a stressful time because of the Cuban Missile Crisis. Okay, the second time was 1979. I had had a knee operation. By by this time, I've read a lot of books on out of body experiences. Laveine, Maldoon, the whole no everyone, and I was recuperating at home, and my mother was nursing me back to health from the operation. And again, I had another partial out of body experience, and I felt like I was being smothered, and I yelled. My mother came into the room. Said, "What's wrong?" I said, "I just messed up a good possible out of body experience." Right,
+And but it was a stressful time because of the Cuban Missile Crisis. Okay, the second time was 1979. I had had a knee operation. By this time, I've read a lot of books on out of body experiences. Laveine, Maldoon, the whole no everyone, and I was recuperating at home, and my mother was nursing me back to health from the operation. And again, I had another partial out of body experience, and I felt like I was being smothered, and I yelled. My mother came into the room. Said, "What's wrong?" I said, "I just messed up a good possible out of body experience." Right,
 
 [03:22:25] Albert Taylor:  
 Right.

@@ -230,7 +230,7 @@ Alone, they have huge, they have big teams that they do things. And this person,
 Do you know yet? Are there any recent? I'm sure that Prudence will update us on this. But are there any recent calculations based on these new photographs with regard to the size or the nature of this vehicle?
 
 [00:31:53] Courtney Brown:  
-I was told Prudence is the one who has the closest access to all this information, and I was told that the object truly is large. And based on the evidence of how much gravity it's emitting, how much gravity it has relative to its size, it apparently is hollow. Hollow. Yeah, hollow, and that it is very very large as as spaceships go. You have to remember that our planet is a spaceship, spaceship Earth, and this one's bigger than us.
+I was told Prudence is the one who has the closest access to all this information, and I was told that the object truly is large. And based on the evidence of how much gravity it's emitting, how much gravity it has relative to its size, it apparently is hollow. Hollow. Yeah, hollow, and that it is very very large as spaceships go. You have to remember that our planet is a spaceship, spaceship Earth, and this one's bigger than us.
 
 [00:32:26] Art Bell:  
 In other words, this is larger than
@@ -589,7 +589,7 @@ Yeah.
 They are presently working on decoding it.
 
 [01:00:24] Prudence Calabrese:  
-Right. They they they, last I heard several days ago, they really didn't have a clue as to what what it meant. It didn't fit into any any mathematical formula that they thought of off the tops of their head.
+Right. They they they, last I heard several days ago, they really didn't have a clue as to what what it meant. It didn't fit into any mathematical formula that they thought of off the tops of their head.
 
 [01:00:40] Art Bell:  
 Nevertheless, Prudence, my God, with these photographs and with a signal being received, which does not appear to be ambiguous at all, and with discussion going on at the top of the astronomical community quietly, privately, it is amazing to me that this has been kept quiet until now.
@@ -1006,7 +1006,7 @@ In dealing with that, we all did. Yeah, you bet.
 I bet you did. And so I have a lot of respect for you on that level. And I, you know, it's just a matter of reassuring your listeners on that, I believe. And that's just what I really want to touch base with you guys on.
 
 [01:30:30] Prudence Calabrese:  
-All right. And Jeff, one thing that I'd like to bring up is that there have been rumors that other other people also have some type of confirmation that there is an object out there, and we're hoping that this is going to give them enough courage to, at the very least, pass their information on to someone who's willing to come forward with the information. So
+All right. And Jeff, one thing that I'd like to bring up is that there have been rumors that other people also have some type of confirmation that there is an object out there, and we're hoping that this is going to give them enough courage to, at the very least, pass their information on to someone who's willing to come forward with the information. So
 
 [01:30:56] Caller 1 (Jeff):  
 Yeah, well, if this information is all correct, I think it's a wonderful thing. I really do. I have no fear, and I think people need to be relieved of their fear.

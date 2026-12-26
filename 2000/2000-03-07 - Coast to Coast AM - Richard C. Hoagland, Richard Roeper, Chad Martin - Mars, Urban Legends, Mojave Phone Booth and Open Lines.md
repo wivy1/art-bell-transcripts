@@ -689,7 +689,7 @@ He goes to the hotel with her. He passes out. He wakes up in a bathtub full of i
 Mm-hmm.
 
 [00:42:37] Art Bell:  
-And there's a note next to him saying, "Quick, call 911." and he's had a kidney removed. In other words, it was a kidney sting. And when I first read that, I went, "Oh my god!" Right over the hill in Las Vegas, they're taking kidneys now. And that one has gone around the internet like like a virus.
+And there's a note next to him saying, "Quick, call 911." and he's had a kidney removed. In other words, it was a kidney sting. And when I first read that, I went, "Oh my god!" Right over the hill in Las Vegas, they're taking kidneys now. And that one has gone around the internet like a virus.
 
 [00:43:01] Richard Roeper:  
 That's probably the single most prevalent urban legend that's out there. And this is classic example, Art, of a story that definitely has some foundations in truth. Because you know, oh, you're kidding. Well, there absolutely are some cases of gentlemen, if you will, on business conventions or vacations or whatever, who have been slipped Mickeys by women who have robbed them. Yeah,
@@ -761,7 +761,7 @@ How are we to delineate? Because truth really is stranger than a lot of fiction.
 Yeah, absolutely. I mean, the only thing you can do is is always try to get the person who it occurred to or the first hand witness. You know, the eyewitness. And so often, you know how it goes, and I know your listeners know how it goes. People tell you a story and they claim that it happened to a friend, and then when you ask them, well, what is the name of the friend? And then they say, well, it wasn't really my friend; it was my friend's cousin, hairdresser's best friend's next door neighbor. And you say, will you get that next door neighbor to call me? And they say, I will. I'll get that person to call you. And then of course the story falls apart because you can never actually find the source.
 
 [00:46:26] Art Bell:  
-So in other words, you get a lot as as a columnist for the Chicago Sun-Times and I guess nationally syndicated, you get a lot of that, huh?
+So in other words, you get a lot as a columnist for the Chicago Sun-Times and I guess nationally syndicated, you get a lot of that, huh?
 
 [00:46:35] Richard Roeper:  
 Oh yeah, absolutely. And a lot of times I'll hear from readers who know I write about this stuff, and they'll say, Hey, this has got to be an urgent urban legend. But just as often I hear from people saying, You've got to write about this. You've got to expose this ring of kidney thieves. And I always write back and say, Give me the facts, and I guarantee you, if we have the story that there really is something like this going on, I promise you I'll write about it. But the story always falls apart.

@@ -1127,7 +1127,7 @@ This means that a quantum universe opens up, just the way that quantum universes
 So, boom, we have just with that shot created another universe.
 
 [01:13:08] Michio Kaku:  
-That's right. By going backwards in time and by shooting your parents before you're born, the river of time forks into two rivers, so there are no paradoxes, okay, no paradoxes at all. But this means, of course, the price you have to pay is you have a multiverse, because you can go backwards in time any any number of times, right? And this means that the river of time would fork into many tributaries, and it means you have a multiverse of universes. Now, if you read the scientific literature today, most cosmologists believe in the multiverse idea. Most cosmologists believe that our universe is a bubble coexisting with other bubbles, and that these other bubbles may look just like our bubble, except one quantum difference between our bubble and the next bubble.
+That's right. By going backwards in time and by shooting your parents before you're born, the river of time forks into two rivers, so there are no paradoxes, okay, no paradoxes at all. But this means, of course, the price you have to pay is you have a multiverse, because you can go backwards in time any number of times, right? And this means that the river of time would fork into many tributaries, and it means you have a multiverse of universes. Now, if you read the scientific literature today, most cosmologists believe in the multiverse idea. Most cosmologists believe that our universe is a bubble coexisting with other bubbles, and that these other bubbles may look just like our bubble, except one quantum difference between our bubble and the next bubble.
 
 [01:13:55] Art Bell:  
 Back to quantum.

@@ -1097,7 +1097,7 @@ Right, right. But it's interesting that this past spring, in April, someone-and 
 With what you know about what drives our weather, and what you believe to be going on in the sun and perhaps other sources, what do you see ahead for us?
 
 [01:41:45] James McCanney:  
-Well, weather is hard to predict, and I make certain predictions with reservations. You know, like any any weather prediction, but it seems to be going up without bound, and that's what's scary. mean, that's what is, and of course these meteorological associations are finally saying.
+Well, weather is hard to predict, and I make certain predictions with reservations. You know, like any weather prediction, but it seems to be going up without bound, and that's what's scary. mean, that's what is, and of course these meteorological associations are finally saying.
 
 [01:42:06] Art Bell:  
 Yes.

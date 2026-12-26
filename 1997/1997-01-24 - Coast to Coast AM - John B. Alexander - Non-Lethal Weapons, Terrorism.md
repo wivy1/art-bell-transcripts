@@ -1198,7 +1198,7 @@ All right, I'm not sure the general public understands what the two of you are t
 You got me. Why don't you explain it?
 
 [02:19:55] John B. Alexander:  
-Randi has been putting together. I don't know what it's up to. It started out as a $10,000 challenge to anybody who could produce a psychic event, and I think they're now up in excess of $500,000 with backers that are pledged from other other groups that are supposedly give him will give him the money. The problem is, I have not seen the actual writing for some time. But he had sent he sent me a letter once that said if I just read his book, I'd be saved, and in that he had a copy of the challenge. And the challenge is written in such. I mean, it in of itself is a magician's trick. I mean, it's no win.
+Randi has been putting together. I don't know what it's up to. It started out as a $10,000 challenge to anybody who could produce a psychic event, and I think they're now up in excess of $500,000 with backers that are pledged from other groups that are supposedly give him will give him the money. The problem is, I have not seen the actual writing for some time. But he had sent he sent me a letter once that said if I just read his book, I'd be saved, and in that he had a copy of the challenge. And the challenge is written in such. I mean, it in of itself is a magician's trick. I mean, it's no win.
 
 [02:20:42] Caller 8:  
 I see.

@@ -1804,7 +1804,7 @@ Well, evolution is how we get the new flu strain each year, right?
 That's right, and that's how we get bacterial resistance to antibiotics.
 
 [02:08:41] Art Bell:  
-But what would have to happen? I mean, between the bird flu and the human, I mean, how does that get mixed up suddenly? Any any guesses?
+But what would have to happen? I mean, between the bird flu and the human, I mean, how does that get mixed up suddenly? Any guesses?
 
 [02:08:50] Tess Gerritsen:  
 I would assume it would be in one particular host.

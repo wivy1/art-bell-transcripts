@@ -2236,7 +2236,7 @@ No, no, I'm going to be a shelter manager.
 A shelter manager.
 
 [02:16:20] Caller 17 (Roy):  
-Yeah, and so I'm going to go down and get the briefing, and they will talk to me and tell me how to probably register people who would have to come to the shelter, and you know if there are any other volunteers, we'll charter some, some volunteers, you know, because at this time most people are trying to help with their own families, you know.
+Yeah, and so I'm going to go down and get the briefing, and they will talk to me and tell me how to probably register people who would have to come to the shelter, and you know if there are any other volunteers, we'll charter some volunteers, you know, because at this time most people are trying to help with their own families, you know.
 
 [02:16:41] Art Bell:  
 Roy, I've got to go, but I want to thank you, and we will pray for you.

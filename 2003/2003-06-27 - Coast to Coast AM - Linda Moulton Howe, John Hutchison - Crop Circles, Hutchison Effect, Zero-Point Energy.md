@@ -1936,7 +1936,7 @@ Well, I not right now. It's been proposed to me.
 Yes, something that you would do.
 
 [02:02:30] John Hutchison:  
-Yes, actually, I would do it. I respect the the I respect all beliefs. You know, I don't have anything against any any belief systems, and I highly respect nature. So I keep myself. How can you describe it? Like humanitarian.
+Yes, actually, I would do it. I respect the the I respect all beliefs. You know, I don't have anything against any belief systems, and I highly respect nature. So I keep myself. How can you describe it? Like humanitarian.
 
 [02:02:49] Art Bell:  
 This is the human. Well,

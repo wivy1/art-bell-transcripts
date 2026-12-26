@@ -107,7 +107,7 @@ Yes,
 Urging it not to allow doctor-assisted suicide.
 
 [00:13:07] Malachi Martin:  
-Yes, he did. He did, and in that he was joined by hundreds of organizations and that sort of business proposing the same thing. And by the way, the Clinton administration itself has decided and declared that it itself discourages the idea of any any action on the part of the Supreme Court of the United States favoring doctor-assisted suicide.
+Yes, he did. He did, and in that he was joined by hundreds of organizations and that sort of business proposing the same thing. And by the way, the Clinton administration itself has decided and declared that it itself discourages the idea of any action on the part of the Supreme Court of the United States favoring doctor-assisted suicide.
 
 [00:13:34] Art Bell:  
 How would you, doctor, argue against somebody who would say, "Look, I'm in the last stages of a horrible disease. I'm racked by pain. My life is no longer functional in any way that I can measure or want to measure, and I wish not to suffer out these last few days, and wish to take my own life or have somebody assist me in that process, whatever the case may be." In other words, the argument of "It's my life. Whose life is it anyway?"

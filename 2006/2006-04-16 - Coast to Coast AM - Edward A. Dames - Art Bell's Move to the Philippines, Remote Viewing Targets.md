@@ -1316,7 +1316,7 @@ Oh, exactly. And that operation is scheduled for September.
 Well, see, you can close the deal with something of this magnitude. You know what I mean by close the deal?
 
 [01:36:53] Edward A. Dames:  
-Yes, I do. But it isn't just. This is not just the solution to a mystery. For instance, like like finding Amelia Earhart's remains or her aircraft, that that brings closure to something. This changes the pages of history, because it proves that the French beat Lindbergh by 12 days, and that and even though they would not have been eligible for the Orteig Prize, they really did accomplish a transatlantic mission, and we also recover by recovering the aircraft. We may be lucky enough, depending on the location and degree of degradation, the remains of the crew as well, and return them to the French. So it's a big thing for us. It's our flagship project, and it's a whole lot more fun than finding dead kids.
+Yes, I do. But it isn't just. This is not just the solution to a mystery. For instance, like finding Amelia Earhart's remains or her aircraft, that that brings closure to something. This changes the pages of history, because it proves that the French beat Lindbergh by 12 days, and that and even though they would not have been eligible for the Orteig Prize, they really did accomplish a transatlantic mission, and we also recover by recovering the aircraft. We may be lucky enough, depending on the location and degree of degradation, the remains of the crew as well, and return them to the French. So it's a big thing for us. It's our flagship project, and it's a whole lot more fun than finding dead kids.
 
 [01:37:35] Art Bell:  
 Yeah, I suppose so. I certainly hope that you nail one of these soon, Ed. You really need it.

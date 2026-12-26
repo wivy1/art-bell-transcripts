@@ -58,7 +58,7 @@ Okay, slow down. Let's go back to the white light for a second.
 Right.
 
 [00:04:57] Art Bell:  
-I always understood, maybe falsely, the white light to be a sort of an entrance point, not into your higher self, but into what we think of as a step into heaven or a step into whatever is beyond, either as a transition or a final destination, I don't know. But I always thought of it as as that. And you're saying not not, huh?
+I always understood, maybe falsely, the white light to be a sort of an entrance point, not into your higher self, but into what we think of as a step into heaven or a step into whatever is beyond, either as a transition or a final destination, I don't know. But I always thought of it as that. And you're saying not not, huh?
 
 [00:05:23] Bruce Goldberg:  
 Well, actually, it's the mechanism. For example, I live in Los Angeles. If you come to Los Angeles by airplane, there'll be a nice little escalator you can stand on while you're waiting to go to where your bags are being picked up.
@@ -91,7 +91,7 @@ Well, the Monroe Institute, you understand, Monroe Institute, they're developing
 Understand. No, I meant with respect to your definition of the various levels.
 
 [00:08:28] Bruce Goldberg:  
-Right. Well, they're doing is they're trying to use frequencies to separate the left and right brain, so the actual participant, if you will, the subject, can experience an out of body experience, and in a way that is sort of like preparing them. Indirectly, they're really doing this without really using the terms or the actual specifics, because they don't really promote themselves as as assuring enlightenment or or trying to make that connection, the conscious out of body experience of the COBE, if you will, is a term I coined several years ago. But the what what they're doing is in principle they're doing a regular OBE, out of body experience. All of our dreams are examples of out of body experiences. There, you and your listeners have all had dreams of flying or falling, but not splatting. You know, of course, these these are out of body experience remnants, which of course we know from the research of Krippner and Ullman from Maimonides in Brooklyn many years ago, and currently UCLA, Stanford, and others have also confirmed it, many others. So this is a form of like using the ultimate level of the out of body experience to not only do that, but also there's many other things you can do. One is that you can also, in addition to cleansing or raising your soul's energy, naturally one of the side effects will be increasing your psychic development, and that includes but not limited to progression or seeing into the future.
+Right. Well, they're doing is they're trying to use frequencies to separate the left and right brain, so the actual participant, if you will, the subject, can experience an out of body experience, and in a way that is sort of like preparing them. Indirectly, they're really doing this without really using the terms or the actual specifics, because they don't really promote themselves as assuring enlightenment or or trying to make that connection, the conscious out of body experience of the COBE, if you will, is a term I coined several years ago. But the what what they're doing is in principle they're doing a regular OBE, out of body experience. All of our dreams are examples of out of body experiences. There, you and your listeners have all had dreams of flying or falling, but not splatting. You know, of course, these these are out of body experience remnants, which of course we know from the research of Krippner and Ullman from Maimonides in Brooklyn many years ago, and currently UCLA, Stanford, and others have also confirmed it, many others. So this is a form of like using the ultimate level of the out of body experience to not only do that, but also there's many other things you can do. One is that you can also, in addition to cleansing or raising your soul's energy, naturally one of the side effects will be increasing your psychic development, and that includes but not limited to progression or seeing into the future.
 
 [00:09:42] Art Bell:  
 May I ask you about something?
@@ -141,7 +141,7 @@ But it's not a given that you can do this by just experiencing the normal, even 
 Understood.
 
 [00:11:20] Bruce Goldberg:  
-One of the characteristics and reasons for the paralysis is you're describing, and it's really that's not a good term. Really, I understand it's descriptive. It's really like when people enter into a medium level of hypnosis, very often they'll feel numbness, like like their hand fell asleep or their foot fell asleep.
+One of the characteristics and reasons for the paralysis is you're describing, and it's really that's not a good term. Really, I understand it's descriptive. It's really like when people enter into a medium level of hypnosis, very often they'll feel numbness, like their hand fell asleep or their foot fell asleep.
 
 [00:11:34] Art Bell:  
 Yes.

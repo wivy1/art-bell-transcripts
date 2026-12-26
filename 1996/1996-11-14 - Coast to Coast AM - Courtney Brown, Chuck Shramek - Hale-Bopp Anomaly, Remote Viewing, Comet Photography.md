@@ -521,7 +521,7 @@ Yes, and it's also being coordinated by this larger galactic council. Now I've I
 All right,
 
 [00:56:09] Courtney Brown:  
-That's very clear. There is a large object out there. It apparently is both. It has tunnels in it. It is both technological, artificial, and natural in the sense that it has rock as well as as metal in it. It's humongous. It's absolutely large, and it is apparently moving in an artificial in artificial means. It's not moving like a normal celestial body means. It's under control. It's a vehicle. It's moving, and it's four times the size of the planet Earth. This is a big ET thing. One thing you must say about the ETs that when they decide to put on a show,
+That's very clear. There is a large object out there. It apparently is both. It has tunnels in it. It is both technological, artificial, and natural in the sense that it has rock as well as metal in it. It's humongous. It's absolutely large, and it is apparently moving in an artificial in artificial means. It's not moving like a normal celestial body means. It's under control. It's a vehicle. It's moving, and it's four times the size of the planet Earth. This is a big ET thing. One thing you must say about the ETs that when they decide to put on a show,
 
 [00:56:44] Art Bell:  
 Oh boy,

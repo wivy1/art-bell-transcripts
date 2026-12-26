@@ -1277,7 +1277,7 @@ So my question for Dr. Radin is, what happens when you have two groups that are 
 Well, you have the Middle East. I don't know, Dr. Radin. Any comments?
 
 [02:28:19] Dean Radin:  
-Well, if we were able to visualize the intention itself, I imagine it might look like something like waves or a distortion in the medium in which we live, or something of that sort, like like a disturbance in the force from Star Wars. Ideally, they would cancel each other out, and so nothing would happen. But in the less than ideal case, they might interfere in a constructive way and create havoc. It would not be a pretty sight.
+Well, if we were able to visualize the intention itself, I imagine it might look like something like waves or a distortion in the medium in which we live, or something of that sort, like a disturbance in the force from Star Wars. Ideally, they would cancel each other out, and so nothing would happen. But in the less than ideal case, they might interfere in a constructive way and create havoc. It would not be a pretty sight.
 
 [02:28:52] Art Bell:  
 Yeah, it wouldn't. Well, what's bothered me about this, Doctor, is that those in the world, for example, who really wish us ill and would plow airplanes into buildings or be willing to kill themselves to take some of us out or whatever, have an extremely strong intent. And of course, we're just sort of whistling in the wind here, going along, hoping for no terrorism or no trouble. But the intent on the part of somebody who's willing to give their life for their cause is going to be strength-wise much stronger than ours.

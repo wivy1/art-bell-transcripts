@@ -1687,7 +1687,7 @@ You mean Jupiter?
 Yes.
 
 [02:16:00] Art Bell:  
-Could it be a navigational aid? Well, yeah. Pulsars, pulsars are like like beacons. To be sure, they are. Ed, what about it? Could they?
+Could it be a navigational aid? Well, yeah. Pulsars, pulsars are like beacons. To be sure, they are. Ed, what about it? Could they?
 
 [02:16:13] Edward A. Dames:  
 If I were traveling in time through space, especially parsec distances, galaxy to galaxy or intergalaxy, if you pop out somewhere and you need to know where you are, the I think. I mean, in my limited experience as a human being, that pulsars would be a pretty darn good time reference if somebody else had already, if if you had pulsars in a register somewhere,

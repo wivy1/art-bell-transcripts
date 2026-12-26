@@ -1204,7 +1204,7 @@ Good morning. This is Rittmeister Gerhard in the Bay Area.
 Yes, huh? KSFO.
 
 [01:40:13] Caller 12 (Rittmeister Gerhard):  
-Yes, sir. KSFO, KSRO, and boy, a whole bunch of others out here. You know, this is getting really, really interesting, and it's really funny to hear how people like Charlie squirm and twist and try to stay out of the way of the wind, even though they're up on the roof, you know it's. We talked last night about how we could grow brain for him, like like that mouse was growing an ear for somebody.
+Yes, sir. KSFO, KSRO, and boy, a whole bunch of others out here. You know, this is getting really, really interesting, and it's really funny to hear how people like Charlie squirm and twist and try to stay out of the way of the wind, even though they're up on the roof, you know it's. We talked last night about how we could grow brain for him, like that mouse was growing an ear for somebody.
 
 [01:40:40] Art Bell:  
 Yeah,

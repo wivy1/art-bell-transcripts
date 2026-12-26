@@ -1674,7 +1674,7 @@ If it became known that you were practicing the craft within the police departme
 Oh no, I live. I live in the Midwest. We're Bible Belt here. That would be it.
 
 [01:59:24] Caller 1:  
-I mean, people here are. Well, I don't want to say everybody, but a lot of people here are behind the times. And I hope you don't get a deluge of people calling because you know I don't mean to insult anybody whatsoever, but you know they're they're not as progressive here as as other places.
+I mean, people here are. Well, I don't want to say everybody, but a lot of people here are behind the times. And I hope you don't get a deluge of people calling because you know I don't mean to insult anybody whatsoever, but you know they're they're not as progressive here as other places.
 
 [01:59:45] Art Bell:  
 Or as you might have them be. All right. Well, thank you so much for the call.

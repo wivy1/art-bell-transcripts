@@ -1841,7 +1841,7 @@ And then I'd be getting dressed and taking care of my uniform, looking in the mi
 Dad.
 
 [02:07:32] Caller 19:  
-I mean, dark blue, like like a navy blue.
+I mean, dark blue, like a navy blue.
 
 [02:07:34] Art Bell:  
 Uh huh.

@@ -571,7 +571,7 @@ Just an idea, and I want to ask you one last question before I hang up Art Bell.
 Sure. Sure.
 
 [00:31:41] Caller 4:  
-Okay. You know, like how in different programs, like the Music Awards, they give the Tonys and they give the Emmys for motion pictures. Is there any any kind of a thing that we could write into for an award so we can vote for our favorite talk show radio host?
+Okay. You know, like how in different programs, like the Music Awards, they give the Tonys and they give the Emmys for motion pictures. Is there any kind of a thing that we could write into for an award so we can vote for our favorite talk show radio host?
 
 [00:31:56] Art Bell:  
 Not that I know of, sir. But I appreciate the vote of confidence. Thank you. Ah, it's bad enough that there's a new movie out, Doctor, called Mars Attacks.

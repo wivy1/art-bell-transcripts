@@ -38,7 +38,7 @@ Yes.
 Huh. There was a recent flurry in the last few days when you thought perhaps, or the police thought perhaps, and I guess you that they may have located his remains, his body, but that has turned out to be a dead end. Is that correct?
 
 [00:06:48] Kathy Kramer:  
-Yeah, as as far as we know, we don't have the official reports from the Los Angeles coroner. But as far as we know, it's not my brother because of dental discrepancies.
+Yeah, as far as we know, we don't have the official reports from the Los Angeles coroner. But as far as we know, it's not my brother because of dental discrepancies.
 
 [00:06:59] Art Bell:  
 Okay, and these were remains that were found near the site, I guess, where he made his 911 call.
@@ -244,7 +244,7 @@ I'm aware of the information. It's important for you to understand that when my 
 I understand.
 
 [00:26:39] Edward A. Dames:  
-So, although we may have ideas ourselves, for instance, I really believe that TWA 800 was was was subject to a bomb attack. But when we remove a few, it was a broken piece of the aircraft. When we go into a problem like this, I actually thought, just intuitively, that your brother may have been just taken off and went into hiding somewhere, as as people do occasionally.
+So, although we may have ideas ourselves, for instance, I really believe that TWA 800 was was was subject to a bomb attack. But when we remove a few, it was a broken piece of the aircraft. When we go into a problem like this, I actually thought, just intuitively, that your brother may have been just taken off and went into hiding somewhere, as people do occasionally.
 
 [00:27:04] Art Bell:  
 Yep.
@@ -1609,7 +1609,7 @@ PJ, you're going to have to speak up good and loud for us.
 Sure, Ed. Thanks for coming on, and please keep on coming on because you challenge people to think. I'm Catholic, and there are a couple of Catholic prophecies that say one from Medjugorje, Croatia, and one from Garabandal, Spain, which says there's going to be a major spiritual event in which mankind will feel this change throughout throughout the world and inside of each man, and that there is going to be a permanent sign left either in Garabandal, Spain, where people can come to see this change. And my question is, could this remote viewing that you're seeing of this phenomenal change be the same thing that these visionaries in Medjugorje and Garabandal are predicting?
 
 [02:27:54] Edward A. Dames:  
-I, I am not directly or indirectly familiar with. I know about the events in Medjugorje, but I'm not familiar with the one in Spain. And all I can say is that that is close to anything that I know right now, because I just don't know how to put my finger on this. It is a permanent change. It is immediate. It's felt globally, and that's as good a call as as any.
+I, I am not directly or indirectly familiar with. I know about the events in Medjugorje, but I'm not familiar with the one in Spain. And all I can say is that that is close to anything that I know right now, because I just don't know how to put my finger on this. It is a permanent change. It is immediate. It's felt globally, and that's as good a call as any.
 
 [02:28:18] Art Bell:  
 All right, let me hit you with one close to that, Ed, and that is, biblical scholars would be familiar with the term wormwood, which is something that would poison a substantial portion of the earth, would it be unreasonable to compare your cylindrical object headed toward Earth to wormwood?

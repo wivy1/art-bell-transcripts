@@ -1117,7 +1117,7 @@ Okay. Well, the earthquake did occur.
 Yeah, I'm sure it did.
 
 [01:21:52] Art Bell:  
-You can check check USGS figures, and you'll hear about it. So it is. Any any question for my guests?
+You can check check USGS figures, and you'll hear about it. So it is. Any question for my guests?
 
 [01:22:01] Glenn Campbell:  
 Shoot, anything you want.

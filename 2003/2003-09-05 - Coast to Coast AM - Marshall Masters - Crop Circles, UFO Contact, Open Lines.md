@@ -842,7 +842,7 @@ Yes, really.
 A woman.
 
 [01:01:28] Caller 4:  
-She had. She had a she she was very zaftig, shapely, you know, like like a bombshell figure. With it was at night, but I could make out her figure, and she was wearing a gown like a Stevie Nicks kind of robe-ish gown. She had dark dark hair, long hair, but I could not see her face, and she was flashing a light like like what was on the ship.
+She had. She had a she she was very zaftig, shapely, you know, like like a bombshell figure. With it was at night, but I could make out her figure, and she was wearing a gown like a Stevie Nicks kind of robe-ish gown. She had dark dark hair, long hair, but I could not see her face, and she was flashing a light like what was on the ship.
 
 [01:01:53] Art Bell:  
 So you somehow have you have even resisted the Stevie Nicks of extraterrestrials and walked away from it, right?

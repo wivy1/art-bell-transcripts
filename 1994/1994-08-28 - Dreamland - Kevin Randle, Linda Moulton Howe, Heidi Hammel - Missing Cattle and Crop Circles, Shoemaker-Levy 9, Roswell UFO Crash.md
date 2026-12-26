@@ -1743,7 +1743,7 @@ Yes, I had an encounter with a couple individuals that informed me that they tra
 All right, thank you.
 
 [01:58:51] Kevin Randle:  
-Well, there has been speculation that if you could get near the event horizon of a black hole, you'd pop out in another another dimension or another part of the universe. I've heard that as well. I simply don't have any good answers for that.
+Well, there has been speculation that if you could get near the event horizon of a black hole, you'd pop out in another dimension or another part of the universe. I've heard that as well. I simply don't have any good answers for that.
 
 [01:59:00] Art Bell:  
 All right, first-time caller line. You're on the air with Kevin Randle.

@@ -3326,7 +3326,7 @@ Whatever it was, and basically when I first saw it, I kind of dismissed it as li
 I believe that we are in a meteor shower, but what was described earlier tonight that went between Austin and Dallas did not sound like a meteor shower.
 
 [02:52:35] Caller 58 (Jay):  
-Yeah, this thing that I saw was kind of like it was like four little lights in a row, and they were all equally spaced, and they weren't going very fast, like like a meteor would go.
+Yeah, this thing that I saw was kind of like it was like four little lights in a row, and they were all equally spaced, and they weren't going very fast, like a meteor would go.
 
 [02:52:43] Art Bell:  
 Meteors go fast.

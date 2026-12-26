@@ -1580,7 +1580,7 @@ A man who was one of the scientists that examined the Shroud of Turin.
 Yes.
 
 [02:12:30] Caller 28 (Mike):  
-He gave up his career because he would not debunk it. He was a Jewish man of Jewish faith, and after examining it, he was absolutely convinced that Christ arose from the dead, and he made a documentary and handed it to another gentleman, and it's called the Silent Witness. And if he watches that video, he will have no doubt in his mind that Christ did live and rose from the dead. My question was, what other garment, or or cloth, or any any object can be photographed and, upon developing it, produce nothing but a negative?
+He gave up his career because he would not debunk it. He was a Jewish man of Jewish faith, and after examining it, he was absolutely convinced that Christ arose from the dead, and he made a documentary and handed it to another gentleman, and it's called the Silent Witness. And if he watches that video, he will have no doubt in his mind that Christ did live and rose from the dead. My question was, what other garment, or or cloth, or any object can be photographed and, upon developing it, produce nothing but a negative?
 
 [02:13:06] Art Bell:  
 Well, there remains though much controversy about the Shroud of Turin, does there not?

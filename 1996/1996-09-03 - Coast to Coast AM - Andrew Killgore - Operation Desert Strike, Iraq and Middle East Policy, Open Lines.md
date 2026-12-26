@@ -2072,7 +2072,7 @@ Ah, Montgomery, Alabama. How you doing?
 I am doing, sir. Yes, sir.
 
 [02:32:54] Caller 24:  
-Ah, I don't know if you ever heard. I was listening to your program the other other night when they're talking about aliens and the people of light.
+Ah, I don't know if you ever heard. I was listening to your program the other night when they're talking about aliens and the people of light.
 
 [02:33:03] Art Bell:  
 Yeah, yes. What what is it you got going on in the background there?

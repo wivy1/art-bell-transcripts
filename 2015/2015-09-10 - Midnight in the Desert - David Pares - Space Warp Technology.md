@@ -399,7 +399,7 @@ Right.
 But in both of these instances, these guys are going down in through the freezing level, and popping out. You know, in Bruce's case, a hundred plus miles away, and the only other explanation at this point is we have tremendous amounts of energy. We've got these tripole fields existing within the cloud structures, and these aircraft are being displaced downrange, and Alcubierre's theory parallels the exact statements that were made by Bruce, in particular, of what transpired during this time period, what happened after that, and those other descriptions of the aircraft instruments going offline on that.
 
 [00:42:56] Art Bell:  
-Okay, so in each each case of this, you've described several. I'm sure reports are made, the truth is told, it's considered and probably discounted, discounted, rejected one way or the other. I'm sure.
+Okay, so in each case of this, you've described several. I'm sure reports are made, the truth is told, it's considered and probably discounted, discounted, rejected one way or the other. I'm sure.
 
 [00:43:11] David Pares:  
 Yes, yes, yes, and you know, being a pilot myself, being involved in aviation since I could almost crawl, and being involved in radio and electronics and everything else, I listen to these guys, and know the verification of Bruce, extensive conversations. So the other people could consider this to be anecdotal. However, I didn't. I

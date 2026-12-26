@@ -789,7 +789,7 @@ Yes,
 On Good Friday of 1964, was on the day of the full moon, and it occurred when the Cook Inlet was extremely low tide. The tide varied 35 feet, and it was at the time of day when it was extremely low, and that differential stress probably helped to trigger that quake. It would have happened anyway in a few days or weeks, but the actual extreme tides helped to pick that day. And on that day at Seward, I had a call from a lady who said, "Stick with what you're doing." I was in Seward, and there were no seagulls flying over the waterfront. They all disappeared, and there were rats and mice running around in the streets in the daytime.
 
 [00:52:36] Art Bell:  
-All right, and before people think you've totally lost your mind, there is there's good science behind this. In other words, animals, as as do people, by the way, have a little area. Identify that for us again, if you would. Different animals and humans, I guess, of magnetic influence in their head.
+All right, and before people think you've totally lost your mind, there is there's good science behind this. In other words, animals, as do people, by the way, have a little area. Identify that for us again, if you would. Different animals and humans, I guess, of magnetic influence in their head.
 
 [00:52:52] Jim Berkland:  
 Yes, magnetite is the black sand that's mainly in your gold pan when you're panning for gold?
@@ -1636,7 +1636,7 @@ Yeah. Well, that doesn't happen. You get lurching in weak materials, and of cour
 I look. I saw it could have happened in the last.
 
 [01:51:37] Jim Berkland:  
-But not along the fault. Yeah. It's like like a landslide.
+But not along the fault. Yeah. It's like a landslide.
 
 [01:51:41] Art Bell:  
 Yeah.

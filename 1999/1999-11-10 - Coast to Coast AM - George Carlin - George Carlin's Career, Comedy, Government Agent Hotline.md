@@ -832,7 +832,7 @@ Well, I tell you, a little maybe some of the hype actually is spreading because 
 And you're a government worker.
 
 [01:11:16] Caller 7:  
-Yes, indeed. All right, well, that's just my personal opinion. Doesn't reflect any any facts that I have based on the government. I was out. Well, it's
+Yes, indeed. All right, well, that's just my personal opinion. Doesn't reflect any facts that I have based on the government. I was out. Well, it's
 
 [01:11:24] Art Bell:  
 A hell of a lot. Yeah, but it's a hell of a lot more honest, in my opinion, than what our president said earlier.

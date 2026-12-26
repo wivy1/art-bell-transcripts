@@ -344,7 +344,7 @@ This is Billy, one of the many truck drivers who listen to you every night.
 Yes, sir.
 
 [00:25:27] Caller 5 (Billy):  
-Currently in Georgia, wanted to relay some information I received from friends and family who are active-duty military, and I'm retired military myself. But it seems to be that forces that are East Coast forces normally, you know, they're slated for the Middle East and they're stretched thin over there. Have gotten orders to get into the Pacific just as as quick as possible.
+Currently in Georgia, wanted to relay some information I received from friends and family who are active-duty military, and I'm retired military myself. But it seems to be that forces that are East Coast forces normally, you know, they're slated for the Middle East and they're stretched thin over there. Have gotten orders to get into the Pacific just as quick as possible.
 
 [00:25:51] Art Bell:  
 Oh, really? Massive numbers of troops moving from Europe and elsewhere in this country to Asia.
@@ -1634,7 +1634,7 @@ Really?
 Yes.
 
 [01:38:43] Art Bell:  
-So you have run into a Chinese program emanating from a military base, looking at exactly the same kind of information you're looking at. Any any feeling on how sophisticated their code was compared to what you seem to be doing now.
+So you have run into a Chinese program emanating from a military base, looking at exactly the same kind of information you're looking at. Any feeling on how sophisticated their code was compared to what you seem to be doing now.
 
 [01:39:03] Clif High:  
 It's very difficult to say because bear in mind, of course, all we've really seen is their gathering component. We don't know about their processing component. True, there were clues in the gathering component as to what they were looking for, but no clues as to what they might be doing with it once they had it.

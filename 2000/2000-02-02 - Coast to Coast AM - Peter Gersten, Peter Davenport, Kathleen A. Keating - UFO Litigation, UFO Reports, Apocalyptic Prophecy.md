@@ -45,7 +45,7 @@ Yes. So, what do you think? I mean, all of a sudden, your foot, in a way, is in 
 It's great. I've been asking for a day in court for at least 20 years, and now I have a day in court. I'm hoping that we have a sympathetic judge. I'm hoping that Judge McNamee possibly has some questions of his own for the Department of Defense.
 
 [00:04:26] Art Bell:  
-Incredible, just incredible. I wonder, did you happen to catch the reaction of the other other side, or were they not physically there when the judge ruled that he wanted to hear the arguments?
+Incredible, just incredible. I wonder, did you happen to catch the reaction of the other side, or were they not physically there when the judge ruled that he wanted to hear the arguments?
 
 [00:04:38] Peter Gersten:  
 No, they submitted their request in written papers, stating as as the as the same U.S. attorney did in the Army lawsuit, which was dismissed summarily without argument. They said, "Listen, there's no basis for argument. The facts are clear on its face. Read the papers and dismiss it. Do not give them the opportunity to argue this in court."
@@ -342,7 +342,7 @@ Relative speed.
 Speed. Relatively slow. Certainly, its angular velocity is really all we can discuss. But its angular velocity was considerably less than the angular velocity of an airliner at that altitude, setting up for landing southbound at Sea-Tac Airport.
 
 [00:22:48] Art Bell:  
-Damn, Peter, you never said anything about this before. You know, you should be signing an affidavit, like like I did, and having it notarized.
+Damn, Peter, you never said anything about this before. You know, you should be signing an affidavit, like I did, and having it notarized.
 
 [00:22:55] Peter Davenport:  
 You know, we have so many hundreds of triangles on our website. I'll be signing affidavits until long after the trial. Peter, I hope Peter will consider going to our website, clicking on our database, clicking on triangles, chevrons, and so on, and printing out the list of hundreds. I think we have about three or four or five hundred reports just of triangles on our website, but that is what I saw, and I, like you, have seen the phenomenon with my own eyes. It makes me wonder what the relationship between the few sightings I've had is, and my, I guess, preoccupation with the subject of ufology. I, I am intellectually trapped. I am addicted to this subject. I know that. But going back to the ice circle for a moment, if I may, you know, as we broke at the bottom of the hour, you mentioned, you, you invited the question rhetorically. I know who's going diving after that.
@@ -381,7 +381,7 @@ But you know, there's a little story about that that film that I've heard. I am 
 Really?
 
 [00:24:48] Peter Davenport:  
-Yeah. And apparently he declined it, but he did make a recommendation for another, another actor in the role. It was a gentleman whom I believe he had met in Alaska, with whom he had gone fishing. He was his fishing guide, I believe. Again, I can't confirm this. Up in Alaska, and his name, little known name at the time, was that of James Arness, who of course played the role of Matt Dillon in
+Yeah. And apparently he declined it, but he did make a recommendation for another actor in the role. It was a gentleman whom I believe he had met in Alaska, with whom he had gone fishing. He was his fishing guide, I believe. Again, I can't confirm this. Up in Alaska, and his name, little known name at the time, was that of James Arness, who of course played the role of Matt Dillon in
 
 [00:25:16] Art Bell:  
 Of course
@@ -2667,7 +2667,7 @@ That's fine.
 You know, but I think that we, since we cannot see beyond ourselves, there is definitely someone, God, whatever name you wish to place upon it, and other beings that were here before we were, and that they are here to protect those of us who are truly believers of this God.
 
 [02:39:48] Art Bell:  
-All right, there are a million stories like that, Kathleen. People who have had you know encounters of all sorts that they don't regard at all as as demonic.
+All right, there are a million stories like that, Kathleen. People who have had you know encounters of all sorts that they don't regard at all as demonic.
 
 [02:40:00] Kathleen A. Keating:  
 No, in fact, they come off very positive.

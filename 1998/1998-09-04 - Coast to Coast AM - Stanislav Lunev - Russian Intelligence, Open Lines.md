@@ -2453,7 +2453,7 @@ I don't know. I guess he was trying to make a point, and when I countered him tw
 Well, it's like most people when they get cornered or they, you know, they think it's funny, and it's a shame that it happens like that.
 
 [03:23:49] Art Bell:  
-I'm not an apologist for anybody. I just thought, you know, I was fully aware of the possibility. In fact, I asked Stanislav if he was being used by our intel agencies or by our political right wing in America as a propaganda tool, and he said no, predictably. But then every every question we had an opportunity to answer in that way, he didn't.
+I'm not an apologist for anybody. I just thought, you know, I was fully aware of the possibility. In fact, I asked Stanislav if he was being used by our intel agencies or by our political right wing in America as a propaganda tool, and he said no, predictably. But then every question we had an opportunity to answer in that way, he didn't.
 
 [03:24:17] Caller 23 (Howard):  
 Well, I believe all government officials, no matter what level they're at, they are used for some type of propaganda. Anyhow, we are being used one way or another like that, aren't we?

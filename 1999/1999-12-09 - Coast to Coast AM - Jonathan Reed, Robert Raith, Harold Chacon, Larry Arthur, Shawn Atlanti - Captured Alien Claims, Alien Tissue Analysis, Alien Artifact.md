@@ -1402,7 +1402,7 @@ Well, I could add a couple more things. Sure, I I I do know that Jonathan goes t
 Some paranoia is justified, and with what he's been through.
 
 [01:55:44] Shawn Atlanti:  
-And and he he he mentioned, you know, when he when he got to the lecture hall, and he says, "Well, I hope I don't get shot." And I says, "You're not going to get shot in front of you know all these witnesses, or you know." So I assured him, and you know, just just so people out there think this isn't a big act, you know, when he was on the lecture stand, you know, he was nervous and stressed, and you could see that, you know, although everything came off fine, and you know, afterwards, you know, he says, "Man, is my stomach going?" You know, wow, you know, like those are all like, but those are emotional reactions that are important, though. Okay, to me as as a researcher.
+And and he he he mentioned, you know, when he when he got to the lecture hall, and he says, "Well, I hope I don't get shot." And I says, "You're not going to get shot in front of you know all these witnesses, or you know." So I assured him, and you know, just just so people out there think this isn't a big act, you know, when he was on the lecture stand, you know, he was nervous and stressed, and you could see that, you know, although everything came off fine, and you know, afterwards, you know, he says, "Man, is my stomach going?" You know, wow, you know, like those are all like, but those are emotional reactions that are important, though. Okay, to me as a researcher.
 
 [01:56:20] Art Bell:  
 I understand, and and and these reactions were pretty much shared by the other MUFON members that saw it.
@@ -2544,7 +2544,7 @@ The guy I was staying with, and if you recheck the other program, he was a docto
 Recovering, I guess.
 
 [03:03:30] Jonathan Reed:  
-Yeah. And luckily, it didn't break any any major artery. It didn't. A little bit lower, it would have went right through my collarbone. But
+Yeah. And luckily, it didn't break any major artery. It didn't. A little bit lower, it would have went right through my collarbone. But
 
 [03:03:38] Art Bell:  
 So you've been on the run. Ever since this whole thing began, you've been on the run.

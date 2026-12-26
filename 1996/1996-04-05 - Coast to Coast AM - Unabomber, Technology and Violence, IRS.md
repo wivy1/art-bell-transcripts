@@ -1435,7 +1435,7 @@ Hi, Mr. Bell. This is Billy in Modesto, California.
 Yes, sir.
 
 [01:47:49] Caller 26 (Billy):  
-You know, it just cracks me up hearing someone like, like Brando talking about changing the genetics or whatever he was talking about. I mean, a guy like that, he's got so much money. He's like one of the happiest guys in the world. You know, if we were to go and change his genetics and then. Well, now he's
+You know, it just cracks me up hearing someone like Brando talking about changing the genetics or whatever he was talking about. I mean, a guy like that, he's got so much money. He's like one of the happiest guys in the world. You know, if we were to go and change his genetics and then. Well, now he's
 
 [01:48:08] Art Bell:  
 Had a rather troubled family.

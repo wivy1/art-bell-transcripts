@@ -3814,7 +3814,7 @@ Hi, Balman delivering papers in King County, Washington. Hi, Ma Bell.
 Hi.
 
 [02:59:31] Caller 49:  
-I won't be able to hold over. I have a couple of questions. Number one, Art, we had another shooting in Eastern Washington, reported at Central College, and just a wound in the leg, but somebody discharged another another weapon. We're not proud of that. Ma Bell, two points: the book and your reaction to it, and his frankness therein, as well as did your military career end with Trey? Well, my daughter was asked to leave the Air Force when she became pregnant.
+I won't be able to hold over. I have a couple of questions. Number one, Art, we had another shooting in Eastern Washington, reported at Central College, and just a wound in the leg, but somebody discharged another weapon. We're not proud of that. Ma Bell, two points: the book and your reaction to it, and his frankness therein, as well as did your military career end with Trey? Well, my daughter was asked to leave the Air Force when she became pregnant.
 
 [03:00:09] Art Bell:  
 All right, let's start with the book when you read it, and it is a very frank book. It's true.

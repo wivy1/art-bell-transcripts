@@ -1052,7 +1052,7 @@ Kidding. Yeah, absolutely right.
 Although you also have to imagine, Michael. What about the, what about this question? That each generation, particularly the ones that usher in a new century, probably starts saying exactly this sort of thing, as you approach the millennium.
 
 [01:30:03] Michael Lindemann:  
-You're right. Millennial expectations are... I mean, the human mind is capable of a great deal of fabrication of grandiose suppositions, kind of run off the tongue like like water.
+You're right. Millennial expectations are... I mean, the human mind is capable of a great deal of fabrication of grandiose suppositions, kind of run off the tongue like water.
 
 And I have, you know, I, whenever I make a serious statement like that, I have to back up and say, hey, you know, I could be completely full of it, Art. Let's face it, you know, and none of us should get up on our high horse and say it's going to happen, you know, August 10th, 1995, or any kind of nonsense like that.
 

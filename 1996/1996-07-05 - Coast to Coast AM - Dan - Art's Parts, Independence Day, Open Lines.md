@@ -582,7 +582,7 @@ To which his comment was, "Don't be concerned about it. It won't be damaged. If 
 Okay.
 
 [00:49:06] Dan:  
-And so, but anyway, that was kind of the nature of the beast. Anyway, we arrived right at sunup. The sun was just coming up, and it was obvious that I wasn't at Edwards. I couldn't tell where I was, and to this day I'm not sure where it was. There were a few hangars around, but anyway, I went into into labs and spent about two weeks at a lab facility. that, on my TDY orders, was identified as Edwards.
+And so, but anyway, that was kind of the nature of the beast. Anyway, we arrived right at sunup. The sun was just coming up, and it was obvious that I wasn't at Edwards. I couldn't tell where I was, and to this day I'm not sure where it was. There were a few hangars around, but anyway, I went into labs and spent about two weeks at a lab facility. that, on my TDY orders, was identified as Edwards.
 
 [00:49:34] Art Bell:  
 Okay.

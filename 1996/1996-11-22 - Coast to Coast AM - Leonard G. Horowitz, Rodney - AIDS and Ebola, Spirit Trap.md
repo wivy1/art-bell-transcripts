@@ -1555,7 +1555,7 @@ Right. It would. No, it don't kill them. It just keeps them away. That it's unpl
 Right. Exactly right. And and so you found how did you discover that this was something that would control or or keep in a certain space a spirit?
 
 [01:58:20] Rodney:  
-Last December, I was me and a buddy of mine was sitting around watching Razorbacks play basketball, and my wife and his wife was off in another room and doing doing what I call channeling. They go into a trance, and I always thought they was putting on a little bit, talking other other things, and we'd sit around and make fun of them. But on this particular night, during a break in the game,
+Last December, I was me and a buddy of mine was sitting around watching Razorbacks play basketball, and my wife and his wife was off in another room and doing doing what I call channeling. They go into a trance, and I always thought they was putting on a little bit, talking other things, and we'd sit around and make fun of them. But on this particular night, during a break in the game,
 
 [01:58:46] Art Bell:  
 You made fun of your wife.

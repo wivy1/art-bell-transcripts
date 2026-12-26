@@ -2204,7 +2204,7 @@ Do you worry that? Do you believe that we are on substantially the right path or
 Well, as far as our knowledge is concerned, if it's good science, it's substantially the right path. What we do with that knowledge, how we act on it-that's quite a different matter. We sometimes take our best knowledge and totally go in the wrong direction, like when we take our greatest inventions and turn them into war machines.
 
 [02:34:41] Art Bell:  
-Yes, well every every new leap in science provides us with another opportunity to do good or to do bad. Exactly. And where you're talking about taking us, are those opportunities both of them also present?
+Yes, well every new leap in science provides us with another opportunity to do good or to do bad. Exactly. And where you're talking about taking us, are those opportunities both of them also present?
 
 [02:34:59] Edgar Mitchell:  
 I think so. There's always there's always the present the opportunity to use your knowledge and your power and your capability for selfish self serving purposes as opposed to the greater good. I'm hoping that we start to learn to use things for the greater good, and recognize that we don't need to be so selfish, egocentric, materialistic as we have tended to be in the past. That's a tough one.

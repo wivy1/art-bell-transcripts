@@ -581,7 +581,7 @@ Okay, all right, so in you go. They sweat you, I'm sure, for your buddies' names
 Yep. Ended up doing 60 days in jail and five years probation.
 
 [00:41:24] Art Bell:  
-God, five years probation, and that brings another another thing to mind.
+God, five years probation, and that brings another thing to mind.
 
 [00:41:27] Michael Marcum:  
 Well, I mean, if it's a Class C felony, what's just cause the value of them? So.

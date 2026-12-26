@@ -595,7 +595,7 @@ Right.
 You have to presume a large number did not, and that might tell something about our odds. I mean, is it one in five that gets in, and four four four or five blowing themselves up? Well, they
 
 [00:48:41] Phillip H. Krapf:  
-Didn't give they didn't give me any any figures like that, but they did say I think, if I remember, and it's in the book. If I remember, there's about 200 species right now that are currently isolated, who have the capability of going into space. If I recall, I'd have to go back and look at my notes.
+Didn't give they didn't give me any figures like that, but they did say I think, if I remember, and it's in the book. If I remember, there's about 200 species right now that are currently isolated, who have the capability of going into space. If I recall, I'd have to go back and look at my notes.
 
 [00:49:02] Art Bell:  
 Maybe quarantined would be a good word.
@@ -685,7 +685,7 @@ Just no. I'm not sure they would. They would actually leave because I think they
 They'd make the executive.
 
 [00:55:50] Phillip H. Krapf:  
-I think they would stop. I would think they would stop any contact with us, and they would just give up on any any effort to establish diplomatic relations because they wouldn't want them at this point. Just like India and Pakistan, I don't know. I don't presume they have diplomatic relations. I'm just guessing. I don't remember reading about it in the paper, but I would just guess they're just at loggerheads and they simply are not talking.
+I think they would stop. I would think they would stop any contact with us, and they would just give up on any effort to establish diplomatic relations because they wouldn't want them at this point. Just like India and Pakistan, I don't know. I don't presume they have diplomatic relations. I'm just guessing. I don't remember reading about it in the paper, but I would just guess they're just at loggerheads and they simply are not talking.
 
 [00:56:12] Art Bell:  
 Right.
@@ -2345,7 +2345,7 @@ I think it was during the Lazar encounter.
 Yeah, Wagon Hut did have it, but I believe now, if my information is correct, it might be Sandia Security that has it now.
 
 [02:23:53] Art Bell:  
-Well, whoever it is, someone sent me a. Someone went to Area 51. That too is on my website. A fellow took a trip up there. I mean, like a couple of weeks ago, I think, and you know, he was met with a helicopter, and he got pictures, and he got out with the pictures, and but this helicopter came right up in front of him, like, like a mad dog. You you can't go up in there.
+Well, whoever it is, someone sent me a. Someone went to Area 51. That too is on my website. A fellow took a trip up there. I mean, like a couple of weeks ago, I think, and you know, he was met with a helicopter, and he got pictures, and he got out with the pictures, and but this helicopter came right up in front of him, like a mad dog. You you can't go up in there.
 
 [02:24:14] Caller 22:  
 Yeah, we used to play games with security from time to time.

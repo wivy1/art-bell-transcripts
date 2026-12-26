@@ -960,7 +960,7 @@ Any individual. I believe in that. Any individual.
 Whoa, slow down. Are you saying that you would have Rumsfeld actually tell a head of state that he'd be assassinated if he keeps doing this?
 
 [00:53:59] Harvey Wasserman:  
-If any any individual, you know, military or political, that launches a nuclear attack, is a has committed a crime against humanity, and they have to they they should be made to stand trial at an international court. They're no better than Osama bin Laden or any other you know terrorist.
+If any individual, you know, military or political, that launches a nuclear attack, is a has committed a crime against humanity, and they have to they they should be made to stand trial at an international court. They're no better than Osama bin Laden or any other you know terrorist.
 
 [00:54:19] Art Bell:  
 That's the message you'd send then.
@@ -1632,7 +1632,7 @@ I didn't see it, but I know what you're talking about. These wind machines are j
 Well, what do you think is the key that will force this? I mean, right now the nuclear plants are cranking away and getting close to disaster several times, as you pointed out, and none of this is changing. And England, yes, they're moving, and other countries are moving, but we're really, as a matter of fact, you know, Harvey, a lot of the smaller windmill companies, wind companies that produce smaller turbines. They're going broke.
 
 [01:43:31] Harvey Wasserman:  
-Yeah, well, it's you know it's corporate. Actually, the big conflict inside the wind industry now is how corporate it's going. I mean, you've got four big producers in Denmark making wind machines. You've got two big utilities in the United States that are pushing them very hard: American Electric Power, based in Columbus, Ohio, where I live, and Florida Power and Light, of all people, from the south. But the industry is really becoming a very large player, and you will see in the next few years that it's actually going to start lobbying. You are going to see wind wind money buying Congress people, just like like the oil industry has done. And it is a well, right now there are nine ten thousand people working in the wind industry in Denmark alone, and it's a ten billion dollar year industry in the United States.
+Yeah, well, it's you know it's corporate. Actually, the big conflict inside the wind industry now is how corporate it's going. I mean, you've got four big producers in Denmark making wind machines. You've got two big utilities in the United States that are pushing them very hard: American Electric Power, based in Columbus, Ohio, where I live, and Florida Power and Light, of all people, from the south. But the industry is really becoming a very large player, and you will see in the next few years that it's actually going to start lobbying. You are going to see wind wind money buying Congress people, just like the oil industry has done. And it is a well, right now there are nine ten thousand people working in the wind industry in Denmark alone, and it's a ten billion dollar year industry in the United States.
 
 [01:44:16] Art Bell:  
 Yeah, but if you here here in this country, if you're talking about buying congressmen or senators, wind is nowhere close to being able to come up with the kind of money that oil can. I mean, I just you know, I mean that is the reality. I mean, you're

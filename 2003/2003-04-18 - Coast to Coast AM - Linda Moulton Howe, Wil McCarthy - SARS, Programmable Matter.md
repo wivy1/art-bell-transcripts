@@ -1302,7 +1302,7 @@ That's one of the coins of the realm. Yeah, there are other ones. There are thin
 Yeah.
 
 [02:02:45] Wil McCarthy:  
-This is a form of matter which is very dense, and in nature it's only found in neutron stars, which are extremely dense stars that are found far away. But there are potential industrial uses for it in the future as well, and that's a material which is very difficult to create. It requires enormous amounts of energy. So that's another, another potential coin of the realm. And antimatter is another thing.
+This is a form of matter which is very dense, and in nature it's only found in neutron stars, which are extremely dense stars that are found far away. But there are potential industrial uses for it in the future as well, and that's a material which is very difficult to create. It requires enormous amounts of energy. So that's another potential coin of the realm. And antimatter is another thing.
 
 [02:03:06] Art Bell:  
 Well, I was going to say, couldn't you construct? If I'm thinking about this correctly, couldn't you attempt to construct a black hole, for example?

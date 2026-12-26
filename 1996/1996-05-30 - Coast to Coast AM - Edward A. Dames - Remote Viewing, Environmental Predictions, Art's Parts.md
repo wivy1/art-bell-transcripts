@@ -321,7 +321,7 @@ Well, occasionally they do, but it's a. It's actually you know that's a very goo
 Well, they do, but why do they hit like more farm towns way out in the middle of nowhere than big cities?
 
 [00:35:24] Art Bell:  
-I don't know. Why do they hit trailer parks more than they do any any place else?
+I don't know. Why do they hit trailer parks more than they do any place else?
 
 [00:35:29] Caller 4 (Corey):  
 I don't know.

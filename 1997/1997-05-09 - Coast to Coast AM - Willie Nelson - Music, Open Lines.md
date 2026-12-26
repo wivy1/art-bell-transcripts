@@ -1062,7 +1062,7 @@ Now, oh man, we put on a little festival over here in Seattle. We gathers about 
 Right?
 
 [01:02:19] Caller 5 (Daryl):  
-And if you get a chance, I'd like you to take a look at those pictures on the internet. They're easy to find. Just type in Seattle Hempfest on any any search engine. You'll find them. And we would really, really love to just have your support in spirit, or if you could send an email or a message to us around the Seattle Hempfest. We're going to have it in August. Oh man! I mean -
+And if you get a chance, I'd like you to take a look at those pictures on the internet. They're easy to find. Just type in Seattle Hempfest on any search engine. You'll find them. And we would really, really love to just have your support in spirit, or if you could send an email or a message to us around the Seattle Hempfest. We're going to have it in August. Oh man! I mean -
 
 [01:02:40] Art Bell:  
 Be a lot of help.

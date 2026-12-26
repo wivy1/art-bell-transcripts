@@ -1475,7 +1475,7 @@ Yes, sir.
 Aaron, if I might, what was Mr. Sagan's tone like as he was answering your question? Was he taken aback by it?
 
 [01:40:27] Caller 3 (Aaron):  
-Not at all. He approached it very calmly, very scientifically, very very nonchalantly, as as if it was a common everyday thing for him almost.
+Not at all. He approached it very calmly, very scientifically, very very nonchalantly, as if it was a common everyday thing for him almost.
 
 [01:40:37] Art Bell:  
 And it stopped Michael Jackson fairly cold, I guess.
@@ -2097,7 +2097,7 @@ Yes, this is Janet from Portland, Oregon.
 Hi, Janet.
 
 [02:16:25] Caller 4 (Janet):  
-And because it's my first time calling, I'm a little nervous, but am just very grateful, Mr. Bell, that you've taken my call, and I am just ever so pleased to hear Mr. Hoagland speaking tonight. I am-I'm so nervous. I want-I what I'd like to say is that I feel that it a person like Mr. Hoagland and yourself, who is very brave and courageous, to keep going forward in searching for the truth of what is of life outside of our world here. And because I had experiences of when we had three thousand acre ranch was the first experience with UFO and then and altered my life so much in raising my children. I learned to be fearful and sort of and always hide in the closet, not speak of the things that happened and so on. So my question to Mr. Hoagland is: after listening to this very interesting program, where he speaks about that he feels that things are coming more and more, where we're going to have more revolution, revelation of of the of the facts and the truth about other other life outside of what we know here.
+And because it's my first time calling, I'm a little nervous, but am just very grateful, Mr. Bell, that you've taken my call, and I am just ever so pleased to hear Mr. Hoagland speaking tonight. I am-I'm so nervous. I want-I what I'd like to say is that I feel that it a person like Mr. Hoagland and yourself, who is very brave and courageous, to keep going forward in searching for the truth of what is of life outside of our world here. And because I had experiences of when we had three thousand acre ranch was the first experience with UFO and then and altered my life so much in raising my children. I learned to be fearful and sort of and always hide in the closet, not speak of the things that happened and so on. So my question to Mr. Hoagland is: after listening to this very interesting program, where he speaks about that he feels that things are coming more and more, where we're going to have more revolution, revelation of of the of the facts and the truth about other life outside of what we know here.
 
 [02:17:55] Art Bell:  
 Yes.

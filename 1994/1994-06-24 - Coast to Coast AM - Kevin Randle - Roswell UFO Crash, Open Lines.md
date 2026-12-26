@@ -48,7 +48,7 @@ Right.
 [00:05:14] Kevin Randle:  
 And he wanted to bring someone on board who had a military background. I had spent four years in the Army as a helicopter pilot, and then 12 years in the Air Force, both in active duty and the active reserve as an intelligence officer. And he thought that the military background would help me understand the mindset of the people we would be interviewing.
 
-So in 1989, we began our search to find out what happened at Roswell, thinking that we would go into into the town, spend three or four days there, find the prosaic answer, and then blow out of town with an answer, and everybody would be happy. Just didn't work that way.
+So in 1989, we began our search to find out what happened at Roswell, thinking that we would go into the town, spend three or four days there, find the prosaic answer, and then blow out of town with an answer, and everybody would be happy. Just didn't work that way.
 
 [00:05:49] Art Bell:  
 I'm sure it didn't. So how did it work? I mean, you went to Roswell, and and what what did you find? What were you expecting to find?
@@ -1602,7 +1602,7 @@ Yeah.
 And I just think that the whole thing, you're going to find out, it's some kind of a setup.
 
 [01:57:38] Art Bell:  
-The phone calls prove they had a bad marriage. It proves that they fought like, like cats and dogs, and that there may have been a lot going on. What it does not prove is that O.J. Simpson killed Nicole Simpson and Mr. Goldman.
+The phone calls prove they had a bad marriage. It proves that they fought like cats and dogs, and that there may have been a lot going on. What it does not prove is that O.J. Simpson killed Nicole Simpson and Mr. Goldman.
 
 [01:57:52] Caller 21 (James):  
 I'll bet he didn't, Art. You know, another thing that disturbed me was they showed video of Nicole's sister removing articles and showed her with a box and put them in her trunk out of this Nicole's house, and that seems highly irregular.

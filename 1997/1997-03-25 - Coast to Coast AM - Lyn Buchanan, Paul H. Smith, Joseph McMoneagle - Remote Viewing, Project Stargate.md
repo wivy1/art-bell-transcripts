@@ -29,7 +29,7 @@ Generally not violated. All three of you have gone from the military Stargate pr
 This is Lyn. Let me answer that. When I was in the service working there as database manager, the Ingo Swann technique is largely intuitive, and in several spots it's not at all logical. And as a result, I've seen many, many times when people will improve on it, and watching the database each time, I've seen the results go down. I have kept as strictly as possible to the Ingo Swann technology. Now I've added a few things that take the information. and and expound upon it. But as far as the, excuse me, as far as the basic technology itself, I wouldn't change it for the world.
 
 [00:11:29] Paul H. Smith:  
-This is Paul. It might be useful to clarify something here. We're actually dealing with a couple of different approaches to remote viewing. Joe uses one approach. Lyn and I use another. We learned ours essentially from Ingo Swann. It's called controlled remote viewing. It used to be called coordinate remote viewing. Joe uses another technique, which I don't know what he calls it. We tended to call it back in the unit ERV or extended remote viewing. The goal of both approaches is to essentially control the process. In fact, I call it essentially remote viewing, in a very kind of flip way. Saying is is disciplined clairvoyance in a way. You have a set of protocols, as as Joe has expressed, which help exclude mental noise, help direct or focus your attention, so that you have a far better chance than you would otherwise of getting specific information that is related to the target you're trying to address.
+This is Paul. It might be useful to clarify something here. We're actually dealing with a couple of different approaches to remote viewing. Joe uses one approach. Lyn and I use another. We learned ours essentially from Ingo Swann. It's called controlled remote viewing. It used to be called coordinate remote viewing. Joe uses another technique, which I don't know what he calls it. We tended to call it back in the unit ERV or extended remote viewing. The goal of both approaches is to essentially control the process. In fact, I call it essentially remote viewing, in a very kind of flip way. Saying is is disciplined clairvoyance in a way. You have a set of protocols, as Joe has expressed, which help exclude mental noise, help direct or focus your attention, so that you have a far better chance than you would otherwise of getting specific information that is related to the target you're trying to address.
 
 [00:12:37] Art Bell:  
 All right, I take it in Stargate, all the targets were of a military or national security nature.
@@ -59,7 +59,7 @@ Right. In fact, this is Paul again. You almost might make the analogy with diffe
 All right. Well, it would be helpful for the audience to really understand what it is you can and can't do. Can you read minds?
 
 [00:14:43] Paul H. Smith:  
-Well, this is Paul. At least in my experience, you can't do it in the way that people think of it normally, like they see from a science fiction movie or something on TV. You can obtain impressions, emotions. You can actually obtain information, but it's not the same sense as actually knowing what they're thinking instantaneously, instantaneously in the same words they might be thinking those thoughts in or whatever. You get the information, but it's not nearly as literal as as people conceive it as being.
+Well, this is Paul. At least in my experience, you can't do it in the way that people think of it normally, like they see from a science fiction movie or something on TV. You can obtain impressions, emotions. You can actually obtain information, but it's not the same sense as actually knowing what they're thinking instantaneously, instantaneously in the same words they might be thinking those thoughts in or whatever. You get the information, but it's not nearly as literal as people conceive it as being.
 
 [00:15:18] Art Bell:  
 Okay. For example, Saddam Hussein. Could you target Saddam Hussein and come up with his mood, his intentions, his in other words, what could you come up with regarding Saddam Hussein? I suppose it would apply to anybody, but he'd be certainly a difficult target.
@@ -1061,7 +1061,7 @@ Let me jump in here. This is Paul. I taught myself how to play guitar, and it to
 Sure.
 
 [01:59:05] Paul H. Smith:  
-I kind of echo Lyn's feelings it would be great if it was successful, and I kind of wish Ed's fair amount of success in producing a quality video that that that can help people learn. But nonetheless, there's a lot to be said for having individual instruction, particularly on something as nuanced and as as difficult to grasp as as this remote viewing functioning is.
+I kind of echo Lyn's feelings it would be great if it was successful, and I kind of wish Ed's fair amount of success in producing a quality video that that that can help people learn. But nonetheless, there's a lot to be said for having individual instruction, particularly on something as nuanced and as difficult to grasp as this remote viewing functioning is.
 
 [01:59:29] Art Bell:  
 All right.

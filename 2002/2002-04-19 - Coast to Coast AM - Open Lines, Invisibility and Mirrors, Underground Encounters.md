@@ -367,7 +367,7 @@ Yes, sir.
 I've been having a certain experience. I let me finish my remarks by saying I think this is happening to more and more people as the shadow people are happening, but I believe that this becoming quite a commonplace experience. I was in a store just recently, two days ago. In fact, I was trying to get the clerk's attention, and I could not get the clerk's attention.
 
 [00:37:41] Art Bell:  
-You mean like like you weren't even there?
+You mean like you weren't even there?
 
 [00:37:44] Caller 6 (Roger):  
 Well, yes, I believe that I was becoming literally psychologically invisible to the people about me, at least the clerks.
