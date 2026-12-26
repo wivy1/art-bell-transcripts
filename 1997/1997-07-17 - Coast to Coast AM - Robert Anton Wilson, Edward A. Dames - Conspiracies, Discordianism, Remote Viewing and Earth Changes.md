@@ -1987,7 +1987,7 @@ I remember the we took on that project to find out whether or not the pilot had 
 And you said, though you though it was not something, and I remember that you said it was only 80 or 90%. I can't remember what you said. It wasn't a fully done project. You said you thought the pilot was dead.
 
 [02:04:48] Ed Dames:  
-We put a hundred percent probability, a hundred percent likelihood, on the demise of the pilot and the aircraft, and an 80% likelihood on the location. But I think we might have the perhaps he jettisoned his bombs in northeastern Arizona. That may be why we swung on to that. But the reason we did the project was to find out whether or not lives were in danger.
+We put a 100% probability, a 100% likelihood, on the demise of the pilot and the aircraft, and an 80% likelihood on the location. But I think we might have the perhaps he jettisoned his bombs in northeastern Arizona. That may be why we swung on to that. But the reason we did the project was to find out whether or not lives were in danger.
 
 [02:05:12] Art Bell:  
 Mm-hmm. All right. So that was just a bit of a miss, but you certainly, you know, obviously the pilot is dead. Interestingly, I haven't heard a lot about that lately, and it kind of all got quieted down. It's like they reached the location and confirmed the airplane or something, but they still haven't, you know, taken down the remains. I'm not even sure what happened to that story. It died, and I don't recall the resolution.

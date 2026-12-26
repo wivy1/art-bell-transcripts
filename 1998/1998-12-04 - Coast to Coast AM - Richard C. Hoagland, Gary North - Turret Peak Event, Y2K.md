@@ -1829,7 +1829,7 @@ And then it's more than 30 bucks, and he knows.
 Yeah, that's right.
 
 [02:09:06] Gary North:  
-And it's a symbol. Well, I'll tell you, all of you who are listening, I don't. It doesn't have to be the pinto beans. It doesn't have to be Sam's. Would you invest $100 in something that would help you in a crisis? Whatever the hundred bucks is, as a symbol of your commitment, would you put a hundred bucks into something? Because that gets you down the first stairway to safety. If you won't take the first step for a hundred bucks, you're not going to take the big step for $1,000, or $2,000, or $10,000.
+And it's a symbol. Well, I'll tell you, all of you who are listening, I don't. It doesn't have to be the pinto beans. It doesn't have to be Sam's. Would you invest $100 in something that would help you in a crisis? Whatever the 100 bucks is, as a symbol of your commitment, would you put 100 bucks into something? Because that gets you down the first stairway to safety. If you won't take the first step for 100 bucks, you're not going to take the big step for $1,000, or $2,000, or $10,000.
 
 [02:09:43] Art Bell:  
 All right. Well, take me beyond pinto beans and rice. What next for those who are willing to take the step?

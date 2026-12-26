@@ -1312,7 +1312,7 @@ Well, it seems to be a grassroots movement. I have met in my local area with a l
 There's a lot of legal reasons. Yeah, and I'm sticking my neck way out on this one. And here it is, Lia. Are you going to go to the bank and withdraw extra cash before January 1st?
 
 [01:12:56] Lia Marie Danks:  
-Well, let's just say this. I don't think I'm going to put it in to begin with. But this is a serious problem because and I'm not a financial expert by any means. But the bank simply had mostly electronic cash anyway. It's not going to be there for you to withdraw. You know, I've heard and I don't have any proof of this that for every hundred dollars they have on deposit, only about $2 is in the actually in the bank.
+Well, let's just say this. I don't think I'm going to put it in to begin with. But this is a serious problem because and I'm not a financial expert by any means. But the bank simply had mostly electronic cash anyway. It's not going to be there for you to withdraw. You know, I've heard and I don't have any proof of this that for every $100 they have on deposit, only about $2 is in the actually in the bank.
 
 [01:13:22] Art Bell:  
 I've read it, Lia.
