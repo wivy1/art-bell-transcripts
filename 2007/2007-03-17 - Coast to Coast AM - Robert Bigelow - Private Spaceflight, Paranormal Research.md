@@ -1012,10 +1012,16 @@ And so we understand all that, we know those people, and so we know that if we l
 Yes.
 
 [02:04:42] Robert Bigelow:  
-And we had a population of members on that board that fit in both camps. And so we were blessed to have, like you know, Ian Stevenson was a member, and we had William Morris, I think. Yes, Melvin Morse. Sorry, Melvin Morse was Emily Cook, who was also an associate of Ian Stevenson's and other people, very well, very high caliber. World-class researchers.
+And we had a population of members on that board that fit in both camps. And so we were blessed to have, like you know, Ian Stevenson was a member, and we had William Morris, I think. Yes, Melvin Morse. Sorry. Melvin Morse was. Emily Cook, who was also an associate of Ian Stevenson's and other people, very well, very high caliber.
+
+[02:05:19] Art Bell:  
+Oh, I know.
+
+[02:05:19] Robert Bigelow:  
+World-class researchers.
 
 [02:05:20] Art Bell:  
-Top people.
+Top, top people. I know.
 
 [02:05:20] Robert Bigelow:  
 Yeah, very top. And you know we talked with people like Larry Dossey, familiar with all his work in the power of prayer and how do you validate that is, you know, do you have double-blind studies where you have a placebo situation and you're able to validate that the control group is securely in place and yet you know you're having this effect and is there a difference between whether the patient is assisted by the physician or how many does it? Is there a factor of how many people are praying? Does that make a difference? Or the conviction of the people that are praying, including the physician, is there? Is there a component here that's connected to the belief? How strong is the belief in facilitating this? And then you get into the apparitional side of it, and in poltergeist activity, and so I think, long story short, I do believe in a God force. I think I come at that from a cosmological prospect as well as a belief, and that the accumulation of all these other things suggests that to me very, very, very strongly. And I do think there is a survival of consciousness because there are just far too many fields that tell us consciousness can operate independent of time. It can operate independent of location. I mean, look at Edgar Cayce. I mean, you don't have to. You know, a person doesn't have to take any one of these things and say, "Well, gee, I don't really kind of believe all that that really happened that Edgar Cayce could do those things and so forth." Well, then move into one of the other topics and research the hell out of that, and see if you go from topic to topic to topic until you come up with a white crow, and now you've got a problem. If you're a skeptic, you have a problem here.

@@ -818,7 +818,7 @@ And I'm wondering what's going to happen. And Saturday I you know working at hom
 Completely blown out.
 
 [01:26:38] Jack Shulman:  
-Completely blown out into shards of little tiny pieces. But I'm telling you, when I say heavy duty glass, I mean heavy duty glass. The lock has been reeked asunder, and I go into the offices, and sure enough, various parts of the office have evidence of having been overturned, examined, looked through, I stop everybody because you know when people encounter something like this, they usually don't realize they're just spoiling an evidence scene, if you know what I mean.
+Completely blown out into shards of little tiny pieces. But I'm telling you, when I say heavy duty glass, I mean heavy duty glass. The lock has been wreaked asunder, and I go into the offices, and sure enough, various parts of the office have evidence of having been overturned, examined, looked through, I stop everybody because you know when people encounter something like this, they usually don't realize they're just spoiling an evidence scene, if you know what I mean.
 
 [01:27:07] Art Bell:  
 Yes,
