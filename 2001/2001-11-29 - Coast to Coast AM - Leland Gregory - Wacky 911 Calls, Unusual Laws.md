@@ -3784,16 +3784,25 @@ And she keeps wrapping around his arm and as soon as I get part of her off of hi
 So do you just need, do you need paramedics or do you just need some big strong men to help you out?
 
 [02:06:17] Unknown Speaker 37 (recording):  
-Big strong... I can't get her to release her hold.
+Big strong... I can't get her to release her hold. She's just-
 
 [02:06:20] Unknown Speaker 36 (recording):  
-Okay, is she hurting his finger?
+Okay, is she- is she hurting his finger?
 
 [02:06:22] Unknown Speaker 37 (recording):  
-Yes, she's got a good grip on...
+Yes, she's got a good grip on him.
 
-[02:06:24] 911 Call (recording):  
-We're going to need some business. Yeah, real big.
+[02:06:24] Unknown Speaker 36 (recording):  
+We're going to need to send-
+
+[02:06:24] Unknown Speaker 37 (recording):  
+She's not poisonous, and she's not
+
+[02:06:26] Unknown Speaker 36 (recording):  
+Yeah.
+
+[02:06:26] Unknown Speaker 37 (recording):  
+Real big.
 
 [02:06:27] Unknown Speaker 36 (recording):  
 How old's the boy?
