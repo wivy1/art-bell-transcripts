@@ -290,7 +290,7 @@ Ya, I speak it fluently.
 Okay, so in other words, you were able to communicate directly with them, then.
 
 [01:33:01] Edward A. Dames:  
-Yes, I was and I have high level contacts, especially in Hong Kong. So, we were able to alert the hospital system. I had already tipped off, about 9 months ago. Hong Kong to our forecast of epidemics hitting Hong Kong and so they were already forewarned. We had done some remote viewing that forecast serious epidemics in Hong Kong so we were pretty much on top of this.
+Yes, I was and I have high-level contacts, especially in Hong Kong. So, we were able to alert the hospital system. I had already tipped off, about 9 months ago. Hong Kong to our forecast of epidemics hitting Hong Kong and so they were already forewarned. We had done some remote viewing that forecast serious epidemics in Hong Kong so we were pretty much on top of this.
 
 [01:33:46] Art Bell:  
 Alright, you heard the commercial I read a few minutes ago about tax audits?
@@ -392,7 +392,7 @@ Well then put a nice metal shield or a copper shield around your equipment.
 If this happens, Ed, I'm dead meat. Number one, if there's a major ME or something along the magnitude of what you're talking about, and they can occur, short wave bands, for the most part, would be useless pieces of garbage. I wouldn't be on the air. It would take my satellites out, Ed.
 
 [01:54:02] Edward A. Dames:  
-I don't necessarily think it would take the satellites out permanently. It might be a single event latch up where you've got high energy particles that come through the satellite and the satellite is able to reroute it's circuitry, so to speak, and repair itself. You might be off the air for a couple of days, maybe a week.
+I don't necessarily think it would take the satellites out permanently. It might be a single event latch up where you've got high-energy particles that come through the satellite and the satellite is able to reroute it's circuitry, so to speak, and repair itself. You might be off the air for a couple of days, maybe a week.
 
 [01:54:41] Art Bell:  
 And then the Internet would go down, on top of that, and life, as I know it, would end.

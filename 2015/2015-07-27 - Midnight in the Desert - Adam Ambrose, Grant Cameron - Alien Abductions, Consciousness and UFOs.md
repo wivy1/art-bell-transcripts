@@ -428,7 +428,7 @@ Yeah.
 Who was told what you just said?
 
 [00:43:56] Grant Cameron:  
-The material came through the Canadian embassy in Washington D.C. through the military liaison, whose name was Arnauld Wright. He was the guy that went down through intelligence channels and talked to high level officials in the Defense Department in the United States.
+The material came through the Canadian embassy in Washington D.C. through the military liaison, whose name was Arnauld Wright. He was the guy that went down through intelligence channels and talked to high-level officials in the Defense Department in the United States.
 
 [00:44:11] Art Bell:  
 Okay, so Arnauld Wright told you this?
@@ -1348,7 +1348,7 @@ You might, if you could find it, I'd love to read that article again.
 Essentially, you're talking about The Matrix, right?
 
 [02:07:04] Caller 8:  
-Essentially, but I've got a different take on it. I'm a lifer, and I did actually have one of those information dumps, and this kind of came to me after that. But if even if faster than light travel were possible, it would still take a lot of time to get from you know place to place. What if this were just something to do along the way? Well, you know, if you had to travel for 70 years and you needed something to occupy yourself. This is basically the DVD player in the back of the minivan.
+Essentially, but I've got a different take on it. I'm a lifer, and I did actually have one of those information dumps, and this kind of came to me after that. But if even if faster-than-light travel were possible, it would still take a lot of time to get from you know place to place. What if this were just something to do along the way? Well, you know, if you had to travel for 70 years and you needed something to occupy yourself. This is basically the DVD player in the back of the minivan.
 
 [02:07:34] Art Bell:  
 To some degree, it depends on how much faster than light. I mean, if it's 1,000 times, then you're getting somewhere pretty quick.
@@ -1360,7 +1360,7 @@ Sure, but if it's infinitely.
 Oh, let me change that. If you can bend space, then you get there really quickly.
 
 [02:07:53] Caller 8:  
-That is true. Yeah, that there's that Zero Point documentary, the Mark McCandlish thing, where they discuss that and faster than light travel and how it's possible, etc., etc. And that kind of opened up a whole new realm of understanding for faster than light travel and that sort of thing. So, anyway, I guess that's all I had to say. Thanks for taking my call.
+That is true. Yeah, that there's that Zero Point documentary, the Mark McCandlish thing, where they discuss that and faster-than-light travel and how it's possible, etc., etc. And that kind of opened up a whole new realm of understanding for faster-than-light travel and that sort of thing. So, anyway, I guess that's all I had to say. Thanks for taking my call.
 
 [02:08:17] Art Bell:  
 All right, well, thank you for making the call, and let's try Skype. You're on the air with Grant. Hello.

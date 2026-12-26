@@ -728,7 +728,7 @@ Right?
 Okay. Well, let me ask this question, Doctor. Do you think ultimately, with the Earth's problems ecologically and so forth. That our answer will come from the hard sciences, or do you think it will come from the parapsychological world? How about that?
 
 [01:15:57] Dr. Brian O'Leary:  
-Well, I think it's certainly not the hard sciences, such as we know them and have limited them. Although there are some hard scientists now that are going out on a limb, I'm one of them. It's quite a journey, it's a bridging journey, and so I think it's both of the above. I think that the UFO phenomenon is leading to the unraveling of the greatest mystery of our time. And I also I don't want to divert, but I also remind me, Art, that I want to share with you some up to date information about what's called the Starlight Coalition, which is a group that's attempting to get the government to release UFO information ASAP.
+Well, I think it's certainly not the hard sciences, such as we know them and have limited them. Although there are some hard scientists now that are going out on a limb, I'm one of them. It's quite a journey, it's a bridging journey, and so I think it's both of the above. I think that the UFO phenomenon is leading to the unraveling of the greatest mystery of our time. And I also I don't want to divert, but I also remind me, Art, that I want to share with you some up-to-date information about what's called the Starlight Coalition, which is a group that's attempting to get the government to release UFO information ASAP.
 
 [01:16:41] Art Bell:  
 Well, it would sure be fun to have you and Doctor Sagan on the same show.

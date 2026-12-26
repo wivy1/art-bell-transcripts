@@ -1167,7 +1167,7 @@ His sense is that we're always trapped in this particular system. So whether, un
 No, no, we would not do that.
 
 [02:01:04] Peter Ward:  
-And that is the way it would have to be done, unless, of course, that you think we can get faster than light drive and all that stuff. And of course, a lot of us just think the physics suggest that's not going to happen.
+And that is the way it would have to be done, unless, of course, that you think we can get faster-than-light drive and all that stuff. And of course, a lot of us just think the physics suggest that's not going to happen.
 
 [02:01:15] Art Bell:  
 Well, a lot of what has been suggested couldn't be has already come to pass, so I don't rule that possibility out. But

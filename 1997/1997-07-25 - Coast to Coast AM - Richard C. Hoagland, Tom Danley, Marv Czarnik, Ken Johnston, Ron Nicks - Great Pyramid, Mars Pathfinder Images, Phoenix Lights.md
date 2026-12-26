@@ -2300,7 +2300,7 @@ Ah, those are good technical questions, and frankly, I haven't had time to sit d
 Okay.
 
 [02:53:48] Richard C. Hoagland:  
-So there's a lot that can be done, but it comes back to the politics. Unless the American people make a clear statement, and I mean the millions of people who are following these cutting edge things you talk about every night, think about Philip Corso. Think of what he was saying.
+So there's a lot that can be done, but it comes back to the politics. Unless the American people make a clear statement, and I mean the millions of people who are following these cutting-edge things you talk about every night, think about Philip Corso. Think of what he was saying.
 
 [02:54:01] Art Bell:  
 Yes.

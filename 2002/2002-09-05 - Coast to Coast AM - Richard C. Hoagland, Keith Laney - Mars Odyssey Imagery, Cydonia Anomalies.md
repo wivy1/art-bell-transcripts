@@ -1160,7 +1160,7 @@ And as Keith will explain, the way you have to work with this multispectral data
 Sure.
 
 [00:47:24] Richard C. Hoagland:  
-He learned a phenomenal amount and actually got very cozy with a very big company called Kodak and a division of theirs called Research Systems Inc. That provided him an enterprise for an indefinite period. What I have been laughingly calling the Lexus of imaging programs. It's a program called ENVI 3.5, which is about a $7,000 computer program, and it's this state of the art program which allows you to basically do all this with point and click, and tutorials. And I mean, it's basically flying a 747 as if you've never flown one before, but you're a grand master at it, and it was this software and their tutorials and Keith's very bright learning curve that allowed him to come up the curve and to produce the data that we are talking about tonight.
+He learned a phenomenal amount and actually got very cozy with a very big company called Kodak and a division of theirs called Research Systems Inc. That provided him an enterprise for an indefinite period. What I have been laughingly calling the Lexus of imaging programs. It's a program called ENVI 3.5, which is about a $7,000 computer program, and it's this state-of-the-art program which allows you to basically do all this with point and click, and tutorials. And I mean, it's basically flying a 747 as if you've never flown one before, but you're a grand master at it, and it was this software and their tutorials and Keith's very bright learning curve that allowed him to come up the curve and to produce the data that we are talking about tonight.
 
 [00:48:13] Art Bell:  
 All right, Keith is coming to us. Keith Laney is coming to us from Charlotte, North Carolina. Is that correct, Richard?
@@ -2867,7 +2867,7 @@ So what astronomers have done over the years is they would take a very fine-grai
 I got shivers when I looked at it, Richard. It looks like a damn city.
 
 [02:02:31] Richard C. Hoagland:  
-It is a damn city. I will be. I'd be willing to bet almost anything that this is real data, and all of this noise, all of this spaghetti, all of this stuff on the wall, is a desperate last minute effort, Art, to keep you and the people who are listening to us right now from really understanding that this, finally, after 20 years, is the truth. And what we need to do is we need to do two, two or three things,
+It is a damn city. I will be. I'd be willing to bet almost anything that this is real data, and all of this noise, all of this spaghetti, all of this stuff on the wall, is a desperate last-minute effort, Art, to keep you and the people who are listening to us right now from really understanding that this, finally, after 20 years, is the truth. And what we need to do is we need to do two, two or three things,
 
 [02:02:59] Art Bell:  
 Richard. If BAMF gave you this data, then what's BAMF doing in there calling Keith a liar?

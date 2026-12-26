@@ -515,7 +515,7 @@ Oh, you have.
 Yes, sir. I'm an absolute follower of that man's work, and I love him.
 
 [01:01:52] Art Bell:  
-Well, good. You would almost have to be with your theories because when you start talking about dimensional beings, a lot of Americans roll their eyes, and I'm sure Australians and the British do the same thing. They kind of roll their eyes. But the fact of the matter is, cutting edge science is now saying it's more likely than not.
+Well, good. You would almost have to be with your theories because when you start talking about dimensional beings, a lot of Americans roll their eyes, and I'm sure Australians and the British do the same thing. They kind of roll their eyes. But the fact of the matter is, cutting-edge science is now saying it's more likely than not.
 
 [01:02:11] Stuart Wilde:  
 Yes, very much, sir. There was the crop circle, which I think Linda Moulton Howe mentioned on your show some while back at Avebury this year, and it had 33 dots in it, and inside the dots were these raised cubes. Now, if you halve that circle and you drop it back, it actually rotates from four to ten to twenty-six, and I don't think anybody's seen that yet. But I just worked out the graphic of that, and I was inside that circle right at Avebury in England, near Wiltshire, and it is in fact precisely and exactly Kaku's four, ten, twenty-six dimensions theory in a crop circle, like 400 yards from the pub at Avebury. You know.

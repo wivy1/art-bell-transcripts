@@ -353,7 +353,7 @@ That's correct.
 I mean, everything ultimately gets reduced down to my gaining knowledge or learning something about something. So obviously, knowledge and information must be really deeply embedded secret to finding out how the universe works. If we can understand what that knowledge is and decipher it, maybe we'll have a better notion of it. Heinz Pagels, a brilliant physicist and writer wrote a book called The Cosmic Code, in which he thought that the universe is a great big code, and that we physicists are attempting to decipher what that code is.
 
 [00:52:42] Art Bell:  
-Well, many physicists like yourself, theoretical physicists, believe that travel faster than light travel or apparent faster than light travel, in effect bending space and leaping across, might be possible. But they say it would take an enormous amount of power, more power than we can possibly muster right now.
+Well, many physicists like yourself, theoretical physicists, believe that travel faster than light travel or apparent faster-than-light travel, in effect bending space and leaping across, might be possible. But they say it would take an enormous amount of power, more power than we can possibly muster right now.
 
 [00:53:05] Fred Alan Wolf:  
 As far as we understand it, that's true. Now there that is to bend space. I mean the amount of space and time bending that's going on between the top of your head and the soles of your feet is extremely tiny. But that small amount of time distortion, which is very difficult to measure, I mean it's a very small fraction, is nevertheless just about the right amount to give us the gravitational field that we presently exist in. So in order to get a big amount of time bending, I mean like a second or two, you're going to have a huge gravitating mass, and that's just well beyond our speculation. In my book Parallel Universes, I did offer a story about how there might be what I call nuclear cowboys in the future that are intergalactic that somehow can lasso with some kind of nuclear lariat, whatever those might be, and tie together in a wagon train style, approximately 100 neutron stars, each one so many thousands of miles. I mean, so many hundreds of miles across. I think 40 miles is about all we need, 40 miles across, and stick them all together and get them all rotating in unison at approximately two-thirds the speed of light, and that gigantic rotating cylinder, which would be hugely dense, will warp space and time in its immediate vicinity so badly that there will be time travel zones that one could enter, provided one enters in sneakily along the axis of the rotating cylinder that is in the outside space around the rotating cylinder, and not coming in directly from perpendicular to it.
@@ -563,7 +563,7 @@ Oh, really?
 Oh, sure. We're doing it every day. When I when you if you go online and you want to if you go to my `stardrive.org` website, you'll find there's a whole flock of work that's being mentioned there on mathematical models and scientific physics models for a lot of very outrageous ideas right now.
 
 [01:14:43] Art Bell:  
-Do you think that faster than light travel would or could be possible? And if so, obviously with the name of your website, I would imagine that you've thought of these things. How would it be done? How could it be done?
+Do you think that faster-than-light travel would or could be possible? And if so, obviously with the name of your website, I would imagine that you've thought of these things. How would it be done? How could it be done?
 
 [01:14:56] Fred Alan Wolf:  
 Well, as I said, it's a tricky business. One way would be to use some form of what is called exotic matter. This would have to be matter that would have a pretty high density, but in very small region of space, and that that could cause some kind of distortion. It would probably have to rotate at a very high speed. There is some feeling that somehow you could bend space and fold it, just like the old science fiction stories said. And there is some serious work on papers that have been published in that on that basis.
@@ -599,7 +599,7 @@ Well, Einstein said it can't be done, didn't he?
 What?
 
 [01:16:13] Art Bell:  
-Faster than light travel.
+Faster-than-light travel.
 
 [01:16:15] Fred Alan Wolf:  
 Well, I you what Einstein said, and it's very important to recognize what he said, is that you can't go from slower than light to faster than light without going through the light barrier. But suppose you could leak through the light barrier in some way, you can't get over it because it'd take an infinite amount of energy to do so. But what if you leak through it? Quantum mechanics allows this funny kind of tunneling, where you can leak through or cross energy barriers. So, is it possible to leak across the speed of light barrier? I don't know. I mean, these are far-fetched ideas. There are some recent papers in the Scientific American by a physicist, a brilliant new breed of physicists that don't necessarily believe the old codgers to tell them you can't do that. In which they are demonstrating effects from even light going faster than light. So, light.

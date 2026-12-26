@@ -2629,7 +2629,7 @@ Well, all right. Tell him when you speak to him next.
 Well, I'm not that high level, I don't think I could get next to him.
 
 [02:03:02] Art Bell:  
-So you're saying he is a really famous high level personage in 2050?
+So you're saying he is a really famous high-level personage in 2050?
 
 [02:03:08] Caller 18:  
 Yeah, he's considered the Edisonist. Of course, it's actually, you know, it's an actual telephone communication system. It's kind of like your web TV.

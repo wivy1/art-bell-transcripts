@@ -4123,7 +4123,7 @@ But I've got it here with his photographs. I think that, frankly, looking at tho
 
 But in looking at his photographs, they're so bad in quality compared to what we've got, and plus the technology, all he had was basically prints from NASA headquarters or from Goddard, and then he would photographically enlarge them.
 
-We have applied the state of the art computer technology, and frankly, I think that's our edge. You know, when you can redo and redo and re-enhance until you can actually bring out subtleties.
+We have applied the state-of-the-art computer technology, and frankly, I think that's our edge. You know, when you can redo and redo and re-enhance until you can actually bring out subtleties.
 
 [03:13:25] Art Bell:  
 That's right.

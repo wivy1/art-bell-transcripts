@@ -2304,7 +2304,7 @@ There is a theoretical possibility that it could happen. You might have heard of
 Back to Contact, right?
 
 [02:51:37] Charles Seife:  
-Yes, exactly. These are based upon actual scientific ideas. People like Kip Thorne at Caltech have investigated the properties of these things. It's like a rip in the fabric of time, and if you travel through that rip, it could be as if you traveled faster than light. But you can't achieve light speeds or faster than light speeds by conventional means by putting a big engine behind you and pushing, because that would be a violation of relativity. But there might be theoretical ways around it, which is well beyond our technology at the moment.
+Yes, exactly. These are based upon actual scientific ideas. People like Kip Thorne at Caltech have investigated the properties of these things. It's like a rip in the fabric of time, and if you travel through that rip, it could be as if you traveled faster than light. But you can't achieve light speeds or faster-than-light speeds by conventional means by putting a big engine behind you and pushing, because that would be a violation of relativity. But there might be theoretical ways around it, which is well beyond our technology at the moment.
 
 [02:52:13] Art Bell:  
 Then wasn't that motion picture Contact really at least a scenario that is possible in terms of contact? More likely, say, than something traveling across light years and light years and light years to physically reach us, isn't that a scenario more probable?

@@ -2621,7 +2621,7 @@ Yes, you were surprised at Janet Reno refusing to accept any blame for this, act
 Yes, sir.
 
 [03:08:22] Caller 28:  
-That that didn't surprise me one little bit. Not I'm not saying this because of Janet Reno, because anybody who has had any experience in fighting the federal government, I mean high level bureaucrats, is going to tell you that bureaucrats have gotten to the point they think they're little gods and they never admit doing anything wrong. I mean that's just their mindset. You know what they do is right because they do it because they can't do wrong. They're incapable of doing anything wrong. I'm sorry, that's just the way things have gotten.
+That that didn't surprise me one little bit. Not I'm not saying this because of Janet Reno, because anybody who has had any experience in fighting the federal government, I mean high-level bureaucrats, is going to tell you that bureaucrats have gotten to the point they think they're little gods and they never admit doing anything wrong. I mean that's just their mindset. You know what they do is right because they do it because they can't do wrong. They're incapable of doing anything wrong. I'm sorry, that's just the way things have gotten.
 
 [03:08:52] Art Bell:  
 Well, it's to a point now. I care much less about them than I do the relationship between the American people and what they perceive as their government. It's getting dangerous.

@@ -1270,7 +1270,7 @@ And this poor donor mother begins to cry, and she said, "I used to do that to my
 Ah. Ah. Oh my.
 
 [01:32:50] Paul Pearsall:  
-And it just - it is very difficult. And every time the BBC or Germany television just followed me around for a few days, and they said, "We want to talk to your patients." I said never again, never again, because these patients, when they are mocked sometimes, there are as I said before. You've done so many shows on controversial and cutting edge things,
+And it just - it is very difficult. And every time the BBC or Germany television just followed me around for a few days, and they said, "We want to talk to your patients." I said never again, never again, because these patients, when they are mocked sometimes, there are as I said before. You've done so many shows on controversial and cutting-edge things,
 
 [01:33:12] Art Bell:  
 Yes,
@@ -1573,7 +1573,7 @@ So much we have to learn. So much we don't know. And I just, you know, a lot of 
 Because the brain is telling them that. I'm not being facetious when I say the brain is concerned with self. It thinks I'm going to protect me. This can't be true. This is impossible. This how could this happen? I know you've had Dr. Larry Dossey on your show, and he wrote a brilliant article called "The Right Man Syndrome." He talked about the right men who constantly extend the research goalposts, who won't open their mind and hearts to these such things as non-locality. For heaven's sakes, our Bell's theorem that says that two things once attached are attached forever across time and space, which is quantum physics fact, blows some people's minds. That's a very hard concept to accept. Yet we know that that's good quantum physics. So even Einstein couldn't accept quantum physics. So we have to start really thinking differently. It's been the purpose of your show for years.
 
 [02:02:28] Art Bell:  
-Then how? What about some cutting edge research that's going on now? The kind of stuff where they're going to either grow hearts that will work in humans or grow human organs like hearts in pigs.
+Then how? What about some cutting-edge research that's going on now? The kind of stuff where they're going to either grow hearts that will work in humans or grow human organs like hearts in pigs.
 
 [02:02:40] Paul Pearsall:  
 Right. One of my patients the other day said, "If I get a pig valve, am I going to oink?" No, you're not because you're not going to do that because, as I said, the effect typically is subtle. As we began this show, I said I regret that I share most of these very dramatic stories because I suspect that these are being reported by the superstars, just like you know there are some psychic superstars who are able to do some profound things.

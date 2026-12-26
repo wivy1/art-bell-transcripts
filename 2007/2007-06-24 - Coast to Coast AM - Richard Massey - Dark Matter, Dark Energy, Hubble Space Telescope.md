@@ -677,7 +677,7 @@ Well, yeah, yeah. I know there are people worried about what might happen-might 
 Yes.
 
 [01:10:16] Richard Massey:  
-The answer to that is just that, fortunately, nature got there before us. That there are these high energy particles whizzing around the universe, even bombarding the Earth, and that we call them cosmic rays. This happens all the time, and if that were if that you know if it were the case that when you smashed very high energy particles together that you got black holes that would eat things up, then it would have already happened that nature would have already tried that and we would know about it because there'd be black holes everywhere. So we can rest assured that we haven't done this before, but nature already has, and nothing went wrong then.
+The answer to that is just that, fortunately, nature got there before us. That there are these high-energy particles whizzing around the universe, even bombarding the Earth, and that we call them cosmic rays. This happens all the time, and if that were if that you know if it were the case that when you smashed very high energy particles together that you got black holes that would eat things up, then it would have already happened that nature would have already tried that and we would know about it because there'd be black holes everywhere. So we can rest assured that we haven't done this before, but nature already has, and nothing went wrong then.
 
 [01:10:53] Art Bell:  
 Okay, so you feel completely safe.

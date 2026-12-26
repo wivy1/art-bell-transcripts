@@ -1125,7 +1125,7 @@ Right.
 You think?
 
 [01:32:40] Dean Radin:  
-I am pretty sure that that is the case. In fact, when I talk to business leaders, some politicians, some people in the military, initially some years ago, when I started to talk to high level people, I didn't know whether they're going to be highly skeptical or how they're going to respond to the kinds of things that I have been looking at.
+I am pretty sure that that is the case. In fact, when I talk to business leaders, some politicians, some people in the military, initially some years ago, when I started to talk to high-level people, I didn't know whether they're going to be highly skeptical or how they're going to respond to the kinds of things that I have been looking at.
 
 [01:33:01] Art Bell:  
 Right.

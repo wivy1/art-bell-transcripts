@@ -1406,7 +1406,7 @@ Okay.
 I understand the pillars of power. I think you know that from the leftover from the Big Bang. That I can grasp, but now you're confusing me a little.
 
 [01:32:36] Caller 8:  
-Okay, I'll put this into an analogy. Faster than light particle waves, objects traveling faster than the speed of light can move both forward and backwards in time.
+Okay, I'll put this into an analogy. Faster-than-light particle waves, objects traveling faster than the speed of light can move both forward and backwards in time.
 
 [01:32:52] Art Bell:  
 That would absolutely make sense. Yes.

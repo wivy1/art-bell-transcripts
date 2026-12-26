@@ -854,7 +854,7 @@ No, no, no. But it's it happened about 10 years ago.
 Okay.
 
 [01:46:20] Caller 10 (Judy):  
-My grandmother had died about a week previously, and my mother and I was living in California at the time, and she lived about my grandmother lived about a half hour from where I did, and my mother and I were on our way to clear out her apartment and take care of last minute details.
+My grandmother had died about a week previously, and my mother and I was living in California at the time, and she lived about my grandmother lived about a half hour from where I did, and my mother and I were on our way to clear out her apartment and take care of last-minute details.
 
 [01:46:43] Art Bell:  
 Sure.

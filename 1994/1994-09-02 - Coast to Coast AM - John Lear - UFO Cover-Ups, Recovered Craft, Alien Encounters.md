@@ -3233,7 +3233,7 @@ And while we were talking here, I had a reference that I was going to read, but 
 All right. Well, if you run across it, we'll do it. Matt in Portland wants to know, among other things, about a secret Earth war. Linda Moulton Howe spoke about a secret Earth war. Does that make any sense to you?
 
 [03:10:22] John Lear:  
-Yeah, she was saying that that somebody had, you know, they have these secret vaults where they hold high level discussions that are soundproofed and monitored and swept all the time.
+Yeah, she was saying that that somebody had, you know, they have these secret vaults where they hold high-level discussions that are soundproofed and monitored and swept all the time.
 
 [03:10:33] Art Bell:  
 Sure.

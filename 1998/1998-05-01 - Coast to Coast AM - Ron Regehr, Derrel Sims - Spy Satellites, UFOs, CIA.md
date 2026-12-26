@@ -1866,7 +1866,7 @@ Uh-huh.
 Aerojet's one of the prime makers of deep space sensors. I don't know if there's any tie in there, but as we said earlier, there's coincidences, and then there's real strong coincidences.
 
 [01:46:18] Art Bell:  
-Yeah, that's right. It's all very incestuous. Listen, we have just gone through, and are going through now, a tremendous controversy about the region of Cydonia on Mars, and there is a camera, the Dr. Malin of Dr. Malin's design on the spacecraft, and there have been great arguments about the quality of photographs that we are getting back. Now, this satellite is in low Mars orbit, just roughly, as a matter of fact, the same altitude as our low orbiters here on Earth. Have you seen the photographs that have been coming back, and if so, are you satisfied that they represent? How can I put this? State of the art technology in this field.
+Yeah, that's right. It's all very incestuous. Listen, we have just gone through, and are going through now, a tremendous controversy about the region of Cydonia on Mars, and there is a camera, the Dr. Malin of Dr. Malin's design on the spacecraft, and there have been great arguments about the quality of photographs that we are getting back. Now, this satellite is in low Mars orbit, just roughly, as a matter of fact, the same altitude as our low orbiters here on Earth. Have you seen the photographs that have been coming back, and if so, are you satisfied that they represent? How can I put this? State-of-the-art technology in this field.
 
 [01:47:11] Ron Regehr:  
 For an Etch A Sketch.

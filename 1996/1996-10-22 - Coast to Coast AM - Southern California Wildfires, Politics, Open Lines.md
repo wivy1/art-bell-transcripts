@@ -2172,7 +2172,7 @@ Well, you can certainly do that. Yes.
 Mm-hmm. And we get a third loads and loads of movement gets going to do that more and more.
 
 [01:32:20] Art Bell:  
-Well, if enough people do it, then there'll be a third party person elected. Yep. Yeah. All right, sir.
+Well, if enough people do it, then there'll be a third-party person elected. Yep. Yeah. All right, sir.
 
 [01:32:30] Caller 31:  
 Yeah.
@@ -2292,7 +2292,7 @@ And it was really kind of boring, except for I heard one comment that one of the
 Well, they were they were commenting. They weren't saying that all of what you suggested is not going on. They were saying there is simply no cutting edge issue in this campaign, and to that degree, they are correct.
 
 [01:37:24] Caller 33:  
-Yeah, well, I think that is a cutting edge issue. I think that's what really underlying everything.
+Yeah, well, I think that is a cutting-edge issue. I think that's what really underlying everything.
 
 [01:37:28] Art Bell:  
 It is, but...

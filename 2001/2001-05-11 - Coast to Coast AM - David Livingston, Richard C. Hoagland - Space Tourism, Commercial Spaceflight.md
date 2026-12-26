@@ -1901,7 +1901,7 @@ I want to make a couple of points about, you know, the cost factor and how we ca
 Right.
 
 [02:39:51] Richard C. Hoagland:  
-Our space program, we've expended now. If it's about, let's say it's $15 billion a year for the last 30 years, that's a lot of money put into space and space development. That money was not spent in space; it was spent here on the ground. And NASA used to pioneer and do cutting edge work back when Dennis Tito was working at JPL. There were all kinds of remarkable, cutting edge, frontier concepts being funded, explored, you know, built, tested, and then they all put them on the shelf, like ion engines, solar sails, rocket sled transport. We've only talked about you know firecrackers tonight, right?
+Our space program, we've expended now. If it's about, let's say it's $15 billion a year for the last 30 years, that's a lot of money put into space and space development. That money was not spent in space; it was spent here on the ground. And NASA used to pioneer and do cutting-edge work back when Dennis Tito was working at JPL. There were all kinds of remarkable, cutting edge, frontier concepts being funded, explored, you know, built, tested, and then they all put them on the shelf, like ion engines, solar sails, rocket sled transport. We've only talked about you know firecrackers tonight, right?
 
 [02:40:33] Art Bell:  
 Sure.

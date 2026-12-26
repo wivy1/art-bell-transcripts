@@ -332,7 +332,7 @@ In other words, they had not run.
 Or could it mean that De Palma wanted wanted to use the real Cydonia as an ending and got overruled?
 
 [00:23:02] Richard C. Hoagland:  
-Well, we don't know what his contract reads, and that's one of the things that David is going to try to find out between now and Thursday when we're going to do our final last minute update before the film premieres.
+Well, we don't know what his contract reads, and that's one of the things that David is going to try to find out between now and Thursday when we're going to do our final last-minute update before the film premieres.
 
 [00:23:10] Art Bell:  
 Huh?

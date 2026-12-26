@@ -644,7 +644,7 @@ During World War II.
 Of course.
 
 [00:47:35] Richard C. Hoagland:  
-And of course, you and I didn't really know each other in those days, but it was my take even then that there was some extraordinary high level of security and secrecy that they wanted to make absolutely sure no one would penetrate. And so they got on these ships and they steamed around the island during this high level conference, this summit, which Bush initially didn't want to do, didn't want to do, didn't want to do, and suddenly he broke down and you know admitted he was going meet with Gorbachev. This headquartering the mission to Mars from the space station was is cockamamie because you don't have the infrastructure. You can't really run a mission from a space station unless security is overwhelming. Now there was another point during the film. There's a scene where there's, I mean, there's a real high tension scene where meteors slash through the cabin.
+And of course, you and I didn't really know each other in those days, but it was my take even then that there was some extraordinary high level of security and secrecy that they wanted to make absolutely sure no one would penetrate. And so they got on these ships and they steamed around the island during this high-level conference, this summit, which Bush initially didn't want to do, didn't want to do, didn't want to do, and suddenly he broke down and you know admitted he was going meet with Gorbachev. This headquartering the mission to Mars from the space station was is cockamamie because you don't have the infrastructure. You can't really run a mission from a space station unless security is overwhelming. Now there was another point during the film. There's a scene where there's, I mean, there's a real high tension scene where meteors slash through the cabin.
 
 [00:48:22] Art Bell:  
 That's right.
@@ -1019,7 +1019,7 @@ Yes.
 And if he was thinking like Reagan, let's assume that Bush were to lose this fall, then John McCain could do a Ronald Reagan, and in four years could pick up all the marbles because obviously with his reform message and his straight talk and his military background and his kind of Eisenhower-esque demeanor, and people sick and tired of being lied to, McCain is in a position to capitalize on what's going to happen in the next four years and make a run for the White House then and probably win.
 
 [01:23:12] Art Bell:  
-No, I have a question for Mister Bassett back in Washington, and that is with regard to McCain. And I was a big McCain booster and supporter. I think you probably know that, Stephen. Is there any chance in your mind that he may make a third party run?
+No, I have a question for Mister Bassett back in Washington, and that is with regard to McCain. And I was a big McCain booster and supporter. I think you probably know that, Stephen. Is there any chance in your mind that he may make a third-party run?
 
 [01:23:28] Stephen Bassett:  
 No. McCain is first of all, and I also want to refer to Dick's statement, namely that McCain is more about winning the election. I mean, he wants to win, but actually, McCain views himself more as a man of destiny. He has alluded to this several times, and I think he is he has got a sense of greatness. He chose Star Wars

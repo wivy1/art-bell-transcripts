@@ -478,7 +478,7 @@ And finally, and most importantly, we have a rule in our society called "Know Th
 How come he wasn't noticed?
 
 [01:04:48] Catherine Austin Fitts:  
-I'm sure he was. It's inconceivable to me because one thing that the people and I worked on Wall Street for 11 years, and you've got unbelievably curious, high energy people, thousands of them who will you know investigate for a dollar, let alone $50 billion. So there's no way this guy went unnoticed.
+I'm sure he was. It's inconceivable to me because one thing that the people and I worked on Wall Street for 11 years, and you've got unbelievably curious, high-energy people, thousands of them who will you know investigate for a dollar, let alone $50 billion. So there's no way this guy went unnoticed.
 
 [01:05:11] Art Bell:  
 Well, I've heard though that there's sort of in other words, Madoff was thought to have, I don't know what you want to call it, a black box. You know, he had discovered something that others didn't know about. Now, on the one hand, of course, everybody would want to know what it is he knows that other people don't know. But that would be, if it were real, and one would imagine on occasion people do come up with things that earn them for long periods of time good profits. And of course they will protect their secret. They will wish to protect their secret. And there's nothing that says they have to reveal their secret. Why do I make profits when others don't? Why do I? They can. They don't have to really reveal that process. Do they?

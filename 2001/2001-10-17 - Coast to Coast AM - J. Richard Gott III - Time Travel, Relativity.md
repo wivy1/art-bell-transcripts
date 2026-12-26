@@ -2142,7 +2142,7 @@ Well, in that case, I mean that it pretty much answers it. The only thing I'll j
 Yep, what a trip is right. Take care of yourselves, man. Caller, thank you very much. Your book.
 
 [02:37:31] J. Richard Gott III:  
-We're interested in kind of getting around the laws of physics, like using a shortcut to beat a light beam or warping space, like in the warp drive in Star Trek, to make a shortcut to the stars. So and we're interested in seeing what the laws of physics are capable of. You know, people said that you couldn't have a heavier than air plane that would fly. Leonardo da Vinci knew that birds flew.
+We're interested in kind of getting around the laws of physics, like using a shortcut to beat a light beam or warping space, like in the warp drive in Star Trek, to make a shortcut to the stars. So and we're interested in seeing what the laws of physics are capable of. You know, people said that you couldn't have a heavier-than-air plane that would fly. Leonardo da Vinci knew that birds flew.
 
 [02:38:04] Art Bell:  
 That was your brethren now that said that.

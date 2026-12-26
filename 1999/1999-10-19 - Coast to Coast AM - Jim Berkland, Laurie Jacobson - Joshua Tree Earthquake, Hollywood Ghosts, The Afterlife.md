@@ -708,10 +708,10 @@ Yeah.
 It's a rough ride, and it's no picnic down here. And I guess since Adam got tossed out, if you believe in all that sort of stuff, it's not meant to be. Well, it's not. It's a rough ride down here, and but you don't necessarily though. Still, you don't. What do you think happens to us when we finally, in effect, graduate? If you think we come back and back and again and again and again, something I sort of lean toward myself. Eventually, we don't come back, and then what?
 
 [00:49:55] Laurie Jacobson:  
-I think that we get sort of high level jobs.
+I think that we get sort of high-level jobs.
 
 [00:50:06] Art Bell:  
-High level jobs get bumped upstairs.
+High-level jobs get bumped upstairs.
 
 [00:50:10] Laurie Jacobson:  
 And we help other people, other spirits, in those positions.
@@ -723,7 +723,7 @@ You ever hear the Peter Principle?
 I have.
 
 [00:50:24] Art Bell:  
-Have you really? Eventually, people are promoted beyond their ability to perform. Inevitably, promoted beyond their ability to perform. I suppose that doesn't apply there. So so high level jobs. In other words, you become in effect a spirit guide, or I guess we think of them as spirit guides, right?
+Have you really? Eventually, people are promoted beyond their ability to perform. Inevitably, promoted beyond their ability to perform. I suppose that doesn't apply there. So so high-level jobs. In other words, you become in effect a spirit guide, or I guess we think of them as spirit guides, right?
 
 [00:50:44] Laurie Jacobson:  
 Sure. Yes, a spirit guide or a crossover spirit, a spirit who is there to help you make the transition. An example of this might be: Do you recall Jay Sebring?

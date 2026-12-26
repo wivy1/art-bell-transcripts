@@ -104,7 +104,7 @@ I really don't. You know, remember this? When I go through most of the stuff, pe
 Or you've always been fascinated by propulsion systems.
 
 [00:16:42] Bob Lazar:  
-Anything with you know, exerts tremendous amount of energy from you know, explosives to you know, high energy weapons. Anything along those lines, propulsion, and they, and coincidentally, the article that Dr. Teller was reading was about a car that I had converted to run on a jet engine.
+Anything with you know, exerts tremendous amount of energy from you know, explosives to you know, high-energy weapons. Anything along those lines, propulsion, and they, and coincidentally, the article that Dr. Teller was reading was about a car that I had converted to run on a jet engine.
 
 [00:17:04] Art Bell:  
 Now you see, I remembered that, and then you converted another one, I believe, to run on hydrogen, didn't you?

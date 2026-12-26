@@ -721,7 +721,7 @@ Hello. This is William Clark from Williams, Oregon. How you doing, Mike?
 Hello. Good evening.
 
 [01:07:34] Caller 5 (William Clark):  
-Hey, hey. How you doing, Art? All right. I'll try to make this fast. You guys familiar with the Black Sun organization? No. No, it's kind of a situation that created the Red Army back before World War One, and the secret weapons that Hitler used that the Americans fought so hard against the KGB, and this is what you guys are all boiling down to. That the secret weapons was a new state of the art electromagnetic pulse.
+Hey, hey. How you doing, Art? All right. I'll try to make this fast. You guys familiar with the Black Sun organization? No. No, it's kind of a situation that created the Red Army back before World War One, and the secret weapons that Hitler used that the Americans fought so hard against the KGB, and this is what you guys are all boiling down to. That the secret weapons was a new state-of-the-art electromagnetic pulse.
 
 [01:07:57] Art Bell:  
 Well, there's always secret weapons.

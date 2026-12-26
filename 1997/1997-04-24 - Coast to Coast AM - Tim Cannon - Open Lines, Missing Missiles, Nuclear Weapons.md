@@ -2431,7 +2431,7 @@ Good morning. Ah, me too. ABC is charging that NBC pirated its news footage of t
 
 And this: "Art, Tell that trucker, your station list on the website can be obtained at most college libraries. Ask the librarian to show you a computer access." Mike, that's not a bad idea. It's true. 
 
-My website is `www.artbell.com`. And there is a soon to be updated affiliate list. We are growing at such a rapid rate that keeping an up to date affiliate list there is difficult. But I can tell you that we are at presently for Coast to Coast AM 349 affiliates, and we'll get that latest list up there very quickly. And I think Dreamland is now at 251 or something like that.
+My website is `www.artbell.com`. And there is a soon to be updated affiliate list. We are growing at such a rapid rate that keeping an up-to-date affiliate list there is difficult. But I can tell you that we are at presently for Coast to Coast AM 349 affiliates, and we'll get that latest list up there very quickly. And I think Dreamland is now at 251 or something like that.
 
 As I said, most networks never post these things. We do. You will hear a lot of you know syndicated hosts on the air say we're on 200 stations, but they will never supply you with a list of those. We have no reason not to do so. Our list is precisely correct, and so we post it. No big deal.
 

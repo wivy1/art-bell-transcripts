@@ -1166,7 +1166,7 @@ Well, there is some proprietary information I cannot provide, but to give you a 
 Bingo. Okay, I had a feeling it was going to be that.
 
 [00:50:37] David Anderson:  
-Well, actually, believe it or not, that's probably not the most important element. It's actually it's important. We found out from a stability standpoint, it's important. But then we use an injector system that establishes what I'll just say is a necessary core environment, and that's the key element there is the injection of a gas reagent. The third step is that we use a high energy laser array to introduce and then to induce and then modulate the field. And this is, I guess, I'll say for some of the scientists out there, this is similar, not identical, but similar to what's done in high energy plasma physics.
+Well, actually, believe it or not, that's probably not the most important element. It's actually it's important. We found out from a stability standpoint, it's important. But then we use an injector system that establishes what I'll just say is a necessary core environment, and that's the key element there is the injection of a gas reagent. The third step is that we use a high-energy laser array to introduce and then to induce and then modulate the field. And this is, I guess, I'll say for some of the scientists out there, this is similar, not identical, but similar to what's done in high-energy plasma physics.
 
 [00:51:13] Art Bell:  
 Well, let me tell you what's blowing me away about this. All right. Certainly. I don't know whether you are familiar with the story of the Philadelphia experiment.
@@ -1178,13 +1178,13 @@ Of course, I am. Absolutely. I share the same passion with you.
 Okay. Well, I've interviewed a number of people who claim involvement in that, and the technical description that they gave, Doctor, of the equipment that was used in that experiment, which really was a radar evasion experiment more than it was time travel or invisibility or anything like that. I but they used rotating fields, magnetic fields, and RF as well. Rotating RF fields. I'm trying to remember the exact configuration and power amounts. But are you familiar with the story vaguely?
 
 [00:52:03] David Anderson:  
-Yes, I am. As a matter of fact, I know what they did is that they were trying to degauss the ship so it couldn't be detected by mines. So they were using magnetic coils around the ship with high energy magnetic fields. What I would say, there is a big difference between what we're doing and their magnetic field.
+Yes, I am. As a matter of fact, I know what they did is that they were trying to degauss the ship so it couldn't be detected by mines. So they were using magnetic coils around the ship with high-energy magnetic fields. What I would say, there is a big difference between what we're doing and their magnetic field.
 
 [00:52:18] Art Bell:  
 But also as I heard you describe what created the field, the alarm bells were going off saying, "Ding ding ding ding." That sounds somewhat similar.
 
 [00:52:30] David Anderson:  
-Yeah. You know, sometimes I wish I didn't have to say those four words, but it is an important part. What we found out was, when we induce a field, the most important part is establishing the right core environment, getting the gas reagent distributed properly, and then firing our laser array into the field. And like I said, it's very, very similar to high energy plasma experimentation. We found out though that the rotational magnetic field helped us solve some stability problems. It's a key component, but it's not a driving element.
+Yeah. You know, sometimes I wish I didn't have to say those four words, but it is an important part. What we found out was, when we induce a field, the most important part is establishing the right core environment, getting the gas reagent distributed properly, and then firing our laser array into the field. And like I said, it's very, very similar to high-energy plasma experimentation. We found out though that the rotational magnetic field helped us solve some stability problems. It's a key component, but it's not a driving element.
 
 [00:53:03] Art Bell:  
 Holy smokes, well, excuse me, but this is going to be breaking news for a lot of people, Doctor. I mean, that we can even do this. It's certainly news for me, and I didn't expect you to tell me this tonight. I thought you would be a theoretical research group only, not actually involved in the hardware. And so, what you're saying tonight is a total blow away for a lot of people. You understand that?
@@ -1346,7 +1346,7 @@ Yeah, basically, you know, every color has a frequency, and as that the light or
 Oh, now you mentioned seeds, and I can understand that as a very early biological experiment. But what about what in that field or the creation of the field would be cooking the seeds?
 
 [01:04:27] David Anderson:  
-Well, again, what happens is to early on. Well, to maintain the field, as I mentioned, there were three steps in implementing a field. The third one was inducing the field with the reagent with a high energy laser array. We have lasers in that after a field is induced, the lasers still fire at a certain pattern. When they do, they're inducing energy into the boundary layer of the field. That energy again, if we're retarding time, is Dopplered up, which takes it up to, you know, depending on the degree which we're trying to retard time, it'll actually Doppler that up to more harmful radiation. So when I say cook, I'm not necessarily saying heat.
+Well, again, what happens is to early on. Well, to maintain the field, as I mentioned, there were three steps in implementing a field. The third one was inducing the field with the reagent with a high-energy laser array. We have lasers in that after a field is induced, the lasers still fire at a certain pattern. When they do, they're inducing energy into the boundary layer of the field. That energy again, if we're retarding time, is Dopplered up, which takes it up to, you know, depending on the degree which we're trying to retard time, it'll actually Doppler that up to more harmful radiation. So when I say cook, I'm not necessarily saying heat.
 
 [01:05:09] Art Bell:  
 You know, I understand radiation. Is the laser the modulating agent?
@@ -2672,7 +2672,7 @@ Yeah, absolutely. Michael Talbot, was that Michael Talbot?
 Yes, that's his name.
 
 [02:53:31] David Anderson:  
-Yes, the holographic universe. Yeah. What's interesting is when you look at it, like the Alain Aspect experiments that came out of France that showed that this connection, a faster than light connection between information and energy in the universe, truly does exist. Think about it though. Look at the Navajo Indians and look at some of the Buddhist and Taoists who have been preaching this for 2,000 years. Are we simply rediscovering ancient wisdom?
+Yes, the holographic universe. Yeah. What's interesting is when you look at it, like the Alain Aspect experiments that came out of France that showed that this connection, a faster-than-light connection between information and energy in the universe, truly does exist. Think about it though. Look at the Navajo Indians and look at some of the Buddhist and Taoists who have been preaching this for 2,000 years. Are we simply rediscovering ancient wisdom?
 
 [02:53:54] Caller 12:  
 Yes.
@@ -2780,7 +2780,7 @@ Yeah. Good morning, Art. Good morning. Again, you've done a show that only you c
 Thank you.
 
 [03:03:44] Caller 13:  
-A question for you, Doctor Anderson. I'm one of those poorly educated persons that does have a scientific curiosity, and I've been recently, the last three years or so, and indulging myself in scaring the hell out of my cat and neighbors with doing some capacitive discharge and microwave RF plasma generation experiments. And I'm familiar, pretty thoroughly familiar, with the anomalous energy effects that happen when you get down to using high energy fields or having high energy events. I was just wondering, one question, if you can answer it or not, is your field generator an extension of the work done by William Hooper? If you're familiar with him, he did work on what he called the rotational field generators. He did a mechanical one that had coils and magnets. He also did an all-electric one that was just like a specially wound coil.
+A question for you, Doctor Anderson. I'm one of those poorly educated persons that does have a scientific curiosity, and I've been recently, the last three years or so, and indulging myself in scaring the hell out of my cat and neighbors with doing some capacitive discharge and microwave RF plasma generation experiments. And I'm familiar, pretty thoroughly familiar, with the anomalous energy effects that happen when you get down to using high-energy fields or having high-energy events. I was just wondering, one question, if you can answer it or not, is your field generator an extension of the work done by William Hooper? If you're familiar with him, he did work on what he called the rotational field generators. He did a mechanical one that had coils and magnets. He also did an all-electric one that was just like a specially wound coil.
 
 [03:04:43] David Anderson:  
 Yeah, I'm a little bit familiar with his work, not completely, but again, what I'd say is that no, the answer to your question is no. It's not based on his work, and maybe even more importantly, the rotational magnetic field we induce, we believe at least, and then again from the number of callers that are asking the question, I'm beginning to wonder. But we believe that it's important, but mostly for a stability issue, and it's not at the core of what we're using to create the material.

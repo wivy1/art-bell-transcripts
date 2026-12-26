@@ -484,7 +484,7 @@ Yeah, and so, but I'm trying to walk the walk to the extent I can. But I think t
 By the way, Doctor, were you shocked beyond belief when the government recently said Area 51 is real?
 
 [01:43:56] Steven Greer:  
-Well, no, because they said no, it's real, but at the same time they said of course nothing in that critical is going on there, and it's just conventional stuff. But you know, the by the way, the area that you're concerned about at that facility is Pahute Mesa and Groom Lake and S-4, S-9, S-12, and the really state of the art facilities, like I said, are up in Utah, outside of Provo, at the Dugway Proving Grounds.
+Well, no, because they said no, it's real, but at the same time they said of course nothing in that critical is going on there, and it's just conventional stuff. But you know, the by the way, the area that you're concerned about at that facility is Pahute Mesa and Groom Lake and S-4, S-9, S-12, and the really state-of-the-art facilities, like I said, are up in Utah, outside of Provo, at the Dugway Proving Grounds.
 
 [01:44:22] Art Bell:  
 And I've heard that, but I but who knows what to believe? I mean, both areas are, well, let's put it that way.

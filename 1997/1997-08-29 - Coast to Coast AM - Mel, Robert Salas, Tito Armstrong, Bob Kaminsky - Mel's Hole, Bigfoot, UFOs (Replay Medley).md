@@ -2843,7 +2843,7 @@ I said nobody has found the body.
 No, they. It's he like I said. He may have even just came up not missing anymore. I was wondering maybe somebody out there knows a little more about this than I.
 
 [02:06:07] Art Bell:  
-All right, weird story. We'll check it out with some others. Thank you. I have no idea. Interesting concept. Faster than light communications accomplished with something that communicates roughly at the speed of light or just below it. Huh. I wonder if there would be a way to accomplish that through computation. Not as wild as you might imagine. East of the Rockies, you're on the air. Hello.
+All right, weird story. We'll check it out with some others. Thank you. I have no idea. Interesting concept. Faster-than-light communications accomplished with something that communicates roughly at the speed of light or just below it. Huh. I wonder if there would be a way to accomplish that through computation. Not as wild as you might imagine. East of the Rockies, you're on the air. Hello.
 
 [02:06:45] Caller 23 (Sky):  
 Good morning. This is Sky in New Orleans.

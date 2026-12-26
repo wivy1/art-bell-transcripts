@@ -858,7 +858,7 @@ Well, that's there anyway. They rebuilt the site, the actual homepage for that r
 Wow!
 
 [01:41:32] Courtney Brown:  
-And then it so the hacker so thoroughly destroyed. This is a high level hacker that knows everything, so thoroughly destroyed the thing that the company had to actually go out and buy a new web server for all of its customers because the machine was destroyed. I mean, it was a total eradication.
+And then it so the hacker so thoroughly destroyed. This is a high-level hacker that knows everything, so thoroughly destroyed the thing that the company had to actually go out and buy a new web server for all of its customers because the machine was destroyed. I mean, it was a total eradication.
 
 [01:41:52] Art Bell:  
 That's amazing.

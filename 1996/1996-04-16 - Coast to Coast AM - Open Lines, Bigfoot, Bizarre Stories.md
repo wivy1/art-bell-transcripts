@@ -1469,7 +1469,7 @@ I said nobody has found the body.
 No, they, they, it's he. Well, like I said, he may have even just came up not missing anymore. I was wondering maybe somebody out there knows a little more about this than I.
 
 [01:22:46] Art Bell:  
-All right, weird story. We'll check it out with some others. Thank you. I have no idea. Interesting concept. Faster than light communications accomplished with something that communicates roughly at the speed of light or just below it.
+All right, weird story. We'll check it out with some others. Thank you. I have no idea. Interesting concept. Faster-than-light communications accomplished with something that communicates roughly at the speed of light or just below it.
 
 [01:23:08] Art Bell:  
 Huh.

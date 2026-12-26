@@ -2573,7 +2573,7 @@ Yeah, I was wondering if they're taking like names or numbers of people willing 
 Oh, I see. In other words, volunteers, doctor?
 
 [03:30:00] Ronald Klatz:  
-Not yet, not yet. When I say guinea pigs, I'm saying that people who are involved in anti-aging medicine are their own guinea pigs. I mean, this is in a in many ways this is cutting edge technology, and you serve as your own control with these nutritional therapies and some of the drug therapies, some of the hormone therapies, and so it's a field that is you know where you know the doctors themselves are volunteers for their own research. Not that the research is dangerous, but this is new stuff. It's cutting edge.
+Not yet, not yet. When I say guinea pigs, I'm saying that people who are involved in anti-aging medicine are their own guinea pigs. I mean, this is in a in many ways this is cutting-edge technology, and you serve as your own control with these nutritional therapies and some of the drug therapies, some of the hormone therapies, and so it's a field that is you know where you know the doctors themselves are volunteers for their own research. Not that the research is dangerous, but this is new stuff. It's cutting edge.
 
 [03:30:35] Art Bell:  
 All right. The titles again of your books, please.

@@ -513,7 +513,7 @@ There are two aspects of that. One was that it took everybody by surprise. But y
 But if it's really, really that valuable, they may have publicly - now I know you and I differ on this - publicly abandoned remote viewing. As of the Ted Koppel show that revealed to the nation that remote viewing was real and we've been doing it for 20 years, but they abandoned it. You know, if it really works, Ed, then I don't believe they've abandoned it.
 
 [00:53:09] Edward A. Dames:  
-Art, PSI TECH is the keeper of the keys. We possess the technology and we possess the cutting edge technologies. This was too big and too controversial a thing for the Department of Defense. PSI TECH has that technology now. In a national emergency, the government can turn to us. We provided continuity and the evolution of the technology from- in all that time.
+Art, PSI TECH is the keeper of the keys. We possess the technology and we possess the cutting-edge technologies. This was too big and too controversial a thing for the Department of Defense. PSI TECH has that technology now. In a national emergency, the government can turn to us. We provided continuity and the evolution of the technology from- in all that time.
 
 [00:53:34] Art Bell:  
 Do you think they would, by the way? In other words, if there was a really big national emergency, something horrific, would they turn to you?

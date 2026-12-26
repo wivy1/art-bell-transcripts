@@ -3172,7 +3172,7 @@ Yeah, and things just aren't falling into place as nicely as he would like latel
 But that would mean that good is winning.
 
 [02:18:07] Caller 37:  
-No, it's it's not that. It's just there's so many last minute things to do.
+No, it's it's not that. It's just there's so many last-minute things to do.
 
 [02:18:15] Art Bell:  
 Now, that I appreciate from the Antichrist. “There's so many last-minute things to do.” No, that may go down as the line of the night. “So many last-minute things to do.” East of the Rockies, you're on the air. Hello.

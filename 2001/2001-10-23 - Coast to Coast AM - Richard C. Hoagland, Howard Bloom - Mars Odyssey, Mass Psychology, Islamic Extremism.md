@@ -221,7 +221,7 @@ Or 20 years later. Look at the little microbe data from the LR experiment that j
 What would that mean?
 
 [00:19:43] Richard C. Hoagland:  
-Well, as I've said, you know, if Mars has undergone this extraordinary life experience of being a satellite of a planet that blew up a la Tom Van Flandern, then a lot of the radioactive debris from that process could have splattered into Mars. And there, since it's not that long ago-65 million years-is when we're projecting this could have occurred. You might still have radioactive daughter products alive and well and radiating that this gadget will actually record. And it's the Russians that have it on the spacecraft, and it'll be interesting to see their release policy versus NASA's release policy for cutting edge science.
+Well, as I've said, you know, if Mars has undergone this extraordinary life experience of being a satellite of a planet that blew up a la Tom Van Flandern, then a lot of the radioactive debris from that process could have splattered into Mars. And there, since it's not that long ago-65 million years-is when we're projecting this could have occurred. You might still have radioactive daughter products alive and well and radiating that this gadget will actually record. And it's the Russians that have it on the spacecraft, and it'll be interesting to see their release policy versus NASA's release policy for cutting-edge science.
 
 [00:20:21] Art Bell:  
 So if they find water under the surface in massive amounts, and they find chlorophyll, doesn't that make the prospect of life almost, depending on how you believe, almost inevitable?

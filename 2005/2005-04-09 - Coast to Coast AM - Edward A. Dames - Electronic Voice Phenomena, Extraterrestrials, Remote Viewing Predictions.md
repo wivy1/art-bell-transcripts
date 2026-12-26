@@ -871,7 +871,7 @@ I tell you what we found in our work, because my sister science and remote viewi
 Yes.
 
 [01:24:08] Edward A. Dames:  
-What was it? It's more the magnetic field in sync with the mind than it is the electronic vector. It's more the magnetic vector than the electrical vector in the electromagnetic wave that's being affected, and it's also gravity. So there, when I say gravity, in terms of its linkage with the magnetic field, it's the gravity part that actually causes things to move or lift or slow down, as in the case of your clock, so mine is definitely somehow. It isn't that there is definitely an electromagnetic factor component, or it's the field itself that's being influenced and/or influencing. But this doesn't explain the faster than light speed at which remote viewing works. So it's something behind the idea of the electromagnetic field, and we haven't gotten to the point where we understand what it is yet. We
+What was it? It's more the magnetic field in sync with the mind than it is the electronic vector. It's more the magnetic vector than the electrical vector in the electromagnetic wave that's being affected, and it's also gravity. So there, when I say gravity, in terms of its linkage with the magnetic field, it's the gravity part that actually causes things to move or lift or slow down, as in the case of your clock, so mine is definitely somehow. It isn't that there is definitely an electromagnetic factor component, or it's the field itself that's being influenced and/or influencing. But this doesn't explain the faster-than-light speed at which remote viewing works. So it's something behind the idea of the electromagnetic field, and we haven't gotten to the point where we understand what it is yet. We
 
 [01:25:18] Unknown Speaker 3:  
 Well, it has to be something.
@@ -880,7 +880,7 @@ Well, it has to be something.
 One noteworthy thing I might point out, however, in the case of the Princeton experiment, what we did was using them as a jump-off point. There is a particular metal that very interestingly is far more susceptible to psychokinetic effects than other metals, and that was very strange. So maybe the electronic structure of that has something to do with it. Maybe by studying that we can gain some more insight.
 
 [01:25:47] Art Bell:  
-Well, all of this probably is going to end up at the quantum level somehow or another. It's almost the only way you can explain the faster than light reaction. The quantum, you know, this thing of two objects worlds apart feeling or doing the same thing at exactly the same time. That's sort of a quantum effect, isn't it, Ed?
+Well, all of this probably is going to end up at the quantum level somehow or another. It's almost the only way you can explain the faster-than-light reaction. The quantum, you know, this thing of two objects worlds apart feeling or doing the same thing at exactly the same time. That's sort of a quantum effect, isn't it, Ed?
 
 [01:26:11] Edward A. Dames:  
 The effects are very similar, whether or not we're the quantum theory is explaining what's going on, I do not know. I mean, quantum theory is thrown around pretty loosely these days.

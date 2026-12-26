@@ -377,7 +377,7 @@ I understand.
 I'd like to talk about it too.
 
 [00:35:36] Caller 9:  
-Yes, and I wanted to mention that. You know, I do think there's a reason not to go for Badnarik or one of the third party people because this is a very serious issue, and Kerry has been very consistent against it, despite what the other side is saying. And Bush implied to Nevada voters that he had an open mind.
+Yes, and I wanted to mention that. You know, I do think there's a reason not to go for Badnarik or one of the third-party people because this is a very serious issue, and Kerry has been very consistent against it, despite what the other side is saying. And Bush implied to Nevada voters that he had an open mind.
 
 [00:35:55] Art Bell:  
 Listen, I'm sorry, I can tell you right. Hold it, I can tell you right now. In the Review-Journal, which is the Las Vegas newspaper. Yes. It quoted Kerry as saying definitively, "No wiggle room. If he's elected president, there will be no dump site at Yucca Mountain." Period. He made that absolute statement. Okay. This, we're in a swing state here in Nevada, right? And so that means a lot. We'll see how much it means shortly.

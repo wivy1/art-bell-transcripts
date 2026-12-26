@@ -1462,7 +1462,7 @@ But didn't show up in the visible spectrum?
 Yes.
 
 [02:16:23] David B. Sereda:  
-That's exactly what I'm looking for. You're looking for a high energy signal of something that isn't appearing in lower dimensions.
+That's exactly what I'm looking for. You're looking for a high-energy signal of something that isn't appearing in lower dimensions.
 
 [02:16:32] Art Bell:  
 Well, I don't think there's a big argument. I think-

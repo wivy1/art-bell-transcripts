@@ -38,7 +38,7 @@ It's about 250 miles northeast of Anchorage, or 250 miles southeast of Fairbanks
 That's kind of out in the middle of nowhere.
 
 [00:06:30] Nicholas J. Begich:  
-Yeah, it is. It is. In fact, you know, a lot of these projects people remember in your neck of the woods down there in Nevada that that used to be where a lot of these programs were tested and run because it was remote and it was out of the way. And now, you know, really Alaska fills that that bill. In addition to some of the, this particular project requires northern a northern location and high energy sources eventually for its once it gets ramped up to its full size.
+Yeah, it is. It is. In fact, you know, a lot of these projects people remember in your neck of the woods down there in Nevada that that used to be where a lot of these programs were tested and run because it was remote and it was out of the way. And now, you know, really Alaska fills that that bill. In addition to some of the, this particular project requires northern a northern location and high-energy sources eventually for its once it gets ramped up to its full size.
 
 [00:06:56] Art Bell:  
 Why why why the north?

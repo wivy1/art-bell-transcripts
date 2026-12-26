@@ -1448,7 +1448,7 @@ I don't know. Probably not. I might. You know, I'm probably going to vote for Bo
 Well, yeah, I hear what you're saying.
 
 [01:43:00] Art Bell:  
-But I'm not going to do it happily. I'm not going to do it enthusiastically. I'm going to do it. I think I'm sure as hell not going to go vote for Bill Clinton. I don't think Brown can win. I don't think any of the also rans can win. There's only one time I ever thought there was a chance for a third party candidate. That was the Texan. But he blew that one up himself too. So realistically, it's going to be Bob Dole or Bill Clinton. I would like to enthusiastically vote for Bob Dole. Right now, I cannot say I would be doing that. Can you? West of the Rockies, you're on the air.
+But I'm not going to do it happily. I'm not going to do it enthusiastically. I'm going to do it. I think I'm sure as hell not going to go vote for Bill Clinton. I don't think Brown can win. I don't think any of the also rans can win. There's only one time I ever thought there was a chance for a third-party candidate. That was the Texan. But he blew that one up himself too. So realistically, it's going to be Bob Dole or Bill Clinton. I would like to enthusiastically vote for Bob Dole. Right now, I cannot say I would be doing that. Can you? West of the Rockies, you're on the air.
 
 [01:43:41] Caller 27 (George):  
 Yeah, this is George in San Francisco.

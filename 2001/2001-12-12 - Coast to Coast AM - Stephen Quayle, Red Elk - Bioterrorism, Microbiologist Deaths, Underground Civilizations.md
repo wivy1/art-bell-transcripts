@@ -293,7 +293,7 @@ And I think we've got a link up. I hope we do anyway.
 Yeah, I don't think you do because I wasn't uploading.
 
 [00:29:32] Art Bell:  
-That's right. This was a last minute scheduling. So right, Keith, if you're listening out there, link, please. Give the link again.
+That's right. This was a last-minute scheduling. So right, Keith, if you're listening out there, link, please. Give the link again.
 
 [00:29:41] Stephen Quayle:  
 `www.breathenoevil.com`.

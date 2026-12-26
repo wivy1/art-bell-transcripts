@@ -266,7 +266,7 @@ So, as someone who has gone to the War College, I would think that Mr. Dames oug
 Yeah, you thought I'm sure that he would embrace that as supporting what he said.
 
 [00:15:21] Richard C. Hoagland:  
-He would look at it in the context that we're all looking at cutting edge issues.
+He would look at it in the context that we're all looking at cutting-edge issues.
 
 [00:15:25] Art Bell:  
 Yeah, okay. And instead, the big chill came down. I mean, it was incredible. So, you claim NSA sources. Here is your NSA source, Vance Davis. Welcome to the program.
@@ -1612,7 +1612,7 @@ My point is- my point is that Nostradamus somehow foresaw certain interesting ev
 Yeah.
 
 [01:27:32] Richard C. Hoagland:  
-And a key part of that has to do with a blue turbaned Muslim figure rising from Russia and initiating World War III. The other day, when from this separate sourcing, Qaddafi's nuclear hodge and then the Hill came to light. My instinct was to turn to Vance, who has absolute, you know, experience in dealing with these edge, cutting edge issues, and ask him to focus on two things: Qaddafi and Moscow. What he came up with, in particular, in terms of a of an agenda in Palestine, an agenda on the West Bank, an agenda in the Middle East dealing with Qaddafi and with a fundamentalist Islamic jihad, is so startling that it demands that we focus some attention tonight on what that sourcing is telling Vance,
+And a key part of that has to do with a blue turbaned Muslim figure rising from Russia and initiating World War III. The other day, when from this separate sourcing, Qaddafi's nuclear hodge and then the Hill came to light. My instinct was to turn to Vance, who has absolute, you know, experience in dealing with these edge, cutting-edge issues, and ask him to focus on two things: Qaddafi and Moscow. What he came up with, in particular, in terms of a of an agenda in Palestine, an agenda on the West Bank, an agenda in the Middle East dealing with Qaddafi and with a fundamentalist Islamic jihad, is so startling that it demands that we focus some attention tonight on what that sourcing is telling Vance,
 
 [01:28:31] Vance Davis:  
 The call to arms for the great jihad has gone out, and the woman of the torch shall die. This is a agreement among many peoples, including certain terrorist organizations, to unite.

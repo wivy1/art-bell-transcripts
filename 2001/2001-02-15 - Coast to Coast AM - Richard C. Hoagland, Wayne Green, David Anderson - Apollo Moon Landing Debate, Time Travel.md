@@ -1016,7 +1016,7 @@ I do.
 Incredibly large electromagnetic fields, and I started getting calls, doctor, from people saying, you know, I saw things. Technicians who would say I saw things, entities, whatever you want to call them, and I've seen them for years working around MRI. And I would never talk to my associates about this. And a couple did, and they were told, just shut up, keep your job, you know. But I've always thought that very large electromagnetic fields, since we're electromagnetic beings after all, might distort something in a near field and allow something to be seen. Now I realize that's pretty far out, but it relates in a way to what you're doing because what you're doing also is electromagnetic. So does that sound so wild to you?
 
 [00:56:16] David Anderson:  
-You know, it's difficult to say. Does it sound so wild? Maybe not. Maybe not. I mean, in our application, we use electromagnetics, but not necessarily in the same way that many people might expect us to say. I mean, our generator is very similar. I guess what I'd call a plasma generator, more of like a plasma generator that people be familiar with in a high energy physics experiment.
+You know, it's difficult to say. Does it sound so wild? Maybe not. Maybe not. I mean, in our application, we use electromagnetics, but not necessarily in the same way that many people might expect us to say. I mean, our generator is very similar. I guess what I'd call a plasma generator, more of like a plasma generator that people be familiar with in a high-energy physics experiment.
 
 [00:56:43] Art Bell:  
 So you're saying you use an electromagnetic field to contain plasma?
@@ -1028,7 +1028,7 @@ Well, well, actually, that's pretty close. We use it. We have an antenna that in
 Oh my!
 
 [00:56:58] David Anderson:  
-Then we have an injector system that establishes a special environment, and then we use a high energy laser array to induce the time warp field. So there is an electromagnetic component, but it's not. When we talk about time control technology, we quickly move to the Montauk project.
+Then we have an injector system that establishes a special environment, and then we use a high-energy laser array to induce the time warp field. So there is an electromagnetic component, but it's not. When we talk about time control technology, we quickly move to the Montauk project.
 
 [00:57:15] Art Bell:  
 Oh, yeah. You betcha. I was going to just stop you right there, and I was going to say, do you realize what you just described is so close to what I've interviewed people supposedly involved in the Philadelphia experiment? They gave technical details, and they had large electromagnetic fields along with rotating RF fields.
@@ -1040,7 +1040,7 @@ Yes.
 And that starting to sound an awful like what you just said.
 
 [00:57:41] David Anderson:  
-Actually not completely. We do have a rotational electromagnetic field, but it is a minor part of what we do. A critical part of what we do is an injector system where we establish a we use it we induce a gas reagent into the core of our generator, and then we use a high energy laser array. That reagent in the laser ray is really what initiates and controls the field. However, it cannot be initiated without the electromagnetic field. Once we open up a time warp field, that electromagnetic field, the rotating electromagnetic field we have, really tapers off. We use it for control, but it's not as important after the field is opened as within the Philadelphia experiment, the stories of the Montauk project. That was a key critical element,
+Actually not completely. We do have a rotational electromagnetic field, but it is a minor part of what we do. A critical part of what we do is an injector system where we establish a we use it we induce a gas reagent into the core of our generator, and then we use a high-energy laser array. That reagent in the laser ray is really what initiates and controls the field. However, it cannot be initiated without the electromagnetic field. Once we open up a time warp field, that electromagnetic field, the rotating electromagnetic field we have, really tapers off. We use it for control, but it's not as important after the field is opened as within the Philadelphia experiment, the stories of the Montauk project. That was a key critical element,
 
 [00:58:29] Art Bell:  
 But you don't necessarily rule out the possibility that in what was described in the Philadelphia experiment, or even in just very large electromagnetic fields, that anomalous things might be observed.

@@ -1742,7 +1742,7 @@ With nanotechnology, I think the price of goods and services will become inexpen
 So ultimately affordable for everybody, but certainly in the beginning,
 
 [02:31:11] Terry Grossman:  
-In the beginning stages, it's probably likely that these cutting edge therapies will be more expensive and only available to you know a few people that can afford them.
+In the beginning stages, it's probably likely that these cutting-edge therapies will be more expensive and only available to you know a few people that can afford them.
 
 [02:31:22] Art Bell:  
 Well, I mean, how do you put a price on 100 years? If you can get another 100 years of life, why the people are going to find the money from somewhere, aren't they? And so, you can almost assume that would be the biggest business in the world, keeping people alive longer, wouldn't it?

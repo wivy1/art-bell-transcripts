@@ -1842,7 +1842,7 @@ Yeah. The question regarding what you have mentioned before with the Mars missio
 Yes, numerically, geometrically, mathematically, it all is converging. And in the Clementine report that we wrote and published last, you know, several months ago, we list the specifics. So if you want to get a copy of the Clementine document, you just fax us here at the Mars mission, and we'll let you know how to get it.
 
 [02:13:56] Art Bell:  
-Why don't you give out your fax number in case there's any, and there sure may be, last minute information that you can use.
+Why don't you give out your fax number in case there's any, and there sure may be, last-minute information that you can use.
 
 [02:14:04] Richard C. Hoagland:  
 Oh, I need all all the information we can get. The faxes that came in from the last several shows was incredibly helpful.

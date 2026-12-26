@@ -2420,7 +2420,7 @@ Yeah, maybe.
 Yeah.
 
 [02:49:40] Art Bell:  
-But Budd was very anxious to be on with David. It was really a last minute thing, and so yes, they're deeply into this, and I get the feeling, Whitley, that that's what they think might be going on. So it's kind of like you hit on it just at about the time they hit on it, and maybe that's a dawning reality. Yeah. Well, listen, I don't know how to as always. This was really special tonight, Whitley.
+But Budd was very anxious to be on with David. It was really a last-minute thing, and so yes, they're deeply into this, and I get the feeling, Whitley, that that's what they think might be going on. So it's kind of like you hit on it just at about the time they hit on it, and maybe that's a dawning reality. Yeah. Well, listen, I don't know how to as always. This was really special tonight, Whitley.
 
 [02:50:14] Whitley Strieber:  
 Well, thanks.

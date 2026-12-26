@@ -2394,7 +2394,7 @@ Are they taunting us?
 I think they're. I think this is a cry for help. I really think that we have a lot of very serious scientists who had no idea what they were getting into, and they have been told by those in higher authority they are to sit on this the most important, stunning discovery. And like Lloyd Bucher on the Pueblo in the North Korean harbor, when they were forced to do their TV stints and basically admit that they were spies, they are telling us it is all a cartoon between the lines. And please follow the cut lines because that's where the data lies, and that's what we have done. And we have some astonishing surprises. We have just begun this discussion.
 
 [03:17:48] Art Bell:  
-Well, all right. If it is this clear and this astonishing, then there are geologists, not high level types at NASA, but geologists. Who work with NASA, I'm sure, or even who don't work for NASA, who should have seen this also.
+Well, all right. If it is this clear and this astonishing, then there are geologists, not high-level types at NASA, but geologists. Who work with NASA, I'm sure, or even who don't work for NASA, who should have seen this also.
 
 [03:18:08] Ron Nicks:  
 I'm not sure they haven't. I mean, who's to say they haven't?

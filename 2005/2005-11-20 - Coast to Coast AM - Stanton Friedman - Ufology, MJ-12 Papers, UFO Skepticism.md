@@ -176,7 +176,7 @@ Well, then how come they get the saucers and we get you know GM and Ford and stu
 Oh, because with their tenure as a life form in the universe,
 
 [00:36:23] Art Bell:  
-So it's tenure. It's tenure. All right. Well, thank you very much. It's tenure then. See the tenured guys get, you know, the nice round faster than light saucers, and we're stuck with cars, albeit a few newer models, but still cars. West of the Rockies, you're on the air. Hello.
+So it's tenure. It's tenure. All right. Well, thank you very much. It's tenure then. See the tenured guys get, you know, the nice round faster-than-light saucers, and we're stuck with cars, albeit a few newer models, but still cars. West of the Rockies, you're on the air. Hello.
 
 [00:36:42] Caller 4 (Dan):  
 Hello, Art.

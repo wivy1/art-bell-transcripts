@@ -671,7 +671,7 @@ Well, the good side about, in an astrological sense, the good side about this en
 Does feel that way.
 
 [02:10:00] John Hogue:  
-Yeah, and it'll have some things that are similar, but it'll but it's also a different time. So, in a way, that time was almost a time of that created polarization. The potential for this time is that because it's so dire and dangerous for our country for our future, people will have to seek common ground because of the emergency. Not because they want to seek common ground, but they have to. And that's where I think a third party movement in 2008 will definitely get kick into gear.
+Yeah, and it'll have some things that are similar, but it'll but it's also a different time. So, in a way, that time was almost a time of that created polarization. The potential for this time is that because it's so dire and dangerous for our country for our future, people will have to seek common ground because of the emergency. Not because they want to seek common ground, but they have to. And that's where I think a third-party movement in 2008 will definitely get kick into gear.
 
 [02:10:33] Art Bell:  
 Has a real chance. All right, east of the Rockies, you're on the air with John Hogue and Art Bell. Hi,

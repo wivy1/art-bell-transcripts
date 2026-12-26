@@ -985,7 +985,7 @@ Ten million is what we need.
 Ten million. That would be hooked up, I presume, to the grid in all of the places where you would put wind generators because there's good amount of wind, right?
 
 [01:08:11] Harry Braun:  
-Well, all through the country, all through the Midwest, and there's good wind sites almost in every state, and you can put wind machines offshore too. But the state of the art systems, you could easily just in the Midwest, you could run the country and much of Europe.
+Well, all through the country, all through the Midwest, and there's good wind sites almost in every state, and you can put wind machines offshore too. But the state-of-the-art systems, you could easily just in the Midwest, you could run the country and much of Europe.
 
 [01:08:28] Art Bell:  
 Let's talk for a second about one current state of the art technology wind generator. All right.

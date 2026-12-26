@@ -1821,7 +1821,7 @@ All right. Well, I'll tell you this. I voted for Ross Perot in the last election
 So did I.
 
 [01:54:57] Art Bell:  
-And I'm not exactly sure what I would do this time. It kind of depends on you know Dole and who he picks, and how I see the race shaping up, and who offers a third party run. If it's Perot, I will look at him. Okay.
+And I'm not exactly sure what I would do this time. It kind of depends on you know Dole and who he picks, and how I see the race shaping up, and who offers a third-party run. If it's Perot, I will look at him. Okay.
 
 [01:55:14] Caller 30:  
 So anyway.

@@ -1352,7 +1352,7 @@ That that the technology that that we call in the field is called rootkit techno
 All right, now let's talk about this for a second. Whether it's music or movies, I kind of side with the artists and the producers and the motion picture companies on this. My God, it's going to ruin. I really think it has the potential to ruin the record industry, to ruin the motion picture industry. The minute a movie gets out, it's available on the net for download. Millions of people are downloading, well, probably millions, downloading both music and movies before they even get into the theater. It's a rip-off of these artists and these companies, and it's not right. It's stealing.
 
 [01:45:06] Kevin Mitnick:  
-No, I understand your position, but what I'm talking about here is you have a company, a third party company that's planting software,
+No, I understand your position, but what I'm talking about here is you have a company, a third-party company that's planting software,
 
 [01:45:12] Art Bell:  
 Yes,

@@ -723,7 +723,7 @@ Yes.
 And so what happens when things like that start? There are those who begin early, you know, start doing it now, so they start their own little program and say, I'm not going to wait. But as is the habit with human nature, is that we tend to do things the last minute. So we can expect that come December, we're going to see a lot of that. But I'm willing to bet you that it's going to start in October, September, October.
 
 [01:21:18] Art Bell:  
-I agree. In other words, people are going to know there's going to be a last minute panic. They're not going to want to be part of that, so they're going to start on it a little bit early.
+I agree. In other words, people are going to know there's going to be a last-minute panic. They're not going to want to be part of that, so they're going to start on it a little bit early.
 
 [01:21:26] Gordon-Michael Scallion:  
 Right.

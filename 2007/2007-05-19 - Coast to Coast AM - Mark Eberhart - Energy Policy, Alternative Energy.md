@@ -995,7 +995,7 @@ Yeah.
 Is that what France is doing?
 
 [01:10:23] Mark Eberhart:  
-No, they're simply reprocessing. So they take all of their all the reactor rods and send them to a central location where they reprocess them and then use them over again. And so that takes care of their high level waste.
+No, they're simply reprocessing. So they take all of their all the reactor rods and send them to a central location where they reprocess them and then use them over again. And so that takes care of their high-level waste.
 
 [01:10:39] Art Bell:  
 Then why can't we do that?

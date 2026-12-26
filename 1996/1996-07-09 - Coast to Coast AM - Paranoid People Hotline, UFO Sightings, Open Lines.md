@@ -3911,7 +3911,7 @@ I can't wait for that to come through.
 It's cool, believe me.
 
 [02:46:03] Caller 51 (Mike):  
-But I wanted to ask you. I know you're disillusioned as I am. By the way, this is Mike in Tucson. I wanted to ask you who you would like to be running. I think we'd both agree that a third party candidate couldn't win. But in your mind, if you could pick a dream candidate for either party or for an independent party, who would you like to see run this race?
+But I wanted to ask you. I know you're disillusioned as I am. By the way, this is Mike in Tucson. I wanted to ask you who you would like to be running. I think we'd both agree that a third-party candidate couldn't win. But in your mind, if you could pick a dream candidate for either party or for an independent party, who would you like to see run this race?
 
 [02:46:33] Art Bell:  
 Well, I could think of all kinds of people. Really, I could. That I'd rather have running on the right than Bob Dole. A Jack Kemp comes to mind. Bill Bennett comes to mind. Just I mean, I really could run through Sam Nunn. I think Sam Nunn would make a great president. Colin Powell, I think, would make a good president because he doesn't really want it. There's just a lot of people. I could think of tons of people that I'd rather have running than the two guys we got running now.

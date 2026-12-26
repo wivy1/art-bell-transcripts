@@ -104,7 +104,7 @@ If you read the popular Bill Moore book, Bill Moore compiled all sorts of inform
 
 Al is speaking essentially from personal experience, excuse me, and talking with a lot of other people that he's come across, just as I've come across people.
 
-The Philadelphia experiment did happen. It was definitely a high energy physics project. There is other information coming to surface saying that Nikola Tesla had a input to it in the beginning.
+The Philadelphia experiment did happen. It was definitely a high-energy physics project. There is other information coming to surface saying that Nikola Tesla had a input to it in the beginning.
 
 [00:06:56] Art Bell:  
 Correct.

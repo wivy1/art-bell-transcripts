@@ -709,7 +709,7 @@ Well, indeed, and I was also struck by it. I thought it was very strange that Wr
 Camp David's very secure too.
 
 [01:02:46] Whitley Strieber:  
-Not that secure. Not as secure as I asked about Camp David. I asked about T. Here is another real secure one. Oh, I split its name, split my mind. But T. Here is a another base that's got a lot of a lot of high level security there at it too, but this is the most secure.
+Not that secure. Not as secure as I asked about Camp David. I asked about T. Here is another real secure one. Oh, I split its name, split my mind. But T. Here is a another base that's got a lot of a lot of high-level security there at it too, but this is the most secure.
 
 [01:03:09] Art Bell:  
 All right. Well, we'll leave it there.

@@ -650,7 +650,7 @@ A fusion reactor has basically just hydrogen gas, and so you're not talking abou
 Oh, sure.
 
 [01:04:39] Michio Kaku:  
-50,000 square miles you can pretty easily wipe out if you loft 30 tons of nuclear waste into the atmosphere in a typical fission reactor. And these are just average numbers I'm giving you. You can wipe out a huge amount of real estate. If Indian Point, north of where I'm standing, if Indian Point, north of New York City, were to have been hit by the terrorists, and the terrorists at nine eleven thought about targeting Indian Point, they even have said so in a video. If they had hit Indian Point, I wouldn't be here right now. This whole Manhattan would be radioactive. They would have to have evacuated all of you know the Northeast Corridor if they had hit Indian Point and released 30 tons of high level nuclear waste into the atmosphere.
+50,000 square miles you can pretty easily wipe out if you loft 30 tons of nuclear waste into the atmosphere in a typical fission reactor. And these are just average numbers I'm giving you. You can wipe out a huge amount of real estate. If Indian Point, north of where I'm standing, if Indian Point, north of New York City, were to have been hit by the terrorists, and the terrorists at nine eleven thought about targeting Indian Point, they even have said so in a video. If they had hit Indian Point, I wouldn't be here right now. This whole Manhattan would be radioactive. They would have to have evacuated all of you know the Northeast Corridor if they had hit Indian Point and released 30 tons of high-level nuclear waste into the atmosphere.
 
 [01:05:30] Art Bell:  
 Do you think that if one of those airplanes had indeed been targeted on Indian Point, that it would have breached the containment?
@@ -1340,7 +1340,7 @@ We physicists can come up with all sorts of cockamamie ideas, but ultimately nat
 Even that said, are you a bit on pins and needles? This beginning to get so close.
 
 [02:16:11] Michio Kaku:  
-Yeah, we're taking bets. We're very. It was supposed to be turned on this year, but there was a problem with the magnets, so it got delayed a few months. So the christening won't take place for a few more months. And when it's turned on, we're very anxious to find what we're going to, well, what new particles or what new physics could come out. Physics has been pretty much at a standstill for the last 30 years. High energy physics because we've had no new machine in 30 years. This is our first big machine.
+Yeah, we're taking bets. We're very. It was supposed to be turned on this year, but there was a problem with the magnets, so it got delayed a few months. So the christening won't take place for a few more months. And when it's turned on, we're very anxious to find what we're going to, well, what new particles or what new physics could come out. Physics has been pretty much at a standstill for the last 30 years. High-energy physics because we've had no new machine in 30 years. This is our first big machine.
 
 [02:16:39] Art Bell:  
 Truly exciting, then.

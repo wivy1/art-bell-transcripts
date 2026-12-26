@@ -471,7 +471,7 @@ All right, I appreciate your call, sir. Just another layman question for you, Jo
 Sure.
 
 [00:58:16] Art Bell:  
-If this push effect and consistent radiation that you say accounts for gravity near mass is present, even if faster than light travel is not possible, wouldn't this energy or couldn't this energy be harnessed as a means of propulsion for space travel?
+If this push effect and consistent radiation that you say accounts for gravity near mass is present, even if faster-than-light travel is not possible, wouldn't this energy or couldn't this energy be harnessed as a means of propulsion for space travel?
 
 [00:58:37] John Kierein:  
 Well, it might very well be possible to tap that energy somehow. In fact, I tried to do an experiment one time, where I tried to take a superconducting material and see it go from normal to superconducting state. And the idea being that if it became a superconductor, it might interact with this long wavelength radiation more strongly than otherwise and get heavier. And so, sure enough, we did that, and it got heavier. But we were also condensing some moisture out of the air at the same time. So I don't think we really proved that we got that effect to occur. It's not easy. At first glance, it seems like you ought to be able to tap into this energy. But it's such a persistent. energy coming from all directions. That it's not quite as easy at first glance as you might think to be able to do that. What I've basically done is just sort of derived Newton's laws, gave a reason for it. But it still would be tough to tap into this energy somehow. There might be a way to do it. Maybe the Tether satellite the answer.

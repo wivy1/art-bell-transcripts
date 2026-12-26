@@ -1429,7 +1429,7 @@ Twelfth Imam.
 Yeah, we're toast.
 
 [02:08:53] John Hogue:  
-Yeah, but you know, there's all this finger pointing from all of the prophetic traditions. So in Messiahs, I try to look at how they share hopes and expectations of transformation of the world, and also how they share a lot of religious prejudices. And it's going to be quite a controversial book, and it's going to be in four color, fully illustrated with a lot of cutting edge illustrations.
+Yeah, but you know, there's all this finger pointing from all of the prophetic traditions. So in Messiahs, I try to look at how they share hopes and expectations of transformation of the world, and also how they share a lot of religious prejudices. And it's going to be quite a controversial book, and it's going to be in four color, fully illustrated with a lot of cutting-edge illustrations.
 
 [02:09:16] Art Bell:  
 Oh, I'm sure it'll get you in a lot of trouble.

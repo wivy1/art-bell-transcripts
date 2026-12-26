@@ -1234,7 +1234,7 @@ Okay.
 Let's- can you confirm any of that?
 
 [02:26:32] Nick Cook:  
-Well, we know absolutely what the caller is saying in terms of the fact that Kirtland and U.S. Army Missile Command at Huntsville, Alabama, Kirtland Air Force Base out in New Mexico are involved, deeply involved with high energy research. TRW and Boeing, well, those are companies that would have great interest in pursuing those kinds of technologies. There's no confirmation officially that those companies are involved in those fields, but of course they're involved in a lot of secret research.
+Well, we know absolutely what the caller is saying in terms of the fact that Kirtland and U.S. Army Missile Command at Huntsville, Alabama, Kirtland Air Force Base out in New Mexico are involved, deeply involved with high-energy research. TRW and Boeing, well, those are companies that would have great interest in pursuing those kinds of technologies. There's no confirmation officially that those companies are involved in those fields, but of course they're involved in a lot of secret research.
 
 [02:27:02] Art Bell:  
 Okay, caller, that sounds like a yes. Proceed.

@@ -1209,7 +1209,7 @@ I don't think I. I don't know. But again, the radiation levels, as long as you d
 Well, they used suits in Fukushima, for instance. Why are these space suits so good for the Van Allen, but not for Fukushima?
 
 [02:00:18] Stanton Friedman:  
-Entirely different situation. The kind of radiation, the energy levels of the radiation, and the duration of staying there, living there. I was going to say, but Fukushima is entirely different kind of situation. High energy gamma rays from nuclear fuel. That was a mess.
+Entirely different situation. The kind of radiation, the energy levels of the radiation, and the duration of staying there, living there. I was going to say, but Fukushima is entirely different kind of situation. High-energy gamma rays from nuclear fuel. That was a mess.
 
 [02:00:43] Jay Weidner:  
 Of course, even then, even then, at Fukushima, there's a farmer that only lives 2 miles away. He's still there because he wanted to take care of his animals, and the animals are all still alive, and he's still alive. Just saying, you know, he's only 2 miles away.

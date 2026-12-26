@@ -281,7 +281,7 @@ It would be similar to national healthcare, but it would be optional. It would b
 All right. Yeah. What about the people that opt out and then walk into a county hospital, and the county hospital has to take care of them? Right.
 
 [00:23:24] Ronald Klatz:  
-That's fine. It says county hospital should be taking care of them, and for the people who opt out of the system and who are willing to accept what they get at a county hospital, well, that's probably just about right, because county hospitals are places where we train doctors. They're places where you're not going to get the concierge type medical care that you may want. You are not going to get the type of comfort, medicine, or aesthetics, or you know, latest cutting edge therapies that you might want, but you can go where you're going to get at least decent, fair, and life-saving medicine. And I think that
+That's fine. It says county hospital should be taking care of them, and for the people who opt out of the system and who are willing to accept what they get at a county hospital, well, that's probably just about right, because county hospitals are places where we train doctors. They're places where you're not going to get the concierge type medical care that you may want. You are not going to get the type of comfort, medicine, or aesthetics, or you know, latest cutting-edge therapies that you might want, but you can go where you're going to get at least decent, fair, and life-saving medicine. And I think that
 
 [00:24:11] Art Bell:  
 All right.

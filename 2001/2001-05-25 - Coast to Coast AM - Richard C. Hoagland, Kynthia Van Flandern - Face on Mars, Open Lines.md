@@ -452,7 +452,7 @@ Because Art in his last statement there between commercials gave me the perfect 
 Okay, go for it.
 
 [00:44:23] Kynthia:  
-And that is, you mentioned scientists, and I want to say here, no one would ask an artist to be the expert on jet propulsion systems. Imagine an artist doing the last minute check before you're going to launch. Now, why on earth would we? Why on earth would we want a scientist who is basically linear thinking?
+And that is, you mentioned scientists, and I want to say here, no one would ask an artist to be the expert on jet propulsion systems. Imagine an artist doing the last-minute check before you're going to launch. Now, why on earth would we? Why on earth would we want a scientist who is basically linear thinking?
 
 [00:44:47] Art Bell:  
 Yes.

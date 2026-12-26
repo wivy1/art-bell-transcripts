@@ -1971,7 +1971,7 @@ Ah, good idea. They're going to tell you how to build this faster-than-light com
 Yeah, absolutely. If not the chair, you know, in the machine,
 
 [02:00:29] Seth Shostak:  
-The chair, so you can go there. Well, if that's the case, then all bets are off. I think that the answer to the gentleman's question is that probably doesn't matter too much what you say. It's just going to, you know, for 2,000 years, everybody's going to be wondering what's going to happen, and it'll be just sort of a national pastime. But this faster than light machine, you know, that was one problem I had with Contact. They tell you build this machine, and you can come visit. Yeah. You know, it's going to take some pretty sophisticated science and technology to build a machine like that. And I try and picture us somehow being in touch with the Neanderthals and telling them, "Look, we want you guys to build this Pentium computer, and here are the plans." You know, those Neanderthals weren't all that stupid, but they're going to have a hard time putting together Pentium, no matter how good the plans are.
+The chair, so you can go there. Well, if that's the case, then all bets are off. I think that the answer to the gentleman's question is that probably doesn't matter too much what you say. It's just going to, you know, for 2,000 years, everybody's going to be wondering what's going to happen, and it'll be just sort of a national pastime. But this faster-than-light machine, you know, that was one problem I had with Contact. They tell you build this machine, and you can come visit. Yeah. You know, it's going to take some pretty sophisticated science and technology to build a machine like that. And I try and picture us somehow being in touch with the Neanderthals and telling them, "Look, we want you guys to build this Pentium computer, and here are the plans." You know, those Neanderthals weren't all that stupid, but they're going to have a hard time putting together Pentium, no matter how good the plans are.
 
 [02:01:20] Art Bell:  
 Caller, thank you very much. All right, all right, you're welcome. Thank you. Huh. Well, I suppose that's true, but I would assume that we would have the materials on the planet to probably do that, or they. When maybe we wouldn't. What do I?
@@ -1986,7 +1986,7 @@ So then, if they were to send us cogent instructions,
 Yeah, but you know, again thinking of that Pentium computer with the Neanderthals, you know, they've got all the materials there in their cave, but they don't have that technological infrastructure to make you know purified silicon for the transistors and all that stuff. So-
 
 [02:01:59] Art Bell:  
-Well, wouldn't it be a whole lot easier, Seth, to build something that would communicate at faster than light speeds, perhaps using wormholes in some way or another, black holes, whatever would be done, than it would be to send a biological entity across all that?
+Well, wouldn't it be a whole lot easier, Seth, to build something that would communicate at faster-than-light speeds, perhaps using wormholes in some way or another, black holes, whatever would be done, than it would be to send a biological entity across all that?
 
 [02:02:18] Seth Shostak:  
 Well, I think that's you know that depends on physics. We don't know, so it's that's a you know just putting your finger up to the wind and saying, well, you know, is that possible? We don't know that. I do think it is easier to send information, though.
@@ -2001,7 +2001,7 @@ Yeah, well, that's if they're sending something deliberately to instruct us. And
 Right.
 
 [02:03:03] Seth Shostak:  
-I mean that's an intriguing idea, but that assumes that the physics actually exists to allow you to build that faster than light communication device, and that's very unclear that you can actually do that. And the second thing is maybe you can't build the machine. The machine. And the third thing is what if what you pick up just happens to be their GPS transmitter for that part of their solar system and doesn't have any instructions?
+I mean that's an intriguing idea, but that assumes that the physics actually exists to allow you to build that faster-than-light communication device, and that's very unclear that you can actually do that. And the second thing is maybe you can't build the machine. The machine. And the third thing is what if what you pick up just happens to be their GPS transmitter for that part of their solar system and doesn't have any instructions?
 
 [02:03:27] Art Bell:  
 True. It probably wouldn't be that big wow signal though. It would be a very weak signal indeed if you were getting their own GPS. Right.

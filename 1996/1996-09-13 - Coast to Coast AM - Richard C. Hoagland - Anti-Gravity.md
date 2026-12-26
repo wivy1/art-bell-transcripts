@@ -674,7 +674,7 @@ Now, if you rotate them in opposite directions you get a bigger effect.
 Really.
 
 [01:37:30] Richard C. Hoagland:  
-Yes. In other words, this is only limited by the imagination of the listener, or the reader on the Web. There's some real neat cutting edge science here that doesn't require a couple billion and a government to do. There few times in history, Art, when something of this magnitude is discussed on radio or television or in the media that is within the realm of ordinary people to make a stunning contribution.
+Yes. In other words, this is only limited by the imagination of the listener, or the reader on the Web. There's some real neat cutting-edge science here that doesn't require a couple billion and a government to do. There few times in history, Art, when something of this magnitude is discussed on radio or television or in the media that is within the realm of ordinary people to make a stunning contribution.
 
 [01:37:59] Art Bell:  
 Well, we're getting, I realize that we're a little heavy for a lot of the audience, but this is so damn important that there's just no other way to do it, and I'll try to keep us as grounded as we can. React to this, if you would: "Mr. Hoagland, what you're talking about sounds like virtual gravity. The force of gravity on a mass is reduced by centrifugal force due to motion of mass. In this equation, the component of the earth's angular velocity vector, normal to the motion of the mass, is measured. For reasonable atmospheric values, the correction terms of the order of 0.01% the magnitude of gravity, but you're discussing 0.05%, the virtual gravity equation may have to be revised."

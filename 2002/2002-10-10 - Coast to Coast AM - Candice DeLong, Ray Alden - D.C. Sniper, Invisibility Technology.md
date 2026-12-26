@@ -1795,7 +1795,7 @@ I have one question. I found the show most interesting this evening, and it deal
 Well, you don't need to go that complicated to defeat it. Let's say from our missiles are not going on sight. I mean, some of them are taking paths that are related to sight, but that was maybe technology that was used 11 years ago. But right now, it's all global. It's GPS. It's satellite driven.
 
 [02:14:45] Caller 3 (Frank):  
-Okay, but theoretically, you could have this laser platform in a satellite, and you could actually send these pulses down with great precision with the state of the art optics and things that exist in the defense area. So I'm wondering for missile application or for a defensive application, wouldn't it be negated by that technology?
+Okay, but theoretically, you could have this laser platform in a satellite, and you could actually send these pulses down with great precision with the state-of-the-art optics and things that exist in the defense area. So I'm wondering for missile application or for a defensive application, wouldn't it be negated by that technology?
 
 [02:15:05] Ray Alden:  
 I'm not sure that.

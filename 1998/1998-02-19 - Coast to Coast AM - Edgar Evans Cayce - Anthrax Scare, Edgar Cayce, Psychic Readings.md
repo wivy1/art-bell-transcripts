@@ -700,7 +700,7 @@ I'm not saying that you did. I'm saying that something else did.
 Ah, MIBs. All right. Do you have a question?
 
 [01:00:09] Caller 3 (Elliot):  
-Yes, I do. I've heard from friends of mine who have a high level position in the government that there will be a pole shift taking place.
+Yes, I do. I've heard from friends of mine who have a high-level position in the government that there will be a pole shift taking place.
 
 [01:00:19] Art Bell:  
 Oh.

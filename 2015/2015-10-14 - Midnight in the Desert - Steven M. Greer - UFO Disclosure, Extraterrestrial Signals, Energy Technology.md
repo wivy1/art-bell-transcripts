@@ -1009,19 +1009,19 @@ Well,
 Yeah, that sounds really interesting.
 
 [02:09:04] Steven M. Greer:  
-You know, the Lockheed Skunk Works are sort of a state of the art facility up in the high desert of California, near Palmdale, Edwards Air Force Base, and in that area.
+You know, the Lockheed Skunk Works are sort of a state-of-the-art facility up in the high desert of California, near Palmdale, Edwards Air Force Base, and in that area.
 
 [02:09:15] Caller 9:  
 Really?
 
 [02:09:15] Steven M. Greer:  
-And there's an underground facility. The more modern, state of the art facility is called the Cube, C-U-B-E, like a cube, and it's a massive cubic structure underground. It's connected through underground connectors to the Nellis Range, what the pop culture calls Area 51. Nobody really calls it that, and also the area.
+And there's an underground facility. The more modern, state-of-the-art facility is called the Cube, C-U-B-E, like a cube, and it's a massive cubic structure underground. It's connected through underground connectors to the Nellis Range, what the pop culture calls Area 51. Nobody really calls it that, and also the area.
 
 [02:09:37] Art Bell:  
 I do. I call it Area 51. It's just over the hill.
 
 [02:09:40] Steven M. Greer:  
-Yeah, and that's an older facility at Pahute Mesa, Groom Lake S-4, S-9, and then you have the facility outside Provo, Utah, the Dugway Proving Grounds, and that is also a really state of the art facility, a much more important one than what's at Nellis. And there are underground connectors that connect these facilities. I always tell people, nothing really critical is above the surface of the earth.
+Yeah, and that's an older facility at Pahute Mesa, Groom Lake S-4, S-9, and then you have the facility outside Provo, Utah, the Dugway Proving Grounds, and that is also a really state-of-the-art facility, a much more important one than what's at Nellis. And there are underground connectors that connect these facilities. I always tell people, nothing really critical is above the surface of the earth.
 
 [02:10:09] Art Bell:  
 And the Cube itself, Doctor?

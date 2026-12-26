@@ -1191,10 +1191,10 @@ Got you. So it can't exist.
 So it can't exist. So that's a very rough way of saying it, but that's the kind of reasoning that would go into this explanation for why people from the future haven't yet come back to visit us, simply because the machine doesn't yet exist in our time, and therefore they can't travel to this moment.
 
 [01:42:34] Art Bell:  
-That's certainly the best I've heard yet. No question about it. Fascinating. Okay, so manipulate and then manipulation of gravity would perhaps allow near light speed, or who knows, even faster than. Do you, as a physicist, believe that faster than light travel is conceivable?
+That's certainly the best I've heard yet. No question about it. Fascinating. Okay, so manipulate and then manipulation of gravity would perhaps allow near light speed, or who knows, even faster than. Do you, as a physicist, believe that faster-than-light travel is conceivable?
 
 [01:42:59] Brian Greene:  
-No, I don't think faster than light travel is possible. Again, this comes from Einstein's work in relativity, which seems to be how the world works. However, you can do something which is perhaps the next best thing. Imagine you want to go from one point in the universe to another, and you're able to kind of bend space so that the distance between the two points is less than what it would have ordinarily have been. Imagine just to give you an image in your mind. Imagine you have a piece of paper, and you put an X in one corner, the upper right-hand corner, and you put another X in the lower left-hand corner. How do you go from one X to the other? Well, you go across the sheet of paper. That's the long way. Or imagine instead that you bend the page so the upper left-hand corner and the lower right-hand corner they come close together.
+No, I don't think faster-than-light travel is possible. Again, this comes from Einstein's work in relativity, which seems to be how the world works. However, you can do something which is perhaps the next best thing. Imagine you want to go from one point in the universe to another, and you're able to kind of bend space so that the distance between the two points is less than what it would have ordinarily have been. Imagine just to give you an image in your mind. Imagine you have a piece of paper, and you put an X in one corner, the upper right-hand corner, and you put another X in the lower left-hand corner. How do you go from one X to the other? Well, you go across the sheet of paper. That's the long way. Or imagine instead that you bend the page so the upper left-hand corner and the lower right-hand corner they come close together.
 
 [01:43:46] Art Bell:  
 Then you just walk across.
@@ -1278,7 +1278,7 @@ To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The fir
 Want to know more about all of this? And my guest Brian Greene, Professor Brian Greene, he's got two books, The Elegant Universe and The Fabric of the Cosmos: Space, Time, and the Texture of Reality. Exactly the kinds of things we're talking about right now, and hopefully written so somebody who's well like myself can understand what we're reading. We'll ask about all of that in a moment. Once again, Professor Brian Greene, a couple of books out there. Professor, are they written so that the average person can have a hope of grasping what you've written about?
 
 [01:52:00] Brian Greene:  
-Yeah, that's exactly the whole point of these books. You know, the research that underlies everything that we're talking about, of course, is done in the language of mathematics that you know only people that are highly trained can follow. The point of my books is to translate these cutting edge ideas into ordinary everyday language. You know, using illustrations, using analogies, using stories, so that you can get a grasp on some of these cutting edge ideas without having to go to graduate school in math or physics.
+Yeah, that's exactly the whole point of these books. You know, the research that underlies everything that we're talking about, of course, is done in the language of mathematics that you know only people that are highly trained can follow. The point of my books is to translate these cutting-edge ideas into ordinary everyday language. You know, using illustrations, using analogies, using stories, so that you can get a grasp on some of these cutting-edge ideas without having to go to graduate school in math or physics.
 
 [01:52:27] Art Bell:  
 Wonderful. If somebody were going to begin and go get a book today, which one would you recommend?
@@ -1392,7 +1392,7 @@ And by 2007 or 2008, that machine should be ready. It is not going to be as powe
 I worry that the United States, in so many areas of science, this being one of them, another being stem cell research and some other areas, I don't know. We've just either fallen behind because we're unwilling to spend the money, or fallen behind because of moral principles of some sort or another. And other countries seem to be racing forward, and I wonder if we're at a kind of a junction point where we're about to get past.
 
 [02:05:50] Brian Greene:  
-Well, I think it's a real worry because to remain part of the world conversation on these cutting edge ideas of physics, you have to dedicate resources to it, and we have found in the last few years is that resources, rather than being added, have been subtracted, have been cut. Funding has been cut for a lot of cutting-edge research.
+Well, I think it's a real worry because to remain part of the world conversation on these cutting-edge ideas of physics, you have to dedicate resources to it, and we have found in the last few years is that resources, rather than being added, have been subtracted, have been cut. Funding has been cut for a lot of cutting-edge research.
 
 [02:06:10] Art Bell:  
 Right?

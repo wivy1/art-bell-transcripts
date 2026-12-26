@@ -1511,7 +1511,7 @@ Okay, Doctor, I am 45 years old. Back in the early '70s, a classmate of mine and
 Well, I mean, if you believe me, the concept of white magic or magic, and
 
 [02:31:22] Caller 11 (Greg):  
-Yeah, I mean, I wrote something down involving high level politicians in the state of Illinois, and within three months, they were all under investigation and later indicted. And I was wondering also if you've ever heard of this term called temporal anomalies.
+Yeah, I mean, I wrote something down involving high-level politicians in the state of Illinois, and within three months, they were all under investigation and later indicted. And I was wondering also if you've ever heard of this term called temporal anomalies.
 
 [02:31:47] Art Bell:  
 Yes.

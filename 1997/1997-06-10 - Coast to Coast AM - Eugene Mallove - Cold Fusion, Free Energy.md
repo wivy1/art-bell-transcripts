@@ -623,7 +623,7 @@ Benign, they're benign.
 So it is like the gift of the gods. I have to say that it is like what could be better than finding an omnipresent fuel that we don't have to fight over, namely water.
 
 [01:18:34] Art Bell:  
-Actually, it does get better because it is my understanding, and you're going to have to explain this, that it is possible to take some of the high level waste we have, which, by the way, they plan to store next to me out here, or in New Mexico.
+Actually, it does get better because it is my understanding, and you're going to have to explain this, that it is possible to take some of the high-level waste we have, which, by the way, they plan to store next to me out here, or in New Mexico.
 
 [01:18:50] Eugene Mallove:  
 Yes.
@@ -1397,7 +1397,7 @@ Not sure any of us do.
 Right, but it is not so immense, given the power of nuclear power, that it is not unthinkable that it could be eaten up in fairly short order. It's our guessing off the top of my head, just the top of my head. If the process were commercialized and were put into appropriate activation, I wouldn't see why. Again, this is a guess, sort of an intellectual imagining here as an engineer. Perhaps in a decade it could all be eliminated.
 
 [02:24:34] Art Bell:  
-A decade. All right. You know, our senators have been doing their dead level best to get this high level waste dump diverted and out the hell out of Nevada.
+A decade. All right. You know, our senators have been doing their dead level best to get this high-level waste dump diverted and out the hell out of Nevada.
 
 [02:24:45] Eugene Mallove:  
 Right.
@@ -1886,7 +1886,7 @@ Would have been a good question. I'm sorry we didn't ask that.
 Well, maybe he'll be on again.
 
 [02:50:03] Art Bell:  
-All right, take care. Maybe they don't understand the full process or how that high level stuff is being converted and what into what. Yes, good question. West of the Rockies, you're on the air.
+All right, take care. Maybe they don't understand the full process or how that high-level stuff is being converted and what into what. Yes, good question. West of the Rockies, you're on the air.
 
 [02:50:17] Caller 19 (Steven):  
 Morning. Steven, Phoenix.

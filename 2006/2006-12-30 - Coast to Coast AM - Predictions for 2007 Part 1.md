@@ -1108,7 +1108,7 @@ That's already happened.
 [01:30:33] Caller 27 (Rob):  
 Yeah, I mean Fox News is 41, but I mean I'm talking like sort of the way that we think about the JFK conspiracy, where everybody kind of knows there's more to it, even if they disagree on the hows and whats. You know what I mean?
 
-But I think the way it's going to happen is either through the release of a video. You know, CNN's kind of has to sue to get that Pentagon videos and never show a plane. Because I personally believe Flight 77 hit, but a lot of people don't believe that. I think it's either going to be that or a high level government whistleblower. And my feeling on that, it might be Rumsfeld because if you look at since he kind of got booted out, and they said it was kind of in a disrespectful way. If have you seen some of the comments he's made?
+But I think the way it's going to happen is either through the release of a video. You know, CNN's kind of has to sue to get that Pentagon videos and never show a plane. Because I personally believe Flight 77 hit, but a lot of people don't believe that. I think it's either going to be that or a high-level government whistleblower. And my feeling on that, it might be Rumsfeld because if you look at since he kind of got booted out, and they said it was kind of in a disrespectful way. If have you seen some of the comments he's made?
 
 [01:31:16] Art Bell:  
 Oh, some yes,
@@ -1631,7 +1631,7 @@ Yeah, I love it. Except I get in mode. I'm highly psychokinetic, and the liquid 
 Oh!
 
 [02:03:01] Caller 37 (Harlan):  
-I used to electrocute myself a lot when I was a kid, and then later on in life, I started working around these high energy ignitions on outboards, and they put out pack out like 80,000 volts capacitor discharge, and been shocked plenty times by that. It was like stun gun voltage, you know, it leaves you slobbering a little bit.
+I used to electrocute myself a lot when I was a kid, and then later on in life, I started working around these high-energy ignitions on outboards, and they put out pack out like 80,000 volts capacitor discharge, and been shocked plenty times by that. It was like stun gun voltage, you know, it leaves you slobbering a little bit.
 
 [02:03:22] Art Bell:  
 Yeah, so I've done myself some number of times in my life, sir.

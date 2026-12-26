@@ -447,7 +447,7 @@ All right, the new it is www dot laura lee dot com slash h o g u e dot h t m. An
 All right, your new book, the Millennium Book of Prophecy, it suggested, was not due out in a massive way until spring. People can get it now.
 
 [00:56:19] John Hogue:  
-Yes, in fact, it's the it is the special cyber fully illustrated version. I created the first special edition, which looks like it came from the middle of the next century. It has a lot of cutting edge computer graphics and unique layouts to kind of subliminally catch you as much as the words. And there's only a few thousand copies left of that. And there's going to be a print only version that's coming out in May.
+Yes, in fact, it's the it is the special cyber fully illustrated version. I created the first special edition, which looks like it came from the middle of the next century. It has a lot of cutting-edge computer graphics and unique layouts to kind of subliminally catch you as much as the words. And there's only a few thousand copies left of that. And there's going to be a print only version that's coming out in May.
 
 [00:56:51] Art Bell:  
 All right.

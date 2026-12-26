@@ -316,10 +316,10 @@ And another question I have, Larry, and I know you're listening, is that these r
 
 So, a couple of questions: one involving the use of explosives to seal the well instead of allowing this to continue. What the risks are versus the possible benefit? And you know, the moment you say the word nuclear, everybody cringes, and I include me in that group. However, if it would stop the ongoing disaster, then why not? And I have heard a couple of sort of quiet voices in the night advocating such a thing. I would just like to understand. I'm sure at high levels it has been discussed, not publicly for the most part, but discussed. If we could stop it, would that not be a proper and peaceful use of nuclear energy? So there you are. I want to ask the question. Larry will be back along with myself in a moment.
 
-Once again, Larry Schweiger. Larry, welcome back. I guess people are just really hesitant to talk about this sort of thing, but I do understand that it's been done. That wells can be imploded; they can be sealed in that way with explosives, nuclear or otherwise. And do you know if there have been high level talks about this? I mean, certainly there have been. Are you privy to what the risks are of doing something like that to stop the flow?
+Once again, Larry Schweiger. Larry, welcome back. I guess people are just really hesitant to talk about this sort of thing, but I do understand that it's been done. That wells can be imploded; they can be sealed in that way with explosives, nuclear or otherwise. And do you know if there have been high-level talks about this? I mean, certainly there have been. Are you privy to what the risks are of doing something like that to stop the flow?
 
 [01:03:50] Larry Schweiger:  
-Well, you know the question of high level discussions. The energy department made it clear that they are not at all considering the idea of a nuclear device. Steve Chu, who happens to be the head of the department, has been asked about that, and they have repeatedly said that there is no way that that would be done. In fact, they would also suggest
+Well, you know the question of high-level discussions. The energy department made it clear that they are not at all considering the idea of a nuclear device. Steve Chu, who happens to be the head of the department, has been asked about that, and they have repeatedly said that there is no way that that would be done. In fact, they would also suggest
 
 [01:04:21] Art Bell:  
 Larry, if you don't mind, is that a political or a scientific decision?

@@ -1109,7 +1109,7 @@ Well, my particular set of viewings didn't really identify the ultimate cause. I
 Right. Does that mean then that it that that particular piece of gear could have malfunctioned and caused the accident, in quotes accident, or that a missile without a warhead exploding could have passed through and hit this, and then caused the quote accident?
 
 [02:03:42] Paul H. Smith:  
-That is possible, at least based on my sessions. Now I don't know what other viewers Ed had worked that particular project, and he may have had some other, you know, more confirmatory kind of stuff as far as the actual initiator of the event. But my particular viewing didn't really confirm or deny, you know, some third party involvement.
+That is possible, at least based on my sessions. Now I don't know what other viewers Ed had worked that particular project, and he may have had some other, you know, more confirmatory kind of stuff as far as the actual initiator of the event. But my particular viewing didn't really confirm or deny, you know, some third-party involvement.
 
 [02:04:05] Art Bell:  
 Okay, you just came up with that particular piece of gear. What about O.J. Simpson? Anybody on that one?

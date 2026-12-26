@@ -925,7 +925,7 @@ And then another earthquake comes along, and this these reactor accidents are yo
 Okay, let's try this. Paul, any of these solutions suggested the freezing, the frozen wall, or anything else they're suggesting right now. Can these things work or not?
 
 [02:08:34] Paul Gunter:  
-I you know the focus these are all desperate moves. The focus right now has to be on the most vulnerable. All there are too many priorities here, but one clearly is this elevated storage pond with hundreds of tons of high level radioactive waste that could tip over. We've got to get that. We've got to get those fuel assemblies out, and they've got to be put into a secure cooling pond at surface so that we can get them down to temperature where they can then be loaded into what are called dry cask.
+I you know the focus these are all desperate moves. The focus right now has to be on the most vulnerable. All there are too many priorities here, but one clearly is this elevated storage pond with hundreds of tons of high-level radioactive waste that could tip over. We've got to get that. We've got to get those fuel assemblies out, and they've got to be put into a secure cooling pond at surface so that we can get them down to temperature where they can then be loaded into what are called dry cask.
 
 [02:09:16] Art Bell:  
 Okay, it's my understanding, this process already has begun. I think around November 8th, they said it was going to begin. Are you aware of whether it actually has started?

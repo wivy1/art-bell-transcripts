@@ -1921,7 +1921,7 @@ Exactly, the short lived isotopes that are created by neutron bombardment go awa
 You bet.
 
 [01:50:30] Richard C. Hoagland:  
-And again, it's what the sand is made of that produces the radioactive problem. And sand is pretty neutral. In other words, glass is glass. It doesn't really get radioactive. That's why they want to pack the high level nuclear waste these days in glass.
+And again, it's what the sand is made of that produces the radioactive problem. And sand is pretty neutral. In other words, glass is glass. It doesn't really get radioactive. That's why they want to pack the high-level nuclear waste these days in glass.
 
 [01:50:49] Art Bell:  
 I haven't looked at it in a long time, Richard. But you may recall that I brought, I got a piece of sandstone from the pyramids.
