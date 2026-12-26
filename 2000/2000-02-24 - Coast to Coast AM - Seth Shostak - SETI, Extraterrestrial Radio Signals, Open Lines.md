@@ -989,7 +989,7 @@ Now in 10 million years, if you know the climate's kind of changing where you ar
 Right.
 
 [01:11:04] Seth Shostak:  
-You got plenty of time to adjust. So you know that doesn't strike me as a very very strong argument.
+You got plenty of time to adjust. So you know that doesn't strike me as a very, very strong argument.
 
 [01:11:12] Art Bell:  
 So
@@ -1283,7 +1283,7 @@ Who he got quite upset by this because he thought sending this message was a dip
 Oh.
 
 [01:31:42] Seth Shostak:  
-Now he wasn't successful at that, but there still is, I think, a little bit of political sensitivity here. That if you broadcast something, you know the chances that it's really dangerous are very very small, but the consequences if that were to happen might be very large.
+Now he wasn't successful at that, but there still is, I think, a little bit of political sensitivity here. That if you broadcast something, you know the chances that it's really dangerous are very, very small, but the consequences if that were to happen might be very large.
 
 [01:31:59] Art Bell:  
 Well, let me ask you this: if you had the opportunity to make a transmission of that magnitude yourself, and you could send it anywhere you wanted to send it, where would you send it?

@@ -1707,7 +1707,7 @@ Well, to the casual
 I've heard, and that's what I deal with.
 
 [02:28:19] Art Bell:  
-Well, exactly. But to the casual observer, somebody like me, everything you've told me, John, about how they travel, the means of propulsion, the kind of creatures they are, all the rest of this sort of thing, is is underwritten or strengthened by what Bob Lazar says. I mean, don't you realize that, Bob? You're saying I saw the discs. Yes, they exist.
+Well, exactly. But to the casual observer, somebody like me, everything you've told me, John, about how they travel, the means of propulsion, the kind of creatures they are, all the rest of this sort of thing, is underwritten or strengthened by what Bob Lazar says. I mean, don't you realize that, Bob? You're saying I saw the discs. Yes, they exist.
 
 [02:28:40] Bob Lazar:  
 Well, yeah. The information, like I said, the only information I know are the technical aspects of the craft, and that information, John, has we've talked about that, and he understands it, and the information that he relays like that is absolutely correct, and I'll verify that. I actually got to work with that stuff. I don't know, you know. I aliens didn't take me to their planet. I don't have proof where they came from. I don't know how any deal was cut. I don't know about abductions. I don't know about all that other stuff.

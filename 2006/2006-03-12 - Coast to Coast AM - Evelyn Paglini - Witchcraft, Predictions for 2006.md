@@ -1499,7 +1499,7 @@ All right.
 A image candle to represent the individual or subject I am working on. Then I will call down a cone of power. I will call upon the elements of air, earth, fire, and water to assist me, as well as to, let's say, bear witness for what I am about to do. When I open up this altar, then and calling upon my elements, that's when I am performing a ritual, either to help or to harm a subject.
 
 [01:26:38] Art Bell:  
-Would the would these things - the altar and the candles and so forth and so on - if they weren't there, could it still be done, or is it dependent upon these very very specific rituals, specific words to do these things?
+Would the would these things - the altar and the candles and so forth and so on - if they weren't there, could it still be done, or is it dependent upon these very, very specific rituals, specific words to do these things?
 
 [01:26:57] Evelyn Paglini:  
 It can be done with the mind alone. Most people do not realize the power of the mind. Art, we only use less than 10% of our brain capacity?

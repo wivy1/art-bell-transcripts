@@ -473,7 +473,7 @@ Yes, I'll give you an overview, without going into. The course is a nine-day, ve
 Okay.
 
 [00:54:08] Edward A. Dames:  
-But basically, we acquire a target. We are able to turn our conscious attention and our unconscious mind to the target via a series of stages. It takes about 20 minutes for us to go as remote viewers to go through these stages to a point where we can accurately begin to perceive correctly elements about a target, a person, place, a thing, or an event. These stages are there are six stages. Each one is is tantamount to increasingly increasingly greater target contact. First, at first we and this is done in the state of high attention. It is not like the old days where we use altered states, laid down in a bed in a dark room,
+But basically, we acquire a target. We are able to turn our conscious attention and our unconscious mind to the target via a series of stages. It takes about 20 minutes for us to go as remote viewers to go through these stages to a point where we can accurately begin to perceive correctly elements about a target, a person, place, a thing, or an event. These stages are there are six stages. Each one is tantamount to increasingly increasingly greater target contact. First, at first we and this is done in the state of high attention. It is not like the old days where we use altered states, laid down in a bed in a dark room,
 
 [00:54:54] Art Bell:  
 Right?

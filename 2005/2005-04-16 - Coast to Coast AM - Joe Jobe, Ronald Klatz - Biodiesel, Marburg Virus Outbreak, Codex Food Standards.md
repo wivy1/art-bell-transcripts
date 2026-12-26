@@ -689,7 +689,7 @@ Oh, absolutely, absolutely, Art. It's a scary world, and it shouldn't be a scary
 Ominous.
 
 [01:13:06] Ronald Klatz:  
-That's the word, ominous. And if you read, if you go beyond the media, which, as you and I both know, is is highly, highly, highly controlled, and you read the the the you know the news sources on the internet, the overseas news sources, the alternative news sources. If you read the journals. If you speak with people in the field, you know people are afraid out there, and they're afraid for good reason because there's strange things afoot. And again, I don't have you know I don't have that keen inside track, but I'd really you know I'd sleep better at night if I knew what was really going on because things just don't add up.
+That's the word, ominous. And if you read, if you go beyond the media, which, as you and I both know, is highly, highly, highly controlled, and you read the the the you know the news sources on the internet, the overseas news sources, the alternative news sources. If you read the journals. If you speak with people in the field, you know people are afraid out there, and they're afraid for good reason because there's strange things afoot. And again, I don't have you know I don't have that keen inside track, but I'd really you know I'd sleep better at night if I knew what was really going on because things just don't add up.
 
 [01:13:54] Art Bell:  
 I mentioned Chicago earlier because I know that's where you are, isn't it?

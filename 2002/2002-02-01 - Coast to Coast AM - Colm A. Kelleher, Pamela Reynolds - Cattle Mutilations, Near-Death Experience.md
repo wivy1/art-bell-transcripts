@@ -293,7 +293,7 @@ That's correct. And we've talked to FBI agents, we've talked to law enforcement 
 Right.
 
 [00:31:52] Colm Kelleher:  
-But it's a very very different ball game to go into a pasture and to tackle a 2,000-pound bull of which there have been many mutilated. It just requires a completely different level of expertise, and we are talking about surgical expertise too. One of the cases that we're currently working with came from near Logan, Utah, and I talked to the veterinarian who'd done the autopsy of the animal in the field. He said it was a standard of surgical procedure that he said he would be very very difficult to mimic. In other words, it was an extraordinarily carefully done mutilation involving intricate surgical technique. That you know, he really marvelled at how good the technique was.
+But it's a very, very different ball game to go into a pasture and to tackle a 2,000-pound bull of which there have been many mutilated. It just requires a completely different level of expertise, and we are talking about surgical expertise too. One of the cases that we're currently working with came from near Logan, Utah, and I talked to the veterinarian who'd done the autopsy of the animal in the field. He said it was a standard of surgical procedure that he said he would be very very difficult to mimic. In other words, it was an extraordinarily carefully done mutilation involving intricate surgical technique. That you know, he really marvelled at how good the technique was.
 
 [00:32:45] Art Bell:  
 This is driving me nuts.

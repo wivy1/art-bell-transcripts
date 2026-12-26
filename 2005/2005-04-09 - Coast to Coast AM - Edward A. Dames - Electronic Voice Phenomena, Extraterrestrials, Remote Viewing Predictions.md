@@ -937,7 +937,7 @@ But so are the voices of things that are being channeled, Rampa or others like t
 But okay, but that's a contemporary consciousness, Ed.
 
 [01:33:17] Edward A. Dames:  
-Let me give you an example. I mentioned this once before, about four years ago, to you. Think about this: if while you were asleep, I sedated you, then I took, let's say, oh, a microwave generator or any other very very small frequency device, and I shined it through your head, and I copied every single synapse and neuronal connection, and I made a copy of that, and I took it away.
+Let me give you an example. I mentioned this once before, about four years ago, to you. Think about this: if while you were asleep, I sedated you, then I took, let's say, oh, a microwave generator or any other very, very small frequency device, and I shined it through your head, and I copied every single synapse and neuronal connection, and I made a copy of that, and I took it away.
 
 [01:33:52] Art Bell:  
 Right.

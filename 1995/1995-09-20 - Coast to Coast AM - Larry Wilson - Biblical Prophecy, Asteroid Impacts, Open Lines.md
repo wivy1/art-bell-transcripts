@@ -739,7 +739,7 @@ Okay, you know that is the name of the Creator, right?
 I know that's what the Jews called him. Yes.
 
 [00:53:38] Caller 3:  
-Well, it's just not the Jews. That's just yeah. That just happens to be his name. I'm a person that calls upon the name of Yahweh, and I study the scriptures. I'm a student as yourself, and I've basically reached the same conclusions as you and Gordon Michael Scallion. And my second question is, in my studies of the Book of Revelation, Revelation 13 specifically, there are two beasts mentioned. I'd like to get your opinion. The first beast, in my opinion, is is the world government, which I think is the United Nations. And the second beast that gives power and causes all to worship the first beast, I think, is the United States government. And I was curious what your opinion on that was.
+Well, it's just not the Jews. That's just yeah. That just happens to be his name. I'm a person that calls upon the name of Yahweh, and I study the scriptures. I'm a student as yourself, and I've basically reached the same conclusions as you and Gordon Michael Scallion. And my second question is, in my studies of the Book of Revelation, Revelation 13 specifically, there are two beasts mentioned. I'd like to get your opinion. The first beast, in my opinion, is the world government, which I think is the United Nations. And the second beast that gives power and causes all to worship the first beast, I think, is the United States government. And I was curious what your opinion on that was.
 
 [00:54:19] Art Bell:  
 Well, I would say our government is somewhat beastly. Do you follow all that? The UN, the one world order, all that, Larry.

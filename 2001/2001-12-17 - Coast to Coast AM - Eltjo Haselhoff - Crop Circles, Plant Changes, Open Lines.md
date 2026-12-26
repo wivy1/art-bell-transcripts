@@ -1106,7 +1106,7 @@ Well, frustrating is partially frustrating. On the other hand, it's very, very i
 Right?
 
 [02:05:10] Eltjo Haselhoff:  
-Can you imagine when there's a summer season here, we have many formations, and people call you, and there's something interesting and it's a 200 miles drive, and my family is at home. So I said, "Well, sorry guys, do you mind if I go?" "No, no, you go." And you just go there and it's raining, you know, and it's cold and you're in this muddy field, and you know you're performing measurements of these formations and it's cold, wet. You're far away. You just spend. You know, we pay lots of money for gas in this country. A gallon of gas is I don't know, $10. It's very very expensive.
+Can you imagine when there's a summer season here, we have many formations, and people call you, and there's something interesting and it's a 200 miles drive, and my family is at home. So I said, "Well, sorry guys, do you mind if I go?" "No, no, you go." And you just go there and it's raining, you know, and it's cold and you're in this muddy field, and you know you're performing measurements of these formations and it's cold, wet. You're far away. You just spend. You know, we pay lots of money for gas in this country. A gallon of gas is I don't know, $10. It's very, very expensive.
 
 [02:05:42] Art Bell:  
 Wow.

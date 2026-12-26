@@ -527,7 +527,7 @@ Well, I think you know, definitely Bob Bigelow funds all of this. He has funded 
 Yeah, you bet. Well, he's now years into the effort, not as many years with NIDS, but years certainly into the effort. And he has not thrown up his hands and said, "I'm wasting my money. There's really nothing here." He's still at it, so that must say something.
 
 [01:03:00] Colm Kelleher:  
-Yes, I think it does. It say it says a lot for his stamina because nobody is fooling him, anybody that these questions are easy ones to answer because you know we've had some kind of a focus on these questions at least since the mid-'40s, and it's a series of very very difficult questions.
+Yes, I think it does. It say it says a lot for his stamina because nobody is fooling him, anybody that these questions are easy ones to answer because you know we've had some kind of a focus on these questions at least since the mid-'40s, and it's a series of very, very difficult questions.
 
 [01:03:24] Art Bell:  
 Well, he's still at it, so I mean it's obviously not been answered in the negative.
@@ -644,7 +644,7 @@ Of the what?
 This was at night.
 
 [01:20:47] Colm Kelleher:  
-This was at night. Yeah, it was about 10:30 at night, and the boy woke up at about 5:30 or 5 o'clock the following morning. It was very very soon, and we have the photographs of those burns. So we're tracking that case because it may give an indication of the kind of radiation that was deployed. Now, interestingly, there are some parallels with the famous Cash-Landrum incident in Texas, where there was a two women and a young boy were subjected to intense radiation, but all three people were affected. In this case, in Maine, only the boy was affected. That's the first case. Now, the second case is definitely worth following up from my perspective because I'm a biologist and I have an interest in genetics. This case happened in Saskatchewan, and again, it was a low-flying, actually more like a flying wing, but it had a triangular shape roughly. Came overhead again, and this lady's plants all had were deeply affected. She had several different types of flowers that underwent a dramatic change in the following two to three days. She felt a lot of tingling static electricity kind of effect as the object went right overhead, and this was a daylight. And
+This was at night. Yeah, it was about 10:30 at night, and the boy woke up at about 5:30 or 5 o'clock the following morning. It was very, very soon, and we have the photographs of those burns. So we're tracking that case because it may give an indication of the kind of radiation that was deployed. Now, interestingly, there are some parallels with the famous Cash-Landrum incident in Texas, where there was a two women and a young boy were subjected to intense radiation, but all three people were affected. In this case, in Maine, only the boy was affected. That's the first case. Now, the second case is definitely worth following up from my perspective because I'm a biologist and I have an interest in genetics. This case happened in Saskatchewan, and again, it was a low-flying, actually more like a flying wing, but it had a triangular shape roughly. Came overhead again, and this lady's plants all had were deeply affected. She had several different types of flowers that underwent a dramatic change in the following two to three days. She felt a lot of tingling static electricity kind of effect as the object went right overhead, and this was a daylight. And
 
 [01:22:25] Art Bell:  
 What about microwaves?

@@ -690,7 +690,7 @@ Well, it turns out if you take a star that's say two or three times as big as th
 Right.
 
 [01:00:52] Seth Shostak:  
-And when it does that, it's you know something's got to stop the collapse. Either that, or it's going to collapse indefinitely and turn into a black hole. Okay. Some stars do that, but stars that aren't quite big enough to collapse to form a black hole will collapse down to about the size of Manhattan Island, say something 10 miles across, a very very dense ball of essentially all neutrons, a very peculiar state of matter. One one teaspoonful of a pulsar would weigh 10 million tons.
+And when it does that, it's you know something's got to stop the collapse. Either that, or it's going to collapse indefinitely and turn into a black hole. Okay. Some stars do that, but stars that aren't quite big enough to collapse to form a black hole will collapse down to about the size of Manhattan Island, say something 10 miles across, a very, very dense ball of essentially all neutrons, a very peculiar state of matter. One one teaspoonful of a pulsar would weigh 10 million tons.
 
 [01:01:23] Art Bell:  
 Wow.
@@ -1299,7 +1299,7 @@ We never do.
 Now, no, I am curious though. If you got, you know, if you really got a Wow signal, a serious Wow signal, wouldn't there come a point where somebody actually would listen to what's coming in, or attempt to listen to what's coming in?
 
 [01:46:34] Seth Shostak:  
-Well, I think you're probably right about that. I think somebody would somebody would jury-rig something up. But keep in mind that the channels that we're listening to are very very narrow, and that's kind of a technical point. But for example, this radio show is going out on AM radio, and that means that the channel width is about three kilohertz, four kilohertz. It's kind of like a phone line.
+Well, I think you're probably right about that. I think somebody would somebody would jury-rig something up. But keep in mind that the channels that we're listening to are very, very narrow, and that's kind of a technical point. But for example, this radio show is going out on AM radio, and that means that the channel width is about three kilohertz, four kilohertz. It's kind of like a phone line.
 
 [01:46:54] Art Bell:  
 Actually, it's more like nine, ten.
@@ -1584,7 +1584,7 @@ Well, we've done. We've been in the southern hemisphere. We observed down at the
 No.
 
 [02:07:37] Seth Shostak:  
-Oh well, it was out about a year ago. Very very nice Australian film about this telescope that was used down there to beam back the television shots of the first guys on the moon.
+Oh well, it was out about a year ago. Very, very nice Australian film about this telescope that was used down there to beam back the television shots of the first guys on the moon.
 
 [02:07:49] Art Bell:  
 Oh no, I don't know how I missed that. I'm going to have to get hold of it.

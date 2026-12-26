@@ -1667,7 +1667,7 @@ Yeah, yeah. At least for the involuntaries.
 Okay, you realize the involuntary only lasts usually from 10 to 20 minutes, and then they're back.
 
 [02:26:20] Art Bell:  
-Caller and Donna, hold on. Very very interesting. Human invisibility. What do you think? There's so much we don't know about all of this, but we're finding out what's known tonight.
+Caller and Donna, hold on. Very, very interesting. Human invisibility. What do you think? There's so much we don't know about all of this, but we're finding out what's known tonight.
 
 [02:28:35] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wild card line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.

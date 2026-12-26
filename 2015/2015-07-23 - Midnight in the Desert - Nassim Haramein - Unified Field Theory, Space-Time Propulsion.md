@@ -462,7 +462,7 @@ Well, Nassim, I've noticed something, and that is the scientists sort of try to 
 Yeah, that's why they are recruiting groups of amateur astronomers everywhere on the planet to keep looking for these things. It's not obvious to be able to track that these objects in you know in the space of our solar system is very large, and by the time we see it, it might be too late. So it's remarkable, you know, like I was saying, that we're still here. But I think more prominently is that we have to be able to understand gravity, and this is why I've been pushing so hard in these last 30 years to try to find solutions that would give us a better understanding of gravity, how it works, and to apply those in laboratory to see if we can modulate gravity, and I've worked in laboratory for the last 15 years on this, and the equations I wrote tells us that gravity is a little bit different than what Einstein described.
 
 [01:03:16] Art Bell:  
-Can I stop you there? You used the term modulate gravity. Oh my, that is very very interesting. Modulate, for example, folks, modulation. Think of it like this: a radio wave is silent; it is there, and then once modulated, it has intelligence on it, and that's how you hear it come out of your radio. It's a modulated wave. So you're talking about modulating gravity, and then as you pointed out earlier, we could fly. Is it? Is it in your view? Is it? You've thought a lot about this, obviously. Can we really modulate gravity?
+Can I stop you there? You used the term modulate gravity. Oh my, that is very, very interesting. Modulate, for example, folks, modulation. Think of it like this: a radio wave is silent; it is there, and then once modulated, it has intelligence on it, and that's how you hear it come out of your radio. It's a modulated wave. So you're talking about modulating gravity, and then as you pointed out earlier, we could fly. Is it? Is it in your view? Is it? You've thought a lot about this, obviously. Can we really modulate gravity?
 
 [01:03:58] Nassim Haramein:  
 Absolutely, I'm convinced we can. Just as we learned to modulate, as you were mentioning, the electromagnetic field, and pretty well, all of our civilization came out of it. We learned that you know we can use magnetic fields to produce electricity. We learned how to use the electromagnetic field as we got a better understanding of it. I think that the next step for civilization will be to learn how to interact and use the gravitational field and power our civilization out of it, and actually become a civilization that live in space, and that comes to the surface just to enjoy the garden that the Earth is.
@@ -1001,7 +1001,7 @@ All right. Take care. Oh my. All right. We're going to do an early break. Trying
 Wanna take a ride from the high desert and the Great American Southwest? This is Midnight in the Desert, exclusively on the Dark Matter Digital Network. To call the show, dial 1-952-CALL-ART. That's 1-952-225-5278.
 
 [01:57:07] Art Bell:  
-Hi everybody. I'm Art Bell, and this is Midnight in the Desert. Very very busy night. I'm going to find out if Nassim is still. Are you still there?
+Hi everybody. I'm Art Bell, and this is Midnight in the Desert. Very, very busy night. I'm going to find out if Nassim is still. Are you still there?
 
 [01:57:17] Nassim Haramein:  
 Yeah, absolutely.

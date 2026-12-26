@@ -1381,7 +1381,7 @@ Yeah, the major donors for the SETI Institute's projects are Paul Allen, who's, 
 David Packard, yes,
 
 [01:29:19] Seth Shostak:  
-Quite a bit of money. And the fifth major donor has been a fellow who's also deceased, unfortunately, Barney Oliver. He was vice president of research and development for Hewlett-Packard for many years. Very very clever guy. But so you know, these are people in the high tech biz.
+Quite a bit of money. And the fifth major donor has been a fellow who's also deceased, unfortunately, Barney Oliver. He was vice president of research and development for Hewlett-Packard for many years. Very, very clever guy. But so you know, these are people in the high tech biz.
 
 [01:29:34] Art Bell:  
 They sure are.
@@ -2046,7 +2046,7 @@ Well, can I ask you this? Is there any specialized frequency that you're using t
 Oh, hydrogen is the answer. Uh huh. Tell them about that, Seth.
 
 [02:08:04] Seth Shostak:  
-Yeah. Well, Art's right. There's a natural sort of spot on the dial that happens to be a very good frequency, and it happens to be the frequency at which hydrogen gas, which is just sort of floating around between the stars in the universe emits its own natural radio static. It's at 1,420 megahertz on the dial, and it's a frequency that will be marked on everybody's radios, not just ours, but also the alien radio. Everybody will know about that particular frequency, so that may be a good hailing channel. And in fact, it turns out that at those frequencies, and by the way, those are microwave frequencies. Those are the same frequencies you use to heat up last week's turkey in the microwave. Those frequencies happen to correspond to the place in the radio dial where the universe is very very quiet. So, and that makes it a good place to look, and that is indeed where we do look.
+Yeah. Well, Art's right. There's a natural sort of spot on the dial that happens to be a very good frequency, and it happens to be the frequency at which hydrogen gas, which is just sort of floating around between the stars in the universe emits its own natural radio static. It's at 1,420 megahertz on the dial, and it's a frequency that will be marked on everybody's radios, not just ours, but also the alien radio. Everybody will know about that particular frequency, so that may be a good hailing channel. And in fact, it turns out that at those frequencies, and by the way, those are microwave frequencies. Those are the same frequencies you use to heat up last week's turkey in the microwave. Those frequencies happen to correspond to the place in the radio dial where the universe is very, very quiet. So, and that makes it a good place to look, and that is indeed where we do look.
 
 [02:08:55] Art Bell:  
 You spend a lot of time there.

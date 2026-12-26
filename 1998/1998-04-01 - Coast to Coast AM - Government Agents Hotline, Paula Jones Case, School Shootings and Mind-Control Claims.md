@@ -763,7 +763,7 @@ Well, I
 I have no way of knowing what it's going to be. I just know that eventually we're going to strike some sort of chord, and that's going to be my final tune.
 
 [00:43:27] Caller 7:  
-Right. And speaking of striking chords, your book, The Quickening, is is something that I very early on in childhood had a great sense for. It just seemed to me that everything that we're doing is headed in like a geometric curvamental progression towards the final peak, whatever it may be.
+Right. And speaking of striking chords, your book, The Quickening, is something that I very early on in childhood had a great sense for. It just seemed to me that everything that we're doing is headed in like a geometric curvamental progression towards the final peak, whatever it may be.
 
 [00:43:48] Art Bell:  
 Whatever it may be, boy, do I agree. I got to run. We're at news, so thank you, my friend.

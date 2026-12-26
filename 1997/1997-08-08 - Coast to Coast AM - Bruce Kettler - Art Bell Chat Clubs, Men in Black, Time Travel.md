@@ -312,7 +312,7 @@ Yes, let's use the analogy of insects. They would be pupae drones who have had s
 Mm-hmm. And as auditor, you simply keep track of what they're doing, their job, whether they're doing it properly, whether they're functioning properly.
 
 [00:27:33] Caller 3 (the auditor):  
-Yes, and whether society at large is is glomming onto their onto what they're doing.
+Yes, and whether society at large is glomming onto their onto what they're doing.
 
 [00:27:40] Art Bell:  
 Well, the mere fact that I'm opening a line for Men in Black, obviously.

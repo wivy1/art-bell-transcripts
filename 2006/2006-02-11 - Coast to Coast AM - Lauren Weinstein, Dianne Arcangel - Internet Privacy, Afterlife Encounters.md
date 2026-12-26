@@ -1425,7 +1425,7 @@ All right. It's... We brought in some... We meaning Dean Radin was there at the 
 I know Dean very well.
 
 [01:53:21] Dianne Arcangel:  
-All right, Dean was there. Janine Redman and I, and Dean brought in some very very expensive equipment from Stanford. In fact, my understanding is it was $250,000 to rent just for the weekend.
+All right, Dean was there. Janine Redman and I, and Dean brought in some very, very expensive equipment from Stanford. In fact, my understanding is it was $250,000 to rent just for the weekend.
 
 [01:53:38] Art Bell:  
 I believe that could be true. Yes,

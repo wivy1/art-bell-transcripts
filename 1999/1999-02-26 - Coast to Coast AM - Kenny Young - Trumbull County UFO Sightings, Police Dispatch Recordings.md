@@ -2843,7 +2843,7 @@ It was the police pursuit, and we do get indications that they have triangulated
 Right.
 
 [02:03:33] Kenny Young:  
-In this case, we do have a possibility that this entire situation is is kind of like obfuscated or you know compounded by the misidentification of stars, especially during the police pursuit sequence.
+In this case, we do have a possibility that this entire situation is kind of like obfuscated or you know compounded by the misidentification of stars, especially during the police pursuit sequence.
 
 [02:03:50] Art Bell:  
 Well, it may well have been that one or two of them were seeing a star, describing a star.

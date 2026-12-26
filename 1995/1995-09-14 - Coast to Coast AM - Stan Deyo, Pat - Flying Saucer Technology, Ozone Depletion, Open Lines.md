@@ -388,7 +388,7 @@ All right, are way off in Australia, but apparently you are through the internet
 Oh yeah, I've seen his tapes.
 
 [00:52:41] Art Bell:  
-All right. Good. Bob Lazar also describes technology somewhat similar to what you are describing. He claims to have worked on, or claims to have been back engineering what he thought. I say again, what he thought were alien spacecraft. Is it possible that what he was working on was an experiment of a craft that is is indeed ours, not theirs?
+All right. Good. Bob Lazar also describes technology somewhat similar to what you are describing. He claims to have worked on, or claims to have been back engineering what he thought. I say again, what he thought were alien spacecraft. Is it possible that what he was working on was an experiment of a craft that is indeed ours, not theirs?
 
 [00:53:11] Stan Deyo:  
 Possible, but look, I tend to believe that we have other beings here. Understand, before 1952, the the we didn't have these things, but we had reports of them. Okay, I mean there have been reports and sightings and contacts for hundreds of years in our history. The crash in 1898, I think it was, in Texas, of the UFO that hit the water tower in that small town and came down. These things would indicate that they've been here before we built them. So he may have actually been back engineering some little critter's craft. I don't know. The biblical accounts and the Vedic accounts and the Sumerian accounts talk about humanoids with superpowers, so they look like us.

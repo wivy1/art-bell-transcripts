@@ -83,7 +83,7 @@ All right. Then, Atlantis, did Atlantis exist beyond the third dimension? I mean
 Yes, yes. Yes, Atlantis still exists, but it is submerged beneath the Atlantic Ocean at the present. However, it is on its way up now. It's beginning to rise.
 
 [00:11:44] Art Bell:  
-And it is your contention, isn't it, that the eruption going on, the continuous eruption actually right now of Montserrat, is is part of the beginning of the rising of Atlantis?
+And it is your contention, isn't it, that the eruption going on, the continuous eruption actually right now of Montserrat, is part of the beginning of the rising of Atlantis?
 
 [00:11:56] Wendy Lockwood:  
 I am absolutely certain of that. Yes, I am. Atlantis should begin to rise very soon. We should be able to they should be able to go out and on boats and begin to survey the sea bottom and see that it's rising.

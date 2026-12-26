@@ -1073,7 +1073,7 @@ Unconscious, subconscious, probably base and complex, because any complex behavi
 Well, then one might, by inference, imagine that some of our collective consciousness also resides there.
 
 [01:36:18] Neil Slade:  
-Oh, exactly. Exactly. It may be that the power, this meeting of the yin and yang that our Dynamo Jack is drawing upon, is is more than just his own personal power, but perhaps the collective conscious memory connection that's coming that's emanating from his belly.
+Oh, exactly. Exactly. It may be that the power, this meeting of the yin and yang that our Dynamo Jack is drawing upon, is more than just his own personal power, but perhaps the collective conscious memory connection that's coming that's emanating from his belly.
 
 [01:36:46] Art Bell:  
 So then, when people say things like "I've got a feeling in the pit of my stomach," they're not just kidding. They mean literally, or at least you mean literally, in the pit of their stomach.

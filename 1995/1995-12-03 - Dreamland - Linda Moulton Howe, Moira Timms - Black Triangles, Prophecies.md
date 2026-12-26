@@ -1157,7 +1157,7 @@ Mm-hmm. Yeah.
 You do. Yes. The answer is yes. Okay.
 
 [01:44:29] Caller 9:  
-Then I'm a Christian, so kind of. I don't want to. I'm setting you up here. If there is a good and an evil, and I believe the Bible is is true, would not the evil, if I was evil, say, I would set up many, many religions. I wouldn't have just Satanism. I would have many religions so close to what the actual truth is to distract and lead people astray and muddy up the waters, so to speak. And I feel that the prophecies in the Bible lead up and tell us about a one world religion that we'll all believe the same thing in this higher consciousness, and I think that the truth is mixed in so much in your message and many other messages as to distract from the Bible.
+Then I'm a Christian, so kind of. I don't want to. I'm setting you up here. If there is a good and an evil, and I believe the Bible is true, would not the evil, if I was evil, say, I would set up many, many religions. I wouldn't have just Satanism. I would have many religions so close to what the actual truth is to distract and lead people astray and muddy up the waters, so to speak. And I feel that the prophecies in the Bible lead up and tell us about a one world religion that we'll all believe the same thing in this higher consciousness, and I think that the truth is mixed in so much in your message and many other messages as to distract from the Bible.
 
 [01:45:12] Art Bell:  
 All right, thank you. My, that's a very interesting point of view. I guess I would say, why would an all powerful God allow such so many people to go down false, misleading trails? That's not my kind of God, Moira.

@@ -1257,7 +1257,7 @@ Oh, are you familiar with the name Jonathan Jonathan Cahn?
 No.
 
 [00:58:31] Caller 16 (Johnny):  
-Okay, Jonathan Cahn is an author. He's a messianic Jew out of New York, and he is a very very intelligent man. He's written two books. One called *The Harbinger*, which talks about the relationship between Isaiah 9:10 and what happened on 9/11, 2001. Okay. The second book is called *The Shemitah*, and we are in a year where the Shemitah becomes very, very important.
+Okay, Jonathan Cahn is an author. He's a messianic Jew out of New York, and he is a very, very intelligent man. He's written two books. One called *The Harbinger*, which talks about the relationship between Isaiah 9:10 and what happened on 9/11, 2001. Okay. The second book is called *The Shemitah*, and we are in a year where the Shemitah becomes very, very important.
 
 [00:58:53] Art Bell:  
 Okay.

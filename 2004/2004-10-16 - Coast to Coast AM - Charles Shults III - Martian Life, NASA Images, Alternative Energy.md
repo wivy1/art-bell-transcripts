@@ -667,7 +667,7 @@ That's right. And think about it. He did three flights that took people into spa
 How do you think NASA felt about that flight?
 
 [01:20:25] Charles Shults III:  
-I couldn't even begin to speak for them. I know that it makes some of them wonder why it takes them many billions of dollars to fly seven people in a shuttle, and for oh, $25 million, we could have had nine people up. We had three individual flights that that cost very very little and completely reusable at that.
+I couldn't even begin to speak for them. I know that it makes some of them wonder why it takes them many billions of dollars to fly seven people in a shuttle, and for oh, $25 million, we could have had nine people up. We had three individual flights that that cost very, very little and completely reusable at that.
 
 [01:20:42] Art Bell:  
 Well, I'm sure publicly they're cheering for it, but I wonder if privately they're not cheering.

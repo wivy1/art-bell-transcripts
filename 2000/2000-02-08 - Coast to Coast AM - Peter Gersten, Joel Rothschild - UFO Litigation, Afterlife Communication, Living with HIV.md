@@ -456,7 +456,7 @@ Yeah, I guess I've learned too much about law over the last couple of years, Pet
 Unfortunately.
 
 [00:36:50] Art Bell:  
-Unfortunately. All right, my friend. Carry forth. A warrior of justice is is the way I think of you. And one way or the other, it looks like we're going to find out something. At least we're going to rattle their cages, Peter. Thank you.
+Unfortunately. All right, my friend. Carry forth. A warrior of justice is the way I think of you. And one way or the other, it looks like we're going to find out something. At least we're going to rattle their cages, Peter. Thank you.
 
 [00:37:07] Peter Gersten:  
 Well, thank you, King Arthur.

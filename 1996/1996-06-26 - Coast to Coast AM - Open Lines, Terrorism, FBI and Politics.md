@@ -889,7 +889,7 @@ You promise free money, free food, free homes, free education, a free life. Now,
 Okay,
 
 [01:08:22] Art Bell:  
-Have a good morning. Pay for it? Somebody has to pay for it. Generation? What comes after Generation X? Why? Is is that what we're going to call them, Generation Y? Why are we here? Wildcard line, you're on the air. Hello.
+Have a good morning. Pay for it? Somebody has to pay for it. Generation? What comes after Generation X? Why? Is that what we're going to call them, Generation Y? Why are we here? Wildcard line, you're on the air. Hello.
 
 [01:08:40] Caller 15:  
 Hello, Art. How are you? Oh, I've been trying to get hold of you for a long time now. Thank you very much.

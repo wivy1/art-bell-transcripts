@@ -1289,7 +1289,7 @@ Well, except on the negative side.
 Oh yes. Oh Lord, yes. I mean, the negative side's well populated.
 
 [01:31:46] Art Bell:  
-So I mean, you're right about that, and we are an idea and a concept and a very very strong one with basic precepts that seem so universal: freedom, individual freedom, and responsibility, and all of that.
+So I mean, you're right about that, and we are an idea and a concept and a very, very strong one with basic precepts that seem so universal: freedom, individual freedom, and responsibility, and all of that.
 
 [01:32:01] Stephan A. Schwartz:  
 Oh yes, yes. And the guys we are fighting are also motivated by an idea. They're not even physically proximate to one another. Well, a virtual state.
