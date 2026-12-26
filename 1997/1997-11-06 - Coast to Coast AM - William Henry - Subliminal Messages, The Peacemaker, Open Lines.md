@@ -1166,16 +1166,46 @@ Yes, Mr. Henry. How are you?
 Very good, sir. How are you?
 
 [01:35:00] Caller 13:  
-Good. I'm doing fine by the grace of God and His will. That's something I want. That's a couple questions I would like to ask you. But before I do, I would like to get. I would like to really get an understanding of this. What are you saying is that this peacemaker will be present before the return of the Messiah? Okay. Well, are we living in the last days?
+Good. I'm doing fine by the grace of God and His will. That's something I want. That's a couple questions I would like to ask you. But before I do, I would like to get. I would like to really get an understanding of this. What are you saying is that this peacemaker will be present before the return of the Messiah?
+
+[01:35:18] William Henry:  
+Mm-hmm.
+
+[01:35:19] Caller 13:  
+Okay. Well, are we living in the last days?
 
 [01:35:24] Art Bell:  
 Ah, good question.
 
 [01:35:25] William Henry:  
-Yeah, it's a great question. Yes, we're living at the end of a 26,000-year cosmic-
+Yeah, it's a great question.
+
+[01:35:26] Caller 13:  
+Okay.
+
+[01:35:26] William Henry:  
+Yes, we're living at the end of a 26,000-year cosmic cycle.
 
 [01:35:29] Caller 13:  
-Okay. Well, let him answer. Okay. So we agree with that, right? Okay. So if we're living in last days, then Messiah is bound to return, right? Okay. So where is this peacemaker?
+Okay.
+
+[01:35:30] Art Bell:  
+Well, let him answer.
+
+[01:35:32] Caller 13:  
+Okay. So we agree with that, right?
+
+[01:35:34] William Henry:  
+Mm-hmm.
+
+[01:35:35] Caller 13:  
+Okay. So if we're living in last days, then Messiah is bound to return, right?
+
+[01:35:40] William Henry:  
+Mm-hmm.
+
+[01:35:40] Caller 13:  
+Okay. So where is this peacemaker? Is this-
 
 [01:35:44] William Henry:  
 Have you been to the movies lately?
@@ -1184,7 +1214,13 @@ Have you been to the movies lately?
 No, no, no.
 
 [01:35:48] William Henry:  
-You know, a lot of people like to talk that we're being prepared and peppered by these movies and the latest Air Force kicks the crap out of the aliens movie and so forth. Did you notice that there was a movie that came out recently called The Peacemaker? Okay, well, and my point is, is that if we are being misled, that this is how we are being misled. The Peacemaker is presented in this film as an action hero who tracks down black market nuclear materials. Whether you perceive him as a Christ or Antichrist, it has this figure has absolutely nothing to do with the portrayal of that movie. Yet you have millions of people on Earth believing that the Peacemaker is this action hero.
+You know, a lot of people like to talk that we're being prepared and peppered by these movies and the latest Air Force kicks the crap out of the aliens movie and so forth. Did you notice that there was a movie that came out recently called The Peacemaker?
+
+[01:36:01] Caller 13:  
+Okay, well-
+
+[01:36:02] William Henry:  
+And my point is, is that if we are being misled, that this is how we are being misled. The Peacemaker is presented in this film as an action hero who tracks down black market nuclear materials. Whether you perceive him as a Christ or Antichrist, it has this figure has absolutely nothing to do with the portrayal of that movie. Yet you have millions of people on Earth believing that the Peacemaker is this action hero.
 
 [01:36:30] Caller 13:  
 Okay, well, see, I'm dealing with the math. See, one and one is two. Now, what I'm saying is that we're living in last days, and Christ is bound to return. Now, if the Christ is bound to return, then where's the Peacemaker? Where's the Peacemaker present? And if that one is here, who is he and where is he at? You understand where I'm coming from?

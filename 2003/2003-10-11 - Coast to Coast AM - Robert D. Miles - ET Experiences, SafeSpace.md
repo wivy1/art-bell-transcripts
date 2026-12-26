@@ -1997,7 +1997,13 @@ You're not speaking of our physical body. You're talking about our essence.
 I'm talking about our creation, Robert.
 
 [02:22:35] Robert D. Miles:  
-Right? Yeah. No. No. I don't have the answer to that one, and I sure wish I did. But I know that we're definitely part of a much greater.
+Right. Yeah.
+
+[02:22:36] Art Bell:  
+Yeah.
+
+[02:22:37] Robert D. Miles:  
+No. No. I don't have the answer to that one, and I sure wish I did. But I know that we're definitely part of a much greater.
 
 [02:22:46] Art Bell:  
 I mean, were you able to ascertain, for example, any belief system that those of the Federation had?

@@ -265,7 +265,13 @@ Hey, I totally saw something just the other evening out the road from my house h
 What was it?
 
 [00:34:25] Caller 5 (Dustin):  
-It was actually like a smaller lady that was crossing the road whenever it. We're snowing here, right? Right. Whenever she was crossing the road, which it really really freaked me out because you know normally you don't see you know too many people out and about and especially you know at that point in the evening it was probably around like eleven thirty somewhere around there in the evening.
+It was actually like a smaller lady that was crossing the road whenever it. We're snowing here, right?
+
+[00:34:33] Art Bell:  
+Right.
+
+[00:34:34] Caller 5 (Dustin):  
+Whenever she was crossing the road, which it really really freaked me out because you know normally you don't see you know too many people out and about and especially you know at that point in the evening it was probably around like eleven thirty somewhere around there in the evening.
 
 [00:34:49] Art Bell:  
 Yes.
@@ -1282,16 +1288,46 @@ Yeah.
 Yeah. One more question. We were discussing nuclear detonation. I know that's kind of like a scary issue in these days of the terrorist attack, but few years ago, I read a book that said it was impossible to arbitrarily detonate a nuclear weapon, and it was from a book called A Bridge to Infinity by Bruce Cathie. How much you've ever heard of him?
 
 [01:24:15] Art Bell:  
-Well, I don't know what you mean by arbitrarily. It's certainly not easy to detonate a nuclear weapon unless you. I mean, there's a million different protective devices, but you understand how they work, right? Yes. Basically, explosives push the weapons-grade material together very quickly. That's the basic of it, and when it smashes together, then you get the big boom.
+Well, I don't know what you mean by arbitrarily. It's certainly not easy to detonate a nuclear weapon unless you. I mean, there's a million different protective devices,
+
+[01:24:24] Caller 16 (Dennis):  
+Yeah.
+
+[01:24:24] Art Bell:  
+But you understand how they work, right?
+
+[01:24:25] Caller 16 (Dennis):  
+Yes. Yeah, yeah.
+
+[01:24:26] Art Bell:  
+Basically, explosives push the weapons-grade material together very quickly. That's the basic of it, and when it smashes together, then you get the big boom.
 
 [01:24:39] Caller 16 (Dennis):  
-Yeah. Well, Cathie was a physicist, and I know you've had physicists on as guests, and you pose that question to them. That it requires a very specific geometric, spatial relationship. Absolutely. Sun and the Earth.
+Yeah. Well, Cathie was a physicist, and I know you've had physicists on as guests,
+
+[01:24:44] Art Bell:  
+Indeed, yes.
+
+[01:24:44] Caller 16 (Dennis):  
+And you pose that question to them. That it requires a very specific geometric, spatial relationship
+
+[01:24:52] Art Bell:  
+Absolutely.
+
+[01:24:52] Caller 16 (Dennis):  
+Between the Sun and the Earth.
 
 [01:24:54] Art Bell:  
 Oh well, now, oh, oh, oh, that theory.
 
 [01:24:57] Caller 16 (Dennis):  
-If that window's not there, that theory can't go off.
+If that window's not there,
+
+[01:24:59] Art Bell:  
+That theory.
+
+[01:24:59] Caller 16 (Dennis):  
+Can't go off.
 
 [01:25:00] Art Bell:  
 Well, you know, the only way you could prove that, and you know how you could prove it, you could look back at all at the dates of all the above ground, the above atmosphere, and the below ground nuclear tests that have been done successfully, right? And either prove or disprove that theory, right?

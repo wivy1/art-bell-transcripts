@@ -883,7 +883,13 @@ I just saw ID4. Pretty awesome movie, filled with the typical Hollywood, excuse 
 Possibly. The answer is SETI is looking with radio telescopes and listening on many frequencies. They are not an optical setup. They are not looking for things flying about in the atmosphere. So, would they pick it up? No. If SETI were to receive a signal, would they tell us? My feeling is probably not. What do the rest of you think? I really think the answer is, in all probability, not. All right, we're going to take a quick break here, do a couple of things, and resume answering your calls. West of the Rockies, you're on the air. Good morning.
 
 [01:14:02] Caller 18:  
-Good morning, Art. Hi. Hi. Yeah, I'm talking to you about because I just developed a flying saucer repelling machine.
+Good morning, Art. Hi.
+
+[01:14:04] Art Bell:  
+Hi.
+
+[01:14:06] Caller 18:  
+Yeah, I'm talking to you about because I just developed a flying saucer repelling machine.
 
 [01:14:14] Art Bell:  
 I'm sorry.
@@ -961,13 +967,25 @@ What are you talking about?
 I'm talking about them.
 
 [01:15:17] Caller 18:  
-Them, huh? Yeah. Oh, Art.
+Them, huh?
+
+[01:15:18] Art Bell:  
+Yeah.
+
+[01:15:19] Caller 18:  
+Oh, Art.
 
 [01:15:20] Art Bell:  
 Oh, sir.
 
 [01:15:22] Caller 18:  
-Why do you? Why do you? Why do you? Why do you say that? You have no faith in my machine? No. Why?
+Why do you? Why do you? Why do you? Why do you say that? You have no faith in my machine?
+
+[01:15:26] Art Bell:  
+No.
+
+[01:15:27] Caller 18:  
+Why?
 
 [01:15:27] Art Bell:  
 Well, because their technology is far, far beyond your little tiddly microwave machine.
@@ -2283,13 +2301,13 @@ Yes,
 They totally they on the news today they went through and they they profiled like each of the you know the members and they're all like the biggest white trash losers that you can ever find.
 
 [02:16:13] Art Bell:  
-Not not really warm and fuzzy guys,
+Not not really warm and fuzzy guys.
 
 [02:16:16] Caller 42 (Max):  
-Right? Right. Like well,
+Right, right. Like-
 
 [02:16:20] Art Bell:  
-Usually what the patriot community does, and of course I don't put up with it, so I you know you don't hear it here, but I'm sure on other talk shows they're saying that this was totally a government thing.
+Well, usually what the patriot community does, and of course I don't put up with it, so I you know you don't hear it here, but I'm sure on other talk shows they're saying that this was totally a government thing.
 
 [02:16:32] Caller 42 (Max):  
 Yes. Yeah.
@@ -2932,7 +2950,13 @@ Art Bell.
 Yes,
 
 [02:37:31] Caller 56 (Tim):  
-Tim in Boise, Idaho. Hello, and a couple of things. One thing to cheer me up, and one thing hopefully to cheer you up.
+Tim in Boise, Idaho.
+
+[02:37:33] Art Bell:  
+Hello.
+
+[02:37:34] Caller 56 (Tim):  
+And a couple of things. One thing to cheer me up, and one thing hopefully to cheer you up.
 
 [02:37:39] Art Bell:  
 Sure.
@@ -2941,28 +2965,46 @@ Sure.
 Could you post Maria Muldaur's picture on your web page?
 
 [02:37:45] Art Bell:  
-I
+I have-
 
 [02:37:45] Caller 56 (Tim):  
-Talk about how beautiful she
+You talk about how beautiful she is.
 
 [02:37:47] Art Bell:  
-Is. She is. I have one photograph of her, but it's not the greatest. So, if anybody has a good picture of Maria Muldaur at her youngest best, send it to me and I'll post it. Sure.
+She is. I have one photograph of her, but it's not the greatest. So, if anybody has a good picture of Maria Muldaur at her youngest best, send it to me and I'll post it. Sure.
 
 [02:37:59] Caller 56 (Tim):  
 What a deal!
 
 [02:37:59] Art Bell:  
-How's
+How's that?
 
 [02:38:00] Caller 56 (Tim):  
-That? And then something to cheer you up. Sure. Well, that would cheer me up. You the new TV show, 3rd Rock from the Sun. Have you seen it? No. Oh, you've got to catch it. Really? It's the funniest show on television.
+And then something to cheer you up.
+
+[02:38:02] Art Bell:  
+Sure. Well, that would cheer me up.
+
+[02:38:05] Caller 56 (Tim):  
+You- the new TV show, 3rd Rock from the Sun. Have you seen it?
+
+[02:38:10] Art Bell:  
+No.
+
+[02:38:11] Caller 56 (Tim):  
+Oh, you've got to catch it.
+
+[02:38:12] Art Bell:  
+Really?
+
+[02:38:13] Caller 56 (Tim):  
+It's the funniest show on television.
 
 [02:38:15] Art Bell:  
 3rd Rock from the Sun.
 
 [02:38:17] Caller 56 (Tim):  
-Oh, it's John Lithgow, you Know, a Garp fan.
+Oh, with John Lithgow, you know, of Garp fame.
 
 [02:38:20] Art Bell:  
 I'll check it out.

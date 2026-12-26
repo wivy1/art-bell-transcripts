@@ -1370,10 +1370,22 @@ Oh now now see now give me here I volunteered for this. I didn't... Nobody pays 
 All right, so you are not an official NASA employee.
 
 [00:53:50] Keith Laney:  
-Oh no. All right, but they take my work.
+Oh no.
+
+[00:53:51] Art Bell:  
+All right.
+
+[00:53:51] Keith Laney:  
+But they take my work.
 
 [00:53:52] Art Bell:  
-They take your work. Yeah. All right. All right.
+They take your work.
+
+[00:53:53] Keith Laney:  
+Yeah, I mean.
+
+[00:53:53] Art Bell:  
+All right. All right.
 
 [00:53:54] Keith Laney:  
 I mean, and I volunteer it readily because I love this. I love this subject.
@@ -1385,7 +1397,13 @@ All right. How did you get this image?
 How did I get this image? Well, I'm starting to understand. Well, I was listening to Richard the night that this image came out, and you know we all went over and looked at it, the THEMIS site, and I looked at it and I thought, oh my God, you know, see, I didn't know what it was. I said, oh my God, this thing sucks, you know, it's really terrible. Okay, well, you know, unbeknownst to us, we had some ASU guys hanging out on our bulletin board.
 
 [00:54:32] Richard C. Hoagland:  
-ASU is Arizona State University, right? Yes. They're the prime contractor for the Themis camera on the Odyssey mission.
+ASU is Arizona State University, Art.
+
+[00:54:34] Art Bell:  
+Right. Yes.
+
+[00:54:34] Richard C. Hoagland:  
+They're the prime contractor for the Themis camera on the Odyssey mission.
 
 [00:54:38] Art Bell:  
 Okay.

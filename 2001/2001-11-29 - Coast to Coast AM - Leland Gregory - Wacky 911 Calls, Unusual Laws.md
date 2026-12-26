@@ -584,10 +584,22 @@ Right.
 I don't know. It just seems like that might be what happens to these clones. Kind of the, come back kind of strange, or if you know what I mean.
 
 [00:34:29] Art Bell:  
-Well, in a way, it is. And in other words, if you clone somebody who was 90 years old, he would in effect come back to life.
+Well, in a way, it is. And in other words, if you clone somebody who was 90 years old,
+
+[00:34:39] Caller 9 (Melanie):  
+Mm-hmm.
+
+[00:34:39] Art Bell:  
+He would in effect come back to life.
 
 [00:34:41] Caller 9 (Melanie):  
-Right? Yeah. And also, do you think people would clone, try to clone dead people, like their relatives or something like that?
+Mm-hmm.
+
+[00:34:42] Art Bell:  
+Right?
+
+[00:34:43] Caller 9 (Melanie):  
+Yeah. And also, do you think people would clone, try to clone dead people, like their relatives or something like that?
 
 [00:34:50] Art Bell:  
 Yes.
@@ -1247,13 +1259,19 @@ Well, get on TV news people and tell them they're supposed to know. But try and 
 I wonder why they don't let someone like that into a TV news station now, don't you, Art?
 
 [01:02:55] Art Bell:  
-That guy was obviously at the end of his rope. He'd been seeing butterflies all day. Nobody would talk about it, and he couldn't get through to TV. So, of course, 911. You can always get through to 911.
+That guy was obviously at the end of his rope.
+
+[01:02:59] Leland Gregory:  
+Yes.
+
+[01:02:59] Art Bell:  
+He'd been seeing butterflies all day. Nobody would talk about it, and he couldn't get through to TV. So, of course, 911. You can always get through to 911.
 
 [01:03:07] Leland Gregory:  
-And obviously, they know where the hell all the butterflies. Those
+And obviously, they know where the hell all the butterflies come from.
 
 [01:03:10] Art Bell:  
-Poor people. Some 911 operators, if it's fairly slow. I mean, I remember when I was working. If it was fairly slow, and you got a call like that, you'd have fun with them.
+Those poor people. Some 911 operators, if it's fairly slow. I mean, I remember when I was working. If it was fairly slow, and you got a call like that, you'd have fun with them.
 
 [01:03:21] Leland Gregory:  
 Yeah.
@@ -1715,10 +1733,16 @@ All right. What's your size, whatever that is?
 Okay.
 
 [01:28:29] Art Bell:  
-All right. I have not intentionally, folks. I have not listened to these. I've held on to these CDs since September twelfth. That's right. That's exactly right. Since September twelfth. All right, here we go.
+All right. I have not intentionally, folks. I have not listened to these. I've held on to these CDs since
+
+[01:28:36] Leland Gregory:  
+September twelfth.
+
+[01:28:37] Art Bell:  
+That's right. That's exactly right. Since September twelfth. All right, here we go.
 
 [01:28:40] 911 Call (recording):  
-Yes, I have a problem. Are you on, man? What are you reporting and where are you? Oh, my is too small. Hello. Tell me your name and when. My penis, my penis, and arse stuck to my penis. What are you really talking? Tell me your name and when. You guys having a really desperate problem or what? Yes. Do you want to suck my? No, but you can have your friends that do that for you. Okay, you need to stop using the 911. Oh God.
+Yes, I have a problem. Are you on, man? What are you reporting and where are you? Oh, my is too small. Hello. Tell me your name and when. My penis, my penis, and arse stuck to my penis. What are you really talking? Tell me your name and when. Are you guys having a really desperate problem or what? Yes. Do you want to suck my? No, but you can have your friends there do that for you. Okay, you need to stop using the 911. Oh God.
 
 [01:29:35] Art Bell:  
 Ah, see that's bad stuff.
@@ -1973,10 +1997,10 @@ Dastardly neighbor.
 Yes.
 
 [01:48:38] Art Bell:  
-Yeah, neighbors. Here we go. Listen,
+Yeah, neighbors. Here we go.
 
 [01:48:40] 911 Call (recording):  
-I'm going to transfer you a super call, okay? Oh no, you're not. I know what you're doing. What? I know you're sneaky. Let me tell you something. What? This lady believes that the people downstairs are cooking a human being. What? Are cooking a human being? That's one of the trouble. Okay. Okay, and I know what. Transfer the call for you. Well, let me transfer this one first, okay? Uh huh. But she would like for us to send somebody out to check behind the cheap things, that a teenager disappeared and they may be cooking him. Okay. Okay. Huh. Bye. May I help you? Yeah. What's going on is my neighbor downstairs, she lives downstairs, is labor downstairs. Uh huh. My neighbor downstairs is about two or three months. Yeah, regular food. It doesn't smell like that food. What do you think it is? Well, we thought about it. Maybe, I mean, our instincts, for some reason, tell us maybe they're cooking something. But cooking that food. Okay. No, very little right downstairs. Okay, we'll check it out for you. We'll check it out.
+Listen, I'm going to transfer you a super call, okay? Oh no, you're not. I know what you're doing. What? I know you're sneaky. Let me tell you something. What? This lady believes that the people downstairs are cooking a human being. What? Are cooking a human being? That's one of the trouble. Okay. Okay, and I know what. Transfer the call for you. Well, let me transfer this one first, okay? Uh huh. But she would like for us to send somebody out to check behind the cheap things, that a teenager disappeared and they may be cooking him. Okay. Okay. Huh. Bye. May I help you? Yeah. What's going on is my neighbor downstairs, she lives downstairs, is labor downstairs. Uh huh. My neighbor downstairs is about two or three months. Yeah, regular food. It doesn't smell like that food. What do you think it is? Well, we thought about it. Maybe, I mean, our instincts, for some reason, tell us maybe they're cooking something. But cooking that food. Okay. No, very little right downstairs. Okay, we'll check it out for you. We'll check it out.
 
 [01:50:00] Art Bell:  
 Now again, maybe it's my ears, but I had a hard time hearing that. Something about cooking.
@@ -2075,7 +2099,7 @@ Yeah, and he probably did. There's a lot of calls, like you said, if they have t
 When is the next?
 
 [01:53:29] Leland Gregory:  
-When is the next earthquake? We had one guy that called every five minutes, saying, "When's the next earthquake going to happen?" She said, "Sir, we don't have that kind of information." He'd call back. You guys have got to know. You're the 911 center, right? Yeah. Well, you got to know when's the next earthquake. She said, "Sir, we really don't know. We really can't tell when the next earthquake's going to be." He kept calling back. Finally, the operator said, "He said, ' When's the next earthquake?'" She said, "It's going to be in five minutes. Hold on."
+When is the next earthquake? We had one guy that called every five minutes, saying, "When's the next earthquake going to happen?" She said, "Sir, we don't have that kind of information." He'd call back. "You guys have got to know. You're the 911 center, right?" "Yeah." "Well, you got to know, when's the next earthquake?" She said, "Sir, we really don't know. We really can't tell when the next earthquake's going to be." He kept calling back. Finally, the operator said... He said, "When's the next earthquake?" She said, "It's going to be in five minutes. Hold on."
 
 [01:53:57] Leland Gregory:  
 You know?
@@ -2290,31 +2314,61 @@ Really, a hard job.
 Cool. I tell you, it's been a lot of fun delving into the whole 911 society. And like I said, the people are great. They're very patient, very understanding, and very professional people that deal with people that are kind of in the shallow end of the gene pool.
 
 [02:05:10] Art Bell:  
-Well, they also deal with people who are, well, yes, in the shallow end of the gene pool, but then others who are just in a panic over something or another, and some of them, I guess like human beings, I hear annoyance and frustration in some of the voices, and then others are just so sweet, like that last one. Right. All right. Black magic.
+Well, they also deal with people who are, well, yes, in the shallow end of the gene pool, but then others who are just in a panic over something or another, and some of them, I guess like human beings, I hear annoyance and frustration in some of the voices, and then others are just so sweet, like that last one.
+
+[02:05:29] Leland Gregory:  
+Right.
+
+[02:05:30] Art Bell:  
+All right. Black magic.
 
 [02:05:32] Leland Gregory:  
 Well, do you have one about a snake?
 
 [02:05:35] Art Bell:  
-Let's see, about a snake. Yes. Oh, snake in hand. Yes. There you go. That's a funny one. All right. Going back to snake in hand. You ready? Yes. Here we go. Snake in hand.
+Let's see, about a snake. Yes. Oh, snake in hand. Yes.
+
+[02:05:39] Leland Gregory:  
+There you go. That's a funny one.
+
+[02:05:40] Art Bell:  
+All right. Going back to snake in hand. You ready?
+
+[02:05:42] Leland Gregory:  
+Yes.
+
+[02:05:43] Art Bell:  
+Here we go. Snake in hand.
 
 [02:05:44] 911 Call (recording):  
 Number one, got my son and she won't let go. So is it a snake? Yes. And around your son, she's got his thumb, his finger, and she keeps wrapping around him, and I can't get her off of him. I can't get her to release her hold. Okay. So it's a python and he's got a hold of the hand and it's around the rest of the boy. She's on his index finger. Okay, he keeps wrapping around his arm and as soon as I get part of her off of him. So do you just need Jimmy paramedics or just need some big strong men to help you? I can't get her to release her hold. Okay, is she hurting his finger? Yes, she's got a good grip on. We're going to need some business. Yeah, real big. How old's the boy? He's 16. Okay, hang on just a minute. Okay. How big is the snake? She's about 5 feet long. Okay. What did you do? You just put your hand in there and she got you. You should know better than to try to get her when she's I can't. I don't know how. Ma'am, is he just on the arm? The snake. It's not on any other part of his body. On his finger. On his finger, and it's wrapped around his arm. Uh huh. Okay, we do have them on the waist. It's bad. She's swallowing my finger. Oh. Oh, she. Yeah, she's got him pretty good. Is that him I can hear? Yeah. I told you we should sell her. So funny. I'm not laughing. They're sending the paramedics to get her off of you. He just fed her. And he reached in to pick her up. Has it ate lately? Yeah. He just fed her. He ate just barely. Yeah, and that's why because she's she won't eat. Only eating mice. Uh huh. She normally eats. She can eat five or six of them at a time. Uh huh. And he only fed her one. Oh, but she's still hungry. She's yes. She's very hungry. He stuck his hand in the tank and she reached up and got him. I see. She's got a good hold on him. I can't pry her mouth loose. Oh. Try to relax. Try to. You can't feed her just one mouse. Gotta wait until we've got more. Okay, they are on their way. Is she releasing at all? Not releasing at all. I can't get her mouth off of him. She's just. She's. They're on their way. She's clamped on. She's released. She's off him. Yeah. Oh, good. Okay, they should be getting real close. Yeah, they're here. Okay, I'll go ahead and let you go. Okay, thanks. Bye, bye.
 
 [02:08:33] Art Bell:  
-You could hear this poor kid in the background. Oh. My favorite. He's got my finger.
+You could hear this poor kid in the background. Oh.
 
-[02:08:40] Leland Gregory:  
-It's not funny. I'm not laughing. And the way she starts berating him, I knew we should have told her. You shouldn't put your hand in there.
+[02:08:37] Leland Gregory:  
+My favorite. He's got my finger. It's not funny. I'm not laughing. And the way she starts berating him, I knew we should have sold her. You shouldn't put your hand in there.
 
 [02:08:49] Art Bell:  
-Oh, brother. So,
+Oh, brother.
 
 [02:08:51] Leland Gregory:  
-But very professional.
+So, but very professional.
 
 [02:08:53] Art Bell:  
-Now, five-foot python latched on her child. You know, cops deal with snakes all the time. I watch the show Cops a lot, and they've shown a lot of calls where cops have gone to people's backyards, and they have these gigantic snakes. Right. And believe me, cops are like regular people, and a lot of cops, they don't like snakes.
+Now...
+
+[02:08:53] Leland Gregory:  
+Five-foot python latched on her child.
+
+[02:08:55] Art Bell:  
+You know, cops deal with snakes all the time. I watch the show Cops a lot.
+
+[02:08:59] Leland Gregory:  
+Mm-hmm.
+
+[02:08:59] Art Bell:  
+And they've shown a lot of calls where cops have gone to people's backyards, and they have these gigantic snakes. Right. And believe me, cops are like regular people, and a lot of cops, they don't like snakes.
 
 [02:09:14] Leland Gregory:  
 Oh my goodness,
@@ -2332,13 +2386,25 @@ Really?
 Mm-hmm.
 
 [02:09:34] Art Bell:  
-Okay, let me see. As long as now, wait a minute. There's only 20 on here. So is it number 20? I guess so. Okay, let's see. I, with some hesitance, press the button.
+Okay, let me see. As long as now, wait a minute. There's only 20 on here. So is it number 20?
+
+[02:09:44] Leland Gregory:  
+I guess so.
+
+[02:09:45] Art Bell:  
+Okay, let's see. I, with some hesitance, press the button.
 
 [02:09:49] 911 Call (recording):  
 You're calling PT one eight six eight to receive, Officer. Hey, silly blonde, how you doing tonight? All right. Good, good. Hey, I need to know about the savings that I get on your emergency plan, there. All right. Want to know, sir? Can you speak into the phone? Talk to me. I can't understand you. Okay, what is the information that you want to know? Well, on your emergency plan, you know that I need to know the savings on that there. 10-10-911. You know, for savings on the emergency calls. 10-10-911. Yeah, for savings on all my emergency calls. What's the savings on that? We're calling what, 911? Yeah, it's savings for 911 calls. I don't understand. So 911 is already free. So why do you want to use the line? It's not free. Damn it! It's 75 cents a charge. 911? Yep. Who are you calling? Damn it. Huh? Who are you calling? Damn it. You, you silly blonde. So how much can I save? You cannot save nothing, sir. Excuse me? Yes. You can't save nothing. No. So your guy's thing is worthless. Hello. Yeah, there. Okay, so what? Do I call another company or something? Yes, sir. They'll stick into 75 cents a charge. I want it for free.
 
 [02:11:26] Leland Gregory:  
-You were talking about prank phone calls, so we thought. Yeah, I thought I'd add that to your collection.
+You were talking about prank phone calls, so we thought...
+
+[02:11:29] Art Bell:  
+Yeah, I...
+
+[02:11:30] Leland Gregory:  
+Thought I'd add that to your collection.
 
 [02:11:31] Art Bell:  
 Not absolutely had to be one.
