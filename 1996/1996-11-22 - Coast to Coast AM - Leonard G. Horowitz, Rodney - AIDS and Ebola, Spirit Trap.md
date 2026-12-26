@@ -95,7 +95,7 @@ You remember the Strecker memorandums? I
 Interviewed him. Yes.
 
 [00:08:58] Leonard G. Horowitz:  
-Okay. So, do you remember his brother Ted Strecker had obtained through the Freedom of Information Act an extraordinary document, a 1970 Department of Defense appropriations request for $10 million for a five-year study to develop immune system ravaging viruses germ warfare.
+Okay. So, do you remember his brother Ted Strecker had obtained through the Freedom of Information Act an extraordinary document, a 1970 Department of Defense appropriations request for $10 million for a five-year study to develop immune system ravaging viruses germ warfare?
 
 [00:09:17] Art Bell:  
 That's correct. Yes.

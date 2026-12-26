@@ -1471,7 +1471,7 @@ Back now to Al Taylor. Al, are you there?
 Yes, I am.
 
 [02:32:41] Art Bell:  
-All right. I want to touch on something you sort of touched on a moment ago. Then we'll go right back to the lines, and that is this. Apparently, once you, if you're able to give in and begin to do it, is such a joyful experience. Is there some little danger that you'll get out there And won't want to come back.
+All right. I want to touch on something you sort of touched on a moment ago. Then we'll go right back to the lines, and that is this. Apparently, once you, if you're able to give in and begin to do it, is such a joyful experience. Is there some little danger that you'll get out there And won't want to come back?
 
 [02:33:02] Albert Taylor:  
 Well, I would say yes. You would not want to come back because it's like going to Disneyland, and all of a sudden, you know, you have to leave. You still have a lot of more rides you want to get on. It is that it's so much fun. But be aware that you can do it again and again. I'm still having consciously controlled OBEs, and that's what my second book is going to be about: is my continuing travels. So, you know, you don't have to cram it all in one thing, or think I got to do it now. You can continue to have these experiences throughout your life.

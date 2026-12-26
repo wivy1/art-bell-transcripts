@@ -1441,7 +1441,7 @@ Well, there was. Was it plant material?
 No, it was bacteria.
 
 [02:03:17] Caller 7 (John):  
-Bacteria, bacteria, microbacteria. Is it? Do you think it might be possible for a meteor to strike Mars and then come and strike the Earth, and there would be a splashing effect, and from the heat generated, that that could be something that would be both a combination of Mars and Earth that has splashed up into the atmosphere and then or up above the atmosphere and then gone for thousands of years around the Earth and eventually landed and was found.
+Bacteria, bacteria, microbacteria. Is it? Do you think it might be possible for a meteor to strike Mars and then come and strike the Earth, and there would be a splashing effect, and from the heat generated, that that could be something that would be both a combination of Mars and Earth that has splashed up into the atmosphere and then or up above the atmosphere and then gone for thousands of years around the Earth and eventually landed and was found?
 
 [02:03:48] Harold Levison:  
 I'm not exactly sure exactly what you're asking.
@@ -2194,7 +2194,7 @@ I'm from Fresno, man. Jim.
 Okay, Jim.
 
 [02:49:20] Caller 21 (Jim):  
-About a year ago, I think it was NASA revealed that they found some pyramids that were on Mars. And I have a rock here called moldavite. It was supposed to be a meteor that was. Came here millions of years ago. Is that a piece of the Mars that meteorite from Mars that broke off.
+About a year ago, I think it was NASA revealed that they found some pyramids that were on Mars. And I have a rock here called moldavite. It was supposed to be a meteor that was. Came here millions of years ago. Is that a piece of the Mars that meteorite from Mars that broke off?
 
 [02:49:42] Harold Levison:  
 Well, there are quite a few meteors from Mars around, and like I said, the one that they're talking about in all the press releases with the life is a very special one. It's a particular rock that is very different from the other rocks that we think we've found from Mars. And you could have a Martian meteorite. I don't know.

@@ -654,7 +654,7 @@ And in such rare instances, people do come to you after these sorts of appearanc
 Not really. I haven't yet. And I would like to have some credible people approach me and be willing to help. Because I think it would be very good scientifically, and I certainly think the scientific endeavor by more than one investigator would give a lot more speed to all of it.
 
 [01:10:18] Art Bell:  
-Without asking you for specifics, because when I ask my question, it will be obvious why you would not give them. But is there anything that you have encountered that you would be hesitant to, or would not even talk about here.
+Without asking you for specifics, because when I ask my question, it will be obvious why you would not give them. But is there anything that you have encountered that you would be hesitant to, or would not even talk about here?
 
 [01:10:34] John Altshuler:  
 Yes.

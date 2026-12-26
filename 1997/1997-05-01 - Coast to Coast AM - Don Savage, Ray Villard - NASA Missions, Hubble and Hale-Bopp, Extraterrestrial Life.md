@@ -434,7 +434,7 @@ Don, how critical is the situation on Mir?
 I don't think that I would use the term critical. I think that that if that if there was anything that was unsafe about it, that they would have certainly made an announcement. I mean, unsafe enough that they would have to consider abandoning or doing anything like that. We have no plans to do that, and certainly the Russians would that are operating the station are keeping a close watch on the conditions, and they have not announced they're going to be bringing their cosmonauts back.
 
 [00:59:55] Art Bell:  
-Can you confirm though that evacuation has been considered and at a couple of points has been close.
+Can you confirm though that evacuation has been considered and at a couple of points has been close?
 
 [01:00:04] Don Savage:  
 I don't know that. I really again don't work in that area. But what I what I've heard was they did have a couple of situations of, I think a leak in a coolant system that caused some anxiety and some problems for them. But they were able to get those resolved. I don't know if they ever were close to abandoning the station. I really am not certain about that. No, I don't think that. I don't think that it ever got that critical, though.

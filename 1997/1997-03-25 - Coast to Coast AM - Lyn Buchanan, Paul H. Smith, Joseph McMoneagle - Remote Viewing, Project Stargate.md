@@ -689,7 +689,7 @@ Yes. Very. However, all of you agree there is certainly something out there othe
 Well, this is Joe again. This isn't a new issue. Art. This is. This has been around for 2,000 years that we know of, and it will continue to be around because those are simply experiences that that people are having. And while we may not be able to say specific, very much specifically about it, other than they are experiences, doesn't mean that it should not be properly investigated or looked at. What happens, unfortunately, is that a lot of the data is is mixed with disinformation, or it's collected improperly or poorly, and and we wind up with some very interesting concepts about it, but we don't get any closer to the truth.
 
 [01:21:45] Art Bell:  
-All right. Are there are there aspects of Stargate that the three of you are still unable to discuss publicly.
+All right. Are there are there aspects of Stargate that the three of you are still unable to discuss publicly?
 
 [01:21:56] Paul H. Smith:  
 Yes, of course.

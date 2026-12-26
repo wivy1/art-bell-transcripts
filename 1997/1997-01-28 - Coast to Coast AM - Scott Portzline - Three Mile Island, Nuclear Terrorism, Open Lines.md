@@ -107,7 +107,7 @@ I know they keep or they should keep very careful records at a nuclear power pla
 Yes.
 
 [00:16:25] Art Bell:  
-So would there not have been a record the last time for a test or whatever other reason, those valves were closed and then ostensibly, I suppose, reopened after the test.
+So would there not have been a record the last time for a test or whatever other reason, those valves were closed and then ostensibly, I suppose, reopened after the test?
 
 [00:16:37] Scott Portzline:  
 Yeah, in fact, there was a test just two days prior. That's why some of the investigators continued to assume that these workers forgot to open them. Both of the workers testified that they clearly remember opening the valves, and I forget the whether the paperwork showed that or not. I think they threw the paperwork away.

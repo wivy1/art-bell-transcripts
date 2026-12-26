@@ -855,7 +855,7 @@ The DNA,
 Yes,
 
 [01:04:16] Caller 11:  
-Wouldn't it be logical to say that every cell stores, but as you said, a like a kind of collective memory of yes, its inheritance.
+Wouldn't it be logical to say that every cell stores, but as you said, a like a kind of collective memory of yes, its inheritance?
 
 [01:04:28] Art Bell:  
 Yes, I think it is logical. And so then the question is: Is it morally, morally, acceptable to transfer organs from one human being to another?

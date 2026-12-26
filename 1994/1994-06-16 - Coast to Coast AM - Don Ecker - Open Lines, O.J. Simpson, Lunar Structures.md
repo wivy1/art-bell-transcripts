@@ -2038,7 +2038,7 @@ No, what what I have said, Doc. Thank you for the call. Is that Warren Christoph
 Hi. You wanted a woman to call up.
 
 [01:45:53] Art Bell:  
-I'm so glad. Did you see the Paula Jones saga.
+I'm so glad. Did you see the Paula Jones saga?
 
 [01:45:56] Caller 24 (Marilyn):  
 Yes, and this is the Swedish guru-ess, Marilyn in Temecula.

@@ -1033,7 +1033,7 @@ Do you know his work or?
 No, I'm not that familiar with his work.
 
 [01:35:26] Caller 7 (Mark):  
-Okay, I'd like to also mention that the the Blue Star Kachinas also appear in pairs. And would it be safe to say that while Hayu Katakii was buzzing through the Dippers, Hill Bob could be seen in Sagittarius.
+Okay, I'd like to also mention that the the Blue Star Kachinas also appear in pairs. And would it be safe to say that while Hayu Katakii was buzzing through the Dippers, Hill Bob could be seen in Sagittarius?
 
 [01:35:40] Robert Ghost Wolf:  
 Correct.

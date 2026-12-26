@@ -1231,7 +1231,7 @@ Another talk host
 Named Tom Leykis.
 
 [01:52:14] Caller 14:  
-Oh, he's just a loser who makes fun of Art and all the listeners. Anyways, Linda, regarding if I can move to the chupacabra, I'm sorry to change topics. Is there any relation between the chupacabra and Howard Stern and Baba Booey.
+Oh, he's just a loser who makes fun of Art and all the listeners. Anyways, Linda, regarding if I can move to the chupacabra, I'm sorry to change topics. Is there any relation between the chupacabra and Howard Stern and Baba Booey?
 
 [01:52:30] Art Bell:  
 Yes, there absolutely is. They look a lot alike. West of the Rockies, you're on the air with Linda Moulton Howe.

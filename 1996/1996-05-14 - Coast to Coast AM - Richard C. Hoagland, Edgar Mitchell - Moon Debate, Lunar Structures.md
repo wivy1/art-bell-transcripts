@@ -818,7 +818,7 @@ I'll stop your there. That evidence, Ed, at the moment, consists solely of a wid
 Not in the public domain.
 
 [01:27:07] Richard C. Hoagland:  
-In the public domain. All right. Now, have you seen any proof in the private domain that you would find interesting.
+In the public domain. All right. Now, have you seen any proof in the private domain that you would find interesting?
 
 [01:27:15] Edgar Mitchell:  
 No. All I have seen in the private domain is, again, evidence from individuals who claim to have seen that, and I tend to give credibility or more credibility to their testimony because I find them credible individuals.

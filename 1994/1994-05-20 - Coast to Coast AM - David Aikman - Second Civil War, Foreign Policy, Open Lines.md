@@ -1505,7 +1505,7 @@ Good morning. I'm calling from Van Nuys, California, on KOGO.
 Yes, sir.
 
 [01:42:33] Caller 22:  
-Mr. Aikman, I didn't tune in until about an hour ago, and I'm just curious. Could you give for those of us who didn't hear at the beginning, could you give us maybe a little bit of an overview of about the book, the basic premise of it.
+Mr. Aikman, I didn't tune in until about an hour ago, and I'm just curious. Could you give for those of us who didn't hear at the beginning, could you give us maybe a little bit of an overview of about the book, the basic premise of it?
 
 [01:42:47] Art Bell:  
 Oh yes, indeed we could, sir. Glad you asked. Actually, it's good time to do that. David, tell them what When the Almond Tree Blossoms is about.

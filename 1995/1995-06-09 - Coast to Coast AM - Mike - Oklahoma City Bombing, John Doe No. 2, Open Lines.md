@@ -1737,7 +1737,7 @@ All right.
 I'm curious about the status of the brown pickup truck. Do you know where it is, Mike?
 
 [02:03:49] Art Bell:  
-All right. Can you tell the story of the brown pickup truck, and then tell us what you know, Mike, about where it might be now.
+All right. Can you tell the story of the brown pickup truck, and then tell us what you know, Mike, about where it might be now?
 
 [02:03:55] Mike:  
 Certainly, I can tell you that within minutes after the bombing on April 19th, there was an all-points bulletin put out, which was broadcast on KFOR-TV for a brown pickup, late model, smoked windows, tinted windows, and a smoke-colored bug screen, with at least two Middle Eastern-looking male occupants. That went on for a few hours. Then, for some reason, it was taken off the APB. There were numerous, you know, over scanner traffic. You hear numerous people being pulled over in brown trucks. It kind of disappeared after a day or so. It kind of fell off the media.

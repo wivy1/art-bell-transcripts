@@ -2734,7 +2734,7 @@ Yes, sir.
 And I listen to you, Art, every night.
 
 [02:26:56] Art Bell:  
-Well, do you do you get a sense from CB or at truck stops, of what people listen to.
+Well, do you do you get a sense from CB or at truck stops, of what people listen to?
 
 [02:27:02] Caller 22:  
 Oh yeah, we were just talking about you tonight at the terminal about all the things you had on the air, and it's real interesting. I'll tell you, we really feel sorry for the people from Desert Storm. We really hope that something gets done there, and that the President of the United States here recognizes that these guys were given their lives and their families didn't bargain for this, and that hopefully this thing gets straightened out and we get these guys on the right track.

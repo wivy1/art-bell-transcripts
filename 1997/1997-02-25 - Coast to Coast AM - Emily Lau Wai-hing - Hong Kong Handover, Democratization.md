@@ -278,7 +278,7 @@ All right. What is going to happen to the infrastructure in Hong Kong? The polic
 Well, I mean, ostensibly we are told that everything will not change, but of course, I mean, the leader will change, and hence the policy may change. So, if they are really going to crack down on their political enemies, then surely they will use the police. They will use the Commission against Corruption. They will use all these law enforcement agencies to go after us. So that is the concern, and so it is mainly a question of political freedom. With the other things, I think they may be quite relaxed. I mean, they want to make money. Everybody wants to get rich, but it's just that they cannot stand criticisms. So those who dare to dissent may, you know, get into trouble.
 
 [00:37:17] Art Bell:  
-So if a newspaper writes an editorial that is anti-Chinese, the police could be ordered to go in and close down a newspaper. Do you think the Hong Kong police would just simply take those orders and do it.
+So if a newspaper writes an editorial that is anti-Chinese, the police could be ordered to go in and close down a newspaper. Do you think the Hong Kong police would just simply take those orders and do it?
 
 [00:37:32] Emily Lau Wai-hing:  
 Well, I don't know. That is the short answer, because in the past they have worked under British colonial rule. In future, they will work under Chinese rule, and many of them would tell you that they carry out orders. If their leaders should decide to make such orders, I would not be surprised that some of them would be quite willing to carry them out.

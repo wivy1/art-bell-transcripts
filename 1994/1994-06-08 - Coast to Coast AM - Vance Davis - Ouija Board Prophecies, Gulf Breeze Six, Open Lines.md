@@ -425,7 +425,7 @@ I'm sure it was front page.
 It was - well, it startled us. Let's put it that way.
 
 [00:17:07] Art Bell:  
-All right, so there, one prediction came true. Had you verified that prediction, by the way, by recording it in some manner prior to its occurrence.
+All right, so there, one prediction came true. Had you verified that prediction, by the way, by recording it in some manner prior to its occurrence?
 
 [00:17:18] Vance Davis:  
 Yes, we did. We had notes and tapes, and a lot of those. Some people had them. We gave them to some people there at the base. Of course, some of them are still in the military, and most of the notes just let everybody know. Most of the notes, 1,500 pages worth of notes, and a couple tapes and some CD records or computer records were taken by the FBI.
@@ -1829,7 +1829,7 @@ How you doing?
 [01:14:42] Caller 8 (Debbie):  
 I am fascinated by this. I find it really weird what the military did to you. I find it even odder that Bush would let you go with you know honorable discharge. I mean, that's so weird.
 
-These predictions, you still find it strange that things are going on. Is that? I have so many questions. Is there going to be some kind of chaos in this country because people do realize that their rights are being taken away one by one by one little by little.
+These predictions, you still find it strange that things are going on. Is that? I have so many questions. Is there going to be some kind of chaos in this country because people do realize that their rights are being taken away one by one by one little by little?
 
 [01:15:12] Art Bell:  
 Yes, all right, thank you, ma'am. Chaos in this country. Actually, your statement was this country will be the least touched by what's coming.

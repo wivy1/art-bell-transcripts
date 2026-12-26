@@ -1966,7 +1966,7 @@ Yeah, I'm afraid I can't help you with that. I'm sorry. I wish I could, but I gu
 No, Windows 3.1.
 
 [02:25:01] Art Bell:  
-3.1. Do you know enough to go into your config or bat file.
+3.1. Do you know enough to go into your config or bat file?
 
 [02:25:07] Caller 23:  
 I have gone into it.

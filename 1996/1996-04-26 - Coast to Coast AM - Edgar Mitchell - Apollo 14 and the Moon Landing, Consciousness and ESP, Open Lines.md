@@ -1366,7 +1366,7 @@ Mm-hmm. I guess my simple little question was, and it is a simple question: when
 Fun? Oh, sure.
 
 [01:33:05] Art Bell:  
-I mean, was there time in between everything you had to do to just you know sort of Feel the experience for yourself and have fun.
+I mean, was there time in between everything you had to do to just you know sort of Feel the experience for yourself and have fun?
 
 [01:33:15] Edgar Mitchell:  
 No, there wasn't time. Any moment that you took to do that was very brief, stolen. The clock did not permit that time. But of course, Alan Shepard took the time to hit a golf ball.

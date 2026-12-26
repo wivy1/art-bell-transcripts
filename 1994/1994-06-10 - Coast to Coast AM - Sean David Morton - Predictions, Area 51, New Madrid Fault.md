@@ -689,7 +689,7 @@ I can only tell you some of it without actually putting some people in danger. S
 And you should see within the next week a basically strategic strike attack against North Korea. Now the same intelligence source and he called me actually about.
 
 [01:08:54] Art Bell:  
-Wait, wait a minute, wait a minute. Are you talking Sean about a some sort of pinpoint of pinpoint attack on their nuclear facilities.
+Wait, wait a minute, wait a minute. Are you talking Sean about a some sort of pinpoint of pinpoint attack on their nuclear facilities?
 
 [01:09:01] Sean David Morton:  
 Yes, I'm not sure if it's going to work, though. North Korea just isn't Iraq. There's a big difference here, but you can expect an attack against North Korea. That we've got the green light. I had one of my sources wake me up at 3:15 in the morning. A guy that's very, very high up in the military who simply said, "It's a go. We're we're on. We're going. All the stuff is is being shipped now."

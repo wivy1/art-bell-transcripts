@@ -65,7 +65,7 @@ All right. Do you have any details on that signal received? For example, do you 
 That information I don't have right here in front of me. It was discussed, and the astronomer who was there certainly has that information, a great deal of it. He also confirmed to us that all of these signals that had come in were had been ruled out as being anything earth based, satellite, covert satellite, or natural from the known natural universe. So it's interesting that this has happened, as I mentioned several times. And okay,
 
 [00:09:38] Art Bell:  
-Was this? You tell me when I can't probe. But was this a major university of some sort, Doctor, that received this astronomy.
+Was this? You tell me when I can't probe. But was this a major university of some sort, Doctor, that received this astronomy?
 
 [00:09:48] Steven Greer:  
 Oh yes, this was the Harvard Observatory.

@@ -316,7 +316,7 @@ No, I don't. I mean, the specific plot in the book, which involved nuclear weapo
 All right,
 
 [00:36:42] Art Bell:  
-Are you pleased by, or not pleased by the fact that apparently Timothy McVeigh, man accused of blowing up the Murrah Building in Oklahoma City, now apparently embraced your book and your story almost as specific instructions.
+Are you pleased by, or not pleased by the fact that apparently Timothy McVeigh, man accused of blowing up the Murrah Building in Oklahoma City, now apparently embraced your book and your story almost as specific instructions?
 
 [00:37:05] William Pierce:  
 No, no, you're sort of implying that my book was the inspiration for the bombing in Oklahoma City, and I don't believe that's true at all. I think the inspiration for the bombing in Oklahoma City was the massacre in Waco, Texas, that took place two years earlier. And you might ask Bill Clinton and Janet Reno whether they're pleased that what they did in Waco and killing all those women and children has inspired Timothy McVeigh and others to blow up the federal building in Oklahoma City.

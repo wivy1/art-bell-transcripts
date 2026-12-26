@@ -304,7 +304,7 @@ Yes, fascinating. If only we knew what tripped it.
 Yes, indeed. Well, there seems to be a lot of studies going on, and of course, even though we don't, we're not privy to it. The rumors are that many military agencies are also interested in mind-altering conditions.
 
 [00:31:23] Art Bell:  
-Is there any documentation that you're aware of people who are able to affect any sort of material object, or actually do something-the old mind over matter business.
+Is there any documentation that you're aware of people who are able to affect any sort of material object, or actually do something-the old mind over matter business?
 
 [00:31:36] Leo Sprinkle:  
 Yeah, there's some studies. Some some parapsychologists claim that the PK, the psychokinetic effect, is not as strong in the mediums today as it used to be in Home and some of the others who were able to produce ectoplasm or levitation or other things that were noted by many people around them.

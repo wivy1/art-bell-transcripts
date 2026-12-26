@@ -563,7 +563,7 @@ Oh my God.
 That's what happened many times in that in the L.A. riots, which which was caused by. If you'd like to go off on a little tangent here. my opinion, by the police inaction, by the police failure to respond to the initial event, they could have quelled that thing and had a much less reaction. But pulling out that that idiotic, insane pacifistic approach just put these people. Hey, there's no police out here. Had nothing to do with Rodney King. I mean, a little bit. But if you tell anybody, go to any city and say there'll be no police from 12 o'clock to 6 o'clock, and you see what happens, no matter what political situation is going on, same thing will happen.
 
 [00:56:02] Art Bell:  
-Are there areas in our major cities, Los Angeles, San Francisco, Chicago, and you're being heard in all of these and many more, where the police, for all practical purposes, will not go.
+Are there areas in our major cities, Los Angeles, San Francisco, Chicago, and you're being heard in all of these and many more, where the police, for all practical purposes, will not go?
 
 [00:56:17] Alexander Jason:  
 No, not really. The police, most police are are very dedicated, conscientious people, and you hear about that. Oh, police won't even go in there. Oh, they will. Sometimes they won't go in without a backup guy by themself. Won't go in, and that's just being prudent. But I don't think there's any place that police will definitely not go in. If it's that bad, then they'll get 40 guys together and go in there and straighten it out. So it isn't that bad. But that's generally a myth.

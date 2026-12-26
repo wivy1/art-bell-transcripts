@@ -3471,7 +3471,7 @@ Work every day and I and I scratch my cat on the head, do you think he has any a
 Well, there's recent research to indicate that the answer to that is yes. Not only that, but your cat is smarter than you are, and your cat and or your dog know when you're coming home.
 
 [02:44:11] Caller 49:  
-Yes, but do you think my cat has any concept what he is, and who and what I am, and where I go, and what I do when I go to work.
+Yes, but do you think my cat has any concept what he is, and who and what I am, and where I go, and what I do when I go to work?
 
 [02:44:20] Art Bell:  
 Well, I don't know about

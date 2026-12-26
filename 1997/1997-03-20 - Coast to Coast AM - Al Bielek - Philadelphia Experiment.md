@@ -844,7 +844,7 @@ They just gave you a go ahead and said, all right.
 They gave us a go ahead at a specified time and proceed with the test. So we had to turn the equipment on and wait to see. Of course, we didn't see what the results were, but on the observership they did. Ship became completely invisible for about 20 minutes.
 
 [00:56:56] Art Bell:  
-Can you describe the procedure you went through to crank this thing up.
+Can you describe the procedure you went through to crank this thing up?
 
 [00:57:03] Al Bielek:  
 Well, there were several pieces of equipment we had to turn on in sequence, and bring the power level up on the generators, which was the magnetic field rather slowly. And when everything was up to a proper level, then what happened to those who were viewing it from the carrier deck, which you saw this very strange rotating field, sort of glistening. And it's hard to describe exactly, but you saw this thing rotating, and the next thing you know, the ship fades out, and you don't see anything. except a waterline.

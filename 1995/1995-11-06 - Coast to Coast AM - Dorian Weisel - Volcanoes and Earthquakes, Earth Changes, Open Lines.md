@@ -1252,7 +1252,7 @@ All right, Dorian, he is right. I've had a lot of callers from South Dakota, a l
 No, they actually, I believe, they are. It's just that we're talking about time scale, and that in the longer range picture, that there's a massive amount of earthquakes that we know about having have occurred over time back there, and it's just a matter of what's the mechanism involved in that. Because they aren't as frequent, the amount of study, I believe, hasn't been the same as we see in California. Going back to if the core of the Earth shifts, everything has to be has to reflect that change. One of another clues that I would suggest everyone be attentive to is that for the last couple months, Yellowstone National Park has shown signs of potential renewed volcanic activity. That's right, and that's another key of something further east. I really don't have a larger view of that whole part of the world. It's just that these are unusual events in themselves, and they fall in line as pieces of the puzzle, if you will.
 
 [01:37:18] Art Bell:  
-Well, again, I know that you feel safe where you are, a quarter mile from the crater. Yeah, but if there was this giant shift of the core and magma shift along with it. Is it not likely that Kilauea would, when this all begins, Kilauea would react as well.
+Well, again, I know that you feel safe where you are, a quarter mile from the crater. Yeah, but if there was this giant shift of the core and magma shift along with it. Is it not likely that Kilauea would, when this all begins, Kilauea would react as well?
 
 [01:37:41] Dorian Weisel:  
 Absolutely.

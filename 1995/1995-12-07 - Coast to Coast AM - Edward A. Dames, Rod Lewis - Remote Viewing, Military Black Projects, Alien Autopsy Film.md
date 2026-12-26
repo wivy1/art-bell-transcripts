@@ -2830,7 +2830,7 @@ Well, at least for military reasons, I you know.
 Yeah, you just knew. You had to know the military would be involved,
 
 [03:16:20] Caller 32 (Gray):  
-right? Well, it's it's that that whole karmic thing of what they're really trying to seek it out for is what I think might get us in trouble. The other thing was just on a positive note, it was nice to hear. Did you hear about the story of the anonymous $1 million winning McDonald's ticket showing up at the church and the children's center here, I believe, is in Washington.
+right? Well, it's it's that that whole karmic thing of what they're really trying to seek it out for is what I think might get us in trouble. The other thing was just on a positive note, it was nice to hear. Did you hear about the story of the anonymous $1 million winning McDonald's ticket showing up at the church and the children's center here, I believe, is in Washington?
 
 [03:16:44] Art Bell:  
 Yes,

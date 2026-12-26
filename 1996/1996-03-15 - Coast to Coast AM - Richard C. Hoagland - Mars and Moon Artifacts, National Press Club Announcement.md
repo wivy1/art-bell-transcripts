@@ -1818,7 +1818,7 @@ Okay.
 Anyway, let me thank Jan Eller who sent me a fax this evening, and yes, I want to. I want her to keep sending us stuff because we need to know what's going on with HAARP.
 
 [02:13:00] Caller 4:  
-Yeah. The question regarding what you have mentioned before with the Mars missions and things that have been observed on Mars, it's conceivable, I would say, that maybe our past civilizations have gone further and beyond and have come back. And was there any correlation or things that were similar, and with what you found in Mars photographs, and what has been reported to have been found on the Moon.
+Yeah. The question regarding what you have mentioned before with the Mars missions and things that have been observed on Mars, it's conceivable, I would say, that maybe our past civilizations have gone further and beyond and have come back. And was there any correlation or things that were similar, and with what you found in Mars photographs, and what has been reported to have been found on the Moon?
 
 [02:13:36] Richard C. Hoagland:  
 Yes, numerically, geometrically, mathematically, it all is converging. And in the Clementine report that we wrote and published last, you know, several months ago, we list the specifics. So if you want to get a copy of the Clementine document, you just fax us here at the Mars mission, and we'll let you know how to get it.

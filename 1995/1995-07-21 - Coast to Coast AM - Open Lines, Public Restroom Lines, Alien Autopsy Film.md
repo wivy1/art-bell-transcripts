@@ -466,7 +466,7 @@ First of all, I'm enjoying watching it now. The DNA part was kind of boring, but
 I guess I would translate that to mean you figure he's guilty.
 
 [00:56:39] Caller 8 (Dennis):  
-Yes, I really, I really do. But I want to get your opinion on a couple things. First of all, did you hear that Governor Pete Wilson said that the other day he was going to introduce a law that would only require 10 out of 12 guilty verdicts to put someone in jail.
+Yes, I really, I really do. But I want to get your opinion on a couple things. First of all, did you hear that Governor Pete Wilson said that the other day he was going to introduce a law that would only require 10 out of 12 guilty verdicts to put someone in jail?
 
 [00:56:58] Art Bell:  
 There are a lot of people talking about that. I've even heard of simple majorities to convict.

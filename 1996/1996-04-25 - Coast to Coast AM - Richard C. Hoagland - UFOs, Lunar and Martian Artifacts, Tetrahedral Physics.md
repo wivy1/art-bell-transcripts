@@ -1496,7 +1496,7 @@ There is. Well, transcripts we don't have. You might be able to get a copy of th
 Thank you, sir.
 
 [01:41:34] Art Bell:  
-Thank you. And so there you've got it. Now let me circle back. I thought you'd just enjoy hearing from the fellow that that posed that question, Richard. Now let's talk a little about tetrahedral physics. If it's a science, if the numbers work, then they've got to work for more than just Richard C. Hoagland. Or is there some point in tetrahedral physics where you've got to take more than look at numbers, a leap of faith.
+Thank you. And so there you've got it. Now let me circle back. I thought you'd just enjoy hearing from the fellow that that posed that question, Richard. Now let's talk a little about tetrahedral physics. If it's a science, if the numbers work, then they've got to work for more than just Richard C. Hoagland. Or is there some point in tetrahedral physics where you've got to take more than look at numbers, a leap of faith?
 
 [01:42:03] Richard C. Hoagland:  
 No, no, no, no, no, no, no.
@@ -2097,7 +2097,7 @@ And because it's my first time calling, I'm a little nervous, but am just very g
 Yes.
 
 [02:17:55] Caller 4 (Janet):  
-Do you feel that it will be I'm saying soon, within a year or two, that it will be more more comfortable for people like me who I am just an ordinary housewife who have had dramatic experiences and do not speak about them because of ridicule.
+Do you feel that it will be I'm saying soon, within a year or two, that it will be more more comfortable for people like me who I am just an ordinary housewife who have had dramatic experiences and do not speak about them because of ridicule?
 
 [02:18:18] Art Bell:  
 Yes, I know exactly where you're going, and it really is kind of a good question, Richard. You take a lot of shots. I take a lot of shots. That lady, if she starts telling her stories, is going to take a lot of shots. I could speak for myself, but I'd rather hear what you say. You take a lot of shots. I mean, the Washington Post, lots of big ones have taken shots at you. You should be riddled with holes by now. I'm sure you are in a way.
@@ -2451,7 +2451,7 @@ Well, this stuff is so transparent that if I were to put the numbers, the only g
 I did not.
 
 [02:40:04] Richard C. Hoagland:  
-That the phone company picked the landing sites, boys and girls, for the Apollo astronauts on the moon. Ask Dr. Mitchell this tomorrow night. And it's the phone company that suddenly comes out because they're all one. It's like there's only one network. All right, Sprint and MCI and AT&T-they all share the same executives and the same data at some level. The technology is really all the same. Is it not possible that maybe this is another example of a technological transfer from a very sophisticated culture to a less sophisticated culture, namely ours, in the normal thirty-year, twenty-five-year duty cycle of science to engineering to technology to making money to profits on the stock market.
+That the phone company picked the landing sites, boys and girls, for the Apollo astronauts on the moon. Ask Dr. Mitchell this tomorrow night. And it's the phone company that suddenly comes out because they're all one. It's like there's only one network. All right, Sprint and MCI and AT&T-they all share the same executives and the same data at some level. The technology is really all the same. Is it not possible that maybe this is another example of a technological transfer from a very sophisticated culture to a less sophisticated culture, namely ours, in the normal thirty-year, twenty-five-year duty cycle of science to engineering to technology to making money to profits on the stock market?
 
 [02:40:45] Art Bell:  
 I don't know, but I've always thought if any one entity would take over the world, it would be the phone company.
