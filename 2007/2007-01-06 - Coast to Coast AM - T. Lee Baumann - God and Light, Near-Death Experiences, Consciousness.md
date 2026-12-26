@@ -259,7 +259,13 @@ Well, I've kind of studied a little bit of research here and there, and I've kin
 They know about earthquakes that kind of thing. So why not?
 
 [00:32:47] Caller 6 (Maurice):  
-Right? Yeah, and and I think we need to kind of help along with that sort of thing. And and what's the word I'm looking for? Amalgamate that research and kind of make it beneficial to man.
+That's right. Right.
+
+[00:32:47] Art Bell:  
+Yeah.
+
+[00:32:48] Caller 6 (Maurice):  
+Yeah, and I think we need to kind of help along with that sort of thing. And what's the word I'm looking for? Amalgamate that research and kind of make it beneficial to man.
 
 [00:32:59] Art Bell:  
 I agree with you completely. There are people who predict earthquakes based on the lost dog ads and newspapers and that sort of thing. Humans also have this ability. You know, we have the ability to know when something like that is coming. We have the ability to understand if we listen to ourselves. If we're quiet and listen to ourselves, we can feel it coming. We can feel something really evil coming our way. But we've sort of given up on that. Instead, we're and I'm as guilty. I'm probably more guilty. I rely on modern communications. I love my cell phone. I love to text. I love shortwave radio. I love every form of radio and communications, the internet-I'm into it all. So I'm probably as deaf to this sort of thing as the next guy. But I do recognize that human beings have this basic intuitive ability that animals have, and all we have to do is listen carefully. Okay, let us go to what's-I guess-wildcard line five. Matt in Florida, you're on the air.

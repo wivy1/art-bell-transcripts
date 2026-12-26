@@ -2493,7 +2493,13 @@ And
 Coal miner
 
 [02:19:02] Caller 30 (John):  
-In the early '80s when Reagan got in there, it went down. You? Yeah, I'm talking about the high sulfur coal.
+In the early '80s when Reagan got in there-
+
+[02:19:06] Art Bell:  
+It went downhill?
+
+[02:19:06] Caller 30 (John):  
+You see, yeah, I'm talking about the high sulfur coal.
 
 [02:19:12] Art Bell:  
 The economy went down further than the mines you worked in, huh?
@@ -2592,10 +2598,10 @@ I'm 86 years old. Never seen anything like this in my life.
 Well, this is why we're mortal. You see, by the time you get to be 90, 86 to 90, you're ready to go. You throw up your arms. You say, Lord, take me. I don't want to be around here anymore.
 
 [02:22:13] Caller 31:  
-Isn't that the truth? Yeah,
+Isn't that the truth?
 
 [02:22:14] Art Bell:  
-It is the truth. I I think thank you. The Lord prepares us for these things. The world continues to change, and it gets so disgusting finally that you're ready to go. Take me. I'm yours. Take me now. I can't stand another election cycle. You're ready to go. It's nature's way of getting you ready. Now I'm kind of fed up with both parties. She's right, you know. This attack from the right is dysfunctional. The attacks from the left have been dysfunctional. I'm pretty angry with both parties, and that's why you haven't heard me spending a lot of time raging about politics one way or the other. Because it's just it's a bunch of baloney. The nation is not going to go down the tubes or be destroyed if Bill Clinton's here for another four years. The nation is not going to go down the drain or be destroyed if it's Bob Dole for four years. But I'm not particularly excited about the prospects of either one, or either party, or politics in general. As far as I'm concerned, to be a politician these days, you've got to be a liar. And I'm not exactly sure when we cross that line, but I know we're across it. East of the Rockies, you're on the air.
+Yeah, it is the truth. I think- thank you. The Lord prepares us for these things. The world continues to change, and it gets so disgusting finally that you're ready to go. Take me. I'm yours. Take me now. I can't stand another election cycle. You're ready to go. It's nature's way of getting you ready. Now I'm kind of fed up with both parties. She's right, you know. This attack from the right is dysfunctional. The attacks from the left have been dysfunctional. I'm pretty angry with both parties, and that's why you haven't heard me spending a lot of time raging about politics one way or the other. Because it's just it's a bunch of baloney. The nation is not going to go down the tubes or be destroyed if Bill Clinton's here for another four years. The nation is not going to go down the drain or be destroyed if it's Bob Dole for four years. But I'm not particularly excited about the prospects of either one, or either party, or politics in general. As far as I'm concerned, to be a politician these days, you've got to be a liar. And I'm not exactly sure when we cross that line, but I know we're across it. East of the Rockies, you're on the air.
 
 [02:23:42] Caller 32 (Socialist from Kansas City):  
 Good morning, Mr. Bell. This is a socialist from Kansas City.
@@ -2836,10 +2842,16 @@ We'll hear you crying about spending too much on taxes.
 Because I feel that that's my earnings.
 
 [02:35:26] Caller 32 (Socialist from Kansas City):  
-That's your earnings. Well, I got news for you, buddy boy. If you were to would have been born in.
+That's your earnings, huh? Well, I got news for you, buddy boy. If you were to- would have been born in-
 
 [02:35:31] Caller 33 (Ben):  
-Hey hey, is the government doing the work for me? Is it getting out there enslaving away? Is it helping me out? No.
+Hey hey, is the government doing the work for me? Is it getting out there and slaving away?
+
+[02:35:35] Caller 32 (Socialist from Kansas City):  
+I'll tell you-
+
+[02:35:35] Caller 33 (Ben):  
+Is it helping me out? No.
 
 [02:35:37] Caller 32 (Socialist from Kansas City):  
 If you grow up someday to to make to be a millionaire, you're going to think, oh my god, I got all this money. I made it. I earn it. It's mine. I got news for you, buddy boy. You aren't you aren't conjuring up this money out of magic. You aren't making money. What you're doing is using the system. And by golly, if you make some money off the system, you deserve to pay some.

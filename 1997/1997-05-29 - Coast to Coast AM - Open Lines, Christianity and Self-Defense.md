@@ -1146,16 +1146,34 @@ Yeah. Well, the truck that Tim McVeigh rented was not the truck that blew up.
 The evidence is to the contrary. Again, I'm sorry, but-
 
 [01:20:32] Caller 17 (Brett):  
-Also one last thing I want to get into is that there was a woman that had a lot of how was her last name? Yeah, you heard about this? She was supposed to. The defense attorneys wanted her to testify, and naturally, the judge would not let her testify. Why?
+Also one last thing I want to get in-
+
+[01:20:34] Art Bell:  
+Yes.
+
+[01:20:34] Caller 17 (Brett):  
+Is that there was a woman that had a lot of- Howe was her last name.
+
+[01:20:40] Art Bell:  
+Yeah.
+
+[01:20:40] Caller 17 (Brett):  
+Have you heard about this?
+
+[01:20:42] Art Bell:  
+I don't know.
+
+[01:20:42] Caller 17 (Brett):  
+She was supposed to- the defense attorneys wanted her to testify, and naturally, the judge would not let her testify. Why?
 
 [01:20:52] Art Bell:  
 With respect to-
 
 [01:20:53] Caller 17 (Brett):  
-Because she had a lot of- she had a lot of information about who really did the bombing. Yeah.
+Because she had a lot of- she had a lot of information about who really did the bombing.
 
 [01:21:02] Art Bell:  
-Well, so it is said. Look, I was not in the courtroom. You were not in the courtroom. Cameras were not in the courtroom. So this is a whole bunch of second guessing, as far as I'm concerned.
+Yeah. Well, so it is said. Look, I was not in the courtroom. You were not in the courtroom. Cameras were not in the courtroom. So this is a whole bunch of second guessing, as far as I'm concerned.
 
 [01:21:51] Art Bell:  
 Good morning. Thought I'd warm it up a little bit. It's open lines all morning long, folks. Anything you want to do is fair game under the moonlight. I don't do dedications, you know. Plus for Rosalie. Well, you're gonna like this one. Scientists, this is the Associated Press folks. Scientists have managed to insert a large chunk of human DNA into mice. They call it an astonishing breakthrough that will allow a new generation of research into genes, birth defects, and genetic diseases, and of course, that is the upside. The downside? Well, I'm sure it couldn't happen, but imagine the horror of a human face, but a mouse body. Wonder what a cat would think of that.
@@ -1407,7 +1425,13 @@ Yeah, yeah. I really enjoy your shows, especially on those. But I do have one qu
 Sure.
 
 [01:30:20] Caller 20 (Dean):  
-What is your opinion of the not isolationists, but the separationists, like the people from Texas, those that are looking to break away? Yeah, break away, especially from our governments.
+What is your opinion of the not isolationists, but the separationists, like the people from Texas, those that are looking to-
+
+[01:30:34] Art Bell:  
+Break away?
+
+[01:30:35] Caller 20 (Dean):  
+Yeah, break away, especially from our governments.
 
 [01:30:38] Art Bell:  
 Okay, I'm glad to give you my take on it. If you'll listen, thank you. Yeah, I've got different views on that. I do not. I am not in sympathy with what they want to do. I understand their frustration and their cynicism and why they are feeling the way they feel. But deep down, for all its troubles, I still love this country, you know, and I still believe in our Constitution, in our Bill of Rights, and all that sort of thing. I really, really do, and I think that if states or localities began to break away, that it would be the end of all that. We are a union, and if we begin to do things that destroy and tear apart that union, there may not be another chance for something flawed, though it may be as good as we have right now. So that's my take on it. I don't agree with them, but I do understand how they have come to believe as they do. I don't know if that answers your question, but that is my opinion. In other words, I want the union to remain together. West of the Rockies, you're on the air. Hi.
@@ -2404,10 +2428,22 @@ Long-time listener, first-time caller.
 Yes, sir.
 
 [02:15:15] Caller 31:  
-I had a quick question. Well, a couple actually. Your book, The Quickening. You announced that its release on April 4th.
+I had a quick question. Well, a couple actually. Your book, The Quickening.
+
+[02:15:21] Art Bell:  
+Mm-hmm.
+
+[02:15:22] Caller 31:  
+You announced that its release on April 4th.
 
 [02:15:28] Art Bell:  
-Ah, you have a better memory than I do. Is that when I? Okay, yeah. It was on Sunday. Yeah,
+Ah, you have a better memory than I do. Is that when I-
+
+[02:15:31] Caller 31:  
+Okay, yeah. It was on a Sunday.
+
+[02:15:32] Art Bell:  
+First one? Yeah. Mm-hmm.
 
 [02:15:33] Caller 31:  
 Yeah, it was Dreamland.
@@ -2698,7 +2734,7 @@ I can't believe I got through.
 Typical line. Turn your radio off, please.
 
 [02:29:33] Caller 34 (Mike):  
-And how are you? Yeah, I got all three in that time.
+And how are you? See, I got all three in that time.
 
 [02:29:36] Art Bell:  
 You did, yeah.

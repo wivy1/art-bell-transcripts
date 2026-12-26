@@ -2429,10 +2429,16 @@ No, nothing has ever been reported like that in my knowledge.
 Well, then doesn't that drive a stake through the heart of non-local consciousness?
 
 [02:27:20] Lauri Quinn Loewenberg:  
-No, because seeing those images and seeing those pictures again-that's taking in information from your senses, your five senses, which you cannot trust or rely on. The blind person is still dreaming. They're feeling things. They're hearing things just like their waking life. Yes. Because our dream weaver only has our waking life experiences to work with. Because it's trying to communicate with us. So it's going to communicate with us in symbols that it knows.
+No, because seeing those images and seeing those pictures again-that's taking in information from your senses, your five senses, which you cannot trust or rely on. The blind person is still dreaming. They're feeling things. They're hearing things just like their waking life.
+
+[02:27:36] Art Bell:  
+Yes.
+
+[02:27:36] Lauri Quinn Loewenberg:  
+Because our dream weaver only has our waking life experiences to work with. Because it's trying to communicate with us. So it's going to communicate with us in symbols that it knows.
 
 [02:27:48] Art Bell:  
-Young. Boy, did we just have a bunch of static here? Yeah, but there's something here that I'm not properly grasping as we as we discuss this, and that is. Are you girls hearing? Are you ladies hearing that static?
+Yeah. Boy, did we just have a bunch of static here? Yeah, but there's something here that I'm not properly grasping as we discuss this, and that is- Are you girls hearing- Are you ladies hearing that static?
 
 [02:28:07] Lauri Quinn Loewenberg:  
 Yeah, I hear that.
@@ -3410,13 +3416,13 @@ No, I think maybe just. Oh, there had to been thousands and thousands and thousa
 I don't disagree with one word you're saying, but what what I'm asking though again, is what you think the government will come back with?
 
 [03:21:45] Caller 13 (Mike):  
-I think they might come back with some, you know, people filing reports, and that's about it. You know what I mean? Yes, I
+I think they might come back with some, you know, people filing reports, and that's about it. You know what I mean?
 
 [03:21:55] Art Bell:  
-Of course I know what you mean.
+Yes, I- of course I know what you mean.
 
 [03:21:56] Caller 13 (Mike):  
-And nothing else.
+And nothing else. Nothing else.
 
 [03:21:57] Art Bell:  
 Listen, file this report for me right now. Tell everybody good night.

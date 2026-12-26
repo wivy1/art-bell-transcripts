@@ -1634,10 +1634,16 @@ From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of t
 Once again, here I am. What an interview! Dr. Ronald Klatz, the world's leading authority on the science of anti-aging, is my guest, and we're exploring the limits, the outer limits. Not so far out though, really. And yes, we're going to open up lines now. I have not run out of questions by a long shot, but it's your turn. So if you have questions, come now. From the Associated Press, a Senate bill to ban human cloning was put on indefinite hold Wednesday, when lawmakers from both parties expressed concerns that it could slow scientific research. Despite overwhelming opposition to the idea of human cloning, supporters of the bill promoted by the Republican leadership could muster only 42 votes for a motion to bring the legislation to the Senate floor, well short of the 60 needed. Among, listen to this, among those Republicans, two spoke of diseases that had affected their own families and the importance of keeping all avenues open for new treatments. Senator Strom Thurmond, Republican from South Carolina, said his daughter had diabetes and quote, I'm concerned this bill may be written so broadly it will restrict future promising research which could lead to improved treatment. End quote. Is that a healthy attitude, Doctor?
 
 [02:31:14] Ronald Klatz:  
-I think so. I think it's an enlightened attitude. Cloning is very powerful technology and it has incredible potential for doing incredible good. I mean, cloning could essentially eliminate the organ shortage. Period. Cloning could lead to an unlimited supply of blood, unlimited supply of stem cells, unlimited supply of immune stimulants, and as well as new drug therapies. I mean, the potential of cloning has not been scratched yet.
+I think so. I think it's an enlightened attitude. Cloning is very powerful technology and it has incredible potential for doing incredible good. I mean, cloning could essentially eliminate the organ shortage. Period. Cloning could lead to an unlimited supply of blood, unlimited supply of stem cells, unlimited supply of immune stimulants, and as well as new drug therapies. I mean, the potential of cloning hasn't even been scratched yet.
 
 [02:31:46] Art Bell:  
-All right, to the phones we go. Are you ready? Yes, sir. First time caller line. You are on the air with Dr. Ronald Klatz. Hello.
+All right, to the phones we go. Are you ready?
+
+[02:31:49] Ronald Klatz:  
+Yes, sir.
+
+[02:31:50] Art Bell:  
+First time caller line. You are on the air with Dr. Ronald Klatz. Hello.
 
 [02:31:54] Caller 1:  
 Hi, doctor.

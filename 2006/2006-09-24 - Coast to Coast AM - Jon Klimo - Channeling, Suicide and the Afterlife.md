@@ -248,7 +248,13 @@ Mr. Bell. How are you, my friend?
 I am quite well, and yourself?
 
 [00:27:54] Caller 6:  
-Oh, I'm happy as I can be. Just checking out Orion tonight with my telescope. But this is truly an honor to speak with you, my friend. I've wanted to speak with you forever. But anyway, I'll get right to the point. The weather in the Midwest, in this part, I live near Chicago. My family's lived here for over 150 years, and I've got detailed records that go back forever for almanacs. We've had more rain this September than ever in history, and just the last winter, the last summer, the last. I mean, everything's changing. Your perspective. What do you think is going on? Yeah, I know you made the movie, and you helped put your input in there. But what is your gut feeling on what's going to happen the next year? Please.
+Oh, I'm happy as I can be. Just checking out Orion tonight with my telescope, but-
+
+[00:27:58] Art Bell:  
+All right.
+
+[00:27:59] Caller 6:  
+This is truly an honor to speak with you, my friend. I've wanted to speak with you forever. But anyway, I'll get right to the point. The weather in the Midwest, in this part, I live near Chicago. My family's lived here for over 150 years, and I've got detailed records that go back forever for almanacs. We've had more rain this September than ever in history, and just the last winter, the last summer, the last. I mean, everything's changing. Your perspective. What do you think is going on? Yeah, I know you made the movie, and you helped put your input in there. But what is your gut feeling on what's going to happen the next year? Please.
 
 [00:28:39] Art Bell:  
 In the next year?

@@ -398,7 +398,25 @@ And I wanted to ask you if you'd ever heard of a broadcast called Alternative 3.
 Oh, yes.
 
 [00:34:25] Caller 4 (Dan):  
-You have heard that? Sure. What I didn't know about that, if anyone else had heard of that in a long time, This was years ago. I was a kid. I saw this. Yeah, I know. I had no idea what the if it was at the time a hoax or what. I looked at it that way. Is that right?
+You have heard that?
+
+[00:34:27] Art Bell:  
+Sure.
+
+[00:34:27] Caller 4 (Dan):  
+What I didn't know about that, if anyone else had heard of that in a long time. This was years ago. I was a kid. I saw this.
+
+[00:34:34] Art Bell:  
+Yeah, I know.
+
+[00:34:35] Caller 4 (Dan):  
+And I had no idea what the- if it was at the time a hoax or what. And some of the stuff was pretty-
+
+[00:34:40] Art Bell:  
+I looked at it that way.
+
+[00:34:41] Caller 4 (Dan):  
+Is that right?
 
 [00:34:42] Art Bell:  
 Yeah, I looked at it that way.
@@ -1304,7 +1322,19 @@ So, is it possible, in your estimation, that our own government could have been 
 Well, the government is experimenting, for example, in the use of nuclear transfer technology, cloning technology. But if you're asking me if I think the government could be trying to create the perfect soldier through cloning, I'd say no. For one thing, they're going to get a baby, and then they've got to take care of that baby until the baby gets old enough to become a soldier. So suddenly, you're going to have a squadron of babies that you've got to deal with. Secondly, you know, you've got to totally brainwash. I mean, people do have free will, and a clone would have free will just like anybody else would. There's no such thing as drones of you know, corps of drones or slave clones or anything like that.
 
 [01:24:12] Art Bell:  
-No, but we are our DNA plus our environment, right? That's right. That's what constitutes us. So if the government were to clone and get all the right aspects physically and trends psychologically, then providing the right environment might provide the kind of soldier that Uncle Sam wants.
+No, but we are our DNA plus our environment, right?
+
+[01:24:16] Brian Alexander:  
+That's right.
+
+[01:24:16] Art Bell:  
+That's what constitutes us. So if the government were to clone and get all the right aspects physically
+
+[01:24:21] Brian Alexander:  
+Mm-hmm.
+
+[01:24:21] Art Bell:  
+And trends psychologically, then providing the right environment might provide the kind of soldier that Uncle Sam wants.
 
 [01:24:28] Brian Alexander:  
 Well, sure, but you know, Marine boot camp does a pretty good job of that right now.
@@ -1907,13 +1937,25 @@ Well, I'd want to see some people gyroing down the street before I'd be willing 
 That's for sure. Yeah.
 
 [01:45:15] Art Bell:  
-And these, if you haven't seen it, folks, these are not two wheels, one in front, one in back. These are two wheels right next to each other, right? That's right. Doesn't look stable to me.
+And these, if you haven't seen it, folks, these are not two wheels, one in front, one in back. These are two wheels right next to each other, right?
+
+[01:45:21] Caller 19 (Al):  
+Mm-hmm. That's right.
+
+[01:45:22] Art Bell:  
+Doesn't look stable to me.
 
 [01:45:23] Caller 19 (Al):  
 And it doesn't look like those wheels are like drive wheels either.
 
 [01:45:25] Art Bell:  
-And it looks like something that a six-year-old would go down the street on. Right. So I don't know if that's it. I'm not all that impressed. Now they do say the engine is really the main event. That the scooter is not it, but that the cell they're going to use, a hydrogen cell, is going to be the big event that eventually it'll work for cars and all the rest of it. But I've been hearing about this for years.
+And it looks like something that a six-year-old would go down the street on.
+
+[01:45:30] Caller 19 (Al):  
+Right.
+
+[01:45:31] Art Bell:  
+So I don't know if that's it. I'm not all that impressed. Now they do say the engine is really the main event. That the scooter is not it, but that the cell they're going to use, a hydrogen cell, is going to be the big event that eventually it'll work for cars and all the rest of it. But I've been hearing about this for years.
 
 [01:45:48] Caller 19 (Al):  
 Well, that's all I got.
@@ -3416,10 +3458,10 @@ When England plays Germany, too many times people get trampled, beaten up, and s
 I don't know. Do you think it's down to World War Two for any possibility about that? Maybe. I think a lot of it's down to World War Two because I know the England fans at these games chant songs from certain films, like the Dambusters. Whistle the tune.
 
 [02:48:04] Art Bell:  
-Yeah, and-
+Yeah. Yeah, you may have a good point.
 
 [02:48:05] Caller 33 (Gary):  
-That must annoy the Germans, obviously.
+And that must annoy the Germans, obviously.
 
 [02:48:07] Art Bell:  
 Yeah, you may have a very good point there. I mean, it really is a miserable thing. I've watched some of the games. I was at World Cup, as a matter of fact.

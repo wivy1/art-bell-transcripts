@@ -1938,16 +1938,16 @@ That's a past story. Now we're up to Cindy's story.
 Well, it's from the Philadelphia experiment.
 
 [01:29:24] Art Bell:  
-Yeah, I know. I knew
+Yeah, I know.
 
 [01:29:26] Caller 52 (Patrick):  
-You were aware of it. I just thought that people out there.
+I knew you were aware of it. I just thought that people out there should know that-
 
 [01:29:28] Art Bell:  
-Right now, now, what about Cindy? Yeah, what about Cindy's story here?
+Right, now, now, well, what about Cindy? Yeah, what about Cindy's story here?
 
 [01:29:31] Caller 52 (Patrick):  
-I don't know anything about Cindy.
+I don't know anything about Cindy's-
 
 [01:29:33] Art Bell:  
 All right. Well, thanks for the call, then, because that's all we're taking is renderings on Cindy's story. East of the Rockies, Cindy's time travel story: truth or trash?
@@ -3856,10 +3856,16 @@ All right.
 And so I stood there and I said, "Hi, George," and he said, "Hi, back," and I finished my business and I started to walk out of the bathroom, and all of a sudden he said, "Excuse me, son," says, "Could you give me a hand?" And I said, "Sure, George, what do you need?" And says, "I appear to have my my boxer shorts caught in my zipper, and I can't get them undone. So I'm sitting here, and like, so what do you want me to do? And he says, Well, could he just give a little tug? So I'm standing there, and and he said, and I said, Oh, I suppose there was nobody else in there, so I guess it wasn't a big deal. So I helped him get his fly uncaught from his boxer shorts, and then and then and he says, Well, he says, thanks for anything I can do for you. And I said, Well, do you have an extra cigar? And he said, Yeah, sure. And he gave me a cigar, and that's pretty much a story.
 
 [02:39:46] Art Bell:  
-So you got a cigar from George Burns for fixing his fly. That's the truth. That I will put to a panel. West of the Rockies, you're on the air.
+So you got a cigar from George Burns for fixing his fly.
+
+[02:39:51] Caller 105 (Kendall):  
+That's the truth.
+
+[02:39:52] Art Bell:  
+That I will put to a panel. West of the Rockies, you're on the air. What do you-
 
 [02:39:56] Caller 106:  
-What do you? Yeah, that's trash, Art.
+Yeah, that's trash, Art.
 
 [02:39:58] Art Bell:  
 Trash?

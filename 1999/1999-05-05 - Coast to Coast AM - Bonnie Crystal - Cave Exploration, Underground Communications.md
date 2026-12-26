@@ -2350,7 +2350,13 @@ That's right.
 You know, I would be the alien to them.
 
 [02:39:58] Art Bell:  
-Yeah, that's right. East of the Rockies, you're on the air with Bonnie Crystal. Hi. Hello there? Yes, sir.
+Yeah, that's right. East of the Rockies, you're on the air with Bonnie Crystal. Hi. Hello there?
+
+[02:40:03] Caller 10 (Ralph):  
+Hello?
+
+[02:40:04] Art Bell:  
+Yes, sir.
 
 [02:40:05] Caller 10 (Ralph):  
 Oh hi. Yes, Ralph in Austin.

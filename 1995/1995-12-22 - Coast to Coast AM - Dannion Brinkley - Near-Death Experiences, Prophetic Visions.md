@@ -794,16 +794,40 @@ Can you conceive of that kind of awareness? Yeah, go ahead.
 That is mind-expander here, but history has talked about antimatter, and possibly was detected in England. They thought they had a little bit of it.
 
 [01:30:15] Art Bell:  
-They have, in fact, created antimatter for a very more than forty meters per second in Switzerland.
+Well, no, no, no, no. They have, in fact, created antimatter for a very-
+
+[01:30:19] Caller 2 (Paul):  
+Right.
+
+[01:30:19] Dannion Brinkley:  
+More than forty, forty millionths of a second in Switzerland.
+
+[01:30:22] Art Bell:  
+Thank you.
 
 [01:30:22] Caller 2 (Paul):  
-Thank you. This has always been a science bug, and I was wondering if you know when you talk about cosmology and astrophysics and they always slip in particle physics. Yes, some strange things are going on there. I was wondering, but they're always
+I've always been a science bug, and I was wondering if you know when you talk about cosmology and astrophysics and-
 
-[01:30:40] Caller 2 (Paul):  
-Slipping in this one simple phrase: parallel universes,
+[01:30:32] Dannion Brinkley:  
+But they always slip in-
 
-[01:30:44] Dannion Brinkley:  
-antimatter to exist, Paul. You must be defining a parallel universe. All right. Well, there are always what you go from quantum physics to dynamics to atomic physics to now atomic with nuclear physics, which is what's unlocking all the keys. The nuclear physics or and biological physics are what's unlocking the keys. When you look at them, it's talking about a paralleling universe, positive and negative, alternating things because the yin and yang. Well, the fact that there is this side and then there is the spiritual side, and how we deal with both sides as the intellectual side makes it positive. You have a proton, electron, and a neutron, and our middle place is the neutron. A positive is the is the spiritual, our negative is the earth nature. Then when you look at yourself as that, you really get a grip on the dynamics of how how very specific and defined that this integrated universe operates.
+[01:30:33] Caller 2 (Paul):  
+Particle physics.
+
+[01:30:35] Art Bell:  
+Yes.
+
+[01:30:36] Caller 2 (Paul):  
+Some strange things are going on there. I was wondering-
+
+[01:30:39] Dannion Brinkley:  
+But they're always slipping in this one simple phrase: parallel universes. For antimatter to exist, Paul, you must be defining a parallel universe.
+
+[01:30:49] Art Bell:  
+All right. Well, that's-
+
+[01:30:50] Dannion Brinkley:  
+There are always what you go from quantum physics to dynamics to atomic physics to now atomic with nuclear physics, which is what's unlocking all the keys. The nuclear physics or and biological physics are what's unlocking the keys. When you look at them, it's talking about a paralleling universe, positive and negative, alternating things because the yin and yang. Well, the fact that there is this side and then there is the spiritual side, and how we deal with both sides as the intellectual side makes it positive. You have a proton, electron, and a neutron, and our middle place is the neutron. A positive is the is the spiritual, our negative is the earth nature. Then when you look at yourself as that, you really get a grip on the dynamics of how how very specific and defined that this integrated universe operates.
 
 [01:31:38] Art Bell:  
 All right, here's a really good one for you. Then,

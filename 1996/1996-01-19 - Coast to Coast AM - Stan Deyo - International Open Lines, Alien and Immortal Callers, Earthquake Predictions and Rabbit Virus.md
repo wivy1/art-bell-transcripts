@@ -2018,10 +2018,16 @@ Right.
 And it'll guide you right to the BBC.
 
 [02:09:21] Caller 15 (Gary):  
-Okay. You know, we was talking yesterday about the weather patterns, and I started to theorize about that, and then we got off to another track. You know, years ago they talked about the Earth moving closer to the sun at the rate of approximately one inch a year, and here recently they talk about how the Earth is slowing in its speed around the orbit of, you know what I mean? Yeah, that's right.
+Okay. You know, we was talking yesterday about the weather patterns, and I started to theorize about that, and then we got off to another track. You know, years ago they talked about the Earth moving closer to the sun at the rate of approximately one inch a year, and here recently they talk about how the Earth is slowing in its speed around the orbit of, you know what I mean?
 
 [02:09:44] Art Bell:  
-Yeah.
+Yeah, that's right.
+
+[02:09:44] Caller 15 (Gary):  
+Around the sun.
+
+[02:09:44] Art Bell:  
+Yeah. Mm-hmm.
 
 [02:09:45] Caller 15 (Gary):  
 Well, that means we're slowing down. We're spinning into the sun and our greenhouse effect is getting worse. They say, and the weather patterns are getting more violent. I would.
@@ -3467,10 +3473,34 @@ Oh gosh. Yes.
 Maybe I'll tell you my story, and maybe you can help me figure it out. I was a just a common actual prostitute in the '20s, and I was
 
 [02:56:21] Art Bell:  
-In the Roaring Twenties.
+In the Roaring Twenties?
 
 [02:56:23] Caller 32 (Gabriella):  
-Yes, as they call it, the Roaring Twenties. Wow. And I was doing an errand, not too late at night for the madam of the house was attacked and raped and killed, and I was left in an alley. And I, I know that I went on some sort of journey. I don't know if I can explain it. I went out of my body. I don't recall what happened, but I woke up. Do you do you recall your death? Yes, and I rather not think about it to be perfectly honest.
+Yes, as they call it, the Roaring Twenties.
+
+[02:56:26] Art Bell:  
+Wow.
+
+[02:56:27] Caller 32 (Gabriella):  
+And I was doing an errand, not too late at night for the madam of the house.
+
+[02:56:33] Art Bell:  
+Right.
+
+[02:56:33] Caller 32 (Gabriella):  
+I was attacked and raped and killed, and I was-
+
+[02:56:37] Art Bell:  
+Mm.
+
+[02:56:38] Caller 32 (Gabriella):  
+Left in an alley. And I, I know that I went on some sort of journey. I don't know if I can explain it. I went out of my body. I don't recall what happened, but I woke up.
+
+[02:56:51] Art Bell:  
+Do you recall your death?
+
+[02:56:53] Caller 32 (Gabriella):  
+Yes, and I'd rather not think about it, to be perfectly honest, but-
 
 [02:56:57] Art Bell:  
 I can understand.

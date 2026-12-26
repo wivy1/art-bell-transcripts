@@ -194,10 +194,16 @@ Yes. Yes, without a doubt.
 Okay. Now, now is it similar in soul traveling experiences and near death?
 
 [00:50:32] Albert Taylor:  
-Well, there is one difference between the near death and just having out of body experiences is that in the near death experience, from everything that has been described to me, because I haven't had one, I just I'm just a member. Everything that's been described to me is that they are taken or shown or led or told they have to return that kind of thing. In the out of body experience, you go pretty much where you want to go. About 80% of the time, and the reason that I say 80 is because it's not 100%. Because there are some things that you're led or directed to encounter, but most of the time, you choose when you go back, and because it's so much fun, you have to almost fight your way to keep from coming back. But you're drawn back eventually. But it's
+Well, there is one difference between the near death and just having out of body experiences is that in the near death experience, from everything that has been described to me, because I haven't had one, I just I'm just a member. Everything that's been described to me is that they are taken or shown or led or told they have to return that kind of thing. In the out of body experience, you go pretty much where you want to go. About 80% of the time, and the reason that I say 80 is because it's not 100%. Because there are some things that you're led or directed to encounter, but most of the time, you choose when you go back, and because it's so much fun, you have to almost fight your way to keep from coming back. But you're drawn back eventually. But it's something-
 
 [00:51:20] Art Bell:  
-Okay. I would like to know this. Have you heard of anybody having a negative experience when soul traveling, or you know, near death? Of course, that can be very negative. But soul traveling, when you're outside your body, have you are you aware of any negative experiences?
+Okay. I would like to know this. Have you heard of anybody having a negative experience when soul traveling, or you know, near death? Of course, that can be very negative. But soul traveling, when you're outside your body, have you-
+
+[00:51:33] Albert Taylor:  
+You're talk-
+
+[00:51:33] Art Bell:  
+Are you aware of any negative experiences?
 
 [00:51:36] Albert Taylor:  
 Well, yes, mine, my own. But I can say this: it was when I was afraid and fearful in the very beginning, and all that's gone away. But in the beginning, yeah, I had a lot of frightful experiences. It was basically because I didn't know that I was in control of the experience. I was a passenger instead of a driver.
@@ -1217,13 +1223,16 @@ Yes, sir. First, I'd like to talk to you for a minute, for a second or two, abou
 I'm willing to talk about it. I don't know how much light I can shed.
 
 [02:59:26] Caller 11 (Everett):  
-Well, well, well. What I'm going to tell you is, I can't speak on the dark part much, but I can speak a little bit about the light thing. As a young kid, I was probably five, six, seven years old. I don't know something like that. I would have these things that Dr. Taylor is talking about these out of body experiences. Or it started out as like I'd wake up, I'd be asleep, and I'd wake up, and I couldn't move or speak or anything like that. It was start. It started out that way, you know. It was very scary. I'd scream or call for help, and nobody could help me because I couldn't literally scream.
+Well, well, well. What I'm going to tell you is, I can't speak on the dark part much, but I can speak a little bit about the light thing. As a young kid, I was probably five, six, seven years old. I don't know something like that. I would have these things that Dr. Taylor is talking about these out of body experiences. Or it started out as like I'd wake up, I'd be asleep, and I'd wake up, and I couldn't move or speak or anything like that. It was start. It started out that way, you know. It was very scary. I'd scream or holler for help, and nobody could help me because I couldn't literally scream, but-
 
 [03:00:01] Art Bell:  
-Just like Doctor Taylor,
+Just like Doctor Taylor.
+
+[03:00:02] Albert Taylor:  
+Right.
 
 [03:00:02] Caller 11 (Everett):  
-Right? Exactly. Okay, I had hundreds of them when I was younger, but I guess about 10 when I was about 10 or 12 years old, I got comfortable with it over the years, over the last four, over them four or five years there. And one night I went to bed and I was going, I was trying to experiment. I was going to try to see, I was literally going to try to see God. That's what I was wanting to do. So I had one of these experiences, one of these outer bodies' experience. To me, they're more like a spiritual experience. And I remember from that point when I went into that stage where I couldn't move this, that, and the other, and I kind of went. I got to the point where I could go out of my body, like Doctor Taylor is talking about, and I remember just going to a place where there was just pure energy and light. At the time, I didn't know what it was. I was so young. I was like I said, 10, 12 years old. I didn't really know what it was, but I went to a place where it was just pure light and energy, and I know I was concentrated on trying to find you know see what God, who God was, and what God looked like. So as far as going towards light and dark, I was just probably going towards light.
+Exactly. Okay, I had hundreds of them when I was younger, but I guess about 10 when I was about 10 or 12 years old, I got comfortable with it over the years, over the last four, over them four or five years there. And one night I went to bed and I was going, I was trying to experiment. I was going to try to see, I was literally going to try to see God. That's what I was wanting to do. So I had one of these experiences, one of these outer bodies' experience. To me, they're more like a spiritual experience. And I remember from that point when I went into that stage where I couldn't move this, that, and the other, and I kind of went. I got to the point where I could go out of my body, like Doctor Taylor is talking about, and I remember just going to a place where there was just pure energy and light. At the time, I didn't know what it was. I was so young. I was like I said, 10, 12 years old. I didn't really know what it was, but I went to a place where it was just pure light and energy, and I know I was concentrated on trying to find you know see what God, who God was, and what God looked like. So as far as going towards light and dark, I was just probably going towards light.
 
 [03:01:20] Art Bell:  
 You know what? I think that I, in the end, I'm going to get so confused. I'm going to go to the gray area.
