@@ -1505,7 +1505,7 @@ Yes.
 Maybe I'm a marionette on a string, cosmically or something, but there's no way that we cannot go and kill these people, and I don't know how much more. Basically, I can put it: we have to kill these people. Now that's war, in the true sense of the word, killing and breaking things. Well, they broke things and killed people, and we have to respond. And there's no way I can see that we cannot. I there's no way. Personally, I speak for myself now.
 
 [02:20:41] Michael Horn:  
-Self defense is a spiritual responsibility. We being victimized is is a crime against oneself. It could be argued, and you know, I'm sure that this is discussed in many formats. The people that did that act are dead. We may say we know for certain that those guys running around in Afghanistan, you know, throwing their primitive weapons against our special forces.
+Self-defense is a spiritual responsibility. We being victimized is is a crime against oneself. It could be argued, and you know, I'm sure that this is discussed in many formats. The people that did that act are dead. We may say we know for certain that those guys running around in Afghanistan, you know, throwing their primitive weapons against our special forces.
 
 [02:21:03] Art Bell:  
 The individuals who did it are dead. That's right. But those who planned it and sent those individuals may or may not be, for the most part, dead.

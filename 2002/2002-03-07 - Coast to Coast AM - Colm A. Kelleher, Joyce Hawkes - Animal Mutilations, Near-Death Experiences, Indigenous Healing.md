@@ -2186,7 +2186,7 @@ I'm really not sure. I'm not actually in the system, but a friend of mine is, an
 Yes.
 
 [02:40:26] Caller 9 (Adam):  
-And I just wanted to inform her that if would look into this martial arts system, they have several different videotapes and things like this that will teach you how to not only build your energy and you know use it for you know like I said this is a martial arts system so these are for self defense quite a bit.
+And I just wanted to inform her that if would look into this martial arts system, they have several different videotapes and things like this that will teach you how to not only build your energy and you know use it for you know like I said this is a martial arts system so these are for self-defense quite a bit.
 
 [02:40:49] Art Bell:  
 I'd almost bet money it comes from the Ryukyu Islands. All right, had you heard of that, Doctor?

@@ -529,7 +529,7 @@ Ah,
 Emotion. Those things have changed a lot.
 
 [00:55:55] Art Bell:  
-Does emotion equal self awareness?
+Does emotion equal self-awareness?
 
 [00:55:58] Charles Ostman:  
 It is a primary component. It's a way to measure that. I mean, if you have to have some kind of external reference point to say, does it care? Does it feel? Does it want to feel? Does it have desires? Does it respond to something that it would not otherwise respond to, unless it had been conditionalized by some sort of behavior that it had found an affection for, or would

@@ -2888,7 +2888,7 @@ Well, I agree with you on that. I think the big problem is that people like this
 That is the larger overall point that I was talking about.
 
 [03:14:35] Caller 10 (Mitch):  
-Right, and I agree with you totally on that because when you have someone like this who is supposed to be in the forefront and they're arguing and bickering amongst themselves a lot of time over ego or maybe their own self interest, it doesn't you know help the situation as far as ufology is concerned.
+Right, and I agree with you totally on that because when you have someone like this who is supposed to be in the forefront and they're arguing and bickering amongst themselves a lot of time over ego or maybe their own self-interest, it doesn't you know help the situation as far as ufology is concerned.
 
 [03:14:56] Art Bell:  
 Well, maybe overall, though, sir, the message of the show tonight, I think, is a very deep and significant one that may, in the long run, help ufology. There were a lot of people, believe me, listening, and I'm sure all of them took to heart what just occurred. Listen, my program is over. Okay, sir. And I need to go rest. So you get the honors.

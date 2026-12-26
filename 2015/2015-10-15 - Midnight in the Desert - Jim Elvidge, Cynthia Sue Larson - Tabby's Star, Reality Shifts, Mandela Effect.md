@@ -832,7 +832,7 @@ Right,
 You know, I of course have no way of scientifically proving that, but I believe it.
 
 [01:29:50] Cynthia Sue Larson:  
-We can see it with dogs, and I love cats too. But they have dog shaming websites. You can't shame a dog unless it has self awareness, you know.
+We can see it with dogs, and I love cats too. But they have dog shaming websites. You can't shame a dog unless it has self-awareness, you know.
 
 [01:30:00] Art Bell:  
 What? Well, you know that's a good point. How can you shame a dog unless it is aware of its own misdeed?

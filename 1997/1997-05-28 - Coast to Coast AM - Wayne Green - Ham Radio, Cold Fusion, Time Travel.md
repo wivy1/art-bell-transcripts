@@ -839,7 +839,7 @@ But it is just a personal dilemma, and frankly, I wonder where it's going. I mea
 Well, of course, they're developing some chips that are a lot faster than that, and again, as with your quickening, our computers are quickening, and they're going to keep on doing it-
 
 [00:54:31] Art Bell:  
-Until what? Until one day, one of these things becomes self aware. Now, enough storage, enough speed. I mean, what is the human mind but storage and speed?
+Until what? Until one day, one of these things becomes self-aware. Now, enough storage, enough speed. I mean, what is the human mind but storage and speed?
 
 [00:54:46] Wayne Green:  
 But we don't know what awareness is yet. We know that individual cells have awareness, and but we don't understand it.

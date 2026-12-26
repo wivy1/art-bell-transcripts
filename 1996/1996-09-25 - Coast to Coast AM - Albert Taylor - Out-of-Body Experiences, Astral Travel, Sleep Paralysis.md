@@ -2524,7 +2524,7 @@ I spoke to you before the show, so I figured that didn't count. I'd like to say 
 That's right.
 
 [03:41:21] Caller 12 (Jake):  
-Very often we get wrapped up in playing with the powers that come to us as we develop. It's very important, I believe, and many do, not to become attached to the powers and not to be attached to the journey to the ultimate realization of beingness and the totality of all. These are only stops on the way, but we shouldn't be unduly interested in what we could manifest on the way to the total, to the experience of total self awareness.
+Very often we get wrapped up in playing with the powers that come to us as we develop. It's very important, I believe, and many do, not to become attached to the powers and not to be attached to the journey to the ultimate realization of beingness and the totality of all. These are only stops on the way, but we shouldn't be unduly interested in what we could manifest on the way to the total, to the experience of total self-awareness.
 
 [03:42:07] Art Bell:  
 Okay, does that make sense to you, Al?

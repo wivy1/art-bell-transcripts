@@ -924,7 +924,7 @@ I interviewed a very interesting gentleman named Matthew Alper. Have you ever he
 I haven't heard of him.
 
 [01:18:57] Art Bell:  
-But his hypothesis is that there is virtually a God part of the brain of our brains that we are predisposed to believe in a creator and a higher force, and this is a function of the brain which refuses to accept the possibility of mortality. With not a thing, but the worms crawl in and the worms crawl out, and so our brain, in its own self defense, cooks up this need to worship. And indeed they find you know natives in the jungles who've not been around anybody, and they're worshiping the sun or something or doing sacrifices. They've you know cooked up something.
+But his hypothesis is that there is virtually a God part of the brain of our brains that we are predisposed to believe in a creator and a higher force, and this is a function of the brain which refuses to accept the possibility of mortality. With not a thing, but the worms crawl in and the worms crawl out, and so our brain, in its own self-defense, cooks up this need to worship. And indeed they find you know natives in the jungles who've not been around anybody, and they're worshiping the sun or something or doing sacrifices. They've you know cooked up something.
 
 [01:19:42] Guillermo Gonzalez:  
 Well, that's the naturalist interpretation of the human felt need for religious worship. That we it's a survival mechanism, and so that evolution concocted to try to project this image of a higher god. But I certainly don't buy into that interpretation. In fact, I think the evidence from neurosciences points strongly to the non-materiality of the mind. I'm getting away a far away.

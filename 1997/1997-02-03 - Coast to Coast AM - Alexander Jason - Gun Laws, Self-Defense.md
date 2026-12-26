@@ -29,7 +29,7 @@ They don't hire you, or they.
 Well, they hire me just for that time, but I don't testify. And they may find somebody else who will do what they want. I try to act as a scientist, as a forensic scientist, in terms of let's put that at basic level. If I were a serology lab, and you came to me with a blood sample and you want to know the alcohol content, now it may hurt your client, it may help your client, but I don't. I just tell you what the results are. I don't. I don't try to help you or hurt you. I just say this is what it is.
 
 [00:05:58] Art Bell:  
-Is yeah, but your science is not quite as clear as, say, DNA work or blood work, is it? In other words, there's a little bit more wiggle room in trying to present a case for self defense, or at least many times you would think there would be not quite as exact a science.
+Is yeah, but your science is not quite as clear as, say, DNA work or blood work, is it? In other words, there's a little bit more wiggle room in trying to present a case for self-defense, or at least many times you would think there would be not quite as exact a science.
 
 [00:06:17] Alexander Jason:  
 Well, I'm surprised to hear you say that, Art, but you're quite right. You're very perceptive. Most people don't understand to that level, but yes, you are right. There is more, as you say, wiggle room. There's more room for adjustment, you might say, for presenting things in different ways. And it's very difficult, and it's a constant struggle to remain objective. I don't want to be someone for hire. I really try to maintain my integrity, and sometimes it's very difficult, and sometimes you get clients who say, "I don't want you to say that." When we're into trial, and they say, "Well, they might ask me, 'What if the other side asks you this or that?'" I say, "Well, I'll say this or this." So I don't want you to say that. I said, "Well, then you better hope he doesn't ask me the question." Doesn't ask me the question because I'm going to have to answer it that way. But that it's very difficult. But that's how I approach it.
@@ -131,7 +131,7 @@ No,
 Sorry, I didn't look at the dates here.
 
 [00:13:33] Alexander Jason:  
-No, it's okay. No, I wasn't. No, the kind of thing I see is that people, so many people have guns in their house for self defense,
+No, it's okay. No, I wasn't. No, the kind of thing I see is that people, so many people have guns in their house for self-defense,
 
 [00:13:40] Art Bell:  
 Right?
@@ -2062,7 +2062,7 @@ There's one one thing that Alex hasn't mentioned.
 All right.
 
 [02:38:19] Caller 18:  
-And this I feel is fundamental. He's, by the way, he's been excellent all night, Art. You've got a great guest on tonight. But here's the one thing he hasn't mentioned. As he has stated, the one thing in self defense that you don't want to have to do is shoot anyone. And the best way to avoid that is to use guns with a large hole. In other words, if you're using a pistol to defend yourself, use a .45. Because when someone sees that big hole, they know that you mean what you're going to say. And when you're using, above all else, a shotgun, any time a woman points a 12 gauge shotgun at someone, he's going to jump out the window down the stairs.
+And this I feel is fundamental. He's, by the way, he's been excellent all night, Art. You've got a great guest on tonight. But here's the one thing he hasn't mentioned. As he has stated, the one thing in self-defense that you don't want to have to do is shoot anyone. And the best way to avoid that is to use guns with a large hole. In other words, if you're using a pistol to defend yourself, use a .45. Because when someone sees that big hole, they know that you mean what you're going to say. And when you're using, above all else, a shotgun, any time a woman points a 12 gauge shotgun at someone, he's going to jump out the window down the stairs.
 
 [02:38:59] Art Bell:  
 Oh yeah.

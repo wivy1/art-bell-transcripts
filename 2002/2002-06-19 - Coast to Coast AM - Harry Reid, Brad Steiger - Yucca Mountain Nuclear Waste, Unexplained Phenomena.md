@@ -2097,7 +2097,7 @@ I well, I mean that's a lot to answer. Yeah. How are they influencing us? In a w
 One of my the subtitles of one of my books, *Gods of Aquarius*, is UFOs and the transformation of man. So that kind of says our attitude. Sherry and I again have our research, and that's why it ended up so much in the giants. We've gone to many, many foreign countries and been collecting artifacts, which we feel indicates that at least as a thesis, we feel that the influence on our evolution has been considerable, and probably on our destiny is interwoven with our own. I think that there is an incredible, advanced symbiotic relationship between us and the other.
 
 [02:04:36] Art Bell:  
-They may have some interest, self interest.
+They may have some interest, self-interest.
 
 [02:04:39] Brad Steiger:  
 Oh, indeed.

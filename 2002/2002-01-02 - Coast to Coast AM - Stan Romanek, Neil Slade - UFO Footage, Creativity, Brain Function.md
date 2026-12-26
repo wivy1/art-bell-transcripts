@@ -1955,7 +1955,7 @@ And I am a practitioner of Kriya Yoga, and I have, for many years, been a practi
 That is an interesting question in general. Do you think, Neil, that an event of that magnitude would tend to remove people from a deeper sort of meditative thought process and bring them to the surface so hard that they simply wouldn't get into that zone where they need to be to have the kind of things that we've been talking about tonight occur?
 
 [02:13:52] Neil Slade:  
-Oh yeah, and that's exactly. I mean, the amygdala is directly responsible for that. One thing the amygdala does is it causes the brain to respond in self defense when it perceives a threat. So when people turn on the TV and see bombs in Afghanistan and people with sneaker explosives and planes crashing, the amygdala automatically is programmed to send to block the energy from going forward into the creative cooperative envelope.
+Oh yeah, and that's exactly. I mean, the amygdala is directly responsible for that. One thing the amygdala does is it causes the brain to respond in self-defense when it perceives a threat. So when people turn on the TV and see bombs in Afghanistan and people with sneaker explosives and planes crashing, the amygdala automatically is programmed to send to block the energy from going forward into the creative cooperative envelope.
 
 [02:14:36] Art Bell:  
 Because you're all consumed with fight or flight and with oh my God, anthrax, and oh my God

@@ -2482,7 +2482,7 @@ All right, all right, all right. Hold it. You said that. Now let me ask you this
 As far, hell yeah, the church. Let me tell you something. That you look at the guys who are running some of these churches. You know what they're interested in? They're interested in themselves. Let's get let's get this straight right now. They're not. We're not. This country does not have the compassion that it used to have, and it's a big bunch of phony baloney that these churches.
 
 [02:11:43] Art Bell:  
-So you're saying there is more greed, more selfishness, more self interest in the churches than there is in government? Is that correct?
+So you're saying there is more greed, more selfishness, more self-interest in the churches than there is in government? Is that correct?
 
 [02:11:50] Caller 39 (Charlie Liberal):  
 Oh, you're damn straight. I guess you never heard of that incident with the gal with the makeup and the guy that went to jail and there's. I mean, the churches are absolutely.

@@ -577,7 +577,7 @@ Well, either one or both would be very important, certainly to the Kramers to kn
 We'll take that one first.
 
 [00:57:18] Art Bell:  
-And and to remote viewing, and I would think you had to have some self interest there to reveal who did this thing. I want to know. I've been very angry about it, Ed, and I'm sure in your own way and for your own reasons you have as well.
+And and to remote viewing, and I would think you had to have some self-interest there to reveal who did this thing. I want to know. I've been very angry about it, Ed, and I'm sure in your own way and for your own reasons you have as well.
 
 [00:57:35] Ed Dames:  
 Well, I think that the damage. I don't know what good it would do to expose someone who's already gotten away with what they got away with, but they certainly exposed the lack of prescience and foresight at the Farsight Institute. And but nevertheless, we'll do that for you, Art.

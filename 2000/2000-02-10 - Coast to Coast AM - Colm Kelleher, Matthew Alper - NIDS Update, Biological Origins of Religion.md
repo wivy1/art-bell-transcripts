@@ -738,7 +738,7 @@ Yeah.
 Okay. What we refer to as ourselves.
 
 [01:13:18] Art Bell:  
-Sure, self awareness.
+Sure, self-awareness.
 
 [01:13:19] Matthew Alper:  
 Right. Exactly.

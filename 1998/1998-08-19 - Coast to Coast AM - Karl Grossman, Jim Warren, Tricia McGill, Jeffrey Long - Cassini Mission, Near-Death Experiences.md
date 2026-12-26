@@ -1559,7 +1559,7 @@ If you lead a good life, if you don't deliberately set out to hurt anybody, if y
 No, no, no, no, no. It's all right.
 
 [02:01:39] Tricia McGill:  
-This is what I'm getting repeatedly. It's kindness. It's selfless acts of love. It's the smile that can light the end of the day for somebody who's dying. A kind act, a pleasant smile, a word, a pat. It's the little things that count. I mean, you could be the highest holy of whatever church you belong to, but if your heart isn't good in it, if your mind isn't in the right place, and your motives are self serving, it doesn't really matter. It's basically what's in your heart.
+This is what I'm getting repeatedly. It's kindness. It's selfless acts of love. It's the smile that can light the end of the day for somebody who's dying. A kind act, a pleasant smile, a word, a pat. It's the little things that count. I mean, you could be the highest holy of whatever church you belong to, but if your heart isn't good in it, if your mind isn't in the right place, and your motives are self-serving, it doesn't really matter. It's basically what's in your heart.
 
 [02:02:14] Art Bell:  
 I absolutely agree with you, and I think that love. I know it sounds trite, but

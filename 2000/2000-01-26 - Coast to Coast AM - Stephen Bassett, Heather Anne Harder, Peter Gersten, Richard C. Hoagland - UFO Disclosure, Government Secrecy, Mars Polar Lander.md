@@ -802,7 +802,7 @@ That was
 Anyway. The Monica Lewinsky story broke, and everything else came to a screeching halt. And not getting better. Would that? God, wouldn't that have been the ideal time for the president to do something very diversionary, like reveal something that would grab the headlines?
 
 [01:27:45] Stephen Bassett:  
-Is, and I know that I think Peter may not remember this, but Dick certainly does. Sent a whole bunch of faxes that were sent in to the top people in the White House, even even including Hillary and her chief of staff, making that exact suggestion. And the faxes basically stated that there were people, and I think you know who we're talking about, that would come to Washington immediately and meet with the president if he wanted to bring that issue into play to try to stop this endless nonsense that was going on. I mean, it's a certain amount of self interest there.
+Is, and I know that I think Peter may not remember this, but Dick certainly does. Sent a whole bunch of faxes that were sent in to the top people in the White House, even even including Hillary and her chief of staff, making that exact suggestion. And the faxes basically stated that there were people, and I think you know who we're talking about, that would come to Washington immediately and meet with the president if he wanted to bring that issue into play to try to stop this endless nonsense that was going on. I mean, it's a certain amount of self-interest there.
 
 We did get, you know, there was an acknowledgement, I think, from the president that that information was received because the day after the State of the Union, he made a UFO statement. That was the famous statement about Social Security, the one that actually Dr. Harder referred.
 

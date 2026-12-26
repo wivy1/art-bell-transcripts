@@ -1499,7 +1499,7 @@ Your question is
 Yeah. What kind of advice do you give people who live in those environments? More often than not, that's what people live in these days.
 
 [01:56:31] Cody Lundin:  
-I know, yeah, that's a tough one. Do you want to let's say, well, you know me in specifics, but okay, I got your question. You need to deal with, of course. There's the very, very short-term hygiene and sanitation, which we've kind of briefly talked about. There's the water element that's going to come in. There's clearly the personal self defense element that's going to come in eventually. There's communications. There's thermoregulation, like we talked about, like wow, it's 110 in my apartment.
+I know, yeah, that's a tough one. Do you want to let's say, well, you know me in specifics, but okay, I got your question. You need to deal with, of course. There's the very, very short-term hygiene and sanitation, which we've kind of briefly talked about. There's the water element that's going to come in. There's clearly the personal self-defense element that's going to come in eventually. There's communications. There's thermoregulation, like we talked about, like wow, it's 110 in my apartment.
 
 [01:57:02] Art Bell:  
 Sure.

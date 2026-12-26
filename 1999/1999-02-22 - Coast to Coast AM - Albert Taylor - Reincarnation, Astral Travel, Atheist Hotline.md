@@ -1369,7 +1369,7 @@ Okay. Okay. Well, in that case, in a lot of ways, maybe not the specifics of str
 Okay. Then in my next life, I should be able to look at a picture and not give a rat's patootie whether it's crooked or not.
 
 [01:07:27] Albert Taylor:  
-That's a possibility, but maybe not. You know, it's hard to say specifically how you are going to be in your next life because you have free will. You can do anything you want. It's everything is up to you. When you the whole point of changing and evolving is when you become aware of the behavior. When you become self aware, then you begin to change. And I would say, prior to that, I really wouldn't have any reason to change until my perspective on my own life and on my own being changed.
+That's a possibility, but maybe not. You know, it's hard to say specifically how you are going to be in your next life because you have free will. You can do anything you want. It's everything is up to you. When you the whole point of changing and evolving is when you become aware of the behavior. When you become self-aware, then you begin to change. And I would say, prior to that, I really wouldn't have any reason to change until my perspective on my own life and on my own being changed.
 
 [01:08:01] Art Bell:  
 No, I mean talking about this compulsion I have, I've always had it. Ah, I recognize that I have it, and I wouldn't change it for anything in the world. I couldn't change it. How about that? How about that?

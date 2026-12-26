@@ -1482,7 +1482,7 @@ Right. So it's not just a matter of the proper number of neural connections and 
 Well, of course, and with the brain, it is. We have not located any place in the brain where memories are stored. What we've located is switchboard that connects into things. Memories seem to be stored in some other medium, and since we carry these memories with us after death, whatever after death is, when you get rid of the concept of time. Is something that computers don't have and can't do.
 
 [01:15:56] Art Bell:  
-All right, makes sense. Maybe, but I'm not. I'm not convinced there will not eventually be a sentience. Because I don't know what consciousness really is. We can say things like self awareness, but we don't know what adds up to self awareness, do we?
+All right, makes sense. Maybe, but I'm not. I'm not convinced there will not eventually be a sentience. Because I don't know what consciousness really is. We can say things like self-awareness, but we don't know what adds up to self-awareness, do we?
 
 [01:16:19] Wayne Green:  
 We don't really know. We don't know what consciousness is. We have just barely begun to investigate it, and regular, you know, I should say the regular scientists do everything they can to prevent that and not fund it. So and ridicule people that do that. So it's been a very difficult thing for. But as you learn more and more about what is known about consciousness, it is amazing. And of course, I've had experiences myself of telepathy and clairvoyance, and enough to convince me so that no skeptic can ever, you know, turn my belief in that. You know, when I had a problem with my first wife who wanted to commit suicide, my mother called up and said, "What's wrong? I know something's terribly wrong."

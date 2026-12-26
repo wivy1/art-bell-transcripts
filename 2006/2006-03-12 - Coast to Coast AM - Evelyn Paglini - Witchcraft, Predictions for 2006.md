@@ -2774,10 +2774,10 @@ Do you? Can you distinguish the difference so I can like counter?
 Can I distinguish what, ma'am?
 
 [02:27:11] Caller 30 (Judy):  
-Can you do you pick up the vibe on like what the difference is so that I could try to like do psychic self defense? Or that's not enough for a family?
+Can you do you pick up the vibe on like what the difference is so that I could try to like do psychic self-defense? Or that's not enough for a family?
 
 [02:27:19] Evelyn Paglini:  
-To me, if I were you, if you were in a negative cycle, then it would be cleansing and protection because you're not going after an individual who has perpetrated it. But because it's been a long, so long, I would do psychic self defense. You don't have to know who the person is. That person could be living or dead, and they will receive the karma that they have caused to others.
+To me, if I were you, if you were in a negative cycle, then it would be cleansing and protection because you're not going after an individual who has perpetrated it. But because it's been a long, so long, I would do psychic self-defense. You don't have to know who the person is. That person could be living or dead, and they will receive the karma that they have caused to others.
 
 [02:27:47] Art Bell:  
 So you're saying, really, it doesn't matter. You can begin protecting yourself immediately. All right, people are going to watch your website again. What is it, please?

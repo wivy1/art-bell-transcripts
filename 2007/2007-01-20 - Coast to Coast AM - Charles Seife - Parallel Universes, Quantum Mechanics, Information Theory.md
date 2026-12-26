@@ -403,19 +403,19 @@ I mean, the puzzle of consciousness is one of the things that brain researchers 
 And how would you, if you were forced to try and define consciousness, Charles? How would you do so?
 
 [01:15:59] Charles Seife:  
-It's a difficult problem, but I think at its core, it would have to have something to do with taking information from the outside and processing it in some way. And whether to define higher level processing from lower level processing, to something that separates humans from a bug, I'm not sure. Can you say that a bug is conscious? I don't think anyone really knows, but I think at its core, when people do start mulling, really getting at the answer, I think information will be central because, in fact, that is what I mean. That is what brains do. It is an information processor, an information gatherer, an information storage device, and all wrapped up in that information processing is our self awareness, and we don't know how that self awareness emerges.
+It's a difficult problem, but I think at its core, it would have to have something to do with taking information from the outside and processing it in some way. And whether to define higher level processing from lower level processing, to something that separates humans from a bug, I'm not sure. Can you say that a bug is conscious? I don't think anyone really knows, but I think at its core, when people do start mulling, really getting at the answer, I think information will be central because, in fact, that is what I mean. That is what brains do. It is an information processor, an information gatherer, an information storage device, and all wrapped up in that information processing is our self-awareness, and we don't know how that self-awareness emerges.
 
 [01:16:58] Art Bell:  
-Bingo! That's how I would define a consciousness. I believe would be self awareness.
+Bingo! That's how I would define a consciousness. I believe would be self-awareness.
 
 [01:17:07] Charles Seife:  
-Yeah, and I mean, there's you can certainly base a definition on that, and if you look at it, there's evidence that animals like chimpanzees and even elephants definitely have some sort of self awareness. That if you show them a mirror, they will realize that it's not another elephant, but it's really a reflection of themselves. And so to under to get that level of processing, to understand that the mirror is really yourself, you have to understand that there is such a thing as yourself.
+Yeah, and I mean, there's you can certainly base a definition on that, and if you look at it, there's evidence that animals like chimpanzees and even elephants definitely have some sort of self-awareness. That if you show them a mirror, they will realize that it's not another elephant, but it's really a reflection of themselves. And so to under to get that level of processing, to understand that the mirror is really yourself, you have to understand that there is such a thing as yourself.
 
 [01:17:42] Art Bell:  
-Exactly. I and I don't think that any computer, or even the best computers we have, save perhaps something behind a government black door. I don't think any computer has demonstrated self awareness yet.
+Exactly. I and I don't think that any computer, or even the best computers we have, save perhaps something behind a government black door. I don't think any computer has demonstrated self-awareness yet.
 
 [01:17:58] Charles Seife:  
-I agree, and it not only has it have no computers shown self awareness. No computers can even fake self awareness. There's a test called the Turing test, named after the Alan Turing, a mathematician who worked on cryptography for many years. The Turing test is a test to see whether a computer can fake it and pretend that it's human and convince a human that it really isn't a computer. And every year there's a number of Turing test contests, and no one has won it and really convincingly had a computer fake humanness.
+I agree, and it not only has it have no computers shown self-awareness. No computers can even fake self-awareness. There's a test called the Turing test, named after the Alan Turing, a mathematician who worked on cryptography for many years. The Turing test is a test to see whether a computer can fake it and pretend that it's human and convince a human that it really isn't a computer. And every year there's a number of Turing test contests, and no one has won it and really convincingly had a computer fake humanness.
 
 [01:18:38] Art Bell:  
 Yeah, and you've got to wonder what the world is going to be like when somebody wins.

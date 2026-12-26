@@ -1100,7 +1100,7 @@ Bodies that are there, the other planets. Yes, it's as ancient as those planets,
 That is correct.
 
 [01:14:26] Art Bell:  
-So, all right, back to where we were. After you have protected yourself through whatever means, the ones we discussed, if you were going after someone for something they had done, I assume it's a. I think that the cops call it a clean shoot. We'll call it a righteous action. It doesn't matter. The point of the matter is you're acting sort of in self defense.
+So, all right, back to where we were. After you have protected yourself through whatever means, the ones we discussed, if you were going after someone for something they had done, I assume it's a. I think that the cops call it a clean shoot. We'll call it a righteous action. It doesn't matter. The point of the matter is you're acting sort of in self-defense.
 
 [01:14:56] Evelyn Paglini:  
 Correct.

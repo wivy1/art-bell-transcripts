@@ -1165,7 +1165,7 @@ People.
 Yeah, people. Salt water that corrodes.
 
 [01:27:37] Art Bell:  
-That's right. Well, that sounds correct. I mean, computers would not like salt water. Now, that's interesting to consider what a computer that has acquired intelligence, self awareness, consciousness, what it would do to protect its continued existence. One of the things that would get in the way of a computer of that sort would be a human being who could go over to the wall and pull the plug. So human beings would definitely be in the way. Salt water, secondary, but still a problem. On my Antichrist line, you are on the air. Hi.
+That's right. Well, that sounds correct. I mean, computers would not like salt water. Now, that's interesting to consider what a computer that has acquired intelligence, self-awareness, consciousness, what it would do to protect its continued existence. One of the things that would get in the way of a computer of that sort would be a human being who could go over to the wall and pull the plug. So human beings would definitely be in the way. Salt water, secondary, but still a problem. On my Antichrist line, you are on the air. Hi.
 
 [01:28:23] Caller 8:  
 Hi, Art. First-time listener, really. My brother listens to you all the time.

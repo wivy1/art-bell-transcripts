@@ -456,7 +456,7 @@ I guess let's begin with a simple sort of one-on-one on consciousness, Peter. Wh
 Well, I would have to go with what psychology has been studying and what it claims to have discovered over the last century. It basically describes the human psyche as being composed of two parts: the conscious and the unconscious. And I've been very interested in the division of labor between the two halves.
 
 [00:50:47] Art Bell:  
-I understand that, but going back to just consciousness for a second, so that we can understand that, what is consciousness? Is it simply self awareness, awareness of self? Is that how we define consciousness?
+I understand that, but going back to just consciousness for a second, so that we can understand that, what is consciousness? Is it simply self-awareness, awareness of self? Is that how we define consciousness?
 
 [00:51:00] Peter Novak:  
 I would describe it as being awareness, not necessarily of self, awareness of anything.

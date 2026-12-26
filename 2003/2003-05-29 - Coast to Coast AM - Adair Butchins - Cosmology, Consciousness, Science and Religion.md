@@ -915,7 +915,7 @@ Define consciousness for me. What is consciousness, Adair?
 Well, this is the subject of many arguments. What is consciousness?
 
 [01:36:56] Art Bell:  
-Is it self awareness? In other words, well,
+Is it self-awareness? In other words, well,
 
 [01:36:59] Adair Butchins:  
 That's part of it. But what we have here is we have various schools of thought. Now, one school of thought.

@@ -1713,7 +1713,7 @@ No problem. Am I live right now?
 You are.
 
 [02:15:23] Caller 9:  
-All right. Awesome. Joe, big fan. I've tried some of the remote viewing by the course Ed Dames. I know he's not ranking high in this conversation this evening, but this stuff works. I'm a physicist, and it sounds self serving, but I endeavor to win a Nobel Prize. And
+All right. Awesome. Joe, big fan. I've tried some of the remote viewing by the course Ed Dames. I know he's not ranking high in this conversation this evening, but this stuff works. I'm a physicist, and it sounds self-serving, but I endeavor to win a Nobel Prize. And
 
 [02:15:43] Art Bell:  
 Okay, you told us all that, so go ahead.

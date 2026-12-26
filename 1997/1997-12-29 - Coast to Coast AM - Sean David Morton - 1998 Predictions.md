@@ -152,7 +152,7 @@ I don't know. I don't. I hope not. I mean, I certainly, I don't intend to be.
 Well, then okay, then describe what you mean by separation. This is very important to us.
 
 [00:21:52] Caller 3:  
-I think that women are going to become more self aware, and will be better teachers to men.
+I think that women are going to become more self-aware, and will be better teachers to men.
 
 [00:22:01] Art Bell:  
 Better teachers to men.

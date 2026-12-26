@@ -257,7 +257,7 @@ Oh, in Survivor and Eco-Challenge, in both cases, it happens within a couple of 
 I wonder how many come back and watch each one and have their head in their hands, going, Oh my God, was that me?
 
 [00:26:38] Mark Burnett:  
-Yeah, I'm sure a lot do, and it's because of lack of self awareness and ability to moderate. And the question shouldn't be, Is that what I did on TV? The question should be, Am I doing that all day, every day in my normal life? Those kind of behaviours, but I've got no camera to record it. Am I aware of how I behave on a daily basis?
+Yeah, I'm sure a lot do, and it's because of lack of self-awareness and ability to moderate. And the question shouldn't be, Is that what I did on TV? The question should be, Am I doing that all day, every day in my normal life? Those kind of behaviours, but I've got no camera to record it. Am I aware of how I behave on a daily basis?
 
 [00:26:58] Art Bell:  
 I wonder if it profoundly changes a lot of people to watch how they acted.

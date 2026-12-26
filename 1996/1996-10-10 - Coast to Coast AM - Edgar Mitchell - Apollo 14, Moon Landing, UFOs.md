@@ -2252,7 +2252,7 @@ Well, as far as our knowledge is concerned, if it's good science, it's substanti
 Yes, well every new leap in science provides us with another opportunity to do good or to do bad. Exactly. And where you're talking about taking us, are those opportunities both of them also present?
 
 [02:34:59] Edgar Mitchell:  
-I think so. There's always there's always the present the opportunity to use your knowledge and your power and your capability for selfish self serving purposes as opposed to the greater good. I'm hoping that we start to learn to use things for the greater good, and recognize that we don't need to be so selfish, egocentric, materialistic as we have tended to be in the past. That's a tough one.
+I think so. There's always there's always the present the opportunity to use your knowledge and your power and your capability for selfish self-serving purposes as opposed to the greater good. I'm hoping that we start to learn to use things for the greater good, and recognize that we don't need to be so selfish, egocentric, materialistic as we have tended to be in the past. That's a tough one.
 
 [02:35:27] Art Bell:  
 It is. It is a tough one, and I'm not sure how it's all going to come out. But

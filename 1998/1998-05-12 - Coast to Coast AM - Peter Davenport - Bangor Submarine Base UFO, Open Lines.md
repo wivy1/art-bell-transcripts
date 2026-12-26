@@ -2399,7 +2399,7 @@ Yes, oh yes, sir.
 And I kind of had the same view as you as far as heaven not being a planet, but I kind of think it's in like a different dimension, but and still in the physical realm, where you it's an existing world.
 
 [02:19:33] Art Bell:  
-Well, I think that you would be aware of yourself. You would be self aware, but I don't think that it would be a planet like that person was describing. That heaven would be a planet.
+Well, I think that you would be aware of yourself. You would be self-aware, but I don't think that it would be a planet like that person was describing. That heaven would be a planet.
 
 [02:19:43] Caller 25 (Kurt):  
 No, I don't think so either.

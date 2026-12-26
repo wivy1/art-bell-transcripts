@@ -2659,7 +2659,7 @@ Yes.
 Nothing. Well, there's no other animal here.
 
 [02:46:01] Art Bell:  
-Yep, I've got it. Well, look, if as we speculated last night, cats and other animals have individual personalities, individual emotions, individual self awareness, then why not a soul? And if a cat can have a soul, then a cat can be a ghost. You see, it's really as easy as that. If A, B, C, and D are true, then in all likelihood, E probably is as well. And so that's probably what it was. Ghost of a cat. West of the Rockies, you're on the air.
+Yep, I've got it. Well, look, if as we speculated last night, cats and other animals have individual personalities, individual emotions, individual self-awareness, then why not a soul? And if a cat can have a soul, then a cat can be a ghost. You see, it's really as easy as that. If A, B, C, and D are true, then in all likelihood, E probably is as well. And so that's probably what it was. Ghost of a cat. West of the Rockies, you're on the air.
 
 [02:46:44] Caller 45:  
 Hello.

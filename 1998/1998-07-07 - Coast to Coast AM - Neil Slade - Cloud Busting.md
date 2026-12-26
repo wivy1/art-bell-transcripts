@@ -947,7 +947,7 @@ Typical talk radio. The next layer surrounding this inner core of the brain is c
 Is it cooperative behavior?
 
 [00:51:07] Neil Slade:  
-50% cooperative behavior because you know if you threaten a mammal, okay, a typical mammal or something that has no ability to reason or think ahead, which is what the frontal lobes do, then the mammal brain can either click backwards into reptile brain counterattack, self defense, or can click forward into cooperative behavior. But it's unpredictable. It's just depending upon the environment. The individual really doesn't have control over that in the in a mammal brain, so it's
+50% cooperative behavior because you know if you threaten a mammal, okay, a typical mammal or something that has no ability to reason or think ahead, which is what the frontal lobes do, then the mammal brain can either click backwards into reptile brain counterattack, self-defense, or can click forward into cooperative behavior. But it's unpredictable. It's just depending upon the environment. The individual really doesn't have control over that in the in a mammal brain, so it's
 
 [00:51:47] Art Bell:  
 Well. If somebody's coming at us with a pickaxe, or putting a gun at us, or pulls a knife on us, reptile brain is going full strength.
@@ -1175,7 +1175,7 @@ While you were talking to her, you just talking to her, you clicked into your re
 I believe it.
 
 [01:08:04] Neil Slade:  
-So the all the energy comes up. It's it comes up your it starts inside your reptile brain, and then it works its way out, and it gets to the mammal brain, where it gets to the click switch, right? Now at that point at the amygdala, one of the switches is called the amygdala, and at that point, the energy can either be clicked backwards, where it's recomputed by reptile brain, or blocked, just like a dam blocks water, okay? Or it can be clicked forward, in which case it goes further out to the frontal lobes and eventually goes out your forehead and is the energy is projected back out to universe. So there's a cycle. Follow? Now when it's when the energy is blocked at the amygdala and you're clicked backward into self defense, okay?
+So the all the energy comes up. It's it comes up your it starts inside your reptile brain, and then it works its way out, and it gets to the mammal brain, where it gets to the click switch, right? Now at that point at the amygdala, one of the switches is called the amygdala, and at that point, the energy can either be clicked backwards, where it's recomputed by reptile brain, or blocked, just like a dam blocks water, okay? Or it can be clicked forward, in which case it goes further out to the frontal lobes and eventually goes out your forehead and is the energy is projected back out to universe. So there's a cycle. Follow? Now when it's when the energy is blocked at the amygdala and you're clicked backward into self-defense, okay?
 
 [01:08:54] Art Bell:  
 I was definitely in a very defensive state.
@@ -1439,7 +1439,7 @@ Okay, but I do it informally, and if I've got a lot of things that I'm supposed 
 Which means making coins, not trying to cause the outcome.
 
 [01:34:52] Neil Slade:  
-Whatever. If you're clicked back, you know, if you're clicked into self defense and survival, if you're worried about this, worried about that, none of this paranormal stuff is going to work.
+Whatever. If you're clicked back, you know, if you're clicked into self-defense and survival, if you're worried about this, worried about that, none of this paranormal stuff is going to work.
 
 [01:35:01] Art Bell:  
 That's right.
@@ -2327,7 +2327,7 @@ Okay.
 I mean, when you hold it up and say, "Whose is this?"
 
 [02:37:39] Neil Slade:  
-Who is this? No one claimed it. She was clicked into her frontal lobe, so her perceptions. When you click into more advanced cooperative parts of your brain and out of self defense counterattack, your peripheral sensitivity is 10 times that of a person who is clicked into their reptile brain. So, you know, that's one way to look at this shifting and seeing.
+Who is this? No one claimed it. She was clicked into her frontal lobe, so her perceptions. When you click into more advanced cooperative parts of your brain and out of self-defense counterattack, your peripheral sensitivity is 10 times that of a person who is clicked into their reptile brain. So, you know, that's one way to look at this shifting and seeing.
 
 [02:38:03] Art Bell:  
 Well, I'd like to see. I'd like to see you try that same experiment in Las Vegas, maybe on a crowd in the Strip somewhere. All right, Wildcard Line, you're on the air with Neil Slade. Hello.
