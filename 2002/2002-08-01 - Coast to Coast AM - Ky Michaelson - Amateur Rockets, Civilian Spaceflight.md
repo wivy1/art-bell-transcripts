@@ -399,17 +399,21 @@ Well, if we're not afraid of him, maybe he'd show up.
 So in other words, to you, you wouldn't mind hearing the horns blow?
 
 [00:39:34] Caller 4 (Walter):  
-Sure. Well,
+Sure.
 
 [00:39:35] Art Bell:  
-Really,
+Well, really?
 
 [00:39:35] Caller 4 (Walter):  
-We got to meet him sooner or later, right? So he might as well be sooner.
+We got to meet him sooner or later, right?
 
-[00:39:38] Art Bell:  
-In other words, you would have the horns blow, the walls crumble, the world come tumbling down, the return of God. come here to save us.
+[00:39:37] Art Bell:  
+So he might as well be sooner? In other words, you would have the horns blow, the walls crumble, the world come tumbling down, the return of God,
 
+[00:39:45] Caller 4 (Walter):  
+He's coming here to save us, though.
+
+[00:39:46] Art Bell:  
 The dead beginning to rise. Everybody else, a few people anyway, getting sucked up. The rest of us left around here to watch the carnage.
 
 [00:39:54] Caller 4 (Walter):  

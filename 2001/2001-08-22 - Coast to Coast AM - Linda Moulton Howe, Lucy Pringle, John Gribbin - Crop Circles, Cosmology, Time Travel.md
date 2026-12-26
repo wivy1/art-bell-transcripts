@@ -1707,7 +1707,13 @@ Oh yeah, and another thing. I used to live not too far away from that last calle
 Yes, sir.
 
 [02:39:07] Caller 14:  
-And back in 1988, I witnessed one UFO that was hovering over my parents' house. basically, I don't know, about 200 feet above, pulsating and giving off that whoo whoo, you know, that hovering sound.
+And back in 1988, I witnessed one UFO that was hovering over my parents' house, basically, I don't know, about 200 feet above,
+
+[02:39:19] Art Bell:  
+Yes.
+
+[02:39:19] Caller 14:  
+Pulsating and giving off that whoo whoo, you know, that hovering sound.
 
 [02:39:23] Art Bell:  
 Oh, really?

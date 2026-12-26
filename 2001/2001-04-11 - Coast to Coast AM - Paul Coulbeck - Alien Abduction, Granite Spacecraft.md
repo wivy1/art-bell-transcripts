@@ -3365,7 +3365,13 @@ All right.
 Basically.
 
 [03:11:04] Art Bell:  
-I think we've- Yeah, and as described earlier, the faster it goes, the faster it goes. If you can contemplate that, Jack in Prince George, BC, wants to know: Has anyone ever made this ship or this engine and flown it without blowing up yet? That that you're aware of, Paul. because blowing up is a bad consequence.
+I think we've- Yeah, and as described earlier, the faster it goes, the faster it goes. If you can contemplate that, Jack in Prince George, BC, wants to know: Has anyone ever made this ship or this engine and flown it without blowing up yet? That you're aware of, Paul?
+
+[03:11:28] Paul Coulbeck:  
+Um.
+
+[03:11:28] Art Bell:  
+Because blowing up is a bad consequence.
 
 [03:11:30] Paul Coulbeck:  
 Yeah, it's a bad consequence. I'm not sure.

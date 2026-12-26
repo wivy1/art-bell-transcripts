@@ -852,13 +852,25 @@ She came in and told us that we should be outside digging the ditch around the h
 Yeah.
 
 [00:45:55] Art Bell:  
-So, you know, you're maybe the third or fourth person who's been playing with this exact stuff that I've interviewed over the years. Another man I interviewed, who I nicknamed my nickname, Madman Markham, created a time machine or what he thought was a time machine, using very similar technology. And he's now nowhere to be found. He's history. He's gone. He
+So, you know, you're maybe the third or fourth person who's been playing with this exact stuff that I've interviewed over the years. Another man I interviewed, who I nicknamed my nickname, Madman Markham, created a time machine or what he thought was a time machine, using very similar technology. And he's now nowhere to be found. He's history. He's gone.
 
 [00:46:24] John Hutchison:  
-Died, or
+He died, or-
 
 [00:46:25] Art Bell:  
-Well, we don't know. He rented a gigantic warehouse. He had been. he had been arrested for stealing some power company transformers, and he was using them in reverse to create very large amounts of voltage. And then he was using that to fire some gigantic electromagnets, and was creating a field. And you know he noticed with a small scale model that he put a little screw, I believe it was, through the field, and the screw literally disappeared. And so then he wanted to make a large model.
+Well, we don't know. He rented a gigantic warehouse. He had been-
+
+[00:46:31] John Hutchison:  
+Hmm.
+
+[00:46:32] Art Bell:  
+He had been arrested for stealing some power company transformers,
+
+[00:46:36] John Hutchison:  
+Mm-hmm.
+
+[00:46:37] Art Bell:  
+And he was using them in reverse to create very large amounts of voltage. And then he was using that to fire some gigantic electromagnets, and was creating a field. And you know he noticed with a small scale model that he put a little screw, I believe it was, through the field, and the screw literally disappeared. And so then he wanted to make a large model.
 
 [00:47:04] John Hutchison:  
 Okay.

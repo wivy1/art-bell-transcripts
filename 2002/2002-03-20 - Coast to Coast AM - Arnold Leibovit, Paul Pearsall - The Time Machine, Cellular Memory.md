@@ -257,13 +257,25 @@ Sure. And
 I'm sitting in the chair. In fact, I didn't know I wasn't sitting in the chair. I was standing, looking at it, and I dropped to the chair. You know, I said, "Oh my god!"
 
 [00:23:35] Art Bell:  
-Yeah, sure.
+God, yeah, sure.
 
 [00:23:36] Arnold Leibovit:  
-You know, because it's magnificent. I mean, and and I hope they said we do more of it so you can see more more of the machine. Really, just
+You know, because it's magnificent. I mean, and and I hope they said we do more of it so you can see more more of the machine. Really.
 
 [00:23:45] Art Bell:  
-Out of curiosity. sorry, out of curiosity. who in God's name do you get to build a machine like that?
+Just give me...
+
+[00:23:46] Arnold Leibovit:  
+You know, I'm...
+
+[00:23:46] Art Bell:  
+Out of curiosity...
+
+[00:23:47] Arnold Leibovit:  
+I'm sorry.
+
+[00:23:48] Art Bell:  
+That's all right. Out of curiosity, who in God's name do you get to build a machine like that?
 
 [00:23:55] Arnold Leibovit:  
 Well, there's you have designers, model makers, things of that sort, and there were people working on the production that did the designs and the machines and so forth. I think Matt Sweeney built it at his shop.

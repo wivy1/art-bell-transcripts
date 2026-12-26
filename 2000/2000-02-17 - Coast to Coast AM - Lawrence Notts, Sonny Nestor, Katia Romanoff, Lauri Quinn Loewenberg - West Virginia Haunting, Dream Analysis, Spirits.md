@@ -875,7 +875,13 @@ Right.
 So, what about your church? You must have gone to them. You must have gone to your church.
 
 [00:48:53] Lawrence Notts:  
-Yeah, I did. That's the first place I went. I talked to my minister and asked if he had any experience with ghosts, and he said no. I said, well, how about studying up on it? Because I think I need. I've got one down here for sure, and I'm gonna need help to get it out of there. I thought maybe a simple exorcism would, you know, would do the job. I had no idea how much problem I was gonna have. I thought maybe a preacher came and prayed over the house and prayed through the house and what have you, and ordered it out of there. it would stay out, but that was to no avail.
+Yeah, I did. That's the first place I went. I talked to my minister and asked if he had any experience with ghosts, and he said no. I said, well, how about studying up on it? Because I think I need. I've got one down here for sure, and I'm gonna need help to get it out of there. I thought maybe a simple exorcism would, you know, would do the job. I had no idea how much problem I was gonna have. I thought maybe a preacher came and prayed over the house and prayed through the house and what have you, and-
+
+[00:49:29] Art Bell:  
+Right.
+
+[00:49:29] Lawrence Notts:  
+Ordered it out of there, it would stay out, but that was to no avail.
 
 [00:49:33] Art Bell:  
 Have they? Have these entities spoken to you?

@@ -239,10 +239,28 @@ Don't believe the news. I I, you know, I'm taking the news that comes from that 
 Right, and see that's why I don't read the American news. You know, I mean, I'm on Hindustan, Pakistan, Pravda, the English language version of Pravda. Isn't it interesting? They can tell the truth more often than the Washington Times.
 
 [00:20:08] Art Bell:  
-Oh, don't get me started. Even even the BBC. Yep. that's that's where I get all my news. Good news.
+Oh, don't get me started.
+
+[00:20:09] Stephen Quayle:  
+Washington Post.
+
+[00:20:10] Art Bell:  
+Even even the BBC.
+
+[00:20:12] Stephen Quayle:  
+Yep.
+
+[00:20:12] Art Bell:  
+That's that's where I get all my news. Good news.
 
 [00:20:15] Stephen Quayle:  
-Yep. But what I'm saying is, I basically have divorced myself from an American perspective on the news because I don't care what we're saying. Our analysts look. We know the failure of our intelligence community. We know the failure of their analysts. We know the failure of everything else. And the bottom line is, is that you know I want to listen to the guy who says, hey, on such and such a date I'm going to do it, and on such and such a date he does it. I'll pay attention to it.
+Yep.
+
+[00:20:16] Art Bell:  
+Interesting.
+
+[00:20:16] Stephen Quayle:  
+But what I'm saying is, I basically have divorced myself from an American perspective on the news because I don't care what we're saying. Our analysts look. We know the failure of our intelligence community. We know the failure of their analysts. We know the failure of everything else. And the bottom line is, is that you know I want to listen to the guy who says, hey, on such and such a date I'm going to do it, and on such and such a date he does it. I'll pay attention to it.
 
 [00:20:38] Art Bell:  
 All right, Stephen, we're out of time. Hour is up. Listen, brother, thank you very, very much for the information.

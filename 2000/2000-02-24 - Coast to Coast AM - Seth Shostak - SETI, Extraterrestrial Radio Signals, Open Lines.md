@@ -2270,7 +2270,13 @@ Well, let me ask this. I mean, it's not my task here to ask the questions.
 No, you can ask whatever you want.
 
 [02:34:06] Seth Shostak:  
-All right, I'll put one to you. If this technology came from outer space. then why is it that only the Americans have it? I mean, wouldn't the aliens also be interested in the nightlife in Rio, for example? And maybe the Brazilians have it, or maybe the Iraqis have it, or maybe the Chinese have it. I can't imagine that they confine their attentions to us, although we like to think that. But it just doesn't make much sense to me. So, I would think that there would be, you know, lots of countries that would be having these sorts of experiences and profiting from them.
+All right, I'll put one to you. If this technology came from outer space,
+
+[02:34:13] Art Bell:  
+Uh-huh.
+
+[02:34:14] Seth Shostak:  
+Then why is it that only the Americans have it? I mean, wouldn't the aliens also be interested in the nightlife in Rio, for example? And maybe the Brazilians have it, or maybe the Iraqis have it, or maybe the Chinese have it. I can't imagine that they confine their attentions to us, although we like to think that. But it just doesn't make much sense to me. So, I would think that there would be, you know, lots of countries that would be having these sorts of experiences and profiting from them.
 
 [02:34:40] Art Bell:  
 Well, that's true. We're talking about movies a lot. Did you ever see a movie called "At Play in the Fields of God"?

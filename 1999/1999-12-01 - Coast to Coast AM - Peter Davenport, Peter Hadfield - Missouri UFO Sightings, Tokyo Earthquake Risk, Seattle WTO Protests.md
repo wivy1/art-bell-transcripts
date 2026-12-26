@@ -2199,7 +2199,25 @@ All right, WTO.
 I think I've been giving my feelings all night.
 
 [03:12:57] Caller 23:  
-Oh, I know. I mean, you know, essentially, that you know, that these people do not want us to have free trade in their markets. Now, I could name a few specific countries, but they want free trade in our markets. And of course, a lot of their industry is government supported. Of course, a lot of our industry has some protection, but taxes are something else. If you manufacture an item overseas and you bring it in this country, essentially there there's taxes paid on whatever. retail profit is made, but our society does not benefit from any of the manufacturing taxes anywhere along the line to that point. You know, there's a lot to say about this, but the idea that that a peaceable assembly-I mean, for redress agreements, which is guaranteed in the First Amendment-right? When they didn't, when the police did not go after the actual troublemakers, I was thinking, you know, if I had to orchestrate this whole thing to clear out the downtown area where you could run the WTO, boy, what what better thing to have a handful of goons down there to break windows and spray paint that sort of thing? And but anyway, that being as it is, I do hope the people of Seattle show up to protect our national sovereignty. I I think we
+Oh, I know. I mean, you know, essentially, that you know, that these people do not want us to have free trade in their markets. Now, I could name a few specific countries, but they want free trade in our markets. And of course, a lot of their industry is government supported. Of course, a lot of our industry has some protection, but taxes are something else. If you manufacture an item overseas and you bring it in this country.
+
+[03:13:27] Art Bell:  
+Mm-hmm.
+
+[03:13:28] Caller 23:  
+Essentially there there's taxes paid on whatever retail profit is made.
+
+[03:13:33] Art Bell:  
+Mm-hmm.
+
+[03:13:34] Caller 23:  
+But our society does not benefit from any of the manufacturing taxes anywhere along the line to that point. You know, there's a lot to say about this, but the idea that that a peaceable assembly-I mean, for redress agreements, which is guaranteed in the First Amendment.
+
+[03:13:52] Art Bell:  
+Right.
+
+[03:13:54] Caller 23:  
+When they didn't, when the police did not go after the actual troublemakers, I was thinking, you know, if I had to orchestrate this whole thing to clear out the downtown area where you could run the WTO, boy, what what better thing to have a handful of goons down there to break windows and spray paint that sort of thing? And but anyway, that being as it is, I do hope the people of Seattle show up to protect our national sovereignty. I I think we
 
 [03:14:20] Art Bell:  
 They're doing that. They definitely are doing that. Thank you, and very large numbers, and I commend them. And I lash out again verbally at the idiots in the media, who are intent on covering nothing but the trouble, you know the violence. It's such a disservice to the real problem, the real issues. It's a total disservice, and that's all you're seeing. And it's spread around on every single network. It's the same. And so now all of you in Seattle who know what's really going on. Now you know what our media does. Welcome to the club. And unless you've had personal experience with media coverage of something around you or something very personal to you or something you personally are involved in, you have no idea how incredibly twisted the media is. And it's not the fault of all the media. Most of the media is simply lazy, and they take what they're given. You know, the handout press release, the thing that comes sailing off the wire service, the network-fed report. That's what they take, and that's what they know. And so they're just kind of lazy. But at a higher level, there's an agenda at work here that's pretty damn scary, and so the people in Seattle know now what the media can do. Welcome to the club, Steven Seagal. Tomorrow night. For tonight, that's it, folks. I'm Art Bell from the High Desert. Night night.

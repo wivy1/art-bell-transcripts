@@ -932,7 +932,13 @@ Something radically changes because the crew on the second mission undergo an ex
 That's what I've been told as well. As a matter of fact, the movie will not be available for screening until the very last minute because the special effects are so heavy, and nobody's they say has ever seen anything like it.
 
 [01:38:31] Richard C. Hoagland:  
-Well, here's all right now. The special effects are designed to visually compel the viewer, the audience member sitting in the theater watching this thing and listening on Dolby sound, that what they're seeing, in fact, is actually real, and what they're going to be seeing as reality are a bizarre series of physical phenomenon that cannot happen within the purview of current physics, current space science, current understanding of how the universe or the Martian environment work. shoe, the major first shoe here is we have learned through our sources in Washington and in Hollywood, and then reaffirmed now by this major correspondent for a major newspaper that the place where the second mission lands to rescue the first is Cydonia.
+Well, here's all right now. The special effects are designed to visually compel the viewer, the audience member sitting in the theater watching this thing and listening on Dolby sound, that what they're seeing, in fact, is actually real, and what they're going to be seeing as reality are a bizarre series of physical phenomenon that cannot happen within the purview of current physics, current space science, current understanding of how the universe or the Martian environment work.
+
+[01:38:59] Art Bell:  
+Mm-hmm.
+
+[01:38:59] Richard C. Hoagland:  
+The first shoe, the major first shoe here is we have learned through our sources in Washington and in Hollywood, and then reaffirmed now by this major correspondent for a major newspaper that the place where the second mission lands to rescue the first is Cydonia.
 
 [01:39:18] Art Bell:  
 Well, you couldn't make a movie like that without going to the place where the face is.
@@ -1615,10 +1621,34 @@ In other words, if they sent their signal when it was ostensibly in view at the 
 It would explain why they got a positive tonight, and it would explain why they're freaked out and why this guy barely called me because he frankly was afraid that he would he would be you know outed that I would talk about him on the air. I had to spend a half an hour assuring him that my days at Cronkite and on I have learned how to keep sources confidential and private, and no one would ever find out how we got this information.
 
 [02:22:45] Art Bell:  
-Okay, so the information from him consists of the fact that they did earlier this afternoon. This afternoon, get a positive signal, another signal, yep on UHF, another weak signal of the same type, yep,
+Okay, so...
 
-[02:23:00] Richard C. Hoagland:  
-And that it appeared to be muffled like it was from underground. Now this guy is not a technical guy.
+[02:22:45] Richard C. Hoagland:  
+Or even from which coast.
+
+[02:22:47] Art Bell:  
+The information from him consists of the fact that they did earlier today...
+
+[02:22:52] Richard C. Hoagland:  
+This afternoon.
+
+[02:22:53] Art Bell:  
+This afternoon, receive...
+
+[02:22:54] Richard C. Hoagland:  
+Get a positive signal.
+
+[02:22:55] Art Bell:  
+Another signal?
+
+[02:22:55] Richard C. Hoagland:  
+Yep. On UHF.
+
+[02:22:56] Art Bell:  
+Another weak signal of the same type?
+
+[02:22:59] Richard C. Hoagland:  
+Yep. And that it appeared to be muffled like it was from underground. Now this guy is not a technical guy.
 
 [02:23:06] Art Bell:  
 Well, RF, now, see I've got a problem that RF signals you would not be able to if that thing was in the ground a little bit. yep. And there was some RF getting out enough so they could hear it here on Earth. You would not hear Richard a muffled sound. In other words, you would hear a weak sound. There would be nothing about that sound that would tell you, yeah, I've got 2 inches of dirt above.

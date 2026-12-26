@@ -2234,7 +2234,13 @@ Right, and what happened was, I kind of, not that I lost faith, but I was raised
 Right.
 
 [02:51:42] Caller 22:  
-So I kind of just asked for help, and as soon as I did that, I was back in that dream state in the room. It flew out of me, out the door. I kind of imagined. I kind of willed the door to turn into a steel door with bolts around it. it, and you know, and then I woke up and I was like sweating. I was terrified.
+So I kind of just asked for help, and as soon as I did that, I was back in that dream state in the room. It flew out of me, out the door. I kind of imagined. I kind of willed the door to turn into a steel door with bolts around it.
+
+[02:51:55] Art Bell:  
+That's good.
+
+[02:51:55] Caller 22:  
+And you know, and then I woke up and I was like sweating. I was terrified.
 
 [02:51:59] Art Bell:  
 Yep. And so I take it since that time, you probably haven't really endeavored to call for this again, have you?

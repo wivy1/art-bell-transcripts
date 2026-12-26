@@ -259,10 +259,10 @@ Yeah, yeah. I've really heard that's a rough that's a rough road. Kidney stones 
 Well, I can't complain about the work. Pretty good patient. I think he's already passed a couple of them, and this one they're going to give it another month to see if it will come on its own.
 
 [00:24:23] Art Bell:  
-Another month.
+Another month! Another-
 
 [00:24:26] Holly Deyo:  
-Another. said they would prefer that it did it naturally.
+Yeah, they said they would prefer that it did it naturally.
 
 [00:24:30] Art Bell:  
 Uh huh. So sometime in the next 30 days, they expect him to expel a boulder. Well, sorry to laugh, Stan. Listen, over here, we have been experiencing godforsaken weather. It is almost biblical in proportions. We had F5 tornadoes raging across Oklahoma, Kansas, most recently Nashville, other parts of the U.S. It's been horrible.

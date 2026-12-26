@@ -899,7 +899,7 @@ Right.
 Really serious.
 
 [00:56:46] John A. Nolan:  
-And what you've got to do is decide, what am I going to do about that? If I were to be doing something about it, I would not reduce my. to a cell phone or to a landline phone.
+And what you've got to do is decide, what am I going to do about that? If I were to be doing something about it, I would not reduce my conversations to a cell phone or to a landline phone. I would not-
 
 [00:57:05] Art Bell:  
 How about this? Kilo, kilo, kilo. I'm mad as hell and I'm not going to take it anymore. Yep, Bing, Art Bell, wing, wing,

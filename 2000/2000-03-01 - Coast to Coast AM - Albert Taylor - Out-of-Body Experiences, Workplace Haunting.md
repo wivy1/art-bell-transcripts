@@ -431,10 +431,10 @@ Well, hey, listen, do what your gut tells you to do, man. All right. All right. 
 Hello, Art Bell. This is Towasi calling from Eugene, Oregon.
 
 [00:35:37] Art Bell:  
-Towasi.
+Towasi, huh? All right.
 
-[00:35:38] Caller 2 (Towasi):  
-All right. Yeah, I'm calling. actually, about the fellow who just called.
+[00:35:39] Caller 2 (Towasi):  
+Yeah, I'm calling, actually, about the fellow who just called.
 
 [00:35:42] Art Bell:  
 Okay.
@@ -1012,10 +1012,16 @@ It would probably vaporize whatever it touched.
 Vaporize.
 
 [01:06:20] Albert Taylor:  
-Yeah, more more than likely, there would be very little left, if anything.
+Yeah, more more than likely, there would be very little left, if anything at all.
 
 [01:06:24] Art Bell:  
-You're saying that our government, that many years ago, could vaporize, say, a person. from a geosynchronous satellite.
+You're saying that our government, that many years ago, could vaporize, say, a person from...
+
+[01:06:31] Albert Taylor:  
+We...
+
+[01:06:31] Art Bell:  
+From a geosynchronous satellite?
 
 [01:06:34] Albert Taylor:  
 I'll tell you what. I'll do even better than that, Art, because I know you like to post stuff on your web. I'm going to dig through some of the paperwork I have, and I even have a drawing of one of these units.
@@ -1105,7 +1111,13 @@ Then there's something else that I should ask you about. Maybe you want to ventu
 Mm-hmm.
 
 [01:09:32] Art Bell:  
-I mean, that people witness in the sky. I'm talking about people seeing things that are thought of as contrails, but seem to be more than contrails. seem to have something in them for some reason that we know not.
+I mean, that people witness in the sky. I'm talking about people seeing things that are thought of as contrails,
+
+[01:09:40] Albert Taylor:  
+Mm-hmm.
+
+[01:09:41] Art Bell:  
+But seem to be more than contrails, seem to have something in them for some reason that we know not.
 
 [01:09:48] Albert Taylor:  
 Mm-hmm.
@@ -2499,7 +2511,19 @@ And specifically, I'd like to ask Dr. Taylor. I'd like to get his take on this t
 I get that all the time.
 
 [02:35:35] Caller 7:  
-So I mean, it could very easily have been a dream, and it was very intense. It was more intense than most dreams. So, so basically, I'm in my room, lights are out, and listening to your show. I guess I'm drifting off to sleep because my next conscious thought is very exhilarating, drifting up and off to the right of my bed. Now I look back. towards my bed, and I'm seeing basically the room as I saw it when I went to sleep, dark, and this is pretty cool. I'm hearing the audio from your show, and ironically enough, it was about out-of-body experiences. So I don't know how much that influenced this, but yeah, I'm drifting off and up to the right of my bed, and I'm looking back, and it was very exhilarating.
+So I mean, it could very easily have been a dream, and it was very intense. It was more intense than most dreams. So, so basically, I'm in my room, lights are out, and listening to your show. I guess I'm drifting off to sleep because my next conscious thought is very exhilarating, drifting up and off to the right
+
+[02:35:54] Albert Taylor:  
+Mm-hmm.
+
+[02:35:54] Caller 7:  
+Of my bed.
+
+[02:35:55] Albert Taylor:  
+Mm-hmm.
+
+[02:35:56] Caller 7:  
+Now I look back towards my bed, and I'm seeing basically the room as I saw it when I went to sleep, dark, and this is pretty cool. I'm hearing the audio from your show, and ironically enough, it was about out-of-body experiences. So I don't know how much that influenced this, but yeah, I'm drifting off and up to the right of my bed, and I'm looking back, and it was very exhilarating.
 
 [02:36:20] Art Bell:  
 And could you see yourself?
@@ -2678,13 +2702,19 @@ Pretty good.
 [02:41:57] Caller 9:  
 It's been an interesting show as usual, Art.
 
-You guys have been touching on a lot of stuff that directly impacts my ever-changing worldview. Well, actually, in fact, the truth behind the entire paranormal field and the, you know, the truth behind the ET UFO phenomenon is also crucial to my worldview. But astral projection and the things that you're talking about tonight are kind of interesting to me because I've had several people close to me tell me about some things that I'm fairly skeptical of, and in particular, I've also talked to some remote viewers who ultimately didn't convince me. But you know, they said some really interesting things, but I still remain skeptical of the whole thing. but instead of getting to all that, and instead of like debating a lot of, I'm next. I come from a an ex-Protestant background, so I really I enjoyed your joke art about how do you know you don't you're not being bamboozled by an entity. But instead of getting into oh,
+You guys have been touching on a lot of stuff that directly impacts my ever-changing worldview. Well, actually, in fact, the truth behind the entire paranormal field and the, you know, the truth behind the ET UFO phenomenon is also crucial to my worldview. But astral projection and the things that you're talking about tonight are kind of interesting to me because I've had several people close to me tell me about some things that I'm fairly skeptical of, and in particular, I've also talked to some remote viewers who ultimately didn't convince me. But you know, they said some really interesting things, but I still remain skeptical of the whole thing.
+
+[02:42:43] Albert Taylor:  
+Mm-hmm.
+
+[02:42:45] Caller 9:  
+But instead of getting to all that, and instead of like debating a lot of, I'm next. I come from a an ex-Protestant background, so I really I enjoyed your joke art about how do you know you don't you're not being bamboozled by an entity. But instead of getting into all...
 
 [02:43:04] Art Bell:  
-I was not totally joking about that at all. I oh no,
+Oh, I was not totally joking about that at all. I mean...
 
 [02:43:07] Caller 9:  
-And I kind of laugh. You know, I was laughing along, but it was one of those half nervous, half serious kind of laughs. Yeah, it's like it's. I mean, when I, I mean, I describe it as like having lost my faith about three years ago. But
+Oh, no, and I kind of laugh. You know, I was laughing along, but it was one of those half nervous, half serious kind of laughs. Yeah, it's like it's. I mean, when I, I mean, I describe it as like having lost my faith about three years ago. But
 
 [02:43:22] Art Bell:  
 Well, Al's best shot was making me part of it, which sobered me up. Yeah,
@@ -2756,7 +2786,19 @@ Yes. Good morning, Art Bell and Albert Taylor. I've been wanting to tell my out-
 Tell it.
 
 [02:52:03] Caller 10:  
-Oh shoot. And one night, I was sitting with my sister, and we went to bed. We weren't drinking or anything. We were up late talking, and I went to bed and laid on my right side in the fetal position. When all of a sudden I got a lot of visions in my head of my whole life, nothing negative, just the happy things that happened in my life, almost like snapshots. Interesting. all of a sudden, I was above the bed, and I looked down and I saw my body. And I said, "Oh my God, I'm dead." And I was floating around the room, and I made the motion to bring the hands in front of my face, and there were no hands. I said, "My God, there's no hands." But I made that motion, and I said, "What a feeling this is!" I said, "This is such a fantastic feeling. I love it." I said, "I'm going to go visit my friends," and I was floating towards the window, wanting to leave, when all of a sudden I felt a massive tug on my body. I made the motion to turn around. I saw my body, and it was coming closer and closer. And I tried to fight it. I tried to get away because the feeling was so good, and my body got closer and closer and closer. I didn't go in through the head or anything. I just merged with my body, and my eyes opened, and I said, "What the heck was that?" And that was the last time I had it, and I've been trying to recreate that experience since then, and I have never been able to do it. But because of that experience, I do believe in life after death.
+Oh shoot. And one night, I was sitting with my sister, and we went to bed. We weren't drinking or anything. We were up late talking, and I went to bed and laid on my right side in the fetal position. When all of a sudden I got a lot of visions in my head of my whole life, nothing negative, just the happy things that happened in my life,
+
+[02:52:25] Albert Taylor:  
+Mm-hmm.
+
+[02:52:26] Caller 10:  
+Almost like snapshots.
+
+[02:52:27] Albert Taylor:  
+Interesting.
+
+[02:52:28] Caller 10:  
+And all of a sudden, I was above the bed, and I looked down and I saw my body. And I said, "Oh my God, I'm dead." And I was floating around the room, and I made the motion to bring the hands in front of my face, and there were no hands. I said, "My God, there's no hands." But I made that motion, and I said, "What a feeling this is!" I said, "This is such a fantastic feeling. I love it." I said, "I'm going to go visit my friends," and I was floating towards the window, wanting to leave, when all of a sudden I felt a massive tug on my body. I made the motion to turn around. I saw my body, and it was coming closer and closer. And I tried to fight it. I tried to get away because the feeling was so good, and my body got closer and closer and closer. I didn't go in through the head or anything. I just merged with my body, and my eyes opened, and I said, "What the heck was that?" And that was the last time I had it, and I've been trying to recreate that experience since then, and I have never been able to do it. But because of that experience, I do believe in life after death.
 
 [02:53:30] Albert Taylor:  
 There you go. That's awesome. Yeah, that was a great experience. The body has this automatic recall thing, so no matter how much you want to fight it, someone. I'm in the Grassy Knoll, Art. I was telling you, someone asked me how what's the longest that I've ever stayed out of body.
@@ -3496,13 +3538,13 @@ Oh well, sometimes they're not so beautiful.
 I understand.
 
 [03:29:31] Caller 19:  
-Sometimes they're not.
+Sometimes they're not. And you...
 
 [03:29:32] Art Bell:  
-And so here you go, Albert. Another one. See.
+Yeah, so here you go, Albert. Another one. See.
 
 [03:29:34] Albert Taylor:  
-Well, you know, you got to. gotta. I have to back up to this. I'm a researcher. I'm a scientist. When there's evidence, I look at the evidence. So far, I haven't seen any, and I'm open to evidence. I'm open to the other side. But I, after all these experiments that I've done, I have to go with what evidence I have, and I haven't seen the negative.
+Well, you know, you gotta... I have to back up to this. I'm a researcher. I'm a scientist. When there's evidence, I look at the evidence. So far, I haven't seen any, and I'm open to evidence. I'm open to the other side. But I, after all these experiments that I've done, I have to go with what evidence I have, and I haven't seen the negative.
 
 [03:29:54] Art Bell:  
 Except, except perhaps for the hooded figures, you saw once.

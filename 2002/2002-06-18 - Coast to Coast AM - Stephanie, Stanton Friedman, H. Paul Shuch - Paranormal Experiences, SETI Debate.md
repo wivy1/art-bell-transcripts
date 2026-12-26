@@ -973,7 +973,19 @@ Right. Absolutely. On the other hand, it's true. Stan is right. We have not been
 Stan would argue, it should be where you're spending your money because that's where the action is, Stan.
 
 [00:55:26] Stanton Friedman:  
-Yeah, I can't agree. That's clearly the case if one accepts the notion that there's a great concern, a desire to find extraterrestrial intelligence, one looks around and says, "Well, what can we do about it?" If we didn't have all the UFO evidence, sightings and landings, and multiple witness radar visual cases, a whole host of evidence. If we didn't have that, then you're stuck with. You better do something like SETI, or you're going to do nothing. But since we have all that evidence, I mean, the SETI people got very excited a couple years back when they had 37 signals that might be of interest out of several billion they picked up. None of them panned out. You look at the biggest UFO studies, and you got a much, much, much, much higher percentage-say, 20% of the cases in Blue Book Special Report 14-that that could not be identified after careful investigation. Right. So I'm saying let's look at that evidence. I'm not saying shut off all the radio telescopes. That would be absurd because two things. One, we can learn a lot about the universe. Radio telescopes do provide a window on the universe that gives us useful information of many different kinds, and I'm all for that. And secondly, who knows what more we'll find with radio telescopes? But I think the assumption that aliens are stuck at the level of radio signals, and now it's being expanded to you know optical laser kind of signals, is missing the point that we are a young civilization. that there are stars out there that are you know what five, seven billion years older than the sun, even in our local neighborhood.
+Yeah, I can't agree. That's clearly the case if one accepts the notion that there's a great concern, a desire to find extraterrestrial intelligence, one looks around and says, "Well, what can we do about it?" If we didn't have all the UFO evidence, sightings and landings, and multiple witness radar visual cases, a whole host of evidence. If we didn't have that, then you're stuck with. You better do something like SETI, or you're going to do nothing. But since we have all that evidence, I mean, the SETI people got very excited a couple years back when they had 37 signals that might be of interest out of several billion they picked up. None of them panned out. You look at the biggest UFO studies, and you got a much, much, much, much higher percentage-say, 20% of the cases in Blue Book Special Report 14-that that could not be identified after careful investigation.
+
+[00:56:21] Art Bell:  
+Right.
+
+[00:56:22] Stanton Friedman:  
+So I'm saying let's look at that evidence. I'm not saying shut off all the radio telescopes. That would be absurd because two things. One, we can learn a lot about the universe. Radio telescopes do provide a window on the universe that gives us useful information of many different kinds, and I'm all for that. And secondly, who knows what more we'll find with radio telescopes? But I think the assumption that aliens are stuck at the level of radio signals, and now it's being expanded to you know optical laser kind of signals, is missing the point that we are a young civilization,
+
+[00:57:00] Art Bell:  
+Uh-huh.
+
+[00:57:01] Stanton Friedman:  
+That there are stars out there that are you know what five, seven billion years older than the sun, even in our local neighborhood.
 
 [00:57:08] Art Bell:  
 Right.

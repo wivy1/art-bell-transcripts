@@ -1123,7 +1123,13 @@ That's incredible. That's incredible. That's right. I had forgotten entirely abo
 That's right. Now think about it. With all those cameras, I mean, isn't that an amazing thing? We could go back. I'm quite sure we can get some stock footage. Look at it. It would be really interesting to see right when he boom appears right there.
 
 [01:19:07] Art Bell:  
-You see it all. You've got a good point. If the cameras were on that part of the crowd, it would be very interesting to examine it frame by frame and see if suddenly in the crowd, past the lines where he should have been, and all the people protecting the president, he just suddenly sort of pops into a frame. a frame. Yeah, I wonder if anybody's actually gone back and studied that.
+You see it all. You've got a good point. If the cameras were on that part of the crowd, it would be very interesting to examine it frame by frame and see if suddenly in the crowd, past the lines where he should have been, and all the people protecting the president, he just suddenly sort of pops into a frame.
+
+[01:19:31] Caller 11 (Tom):  
+Yeah.
+
+[01:19:31] Art Bell:  
+I wonder if anybody's actually gone back and studied that.
 
 [01:19:34] Caller 11 (Tom):  
 That's really cool. Yeah, maybe somebody who has can call in and check it out. Another thing you were talking about is the mirrors and with crossing over, contacting people.
