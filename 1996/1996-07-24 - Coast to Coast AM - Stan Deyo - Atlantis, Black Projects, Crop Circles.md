@@ -128,13 +128,13 @@ Right.
 Would you pay more money to fly in an airplane if the security if you would you if the security was tighter, would you pay more money? And I sat down. I thought to myself, I just flew out to Los Angeles not long ago, and on a seven fifty seven, there's close to 300 people on the plane, and each of them, I would say on average, I paid a lot more than that because I bought my ticket at the last.
 
 [00:21:34] Art Bell:  
-Isn't that really almost a dumb question? I mean, what would the alternative be? No, no, actually, I'd rather have less security and pay less. I don't care if there's a bomb on my plane. I mean, you know, it's just just
+Isn't that really almost a dumb question? I mean, what would the alternative be? No, no, actually, I'd rather have less security and pay less. I don't care if there's a bomb on my plane. I mean-
 
-[00:21:45] Caller 2:  
-Like how much money do they need
+[00:21:44] Caller 2:  
+Well, you know, it's just like, how much money do they need to make?
 
 [00:21:46] Art Bell:  
-To make? Which person? Yeah, but which person is going to answer that way? Would you pay more so that a bomb wouldn't go off on your plane? Ooh, the
+Which person? Yeah, but which person is going to answer that way? Would you pay more so that a bomb wouldn't go off on your plane? Ooh, the
 
 [00:21:53] Caller 2:  
 Media people said, yeah, they would. It was
@@ -775,25 +775,40 @@ Stan, I've got a question about stationary aircraft and the patent at APTI., whe
 Where is this?
 
 [01:05:48] Caller 10:  
-APTI had a patent where they said they had an aircraft that was logged to stay in the air for more than 10,000 hours. I believe that's something like 400 Yeah, and I was wondering if you had any more information on this subject. Any more
+APTI had a patent where they said they had an aircraft that was logged to stay in the air for more than 10,000 hours. I believe that's something like 400 days.
+
+[01:06:00] Stan Deyo:  
+Yeah.
+
+[01:06:00] Caller 10:  
+And I was wondering if you had any more information on this subject. Any more advances?
 
 [01:06:06] Stan Deyo:  
-Advanced? As you are referring to it, I would ask you just to help me again. That the name of the place or the company, APTI, or can you spell that for me?
+Well, not as you are referring to it, I would ask you just to help me again. That the name of the place or the company, APTI, or can you spell that for me?
 
 [01:06:14] Caller 10:  
-APTI, ARCO Power Technologies Incorporated. All right. Was that?
+APTI, ARCO Power Technologies Incorporated.
+
+[01:06:19] Art Bell:  
+All right, was that-
 
 [01:06:19] Stan Deyo:  
-Ah, okay. All right. All right.
+Ah, okay. All right. All right. Yeah.
 
 [01:06:20] Art Bell:  
 I think I know what he's talking about now. Is that probably the solar powered thing? Maybe not.
 
 [01:06:27] Stan Deyo:  
-Could be. Could be. Staying in the air. I mean, you could if you can replenish your thermal contents there. You could put a hot air balloon in the air for that long. While I've got you on the phone, Portland. No,
+Could be. Could be. Staying in the air. I mean, you could if you can replenish your thermal contents there. You could put a hot air balloon in the air for that long. While I've got you on the phone, Portland-
 
-[01:06:42] Caller 10:  
-No, you don't. You don't have me on the phone anymore.
+[01:06:42] Art Bell:  
+No, no-
+
+[01:06:42] Stan Deyo:  
+Are you-
+
+[01:06:42] Art Bell:  
+No, you don't. You don't have him on the phone anymore.
 
 [01:06:44] Stan Deyo:  
 He's not on the phone. All right. Well, Art, where he's sitting about two or three hours ago, they had a 5.5 Richter in near the Juan de Fuca southern end.
@@ -3126,10 +3141,10 @@ Netanyahu, it is.
 Well, if you look at the way the buildings were carved out in Dhahran,
 
 [02:49:56] Art Bell:  
-Yes, in
+Yes.
 
 [02:49:56] Caller 46:  
-Oklahoma City,
+And in Oklahoma City,
 
 [02:49:57] Art Bell:  
 Yes,
@@ -3477,28 +3492,43 @@ The thing I wanted to point out is, you know, with all this weather changing stu
 Weird atmospheric conditions.
 
 [03:02:23] Caller 52 (D Man):  
-Yeah, like they can't find anything man-made. Well, let's say that, like a tornado, it just they do drop and they do touch, and it's not uncommon for more than
+Yeah, like they can't find anything man-made. Well, let's say that, like a tornado, it just they do drop and they do touch, and it's not uncommon for more than one.
 
 [03:02:41] Art Bell:  
-One. Well, okay, let's take the Stonehenge crop circle for an example. Okay, this occurred in a 15-minute period during daylight.
+Well, okay, let's take the Stonehenge crop circle for an example. Okay, this occurred in a 15-minute period during daylight.
+
+[03:02:52] Caller 52 (D Man):  
+Mm-hmm.
 
 [03:02:52] Art Bell:  
-All right, it is comprised of 151 circles. Now that would be some tornado.
+All right, it is comprised of 151 circles.
+
+[03:02:59] Caller 52 (D Man):  
+Mm.
+
+[03:02:59] Art Bell:  
+Now that would be some tornado.
 
 [03:03:02] Caller 52 (D Man):  
-Yes, or or several of them in one area because of the atmosphere. There could be up up in the up in the atmosphere a large wind tunnel, and they're just dropping. Oh,
+Yes, or or several of them in one area because of the atmosphere. There could be up up in the up in the atmosphere a large wind tunnel, and they're just dropping.
 
 [03:03:15] Art Bell:  
-Look! Your explanation is as good as anybody, sir.
+Oh, look, your explanation is as good as anybody, sir.
 
 [03:03:17] Caller 52 (D Man):  
 Yeah, I mean I don't. I'm just trying to think of it as a natural way of it happening. I'm not saying that little guys from outer space there is not out of the question, too.
 
 [03:03:30] Art Bell:  
-Yeah, I'm with you. I it could be any of the above. One thing, only thing I'm sure of: it's not Doug and Dave. Yeah, I guarantee you that.
+Yeah, I'm with you. I it could be any of the above. One thing, only thing I'm sure of: it's not Doug and Dave.
+
+[03:03:36] Caller 52 (D Man):  
+Yeah.
+
+[03:03:37] Art Bell:  
+I guarantee you that.
 
 [03:03:38] Caller 52 (D Man):  
-All right. Well, you have a nice evening. It was a pleasure talking to you, Mr.
+All right. Well, you have a nice evening. It was a pleasure talking to you, Mr. Bell.
 
 [03:03:41] Art Bell:  
 And you as well. What radio station do you listen to?

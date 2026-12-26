@@ -265,10 +265,10 @@ Okay.
 The question was, the UP article or what was it? Now I can't even find it. The question was whether the devil-whether you believe in the devil-and apparently, two-thirds of the American people said they do.
 
 [00:17:35] Caller 3 (Chris):  
-Well, the way I see it is-it
+Well, the way I see it is-
 
 [00:17:37] Art Bell:  
-Was Reuters.
+It was Reuters.
 
 [00:17:39] Caller 3 (Chris):  
 Reuters. The way I see it is by asking that people believe in the existence of the devil, they're really asking if people believe in the existence of God.
@@ -512,10 +512,10 @@ I was a little surprised to hear you yesterday with the guest, Doctor Snow.
 Oh yes, yes.
 
 [00:30:49] Caller 5:  
-Of how you kind of disagreed with him, I guess. I
+Of how you kind of disagreed with him, I guess, about-
 
 [00:30:52] Art Bell:  
-Did
+I did.
 
 [00:30:53] Caller 5:  
 This evil thing, but you know that that's really kind of inconsistent of how you've talked the whole long. Especially Gordon Michael Scallion, he also sees it as as a transition, as a
@@ -524,7 +524,7 @@ This evil thing, but you know that that's really kind of inconsistent of how you
 It is true,
 
 [00:31:06] Caller 5:  
-As a rising and vibration.
+As a rising in vibration.
 
 [00:31:08] Art Bell:  
 I know, but see, they use all these flowery words. Gordon does it. Other visionaries do it. Doctor Snow did it yesterday. Transition, change, all for the better. But when you look at the maps that these people produce, you will see that probably nigh onto about a half or more of the population will die. Now there are 260 million people in America alone.
@@ -1180,10 +1180,10 @@ Oh, I see. Well, the thing about the thing is, and Chet is a great great guy, Do
 How many happy people are there today? Let's get cut to the chase. How many people are happy? And if you ain't happy, why in the hell are you alive? Bottom line.
 
 [01:25:58] Art Bell:  
-Well, I'm relatively happy. I'm
+Well, I'm relatively happy.
 
 [01:26:02] Dorian Weisel:  
-Glad to hear it. But I happen to watch a lot of suffering around me, and it's not just because I don't live in a suffering place. But if you turn on the news, what you get is images of people living in hell.
+I'm glad to hear it. But I happen to watch a lot of suffering around me, and it's not just because I don't live in a suffering place. But if you turn on the news, what you get is images of people living in hell.
 
 [01:26:12] Art Bell:  
 Well, that's true.

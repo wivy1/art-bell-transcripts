@@ -714,22 +714,22 @@ Yeah. Well, you know, the man usually looks pretty good when he's on TV.
 Mm-hmm.
 
 [01:23:00] Caller 4 (Anne):  
-He looked awful. He looked devastated. He looked horrified. And I've been thinking about it ever since. And I'm speculating now. Could they have received some kind of threat afterwards. Could the White House have received a threat like this? Is what we can do to you if you don't do as we say?
+He looked awful. He looked devastated. He looked horrified. And I've been thinking about it ever since. And I'm speculating now. Could they have received some kind of threat afterwards. Could the White House have received a threat like, "This is what we can do to you if you don't do as we say"?
 
 [01:23:32] Art Bell:  
 Or maybe something like this could have been Air Force One.
 
 [01:23:35] Caller 4 (Anne):  
-Yes, because it's a seven forty-seven. Sure,
+Yes, because it's a seven forty-seven also.
 
 [01:23:39] Art Bell:  
-Sure, yes, sure. The answer is yes. They could have,
+Sure, sure, yes, sure. The answer is yes. They could have.
 
 [01:23:42] Caller 4 (Anne):  
-And they
+And they would-
 
 [01:23:42] Art Bell:  
-Wouldn't.
+Would- would- would-
 
 [01:23:43] Caller 4 (Anne):  
 They wouldn't want the American people to know this.
@@ -1413,13 +1413,19 @@ Yikes! Well, I take it that you're not in for late night, early morning, totally
 Well, no, because you know you can't really trust some of the human animals that are walking around either.
 
 [02:00:28] Art Bell:  
-Well, isn't that a shame? That's
+Well, isn't that a shame?
 
 [02:00:29] Caller 16:  
-Kind of sad, but it's true.
+That's kind of sad-
+
+[02:00:29] Art Bell:  
+True. Yeah.
+
+[02:00:30] Caller 16:  
+But it's true.
 
 [02:00:31] Art Bell:  
-It is true.
+It is true. Yeah.
 
 [02:00:31] Caller 16:  
 But no, no. I made it a habit. I used to be a great person for going out at night. I've made it a habit just to lock the door and stay in after dinner. But it's a little bit of a frightening story. Parents apparently are very worried about their small children.
@@ -1587,10 +1593,10 @@ Maybe Cross?
 Close. Kris Kristofferson.
 
 [02:12:58] Caller 19:  
-Okay,
+Okay. I remembered him.
 
 [02:12:59] Art Bell:  
-Yes, yes, and I there was something that always caught me about that and sent chills down my spine. I just I really love that song.
+Yes, yes, and I- there was something that always caught me about that and sent chills down my spine. I just I really love that song.
 
 [02:13:08] Caller 19:  
 Yeah, me me too. I can't remember the year, but I remember when I first heard it. That you know I'm not a real big country music fan, but
@@ -2558,28 +2564,40 @@ Just curious.
 All right. Well, I got to run, sir. Thanks for the call. East of the Rockies. He's doing well too. You're on the air.
 
 [02:55:06] Caller 30:  
-Hello, Mr. Bell. Hello. I've been listening to you very carefully for a long time. I picked out that you seem to favor a rather Nietzschean philosophy, survival of the fittest. I think that's the same thing that the
+Hello, Mr. Bell.
+
+[02:55:08] Art Bell:  
+Hello.
+
+[02:55:10] Caller 30:  
+I've been listening to you very carefully for a long time. I picked out that you seem to favor a rather Nietzschean philosophy, survival of the fittest. I think that's the same thing that the German-
 
 [02:55:23] Art Bell:  
-German. I wouldn't say that I favor that philosophy. I would that that philosophy is true. That it is a basic truth.
+I wouldn't say that I favor that philosophy. I would say that that philosophy is true. That it is a basic truth.
 
 [02:55:34] Caller 30:  
-You see people getting killed in gas chambers as those people were weak.
+You see people getting killed in gas chambers as those people were weak. I see those peo-
 
 [02:55:41] Art Bell:  
-No. Oh no, no, I don't. No,
+No. Well, no, no, I don't. No, I don't.
 
 [02:55:43] Caller 30:  
-I don't. You said
+You said that. You just said it a few minutes-
 
-[02:55:43] Art Bell:  
-That. You just. No, no, I said that the weak. Yeah, that's right. That the weak get stomped on. Look at Tiananmen Square. Look at. Oh, geez! Look anywhere you want. Look in Bosnia. Look in Bosnia. Okay. Look anywhere you want to look where people don't have the ability to protect themselves. The lesson is true again and again and again. Can you deny it?
+[02:55:44] Art Bell:  
+No, no, I said that the weak-
+
+[02:55:46] Caller 30:  
+Weak.
+
+[02:55:46] Art Bell:  
+Yeah, that's right. That the weak get stomped on. Look at Tiananmen Square. Look at. Oh, geez! Look anywhere you want. Look in Bosnia. Look in Bosnia. Okay. Look anywhere you want to look where people don't have the ability to protect themselves. The lesson is true again and again and again. Can you deny it?
 
 [02:56:03] Caller 30:  
 You say that that's.
 
 [02:56:04] Art Bell:  
-Man, man, stop before you go on. Can you deny that's a truth?
+Ma'am, ma'am, stop before you go on. Can you deny that's a truth?
 
 [02:56:09] Caller 30:  
 I'm saying that the philosophy of survival of the fittest is part of is the problem, and that that isn't strength to fight and kill people so that you survive.

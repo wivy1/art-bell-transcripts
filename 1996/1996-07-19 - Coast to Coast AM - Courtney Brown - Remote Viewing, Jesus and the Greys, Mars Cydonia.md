@@ -131,13 +131,22 @@ Okay. And what you're doing when you're remote viewing, is you're shifting your 
 All right.
 
 [00:20:26] Courtney Brown:  
-You're shifting your awareness away from the physical ocular image, away from the remembered images. I understand. On to this remote viewing.
+You're shifting your awareness away from the physical ocular image, away from the remembered images-
+
+[00:20:31] Art Bell:  
+I understand.
+
+[00:20:31] Courtney Brown:  
+On to this remote viewing-
 
 [00:20:33] Art Bell:  
-I understand, Doctor. We've got a pause right here. We're at the bottom of the hour. Stay right there, Doctor Courtney Brown is my guest, and we'll be right back.
+I understand, Doctor. We've got to pause right here. We're at the bottom of the hour.
 
-[00:20:59] Unknown Speaker 1:  
-Brown.
+[00:20:36] Courtney Brown:  
+Sure.
+
+[00:20:37] Art Bell:  
+Stay right there, Doctor Courtney Brown is my guest, and we'll be right back.
 
 [00:22:11] Art Bell:  
 My guest is Dr. Courtney Brown, Professor Brown from Emory University. He leads a team of remote viewers. You'd be well advised to listen closely, because maybe you too can take a cosmic voyage. And I suspect the answer to that is yes.
@@ -342,13 +351,31 @@ Yeah. Well, actually, the story that you just said is very interesting, and it l
 Yes.
 
 [00:53:23] Courtney Brown:  
-Or they would be going after the location of Muammar Gaddafi, or they would be trying to do some type of operational thing with regard to Desert Storm. And in the process of doing all of this stuff, some of the remote viewers, many of the remote viewers, most perhaps, and although I do not have, you know, I I myself was not in the unit. I was not in the military, so I don't. I didn't have personal contact with every one of them, but perhaps all of the remote viewers did notice things sort of over their subspace shoulder, over the remote viewing shoulder, exactly light beings, other things happening, things that were happening on the subspace side of life, and in fact, they were not capable of dealing with that information, so they dismissed it. The military,
+Or they would be going after the location of Muammar Gaddafi, or they would be trying to do some type of operational thing with regard to Desert Storm. And in the process of doing all of this stuff, some of the remote viewers, many of the remote viewers, most perhaps, and although I do not have, you know, I I myself was not in the unit. I was not in the military, so I don't. I didn't have personal contact with every one of them, but perhaps all of the remote viewers did notice things sort of over their subspace shoulder, over the remote viewing shoulder, exactly light beings, other things happening, things that were happening on the subspace side of life, and in fact, they were not capable of dealing with that information, so they dismissed it. They put it off.
 
 [00:54:16] Art Bell:  
-The military didn't want them to deal with that. They didn't
+The military, the military didn't want them to deal with that information.
 
 [00:54:19] Courtney Brown:  
-Want them. They didn't know how to deal with it. It didn't fit into the normal par remote viewing itself didn't fit into the normal accepted paradigms, and certainly the stuff that they were getting didn't fit into the normal accepted paradigms. And one of the things that has happened with scientific remote viewing is that we have changed at the Farsight Institute. We have changed some of the procedures of most of the language, making it more easily teach, make it simpler, but on the same sense, we've expanded the procedures, and we've expanded the types of information that we get. So we explicitly, in our sessions, now have places for and recording. We explicitly have procedures for recording the things that were dismissed by the early remote viewers. All of the subspace activity, for example, we have explicit places for that information to be recorded. We don't dismiss it anymore. I might say, just as a vignette on that interesting topic that you raised, is that there was a. I don't really want to talk about personalities, but there's one personality I will mention. There was a brilliant general, two-star major general Alberts Doppelbain, who was in charge of the whole area under which the remote viewing unit was assigned in Inskom, and the problem with General Stubblebine from a job perspective was that he was doing his job perhaps a little bit too well and meaning meaning one I have been pardon me meaning one well in the sense that he ran into a lot of problems within the military when his remote viewing team started to come up with data results and he, as the good general, started to report it and some of the data dealt with some of this information that was being discarded, some of it being not used, no place for it, not within the right paradigms, and some of the military higher ups looked at General Stubblebine with not not complete favor, and he ran into some professional problems, really due to no fault of himself. The information he was carrying was a little bit too different for a lot of those people, and so you know, within any institution, there are types of information that are accepted within that institution. That is not just the military, but any institution. And some of the remote viewing data absolutely stretched the military's levels to its very edge.
+They didn't want them. They didn't know how to deal with it. It didn't fit into the normal par- remote viewing itself didn't fit into the normal accepted paradigms, and certainly the stuff that they were getting didn't fit into the normal accepted paradigms. And one of the things that has happened with scientific remote viewing is that we have changed at the Farsight Institute. We have changed some of the procedures of most of the language, making it more easily teach, make it simpler, but on the same sense, we've expanded the procedures, and we've expanded the types of information that we get. So we explicitly, in our sessions, now have places for and recording. We explicitly have procedures for recording the things that were dismissed by the early remote viewers. All of the subspace activity, for example, we have explicit places for that information to be recorded. We don't dismiss it anymore. I might say, just as a vignette on that interesting topic that you raised, is that there was a. I don't really want to talk about personalities, but there's one personality I will mention. There was a brilliant general, two-star Major General Albert Stubblebine, who was in charge of the whole area under which the remote viewing unit was assigned-
+
+[00:55:36] Art Bell:  
+Okay.
+
+[00:55:36] Courtney Brown:  
+In INSCOM, and the problem with General Stubblebine from a job perspective was that he was doing his job perhaps a little bit too well, and-
+
+[00:55:50] Art Bell:  
+Meaning- meaning what?
+
+[00:55:50] Courtney Brown:  
+I have been present. I have been- pardon me?
+
+[00:55:52] Art Bell:  
+Meaning what?
+
+[00:55:53] Courtney Brown:  
+Well, in the sense that he ran into a lot of problems within the military when his remote viewing team started to come up with data results and he, as the good general, started to report it and some of the data dealt with some of this information that was being discarded, some of it being not used, no place for it, not within the right paradigms, and some of the military higher ups looked at General Stubblebine with not not complete favor, and he ran into some professional problems, really due to no fault of himself. The information he was carrying was a little bit too different for a lot of those people, and so you know, within any institution, there are types of information that are accepted within that institution. That is not just the military, but any institution. And some of the remote viewing data absolutely stretched the military's levels to its very edge.
 
 [00:56:51] Art Bell:  
 I mean, if you were trying to figure out where Saddam Hussein was, and you had a team concentrating on that, and somebody came and talked to you about Adam and
@@ -398,7 +425,7 @@ You don't.
 [01:02:57] Courtney Brown:  
 No, because then the viewer's mind, the conscious mind, is going to be all activated, and everything in memory is going to start flooding out, and they'll start saying, "Oh, I remember what this is," and so it'll be more difficult for the remote viewer. So, what we want to do is to give them the identification of the target without telling them what the target is. So, what we use is two four-digit random numbers.
 
-[01:03:20] Unknown Speaker 2:  
+[01:03:20] Art Bell:  
 Wow.
 
 [01:03:21] Courtney Brown:  
@@ -476,7 +503,7 @@ Gotcha.
 [01:10:05] Courtney Brown:  
 Now we don't tell the remote viewer that this is what the target is. What we do is we say, well, let's go to the computer program or to a table of random numbers and get two four digit random numbers. Why two four digit? Well, it goes back to the old military days. It's a tradition where they thought coordinates were needed, geographical coordinates, latitude and longitude. Okay. So that's a leftover from those days, and we have two two four digit random numbers, but they're totally random. They mean nothing to the conscious mind, and on a piece of paper, right next to whatever the target may be, say say you know Nagasaki destruction event.
 
-[01:10:39] Unknown Speaker 3:  
+[01:10:39] Art Bell:  
 Right.
 
 [01:10:39] Courtney Brown:  
@@ -507,16 +534,22 @@ Right now, now, now, let us get to the scientific repeatability aspect of it. Ca
 That's exactly what we do. Except we don't do it with two. At the Farsight Institute, we typically do it with eight students at a time, all separated so they can't see each other working. They're all separated physically with barriers. But the point is, we teach them the procedures, and then we give a target, and then all eight work on the target in silence, right? In silence, all separated, they can't see each other, right? And then at the end of the session, When we say put your pens down, put your pens down, we then collect everybody's session up, and at one at a time, we put them on the table, and everybody looks at everybody else's session. You can often hear pin drops when they look, and they say, "You know, you can always discard your own work." They say, "You can say, 'Ah, I must have done that by chance. How could I have done that?'" But when you see eight other people in the same room coming up with the same information,
 
 [01:13:54] Art Bell:  
-All right, it's
+How- all right.
 
 [01:13:55] Courtney Brown:  
-Just awe inspiring.
+It's just awe inspiring.
 
 [01:13:56] Art Bell:  
 Give me the numbers with regard to your research so far. What percentage of accuracy can you repeatedly demonstrate?
 
 [01:14:06] Courtney Brown:  
-Well, it varies as you get better at it. So when you first start it, but I should say this: to start with, we have not had a single person in our institute of 32 that have come through that have not been able to learn it and not been able to do it. Every single one has been able to do it. Can do it. We know how to work this now. We've got all the bugs worked out of this. Secondly, information at the end of training is as good as the military people ever were. But the requirement is that the people at the end of training have a professional monitor, someone to remind them of which procedure comes next, to make sure that no mistakes are made. After the initial week intensive training that we give, we have another course called Farsight Seer, which is the professionalization course, where even that limitation is removed because they become monitors themselves. They become they become experts. They become professionals, and then we even have a teacher training course, and we're actively teaching. We're actively developing a large group of teachers. So the point is that a professional, someone who's gone through the introductory course as well as the professionalization course, those people, and if they do everything that we suggest, especially you know don't do anything and don't do any anything wrong, we do not have a single unexplained missing of a target in the sense that as long as nothing was physically done wrong, like like a blunder as might be done in say the introductory parts of training. As long as there's no physical blunder, no gross mistake in the execution of the procedures, which is very rare among professionals. We don't have a single case of anyone completely missing a target. We know how this thing works.
+Well, it varies as you get better at it.
+
+[01:14:09] Art Bell:  
+Sure, of course.
+
+[01:14:09] Courtney Brown:  
+So when you first start it, but I should say this: to start with, we have not had a single person in our institute of 32 that have come through that have not been able to learn it and not been able to do it. Every single one has been able to do it. Can do it. We know how to work this now. We've got all the bugs worked out of this. Secondly, information at the end of training is as good as the military people ever were. But the requirement is that the people at the end of training have a professional monitor, someone to remind them of which procedure comes next, to make sure that no mistakes are made. After the initial week intensive training that we give, we have another course called Farsight Seer, which is the professionalization course, where even that limitation is removed because they become monitors themselves. They become they become experts. They become professionals, and then we even have a teacher training course, and we're actively teaching. We're actively developing a large group of teachers. So the point is that a professional, someone who's gone through the introductory course as well as the professionalization course, those people, and if they do everything that we suggest, especially you know don't do anything and don't do any anything wrong, we do not have a single unexplained missing of a target in the sense that as long as nothing was physically done wrong, like like a blunder as might be done in say the introductory parts of training. As long as there's no physical blunder, no gross mistake in the execution of the procedures, which is very rare among professionals. We don't have a single case of anyone completely missing a target. We know how this thing works.
 
 [01:16:04] Art Bell:  
 So you're saying repeatedly,
@@ -534,10 +567,22 @@ Well, what we're saying is the following: Like when you ride a bicycle, you fall
 That's quite a claim.
 
 [01:16:59] Courtney Brown:  
-So it's you know we really understand it, and I must say that I am a scientist, and all science evolves. So that what we know now is an improvement over what was going on in the original military program, and what will go on in 10 years and in 20 years will be an improvement on what we do now. So science is constantly evolving. There is no original, perfect set of procedures that's good for the rest of time. Everything evolves, and that's why we look at this at the Farsight Institute as a real academic institute where research is going on and where we constantly innovate and do things. By the way, by the way, I should also mention that we have a medical course that we anticipate to offer in the beginning of 1997, and the procedures are being used very accurately and productively in hospital settings today. And you know, you never do it if somebody is broken a leg. If it's a broken leg, you just fix it. Diagnostics, but for very complicated diagnostics where you don't have the foggiest reason idea of what to do next, Doctors can use it and actually come up with very, very important information about what's wrong with
+So it's you know we really understand it, and I must say that I am a scientist, and all science evolves. So that what we know now is an improvement over what was going on in the original military program, and what will go on in 10 years and in 20 years will be an improvement on what we do now. So science is constantly evolving. There is no original, perfect set of procedures that's good for the rest of time. Everything evolves, and that's why we look at this at the Farsight Institute as a real academic institute where research is going on and where we constantly innovate and do things. By the way, by the way, I should also mention that we have a medical course that we anticipate to offer in the beginning of 1997, and the procedures are being used very accurately and productively in hospital settings today. And you know, you never do it if somebody is broken a leg. If it's a broken leg, you just fix it.
+
+[01:17:53] Art Bell:  
+Diagnostics?
+
+[01:17:53] Courtney Brown:  
+But- but for very complicated diagnostics where you don't have the foggiest reason idea of what to do next, Doctors can use it and actually come up with very, very important information about what's wrong with people.
 
 [01:18:06] Art Bell:  
-People. This is really remarkable. All right, let me take you in a sort of a side direction for just one moment. Having established what you can do scientifically, and I think you have established that, let me ask you about ethics a little bit. If I were not an ethical person, and I came to you, and I came, and I went through your course, and I went all the way through your course and became very good at what I do, could I not, with my talent, attain great power, great riches, great everything? In other words, use this ability for personal gain. Must I be ethical with it, or is the very process itself driven to an ethical boundary, or stays within an ethical boundary? You see what I'm trying to ask. Right.
+This is really remarkable. All right, let me take you in a sort of a side direction for just one moment. Having established what you can do scientifically, and I think you have established that, let me ask you about ethics a little bit. If I were not an ethical person, and I came to you, and I came, and I went through your course, and I went all the way through your course and became very good at what I do, could I not, with my talent, attain great power, great riches, great everything? In other words, use this ability for personal gain. Must I be ethical with it, or is the very process itself driven to an ethical boundary, or stays within an ethical boundary? You see what I'm trying to ask-
+
+[01:19:01] Courtney Brown:  
+Right.
+
+[01:19:02] Art Bell:  
+I'm sure.
 
 [01:19:02] Courtney Brown:  
 We we the point is that we truly live in a free will universe, and the remote viewing procedures are mechanical; they are not belief oriented. So anything is possible, including what you just suggested. With that said, however, I want to state that at the Farsight Institute, we take particular efforts, very great efforts, to explain remote viewing in the realm of larger growth unconsciousness. For example, we now know that it is literally the subspace component of all of us, the subspace side of us, of our composite nature. Two things put together, our soul that actually does the perception. And if you look back at it, what did the military use it for? Now this is not a criticism. This is just this was their business and they had to do it this way. But what did they do it for,
@@ -705,25 +750,37 @@ And when you start bringing in the remote viewing stuff, you start challenging b
 Can buy that.
 
 [01:36:45] Courtney Brown:  
-And so some of the generals have a difficult time with that. The second reason for it is that politically, remote viewing is not easy to do to accept on the political popularity reason. What what is the problem? Is that the American government?
+And so some of the generals have a difficult time with that. The second reason for it is that politically, remote viewing is not easy to do to accept on the political popularity reason. What- what is the problem is that the American government-
 
 [01:37:07] Art Bell:  
-In other words, getting money for
+In other words, getting money for-
 
 [01:37:08] Courtney Brown:  
-A scandal.
+Does not want a scandal.
 
 [01:37:09] Art Bell:  
-Getting money for you, okay. And
+Getting money for it, yeah, okay.
 
 [01:37:10] Courtney Brown:  
-They do not want a lot of people saying, "Oh, this is another way of throwing money down the drain." And the military is investing in psychics and it's
+And they do not want a lot of people saying, "Oh, this is another way of throwing money down the drain." And the military is investing in psychics and X, Y and Z.
 
 [01:37:20] Art Bell:  
-Blinding. Yes, yes,
+Yes. Yes, okay.
 
 [01:37:21] Courtney Brown:  
-Okay. And the government wants to avoid things like that because it takes too much time to explain it. You've been having me on for over two hours. Right. People are basically just now getting it right, but in the normal news, you've got a ten-second, thirty-second soundbite at most.
+And the government wants to avoid things like that because it takes too much time to explain it.
+
+[01:37:27] Art Bell:  
+All right.
+
+[01:37:27] Courtney Brown:  
+You've been having me on for over two hours.
+
+[01:37:29] Art Bell:  
+Right.
+
+[01:37:29] Courtney Brown:  
+People are basically just now getting it right, but in the normal news, you've got a ten-second, thirty-second soundbite at most.
 
 [01:37:35] Art Bell:  
 That's right,
@@ -894,15 +951,15 @@ My guest is a tenured professor at Emory University, Dr. Courtney Brown. The sub
 Back now to Dr. Brown. Doctor, continue, please.
 
 [01:48:58] Courtney Brown:  
-Well, you just asked me if it is possible for another remote viewer to perceive, you know, a different remote viewer doing something. A
+Well, you just asked me if it is possible for another remote viewer to perceive, you know, a different remote viewer doing something. A-
 
 [01:49:08] Art Bell:  
-Targeting, yes.
+A targeting, yes.
 
 [01:49:09] Courtney Brown:  
 A target. Now, there's two fascinating answers to this. The first is when the U.S. found out that there was a Soviet psychic espionage unit in existence as well during the Cold War. The U.S. team was given the target. Some members of it were given the target of literally remote viewing the Soviets. Now remember, the Soviet had a different set of procedures. They did not do training.
 
-[01:49:37] Unknown Speaker 3:  
+[01:49:37] Art Bell:  
 Right.
 
 [01:49:37] Courtney Brown:  
@@ -936,22 +993,34 @@ And Joe McMoneagle, who was one of the military remote viewers, again he was a n
 Something of you in effect remains there.
 
 [01:53:24] Courtney Brown:  
-It remains there for forever. Wow! In my book, I was given-I in my book, Cosmic Voyage-as a-as a what they call a calibration target, just to check on a-it's a verifiable target, just to check on your use of the procedures. I was given the target under totally blind conditions. Again, the Battle of Gettysburg, and you know, after doing the procedures, I did end up at the Battle of Gettysburg and describing it and even identifying it at the end of the session. This is the Battle of Gettysburg. It was a horrendous scene. It was very emotional because I just-I never saw so much, much, so much life ended.
+It remains there for forever. Wow! In my book, I was given-I in my book, Cosmic Voyage-as a-as a what they call a calibration target, just to check on a-it's a verifiable target, just to check on your use of the procedures. I was given the target under totally blind conditions. Again, the Battle of Gettysburg, and you know, after doing the procedures, I did end up at the Battle of Gettysburg and describing it and even identifying it at the end of the session. This is the Battle of Gettysburg. It was a horrendous scene. It was very emotional because I just-I never saw so much, much, so much life ended so quickly. But-
 
 [01:54:02] Art Bell:  
-Don't you come out of Don't you come out of them drained? I mean, how can you go through the Battle of Gettysburg,
+Don't you come out of- don't you come out of them drained? I mean, how can you go through the Battle of Gettysburg, seeing it-
 
 [01:54:08] Courtney Brown:  
-Seeing
+Well-
 
-[01:54:08] Art Bell:  
-It,
+[01:54:09] Art Bell:  
+Feeling it?
 
-[01:54:09] Courtney Brown:  
-Feeling it? That often does happen. Some of our remote viewers go through a couple sessions, three, four sessions a week, and a couple. Some of them go through one because one a week, depending on the nature of the session. If the target is the Eiffel Tower, there's not much draining there. But in that case, for example, in the Battle of Gettysburg, that was really quite an experience for me to see that many people kill themselves. And if some other remote viewer were to go to the Battle of Gettysburg and to poke around long enough, they'd eventually find me. Meaning, they'd see something. They call it. There's some subspace being hovering above the battle. I'm
+[01:54:10] Courtney Brown:  
+That often does happen. Some of our remote viewers go through a couple sessions, three, four sessions a week, and a couple. Some of them go through one because one a week, depending on the nature of the session. If the target is the Eiffel Tower, there's not much draining there. But in that case, for example, in the Battle of Gettysburg, that was really quite an experience for me to see that many people kill themselves. And if some other remote viewer were to go to the Battle of Gettysburg and to poke around long enough, they'd eventually find me. Meaning, they'd see something. They'd call it- there's some subspace being-
+
+[01:54:43] Art Bell:  
+Fascinating.
+
+[01:54:44] Courtney Brown:  
+Hovering above the battle.
 
 [01:54:45] Art Bell:  
-With you, Doctor. Listen to me for a second. While I ask this, doesn't this go back to our discussion of the nature of time?
+I'm with you, Doctor.
+
+[01:54:46] Courtney Brown:  
+So on.
+
+[01:54:46] Art Bell:  
+Listen to me for a second. While I ask this, doesn't this go back to our discussion of the nature of time?
 
 [01:54:53] Courtney Brown:  
 Well, this is a fascinating subject. We now know that time, in reality, does not exist. Let me explain.
@@ -1028,7 +1097,7 @@ All right. So all right. So now
 [02:02:11] Courtney Brown:  
 With regard to the changes that you're talking about,
 
-[02:02:14] Unknown Speaker 4:  
+[02:02:14] Art Bell:  
 Yes,
 
 [02:02:14] Courtney Brown:  
@@ -1102,9 +1171,6 @@ I'm up for it, and we should also get to the E.T.s. The book Cosmic Voyage is al
 
 [02:06:41] Art Bell:  
 Believe me, we will. And if you knew how much what you just said sounds like what Major Dames said. I guess you'd probably start digging.
-
-[02:07:35] Unknown Speaker 5:  
-Courtney
 
 [02:08:32] Art Bell:  
 I understand. Alright. ETs. You, you did make a serious professional project of Mars, didn't you.
@@ -1520,10 +1586,16 @@ Somehow, I'm not surprised. What you seem to suggest, though, is that geneticall
 No, no, no. Listen, listen, listen, listen.
 
 [03:07:35] Art Bell:  
-That seems
+That seems to suggest-
 
 [03:07:35] Courtney Brown:  
-To suggest nothing. Nothing ever stays constant. So when, so in that sense,
+Nothing. Nothing ever stays constant. So when-
+
+[03:07:39] Art Bell:  
+That's right.
+
+[03:07:39] Courtney Brown:  
+So in that sense,
 
 [03:07:41] Art Bell:  
 Yes.
@@ -1547,16 +1619,22 @@ And when you go to this planet and look at them, and do a mind probe and perceiv
 Good neighbors, you know.
 
 [03:11:17] Courtney Brown:  
-Now the other time, the second time that I almost lost it in a remote viewing session, and what that means is I almost had to just break off the session. The emotions, the emotions were so overwhelming. Is the emotions of the target were so overwhelming to me? Was when I remote viewed the Martian flotilla leaving Mars finally, when the day of exodus, like the like the Israelis, Israelites leaving Egypt, the day of exodus when they leave their prison planet and come here, that flotilla, it almost chokes me up when I just think about it. The emotions of those people, the euphoria of coming to the promised land, Earth, coming out of their imprisonment to the promised land. It's the emotions inside that flotilla when it comes in our not distant future, is just one of the most remarkable. states of emotional awareness that has ever been experienced by anybody. They
+Now the other time, the second time that I almost lost it in a remote viewing session, and what that means is I almost had to just break off the session. The emotions, the emotions were so overwhelming. Is the emotions of the target were so overwhelming to me? Was when I remote viewed the Martian flotilla leaving Mars finally, when the day of exodus, like the like the Israelis, Israelites leaving Egypt, the day of exodus when they leave their prison planet and come here, that flotilla, it almost chokes me up when I just think about it. The emotions of those people, the euphoria of coming to the promised land, Earth, coming out of their imprisonment to the promised land. It's the emotions inside that flotilla when it comes in our not distant future, is just one of the most remarkable states of emotional awareness that has ever been experienced by anybody.
 
 [03:12:18] Art Bell:  
-Are
+All right.
 
 [03:12:18] Courtney Brown:  
-Happy to come here,
+They are happy to come here. What's that?
 
 [03:12:19] Art Bell:  
-Doctor. We've got to take a couple of calls. All right, go ahead. I've got people waiting, so let's do it. First-time caller line, you're on the air with Professor Brown. Hello.
+Doctor, we've got to take a couple of calls.
+
+[03:12:21] Courtney Brown:  
+All right, go ahead.
+
+[03:12:22] Art Bell:  
+I've got people waiting, so let's do it. First-time caller line, you're on the air with Professor Brown. Hello.
 
 [03:12:28] Caller 1:  
 Good morning, Art. You absolutely outdone yourself this time. This is incredible, Doctor Brown. Good morning to you.

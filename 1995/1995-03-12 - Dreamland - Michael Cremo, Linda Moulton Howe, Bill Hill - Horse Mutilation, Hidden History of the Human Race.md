@@ -422,13 +422,13 @@ And I think this is very significant that all of these people, in different time
 Well, how could they have gotten it that wrong? I mean, Jesus viewed himself the Son of God.
 
 [00:36:46] Michael Cremo:  
-Oh, Son of God is that. That's
+Oh, Son of God is- that's- that's fine.
 
 [00:36:51] Art Bell:  
-Fine. That's fine.
+That's fine?
 
 [00:36:51] Michael Cremo:  
-Yes, I think he would. He would have said, "We're all sons of God." Of course, he's a very special one, being given so much power to teach about these things on this planet.
+Yeah, I think he would. He would have said, "We're all sons of God." Of course, he's a very special one, being given so much power to teach about these things on this planet.
 
 [00:37:11] Art Bell:  
 Well, I'm sure there's - there are a lot of people who would sort of take you on. I mean, an awful lot of what's in the Bible is very specific and would not at all jive with Michael Cremo, right?
@@ -1422,7 +1422,7 @@ Rockton, Illinois.
 Yes, Nick.
 
 [01:48:17] Caller 16 (Nick):  
-Well, Michael, I tend to disagree with you. I think it's obvious that evolution happened by itself. Look at dogs and cats and what's a hyena? You know what I'm saying? There's no animal. There's no plant. I would say that plants and animals evolved from one being that I would call God. And-
+Well, Michael, I tend to disagree with you. I think it's obvious that evolution happened by itself. Look at dogs and cats and what's a hyena? You know what I'm saying? There's no animal. There's no plant. I would say that plants and animals evolved from one being that I would call God. And Art-
 
 [01:48:41] Michael Cremo:  
 Well-
@@ -1437,16 +1437,16 @@ We might not have a disagreement if we see what the process is, if you're talkin
 Bible?
 
 [01:49:24] Michael Cremo:  
-In the- in, in the, the-
+In the- in, in the textbook-
 
-[01:49:25] Art Bell:  
-Bible?
+[01:49:25] Caller 16 (Nick):  
+The Bible?
 
 [01:49:26] Michael Cremo:  
-The Darwinian textbook.
+The Darwinian textbooks, or-
 
 [01:49:27] Art Bell:  
-Or- oh, Darwinian or the Bible. So it argues. It argues with both, and and I take it, caller, you're uncomfortable with that.
+Oh, Darwinian or the Bible. So it argues. It argues with both, and and I take it, caller, you're uncomfortable with that.
 
 [01:49:35] Caller 16 (Nick):  
 Well, I'm looking at The Sex Contract right now by Helen E. Fisher. Have you read that?

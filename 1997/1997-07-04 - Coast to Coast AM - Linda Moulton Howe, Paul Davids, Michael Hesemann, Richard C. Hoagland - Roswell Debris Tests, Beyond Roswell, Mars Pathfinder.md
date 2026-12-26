@@ -566,10 +566,10 @@ All right. If you take the alien autopsy film that you considered to be credible
 I hope soon. I mean, you forgot one major point, a major revelation which you will have on your own show in two days, and this is Colonel Corso.
 
 [01:12:18] Art Bell:  
-Colonel
+Colonel Corso.
 
 [01:12:18] Michael Hesemann:  
-Corso. And I met him tonight, and I spent half an hour with him doing a preliminary interview with him. I will interview him in detail tomorrow afternoon, and I was so highly impressed by the integrity of this very nice, very friendly old gentleman. And I read his book. I believe he is telling the truth, and he claims in the book that he got all the documentation about number one the eyelashes were removed from the being's eyes. You can see it on the alien autopsy footage. And but he did work and did get reports about the panels with the hand imprints.
+And I met him tonight, and I spent half an hour with him doing a preliminary interview with him. I will interview him in detail tomorrow afternoon, and I was so highly impressed by the integrity of this very nice, very friendly old gentleman. And I read his book. I believe he is telling the truth, and he claims in the book that he got all the documentation about number one the eyelashes were removed from the being's eyes. You can see it on the alien autopsy footage. And but he did work and did get reports about the panels with the hand imprints.
 
 [01:12:58] Art Bell:  
 Yes.
@@ -884,13 +884,13 @@ All right, including
 Something that has come in late tonight, which really gets my red flags going.
 
 [01:40:30] Art Bell:  
-All right, but we do
+All right, but Richard-
 
 [01:40:32] Richard C. Hoagland:  
-Not know about yet.
+Which you do not know about yet.
 
 [01:40:33] Art Bell:  
-With okay, with respect to what you've said so far, for the sake of argument, if NASA was going to fake it, why fake it perfect? In other words, put in little flaws that make it a more believable fake, and won't allow people like you to say it's too damn perfect. I don't believe it
+With- okay, with respect to what you've said so far, for the sake of argument, if NASA was going to fake it, why fake it perfect? In other words, put in little flaws that make it a more believable fake, and won't allow people like you to say it's too damn perfect. I don't believe it
 
 [01:40:52] Richard C. Hoagland:  
 Because they don't care. Because most people are not going to be like me. Most people are like you, and like part of me is watching this and just going with the experience. 99.99% of the people, particularly the network correspondents watching this, immersed in this, like John Zarrella,

@@ -954,13 +954,13 @@ You can deal with it.
 The fear is gone.
 
 [01:12:24] Art Bell:  
-You can suddenly deal with it. No, that suddenly
+You can suddenly deal with it. No, that-
 
 [01:12:26] Elaine Stevens:  
-Deal
+You can suddenly deal with it.
 
 [01:12:27] Art Bell:  
-With that does make sense.
+That does make sense.
 
 [01:12:28] Elaine Stevens:  
 Yeah.
