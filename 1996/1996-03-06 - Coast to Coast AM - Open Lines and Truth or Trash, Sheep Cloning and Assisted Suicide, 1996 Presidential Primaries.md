@@ -532,13 +532,13 @@ But why do you like it?
 Well, I like it because now, of course, they're coming out with 200 megahertz machines. The operating systems have changed, and there is just a tremendous pool of software available. I just like my machine.
 
 [00:50:53] Caller 8 (James):  
-Well, those 200 megahertz machines will choke on that 16-bit code in Windows ninety-five.
+Well, those 200 megahertz machines will choke on that 16-bit code in Windows 95.
 
 [00:50:58] Art Bell:  
 That's 32 bits. Oh well, everything's going to 32 bits.
 
 [00:51:01] Caller 8 (James):  
-Windows ninety-five. Anyway,
+Windows 95. Anyway,
 
 [00:51:02] Art Bell:  
 Look, I don't want to get into a nerd argument here on the air. You know, we'll get too deep and we'll lose a lot of people. Let's just suffice to say, enjoy your beta while you can still get movies to play in it, sir, and have a good night. That's going to bring a lot of nasty faxes to me. First-time caller line, you're on the air.

@@ -95,7 +95,7 @@ Hello.
 I'd like to say or ask you, have you switched into Windows 95? Are you still down on 3.1? You know, it's
 
 [00:27:43] Art Bell:  
-Funny you should ask. Earlier today, oh, I converted one computer to Windows ninety five, and it's my test. So I did that earlier today. It's funny you should ask about that.
+Funny you should ask. Earlier today, oh, I converted one computer to Windows 95, and it's my test. So I did that earlier today. It's funny you should ask about that.
 
 [00:28:03] Caller 4 (Martin):  
 Yeah, what I wanted to say is let us know how it goes because I'm with 3.1 right myself, and...

@@ -2477,7 +2477,7 @@ All right. In other words, guys, the question is: Can somebody get into your com
 No. Only. Only if you leave it on with the right software running and it's not protected. So basically, not really.
 
 [02:39:14] Caller 10:  
-Windows ninety five doesn't have this sort of software.
+Windows 95 doesn't have this sort of software.
 
 [02:39:16] Art Bell:  
 Well, a lot of people, for example, leave their computers on in the fax receive mode.

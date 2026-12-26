@@ -632,7 +632,7 @@ I'd tell him to subscribe to my newsletter immediately. But of course, you're se
 You'd resign?
 
 [01:04:07] Gary North:  
-Koskinen is the Y two K czar, and he's paid to go out and give mild mannered speeches. He has said publicly, and I've got this on my site. He has said, "I can't tell you really bad gloom and doom materials because it could create a panic." They know that you can't get a straight answer out of anybody in authority. The only national figure, well-known national figure, who's really been pushing on this is Tony Blair of England.
+Koskinen is the Y2K czar, and he's paid to go out and give mild mannered speeches. He has said publicly, and I've got this on my site. He has said, "I can't tell you really bad gloom and doom materials because it could create a panic." They know that you can't get a straight answer out of anybody in authority. The only national figure, well-known national figure, who's really been pushing on this is Tony Blair of England.
 
 [01:04:40] Art Bell:  
 Of England.

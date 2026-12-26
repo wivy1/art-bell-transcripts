@@ -190,7 +190,7 @@ That's right. Hello!
 The satanic feminist. You know, there's a lot of people say it. Well, they're all satanic.
 
 [00:25:59] Art Bell (recording):  
-Coast to coast AM with Art Bell. Anyone for a dentist? East of the Rockies, you're on the air.
+Coast to Coast AM with Art Bell. Anyone for a dentist? East of the Rockies, you're on the air.
 
 [00:26:04] Caller 4 (recording):  
 Hi, Art. I'd like to thank you for your show. It's kept me going. I do crown and bridge work. I own a crown and bridge dental laboratory.
@@ -1333,7 +1333,7 @@ No, no anchovies.
 I can't stand anchovies.
 
 [01:26:46] Unknown Speaker 5 (recording):  
-Coast to coast AM with Art Bell. Be sure to turn your radio off. Know who you're calling and know who you are.
+Coast to Coast AM with Art Bell. Be sure to turn your radio off. Know who you're calling and know who you are.
 
 [01:26:52] Art Bell (recording):  
 Are you sure you're canceling this order then? No pizza.
@@ -2428,7 +2428,7 @@ That's right. Hello!
 The satanic feminist. You know, there's a lot of people say, "Well, they're all satanic."
 
 [02:25:59] Art Bell (recording):  
-Coast to coast AM with Art Bell. Anyone for a dentist? East of the Rockies, you're on the air.
+Coast to Coast AM with Art Bell. Anyone for a dentist? East of the Rockies, you're on the air.
 
 [02:26:05] Caller 4 (recording):  
 Hi, Art. I'd like to thank you for your show. It's kept me going. I do crown and bridge work. I own a crown and bridge dental laboratory.
@@ -3343,7 +3343,7 @@ Mark. Mark, what I'd like you to do as we head into the break here is hang on th
 Sure.
 
 [03:22:39] Art Bell:  
-Okay, Mark, hold tight. All right, and that's exactly what we're going to do. Well, down to 10,000 feet below the surface, but at about a mile and a half, Mark and two others found what to me sounds very much like an alien craft. And so I think the next logical step, having heard what we all just did, is to get a number and get hold of one or both of the other parties and proceed. What do you think? Coast to coast, am with Art Bell, where the minds of millions meet.
+Okay, Mark, hold tight. All right, and that's exactly what we're going to do. Well, down to 10,000 feet below the surface, but at about a mile and a half, Mark and two others found what to me sounds very much like an alien craft. And so I think the next logical step, having heard what we all just did, is to get a number and get hold of one or both of the other parties and proceed. What do you think? Coast to Coast AM with Art Bell, where the minds of millions meet.
 
 [03:24:02] Unknown Speaker 9 (recording):  
 Do you ever consider taking one of your own spoons and putting it up in front of the webcam?
@@ -3358,7 +3358,7 @@ And then you, at a certain time, having everybody watching that moment, concentr
 I am now holding my spoon up to the webcam, and I want millions of you out there right now to concentrate on bending the spoon.
 
 [03:24:23] Art Bell (recording):  
-I want some action. Now that's really something. You know, it's not bent in on itself, but it's straightened a little bit. What the hell happened to this spoon? I'm telling you right now. I expected. That is not what I This is, I don't know. This is kind of freaky. Coast to coast AM with Art Bell. If it's important to you, it's important to him. You must really like enclosed spaces.
+I want some action. Now that's really something. You know, it's not bent in on itself, but it's straightened a little bit. What the hell happened to this spoon? I'm telling you right now. I expected. That is not what I This is, I don't know. This is kind of freaky. Coast to Coast AM with Art Bell. If it's important to you, it's important to him. You must really like enclosed spaces.
 
 [03:25:03] Caller 32 (recording):  
 Well, some. I was thinking if you could build your own coffin and get used to it.
@@ -3418,7 +3418,7 @@ Well, well, you'll find out. I guess it'll
 It'll last. Look, you know how they cook you for several hours, and I get used to it and like it.
 
 [03:25:56] Art Bell (recording):  
-Coast to coast AM with Art Bell. You never know who will drop by. And right now, I think he's in Atlantic City, New Jersey. And he's Willie Nelson. And Willie, welcome to the program.
+Coast to Coast AM with Art Bell. You never know who will drop by. And right now, I think he's in Atlantic City, New Jersey. And he's Willie Nelson. And Willie, welcome to the program.
 
 [03:26:07] Willie Nelson (recording):  
 Thanks, Art. How you doing?

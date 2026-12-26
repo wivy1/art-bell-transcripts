@@ -493,7 +493,7 @@ That's right.
 Hello. The satanic feminist. You know, there's a lot of people say, "Well, they're all satanic."
 
 [00:26:00] Unknown Speaker 1 (recording):  
-Coast to coast AM with Art Bell.
+Coast to Coast AM with Art Bell.
 
 [00:26:03] Unknown Speaker 1 (recording):  
 Anyone for a dentist?
@@ -1749,7 +1749,7 @@ Hold on, hold on, Dan. We're at the top of the hour. Well, there you are. Maybe 
 Now to reserve your copy of the April issue of the one and only After Dark newsletter. Don't miss out on important information about Planet X. Could it be the harbinger of massive Earth changes in 2003? Is the Earth hollow? Why did Admiral Byrd call for military backup at the North Pole? What is going on beneath the new Denver airport? It's all in the April issue of After Dark. Call now 1-888-727-5505 and you'll get 14 issues for the price of 12. That's 2 free, free. The number again 1-888-727-5505 or subscribe online at `artbell.com`. Just hit the yellow library link on the left menu. The secure server where you can order the one and only After Dark newsletter. Call right now, toll free 1-888-727-5505.
 
 [01:52:47] Unknown Speaker 4 (recording):  
-Coast to coast AM with Art Bell. If it's important to you, it's important to him.
+Coast to Coast AM with Art Bell. If it's important to you, it's important to him.
 
 [01:52:51] Art Bell (recording):  
 You must really like enclosed spaces.
@@ -3263,7 +3263,7 @@ Music therapy. Yeah. Sorry, Art. You're right. You got me.
 Yeah, I watched him use it himself for hours on end. It was everybody out. I'm going to go to work on myself, and he did. He went to work on himself. came out the other side somehow. All right, listen. When we get back, somebody is asking about suicide, so we'll ask.
 
 [03:25:00] Art Bell:  
-Coast to coast AM with Art Bell asks you, How secure are you?
+Coast to Coast AM with Art Bell asks you, How secure are you?
 
 [03:25:04] Caller 21:  
 I'm a security officer.

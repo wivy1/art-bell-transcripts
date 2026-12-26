@@ -2459,7 +2459,7 @@ Yes,
 Been looking at some of the things on his website that's back up. And one quick question: you do believe then that the U.S. is mentioned in the Bible and prophecy, and as I do, and you also do, you believe that the saving name Yeshua the Messiah and Yahweh-that that's the name that we need to call on for salvation in these end times.
 
 [02:28:42] Benjamin Baruch:  
-Well, Yeshua, which is the name salvation in Hebrew, the name of Jesus, being the Hebrew name, definitely I believe that Yeshua or Jesus Christ is the Messiah of Israel and the King of the universe, and He alone is the name whereby we may be saved. And I do want to make one comment about the website. Apparently, the website `thedayofthelordisathand.com` is not up. What's up is a mirrored site that people can get to by connecting or clicking on the link on the coast to coast AM.
+Well, Yeshua, which is the name salvation in Hebrew, the name of Jesus, being the Hebrew name, definitely I believe that Yeshua or Jesus Christ is the Messiah of Israel and the King of the universe, and He alone is the name whereby we may be saved. And I do want to make one comment about the website. Apparently, the website `thedayofthelordisathand.com` is not up. What's up is a mirrored site that people can get to by connecting or clicking on the link on the Coast to Coast AM.
 
 [02:29:21] Art Bell:  
 I told you, Benjamin, we killed it.

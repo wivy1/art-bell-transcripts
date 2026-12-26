@@ -565,7 +565,7 @@ Yes.
 That really is true.
 
 [00:27:40] Beverly Jaegers:  
-Absolutely. When you're doing a future thing like the Dow, you have to mentally tell yourself an exact time that you're looking for. In other words, it would be really wonderful to know what AT and T was doing a year ago, but you want to know what it's going to be next month.
+Absolutely. When you're doing a future thing like the Dow, you have to mentally tell yourself an exact time that you're looking for. In other words, it would be really wonderful to know what AT&T was doing a year ago, but you want to know what it's going to be next month.
 
 [00:28:02] Art Bell:  
 Well, with regard to the stock market, definitely the future would be the way. Oh, yeah.
@@ -2112,7 +2112,7 @@ That's not hard to answer.
 All right, Beverly. Any.
 
 [01:53:57] Beverly Jaegers:  
-What we've seen is that it's not going to be near as bad as some people are afraid of. When we were asked about what was Y two K, I said at the time I didn't see anything Armageddony at all. I think it's very intelligent to put away a certain amount of supplies. In fact, I believe the Mormon Church specifies this, don't they?
+What we've seen is that it's not going to be near as bad as some people are afraid of. When we were asked about what was Y2K, I said at the time I didn't see anything Armageddony at all. I think it's very intelligent to put away a certain amount of supplies. In fact, I believe the Mormon Church specifies this, don't they?
 
 [01:54:21] Art Bell:  
 Oh yes.

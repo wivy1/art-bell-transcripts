@@ -203,7 +203,7 @@ That's what they're supposed to be developing this system for, which they said t
 It WAS 1,000 times the normal background radiation levels involving cesium-137, huh?
 
 [00:14:00] Linda Moulton Howe:  
-That's right. The health people are saying it's not a health risk, but it WAS the highest level, in the 12 years since 1986's Chernobyl nuclear disaster. According to Heinz Cerbeck, the Deputy Head of the Swiss Radioactivity Surveillance Office, AND Reuters News Service has also reported that even earlier, in May, France's radiation laboratory said that it had found high levels of cesium-137 in the alpine mountains of Austria, France, Italy and Switzerland. France called for regular monitoring of water and food for possible contamination, as far back as May. So, SOMETHING happened two to three weeks ago. I hope, tomorrow, we'll talk with a radio-nuclide specialist about the search for the cause behind all of this. As soon as I have more answers, I'll report back on "Coast-to-Coast AM."
+That's right. The health people are saying it's not a health risk, but it WAS the highest level, in the 12 years since 1986's Chernobyl nuclear disaster. According to Heinz Cerbeck, the Deputy Head of the Swiss Radioactivity Surveillance Office, AND Reuters News Service has also reported that even earlier, in May, France's radiation laboratory said that it had found high levels of cesium-137 in the alpine mountains of Austria, France, Italy and Switzerland. France called for regular monitoring of water and food for possible contamination, as far back as May. So, SOMETHING happened two to three weeks ago. I hope, tomorrow, we'll talk with a radio-nuclide specialist about the search for the cause behind all of this. As soon as I have more answers, I'll report back on "Coast to Coast AM."
 
 [00:15:04] Art Bell:  
 Ok, Reuters said that a steel producer, a steel producer is somehow involved in this, some sort of accident at a steel production company in Spain. Now, that makes no sense whatsoever to me. They make steel, not dealing with atomic waste, specifically cesium-137. No way! Something is really rotten NEAR Denmark!
@@ -224,7 +224,7 @@ It's unbelievable! Linda, I want you to hold on for a moment through the break. 
 Yeah.
 
 [00:16:19] Art Bell:  
-Linda-Moulton Howe is my guest. What about the rest of you? As you listened to that interview, uh, you could have driven a couple of Mack trucks through the pauses with questions for that fellow. Oh, my! This is "Coast-to-Coast AM."
+Linda-Moulton Howe is my guest. What about the rest of you? As you listened to that interview, uh, you could have driven a couple of Mack trucks through the pauses with questions for that fellow. Oh, my! This is "Coast to Coast AM."
 
 [00:16:35] Ross Mitchell (recording):  
 To talk with Art Bell in the Kingdom of Nye, from east of the Rockies, dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may call Art on the Wildcard line at area code 702-727-1295. To reach Art from outside the U.S., first dial your access number to the U.S.A., then 800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.

@@ -2252,7 +2252,7 @@ The title of the article was "Mars Flag Unfurled in Space," and that was that wa
 Yeah, no, our this is very true. There is an official Mars flag for the first man Mars mission that was flown quietly with both end fair on the last shuttle mission to repair the Hubble.
 
 [02:54:27] Caller 5 (Dave):  
-Which they had to hurry up. Which they had to hurry up. First of all, we know what happened on the unfortunate Challenger incident, and these people, in the face of Y two K, in the face of extreme weather, somehow had to get that shuttle up there.
+Which they had to hurry up. Which they had to hurry up. First of all, we know what happened on the unfortunate Challenger incident, and these people, in the face of Y2K, in the face of extreme weather, somehow had to get that shuttle up there.
 
 [02:54:44] Richard C. Hoagland:  
 Whatever reason, to their own launch rules in terms of the last day. Remember how it was only supposed to be Saturday? They went to Sunday.

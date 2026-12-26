@@ -1772,7 +1772,7 @@ And *Atlantis to Tesla*, the second.
 The second book.
 
 [02:32:29] Art Bell:  
-And together, the very special coast to coast AM price is
+And together, the very special Coast to Coast AM price is
 
 [02:32:34] James McCanney:  
 Is $28.

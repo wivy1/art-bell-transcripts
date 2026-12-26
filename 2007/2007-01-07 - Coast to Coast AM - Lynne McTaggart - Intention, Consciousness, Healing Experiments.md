@@ -292,7 +292,7 @@ Yeah, I could do that.
 Yeah, because you know that that guy sounded pretty genuine. It'd be pretty hard to kind of put on something the way that he ended up doing that. So
 
 [00:24:34] Art Bell:  
-I know. All right, sure. I will consider doing an Area Fifty One Spill the Beans line. No problem. The problem is getting people who are willing to call up and do exactly that, spill beans. Believe me, if you work at Area 51, you virtually sign away your soul, and they're not kidding. So, getting somebody to call up who's worked at Area 51 and really tell what's going on is no small matter. Let's go to Robert in California. You have achieved the air. Hi, Robert.
+I know. All right, sure. I will consider doing an Area 51 Spill the Beans line. No problem. The problem is getting people who are willing to call up and do exactly that, spill beans. Believe me, if you work at Area 51, you virtually sign away your soul, and they're not kidding. So, getting somebody to call up who's worked at Area 51 and really tell what's going on is no small matter. Let's go to Robert in California. You have achieved the air. Hi, Robert.
 
 [00:25:08] Caller 4 (Robert):  
 How you doing, Art?

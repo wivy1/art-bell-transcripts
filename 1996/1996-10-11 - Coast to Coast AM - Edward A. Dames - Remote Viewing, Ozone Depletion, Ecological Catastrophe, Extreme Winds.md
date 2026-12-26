@@ -278,7 +278,7 @@ Of course. Well, it would be a very important kind of diagnostic tool & I would 
 It's a "combat-multiplier" to say the least.
 
 [01:59:25] Art Bell:  
-Ed Dames, hold on. It has only just begun. The REAL work tonight is going to be on the environment. But, you wanted to know about TWA Flight 800. It is explained. It has just been explained & IS explained with graphic detail on Ed's web page THRU mine: www.artbell.com. From the high desert, this is "Coast-to-Coast AM."
+Ed Dames, hold on. It has only just begun. The REAL work tonight is going to be on the environment. But, you wanted to know about TWA Flight 800. It is explained. It has just been explained & IS explained with graphic detail on Ed's web page THRU mine: www.artbell.com. From the high desert, this is "Coast to Coast AM."
 
 [03:00:00] Art Bell:  
 Here I am. My guest is Major Ed Dames, Psi-Tech's Ed Dames. Ed just related, over the last hour, or portion of the last half-hour, actually. He capsulated it the best he could for us, the work he has done on ETs & UFOs & crop circles & that whole phenomena. And, gave us a very, very detailed report on the work he has done over the last several years, some of which we're going to continue with in a moment, because I have one quick question. And then, we're going to talk about what's coming in the near-term for all of us. So, stay tuned.

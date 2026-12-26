@@ -1844,13 +1844,13 @@ You know, and well, anyway, you know, I bought it in 1995-
 Yes.
 
 [02:58:06] Caller 14 (Kevin):  
-And I'm running- well, you know, I went from three one to ninety five. Windows ninety five, I'm talking about, to Windows ninety eight.
+And I'm running- well, you know, I went from three one to ninety five. Windows 95, I'm talking about, to Windows 98.
 
 [02:58:15] Art Bell:  
 Really?
 
 [02:58:16] Caller 14 (Kevin):  
-Yeah. And I'm able to run Windows ninety eight.
+Yeah. And I'm able to run Windows 98.
 
 [02:58:18] Art Bell:  
 Are you really on a 486-66? That's amazing.

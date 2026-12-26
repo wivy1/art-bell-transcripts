@@ -502,7 +502,7 @@ A lot of people think Bill Gates is the antichrist.
 Yeah, and they showed that Bill Gates was, you know, they.
 
 [00:31:46] Art Bell:  
-There are entire websites devoted to the fact that Bill Gates is antichrist. Personally, I don't think he's that bad at all. I have a little anger with him about the first days of Windows ninety five and some of the bugs, but the antichrist, no.
+There are entire websites devoted to the fact that Bill Gates is antichrist. Personally, I don't think he's that bad at all. I have a little anger with him about the first days of Windows 95 and some of the bugs, but the antichrist, no.
 
 [00:31:59] Caller 7:  
 Well, the thing that I thought of is when I read that because I realized that they were making fun, saying that Bill Gates could be the antichrist.
