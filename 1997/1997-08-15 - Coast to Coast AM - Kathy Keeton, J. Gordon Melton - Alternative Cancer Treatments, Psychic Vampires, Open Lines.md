@@ -3067,7 +3067,7 @@ Well, let's get down to the nitty gritty. I follow what you're saying. Of course
 Exactly. Yeah.
 
 [02:30:37] Art Bell:  
-Now, if you were to learn that the taking of another's blood as sustenance, or as my last caller put it, feeding, would allow you to remain around for up to six hundred years or longer, would you do it? Be honest.
+Now, if you were to learn that the taking of another's blood as sustenance, or as my last caller put it, feeding, would allow you to remain around for up to 600 years or longer, would you do it? Be honest.
 
 [02:30:55] Caller 28:  
 Yeah, I would. As long as it wouldn't, I wouldn't kill. I don't think. I don't think. I mean, I don't. I wouldn't kill a person, but you know, if they would willingly.

@@ -50,7 +50,7 @@ When I started, I didn't know how it was going to finish, but over a three-year 
 You've jumped a question on me because I wanted to understand whether, in fact, from you, the Turner Diaries really was intended to be a real message carried in a somewhat entertaining form, and you have just confirmed that that is true. So it it really is it really is your message in that book.
 
 [00:10:07] William Pierce:  
-Well, yes, I had a very definite message in that book. The message, however, is not the details of the plot. That is, I am not trying to predict when I wrote that book in 1975 to 1978 the specifics of what would happen in the United States. But I was looking ahead in a very general sort of way as to how the trends that I could see at that time might be extrapolated to twenty years later. And one of the things I saw was the advent of serious terrorism in the United States, and that is one thing that appears to be beginning to happen.
+Well, yes, I had a very definite message in that book. The message, however, is not the details of the plot. That is, I am not trying to predict when I wrote that book in 1975 to 1978 the specifics of what would happen in the United States. But I was looking ahead in a very general sort of way as to how the trends that I could see at that time might be extrapolated to 20 years later. And one of the things I saw was the advent of serious terrorism in the United States, and that is one thing that appears to be beginning to happen.
 
 [00:10:54] Art Bell:  
 Oh, there's no question about it. Oklahoma City was proof of that, and

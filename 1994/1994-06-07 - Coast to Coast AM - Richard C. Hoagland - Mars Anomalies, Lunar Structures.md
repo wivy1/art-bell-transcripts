@@ -2921,7 +2921,7 @@ Some of the samples, I think, because of the weird chemistry, are samples of the
 Yes.
 
 [02:26:36] Richard C. Hoagland:  
-And they got the idea that the moon had to have been covered with a very high temperature refractory material at several thousand degrees, floating on top, simmering for a billion years or something.
+And they got the idea that the moon had to have been covered with a very high temperature refractory material at several thousand degrees, floating on top, simmering for 1 billion years or something.
 
 [02:26:51] Art Bell:  
 Yes.

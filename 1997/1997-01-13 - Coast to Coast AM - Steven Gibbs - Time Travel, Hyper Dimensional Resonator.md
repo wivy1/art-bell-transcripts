@@ -3919,7 +3919,7 @@ Oh yes, sir, I did.
 That answer- that actually answered the paradox, and I've always been unable to get past that.
 
 [03:04:43] Caller 36 (Mark):  
-Okay, well, let me pose this: in in our everyday present life, there are events that take place all the time, particularly the taking of life prematurely. Every day, you hear of a person eighteen years old, six years old, twelve years old, forty years old, whatever that was murdered.
+Okay, well, let me pose this: in in our everyday present life, there are events that take place all the time, particularly the taking of life prematurely. Every day, you hear of a person 18 years old, six years old, 12 years old, 40 years old, whatever that was murdered.
 
 [03:04:59] Art Bell:  
 Sure, some Russian. Well,

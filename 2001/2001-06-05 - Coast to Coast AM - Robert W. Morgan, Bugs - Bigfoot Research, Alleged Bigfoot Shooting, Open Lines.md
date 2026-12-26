@@ -3373,7 +3373,7 @@ I have no idea.
 Any guesses?
 
 [03:24:38] Robert W. Morgan:  
-I would say probably similar to ours, perhaps a bit less because of their size and the rigors of their life. I would anticipate that an old one would be fifty years old.
+I would say probably similar to ours, perhaps a bit less because of their size and the rigors of their life. I would anticipate that an old one would be 50 years old.
 
 [03:24:51] Art Bell:  
 Do they build dwellings? And if so, what sort?

@@ -2017,7 +2017,7 @@ Well, try to light a fire under you to get into it.
 Well, yeah, that did light a fire in you. All right. Listen, you know, I don't know fasting. How am I going to fast and go on the air?
 
 [03:05:24] Caller 22 (Ed):  
-No, I stocked when I did my first twenty-day water fast. I stocked groceries every single night, third shift, and that's.
+No, I stocked when I did my first 20-day water fast. I stocked groceries every single night, third shift, and that's.
 
 [03:05:31] Art Bell:  
 I'd start seeing visions here in my studio, you know.

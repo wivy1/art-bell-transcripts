@@ -2495,7 +2495,7 @@ Well, it looked exactly the same. So about, I made a date with her, and about si
 Right. Fast, fast courtship.
 
 [02:25:10] Caller 20:  
-Yeah. So it didn't last all that long, and we got divorced. And thirteen years later, I was working in Laughlin, Nevada. You know where that is?
+Yeah. So it didn't last all that long, and we got divorced. And 13 years later, I was working in Laughlin, Nevada. You know where that is?
 
 [02:25:19] Art Bell:  
 I'd sure do. Yes.

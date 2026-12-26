@@ -1324,7 +1324,7 @@ I, I actually, I spoke to Keyhoe twice.
 You did?
 
 [01:50:49] Kevin Randle:  
-Met him in person once and spoke to him on the telephone one time twenty years ago. when he had he his his career was in the decline. number of the people from ICAP are still around. Dick Hall, for example, the fund for UFO research is still out running around loose in Maryland or Virginia.
+Met him in person once and spoke to him on the telephone one time 20 years ago. when he had he his his career was in the decline. number of the people from ICAP are still around. Dick Hall, for example, the fund for UFO research is still out running around loose in Maryland or Virginia.
 
 [01:51:10] Art Bell:  
 Who would you pick to interview, since Major Keyhoe seems more or less unavailable?

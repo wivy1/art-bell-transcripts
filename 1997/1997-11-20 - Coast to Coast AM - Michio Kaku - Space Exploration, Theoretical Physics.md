@@ -107,7 +107,7 @@ Yes, there are several reasons for that. First of all, we've only probed the tin
 Ah, really?
 
 [00:18:12] Michio Kaku:  
-Our own galaxy is a hundred thousand light years across, as I said before, about a hundred thousand light years across, and we've only scanned rigorously out to about a hundred light years. I repeat, the galaxy is a hundred thousand light years across. It would take light a hundred thousand years to go from one end to the other, and we've only scanned rigorously to about a hundred light years from the planet Earth.
+Our own galaxy is a hundred thousand light years across, as I said before, about a hundred thousand light years across, and we've only scanned rigorously out to about a hundred light years. I repeat, the galaxy is a hundred thousand light years across. It would take light 100,000 years to go from one end to the other, and we've only scanned rigorously to about a hundred light years from the planet Earth.
 
 [00:18:38] Art Bell:  
 Not close.
@@ -1373,7 +1373,7 @@ If these sunspot cycles are related to that, they would occur much more frequent
 We do
 
 [02:36:59] Michio Kaku:  
-In the Yucatan that's 180 miles in diameter is the largest impact crater in a billion years, the biggest meteor to hit the Earth in the last billion years, and that crater alone would have been caused by an object sufficient to cause enormous storms and, of course, the blanketing of the sun's rays to create a darkening of the Earth, firestorms throughout most of North America. By the way, we even know the angle at which the comet or meteor hit the Yucatan. It came from the south because the debris went north over North America, and a lot of charred carbon is found in North America. So we think that the meteor came from the south, hit the Yucatan, and sprayed the Tyrannosaurus Rex with fire, basically. And so it was probably fire from the meteors that knocked out the T. Rex.
+In the Yucatan that's 180 miles in diameter is the largest impact crater in 1 billion years, the biggest meteor to hit the Earth in the last billion years, and that crater alone would have been caused by an object sufficient to cause enormous storms and, of course, the blanketing of the sun's rays to create a darkening of the Earth, firestorms throughout most of North America. By the way, we even know the angle at which the comet or meteor hit the Yucatan. It came from the south because the debris went north over North America, and a lot of charred carbon is found in North America. So we think that the meteor came from the south, hit the Yucatan, and sprayed the Tyrannosaurus Rex with fire, basically. And so it was probably fire from the meteors that knocked out the T. Rex.
 
 [02:37:54] Art Bell:  
 So you're quite satisfied that the K-T event accounts for the demise of our larger-

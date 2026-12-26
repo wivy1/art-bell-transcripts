@@ -1509,7 +1509,7 @@ I've been trying to put together some things long time before you had Sean Morto
 That's what he said.
 
 [01:43:03] Caller 11 (Sandy):  
-Only in cycles, supposed to be eleven-year cycles and twenty-two-year cycles.
+Only in cycles, supposed to be 11-year cycles and 22-year cycles.
 
 [01:43:08] Art Bell:  
 Well, this particular cycle, you know, the one we're in right now, cycle twenty-three, is a little bit unusual. We've had a double peak in this cycle. Normally, a cycle will peak and then there'll be a slow decline over several years, and that's the way it works. It's kind of like climbing a mountain, going down the other side. This time, though, it looks like there have been two mountains there, and we've had an unusual number of. We went through a storm of flares. That'd be a good way to put it.

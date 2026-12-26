@@ -332,7 +332,7 @@ We gave up on that show a year ago, but now we have to watch this one.
 All right, good.
 
 [00:25:32] Caller 1:  
-Say, if you get a chance, could you ask Mr. North about this thirty-second clip that we saw on Brokaw the other night about how the Pentagon somehow falsified some sort of records about the nuclear missiles being Y2K compliant?
+Say, if you get a chance, could you ask Mr. North about this 30-second clip that we saw on Brokaw the other night about how the Pentagon somehow falsified some sort of records about the nuclear missiles being Y2K compliant?
 
 [00:25:46] Art Bell:  
 Well, I didn't specifically hear that. What I heard was not. I didn't hear about the falsification. I'm not saying they didn't report that, but I heard that what had been reported from the Pentagon about Y2K readiness is a bunch of baloney.

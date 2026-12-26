@@ -85,7 +85,7 @@ We're just bartenders and making beds in hotels.
 Fries with that?
 
 [00:09:15] Gerald Celente:  
-Yeah. So what's going on is that you have all of these commodity-rich nations: Australia, Brazil, Russia, Venezuela, Colombia, Bolivia. Go around the world, look at commodity prices. Right now, the Bloomberg Commodity Index. Two weeks ago, it was at thirteen-year lows. Two weeks later, it's at 16-year lows. Commodities across the board are selling for what they were selling for in 1999.
+Yeah. So what's going on is that you have all of these commodity-rich nations: Australia, Brazil, Russia, Venezuela, Colombia, Bolivia. Go around the world, look at commodity prices. Right now, the Bloomberg Commodity Index. Two weeks ago, it was at 13-year lows. Two weeks later, it's at 16-year lows. Commodities across the board are selling for what they were selling for in 1999.
 
 [00:09:56] Art Bell:  
 Let's ask about oil. It's below 40. Where is oil going to go before it's over?

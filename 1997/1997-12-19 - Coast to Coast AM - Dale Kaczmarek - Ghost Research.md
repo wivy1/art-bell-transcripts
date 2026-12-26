@@ -32,7 +32,7 @@ Direct and hard evidence, and also trying to rule out, obviously, to begin with,
 And you've been doing this now for 30 years,
 
 [00:21:16] Dale Kaczmarek:  
-Close to thirty years. Yes.
+Close to 30 years. Yes.
 
 [00:21:17] Art Bell:  
 How come? Obvious question. In other words, it's an odd field. What takes somebody like you into a field like this?

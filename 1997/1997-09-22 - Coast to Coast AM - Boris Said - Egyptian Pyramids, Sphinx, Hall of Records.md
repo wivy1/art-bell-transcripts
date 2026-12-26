@@ -137,7 +137,7 @@ I believe that it was a scientific instrument. I believe that its sonic signific
 Do you want to really go out on a limb and perhaps speculate about ultimately what you think this altered state Might be, and I guess I'll just tell you where I'm driving. In other words, could the pyramids possibly, Boris, be some sort of stargate?
 
 [00:30:18] Boris Said:  
-Well, that's what I think they are. I mean, you said it, and so you said it first. I think it's very strange if you stop to think that if the pyramids were in fact built in 3500 BC, for the first thousand years of their existence, not a single mummy in Egypt, not a single mummy of a pharaoh was ever found in Egypt.
+Well, that's what I think they are. I mean, you said it, and so you said it first. I think it's very strange if you stop to think that if the pyramids were in fact built in 3500 BC, for the first 1,000 years of their existence, not a single mummy in Egypt, not a single mummy of a pharaoh was ever found in Egypt.
 
 [00:30:40] Art Bell:  
 By the way, do you believe they were built then?

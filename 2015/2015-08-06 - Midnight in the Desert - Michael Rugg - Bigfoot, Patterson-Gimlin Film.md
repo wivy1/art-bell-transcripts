@@ -499,7 +499,7 @@ Of course they die. It's biological. They die.
 Where are the bones?
 
 [00:45:37] Michael Rugg:  
-Ah, well, that's another interesting question. That's the one that people always bring up. And I have a pretty simple explanation for it. The bones are in the fossil record, and they are in universities and other collections around the world, and they are considered to be members of our family tree. They are described in various ways as Australopithecus, Homo erectus, Homo habilis, Homo ergaster, Homo idaltu, Homo heidelbergensis, Homo neanderthalensis. In other words, if one of those wild men from our past, you know, Lucy, the little one from Africa, that was four million years old, walking on two legs,
+Ah, well, that's another interesting question. That's the one that people always bring up. And I have a pretty simple explanation for it. The bones are in the fossil record, and they are in universities and other collections around the world, and they are considered to be members of our family tree. They are described in various ways as Australopithecus, Homo erectus, Homo habilis, Homo ergaster, Homo idaltu, Homo heidelbergensis, Homo neanderthalensis. In other words, if one of those wild men from our past, you know, Lucy, the little one from Africa, that was 4 million years old, walking on two legs,
 
 [00:46:17] Art Bell:  
 Yes, yes.

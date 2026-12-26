@@ -134,7 +134,7 @@ First of all, you need someone on the land who loves the land. That's important.
 I believe that.
 
 [00:10:36] Willie Nelson:  
-If you have someone there who feeds his family from the land, who drinks the water from the well, there's a good chance he will take better care of that soil than some big corporate conglomeration whose owners are somewhere in Spain on a boat or something. They could give a damn less about what's happening to that soil. Every civilization that's gone under in the past has gone under for the inability to feed its people, soil erosion. Now, the state of Iowa, the last hundred years, has lost 50% of its topsoil. So it doesn't take a you know a great mathematician to figure it all out.
+If you have someone there who feeds his family from the land, who drinks the water from the well, there's a good chance he will take better care of that soil than some big corporate conglomeration whose owners are somewhere in Spain on a boat or something. They could give a damn less about what's happening to that soil. Every civilization that's gone under in the past has gone under for the inability to feed its people, soil erosion. Now, the state of Iowa, the last 100 years, has lost 50% of its topsoil. So it doesn't take a you know a great mathematician to figure it all out.
 
 [00:11:18] Art Bell:  
 Ah, you know you're right about that, and I don't know how much you get a chance to hear, but there's some pretty horrible things going on in a lot of our waterways right now because of mass use of pesticides and other things that appeared to be activating organisms that are eventually not going to be real friendly to people at all.

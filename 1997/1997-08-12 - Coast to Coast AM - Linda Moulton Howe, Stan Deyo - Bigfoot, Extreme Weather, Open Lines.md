@@ -1301,7 +1301,7 @@ Hey, I got a couple things for you tonight. Earlier in the program, you had a gu
 Yeah, somebody sent me a fax here a little while ago, taking me apart for that.
 
 [01:39:44] Caller 14 (Fred):  
-You know, I'll tell you what. You know, when I was in college twenty years ago, I took a class, one of those senior Crip classes that you always get an A in. It's called Religions of Mankind. There are a multitude of religions in this world.
+You know, I'll tell you what. You know, when I was in college 20 years ago, I took a class, one of those senior Crip classes that you always get an A in. It's called Religions of Mankind. There are a multitude of religions in this world.
 
 [01:39:58] Art Bell:  
 In other words, there's no way to be wrong, so you always excel.

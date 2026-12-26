@@ -170,7 +170,7 @@ Ah, that's real pop psychology. I wouldn't put my dream there.
 I thought so. All right, you have-you certainly studied. You've been in the area of parapsychology, and that is of great intense interest to me as well. Can you make any definitive statements with regard to a person's ability to read minds, engage in telepathy, or even more interestingly, move or affect a physical object with their mind?
 
 [00:13:57] Charles T. Tart:  
-Well, when I try to give you know the 1-minute summary of a hundred years of research, I say there are five phenomena which are proven beyond any reasonable doubt now.
+Well, when I try to give you know the 1-minute summary of 100 years of research, I say there are five phenomena which are proven beyond any reasonable doubt now.
 
 [00:14:05] Art Bell:  
 Oh.

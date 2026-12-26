@@ -2888,7 +2888,7 @@ Why? Wait a minute. Hold it. Hold it. Hold it. Why would you call? Why would you
 [02:39:47] Caller 33 (Dave):  
 To let you know that the Word of God is active and it's happening, and the seals are mentioned in Revelation chapter 5, and within one of the seals that I tore open, it says, "After a long course history of misunderstanding and stagnant bog holes in religion, the truth of truths and the mystery of mysteries is revealed," and I found there's something about a hidden birth.
 
-I went through the light numerology of the scriptures, and just so happens it fits my birthday, which is three fifteen, 1959. I tore open the seals when I was thirty years old, and I've been considering it since 1989. It fits.
+I went through the light numerology of the scriptures, and just so happens it fits my birthday, which is three fifteen, 1959. I tore open the seals when I was 30 years old, and I've been considering it since 1989. It fits.
 
 [02:40:39] Art Bell:  
 All right, sir. I appreciate your call. I don't know how to react to that.

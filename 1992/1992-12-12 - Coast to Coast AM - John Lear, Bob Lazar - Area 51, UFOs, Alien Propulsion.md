@@ -1367,7 +1367,7 @@ Now, if you can artificially create a tremendous gravitational field, you can sl
 Wow. Is this not a? Isn't there a similar phenomenon associated theoretically with black holes or the edge, the event horizon of black holes, Bob?
 
 [02:04:05] Bob Lazar:  
-Just because that's you know a tremendous gravitational field, and in fact, at the very event horizon of a black hole, time doesn't increment at all. For instance, if you walked over to that area near the event horizon, or somehow was able to survive it, spent a second there, you could come back to Earth, and a billion years could have elapsed. You know, the time reference is completely changed. So the whole key is distorting gravity, creating a strong gravitational field, which, in fact, is how the crafts, these crafts they have at S-4, are powered, and
+Just because that's you know a tremendous gravitational field, and in fact, at the very event horizon of a black hole, time doesn't increment at all. For instance, if you walked over to that area near the event horizon, or somehow was able to survive it, spent a second there, you could come back to Earth, and 1 billion years could have elapsed. You know, the time reference is completely changed. So the whole key is distorting gravity, creating a strong gravitational field, which, in fact, is how the crafts, these crafts they have at S-4, are powered, and
 
 [02:04:43] Art Bell:  
 They bend or jump through bends in space or create bends in space. How would you explain that, Bob?

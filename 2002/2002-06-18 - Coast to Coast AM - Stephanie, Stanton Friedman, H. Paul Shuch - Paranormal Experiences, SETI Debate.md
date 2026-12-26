@@ -997,7 +997,7 @@ That's a northern hemisphere object.
 That's true.
 
 [00:57:56] Stanton Friedman:  
-There's one other point about this. These two stars are roughly a billion years older than the sun.
+There's one other point about this. These two stars are roughly 1 billion years older than the sun.
 
 [00:58:05] Art Bell:  
 A billion years.

@@ -1717,7 +1717,7 @@ Yes, my name is Leona, and I'm calling from Central Texas.
 Hi there.
 
 [02:13:25] Caller 10 (Leona):  
-The first time, obviously a little nervous. I would like to ask Dr. Greene what he thinks of the idea that one of the aspects of time is like a function of the ratio of time alive versus time alive, like left. Sort of like we're writing a Doppler effect. I've been pondering for a long time the phenomena that for a child, one day seems like a really long time, and for an infant, a thirty-day-old infant, one day would be one thirtieth of their life versus an elderly person. And I was wondering if if he had any thoughts on that. And I've really been wanting to find have somebody help me with the figuring out what that mathematical formula would be like.
+The first time, obviously a little nervous. I would like to ask Dr. Greene what he thinks of the idea that one of the aspects of time is like a function of the ratio of time alive versus time alive, like left. Sort of like we're writing a Doppler effect. I've been pondering for a long time the phenomena that for a child, one day seems like a really long time, and for an infant, a 30-day-old infant, one day would be one thirtieth of their life versus an elderly person. And I was wondering if if he had any thoughts on that. And I've really been wanting to find have somebody help me with the figuring out what that mathematical formula would be like.
 
 [02:14:17] Art Bell:  
 It is an interesting question. Certainly, she's right. To an infant, one thirtieth of its life, one day, is there anything there to toy with, well, doctor?

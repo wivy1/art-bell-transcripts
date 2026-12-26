@@ -292,13 +292,13 @@ No, no, no, no, no, no, no.
 I'm sorry. I should have just said no, and here's why.
 
 [00:58:54] Art Bell:  
-I thought that would be your answer, and again I would agree with you. We haven't gotten to the areas of disagreement. We'll get there. Here's another one. Same sort of class, Idaho. Now you know we've got a really big big problem with teen pregnancies in America. Over three hundred thousand a year, and of that number, the great majority, 90%, or better, end up on federal welfare of one sort or another. In Idaho recently, there was a young lady, 17-year-old child, I guess, and a sixteen-year-old. He got her pregnant. The authorities in Idaho charged this young lady with fornication. Both of them, I guess. She decided to fight it, and her position basically was, "You're out of your minds. If you want to prosecute me on, and they did on on a charge of fornication, then I want equal enforcement, and I want everybody, then minor alike, charged with fornication when they have sex outside of marriage, so this kind of law, I take it, would be another one that even though it sounds good, and it's well intended, is all wrong.
+I thought that would be your answer, and again I would agree with you. We haven't gotten to the areas of disagreement. We'll get there. Here's another one. Same sort of class, Idaho. Now you know we've got a really big big problem with teen pregnancies in America. Over three hundred thousand a year, and of that number, the great majority, 90%, or better, end up on federal welfare of one sort or another. In Idaho recently, there was a young lady, 17-year-old child, I guess, and a 16-year-old. He got her pregnant. The authorities in Idaho charged this young lady with fornication. Both of them, I guess. She decided to fight it, and her position basically was, "You're out of your minds. If you want to prosecute me on, and they did on on a charge of fornication, then I want equal enforcement, and I want everybody, then minor alike, charged with fornication when they have sex outside of marriage, so this kind of law, I take it, would be another one that even though it sounds good, and it's well intended, is all wrong.
 
 [01:00:11] Harry Browne:  
 Well, it's completely unenforceable. All you could do is pick off somebody here and there and try to make an example of them. But it's almost ludicrous. It amazes me to hear that such a law still exists in the United States. I imagine there are probably still a few states that have laws against adultery.
 
 [01:00:28] Art Bell:  
-This one's seventy five years old, Harry.
+This one's 75 years old, Harry.
 
 [01:00:30] Harry Browne:  
 Yeah. Well, every once in a while, a local sheriff drags up an old law that has never been enforced and suddenly enforces it. Maybe because it was his niece or somebody else who was involved. But of course, I'm running for a federal office, so I'm. primarily concerned this year about what the federal government does. But libertarians everywhere, of course, would reject such a law.

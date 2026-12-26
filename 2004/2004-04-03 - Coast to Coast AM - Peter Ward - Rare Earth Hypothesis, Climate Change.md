@@ -639,7 +639,7 @@ The scariest scenario is not so much America's climate changing because it will,
 Roughly as Labrador, I believe.
 
 [01:11:59] Peter Ward:  
-Yeah, and Europe is anomalously warm because of these thermohaline circulation patterns. These are these big ocean currents that keep Europe warm. If these currents are perturbed, Europe gets the temperature it should have, which is cold. And so, over a ten-year period, then you have 500 million Europeans who are no longer self-sufficient in food, and yet have an industrial civilization and an armament ability and armies sufficient to conquer areas that do make food. And that, I think, is the inevitable consequence of war, climate change.
+Yeah, and Europe is anomalously warm because of these thermohaline circulation patterns. These are these big ocean currents that keep Europe warm. If these currents are perturbed, Europe gets the temperature it should have, which is cold. And so, over a 10-year period, then you have 500 million Europeans who are no longer self-sufficient in food, and yet have an industrial civilization and an armament ability and armies sufficient to conquer areas that do make food. And that, I think, is the inevitable consequence of war, climate change.
 
 [01:12:33] Art Bell:  
 The inevitable consequence you're saying is war.

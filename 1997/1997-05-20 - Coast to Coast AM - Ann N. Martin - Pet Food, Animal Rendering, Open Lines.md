@@ -3328,7 +3328,7 @@ Yeah, I guess I'm gonna have to start.
 I appreciate your call, sir. Thank you. Good luck with all that all that food. Yeah, in a way, it's easier not to know, huh? Wildcard line, you're on the air. Hello.
 
 [03:17:48] Caller 39 (Bob):  
-Yeah, Art. Let me just throw Bob from Pocatello something quick up there. If people will take one cup of cracked wheat and four cups of water, and we raised three dogs over a period of fifteen years on this, and boil that up at night, and they'll have plenty of dog food, and like you say, they'll be eating grass. But nevertheless, it's nourishing for them. Also, obviously, Air Force gal, it's being considered for court martial. I think the public already has her convicted, but I think, as an officer, I think she does have a right to resign her commission before she goes to court martial, and that's my.
+Yeah, Art. Let me just throw Bob from Pocatello something quick up there. If people will take one cup of cracked wheat and four cups of water, and we raised three dogs over a period of 15 years on this, and boil that up at night, and they'll have plenty of dog food, and like you say, they'll be eating grass. But nevertheless, it's nourishing for them. Also, obviously, Air Force gal, it's being considered for court martial. I think the public already has her convicted, but I think, as an officer, I think she does have a right to resign her commission before she goes to court martial, and that's my.
 
 [03:18:26] Art Bell:  
 Well, she has a right to resign, but it is not mandatory that they give her an honorable discharge.

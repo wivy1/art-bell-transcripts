@@ -371,7 +371,7 @@ I did not write the manual. The manual was actually written by a colleague of mi
 Yeah, metaphorically, I mean. In other words, you developed the protocols. So
 
 [00:41:53] Edward A. Dames:  
-I took the protocols down from a six month training regime three weeks in PSI TECH. We taught this as a professional program to scientists and engineers in a ten-day, very intensive project. But I cut all the fat off the training program, the training regime, and modified it and finessed it.
+I took the protocols down from a six month training regime three weeks in PSI TECH. We taught this as a professional program to scientists and engineers in a 10-day, very intensive project. But I cut all the fat off the training program, the training regime, and modified it and finessed it.
 
 [00:42:22] Art Bell:  
 The military protocols that you came up with and that eventually were literally put into a manual. They are still the ones that you use virtually with very little modification, aren't they?

@@ -1982,7 +1982,7 @@ Yeah, that was interesting because you know it was just like a brief flash on CN
 Big story.
 
 [02:06:06] Caller 24:  
-Ten thousand years old and under 60 foot of water, and precise cuts like the steps of the temple and stuff like that. That was really interesting. I'm surprised you don't hear about it. So it's good to know that someone's looking after.
+10,000 years old and under 60 foot of water, and precise cuts like the steps of the temple and stuff like that. That was really interesting. I'm surprised you don't hear about it. So it's good to know that someone's looking after.
 
 [02:06:19] Art Bell:  
 No, it's real, and we'll get the story out here, believe me.

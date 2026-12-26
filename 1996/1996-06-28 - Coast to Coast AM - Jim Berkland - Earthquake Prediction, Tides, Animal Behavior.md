@@ -2884,7 +2884,7 @@ One
 Of these days, what's liable to happen there?
 
 [02:54:14] Jim Berkland:  
-Well, we know six hundred thousand years ago there was probably one of the largest eruptions that ever hit the Earth, and about a several thousand feet of Bishop Tuff flowed out, and ash was carried into the sky and left about 6 inches thick over Nebraska.
+Well, we know 600,000 years ago there was probably one of the largest eruptions that ever hit the Earth, and about a several thousand feet of Bishop Tuff flowed out, and ash was carried into the sky and left about 6 inches thick over Nebraska.
 
 [02:54:30] Art Bell:  
 Good Lord!

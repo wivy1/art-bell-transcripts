@@ -1262,7 +1262,7 @@ Toward the latter part of the '80s, it was already beginning.
 Good Lord! So we've gone from the first through the now into the beginning of the fifth.
 
 [01:40:46] Robert Ghost Wolf:  
-What's happening now is that the fourth and the fifth are sort of overlaying, because you've got the collapse of the atmosphere. This is causing all this harmful radiation to come in, and then you get into science. What is the harmful rays causing? How is it causing cells to mutate? How is it causing animal life to mutate? Why are the rivers lifeless? Why do I go to the woods now and ten years ago I would find 37 herbs. I go now if I find two growing, I'm lucky. Why is this occurring? Why are life forms disappearing from this earth? Why are there again new life forms appearing on the Earth? Now, whether chupacabra is real or whether chupacabra is a story, we can go back and forth on that.
+What's happening now is that the fourth and the fifth are sort of overlaying, because you've got the collapse of the atmosphere. This is causing all this harmful radiation to come in, and then you get into science. What is the harmful rays causing? How is it causing cells to mutate? How is it causing animal life to mutate? Why are the rivers lifeless? Why do I go to the woods now and 10 years ago I would find 37 herbs. I go now if I find two growing, I'm lucky. Why is this occurring? Why are life forms disappearing from this earth? Why are there again new life forms appearing on the Earth? Now, whether chupacabra is real or whether chupacabra is a story, we can go back and forth on that.
 
 [01:41:29] Art Bell:  
 Sure.

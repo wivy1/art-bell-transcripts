@@ -2046,7 +2046,7 @@ Hello, boy. This is exciting. I've been listening to you since '93, and I finall
 How about that? That's a long ride.
 
 [02:19:52] Caller 16:  
-Oh, great. Well, I wanted to know. Okay, I noticed lately children are hurting children a lot more. And my daughter was a victim of rape. My seven-year-old daughter against and a twelve-year-old perpetrator. Okay, is there a way of getting justice without having the threefold or the tenfold coming back on you?
+Oh, great. Well, I wanted to know. Okay, I noticed lately children are hurting children a lot more. And my daughter was a victim of rape. My seven-year-old daughter against and a 12-year-old perpetrator. Okay, is there a way of getting justice without having the threefold or the tenfold coming back on you?
 
 [02:20:20] Evelyn Paglini:  
 Well, the threefold and the tenfold would never come back on you when you have justification.

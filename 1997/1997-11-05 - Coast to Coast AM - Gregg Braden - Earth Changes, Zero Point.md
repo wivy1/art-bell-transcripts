@@ -474,7 +474,7 @@ Now there's another parameter that we haven't talked about yet. I'm going to men
 Sure.
 
 [00:37:26] Gregg Braden:  
-We call this the base pulse of the Earth, or the base resonance of the Earth, and basically what it is, the ancients called it the heartbeat. Again, they told us that the Earth had this pulse or this heartbeat. We didn't believe it until we discovered it with our own technology about a hundred years ago.
+We call this the base pulse of the Earth, or the base resonance of the Earth, and basically what it is, the ancients called it the heartbeat. Again, they told us that the Earth had this pulse or this heartbeat. We didn't believe it until we discovered it with our own technology about 100 years ago.
 
 [00:37:48] Art Bell:  
 Now, what do you mean by that? Do you mean a resonant frequency?

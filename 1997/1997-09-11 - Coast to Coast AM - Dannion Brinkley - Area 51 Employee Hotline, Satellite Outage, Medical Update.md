@@ -152,7 +152,7 @@ I'm listen to me. If you were lying right now, if you were trying to tell me tha
 You know, I talked to your cousin who took you to the hospital. He said you began that process. He said, as a matter of fact, Dannie hardly said two words to me all the way to the hospital. He started two-hour drive. He start yeah. He started to go into himself all at that point before even got to the doctor. Is that right?
 
 [00:18:18] Dannion Brinkley:  
-Yeah, but to see Art, I didn't know he told you that. But Art in the way that I've learned through twenty-two years of near-death experiences, and the way that I've learned and I've looked at the vision that I had, I never ever put it into the true context that they were everybody else was out there just like me, and that we're close together, and the people who listen to this radio show and the whole world together, we have a connection to each other that somewhere exists within the framework of our mental and physical dynamic, and it's the spiritual dynamic, and it's there because I go inside where I know where that spiritual place is. I built the center for why I have it down in you know why I built the center is why I write the books, why I work on it. That's why I did it.
+Yeah, but to see Art, I didn't know he told you that. But Art in the way that I've learned through 22 years of near-death experiences, and the way that I've learned and I've looked at the vision that I had, I never ever put it into the true context that they were everybody else was out there just like me, and that we're close together, and the people who listen to this radio show and the whole world together, we have a connection to each other that somewhere exists within the framework of our mental and physical dynamic, and it's the spiritual dynamic, and it's there because I go inside where I know where that spiritual place is. I built the center for why I have it down in you know why I built the center is why I write the books, why I work on it. That's why I did it.
 
 [00:19:03] Art Bell:  
 All right, I want to talk to you about the spiritual side. We're spiritual beings inside physical bodies. Dannion, hold on. We're at the bottom of the hour. Can you hold tight?
@@ -3857,7 +3857,7 @@ Well,
 I believe he was. I think you have a couple of callers tonight who were absolutely for real.
 
 [02:53:00] Art Bell:  
-I say, yeah, me too. I say it again. I've been broadcasting for 30 years, and in thirty years, I have never seen what happened happen. In 30 years, I never have had a call quite like the one that I had when this occurred.
+I say, yeah, me too. I say it again. I've been broadcasting for 30 years, and in 30 years, I have never seen what happened happen. In 30 years, I never have had a call quite like the one that I had when this occurred.
 
 [02:53:14] Caller 33:  
 Mm-hmm. Well, I remember Jimmy Joe Bob or whatever.

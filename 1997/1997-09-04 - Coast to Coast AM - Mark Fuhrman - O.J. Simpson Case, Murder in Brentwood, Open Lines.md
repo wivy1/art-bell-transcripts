@@ -755,7 +755,7 @@ Good question, though.
 It is, yeah. But the basic rules apply. It's a good shoot or it's a bad shoot, and the same rules apply. In what way do they not?
 
 [01:30:24] Mark Fuhrman:  
-Well, I'll give you a great example: a two-year policeman and an eighteen-year policeman. Who do you think has the most experience? Consents the most things? Has the ability to see a situation deteriorating very fast?
+Well, I'll give you a great example: a two-year policeman and an 18-year policeman. Who do you think has the most experience? Consents the most things? Has the ability to see a situation deteriorating very fast?
 
 [01:30:41] Art Bell:  
 Of course.

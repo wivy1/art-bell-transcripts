@@ -2488,7 +2488,7 @@ Well, yes and no. I mean, these are really kind of wild theories because the pro
 Right.
 
 [02:16:00] Richard C. Hoagland:  
-Because of the high temperatures and all of the associated melting of the surface that those rocks seem to imply. In our theory, what the astronauts actually brought home, either deliberately or inadvertently, and the geologists got a chance to analyze, are basically the high temperature remains and remnants of some of these dome cities. If you take computers and buildings and you know subways and you smash them together and expose them to, know, impacts for a billion years, it would look like rocks.
+Because of the high temperatures and all of the associated melting of the surface that those rocks seem to imply. In our theory, what the astronauts actually brought home, either deliberately or inadvertently, and the geologists got a chance to analyze, are basically the high temperature remains and remnants of some of these dome cities. If you take computers and buildings and you know subways and you smash them together and expose them to, know, impacts for 1 billion years, it would look like rocks.
 
 Remember, dust thou art, and unto dust thou shalt return. Yes. All of the things that we make our high tech civilization out of, originally came from the rocks. Rocks are made of high tech stuff. It just doesn't look like high tech stuff. It's ores and mineral compounds and elements and things like that.
 
@@ -3354,7 +3354,7 @@ All right, and of course all the guys at the Hanoi Hilton and all that, prisoner
 That's right.
 
 [02:58:33] Richard C. Hoagland:  
-Neil Armstrong. I swear to you, I firmly believe, based on this data, this evidence, this twelve-year investigation, Neil Armstrong, last year in the Oval Office or in the East Room, was telling the American people, "Don't believe us. We're all parrots. They're making us say this."
+Neil Armstrong. I swear to you, I firmly believe, based on this data, this evidence, this 12-year investigation, Neil Armstrong, last year in the Oval Office or in the East Room, was telling the American people, "Don't believe us. We're all parrots. They're making us say this."
 
 [02:58:47] Art Bell:  
 I really do agree with that, Richard. I really do.

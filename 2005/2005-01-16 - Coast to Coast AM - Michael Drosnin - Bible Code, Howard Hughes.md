@@ -1364,7 +1364,7 @@ And that poured out. That was like a goose that laid the golden eggs.
 So Howard had some gold eggs when he arrived.
 
 [02:04:37] Michael Drosnin:  
-Absolutely, he's orphaned at the age of 18. His father dies. His mother had died two years earlier, when he was sixteen. And at 18 years old, Howard is at once abandoned in the world, an orphan, and a multimillionaire. He always could do exactly what he wanted to, and one of the few people who were allowed in his presence during that last twenty-year period, one of six people, all of them Mormons, because Howard decided that only Mormons were pure enough, clean enough to come into his presence.
+Absolutely, he's orphaned at the age of 18. His father dies. His mother had died two years earlier, when he was sixteen. And at 18 years old, Howard is at once abandoned in the world, an orphan, and a multimillionaire. He always could do exactly what he wanted to, and one of the few people who were allowed in his presence during that last 20-year period, one of six people, all of them Mormons, because Howard decided that only Mormons were pure enough, clean enough to come into his presence.
 
 [02:05:17] Art Bell:  
 My God!

@@ -3179,7 +3179,7 @@ Well, but there were these two-legged human creatures that we can document reaso
 Yes, as well as the dinosaurs.
 
 [03:12:04] Hal Lindsey:  
-Well, I don't. I'm not one of those who thinks that the earth is six thousand years old, or that man is six thousand years old, but you know that that comes from taking the genealogies and thinking there were no gaps in them. There are probably some. You know, it just shows a general chain of people. It doesn't mean that that's every person that was in the chain.
+Well, I don't. I'm not one of those who thinks that the earth is 6,000 years old, or that man is 6,000 years old, but you know that that comes from taking the genealogies and thinking there were no gaps in them. There are probably some. You know, it just shows a general chain of people. It doesn't mean that that's every person that was in the chain.
 
 [03:12:32] Art Bell:  
 And of course, evolution is far from perfect. There are gaps in it into which people like Zecharia Sitchin leap.

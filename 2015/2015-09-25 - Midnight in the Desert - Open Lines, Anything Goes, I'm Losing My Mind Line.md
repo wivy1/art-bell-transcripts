@@ -2202,7 +2202,7 @@ I've never been terrified by any of my experiences.
 So you're telling me that for you this is the norm?
 
 [01:49:44] Caller 27 (John):  
-Not anymore. I haven't had an experience like that probably in 10 years. But for about a ten-year block, I'm 42, so probably from 20 to 30, yes, it was the norm.
+Not anymore. I haven't had an experience like that probably in 10 years. But for about a 10-year block, I'm 42, so probably from 20 to 30, yes, it was the norm.
 
 [01:49:57] Art Bell:  
 Okay. Well, I don't want it to get to be the norm for me. And at my age, it probably wouldn't matter anyway. But I definitely don't want to see it again.

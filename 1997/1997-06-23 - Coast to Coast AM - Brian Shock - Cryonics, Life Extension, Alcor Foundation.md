@@ -2366,7 +2366,7 @@ Good morning. This is Kate in Dallas.
 Hi, Kate.
 
 [03:01:00] Caller 25 (Kate):  
-And I think that it's really good that we have an option to use cryogenics-that that's something that's technologically, you know, possibly or possible at this point. I think that like a hundred years ago or even fifty years ago, to think that someone could put electrodes on a person who looks clinically dead's body and bring them back to life-you bet-was you know absolutely outrageous.
+And I think that it's really good that we have an option to use cryogenics-that that's something that's technologically, you know, possibly or possible at this point. I think that like 100 years ago or even 50 years ago, to think that someone could put electrodes on a person who looks clinically dead's body and bring them back to life-you bet-was you know absolutely outrageous.
 
 [03:01:26] Art Bell:  
 Right.

@@ -1192,7 +1192,7 @@ Thinking back, really nothing bad. Anything physical would have. I mean, I'm jus
 Well, that would get my attention, all right. Okay, onward. What have we got coming up here?
 
 [01:36:32] Brendan Cook:  
-All right, this one was we were conducting an investigation in a very old school. I think it's close to a hundred years old now.
+All right, this one was we were conducting an investigation in a very old school. I think it's close to 100 years old now.
 
 [01:36:40] Art Bell:  
 Uh huh.

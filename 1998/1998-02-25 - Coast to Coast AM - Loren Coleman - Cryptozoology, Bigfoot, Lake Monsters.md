@@ -1528,7 +1528,7 @@ And this is from Minnesota.
 Minnesota, okay.
 
 [01:41:38] Caller 14 (John):  
-And fifteen years ago, I seen a strange animal chase my cat up the tree, and it was just this black hideous thing. And a few years ago, I seen a picture, and it kind of looked like a Tasmanian devil. Huh. But what would it? But this thing looked like a half a crossbreed or something, and I didn't know what the heck, and I've never seen one before.
+And 15 years ago, I seen a strange animal chase my cat up the tree, and it was just this black hideous thing. And a few years ago, I seen a picture, and it kind of looked like a Tasmanian devil. Huh. But what would it? But this thing looked like a half a crossbreed or something, and I didn't know what the heck, and I've never seen one before.
 
 [01:42:06] Art Bell:  
 Is there anything that would be in that part of the country?

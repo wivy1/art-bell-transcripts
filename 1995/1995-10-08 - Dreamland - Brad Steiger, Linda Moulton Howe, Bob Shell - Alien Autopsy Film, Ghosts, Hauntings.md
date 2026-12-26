@@ -1159,7 +1159,7 @@ Your latest book is called The Awful Thing in the Attic. God, what a great title
 Yeah, some of the things we've been talking about tonight.
 
 [01:27:43] Art Bell:  
-And you have now. I let me tell you, and then we'll give out the number for your book. But in the book that I am just now coming out with, I have a picture, Brad, a stonemason down in Arizona, had done some work in about a hundred-year-old home down in Arizona, and he took a photograph. He was proud of his work, so when he was done, he took a photograph of the stonework. And I'm telling you, Brad, I've never seen anything like it in my life, and I've seen a lot of things portending to be ghosts.
+And you have now. I let me tell you, and then we'll give out the number for your book. But in the book that I am just now coming out with, I have a picture, Brad, a stonemason down in Arizona, had done some work in about a 100-year-old home down in Arizona, and he took a photograph. He was proud of his work, so when he was done, he took a photograph of the stonework. And I'm telling you, Brad, I've never seen anything like it in my life, and I've seen a lot of things portending to be ghosts.
 
 [01:28:15] Brad Steiger:  
 Right.

@@ -277,7 +277,7 @@ Let me ask this: If an individual were standing there, virtually in front of the
 [00:30:15] Stanley McDaniel:  
 It's a question that's often asked. It's hard to say until you're there. If the face happened to be made of some kind of stones that were placed together to form a sculpture, then of course that would be perfectly evident.
 
-If it was carved, say, in one huge piece by some means unknown and then weathered over a million years, then you'd have to talk about probabilities. I think because even though it may be severely weathered, there may be such detail in it, and in fact we already see detail that's quite remarkable, that there would be no way to conclude other than that it is artificial.
+If it was carved, say, in one huge piece by some means unknown and then weathered over 1 million years, then you'd have to talk about probabilities. I think because even though it may be severely weathered, there may be such detail in it, and in fact we already see detail that's quite remarkable, that there would be no way to conclude other than that it is artificial.
 
 [00:30:54] Art Bell:  
 Professor, what weather would there be on Mars?

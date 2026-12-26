@@ -1318,7 +1318,7 @@ Yes. Good morning. This is Eric in Niagara Falls, New York, and you're coming th
 Ah, good. I take it that you heard the slight disruption that we had there.
 
 [02:17:51] Caller 5 (Eric):  
-Ninety-second dropout overlaid by a Noory interview. Came in vocally and came on very well.
+90-second dropout overlaid by a Noory interview. Came in vocally and came on very well.
 
 [02:17:57] Caller 5 (Eric):  
 Happened twice during the interview.
