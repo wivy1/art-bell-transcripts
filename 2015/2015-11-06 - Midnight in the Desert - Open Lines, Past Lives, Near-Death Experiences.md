@@ -1215,7 +1215,7 @@ My mom and dad were born in the '20s. They were both in World War II. My dad, fr
 Right?
 
 [01:05:24] Caller 18 (David):  
-Back in 2006, my dad was in his 80s and he was suffering with severe dementia. It was really, really bad, and every once in a while he'd have some lucid moments. It was really tough to communicate with him, but every once in a while, for about five, ten minutes, he'd kind of come back and he'd know who he was and where he was and who you were.
+Back in 2006, my dad was in his 80s and he was suffering with severe dementia. It was really, really bad, and every once in a while he'd have some lucid moments. It was really tough to communicate with him, but every once in a while, for about 5, 10 minutes, he'd kind of come back and he'd know who he was and where he was and who you were.
 
 [01:05:43] Art Bell:  
 Sure.

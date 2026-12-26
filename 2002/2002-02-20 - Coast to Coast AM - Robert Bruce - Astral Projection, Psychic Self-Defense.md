@@ -971,7 +971,7 @@ And I was very dry, but I was not hallucinating. I know the difference. Anyway, 
 It was back, or trying to get back, or doing what?
 
 [01:31:37] Robert Bruce:  
-It was trying to get back at me. It was attacking me full force. I had quite a bit of physical injuries out of that. I got a couple of hernias, nearly bit my lip off, a couple of ruptured discs in my spine. Pretty nasty. I talk about it calmly now, but at the time, you can imagine it was pretty horrific. That lasted for probably fifteen, twenty seconds, and then it left me completely. Because the daylight in that, like it couldn't get back into me again. It was out, evicted, exorcised, broken away.
+It was trying to get back at me. It was attacking me full force. I had quite a bit of physical injuries out of that. I got a couple of hernias, nearly bit my lip off, a couple of ruptured discs in my spine. Pretty nasty. I talk about it calmly now, but at the time, you can imagine it was pretty horrific. That lasted for probably 15, 20 seconds, and then it left me completely. Because the daylight in that, like it couldn't get back into me again. It was out, evicted, exorcised, broken away.
 
 [01:32:10] Art Bell:  
 Where do you think it went?
@@ -1229,7 +1229,7 @@ I don't get as much email as you, but I get a hundred a day. And yeah, it's not 
 Really?
 
 [02:02:03] Robert Bruce:  
-Now, here the problem is: most people only have like a minute or two after they do a wake-induced OBE into the real time zone, which is the area of the astral, which is very close to the physical dimension, it's like a reflection of physical reality as it happens. Most people, that, that reality starts to erode. It's a very fluid, subjective environment. Now, so after most people get out a minute or two later, the doors were in the wrong places, and they leave their lounge room and they find they're in a park somewhere, and everything gets very confusing. It's what I call the Alice in Wonderland effect. But with training, and if you have enough energy, you can increase that time, the objective part of the OBE, to ten, fifteen, even twenty minutes. It's very difficult to go beyond that, but you could do some tests. I would have to set them up myself, because I know a lot of people have done tests on this in sleep labs. I think even Robert Monroe took part in a set of experiments on this in a sleep lab.
+Now, here the problem is: most people only have like a minute or two after they do a wake-induced OBE into the real time zone, which is the area of the astral, which is very close to the physical dimension, it's like a reflection of physical reality as it happens. Most people, that, that reality starts to erode. It's a very fluid, subjective environment. Now, so after most people get out a minute or two later, the doors were in the wrong places, and they leave their lounge room and they find they're in a park somewhere, and everything gets very confusing. It's what I call the Alice in Wonderland effect. But with training, and if you have enough energy, you can increase that time, the objective part of the OBE, to 10, 15, even 20 minutes. It's very difficult to go beyond that, but you could do some tests. I would have to set them up myself, because I know a lot of people have done tests on this in sleep labs. I think even Robert Monroe took part in a set of experiments on this in a sleep lab.
 
 [02:03:09] Art Bell:  
 That's correct. That's correct.

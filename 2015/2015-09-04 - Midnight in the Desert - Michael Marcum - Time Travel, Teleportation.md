@@ -20,7 +20,7 @@ Relax. Don't listen to that. Don't call yet. We will get to a portion of the pro
 It's been a long time, Art.
 
 [00:10:31] Art Bell:  
-Been a long time, eighteen, twenty years ago, right? The first interview, and then 18 years ago.
+Been a long time, 18, 20 years ago, right? The first interview, and then 18 years ago.
 
 [00:10:37] Michael Marcum:  
 Yep, something like that.

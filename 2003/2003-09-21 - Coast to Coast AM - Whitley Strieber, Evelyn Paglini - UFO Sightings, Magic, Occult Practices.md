@@ -170,7 +170,7 @@ As if something had gone, something strange. They couldn't get. It was like so.
 Then that could have been the precursor to what stopped time for them.
 
 [00:16:45] Whitley Strieber:  
-Yes, yes. And then in the car, they both felt like a feeling very familiar to me, like they were covered with static electricity. I know that feeling well. It's a post-abduction feeling that will it persists for thirty, forty minutes after an abduction. If you're awake and aware of it, you will feel it. Every hair on your body feels like it's got a big electrical charge.
+Yes, yes. And then in the car, they both felt like a feeling very familiar to me, like they were covered with static electricity. I know that feeling well. It's a post-abduction feeling that will it persists for 30, 40 minutes after an abduction. If you're awake and aware of it, you will feel it. Every hair on your body feels like it's got a big electrical charge.
 
 [00:17:13] Art Bell:  
 What about physical manifestations, anything at all?

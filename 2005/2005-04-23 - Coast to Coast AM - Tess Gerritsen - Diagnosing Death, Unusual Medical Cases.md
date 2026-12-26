@@ -1130,7 +1130,7 @@ Not to that. I haven't met anybody who wanted it to that extent. And you know, t
 All right. Let's have some real advice here.
 
 [01:20:01] Tess Gerritsen:  
-The real advice is that if your heart stops and you are resuscitated, say twenty, thirty seconds later, there's probably going to be some damage involved.
+The real advice is that if your heart stops and you are resuscitated, say 20, 30 seconds later, there's probably going to be some damage involved.
 
 [01:20:11] Art Bell:  
 Mental damage.

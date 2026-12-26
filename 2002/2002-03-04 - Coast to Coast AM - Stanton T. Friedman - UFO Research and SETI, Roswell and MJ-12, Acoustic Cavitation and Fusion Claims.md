@@ -1781,7 +1781,7 @@ Back in the early '60s, I believe Mercury or Saturn missions.
 Yes.
 
 [02:13:25] Caller 4 (Tom):  
-He was a radar operator, and the blip on the screen that he got on a rather large radar screen, stayed there for anywhere from twenty, twenty-one minutes. Had four little blips coming out of it, and the story he had told us. And if you never met my uncle, he's not the kind of person that goes off on a tangent at all. And the look he had on his face-he was so very serious. I'm just wondering if around that time, if anybody's familiar with any UFO activity, maybe testing, looking to see them about the Mercury missions or the Saturn missions, and we were trying to-
+He was a radar operator, and the blip on the screen that he got on a rather large radar screen, stayed there for anywhere from 20, 21 minutes. Had four little blips coming out of it, and the story he had told us. And if you never met my uncle, he's not the kind of person that goes off on a tangent at all. And the look he had on his face-he was so very serious. I'm just wondering if around that time, if anybody's familiar with any UFO activity, maybe testing, looking to see them about the Mercury missions or the Saturn missions, and we were trying to-
 
 [02:14:00] Stanton T. Friedman:  
 There are a lot of stories about sightings off Cape Canaveral. Apparently, paying attention to what we were doing down there, trying to get hard evidence of that is not so easy. Is your uncle still alive?

@@ -1290,7 +1290,7 @@ But one thing that I haven't been able to scope out is what the oil companies ar
 Well, you're the one who told me that we don't think past the next quarter. So why are you at all optimistic?
 
 [02:02:01] Howard Bloom:  
-You have a very good point because these are things that are going to be healthy for these companies seven, ten, and fifteen years from now. And every company president in America is afraid for his very toes if he doesn't show a quarterly profit, a big quarterly profit.
+You have a very good point because these are things that are going to be healthy for these companies 7, 10, and 15 years from now. And every company president in America is afraid for his very toes if he doesn't show a quarterly profit, a big quarterly profit.
 
 [02:02:18] Art Bell:  
 That's right.

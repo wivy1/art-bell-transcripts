@@ -1567,7 +1567,7 @@ Yeah. Like crying and everything.
 Yeah, yeah, yeah. And how far into the conversation was it when it went off?
 
 [01:07:58] Caller 12:  
-Just a couple, about fifteen, twenty seconds, I'd say.
+Just a couple, about 15, 20 seconds, I'd say.
 
 [01:08:01] Art Bell:  
 Oh, you guys missed you really missed a call then, and I've got a feeling somebody didn't want you to hear it.

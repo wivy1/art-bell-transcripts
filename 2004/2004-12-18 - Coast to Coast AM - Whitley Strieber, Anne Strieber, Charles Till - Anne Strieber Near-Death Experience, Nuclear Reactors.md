@@ -1127,7 +1127,7 @@ Well, the result would be one that you would- it would vary. Look, I've worked w
 You see, that's why I was asking about water tables.
 
 [01:43:02] Charles Till:  
-Yeah, and that is exactly right. It would have to be in the water or the air, and you'd have to ingest it either in your lungs or whatever. Very similar to any other heavy metal, ingesting radium, ingesting and so on. But as far as the danger in standing by it is concerned, that's confined to the first I don't know, hundred, two hundred, three hundred years, something like that.
+Yeah, and that is exactly right. It would have to be in the water or the air, and you'd have to ingest it either in your lungs or whatever. Very similar to any other heavy metal, ingesting radium, ingesting and so on. But as far as the danger in standing by it is concerned, that's confined to the first I don't know, 100, 200, 300 years, something like that.
 
 [01:43:31] Art Bell:  
 I see.

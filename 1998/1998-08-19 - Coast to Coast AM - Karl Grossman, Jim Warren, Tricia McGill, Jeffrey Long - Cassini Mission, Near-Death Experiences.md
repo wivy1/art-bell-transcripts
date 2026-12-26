@@ -440,7 +440,7 @@ That's really not true. For example, individuals have drowned in ice water, icy 
 Yes.
 
 [00:43:44] Jeffrey Long:  
-And they can be, especially children, can be pulled out of ice water after they stopped breathing and their heart stopped for thirty, forty minutes, and yet their brain function returns and they can return to life. So it's a much more complex issue than we thought before.
+And they can be, especially children, can be pulled out of ice water after they stopped breathing and their heart stopped for 30, 40 minutes, and yet their brain function returns and they can return to life. So it's a much more complex issue than we thought before.
 
 [00:43:59] Art Bell:  
 All right. What about room temperature? Let's say that you're working on a patient. You've got a patient in an operating room, and the heart ceases functioning, and you're monitoring brain wave activity. Would you normally expect to see a cessation of measurable activity in three to five minutes at room temperature?

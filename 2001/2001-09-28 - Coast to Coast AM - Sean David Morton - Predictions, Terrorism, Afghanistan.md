@@ -383,7 +383,7 @@ Okay. Number two, a heartfelt piece of my soul has fallen out of me since this t
 Okay, don't read to me.
 
 [00:27:47] Caller 9 (Ricardo):  
-Yeah, this is from Nostradamus. Right, a real one. Right. So I wanted to see what we can get out of Ed Dames if we're not on the internet right now because it's all crashed as far as what we could be concerned with, what we could have heard if we were allowed to. So I would wish that you could possibly make an effort to warn people for five, ten minutes, and then give us a chance out here. We're not children, and we're not Michael Dukakis who's afraid of doing something. His legions.
+Yeah, this is from Nostradamus. Right, a real one. Right. So I wanted to see what we can get out of Ed Dames if we're not on the internet right now because it's all crashed as far as what we could be concerned with, what we could have heard if we were allowed to. So I would wish that you could possibly make an effort to warn people for 5, 10 minutes, and then give us a chance out here. We're not children, and we're not Michael Dukakis who's afraid of doing something. His legions.
 
 [00:28:16] Art Bell:  
 All right. Well, the information is up there for you now. It's not crashed. It's up there under what's new. So take a look if you wish. And yes, I realize you're not children. First-time caller line, you're on the air. Hello.

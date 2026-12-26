@@ -289,7 +289,7 @@ At seven o' five,
 Right,
 
 [00:19:17] Dannion Brinkley:  
-To the time they got me to the hospital, which is sometime around eight thirty, there is about an hour and fifteen or twenty minutes in there. What I always tell people was dead for 28 minutes, Art, because there's, I could have been dead 50 minutes.
+To the time they got me to the hospital, which is sometime around eight thirty, there is about an hour and 15 or 20 minutes in there. What I always tell people was dead for 28 minutes, Art, because there's, I could have been dead 50 minutes.
 
 [00:19:34] Art Bell:  
 You could have been, but I mean, you can document that, man.
@@ -1677,7 +1677,7 @@ People feeling the loss of me, Tommy and Mom and Daddy and all the friends and t
 And from that point until you were, I don't know, at least ambulatory, was how long?
 
 [01:50:16] Dannion Brinkley:  
-Oh, I couldn't move. I was paralyzed six days, and it took seven months before I could really. You know, I'd fall against the wall or pass out in the yard. Or the biggest moments I had some days, Art, was to get to the bathroom. Man, if I could make it to the bathroom and not black out and knock a hole in my head or wet my pants, and those fifteen steps to that bathroom, I thought that was monumental. And I couldn't. Then I could begin to think the near-death experience, but for those first fifteen, twenty days, man, I don't. You can't. And sometimes I didn't know where I was, and I would drift into worlds that I'm not sure. Some of them had to be hallucinatory, but some of them were real, and I've worked on those for years. That's the stuff that bothers me about it. You don't just stop there, you know. I, you know, here I go. After that, I'm back. I start. I become a hospice volunteer, and I go to building these damn centers. I mean, I go to start.
+Oh, I couldn't move. I was paralyzed six days, and it took seven months before I could really. You know, I'd fall against the wall or pass out in the yard. Or the biggest moments I had some days, Art, was to get to the bathroom. Man, if I could make it to the bathroom and not black out and knock a hole in my head or wet my pants, and those fifteen steps to that bathroom, I thought that was monumental. And I couldn't. Then I could begin to think the near-death experience, but for those first 15, 20 days, man, I don't. You can't. And sometimes I didn't know where I was, and I would drift into worlds that I'm not sure. Some of them had to be hallucinatory, but some of them were real, and I've worked on those for years. That's the stuff that bothers me about it. You don't just stop there, you know. I, you know, here I go. After that, I'm back. I start. I become a hospice volunteer, and I go to building these damn centers. I mean, I go to start.
 
 [01:51:13] Art Bell:  
 You're doing what you were instructed to do, Dan.

@@ -758,7 +758,7 @@ And he told me, and or to most of your audience, you know how to pray, how to ac
 What?
 
 [00:25:26] Caller 4:  
-I'm tired. I've gone like you know. I'm running illegal. I'm going like twenty three, twenty four days in a row.
+I'm tired. I've gone like you know. I'm running illegal. I'm going like 23, 24 days in a row.
 
 [00:25:31] Art Bell:  
 I hear a lot of truckers do that. Yeah,

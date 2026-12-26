@@ -600,7 +600,7 @@ Myself personally,
 Yes, sir.
 
 [01:01:42] T. Lee Baumann:  
-No, in fact, I consider myself. I use the term psychically deprived. Actually, and actually, I take that back. There was one point about twenty years ago where I woke up in the middle of the night and I wasn't sure what woke me up. And I looked up; it was pitch black in the room, and I saw a white apparition, a form of a ghost, dressed in civil war, in a civil war uniform.
+No, in fact, I consider myself. I use the term psychically deprived. Actually, and actually, I take that back. There was one point about 20 years ago where I woke up in the middle of the night and I wasn't sure what woke me up. And I looked up; it was pitch black in the room, and I saw a white apparition, a form of a ghost, dressed in civil war, in a civil war uniform.
 
 [01:02:13] Art Bell:  
 No kidding.
@@ -654,7 +654,7 @@ Well, NDEs do lead us down that path, and I think the work that Raymond Moody di
 That's right.
 
 [01:05:18] T. Lee Baumann:  
-I don't buy that because so many people, such as my wife, would often tell about in the emergency room. You know, these people would go out right there on the litter. They'd be talking to you one minute and then they were gone next. You resuscitated them, and they would come back without the use of drugs. And the amount of time that they were gone would have you know sometimes was just a phenomenally short time, maybe five, ten, fifteen seconds, and they're back. And these people would have similar experiences that you couldn't argue were the result of drugs or oxygen deprivation, and yet, these people would often be just as bitter and angry that they were brought back from this state of euphoria and this, you know, existence on the other side.
+I don't buy that because so many people, such as my wife, would often tell about in the emergency room. You know, these people would go out right there on the litter. They'd be talking to you one minute and then they were gone next. You resuscitated them, and they would come back without the use of drugs. And the amount of time that they were gone would have you know sometimes was just a phenomenally short time, maybe 5, 10, 15 seconds, and they're back. And these people would have similar experiences that you couldn't argue were the result of drugs or oxygen deprivation, and yet, these people would often be just as bitter and angry that they were brought back from this state of euphoria and this, you know, existence on the other side.
 
 [01:06:10] Art Bell:  
 Well, if you have heard these things from your patients and your wife has,

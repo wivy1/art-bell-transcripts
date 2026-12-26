@@ -1080,7 +1080,7 @@ Yeah, somewhat, and also the fact that one of the things because I really didn't
 Adding to it.
 
 [01:37:58] John Burroughs:  
-Yes, adding to it. I do believe. I'll say this much: I do believe these next four years are critical to mankind's survival. And what I mean is, do I mean we'll be wiped off the face of the earth? No, but I think where we'll end up in the next four years will have a big say in how we evolve over the next hundred to two hundred years.
+Yes, adding to it. I do believe. I'll say this much: I do believe these next four years are critical to mankind's survival. And what I mean is, do I mean we'll be wiped off the face of the earth? No, but I think where we'll end up in the next four years will have a big say in how we evolve over the next 100 to 200 years.
 
 [01:38:19] Art Bell:  
 Hopefully, we do continue to evolve.

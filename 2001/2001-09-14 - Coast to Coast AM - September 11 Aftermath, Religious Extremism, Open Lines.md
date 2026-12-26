@@ -1281,7 +1281,7 @@ Well, you all covered a lot of issues tonight. That I've I guess I've got some i
 Oh, okay, good. Yeah, I'd like to hear about that.
 
 [01:27:57] Caller 21:  
-While I would endorse obviously a more secure door, I think complete sealing off of the flight crew would be a little impractical, especially on the longer flights. Because I mean, there are certain physiological needs the pilots do have to meet. To that, you get up there for ten, twelve hours, and you know, you got to kind of get back to the back of the cabin.
+While I would endorse obviously a more secure door, I think complete sealing off of the flight crew would be a little impractical, especially on the longer flights. Because I mean, there are certain physiological needs the pilots do have to meet. To that, you get up there for 10, 12 hours, and you know, you got to kind of get back to the back of the cabin.
 
 [01:28:17] Art Bell:  
 Well, have you ever spent much time in Europe?

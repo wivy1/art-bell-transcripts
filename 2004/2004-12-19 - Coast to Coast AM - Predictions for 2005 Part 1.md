@@ -2804,7 +2804,7 @@ No, I don't think so.
 Well, then, what do you mean? You're going to have to be specific enough so I can write it down. I mean, God's plan is always unfolding.
 
 [02:26:02] Caller 50:  
-It is. It is. Okay, God has been speaking to me for probably the last nine, ten years.
+It is. It is. Okay, God has been speaking to me for probably the last 9, 10 years.
 
 [02:26:08] Art Bell:  
 Yes.

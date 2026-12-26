@@ -203,7 +203,7 @@ Well, it's a Long-EZ. It's got 120-horsepower Lycoming in it, but we had it bore
 Indian Springs, yes.
 
 [00:25:44] Caller 3 (Jimmy Joe) (recording):  
-Yeah. Well, I've been flying now for about forty-five, forty-nine minutes here between Beatty - is that what you call it? - and Indian Springs, and I figure I'll just go on up here and try to get into this Area 51. I'm right south of this Nevada Test Site, or Nellis Air Force Base.
+Yeah. Well, I've been flying now for about 45, 49 minutes here between Beatty - is that what you call it? - and Indian Springs, and I figure I'll just go on up here and try to get into this Area 51. I'm right south of this Nevada Test Site, or Nellis Air Force Base.
 
 [00:26:04] Art Bell (recording):  
 Listen...

@@ -1801,7 +1801,7 @@ And another one comes down, which is a black one. And as we're standing there, m
 Oh, jeez.
 
 [02:06:15] Caller 16 (Debra):  
-They're not coming. You know, and it went on for fifteen, twenty minutes. And we are looking out like over the top of the building, trying to see if they might be drifting down over that way.
+They're not coming. You know, and it went on for 15, 20 minutes. And we are looking out like over the top of the building, trying to see if they might be drifting down over that way.
 
 [02:06:25] Art Bell:  
 Yeah.

@@ -98,7 +98,7 @@ A bit of that when it gets super cold. Caucasians don't like that stuff at all. 
 I honestly can't say I'm into seal blubber.
 
 [00:19:08] Caller 1 (Rattles):  
-But one night at 45 below, I had to go do some trail work. I was putting it off, putting it off. The thermometer wouldn't come up, so I had to go do it. And I took two little swallows of seal oil, and I went out at 45 below in a snow machine, and about fifteen, twenty minutes later, I was taking the parka off. I'm talking about generating some heat now.
+But one night at 45 below, I had to go do some trail work. I was putting it off, putting it off. The thermometer wouldn't come up, so I had to go do it. And I took two little swallows of seal oil, and I went out at 45 below in a snow machine, and about 15, 20 minutes later, I was taking the parka off. I'm talking about generating some heat now.
 
 [00:19:27] Art Bell:  
 Apparently so. Yeah.

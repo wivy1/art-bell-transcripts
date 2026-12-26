@@ -610,7 +610,7 @@ And in the space of about six months or less, with modest interventions, which a
 Yes.
 
 [00:58:15] Ronald Klatz:  
-Can reduce that person's appearance on paper and biomarkers of aging by five to ten years. That means if you test them, you know, like you test an Olympic athlete,
+Can reduce that person's appearance on paper and biomarkers of aging by 5 to 10 years. That means if you test them, you know, like you test an Olympic athlete,
 
 [00:58:29] Art Bell:  
 Yes.

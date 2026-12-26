@@ -1304,7 +1304,7 @@ And I thought it was pretty well put together.
 Thank you.
 
 [02:34:30] Caller 20 (Kathy):  
-And yeah, it's quite a concern. And like that fellow that phoned, that said, we just got winter in Canada here a couple of weeks ago. It seems kind of pretty odd, but I've been noticing global warming myself for the last nine, ten, fifteen years, maybe. And I have a maybe stupid question, but even though it might be stupid, I still would want to know why. And that is, I know that the nuclear waste needs to be contained, but is there in any way that you can like cook it, like heat it in a volcano or something?
+And yeah, it's quite a concern. And like that fellow that phoned, that said, we just got winter in Canada here a couple of weeks ago. It seems kind of pretty odd, but I've been noticing global warming myself for the last 9, 10, 15 years, maybe. And I have a maybe stupid question, but even though it might be stupid, I still would want to know why. And that is, I know that the nuclear waste needs to be contained, but is there in any way that you can like cook it, like heat it in a volcano or something?
 
 [02:35:05] Art Bell:  
 In a volcano?

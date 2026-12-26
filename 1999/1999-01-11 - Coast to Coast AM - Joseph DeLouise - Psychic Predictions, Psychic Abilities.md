@@ -1843,7 +1843,7 @@ So
 I was wondering if you'd been blacklisted. No, huh?
 
 [01:59:50] Joseph DeLouise:  
-No, not yet, and I'll never be blacklisted because I don't gamble that much. I have a little fun. Fifteen, twenty, twenty-five minutes, a half hour at most. As soon as the dice gets cold, forget it. Goodbye.
+No, not yet, and I'll never be blacklisted because I don't gamble that much. I have a little fun. 15, 20, 25 minutes, a half hour at most. As soon as the dice gets cold, forget it. Goodbye.
 
 [02:00:02] Art Bell:  
 What about lotteries? Now there's some.

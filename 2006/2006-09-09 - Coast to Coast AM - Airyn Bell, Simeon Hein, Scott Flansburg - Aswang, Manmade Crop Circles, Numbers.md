@@ -190,7 +190,7 @@ So we're walking up the street, and we're headed towards a bus stop, and we see 
 All right, here's the first question for you: Were you able to see this person in your head-on vision or just in your head?
 
 [00:18:39] Caller 1:  
-Directly head-on. Both of us, me and my brother, were directly head-on, and we approached him for a good ten, fifteen seconds, and then and I said, "Where'd that guy go?" And my brother said, "You saw it too, right?"
+Directly head-on. Both of us, me and my brother, were directly head-on, and we approached him for a good 10, 15 seconds, and then and I said, "Where'd that guy go?" And my brother said, "You saw it too, right?"
 
 [00:18:53] Art Bell:  
 Did you? And did you at any point take your eyes off him? Did he suddenly run away?

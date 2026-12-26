@@ -1657,7 +1657,7 @@ Yes, I'd like to take exception to Mr. One World's opinion about Islam being a r
 All right. Did you hear that, John?
 
 [02:45:28] John Hogue:  
-Yes. Well, you know, this is one of the mistakes. Actually, Bush, President Bush, has said, and his advisers should have done a little more study of the word "assalam." Means to submit, literally, and it's to surrender, and Islam, as I understand the word from studying it, does not mean peace. But then one could also argue that Christianity and its Prince of Peace has been responsible in the last 2,000 years for killing more people than any other religion in the last five thousand, six thousand years. So is that a peaceful religion either?
+Yes. Well, you know, this is one of the mistakes. Actually, Bush, President Bush, has said, and his advisers should have done a little more study of the word "assalam." Means to submit, literally, and it's to surrender, and Islam, as I understand the word from studying it, does not mean peace. But then one could also argue that Christianity and its Prince of Peace has been responsible in the last 2,000 years for killing more people than any other religion in the last 5,000, 6,000 years. So is that a peaceful religion either?
 
 [02:46:04] Caller 11:  
 No, secular humanism killed more people than Christianity gets. Stalled?

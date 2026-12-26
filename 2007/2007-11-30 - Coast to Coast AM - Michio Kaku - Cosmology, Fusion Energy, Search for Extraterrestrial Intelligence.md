@@ -1436,7 +1436,7 @@ Okay, well, take a look at Europe. People complain about $3 a gallon in the Unit
 Yes. Yeah. Well, most of that's taxation in Europe, of course.
 
 [02:22:47] Michio Kaku:  
-And also, yeah, a lot of it is taxation, and well, there are other reasons. You know, they don't have the supply lines, blah blah blah. But the point is that the crossing of these curves could take place within, let's say, fifteen years, ten, fifteen, twenty years. We don't know for sure. It depends on how efficient solar cells come. Solar cells right now are several times more expensive than oil-fired or coal-fired plants. Several times more expensive. Yeah. But with the two curves gradually converging, every year solar cells become more efficient. Every year, this hydrogen technology gets more advanced. I see a crossing taking place.
+And also, yeah, a lot of it is taxation, and well, there are other reasons. You know, they don't have the supply lines, blah blah blah. But the point is that the crossing of these curves could take place within, let's say, 15 years, 10, 15, 20 years. We don't know for sure. It depends on how efficient solar cells come. Solar cells right now are several times more expensive than oil-fired or coal-fired plants. Several times more expensive. Yeah. But with the two curves gradually converging, every year solar cells become more efficient. Every year, this hydrogen technology gets more advanced. I see a crossing taking place.
 
 [02:23:26] Art Bell:  
 Right. Again, though, let me try and rephrase it. At that crossing point, what would you imagine the cost per barrel of oil to be?

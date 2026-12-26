@@ -2009,7 +2009,7 @@ But I've heard nothing about uranium or almost nothing about uranium, and yet.
 All right, listen. We're so woefully, sir. Hold on. We're so woefully short on time. Why nothing about uranium? Very quickly, Chip.
 
 [02:29:09] Charles Proser:  
-Because we've used all the low hanging fruit in uranium, and that'll go for another six to thirty years tops.
+Because we've used all the low hanging fruit in uranium, and that'll go for another 6 to 30 years tops.
 
 [02:29:16] Art Bell:  
 In other words, we have plucked the easy to get uranium.

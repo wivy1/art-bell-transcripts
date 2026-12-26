@@ -1331,7 +1331,7 @@ You want to answer that one first?
 All right. Is there such a thing, William, as apparent incubation after exposure?
 
 [01:59:29] William Thomas:  
-Yes, there is, Art. There are two different times, and it seems to depend on people's individual immune systems. Commonly, people who witness a spraying in the afternoon have been stricken by midnight or early the following morning. Sometimes even ending up in an emergency room. Also, people are reporting an exposure on Thursday, where they've seen these contrails and remarked about them to their family and friends. They have gotten sick the following Saturday, so you have about a 48-hour incubation time. So it either hits you pretty quickly within eight, ten, twelve hours, or it's a couple of days later. And that is the pattern that I'm seeing.
+Yes, there is, Art. There are two different times, and it seems to depend on people's individual immune systems. Commonly, people who witness a spraying in the afternoon have been stricken by midnight or early the following morning. Sometimes even ending up in an emergency room. Also, people are reporting an exposure on Thursday, where they've seen these contrails and remarked about them to their family and friends. They have gotten sick the following Saturday, so you have about a 48-hour incubation time. So it either hits you pretty quickly within 8, 10, 12 hours, or it's a couple of days later. And that is the pattern that I'm seeing.
 
 [02:00:24] Caller 6 (Healing Woman):  
 Well, that fits like an ugly glove. You know, the next question you went to commercial break and you never answered it, and you said you had the answer, and that is why are they doing this to us?

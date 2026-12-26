@@ -739,7 +739,7 @@ Yeah, that's right. Life is a constant gamble, isn't it? All right. Well, stay r
 They're not looking, Art. They're not looking. Number one, they're fifteen years behind the protocols. When, at least 15 years, they worked for me in the military and they worked for me in a civilian corporation. And when I left them, they stopped working and they started writing books. So they're not looking out at anything that's that could be a danger. They're busy writing books, literally.
 
 [01:20:11] Art Bell:  
-Yeah, but Ed, if you looked out for anything else, I mean anything else at all, you would you'd see this. I mean, no matter what you looked out, out forty or fifty years, you couldn't help but -
+Yeah, but Ed, if you looked out for anything else, I mean anything else at all, you would you'd see this. I mean, no matter what you looked out, out 40 or 50 years, you couldn't help but -
 
 [01:20:25] Edward A. Dames:  
 I am telling you that the only time we looked in the military unit is when I, as the training officer, gave blind targets. That means that the viewers did not know what the target was to the viewers as training targets. That's how we discovered all of the very, very terrible things out over the horizon. But that was because I forced the issue, and I did that under the rubric of advanced training at your tax dollars and taxpayers' expense. But the rest of the viewers they were not interested in looking over the horizon at all, Art, and so they didn't, so they're not going to pick up anything because they're not looking that way. And I'm serious about that.

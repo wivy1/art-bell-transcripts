@@ -195,7 +195,7 @@ Do you think it's a possibility before this is over? Whenever it's going to be, 
 [00:25:29] Andrew Karam:  
 Yeah. The possibility that somebody would die of radiation sickness, those days are long past. Because it's only during the emergency that you really have to throw people in and say, you know, just go take care of this problem, and we'll worry about the dose later. That's only during the emergency itself. Once the emergency's over, when the fires are out, when people have been rescued and all of that, that's when you've got the luxury, if you want to call it that, of sitting back and kind of saying, okay, so what have we got now, and how do we address that without putting anybody else at risk? So the fact that nobody's gotten radiation sickness yet means that nobody's going to.
 
-And I suppose I should back up again too a bit. Radiation sickness is what happens when you're exposed to a blast of radiation in a short period of time. Cancer is what happens when you're exposed to radiation over a prolonged period of time. So there is no longer any reason why anybody should have to get radiation sickness because of responding to Fukushima. So what we're worried about now is whether or not in five or ten or twenty years people are going to start coming down with leukemia or other cancers, and that's a lot harder question to answer.
+And I suppose I should back up again too a bit. Radiation sickness is what happens when you're exposed to a blast of radiation in a short period of time. Cancer is what happens when you're exposed to radiation over a prolonged period of time. So there is no longer any reason why anybody should have to get radiation sickness because of responding to Fukushima. So what we're worried about now is whether or not in 5 or 10 or 20 years people are going to start coming down with leukemia or other cancers, and that's a lot harder question to answer.
 
 [00:26:40] Art Bell:  
 All right, Andy, you were there. You went to why did you go to Japan?
@@ -949,7 +949,7 @@ Yeah.
 Well, you know, if that thinking might have had a tiny flaw in it, why can't we start recycling?
 
 [01:34:40] Andrew Karam:  
-We can, but it's going to take a while because we don't have the infrastructure set up to do that on a large scale. Which means that we would have to take the five or ten or fifteen years, however long it would take, to build the reprocessing plants if we do it here. Otherwise, we would have to ship the fuel overseas and let the French or the British or somebody else reprocess it for us and to send it.
+We can, but it's going to take a while because we don't have the infrastructure set up to do that on a large scale. Which means that we would have to take the 5 or 10 or 15 years, however long it would take, to build the reprocessing plants if we do it here. Otherwise, we would have to ship the fuel overseas and let the French or the British or somebody else reprocess it for us and to send it.
 
 [01:35:02] Art Bell:  
 Yeah, but that's not that long. I mean, when you're talking even a hundred thousand or a million years, whatever, you know, what did you say? 20 years to build it?

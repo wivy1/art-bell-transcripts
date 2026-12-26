@@ -1562,7 +1562,7 @@ Yes, absolutely, I'm serious.
 Okay, fine. That-that would be the average person's fear, but you're going to tell me that's a CIA executive who needs to know secrets more than anything else in the world. He needs to know these things.
 
 [01:44:13] Stephan A. Schwartz:  
-Well, let me tell you, I've been doing this for twenty, almost thirty years now. Actually, for 30 years, and I have used the remote viewing and compared it against side scan sonar and magnetometers and satellite photographs, all kinds of other electronic remote sensing.
+Well, let me tell you, I've been doing this for 20, almost 30 years now. Actually, for 30 years, and I have used the remote viewing and compared it against side scan sonar and magnetometers and satellite photographs, all kinds of other electronic remote sensing.
 
 [01:44:30] Art Bell:  
 Right.

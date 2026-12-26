@@ -814,7 +814,7 @@ It has that potential, yes. But I took some precaution before we went on the air
 Yeah, thanks for that. You've been doing this since what age?
 
 [01:13:02] Todd Robbins:  
-I started learning stuff when I was about thirteen, twelve or thirteen years old. So you know, it's 40, 42 years now. 40, 40, yeah, something like that. 45, about 45 years now.
+I started learning stuff when I was about 13, 12 or 13 years old. So you know, it's 40, 42 years now. 40, 40, yeah, something like that. 45, about 45 years now.
 
 [01:13:17] Art Bell:  
 45 years. So, and

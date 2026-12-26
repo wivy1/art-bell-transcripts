@@ -4847,7 +4847,7 @@ Well, hello there.
 Yes, I've been listening to you for years.
 
 [04:58:19] Art Bell:  
-And you've got about what forty, about forty-three minutes left or something.
+And you've got about what 40, about 43 minutes left or something.
 
 [04:58:24] Caller 40:  
 Yes, sir, just about.

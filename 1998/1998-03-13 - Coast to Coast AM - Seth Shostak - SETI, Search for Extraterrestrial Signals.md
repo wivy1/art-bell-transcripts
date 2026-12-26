@@ -1700,7 +1700,7 @@ That seems to happen on a regular basis, and people have speculated that well, t
 Okay, east of the Rockies, you're on the air with Seth and Art. Hi.
 
 [02:01:03] Caller 8 (Richard):  
-Oh, Art, I started listening to you in April '97, and eleven months I finally hooked up with you.
+Oh, Art, I started listening to you in April '97, and 11 months I finally hooked up with you.
 
 [02:01:11] Art Bell:  
 You made it in. Where are you?

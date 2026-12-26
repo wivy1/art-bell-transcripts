@@ -262,7 +262,7 @@ I see. So let's see, another thirty or forty years, easily as yours, maybe even 
 Well, no, actually, I have kidney disease now. About 19% kidney function. So,
 
 [00:17:19] Art Bell:  
-Okay, another ten, maybe twenty years, and then, well, okay. Listen, I wish there was a way you could, you know, when you meet your, what would be the right word? I, you know, normally you would say maker, but I guess your business partner. That'd be more like it. All right. Well, thanks for the call. I appreciate it. Very honest and very straightforward. There you have it. He cut his deal. I told you there'd be people. I told you. So the deal line. If you made a deal with the devil, it's area code 575-208-7787.
+Okay, another 10, maybe 20 years, and then, well, okay. Listen, I wish there was a way you could, you know, when you meet your, what would be the right word? I, you know, normally you would say maker, but I guess your business partner. That'd be more like it. All right. Well, thanks for the call. I appreciate it. Very honest and very straightforward. There you have it. He cut his deal. I told you there'd be people. I told you. So the deal line. If you made a deal with the devil, it's area code 575-208-7787.
 
 [00:18:03] Art Bell:  
 Let's go here on the phone and say hello there. Hello?

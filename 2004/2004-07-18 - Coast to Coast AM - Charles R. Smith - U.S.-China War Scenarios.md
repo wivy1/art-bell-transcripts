@@ -254,7 +254,7 @@ Hi. You know, you're talking about the weather and everything, and we've been to
 Yes, probably. They usually, you know, a certain percentage of them enter the Gulf and then come up and whack Texas.
 
 [00:26:14] Caller 5 (James):  
-Yeah. Well, we haven't had one in nine, ten years, and they've been telling us every year it's coming, it's coming.
+Yeah. Well, we haven't had one in 9, 10 years, and they've been telling us every year it's coming, it's coming.
 
 [00:26:20] Art Bell:  
 Yeah, well, one year they'll be right.

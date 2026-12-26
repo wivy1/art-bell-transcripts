@@ -352,7 +352,7 @@ That's excellent.
 But I had a dinner with a politician here about three years ago, and he said they'll never outlaw guns; they'll just outlaw the bullets.
 
 [00:39:52] Art Bell:  
-Yeah, I've heard that, and I don't know if I buy that either. Plenty of ammunition available. I don't. I don't think any of that's going to happen in our lifetimes. Now, that's not to say that in another hundred, two hundred years, they'll be outlawing phasers or something. What do I know? East of the Rockies, you're on the air.
+Yeah, I've heard that, and I don't know if I buy that either. Plenty of ammunition available. I don't. I don't think any of that's going to happen in our lifetimes. Now, that's not to say that in another 100, 200 years, they'll be outlawing phasers or something. What do I know? East of the Rockies, you're on the air.
 
 [00:40:13] Caller 11 (Barry):  
 Hi, Art. It's Barry from Pennsylvania.

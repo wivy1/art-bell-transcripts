@@ -1649,7 +1649,7 @@ This is Jim from the High Sierra.
 Hi, Jim.
 
 [02:31:34] Caller 11 (Jim):  
-I'd like to just verify and support everything this man has said is correct because I just videotaped last week on the Technology Channel. They showed the complete two technologies of how they were manufacturing the diamonds. They must have spent twenty, twenty-five, thirty minutes showing it. It was fantastic, and it's all correct. But I'd like to add something with your kind permission. A couple days ago, a editor of a electric magazine came by my house, and he left me about 150 pages that he had gotten out of Russia, and I have the most awesome documentation of what the Soviets are doing with I don't know if you want to call it the Russians
+I'd like to just verify and support everything this man has said is correct because I just videotaped last week on the Technology Channel. They showed the complete two technologies of how they were manufacturing the diamonds. They must have spent 20, 25, 30 minutes showing it. It was fantastic, and it's all correct. But I'd like to add something with your kind permission. A couple days ago, a editor of a electric magazine came by my house, and he left me about 150 pages that he had gotten out of Russia, and I have the most awesome documentation of what the Soviets are doing with I don't know if you want to call it the Russians
 
 [02:32:22] Art Bell:  
 Are not the Soviets anymore.

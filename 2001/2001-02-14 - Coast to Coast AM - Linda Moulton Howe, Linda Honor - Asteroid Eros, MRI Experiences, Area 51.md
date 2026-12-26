@@ -1904,7 +1904,7 @@ Couldn't see. I don't think I remember feeling anything either. But it seemed li
 Any idea how much time had passed?
 
 [03:05:20] Caller 13:  
-Sleep. It couldn't have been more than twenty, thirty seconds. It can't be. I mean, I was very alarmed at that moment, but time seems to last longer. But it couldn't have been more than 20 or 30 seconds. But the sleep, the feeling of sleep I had was so intense it was like riding an elevator down. I could feel myself quickly falling to sleep, and it was almost irresistible. And it wasn't until that point, I was just about asleep, that I kind of put two and two together. And I thought, you know what? I invited them, and they're here.
+Sleep. It couldn't have been more than 20, 30 seconds. It can't be. I mean, I was very alarmed at that moment, but time seems to last longer. But it couldn't have been more than 20 or 30 seconds. But the sleep, the feeling of sleep I had was so intense it was like riding an elevator down. I could feel myself quickly falling to sleep, and it was almost irresistible. And it wasn't until that point, I was just about asleep, that I kind of put two and two together. And I thought, you know what? I invited them, and they're here.
 
 [03:05:54] Art Bell:  
 Yeah, I was about to say you ought to be real careful what you ask for, especially when you live near ranch.
