@@ -2276,7 +2276,7 @@ And I don't even remember who it was that died. It was a senator or something. A
 Probably saying something like, is that really our seed?
 
 [03:13:19] Caller 21:  
-Yeah, they're like, I mean, they didn't know what they didn't know what to say to me, you know.
+Yeah, they're like, I mean, they didn't know what to say to me, you know.
 
 [03:13:23] Art Bell:  
 I understand.

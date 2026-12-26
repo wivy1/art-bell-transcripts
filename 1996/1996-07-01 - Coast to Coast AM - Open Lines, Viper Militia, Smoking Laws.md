@@ -2476,7 +2476,7 @@ Nowhere.
 There you
 
 [02:24:00] Caller 43:  
-There's a lot of other things that's not in there also that people try to say is in there, you know. But anyway, the Bible is the the Bible is the way to go, Art. We need to.
+There's a lot of other things that's not in there also that people try to say is in there, you know. But anyway, the Bible is the way to go, Art. We need to.
 
 [02:24:12] Art Bell:  
 Oh, when Moses brought the Ten Commandments down, did it say anything about smoking?

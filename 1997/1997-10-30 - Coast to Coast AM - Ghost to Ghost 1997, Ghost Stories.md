@@ -2169,7 +2169,7 @@ That place has never been hasn't been occupied since.
 Huh, and I can understand that.
 
 [04:16:42] Caller 26 (Russ):  
-I'm ringing on the I'm ringing on the emergency incoming line, and I should go. I'm sorry to cut you short.
+I'm ringing on the emergency incoming line, and I should go. I'm sorry to cut you short.
 
 [04:16:48] Art Bell:  
 Ah, that's quite all right. Thank you very much for the call, all the way from Australia, not far from Tasmania. Yes, indeed. If you're outside the country, someplace or another, Australia, Europe, wherever, South America, North, I suppose, all the way to the pole, you can reach us internationally, toll free, by getting hold of the AT&T operator, the friendly AT&T operator. I don't know how you do that in your country, wherever you are. Ask for AT&T operator, you'll get it. And then ask her to call 800-893-0903, and the call will be free. You will not be charged at all. Totally free from any country in the world. That number again: 800-893-0903. East of the Rockies, you're on the air. Good morning.

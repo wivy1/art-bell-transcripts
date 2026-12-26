@@ -1217,7 +1217,7 @@ Yes, this is Donald from Kingston, Tennessee. I wanted to ask Mr. Mankins how he
 I think they dropped one bolt. Isn't that so, John?
 
 [02:14:59] John C. Mankins:  
-I think when it was at the end of the at the end of the week, I think they'd lost a couple of bolts.
+I think when it was at the end of the week, I think they'd lost a couple of bolts.
 
 [02:15:03] Art Bell:  
 A couple of bolts. Okay.

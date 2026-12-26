@@ -794,7 +794,7 @@ And here's one I get almost every day, and most of the time when I get this one 
 Yeah, look, we changed their name nine years ago to KFC because fried just doesn't have a good connotation anymore. We didn't want people saying fried, and also because they offer so many other foods.
 
 [00:48:35] Art Bell:  
-Well, this is supposed to be this is supposed to be what according to legend, some sort of genetically engineered, really weird chicken.
+Well, this is supposed to be what according to legend, some sort of genetically engineered, really weird chicken.
 
 [00:48:43] Richard Roeper:  
 Exactly, that they've been able to do that, so that you know, to cut down on costs. Of course, it's no good for you. And people are always citing this New Hampshire study, and they'll even, you know, the emails will include these very realistic-looking press releases or excerpts from the study. I'm telling you, every day, Art, I hear from somebody who tells me about the Kentucky KFC study.

@@ -3029,7 +3029,7 @@ Well, who knows? Those poor people already have so many problems now that it wou
 Me too. And I just think that it's incredible inhumane treatment of the animals. What I saw on this footage of our local station.
 
 [03:23:38] Art Bell:  
-Now I know I'm going to get a lot of I'm going to get a lot of criticism for this, sir. But do you agree that horses are different than cows in terms of how we think about them? In fact, in terms of, do you know horses? Been around horses? Have you been around?
+Now I know I'm going to get a lot of criticism for this, sir. But do you agree that horses are different than cows in terms of how we think about them? In fact, in terms of, do you know horses? Been around horses? Have you been around?
 
 [03:23:56] Caller 24 (Todd):  
 I'm not been close to horses. However, I mean, let's face it. The Romans slept with their horses. The relationship between man and horse goes back a long time.

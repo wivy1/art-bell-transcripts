@@ -2275,7 +2275,7 @@ Yes, I'm leaving in a few hours to go home, and the first thing I do.
 Well, then you're lucky because Keith remotely did this for me. He got a real good clear copy of the graph and put it up under What's New first item. You can't miss it. It'll be there when you get home.
 
 [02:41:05] Caller 33 (Brandy):  
-Good. And I wanted to say I wanted to say I understand your prudent caution with this, and I appreciate it. And I think that that's the wisest thing to do. But.
+Good. And I wanted to say I understand your prudent caution with this, and I appreciate it. And I think that that's the wisest thing to do. But.
 
 [02:41:19] Art Bell:  
 What?

@@ -449,7 +449,7 @@ Absolutely.
 Right. But nanotechnology might put us in a constant, constant state of repair. In other words,
 
 [00:33:21] Elton Elliott:  
-Exactly. This will, this it will put us in a constant state of repair, and this will change us. This is one of the key things about nanotechnology that a lot of people that a lot of people don't have the guts to talk about, and I'm going to talk about it tonight. All right. That is that nanotechnology will change human beings.
+Exactly. This will, this it will put us in a constant state of repair, and this will change us. This is one of the key things about nanotechnology that a lot of people don't have the guts to talk about, and I'm going to talk about it tonight. All right. That is that nanotechnology will change human beings.
 
 [00:33:41] Art Bell:  
 All right. On that note, hold on. We'll come right back to you if you have not been hooked yet, then you are not hookable and should go away and listen to a music program someplace. Elton T. Elliott, back in a moment.
@@ -677,7 +677,7 @@ Minneapolis, Minnesota, and I like not to use it because it could be a cure for 
 All right, thank you. AIDS, you mentioned AIDS. We talked about AIDS. Absolutely, there is a pretty direct, immediate application for nanotechnology with regard to AIDS.
 
 [00:49:46] Elton Elliott:  
-With regard to AIDS, absolutely, I would think that should be one of the major areas of research once once we come up with an effective molecular assembly breakthrough. Would would would be simple. Would be simply to would be simply to go through and to determine where that virus is in the body, what what the damaging effects it's doing on the cells, and simply stop that process. Now this is one of the areas where the Human Genome Project is going to help because it's going to get us give us a genetic blueprint of the body.
+With regard to AIDS, absolutely, I would think that should be one of the major areas of research once once we come up with an effective molecular assembly breakthrough. Would would would be simple. Would be simply to go through and to determine where that virus is in the body, what what the damaging effects it's doing on the cells, and simply stop that process. Now this is one of the areas where the Human Genome Project is going to help because it's going to get us give us a genetic blueprint of the body.
 
 [00:50:15] Art Bell:  
 I understand the AIDS virus manages to attach itself almost in a incredibly perfect manner to the cells that it destroys. It's

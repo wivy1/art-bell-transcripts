@@ -1915,7 +1915,7 @@ Thank you.
 I have a prediction, Art. I'm a truck driver that I travel the Western United States, and I travel the 15 corridor as well as I-5 corridor, and I have a prediction that this year we will see some of the Cascadian volcanoes come to life, other than Mount St. Helens.
 
 [02:21:55] Art Bell:  
-Right. A lot of people are on the a lot of people are on the lookout for that, and are kind of jittery every time there is a little rumbling.
+Right. A lot of people are on the lookout for that, and are kind of jittery every time there is a little rumbling.
 
 [02:22:05] Caller 45 (Bill):  
 Yeah, I grew up in Northern California around Mount Shasta, so that one, you know, from Mount Mount Lassen all the way up to Mount Baker. You know, I feel we'll see some of them come to life.
