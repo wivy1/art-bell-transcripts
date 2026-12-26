@@ -1864,13 +1864,13 @@ All right. Now, in the scriptures, in Genesis, it says that mankind was created 
 right?
 
 [02:07:00] Stewart Best:  
-Space, energy, matter, everything that
+Space, energy, matter, spirit, life.
 
 [02:07:03] Art Bell:  
-is. Yes.
+Everything that is. Yes.
 
 [02:07:03] Stewart Best:  
-Right.
+Right?
 
 [02:07:03] Art Bell:  
 Yes.
@@ -2059,19 +2059,19 @@ Stewart, I have two questions for you, if I might. The first is a question about
 Well, there are several classes that are being taught to our kids. We got into death education. They're made to lay in graves, write their obituaries. They have what they call values clarification, which in essentially is no values.
 
 [02:14:53] Caller 4 (Greg):  
-What what grade level is that being? It's
+What what grade level is that being taught at?
 
 [02:14:56] Stewart Best:  
-It's been from every book I can get of the people that have studied it. It starts virtually from kindergarten and goes all all the way up through high school.
+It's- it's been from every book I can get of the people that have studied it. It starts virtually from kindergarten and goes all all the way up through high school.
 
 [02:15:06] Caller 4 (Greg):  
-Yeah, because our kids are well, they're young. I mean, they're in first and second grade ending these years, and we're very involved in their school activities and what's taught at school. And we do help out at school as well at times. And I have never run across anything like that, and that's why I've
+Yeah, because our kids are well, they're young. I mean, they're in first and second grade ending these years, and we're very involved in their school activities and what's taught at school. And we do help out at school as well at times. And I have never run across anything like that, and that's why-
 
 [02:15:22] Art Bell:  
-got to admit I haven't either.
+I've got to admit I haven't either.
 
 [02:15:24] Caller 4 (Greg):  
-Not not once, and I've never heard a teacher ever utter anything that I would feel where they would trying to separate my child from me because Stewart, if that were the case, my kids would be homeschooled until for the rest of their life until they got through with the
+Not not once, and I've never heard a teacher ever utter anything that I would feel where they would trying to separate my child from me because Stewart, if that were the case, my kids would be homeschooled until for the rest of their life until they got through with the twelfth grade.
 
 [02:15:41] Art Bell:  
 On the other hand, my friend, I hate to tell you this, but there's a lot of parents who are pulling their kids out of school and homeschooling them for that exact reason. So you might want to look into it. Yeah, it's been a while since I've been in the school system, so
@@ -2203,16 +2203,16 @@ that he was the Son of God.
 I know.
 
 [02:24:07] Stewart Best:  
-And so a human being, I guess, from all over the earth, has to make up their mind whether that statement is true, or whether that statement is false. It's like the statement. Well,
+And so a human being, I guess, from all over the earth, has to make up their mind whether that statement is true, or whether that statement is false. It's like the statement-
 
 [02:24:19] Art Bell:  
-that's such a rough road, though. I mean,
+Boy, that's such a rough road, though. I mean-
 
 [02:24:21] Stewart Best:  
-yes, it
+Yes, it is.
 
 [02:24:22] Art Bell:  
-is. It's like this way or no way, my way or no way, and yet here we have these other major religions saying virtually the same thing.
+It's like this way or no way, my way or no way, and yet here we have these other major religions saying virtually the same thing.
 
 [02:24:30] Stewart Best:  
 Well, I think the human race is very very subconsciously aware that the time of the end is approaching.
@@ -2221,10 +2221,10 @@ Well, I think the human race is very very subconsciously aware that the time of 
 That I agree with,
 
 [02:24:42] Stewart Best:  
-And they may not even know that unbelievers of anything are restless, and I think they sense that something is in the air and that major changes are
+And they may not even know that. Unbelievers of anything are restless, and I think they sense that something is in the air and that major changes are coming.
 
 [02:24:52] Art Bell:  
-coming. Oh, you bet. Even people who are just generally what's the right word spiritual, but not specifically religious, generally spiritual, they're feeling the same thing, Stewart.
+Oh, you bet. Even people who are just generally what's the right word spiritual, but not specifically religious, generally spiritual, they're feeling the same thing, Stewart.
 
 [02:25:06] Stewart Best:  
 Yes.
@@ -2316,11 +2316,20 @@ Right. Exactly. and
 [02:29:01] Art Bell:  
 Yeah, but the part you skip over when you say that is there are presently about six billion human beings on the planet, and before you get to the birth pangs, before you get to the birth part, there's going to be an awful lot of death.
 
+[02:29:17] Stewart Best:  
+The birth-
+
 [02:29:17] Caller 6 (Tim):  
-I think he was referring back to the days when Rome had the evil of Rome, the empire, the evil
+I think he was referring back-
+
+[02:29:18] Art Bell:  
+You can't- you can't just-
+
+[02:29:19] Caller 6 (Tim):  
+To the days when Rome had the evil of Rome, the empire, the evil empire.
 
 [02:29:26] Art Bell:  
-empire. I don't think so, Stewart.
+I don't think so. Stewart?
 
 [02:29:28] Stewart Best:  
 No, no, I would not agree with that either. This most of these prophecies are in fact future, or well, we're in some of them right now, but there's a difference between the end of the age and, like, AD 70. I know there are a lot of people who think that these all terminated in AD 70, but you can easily disprove that just by the language that's used.
@@ -2452,10 +2461,10 @@ Yeah,
 But yes, but you're right. The mainstream folks believe that.
 
 [02:35:26] Stewart Best:  
-That's because most geologists belong to that uniform, you know, theory, that things take forever. But actually, the scriptures and most of your ancient literature-not scriptures either-teach cataclysmic change with long
+That's because most geologists belong to that uniform, you know, theory, that things take forever. But actually, the scriptures and most of your ancient literature-not scriptures either-teach cataclysmic change with long periods of stability.
 
-[02:35:42] Art Bell:  
-periods of stability. After all, sir, how many times have you heard me read an AP or UPI story saying scientists previously believed. However, today they now have found out that, you know, in other words, what was yesterday's science seems to become today's truth. You know, it was untrue yesterday is true today.
+[02:35:44] Art Bell:  
+After all, sir, how many times have you heard me read an AP or UPI story saying scientists previously believed. However, today they now have found out that, you know, in other words, what was yesterday's science seems to become today's truth. You know, it was untrue yesterday is true today.
 
 [02:36:07] Caller 8 (John):  
 Yeah, sure, but claims like your guests have made require geologic processes to occur hundreds of millions to billions of times faster than they are observed today, and it really I
@@ -2476,7 +2485,7 @@ Well, Art, Art, there's no scientific literature over the last 30 years where th
 Arctic type plants.
 
 [02:36:50] Caller 8 (John):  
-I don't know where where this claim is coming from. I've heard creationists make this argument about buttercups being inside, but they fail to point out that there are a number of species of buttercups, and some of them are arctic plants, meaning the plants that grow in the Arctic. These are what you find in the stomach of these animals. Now, certainly the climate was warmer, you know, 15,000 years ago.
+I don't know where where this claim is coming from. I've heard creationists make this argument about buttercups being inside, but they fail to point out that there are a number of species of buttercups, and some of them are arctic plants, meaning the plants that grow in the Arctic. These are what you find in the stomach of these animals. Now, certainly the climate was warmer, you know, 15,000 years ago, when it was the end of the Ice Age.
 
 [02:37:11] Art Bell:  
 It had to have been. I mean, you don't get buttercups at a hundred below.
@@ -2484,17 +2493,20 @@ It had to have been. I mean, you don't get buttercups at a hundred below.
 [02:37:15] Caller 8 (John):  
 Well, you do have, you know, in the Arctic, you do have flowers growing. I've been in the Arctic and seen them.
 
-[02:37:21] Stewart Best:  
-It happens, but it's
+[02:37:21] Art Bell:  
+It happens, but it's-
 
 [02:37:23] Caller 8 (John):  
 Well, no, it happens every year.
 
-[02:37:25] Stewart Best:  
-Toward the shore, only toward the shore areas where
+[02:37:24] Art Bell:  
+It happens toward- toward the shore, only toward the shore areas where there's a melt, just a barely-
 
-[02:37:29] Art Bell:  
-there's a melt, just a barely barely a melt.
+[02:37:31] Caller 8 (John):  
+But-
+
+[02:37:31] Art Bell:  
+Barely a melt.
 
 [02:37:33] Caller 8 (John):  
 Yeah, but the in the scientific literature, the stomachs of these animals over the last 30 years, these have been done. There is no claim in any of this literature of the plants being tropical. The animal, the plants in the stomach of these animals has been said to be Arctic plants. So I don't like I don't understand why this keeps coming up. You know.
@@ -2548,34 +2560,46 @@ It's going to happen. It's going to happen soon, though. Mark my words. Somebody
 Yes.
 
 [02:39:03] Art Bell:  
-The world. We hope
+The world is-
 
 [02:39:04] Stewart Best:  
-so, anyway.
+We hope so, anyway.
 
 [02:39:05] Art Bell:  
 Listen, what if somebody were to start with Stewart Best and want to read something or watch a videotape? That would be your favorite first choice. What would it be?
 
 [02:39:17] Stewart Best:  
-It would depend. Iron Mountain Blueprint for Tyranny was an excellent one, but that's more on the political. huh. If they're into more of the enigmas, the Atlantis Chronicles would be a good one. If they're into UFOs, definitely “UFOs: Gateway to Hell?” is an excellent video, not just because we made it, but because
+It would depend. Iron Mountain Blueprint for Tyranny was an excellent one, but that's more on the political.
+
+[02:39:24] Art Bell:  
+Uh-huh.
+
+[02:39:25] Stewart Best:  
+If they're into more of the enigmas, the Atlantis Chronicles would be a good one. If they're into UFOs, definitely “UFOs: Gateway to Hell?” is an excellent video,
+
+[02:39:35] Art Bell:  
+Yeah.
+
+[02:39:35] Stewart Best:  
+Not just because we made it, but because it-
 
 [02:39:37] Art Bell:  
-that title-it's
+I like that title.
 
 [02:39:38] Stewart Best:  
-a deep probe video. And we also post a lot of literature on our website. We have a pretty big website, and they can visit that and check things out.
+It's a deep probe video. And we also post a lot of literature on our website. We have a pretty big website, and they can visit that and check things out.
 
 [02:39:51] Art Bell:  
-What is your website? God, I was supposed to ask hours ago.
+What is your website? God, I was supposed to ask you hours ago.
 
 [02:39:54] Stewart Best:  
-It was-it's www. Yep. True
+It was- it's www.
 
 [02:39:56] Art Bell:  
-T
+Yep.
 
 [02:39:56] Stewart Best:  
-R U without the E Insight I N S I G H T dot com.
+Dot True, T R U without the E Insight I N S I G H T dot com.
 
 [02:40:04] Art Bell:  
 Okay, we will get a link up immediately. God, I should have done that a long time ago. That's www. True T R U Insight I N S I G H T dot com, right?

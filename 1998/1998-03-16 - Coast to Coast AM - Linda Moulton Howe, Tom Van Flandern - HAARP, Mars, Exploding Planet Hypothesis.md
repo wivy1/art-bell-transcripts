@@ -2181,22 +2181,46 @@ Thanks for taking my call. One of my theories on you know when you kind of got c
 Well, well, you're you're right. Okay,
 
 [03:14:04] Caller 16:  
-Yes. Like you know, if you take, you know, water is made out of two types of gases that are not liquid, and there is no water before those two liquids merge. There is nothing. There is no water, but as soon as those two gases merge, there is something that's been created that was never there in the first place. Water. Okay. And maybe that could.
+Yes. Like you know, if you take, you know, water is made out of two types of gases that are not liquid, and there is no water before those two liquids merge. There is nothing. There is no water, but as soon as those two gases merge, there is something that's been created that was never there in the first place. Water.
+
+[03:14:26] Art Bell:  
+Okay.
+
+[03:14:28] Caller 16:  
+And maybe that could-
 
 [03:14:29] Art Bell:  
-But where did they come from?
+But- but where did they come from?
 
 [03:14:33] Caller 16:  
-I think how your guest was trying to explain was that because there was nothing there, there was two
+I think how your guest was trying to explain was that because there was nothing there, there was two parts.
 
 [03:14:42] Art Bell:  
-parts. Once were two things, two objects.
+Once- once there were two things, two objects.
 
 [03:14:45] Caller 16:  
 Two objects, like male or female, or black and white.
 
 [03:14:48] Art Bell:  
-I understood that, but it goes no further in explaining the origin of the two items or whatever might come after than the Big Bang theory does.
+I understood that,
+
+[03:14:49] Caller 16:  
+Yeah.
+
+[03:14:49] Art Bell:  
+But it goes no further in explaining-
+
+[03:14:52] Caller 16:  
+Do you know-
+
+[03:14:53] Art Bell:  
+The origin of the two items or whatever might come after
+
+[03:14:57] Caller 16:  
+Yeah.
+
+[03:14:57] Art Bell:  
+Than the Big Bang theory does.
 
 [03:14:58] Caller 16:  
 True. You had a guest on once that talked. I believe it was Michio Kaku, who talked about different little pockets of creation that were spread out all over, and maybe taking the theory of like a glass is empty or it's a container that was made that had theoretically nothing in it, and two parts met at that in that vessel of creation of that universal vessel that we call universe, and those two created. And it's interesting to make water. You get those two gases in a container, and use fire to make the water. And to separate the water, you use electricity in the water to separate it back into gases.
@@ -2268,16 +2292,22 @@ Yes.
 Around Spokane is a bunch of reserves there also. Well, there might be a connection.
 
 [03:16:57] Art Bell:  
-Are you are you connecting the aliens to the Native American areas-they're
+Are you are you connecting the aliens to the Native American areas?
 
 [03:17:01] Caller 17 (Yellow Wing):  
-interested in us because we do a lot of work spiritually and not so much physically. We like we can heal.
+I think they're interested in us because we do a lot of work spiritually and not so much physically. We like we can heal-
 
 [03:17:07] Art Bell:  
-It is true
+It is true.
 
 [03:17:08] Caller 17 (Yellow Wing):  
-spiritually. It is true. We are different. We're one of the oldest, oldest religions that follow the old mother-fertility concept.
+Spiritually.
+
+[03:17:09] Art Bell:  
+It is true.
+
+[03:17:10] Caller 17 (Yellow Wing):  
+We are different. We're one of the oldest, oldest religions that follow the old mother-fertility concept.
 
 [03:17:17] Art Bell:  
 It's true.

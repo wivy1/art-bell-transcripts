@@ -1615,22 +1615,22 @@ Speaking of a waste of a life, yes. Hi, Charles.
 Must say, you have some mental geniuses calling in today. I'm highly impressed.
 
 [02:09:56] Art Bell:  
-Well, if it's a parade, you're right in line. Go ahead. I'm
+Well, if it's a parade, you're right in line. Go ahead.
 
 [02:09:58] Caller 30 (Charles):  
-just kidding. Anyway. Yeah, I have to say, maybe I'm a regionalist. What would you call people who are prejudiced against people from the South? I don't know what it is.
+I'm just kidding. Anyway. Yeah, I have to say, maybe I'm a regionalist. What would you call people who are prejudiced against people from the South? I don't know what it is.
 
 [02:10:11] Art Bell:  
 Bigots, mostly bigots.
 
 [02:10:13] Caller 30 (Charles):  
-No, no, that. You are
+No, no, that wouldn't be it.
 
 [02:10:15] Art Bell:  
-you're prejudiced now. I believe
+You are- you're prejudiced. Now, I believe-
 
 [02:10:16] Caller 30 (Charles):  
-maybe realist is.
+Maybe realist is-
 
 [02:10:17] Art Bell:  
 You're you're you're prejudiced against people from the South, as I recall. You don't like people from Alaska, and I forget what you said about Hawaiians, but it was not good.
@@ -2284,16 +2284,28 @@ WTMZ.
 That's the one.
 
 [02:34:27] Caller 39:  
-Yeah. Another question, and I know you don't like repeating phone numbers, but I turn you on when you first come on and doze off all night long listening to you. But the telephone number for Michael Skye is 624-7493. Is that correct?
+Yeah. Another question, and I know you don't like repeating phone numbers, but I turn you on when you first come on and doze off all night long listening to you.
+
+[02:34:35] Art Bell:  
+Hmm.
+
+[02:34:36] Caller 39:  
+But the telephone number for Michael Scallion, 624-7493. Is that correct?
 
 [02:34:43] Art Bell:  
-Well, now see, I'm sorry. I don't know if it's correct or not because I've got
+Well, now see, I'm sorry. I don't know if it's correct or not because I've got-
 
 [02:34:49] Caller 39:  
-the one eight hundred number.
+The one eight hundred number.
 
 [02:34:51] Art Bell:  
-Yeah, I know, but I've lost the paper now. See, I've got a stack of papers here you can't believe. Whatever it was I gave was the right number.
+Yeah, I know, but I've lost the paper now. See, I've got-
+
+[02:34:55] Caller 39:  
+Okay.
+
+[02:34:55] Art Bell:  
+I've got a stack of papers here you can't believe. Whatever it was I gave was the right number.
 
 [02:34:59] Caller 39:  
 Okay. I just hope I was awake enough to write it down.

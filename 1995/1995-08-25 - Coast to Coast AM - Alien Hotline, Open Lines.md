@@ -2488,10 +2488,10 @@ What are they?
 He says it's an alien runway.
 
 [01:50:21] Art Bell:  
-You know there
+You know, there are-
 
 [01:50:22] Caller 27:  
-aren't- that the whole tribe, the whole race of the Incas was an alien race, which is why they disappeared without a trace. I mean, they left a couple of bones and a couple of pictures, and that's basically it. You know, no artifacts, no pottery, no nothing.
+And that the whole tribe, the whole race of the Incas was an alien race, which is why they disappeared without a trace. I mean, they left a couple of bones and a couple of pictures, and that's basically it. You know, no artifacts, no pottery, no nothing.
 
 [01:50:35] Art Bell:  
 Well, look, in another several hundred thousand years, that may be all they find of us- a couple of bones and some TVs or something.

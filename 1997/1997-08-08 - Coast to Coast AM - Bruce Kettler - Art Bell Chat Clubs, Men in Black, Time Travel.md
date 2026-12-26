@@ -2852,10 +2852,10 @@ Hello, Art. How are you doing tonight?
 Well, you're listening, right?
 
 [02:13:32] Caller 21:  
-Yes, sir. All
+Yes, sir.
 
 [02:13:33] Art Bell:  
-right. It's a little strange.
+It's a little strange.
 
 [02:13:35] Caller 21:  
 Well, I have something that may be quite strange for you as well.

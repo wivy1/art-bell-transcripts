@@ -1813,13 +1813,13 @@ Right, but they haven't even. They're still pretty quiet about what's going on i
 How do you listen? Let me ask you. It sounds like you're distressed at this whole thing. And are you a fan of O.J.'s?
 
 [01:32:43] Caller 21 (Mark):  
-Oh yeah, just like everybody else. Yeah, my only one comment on would be that, I mean, just because you're a celebrity, you can crack up too, just like any normal human being. That
+Oh yeah, just like everybody else. Yeah, my only one comment on would be that, I mean, just because you're a celebrity, you can crack up too, just like any normal human being. That-
 
 [01:32:52] Art Bell:  
-sounds like you're starting to feel like he did it.
+Sounds like you're starting to feel like he- he did it.
 
 [01:32:57] Caller 21 (Mark):  
-I'm bent in that way because of the reports about how he had beat her up pretty good the first time.
+I'm bending that way because of the reports about how he had beat her up pretty good the first time.
 
 [01:33:07] Art Bell:  
 Yeah, that that's that's a problem. I agree, and the evidence does The reported evidence that we know about does seem to be leading in a very convincing direction.
@@ -2203,10 +2203,10 @@ Well, you know, this is ridiculous. They have a point man. They should be doing 
 I know.
 
 [01:53:05] Caller 25 (Don):  
-This is it's it it should be we should be able to charge them for something with this. This is ridiculous. This is this could be if we lose any American lives, or if any lives are lost because these jerks didn't directly deal with this problem because they sent forth a bunch of. bunch of bureaucrats to deal with this problem, they should they should be hung from the highest
+This is it's it it should be we should be able to charge them for something with this. This is ridiculous. This is this could be if we lose any American lives, or if any lives are lost because these jerks didn't directly deal with this problem because they sent forth a bunch of- a bunch of bureaucrats to deal with this problem, they should- they should be hung from the highest lamppost.
 
 [01:53:33] Art Bell:  
-lamp. Yeah, well, they should call it the it's it's the wind from. No, I'm going to have to think that one over. I'm trying to name his foreign policy, and I had a good one, and now it's gone. Something something about the winds of change, or just the winds. Period. As they seem to blow, so goes our foreign policy.
+Yeah, well, they should call it the it's it's the wind from. No, I'm going to have to think that one over. I'm trying to name his foreign policy, and I had a good one, and now it's gone. Something something about the winds of change, or just the winds. Period. As they seem to blow, so goes our foreign policy.
 
 [01:53:54] Caller 25 (Don):  
 Right, it's ridiculous that that this happens. You know, I'm well. My other phone quit ringing. Great, I'm at work.

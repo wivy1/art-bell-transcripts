@@ -2657,10 +2657,10 @@ Yeah.
 Okay, then you should call the health officials.
 
 [02:18:19] Unknown Speaker 23 (recording):  
-How would I find that?
+Now, how would I-
 
 [02:18:20] Unknown Speaker 22 (recording):  
-In your phone book or 411.
+You can find that in your phone book or 411.
 
 [02:18:22] Unknown Speaker 23 (recording):  
 So I would have to pull off and find a phone booth. You guys can't report it.
@@ -2675,18 +2675,27 @@ Or 411.
 Yeah, you can call 411 information.
 
 [02:18:30] Unknown Speaker 23 (recording):  
-You guys don't
+You guys can't-
 
 [02:18:30] Unknown Speaker 22 (recording):  
-have phone numbers for you.
+And they should be able to have phone numbers for you.
 
 [02:18:33] Unknown Speaker 23 (recording):  
-You can't report it.
+You can't report it?
 
 [02:18:34] Unknown Speaker 22 (recording):  
-This is a 911 line. For health problems, you need to report it to the proper authorities. Thank you.
+This is a 911 line.
+
+[02:18:36] Unknown Speaker 23 (recording):  
+Okay, thank-
+
+[02:18:36] Unknown Speaker 22 (recording):  
+For health problems, you need to report it to the proper authorities.
 
 [02:18:40] Unknown Speaker 23 (recording):  
+Thank you.
+
+[02:18:40] Unknown Speaker 22 (recording):  
 Okay.
 
 [02:18:42] Art Bell:  

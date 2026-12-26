@@ -1415,19 +1415,37 @@ Oh, thank you.
 Isn't that good?
 
 [02:12:54] Art Bell:  
-Can I can I put them on now and have them? Wow,
+Can I can I put them on now and have them act-
 
 [02:12:56] Caller 7:  
-a little late.
+Well, it's a little late.
 
 [02:12:57] Art Bell:  
-Yeah,
+Yeah, right, right, very good.
 
 [02:12:57] Caller 7:  
-But listen, his poor little feet are are cruelly sore, and I'm sure this. Well, I'm sure
+But listen, his poor old feet are are cruelly sore, and I'm sure they're throbbing.
 
 [02:13:04] Art Bell:  
-they are, but he sure doesn't. No, I mean this thing lives up to his name. He can go a million miles an hour. Yeah, he can jump five. He jumped five and a half feet. I'm telling you, when he came out of the anesthetic, he opened his eyes, he blinked them twice, and went straight up five and a half feet.
+Well, I'm sure they are, but he sure doesn't act-
+
+[02:13:06] Caller 7:  
+No.
+
+[02:13:06] Art Bell:  
+And I mean, this thing lives up to his name. He can go a million miles an hour.
+
+[02:13:10] Caller 7:  
+Yeah.
+
+[02:13:10] Art Bell:  
+He can jump five- He jumped five and a half feet. I'm telling you, when he came out of the anesthetic,
+
+[02:13:17] Caller 7:  
+The ether-
+
+[02:13:18] Art Bell:  
+He opened his eyes, he blinked them twice, and went straight up five and a half feet.
 
 [02:13:22] Caller 7:  
 I heard how goofy he was.

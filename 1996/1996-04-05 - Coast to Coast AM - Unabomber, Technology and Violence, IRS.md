@@ -2103,13 +2103,13 @@ Hi. This is Tim in Minneapolis.
 Hello, Tim.
 
 [02:12:04] Caller 37 (Tim):  
-Hi. Here's my what if. What if you could turn invisible whenever you wanted? What
+Hi. Here's my what if. What if you could turn invisible whenever you wanted? What- how would you use that power?
 
 [02:12:10] Art Bell:  
-invisible powder?
+Invisible? Invisible?
 
 [02:12:12] Caller 37 (Tim):  
-Invisible. Yeah.
+Yeah.
 
 [02:12:15] Art Bell:  
 God, what a question. You mean after I went to visit Shannen Doherty and stuff like that? What? What else would I use it for?
@@ -2118,25 +2118,43 @@ God, what a question. You mean after I went to visit Shannen Doherty and stuff l
 Yeah, I mean you could do it whenever you wanted, and
 
 [02:12:29] Art Bell:  
-Oh, I'd have to think about it. You must have thought about it since you're asking the question. What would you do with that? Actually,
+Oh, I'd have to think about it. You must have thought about it since you're asking the question. What would you do with that?
 
 [02:12:40] Caller 37 (Tim):  
-I just listened to these what ifs, and that was kind of the first thing I thought. I don't know. I that's there'd be a lot of things, I suppose. I would do. I wouldn't just. I could use it for my whole life.
+Actually, I haven't. I just listened to these what ifs, and that was kind of the first thing I thought. I don't know. I that's there'd be a lot of things, I suppose. I would do. I wouldn't just. I could use it for my whole life.
 
 [02:12:51] Art Bell:  
 Did you see the movie The Invisible Man?
 
 [02:12:55] Caller 37 (Tim):  
-Probably. I would have been probably pretty young for that. Hey,
+Probably. I would have been probably pretty young for that.
 
 [02:12:59] Art Bell:  
-it was only a few years ago. Give me a break. This is a modern version, yeah. It was really cool. I mean, like when he'd eat certain foods, even though he was invisible, the food would go down, and you could see the digestive process occurring because the food was visible until he digested it. Was pretty ugly.
+Hey, it was only a few years ago. Give me a break.
+
+[02:13:01] Caller 37 (Tim):  
+Was it?
+
+[02:13:02] Art Bell:  
+This is the modern version, yeah. It was really cool. I mean, like when he'd eat certain foods, even though he was invisible,
+
+[02:13:07] Caller 37 (Tim):  
+Mm-hmm.
+
+[02:13:07] Art Bell:  
+The food would go down, and you could see the digestive process occurring because the food was visible until he digested it. Was pretty ugly.
 
 [02:13:15] Caller 37 (Tim):  
-Yeah, I suppose that that
+Yeah, I suppose that that probably would happen.
 
-[02:13:16] Art Bell:  
-probably would happen. Uh huh. All right. Well, listen. Thank you very much. Okay. Thank you. Right. Take care. Yeah, it was a good movie, though. Actually, was. If you could be invisible anytime you wanted. Well, I'd know the truth about a lot of stuff that was going on in the White House. What does that tell you? Yes, sir, sir. I'd be in there, quiet as a church mouse in the Lincoln Room, just listening like a fly on the wall. And I'd be able to tell you of many things, like whether there really was an arms diversion that went through Iran. The Clinton administration. I'd be able to tell you about Whitewater and Vince Foster. I'd be able to tell you about all kinds of things that are now, no doubt, going on that we don't get to hear about. So that's what I do with it. After Shannen, first-time caller line, you're on the air. Hello.
+[02:13:18] Art Bell:  
+Uh-huh. All right. Well, listen. Thank you very much.
+
+[02:13:20] Caller 37 (Tim):  
+Okay. Thank you.
+
+[02:13:21] Art Bell:  
+Right. Take care. Yeah, it was a good movie, though. Actually, was. If you could be invisible anytime you wanted. Well, I'd know the truth about a lot of stuff that was going on in the White House. What does that tell you? Yes, sir, sir. I'd be in there, quiet as a church mouse in the Lincoln Room, just listening like a fly on the wall. And I'd be able to tell you of many things, like whether there really was an arms diversion that went through Iran. The Clinton administration. I'd be able to tell you about Whitewater and Vince Foster. I'd be able to tell you about all kinds of things that are now, no doubt, going on that we don't get to hear about. So that's what I do with it. After Shannen, first-time caller line, you're on the air. Hello.
 
 [02:14:27] Caller 38:  
 Art.

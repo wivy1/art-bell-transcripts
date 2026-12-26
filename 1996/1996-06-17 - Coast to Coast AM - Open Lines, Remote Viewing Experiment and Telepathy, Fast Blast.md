@@ -4741,22 +4741,22 @@ That she never got one, and the reason she never got one is because the Republic
 Well, you know when you're going to know for sure, Doc, on Thursday when they make the criminal referrals.
 
 [03:06:14] Dr. Democrat:  
-Oh yeah, they're going to try. They're going to go after Maggie Williams. But let me tell you something. Maggie Williams passed two lie detector tests. One was administered by the FBI. One by an independent tester. So she's got the lie detector results on her side. They have nothing on her. Just speculation and allegations. And I think. Well, now
+Oh yeah, they're going to try. They're going to go after Maggie Williams. But let me tell you something. Maggie Williams passed two lie detector tests. One was administered by the FBI. One by an independent tester. So she's got the lie detector results on her side. They have nothing on her. Just speculation and allegations. And I think at the end of the day-
 
 [03:06:35] Art Bell:  
-wait a minute. Now, now wait a minute. Now there was a guard. I recall the testimony of a guard who saw documents being removed from Vince Foster's office. Do you remember that?
+Well, now wait a minute. Now, now wait a minute. Now there was a guard. I recall the testimony of a guard who saw documents being removed from Vince Foster's office. Do you remember that?
 
 [03:06:47] Dr. Democrat:  
-Yeah, but he did not take a lie detector test, and Maggie Williams passed two. Who's
+Yeah, but he did not take a lie detector test, and Maggie Williams passed two. Who's- who are you going to believe if you're on the jury?
 
 [03:06:51] Art Bell:  
-who you believe? You're on the jury, Doc. They're not admissible in court.
+They're- they're not- Doc, they're not admissible in court.
 
 [03:06:54] Dr. Democrat:  
-Well, so what? You can bring them up. They're
+Well, so what? You can bring them up. They're probably not going to mean anything.
 
 [03:06:56] Art Bell:  
-probably not going to mean anything. This will be a proper that. See, you just said they don't mean anything. There's going to be a proper legal process that's going to ensue here, and it sure looks like it's going to walk up the first lady's doorstep to me.
+This will be a- this will be a proper- that- see, you just said they don't mean anything. There's going to be a proper legal process that's going to ensue here, and it sure looks like it's going to walk up the first lady's doorstep to me.
 
 [03:07:08] Dr. Democrat:  
 Did you happen to see Larry King last night?
@@ -5173,19 +5173,19 @@ Well, then then I was joking with you.
 Oh wow, that's a pretty serious area to be joking about.
 
 [03:17:55] Art Bell:  
-Well, so you
+Well, it's-
 
 [03:17:56] Caller 201 (Mitch):  
-do.
+So you do?
 
 [03:17:57] Art Bell:  
-In my opinion, it's a pretty dumb question to ask. Of course, I believe in it.
+It's- in my opinion, it's a pretty dumb question to ask. Of course, I believe in it.
 
 [03:18:00] Caller 201 (Mitch):  
-Oh, well, you've joked about it on the air.
+Oh, well, you've joked about it on the air, you know.
 
 [03:18:03] Art Bell:  
-If you believe, well, I do a lot of joking, Mister Magic.
+If you believe- well, I do a lot of joking, Mister Magic Christian.
 
 [03:18:06] Caller 201 (Mitch):  
 Is that is that like whistling past the graveyard, or?
@@ -5326,16 +5326,22 @@ Well, the banks of the river are now nurtured once again. So
 Yeah, at six point seven billion plus the other costs, Art, that's maybe ten billion.
 
 [03:22:46] Art Bell:  
-Yeah, maybe they
+Yeah, maybe.
 
 [03:22:46] Caller 204:  
-could do whatever they wanted to do many times over. Don't you think?
+I think they could do whatever they wanted to do many times over. Don't you think?
 
 [03:22:49] Art Bell:  
-Well, maybe so, sir. I don't know. For the part, listen, the show's over. Okay.
+Well, maybe so, sir. I don't know.
+
+[03:22:52] Caller 204:  
+For the part-
+
+[03:22:52] Art Bell:  
+Listen- listen, the show's over.
 
 [03:22:55] Caller 204:  
-Good night, America.
+Okay. Good night, America.
 
 [03:22:57] Art Bell:  
 That's a man who knows what he's doing. All right, I'm going to probably in five or ten minutes pop up on 75 meters on short wave, lower sideband on 3,885. That's 3.885. Uh, lower sideband for the hams that are out there, the shortwave listeners and such. You all have a great night from the great American Southwest and the high desert. Don't forget Graham Hancock tomorrow night. Good night, America.

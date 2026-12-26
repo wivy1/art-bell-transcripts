@@ -956,10 +956,10 @@ That's some eclipse. I wouldn't, I can't imagine how that's even...
 That's some eclipse, and it sort of reminds me. Could this possibly be a prelude to the three days of darkness? Are we going to? That's got to have a tremendous effect on everything here. Tremendous effect on everything.
 
 [01:15:24] Art Bell:  
-You're damn right. I don't even know how that happens. How does the sun become eclipsed for that period of time? I mean, eclipses. In order to do
+You're damn right. I don't even know how that happens. How does the sun become eclipsed for that period of time? I mean, eclipses usually-
 
 [01:15:32] Robert Ghost Wolf:  
-that, it'd be really hard for me to explain it verbally. I'd have to do it with maps.
+In order to do that, it'd be really hard for me to explain it verbally. I'd have to do it with maps.
 
 [01:15:37] Art Bell:  
 All right.
@@ -1721,10 +1721,10 @@ Oh, the Mayans definitely exist.
 Okay.
 
 [02:35:01] Robert Ghost Wolf:  
-And they're definitely into the old ways. As a matter of fact, I'm going to be going down there in the fall to be
+And they're definitely into the old ways. As a matter of fact, I'm going to be going down there in the fall to be with-
 
 [02:35:05] Caller 7:  
-with. I'm very fascinated by them. I really
+I'm very fascinated by them. I really-
 
 [02:35:09] Robert Ghost Wolf:  
 Their maps are extremely accurate. They're the most accurate source that we have of telling how the planets move and the solar systems move, and they are accurate to an unbelievable degree.
