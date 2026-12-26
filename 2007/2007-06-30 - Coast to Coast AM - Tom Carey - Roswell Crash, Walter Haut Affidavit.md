@@ -1088,7 +1088,7 @@ No, no, absolutely not talking about Walter Haut.
 Okay.
 
 [01:51:34] Tom Carey:  
-His story was consistent over the years, but you had to believe he had to know more than just the original press release, just from where he was placed, and if you if you read his body language, his language was "I have, I am keeping a secret," yeah, and I'm not going to tell you what it is. And rather than lie about it, he would just when you pressed him, he would just say, "Oh, I, I, that was a long time ago." I
+His story was consistent over the years, but you had to believe he had to know more than just the original press release, just from where he was placed, and if you read his body language, his language was "I have, I am keeping a secret," yeah, and I'm not going to tell you what it is. And rather than lie about it, he would just when you pressed him, he would just say, "Oh, I, I, that was a long time ago." I
 
 [01:52:07] Art Bell:  
 Did he ever allude to? Did he ever allude to what he signed?

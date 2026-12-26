@@ -1847,7 +1847,7 @@ And the reason we're all speaking different languages is because that the king t
 Well, God just said, "Hey, look, an iceberg."
 
 [02:36:21] Caller 14:  
-Yeah, I mean, it's just when you when you sit there and challenge the Lord. Then that's when He's got to come down here and teach us a lesson.
+Yeah, I mean, it's just when you sit there and challenge the Lord. Then that's when He's got to come down here and teach us a lesson.
 
 [02:36:34] Art Bell:  
 Bite you probably bite you right in the hand.

@@ -199,7 +199,7 @@ Okay, what was it?
 Well, around midnight, I woke up to my father standing outside my door. I was in high school, and he asked me if I was ready. And I was getting dressed. I said, "Yeah." And we went outside, climbed into a vehicle, and began driving into a desert north of town. Along the way, it was about a four-mile journey to get to the desert. Along the way, there were many vehicles all traveling in the same direction. We got out into the desert, parked the truck, and I was more concerned looking around to see if I'd recognize anybody, because this is a town that I grew up in. My been here for a long time. Didn't recognize anybody. Everybody was kind of making their way over to a staircase that led up into the belly of a massive ship in the desert north of town. Here, there's many pretty deep bowls and canyons. It's all bentonite.
 
 [00:29:50] Art Bell:  
-Yeah, where are- where are you actually?
+Yeah, where are you actually?
 
 [00:29:52] Caller 3 (Tom):  
 I'm in Grand Junction.

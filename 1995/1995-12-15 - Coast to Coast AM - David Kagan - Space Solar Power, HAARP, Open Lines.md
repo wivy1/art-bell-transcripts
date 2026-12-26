@@ -848,7 +848,7 @@ Would make sense. But there would not in the actual beam itself.
 The beam will be invisible, just as ordinary radio or television beam transmission beams are invisible. So,
 
 [01:10:01] Art Bell:  
-All right. But what about what about clouds? Now clouds are moisture laden.
+All right. But what about clouds? Now clouds are moisture laden.
 
 [01:10:05] David Kagan:  
 Yes, they are.

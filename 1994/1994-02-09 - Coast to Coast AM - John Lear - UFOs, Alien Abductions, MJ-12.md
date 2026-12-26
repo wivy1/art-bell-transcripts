@@ -138,7 +138,7 @@ Oh, some of them.
 Some of them. Some of them. Are there any substantial reports that you know of, John, of alien craft or craft that appeared to be alien that were triangular?
 
 [00:15:10] John Lear:  
-No, not that I've heard. They're mostly the flying wing type, huge flying wings, or circular craft. But I haven't heard too much of the triangular type being what we what we think of as extraterrestrial.
+No, not that I've heard. They're mostly the flying wing type, huge flying wings, or circular craft. But I haven't heard too much of the triangular type being what we think of as extraterrestrial.
 
 [00:15:26] Art Bell:  
 All right, there was a program on Fox last night that I fortunately know that you saw because I called you, and as a matter of fact, my boss called me and said, Hey, it's on. I switched over and I caught it, and the whole cast of characters was there. Linda Howe, she's on my Sunday Area 2000 show. George Knapp, same deal. Stanton Friedman, I noticed Bob Lazar. There was a picture there of S-12 that was attributed to you.

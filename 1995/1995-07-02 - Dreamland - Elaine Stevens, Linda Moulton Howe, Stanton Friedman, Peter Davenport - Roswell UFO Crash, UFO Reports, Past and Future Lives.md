@@ -695,7 +695,7 @@ Yes. All right. Again, you, as a practice, take people into past lives in order 
 Yes.
 
 [00:56:42] Art Bell:  
-You said earlier that it doesn't matter how somebody died, whether it was peacefully in bed without pain or whether some horrible accident happened to them. What about what about ghosts, Elaine? Entities that appear to be still here on Earth for one reason or another, and generally when the death has been violent, or there's been great some great trauma, even unfulfilled love, something really emotionally important at the moment of this violent death, they seem to remain. Now, is there anything to that, or would you just say I don't believe in ghosts?
+You said earlier that it doesn't matter how somebody died, whether it was peacefully in bed without pain or whether some horrible accident happened to them. What about ghosts, Elaine? Entities that appear to be still here on Earth for one reason or another, and generally when the death has been violent, or there's been great some great trauma, even unfulfilled love, something really emotionally important at the moment of this violent death, they seem to remain. Now, is there anything to that, or would you just say I don't believe in ghosts?
 
 [00:57:27] Elaine Stevens:  
 Oh, no, I would say I live in Virginia City, Nevada. Ah

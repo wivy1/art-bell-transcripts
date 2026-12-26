@@ -44,7 +44,7 @@ Ah yes.
 I see nothing but problems with this standoff we're having.
 
 [00:05:53] Art Bell:  
-Where are - where are you actually?
+Where are you actually?
 
 [00:05:55] Caller 2:  
 I'm in Houston.

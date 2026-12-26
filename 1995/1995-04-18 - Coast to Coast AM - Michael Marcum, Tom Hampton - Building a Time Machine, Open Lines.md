@@ -3332,7 +3332,7 @@ Wild card line, you're on the air.
 Yeah. Good morning. My goodness, I can't believe I got in.
 
 [02:24:22] Art Bell:  
-Yes, you have. Where are- where are you?
+Yes, you have. Where are you?
 
 [02:24:24] Caller 29:  
 In Kansas City.

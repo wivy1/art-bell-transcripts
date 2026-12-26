@@ -2089,7 +2089,7 @@ Well, you're through now.
 Ah, it's unbelievable. I want to tell you that I'm one of the weird nuts of the world.
 
 [03:00:11] Art Bell:  
-Well, this is the home for people of your sort. So, oh, where are where are you?
+Well, this is the home for people of your sort. So, oh, where are you?
 
 [03:00:18] Caller 23 (Virginia):  
 I'm in Saint Paul, Minnesota, and my name is Virginia, and I have been Nutville, USA, as long as I've been. I got a bump on the head when I was eight years old, but I don't know that anybody ever decided that I had been injured. But you see, I write poetry. I write about God. I write about religion. I write about everything that makes people look at me like I'm crazy. And I've been writing about space and all the different things and talking to people. But you know what happens? We then get excluded from anything and everything because you see, you're one of those nuts. Now you come along with all this.

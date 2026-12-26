@@ -401,7 +401,7 @@ Yeah, that's- and then I mean, just to give another example, you have-
 Let me correct. That's an awful lot of specific accuracy.
 
 [00:42:49] John Hogue:  
-Right. I mean, it when you when you look at the famous prophecy of the flight of the King Louis XVI and his family, they tried to escape the Republican France. And in it, he describes the night he will come by the forest of Reines. A married couple, devious route, Queen White Stone, a monk king in gray in Varennes. Now, first off, on this quatrain is number 20.
+Right. I mean, it when you look at the famous prophecy of the flight of the King Louis XVI and his family, they tried to escape the Republican France. And in it, he describes the night he will come by the forest of Reines. A married couple, devious route, Queen White Stone, a monk king in gray in Varennes. Now, first off, on this quatrain is number 20.
 
 [00:43:21] Art Bell:  
 John, we've got to pause right there. Okay, hold a- hold on quatrain 20. We'll be right back. John Hogue, the world's leading expert on Nostradamus, will be back with us in a moment. This is CBC.

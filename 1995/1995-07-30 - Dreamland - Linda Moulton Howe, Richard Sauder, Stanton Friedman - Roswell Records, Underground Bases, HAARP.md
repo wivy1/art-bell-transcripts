@@ -319,7 +319,7 @@ I don't either. I don't have an advanced degree in the hard sciences. I'm a soci
 So there's no way to know for you to comment on what would occur should this layer not be repaired or continued?
 
 [00:41:40] Richard Sauder:  
-Well, I know that radioactive isotopes, especially long-lived, long-lived variety, are very poisonous, and you wouldn't want them in your immediate environment. So, if indeed this is the case, and there is a- if you, if you will- a layer of some sort or a band of some sort of highly radioactive particles, which were put there 20 or 30 years ago by the high-altitude nuclear explosion set off by the Pentagon, and if that's slowly coming closer to the Earth's surface, where it could circulate in the atmosphere and conceivably be breathed by us and get into our drinking water and into the plants that we consume for food, then that could be a major public health crisis.
+Well, I know that radioactive isotopes, especially long-lived, long-lived variety, are very poisonous, and you wouldn't want them in your immediate environment. So, if indeed this is the case, and there is a- if you will- a layer of some sort or a band of some sort of highly radioactive particles, which were put there 20 or 30 years ago by the high-altitude nuclear explosion set off by the Pentagon, and if that's slowly coming closer to the Earth's surface, where it could circulate in the atmosphere and conceivably be breathed by us and get into our drinking water and into the plants that we consume for food, then that could be a major public health crisis.
 
 [00:42:28] Art Bell:  
 It absolutely would be, and you are the first one I have ever heard mention this as one of-

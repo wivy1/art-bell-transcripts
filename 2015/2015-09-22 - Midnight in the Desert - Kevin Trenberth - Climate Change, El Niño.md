@@ -521,7 +521,7 @@ So hold tight. We come back to- we will come back to methane. So stay right wher
 [01:34:34] Art Bell:  
 Okay, so Richie in Ocean Park, Washington, writes, "Being a member of the Time Traveler Society is really awesome. I like having access to the wormhole, but so far I haven't seen any kind of response or acknowledgment to any of my comments. Hoping to see some kind of action in the wormhole. Peace be with you, Art."
 
-Richie, I read this just to acknowledge you, but to get real action in the wormhole, you actually have to ask a question. That's what it, what it comes down to.
+Richie, I read this just to acknowledge you, but to get real action in the wormhole, you actually have to ask a question. That's what it comes down to.
 
 [01:34:35] Art Bell:  
 Doctor, welcome back. Methane, I think, is the subject. Methane at the ocean floor.

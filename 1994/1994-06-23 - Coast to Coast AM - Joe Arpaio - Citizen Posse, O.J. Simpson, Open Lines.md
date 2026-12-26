@@ -1043,7 +1043,7 @@ I'm from-
 Phoenix. Phoenix. All right.
 
 [00:58:07] Caller 15:  
-Yeah. How did, how did your- the bird problem at the jail work out?
+Yeah. How did your- the bird problem at the jail work out?
 
 [00:58:11] Joe Arpaio:  
 The pigeons.

@@ -2738,7 +2738,7 @@ Yes.
 Is it open lines tonight?
 
 [03:33:33] Art Bell:  
-Yes. Where are, where are you?
+Yes. Where are you?
 
 [03:33:35] Caller 22 (Paul):  
 I'm. My name is Paul, and calling from Pearl City, Hawaii.

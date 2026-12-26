@@ -969,7 +969,7 @@ Seriously, you could do it by yourself, and then you could have your own experie
 Okay, well that's your plug. What do people get your tapes and stuff at that number?
 
 [01:19:05] Bruce Goldberg:  
-So what they'll do is if they if they call 1-800-KARMA-4-U or 1-800-527-6248, I'll be happy to send them an information which will describe all the tapes. Plus, your listeners, I will send a free self hypnosis exercise, a little pamphlet which will train them to guide them into their own hypnotic experience, and they can have their own level of relaxation that we talked about earlier. And of course, I'll send them information about the tapes, the past lives, future Lives, the original book, and the Search for the Great New Book about.
+So what they'll do is if they call 1-800-KARMA-4-U or 1-800-527-6248, I'll be happy to send them an information which will describe all the tapes. Plus, your listeners, I will send a free self hypnosis exercise, a little pamphlet which will train them to guide them into their own hypnotic experience, and they can have their own level of relaxation that we talked about earlier. And of course, I'll send them information about the tapes, the past lives, future Lives, the original book, and the Search for the Great New Book about.
 
 [01:19:32] Art Bell:  
 All right, I've got some karma for you.

@@ -1610,7 +1610,7 @@ It's certainly possible. East of the Rockies, you're on the air with Don McAlvan
 Good morning.
 
 [03:16:16] Art Bell:  
-Where are where are you, ma'am?
+Where are you, ma'am?
 
 [03:16:18] Caller 15:  
 I'm in Orlando.

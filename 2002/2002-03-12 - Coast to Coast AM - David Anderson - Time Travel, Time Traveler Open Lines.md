@@ -1247,7 +1247,7 @@ Okay, again, one at a time here. You just used a term, time warp field generator
 Yes.
 
 [00:46:56] Art Bell:  
-What is, what is that, pray tell?
+What is that, pray tell?
 
 [00:46:59] David Anderson:  
 Well, essentially, the theory that we introduced-it's a theory I introduced back in 1988. It's called time warp field theory. It's a discussion and approach and a technique that allows the creation of a field that will allow you to accelerate or slow down the rate at which time passes, the generator that we use to create that field is called a time warp field generator.

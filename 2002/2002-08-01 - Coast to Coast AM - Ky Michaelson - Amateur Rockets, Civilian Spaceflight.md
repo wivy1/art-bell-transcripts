@@ -2806,7 +2806,7 @@ And I'll be recording it for you all. East of the Rockies, you're on the air wit
 Hi, my name is Bobby.
 
 [02:52:32] Art Bell:  
-Yeah. And where are where are you, Bobby?
+Yeah. And where are you, Bobby?
 
 [02:52:34] Caller 21 (Bobby):  
 I'm in Oklahoma.

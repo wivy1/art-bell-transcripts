@@ -113,7 +113,7 @@ I was wanted to ask you a question about you use the term free radicals. What do
 Free radicals are agents, toxins, poisons to you as a human being that come into your body through just about everything that you take into your body: the air you breathe, water, food, toxins generally in the environment.
 
 [00:29:06] Caller 2:  
-Let me ask you: what is what is some of the most powerful free radicals, or maybe even the most powerful free radical.
+Let me ask you: what is some of the most powerful free radicals, or maybe even the most powerful free radical.
 
 [00:29:18] Art Bell:  
 The most powerful free radical. What do you think, sir?

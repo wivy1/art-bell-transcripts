@@ -797,7 +797,7 @@ Exactly.
 Okay.
 
 [01:23:27] Art Bell:  
-What about what about evolution, or what we know about evolution versus you know Adam and Eve and that whole thing?
+What about evolution, or what we know about evolution versus you know Adam and Eve and that whole thing?
 
 [01:23:39] T. Lee Baumann:  
 Yes. Well, evolution, for me personally, and I'm sure for many other scientists, has always been a great argument for why you don't need God, and it certainly was that way for me when all these things began to click about you know the common characteristics of physical light and how they compared with attributes of God that that was one thing, but you still had the theory of evolution out there, just as a thorn in my side. And what what science has found, and I'm just totally shocked that people who argue intelligent design don't bring up this concept, which is very well documented, is the fact that there's a period in the Cambrian era. Now, the Cambrian era, you know, back in the dinosaur age, existed between 543 up through 490 million years ago. So it's been you know a while ago.
