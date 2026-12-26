@@ -1910,13 +1910,37 @@ They don't worry about dying all the time. My cat does not worry. Walk around wo
 That's right.
 
 [02:25:55] Tricia McGill:  
-What's going to happen to it when it dies? At least we think it. We think it doesn't. At least we. That's right. We don't know for fact what my cat's thinking half the time she's asleep. But anyway, we just don't feel that animals like rabbits out in the forest are worried about necessarily dying. They may try to get away from that hawk, of course. But that's only after the hawk attacks. That's right. They don't spend a lot of time thinking about it.
+What's going to happen to it when it dies? At least we think it. We think it doesn't. At least we. That's right. We don't know for fact what my cat's thinking half the time she's asleep. But anyway, we just don't feel that animals like rabbits out in the forest are worried about necessarily dying. They may try to get away from that hawk, of course.
+
+[02:26:18] Art Bell:  
+Yeah.
+
+[02:26:18] Tricia McGill:  
+But that's only after the hawk attacks.
+
+[02:26:20] Art Bell:  
+That's right.
+
+[02:26:20] Tricia McGill:  
+They don't spend a lot of time thinking about it.
 
 [02:26:22] Art Bell:  
-They don't contemplate it, that we know of.
+They don't contemplate it.
 
-[02:26:24] Tricia McGill:  
-That's right. Well, we do, but we do. But the idea of a part of the brain being kind of a oh, what would you call a primeval kind of a
+[02:26:22] Tricia McGill:  
+At least that we know of.
+
+[02:26:24] Art Bell:  
+That's right. Well, we do.
+
+[02:26:25] Tricia McGill:  
+I preface that.
+
+[02:26:26] Art Bell:  
+But we do.
+
+[02:26:27] Tricia McGill:  
+But the idea of a part of the brain being kind of a oh, what would you call a primeval kind of a
 
 [02:26:35] Art Bell:  
 Well, something, something, doctor, that- something that adapted

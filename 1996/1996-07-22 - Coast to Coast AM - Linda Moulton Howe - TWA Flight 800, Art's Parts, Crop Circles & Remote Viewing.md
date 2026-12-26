@@ -2348,13 +2348,25 @@ Yeah. Now that would be four hours on one side, wouldn't it?
 No. Well, I think a 120, you can get five.
 
 [02:00:43] Caller 31 (John):  
-Could I? You think that fit?
+Could I?
+
+[02:00:44] Art Bell:  
+Yeah.
+
+[02:00:44] Caller 31 (John):  
+You think that fit?
 
 [02:00:44] Art Bell:  
 I think so. Yeah.
 
 [02:00:45] Caller 31 (John):  
-Okay. You know when you get a copy of the Bill of Rights now, you know what it says in fine print at the bottom?
+Okay. You know when you get a copy of the Bill of Rights now,
+
+[02:00:49] Art Bell:  
+Uh-huh.
+
+[02:00:49] Caller 31 (John):  
+You know what it says in fine print at the bottom?
 
 [02:00:51] Art Bell:  
 What?

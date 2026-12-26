@@ -366,7 +366,25 @@ So wouldn't it make sense-
 I don't trust our government that they would tell us what's gonna happen.
 
 [00:22:14] Caller 7 (Michelle):  
-Wouldn't it make sense instead of spending these vast amount of resources years in advance to do this big military exercise when you know that this earth this asteroid or whatever is coming wouldn't make sense to channel all your funds to just getting off or getting you know even if it's just like a small group you know one of those what was that you're looking at documentary in the '70s when the BBC the the fake one
+Wouldn't it make sense instead of spending these vast amount of resources years in advance to do this big military exercise when you know that this earth this asteroid or whatever is coming wouldn't make sense to channel all your funds to just getting off? Or getting, you know,
+
+[00:22:30] Caller 5 (Ronald):  
+Well, it depends on what you-
+
+[00:22:30] Caller 7 (Michelle):  
+Even if it's just like a small group, you know, one of those-
+
+[00:22:33] Caller 5 (Ronald):  
+You're-
+
+[00:22:35] Caller 7 (Michelle):  
+What was that-
+
+[00:22:35] Caller 5 (Ronald):  
+You're looking at funding and financing from a civilian perspective.
+
+[00:22:36] Caller 7 (Michelle):  
+Documentary in the '70s when the BBC- the, the fake one? I-
 
 [00:22:40] Art Bell:  
 Okay, one at a time. Ronald,

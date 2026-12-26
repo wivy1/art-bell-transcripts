@@ -1193,8 +1193,11 @@ I beg your pardon?
 [01:15:20] Caller 15 (Joe):  
 Yeah, but a couple nights ago, I'm a little bit excited though. This is first.
 
-[01:15:26] Art Bell:  
-Call toll free 1-800-618-8255. No, no, no, no. You're not allowed to use your last name on the air.
+[01:15:26] Unknown Speaker 1 (recording):  
+Call toll free 1-800-618-8255.
+
+[01:15:32] Art Bell:  
+No, no, no, no. You're not allowed to use your last name on the air.
 
 [01:15:34] Caller 15 (Joe):  
 Oh, I'm not. Oh.
@@ -2601,9 +2604,6 @@ All right, thanks, Art.
 
 [02:26:50] Art Bell:  
 Stay right where you are.
-
-[02:27:14] Unknown Speaker 1:  
-What's going on?
 
 [02:28:17] Art Bell:  
 Good morning, everybody. What a night it has been! Another one to mark down in the annals of strange talk radio. Anyway, it's good to be here, and we've got another hour to go. I'll tell you a funny story. I'm not big game hunter. I'm concerned more about my little game, my little wild feral cat, and he has been venturing forth in the middle of the night, and I just went out there during this break, and my big 17 pounder, my lump of love, my big 17-pound cat, Abby, came over, and sat on my lap. Not an unusual thing for him to do, and promptly began to purr and beg, getting petted. Well, out comes our little scared, scaredy cat friend, feral cat. He's looking at this, and he's watching. You know, this big cat is his buddy. I mean, he wants to be buddies with my big cat, and so he came strolling out of the bedroom cautiously, tentatively, and he'll back up, and then he'll come forward a little, and back up. You know, scaredy cat. And he looked at the big 17 pounder sitting on my lap, and he had the doggonest expression on his face, like, "Are you out of your mind? You're sitting on a human lap." It was like, really, look at what he's doing. He's sitting on that human's lap. Has he lost his cat mind? And well, maybe I could do well, but I better not. But gee, it looks like it's okay. He's not getting shredded. And so let me get a little closer. And he got so close to me. This cat is coming around slowly but surely. He's coming around. My big 17 pounder is helping, showing him that humans do not shred little cats that get near humans. He just had a natural inbred fear of human beings, but that's slowly beginning to seep away. And he gets closer and stays out longer. But if you could have seen the expression on this cat's face, it was like, "Have you lost your cat mind? You're actually on a human being. What's matter with you?"

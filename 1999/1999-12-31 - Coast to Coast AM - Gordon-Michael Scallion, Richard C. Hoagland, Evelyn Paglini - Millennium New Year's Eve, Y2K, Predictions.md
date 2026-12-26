@@ -5342,7 +5342,25 @@ Yes, you do.
 And on average, it might even be colder. But I have seen it just about well between now and about the middle of February, it can get down to 50 below in Anchorage. I've seen that.
 
 [05:19:03] Caller 45 (Bill):  
-Mm. Well, it hasn't the last 15, 20 years. I've lived in Anchorage since '67. February is the coldest. It's I can remember back in all the early '80s. It got down to 25 below in Anchorage. I remember 54 degrees below. Now I was outside of Anchorage, but why? Yes, not that far out. Just on the. You were at Eagle River or down in Girdwood, yes, you get. Yeah, well, that's not very far out of town. No.
+Mm. Well, it hasn't the last 15, 20 years. I've lived in Anchorage since '67. February is the coldest. It's I can remember back in all the early '80s. It got down to 25 below in Anchorage.
+
+[05:19:20] Art Bell:  
+I remember 54 degrees below. Now I was outside of Anchorage, but-
+
+[05:19:26] Caller 45 (Bill):  
+Why, yes, could be.
+
+[05:19:27] Art Bell:  
+Not, not that far out. Just on the-
+
+[05:19:29] Caller 45 (Bill):  
+Now, if you were at Eagle River or down in Girdwood, yes, you get-
+
+[05:19:32] Art Bell:  
+Yeah, well, that's- that's not, that's not very far out of town.
+
+[05:19:34] Caller 45 (Bill):  
+No.
 
 [05:19:35] Art Bell:  
 All right. Well, listen. Do you have a prediction for us?

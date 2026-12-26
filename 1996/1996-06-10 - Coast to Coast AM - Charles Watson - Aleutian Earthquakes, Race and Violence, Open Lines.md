@@ -267,22 +267,22 @@ Eight oh.
 Yeah.
 
 [00:18:19] Art Bell:  
-Yeah.
+Yeah?
 
-[00:18:20] Charles Watson:  
-Nine. Well, I wouldn't be standing at nine. You think about
+[00:18:23] Art Bell:  
+Nine.
 
-[00:18:28] Art Bell:  
-That?
+[00:18:25] Charles Watson:  
+Well, I wouldn't be standing in a nine. You think about that?
 
 [00:18:28] Charles Watson:  
-I think I take a seat and. I
+I think, I think I'd take a seat and-
 
 [00:18:31] Art Bell:  
-Wanted to see where your breaking point might be here. I
+I wanted to see where your breaking point might be here.
 
 [00:18:33] Charles Watson:  
-Wouldn't want to be around any trees or any hillside in that in a quake like that.
+I wouldn't want to be around any trees or any hillsides in that in a quake like that.
 
 [00:18:37] Art Bell:  
 So you would increasingly then pick your point of observation more carefully.

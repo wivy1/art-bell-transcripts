@@ -1778,7 +1778,13 @@ Okay, Art Docc Hilford was with Jim Dilettoso years ago. His quote is something 
 It's a lie.
 
 [02:11:42] Kal Korff:  
-Well, fine, Jim, but he says you're a con artist, and the tape is out there. Who is nineteen years old? I didn't record the tape. I never knew who Hilford was. I heard a copy of the tape when he was on. I. What I think it was Erskine's show, if I remember in Phoenix, his radio show.
+Well, fine, Jim, but he says you're a con artist, and the tape is out there.
+
+[02:11:47] Jim Dilettoso:  
+Who is nineteen years old?
+
+[02:11:48] Kal Korff:  
+I didn't record the tape. I never knew who Hilford was. I heard a copy of the tape when he was on. I. What I think it was Erskine's show, if I remember in Phoenix, his radio show.
 
 [02:11:59] Jim Dilettoso:  
 Which was part of you being on the air.
@@ -1796,7 +1802,13 @@ What are you talking about?
 What are you talking about, Jim?
 
 [02:12:08] Jim Dilettoso:  
-I'm talking about what Mr. Korff and Mr. Erskine are claiming as a source of authority. I don't know what you're. Who is not a source of authority because his boss is present here in the building right now?
+I'm talking about what Mr. Korff and Mr. Erskine are claiming as a source of authority.
+
+[02:12:16] Kal Korff:  
+I don't know what you're-
+
+[02:12:16] Jim Dilettoso:  
+Person who is not a source of authority because his boss is present here in the building right now?
 
 [02:12:22] Kal Korff:  
 Jim, I'm simply telling Art because he may not know and the listeners may not know that Docc Hilford has already done a radio show where he says that about you. And well,

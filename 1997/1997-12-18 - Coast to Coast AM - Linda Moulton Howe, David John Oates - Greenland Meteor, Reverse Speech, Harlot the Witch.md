@@ -1949,7 +1949,19 @@ And somebody called, and I don't remember exactly what he was dealing with. I th
 Yes.
 
 [02:15:31] Caller 9 (Aaron):  
-And you commented that this is the only thing I really remember, other than his voice, that he was pretty much saying and corroborating something that Colonel Corso. That's right. Said. Do you remember that guy? Yes, I do. Well, I would just wanted to say that his voice sounded to me almost exactly like the guy who got you knocked off the air, like the quality of his voice. I just thought that might be kind of important if anybody else thought that, and if you wanted to reverse that to see what was up with that.
+And you commented that this is the only thing I really remember, other than his voice, that he was pretty much saying and corroborating something that Colonel Corso-
+
+[02:15:48] Art Bell:  
+That's right.
+
+[02:15:49] Caller 9 (Aaron):  
+Said. Do you remember that guy?
+
+[02:15:50] Art Bell:  
+Yes, I do.
+
+[02:15:51] Caller 9 (Aaron):  
+Well, I would just wanted to say that his voice sounded to me almost exactly like the guy who got you knocked off the air, like the quality of his voice. I just thought that might be kind of important if anybody else thought that, and if you wanted to reverse that to see what was up with that.
 
 [02:16:10] Art Bell:  
 All right. Appreciate it. Thank you very much. There are a lot of people who have thought they've heard that voice. Those high tonal qualities are pretty distinctive. Wildcard line, you're on the air with David Oates. Hi.

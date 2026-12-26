@@ -548,10 +548,28 @@ Call toll free 1-800-618-8255.
 No, I wish I could. I wish you'd let me.
 
 [00:31:38] Art Bell:  
-Well, I can't. I'm not going. I would do because of problems with legal problems. I'm not going to do it now.
+Well, I can't. I'm not going-
+
+[00:31:41] Bruce Wallace:  
+I would-
+
+[00:31:41] Art Bell:  
+I'm not going to because of problems with-
+
+[00:31:43] Bruce Wallace:  
+Okay.
+
+[00:31:43] Art Bell:  
+Legal problems.
+
+[00:31:44] Bruce Wallace:  
+Right.
+
+[00:31:44] Art Bell:  
+I'm not going to do it. Now, here's-
 
 [00:31:45] Bruce Wallace:  
-I got my job there because I documented that I was from Phoenix, MK Ultra, and then I got in there to work on something that needed to be done by requested by the CIA through the a foreign one of our embassies over in the Philippines. We're targeting Corazon Aquino, and we did. We put together a comic book because the Philippine people read comic books like we watch the news.
+I got my- I got my job there because I documented that I was from Phoenix, MK Ultra, and then I got in there to work on something that needed to be done by requested by the CIA through the a foreign one of our embassies over in the Philippines. We're targeting Corazon Aquino, and we did. We put together a comic book because the Philippine people read comic books like we watch the news.
 
 [00:32:10] Art Bell:  
 That is true.
