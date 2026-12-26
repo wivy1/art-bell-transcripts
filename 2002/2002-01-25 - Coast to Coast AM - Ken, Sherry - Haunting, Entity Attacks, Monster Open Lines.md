@@ -483,7 +483,7 @@ For you.
 It was a prison to me. It was really horrible.
 
 [00:33:07] Art Bell:  
-Okay, well, I may ask you to come back. I don't know, but I I just I wanted to hear your words, and and I just have. You can remember as plainly as day that radio blaring out.
+Okay, well, I may ask you to come back. I don't know, but I I just I wanted to hear your words, and I just have. You can remember as plainly as day that radio blaring out.
 
 [00:33:20] Sherry:  
 I can remember everything just as if I'm standing there. Yep, everything is very clear.
@@ -929,7 +929,7 @@ Bigger than me. I'm five eight and a half, and I'm looking up at this thing, and
 Oh my god!
 
 [00:52:40] Ken:  
-And and it's like its head's tipped down, like it's looking at the floor where it's going, and it comes gets up like the stairs end, and you know you got the where the platform goes all the way around that you walk on, and it just starts rotating towards me as it you know rotates to the right, and I'm standing there looking at this thing
+And it's like its head's tipped down, like it's looking at the floor where it's going, and it comes gets up like the stairs end, and you know you got the where the platform goes all the way around that you walk on, and it just starts rotating towards me as it you know rotates to the right, and I'm standing there looking at this thing
 
 [00:53:00] Art Bell:  
 Not on feet, though, just rotating in the air.
@@ -1557,7 +1557,7 @@ Well, no, but she was jerked backwards. She was running at a full tilt, and some
 Oh my God!
 
 [01:25:40] Caller 2 (Chuck):  
-And and I honestly believe, like you say, Art, that things are happening at a breakneck pace. My, I mean, we're my wife says she sees these shadow people in her house. My daughter says she sees the same thing. I've never even thought or heard anything like that. It's just happened with her within the last year. There's something going on.
+And I honestly believe, like you say, Art, that things are happening at a breakneck pace. My, I mean, we're my wife says she sees these shadow people in her house. My daughter says she sees the same thing. I've never even thought or heard anything like that. It's just happened with her within the last year. There's something going on.
 
 [01:25:59] Art Bell:  
 There is something going on. Yeah, something's breaking down. And what happened to your daughter? That was clearly a miracle.
@@ -3010,7 +3010,7 @@ Actually, I moved out about three four months ago. Just recently got married, mo
 Out. Very recently, huh?
 
 [02:39:30] Caller 15:  
-Yeah, but instances all over the house. I've seen her. I had that experience. I saw her silhouette go across windows. And and this is like not coincidental stuff. Like when I was a kid, I used to tell my friends I have a ghost in the house, and they'd be like, "No, you don't." And one time, just joking around, I said, "Her name was Marguerite." I said, "Marguerite, why don't you show yourself?" And a silhouette went across the window of a figure. Yeah, my mom saw her from her bedroom. She was reading a book. She looked up. We have a hallway, and she looked up from her where she was in bed. The door was open. She said she saw her float across. Look at my mom keep floating.
+Yeah, but instances all over the house. I've seen her. I had that experience. I saw her silhouette go across windows. And this is like not coincidental stuff. Like when I was a kid, I used to tell my friends I have a ghost in the house, and they'd be like, "No, you don't." And one time, just joking around, I said, "Her name was Marguerite." I said, "Marguerite, why don't you show yourself?" And a silhouette went across the window of a figure. Yeah, my mom saw her from her bedroom. She was reading a book. She looked up. We have a hallway, and she looked up from her where she was in bed. The door was open. She said she saw her float across. Look at my mom keep floating.
 
 [02:40:12] Art Bell:  
 Yeah. All right. Well, I appreciate the story, sir. And I know exactly the kind of stairwell that he's talking about. It goes down one flight of stairs, and then it turns and goes down another flight. But before it turns, there's a little area there, and a lot of people have little storage areas in that area, you know, it's easy to build a little storage area in there, and the chair where she died. Oh, great! Well, you see, that is why people don't move into those kind of homes where there's been a murder. Yikes! Wildcard line, you're on the air. Hello.

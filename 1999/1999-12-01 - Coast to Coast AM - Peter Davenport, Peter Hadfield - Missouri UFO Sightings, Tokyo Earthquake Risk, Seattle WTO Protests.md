@@ -590,7 +590,7 @@ Yes, certainly. When I looked at this in the early '80s, and based on a study th
 People don't seem to recognize the fact that we are profoundly tied to Japan economically and in fact to the rest of the world certainly to Europe as well, and a disaster of that proportion anywhere could affect the entire world and people just somehow you know they sit comfy at home and they don't think about that.
 
 [00:55:02] Peter Hadfield:  
-No, I think funnily enough even the Japanese try not to think about it and and there's there's something called the earthquake mentality as anybody in the West Coast will tell you. I think people that that experienced San Francisco or Northridge, you know how prepared are they today? You know they may have been through this in San Francisco's case 10 years ago, but people tend to forget very quickly and the same in Japan. It's something that you don't dwell on too much. You know.
+No, I think funnily enough even the Japanese try not to think about it and there's there's something called the earthquake mentality as anybody in the West Coast will tell you. I think people that that experienced San Francisco or Northridge, you know how prepared are they today? You know they may have been through this in San Francisco's case 10 years ago, but people tend to forget very quickly and the same in Japan. It's something that you don't dwell on too much. You know.
 
 [00:55:30] Art Bell:  
 It's a protective. I think it's a protective thing in our brains, Peter. When it happens, it scares you so badly. Even if it occurs, you know, to you, it scares you so badly. But your brain, after a while, begins to fade a bad memory to protect itself. And I think that's what's at work here. Listen, we've got a break here at the bottom of the hour, and we'll be right back. Stay there, Peter.
@@ -860,7 +860,7 @@ I guess I mean you know there is a rule of thumb in the media about about you kn
 So we, despite pleadings of some organisations, we really don't think globally, do we?
 
 [01:33:16] Peter Hadfield:  
-That's the problem. It's the reader's choice. You know, readers demanded that they should be given this information. I tell you, the media organisations would very quickly comply because we live in a you know a market oriented society, and and that that demand would be very quickly filled. But yeah, it is a shame that that kind of thing is not known. But it brings me on to another point.
+That's the problem. It's the reader's choice. You know, readers demanded that they should be given this information. I tell you, the media organisations would very quickly comply because we live in a you know a market oriented society, and that that demand would be very quickly filled. But yeah, it is a shame that that kind of thing is not known. But it brings me on to another point.
 
 [01:33:36] Art Bell:  
 Actually, hold hold the point where the bottom we are. We'll be right back. I'm Art Bell.

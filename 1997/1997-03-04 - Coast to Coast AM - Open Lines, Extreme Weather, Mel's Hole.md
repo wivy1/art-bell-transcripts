@@ -87,7 +87,7 @@ Yeah, I do.
 Yeah. Well, now Hale-Bopp, at its closest moment, I think around March 22nd, somewhere in there, will be about 123 million miles away. That's a long way.
 
 [00:14:42] Caller 1 (Jim):  
-Yeah, that's a long way. I don't have any explanation for it, and it may be, maybe into a lot, maybe not late spring, but maybe even early summer, or or middle of the summer.
+Yeah, that's a long way. I don't have any explanation for it, and it may be, maybe into a lot, maybe not late spring, but maybe even early summer, or middle of the summer.
 
 [00:14:55] Art Bell:  
 Well, maybe somebody up there is mixing a giant cosmic martini on the rocks. Right on, you know. All right, thank you very much for the call. I mean, how does somebody predict something like that? Where does that come from? House-sized pieces of rock to fall, perhaps on or near Farmington. Wildcard line, you're on the air.

@@ -1438,7 +1438,7 @@ When? You know, I'm really sticking my neck out on this art.
 Well, it's not like your neck hadn't been out before.
 
 [01:45:03] Edward A. Dames:  
-No, it hasn't. I'm really sticking it out this time. Now, if you do the calculations on theoretical Marduk or or Nemesis, it comes in like a bow at hell, swings around the sun, it's gone, and it's moving so fast you're looking at nominally three months between the time it enters the orbit of Pluto to the time it gets to the inner planets. So you get it's not like you don't have warning that this thing's coming. You get some warning, but you need to have a place to go. Anyway, I'm dancing around your question. As early as 2003.
+No, it hasn't. I'm really sticking it out this time. Now, if you do the calculations on theoretical Marduk or Nemesis, it comes in like a bow at hell, swings around the sun, it's gone, and it's moving so fast you're looking at nominally three months between the time it enters the orbit of Pluto to the time it gets to the inner planets. So you get it's not like you don't have warning that this thing's coming. You get some warning, but you need to have a place to go. Anyway, I'm dancing around your question. As early as 2003.
 
 [01:45:41] Art Bell:  
 Oh, that that is early.

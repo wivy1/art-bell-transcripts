@@ -1013,7 +1013,7 @@ And I think one of the purposes of the Waco hearings is the idea that Congress i
 That's one thing I can say about the television media is that you know we have these live hearings. As far as everything else, the news and everything else, I think it's pretty much worthless to trust the media, the television in particular. I think they do everything they can to distort things or just spin things the way they want.
 
 [01:20:24] Steven Schiff:  
-Well, let me tell you, I think I hope that people have had the opportunity to watch these hearings as much as possible in live form or or word for word form. I mean, and that's because I think that there was a deliberate intention to manipulate the media in this particular case. And Art, I've got an example or two if I got time here.
+Well, let me tell you, I think I hope that people have had the opportunity to watch these hearings as much as possible in live form or word for word form. I mean, and that's because I think that there was a deliberate intention to manipulate the media in this particular case. And Art, I've got an example or two if I got time here.
 
 [01:20:49] Art Bell:  
 All right.

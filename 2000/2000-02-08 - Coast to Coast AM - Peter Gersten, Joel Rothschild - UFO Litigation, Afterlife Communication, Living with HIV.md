@@ -208,7 +208,7 @@ Well, he can rule anyway. He can come up with his own solution. He can decide on
 All right, hold it right there, Peter. We're at the bottom of the hour. We'll be right back. Peter Gersten is here and looks like he won one, sort of. We'll be back with more in a moment.
 
 [00:19:36] Art Bell:  
-Good morning, Peter Gersten is here, and I think Peter's had a victory. There's no question about it. One resolution could be that Peter would get subpoena power, and in that way, he could help the Department of Defense find the documents about the triangles that we know damn well are there. That'd be interesting. Subpoena power. We could actually bring Department of Defense people in and put them under oath. Something they'd have to think real hard about before they answered. Now that that might almost be fun. Well, you know, I'm not sure that an attorney is supposed to think of it this way. But hey, Peter, if you got subpoena power and you could actually bring DoD people into be deposed and and put them under oath and ask them questions, would that be fun?
+Good morning, Peter Gersten is here, and I think Peter's had a victory. There's no question about it. One resolution could be that Peter would get subpoena power, and in that way, he could help the Department of Defense find the documents about the triangles that we know damn well are there. That'd be interesting. Subpoena power. We could actually bring Department of Defense people in and put them under oath. Something they'd have to think real hard about before they answered. Now that that might almost be fun. Well, you know, I'm not sure that an attorney is supposed to think of it this way. But hey, Peter, if you got subpoena power and you could actually bring DoD people into be deposed and put them under oath and ask them questions, would that be fun?
 
 [00:20:39] Peter Gersten:  
 I don't try to do anything that isn't fun.
@@ -1385,7 +1385,7 @@ May it may it may give you some. I mean, you know, it's secondhand, but it's pre
 Do you think that when somebody is open to this, when you have made yourself receptive to these sorts of messages, that they are very much more likely to be received? I guess the answer to that is absolutely
 
 [01:57:35] Joel Rothschild:  
-Yes. I would assume so, but I don't know. You know, these were thrust upon me. I didn't ask for any of this to happen. I didn't expect any of this. You know, and and there's times where I wish, you know, I wish it would happen more. If something goes wrong, I'm wishing I would know. you know. I could hear Albert say what to do. It's just not something that you can turn on and off.
+Yes. I would assume so, but I don't know. You know, these were thrust upon me. I didn't ask for any of this to happen. I didn't expect any of this. You know, and there's times where I wish, you know, I wish it would happen more. If something goes wrong, I'm wishing I would know. you know. I could hear Albert say what to do. It's just not something that you can turn on and off.
 
 [01:57:57] Art Bell:  
 Do you now feel his presence really gone? In other words, from where it was when you would get occasional signals, messages suddenly gone. I mean, you can feel the vacuum.
@@ -1595,7 +1595,7 @@ Yeah,
 I mean, it just I was always at the right place at the right time, and I wasn't asking for it. You know, what reminded me of it is that other caller that said that he won the lottery afterwards. I don't know. You know, it was the easiest time of my life those years afterwards, especially economically.
 
 [02:13:35] Art Bell:  
-That's really interesting. I that's really interesting and and yet so many people not only ask for it but beg for it and pray for it and never get it and yet there it was for you.
+That's really interesting. I that's really interesting and yet so many people not only ask for it but beg for it and pray for it and never get it and yet there it was for you.
 
 [02:13:48] Joel Rothschild:  
 It was handed to me.

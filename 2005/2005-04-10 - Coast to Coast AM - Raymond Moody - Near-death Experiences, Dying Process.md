@@ -280,7 +280,7 @@ Even see why it was a debate. What debate?
 Well, I guess it's more of a comment about. Sorry. Sorry about the word debate. I'm a little nervous.
 
 [00:36:47] Art Bell:  
-No, I'm being a little facetious. To me, there is no debate. There's just you don't give up your guns, and and when you do, you could imagine what would happen, and what did happen in Australia, what I just read you.
+No, I'm being a little facetious. To me, there is no debate. There's just you don't give up your guns, and when you do, you could imagine what would happen, and what did happen in Australia, what I just read you.
 
 [00:36:57] Caller 9 (Courtney):  
 And I'm agreeing. I'm an NRA member myself, and but I was just going to extrapolate just a little bit and wonder about. You say you live in a fairly remote area.

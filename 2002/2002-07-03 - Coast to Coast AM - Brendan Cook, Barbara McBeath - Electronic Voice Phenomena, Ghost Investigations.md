@@ -1247,7 +1247,7 @@ You know, if I was going down the highway at about 60 or 70 miles an hour in a b
 All right, well, this gets into an interesting subject. Virtually every show we've done with you, you have asked us about a real time recorder and that we need to get one. Or
 
 [01:22:49] Art Bell:  
-Okay, one. Okay, audience. Here's what I meant by that. In other words, you could get a recorder which would have a record head, and then it would track over to an active play head, so that you could say, "Are you out there?" And like about a second later, it would pass over the play head, and you would perhaps get an answer, an immediate answer to your question, instead of having to go for hours and hours and hours of reviewing tape to find these EVPs, which is what these two do. You would hear an instant response, and and so we thought that was a really good idea. And somebody went to work on that idea for y'all, right?
+Okay, one. Okay, audience. Here's what I meant by that. In other words, you could get a recorder which would have a record head, and then it would track over to an active play head, so that you could say, "Are you out there?" And like about a second later, it would pass over the play head, and you would perhaps get an answer, an immediate answer to your question, instead of having to go for hours and hours and hours of reviewing tape to find these EVPs, which is what these two do. You would hear an instant response, and so we thought that was a really good idea. And somebody went to work on that idea for y'all, right?
 
 [01:23:28] Brendan Cook:  
 That is true. A wonderful man named Christopher Helms, who is an electronics engineer, has heard us on the show a few times and had actually had one built by the time that we did your last show in April.

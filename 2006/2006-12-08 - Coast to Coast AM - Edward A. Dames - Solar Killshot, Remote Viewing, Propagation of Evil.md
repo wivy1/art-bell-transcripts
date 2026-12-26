@@ -32,7 +32,7 @@ It is, especially if it's aimed our way. Those two weren't precisely aimed our w
 Well, if something really, of course, we have a satellite out there to warn us when these some of these flares are coming, Ed. And if something tremendous occurs, they can actually do a preventative shutdown of the systems until the particles pass.
 
 [00:08:02] Edward A. Dames:  
-They do a number of things. They turn at ninety, one hundred eighty degrees, so that the solar panels are not at 90 degrees to the protons and X-rays, and and then they do what you just said as well, but they can do a preventative shutdown. The astronauts aboard the ISS cannot, so that's kind of like being in a microwave. If things get too hot, and they will, they will, they will get hot.
+They do a number of things. They turn at ninety, one hundred eighty degrees, so that the solar panels are not at 90 degrees to the protons and X-rays, and then they do what you just said as well, but they can do a preventative shutdown. The astronauts aboard the ISS cannot, so that's kind of like being in a microwave. If things get too hot, and they will, they will, they will get hot.
 
 [00:08:32] Art Bell:  
 All right. Well, you have talked for a long time about the kill shot, precursors to the kill shot. I recall that you declared, in fact, we had a precursor to the kill shot. So obviously, everybody's going to be very concerned that this kind of unusual activity might be a precursor to the kill shot.
@@ -449,13 +449,13 @@ Well,
 So what I found out is that if you give somebody money, and I've done that on a number of occasions, I've just given money to somebody, even even close family members, that kind of thing. It comes back and bites you right in the ass. I'm serious. I inevitably they end up hating you. The more good you do for them, the more hated you are. Now you can take that from a personal level, and you can take it right up to the national level. The United States gives it away in bucketfuls, and what do we get for it? We're hated.
 
 [01:05:27] Caller 4 (Pablo):  
-Well, that that being said, you're absolutely correct, and and you know it's interesting that you just mentioned that we are number eight on the list. One of my favorite numbers, and it's nice to know that Iceland is up there. It's nice to know that many other countries are up there.
+Well, that that being said, you're absolutely correct, and you know it's interesting that you just mentioned that we are number eight on the list. One of my favorite numbers, and it's nice to know that Iceland is up there. It's nice to know that many other countries are up there.
 
 [01:05:46] Art Bell:  
 I mean, look at this Nigeria. I mean, how rich is that country? Well, Venezuela's got some oil, but the people are poor. And as I mentioned here in the Philippines, number six, there's abject poverty here. So there's no guarantee of, I mean, money is obviously not a guarantee to happiness. What is it?
 
 [01:06:04] Caller 4 (Pablo):  
-Some of us have been very fortunate to travel extensively in Mexico, and I can't tell you how happy everybody is down in Mexico when you get out away from the big touristy areas and amongst the people themselves. I love surfing. I'm a bodyboarder, a boogie boarder, as you as it were, and and obviously that is the primary reason I go to Mexico.
+Some of us have been very fortunate to travel extensively in Mexico, and I can't tell you how happy everybody is down in Mexico when you get out away from the big touristy areas and amongst the people themselves. I love surfing. I'm a bodyboarder, a boogie boarder, as you as it were, and obviously that is the primary reason I go to Mexico.
 
 [01:06:32] Art Bell:  
 On this list, Mexico is number 17 between the Dominican Republic and Austria.

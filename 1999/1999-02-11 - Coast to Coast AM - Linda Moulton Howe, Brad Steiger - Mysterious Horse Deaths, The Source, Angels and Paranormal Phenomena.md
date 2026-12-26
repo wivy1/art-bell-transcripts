@@ -1878,7 +1878,7 @@ Well, a number of people heard your response and did send in, and there's a vari
 Yeah, because I thought I was going nuts. I was all alone.
 
 [02:31:44] Brad Steiger:  
-No, no, and and I think you remember my saying when I was I hesitated and said yes. No, I think you remember my mentioning that it seems. This sounds terrible to say, but it's people who are associated with me or friends or now former friends who have had the bad experiences, and
+No, no, and I think you remember my saying when I was I hesitated and said yes. No, I think you remember my mentioning that it seems. This sounds terrible to say, but it's people who are associated with me or friends or now former friends who have had the bad experiences, and
 
 [02:32:04] Art Bell:  
 I'm beginning to feel the same aura, Brad. The whole thing concerns me. Careful before something else explodes in our studio. Oh, that's exactly right. Caller, thank you.

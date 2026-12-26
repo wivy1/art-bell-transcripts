@@ -1834,7 +1834,7 @@ Don't. I don't argue with that. I know we are, and I know they keep secrets. The
 This is my point. If we got the administrator, if Dan Goldin would actually, you know, want to come on and have an interesting, wide-open discussion, the last thing I'm going to accuse him of is knowing things that he doesn't know, because there's no reason that he would know.
 
 [02:23:43] Art Bell:  
-Well, what I'm trying to do, okay, that's a sort of an answer. What I'm trying to do is is in fact to get you to say that, to get you to say if he does come on or or Malin or whoever we can get, that we will keep the discussion to a good Hard science.
+Well, what I'm trying to do, okay, that's a sort of an answer. What I'm trying to do is is in fact to get you to say that, to get you to say if he does come on or Malin or whoever we can get, that we will keep the discussion to a good Hard science.
 
 [02:24:01] Richard C. Hoagland:  
 Remember, we had a very fruitful and worthwhile colloquy with Ed Mitchell.

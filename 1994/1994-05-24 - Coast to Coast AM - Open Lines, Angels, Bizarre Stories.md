@@ -2935,7 +2935,7 @@ It is, but that doesn't diminish the fascinating aspect of a lot of the calls.
 No, absolutely not. You didn't even ask for aliens to call in or anything like that.
 
 [02:41:58] Art Bell:  
-No, I didn't even open an alien line. No, I'm getting people who have been. Well, I don't want to say touched, but people who perhaps have been touched by the hand of God or or somebody else.
+No, I didn't even open an alien line. No, I'm getting people who have been. Well, I don't want to say touched, but people who perhaps have been touched by the hand of God or somebody else.
 
 [02:42:11] Caller 34 (Stan):  
 Or touched, yeah, touched by someone, or as they used to say, touched.

@@ -299,7 +299,7 @@ Our longevity would- yeah, right.
 They kill people. Simple as that. They pay money and they have you killed.
 
 [00:27:52] Edward A. Dames:  
-Now, we could always- there would always be technical remote viewers in PSI TECH, both in Europe and in America, that could determine how I or or one of my other employees was snuffed. But I prefer to stick with the- with the other projects and let the Drug Enforcement Agency handle the cartel.
+Now, we could always- there would always be technical remote viewers in PSI TECH, both in Europe and in America, that could determine how I or one of my other employees was snuffed. But I prefer to stick with the- with the other projects and let the Drug Enforcement Agency handle the cartel.
 
 [00:28:14] Art Bell:  
 I fully understand. I fully understand. How busy are you folks now?
@@ -896,7 +896,7 @@ Couple items. I guess if he was born some time ago, he would have been burned at
 Sure.
 
 [01:19:08] Caller 9 (Kevin):  
-I've messed with this a few times, and it really scared me. I think the first time was the blackout in New York City, and I was shocked today to see a an ad for this Trigger Effect movie that's coming out. Seems to be a direct knockoff from James Burke back in the '70s. But a couple questions. One, in regards to the collective unconscious, do you use this as a vehicle, the matrices, or are you afraid of tainting what what it is you're seeing by your own, you know, collective unconscious, or or what? And the second is, what's your opinion about other people focusing on what it is you and PSI TECH are doing, and do you focus on others in the same field and so on ad infinitum?
+I've messed with this a few times, and it really scared me. I think the first time was the blackout in New York City, and I was shocked today to see a an ad for this Trigger Effect movie that's coming out. Seems to be a direct knockoff from James Burke back in the '70s. But a couple questions. One, in regards to the collective unconscious, do you use this as a vehicle, the matrices, or are you afraid of tainting what what it is you're seeing by your own, you know, collective unconscious, or what? And the second is, what's your opinion about other people focusing on what it is you and PSI TECH are doing, and do you focus on others in the same field and so on ad infinitum?
 
 [01:20:02] Art Bell:  
 All right, those good questions regarding the tainting. That's why the protocols are in place, right?
@@ -1331,7 +1331,7 @@ Indeed, it does. We spend a lot of time doing that, both in the classroom and ou
 Really. So you can actually look at somebody internally and determine where there is a problem. Are you led there automatically, or does it require on the part of the student or the viewer almost a medical knowledge?
 
 [01:53:09] Edward A. Dames:  
-No, it is. It's fairly easy you learn the remote viewing protocols. However, if there is a problem that either biochemically or microbiologically complex, then a physician or someone who has that thesaurus, which armed with that lexicon, really needs to do the work. However, having said that, as trained remote viewers, we're also we're really trained observers, technical observers. Sure. So, if I not being a virologist, for instance, I could be guided the same way that an unskilled pilot could be guided from the ground into solving a problem just by virtue of looking at specific things that a technical expert would ask me to look at. They could ask a series of questions, and I could go back into the problem. In this case, being a human body, and answer a question about a molecular action site, whether or not a particular enzyme is doing something, or or what a particular liquid that someone is supposed to drink tastes like. Those kinds of things.
+No, it is. It's fairly easy you learn the remote viewing protocols. However, if there is a problem that either biochemically or microbiologically complex, then a physician or someone who has that thesaurus, which armed with that lexicon, really needs to do the work. However, having said that, as trained remote viewers, we're also we're really trained observers, technical observers. Sure. So, if I not being a virologist, for instance, I could be guided the same way that an unskilled pilot could be guided from the ground into solving a problem just by virtue of looking at specific things that a technical expert would ask me to look at. They could ask a series of questions, and I could go back into the problem. In this case, being a human body, and answer a question about a molecular action site, whether or not a particular enzyme is doing something, or what a particular liquid that someone is supposed to drink tastes like. Those kinds of things.
 
 [01:54:23] Art Bell:  
 I take it the AMA has not embraced this method just yet.

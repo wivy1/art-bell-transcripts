@@ -817,7 +817,7 @@ Doctor, I don't know how to thank you for delivering all of this astounding info
 Yes, there's going to be information to be publicized shortly.
 
 [01:20:48] Art Bell:  
-All right, Doctor, I'm going to say thank you and and good night to you.
+All right, Doctor, I'm going to say thank you and good night to you.
 
 [01:20:51] Harold Chacon:  
 Thank you very much, sir.
@@ -1321,7 +1321,7 @@ Right. And he said that he did not endorse the story at this point in time. Okay
 Has he seen the evidence?
 
 [01:51:58] Shawn Atlanti:  
-No, he hasn't. And that's the problem. A lot of people haven't seen the evidence, the video, I know, and everything. And now you're having a lot of this analyzed, the photos and everything. And and like I said, I saw the photos of the obelisk. Also, I saw side angles and close ups to that it's not a prop or anything.
+No, he hasn't. And that's the problem. A lot of people haven't seen the evidence, the video, I know, and everything. And now you're having a lot of this analyzed, the photos and everything. And like I said, I saw the photos of the obelisk. Also, I saw side angles and close ups to that it's not a prop or anything.
 
 [01:52:17] Art Bell:  
 No.
@@ -1645,7 +1645,7 @@ And about an hour had gone by in my calculation of just kind of crawling around,
 Right.
 
 [02:18:48] Jonathan Reed:  
-And and I thought how strange that was because normally you hear sounds, and I could hear something, that almost wasn't there. It was almost like a harmonic sound. And at first I thought, well maybe it's a camper or another hiker, and I got really excited, you know, and stood up and kind of looked around and almost fell over again. But then I realized it wasn't that kind of sound. It almost made you feel like you had goosebumps. It was just this hum, harmonic hum. And so I started walking, down the trail two or three steps and then would fall down and then I'd get up and I'd crawl for a while, and then I'd get sick and then I'd listen, and there was nothing. I couldn't find it, and I thought I'm imagining this. That it's I'm just losing my mind here, and I'd turn around and again I would get this sound. It's almost like it was a directional vector that I could hear coming from one place. And as I moved in one direction through the brush, I saw this dark shaped object that I have called the obelisk.
+And I thought how strange that was because normally you hear sounds, and I could hear something, that almost wasn't there. It was almost like a harmonic sound. And at first I thought, well maybe it's a camper or another hiker, and I got really excited, you know, and stood up and kind of looked around and almost fell over again. But then I realized it wasn't that kind of sound. It almost made you feel like you had goosebumps. It was just this hum, harmonic hum. And so I started walking, down the trail two or three steps and then would fall down and then I'd get up and I'd crawl for a while, and then I'd get sick and then I'd listen, and there was nothing. I couldn't find it, and I thought I'm imagining this. That it's I'm just losing my mind here, and I'd turn around and again I would get this sound. It's almost like it was a directional vector that I could hear coming from one place. And as I moved in one direction through the brush, I saw this dark shaped object that I have called the obelisk.
 
 [02:20:03] Art Bell:  
 I inappropriately called it a ship. Obviously, to scale, it's not large enough. It would seem to be a ship, and you corrected me in an earlier broadcast and said no, not a ship. I don't know what it was. I called it the obelisk. You said right, it was a craft, a craft, whatever, in midair, hanging in midair.
@@ -3053,7 +3053,7 @@ And I am left with this legacy to know that because of what I did, I affected an
 Do you think the entire incident, Doctor, with the alien, when it began with your dog, if it had not begun that way, if if the alien had not been attacked by your dog, if the alien had not attacked back, if you hadn't reacted in the way you had, if everything had been different, and there had been an encounter, do you think it would have all come out in a different way?
 
 [03:25:30] Jonathan Reed:  
-Well, I definitely think it would have been different. But one of the biggest things that I've learned by talking to other people who have experienced similar things, and we're saying similar creatures and people who have been in the know of this information, like you know people like Whitley Strieber and and Jaime Maussan from Mexico.
+Well, I definitely think it would have been different. But one of the biggest things that I've learned by talking to other people who have experienced similar things, and we're saying similar creatures and people who have been in the know of this information, like you know people like Whitley Strieber and Jaime Maussan from Mexico.
 
 [03:25:54] Art Bell:  
 Yes.

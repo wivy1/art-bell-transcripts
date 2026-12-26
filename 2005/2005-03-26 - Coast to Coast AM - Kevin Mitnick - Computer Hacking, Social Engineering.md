@@ -674,7 +674,7 @@ Yeah, that's AdAware.
 Yeah, AdAware or something like that. The bot stuff, whatever. You know, different removal programs. But man, there's a ton of it in there. So it's usually just what for advertising to figure out what you're interested in. Is it that, you know?
 
 [01:01:38] Kevin Mitnick:  
-Yeah, where you're going on the internet, basically, you know, looking at your cookies, or basically, you know, you've heard of double, DoubleClick, which is a which they a lot of these e commerce sites are affiliates, so basically through cookies they can kind of keep track to what what sites that you visit on the internet and report that data back so they could target you for marketing. You know, and you know, it's just like if you go to Amazon and you start clicking on like computer books, and and Amazon remembers by storing a cookie of what your interests were, so when you go back on to their site and do some shopping, it's going
+Yeah, where you're going on the internet, basically, you know, looking at your cookies, or basically, you know, you've heard of double, DoubleClick, which is a which they a lot of these e commerce sites are affiliates, so basically through cookies they can kind of keep track to what what sites that you visit on the internet and report that data back so they could target you for marketing. You know, and you know, it's just like if you go to Amazon and you start clicking on like computer books, and Amazon remembers by storing a cookie of what your interests were, so when you go back on to their site and do some shopping, it's going
 
 [01:02:18] Art Bell:  
 Ah. No kidding! It puts up ads that are relevant to you.
@@ -2489,7 +2489,7 @@ Ah, so was it wise to wait a while before putting in Service Pack two?
 Yeah, I did. I actually personally waited on one of my Windows machines to wait till the bugs got worked out, and I was sufficiently protected through other means, you know, running you know firewall and stuff like that, and I didn't have any issues. But I don't know the issue in this gentleman's case. That it sounds like a compatibility issue.
 
 [02:41:53] Art Bell:  
-You know, for all the nasty stuff said about Microsoft and and Windows and all the rest of it. I love Windows, and I use Windows, and I use Microsoft product, and it's really good stuff. Only, I know from a hacker's point of view, many things are said. I mean, it's sort of looked down on as. Well,
+You know, for all the nasty stuff said about Microsoft and Windows and all the rest of it. I love Windows, and I use Windows, and I use Microsoft product, and it's really good stuff. Only, I know from a hacker's point of view, many things are said. I mean, it's sort of looked down on as. Well,
 
 [02:42:15] Kevin Mitnick:  
 It's not really a Windows. The OS is not really for the technically astute security person, and you know, and Windows is you know runs sluggish a lot, and there's takes forever to reboot in some cases. So people prefer like Mac OS. In but you know it really depends what you're using the computer for, and I'm not bashing Microsoft either. A lot of the reason that there's so many security vulnerabilities found in their product is because everybody's looking to find vulnerabilities with Microsoft products because they have the largest market share. So imagine you get the one vulnerability, then you could attack a lot of people.

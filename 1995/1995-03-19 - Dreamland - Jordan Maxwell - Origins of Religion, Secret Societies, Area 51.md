@@ -200,7 +200,7 @@ Still trying to understand, though. Did you hear a conversation when you were yo
 [00:19:05] Jordan Maxwell:  
 Yes, and not exactly in those words, but, but the general tenor of the conversation was that, you know, I remember my mother saying, "Don't repeat these things that you hear, you know, the men talking about."
 
-The general idea was that there, there is a priesthood or, or an order of power in the world, and these people, for instance, a classic example I can give you today is the, is that group that meets up in Northern California, the Bohemian Society. The Bohemian Society meets for a couple of weeks in July every year, and their symbol, they have a symbol and they have ceremonies in front of bonfires at 12 midnight. And I have pictures of this where presidents and all of the big shots in government and industry meet for two weeks out of the year, as I said.
+The general idea was that there, there is a priesthood or an order of power in the world, and these people, for instance, a classic example I can give you today is the, is that group that meets up in Northern California, the Bohemian Society. The Bohemian Society meets for a couple of weeks in July every year, and their symbol, they have a symbol and they have ceremonies in front of bonfires at 12 midnight. And I have pictures of this where presidents and all of the big shots in government and industry meet for two weeks out of the year, as I said.
 
 [00:19:59] Art Bell:  
 I've heard of it.

@@ -1204,7 +1204,7 @@ Exactly.
 And so I can only imagine what it looks like from say one hundred and twenty thousand.
 
 [01:12:30] Albert Taylor:  
-I, you know, I would look like look almost looking down at a marble. I would say you can definitely see the curvature of the earth. And and you know at the speed that the SR-71 travels, you think about this. It made it to, I, I, and quote me if I'm wrong on the speed record. I think from the west coast to the east coast in something like an hour and 45 minutes.
+I, you know, I would look like look almost looking down at a marble. I would say you can definitely see the curvature of the earth. And you know at the speed that the SR-71 travels, you think about this. It made it to, I, I, and quote me if I'm wrong on the speed record. I think from the west coast to the east coast in something like an hour and 45 minutes.
 
 [01:12:50] Art Bell:  
 I think, yeah, I think I heard that.
@@ -1554,7 +1554,7 @@ The gas.
 We're talking about the bottom here.
 
 [01:34:49] Albert Taylor:  
-Oh, oh, yeah, it was the hell. That that was the beginning. I was at the gates of hell at that time. Let's see, what else? Oh, and and last but not least, I had this idea to put my email address inside my book, and I'm glad I did because I felt that if people read my book, it was very rare that you get to talk to the author and write him a letter directly.
+Oh, oh, yeah, it was the hell. That that was the beginning. I was at the gates of hell at that time. Let's see, what else? Oh, and last but not least, I had this idea to put my email address inside my book, and I'm glad I did because I felt that if people read my book, it was very rare that you get to talk to the author and write him a letter directly.
 
 [01:35:15] Art Bell:  
 That's true.
@@ -1902,7 +1902,7 @@ But I no, but I can't say this that there are a lot of experiences that you can 
 Right?
 
 [01:55:04] Albert Taylor:  
-And he also, once you get past that state where you stop, you stop throwing things in the mix, you start having what I call, and what he refers to also as the pure, uncontaminated out of body experience, and that's what I'm talking about. If it's going to come up, if there was something there, it should come up. I should have experienced that periodically, but that hasn't happened. So that's what I base that on is the fact that I've only I've improved myself and my understanding, and it seems to have affected my experiences 100%. So that's and that and if there was something negative, art believe me, I would share it because I don't want to mislead anybody. I want to provide as much information on the table as possible for the individual to realize and accept or or reject it if they choose to. So I never try to convince anything anybody. But what's wonderful about it is I get thousands of letters now as a result of your show, and I would say 95% of those, if not more, are all positive. So if there's negative, then it's like worrying about having a car crash every time you get in your car. The chances are very, very slim, if at all.
+And he also, once you get past that state where you stop, you stop throwing things in the mix, you start having what I call, and what he refers to also as the pure, uncontaminated out of body experience, and that's what I'm talking about. If it's going to come up, if there was something there, it should come up. I should have experienced that periodically, but that hasn't happened. So that's what I base that on is the fact that I've only I've improved myself and my understanding, and it seems to have affected my experiences 100%. So that's and that and if there was something negative, art believe me, I would share it because I don't want to mislead anybody. I want to provide as much information on the table as possible for the individual to realize and accept or reject it if they choose to. So I never try to convince anything anybody. But what's wonderful about it is I get thousands of letters now as a result of your show, and I would say 95% of those, if not more, are all positive. So if there's negative, then it's like worrying about having a car crash every time you get in your car. The chances are very, very slim, if at all.
 
 [01:56:15] Art Bell:  
 That's not true. You're more likely to be killed in your car than you are in an airplane.
@@ -3055,7 +3055,7 @@ Well, I...
 And that's a given.
 
 [03:06:38] Albert Taylor:  
-I understand. You know, and and this is the difference between what you're sharing with me and what I'm sharing with you is that it's not something I read. It has nothing to do with what someone told me because I didn't believe in any of the stuff. I'm not what you would say a relig a religious person in any way, shape, or form. I'm a scientist, and that's where I've been for a lot, a lot of years. The and and I looked at this as just an experiment, and that's it. I had no idea that it was going to change me spiritually, which it has. It has made me more aware of who I am and brought me closer to the God that I truly, truly believe in. So, as a result of that, if you look at the you know they say even if they say you will be judged by the fruits of your labor, if you look at the impact that it's had on me, I get letters from a lot of wonderful people who are out there discovering who they really are, and they're using this knowledge to go out and assist other people, and to really do things like like Dannion, for instance, where he's involved in hospice programs, where he believes that no one should die alone. I can't see that being a negative thing. Me myself, I'm I've been involved in the hospice, and I've been involved in feeding the homeless. I can't see that as a negative thing.
+I understand. You know, and this is the difference between what you're sharing with me and what I'm sharing with you is that it's not something I read. It has nothing to do with what someone told me because I didn't believe in any of the stuff. I'm not what you would say a relig a religious person in any way, shape, or form. I'm a scientist, and that's where I've been for a lot, a lot of years. The and and I looked at this as just an experiment, and that's it. I had no idea that it was going to change me spiritually, which it has. It has made me more aware of who I am and brought me closer to the God that I truly, truly believe in. So, as a result of that, if you look at the you know they say even if they say you will be judged by the fruits of your labor, if you look at the impact that it's had on me, I get letters from a lot of wonderful people who are out there discovering who they really are, and they're using this knowledge to go out and assist other people, and to really do things like like Dannion, for instance, where he's involved in hospice programs, where he believes that no one should die alone. I can't see that being a negative thing. Me myself, I'm I've been involved in the hospice, and I've been involved in feeding the homeless. I can't see that as a negative thing.
 
 [03:07:54] Art Bell:  
 Of course not.

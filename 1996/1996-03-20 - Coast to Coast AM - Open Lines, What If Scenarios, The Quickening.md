@@ -2677,7 +2677,7 @@ Yeah, well, I don't have a computer. No, I'm calling from Tacoma, Washington, an
 Oh yes, I am.
 
 [02:50:04] Caller 39:  
-Well, I you are not. Oh, I see. I'm about two seconds late. Okay. Anyway, so other than the IRC, you really don't know whether it's going to be even tape delayed or or anything on one of the other channels.
+Well, I you are not. Oh, I see. I'm about two seconds late. Okay. Anyway, so other than the IRC, you really don't know whether it's going to be even tape delayed or anything on one of the other channels.
 
 [02:50:26] Art Bell:  
 Well, I've already described who's going to be there, sir.

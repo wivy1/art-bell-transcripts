@@ -1681,7 +1681,7 @@ Okay. I believe that no one gave life, and according to my religious beliefs, I 
 Well, I respect your belief, and I also respect that it is your religious belief, and it is entirely your right to have that belief and to live your life accordingly. However, I am a citizen of the United States, which Constitution assures me that no person's religious belief shall interfere with my rights, and that the religious beliefs of any group, whether it be a minority or a majority, should not dictate the law of this land.
 
 [01:55:23] Caller 22 (Dave):  
-Well, if everybody was like Doctor Kevorkian and could just make decisions on putting somebody out of their misery and terminating their life, everybody would be up. He would be up on murder charges, and everybody else would see. There's, there's no basis for taking your own life or or taking someone else's life under any circumstances, as far as I'm concerned. And anyone does that, according to what the Bible says to me, that's committing murder.
+Well, if everybody was like Doctor Kevorkian and could just make decisions on putting somebody out of their misery and terminating their life, everybody would be up. He would be up on murder charges, and everybody else would see. There's, there's no basis for taking your own life or taking someone else's life under any circumstances, as far as I'm concerned. And anyone does that, according to what the Bible says to me, that's committing murder.
 
 [01:55:49] Caller 23 (John):  
 Again, you're quoting the Bible, and you're citing as your authority and your source for your belief the Bible. It was not the intention of the founders of this country to anchor the Constitution of this country upon any religion, whether it be Bible-based or any other basis.

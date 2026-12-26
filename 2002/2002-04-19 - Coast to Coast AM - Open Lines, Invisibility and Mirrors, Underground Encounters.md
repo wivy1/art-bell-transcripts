@@ -3003,13 +3003,13 @@ If it was something we were going to rig to recover, or you know, we'd have to g
 Yes.
 
 [03:02:59] Caller 31 (Mark):  
-And what we came upon the site, and as I said, it was a triangular shape. But the best description I can give of the back end was more of an ellipse around, and it had a round corner where it attached to the straight, which would be the side, or or would appear to be the side. And there were markings on the side of it, which were in the skin itself.
+And what we came upon the site, and as I said, it was a triangular shape. But the best description I can give of the back end was more of an ellipse around, and it had a round corner where it attached to the straight, which would be the side, or would appear to be the side. And there were markings on the side of it, which were in the skin itself.
 
 [03:03:24] Art Bell:  
 And and how would you describe those markings?
 
 [03:03:27] Caller 31 (Mark):  
-You know, and I've heard this before. People try to say hieroglyphics and and all of this. It it was not a it was not any any language or marking which we would typically see Russian Arabic nothing we were trained or or had seen previously,
+You know, and I've heard this before. People try to say hieroglyphics and and all of this. It it was not a it was not any any language or marking which we would typically see Russian Arabic nothing we were trained or had seen previously,
 
 [03:03:44] Art Bell:  
 But well,

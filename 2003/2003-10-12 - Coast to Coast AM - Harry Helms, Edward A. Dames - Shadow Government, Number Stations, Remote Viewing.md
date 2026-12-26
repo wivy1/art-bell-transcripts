@@ -1343,7 +1343,7 @@ Very, very soon, by hook or by crook. Yeah, by actually very soon they're going 
 They're doing that for one reason, it's a new space race out there. That's the new strategic high ground because they know what the U.S. plans are in space and they cannot afford to be left behind. Or
 
 [01:38:20] Art Bell:  
-You know, I hate to say this, but I would say in that regard, thank God. And and it might seem strange to say that, but you know what? Back when we had a space race going with the Russians, we were really active in space. We were making leaps and jumps and bounds and going a mile a minute. But since the Soviets faded as a threat, so did our space program.
+You know, I hate to say this, but I would say in that regard, thank God. And it might seem strange to say that, but you know what? Back when we had a space race going with the Russians, we were really active in space. We were making leaps and jumps and bounds and going a mile a minute. But since the Soviets faded as a threat, so did our space program.
 
 [01:38:41] Edward A. Dames:  
 You're wrong.
@@ -1869,7 +1869,7 @@ Not to say I'm a coward, but I sure know. You know, I'm not stupid either.
 Well then, yes, but reading not very far between those words, you obviously feel there's probably something to the whole Illuminati business, huh?
 
 [02:18:04] Edward A. Dames:  
-If by Illuminati people mean something like a tripartite or or a worldwide group of people that promulgate power for power's sake and could care less about anything else, but yes, there is a group like that.
+If by Illuminati people mean something like a tripartite or a worldwide group of people that promulgate power for power's sake and could care less about anything else, but yes, there is a group like that.
 
 [02:18:19] Art Bell:  
 Okay, Wildcard Line, you're on the air with Major Ed Dames. Good morning.

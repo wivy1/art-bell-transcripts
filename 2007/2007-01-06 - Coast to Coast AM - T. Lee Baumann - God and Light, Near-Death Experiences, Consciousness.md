@@ -1009,7 +1009,7 @@ All right, but as humans, we are able to measure and discern the speed of light,
 Yes, yes.
 
 [01:48:06] Art Bell:  
-And yet, when we enter the world of quantum physics, two particles, without respect to any any measurement of time at all, can react. And and that just throws me off completely. I I and I wonder if you've given it some thought. I mean, even Einstein was troubled by this. I forget what he called it.
+And yet, when we enter the world of quantum physics, two particles, without respect to any any measurement of time at all, can react. And that just throws me off completely. I I and I wonder if you've given it some thought. I mean, even Einstein was troubled by this. I forget what he called it.
 
 [01:48:38] T. Lee Baumann:  
 No,
@@ -1186,7 +1186,7 @@ Exactly.
 Remarkably similar. And his other comment was about was about the darkness. If light, in a sense, represents God, then what does darkness represent?
 
 [02:11:06] T. Lee Baumann:  
-I love that question because certainly you can go into the world's literature, and just as I made comments favorable about the light, you always read the what we have always assumed to be the metaphors about the dark, you know, representing Satan and and whatnot. I do not know about that. The darkness is certainly an area of intrigue for me. If you look at the physics literature, what you find is that even in the total absolute darkness of outer space, there are over 400 million photons of light, but it's non-visible light. So light still exists even in total darkness. One of the things which I tell people who do describe some of these hellish dark NDEs to me, is that, you know, you're still in the light. It's a non-visible light, but I give that information out at least as some small form of comfort for those that have that experience, because there is actually light in total darkness.
+I love that question because certainly you can go into the world's literature, and just as I made comments favorable about the light, you always read the what we have always assumed to be the metaphors about the dark, you know, representing Satan and whatnot. I do not know about that. The darkness is certainly an area of intrigue for me. If you look at the physics literature, what you find is that even in the total absolute darkness of outer space, there are over 400 million photons of light, but it's non-visible light. So light still exists even in total darkness. One of the things which I tell people who do describe some of these hellish dark NDEs to me, is that, you know, you're still in the light. It's a non-visible light, but I give that information out at least as some small form of comfort for those that have that experience, because there is actually light in total darkness.
 
 [02:12:22] Art Bell:  
 Okay, let's go to wildcard line three. That would be Mark in Pennsylvania. You're on with Dr. Baumann.

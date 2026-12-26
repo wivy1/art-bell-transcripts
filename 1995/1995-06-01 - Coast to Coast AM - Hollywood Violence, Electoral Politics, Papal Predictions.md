@@ -110,7 +110,7 @@ You bet, buddy.
 Right. Thank you very much. In your case, I imagine you would think that a black helicopter possibly might take him away instead of the voters. West of the Rockies, you're on the air. Good morning.
 
 [00:27:18] Caller 3:  
-Yeah, I just want to say I agree with the last caller. I think Bob Dole is definitely pandering to the right, and specifically, I'm wondering why he didn't mention like Die Hard 3 or or say Married with Children or Melrose Place or anything having to do with what's his name.
+Yeah, I just want to say I agree with the last caller. I think Bob Dole is definitely pandering to the right, and specifically, I'm wondering why he didn't mention like Die Hard 3 or say Married with Children or Melrose Place or anything having to do with what's his name.
 
 [00:27:33] Art Bell:  
 I like Married with Children.

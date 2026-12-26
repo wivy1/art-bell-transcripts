@@ -119,7 +119,7 @@ I went through it, and then I said, okay, you know, first time I videotaped rods
 Right?
 
 [00:14:45] Jose Escamilla:  
-And I said, oh, that's a bug. That's a bird. That's a bug. That's a bird. I was shooting at 1/2,000 shutter setting, which was the highest shutter setting available on cameras at that time. And it wasn't until I went back and started looking at the footage frame by frame that I saw insects passing by, and you could see the legs, the antennae, and and the wings flapping. You could see the birds, and then these things that were blurring. They were elongated things flying. Now it was a high shutter setting. Now maybe, perhaps, we were filming things that are going so fast that even at the high shutter setting,
+And I said, oh, that's a bug. That's a bird. That's a bug. That's a bird. I was shooting at 1/2,000 shutter setting, which was the highest shutter setting available on cameras at that time. And it wasn't until I went back and started looking at the footage frame by frame that I saw insects passing by, and you could see the legs, the antennae, and the wings flapping. You could see the birds, and then these things that were blurring. They were elongated things flying. Now it was a high shutter setting. Now maybe, perhaps, we were filming things that are going so fast that even at the high shutter setting,
 
 [00:15:19] Art Bell:  
 Yes, exactly, the same artifact became present.
@@ -907,7 +907,7 @@ Yeah, that's another really good question, and and and it leads to two areas. Nu
 You know, I'm not a mom, so I don't know.
 
 [01:39:50] David Jacobs:  
-Right, and and the answer is I'm not one either, and so I can't tell. But but I do know that they simply forget about their surroundings, and and they have this kind of.
+Right, and the answer is I'm not one either, and so I can't tell. But but I do know that they simply forget about their surroundings, and and they have this kind of.
 
 [01:40:01] Art Bell:  
 But that's not natural and normal, is it?
@@ -961,7 +961,7 @@ But the point is this: now, supposing this happens to you when you're a nine-yea
 I'd have said yes.
 
 [01:44:02] David Jacobs:  
-Right, and and a lot of this kind of effect comes out in people saying, you know, I've known aliens all my life, and and they're just wonderful, and I just love them, and they love
+Right, and a lot of this kind of effect comes out in people saying, you know, I've known aliens all my life, and and they're just wonderful, and I just love them, and they love
 
 [01:44:14] Art Bell:  
 You're right, you're absolutely right. I've had more of those than I can tell you about, and they seem so totally far out. And I've had women on the program talking about-I swear to you-sex with aliens and real serious about it.
@@ -1135,7 +1135,7 @@ About three hundred million, and growing.
 And that would be about the size of the population of the U.S.
 
 [02:00:09] David Jacobs:  
-Yeah, now supposing that I'm wrong by a factor of you know 50% or so, you're still dealing with tremendous numbers of people, and as I said, growing all the time, which means that they have invested a tremendous amount of energy and and resources into this phenomenon. So so this is a very very very important event for them, and certainly obviously for us. And this and the abduction phenomenon continues night and day, day after day, you know, year after year, and doesn't seem to be abated, and Art, I've already forgotten the first part of your question.
+Yeah, now supposing that I'm wrong by a factor of you know 50% or so, you're still dealing with tremendous numbers of people, and as I said, growing all the time, which means that they have invested a tremendous amount of energy and resources into this phenomenon. So so this is a very very very important event for them, and certainly obviously for us. And this and the abduction phenomenon continues night and day, day after day, you know, year after year, and doesn't seem to be abated, and Art, I've already forgotten the first part of your question.
 
 [02:00:48] Art Bell:  
 Do you think our military is aware of this ongoing process?
@@ -1267,7 +1267,7 @@ Right?
 I would think though that the name would imply that they'd be objectively looking at abductions and taking care of those who have experienced them, that sort of thing.
 
 [02:13:50] David Jacobs:  
-The problem is this: everything boils down to financing. I know that the Center for UFO Studies has had trouble in recent years with money, and the Mutual UFO Organization has, and membership has been falling off. And people, I think, have become saturated, perhaps a little bit, with the subject. And what we need is is really a huge infusion of money and a large people, a large number of people to study this, and and and the people follow the money. If we could, in some way, get a benefactor or the National Institute of Health or or National Science Foundation, whatever it is, to begin to give money in the millions as they do for other public health phenomena, then suddenly you're going to get a lot of interest in the subject by a lot of people in the scientific community, regardless of the...
+The problem is this: everything boils down to financing. I know that the Center for UFO Studies has had trouble in recent years with money, and the Mutual UFO Organization has, and membership has been falling off. And people, I think, have become saturated, perhaps a little bit, with the subject. And what we need is is really a huge infusion of money and a large people, a large number of people to study this, and and and the people follow the money. If we could, in some way, get a benefactor or the National Institute of Health or National Science Foundation, whatever it is, to begin to give money in the millions as they do for other public health phenomena, then suddenly you're going to get a lot of interest in the subject by a lot of people in the scientific community, regardless of the...
 
 [02:14:39] Art Bell:  
 What do you think might come of such a large scale investigation? What do you think? What kind of conclusions do you think they might come to?
@@ -1297,7 +1297,7 @@ Everything. Everything comes crashing down. It's, it's not good.
 If it's set up that well, so that people at the university level, for example, can't do this without threat to their life, their career, livelihood, well, then they've got us, but good, don't they?
 
 [02:16:41] David Jacobs:  
-Right. It's not going to happen unless there's money involved. With money involved, when when a person gets a grant to a university, the university takes part of that money and uses it for quote overhead, and they use it to help pay the person's salary, and and it relieves the money pressure on a lot of different levels on the university. So so everybody wants grants, and it makes them look good, and it makes the universities look good, and even a subject like this with enough money will look good, and suddenly the ridicule over it would stop, and all the negative aspects of it in terms of the society, all the way the society of academics treats it, would stop once the money is there. I don't want to be cynical about this, but I've been in academics virtually all my life, and that's the way it works.
+Right. It's not going to happen unless there's money involved. With money involved, when when a person gets a grant to a university, the university takes part of that money and uses it for quote overhead, and they use it to help pay the person's salary, and it relieves the money pressure on a lot of different levels on the university. So so everybody wants grants, and it makes them look good, and it makes the universities look good, and even a subject like this with enough money will look good, and suddenly the ridicule over it would stop, and all the negative aspects of it in terms of the society, all the way the society of academics treats it, would stop once the money is there. I don't want to be cynical about this, but I've been in academics virtually all my life, and that's the way it works.
 
 [02:17:30] Art Bell:  
 So you can be cynical if you want to. That's fine. I, you know, I the invasion word is a very strong word. But when I consider everything Budd said, every oh, and what he said over the years, and same with you, you know, that's what it adds up to. I mean, ultimately, if what you're saying is so, it's a done deal. It's just over with, and we didn't even notice.
@@ -1312,7 +1312,7 @@ Well, you're smart enough to consider at least what others seem to refuse to wis
 Yeah, you know, I fantasized about what's going to happen in the future and how how one of these days I'm going to be proven right and all the rest of that stuff. And but what I actually think is that if I'm ever proven right, nobody's going to care who said it first. They're going to think of only one thing: run.
 
 [02:19:11] Art Bell:  
-That's right. Well, that's absolutely right. I just I I hope you're wrong, but I have this. I've always had since I talked to you the very first time. I had this nagging, terrible feeling that you were right. And and again, that goes back to the question I asked at the beginning of the half hour. If you really feel you're right, and I can sense you feel that way, even if you're not willing to get out there as strongly as I am, then then what about this screaming from the top of the lungs thing?
+That's right. Well, that's absolutely right. I just I I hope you're wrong, but I have this. I've always had since I talked to you the very first time. I had this nagging, terrible feeling that you were right. And again, that goes back to the question I asked at the beginning of the half hour. If you really feel you're right, and I can sense you feel that way, even if you're not willing to get out there as strongly as I am, then then what about this screaming from the top of the lungs thing?
 
 [02:19:42] David Jacobs:  
 Right, and and the question then is is I sure I can scream from the top of my lungs, and everybody will think I'm crazy, and all the rest of that stuff. Of course, they think I'm crazy anyway. But but but in the end, the question then is so what? So so if I do scream and people do take cognizance of it and all that, you know, is it too late? I have is has too much happened? Does it really even matter anymore?
@@ -1339,7 +1339,7 @@ Right, and that's an excellent question. And what you're dealing with here prima
 But trained trained trained very carefully to think in a certain way, they would dismiss any oddity of the pattern. They wouldn't be concerned with that. They'd be concerned with patching it up. I mean,
 
 [02:24:02] David Jacobs:  
-They're patching it up, but they'd also be concerned with look at this. This is the weirdest thing I've never seen anything like this. And they might even call in some associates to take a look at it. It's just the weirdest thing. But what they don't know is that other doctors have seen the same thing and have not written it up. And and so they're unaware that what they what they're looking at in fact is a pattern of scarring or a pattern of and just sort of fill in the blank here you know for what ectopias present with, but a pattern of this kind of anomaly that other doctors are seeing too, and they don't realize it's a pattern. They just think it's unique. That's what we see in physicians, for example, anomalous ovarian scarring, which is very common with abductees, because sometimes they'll use instruments to go directly into the ovary and take out follicles, and this causes scarring, and it can lead to sterility, because one of the ovaries might be too encrusted with scar scar tissue to release the an egg, and and this causes obviously awful problems in a person's life, and and doctors will say, you know, I've never seen scarring like this before. It's just amazing, not knowing that many other doctors have all seen the same scarring and all do the same thing.
+They're patching it up, but they'd also be concerned with look at this. This is the weirdest thing I've never seen anything like this. And they might even call in some associates to take a look at it. It's just the weirdest thing. But what they don't know is that other doctors have seen the same thing and have not written it up. And and so they're unaware that what they what they're looking at in fact is a pattern of scarring or a pattern of and just sort of fill in the blank here you know for what ectopias present with, but a pattern of this kind of anomaly that other doctors are seeing too, and they don't realize it's a pattern. They just think it's unique. That's what we see in physicians, for example, anomalous ovarian scarring, which is very common with abductees, because sometimes they'll use instruments to go directly into the ovary and take out follicles, and this causes scarring, and it can lead to sterility, because one of the ovaries might be too encrusted with scar scar tissue to release the an egg, and this causes obviously awful problems in a person's life, and and doctors will say, you know, I've never seen scarring like this before. It's just amazing, not knowing that many other doctors have all seen the same scarring and all do the same thing.
 
 [02:25:15] Art Bell:  
 Another thing with medical professionals, they know, and so do police departments, that rapes are incredibly underreported. They they more of them occur than they even hear about. I refer now to the police, for example, medical professionals. People just don't report rapes. Do you think that abductions probably fall into the same category that an awful lot of time somebody is either going to doubt their own sanity or their the social pressure is going to keep them from reporting it that they're incredibly underreported?
@@ -1444,7 +1444,7 @@ All right.
 They were. Go ahead. Describe them.
 
 [02:33:12] Caller 1 (Peggy):  
-Okay. They had these long brown hooded. I guess it looked like a robe or something. Went all the way down to their feet. And looked like a one-piece garment, hood, and they they their lower bodies were like heavier than their upper body. They were like I don't know like large behind and thighs, and they moved like their knees were permanently bent. So instead of like walking, they kind of shuffled and and you know like rolled from side to side.
+Okay. They had these long brown hooded. I guess it looked like a robe or something. Went all the way down to their feet. And looked like a one-piece garment, hood, and they they their lower bodies were like heavier than their upper body. They were like I don't know like large behind and thighs, and they moved like their knees were permanently bent. So instead of like walking, they kind of shuffled and you know like rolled from side to side.
 
 [02:33:48] Art Bell:  
 Yes.

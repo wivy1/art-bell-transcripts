@@ -144,7 +144,7 @@ When I say on our site, you know, on Enterprise in our coverage of this mission 
 Well, script control is really heavy duty.
 
 [00:10:39] Richard C. Hoagland:  
-Well, it's the ultimate, and and when the DoD, for instance, you know, gets in bed with producers or film companies on major motion pictures, it usually demands some kind of script control because they don't want you saying nasty things about the Defense Department.
+Well, it's the ultimate, and when the DoD, for instance, you know, gets in bed with producers or film companies on major motion pictures, it usually demands some kind of script control because they don't want you saying nasty things about the Defense Department.
 
 [00:10:52] Art Bell:  
 That's right.
@@ -1433,7 +1433,7 @@ Yeah, it's the longest relationship of his life has been with this gerbil. Poor 
 And he must seriously suffer from that. I mean, that's a terrible story.
 
 [01:39:35] Richard Roeper:  
-Yeah, it's a mean spirited story, obviously, and and you know Richard Gere has that that whole Zen thing going on, so he refuses to ever talk about it, which just makes people say, hey, look, he's never denied it. Well, he's never confirmed it either. He just won't dignify it.
+Yeah, it's a mean spirited story, obviously, and you know Richard Gere has that that whole Zen thing going on, so he refuses to ever talk about it, which just makes people say, hey, look, he's never denied it. Well, he's never confirmed it either. He just won't dignify it.
 
 [01:39:50] Art Bell:  
 Well, that's one way to handle it. I'm not sure if it's a good way, because when you refuse to comment on it, it only gives it more power.
@@ -3086,7 +3086,7 @@ I agree.
 They would never. That's the worst PR move you you know you could ever make.
 
 [02:53:32] Art Bell:  
-Oh, I couldn't agree more with you, and and it's saying something about NASA's going through some kind of change.
+Oh, I couldn't agree more with you, and it's saying something about NASA's going through some kind of change.
 
 [02:53:38] Caller 14 (Dave):  
 Yep, something's up there. Unless you know they're just so completely dumbfounded that they have to find you know someone to help them out. Obviously, right?

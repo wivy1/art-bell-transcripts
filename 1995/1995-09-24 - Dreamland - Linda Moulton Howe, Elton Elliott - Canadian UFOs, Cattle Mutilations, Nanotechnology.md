@@ -419,7 +419,7 @@ Well, Gary, you might very well be correct. We might indeed do that 1,000 years 
 True.
 
 [00:32:21] Elton Elliott:  
-Nanotechnology is going to change our culture. It will be a culture based on life. And yes, indeed, one of the things they are talking about are very, very small machines inside the human body, going through the human body. I don't know if these are things that are permanently in there, or or if you take an occasional drink, say for instance, and put them in. But you can imagine very, very, very small, tiny machines, molecular machines with an onboard computer that, say, use the glucose in the bloodstream for an energy supply that use a flagellum like a bacteria to motor through the body. That they're very small, so the smallest capillary that you have in your body these machines is like a 128-lane freeway.
+Nanotechnology is going to change our culture. It will be a culture based on life. And yes, indeed, one of the things they are talking about are very, very small machines inside the human body, going through the human body. I don't know if these are things that are permanently in there, or if you take an occasional drink, say for instance, and put them in. But you can imagine very, very, very small, tiny machines, molecular machines with an onboard computer that, say, use the glucose in the bloodstream for an energy supply that use a flagellum like a bacteria to motor through the body. That they're very small, so the smallest capillary that you have in your body these machines is like a 128-lane freeway.
 
 [00:33:03] Art Bell:  
 All right,
@@ -788,7 +788,7 @@ It it it this entire thing, you know, it it you when you talk about creating whe
 Then you must be challenged by just all over the place.
 
 [01:00:20] Elton Elliott:  
-I am challenged all over the place by this. Yes, indeed, I am. Absolutely, and I would say for those out there who are Christians, you know, if considering what I've said about this is the last generation of humans that are going to be recognized, last generation is going to be recognizably human, then it kind of puts a timetable for the second advent if you believe that, or or some sort of some sort of divine intervention.
+I am challenged all over the place by this. Yes, indeed, I am. Absolutely, and I would say for those out there who are Christians, you know, if considering what I've said about this is the last generation of humans that are going to be recognized, last generation is going to be recognizably human, then it kind of puts a timetable for the second advent if you believe that, or some sort of some sort of divine intervention.
 
 [01:00:48] Art Bell:  
 All right, east of the Rockies, you're on the air with Elton Elliott. Hello.

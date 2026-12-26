@@ -1350,7 +1350,7 @@ Right.
 Mm-hmm.
 
 [02:07:44] Caller 11 (Sam):  
-You see what I'm saying? And and Ali, in my opinion, Ali could have played chess and he would have been the greatest at it. I mean,
+You see what I'm saying? And Ali, in my opinion, Ali could have played chess and he would have been the greatest at it. I mean,
 
 [02:07:50] Art Bell:  
 Yeah.

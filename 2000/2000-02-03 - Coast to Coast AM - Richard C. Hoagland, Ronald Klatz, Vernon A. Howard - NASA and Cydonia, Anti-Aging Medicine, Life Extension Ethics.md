@@ -38,7 +38,7 @@ Well,
 You you you you that is you. But but of course, you might be right.
 
 [00:05:03] Richard C. Hoagland:  
-Exactly, and and one of the things that I made in a in a in an article that I am going to be authoring on this subject myself is the very point that Peter makes, which is when you go to the Mars website, the mission to Mars website at Touchstone, and you scan down, the first thing that strikes anybody is that all the sites are NASA.
+Exactly, and one of the things that I made in a in a in an article that I am going to be authoring on this subject myself is the very point that Peter makes, which is when you go to the Mars website, the mission to Mars website at Touchstone, and you scan down, the first thing that strikes anybody is that all the sites are NASA.
 
 [00:05:24] Art Bell:  
 No,
@@ -152,7 +152,7 @@ Well, this is a NASA production. You know, you're seeing not Touchstone, not Dis
 Yes, but NASA, which held its hands over its eyes for so long and spit and hissed, are the very ones that are going to consult on a movie that, oh my God, is about Cydonia.
 
 [00:10:42] Richard C. Hoagland:  
-Look, look, it's obvious what this game is. It is, as I said a few days ago on the show with Steve and and Peter and others. This is the year of disclosure. This is the year that we roll out the propaganda red carpet, and we get the official government slash NASA view of what's waiting for us on those Martian sands. And the last people they want in the party are people who will have a different point of view, perhaps a real point of view, because they've been doing the research as opposed to the propaganda we're going to be force fed on the wide screen at the tune of $120 million.
+Look, look, it's obvious what this game is. It is, as I said a few days ago on the show with Steve and Peter and others. This is the year of disclosure. This is the year that we roll out the propaganda red carpet, and we get the official government slash NASA view of what's waiting for us on those Martian sands. And the last people they want in the party are people who will have a different point of view, perhaps a real point of view, because they've been doing the research as opposed to the propaganda we're going to be force fed on the wide screen at the tune of $120 million.
 
 [00:11:17] Art Bell:  
 Well, when the people making this great big expensive motion picture went to NASA, and they were consulting with NASA, and they said they were going to make folks a movie on Cydonia, NASA should have to be consistent. Said Cydonia, that's nothing but a trick of light and shadow. Why would you want to do that? We'll take you over here, and you can do the story on the really interesting part of Mars. We know about that because we've got the mapper up there going round, round. We found this really interesting area, and you can do the story about that. But they're doing it about no Cydonia, where the face is.
@@ -2113,7 +2113,7 @@ All right. All right. We'll hold it right there. We'll be right back. Do you hav
 My guests are Dr. Ronald Klatz, the world's leading authority on anti-aging, and Dr. Vernon A. Howard, who has just impeccable credentials to be discussing. He's actually co-founder and co-director at Harvard's Philosophy of Education Research Center in 1983, and is, I guess, tackling the philosophical end of this as best he can, and the impossibly difficult ethical, moral questions that arise from human beings just living on and on. We'll get back to it in your calls in a moment.
 
 [03:03:59] Art Bell:  
-All right, once again, back to our guests. And Dr. Howard is either in Cambridge right now, I think, in Massachusetts, or or somewhere up in New Brunswick, Canada. Which is it?
+All right, once again, back to our guests. And Dr. Howard is either in Cambridge right now, I think, in Massachusetts, or somewhere up in New Brunswick, Canada. Which is it?
 
 [03:04:09] Vernon A. Howard:  
 No, I'm in Cambridge.

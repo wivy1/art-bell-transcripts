@@ -44,7 +44,7 @@ There's a difference.
 [00:25:09] Caller 1:  
 Yeah, but not Much.
 
-But my question is is do you think that the Aryan or or the Freemen will give up freely?
+But my question is is do you think that the Aryan or the Freemen will give up freely?
 
 [00:25:25] Art Bell:  
 Will give up freely?

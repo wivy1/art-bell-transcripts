@@ -488,7 +488,7 @@ Now, there are two kinds of flying saucers, if you wish. As far as I know, man-m
 Right.
 
 [00:45:22] Stan Deyo:  
-And there's a lot of things I've learned since then that you know I've either dug out or it's been handed to me by the folks. We do have them. It's no guess or or a figment. We do have these craft, whether they are
+And there's a lot of things I've learned since then that you know I've either dug out or it's been handed to me by the folks. We do have them. It's no guess or a figment. We do have these craft, whether they are
 
 [00:45:38] Art Bell:  
 Stan. Can you tell me what speeds they're capable of?

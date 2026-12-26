@@ -2502,7 +2502,7 @@ Yeah, that's a wonderful idea. I think, and it's a fabulous book too. I think th
 Caller,
 
 [03:16:53] Caller 14 (Chris):  
-Well, I'm. It's it's just been so long since I read that book, but at the beginning of the conversation this morning at 1 o'clock my time here, you were talking about this universal intelligence that we are all very close to, and and I thought that the author of that book 25 years ago came close to that, and I just found it very interesting that the doctor here tonight is talking about those same things. So that's it. That's just the comment that I have. Thank you very much.
+Well, I'm. It's it's just been so long since I read that book, but at the beginning of the conversation this morning at 1 o'clock my time here, you were talking about this universal intelligence that we are all very close to, and I thought that the author of that book 25 years ago came close to that, and I just found it very interesting that the doctor here tonight is talking about those same things. So that's it. That's just the comment that I have. Thank you very much.
 
 [03:17:26] Art Bell:  
 All right, good one it was. Thank you. East of the Rockies, you're on the air with Doctor Mishlove. Not a lot of time. Hi.

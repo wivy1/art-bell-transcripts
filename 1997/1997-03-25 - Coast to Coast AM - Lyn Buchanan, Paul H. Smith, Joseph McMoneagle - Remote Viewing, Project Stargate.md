@@ -2305,7 +2305,7 @@ Let me let me say one thing. If I get a remote viewer, well, I ask the remote vi
 Uh huh.
 
 [03:21:49] Lyn Buchanan:  
-We find one kid, and I tell you, they're hooked. They don't care about Marilyn Monroe or, or O.J. Simpson anymore at all.
+We find one kid, and I tell you, they're hooked. They don't care about Marilyn Monroe or O.J. Simpson anymore at all.
 
 [03:21:58] Art Bell:  
 I understand. Wildcard line, you're on the air with Lyn Buchanan. Good morning.

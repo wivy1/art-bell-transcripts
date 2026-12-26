@@ -1338,7 +1338,7 @@ Yes, sir.
 I had always kind of understood too that that consciousness is created by the mass of humanity, in effect, and going to remote viewing. What, in the doctor's opinion, are remote viewers actually seeing when they do their craft?
 
 [01:14:57] Art Bell:  
-All right, or or how are they seeing it? Might be a better way to put it. Well,
+All right, or how are they seeing it? Might be a better way to put it. Well,
 
 [01:15:01] Fred Bell:  
 There's a variety of ways it's done. You know, American Indians did it with ginseng weed. That's how they, you know, they could you could have like the Apaches because I used to work with the Apaches, especially at Dulce. You know, they had half of the Western United States covered, and then and what happened was the seer would go out after he went through this ginseng weed thing, and don't try this at home because it'll kill you. But they'd go out by a cactus plant basically, and they'd go out of body and they'd fly around like an eagle and actually see other tribes coming in hundreds of miles away, and then they could dispatch warriors. So they Indians had it down to a science how to how how it worked.

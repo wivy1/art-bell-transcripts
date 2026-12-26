@@ -1240,7 +1240,7 @@ All right. Let's ask a very impertinent question. Sort of a nasty little questio
 Okay. All right. That's a tough one.
 
 [01:50:08] Art Bell:  
-Oh yeah, it is. And and it's an interesting one to ask somebody like yourself.
+Oh yeah, it is. And it's an interesting one to ask somebody like yourself.
 
 [01:50:14] Ronald Klatz:  
 Well, let me tell you what I really do believe in. I believe in a personal relationship with God, and I like to think that I'm helping to discover God's creation and helping to bring that into reality. And I believe that God wants us to live a long and healthy life as long as we have to to accomplish what we have to here on the earth. And for some people, maybe that's you know 70 years, and for other people, maybe it's 140 years. Now, with regard to the soul, I'm I suppose if I had absolute complete a belief that there was a soul and that there was a hereafter and another life that I was going to,

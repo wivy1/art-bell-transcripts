@@ -478,7 +478,7 @@ I see. I see thirteen colonies, not thirteen states seceding. But I see when I l
 
 This happens and is created because of two factors. One is that the United States can't, and even now it can't, handle the debt service that it has. Every time one of these natural disasters occurs, it's another ten or twenty billion dollars. You can't get insurance in many places now, in the West Coast, and this is going to just get worse. So I see as part of part of that, and also part of the fact that earthquakes have just caused such a condition that states have to band together and they become colonies.
 
-We still have a presidential figure, but the colonies are independent, and we move more to a different- there's a new commodities exchanges that's not in New York City anymore, and colonies actually barter between each other through this exchange more for real goods, which is silver, gold, or or commodities of one one form or another.
+We still have a presidential figure, but the colonies are independent, and we move more to a different- there's a new commodities exchanges that's not in New York City anymore, and colonies actually barter between each other through this exchange more for real goods, which is silver, gold, or commodities of one one form or another.
 
 [00:48:16] Art Bell:  
 Precious metals, yes.

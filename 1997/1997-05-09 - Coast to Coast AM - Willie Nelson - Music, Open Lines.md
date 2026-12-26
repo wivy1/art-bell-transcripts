@@ -2203,7 +2203,7 @@ I don't understand that at all. I mean, there's a lot of
 You know, there's a lot of things that are done in the name of morality, and it's for our own good.
 
 [01:48:09] Art Bell:  
-Oh, is that what it's about? In other words, certain certain words or phrases you can't say or or you can't write about in a song. I'm
+Oh, is that what it's about? In other words, certain certain words or phrases you can't say or you can't write about in a song. I'm
 
 [01:48:17] Willie Nelson:  
 Sure I'm sure that's the origin of it. That's the origin of the law that I'm talking about, and I'm not sure about this other thing.

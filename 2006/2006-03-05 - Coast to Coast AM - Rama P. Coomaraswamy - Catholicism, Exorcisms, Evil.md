@@ -254,7 +254,7 @@ Especially an advanced race that would be able to travel outside of their system
 Of course, yes.
 
 [00:21:17] Caller 4 (Nick):  
-So, and then here we are, just detonate them like their Fourth of July. So, but that's all I wanted to say. And I just want to say thank you for all the work you do, and and keep up the good work.
+So, and then here we are, just detonate them like their Fourth of July. So, but that's all I wanted to say. And I just want to say thank you for all the work you do, and keep up the good work.
 
 [00:21:26] Art Bell:  
 Thank you very much for the call. Yeah, sure. It would be the one thing that would differentiate a very important point for any civilization. When that thing went off, it would absolutely be a marker. Oh, look! They've discovered element ninety-two. Now we better pay attention, and of course since then we've had endless UFO sightings. Wildcard line, you're on the air. Good morning.

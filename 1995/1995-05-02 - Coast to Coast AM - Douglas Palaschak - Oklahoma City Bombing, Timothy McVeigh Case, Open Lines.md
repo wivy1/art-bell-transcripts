@@ -1718,7 +1718,7 @@ Yes.
 I was interested in finding out. Or actually, one of my arguments is, is that if you're so passionately interested in what McVeigh is doing, and if you really believe what he is believing, wouldn't you think that that would jeopardize the quality of defense that you could give him?
 
 [01:33:25] Douglas Palaschak:  
-No, I'll tell you why. It's been my experience when I have defended people whose views were a little off the wall, but in agreement with mine, I'm more empathetic. I'm thinking what they're thinking, and you know, nobody likes to do wrong. Everybody, generally speaking, who does something usually thinks it's right, or or they lost control, as in the case of somebody who shoots somebody in argument. McVeigh, more than most people, was morally committed to the righteousness of his activity, I believe.
+No, I'll tell you why. It's been my experience when I have defended people whose views were a little off the wall, but in agreement with mine, I'm more empathetic. I'm thinking what they're thinking, and you know, nobody likes to do wrong. Everybody, generally speaking, who does something usually thinks it's right, or they lost control, as in the case of somebody who shoots somebody in argument. McVeigh, more than most people, was morally committed to the righteousness of his activity, I believe.
 
 [01:33:56] Art Bell:  
 I take it in this case that you didn't have to work very hard to achieve empathy with Mr. McVeigh, or certainly that is the way you're coming across. Is that correct?

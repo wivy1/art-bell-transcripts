@@ -518,7 +518,7 @@ Larger than the Earth.
 Now, an object this size, one would think. Well, if it's truly larger than the Earth, wouldn't the comet be orbiting it? And that brings us to the idea that it is most likely hollow. Hollow. Therefore, the mass is low.
 
 [00:56:51] Art Bell:  
-So you conclude that because it is not otherwise, the comet would indeed because of the gravitic attraction. It would either consume it or or orbit it.
+So you conclude that because it is not otherwise, the comet would indeed because of the gravitic attraction. It would either consume it or orbit it.
 
 [00:57:05] Prudence Calabrese:  
 Exactly.
@@ -2214,7 +2214,7 @@ I still have about 158 pages I need to send you. I hope you understand what kind
 Well, don't send me anything that's classified.
 
 [03:14:39] Caller 15 (John):  
-All right, I got you. As for the show tonight, really, really interesting about this object. I'm not quite sure what it is. And as for the people who are involved in this case, I mean, we're talking about something that that is unknown and has some intelligence. I'm a little bit lost right now with this because I haven't looked into this or or heard any of this. And
+All right, I got you. As for the show tonight, really, really interesting about this object. I'm not quite sure what it is. And as for the people who are involved in this case, I mean, we're talking about something that that is unknown and has some intelligence. I'm a little bit lost right now with this because I haven't looked into this or heard any of this. And
 
 [03:15:19] Whitley Strieber:  
 You probably have about as much information as everybody else

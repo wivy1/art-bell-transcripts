@@ -779,7 +779,7 @@ The question is, why do you, people like you and Scallion and Michael Gordon, Go
 All right, well, listen, hon. With some of the prophecy that's been going on for all the rest of us, I wouldn't be too anxious to be included. But John, why not? I suppose Alaska and Hawaii are forgotten in so much of what we talk about. Is there anything she should be watching out for in Hawaii?
 
 [02:14:52] John Hogue:  
-Well, I'm trying to pick my brain to see if there's something in there about that. I'm thinking about Polynesian prophecies. I'm thinking about what Edgar Cayce said. know, it's actually Alaska is referred to a lot in Earth changes prophecies. So is Hawaii. You know, predictions about tidal waves and and things of that ilk. But can't think of anything. You know, I you know, I bet I said something in that book that's under the tarp in Hawaii, but I just can't remember.
+Well, I'm trying to pick my brain to see if there's something in there about that. I'm thinking about Polynesian prophecies. I'm thinking about what Edgar Cayce said. know, it's actually Alaska is referred to a lot in Earth changes prophecies. So is Hawaii. You know, predictions about tidal waves and things of that ilk. But can't think of anything. You know, I you know, I bet I said something in that book that's under the tarp in Hawaii, but I just can't remember.
 
 [02:15:28] Art Bell:  
 All right, that's good enough for me. First-time caller line. You're on the air with John Hogue and Art Bell. Hi.

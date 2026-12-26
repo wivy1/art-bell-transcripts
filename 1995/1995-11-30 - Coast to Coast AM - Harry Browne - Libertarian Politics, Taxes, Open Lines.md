@@ -1966,7 +1966,7 @@ Well, it's getting crazy out here, Art, as it is.
 I know the whole sports thing is getting crazy.
 
 [02:56:41] Caller 22 (Howard):  
-Well, I think we need to start directing our money towards achievements. Start directing money towards people who are making strides in say medicine or or back into the space program, where which created a lot of technologies such as what I'm speaking on now.
+Well, I think we need to start directing our money towards achievements. Start directing money towards people who are making strides in say medicine or back into the space program, where which created a lot of technologies such as what I'm speaking on now.
 
 [02:57:02] Art Bell:  
 Well, I just watched Apollo 13, but I'm a big backer of the space program anyway, so I do agree. I appreciate your call, sir.

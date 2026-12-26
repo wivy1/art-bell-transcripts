@@ -1821,7 +1821,7 @@ Well, who cares? You guys are drawing conclusions. I mean, you guys, every time 
 Know. Doc, this is not a conspiracy theory.
 
 [02:22:25] Caller 20 (Doctor Democrat):  
-Well, it'd have to be. Clinton with the FBI. The FBI is protecting Clinton because they've looked at this handwriting, this Foster letter, and they say it's legitimate. So, I mean, like I say, until, if the FBI comes out or or some other American intelligence agency comes out and says this is forgery, then I would say Clinton is finished. But otherwise, until then, it's just a you know gossip. But no, no,
+Well, it'd have to be. Clinton with the FBI. The FBI is protecting Clinton because they've looked at this handwriting, this Foster letter, and they say it's legitimate. So, I mean, like I say, until, if the FBI comes out or some other American intelligence agency comes out and says this is forgery, then I would say Clinton is finished. But otherwise, until then, it's just a you know gossip. But no, no,
 
 [02:22:53] Art Bell:  
 Doc, doc, doc. It is not gossip. Well, you know,
@@ -1983,7 +1983,7 @@ Well, at best. At best. According to everything I've read about the Bible, and i
 Yes.
 
 [02:28:26] Caller 22 (Kiwi):  
-I just find it very very difficult to believe that if God were delivering a message, whether Peter, Dan Rather, or or Moses, or whoever it may be, that He wouldn't deliver it unto like all the people, because cap or even Catholics or Christians say that you need to be saved.
+I just find it very very difficult to believe that if God were delivering a message, whether Peter, Dan Rather, or Moses, or whoever it may be, that He wouldn't deliver it unto like all the people, because cap or even Catholics or Christians say that you need to be saved.
 
 [02:28:44] Art Bell:  
 All right. Let's let look. Let's have some fun with this. Let's say you were God.

@@ -818,7 +818,7 @@ Right. He was really on the spot, and he was concerned about being in that posit
 Oh boy.
 
 [00:48:25] Mike Rogers:  
-So you know you really get grilled, and so you don't just go through the thing one time. What happened is Allen had gone through like two run-throughs of this thing, and somewhere along the line, and more or less in the middle of the testing series, something happened between him and the examiner where Allen got mad, thought that indeed this guy bought off by the government for some reason, and and that in combination, that feeling because of something that the examiner had said to him, and so he gets up and he pulls himself loose from the machine and he stomps out of the room and came back and I think he was like the second one tested. There was one before him and he had drawn the straw for second, and I'd drawn straws for like fifth or something like that. So at that point, I volunteered to go in ahead of my scheduled fifth place in line and went next after Allen, because I figured that somebody needed to cool a situation down. I knew that we couldn't just all get up and walk out, but because of Allen's anger, because knowing Allen's personality, I figured that his reaction there was more his personality than anything, and we didn't want to have this thing end that way. So I went in next, and the examiner kind of explained a little bit of what happened with Allen, but he wouldn't tell me a whole lot. He just said, well, you know, he thought I was the next one in, and only those guys knew who was in order because we'd drawn straws among us to go you know in order. But once in there, he went ahead and and convinced me by talking to me that that he was on the up and up, that there was nothing, you know, going on here. He hadn't been bought off. He was just doing his job, and
+So you know you really get grilled, and so you don't just go through the thing one time. What happened is Allen had gone through like two run-throughs of this thing, and somewhere along the line, and more or less in the middle of the testing series, something happened between him and the examiner where Allen got mad, thought that indeed this guy bought off by the government for some reason, and and that in combination, that feeling because of something that the examiner had said to him, and so he gets up and he pulls himself loose from the machine and he stomps out of the room and came back and I think he was like the second one tested. There was one before him and he had drawn the straw for second, and I'd drawn straws for like fifth or something like that. So at that point, I volunteered to go in ahead of my scheduled fifth place in line and went next after Allen, because I figured that somebody needed to cool a situation down. I knew that we couldn't just all get up and walk out, but because of Allen's anger, because knowing Allen's personality, I figured that his reaction there was more his personality than anything, and we didn't want to have this thing end that way. So I went in next, and the examiner kind of explained a little bit of what happened with Allen, but he wouldn't tell me a whole lot. He just said, well, you know, he thought I was the next one in, and only those guys knew who was in order because we'd drawn straws among us to go you know in order. But once in there, he went ahead and convinced me by talking to me that that he was on the up and up, that there was nothing, you know, going on here. He hadn't been bought off. He was just doing his job, and
 
 [00:50:18] Art Bell:  
 He was going to give you an honest test.
@@ -1027,7 +1027,7 @@ You know that that's something that really bothered me because you know the time
 Sure.
 
 [00:59:04] Travis Walton:  
-Couldn't have been couldn't have been more than an hour or so at the most, probably less than an hour, In this span of time, even though I was missing for five days and six hours, I don't know where in there this conscious period occurred. Whether I was this coming to was soon after I was taken on board, or or later on.
+Couldn't have been couldn't have been more than an hour or so at the most, probably less than an hour, In this span of time, even though I was missing for five days and six hours, I don't know where in there this conscious period occurred. Whether I was this coming to was soon after I was taken on board, or later on.
 
 [00:59:32] Art Bell:  
 Well, how much? If you have to guess, how much total conscious time can you remember spending in that craft? There were five days in real time that went by. How to you? How much time went by?
@@ -1111,7 +1111,7 @@ No.
 But it was completely enclosed.
 
 [01:03:01] Travis Walton:  
-Yeah, there was like panels where light was coming through. You know whether these were artificial lights or or actual sort of translucent windows, I don't know. But I didn't get too much a chance to look around. He hurried me out of this large room, down a hallway to another room, where there were some more people like him.
+Yeah, there was like panels where light was coming through. You know whether these were artificial lights or actual sort of translucent windows, I don't know. But I didn't get too much a chance to look around. He hurried me out of this large room, down a hallway to another room, where there were some more people like him.
 
 [01:03:25] Art Bell:  
 All right, that's where we're going to have to break it off. You two take it easy for a few moments. It's a great cliffhanger point anyway, and we'll be right back.
@@ -2576,7 +2576,7 @@ Well, they exactly the same thing they've always said. Yeah, it's not like they 
 I see.
 
 [02:41:41] Mike Rogers:  
-And you know they can only accommodate so many people on a show, so it's always usually the two most vocal, as you put it, you know, that get picked for such things. But these guys all have something to say, and and they're all more than willing to talk about it, or at least most of them are. One one isn't.
+And you know they can only accommodate so many people on a show, so it's always usually the two most vocal, as you put it, you know, that get picked for such things. But these guys all have something to say, and they're all more than willing to talk about it, or at least most of them are. One one isn't.
 
 [02:42:01] Travis Walton:  
 Yeah, there's some of the guys you know would rather just forget about it. I guess.
@@ -2860,7 +2860,7 @@ Oh, anywhere from 200 to 400 years.
 200 to 400.
 
 [02:59:54] Mike Rogers:  
-Pine trees grow extremely slow. To give you an example of that, see, I went back to the site just as soon as the snow had melted down to where I could get in there with my four-wheel drive, right right after that, and and I went in and I took a sample. In fact, I cut one of those trees down, one of the ones closest to the center of the opening. And this tree was almost 40 feet tall. And when I cut it down, I could immediately see very something very unusual there. And so I took some slabs like that, and I took them home and I polished them and whatnot and made some samples out of it. But what we have there is a tree that in 1975, at the time of the incident, was you know, and you know this by counting the growth rings. You got a dark ring for winter and a white ring for the growing season, you know, summer growing season.
+Pine trees grow extremely slow. To give you an example of that, see, I went back to the site just as soon as the snow had melted down to where I could get in there with my four-wheel drive, right right after that, and I went in and I took a sample. In fact, I cut one of those trees down, one of the ones closest to the center of the opening. And this tree was almost 40 feet tall. And when I cut it down, I could immediately see very something very unusual there. And so I took some slabs like that, and I took them home and I polished them and whatnot and made some samples out of it. But what we have there is a tree that in 1975, at the time of the incident, was you know, and you know this by counting the growth rings. You got a dark ring for winter and a white ring for the growing season, you know, summer growing season.
 
 [03:00:39] Art Bell:  
 Sure.

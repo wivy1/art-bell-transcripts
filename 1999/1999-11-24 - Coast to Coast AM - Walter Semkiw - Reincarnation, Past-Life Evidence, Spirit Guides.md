@@ -1033,7 +1033,7 @@ If you're Islamic, you'll create an Islamic kind of vision of where you go.
 Okay.
 
 [01:35:01] Walter Semkiw:  
-And then after you get used to where you're at, then then you kind of get have to do some work and and learning. And I think everybody goes through a life review where they see what they did in the past lifetime, but I think what happens, and part of this is based on reading people like Rudolf Steiner, that we actually have to see what we did to other people from their point of view.
+And then after you get used to where you're at, then then you kind of get have to do some work and learning. And I think everybody goes through a life review where they see what they did in the past lifetime, but I think what happens, and part of this is based on reading people like Rudolf Steiner, that we actually have to see what we did to other people from their point of view.
 
 [01:35:26] Art Bell:  
 I know a past life researcher, Dr. Goldberg. Are you familiar with that name?
@@ -1355,7 +1355,7 @@ But I would think of it the opposite way around. In other words, Walter, as a st
 [01:58:08] Walter Semkiw:  
 Well, but see, the thing is, we do carry spiritual wisdom with us.
 
-And when I remember when I was even a little kid, I told you before in the past lifetime I was very metaphysical and and very much like I am now. And the I remember as a young child, just like five years of age, looking around and right away asking real serious questions like, "Who am I and why am I here?" And when I was a little kid, when when my playmates, you know, my age or in my teenage years, when they were doing sports or whatever, I was reading and I was reading heavy duty stuff. And and all my life I've been like that. So it's you do bring it with you, you know. But it may take some time to develop and unfold.
+And when I remember when I was even a little kid, I told you before in the past lifetime I was very metaphysical and very much like I am now. And the I remember as a young child, just like five years of age, looking around and right away asking real serious questions like, "Who am I and why am I here?" And when I was a little kid, when when my playmates, you know, my age or in my teenage years, when they were doing sports or whatever, I was reading and I was reading heavy duty stuff. And all my life I've been like that. So it's you do bring it with you, you know. But it may take some time to develop and unfold.
 
 [01:58:58] Art Bell:  
 All right, good answer. He goes on. Is there a way to improve your desires so that you begin to truly desire enlightenment, or must this simply occur naturally?

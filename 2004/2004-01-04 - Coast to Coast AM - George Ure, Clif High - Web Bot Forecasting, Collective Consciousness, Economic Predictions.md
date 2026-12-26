@@ -1187,7 +1187,7 @@ Absolutely, yes.
 So my conclusion at the time was that well, there appears that we're going to have a military accident involving the money center of the United States. Because bear in mind, at the time, we were not modeling terrorism; I didn't even have the word included.
 
 [01:12:32] George Ure:  
-Yeah, in fact, initially when I read the first web bot output, and and the paper is still up on my site, the conclusion that I drew was that something would go terribly wrong with the U.S. abrogating the anti-ballistic missile test treaty, because one of the things that that became clear in hindsight was when we put up the original web bot forecast in late June or or and and then updated it July second of two thousand one, we had no idea that this stuff we were picking off the internet would take so long to materialize.
+Yeah, in fact, initially when I read the first web bot output, and the paper is still up on my site, the conclusion that I drew was that something would go terribly wrong with the U.S. abrogating the anti-ballistic missile test treaty, because one of the things that that became clear in hindsight was when we put up the original web bot forecast in late June or or and and then updated it July second of two thousand one, we had no idea that this stuff we were picking off the internet would take so long to materialize.
 
 [01:13:13] Art Bell:  
 I'm still not clear though, in simple language, how you came to either of the two conclusions that you just discussed based on the data that you described. To me, that's where the leap is, and I can't figure out how you made it. So how do you make it?
@@ -1985,7 +1985,7 @@ Understood. All right, I want to tell the audience it's going to be perhaps prob
 I would presume the former, simply because the way I think about it is the chorus line in the theater analogy. You've got a chorus line, say the Rockettes or something. All these nice women going into a theater. It gets dark. They're going to watch a movie on their break or something. And one woman at the end of a row feels something on her foot, and she instantly thinks it's a mouse, and she jumps up and screams. And in the darkened theater, with the heightened tension of the film and etc., and one woman after another within this line screaming simply because the woman next to her screamed, we get this generated emotion. Now I can see that the people that are involved would be there since they're screaming at their own frequency, so to speak. If they had been psychic and/or were tuned, could have perceived themselves screaming in the future simply because they're the best antenna for their own vibration. Does that make sense?
 
 [02:09:18] Art Bell:  
-I think so. Yes. And and here's another one for you. I ask this of the people doing some of the Princeton-type work, and that that is, is there a way of calibrating your response? I mean, surely what you're looking into is not measured in time. In other words, the future, the present, the past. It's all sort of mushed together,
+I think so. Yes. And here's another one for you. I ask this of the people doing some of the Princeton-type work, and that that is, is there a way of calibrating your response? I mean, surely what you're looking into is not measured in time. In other words, the future, the present, the past. It's all sort of mushed together,
 
 [02:09:49] Clif High:  
 One big goulash,
@@ -2156,7 +2156,7 @@ But but it could be something that that was picked up by Carnivore or any of the
 Yeah, could have been.
 
 [02:22:20] George Ure:  
-You know, so so we don't know, and and they could just talk about going from England to America in an email, and that would be very specific. And I not want to be on that airplane myself.
+You know, so so we don't know, and they could just talk about going from England to America in an email, and that would be very specific. And I not want to be on that airplane myself.
 
 [02:22:31] Clif High:  
 On the other hand, if we look at things from our bot perspective, if we had had the ability to do them in a native Arabic fashion, even if, in this case, the ones who have declared themselves to be the enemies of the Western world, the Al Qaeda, were using a cell structure, they still rely on familial relationships. So somebody, some Al Qaeda member's grandmother knows something and might make some slip in her language on the internet that the bot kind of stuff could pick up, even though she doesn't actually reference what her grandson is doing. We know something is up just because of the nature of the emotional values of her language has changed.

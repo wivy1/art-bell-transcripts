@@ -126,7 +126,7 @@ Mm-hmm. And, and lived.
 And lived. I mean, I did.
 
 [00:12:37] Art Bell:  
-You ever- tell me, tell me. Did you ever get, you know, any dead horse heads in bed with you, or, or even something lesser, letters or threats?
+You ever- tell me, tell me. Did you ever get, you know, any dead horse heads in bed with you, or even something lesser, letters or threats?
 
 [00:12:44] Michael H. Brown:  
 No, I- well, there was a jewel thief from Miami who threatened to hurt me if I put his name in my book.
@@ -1245,7 +1245,7 @@ All right, thank you. Michael, are the incidences of this kind of thing increasi
 [01:54:16] Michael H. Brown:  
 Well, of course, you know, as you know, with a fax machine and telephones and TV, things can seem more more intense than they really are, and in recorded history, because they didn't have the type of communication system we have, and because they didn't have the recording and reportage we have, we can't really compare.
 
-But it certainly seems as if this much I can tell you with Marian apparitions, apparitions of the Virgin Mary. There, I've spoken in the last two and a half years in 108, last count, 108 cities, and everywhere I go, I run into people who are having experiences like your other caller, or even stronger experiences, visually seeing things, or or hearing hearing prophecy. And so we didn't. I know that I didn't hear this three years ago, or four years ago, or 10 years ago, so something is definitely going on.
+But it certainly seems as if this much I can tell you with Marian apparitions, apparitions of the Virgin Mary. There, I've spoken in the last two and a half years in 108, last count, 108 cities, and everywhere I go, I run into people who are having experiences like your other caller, or even stronger experiences, visually seeing things, or hearing hearing prophecy. And so we didn't. I know that I didn't hear this three years ago, or four years ago, or 10 years ago, so something is definitely going on.
 
 Like you said, if nothing else, you can sense it. And if you talk to bishops and priests, they'll tell you that they've been around for a long time and they've never seen anything, anything approaching this. So I think there's an objective reason to think that it is increasing tremendously in frequency and intensity. And I hope we heed the reason for this whole episode.
 

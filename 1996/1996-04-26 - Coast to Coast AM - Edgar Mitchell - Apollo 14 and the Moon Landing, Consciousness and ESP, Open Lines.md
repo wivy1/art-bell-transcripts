@@ -1035,7 +1035,7 @@ Well, the reason I bring that up is because I lived with a woman who had a child
 Of course.
 
 [01:10:34] Caller 21 (Dave):  
-Well, one day I caught the he was sick at the time, and he took his little brother's head and stepped on it. It's like like just like the cartoon. Now, I'm not saying he's going to turn into a murderer or or anything like that, but I do feel with the psychological studies that where they show the adult modeling against one of those dolls that you hit and it comes right back up. You remember what I'm talking about?
+Well, one day I caught the he was sick at the time, and he took his little brother's head and stepped on it. It's like like just like the cartoon. Now, I'm not saying he's going to turn into a murderer or anything like that, but I do feel with the psychological studies that where they show the adult modeling against one of those dolls that you hit and it comes right back up. You remember what I'm talking about?
 
 [01:10:54] Art Bell:  
 Do you honestly think that cartoons are showing any less death, dying, or smushing in the last decade than they did in decades previous?

@@ -621,7 +621,7 @@ We also had a lot of a difference between the rights of black people and the rig
 Well, in terms of voting rights in the South, for example.
 
 [01:05:06] Art Bell:  
-One example, sure, or or where one sat on the bus, or many other things.
+One example, sure, or where one sat on the bus, or many other things.
 
 [01:05:11] William Pierce:  
 Right. We had a a the white society was clearly dominant in our society. Say prior to the Second World War, we had separate and unequal societies in this country, and I don't think that was a healthy situation either. We got ourselves into a pretty unfortunate mess in this country by starting off with a slave-based economy in the South back in colonial days. When that slavery came to an end during the Civil War, we dumped 3 million freed slaves into the general population and laid the basis for the problem that we have today. They saw in to this problem, thought they could head off a lot of unpleasant consequences by sending the slaves and their descendants back to Africa. And President Lincoln looked with favor on this program and was helping to formulate a plan for repatriation at the time he was assassinated.

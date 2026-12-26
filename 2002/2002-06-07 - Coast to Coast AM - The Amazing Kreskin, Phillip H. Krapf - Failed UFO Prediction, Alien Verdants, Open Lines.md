@@ -973,7 +973,7 @@ Well, I try, I try, I try and get her on when she gets really excited, and there
 Yes, she does. She really does.
 
 [01:16:17] Art Bell:  
-And I'll tell you what I'll do. She has a very good friend named Evelyn Paglini, who is a witch, a witch, and and we'll have them do another program together one of these days.
+And I'll tell you what I'll do. She has a very good friend named Evelyn Paglini, who is a witch, a witch, and we'll have them do another program together one of these days.
 
 [01:16:28] Caller 2:  
 Okay. How's that? Yeah. How are all your cats?

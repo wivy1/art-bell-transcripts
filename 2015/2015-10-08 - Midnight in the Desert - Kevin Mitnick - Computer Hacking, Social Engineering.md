@@ -617,7 +617,7 @@ Yes, of course.
 It was quite interesting.
 
 [00:44:13] Art Bell:  
-All right, that was experience number one with the FBI, right? Or, or was that the only one?
+All right, that was experience number one with the FBI, right? Or was that the only one?
 
 [00:44:21] Kevin Mitnick:  
 No, no, no. Then I was out on supervised release, and I'm trying to make a long story short. And what had happened is I kind of got out of hacking at the time. I was got into being a gym rat, so I'd be working out all the time. I kind of moved and moved my interest into working out and stuff like that, and moving away from the hacking. And then all of a sudden, I had a horrific experience happen in my family. My brother, my half brother, he was found dead in his car on the passenger side, and you know, in a bad area of Los Angeles. So then I go, I then I knew the cops weren't interested in really investigating this; that he would just be some sort of statistic. So, you know, and I was pretty close to my, you know, my brother at the time, and I just had to find out what was going on. So, I started, you know, getting back into hacking to get into the systems to find out, you know, to look at phone records that might help me identify or figure out what had actually happened to my half brother.

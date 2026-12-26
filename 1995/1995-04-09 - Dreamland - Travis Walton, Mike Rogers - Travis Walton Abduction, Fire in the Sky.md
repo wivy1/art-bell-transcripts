@@ -1220,7 +1220,7 @@ No.
 But it was completely enclosed?
 
 [01:00:22] Travis Walton:  
-Yeah, there was like panels where light was coming through. You know, whether these were artificial lights or, or actual sort of translucent windows, I don't know. But I didn't get too much a chance to look around.
+Yeah, there was like panels where light was coming through. You know, whether these were artificial lights or actual sort of translucent windows, I don't know. But I didn't get too much a chance to look around.
 
 He hurried me out of this large room, down a hallway to another room, where there were some more people like him.
 

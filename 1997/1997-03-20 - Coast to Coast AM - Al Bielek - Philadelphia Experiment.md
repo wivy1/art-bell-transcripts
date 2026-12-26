@@ -991,7 +991,7 @@ Right.
 So they relaxed the requirement. They knew they could do it, but they relaxed the requirements, and this was not a great deal of help. So here was von Neumann and the rest of us toiling around the clock, trying to come up with an answer, facing a deadline date of 12 August.
 
 [01:09:51] Art Bell:  
-Yeah. So what I'm asking about really, you say they changed the requirements or or what you had to meet, but what did you guys do technically as you were racing toward this date?
+Yeah. So what I'm asking about really, you say they changed the requirements or what you had to meet, but what did you guys do technically as you were racing toward this date?
 
 [01:10:02] Al Bielek:  
 There wasn't really much we could do because there was no basic change you could make in the approach, which would solve the problem. Theoretically, if you were to solve this problem, they would have had to use a very different approach in the first place. Very briefly for your technical listeners, what we had was a donut field which was open in the center, and the ship sat in the center. This meant that the ship was open to any other type of field that might be impinged from the outside, which was a concern on the 12 August test, if they had gone the more complex approach, which was suggested back originally, of an oblate spheroid, which means a totally enclosed field, nothing could have hit it from the outside. They could have done various things to protect the personnel more readily than they could with a donut field. But the approach was made to use the donut or torus field because it was a simpler approach and easier to implement. And nobody had any idea at that time of what the possible consequences would be of the 12 August test.

@@ -2465,7 +2465,7 @@ I'm originally from Minnesota, northern Minnesota.
 Yes, sir.
 
 [02:20:00] Caller 37:  
-I'm not. I'm talking about the Bigfoot thing. I'm not. I don't. I'm not sure whether he's right or, or you know, if the story is legitimate or not. That's not really why I was calling. I was just trying to put in a little bit of my input on. I used to shine a lot, also myself. I don't know if you know what I mean by shining, but using lights at night to hunt animals.
+I'm not. I'm talking about the Bigfoot thing. I'm not. I don't. I'm not sure whether he's right or you know, if the story is legitimate or not. That's not really why I was calling. I was just trying to put in a little bit of my input on. I used to shine a lot, also myself. I don't know if you know what I mean by shining, but using lights at night to hunt animals.
 
 [02:20:29] Art Bell:  
 I know. I mean, people look. We all know that it's done, has been done. People have done it for years. We know it is against the law, and I'm not out to render, you know, some sort of moral judgment on what he did. I'm not trying to look at the story from that point of view. I mean, that's a certainly a, you know, talk we could have. We could have a discussion about the morality of what he did, but it was a long time ago. It's a done deal. I think now, if we believe the story is true, then we should be looking at trying to get to the graves, trying to get the photographs, trying to find out if it's all real.

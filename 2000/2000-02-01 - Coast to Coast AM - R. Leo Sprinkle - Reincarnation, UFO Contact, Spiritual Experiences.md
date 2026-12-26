@@ -1215,7 +1215,7 @@ Huh?
 So, so then there is some chance that even in the mainstream, it's not automatically
 
 [01:57:22] R. Leo Sprinkle:  
-Not automatically. In fact, some people, in my opinion, as they look back on it, they realize that being a patient for a physician or being a an ally for a psychiatrist or or dealing with professional people, that they were helping the professional person learn. Now, it had kind of rough, you know, just like a child who comes up with information that the parent can't handle. But in my opinion, many professors, many scientists are confounded by what UFO experiences develop and show to them. I've often wondered if there were money available, we bring half a dozen UFO experiences together who have had information about cancer cures.
+Not automatically. In fact, some people, in my opinion, as they look back on it, they realize that being a patient for a physician or being a an ally for a psychiatrist or dealing with professional people, that they were helping the professional person learn. Now, it had kind of rough, you know, just like a child who comes up with information that the parent can't handle. But in my opinion, many professors, many scientists are confounded by what UFO experiences develop and show to them. I've often wondered if there were money available, we bring half a dozen UFO experiences together who have had information about cancer cures.
 
 [01:58:08] Art Bell:  
 Do you get a lot by consultation,

@@ -2637,7 +2637,7 @@ It's not. It. I felt safe. I there was never a time where I felt afraid. You kno
 Well, I plan to be careful.
 
 [02:10:01] Caller 34 (Joe):  
-I wasn't followed by the KGB or or whatever. And my are you going to be staying at a hotel or something?
+I wasn't followed by the KGB or whatever. And my are you going to be staying at a hotel or something?
 
 [02:10:10] Art Bell:  
 No, I'm going to spend just a day in Moscow. I'm going to spend most of the time in St. Petersburg.
@@ -3624,7 +3624,7 @@ Should be pinging.
 And I would say one of the major reasons they might not be is because they might not be there anymore.
 
 [02:48:46] Caller 47 (Betty):  
-They might not be there anymore, or or they may be very, very now sinking down into the muck.
+They might not be there anymore, or they may be very, very now sinking down into the muck.
 
 [02:48:51] Art Bell:  
 That's true.

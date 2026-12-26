@@ -408,7 +408,7 @@ And you like cemeteries.
 Mm-hmm. And we have nightclubs that we go to.
 
 [00:16:18] Art Bell:  
-Now, do you ever run into situations where you know, like when 50 people gather at night in a cemetery, for example, or or even a ten, you know, a fifth of that, it would tend to draw attention to things, and occasionally, I'm sure you would have brushes with terrestrial law enforcement.
+Now, do you ever run into situations where you know, like when 50 people gather at night in a cemetery, for example, or even a ten, you know, a fifth of that, it would tend to draw attention to things, and occasionally, I'm sure you would have brushes with terrestrial law enforcement.
 
 [00:16:37] Morgan:  
 It's really no problem. We know where to go, and we know where not to go, and we're breaking no laws.

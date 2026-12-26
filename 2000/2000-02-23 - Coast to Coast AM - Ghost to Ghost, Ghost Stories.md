@@ -1902,7 +1902,7 @@ Yeah, my a good friend of mine in high school told me that a demon would follow 
 Yes.
 
 [01:42:27] Caller 15:  
-But only in a reflection, like if he looked out the window or or didn't directly look at it.
+But only in a reflection, like if he looked out the window or didn't directly look at it.
 
 [01:42:34] Art Bell:  
 That's right.

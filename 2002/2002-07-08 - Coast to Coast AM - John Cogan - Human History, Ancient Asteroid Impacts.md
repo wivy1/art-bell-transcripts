@@ -1780,7 +1780,7 @@ No, it's really just kind of off. Let's just say it's east of Cuba, and it goes 
 Well, given that and the size of the incoming object, you would think a good thump on the Mid-Atlantic floor, and that would account for Cuba sinking, as well as many other islands.
 
 [02:23:43] Art Bell:  
-That's why I asked about sinking, and and possibly even what was called Atlantis.
+That's why I asked about sinking, and possibly even what was called Atlantis.
 
 [02:23:48] Caller 14:  
 That's right.

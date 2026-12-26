@@ -2216,7 +2216,7 @@ But on the other hand, dead is dead.
 Well, it depends on your belief system. A lot of people believe in a higher power, so we're just punishing someone to go on to be judged for what they did for their whole life.
 
 [02:00:45] Art Bell:  
-Well, would you imagine his judgment to be any different? Should he have killed himself, or or you know gone in the chair or whatever?
+Well, would you imagine his judgment to be any different? Should he have killed himself, or you know gone in the chair or whatever?
 
 [02:00:55] Caller 32 (Brett):  
 It depends on how God looks at somebody's heart, not how we look at it. We're just punishing him for the crime that he committed, that he got caught for. We're not punishing him for his whole life. We're just punishing him for one crime.

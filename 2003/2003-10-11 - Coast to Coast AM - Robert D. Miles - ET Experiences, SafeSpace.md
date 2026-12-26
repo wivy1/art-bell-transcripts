@@ -2132,7 +2132,7 @@ Well, I think we all we all dream of a better world, and we all you know pray fo
 Yes.
 
 [02:32:33] Robert D. Miles:  
-And I don't think that there's easy answers or or you know easy solutions, but I think the answers and the solutions are out there, and we just as individuals have to be willing to look, and as a civilization we have to be willing to look.
+And I don't think that there's easy answers or you know easy solutions, but I think the answers and the solutions are out there, and we just as individuals have to be willing to look, and as a civilization we have to be willing to look.
 
 [02:32:49] Art Bell:  
 You almost sound like Arnold Schwarzenegger.

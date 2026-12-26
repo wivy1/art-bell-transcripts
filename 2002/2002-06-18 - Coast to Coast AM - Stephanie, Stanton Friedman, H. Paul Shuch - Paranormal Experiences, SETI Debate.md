@@ -1345,7 +1345,7 @@ I mean, that was our balloon.
 Yeah,
 
 [01:28:22] Art Bell:  
-But that was our government, and and they said it was a weather balloon.
+But that was our government, and they said it was a weather balloon.
 
 [01:28:26] H. Paul Shuch:  
 Right now, the reason I would say it's a weather balloon, if I were trying to cover up my own exotic spacecraft, is because then afterwards I can say, alien spacecraft. What do you mean, alien spacecraft? I never said that.
@@ -1964,7 +1964,7 @@ Well, John, I think so. John raises a good question, and I don't think we really
 We have a situation between India and Pakistan right now that could result in nuclear war, and then you could imagine that it would even expand from that, and God help us, become worldwide in some twisted way that we don't quite understand right now. But once the bombs begin to explode, who knows? If there really are extraterrestrials watching us, do the two of you imagine that they would intervene, or simply wait for the new real estate to become available?
 
 [02:10:30] H. Paul Shuch:  
-I think it would be nice to imagine a benevolent external force that would want to protect us from ourselves. But I also believe that's probably wishful thinking. Sad to say, and and I've of course I've been in India and I have many friends from Pakistan. They're both countries with so much potential and so much tragedy. And I really can only hope that we can transcend these petty differences. Because if we can't agree amongst ourselves on this planet, how can we hope? How can we hope ever to be admitted into the cosmic community?
+I think it would be nice to imagine a benevolent external force that would want to protect us from ourselves. But I also believe that's probably wishful thinking. Sad to say, and I've of course I've been in India and I have many friends from Pakistan. They're both countries with so much potential and so much tragedy. And I really can only hope that we can transcend these petty differences. Because if we can't agree amongst ourselves on this planet, how can we hope? How can we hope ever to be admitted into the cosmic community?
 
 [02:10:58] Art Bell:  
 Stan.
@@ -2219,7 +2219,7 @@ I'm well aware.
 Yeah, not in great health. I know. But I was the first to publish about the star map work that leads us back to Zeta Reticuli, and I want to correct. I made a a boo boo earlier. I said that from a planet around one of the two Zeta One or Zeta Two Reticuli, looking at the other, I said it was twenty-five to thirty-five times brighter than Sirius. What I meant was 25 to 30 times what I should have said, brighter than Venus, and 350 times as bright as Sirius.
 
 [02:34:37] Art Bell:  
-All right. Well, let's ask Dr. Shuch. Doctor, Zeta Reticuli really does seem like a fertile ground, and and since you're separate from the SETI Institute and you have your fellow ham operators and members of the SETI League who are down under, why not send out a message that we want that looked at, and could they please point that direction and do some real careful listening?
+All right. Well, let's ask Dr. Shuch. Doctor, Zeta Reticuli really does seem like a fertile ground, and since you're separate from the SETI Institute and you have your fellow ham operators and members of the SETI League who are down under, why not send out a message that we want that looked at, and could they please point that direction and do some real careful listening?
 
 [02:35:06] H. Paul Shuch:  
 Well, of course, the SETI League has no direct influence on the star targets, the catalogs.

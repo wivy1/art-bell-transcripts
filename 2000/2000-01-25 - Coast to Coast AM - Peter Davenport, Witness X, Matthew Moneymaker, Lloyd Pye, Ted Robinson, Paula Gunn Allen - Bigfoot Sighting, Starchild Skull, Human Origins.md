@@ -1253,7 +1253,7 @@ We have to add that part of the face is missing.
 Yeah, although in profile you can see the face, and it's an odd one indeed.
 
 [01:36:06] Ted Robinson:  
-It is, and and there's so many things about it that you know. You asked me about human deformities, genetic defects, that sort of thing. I mean, obviously in plastic surgery we see many children who are born with chromosomal abnormalities, hydrocephalus, what is called craniosynostosis, where the suture lines between the different bones fuse prematurely, causing a very odd shape to the skull. And we know for a fact that none of these conditions fit this particular skull. You know, people have said, well, if it's got a large brain must be hydrocephalus because what happens with hydrocephalus is the cerebrospinal fluid is produced in the ventricles in the central portion of the brain and can't get out so it just expands like a balloon and does produce a very large skull but in the process of doing that it erodes the inner table of the skull and we've had now confirmation from no fewer than four radiologists who have seen the CT scans and who have confirmed that there is no erosion of the internal table or the inner table so we've definitely ruled out hydrocephalus as an explanation and in terms of cranial synostosis all of the sutures in this particular skull, are open and growing.
+It is, and there's so many things about it that you know. You asked me about human deformities, genetic defects, that sort of thing. I mean, obviously in plastic surgery we see many children who are born with chromosomal abnormalities, hydrocephalus, what is called craniosynostosis, where the suture lines between the different bones fuse prematurely, causing a very odd shape to the skull. And we know for a fact that none of these conditions fit this particular skull. You know, people have said, well, if it's got a large brain must be hydrocephalus because what happens with hydrocephalus is the cerebrospinal fluid is produced in the ventricles in the central portion of the brain and can't get out so it just expands like a balloon and does produce a very large skull but in the process of doing that it erodes the inner table of the skull and we've had now confirmation from no fewer than four radiologists who have seen the CT scans and who have confirmed that there is no erosion of the internal table or the inner table so we've definitely ruled out hydrocephalus as an explanation and in terms of cranial synostosis all of the sutures in this particular skull, are open and growing.
 
 [01:37:33] Art Bell:  
 All of say that again, please. All of these sutures.
@@ -2209,7 +2209,7 @@ Yeah, and also it was mentioned that the Neanderthal brain was the same as ours.
 To. Gee, we only, as far as I know, use 10 of our brains. Right.
 
 [02:50:46] Lloyd Pye:  
-He's right in that, and and when Ted said that, I think he meant just in general terms, about the same. I don't think he said specifically the same. They averaged about 1500 cubic centimeters. Neanderthals did, and we average 1,400 cubic centimeters today as well.
+He's right in that, and when Ted said that, I think he meant just in general terms, about the same. I don't think he said specifically the same. They averaged about 1500 cubic centimeters. Neanderthals did, and we average 1,400 cubic centimeters today as well.
 
 [02:51:03] Caller 4:  
 Right.

@@ -1451,7 +1451,7 @@ Yeah, in just France alone, 15,000 people died, and I think it was 19,000 people
 You know, they literally don't believe that. A lot of people don't believe that. That's a staggering statistic. That many thousands dead just from the heat.
 
 [02:00:28] Jim Motavalli:  
-Well, this was the warmest summer in 500 years in Europe. This was just reported in the journal Science, and this is part of a pattern for the last 20 or 30 years of increasingly warm summers in Europe. And again, you can have natural fluctuations. You have freak heat waves and warm summers throughout recorded history. That in itself is not new. But when you have a pattern that is so consistent, and that is what we're beginning to see, we keep having year after year the second warmest year on record, or or the third warmest.
+Well, this was the warmest summer in 500 years in Europe. This was just reported in the journal Science, and this is part of a pattern for the last 20 or 30 years of increasingly warm summers in Europe. And again, you can have natural fluctuations. You have freak heat waves and warm summers throughout recorded history. That in itself is not new. But when you have a pattern that is so consistent, and that is what we're beginning to see, we keep having year after year the second warmest year on record, or the third warmest.
 
 [02:01:08] Art Bell:  
 I know. I think everybody's seen those headlines on CNN. They're there all the time,
@@ -1484,7 +1484,7 @@ Yeah, that's a pretty big undertaking.
 Yeah, it was. So we did that, and it produced an article for E Magazine in 2000, and then it seemed to me that this was too big a topic. And of course, the reports continued after we'd done the article, and I began to think that we could turn it into a book. Also, I thought we really should illustrate this as much as possible.
 
 [02:04:04] Art Bell:  
-All right, question for you: You mentioned a non-connection between different areas of science, for example, disease or the oceans' a dying off, or the phytoplankton going away, or storms, more frequent storms. In other words, all of this information that should be correlated and connected for some reason is not being connected, and and you say that's one of the reasons awareness hasn't dawned on the American people. How do we get them connected? How do we? Is it laziness on the part of the media which doesn't understand enough of the problem to be connecting these or what?
+All right, question for you: You mentioned a non-connection between different areas of science, for example, disease or the oceans' a dying off, or the phytoplankton going away, or storms, more frequent storms. In other words, all of this information that should be correlated and connected for some reason is not being connected, and you say that's one of the reasons awareness hasn't dawned on the American people. How do we get them connected? How do we? Is it laziness on the part of the media which doesn't understand enough of the problem to be connecting these or what?
 
 [02:04:49] Jim Motavalli:  
 Well, the media doesn't always look at the big picture of things. For instance, they might report that 15,000 people died last summer in France, but they won't really speculate on the cause for that.

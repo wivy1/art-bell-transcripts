@@ -548,7 +548,7 @@ Not that I know of. The problem is the ability to withdraw the heat from the mat
 Yeah,
 
 [01:06:59] Art Bell:  
-This is so hard to talk about because when when people, you know, they listen casually, but what we're really saying here, or or maybe we're afraid to say it, is that this really may be from elsewhere.
+This is so hard to talk about because when when people, you know, they listen casually, but what we're really saying here, or maybe we're afraid to say it, is that this really may be from elsewhere.
 
 [01:07:17] Linda Moulton Howe:  
 That's right.

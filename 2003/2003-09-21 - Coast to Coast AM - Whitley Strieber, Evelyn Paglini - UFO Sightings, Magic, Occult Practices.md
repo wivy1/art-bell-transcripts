@@ -920,7 +920,7 @@ Yes, I'll tell you. Some of our presidents and first ladies have made some of th
 And if they personally are not, they have in their employ those who are.
 
 [01:16:18] Art Bell:  
-Huh. My my. Is there any way to know, sitting out here, those who are employing such techniques and those who are not, or or is it so invisible that there's no way?
+Huh. My my. Is there any way to know, sitting out here, those who are employing such techniques and those who are not, or is it so invisible that there's no way?
 
 [01:16:37] Evelyn Paglini:  
 If you are going to hone and focus your attention on a particular area or group or society, yes, you can find out if they are using magic, and then you can learn the kind of magic they are using and learn to combat it, to block it, or to lessen it.

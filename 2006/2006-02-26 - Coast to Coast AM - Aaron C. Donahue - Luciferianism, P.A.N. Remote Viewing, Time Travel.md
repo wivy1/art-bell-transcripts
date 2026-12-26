@@ -1265,7 +1265,7 @@ Well, the Catholic Church does know some things. Yeah. Oh,
 Yes.
 
 [01:35:24] Aaron C. Donahue:  
-Yes, and and I'll tell you, I have a friend, who is a Catholic priest. I'm not going to say his name for obvious reasons. I wouldn't say it anyway. But I'll tell you that, that and I also have two Catholic priests that are waiting for the Luciferian order to become public to the degree that we have temples, and they're going to leave.
+Yes, and I'll tell you, I have a friend, who is a Catholic priest. I'm not going to say his name for obvious reasons. I wouldn't say it anyway. But I'll tell you that, that and I also have two Catholic priests that are waiting for the Luciferian order to become public to the degree that we have temples, and they're going to leave.
 
 [01:35:45] Art Bell:  
 Oh.

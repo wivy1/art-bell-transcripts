@@ -1125,7 +1125,7 @@ People like you to get in touch with people like, say, the Dalai Lama, and talk 
 Well, all right.
 
 [01:31:00] Caller 10:  
-People that are realized or or that have studied mystical or metaphysical stuff that are you know that are in that genre.
+People that are realized or that have studied mystical or metaphysical stuff that are you know that are in that genre.
 
 [01:31:10] Art Bell:  
 All right, thank thank you, John. You don't seem inclined to really be pursuing this much more. In other words, my assessment of you psychologically is that you have reached some kind of inner conclusion. And stop me if I'm wrong. And you're kind of settled about it now. Is that right?

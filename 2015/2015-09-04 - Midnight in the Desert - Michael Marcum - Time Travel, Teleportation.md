@@ -1217,7 +1217,7 @@ Sure it would. I believe, like other mammals, we have magnetite, don't we, in ou
 Well, I mean, yeah, I mean, it's basically your brain's electrochemical. So basically, yeah, magnets will mess with electric fields. So. Right.
 
 [01:11:29] Art Bell:  
-So how could you possibly have gone 200 miles, and and it was east, you say?
+So how could you possibly have gone 200 miles, and it was east, you say?
 
 [01:11:36] Michael Marcum:  
 Yeah. Well, yeah, this was in Overland Park, Kansas, and I ended up. Well, the nearest town I landed near was like Fairfield, Ohio. You can Google Map that. That's basically eight, more roughly 800 miles east. So.

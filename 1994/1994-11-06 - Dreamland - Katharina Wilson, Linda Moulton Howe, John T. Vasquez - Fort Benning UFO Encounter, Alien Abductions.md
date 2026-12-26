@@ -1556,7 +1556,7 @@ Interesting. Interestingly, Katharina, a lot of the best researchers in ufology 
 Well, I think we're a logical resource for information. Now, with the kinds of experiences where you have your classical abduction case, you have teaching dreams, you have visions, theatrical scenarios, teaching dreams, you know, those kinds of things going on, I have always thought that it's important to look at all of those, not just on-the-table examinations. And so, I think that you can learn a lot about the alien psychology and perhaps learn about more about what they're up to by looking at these other kinds of experiences.
 
 [01:56:56] Art Bell:  
-During all of these examinations, probes, pregnancies, or or just removal of ovum, have they hurt you?
+During all of these examinations, probes, pregnancies, or just removal of ovum, have they hurt you?
 
 [01:57:07] Katharina Wilson:  
 Physically, they hurt me physically, and they hurt me mentally. The physical pain, as any woman who's born a child will tell you, passes, and it does. You know, I don't enjoy physical pain. I have gotten out of bed and fallen to the floor because I couldn't walk. I've had blood on my sheet. I've had puncture wounds in my body. You know, that that doesn't feel good, but it heals.

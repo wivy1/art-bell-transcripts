@@ -540,7 +540,7 @@ Ah, I haven't been called that yet.
 I just made that up, Michael. Don't let it bother you. All right, so here we are, wanting now to build our big - At this point, what were you calling it, by the way? Obviously, it was no little entertainment thing anymore.
 
 [00:24:06] Michael Marcum:  
-Well, like I said, I'm not sure what this thing was. It was either a intense magnetic field or, or some sort time machine.
+Well, like I said, I'm not sure what this thing was. It was either a intense magnetic field or some sort time machine.
 
 [00:24:13] Art Bell:  
 Well, actually, it would have been a combination of electrical and a magnetic field, I guess.

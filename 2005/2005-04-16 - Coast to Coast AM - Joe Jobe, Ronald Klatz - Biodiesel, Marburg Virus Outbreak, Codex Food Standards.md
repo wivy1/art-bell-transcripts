@@ -1002,7 +1002,7 @@ If if it were to become airborne.
 Yes.
 
 [01:36:44] Art Bell:  
-And and God, here's another thing, Doctor, that I don't get. I've read story after story after story after story where scientists are virtually and doctors are predicting, predicting that it's going to become airborne. I mean, it's almost like they're anticipating it's going to become airborne and telling us it's going to happen. It's unnerving.
+And God, here's another thing, Doctor, that I don't get. I've read story after story after story after story where scientists are virtually and doctors are predicting, predicting that it's going to become airborne. I mean, it's almost like they're anticipating it's going to become airborne and telling us it's going to happen. It's unnerving.
 
 [01:37:10] Ronald Klatz:  
 Indeed, it is, Art.
@@ -1473,7 +1473,7 @@ No, no, I don't aren't our press.
 Our press
 
 [02:07:16] Ronald Klatz:  
-Is usually anybody with anybody with a discerning mind should be asking the same questions you are, and I am, and and the problem is, I think the biggest problem is there's nowhere to go for these answers. You ask them, but they don't-they don't get answered.
+Is usually anybody with anybody with a discerning mind should be asking the same questions you are, and I am, and the problem is, I think the biggest problem is there's nowhere to go for these answers. You ask them, but they don't-they don't get answered.
 
 [02:07:36] Art Bell:  
 Yeah, we just have-you know-I-I just have the internet, which is going to give you a little more information. Frankly, in fact, maybe sometimes too much information. So much you can't discern what's true and what's BS. So at least it's a source outside the regular American 5-minute newscast or 30-minute newscast, whatever you can fit in 22 minutes or whatever it is, minus commercials. So there's a little bit overload of some information out there, but how does one pick through the wheat and the chaff and get to the kinds of answers to these questions that we need? I don't know, and I guess you don't either, and that really scares me because that's your biz.
@@ -1518,7 +1518,7 @@ Right. Right. Exactly. Right.
 Why the heck is that not out on the market already?
 
 [02:10:24] Art Bell:  
-Well, we have a lot of really good questions, don't we, Doctor? And and in a moment, let's let the audience ask some really good questions themselves. My guest is Dr. Ronald Klatz. By now, you should have written down the appropriate number for your area. If not, there'll be one more chance after the break, and Dr. Ronald Klatz will take calls. It's been quite a night, and the next hour promises to be quite quite an hour. It'll be all yours from the High Desert. I'm Art
+Well, we have a lot of really good questions, don't we, Doctor? And in a moment, let's let the audience ask some really good questions themselves. My guest is Dr. Ronald Klatz. By now, you should have written down the appropriate number for your area. If not, there'll be one more chance after the break, and Dr. Ronald Klatz will take calls. It's been quite a night, and the next hour promises to be quite quite an hour. It'll be all yours from the High Desert. I'm Art
 
 [02:12:26] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. from west of the Rockies. Call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.

@@ -398,7 +398,7 @@ You can't argue with that.
 That is a big. That is a big difference. Wow.
 
 [00:33:22] Roger Leir:  
-And and how many mothers do you talk to that tell you you know their child has done this or said this and they don't know where it because they look at them
+And how many mothers do you talk to that tell you you know their child has done this or said this and they don't know where it because they look at them
 
 [00:33:30] Art Bell:  
 So then doctor maybe all of these alien abductions and this interaction between aliens and humans I mean so many researchers think it's for genetic purposes favoring them or favoring us but genetic because of the examination of reproduction, reproductive organs, that kind of thing. The cows, all of that, the genetics there. All of this perhaps could be to our benefit in the sense that right before our very eyes, they're changing us.
@@ -1484,7 +1484,7 @@ Which is what you would expect, though, of that kind of operation, right?
 Yep.
 
 [01:22:33] Art Bell:  
-And and there can only be, in my mind, honest to God, Richard, there can only be one reason why we would not have been told, and I think that reason is as valid today as the day it was first considered, and that reason is because if we were indeed the seeds, many people believe we Earthlings, human beings, are the seeds or the maturity of what was seeded from Mars, and that could mean all kinds of impossible to digest things like, well, gee, we were created in a way other than, for example, Genesis lays out so carefully, and boy, you got real trouble when you try to start to say that.
+And there can only be, in my mind, honest to God, Richard, there can only be one reason why we would not have been told, and I think that reason is as valid today as the day it was first considered, and that reason is because if we were indeed the seeds, many people believe we Earthlings, human beings, are the seeds or the maturity of what was seeded from Mars, and that could mean all kinds of impossible to digest things like, well, gee, we were created in a way other than, for example, Genesis lays out so carefully, and boy, you got real trouble when you try to start to say that.
 
 [01:23:18] Richard C. Hoagland:  
 Well, this, of course, is the central point of the new book that I'm working on, "The Heritage of Mars: Remembering Forever."

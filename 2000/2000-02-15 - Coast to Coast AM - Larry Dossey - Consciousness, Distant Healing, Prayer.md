@@ -111,7 +111,7 @@ Yes, yes, indeed.
 In other words, we're trouncing about down here, and this is not the reality at all. That is, and we are so very rarely in touch with that other reality. Is that about right?
 
 [00:17:08] Larry Dossey:  
-Yes, that's right. And I know that this has been belittled by skeptics and cynics rational Western world, as being just New Age and flaky and and all of that, but I must say that you could make a very long list of venerable scientists and philosophers in the West who have believed that we have not yet finished with our understanding of time. I think this is vastly misunderstood. Most people think that science has figured out time and that we know without any doubt that it's linear, that it flows, and that it goes in one direction. That's a fallacy. One of my favorite quotations about this came from the Nobel Prize-winning physicist Richard Feynman, who once, when he was asked what is time, he says, "Don't ask me. He said it's too damn difficult."
+Yes, that's right. And I know that this has been belittled by skeptics and cynics rational Western world, as being just New Age and flaky and all of that, but I must say that you could make a very long list of venerable scientists and philosophers in the West who have believed that we have not yet finished with our understanding of time. I think this is vastly misunderstood. Most people think that science has figured out time and that we know without any doubt that it's linear, that it flows, and that it goes in one direction. That's a fallacy. One of my favorite quotations about this came from the Nobel Prize-winning physicist Richard Feynman, who once, when he was asked what is time, he says, "Don't ask me. He said it's too damn difficult."
 
 [00:17:59] Art Bell:  
 Is that what he said?
@@ -2326,7 +2326,7 @@ And where's the young bucks that are out bringing home the bacon? You know, they
 That's right.
 
 [02:40:57] Caller 26:  
-You know, and and you go on with this concept here, you know, how the guys who had a better concept about death weren't as depressed as much, so they were better providers and and and better breeders, you know.
+You know, and you go on with this concept here, you know, how the guys who had a better concept about death weren't as depressed as much, so they were better providers and and and better breeders, you know.
 
 [02:41:12] Art Bell:  
 Listen, before we go any further down this trail, which we shouldn't anyway. The show is over. Tell everybody out there good night.

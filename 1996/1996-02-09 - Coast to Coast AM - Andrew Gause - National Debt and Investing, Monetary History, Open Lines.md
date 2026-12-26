@@ -689,7 +689,7 @@ Right.
 You saw the guy. You saw the standoff. He had a shotgun taped to the guy's back of some guy's head, shot one fellow, then himself was finally shot by the police. The brother of the perpetrator of that incident said, "You know, my brother didn't have a job, has a child, was down and out. What do you expect?" And I just, it blew me away. It's like you should expect that when people get down and out, lose their job, or come on hard times, they're going to take a high-powered rifle and they're going to start killing a bunch of people. And unfortunately, in this day and age, I am becoming starting to believe that that is what we should expect. And if we ever, I mean, what if we had something the size of the Great Depression on us? It'd be a slaughter out there.
 
 [00:47:53] Andrew Gause:  
-Yes, it would. It would be survival of the fittest, and that's all the more reason not to have to venture out of your house to get a loaf of bread or milk or or a method or currency of exchange. You'd be better off to take these steps in advance, stockpile a little something away, a little tangible asset, a little food to feed your family, some emergency water store. I have a tape that I put out, *How to Survive the Coming Times*, and *A Call to Arms*. Both of them go delve right into that subject because that's something that we need to take responsibility for. This era of instant gratification, Art, where whatever your needs are, they can be filled instantly.
+Yes, it would. It would be survival of the fittest, and that's all the more reason not to have to venture out of your house to get a loaf of bread or milk or a method or currency of exchange. You'd be better off to take these steps in advance, stockpile a little something away, a little tangible asset, a little food to feed your family, some emergency water store. I have a tape that I put out, *How to Survive the Coming Times*, and *A Call to Arms*. Both of them go delve right into that subject because that's something that we need to take responsibility for. This era of instant gratification, Art, where whatever your needs are, they can be filled instantly.
 
 [00:48:31] Art Bell:  
 Right.
@@ -3219,7 +3219,7 @@ And one more question.
 Okay.
 
 [02:57:05] Caller 38:  
-If you could be in a room with anyone from history, from living or or be they already passed on, what three people would you choose and why? And you don't have to answer tonight, but I'm just curious.
+If you could be in a room with anyone from history, from living or be they already passed on, what three people would you choose and why? And you don't have to answer tonight, but I'm just curious.
 
 [02:57:18] Art Bell:  
 Shannon Daudt.

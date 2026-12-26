@@ -118,7 +118,7 @@ Never. When I first got into what they call ufology, and I think it's a dumb nam
 
 And then that was like 1985, and now in September of 1994, I believe that the government was correct to cover it up. And as short as three or four years ago, I still thought they were planning to gradually release the information so that the public would, you know, not panic but accept this. And now I don't think they ever had any intention of doing that, and I don't think they have today. And as odd as it may sound, I kind of go along with it. I believe that the- really, the public does not have a need to know. They don't- certainly don't have a right to know. There's so many aspects to this thing that would that would really disrupt public life, as we know it, that that I don't think they had any intention of doing it.
 
-The only reason that they would maybe be forced to do it is if there was a crash or a landing that absolutely could possibly not be denied, and they have facilities and teams in place to prevent things like that ever happening. There have been saucers that have crashed very, very near to cities, and it's been completely covered up. They have teams that that go out, and it's their business to be sure that the public never finds out. And if this includes relocating personnel or even terminating personnel that have seen this unauthorized, either accidental or or on purpose, they go to that extent.
+The only reason that they would maybe be forced to do it is if there was a crash or a landing that absolutely could possibly not be denied, and they have facilities and teams in place to prevent things like that ever happening. There have been saucers that have crashed very, very near to cities, and it's been completely covered up. They have teams that that go out, and it's their business to be sure that the public never finds out. And if this includes relocating personnel or even terminating personnel that have seen this unauthorized, either accidental or on purpose, they go to that extent.
 
 [00:15:03] Art Bell:  
 Well, I do know this. There have been crashes here near us, John. I'm to the west of you, and you know what I'm near.
@@ -1512,7 +1512,7 @@ Yeah, you gotta you gotta read the Tibetan Book of the Dead, and I would recomme
 Well, all right.
 
 [01:53:40] Caller 10 (Bryce):  
-That are people that are realized or or that have studied mystical or metaphysical stuff that are you know that are in that genre.
+That are people that are realized or that have studied mystical or metaphysical stuff that are you know that are in that genre.
 
 [01:53:49] Art Bell:  
 All right, thank, thank you. John, You don't seem inclined to really be pursuing this much more. In other words, my assessment of you psychologically is that you have reached some kind of inner conclusion, and stop me if I'm wrong, and you're kind of settled about it now. Is that right?

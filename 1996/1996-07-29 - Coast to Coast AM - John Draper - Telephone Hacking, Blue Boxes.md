@@ -3853,7 +3853,7 @@ Ah, the television show was produced by Anthony Moore to basically try and give 
 Things,
 
 [02:24:51] Caller 22 (Seven):  
-To see if that perception by the public is actually reality, or or if it's a bad deal, a bad shake.
+To see if that perception by the public is actually reality, or if it's a bad deal, a bad shake.
 
 [02:24:59] Art Bell:  
 Yeah.

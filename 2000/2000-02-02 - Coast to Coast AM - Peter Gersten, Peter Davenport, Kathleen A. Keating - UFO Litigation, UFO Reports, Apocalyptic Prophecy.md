@@ -1138,7 +1138,7 @@ Secret covenants.
 Yeah, covenant, but but but nothing so direct as a man in a suit offering you a better life. But you're saying that really happened, now.
 
 [01:08:27] Kathleen A. Keating:  
-That's what this woman said, and and the reason I guess that he could not enter into the house was because her soul was with God at that point. She was in a state of grace, and he couldn't get into the house if he tried. Apparently, she was being protected by the good side.
+That's what this woman said, and the reason I guess that he could not enter into the house was because her soul was with God at that point. She was in a state of grace, and he couldn't get into the house if he tried. Apparently, she was being protected by the good side.
 
 [01:08:46] Art Bell:  
 So it would have had to have been her free will.

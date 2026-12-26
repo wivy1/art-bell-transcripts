@@ -3627,7 +3627,7 @@ Well, the one thing that I wanted to mention to you was about a sister planet, J
 Think. And it's going to take an occasional look at Europa. Oh, we talked quite a bit about that last week, as a matter of well.
 
 [03:01:53] Caller 62:  
-But what I was, what I wanted to ask, and see you can shoot this down, or or if it has any credence at all. But there were two plutonium electrical generators on board. That's correct. There are about forty some pounds of plutonium on each.
+But what I was, what I wanted to ask, and see you can shoot this down, or if it has any credence at all. But there were two plutonium electrical generators on board. That's correct. There are about forty some pounds of plutonium on each.
 
 [03:02:08] Art Bell:  
 That is correct.

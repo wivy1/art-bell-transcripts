@@ -606,7 +606,7 @@ Already here. It's unique. There's one of a kind, and we are now, we, we're hunt
 It's here on Earth, and it was placed on Earth by others.
 
 [00:53:07] Edward A. Dames:  
-We think it was placed on Earth by our progenitors, by the human, the progenitors of the human, the planters, whoever put us here, we think it's it. We think it belongs to them, and it was meant to be found. It may be that it's something that's meant to be found at the end of each age, or or found when it's found.
+We think it was placed on Earth by our progenitors, by the human, the progenitors of the human, the planters, whoever put us here, we think it's it. We think it belongs to them, and it was meant to be found. It may be that it's something that's meant to be found at the end of each age, or found when it's found.
 
 [00:53:32] Art Bell:  
 Well, yeah, exactly. It's exactly the same thing, then, because most of the heavy weight theoretical physicists and people like that, the Michio Kaku's of the world, they think the most practical way to make contact, as it were, would be beacons that would be left in places like, say, on Jupiter or right here on Earth. Some kind of something that would be left and discovered when the civilization thought to be budding at the time reached the point technologically where they could and would discover it and or get get to it. So it's commonly thought to be the way contact might occur.
@@ -1531,7 +1531,7 @@ No, when I teach in the city of Angels, we use clocks.
 There in Las Vegas, Ed, no clocks in Las Vegas to speak of. They don't want want you to know what time it is, but in the network business, Ed, it's critical, really, really critical. I've got to have the exact time, and that's why I utilize these atomic clocks. So, all right, so I'll be watching this clock now. Is the would you say the effect would have to be immediate or
 
 [02:00:37] Edward A. Dames:  
-No, not necessarily. For instance, mind is outside of time. You wanted to talk about time. I'll give you a little example, and and it's very real, very real example. Let's say that I want to, I want, I'm teaching you remote viewing.
+No, not necessarily. For instance, mind is outside of time. You wanted to talk about time. I'll give you a little example, and it's very real, very real example. Let's say that I want to, I want, I'm teaching you remote viewing.
 
 [02:00:53] Art Bell:  
 Hold your example, Ed. We're at the top of the hour. I think, you know, I mean, if the clock is doing what it's supposed to be doing, we're at the top of the hour. My guest is Major Ed Dames. We will get some phone calls in the next hour. God, I hope we're on time. And if we are, a break is coming up. My gosh, I'm Art Bell, and this is Coast to Coast AM.

@@ -1726,7 +1726,7 @@ They can see objects and see things remotely. Now, maybe there's something diffe
 Yeah, yeah. You know, there's several ways of perceiving alternate realities or different levels of consciousness. Some people in remote viewing. I've heard. I know a few people who have worked on the projects, even government projects. And in remote viewing, there's several ways that you can perceive. You can either be a camera in that location, or some people have claimed that they have actually been able to communicate in that location. But you know what? It may be different stages of the same thing.
 
 [02:14:51] Albert Taylor:  
-You know, you can go from shifting from that to actually projecting there astrally, or or depending on how you how much you're capable of concentrating, you may be able to actually leave the astral form and exist in the etheric body. So I think it all depends on what level you concentrate on and what your primary goal is.
+You know, you can go from shifting from that to actually projecting there astrally, or depending on how you how much you're capable of concentrating, you may be able to actually leave the astral form and exist in the etheric body. So I think it all depends on what level you concentrate on and what your primary goal is.
 
 [02:15:13] Art Bell:  
 Gotcha. All right, first-time caller line, you're on the air with Albert Taylor. Hi.

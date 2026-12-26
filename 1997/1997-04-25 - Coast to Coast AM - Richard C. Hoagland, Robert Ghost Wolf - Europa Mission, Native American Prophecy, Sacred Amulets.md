@@ -2426,7 +2426,7 @@ Yeah, it was phenomenal. Here in, in Arizona, in the Valley of the Sun, there wa
 A little.
 
 [04:40:46] Caller 23 (Carol):  
-An old myth that I have heard for years, and I don't know how true it is or or anything about because very little is known about the people because they just disappeared, you know.
+An old myth that I have heard for years, and I don't know how true it is or anything about because very little is known about the people because they just disappeared, you know.
 
 [04:40:58] Robert Ghost Wolf:  
 Mhm.

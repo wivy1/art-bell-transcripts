@@ -1129,7 +1129,7 @@ Yeah, that's kind of thing I'm talking about, Beverly. I will have a full night 
 Yes.
 
 [01:08:27] Art Bell:  
-And and you just can't listen to hours and hours of these credible people telling these credible stories without believing there must be, there has to be, something.
+And you just can't listen to hours and hours of these credible people telling these credible stories without believing there must be, there has to be, something.
 
 [01:08:38] Beverly Jaegers:  
 There is. We used to do in fact up until two years ago, we did a show with CBS every year where we'd go on location to a haunted house, and we'd take calls and we'd also do an investigation there. A lot of it was for fun, of course, but during those shows, some pretty funny things occurred.

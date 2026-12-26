@@ -830,7 +830,7 @@ And
 That would be your expectation. If you're a Catholic, you would think that you're going to go and you know your faith is going to be fulfilled, right?
 
 [01:10:33] Bruce Moen:  
-Yes, and and I would say that that any any belief held by a group, such as a religion, that describes an afterlife environment like a heaven,
+Yes, and I would say that that any any belief held by a group, such as a religion, that describes an afterlife environment like a heaven,
 
 [01:10:44] Art Bell:  
 Right,
@@ -1055,7 +1055,7 @@ Straight down, well.
 Well, I'm metaphors, okay?
 
 [01:22:08] Bruce Moen:  
-Yeah. As a matter of fact, in another of these partnered exploration sessions that a friend of mine and I did, we asked that very question, and and I encountered and communicated with a man who claimed that he had been in what he called a hollow heaven, not not the real one. He explained that he had been a minister in a very small fundamentalist Christian sect. He said fewer than 10,000 people physically living now in it, and that all of his life he had preached about this heaven that that we go to, and then when he arrived, it was just as he expected. He got to meet the old venerated preachers of the line, and
+Yeah. As a matter of fact, in another of these partnered exploration sessions that a friend of mine and I did, we asked that very question, and I encountered and communicated with a man who claimed that he had been in what he called a hollow heaven, not not the real one. He explained that he had been a minister in a very small fundamentalist Christian sect. He said fewer than 10,000 people physically living now in it, and that all of his life he had preached about this heaven that that we go to, and then when he arrived, it was just as he expected. He got to meet the old venerated preachers of the line, and
 
 [01:22:51] Art Bell:  
 Right.
@@ -1265,7 +1265,7 @@ And that a beam of this energy is passing through space, a rather large beam, an
 Well, all forms of the supernatural, Bruce, seem to be on the increase. I mean, seriously, on the increase. So, so that might underline that a little bit.
 
 [01:37:21] Bruce Moen:  
-Yes, and and I would say that this is an opportunity for humankind to witness the dissolution of these of the veil of these barriers between these places where human beings exist to allow humankind to become a new form of being, one that is not separated into different areas of.
+Yes, and I would say that this is an opportunity for humankind to witness the dissolution of these of the veil of these barriers between these places where human beings exist to allow humankind to become a new form of being, one that is not separated into different areas of.
 
 [01:37:43] Art Bell:  
 We know that's one possibility. Bruce, another is that we're going to blow ourselves to bits, blow our physical world and selves to bits.
@@ -1433,7 +1433,7 @@ In my view, yes. And you know, when I was a little kid, I tried to get a handle 
 Right.
 
 [01:49:48] Bruce Moen:  
-And at that point, I knew there was this thing called the universe that was very large. And so, in my child's way of understanding, I decided that that God must be like a big brain that's slightly larger than the universe, and that everything in the universe is just a thought in the mind of God. And I can't really say I've improved on that much. And and yes, I would say that both heavens and hells are. part of God.
+And at that point, I knew there was this thing called the universe that was very large. And so, in my child's way of understanding, I decided that that God must be like a big brain that's slightly larger than the universe, and that everything in the universe is just a thought in the mind of God. And I can't really say I've improved on that much. And yes, I would say that both heavens and hells are. part of God.
 
 [01:50:20] Art Bell:  
 That's fascinating. Are you ready to speak with the public?
@@ -1724,7 +1724,7 @@ The person who hosts attends for free. The one that Jenny attended after her exp
 Okay, how many of these have you done?
 
 [02:12:09] Bruce Moen:  
-Oh, probably somewhere in the neighborhood of 35. I've done this all over the states. I've done my workshops several times in Australia, in Korea, Ireland, Germany. The Korean one was interesting in that I didn't speak a word of Korean, and most of the people in the room didn't speak a word of English, so it was done through a translator. And and it was one of the early workshops I did, and I was quite surprised that none of those people understood a word I said. They only understood the interpreter, and yet they all had experiences in some cases similar to Jenny's.
+Oh, probably somewhere in the neighborhood of 35. I've done this all over the states. I've done my workshops several times in Australia, in Korea, Ireland, Germany. The Korean one was interesting in that I didn't speak a word of Korean, and most of the people in the room didn't speak a word of English, so it was done through a translator. And it was one of the early workshops I did, and I was quite surprised that none of those people understood a word I said. They only understood the interpreter, and yet they all had experiences in some cases similar to Jenny's.
 
 [02:12:51] Art Bell:  
 That's amazing. All right, wildcard line. You're on the air with Bruce Moen. Hello.
@@ -1889,7 +1889,7 @@ It's an odd name, but these essentially were a group of beings who claimed to li
 Would you go as far as say, like a hive mentality?
 
 [02:22:40] Bruce Moen:  
-Yes, and and I would say that that my understanding of what telepathic meant was very, very thin and watery compared to what it's really like. These individuals essentially, because of the evolutionary path of consciousness they chose, essentially all used and had access to the same mind, and it required that their existence be a very cooperative existence in which none of them expressed strong individual thoughts or experiences, they disturb that that mind they all shared. So hive mentality, as long as we keep the Borg out of it, yeah, it's similar.
+Yes, and I would say that that my understanding of what telepathic meant was very, very thin and watery compared to what it's really like. These individuals essentially, because of the evolutionary path of consciousness they chose, essentially all used and had access to the same mind, and it required that their existence be a very cooperative existence in which none of them expressed strong individual thoughts or experiences, they disturb that that mind they all shared. So hive mentality, as long as we keep the Borg out of it, yeah, it's similar.
 
 [02:23:26] Art Bell:  
 There are going to be a lot of people, Bruce, who are going to want to know more about what you do. We have an obvious link on our website to your website. That would be a beginning point. You have books. We also have a link that would take people to like `amazon.com` or whatever, and they can get your books. Or do you have an email address that you would care to give out? Think hard before you do that.

@@ -302,7 +302,7 @@ Well, he showed me two nights of videos in one night. If you understand that, he
 Yes.
 
 [00:12:42] Sonny Nestor:  
-And and he showed me the first one was and these are lengthy, and and they're very boring. I hate to say this, Lawrence, but they're was very, they're very boring.
+And and he showed me the first one was and these are lengthy, and they're very boring. I hate to say this, Lawrence, but they're was very, they're very boring.
 
 [00:12:49] Art Bell:  
 Well, he was probably videotaping himself in bed.

@@ -866,7 +866,7 @@ Maybe now we're big enough to, as a society, that we can handle how the JFK and 
 Well, while it would be true that I think in America, because of programs like this and movies and the media and all of it, we're probably closer to being able to accept it without great panic. There would be an awful lot of the rest of the world that would not be so ready, wouldn't you think?
 
 [01:21:31] Leo Sprinkle:  
-Well, I used to think that way until I was over in Germany, in World at the Korean War, and talking to people in Sweden. I've gone to Brazil, Canada, and so on. I'm inclined to think that here in the U.S. we're more afraid of ETs than down in Brazil, for example, or or Africa.
+Well, I used to think that way until I was over in Germany, in World at the Korean War, and talking to people in Sweden. I've gone to Brazil, Canada, and so on. I'm inclined to think that here in the U.S. we're more afraid of ETs than down in Brazil, for example, or Africa.
 
 Others, there's a story that goes around in different forms, whether it's in Mexico or in Korea, about the farmer who says, "Oh yeah, one day we rule by the Koreans, another time we rule by the Japanese." You know, or in Mexico, it's the U.S. and the Mexicans back and forth across the border.
 

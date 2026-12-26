@@ -889,7 +889,7 @@ Well, why wouldn't I have if that? Why wouldn't Courtney have fingered Psi Tech 
 That's a good point.
 
 [01:29:07] Ed Dames:  
-And I mean, even he or or his whole team. I would not have. I would not have risked my entire institute or or fall that, or become a martyr and martyred all of the people associated with Farsight, just to protect Ed Dames. That doesn't make any sense to me.
+And I mean, even he or his whole team. I would not have. I would not have risked my entire institute or or fall that, or become a martyr and martyred all of the people associated with Farsight, just to protect Ed Dames. That doesn't make any sense to me.
 
 [01:29:27] Art Bell:  
 Okay, no, this is nothing that Farsight or anybody in it, as far as I know, including Brown, has said. This is something that is simply, I think, by his defenders, being bandied about the internet. Another

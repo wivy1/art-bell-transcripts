@@ -608,7 +608,7 @@ Well, the witnesses that we talk to, they don't know the whole story. They only 
 Sure.
 
 [01:08:35] Tom Carey:  
-What they saw, what somebody told them. In some cases, what they handled, and it's our job to put the little pieces of the puzzle into a framework that makes sense. And that's the way we look at it. Now, we've found new witnesses who have seen the bodies. A number of them say that one was alive. We believe there were two body sites. One up on the Foster Ranch, where Mac Brazel discovered all of that wreckage in his sheep pasture. There's a site 2 miles from there, where Mac found something else, which we believe were three bodies. There's another body site 40 miles north of Roswell, in Chaves County, where the remainder of the craft that blew up over Brazel's pasture came to rest. We believe it was an escape pod or an escape capsule or or some sort of interior protective device in case of some malfunction, and it came to rest north of town with four four occupants and one which was alive.
+What they saw, what somebody told them. In some cases, what they handled, and it's our job to put the little pieces of the puzzle into a framework that makes sense. And that's the way we look at it. Now, we've found new witnesses who have seen the bodies. A number of them say that one was alive. We believe there were two body sites. One up on the Foster Ranch, where Mac Brazel discovered all of that wreckage in his sheep pasture. There's a site 2 miles from there, where Mac found something else, which we believe were three bodies. There's another body site 40 miles north of Roswell, in Chaves County, where the remainder of the craft that blew up over Brazel's pasture came to rest. We believe it was an escape pod or an escape capsule or some sort of interior protective device in case of some malfunction, and it came to rest north of town with four four occupants and one which was alive.
 
 [01:09:55] Art Bell:  
 Wow, that's what's always bothered me on the ranch. I never felt, although obviously I wasn't there and I didn't see how much debris there was, but you know they discussed the material that would bend but wouldn't burn or would couldn't be torn or couldn't couldn't be torn or whatever. And I always thought, well, that's interesting, but it's we're not talking about a craft here, and now we're talking about other crash sites. So in other words, only part of this came down on the farm, and the rest of it came down elsewhere. Yes,
@@ -1301,7 +1301,7 @@ Oh, absolutely, absolutely. He was a stand-up guy. I mean, none of those men, no
 And is there anything your dad told you you haven't made public?
 
 [02:06:54] Caller 8 (John):  
-Ah, he told me pretty much what Walter Haut had said. Walter and and my dad were friends, good friends, and and Walter had told my dad about the bodies and about what he had seen, and my dad told me about that.
+Ah, he told me pretty much what Walter Haut had said. Walter and my dad were friends, good friends, and Walter had told my dad about the bodies and about what he had seen, and my dad told me about that.
 
 [02:07:09] Art Bell:  
 Wow!
@@ -1520,7 +1520,7 @@ Hello, Art. This is Oscar, Art.
 No, it isn't, and it's. I don't know how that got screened. I have no idea how that got screened. Diane in Dallas, you're on with Tom.
 
 [02:19:51] Caller 12 (Diane):  
-Oh, hi, Tom and Art. Art, I just got to tell you, I'm a longtime listener for about 10 years, and I really appreciate you and and George and Ian. And I wanted to tell you that whenever you received your lifelong achievement award, I downloaded the picture of you three fellas and put you up on my little personal shrine of my greatest, best teachers in the world.
+Oh, hi, Tom and Art. Art, I just got to tell you, I'm a longtime listener for about 10 years, and I really appreciate you and George and Ian. And I wanted to tell you that whenever you received your lifelong achievement award, I downloaded the picture of you three fellas and put you up on my little personal shrine of my greatest, best teachers in the world.
 
 [02:20:15] Art Bell:  
 Thank you, Diane.
@@ -1532,7 +1532,7 @@ I thank you.
 Okay. Do you have a question for Tom?
 
 [02:20:20] Caller 12 (Diane):  
-Well, I do. I missed a little bit of the show earlier, and whenever you started talking about the preacher, my my I wanted to ask you if you've been able to get contact with his son, who is living in Richardson, Texas, and and I wanted to ask you if if if this is the same preacher because I'm
+Well, I do. I missed a little bit of the show earlier, and whenever you started talking about the preacher, my my I wanted to ask you if you've been able to get contact with his son, who is living in Richardson, Texas, and I wanted to ask you if if if this is the same preacher because I'm
 
 [02:20:46] Art Bell:  
 I'm not sure who you're talking. Tom, do you know who she's talking about?

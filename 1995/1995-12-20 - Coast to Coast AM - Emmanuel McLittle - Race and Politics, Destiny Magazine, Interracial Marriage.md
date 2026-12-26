@@ -1225,7 +1225,7 @@ Okay, that was a cool speech, but it kind of
 It answered your question.
 
 [01:33:39] Art Bell:  
-Well, it didn't to my satisfaction, or or maybe I just need to rephrase it. In other words, you think that there should not be integration in the schools?
+Well, it didn't to my satisfaction, or maybe I just need to rephrase it. In other words, you think that there should not be integration in the schools?
 
 [01:33:50] Emmanuel McLittle:  
 No, I didn't say that at all. I said integration didn't change,

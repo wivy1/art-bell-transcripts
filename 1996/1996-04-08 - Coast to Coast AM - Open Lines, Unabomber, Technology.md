@@ -1264,7 +1264,7 @@ Absolutely.
 I say they speak a different language that not many people understand.
 
 [01:34:02] Art Bell:  
-Yes. Whether it's calculus or or scientific jargon.
+Yes. Whether it's calculus or scientific jargon.
 
 [01:34:06] Art Bell:  
 All right. Thank you very much for the call. There could be exactly that a counter revolution. I guess it really would be if you consider that the technology is now a revolution. It would be a big counter revolution, and of course Mao promoted that in China, and they literally hung people who wore glasses, figuring they were the readers. West of the Rockies, you're on the air. Hi.
@@ -2065,7 +2065,7 @@ Yeah. But and also, they wouldn't be the same size as us, right?
 Oh, well, that's right. You ought to see some of the birds we've got out here. They could be aliens.
 
 [02:09:44] Caller 27 (Larry):  
-Right, okay. My point is there that why don't we have a spacecraft as big as the Earth hovering every once in a while, or, or maybe as small as an atom flying through our ears telling us what to do?
+Right, okay. My point is there that why don't we have a spacecraft as big as the Earth hovering every once in a while, or maybe as small as an atom flying through our ears telling us what to do?
 
 [02:09:57] Art Bell:  
 You mean you don't?

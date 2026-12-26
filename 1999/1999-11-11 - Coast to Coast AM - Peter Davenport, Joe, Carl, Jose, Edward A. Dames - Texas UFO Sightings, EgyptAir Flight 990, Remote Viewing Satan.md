@@ -1333,7 +1333,7 @@ If something is wrong with a crew member, then in this case, I know a little abo
 It was a it was a male.
 
 [01:44:19] Edward A. Dames:  
-It was a male that attacked the pilot from behind. Yes, either either a crew member or or possibly a flight attendant. It was not one of the passengers. The passengers were oblivious to this until the plane descended.
+It was a male that attacked the pilot from behind. Yes, either either a crew member or possibly a flight attendant. It was not one of the passengers. The passengers were oblivious to this until the plane descended.
 
 [01:44:35] Art Bell:  
 Wow, I don't know what to say to that. That's
@@ -1561,7 +1561,7 @@ Like that. So what was making this happen? And that is why I wanted to investiga
 Kip Kinkel, who just killed his parents and then went to school and killed people, was just sentenced to life, what amounts to life in prison. And he made a statement, you know, in court the way they get to do after or prior to sentencing or whatever. And he talked about killing his parents, you know, almost calmly, and then the students calmly. And he, no doubt, said what his lawyers told him to say or what they cooked up beforehand about the regret and so forth. But it was really flat, Ed. It was like, you know, like, like eyes with. If you've ever seen somebody's eyes with nothing in them, just flat. That's the way the statement came out, kind of flat. This kid killed his parents and then killed other school children, and he's only one of many. Lately, it's been horrid. Not, as a matter of fact, not just children, but adults too. In Honolulu recently, Seattle. I think
 
 [02:05:38] Edward A. Dames:  
-That Malachi Martin was trying. He was a voice in the wilderness. He was trying to tell us that that evil is real, and if we turn our backs on it, it's free to operate. If we pretend it's not there or deny its existence, it's free to operate and it will operate and grow. In fact, it's being fed. And whether or not it's a field force, whether or not a just a meme or or cultural idea. It doesn't matter. It's growing, and a light needs to be turned on. It. It needs to be watched, and that's what Malachi Martin was trying to tell us.
+That Malachi Martin was trying. He was a voice in the wilderness. He was trying to tell us that that evil is real, and if we turn our backs on it, it's free to operate. If we pretend it's not there or deny its existence, it's free to operate and it will operate and grow. In fact, it's being fed. And whether or not it's a field force, whether or not a just a meme or cultural idea. It doesn't matter. It's growing, and a light needs to be turned on. It. It needs to be watched, and that's what Malachi Martin was trying to tell us.
 
 [02:06:16] Art Bell:  
 And so you rushed in where other angels feared to tread, and remote viewed Satan. Now, you said he's got an operative here on Earth. Might that be the Antichrist?

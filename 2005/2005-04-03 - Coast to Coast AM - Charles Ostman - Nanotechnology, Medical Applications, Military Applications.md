@@ -2042,7 +2042,7 @@ Hmm.
 On a sea of gates, where you by a factor of many orders of magnitude have many more gates sort of compress under the same surface. And the reason this is a big deal is because unlike a Pentium or something like it, where even a tiny percentage of gate failure means that the whole device is useless.
 
 [02:17:20] Art Bell:  
-Again, this is getting very fuzzy, though. In other words, we're beginning to talk about sort of something almost not a machine, something more, or or at least maybe halfway organic and halfway machine.
+Again, this is getting very fuzzy, though. In other words, we're beginning to talk about sort of something almost not a machine, something more, or at least maybe halfway organic and halfway machine.
 
 [02:17:34] Charles Ostman:  
 Well, as a matter of fact,

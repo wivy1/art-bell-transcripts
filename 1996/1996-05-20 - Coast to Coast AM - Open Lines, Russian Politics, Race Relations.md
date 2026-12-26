@@ -2796,7 +2796,7 @@ I get kind of. I'm not really too surprised about the attitude that everybody ha
 Oh, we're good in America. We blame everybody else for everything.
 
 [02:34:51] Caller 43 (Wesley):  
-Yeah, and you know, I just want to express my opinion as far as that's concerned. It's like, you know, I don't know. I don't know what to say about it other than the fact that I can tell right off the back when people expels all that hate that they're really ignorant or they're really fearful because eventually all of us are going to assimilate if we're going to survive. And to me, when you mix up all the races, they come out to be real beautiful people. Not to say that other races that you know, like whites or or Chinese or whatever, are not pretty people on their own. But my experiences is like if you mix races together, they come out to be real beautiful children and stuff
+Yeah, and you know, I just want to express my opinion as far as that's concerned. It's like, you know, I don't know. I don't know what to say about it other than the fact that I can tell right off the back when people expels all that hate that they're really ignorant or they're really fearful because eventually all of us are going to assimilate if we're going to survive. And to me, when you mix up all the races, they come out to be real beautiful people. Not to say that other races that you know, like whites or Chinese or whatever, are not pretty people on their own. But my experiences is like if you mix races together, they come out to be real beautiful children and stuff
 
 [02:35:31] Art Bell:  
 Like that. They generally do. That's true.

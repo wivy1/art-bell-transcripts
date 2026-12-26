@@ -1106,7 +1106,7 @@ Thank you.
 Another question for the doctor is: If these parts have been released as part of a disinformation type of campaign, wouldn't that imply that they are obsolete already and that they're not a danger to anybody? But, verse in opposition to that, what about? Was it Major Dames that said that they were from the future, possibly?
 
 [01:50:26] Art Bell:  
-Yes. Yes, and that let's form a question from that. That was said to me that these parts could be part of something that came from another time frame or even dimension, our future. What sort of credence do you give to those who discuss the possibility that we are being visited from the future, or, or another dimension?
+Yes. Yes, and that let's form a question from that. That was said to me that these parts could be part of something that came from another time frame or even dimension, our future. What sort of credence do you give to those who discuss the possibility that we are being visited from the future, or another dimension?
 
 [01:50:55] Richard Boylan:  
 Yeah. Okay. Well, first of all, it was a part of disinformation. That it's hard to know. Anything that's put out in the public has probably already been superseded by black budget research and development. I would probably agree with the caller on that.

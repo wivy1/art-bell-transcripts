@@ -410,7 +410,7 @@ Well, in the business world, Art, you've got a really a runaway train. You've ha
 Is this is this a new perversion of capitalism or has it you know has it always been this way?
 
 [00:50:53] Craig Winn:  
-It's gotten progressively worse, and the interrelationship between the accountants, the lawyers, and the investment bankers, corporate boards, and and professional managers is is incestuous and it is and it is extraordinarily corrupt and and as an investor in public companies you really ought to be very careful because the only source of information for example is the analysts from the investment banking firm and almost all of them got their job by getting good grades in school none of them have a clue as to how to manage a business and the accountants that keep score can tell you how many trees are in the forest but they can't tell you if any of those trees are alive or not
+It's gotten progressively worse, and the interrelationship between the accountants, the lawyers, and the investment bankers, corporate boards, and professional managers is is incestuous and it is and it is extraordinarily corrupt and as an investor in public companies you really ought to be very careful because the only source of information for example is the analysts from the investment banking firm and almost all of them got their job by getting good grades in school none of them have a clue as to how to manage a business and the accountants that keep score can tell you how many trees are in the forest but they can't tell you if any of those trees are alive or not
 
 [00:51:39] Art Bell:  
 Now is this a view that you held prior to your Vapor billion, or did this come to you after the slide?
@@ -791,7 +791,7 @@ Those words, extremely simple.
 Give me a few.
 
 [01:20:11] Craig Winn:  
-Okay, let's take a couple of these and and get an idea what what Muslims are actually told to believe and think.
+Okay, let's take a couple of these and get an idea what what Muslims are actually told to believe and think.
 
 [01:20:22] Art Bell:  
 Go right ahead.
@@ -980,7 +980,7 @@ Stolen
 As in nationalized. Stolen is
 
 [01:37:53] Craig Winn:  
-Nationalized. They were they were taken from American shareholders without any compensation. By and when you say nationalized, it's a very different thing calling an Islamic country a nation versus calling France or or England a nation. These are all countries that are the private property of the ruling thug. Whether they call themselves a prince or they call themselves president, they're all warlords that are over these lines that have been drawn in the sand by the Brits, by the way, following World War One, when the Muslims fought their brethren, the Turks, and the Brits promised that they would reward the warlords that fought on their side with fiefdoms, and that's essentially how we got these countries.
+Nationalized. They were they were taken from American shareholders without any compensation. By and when you say nationalized, it's a very different thing calling an Islamic country a nation versus calling France or England a nation. These are all countries that are the private property of the ruling thug. Whether they call themselves a prince or they call themselves president, they're all warlords that are over these lines that have been drawn in the sand by the Brits, by the way, following World War One, when the Muslims fought their brethren, the Turks, and the Brits promised that they would reward the warlords that fought on their side with fiefdoms, and that's essentially how we got these countries.
 
 [01:38:38] Art Bell:  
 So then you would have our military take back the oil.
@@ -2072,7 +2072,7 @@ All right, what I did is I wrote it so that it
 Is an objective. It is. Is it an? Would you declare it an objective presentation?
 
 [02:47:54] Craig Winn:  
-Half of the book is their scriptures, and and I don't just footnote their scriptures. I say this is from al-Tabari. This is from Bukhari. This is the Quran. I give you the page number that it comes from in each of these five books, and then I put their quotation in in a bold text, so you get to read their quotation. And then to make it easier for folks, I do a running commentary, but I do mine in a different font, so you can distinguish between them. That tries to walk the reader through this like we were just having a conversation on the radio. That's the role the narrator plays.
+Half of the book is their scriptures, and I don't just footnote their scriptures. I say this is from al-Tabari. This is from Bukhari. This is the Quran. I give you the page number that it comes from in each of these five books, and then I put their quotation in in a bold text, so you get to read their quotation. And then to make it easier for folks, I do a running commentary, but I do mine in a different font, so you can distinguish between them. That tries to walk the reader through this like we were just having a conversation on the radio. That's the role the narrator plays.
 
 [02:48:28] Art Bell:  
 I got you, Craig. Thank you for being here.

@@ -413,7 +413,7 @@ So let's say you got by that hurdle. Then then they're going to say, well, what 
 Right?
 
 [00:36:31] Alexander Jason:  
-And I followed him off here and he flipped me the bird and then when we pulled up at the light, he essentially did this or that, which made me so mad that he this guy deserved to be taught a lesson. And you say something like that, or you're going downtown. You're in trouble. If what you did was out of anger or or revenge, that there is no legal justification for anger. Using anger as a defense or revenge, it has to be that I whatever happened on the freeway, and I tried to take the next exit. He came, he followed me off, and at the red light, he came out of his car, and I couldn't get through because there's a car ahead of me. I rolled my window up. He came over and he had the crowbar and he started smashing my window, and then I pulled a gun out and I warned him, and then I shot him. Now that would be a much easier case to defend. But on the street, it's a whole different world.
+And I followed him off here and he flipped me the bird and then when we pulled up at the light, he essentially did this or that, which made me so mad that he this guy deserved to be taught a lesson. And you say something like that, or you're going downtown. You're in trouble. If what you did was out of anger or revenge, that there is no legal justification for anger. Using anger as a defense or revenge, it has to be that I whatever happened on the freeway, and I tried to take the next exit. He came, he followed me off, and at the red light, he came out of his car, and I couldn't get through because there's a car ahead of me. I rolled my window up. He came over and he had the crowbar and he started smashing my window, and then I pulled a gun out and I warned him, and then I shot him. Now that would be a much easier case to defend. But on the street, it's a whole different world.
 
 [00:37:22] Art Bell:  
 Suppose somebody tries to carjack you. You stop at a light. A lot of that going on these days. You know, somebody sticks a gun or a knife towards you and tells you to get out of the car.
@@ -857,7 +857,7 @@ Yeah.
 That's quite satisfying. Catching up with somebody that hasn't paid child support for three years, and finally handing them the court order where they're going to have to do.
 
 [01:15:52] Alexander Jason:  
-I was confusing you with a bounty hunter. Oh no, no, you're a process server, right? Okay, a process server. No, good grief. People get real mad at them when they come and they trick you into receiving a subpoena. But no, do not point a gun at them to scare them or or anything else.
+I was confusing you with a bounty hunter. Oh no, no, you're a process server, right? Okay, a process server. No, good grief. People get real mad at them when they come and they trick you into receiving a subpoena. But no, do not point a gun at them to scare them or anything else.
 
 [01:16:07] Caller 2:  
 I never have. If they point one at me, I will run.

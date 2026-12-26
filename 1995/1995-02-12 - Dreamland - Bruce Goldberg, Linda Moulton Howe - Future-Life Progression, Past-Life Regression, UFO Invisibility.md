@@ -1419,7 +1419,7 @@ Okay.
 And in talking about dreams, there was one though that had occurred to me though, as a matter of fact, just this past January though, and I've been trying to get it figured out though for some time, and what it is, it's not just you know bits and pieces though. To me though, it seemed as though it was just the continuing story.
 
 [01:47:23] Bruce Goldberg:  
-Well, is this a repeated story or or a segment after a segment after a segment here?
+Well, is this a repeated story or a segment after a segment after a segment here?
 
 [01:47:29] Caller 14 (Todd):  
 Well actually, let me go into it though with you. Basically, what it is is all I can say though is it was started out with my watching a musical group perform live though that I knew from back in the late '60s.

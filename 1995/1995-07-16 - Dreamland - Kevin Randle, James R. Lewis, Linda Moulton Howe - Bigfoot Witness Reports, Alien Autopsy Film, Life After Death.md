@@ -481,7 +481,7 @@ Yes, I would say that that's a good parallel.
 Mm-hmm. Well, then that's not as much as I had hoped for. In other words, I viewed the afterlife as perhaps containing something more than dead cyberspace.
 
 [00:29:27] James R. Lewis:  
-Oh, well, I mean, I think even people who believe in reincarnation feel that there is another realm beyond the physical where the soul remains for a greater or lesser lesser period of time. That there is a heaven world beyond this one too, and you know that's - it's clear in a lot of the Indian traditions, I mean South Asian traditions, where we get most of us get our reincarnation notions, the idea that you eventually reach reach a point where you don't reincarnate anymore, and then you're presumably hanging out in some heaven world or or something like that, that not unlike Western notions of heaven world.
+Oh, well, I mean, I think even people who believe in reincarnation feel that there is another realm beyond the physical where the soul remains for a greater or lesser lesser period of time. That there is a heaven world beyond this one too, and you know that's - it's clear in a lot of the Indian traditions, I mean South Asian traditions, where we get most of us get our reincarnation notions, the idea that you eventually reach reach a point where you don't reincarnate anymore, and then you're presumably hanging out in some heaven world or something like that, that not unlike Western notions of heaven world.
 
 [00:30:14] Art Bell:  
 Okay, well, let's talk about NDEs then, because they they too seem to sort of in a way clash with all of this. In other words, people that have been to death's door or across it, or I don't know if you ever get across it unless you're dead. Maybe you just get to the door, but the classic experience: the white tunnel, the white light, and the tunnel, and the other people who have died, your relatives, people you have loved.
@@ -961,7 +961,7 @@ Okay.
 I have a question. How do people get possessed? I mean, are they open to it in some way? Basically, I have this really irrational fear that that's going to happen to me, and I just, you know, how how does it happen? How can you avoid?
 
 [01:09:45] Art Bell:  
-Okay, it's a good question. I mean, can she put on some metal helmet or something and not not be possessed? Or, or even more to the point, would an irrational fear of being possessed possibly be more likely to lead to it?
+Okay, it's a good question. I mean, can she put on some metal helmet or something and not not be possessed? Or even more to the point, would an irrational fear of being possessed possibly be more likely to lead to it?
 
 [01:10:00] James R. Lewis:  
 I think what I have seen in the among contemporary psychologists who give possession some degree of serious attention, what they say is that the people who are most likely to be possessed are people who are very negative, who you know, right off from the get go, don't feel very positive about this life, or people who are involved in some other kind of escapism like drugs, in some ways they have already taken a step back from this life, and that that allows a space, so to speak, a vacuum, right, for another spirit, entity, soul, whatever, to step into that vacuum.

@@ -1113,7 +1113,7 @@ All right, we're so short on time here. We could do hours here. First-time calle
 [01:42:44] Caller 5:  
 I saw something about three Thanksgivings ago that was really- blew my mind. I was traveling to, uh, to Vegas [unclear] before Thanksgiving.
 
-It was on a Wednesday, and I was going past Edwards Air Force Base about 3 o'clock in the afternoon. Now look up ahead of me, and I saw up in the sky what I thought was a large crow or or raven, something like that, black, kind moving around in the air, and I was driving the my '90 Aerostar van, which has a high windshield. And so as I got closer to this thing, I realized there was something in front of it. It was like a black line in the sky. It's almost a plane pulling a target.
+It was on a Wednesday, and I was going past Edwards Air Force Base about 3 o'clock in the afternoon. Now look up ahead of me, and I saw up in the sky what I thought was a large crow or raven, something like that, black, kind moving around in the air, and I was driving the my '90 Aerostar van, which has a high windshield. And so as I got closer to this thing, I realized there was something in front of it. It was like a black line in the sky. It's almost a plane pulling a target.
 
 [01:43:44] Art Bell:  
 Okay, we've got a hurry here.

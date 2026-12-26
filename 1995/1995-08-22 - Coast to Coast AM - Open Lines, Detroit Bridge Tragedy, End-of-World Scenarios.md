@@ -181,7 +181,7 @@ Well, well, Art, I don't have time to hook up my real phone. I mean, it's a real
 Oh yes.
 
 [00:31:59] Caller 3:  
-And I was hoping you'd try to get him on your show if you could this week or or sometime soon.
+And I was hoping you'd try to get him on your show if you could this week or sometime soon.
 
 [00:32:05] Art Bell:  
 I've had him on many times.
@@ -1158,7 +1158,7 @@ Well, well, we've had that problem for. I don't. I say, let me tell you somethin
 Yeah, They're all wet, huh?
 
 [01:31:12] Caller 15 (Charlie):  
-Well, let's put it. Let's put it this way: their human society is not in any. There are two things that could take society out: a full-scale nuclear war and a comet or, or meteorite or something like that. Both those things are extremely unlikely.
+Well, let's put it. Let's put it this way: their human society is not in any. There are two things that could take society out: a full-scale nuclear war and a comet or meteorite or something like that. Both those things are extremely unlikely.
 
 As far as environmental problems, yeah, they're going to be a problem. They're going to be a serious problem into the next century. But there's nothing imminent that could take human beings out. Human beings, human society is going to be around for the next 100 years, probably. Now, whether society deteriorates and we live in a Mad Max type of society, that's possible.
 

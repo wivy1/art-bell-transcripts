@@ -190,7 +190,7 @@ And mine,
 And indeed, and and others, to view this video. Apparently, first singly and then as a group. Is that correct?
 
 [00:14:36] René Barnett:  
-That's correct. We gathered together four people who have had firsthand experience with their own extraterrestrial or or whatever other beings visitor experiences. So we thought, well, gee, these are the experts. Let's let them have a look at it.
+That's correct. We gathered together four people who have had firsthand experience with their own extraterrestrial or whatever other beings visitor experiences. So we thought, well, gee, these are the experts. Let's let them have a look at it.
 
 [00:14:55] Art Bell:  
 All right. Who else? You got Whitley.

@@ -1196,7 +1196,7 @@ So I take it you don't believe we're doing this as a compassionate act help out 
 No, I don't think so.
 
 [01:46:35] Art Bell:  
-Yeah, I don't either. All right. Well, thank you very much. That's one somewhat cynical offering that we're doing it at the behest of the oil companies to drive the price of oil up. I'm sure that's not considered to be a negative negative effect, or or is it? I mean, if the price of oil goes up, arguably you get inflation in the U.S. And if you have inflation in the U.S., you have a president who doesn't look as economically wise as he did look. So there's a downside to that too. I mean, if the president drives the price of oil up and we begin to get inflation before the election. Then, then he's not going to look so good. So there's a downside to that. East of the Rockies, you're on the air. Hi.
+Yeah, I don't either. All right. Well, thank you very much. That's one somewhat cynical offering that we're doing it at the behest of the oil companies to drive the price of oil up. I'm sure that's not considered to be a negative negative effect, or is it? I mean, if the price of oil goes up, arguably you get inflation in the U.S. And if you have inflation in the U.S., you have a president who doesn't look as economically wise as he did look. So there's a downside to that too. I mean, if the president drives the price of oil up and we begin to get inflation before the election. Then, then he's not going to look so good. So there's a downside to that. East of the Rockies, you're on the air. Hi.
 
 [01:47:26] Caller 12:  
 Hi.

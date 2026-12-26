@@ -452,7 +452,7 @@ Or it's you know it runs close to you know a million crimes in a year, whatever.
 Of course.
 
 [00:54:17] Heber Jentzsch:  
-It's a 1-800-334-5433. I give it again. It's a 1-800 number, 334-5433. If they want more information about Scientology or or Dianetics, they can call those numbers.
+It's a 1-800-334-5433. I give it again. It's a 1-800 number, 334-5433. If they want more information about Scientology or Dianetics, they can call those numbers.
 
 [00:54:33] Art Bell:  
 All right. That number. Fine. What I would like to do now is open my telephone lines. They are all ringing for you. So let's find out what is on everybody's mind out there.

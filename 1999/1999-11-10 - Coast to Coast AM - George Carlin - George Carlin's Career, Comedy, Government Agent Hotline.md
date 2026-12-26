@@ -1198,7 +1198,7 @@ Yeah. Well, they're not very big. I was in two of those California ones-the one 
 Something. Well, you're just over the hill in Las Vegas. Let me tell you, we had a pretty damn good one-seven point whatever it was-just a three weeks ago, whatever.
 
 [01:32:19] George Carlin:  
-No, we need a twenty-five. I think of it as an amusement park ride. All right, it's really-I mean, it's such a wonderful thing to realize you have absolutely no control, and to see the dresser move across the bedroom floor unassisted-it just, to me, it's a very exciting thing. And and I'll tell you the truth-I never got scared in either quake I was in. I did go. I did cover my wife with my body. You know, kind of an instinctive thing. I rolled over in the bed and kind of covered her. I thought the ceiling might fall in or something. And our daughter ran in. Kelly ran in. Went and went. This was the one in the early '70s. She was she was about nine or ten. But but I honestly felt gee disappointed when it was over that it wasn't bigger. And I looked out and I you know there wasn't enough destruction. I really think there's great human drama in destruction and in nature unleashed. And I don't get enough of it.
+No, we need a twenty-five. I think of it as an amusement park ride. All right, it's really-I mean, it's such a wonderful thing to realize you have absolutely no control, and to see the dresser move across the bedroom floor unassisted-it just, to me, it's a very exciting thing. And I'll tell you the truth-I never got scared in either quake I was in. I did go. I did cover my wife with my body. You know, kind of an instinctive thing. I rolled over in the bed and kind of covered her. I thought the ceiling might fall in or something. And our daughter ran in. Kelly ran in. Went and went. This was the one in the early '70s. She was she was about nine or ten. But but I honestly felt gee disappointed when it was over that it wasn't bigger. And I looked out and I you know there wasn't enough destruction. I really think there's great human drama in destruction and in nature unleashed. And I don't get enough of it.
 
 [01:33:14] Art Bell:  
 George, a 25 would turn entire continents over.
@@ -1309,7 +1309,7 @@ Oh, yes.
 Yeah.
 
 [01:39:17] George Carlin:  
-And I don't know if it's a function of age or intellect. You know, all of our intellect it is to be hoped, sharpen a little bit with age, and we get our perceptions a little clearer and and what it is we need from the world clearer. But in my case, I can say it's happened that way, and I find that I'm in love now with a woman. I'm engaged to a woman, Sally, who—well, let me put it this way. Let me bring you back just a few years. I had a wonderful marriage with my wife Brenda for 35, 36 years. Well, we were together about 37 years, and Brenda died about two years ago, and now I've fallen in love with Sally, and we are kind of separate from the world. We have our own little circle of—it's like about three people.
+And I don't know if it's a function of age or intellect. You know, all of our intellect it is to be hoped, sharpen a little bit with age, and we get our perceptions a little clearer and what it is we need from the world clearer. But in my case, I can say it's happened that way, and I find that I'm in love now with a woman. I'm engaged to a woman, Sally, who—well, let me put it this way. Let me bring you back just a few years. I had a wonderful marriage with my wife Brenda for 35, 36 years. Well, we were together about 37 years, and Brenda died about two years ago, and now I've fallen in love with Sally, and we are kind of separate from the world. We have our own little circle of—it's like about three people.
 
 [01:40:06] Art Bell:  
 Yeah.
@@ -1675,7 +1675,7 @@ Have you ever seen anything in that great sky that you cannot explain?
 No, you know, I'm a little disappointed in what we'll call the world of the paranormal or or the extra normal or whatever is a proper way to phrase it. I kind of root for and I wish for a sighting, a visitation, an experience of a ghost or an afterlife or a previous life or something. I've never had any of them. I have a fairly good intellect and I'm very open to these things. I have my skepticism. I have that part. I do respect science and and you know, repeatable scientific experiments.
 
 [01:58:06] Art Bell:  
-Are you really open to these things, though, or, or are you more of a control freak?
+Are you really open to these things, though, or are you more of a control freak?
 
 [01:58:12] George Carlin:  
 I'd have to say I don't know the answer to that.

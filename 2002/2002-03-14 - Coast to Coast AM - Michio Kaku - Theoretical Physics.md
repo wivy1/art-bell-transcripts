@@ -164,7 +164,7 @@ And he was sort of appealing to me as a as an intellectual challenge to the whol
 Yes.
 
 [00:14:34] Michio Kaku:  
-But he made a very strong push for me to go to perhaps MIT or or mainly the Livermore National Laboratory or Los Alamos. But I decided eventually that this was not my cup of tea. That I would rather, you know, carry on the tradition set forth by Einstein many decades ago.
+But he made a very strong push for me to go to perhaps MIT or mainly the Livermore National Laboratory or Los Alamos. But I decided eventually that this was not my cup of tea. That I would rather, you know, carry on the tradition set forth by Einstein many decades ago.
 
 [00:14:52] Art Bell:  
 That must have been some hard decision for you.
@@ -173,7 +173,7 @@ That must have been some hard decision for you.
 That's a lot of hard decisions because the scholarship that I was on at Harvard was the Hertz Engineering Scholarship, which is the Star Wars scholarship, as the New York Times has now dubbed it, and it was the scholarship that propelled a whole generation of physicists like myself into Livermore and into Los Alamos to design the Star Wars program. So my whole career, basically up to that point, was basically funded by other physicists who wanted me and people like me to join the weapons laboratories.
 
 [00:15:27] Art Bell:  
-All right, tonight I had asked you. I've had I've been hearing all these stories about quantum entanglement, and and you wrote back that quantum entanglement is not at all an easy concept to explain to the public. Some aspects, you say, are quite difficult and mind blowing, but I'd love to make a try. Maybe we ought to start down and and just discuss. When you say quantum, what does that mean?
+All right, tonight I had asked you. I've had I've been hearing all these stories about quantum entanglement, and you wrote back that quantum entanglement is not at all an easy concept to explain to the public. Some aspects, you say, are quite difficult and mind blowing, but I'd love to make a try. Maybe we ought to start down and and just discuss. When you say quantum, what does that mean?
 
 [00:15:56] Michio Kaku:  
 Well, quantum is an overused word. You have quantum securities, quantum healing. Everything is quantum these days. It's a very sexy word. Quantum leap is a TV program, but quantum physics is basically atomic physics. And in the atomic world, the world of photons or particles of light and electrons, we have rather bizarre properties that defy common sense. Electrons that can be apparently more than one place at the same time. Objects that spring into existence when you observe them. It's a very bizarre world at the atomic level. However, the quantum theory is perhaps the most successful theory ever proposed by the human mind. It's been shown to be accurate to one part in about ten billion, which makes it the most accurate theory ever proposed. And electronics, laser beams, computers, all the electronic marvels that we have in our living room, all of them are made possible by the quantum theory, by electrons that dance between orbitals and are in two places at the same time.
@@ -536,7 +536,7 @@ Well, we're talking at minimum about 50 years in the future. Okay, so we're not 
 Uh-huh.
 
 [00:36:27] Michio Kaku:  
-Okay. However, on a 50-year time span, when DNA, laser, and optical and and quantum computers start to kick in, then we're going to have to ask those very hard questions about what does it mean to be aware of yourself, to be aware of your surroundings.
+Okay. However, on a 50-year time span, when DNA, laser, and optical and quantum computers start to kick in, then we're going to have to ask those very hard questions about what does it mean to be aware of yourself, to be aware of your surroundings.
 
 [00:36:44] Art Bell:  
 Yes.
