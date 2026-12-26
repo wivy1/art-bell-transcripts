@@ -707,7 +707,7 @@ But again, what you're describing is simply a stopgap measure, and that's going 
 The marketplace will dictate it. The atmosphere will continue to scare the pants off people, and the marketplace will scare the pants off people at the gas pump. And remember, people don't change because they want to change.
 
 [01:12:11] Art Bell:  
-Yeah,
+Yeah, that's true.
 
 [01:12:12] Michio Kaku:  
 People change because they have to change.

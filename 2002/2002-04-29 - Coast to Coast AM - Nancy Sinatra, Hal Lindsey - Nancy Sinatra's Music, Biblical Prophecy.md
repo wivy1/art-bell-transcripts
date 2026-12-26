@@ -806,16 +806,28 @@ Well, that's a factor too. Yeah, I know what you're driving at. There's an evil,
 All right. Well, I keep up on this kind of news intentionally. Here's a story. It just got to my desk tonight. The headline is: Mysterious Virus Causes Alarm in Greece. Greece's health ministry on Tuesday ordered all schools and universities closed.
 
 [01:17:09] Hal Lindsey:  
-Yes,
+Yes, I read-
 
 [01:17:09] Art Bell:  
-All of them through the end of the week. After more than 13 people appeared to be suffering from an unidentified virus that has claimed three lives. Long lines of people who feared they might be infected at hospitals and clinics, and they're really going berserk over there. This is just tonight's story, Hal.
+That's all of them through the end of the week after more than 13 people appeared to be suffering from an unidentified virus that has claimed three lives. Long lines of people who feared they might be infected at hospitals and clinics, and they're really going berserk over there. This is just tonight's story.
+
+[01:17:25] Hal Lindsey:  
+Mm-hmm.
+
+[01:17:26] Art Bell:  
+Hal, um, so-
 
 [01:17:28] Hal Lindsey:  
-So yeah, I read about that. It's a new kind of virus that affects the heart. Apparently, it infects the heart around the cardiac sac, and it could be really lethal. And they still don't know what's causing it. It's really something.
+Yeah, I read about that. It's a new kind of virus that affects the heart. Apparently, it infects the heart around the cardiac sac.
 
-[01:17:47] Art Bell:  
-Well, as I sort of tick through your list here, weather, plagues, mysterious and untreatable diseases. We've even got new insects that are beginning to appear, predator type insects. I mean, gee, earthquakes. Gosh, earthquakes! We're having lots of those. Volcanic activity, a lot of rumbling going on right now. Famines, warfare, and rumors of war. And then there's what happened in New York, and the war in Afghanistan. And I don't know that we're missing anything on the list here, are we? Not much. What does the end of history mean, Hal?
+[01:17:40] Art Bell:  
+Hmm.
+
+[01:17:40] Hal Lindsey:  
+And it could be really lethal. And they still don't know what's causing it. It's really something.
+
+[01:17:45] Art Bell:  
+Mm-hmm. Well, as I sort of tick through your list here, weather, plagues, mysterious and untreatable diseases. We've even got new insects that are beginning to appear, predator type insects. I mean, gee, earthquakes. Gosh, earthquakes! We're having lots of those. Volcanic activity, a lot of rumbling going on right now. Famines, warfare, and rumors of war. And then there's what happened in New York, and the war in Afghanistan. And I don't know that we're missing anything on the list here, are we? Not much. What does the end of history mean, Hal?
 
 [01:18:20] Hal Lindsey:  
 Well, it's the end of history as we know it. There, you know, the real, what I call the most important signs that the Bible predicts will come together in concert with each other just before all of this comes to a climax. It all starts with Israel. It starts with that as the key. Nothing was no prophetic sign was really relevant until the dispersed people of Israel, who've been scattered for almost 2,000 years,
@@ -1043,10 +1055,28 @@ Over six, okay.
 Yeah, I just looked at year to date. That's from January 1st this year until now, and of course we've had a few since this was compiled. There have been 105 earthquakes. Now here's how it breaks down. Some of them, of course, were under five, but in the category between a five to six on the Richter scale, this is these are categorized as dangerous. They could take loss, they could take life, and they could do some damage. There have been thirty in the category six to seven on the Richter scale. These are usually noted as devastating. These can do much property damage and take much life.
 
 [02:09:03] Art Bell:  
-Yes,
+Yes.
 
 [02:09:03] Hal Lindsey:  
-There have been twelve, and in the category seven to nine, this is called catastrophic category, like an F5 category in the tornadoes. Tornadoes. Yes, if they get up over eight, there have been four just this year, and that and we're only in April, so this gives an idea of how things have accelerated. They really have.
+There have been twelve.
+
+[02:09:05] Art Bell:  
+Hmm.
+
+[02:09:06] Hal Lindsey:  
+And in the category seven to nine, this is called catastrophic category, like an F5 category in the-
+
+[02:09:18] Art Bell:  
+Tornadoes.
+
+[02:09:18] Hal Lindsey:  
+Tornadoes.
+
+[02:09:19] Art Bell:  
+Yes.
+
+[02:09:20] Hal Lindsey:  
+If they get up over eight, there have been four just this year, and that and we're only in April, so this gives an idea of how things have accelerated. They really have.
 
 [02:09:32] Art Bell:  
 Now another sign would be famines. There are isolated famines, of course, around the world right now. There are many hungry in the world.

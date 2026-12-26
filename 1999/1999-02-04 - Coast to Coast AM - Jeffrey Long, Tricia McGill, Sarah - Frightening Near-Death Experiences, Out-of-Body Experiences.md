@@ -1225,10 +1225,10 @@ You could you couldn't even write then?
 Oh no, and I actually, at that point, it seemed like being in the hospital bed and being in my body and being so heavy was the abnormal part. Do you know?
 
 [01:13:01] Art Bell:  
-Yes,
+Yes, I do.
 
 [01:13:01] Sarah:  
-I. That was a jolt, and I really didn't want to be there for a moment. But then I settled into the fact that oh well, here I was, and then as the feeling of electricity faded, then I got the wonderful feeling of pain. So I knew I was back in my body because it hurt, and it's understandable considering the extent of my injuries.
+That was a jolt, and I really didn't want to be there for a moment. But then I settled into the fact that oh well, here I was, and then as the feeling of electricity faded, then I got the wonderful feeling of pain. So I knew I was back in my body because it hurt, and it's understandable considering the extent of my injuries.
 
 [01:13:22] Art Bell:  
 How long was it before you were able to either write or talk?

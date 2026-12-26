@@ -737,10 +737,10 @@ I knew it was coming.
 He picked May 15th, and that's when Israel declared themselves to be a state. Was May 15th, 1948. So he's trying to play the trump card, but the problem is this: that's a 4,000-year-old blood feud that exists between these two peoples, and all the whiz bang diplomacy from the West, without understanding the real dynamic behind it, is never going to settle that problem. I mean, you've got the blood feud, you've got the ethnic, which is caused by the ethnic trouble, and then you've got the religious problem. Islam believes that Israel is a Western plant of a cancer in the middle of what they think of as their world.
 
 [00:55:49] Art Bell:  
-I know,
+I know.
 
 [00:55:50] Hal Lindsey:  
-And they were in possession of one of their holiest places on earth.
+And they- we're in possession of one of their holiest places on earth.
 
 [00:55:55] Art Bell:  
 So it's inevitable.
@@ -1052,10 +1052,16 @@ This can quite well be true. They may
 Then do they deserve to be listened to?
 
 [01:17:29] Hal Lindsey:  
-Well, as long as they are following along with what it says, I would say yes. But you know, why go to someone with an 80% accuracy when you can go to someone with 100% accuracy? See, I don't claim to be a prophet.
+Well, as long as they are following along with what it says, I would say yes. But you know, why go to someone with an 80% accuracy when you can go to someone with 100% accuracy?
+
+[01:17:44] Art Bell:  
+Well, I would-
+
+[01:17:44] Hal Lindsey:  
+See, I don't claim to be a prophet.
 
 [01:17:45] Art Bell:  
-Right,
+Right.
 
 [01:17:46] Hal Lindsey:  
 I am an interpreter of prophets that have proven themselves to be 100% accurate in history, and I am simply, you know, laying out what they normally and literally say.

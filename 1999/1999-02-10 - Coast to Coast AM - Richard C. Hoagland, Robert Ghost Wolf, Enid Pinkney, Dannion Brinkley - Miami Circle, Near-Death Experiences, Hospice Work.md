@@ -922,10 +922,16 @@ And I saw and so wherever that concept came from, I don't know if we've ever loo
 All of these things are true, and they were documented when?
 
 [01:04:56] Dannion Brinkley:  
-In 1975, 1976.
+Oh, 1975-
+
+[01:04:58] Art Bell:  
+Seventy-five.
+
+[01:04:58] Dannion Brinkley:  
+And '76.
 
 [01:04:59] Art Bell:  
-Yeah,
+Yeah.
 
 [01:04:59] Dannion Brinkley:  
 I mean this is there's nothing new about what I talk about. They're all the same things, but at a place right after, before I went to the Crystal Cities, and before I received this information, after I had the life review, there was a place in there to forgive myself. I couldn't do it at that time. They were always around me. I became aware of two things, and I used to put this in the lecture all the time. But I could see beings below me, and they were like me. They were still spiritual light beings because I was a being built of light. And as I would see them, they were moving, and I would focus on them. The level became so slow, you know. I it was oh, it was horrifyingly pain not painful, but the fact of the resonance that was so slow that I could not bear it or stand it. And then above me, to my left, I could see beings that looked like me, and when I focused on them, it was like drinking twenty-five cups of coffee. The frequency was so high and so more pure than the level of where I was then. I couldn't stay there.

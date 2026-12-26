@@ -770,13 +770,19 @@ But one of my Islamic friends, when I said this, looked at me really strangely, 
 That's a little difficult for me to believe too.
 
 [01:04:29] Howard Bloom:  
-Right,
+Right, but-
 
 [01:04:30] Art Bell:  
-But really think it's that high? It's somewhere between.
+You really think it's that high? It's somewhere between-
 
 [01:04:32] Howard Bloom:  
-No, I think it's somewhere in between. Yeah, look at your own situation right now. How many fundamentalist groups are there who show up in the news all the time in the Philippines?
+No, I think it's somewhere in between.
+
+[01:04:33] Art Bell:  
+Yeah. Yeah.
+
+[01:04:34] Howard Bloom:  
+Look at your own situation right now. How many fundamentalist groups are there who show up in the news all the time in the Philippines?
 
 [01:04:43] Art Bell:  
 Quite a few,

@@ -1315,19 +1315,43 @@ You know, there's a new burger out. It's called the Boca Burger, and it's gotten
 And what is the Boca Burger?
 
 [01:24:17] Bruce Friedrich:  
-The Boca Burger is something made by Boca Burger Company, surprise, and it's gotten a lot of press recently because Bob Arnot, who wrote The Breast Cancer Prevention Diet, which was a blockbuster bestseller, is I think NBC's scientific or medical advisor.
+The Boca Burger is something made by Boca Burger Company, surprise, and it's gotten a lot of press recently because Bob Arnot, who wrote The Breast Cancer Prevention Diet-
+
+[01:24:26] Art Bell:  
+Yeah.
+
+[01:24:26] Bruce Friedrich:  
+Which was a blockbuster bestseller, is I think NBC's scientific or medical advisor.
 
 [01:24:31] Art Bell:  
-Yeah,
+Yeah.
 
 [01:24:32] Bruce Friedrich:  
-He's recommending Boca burgers, and he's been on the Today Show serving them.
+He's recommending Boca burgers-
+
+[01:24:34] Art Bell:  
+Boca burgers.
+
+[01:24:34] Bruce Friedrich:  
+And he's been on the Today Show serving them, and he's been on-
 
 [01:24:35] Art Bell:  
-And what pray tell is a Boca burger?
+And- and what, pray tell, is a Boca burger?
 
 [01:24:37] Bruce Friedrich:  
-It's basically a soy-based, completely vegetarian alternative. And you know, he went on the Rosie O'Donnell Show.
+It's basically a soy-based, completely vegetarian-
+
+[01:24:41] Art Bell:  
+Ah.
+
+[01:24:42] Bruce Friedrich:  
+Alternative.
+
+[01:24:42] Art Bell:  
+Yuck.
+
+[01:24:43] Bruce Friedrich:  
+And you know, he went on the Rosie O'Donnell Show.
 
 [01:24:44] Art Bell:  
 Yeah.

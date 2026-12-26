@@ -188,10 +188,10 @@ Exactly, it doesn't. What I wanted to just say was basically, I remember Vietnam
 Well, I do wonder. I do wonder, sir, what kind of war it will be. These people do fight a vicious war. You know, we have fairly recent examples of that. They really fight a vicious war, and we're, you know, we're going to have to put people in on the ground.
 
 [00:12:00] Caller 3 (Francis):  
-Yes,
+Yes, I-
 
 [00:12:00] Art Bell:  
-None of this caution is meant to suggest that I'm not prepared to do what has to be done. I sure am, because this has you know this guy has to go, and probably Afghanistan has to be punished. But we better know what we're getting in for.
+None- none of this caution is meant to suggest that I'm not prepared to do what has to be done. I sure am, because this has you know this guy has to go, and probably Afghanistan has to be punished. But we better know what we're getting in for.
 
 [00:12:15] Caller 3 (Francis):  
 Exactly, because if we look back in the last 100 years regarding Afghanistan, Great Britain at the height of the empire lost two conflicts with Afghanistan. Russia in the 19th century lost a conflict with Afghanistan, and we know that in the late 1970s through the 1980s, the Soviet Union also lost in Afghanistan. And one thing too, Art. Before I hang up, I wanted to say that what I find especially difficult and painful is the fact that the United States and the CIA set up Bin Laden, you know, to fight the Soviets, and it's just I really question, in the sense, our leadership when we attempt to, you know, entangle ourselves in other regional conflicts. And-

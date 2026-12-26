@@ -524,10 +524,16 @@ And eventually, we'll put them on Europa, a moon of Jupiter, where we think ther
 By the way, I thought we were not supposed to go to Europa. Oh no, that was a movie.
 
 [00:35:44] Michio Kaku:  
-Yeah,
+Yeah.
 
 [00:35:44] Art Bell:  
-That was a movie. And so, but what about consciousness, Doctor? As we approach such a level with a computer, and it begins to approach the thinking capacity of a human brain. I don't know that we know sufficient amounts about consciousness to be sure that we are not suddenly getting into the you know into the God business, the creation business, that we create something with a consciousness. Yes.
+That was a movie.
+
+[00:35:45] Michio Kaku:  
+And-
+
+[00:35:46] Art Bell:  
+So, so- but what about consciousness, Doctor? As we approach such a level with a computer, and it begins to approach the thinking capacity of a human brain. I don't know that we know sufficient amounts about consciousness to be sure that we are not suddenly getting into the you know into the God business, the creation business, that we create something with a consciousness. Yes?
 
 [00:36:18] Michio Kaku:  
 Well, we're talking at minimum about 50 years in the future. Okay, so we're not thinking about putting anyone out of business anytime soon.

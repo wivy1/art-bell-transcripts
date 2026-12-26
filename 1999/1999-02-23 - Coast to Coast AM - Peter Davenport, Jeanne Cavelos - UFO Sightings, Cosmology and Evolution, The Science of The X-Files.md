@@ -572,16 +572,16 @@ The interesting part to this question is that just recently we have discovered w
 What is the evidence for it going faster?
 
 [01:13:10] Jeanne Cavelos:  
-Well, we've measured very distant galaxies, the movement of them from pulsars and other astronomical objects, supernova in those galaxies, and we have found that it seems anyway. And this is recent, so it could still be disproven, but it seems to be that those galaxies are moving away from us faster.
+Well, we've measured very distant galaxies, the movement of them from pulsars and other astronomical objects, supernova in those galaxies, and we have found that it seems anyway. And this is recent, so it could still be disproven, but it seems to be that those galaxies are moving away from us faster-
 
 [01:13:36] Art Bell:  
-Well, now isn't it?
+Well, now isn't-
 
 [01:13:37] Jeanne Cavelos:  
-Yeah,
+Than they used to.
 
 [01:13:37] Art Bell:  
-Isn't that eventually going to mean that we are going to be pretty much alone?
+Yeah, isn't that eventually going to mean that we are going to be pretty much alone?
 
 [01:13:44] Jeanne Cavelos:  
 It would. It would. It would mean we would become farther and farther away from any other galaxy.

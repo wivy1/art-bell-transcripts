@@ -1042,10 +1042,16 @@ We are destroying it.
 Okay, so part of that is going to have to be population control.
 
 [01:42:51] John Hogue:  
-Yes,
+Yes.
 
 [01:42:51] Art Bell:  
-One segment. I mean, we can talk about one thing at a time here. Population control, right?
+One segment. I mean, we can talk about one thing at a time here.
+
+[01:42:54] John Hogue:  
+Yeah.
+
+[01:42:54] Art Bell:  
+Population control, right?
 
 [01:42:55] John Hogue:  
 Well, you started with the key problem. There are too many of us. It is, and it is. I would say that we have to seriously consider single child families for the entire planet, not just China.

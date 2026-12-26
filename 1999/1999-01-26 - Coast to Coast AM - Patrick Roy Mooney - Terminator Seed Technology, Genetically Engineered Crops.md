@@ -888,10 +888,16 @@ Yes.
 The two bodies have to negotiate with each other over that. They've got to sort out the actual final ownership of the patent. We're saying that the U.S. Department of Agriculture should not let go of the patent to Monsanto. In fact, they should mothball the technology, and that's up to the U.S. government to decide that over the next few weeks. In fact, we're asking people to write letters to Dan Glickman, the Secretary of Agriculture, and tell him mothball technology. And if people want more information on exactly how that works, and they are on to the internet, they can go to our homepage at `www.rafi.org`, and there's a sample letter there, and you can actually just write your own letter and click it straight.
 
 [01:21:36] Art Bell:  
-All right, we've got a link, folks, to that website on our website. I've got a lot of people who are used to going to my website. They just scroll down to your name.
+All right, we've got a link, folks, to that website on our website. I've got a lot of people who are used to going to my website.
+
+[01:21:43] Patrick Roy Mooney:  
+Yes.
+
+[01:21:43] Art Bell:  
+They just scroll down to your name.
 
 [01:21:45] Patrick Roy Mooney:  
-All right,
+Oh, great.
 
 [01:21:45] Art Bell:  
 Pat Mooney, and they can click. I hope you can stand. I hope you've got a lot of bandwidth up there.

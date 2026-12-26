@@ -278,7 +278,7 @@ You know, I wish I had it here with me now, so that I could really kind of get i
 Somebody sells these things or what?
 
 [00:36:56] Jimmy Chunga:  
-Absolutely, yeah. You can or you can go grab one in your next commercial break. Go pull up Amazon and you can go order one. Yeah, they're readily available.
+Absolutely, yeah. You can- Art, you can go grab one in your next commercial break. Go pull up Amazon and you can go order one. Yeah, they're readily available.
 
 [00:37:05] Unknown Speaker 2:  
 Any,
@@ -296,10 +296,16 @@ They'll find it. They'll find it. We'll find it. The SB7 spirit box.
 Exactly,
 
 [00:37:32] Art Bell:  
-And all right. So there's a scanner in there, looking at four frequencies every second.
+And all right. So there's a scanner in there-
+
+[00:37:35] Jimmy Chunga:  
+Yep.
+
+[00:37:35] Art Bell:  
+Looking at four frequencies every second.
 
 [00:37:38] Jimmy Chunga:  
-Yeah, you can do it on AM or FM bandwidth.
+Mm-hmm. Yeah, you can do it on AM or FM bandwidth.
 
 [00:37:41] Art Bell:  
 Okay, fine. And how are you recording voices?

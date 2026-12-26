@@ -1977,10 +1977,10 @@ I knew about them, sir.
 Oh, you did?
 
 [01:49:27] Art Bell:  
-Yes. Oh, how you are? pretty good.
+Yes. I knew- I knew about-
 
-[01:49:31] Caller 9 (JD):  
-I guess they're going to tour ten of them. They're just in perfect condition, and I saw your friend, the guy that you said is pretty much the head of Egypt when you got to go in the sarcophagus.
+[01:49:28] Caller 9 (JD):  
+Oh, see how you are? That's pretty good. I guess they're going to tour ten of them. They're just in perfect condition, and I saw your friend, the guy that you said is pretty much the head of Egypt when you got to go in the sarcophagus.
 
 [01:49:43] Art Bell:  
 No, well, no, I said he was the head of Giza, the plateau area. He is in charge of the plateau area.
@@ -1992,16 +1992,28 @@ Yeah, I can't remember his name, but it rang a bell when I saw it.
 His name is Doctor Zahi Hawass.
 
 [01:49:57] Caller 9 (JD):  
-Yep,
+Yep, that's it.
 
 [01:49:57] Art Bell:  
-That's it.
+Yes. Mm-hmm.
 
 [01:49:58] Caller 9 (JD):  
-Yes. Yeah. All right. Well, since you already knew, I thought it was interesting they hid it for three years.
+Yeah. All right. Well, since you already knew, I thought it was interesting they hid it for three years.
 
 [01:50:02] Art Bell:  
-You should have seen when I was in Egypt and Zahi was taking me around. Yeah. When I tell you that he is like more like the dictator of Giza, I'm telling you the truth. I mean, when he said something, man, people hopped. Sure. And if there was a secret area and he wanted you to see it, you were there like that.
+You should have seen when I was in Egypt and Zahi was taking me around.
+
+[01:50:07] Caller 9 (JD):  
+Yeah.
+
+[01:50:07] Art Bell:  
+When I tell you that he is like more like the dictator of Giza, I'm telling you the truth. I mean, when he said something, man, people hopped.
+
+[01:50:18] Caller 9 (JD):  
+Sure.
+
+[01:50:19] Art Bell:  
+And if there was a secret area and he wanted you to see it, you were there like that.
 
 [01:50:24] Caller 9 (JD):  
 Shazam.
@@ -2010,7 +2022,19 @@ Shazam.
 I mean, yeah, Shazam is right.
 
 [01:50:27] Caller 9 (JD):  
-So the phone call thing is making me a little worried. Yeah. Key words you're saying are something that they could just tap right into.
+So the phone call thing is making me a little worried.
+
+[01:50:29] Art Bell:  
+Yeah.
+
+[01:50:31] Caller 9 (JD):  
+Key words, you're saying, are something that they could just-
+
+[01:50:35] Art Bell:  
+Sure.
+
+[01:50:35] Caller 9 (JD):  
+Tap right into?
 
 [01:50:36] Art Bell:  
 Yeah, sure.
@@ -2124,16 +2148,28 @@ Very but not a bullet. It's more like the shotgun approach.
 Yeah, to a certain extent.
 
 [01:54:43] Art Bell:  
-In other words, they have many objects traveling at many thousands of miles per hour that are suddenly hurled at this incoming missile.
+In other words, they have many objects traveling at many thousands of miles per hour-
+
+[01:54:49] John A. Nolan:  
+Right.
+
+[01:54:49] Art Bell:  
+That are suddenly hurled at this incoming missile.
 
 [01:54:52] John A. Nolan:  
-Right,
+Right.
 
 [01:54:52] Art Bell:  
-That spread out like a shotgun blast would spread out.
+That spread out like a shotgun-
+
+[01:54:54] John A. Nolan:  
+Mm.
+
+[01:54:54] Art Bell:  
+Blast would spread out.
 
 [01:54:56] John A. Nolan:  
-Yes,
+Yes.
 
 [01:54:56] Art Bell:  
 I likened it the other day to a million little Ginsu knives.

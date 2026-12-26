@@ -297,10 +297,16 @@ Right, that agrees very much with what we know from physics in the sense that it
 Kevin, from your own intuitive abilities versus what you have studied from others, I guess how am I going to phrase this? Do your own intuitive abilities generally agree with the consensus?
 
 [01:05:58] Kevin Ryerson:  
-I might. I have participated directly in studies where we have mapped a multitude of different trends. A number of which I spoke to before, for instance, AIDS rising in prevalence, of course, is a classic concern because when you're speaking into an apocalypse, AIDS is certainly one of the more prevalent ones threatening the human population.
+I might. I have participated directly in studies where we have mapped a multitude of different trends. A number of which I spoke to before, for instance, AIDS rising in prevalence, of course, is a classic concern because when you're speaking into an apocalypse, AIDS is certainly one of the more prevalent-
+
+[01:06:19] Art Bell:  
+Sure is.
+
+[01:06:19] Kevin Ryerson:  
+Ones threatening the human population.
 
 [01:06:21] Art Bell:  
-Yes,
+Yes.
 
 [01:06:22] Kevin Ryerson:  
 And it perhaps it's even a good model for what we're talking about because it is certainly present. It still continues to increase.

@@ -455,10 +455,22 @@ Well, we believe the evidence points in a particular direction, and that directi
 Do you believe this is a creature that is somewhere in the lineage of a caveman to modern man, or that it is completely a separate species? Or is that too much to ask?
 
 [00:30:39] Matthew Moneymaker:  
-Well, we think from looking from being involved in this for many years and speaking with a lot of witnesses, many of which were very, very close range, looking you know full frontally at these things in broad daylight.
+Well, we think from looking from being involved in this for many years and speaking with a lot of witnesses, many of which were very, very close range, looking, you know-
+
+[00:30:50] Art Bell:  
+Mm.
+
+[00:30:50] Matthew Moneymaker:  
+Full frontally at these things in-
+
+[00:30:51] Art Bell:  
+Yes.
+
+[00:30:52] Matthew Moneymaker:  
+Broad daylight.
 
 [00:30:53] Art Bell:  
-Yes,
+Yes.
 
 [00:30:55] Matthew Moneymaker:  
 The witnesses indicated something that had the posture of an upright walking primate, like a human. In other words, if you were to look at it from a great distance, you would think you were looking at literally a hair covered person.

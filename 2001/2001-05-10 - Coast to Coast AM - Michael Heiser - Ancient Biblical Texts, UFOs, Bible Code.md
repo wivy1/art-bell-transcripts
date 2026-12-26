@@ -1502,10 +1502,10 @@ Even if you did, would it be profound for you at that point?
 Probably not.
 
 [02:30:52] Art Bell:  
-Yeah,
+Yeah. So there you are.
 
 [02:30:53] Michael Heiser:  
-There we are. I would say probably not. But you know, if you compare the again the accepted text, the Masoretic text of Genesis 5, the genealogies, and you put that up against the another version, the Septuagint, there are variations in the names. There are some gaps. So you know that I don't believe that. In other words, I think they're deliberately chosen for sure to list because we're not dealing with a strict chronology here. But whether that means something, you know, prophetic, I would think if you're gonna do a prophecy in the Old Testament, if you're God and you want to tell people that the Messiah is coming. You do something like Isaiah 53, where nobody's going to miss it. Okay, you don't need to encode that.
+Uh, yeah, I would say probably not. But you know, if you compare the again the accepted text, the Masoretic text of Genesis 5, the genealogies, and you put that up against the another version, the Septuagint, there are variations in the names. There are some gaps. So you know that I don't believe that. In other words, I think they're deliberately chosen for sure to list because we're not dealing with a strict chronology here. But whether that means something, you know, prophetic, I would think if you're gonna do a prophecy in the Old Testament, if you're God and you want to tell people that the Messiah is coming. You do something like Isaiah 53, where nobody's going to miss it. Okay, you don't need to encode that.
 
 [02:31:37] Art Bell:  
 The Messiah is coming. We'll do. Yeah, yeah,
