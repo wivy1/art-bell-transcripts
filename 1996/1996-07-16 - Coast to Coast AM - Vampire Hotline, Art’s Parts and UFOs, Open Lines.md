@@ -190,34 +190,40 @@ Oh, hi, Art. This is Bonnie from Clearlake, California.
 Well, well, well.
 
 [00:37:14] Caller 4 (Bonnie):  
-Well, well. Last night, I don't know if you heard. I heard that a 41-year-old heir to the Rothschild fortune killed himself in France. And
+Well, well. Last night, I don't know if you heard. I heard that a 41-year-old heir to the Rothschild fortune killed himself in France. And-
 
 [00:37:26] Art Bell:  
 Oh no!
 
 [00:37:27] Caller 4 (Bonnie):  
-I was just wondering
-
-[00:37:28] Art Bell:  
-If it had anything
-
-[00:37:29] Caller 4 (Bonnie):  
-To do
+I was just wondering if it had
 
 [00:37:29] Art Bell:  
-With money. Why would he kill himself?
+Why?
+
+[00:37:29] Caller 4 (Bonnie):  
+Anything to do with, uh-
+
+[00:37:30] Art Bell:  
+All that money! Why would he kill himself?
 
 [00:37:32] Caller 4 (Bonnie):  
-I was just wondering if it had anything to do with what Robert Morning Sky was talking about-how some heir was supposed to be the one. Maybe he didn't like the idea of being
+I was just wondering if it had anything to do with what Robert Morning Sky was talking about-how some heir was supposed to be the one. Maybe he didn't like the idea of being the one.
 
-[00:37:45] Art Bell:  
-The one. You mean the anti guy?
+[00:37:44] Art Bell:  
+You mean the anti guy?
 
 [00:37:46] Caller 4 (Bonnie):  
 Yeah.
 
-[00:37:46] Art Bell:  
-Well, the supposed Jesus. Maybe what he did is-you know-maybe he went into the bathroom and he was innocently brushing his zillion-dollar teeth as he does every morning, and he looked down and he saw three sixes hidden in the hairline as it was receding, and he-that was it. He couldn't take it. He went. That's got to be it, Bonnie. Thank you. Ooh, soul suckers. East of the Rockies, you're on the air.
+[00:37:48] Art Bell:  
+You think-
+
+[00:37:48] Caller 4 (Bonnie):  
+Well, the supposed Jesus.
+
+[00:37:49] Art Bell:  
+You think- Maybe what he did is-you know-maybe he went into the bathroom and he was innocently brushing his zillion-dollar teeth as he does every morning, and he looked down and he saw three sixes hidden in the hairline as it was receding, and he-that was it. He couldn't take it. He went. That's got to be it, Bonnie. Thank you. Ooh, soul suckers. East of the Rockies, you're on the air.
 
 [00:38:13] Caller 5 (Scott):  
 Hi, this is Scott.
@@ -3307,16 +3313,28 @@ Fine.
 I am an independent voter. I voted Republican. I voted Independent, and I voted Democrat. And my question is, why Bob Dole? If Clinton is so bad, why don't the Republicans come up with a better answer than Bob Dole?
 
 [02:52:18] Art Bell:  
-That requires. I'm not really sure I have the answer to that.
+That requires- I'm not really sure I have the answer to that.
 
 [02:52:22] Caller 42 (Mark):  
-You would think that they would find some flashy flashy young guy with
+You would think that they would find some flashy
+
+[02:52:26] Art Bell:  
+Why-
+
+[02:52:26] Caller 42 (Mark):  
+Flashy young guy with-
 
 [02:52:27] Art Bell:  
-Yeah yeah why do we have Bob Dole
+Yeah, yeah, why- Yeah, why do we have Bob Dole?
 
 [02:52:29] Caller 42 (Mark):  
-Outside of Washington that doesn't have the the Beltway influence, like Bob Dole has 35 years in Congress.
+Outside of Washington that doesn't have the Beltway influence,
+
+[02:52:34] Art Bell:  
+Mm-hmm.
+
+[02:52:34] Caller 42 (Mark):  
+Like Bob Dole has 35 years in Congress.
 
 [02:52:37] Art Bell:  
 Yep.

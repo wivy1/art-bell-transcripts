@@ -764,19 +764,37 @@ Back up
 To it. We we
 
 [01:16:58] Moira Timms:  
-Got thrown out. Yes. Nice. Vanished. So, what this means is we have free will, and the point of the whole exercise is to get back to the place we left and qualify for godhood, And so, the fact that the world doing the things it does and the people behaving the way they do has absolutely nothing to do with God. He says, if you want to do it this way, do it and learn by your own mistakes.
+Got thrown out. Yes. Nice. Vanished. So, what this means is we have free will, and the point of the whole exercise is to get back to the place we left and qualify for godhood. And so, the fact of the world doing the things it does and the people behaving the way they do has absolutely nothing to do with God. He says, if you want to do it this way, do it and learn by your own mistakes.
 
 [01:17:30] Art Bell:  
 It's called free will.
 
 [01:17:31] Moira Timms:  
-Free will. So we learn. There's nothing like a bit of suffering to make us modify our behaviour. You see, it's a great learning process. We can learn through other ways, but you know the pattern of human nature has been to just wait until you know you're up against a wall and do something. So it is a place of suffering. The world it hasn't been happy, and part of what this sorting out period is about, I believe, and you know what the prophecies seem to be saying, is that this is a time when you know school is over. We're coming to the graduating point. Some people will graduate and some people won't. And we look at the native traditions. People who have lived this way for hundreds of years and haven't been civilized in the same way that Western culture has. They have a phenomenon which they call an initiation. Many of the wise people in native culture, who are shamans, people of certain abilities, great healers, great visionaries. Yes. They come to qualify for this by tremendous suffering, and it's like there's always this story that is the same. It's like a brush with death, Maybe an after-death experience where you actually were dead and returned. You know there are these people that have been revived. Something that's so bad it tears you apart, and all the mythology has this model of being torn apart, falling apart, being dismembered, and then something miraculous happens, and all the parts come back together again, and reconstitute at a higher level. And so at this higher level, you've got an evolutionary anomaly: a person who is gifted psychically is the healer and moves in a way to benefit all of humanity with whom he or she comes in contact. So I feel, in a sense, this is what the world is coming to. I was talking earlier of you know the original paradise That was the perfect time, and so in all mythology and all these stories, we hear about the beginning when it was perfect and the ending when it wasn't. So as time wears on, things become more and more chaotic. We get further away from our state of wholeness until we fall apart so badly and the chaos is so distracting to us that the only thing we can do is to wait for some internal process to happen in the deep psyche, and this is where these archetypes of wholeness begin to emerge. It's part of an evolutionary process, so that some people will not make it, some people will. The good news is that it's the beginning of a new birth, a
+Free will.
+
+[01:17:31] Art Bell:  
+Mm-hmm.
+
+[01:17:32] Moira Timms:  
+So we learn. There's nothing like a bit of suffering to make us modify our behaviour. You see, it's a great learning process. We can learn through other ways, but you know the pattern of human nature has been to just wait until you know you're up against a wall and then do something. So it is a place of suffering, the world. It hasn't been happy, and part of what this sorting out period is about, I believe, and you know what the prophecies seem to be saying, is that this is a time when you know school is over. We're coming to the graduating point.
+
+[01:18:05] Art Bell:  
+Mm-hmm.
+
+[01:18:05] Moira Timms:  
+Some people will graduate and some people won't. And we look at the native traditions. People who have lived this way for hundreds of years and haven't been civilized in the same way that Western culture has. They have a phenomenon which they call an initiation. Many of the wise people in native culture, who are shamans, people of certain abilities, great healers, great visionaries.
+
+[01:18:30] Art Bell:  
+Yes.
+
+[01:18:30] Moira Timms:  
+They come to qualify for this by tremendous suffering, and it's like there's always this story that is the same. It's like a brush with death, maybe an after-death experience where you actually were dead and returned. You know there are these people that have been revived. Something that's so bad it tears you apart, and all the mythology has this model of being torn apart, falling apart, being dismembered, and then something miraculous happens, and all the parts come back together again, and reconstellate at a higher level. And so at this higher level, you've got an evolutionary anomaly: a person who is gifted psychically is the healer and moves in a way to benefit all of humanity with whom he or she comes in contact. So I feel, in a sense, this is what the world is coming to. I was talking earlier of you know the original paradise. That was the perfect time, and so in all mythology and all these stories, we hear about the beginning when it was perfect and the ending when it wasn't. So as time wears on, things become more and more chaotic. We get further away from our state of wholeness until we fall apart so badly and the chaos is so distracting to us that the only thing we can do is to wait for some internal process to happen in the deep psyche, and this is where these archetypes of wholeness begin to emerge. It's part of an evolutionary process, so that some people will not make it, some people will. The good news is that it's the beginning of a new birth,
 
 [01:20:12] Art Bell:  
-New
+Mm-hmm.
 
 [01:20:12] Moira Timms:  
-Phase of human evolution. But it isn't arrived at without this sorting out period, without this purification, and that's the nature of the suffering. So, in the big plan, God has provided a way for us to get it right, ultimately.
+A new phase of human evolution. But it isn't arrived at without this sorting out period, without this purification, and that's the nature of the suffering. So, in the big plan, God has provided a way for us to get it right, ultimately.
 
 [01:20:27] Art Bell:  
 All right, let's go back to the phone and see what they say. East of the Rockies, you're on the air with Moira Timms. Hi. Hello there. Now, somehow they're not hearing me. West of the Rockies, you're on the air with Moira Timms. Hi.
@@ -1202,28 +1220,28 @@ Okay, what is your number?
 I would just like to say, if anybody is interested in travelling on a very special, special historic trip with me as a group to Egypt to do some important and exciting and powerful work at the Equinox, please let me know on the voicemail also, and I'll send you details.
 
 [01:48:18] Art Bell:  
-All right,
+All right. And that number?
 
 [01:48:18] Moira Timms:  
-And that number it's area code five four one
+The number, it's area code 541.
 
 [01:48:22] Art Bell:  
-Five four one
+541.
 
 [01:48:23] Moira Timms:  
-Three four three
+343.
 
 [01:48:24] Art Bell:  
-Three four three
+343.
 
 [01:48:26] Moira Timms:  
-Five three nine two
+5392.
 
 [01:48:27] Art Bell:  
-Five three nine two. Let me give that again. You tell me if I'm wrong. It's area code 541-343-5392. Is that correct?
+5392. Let me give that again. You tell me if I'm wrong. It's area code 541-343-5392. Is that correct?
 
 [01:48:38] Moira Timms:  
-Yes.
+Yes. Mm-hmm.
 
 [01:48:39] Art Bell:  
 All right, and you're on the way to Egypt, and would not mind taking people of a like mind with you.

@@ -29,19 +29,19 @@ It is indeed morning where you are. I suspect after what two o'clock in the morn
 Yes, we're a little after two a.m. here.
 
 [00:03:38] Art Bell:  
-Mm-hmm. All right. What in the world have you been up to? I know that. I know you're trying to get congressional hearings, I know that you've got in excess of 100 people. I've heard lined up.
+Mm-hmm. All right. What in the world have you been up to? I know that. I know you're trying to get congressional hearings, I know that you've got in excess of 100 people, I've heard, lined up.
 
 [00:03:51] Steven Greer:  
-That's right, we do. I'll have to say that what we completed in April, on April 9th, was a historic gathering of members of Congress and staffers and people from the executive branch and embassies in Washington who came to a closed briefing where they were presented with a really overwhelming amount of evidence related to the subject of UFOs and were able to hear about a dozen firsthand top secret military and intelligence witnesses relate what they directly have been involved in and have seen. And you could sense, really, in the meeting room a certain amount of astonishment from some of the people gathered as they listened to that testimony. And what we did was ask them to seriously consider holding open hearings. And I have to emphasize, we were asking for open hearings in the Congress where all 115 witnesses whom we have identified could be subpoenaed and could testify. And if they are allowed to do so, a definitive case for the existence of extraterrestrial life forms and the reality of UFOs will most certainly be established. Can
+That's right, we do. I'll have to say that what we completed in April, on April 9th, was a historic gathering of members of Congress and staffers and people from the executive branch and embassies in Washington who came to a closed briefing where they were presented with a really overwhelming amount of evidence related to the subject of UFOs and were able to hear about a dozen firsthand top secret military and intelligence witnesses relate what they directly have been involved in and have seen. And you could sense, really, in the meeting room a certain amount of astonishment from some of the people gathered as they listened to that testimony. And what we did was ask them to seriously consider holding open hearings. And I have to emphasize, we were asking for open hearings in the Congress where all 115 witnesses whom we have identified could be subpoenaed and could testify. And if they are allowed to do so, a definitive case for the existence of extraterrestrial life forms and the reality of UFOs will most certainly be established.
 
 [00:05:07] Art Bell:  
-You give me some idea of what they heard?
+Can you give me some idea of what they heard?
 
 [00:05:11] Steven Greer:  
-Well, it's of course what they heard was very hard to summarize, but for example, we had an astronomer there who had worked directly with Carl Sagan for years. Editor had been for years editor of Sky & Telescope and Astronomy magazines. Who got up and stated point blank that we were not alone. That he had had confirmed to him that we have received over 30 signals apparently of extraterrestrial origin at the BETA system at the Harvard Observatory, and that he was personally there when one of these signals came in. We had a man, for example, who was in the Space Command Center in Norfolk, Virginia, when an extraordinary event took place in October of 1981. This is a man with a top-secret SCI clearance. A
+Well, it's- of course, what they heard was very hard to summarize, but for example, we had an astronomer there who had worked directly with Carl Sagan for years, editor- had been for years editor of Sky & Telescope and Astronomy magazines, who got up and stated point blank that we were not alone, that he had had confirmed to him that we have received over 30 signals apparently of extraterrestrial origin at the BETA system at the Harvard Observatory, and that he was personally there when one of these signals came in. We had a man, for example, who was in the Space Command Center in Norfolk, Virginia, when an extraordinary event took place in October of 1981. This is a man with a top-secret SCI clearance.
 
 [00:06:02] Art Bell:  
-Doctor, may I may back you up for one second? I mean, what you said is so incredible. You said that you had a witness who testified that they received a signal of some duration. Can you tell us anything about? I mean, this is important stuff. Can you tell us anything about that signal? The nature of it, how long it was, whether it repeated ever, or what judgment they made about it?
+Uh, Doctor, may I- May I back you up for one second? I mean, what you said is so incredible. You said that you had a witness who testified that they received a signal of some duration. Can you tell us anything about- I mean, this is important stuff. Can you tell us anything about that signal? The nature of it, how long it was, whether it repeated ever, or what judgment they made about it?
 
 [00:06:26] Steven Greer:  
 Well, the judgment that that was made, but which they have not released or discussed publicly, is that it was not a Earth-based signal. It was not one from one of our birds, one of our satellites. It was not a naturally occurring signal from radiation in space, and that it was apparently a deliberate artificial signal which was received, and all the computer systems locked onto this.
@@ -209,40 +209,94 @@ Well, I would say that you can't judge from those clips whether, assuming that t
 These people, Doctor, I presume, or I've always heard that these people either as a condition of employment or following an incident of the sort you talked about.
 
 [00:33:17] Steven Greer:  
-Yes, these people, many of them, recounted to the people there who were gathered at this briefing that they did were required and that they were intimidated into silence. But that they felt that the time had come to join together. And what I'm saying to folks is that we are putting these people together in a coalition so that they're locking arms together and saying we're going to stand together on this and we will not be intimidated and we will come forward with this information. And all we're asking our elected leaders to do is to give us a little bit of an umbrella where these heroic people can do this. And you know, astronaut Ed Mitchell, who was at this meeting with us and co-hosted it with me, we went through this in a lot of detail with these members of Congress and also at the Joint Chiefs of Staff, where I had a meeting where we said, look, these people deserve an opportunity for this information to come out. The Cold War is over. Who the hell are we holding this stuff back for? It's time for this information to come out. I
+Yes, these people, many of them, recounted to the people there who were gathered at this briefing that they did- were required and that they were intimidated into silence, but that they felt that the time had come to join together. And what I'm saying to folks is that we are putting these people together in a coalition so that they're locking arms together and saying we're going to stand together on this and we will not be intimidated and we will come forward with this information. And all we're asking our elected leaders to do is to give us a little bit of an umbrella where these heroic people can do this. And you know, astronaut Ed Mitchell, who was at this meeting with us and
+
+[00:33:58] Art Bell:  
+Right.
+
+[00:33:58] Steven Greer:  
+Co-hosted it with me, we went through this in a lot of detail with these members of Congress and also at the Joint Chiefs of Staff, where I had a meeting where we said, look, these people deserve an opportunity for this information to come out. The Cold War is over. Who the hell are we holding this stuff back for? It's time for this information to come out.
 
 [00:34:20] Art Bell:  
-I should say it is. I can't imagine being a U.S. representative sitting there listening to the kind of things you've told me about already tonight, without demanding an investigation, I understand that there might be fear involved. If I were a senator, particularly one on a committee where I ought to know about national security stuff, and I listen to this, it might scare the hell out of me. So the conclusion has to be that you're talking about some kind of group, cabal, whatever that is privy to all of this information, managing this technology and keeping it secret from this great industrial complex and and and and and government. I'm
+I should say it is. I can't imagine being a U.S. representative sitting there listening to the kind of things you've told me about already tonight, without demanding an investigation. I understand that there might be fear involved.
+
+[00:34:40] Steven Greer:  
+Yeah.
+
+[00:34:40] Art Bell:  
+If I were a senator, particularly one on a committee where I ought to know about national security stuff, and I listen to this, it might scare the hell out of me. So
+
+[00:34:50] Steven Greer:  
+Right.
+
+[00:34:50] Art Bell:  
+The conclusion has to be that you're talking about some kind of group, cabal, whatever that is privy to all of this information, managing this technology and keeping it secret from this great industrial complex and government.
 
 [00:35:12] Steven Greer:  
-Telling you that it has more power than the representative of the United States.
+I'm telling you that it has more power than the representative government of the United States.
 
 [00:35:17] Art Bell:  
 What do you know about this group? Who are they?
 
 [00:35:20] Steven Greer:  
-Well, I know more than I probably need to know, but it's enough. All I can say is that we have the architecture of this entity fairly well fleshed out. We know that there are representative elements for this group within the national security apparatus, including the various military divisions and intelligence divisions, and NRO and NSA and
+Well, I know more than I probably need to know, but it's enough. All I can say is that we have the architecture of this entity fairly well fleshed out. We know that there are representative elements for this group within the national security apparatus, including the various military divisions and intelligence divisions, and NRO and NSA and FBI.
+
+[00:35:46] Art Bell:  
+In-
+
+[00:35:46] Steven Greer:  
+However, it is-
 
 [00:35:47] Art Bell:  
-FBI. However, in any case, Doctor, at elected levels,
+In any case, Doctor, at elected levels?
 
 [00:35:50] Steven Greer:  
-As I have mentioned, there are folks that we've been able to identify who do know about the subject. We don't know, however, how much of the truth about the subject they have been told. In other words, someone might be told, you know, disinformation about the subject, but have it confirmed to them that there are things that look like
+As I have mentioned, there are folks that we've been able to identify who do know about the subject. We don't know, however, how much of the truth about the subject they have been told. In other words, someone might be told, you know, disinformation about the subject, but have it confirmed to them that there are things that look like UFOs that we have.
 
-[00:36:13] Art Bell:  
-UFOs that we have. What about the president of the United States, Clinton?
+[00:36:12] Art Bell:  
+What about the president of the United States, Bill Clinton?
 
-[00:36:14] Steven Greer:  
-I know that what I would say to you know, and what Larry King, when he asked me this question a couple years ago, I said, you know, you really ought to ask the president that. But what I would say is that we know that there are folks who work with him that we have met with that have been fully briefed, because I've met with them face to face and briefed them, and other people on my team have. And I'm not talking low-level munchkins. I'm talking. I mean, I have personally sat for nearly three hours with a sitting director of Central Intelligence. I'm the only person probably ever been on your show who can say that. I'm not bragging. I'm just saying this is true. So we know that there are people in high levels who know about the subject. The question is, how much through channels and official channels have they been told that's been true or untrue or deceptive? And one of my big concerns is that there is probably much more deceptive information and hoax information that is provided to these people than actual data and truthful information. And I think that is one of the real concerns I have as someone who values an open and free society and a democracy. Is that I think that things have evolved way beyond even what Eisenhower feared when he said in so many words, beware the military-industrial complex, and things have broken down in very serious ways. So much so that, for example, the NRO, the National Reconnaissance Office, frequently behaves as if it has seceded from the United States. Is non-responsive to Senate Intelligence Committee oversight, et cetera, and so on. These are big problems that need to get fixed. But the big subterranean problem has to do with the extraterrestrial issue, advanced technologies derived therefrom, and how they are being applied in deceptive programs. For example, one of the witnesses who was there who broke away at the morning break, the first morning that we were together as a gathering of witnesses before we actually had the briefing for Congress, he left to make a phone call to one of his contacts in one of these very deep cover operations. He subsequently disappeared and he never came back. This man disappeared out of the meeting. We got a note from him after midnight, after we had completed this briefing, closed briefing for members of Congress and other VIPs, where he said basically he was being asked to temporize what he was going to say, giving people some time to reorganize and reclassify things. And I was told that things are in free fall right now. That what has happened through these things that we're doing has been to really turn up the heat and sort of stir up a hornet's nest on one level, but on another level is causing some reorganization and reclassification to go on. Now, where that's going to end up is anyone's guess. But I can tell you that this man was four plus legit. He was an intelligence officer. He had detailed information of these alien reproduction vehicles and how they were going to be used and have been used in deceptive psychological warfare type scenarios, up to and including using them to hoax an extraterrestrial event, which would actually be a human event. Now, I'm telling you, this stuff gets much more bizarre than the actual extraterrestrial UFO
+[00:36:16] Steven Greer:  
+I know that- What I would say to- you know, and what Larry King, when he asked me this question a couple years ago, I said, you know, you really ought to ask the president that. But what I would say is that we know that there are folks who work with him that we have met with that have been fully briefed, because I've met with them face to face and briefed them, and other people on my team have. And I'm not talking low-level munchkins. I'm talking- I mean, I have personally sat for nearly three hours with a sitting director of Central Intelligence. I'm the only person probably ever been on your show who can say that. I'm not bragging. I'm just saying this is true. So we know that there are people in high levels who know about the subject. The question is, how much through channels and official channels have they been told that's been true or untrue or deceptive? And one of my big concerns is that there is probably much more deceptive information and hoax information that is provided to these people than actual data and truthful information. And I think that is one of the real concerns I have as someone who values an open and free society and a democracy, is that I think that things have evolved way beyond even what Eisenhower feared when he said in so many words, "Beware the military-industrial complex."
+
+[00:37:32] Art Bell:  
+Mm-hmm.
+
+[00:37:33] Steven Greer:  
+And things have broken down in very serious ways. So much so that, for example, the NRO, the National Reconnaissance Office, frequently behaves as if it has seceded from the United States. Is non-responsive to Senate Intelligence Committee oversight, et cetera, and so on. These are big problems that need to get fixed. But the big subterranean problem has to do with the extraterrestrial issue, advanced technologies derived therefrom, and how they are being applied in deceptive programs. For example, one of the witnesses who was there who broke away at the morning break, the first morning that we were together as a gathering of witnesses before we actually had the briefing for Congress, he left to make a phone call to one of his contacts in one of these very deep cover operations. He subsequently disappeared and he never came back.
+
+[00:38:29] Art Bell:  
+Disappeared.
+
+[00:38:29] Steven Greer:  
+This man disappeared out of the meeting. We got a note from him after midnight, after we had completed this briefing, closed briefing for members of Congress and other VIPs, where he said basically he was being asked to temporize what he was going to say, giving people some time to reorganize and reclassify things. And I was told that things are in free fall right now. That what has happened through these things that we're doing has been to really turn up the heat and sort of stir up a hornet's nest on one level, but on another level is causing some reorganization and reclassification to go on. Now, where that's going to end up is anyone's guess. But I can tell you that this man was four plus legit. He was an intelligence officer. He had detailed information of these alien reproduction vehicles and how they were going to be used and have been used in deceptive psychological warfare type scenarios, up to and including using them to hoax an extraterrestrial event, which would actually be a human event. Now, I'm telling you, this stuff gets much more bizarre than the actual extraterrestrial UFO phenomenon.
 
 [00:39:43] Art Bell:  
-Phenomenon. With respect to what you just said, to what end? To what end? That
+With respect to what you just said, to what end?
 
-[00:39:48] Steven Greer:  
-The nastiest part of it. The best we can tell is that these deceptive activities would take place, a la Independence Day and what have you, that fell in the popular press, in order to convince people of a hostile alien presence, even though there's no evidence there is one, which would then redound to the benefit of the military-industrial sector. Absolutely. Because what would happen then is that there would be much rending of cloth and screaming, saying, "My God, we need to spend trillions of dollars, budget building, a weapons system." And if you look at the releases from the Air Force, they're all talking about the fact that it's going space force, and so there's this effort to militarize space. And if you think the Cold War was expensive, imagine an interplanetary tension situation where we're trying to build and maintain a space force. It'll be ten times as expensive. All
+[00:39:46] Steven Greer:  
+To what end? That- the nastiest part of it. The best we can tell is that these deceptive activities would take place, a la Independence Day and what have you that's out in the popular press, in order to convince people of a hostile alien presence, even though there's no evidence there is one, which would then redound to the benefit of the military-industrial sector.
+
+[00:40:14] Art Bell:  
+Absolutely.
+
+[00:40:14] Steven Greer:  
+Because what would happen then is that there would be much rending of cloth and screaming, saying, "My God, we need to spend trillions of dollars, budget building, a weapons system." And if you look at the releases from the Air Force, they're all talking about the fact that it's going space force, and so there's this effort to militarize space. And if you think the Cold War was expensive, imagine an interplanetary tension situation where we're trying to build and maintain a space force.
+
+[00:40:43] Art Bell:  
+All right.
+
+[00:40:43] Steven Greer:  
+It'll be ten times as expensive as the Cold War.
 
 [00:40:44] Art Bell:  
-Right, doctor. Relax, we're at the top of the hour. Welcome back. This is incredible stuff, folks. You're listening to Doctor Steven Greer, who is head of CSETI. Absolutely incredible. I'm Art Bell, and this, of course, is CBC.
+All right, doctor. Relax, we're at the top of the hour.
+
+[00:40:47] Steven Greer:  
+Great.
+
+[00:40:47] Art Bell:  
+We'll come back. This is incredible stuff, folks. You're listening to Doctor Steven Greer, who is head of CSETI. Absolutely incredible. I'm Art Bell, and this, of course, is CBC.
 
 [00:41:12] Unknown Speaker 1 (recording):  
 KSTP.
@@ -391,13 +445,13 @@ AM 1500, KSTP.
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [01:01:58] Art Bell:  
-All right, back now to Doctor Steven Greer. And a lot of people out there, I can tell you, Doctor, are totally blown away. You should see the faxes jamming my machine right now. You are definitely affecting them by what you're saying. Listen, everybody, I have got a link now on my website to Doctor Greer's CSETI website, and I believe Doctor, people are telling me by fax that you've got some kind of form up there that they can use to contact their representatives. Well, it's a
+All right, back now to Doctor Steven Greer. And a lot of people out there, I can tell you, Doctor, are totally blown away. You should see the faxes jamming my machine right now. You are definitely affecting them by what you're saying. Listen, everybody, I have got a link now on my website to Doctor Greer's CSETI website, and I believe Doctor, people are telling me by fax that you've got some kind of form up there that they can use to contact their representatives?
 
-[01:02:30] Steven Greer:  
-Suggested letter, although we tell people they usually work best if they personalize it some. But it's a suggested letter that they use, and that information is on the website. There's also information on the website about a advanced researchers training that we're doing from June 12th through the 17th in the high desert of Crestone, Colorado, and there's a limited number of spaces available for that. But if people want to do that, I will be there along with our senior staff, and should be an interesting excursion in the desert, where we'll be going through protocols related to trying to establish communication with these UFOs. And it's intended for people interested in doing serious field research in the area. So that information is also
+[01:02:29] Steven Greer:  
+Well, it's a suggested letter, although we tell people they usually work best if they personalize it some. But it's a suggested letter that they use, and that information is on the website. There's also information on the website about a advanced researchers training that we're doing from June 12th through the 17th in the high desert of Crestone, Colorado, and there's a limited number of spaces available for that. But if people want to do that, I will be there along with our senior staff, and should be an interesting excursion in the desert, where we'll be going through protocols related to trying to establish communication with these UFOs. And it's intended for people interested in doing serious field research in the area. So that information is also on our website. And, um-
 
 [01:03:18] Art Bell:  
-On our website. And all right, I want to urge people. Then I've got millions of people who have my website marked, you know, as a favorite or whatever, and they're used to going to it on a daily basis. So folks, go down to the scheduled guests area and simply click on where it says Steven Greer CSETI, and you'll go directly over to his website. My website is www.artbell.com. That's www.artbell.com, and that will get. w. `artbell.com` and that will get you directly to the CSETI website and I think you ought to do it now. What about for all of those people out there who don't have computers?
+All right, I want to urge people then- I've got millions of people who have my website marked, you know, as a favorite or whatever, and they're used to going to it on a daily basis. So folks, go down to the scheduled guests area and simply click on where it says Steven Greer CSETI, and you'll go directly over to his website. My website is `www.artbell.com`. That's `www.artbell.com`, and that will get you directly to the CSETI website, and I think you ought to do it. Now, what about for all of those people out there who don't have computers?
 
 [01:03:55] Steven Greer:  
 Well, I would say that they should write us at PO Box one five four zero one Asheville North Carolina two eight eight one three.

@@ -193,16 +193,16 @@ Oh, sure, they call-
 Yeah, they're not there. They're not there to deliver the facts. They're there to debunk. So if you come up with a good explanation for whatever debunking method they've chosen, then they're simply going to choose another.
 
 [00:08:44] Art Bell:  
-And then one other thing, Chuck. There is there's new information that you didn't hear because you didn't hear the first part of the program. But Whitley earlier in the week contacted the British- What, what is it, Whitley?
+And then one other thing, Chuck. There's new information that you didn't hear because you didn't hear the first part of the program. But Whitley earlier in the week contacted the British- What, what is it, Whitley?
 
 [00:08:56] Whitley Strieber:  
 The Royal Astronomical Observatory in Greenwich.
 
 [00:08:58] Art Bell:  
-And early in the week, you'll be interested to know, Chuck. They admitted to Whitley on the phone. Yes, the there is an object there.
+And early in the week, you'll be interested to know, Chuck, they admitted to Whitley on the phone, yes, there is an object there.
 
 [00:09:06] Whitley Strieber:  
-Quite cheerfully. "Oh, yes, we're aware of that, and we're looking into it," was the phrase.
+Yeah, quite cheerfully. "Oh, yes, we're aware of that, and we're looking into it," was the phrase.
 
 [00:09:11] Chuck Shramek:  
 Uh-huh.
@@ -439,40 +439,70 @@ Well, you know, we're being very hard on them, but with what goes on in the astr
 Well, it is now, but I lost the career I had, and all the friends, and all the social contacts.
 
 [00:25:55] Art Bell:  
-Well, there you
+Well, there you are.
 
 [00:25:55] Whitley Strieber:  
-Are. Everything I lost, I ended up. I mean, even economically, we suffered terribly from this.
+Everything I lost, I ended up- I mean, even economically, we suffered terribly
 
 [00:26:01] Art Bell:  
-Sure. Sure. But now, but now you're in a position where you can speak out without
+Sure.
+
+[00:26:01] Whitley Strieber:  
+From this.
+
+[00:26:01] Art Bell:  
+Sure.
+
+[00:26:02] Whitley Strieber:  
+So, yeah, I lost a lot.
+
+[00:26:02] Art Bell:  
+But now, but now you're in a position where you can speak out without
 
 [00:26:06] Whitley Strieber:  
-Absolutely
+Absolutely.
 
 [00:26:06] Art Bell:  
-Great fear. Now, Professor Brown, same deal. He's tenured. They might try to get him, but he's tenured. You know, he's fairly safe. And then there's Art Bell. I'm too crazy to care. I'm getting to the point where I just don't care, so I can do this kind of thing, and maybe to a lesser degree Prudence because of her situation.
+Great fear. Now,
+
+[00:26:07] Whitley Strieber:  
+Yeah. I-
+
+[00:26:08] Art Bell:  
+Professor Brown, same deal. He's tenured. They might try to get him, but he's tenured. You know, he's fairly
+
+[00:26:14] Whitley Strieber:  
+Yeah.
+
+[00:26:14] Art Bell:  
+Safe. And then there's Art Bell. I'm too crazy to care. I'm getting to the point where I just don't care, so I can do this kind of thing, and maybe to a lesser degree Prudence because of her situation.
 
 [00:26:27] Whitley Strieber:  
-No, but she's more fragile, and I think that that's a that's a whole different
+No,
 
-[00:26:31] Art Bell:  
-Situation. Yeah, I do too. But but the three of us we can speak out without great fear. Now, if you're inside, if you're an astronomer, and you speak out, you're risking everything.
+[00:26:27] Art Bell:  
+But-
+
+[00:26:27] Whitley Strieber:  
+She's more fragile, and I think that that's a whole different situation.
+
+[00:26:32] Art Bell:  
+Yeah, I do too. But the three of us, we can speak out without great fear. Now, if you're inside, if you're an astronomer, and you speak out, you're risking everything.
 
 [00:26:42] Whitley Strieber:  
-You're risking your career, and a man who has been trained in astronomy, what is he going to do with his life if he can't do astronomy? The answer is he's going to flip hamburgers. I mean, it's really it's a tough call because those guys have a long way to fall if they're pushed out of the nest. Really do they? Really do
+You're risking your career, and a man who has been trained in astronomy, what is he going to do with his life if he can't do astronomy? The answer is he's going to flip hamburgers. I mean, it's really it's a tough call because those guys have a long way to fall if they're pushed out of the nest. Really do. They really do.
 
-[00:27:04] Art Bell:  
+[00:27:05] Art Bell:  
 So they're careful.
 
 [00:27:06] Whitley Strieber:  
-And they have
+And they have to.
 
 [00:27:07] Art Bell:  
-To. And I don't blame them. No,
+And I don't blame them.
 
 [00:27:08] Whitley Strieber:  
-I don't either.
+No, I don't either.
 
 [00:27:08] Art Bell:  
 Wildcard line, you're on the air with Whitley Strieber and Art Bell. Hi.

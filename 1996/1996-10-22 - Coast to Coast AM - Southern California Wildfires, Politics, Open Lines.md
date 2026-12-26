@@ -169,13 +169,13 @@ Well, I also have Major Dames on who said that it was a mechanical problem, but 
 Well, so which way do you lean?
 
 [00:18:07] Art Bell:  
-Goodbye, sir. I'm afraid that for you or for anybody else, I don't lean in any direction at all. I also saw the NBC picture of what was purported to be a missile, and there were 150, 200 people who thought they saw a missile. Now they say that could have been a fuel trail that that first went down and then burned from the bottom up toward the airplane and made it look like a trail of a missile. Mechanical problems, a bomb, a missile-I don't know. Any of the above are possible, and I don't think I'd care to venture a guess because that's all it would be. This
+Goodbye, sir. I'm afraid that for you or for anybody else, I don't lean in any direction at all. I also saw the NBC picture of what was purported to be a missile, and there were 150, 200 people who thought they saw a missile. Now they say that could have been a fuel trail that that first went down and then burned from the bottom up toward the airplane and made it look like a trail of a missile. Mechanical problems, a bomb, a missile-I don't know. Any of the above are possible, and I don't think I'd care to venture a guess because that's all it would be.
 
 [00:19:24] Art Bell:  
-Good morning, everybody. Welcome back to the the best talk radio in the night time. No brag, just fact. We're the best, and it's because all of all of you. And I want you to know, I appreciate
+Good morning, everybody. Welcome back to the the best talk radio in the night time. No brag, just fact. We're the best, and it's because all of- of all of you. And I want you to know, I appreciate it.
 
-[00:19:44] Art Bell:  
-Here's another bumper sticker for you, Art. The American electorate is saying, "Of all the low-down, dirty, rotten, sleazy deals, I like yours best." Remember the bumper sticker last week? Why vote for the lesser of the evils? Vote for Satan. West of the Rockies, you're on the air. Hello.
+[00:19:57] Art Bell:  
+Here's another bumper sticker for you. Art, the American electorate is saying, "Of all the low-down, dirty, rotten, sleazy deals, I like yours best." Remember the bumper sticker last week? Why vote for the lesser of the evils? Vote for Satan. West of the Rockies, you're on the air. Hello.
 
 [00:20:21] Caller 2:  
 Hey, Art. Let me just turn my radio down.
@@ -2138,20 +2138,20 @@ Yeah, but if you punch in none of the, punch in nothing for president there.
 [01:31:45] Art Bell:  
 Mm-hmm. That's what I'm going- That's what-
 
-[01:31:47] Caller 31:  
+[01:31:46] Caller 31:  
 And just leave it blank. That gives them a chance to
 
 [01:31:48] Art Bell:  
 No.
 
-[01:31:49] Caller 31:  
+[01:31:48] Caller 31:  
 do voting fraud and punch in
 
 [01:31:49] Art Bell:  
 No, sir. I- It's not-
 
 [01:31:50] Caller 31:  
-Somebody you don't want on your ballot.
+somebody you don't want on your ballot.
 
 [01:31:52] Art Bell:  
 No, sir. No, sir. It's not blank. We have, in this case, three positions or more, but one of them is “none of the above,” and it is checked just like you would check for a president.
@@ -2802,19 +2802,19 @@ What this Pahrump place is all about, but yeah, I've been really, really enjoyin
 Not really. No, actually, the truth is I can talk about anything I want.
 
 [02:03:00] Caller 41:  
-Well, I I can. You do. And
+Well, I'm- I can- You do. And you-
 
 [02:03:03] Art Bell:  
-I do.
+And I do.
 
 [02:03:03] Caller 41:  
-And you certainly do. I'm amazed, and especially listening to some of the you know the, I mean the the variety of things that you've played the the back backwards talking that that was just
+And you certainly do. I'm amazed, and especially listening to some of the, you know, the- I mean, the variety of things that you've played, the backwards talking. That was just amazing.
 
 [02:03:17] Art Bell:  
-Well sir man does not live by politics alone at least I don't and talk radio across America right now is almost you know unless you're doctor so and so helping people out with their emotional problems otherwise talk radio is all politics all the time it's either going to have to change or as the leading format in America it's going to die out
+Well, sir, man does not live by politics alone. At least I don't. And talk radio across America right now is almost, you know, unless you're Doctor So-and-so helping people out with their emotional problems- otherwise, talk radio is all politics all the time. It's either going to have to change or, as the leading format in America, it's going to die out.
 
 [02:03:38] Caller 41:  
-Well I you know I think you've made a really good point there as well and I've been hoping that you know I've been kind of apathetic about it because it's like you know this it's like she just got through saying it what what do we have to choose from I mean what do we have to choose from? There's, I mean,
+Well, I, you know, I think you've made a really good point there as well. And I've been hoping that- you know, I've been kind of apathetic about it because it's like, you know, this- it's like she just got through saying it. What do we have to choose from? I mean, what do we have to choose from? There's- I mean-
 
 [02:04:03] Art Bell:  
 It is not a good choice this year, sir.

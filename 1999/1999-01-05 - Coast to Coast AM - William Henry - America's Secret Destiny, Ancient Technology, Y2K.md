@@ -2016,22 +2016,22 @@ And it's not antimony, element number 51, which is what the fallen angels were a
 William, where are your books available?
 
 [02:22:14] William Henry:  
-You can get my books through my publisher at 888-690-1277
+You can get my books through my publisher at 888-690-1277.
 
 [02:22:22] Art Bell:  
-Eight eight eight
+Wait a minute. 888.
 
 [02:22:23] William Henry:  
-Six nine zero
+690.
 
 [02:22:24] Art Bell:  
-Six nine zero
+690.
 
 [02:22:25] William Henry:  
-One two seven seven
+1277.
 
 [02:22:26] Art Bell:  
-One two seven seven.
+1277.
 
 [02:22:27] William Henry:  
 Or and I've just been informed that they can go to `williamhenry.net` through my IP address at the moment, and that's 209.150.147.250.
