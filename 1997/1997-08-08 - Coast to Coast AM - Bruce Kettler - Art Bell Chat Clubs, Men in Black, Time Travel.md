@@ -2408,7 +2408,13 @@ But they don't want settling down and be getting into the family thing.
 Makes sense to me, sure.
 
 [01:56:58] Caller 19:  
-So what happened is when I had children, I started looking at the big picture, and I said to myself, you know, I have children, You know, I have responsibility. I have, you know, my kids. You know, when I'm in, you know, I'm in my 60s. They're in their 20s. They're going to be going through things that you know I tried to stop from doing all on the cost for money.
+So what happened is when I had children, I started looking at the big picture, and I said to myself, you know, I have children, You know, I have responsibility. I have, you know, my kids. You know, when I'm in, you know, I'm in my 60s. They're in their 20s. They're going to be going through things that you know I tried to stop from doing-
+
+[01:57:20] Art Bell:  
+Yes.
+
+[01:57:20] Caller 19:  
+All on the cost for money.
 
 [01:57:22] Art Bell:  
 Well, when you tried to quit or leave the Men in Black, is it like I mean in the mafia you generally don't quit. You're terminated permanently.
@@ -2420,7 +2426,7 @@ Yeah, and you know you think you're smarter and you can keep one step ahead.
 Yeah,
 
 [01:57:39] Caller 19:  
-But you know sometimes people think they're so smart and you know I fell into the same hole where I said hey, you know I think I can pull these guys, and basically
+But you know sometimes people think they're so smart and you know I fell into the same hole where I said, "Hey, you know, I think I can fool these guys," and basically, uh-
 
 [01:57:50] Art Bell:  
 Don't you find yourself constantly looking over your shoulder?

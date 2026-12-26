@@ -603,7 +603,13 @@ Oh my!
 Within hours, and further, it stated that it only took two pictures, neither of which was usable.
 
 [00:36:35] Art Bell:  
-Yeah, right. Incredible.
+Yeah, right.
+
+[00:36:37] Richard C. Hoagland:  
+I-
+
+[00:36:37] Art Bell:  
+Incredible.
 
 [00:36:38] Richard C. Hoagland:  
 I hate to say, Art, but I think the fix is in.
@@ -612,16 +618,28 @@ I hate to say, Art, but I think the fix is in.
 The international fix,
 
 [00:36:42] Richard C. Hoagland:  
-Exactly. We have one world,
+Exactly.
+
+[00:36:43] Art Bell:  
+Mm.
+
+[00:36:44] Richard C. Hoagland:  
+We have one world.
 
 [00:36:45] Art Bell:  
-One world, one space agency. Yeah,
+One world, one space agency, eh?
+
+[00:36:47] Richard C. Hoagland:  
+Yeah.
+
+[00:36:47] Art Bell:  
+Mm.
 
 [00:36:48] Richard C. Hoagland:  
 And the last vestige of competition vanished when the Soviet Union collapsed in all its glory. You know, a couple of years ago.
 
 [00:36:55] Art Bell:  
-All right,
+All right. That's true.
 
 [00:36:56] Richard C. Hoagland:  
 The fact that the Russians have now delayed again going on the wake of Mars Observer disappearing. You know, if it weren't for the fact that we've now got them by the
@@ -630,10 +648,16 @@ The fact that the Russians have now delayed again going on the wake of Mars Obse
 Uh-huh.
 
 [00:37:06] Richard C. Hoagland:  
-Well, this is family radio, so I can't tell you who got them by.
+Well, this is family radio, so I can't tell you-
+
+[00:37:07] Art Bell:  
+So, so-
+
+[00:37:08] Richard C. Hoagland:  
+Who got them by.
 
 [00:37:08] Art Bell:  
-So Richard, we are now the gatekeepers.
+So, Richard, we are now the gatekeepers.
 
 [00:37:10] Richard C. Hoagland:  
 We are the gatekeepers, and fortunately, the Constitution still prevails. And fortunately, we've got the data, and fortunately, the American people can take back their space program. But they've got to get mad enough to decide this nonsense is high time it ended.

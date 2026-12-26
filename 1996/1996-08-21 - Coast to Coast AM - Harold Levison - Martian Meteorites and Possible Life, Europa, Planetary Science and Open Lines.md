@@ -1810,13 +1810,19 @@ The first Star Trek.
 The real Star Trek. The real Star Trek. That's right. Yes.
 
 [02:27:29] Harold Levison:  
-And you know that whole idea that you enter a solar system and you're going to find a planet with life is sort of my mindset when I got into astronomy. That you know, it really influenced my thinking a lot. And also the work of Carl Sagan and Frank Drake sort of suggested that that may be the case that there may be a lot of life. But it turns out there's been some recent work that has suggested that life, at least the complex civilization, may not be as common as we think. For example, there's work that recently been done on Mars, which shows that its obliquity-that's the tilt of its axis with respect to the orbital plane, right? The Earth right now is at 23 degrees, and Mars is very close to that. But according to recent models, the that tilt of Mars's orbit turns out to be chaotic, just like the chaos in the or in the atmosphere, and swings wildly all over the place.
+And you know that whole idea that you enter a solar system and you're going to find a planet with life is sort of my mindset when I got into astronomy. That you know, it really influenced my thinking a lot. And also the work of Carl Sagan and Frank Drake sort of suggested that that may be the case that there may be a lot of life. But it turns out there's been some recent work that has suggested that life, at least the complex civilization, may not be as common as we think. For example, there's work that recently been done on Mars, which shows that its obliquity-that's the tilt of its axis-
 
-[02:28:32] Art Bell:  
-Okay,
+[02:28:11] Art Bell:  
+Mm-hmm.
+
+[02:28:11] Harold Levison:  
+With respect to the orbital plane, right? The Earth right now is at 23 degrees, and Mars is very close to that. But according to recent models, the that tilt of Mars's orbit turns out to be chaotic, just like the chaos in the or in the atmosphere, and swings wildly all over the place.
+
+[02:28:31] Art Bell:  
+Mm-hmm.
 
 [02:28:32] Harold Levison:  
-My friends who do atmospheric modeling of the Earth tell me that if that were to happen to the Earth, that we'd be in a perpetual ice age,
+Okay. My friends who do atmospheric modeling of the Earth tell me that if that were to happen to the Earth, that we'd be in a perpetual ice age,
 
 [02:28:44] Art Bell:  
 And we would not have human beings wouldn't be trotting about right now.

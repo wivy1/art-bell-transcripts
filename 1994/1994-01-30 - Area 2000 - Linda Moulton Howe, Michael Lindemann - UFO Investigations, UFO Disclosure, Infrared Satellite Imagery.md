@@ -192,16 +192,16 @@ Can you tell us what's been documented?
 Out There, when Bloom in New York did the book, talking about the department, the Army intelligence people in the Pentagon who were trying to use remote viewing to access Soviet submarines. That is now a story that has been reported, and apparently there was for a period of time our government was trying to access things under the sea using remote viewing, and in some cases were quite accurate.
 
 [00:16:19] Art Bell:  
-Okay, when you say access, what was somebody able to do? That the remote viewer sat there. They gave him the coordinates.
-
-[00:16:25] Linda Moulton Howe:  
-Yes,
-
-[00:16:25] Art Bell:  
-He found the submarine. Did he? Was he in the submarine? Did he see what's going on? Did he get signals or
+Okay, when you say access, what was somebody able to do? That the remote viewer sat there. They gave him the coordinates. Yes, he found the submarine. Did he s- was he in the submarine? Did he see what's going on? Did he get signals, or-
 
 [00:16:31] Linda Moulton Howe:  
-The pages that I've seen from remote viewer notebooks? They're drawing sketches the whole time that they're getting these impulses in their brain.
+The pages that I've seen from remote viewer notebooks-
+
+[00:16:35] Art Bell:  
+Mm-hmm.
+
+[00:16:36] Linda Moulton Howe:  
+They're drawing sketches the whole time that they're getting these impulses in their brain.
 
 [00:16:40] Art Bell:  
 Wow!

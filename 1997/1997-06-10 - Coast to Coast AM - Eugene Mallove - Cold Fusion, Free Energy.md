@@ -1841,25 +1841,43 @@ And what you may have there is it's changing because of some reaction that we do
 Right. Right. Having said all that, at the end of the day, if they found something that is practical and can be used and can replace this fossil fuel we're burning now, and we don't investigate it. We're out of our minds. Absolutely. Moreover, if they can prove that high-level nuclear waste can be the literally eaten alive, and we don't pursue it, we're out of our minds.
 
 [02:49:26] Caller 18 (Dan):  
-One thing I'd like to know from the guest, though, sorry I didn't get on while he was still there, was what are they finding that it's turning into? Because when radiation, when a nuclear product decays, yes, it turns into something.
+One thing I'd like to know from the guest, though, sorry I didn't get on while he was still there, was what are they finding that it's turning into? Because when radiation- when a nuclear-
+
+[02:49:38] Art Bell:  
+Well, he-
+
+[02:49:38] Caller 18 (Dan):  
+Product decays-
+
+[02:49:39] Art Bell:  
+Yes.
+
+[02:49:39] Caller 18 (Dan):  
+It turns into something.
 
 [02:49:40] Art Bell:  
 Uh-huh. He talked about helium three and four.
 
 [02:49:44] Caller 18 (Dan):  
-Well, that was in the fusion process. That would be generated from the hydrogen.
+Well, that was in the fusion process.
+
+[02:49:46] Art Bell:  
+Ah, that-
+
+[02:49:46] Caller 18 (Dan):  
+That would be generated from the hydrogen.
 
 [02:49:48] Art Bell:  
 Cold fusion, yeah.
 
 [02:49:49] Caller 18 (Dan):  
-But I was wondering what the uranium and thorium that he was talking about being the radiation decrease.
+But I was wondering what the uranium and thorium that he was talking about being the radiation decrease?
 
 [02:49:55] Art Bell:  
-Yes,
+Yes.
 
 [02:49:56] Caller 18 (Dan):  
-I was wondering what that was decaying into. Whether it's
+I was wondering what that was decaying into, whether it's turning into-
 
 [02:49:58] Art Bell:  
 Would have been a good question. I'm sorry we didn't ask that.

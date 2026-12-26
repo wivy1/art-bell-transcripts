@@ -1889,10 +1889,10 @@ All right, all right. Well, I sure wish you luck. Any idea when that might occur
 It's an ongoing project. We're taking our time and enjoying it. It's a break from other things that we do.
 
 [03:02:56] Art Bell:  
-Sure,
+Sure, I-
 
 [03:02:57] Edward A. Dames:  
-We're working a few aircraft accidents now and other things, and this is a more pleasant thing. We know where the we know down to within oh twenty-mile radius where the aircraft is now. It's just a matter of time, and then we'll get on the plane, go out, tag it, and
+We're working a few aircraft accidents now and other things, and this is a more pleasant thing. We know where the- we know down to within, oh, twenty- twenty- twenty-mile radius where the aircraft is now. It's just a matter of time, and then we'll get on the plane, go out, tag it, and
 
 [03:03:17] Art Bell:  
 That'd rock the world, okay.

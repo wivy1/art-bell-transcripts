@@ -422,16 +422,28 @@ No, it isn't. Joan Rivers always used to say, "It's always the guy in bib overal
 No, that's right.
 
 [00:52:12] Budd Hopkins:  
-Case. That's right. This is right in New York City. Now, she happens to live in a big apartment complex right down on the East River near the Brooklyn Bridge. She had then further recollections, which were vague, after feeling this absolute paralysis all the way through her body. She remembered sitting on a table. She remembered some small hands going up and down her back and rapping on her back. They often do something. It's as if they're kind of checking the vertebra or something. The nervous system. We don't know what it is exactly, but this is often reported. She had some other recollections, but at any rate, that was that. And we did a hypnotic session, and she remembered that she had been floated out her window, the 12-story window of the apartment. She was terrified that she was going to fall. She was lifted up in a blue-white beam of light and taken up into the craft, and these various things happened there. And then she was returned. She remembered feeling as if she was being dropped on the bed from a foot or so above it, and this is really one of the touching aspects of it. This is really somewhat peripheral, but she was immediately terrified for her children, two little boys, because knowing that this had happened to her, what was going to happen to them? She rushed into their bedroom and she couldn't rouse either one of them, and she couldn't. She had no sign that they were actually breathing, and she was absolutely terrified that her family was dead. The same thing had happened, incidentally, to her husband; that she couldn't rouse him either. She went in the bathroom, grabbed a pocket mirror. She held the mirror up to her little boys' face, hoping that she would see signs of breath moisture on the mirror. But she said she was crying so much she couldn't see it herself first, and then finally, she did see some moisture. And suddenly, both boys woke up simultaneously, as if the state of suspended animation was over.
+Case. That's right. This is right in New York City. Now, she happens to live in a big apartment complex right down on the East River near the Brooklyn Bridge. She had then further recollections, which were vague, after feeling this absolute paralysis all the way through her body. She remembered sitting on a table. She remembered some small hands going up and down her back and rapping on her back. They often do something. It's as if they're kind of checking the vertebra or something. The nervous system. We don't know what it is exactly, but this is often reported. She had some other recollections, but at any rate, that was that. And we did a hypnotic session, and she remembered that she had been floated out her window, the 12-story window of the apartment. She was terrified that she was going to fall. She was lifted up in a blue-white beam of light and taken up into the craft, and these various things happened there. And then she was returned. She remembered feeling as if she was being dropped on the bed from a foot or so above it, and this is really one of the touching aspects of it. This is really somewhat peripheral, but she was immediately terrified for her children, two little boys, because knowing that this had happened to her, what was going to happen to them? She rushed into their bedroom and she couldn't rouse either one of them, and she couldn't. She had no sign that they were actually breathing, and she was absolutely terrified that her family was dead. The same thing had happened, incidentally, to her husband; that she couldn't rouse him either. She went in the bathroom, grabbed a pocket mirror. She held the mirror up to her little boys' face, hoping that she would see signs of breath moisture on the mirror. But she said she was crying so much she couldn't see it herself at first, and then finally, she did see some moisture. And suddenly, both boys woke up simultaneously, as this- as if the state of suspended animation-
+
+[00:54:08] Art Bell:  
+Ended.
+
+[00:54:08] Budd Hopkins:  
+Was over.
 
 [00:54:09] Art Bell:  
-Yes,
+Yes.
 
 [00:54:09] Budd Hopkins:  
-They all woke up at once. But that was
+They all woke up at once. But that was-
 
 [00:54:11] Art Bell:  
-Before you go on, and before we get to the witness part. How does this story, or does it generally differ from other good stories of the same genre? In other words, is it typical? Is it a typical abduction?
+Before you go on, and before we get to the witness-
+
+[00:54:14] Budd Hopkins:  
+Uh-huh.
+
+[00:54:14] Art Bell:  
+Part of it, how does this story, or does it generally differ from other good stories of the same genre? In other words, is it typical? Is it a typical abduction?
 
 [00:54:25] Budd Hopkins:  
 It's radically-well, the abduction of being taken into the craft, and the way she was taken in and returned-that is all extremely typical.

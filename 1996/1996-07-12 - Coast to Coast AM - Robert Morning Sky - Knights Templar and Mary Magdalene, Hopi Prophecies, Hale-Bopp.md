@@ -1101,31 +1101,28 @@ Yeah, there are. I mean, yes, of course it is possible. However, based on what I
 Oh, I don't know what to believe. This is so awesome, I can't believe it.
 
 [01:37:59] Art Bell:  
-I appreciate your call, sir. Thank you. Yes, there's always when you don't know when somebody hit you and ran.
+I appreciate your call, sir. Thank you. Yes, there's always- when you don't know, when somebody hit you and ran, what the hell do you know except that a crime has been committed in the running?
 
-[01:38:05] Caller 14:  
-What the hell do
-
-[01:38:06] Art Bell:  
-You know except that a crime has been committed in the running?
-
-[01:38:10] Caller 14:  
-And the gentleman is correct.
-
-[01:38:11] Robert Morning Sky:  
-I really would like to believe that it was an accident.
+[01:38:10] Robert Morning Sky:  
+And the gentleman is correct. I really would like to believe that it was an accident.
 
 [01:38:14] Art Bell:  
 Of course,
 
 [01:38:15] Robert Morning Sky:  
-I'm just very concerned because of the research that we're doing. That that it was a factor, and as I said, my wife and I agonized about it. We didn't know did we want to go ahead and say this or not. And so the gentleman is absolutely correct, and I would like to think it was an accident. That nevertheless does not change my feeling about the work.
+I'm just very concerned because of the research that we're doing. That that it was a factor, and as I said, my wife and I agonized about it. We didn't know, did we want to go ahead-
+
+[01:38:24] Art Bell:  
+Sure.
+
+[01:38:25] Robert Morning Sky:  
+And say this or not? And so the gentleman is absolutely correct, and I would like to think it was an accident. That nevertheless does not change my feeling about the work.
 
 [01:38:34] Art Bell:  
 And and right, west of the Rockies, you're on the air with Robert Morning Sky. Hello.
 
 [01:38:39] Caller 15 (Monterey Dave):  
-Good morning, Robert. This is Monterey Dave. An accident, I don't think.
+Good morning, Robert. This is Monterey Dave. I- uh, an accident, I don't think.
 
 [01:38:45] Caller 15 (Monterey Dave):  
 But my question was, have you read any of the Dead Sea Scrolls and the references in there to the darker leader during that period, and also the esoteric and the secular meanings behind all the imagery that's in the Bible,

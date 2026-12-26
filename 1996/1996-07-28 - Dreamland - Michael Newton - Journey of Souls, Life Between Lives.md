@@ -427,16 +427,16 @@ So you know there are all sorts of ways in which there is a balancing of the sca
 All right, love seems a very, very important part of being here on Earth. Maybe even a big reason for it.
 
 [00:44:21] Michael Newton:  
-Yes,
+Yes.
 
 [00:44:22] Art Bell:  
-And a lot of us believe-I'm one of them-that I have found my soulmate. Me
+And a lot of us believe-I'm one of them-that I have found my soulmate. Um-
 
 [00:44:27] Michael Newton:  
-Too, Art.
+Me too, Art.
 
 [00:44:28] Art Bell:  
-Yes. All right. Is there any reason to believe that this joining continues either in another life or in that which comes in between?
+Is- all right. Is there any reason to believe that this joining continues either in another life or in that which comes in between?
 
 [00:44:37] Michael Newton:  
 Oh, absolutely. Some of my most interesting times in working with - I mean, I'm a romantic. I love this aspect of my work. I can't tell you the number of people who have described to me that their spouses, their close friends, and so forth are very dear soulmates in the spirit world. I just like to say, as long if we're going to get into soulmates, that we sometimes have the feeling that a soulmate has to be someone we're married to. A soulmate could be our best friend in high school. It could be someone with whom we have a business relationship with, or that we compete with on a tennis team or what have you. I mean, it doesn't. It isn't just restricted to our spouses. But soulmates take many shapes and forms. And what I find when I get my subjects into the spirit world, we have an inner circle of souls who are very, very close to, and they average between three and twenty-five, depending on who I'm talking to.

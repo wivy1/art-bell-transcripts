@@ -1063,14 +1063,17 @@ Well, maybe it's a sort of a get out of jail free card, you know?
 [01:19:45] Caller 12 (Chris):  
 That's what I'm hoping for.
 
-[01:19:47] Art Bell:  
-All right,
-
 [01:19:47] Caller 12 (Chris):  
-It was great talking to you. I've listened to you for about a year, and I don't get to hear you as much as I'd like to. But
+All right, it was great talking to you.
+
+[01:19:48] Art Bell:  
+I don't know.
+
+[01:19:48] Caller 12 (Chris):  
+I've listened to you for about a year, and I don't get to hear you as much as I'd like to, but it- it-
 
 [01:19:53] Art Bell:  
-All right, my friend, thank you very much. And yeah, maybe it's a kind of get off the planet while you can type project. Who knows? I mean, if you did believe what he believes, you'd begin to make preparations, wouldn't you?
+All right, my friend, thank you, thank you very much. And yeah, maybe it's a kind of get off the planet while you can type project. Who knows? I mean, if you did believe what he believes, you'd begin to make preparations, wouldn't you?
 
 [01:20:46] Art Bell:  
 Top of the morning, everybody. In the last hour, we repeated the Major Dames interview. Hope you got to hear it. If not, this show, I believe, no, maybe not. It may not repeat. I'm really not sure. At any rate, we did get the interview repeated as so many of you requested, and there's been a lot of comment on it. Here's a fax just in, dear Art. I guess you could classify me as a new listener. Two years listening to your show here in Hawaii, every night two hours on the computer, then three on the radio. I've been talking about the quickening for quite a while, giving it a grain of thought to be true. However, what has been happening here in Hawaii in the past weeks makes me come to believe the beat is growing faster. I've classified myself as somewhat pro-choice. By somewhat, I mean the person should make the choice within the first two months here in Hawaii, the first state to legalize abortion, and probably the first to legalize same-sex marriage. A person can have an abortion up to the ninth month, and I've been very much against it. Hawaii is about 80% Democrat. The Republicans here used to be against abortion. However, this past weekend, the Republican Party in Hawaii has fallen in line behind the Democrats as far as the abortion law goes. I also believe in God, country, and my mother's meatloaf. I guess it makes me a right-wing radical. Have they lost their minds? Jerry in Hawaii. So there you are, Art. And then this, Art. I just listened to your repeated Major Dames interview. Nostradamus quote: "beware of the terror from the sky in the year of nineteen and ninety nine." End quote. So there you have it. In Colombia, South America, thousands of mothers are rushing their babies to be baptized, or more accurately, did, because they began to believe, for whatever reason, that 6-6-96 was going to be the appearance of the Antichrist on Earth. Thousands. That's in the major news. That was reported last night on ABC and just about everywhere else as well. A priest down there say, "No, it's a misinterpretation of the Bible," and that may well be, or the thousands could be correct. Maybe he has arrived. East of the Rockies. You're on the air. Good morning.

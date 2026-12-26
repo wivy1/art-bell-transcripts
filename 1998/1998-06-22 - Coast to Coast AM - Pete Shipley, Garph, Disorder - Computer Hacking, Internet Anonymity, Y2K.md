@@ -626,13 +626,19 @@ Well, the target of the project they've got a number of NASA and NSF scientists,
 Well, we know that most ice worldwide now is in quick retreat.
 
 [00:49:52] Caller 9 (Steve):  
-Absolutely,
+Absolutely, uh-
 
 [00:49:53] Art Bell:  
-They're measuring it everywhere.
+Uh, they're measuring it everywhere.
 
 [00:49:55] Caller 9 (Steve):  
-Well, these guys are. Some of their computer models are suggesting an increase of carbon dioxide emissions in the atmosphere that will cause the pack ice to disappear in 10 to 50 years.
+Well, these guys are. Some of their computer models are suggesting an increase of carbon dioxide emissions in the atmosphere that will cause the pack ice to disappear in 10 to-
+
+[00:50:07] Art Bell:  
+Mm-hmm.
+
+[00:50:07] Caller 9 (Steve):  
+50 years.
 
 [00:50:08] Art Bell:  
 Yes.

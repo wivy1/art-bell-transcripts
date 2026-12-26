@@ -2725,31 +2725,43 @@ You're on an island.
 Yeah. Okay. What I'm trying to tell you is, is that I, you know, I'm risking. I think I'm still risking a 10-year- I don't work for them anymore. I'm in private employment. I don't even. It's not even United States. I don't think they get me, but I think technically, talking about these matters is I'm still liable for a 10-year imprisonment.
 
 [02:08:07] Art Bell:  
-All right. Well, tell us something like that. Tell us what you can.
+All right. Well, tell us-
+
+[02:08:07] Caller 23:  
+Found guilty, something like that.
+
+[02:08:09] Art Bell:  
+Tell us what you can.
 
 [02:08:11] Caller 23:  
-Well, I can tell you about the communication systems that I was involved with. I can tell you about the extensive array of communications and sensors.
+Well, I can tell you about the communication systems that I was involved with. I can tell you about the extensive array of communications and, and sensors.
 
 [02:08:19] Art Bell:  
-Yes,
+Yes.
 
 [02:08:19] Caller 23:  
-And there's the use of blue-green lasers, which anybody that knows anything about submarines would be familiar with. That's how communications with satellites is conducted, and some aerial objects that that that don't move very fast. And that's all I know. I can tell you that I don't believe your pilot there, Billy Joe, for a second. There is no all the time I spent crawling around that valley. I never saw elevators where railguns come up from the ground or whatever it was he described and shoot down things. When I was
+And, um, uh, they- there's the use of blue-green lasers, which anybody that knows anything about submarines would be familiar with. That's how communications with satellites is conducted, and some aerial objects that that that don't move very fast. And that's all I know.
+
+[02:08:38] Art Bell:  
+Mm.
+
+[02:08:39] Caller 23:  
+I can tell you that I don't believe your pilot there, Billy Joe, for a second. There is no all the time I spent crawling around that valley. I never saw elevators where railguns come up from the ground or whatever it was he described and shoot down things. When I was there, there were-
 
 [02:08:54] Art Bell:  
 Well, you also said though you never saw any aliens.
 
 [02:08:58] Caller 23:  
-No, I didn't go into those areas under deep underground. My all the communications equipment we install.
+No, I didn't go into any of those- into any of those areas, um, under- uh, deep underground. My communica- all the communications equipment we install-
 
 [02:09:06] Art Bell:  
-But if you were NSA, surely you know that everything there is compartmentalized.
+But if you were NSA, surely you know that everything there is compartmentalized. So-
 
 [02:09:10] Caller 23:  
-Exactly. That's exactly. I only know communications. I was told.
+Exactly. That's exactly. I only know communications. I was told what-
 
 [02:09:14] Art Bell:  
-Okay. So all I'm trying to say here is that you might these things could be true, and you might not know about them.
+Well, okay. So I'm- well, all I'm trying to say here is that you might- these things could be true, and you might not know about them.
 
 [02:09:19] Caller 23:  
 Well, you interrupted me before I could finish. It's quite a common occurrence that stray aircraft come into the area, screening the perimeter. And I tell you, they would not use. All they would do was well they would shoot them down or force them down with a conventional methods. They wouldn't use strange weapons. Nothing like that. Pretty low-tech guns is all they need on the planes. And they have a few station there that that do patrols quite regularly. As everybody, as you should know, living in Pahrump, they probably even come into your range of view every once in a while.

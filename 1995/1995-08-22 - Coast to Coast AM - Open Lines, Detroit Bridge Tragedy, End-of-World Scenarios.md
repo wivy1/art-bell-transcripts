@@ -2597,13 +2597,13 @@ How do you think the American public will absorb this information? It's a hell o
 Well, I don't know because I'm I consider myself a reasonably intelligent human being, and for years the subject of UFOs was something that I never really thought about. You know, I thought, well, yeah, there probably are aliens. I don't know if they're coming or not. I saw so much of the tabloid stuff, and one night driving home from work, I happened upon your show, Dreamland.
 
 [02:44:47] Art Bell:  
-Yes,
+Yes.
 
 [02:44:48] Caller 36 (Dick):  
-You were interviewing John Mack, and
+You were interviewing John Mack, and I-
 
 [02:44:50] Art Bell:  
-Yes,
+Yes.
 
 [02:44:50] Caller 36 (Dick):  
 My goodness! And I went home and listened to it till late in the night, and I went, "These guys aren't crazy."
@@ -2624,10 +2624,10 @@ That people don't know anything about it; just isn't out there.
 I know.
 
 [02:45:11] Caller 36 (Dick):  
-I'm a reporter at a television station in Hawaii.
+I'm a reporter at a television station in Hawaii, and-
 
 [02:45:14] Art Bell:  
-Oh, you are?
+Oh, oh, you are?
 
 [02:45:15] Caller 36 (Dick):  
 Oh, yeah. Well, if I tried to do a story on any of this, and I did, we had those sightings in Kaneohe last January with some lights in the sky.

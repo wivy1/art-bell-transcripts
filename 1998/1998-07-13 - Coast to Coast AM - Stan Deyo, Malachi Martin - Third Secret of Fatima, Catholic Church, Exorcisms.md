@@ -1662,25 +1662,61 @@ Yeah.
 I was wondering if he is aware that the Blue Army was on a lecture circuit in the mid '70s, revealing the third secret of Fatima. And if he is aware of that, if that is accurate,
 
 [02:27:50] Malachi Martin:  
-Yes, Father Gruner and his organization never revealed the actual text. The actual text.
+Yes, Father Gruner and his compa- his organization never revealed the actual text. The actual text. That's what-
 
 [02:27:57] Caller 11:  
-I attended a lecture in the mid '70s, and I remember. I don't remember it all. Unfortunately, I think most of it was so frightening I just actually couldn't comprehend it. The only two things I remember that he said it referred to a lot of civil unrest, and that children would be disobedient to their parents, and they would be tattooing their bodies and piercing their bodies, and let's see, children would be killing children.
+I attended a lecture in the mid '70s, and I remember. I don't remember it all. Unfortunately, I think most of it was so frightening I just actually couldn't comprehend it.
+
+[02:28:10] Malachi Martin:  
+Mm.
+
+[02:28:10] Caller 11:  
+The only two things I remember-
+
+[02:28:13] Malachi Martin:  
+Mm-hmm.
+
+[02:28:13] Caller 11:  
+That he said it referred to a lot of civil unrest-
+
+[02:28:17] Malachi Martin:  
+Mm-hmm.
+
+[02:28:17] Caller 11:  
+And that children would be disobedient to their parents-
+
+[02:28:21] Malachi Martin:  
+Yes.
+
+[02:28:21] Caller 11:  
+And they would be tattooing their bodies and piercing their bodies-
+
+[02:28:26] Malachi Martin:  
+Mm.
+
+[02:28:26] Caller 11:  
+And let's see, children would be killing children.
 
 [02:28:32] Malachi Martin:  
-Yes,
+Yes.
 
 [02:28:32] Caller 11:  
-And those are the only two things that I seem to recall. Remember,
+And those are the only two things that I seem to recall, but, uh-
+
+[02:28:36] Malachi Martin:  
+Remember. Yeah.
+
+[02:28:38] Caller 11:  
+Is that-
 
 [02:28:38] Malachi Martin:  
-Yeah, is that no? It's not the actual content of the letter. We have children killing children, unfortunately.
+It's not- no, it's not the- it's not the actual content of the letter. We have children killing children, unfortunately.
 
 [02:28:49] Art Bell:  
-Yes,
+Yes.
 
 [02:28:50] Malachi Martin:  
-But no, that's not the sensational part of the third secret, as far as I remember, ma'am.
+But no, that's not- that's not the- that's not the sensational part of the- of the third secret, as far as I remember, ma'am.
 
 [02:28:59] Art Bell:  
 All right, East of the Rockies. Good morning. You're on the air with Father Malachi Martin. Where are you, please?

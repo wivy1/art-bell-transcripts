@@ -2100,16 +2100,16 @@ Okay, and not to get off the subject. Well, I guess it would be...
 Be on any subject you want.
 
 [01:59:28] Caller 32 (Tillman):  
-The guy that wanted to know people's fears.
+The guy that wanted to know people's fears?
 
 [01:59:31] Art Bell:  
-Yes,
+Yes.
 
 [01:59:32] Caller 32 (Tillman):  
-I work for the post office, and I and I have a big fear
+I work for the post office, and I- and I have a big fear that-
 
 [01:59:37] Art Bell:  
-That you you sir are people's fears.
+You, you, sir, are people's fears.
 
 [01:59:39] Caller 32 (Tillman):  
 Well, I have fear of some of the people I work with.

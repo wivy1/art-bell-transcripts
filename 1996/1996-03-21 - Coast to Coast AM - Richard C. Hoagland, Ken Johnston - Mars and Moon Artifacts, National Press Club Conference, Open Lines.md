@@ -1592,10 +1592,16 @@ Yes,
 And I really don't understand, you know, if they want to talk religiosity in the Bible. How about, you know, Noah's Ark when the floods destroyed, you know, civilization and
 
 [02:21:14] Art Bell:  
-Yes,
+Yes.
 
 [02:21:15] Caller 11 (Steve):  
-and it rebounded. That's right. There's a biblical argument there about the, you know, revolution of time and people.
+And it rebounded. So there's-
+
+[02:21:18] Art Bell:  
+Uh, correct.
+
+[02:21:18] Caller 11 (Steve):  
+There's a biblical argument there about the, you know, revolution of time and people.
 
 [02:21:25] Art Bell:  
 Yes.

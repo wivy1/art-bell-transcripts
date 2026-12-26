@@ -1589,19 +1589,25 @@ I agree.
 And this reporter then writes an agenda-driven editorial.
 
 [02:15:58] Art Bell:  
-As a matter of fact, the reporter admits, admits that he requested the worst of the worst.
+As a matter of fact, the reporter admits-
+
+[02:16:01] Richard C. Hoagland:  
+Hit piece.
+
+[02:16:02] Art Bell:  
+Admits that he requested the worst of the worst.
 
 [02:16:05] Richard C. Hoagland:  
 Yeah. And he brags about it to an average American who simply calls up that he doesn't know from Adam.
 
 [02:16:10] Art Bell:  
-Yes,
+Yes, I agree.
 
 [02:16:10] Richard C. Hoagland:  
-I agree. Now the larger issues here are as follows: If there's nothing to hide, if there's no sensitivity here, why bother? Well,
+Now the larger issues here are as follows: If there's nothing to hide, if there's no sensitivity here, why bother?
 
 [02:16:20] Art Bell:  
-Certainly, if you're not worth the air you breathe, I guess that was a statement that that Lindsey said, Mr. Rosenthal, in effect, made. Then why certainly bother with an extensive article to be printed in every newspaper in America? Why?
+Well, certainly, if you're not worth the air you breathe, I guess that was a statement that that Lindsey said, Mr. Rosenthal, in effect, made. Then why certainly bother with an extensive article to be printed in every newspaper in America? Why?
 
 [02:16:36] Richard C. Hoagland:  
 Because I am inferring here there were a significant number of Americans faxing, asking questions, and someone has decided that that should be turned off at the spigot.

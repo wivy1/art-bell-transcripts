@@ -1819,16 +1819,28 @@ I'm sorry, Doctor Brown.
 You can even call me Courtney. Some of my students at Emory call me things with four letter words depending on what grade they get.
 
 [02:56:24] Caller 1:  
-Okay, all right, Courtney. On your September 12th interview with Hale-Bopp, you described God as this being that had exploded himself.
+Okay, all right, Courtney. On your September 12th interview with Art Bell, you described God as this being that had exploded himself.
 
 [02:56:41] Courtney Brown:  
-Yeah,
+Yeah.
 
 [02:56:42] Caller 1:  
-And I don't know. That definitely changed my views. It's like, is this a new religion coming up? No, what are we going to call it? Are you going to be our God or what? No,
+And I don't know. That definitely changed my views. It's like, is this a new religion coming up? You know-
+
+[02:56:52] Courtney Brown:  
+No, this was-
+
+[02:56:53] Caller 1:  
+What are we going to call it? Are you going to be our God or what?
 
 [02:56:55] Courtney Brown:  
-No, no, no. I am nobody, but I'm the same as you. I'm just a person that happened to learn how to do remote viewing, and that target has actually been given to many other people as well, and get the same type of a concept of exploding from a center source. But I am I am no prophet, I am no god, I am no cult leader, I am just a social scientist. That happens to also run a remote viewing institute, manage a remote viewing institute. That's it. Now, when I described what the what the thing about God was, it was just a target that was given to me under totally blind conditions, and the concept was of a single sentient being that was evolving, not static, and got to a level of complexity where the being experienced basically an infinity of loneliness, and got to some threshold point where it created it, fragmented itself, and in a sense like exploded, but it fragmented itself into many small parts, and each one of those parts started to evolve simultaneously, like it's like it's the single being long ago, because they were literally of the same matter, and these beings these fragments I call them God fragments started to evolve, and in the same nature of the original being until they finally became sentient and aware of themselves, and that was my interpretation of that remote view of that remote viewing experience, and my interpretation is that these fragments, eventually when they become sentient and aware of themselves, have names like your name, and arch names, and other people's, and we're literally God looking at each other. We're looking. We we ourselves are literally God looking at Himself, experiencing life through us. Literally, fragments, chips off the old block. That was just a remote viewing experience. I'm not then. I'm not delivering any religion or prophecy. I was just describing what happened in the experience under totally blind laboratory conditions. There is nothing in any spiritual text or belief or anything that prohibits the bringing of spirituality into the realm of a laboratory.
+No, no, no, no. I am nobody,
+
+[02:56:57] Caller 1:  
+You know?
+
+[02:56:57] Courtney Brown:  
+But I'm the same as you. I'm just a person that happened to learn how to do remote viewing, and that target has actually been given to many other people as well, and get the same type of a concept of exploding from a center source. But I am I am no prophet, I am no god, I am no cult leader, I am just a social scientist. That happens to also run a remote viewing institute, manage a remote viewing institute. That's it. Now, when I described what the what the thing about God was, it was just a target that was given to me under totally blind conditions, and the concept was of a single sentient being that was evolving, not static, and got to a level of complexity where the being experienced basically an infinity of loneliness, and got to some threshold point where it created it, fragmented itself, and in a sense like exploded, but it fragmented itself into many small parts, and each one of those parts started to evolve simultaneously, like it's like it's the single being long ago, because they were literally of the same matter, and these beings these fragments I call them God fragments started to evolve, and in the same nature of the original being until they finally became sentient and aware of themselves, and that was my interpretation of that remote view of that remote viewing experience, and my interpretation is that these fragments, eventually when they become sentient and aware of themselves, have names like your name, and arch names, and other people's, and we're literally God looking at each other. We're looking. We we ourselves are literally God looking at Himself, experiencing life through us. Literally, fragments, chips off the old block. That was just a remote viewing experience. I'm not then. I'm not delivering any religion or prophecy. I was just describing what happened in the experience under totally blind laboratory conditions. There is nothing in any spiritual text or belief or anything that prohibits the bringing of spirituality into the realm of a laboratory.
 
 [02:59:14] Courtney Brown:  
 There's nothing that prohibits us from asking what is the physics of spirituality, and this was one one experience that perhaps related to that level.

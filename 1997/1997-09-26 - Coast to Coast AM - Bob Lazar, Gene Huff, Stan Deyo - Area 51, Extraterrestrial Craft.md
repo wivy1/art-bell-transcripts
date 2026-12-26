@@ -1949,10 +1949,10 @@ You bet
 Out there, than there being something unbelievably top secret.
 
 [03:20:47] Art Bell:  
-All right,
+All right.
 
-[03:20:47] Bob Lazar:  
-Al Bielek won't like that.
+[03:20:47] Gene Huff:  
+Al- Al Bielek won't like that-
 
 [03:20:48] Art Bell:  
 I know, but that's all right. Art, I'm a computer tech. My training includes understanding electronics, of course. Please ask Bob if he would give us some figures on the toroid that he worked with, perhaps voltages and current. I like to tinker.
