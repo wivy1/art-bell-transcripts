@@ -389,7 +389,7 @@ I actually seen it with my own eyes.
 All right, and what did it look like? Describe as best you can what you saw.
 
 [00:54:20] Caller 7:  
-All right. It was white in color. I'm a bit nervous because I know everybody's going to call me a nut. It was white in color. Mm-hmm. It was between 12 to 15 inches long, like in that range. It was moving so fast. It was very hard, you know, to say the exact range, but it was-I would say-twelve inches long, and it was pure energy, just nothing but pure energy. It was like cloud-like, but not fluffy like a cloud; more compacted.
+All right. It was white in color. I'm a bit nervous because I know everybody's going to call me a nut. It was white in color. Mm-hmm. It was between 12 to 15 inches long, like in that range. It was moving so fast. It was very hard, you know, to say the exact range, but it was-I would say-12 inches long, and it was pure energy, just nothing but pure energy. It was like cloud-like, but not fluffy like a cloud; more compacted.
 
 [00:55:03] Art Bell:  
 No, I understand.

@@ -45,7 +45,7 @@ Well, Professor, before we go on, you and I share something. I had my own sighti
 And it left a definite impression on you.
 
 [00:13:36] Art Bell:  
-Oh God, impression! It changes your life. Yes, this thing was not flying; it was doing maybe thirty, thirty-five miles an hour. It was floating, or defying gravity. It appeared to be metallic, so I would say defying gravity. And yes, when these things happen, of course they do; they change your life. How can you ever be the same?
+Oh God, impression! It changes your life. Yes, this thing was not flying; it was doing maybe 30, 35 miles an hour. It was floating, or defying gravity. It appeared to be metallic, so I would say defying gravity. And yes, when these things happen, of course they do; they change your life. How can you ever be the same?
 
 [00:13:59] David Pares:  
 You can't. And with mine in particular, it was going about 20 miles an hour, and was about 500 feet off the ground and about 1,200 feet downrange from us. And I was at sixteen. I was taking flying lessons at the time, so I knew when you bank an aircraft, you know you're going to lose altitude, and unless you're you got a missile, and even then you alter the orientation of the aircraft, you're going to drop a bit.

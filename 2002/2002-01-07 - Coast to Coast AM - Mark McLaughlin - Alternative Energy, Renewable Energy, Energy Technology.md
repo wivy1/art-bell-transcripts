@@ -1514,7 +1514,7 @@ I think that I've driven the Toyota Prius, and I thought it was a very nice car.
 No. No. It operated just like a regular car.
 
 [01:35:58] Mark McLaughlin:  
-Yeah, pretty much. Yeah, I didn't. I really had no complaints. And the beauty of it is, you're looking at sixty, seventy miles to the gallon for gasoline.
+Yeah, pretty much. Yeah, I didn't. I really had no complaints. And the beauty of it is, you're looking at 60, 70 miles to the gallon for gasoline.
 
 [01:36:06] Art Bell:  
 60 to 70 miles for a gallon.

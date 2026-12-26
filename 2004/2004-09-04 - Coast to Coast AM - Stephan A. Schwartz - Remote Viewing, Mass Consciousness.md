@@ -432,7 +432,7 @@ Well, yeah, I'm kind of sideways, but everybody else is all over the road, so it
 I'm not sure exactly what it would take. I guess if a truck like yours is empty and you're broadside to the wind, I wonder what kind of wind it takes to actually tip over a truck like that?
 
 [00:27:46] Caller 9:  
-Oh yeah, you see them all the time tipped over on sixty, seventy mile an hour winds. It's blowing pretty good over here now.
+Oh yeah, you see them all the time tipped over on 60, 70 mile an hour winds. It's blowing pretty good over here now.
 
 [00:27:52] Art Bell:  
 Well, it can easily it's easily going to get to that, or even worse where you are. So are you at all worried about like getting tipped over?

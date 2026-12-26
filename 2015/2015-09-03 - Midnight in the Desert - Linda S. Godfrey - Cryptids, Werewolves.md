@@ -635,7 +635,7 @@ It is.
 You know, there were a lot of people taking pictures, of course, during all of that, and what do you think? I mean, how big is that thing?
 
 [01:16:36] Linda S. Godfrey:  
-Yeah, it's you know, like I was saying, when it's in the sky and all that's really next to it is clouds, it's hard to say with any certainty. But I mean, it looks gigantic at first glance. Yeah, like it's one of those twenty, twenty-five foot or more wingspan birds, and it's hard to tell just from that what the species is too. You know, it's maybe somebody who is-
+Yeah, it's you know, like I was saying, when it's in the sky and all that's really next to it is clouds, it's hard to say with any certainty. But I mean, it looks gigantic at first glance. Yeah, like it's one of those 20, 25 foot or more wingspan birds, and it's hard to tell just from that what the species is too. You know, it's maybe somebody who is-
 
 [01:17:01] Art Bell:  
 Well, it's obviously, look, Linda. It's not in the foreground. Take a good look at the picture at the bottom there, where you see it with reference to the building.

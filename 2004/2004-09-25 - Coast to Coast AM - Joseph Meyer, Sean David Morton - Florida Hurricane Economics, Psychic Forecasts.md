@@ -738,7 +738,7 @@ No, I'm in my home.
 In your home. huh. Okay, so how do you feel about all this?
 
 [00:40:20] Caller 14:  
-Well the trucker that was just on there, he ought to pull off the road. We had a trucker like that trying to beat this storm here in Pensacola when Ivan came through, and he was going across the Interstate 10 bridge, and a forty-foot wall of water came and wiped the bridge out.
+Well the trucker that was just on there, he ought to pull off the road. We had a trucker like that trying to beat this storm here in Pensacola when Ivan came through, and he was going across the Interstate 10 bridge, and a 40-foot wall of water came and wiped the bridge out.
 
 [00:40:39] Art Bell:  
 Wow!

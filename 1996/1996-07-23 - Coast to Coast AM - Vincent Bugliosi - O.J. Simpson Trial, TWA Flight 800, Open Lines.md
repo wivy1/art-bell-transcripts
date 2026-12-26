@@ -1052,7 +1052,7 @@ And my name is Lisa, and I just don't know what this thing is.
 We're not altogether sure, Lisa. It's a creature that they believe they first detected on the island of Puerto Rico, and then they began to get reports of its presence in South America, Central America, Mexico, particularly, and now even here in the continental United States. Now, Hawaii doesn't even have snakes. If we manage to get a chupacabra, maybe we'll send one over to you.
 
 [01:47:49] Caller 12 (Lisa):  
-Please don't. You keep saying it moves at like seventy miles per hour.
+Please don't. You keep saying it moves at like 70 miles per hour.
 
 I feel like a Tasmanian devil.
 

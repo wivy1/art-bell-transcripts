@@ -2277,7 +2277,7 @@ No.
 Asteroid belt between Jupiter and Venus?
 
 [02:17:26] Art Bell:  
-No, that's- No, sir, no, sir. That's about eighteen light years out.
+No, that's- No, sir, no, sir. That's about 18 light years out.
 
 [02:17:32] Caller 31 (James):  
 But don't they all intertwine? You know, like-

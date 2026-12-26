@@ -490,7 +490,7 @@ Yeah, I hope so. I hope so. The other thing I wanted to mention was I missed you
 Oh yes, well over 80 dead now in the coldest winter in Europe in years and years. Yeah, the weather. Look, I think we're past a discussion about what's going on. The weather is changing, absolutely is changing, profoundly changing from the norms. Now, whether it is some sort of cycle or not, I don't know if we're going to be alive long enough to know. But I think for the rest of our lives, expect change from what we have known.
 
 [00:38:38] Caller 7 (Mike):  
-Well, I grew up in Minnesota where we get the Arctic winds coming down, but now I've spent the past 25 years and the other half of my life living in the Sonoran Desert, so I've seen some extremes. And but you know, like I'm just thinking about sixty, seventy mile an hour winds for nearly two days.
+Well, I grew up in Minnesota where we get the Arctic winds coming down, but now I've spent the past 25 years and the other half of my life living in the Sonoran Desert, so I've seen some extremes. And but you know, like I'm just thinking about 60, 70 mile an hour winds for nearly two days.
 
 [00:38:57] Art Bell:  
 Up in the Northwest.

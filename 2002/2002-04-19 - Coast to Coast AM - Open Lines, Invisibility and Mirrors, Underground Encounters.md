@@ -3538,7 +3538,7 @@ Oh,
 You too?
 
 [03:35:07] Caller 33:  
-Yeah, yeah. I can't tell you how many times I've been zooming down the highway, seventy, eighty miles an hour, past a cop before I realize it, and look in my rearview mirror, and they never move, you know. And now either they're sleeping, didn't notice, weren't clocking. Maybe I'm just lucky.
+Yeah, yeah. I can't tell you how many times I've been zooming down the highway, 70, 80 miles an hour, past a cop before I realize it, and look in my rearview mirror, and they never move, you know. And now either they're sleeping, didn't notice, weren't clocking. Maybe I'm just lucky.
 
 [03:35:22] Art Bell:  
 Well, some of the above are possible, but on a regular basis. And then the other interesting thing you'll recall she said was, if she didn't notice it, in other words, if it escaped her attention, if she didn't have the opportunity to concentrate or create this condition, then she has been caught.

@@ -1156,7 +1156,7 @@ But they specifically had a legend about something they called the Mosquito Man,
 Of course, we, in a number of eyewitnesses, you know, we went out and met people, and I also viewed a lot of existing film footage that was done. And you know, people are truly frightened by this. It, it, it's you know, doesn't appear to be any kind of hoax to me.
 
 [01:42:29] Art Bell:  
-I've heard these creatures can travel sixty, seventy miles an hour, really, really fast. Have you heard that as part of this?
+I've heard these creatures can travel 60, 70 miles an hour, really, really fast. Have you heard that as part of this?
 
 [01:42:39] Peter von Puttkamer:  
 Yeah, I mean, we heard variations. There was a lady who described one hovering by her window, it actually moved. I mean, there's everything from jumping like a kangaroo to, you know, it's hovering, you know, the glowing eyes and just tremendous strength. So much so that, you know, there's a well-known account now of a 1,500-pound bull being taken down.

@@ -128,7 +128,7 @@ Yeah.
 Okay.
 
 [00:03:50] Caller 1 (Rob):  
-That that wouldn't have been all bad because I have hit a deer at seventy-five, you know, eighty miles an hour, you know, up there, and it did, you know, it's normal, really, you know, to be going that fast, and if a deer walks out to hit something like that, but this wasn't a deer.
+That that wouldn't have been all bad because I have hit a deer at 75, you know, 80 miles an hour, you know, up there, and it did, you know, it's normal, really, you know, to be going that fast, and if a deer walks out to hit something like that, but this wasn't a deer.
 
 [00:04:08] Art Bell:  
 Rob, you think it was perhaps a Bigfoot, don't you?

@@ -32,7 +32,7 @@ It is, especially if it's aimed our way. Those two weren't precisely aimed our w
 Well, if something really, of course, we have a satellite out there to warn us when these some of these flares are coming, Ed. And if something tremendous occurs, they can actually do a preventative shutdown of the systems until the particles pass.
 
 [00:08:02] Edward A. Dames:  
-They do a number of things. They turn at ninety, one hundred eighty degrees, so that the solar panels are not at 90 degrees to the protons and X-rays, and then they do what you just said as well, but they can do a preventative shutdown. The astronauts aboard the ISS cannot, so that's kind of like being in a microwave. If things get too hot, and they will, they will, they will get hot.
+They do a number of things. They turn at 90, 180 degrees, so that the solar panels are not at 90 degrees to the protons and X-rays, and then they do what you just said as well, but they can do a preventative shutdown. The astronauts aboard the ISS cannot, so that's kind of like being in a microwave. If things get too hot, and they will, they will, they will get hot.
 
 [00:08:32] Art Bell:  
 All right. Well, you have talked for a long time about the kill shot, precursors to the kill shot. I recall that you declared, in fact, we had a precursor to the kill shot. So obviously, everybody's going to be very concerned that this kind of unusual activity might be a precursor to the kill shot.

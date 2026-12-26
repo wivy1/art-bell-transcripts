@@ -122,7 +122,7 @@ In Ohio, Milford, Ohio.
 Okay.
 
 [00:27:24] Caller 3:  
-It was a country town back then, and going across, all like an old gravel road. It was about 3 miles long. Went from 28 to 50. We'd riding our bikes, and there was a bunch of police cars there that had stopped. And we thought that there was a wreck down down that road, Cook Road, and so they wouldn't let us down there. They stopped us, so we came back up, parked our bikes, we went through the woods, and when we got through the woods, this was really bizarre. It looked like something had landed, and the trees were breaking down and breaking off. And it was probably like a fifty, sixty-yard round radius where it was the grass was flat and it was burned and kind of twisted a little.
+It was a country town back then, and going across, all like an old gravel road. It was about 3 miles long. Went from 28 to 50. We'd riding our bikes, and there was a bunch of police cars there that had stopped. And we thought that there was a wreck down down that road, Cook Road, and so they wouldn't let us down there. They stopped us, so we came back up, parked our bikes, we went through the woods, and when we got through the woods, this was really bizarre. It looked like something had landed, and the trees were breaking down and breaking off. And it was probably like a 50, 60-yard round radius where it was the grass was flat and it was burned and kind of twisted a little.
 
 [00:28:15] Art Bell:  
 So something had landed.

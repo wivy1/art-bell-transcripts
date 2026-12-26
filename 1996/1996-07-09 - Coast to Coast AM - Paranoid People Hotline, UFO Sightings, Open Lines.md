@@ -3437,7 +3437,7 @@ What the- but the movement of the craft was very unusual because it was there, t
 Mm-hmm.
 
 [02:23:39] Caller 43:  
-And the other thing that was unusual about the story, at the end of all this, he was- he- there was another gentleman about thirty, forty feet away standing by another car. And he kind of sheepishly said, "Did you see that?" And the person sincerely did not see it.
+And the other thing that was unusual about the story, at the end of all this, he was- he- there was another gentleman about 30, 40 feet away standing by another car. And he kind of sheepishly said, "Did you see that?" And the person sincerely did not see it.
 
 [02:23:58] Art Bell:  
 Probably said something like, "No, and you didn't see it either."

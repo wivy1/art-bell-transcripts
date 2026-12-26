@@ -220,7 +220,7 @@ Thank you. Did you go through the big windstorm we're getting?
 Ah, yeah, I went through it last night. I drive truck over Donner Summit every night, and boy, I tell you what, going over that with a sheet of ice and about 60 mile an hour winds was a real treat.
 
 [00:31:39] Art Bell:  
-Yeah, exactly. You can imagine my poor wife, and for that matter, me too. I've you know I'm used to high eighties and 100% of humidity, and here I get home, and I've been telling Airyn how beautiful the desert usually is during the winter, during the day anyway, and here it is at freezing or below, with like as you said, fifty five, sixty mile an hour winds. My God.
+Yeah, exactly. You can imagine my poor wife, and for that matter, me too. I've you know I'm used to high eighties and 100% of humidity, and here I get home, and I've been telling Airyn how beautiful the desert usually is during the winter, during the day anyway, and here it is at freezing or below, with like as you said, 55, 60 mile an hour winds. My God.
 
 [00:32:04] Caller 6 (Robert):  
 Oh yeah, it was a it was absolutely chaotic going over the hill, and it's going to be 12 degrees at the airport in Reno tonight, so it's going to be quite chilly. I'm actually in Sacramento right now, and it's supposed to get down into 30 degrees tonight in Sacramento, which is unheard of. But

@@ -2261,7 +2261,7 @@ Right. Can you trace that back in the way that you know with the planets and whe
 Yeah, she's asking basically if there's any proof in that when you look back geologically.
 
 [02:36:34] Richard C. Hoagland:  
-Well, we have a number of hot spots, and if you start to look at the plate tectonics model for how continents move around on the surface of the globe, it's kind of like putting a cigarette under a piece of paper, and you move the paper over the lit cigarette. What will you get if you look down on the piece of paper? You'll get a series of burn marks. Sure. That show you where the hot spot, where the cigarette is. Well, the continental drift model shows very nicely that these hot spots have had preferential longing for 19.5, thirty, and forty five, and sixty degrees, which are part of the hyperdimensional model.
+Well, we have a number of hot spots, and if you start to look at the plate tectonics model for how continents move around on the surface of the globe, it's kind of like putting a cigarette under a piece of paper, and you move the paper over the lit cigarette. What will you get if you look down on the piece of paper? You'll get a series of burn marks. Sure. That show you where the hot spot, where the cigarette is. Well, the continental drift model shows very nicely that these hot spots have had preferential longing for 19.5, 30, and 45, and 60 degrees, which are part of the hyperdimensional model.
 
 [02:37:11] Art Bell:  
 All right, west of the Rockies, you're on the air with Richard C. Hoagland. Hi.

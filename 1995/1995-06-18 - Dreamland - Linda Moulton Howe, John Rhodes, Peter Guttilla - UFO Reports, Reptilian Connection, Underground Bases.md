@@ -26,7 +26,7 @@ Has been the Bigfoot or Sasquatch creature.
 We've never talked about it.
 
 [00:02:30] Linda Moulton Howe:  
-Well, I think it's time because there has been a long history of association between these appearances of these large animals and other phenomena. In the 1970s, in Colorado, Montana, Washington State, Oregon, Pennsylvania, South Dakota, and other parts of the United States, ranchers and others reported seeing eight- to twelve-foot-tall, hairy, brownish red creatures that were breaking down pasture fences in areas where mutilated animals had been found.
+Well, I think it's time because there has been a long history of association between these appearances of these large animals and other phenomena. In the 1970s, in Colorado, Montana, Washington State, Oregon, Pennsylvania, South Dakota, and other parts of the United States, ranchers and others reported seeing 8- to 12-foot-tall, hairy, brownish red creatures that were breaking down pasture fences in areas where mutilated animals had been found.
 
 In one famous County, Montana case, a rancher was out hunting with his .30-06 rifle. He suddenly came face to face with a hairy, brownish-red creature who towered above him. The rancher fired at this Sasquatch, and it disappeared in a bright flash of light, raising the question: Was the- that- was this creature strictly biological, or perhaps some kind of technological presentation, like a holographic projection? That was the 1975 to 1976 time period in Montana, and that rancher reported his Bigfoot encounter to the Cascade County Sheriff's Office in Great Falls, Montana, which is how I got that report.
 

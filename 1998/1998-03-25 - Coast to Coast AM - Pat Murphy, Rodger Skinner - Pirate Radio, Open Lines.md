@@ -2820,7 +2820,7 @@ Yes.
 What are your comments on Rodger's rulemaking?
 
 [02:18:15] Pat Murphy:  
-I've got to tell you that the first thought that crosses my mind, and I'm sure you're familiar with the history of broadcasting, is back in the 1920s we started off with five, ten, twenty watt radio stations, and by the Second World War we've gotten up to 500-kilowatt WLW there in Cincinnati.
+I've got to tell you that the first thought that crosses my mind, and I'm sure you're familiar with the history of broadcasting, is back in the 1920s we started off with 5, 10, 20 watt radio stations, and by the Second World War we've gotten up to 500-kilowatt WLW there in Cincinnati.
 
 [02:18:32] Art Bell:  
 Sure.

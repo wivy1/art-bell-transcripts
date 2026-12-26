@@ -56,7 +56,7 @@ Well, well, the reason I said that a hurricane force winds last for so long.
 Right.
 
 [00:17:09] Caller 1:  
-Like we were down here in Georgia, we were having like sixty mile an hour sustained winds.
+Like we were down here in Georgia, we were having like 60 mile an hour sustained winds.
 
 [00:17:14] Art Bell:  
 I understand.

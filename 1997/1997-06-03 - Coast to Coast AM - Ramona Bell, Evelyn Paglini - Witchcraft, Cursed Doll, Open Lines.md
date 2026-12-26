@@ -2251,7 +2251,7 @@ Exactly.
 Not as good as you did before that story.
 
 [02:17:04] Caller 20 (Samantha):  
-Yeah, that's true. And we're like about eighty, ninety miles from the border, and even over here, everybody talks, you know, about- we've actually had a sighting.
+Yeah, that's true. And we're like about 80, 90 miles from the border, and even over here, everybody talks, you know, about- we've actually had a sighting.
 
 [02:17:14] Art Bell:  
 Really?

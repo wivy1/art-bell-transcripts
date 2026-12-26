@@ -170,7 +170,7 @@ Yeah.
 And so that's technology that I don't know that we have right now.
 
 [00:22:11] Jim Keith:  
-That kind of blows my mind as well. But I got a call from a lady who lives just outside of Lancaster about six weeks ago, and she lives right in that in a nexus of about five different secret testing bases down there. And she said that she saw a huge aircraft at very low level, perhaps at about fifty feet. Now this thing was glowing, but it did one heck of a big circle around her area of tract homes, moving at an extremely slow speed. So I think the story here is is an amazing new perhaps anti gravity technology. But again and again, I never see this smoking gun linking it to the grays with the big eyes.
+That kind of blows my mind as well. But I got a call from a lady who lives just outside of Lancaster about six weeks ago, and she lives right in that in a nexus of about five different secret testing bases down there. And she said that she saw a huge aircraft at very low level, perhaps at about 50 feet. Now this thing was glowing, but it did one heck of a big circle around her area of tract homes, moving at an extremely slow speed. So I think the story here is is an amazing new perhaps anti gravity technology. But again and again, I never see this smoking gun linking it to the grays with the big eyes.
 
 [00:22:53] Art Bell:  
 All right, let's move back to the men in black for a second. Your book begins with an interesting angle: the black arts, demons, witches, yeah, that sort of thing.

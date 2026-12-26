@@ -233,7 +233,7 @@ So then very
 Very low.
 
 [00:27:37] Art Bell:  
-So then it would have had to been going very slowly indeed for you to register slow in your mind, because even a normal prop airplane coming above you at just above treetop level is going to go screaming over you like a cruise missile. Right. And so when you say this went slow, it must have been doing twenty, thirty, forty miles an hour, something like that.
+So then it would have had to been going very slowly indeed for you to register slow in your mind, because even a normal prop airplane coming above you at just above treetop level is going to go screaming over you like a cruise missile. Right. And so when you say this went slow, it must have been doing 20, 30, 40 miles an hour, something like that.
 
 [00:28:00] Amy:  
 I'm going to guess, yeah, somewhere around in there. Yeah, and it was from what I seen was like three super bright lights in a triangle shape. And I tried to look in between, like the you know the lights, to see if I couldn't see metal or windows or something, and I couldn't see anything but the lights. And in the middle of it was like a bright yellowish color, and then there was a red light also that seemed to rotate, not necessarily rotate, but flash somewhat.
