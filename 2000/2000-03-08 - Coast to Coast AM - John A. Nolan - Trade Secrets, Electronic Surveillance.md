@@ -221,10 +221,16 @@ Is
 Ease to the Rockies called toll free 1-800-825-5033.
 
 [00:27:39] Caller 3 (Towasi):  
-Boldface that he smoked marijuana. Now about the global superstorm, I really think that you were right on the money with that at the end of the book, where you talked about solutions for the problems we're facing. Yes,
+Boldface that he smoked marijuana. Now about the global superstorm, I really think that you were right on the money with that at the end of the book, where you talked about solutions for-
+
+[00:27:52] Art Bell:  
+Yes, yes.
+
+[00:27:53] Caller 3 (Towasi):  
+For the problems we're facing.
 
 [00:27:55] Art Bell:  
-The one area, by the way, in which Whitley and I somewhat differ.
+Yes, the one area, by the way, in which Whitley and I somewhat differ.
 
 [00:27:59] Caller 3 (Towasi):  
 I really think that you're on the money with the bit about riding bicycles and getting away from the fossil fuels.

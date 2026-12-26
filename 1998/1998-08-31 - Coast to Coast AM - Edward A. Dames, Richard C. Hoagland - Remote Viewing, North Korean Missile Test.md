@@ -2130,7 +2130,22 @@ Oh wow!
 Isn't that interesting?
 
 [02:11:59] Art Bell:  
-That's extremely interesting. Yes. All right, Ed. Here we go. A lot of people waiting. Wildcard line. You're on the air with Major Ed Dames. Hi. First time callers. Area 702-727-1222. Now, okay. I just no, you didn't blow it. I erased it for you. So let us begin again. Your first name only, please.
+That's extremely interesting. Yes. All right, Ed. Here we go. A lot of people waiting. Wildcard line. You're on the air with Major Ed Dames. Hi.
+
+[02:12:08] Caller 15 (Jerry):  
+Hi.
+
+[02:12:12] Unknown Speaker 1 (recording):  
+First-time callers, area 702-727-1222.
+
+[02:12:18] Art Bell:  
+Now, okay, I just-
+
+[02:12:19] Caller 15 (Jerry):  
+I blew it. I'm sorry.
+
+[02:12:19] Art Bell:  
+No, you didn't blow it. I erased it for you. So let us begin again. Your first name only, please.
 
 [02:12:26] Caller 15 (Jerry):  
 Jerry.

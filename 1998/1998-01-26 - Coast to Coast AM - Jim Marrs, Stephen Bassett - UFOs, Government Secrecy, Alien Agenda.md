@@ -953,7 +953,10 @@ Yeah, the World Wide Web, www. Right. All right. Okay. Well,
 I'm new at it. I'm sorry about that.
 
 [01:51:39] Art Bell:  
-Well, congratulations. Good luck. Actually, if you want the whole thing, it's http colon slash forward slash `www.artbell.com`. That is the official way to get there. First time callers, area 702-727-1222.
+Well, congratulations. Good luck. Actually, if you want the whole thing, it's http colon forward slash forward slash `www.artbell.com`. That is the official way to get there.
+
+[01:51:52] Unknown Speaker 2 (recording):  
+First-time callers, area 702-727-1222.
 
 [01:51:57] Caller 11:  
 Phoenix, and I was wondering, Jim, do you think that maybe the alien species? Do you maybe think that they're a future evolution of us in the future?

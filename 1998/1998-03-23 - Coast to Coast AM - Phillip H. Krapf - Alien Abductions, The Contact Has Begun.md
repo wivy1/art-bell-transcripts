@@ -1301,7 +1301,13 @@ If Hay House is screening the important mail from the nonessential mail for me, 
 5126\.
 
 [01:32:15] Art Bell:  
-All right, there you are, ma'am. So that's first time callers. Call area 702-727-1222. Contact me personally. You can do that. My email address is public, and you can write to me or whatever you want to do, and I'll take it from there. Phillip, are you getting a lot of mail?
+All right, there you are, ma'am. So that's, that's-
+
+[01:32:18] Unknown Speaker 1 (recording):  
+First-time callers, call area 702-727-1222.
+
+[01:32:23] Art Bell:  
+Contact me personally. You can do that. My email address is public, and you can write to me or whatever you want to do, and I'll take it from there. Phillip, are you getting a lot of mail?
 
 [01:32:40] Phillip H. Krapf:  
 I'm a lot. I'm getting some.

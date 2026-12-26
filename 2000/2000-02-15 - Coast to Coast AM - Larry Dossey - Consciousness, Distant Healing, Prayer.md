@@ -2045,9 +2045,13 @@ Yeah, I've always wondered about that.
 They said, "You made it." I was almost to heaven.
 
 [02:31:59] Art Bell:  
-I've got you. I've always wondered about that. In other words, in heaven or in an afterlife, how would those who preceded us appear? As old and wrinkled and near death as they were the moment they died, well, not likely. That wouldn't be very heavenly, would it? They would have to appear as we remembered them at their best. So, therefore, I guess we create our own environment over there. That's just about.
+I've got you. I've always wondered about that. In other words, in heaven or in an afterlife, how would those who preceded us appear? As old and wrinkled and near death as they were the moment they died, well, not likely. That wouldn't be very heavenly, would it? They would have to appear as we remembered them at their best. So, therefore, I guess we create our own environment over there. That's just about-
 
-First time callers, area code 775-727-1222. First-time caller line, you're on the air.
+[02:32:38] Unknown Speaker 1 (recording):  
+First-time callers, area code 775-727-1222.
+
+[02:32:45] Art Bell:  
+First-time caller line, you're on the air.
 
 [02:32:46] Art Bell:  
 Hi.

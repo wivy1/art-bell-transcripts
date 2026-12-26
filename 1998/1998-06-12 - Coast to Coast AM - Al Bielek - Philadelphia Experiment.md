@@ -1307,7 +1307,13 @@ All right. Well, that also is nothing. Al Bielek, thank you so much for taking t
 Thanks very much, Art. Talk with you later.
 
 [01:34:20] Art Bell:  
-Take care, my friend. That is Al Bielek. I'm Art Bell, and this is Coast to Coast AM. Judge. Too quickly. Perhaps you should hear a fax that just came in. This is from Marie. Addressed to Art and Guest. Guest now gone, of course. Subject: Corroborating events of the Philadelphia Experiment. Art, I have faxed this information to you in the past, but I'll restate the information passed on to me by a daughter of a crewman, one of the crewmen on one of the experimental ships. He, the father, was not on the ship that day. He was, however, aware of the following symptoms experienced by his former shipmates after the ship reappeared. Some were dead. Some unaccountable. Some found merged with the ship in the metal, literally. Some were still alive. Some untouched. Most left alive, were put into mental wards. A few were able to function amongst other men on base for some time. One of them was observed eating in the cafeteria. His hand and the fork literally began to disappear. One walked through a wall. They'd in and out, to those observing them. Those who faded would fade back in. There was a newspaper article saved by the family of the daughter mentioned above. It would have authenticated the events of one of the experiments. Her father told her of more than one experiment. One in which the ship ended up in another harbor, farther south, having begun on northern Atlantic coast of the USA. One in which the ship disappeared. So many things your guest has said are the same things I was told by her before 1992. He's stating so many things That are the same. That this must have happened, and that is from Marie. Call toll free 1-800-618-8255. Okay, east of the Rockies, you're on the air. Good morning.
+Take care, my friend. That is Al Bielek. I'm Art Bell, and this is Coast to Coast AM. Judge. Too quickly. Perhaps you should hear a fax that just came in. This is from Marie. Addressed to Art and Guest. Guest now gone, of course. Subject: Corroborating events of the Philadelphia Experiment. Art, I have faxed this information to you in the past, but I'll restate the information passed on to me by a daughter of a crewman, one of the crewmen on one of the experimental ships. He, the father, was not on the ship that day. He was, however, aware of the following symptoms experienced by his former shipmates after the ship reappeared. Some were dead. Some unaccountable. Some found merged with the ship in the metal, literally. Some were still alive. Some untouched. Most left alive, were put into mental wards. A few were able to function amongst other men on base for some time. One of them was observed eating in the cafeteria. His hand and the fork literally began to disappear. One walked through a wall. They'd in and out, to those observing them. Those who faded would fade back in. There was a newspaper article saved by the family of the daughter mentioned above. It would have authenticated the events of one of the experiments. Her father told her of more than one experiment. One in which the ship ended up in another harbor, farther south, having begun on northern Atlantic coast of the USA. One in which the ship disappeared. So many things your guest has said are the same things I was told by her before 1992. He's stating so many things That are the same. That this must have happened, and that is from Marie.
+
+[01:36:51] Unknown Speaker 1 (recording):  
+Call toll free 1-800-618-8255.
+
+[01:36:57] Art Bell:  
+Okay, east of the Rockies, you're on the air. Good morning.
 
 [01:37:00] Caller 9 (Eric):  
 Yes, sir. This is Eric in Houston.
@@ -1373,7 +1379,13 @@ And so you wanted to know if he had ever heard or knows anything about this?
 Exactly. Exactly. So anyway, that that was my question.
 
 [01:39:05] Art Bell:  
-All right. Well, maybe it will be posed as you point out later in the day when Al speaks in Atlanta. Yeah, there's an awful lot of corroborating evidence for what Al had to say. Wild a tale as you may believe it to be, and that is why it so strongly continues to exist today. Because first time callers call area 702-727-1222. East of the Rockies, you're on the air. Good morning.
+All right. Well, maybe it will be posed as you point out later in the day when Al speaks in Atlanta. Yeah, there's an awful lot of corroborating evidence for what Al had to say. Wild a tale as you may believe it to be, and that is why it so strongly continues to exist today. Because-
+
+[01:39:27] Unknown Speaker 1 (recording):  
+First-time callers, call area 702-727-1222.
+
+[01:39:33] Art Bell:  
+East of the Rockies, you're on the air. Good morning.
 
 [01:39:35] Caller 10 (Roger):  
 Yes. Hi, Eric. This Roger from Chicago.
@@ -1841,7 +1853,13 @@ All right. Thanks for the call. In other words, if you recall, he said pretty mu
 Hi, Art. How you doing?
 
 [02:00:48] Art Bell:  
-Oh no, it's a voice changer. First time callers, call area 702-727-1222. East of the Rockies, you're on the air.
+Oh no, it's a voice changer.
+
+[02:00:50] Unknown Speaker 1 (recording):  
+First-time callers, call area 702-727-1222.
+
+[02:00:56] Art Bell:  
+East of the Rockies, you're on the air.
 
 [02:01:00] Caller 22 (Jim):  
 Hi, this is Jim calling from Maryland.
@@ -2000,34 +2018,61 @@ That includes about a five-second or so stop over that facility, and it apparent
 All right. Why don't you give us whatever audio you might have on this?
 
 [02:11:40] Peter Davenport:  
-Yeah. The first cut I would like to play is one of the first reports we got on the evening of the 22nd of April, Wednesday. Comes from a young lad, age 16, goes to school up in Snohomish County, just about 20 miles north of Seattle. He and his mother were witness to something that they believe came down through the clouds. Here's about a 60-second cut of what this lad had to report. He and his mother saw. Here we go. All right. Did you see on the 22nd of April, Peter?
+Yeah. The first cut I would like to play is one of the first reports we got on the evening of the 22nd of April, Wednesday. Comes from a young lad, age 16, goes to school up in Snohomish County, just about 20 miles north of Seattle. He and his mother were witness to something that they believe came down through the clouds. Here's about a 60-second cut of what this lad had to report. He and his mother saw. Here we go.
 
-[02:12:14] Unknown Speaker 1 (recording):  
-Well, I saw a blue light that seemed to hover in the clouds. That was blue in the center, bright blue in the center, with a blue yoke almost around it. It hovered there for about thirty seconds, and or excuse me, about three seconds when it started to grow a tail, and it was still stable when it grew the tail, and roughly twenty then it shot down across the sky at about a 45-degree angle and that took for about five to six seconds for it to shoot down across the sky and disappear below the horizon.
+[02:12:10] Art Bell:  
+All right.
+
+[02:12:11] Peter Davenport (recording):  
+Did you see on the 22nd of April, Peter?
+
+[02:12:14] Unknown Speaker 2 (recording):  
+Well, I saw a blue light that seemed to hover in the clouds. That was blue in the center, bright blue in the center, with a blue yoke almost around it. It hovered there for about thirty seconds, and or excuse me, about three seconds when it started to grow a tail, and it was still stable when it grew the tail.
+
+[02:12:43] Peter Davenport (recording):  
+Mm-hmm.
+
+[02:12:44] Unknown Speaker 2 (recording):  
+And then it shot down across the sky at about a 45-degree angle.
+
+[02:12:51] Peter Davenport (recording):  
+Mm-hmm.
+
+[02:12:51] Unknown Speaker 2 (recording):  
+And that took for about five to six seconds for it to shoot down across the sky and disappear below the horizon.
 
 [02:13:01] Peter Davenport (recording):  
 In what direction do you think it was going as it left your position?
 
-[02:13:04] Unknown Speaker 1 (recording):  
-From my position, it was headed about south, I believe.
+[02:13:04] Unknown Speaker 2 (recording):  
+From my position, it was headed about south, I do believe.
 
 [02:13:11] Peter Davenport (recording):  
-And where were you located at the time of your sighting, please?
+Mm-hmm. And where were you located at the time of your sighting, please?
 
-[02:13:14] Unknown Speaker 1 (recording):  
-I was located about 3 miles south of Kenwanda Golf Course in the Hall of Fame.
+[02:13:14] Unknown Speaker 2 (recording):  
+I was located about 3 miles south of Kenwanda Golf Course in Snohomish.
 
 [02:13:20] Peter Davenport (recording):  
-Okay, so about roughly 20 miles north of Seattle.
+Mm-hmm. Okay, so about roughly 20 miles north of Seattle.
 
-[02:13:23] Unknown Speaker 1 (recording):  
+[02:13:23] Unknown Speaker 2 (recording):  
 Yes.
 
-[02:13:24] Art Bell:  
-Okay. Miles north of Seattle. Yeah. Okay. That sounds like something out of Star Trek. It grew a tail and then.
+[02:13:24] Peter Davenport (recording):  
+Okay.
+
+[02:13:27] Art Bell:  
+All right, well, that sounds like something out of Star Trek. It grew a tail and then.
 
 [02:13:32] Peter Davenport:  
-This you will hear if we're able to play the next three or four cuts. Absolutely. Our listeners will hear a similar description from two or perhaps three other witnesses who describe exactly that same phenomenon.
+This you will hear if we're able to play the next three or four cuts.
+
+[02:13:37] Art Bell:  
+Absolutely.
+
+[02:13:37] Peter Davenport:  
+Our listeners will hear a similar description from two or perhaps three other witnesses who describe exactly that same phenomenon.
 
 [02:13:46] Art Bell:  
 Oh, give it. Well, okay, absolutely. Go right ahead.
@@ -2039,19 +2084,40 @@ Let me go to the next cut. It's about 100 seconds long. I think.
 That's fine.
 
 [02:13:54] Peter Davenport:  
-A little bit longer. This is the report we took from a gentleman who is located very close to the periphery of Bangor Submarine Base. He got a very good look at this, and I'm just going to leave it up to him to describe what he saw. All right. Here we go. Bangor Submarine Base, 22nd of April.
+A little bit longer. This is the report we took from a gentleman who is located very close to the periphery of Bangor Submarine Base. He got a very good look at this, and I'm just going to leave it up to him to describe what he saw.
 
-[02:14:14] Unknown Speaker 2 (recording):  
-Approximately 9:20 p.m. on Wednesday evening, and I live only about a half mile from the Bangor submarine base. I was looking out a second-floor bedroom window towards the base when I noticed a circular, disc-shaped object approximately three-quarter mile from my house. It was also about 300 feet above the ground, about 200 feet above the tree line. The object appeared to be 50 to 60 feet long, and was moving from a north to south direction towards the center of the Bangor submarine base. It was circular, but it was tilted at about. It seemed to be tilted at about a 35-degree angle, with the bottom towards me. And because of that tilt, there was a slight oval shape to it.
+[02:14:08] Art Bell:  
+All right.
+
+[02:14:09] Peter Davenport:  
+Here we go.
+
+[02:14:10] Art Bell:  
+Sure.
+
+[02:14:10] Peter Davenport:  
+Bangor Submarine Base, 22nd of April.
+
+[02:14:14] Unknown Speaker 3 (recording):  
+Okay, it was approximately 9:20 p.m.
+
+[02:14:21] Peter Davenport (recording):  
+Mm-hmm.
+
+[02:14:22] Unknown Speaker 3 (recording):  
+On Wednesday evening, and I live only about a half mile from the Bangor submarine base. I was looking out a second-floor bedroom window towards the base when I noticed a circular, disc-shaped object approximately three-quarter mile from my house. It was also about 300 feet above the ground, about 200 feet above the tree line. The object appeared to be 50 to 60 feet long, and was moving from a north to south direction towards the center of the Bangor submarine base. It was circular, but it was tilted at about. It seemed to be tilted at about a 35-degree angle, with the bottom towards me. And because of that tilt, there was a slight oval shape to it.
 
 [02:15:31] Peter Davenport (recording):  
 And what did you see on the bottom of it?
 
-[02:15:34] Unknown Speaker 2 (recording):  
+[02:15:34] Unknown Speaker 3 (recording):  
 The entire bottom of the craft was glowing with a white light. It wasn't a bright light that shone down to the ground. It was more just a very bright white glow, except for the center section. There was a circular area in the center that comprised about 30% of the diameter of the disc, and that center section was black.
 
+[02:16:06] Peter Davenport:  
+The center section was black, Art.
+
 [02:16:08] Art Bell:  
-The center section was black. Holy mackerel!
+Holy mackerel!
 
 [02:16:09] Peter Davenport:  
 And that object was, so far as we can tell at this point, directly over the bunkers that are located on Bangor submarine facility.
@@ -2113,49 +2179,55 @@ The next cut I'd like to play is about a minute long, from a gentleman who resid
 [02:19:42] Peter Davenport (recording):  
 And what did you see, please?
 
-[02:19:44] Unknown Speaker 3 (recording):  
+[02:19:44] Unknown Speaker 4 (recording):  
 On April 22nd, 9:25, around at night, I was out in the back. I noticed that facing west in Auburn, Washington, that there's green light up in the sky that by the color of a stoplight, and it...
 
 [02:20:08] Peter Davenport (recording):  
 A green traffic signal?
 
-[02:20:10] Unknown Speaker 3 (recording):  
+[02:20:10] Unknown Speaker 4 (recording):  
 Yeah, green traffic signal light.
 
 [02:20:12] Peter Davenport (recording):  
 Mm-hmm.
 
-[02:20:12] Unknown Speaker 3 (recording):  
+[02:20:12] Unknown Speaker 4 (recording):  
 You know about that kind of a glow to it.
 
 [02:20:14] Peter Davenport (recording):  
 Mm-hmm.
 
-[02:20:15] Unknown Speaker 3 (recording):  
+[02:20:15] Unknown Speaker 4 (recording):  
 And color-wise, and it was headed to the southwest, and I just got a glimpse of it for about two, maybe three seconds.
 
 [02:20:25] Peter Davenport (recording):  
 And what was its size relative to a full moon, would you say, please?
 
-[02:20:30] Unknown Speaker 3 (recording):  
-Oh, smaller than half, but this was, it was going a lot faster than the air traffic, a heck of a lot faster and
+[02:20:30] Unknown Speaker 4 (recording):  
+Oh, smaller than half.
+
+[02:20:34] Peter Davenport (recording):  
+Mm-hmm.
+
+[02:20:34] Unknown Speaker 4 (recording):  
+But this was, it was going a lot faster than the air traffic, a heck of a lot faster and
 
 [02:20:41] Peter Davenport (recording):  
 Mm-hmm.
 
-[02:20:41] Unknown Speaker 3 (recording):  
+[02:20:41] Unknown Speaker 4 (recording):  
 A heck of a lot slower than what a shooting star would be. There was no
 
 [02:20:46] Peter Davenport (recording):  
 So you don't think...
 
-[02:20:46] Unknown Speaker 3 (recording):  
+[02:20:46] Unknown Speaker 4 (recording):  
 Sparks. I'm sorry?
 
 [02:20:47] Peter Davenport (recording):  
 You don't think it was a shooting star or a meteor, then?
 
-[02:20:49] Unknown Speaker 3 (recording):  
+[02:20:49] Unknown Speaker 4 (recording):  
 Well, no. No.
 
 [02:20:51] Peter Davenport (recording):  
@@ -2185,13 +2257,13 @@ Houses might have been blown off their foundations. Exactly. By an object doing 
 [02:22:55] Peter Davenport (recording):  
 And what did you see, please?
 
-[02:22:57] Unknown Speaker 4 (recording):  
+[02:22:57] Unknown Speaker 5 (recording):  
 Okay, on Wednesday, April 22nd, at about 9:20 p.m., my two sons and I were driving west on Hunter Road Southwest, which is about a mile north of Highway 12 between Rochester and Oakville, Washington. And this object appeared in the sky quickly, we saw something that looked like a tail, a green tail, but it was only for a split second that we saw that, and then the object continued on by itself without the tail, and it was a little smaller than the moon in comparison to us, and it had a greenish glow around the whole entire object, but it also had three little areas above and below that looked like there was maybe a place where lights were showing or something that had a little different glow to them, more of a whiteish color or yellowish.
 
 [02:23:48] Peter Davenport (recording):  
 And how long did you estimate you watched it, please?
 
-[02:23:50] Unknown Speaker 4 (recording):  
+[02:23:50] Unknown Speaker 5 (recording):  
 We must have seen it about two to three seconds, and it went very quickly, much quicker than any airplane or jet that we've ever seen, I'd say, fifty-five, forty-five to sixty-degree angle, I could say, and it was to us, it looked like it kind of followed the mountain, the hillside that we have over here, and it did a little funny jog back up, the same way that the mountain does, and that's why I thought that's not a meteor or meteorite because it was able to go back up and then continue on the flight path that it was going on, and then it went down below the tree line. I expected to either see an explosion or something, or see it bounce back up because it was right down close to where the horizon is, the ground.
 
 [02:24:50] Peter Davenport:  

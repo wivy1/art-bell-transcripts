@@ -32,10 +32,10 @@ So it seemed pretty obvious to me that they knew this information well before it
 Oh my, that's a very, very serious allegation. How do you support that? I've got to ask. I mean, you say you talk about a bunch of movies and then you say and the military intelligence community or people involved in it were behind the movies. How do you know that?
 
 [00:04:29] Bruce Rux:  
-Well, it's very simply to just check their backgrounds. Those aren't secret. You can find the resumes on a lot of these people. Roger Corman's background was in hard aviation physics. He was in the V-12 officer training program for the Navy in World War II. He didn't get above the rank of apprentice seaman, but he was still connected with them. And once he left the military, he went to Europe. And most of his boasted activities, I mean, the things that he talks about quite a bit in his autobiography,
+Well, it's very simply to just check their backgrounds. Those aren't secret. You can find the resumes on a lot of these people. Roger Corman's background was in hard aviation physics. He was in the V-12 officer training program for the Navy in World War II. He didn't get above the rank of apprentice seaman, but he was still connected with them. And once he left the military, he went to Europe. And most of his boasted activities, I mean, the things that he talks about quite a bit in his autobiography, are-
 
-[00:04:55] Art Bell:  
-First time callers call area 702-727-1222.
+[00:04:55] Unknown Speaker 1 (recording):  
+First-time callers, call area 702-727-1222.
 
 [00:05:01] Bruce Rux:  
 He was offered a job smuggling, I think, $10,000 worth of gold in the chassis of a car, which is straight out of Goldfinger. As a matter of fact, he's talking about this openly in his autobiography.
@@ -2474,7 +2474,7 @@ Yes, you do.
 [02:12:33] Bruce Rux:  
 So even if the driver had shot Kennedy, there's no way that William Cooper could have seen it on TV because it would be on that blackout.
 
-[02:12:41] Art Bell:  
+[02:12:41] Unknown Speaker 1 (recording):  
 Do the wild thing. It's 702-727-1295.
 
 [02:12:46] Caller 19:  

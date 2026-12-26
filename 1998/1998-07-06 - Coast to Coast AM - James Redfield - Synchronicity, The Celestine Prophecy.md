@@ -77,7 +77,16 @@ Yeah, I know. I've heard about that. I bet a lot of it comes out of U.S. labs.
 I imagine. Have you heard of the Terminator gene?
 
 [00:22:31] Art Bell:  
-Oh no, there is a cute one. That's a good name. The Terminator gene. First time callers, area 702-727-1222.
+Oh, now there is a cute one.
+
+[00:22:33] Caller 2 (Alan):  
+That's a good name, isn't it?
+
+[00:22:34] Art Bell:  
+The Terminator gene.
+
+[00:22:36] Unknown Speaker 1 (recording):  
+First-time callers, area 702-727-1222.
 
 [00:22:42] Caller 2 (Alan):  
 Variant that allows the plant to not pollinate, and what it does.
@@ -1763,7 +1772,13 @@ Yeah, they're going to reenter it.
 And I just want to know what is your take on that? And like, is that a connection between what Richard Hoagland was saying and that, or that has nothing to do with it? Because I know they're going to.
 
 [02:32:07] Art Bell:  
-Okay, I would. All right, listen. I would suggest it has nothing to do with it, but who knows? The Mir is getting old and rickety and dangerous, and the Russians don't have the money to maintain it properly. So under the circumstances, it looks like Mir is headed for an early death, and they're going to bring it in over the Pacific and let it burn up. And that's what they're probably going to do. On top of that, the Russians claim now they do not have enough money to take care of their a portion of the International Space Station, and I'm kind of wondering if we are going to pony up the money and give it to the Russians so they will have enough money so they can be part of the International Space Station. And I think that's call the wild card lines. Area 702-727-1295. Ah, first-time caller line. You're on the air. Hello.
+Okay, I would. All right, listen. I would suggest it has nothing to do with it, but who knows? The Mir is getting old and rickety and dangerous, and the Russians don't have the money to maintain it properly. So under the circumstances, it looks like Mir is headed for an early death, and they're going to bring it in over the Pacific and let it burn up. And that's what they're probably going to do. On top of that, the Russians claim now they do not have enough money to take care of their a portion of the International Space Station, and I'm kind of wondering if we are going to pony up the money and give it to the Russians so they will have enough money so they can be part of the International Space Station. And I think that's-
+
+[02:32:58] Unknown Speaker 1 (recording):  
+Call the wild card lines. Area 702-727-1295.
+
+[02:33:05] Art Bell:  
+Ah, first-time caller line. You're on the air. Hello.
 
 [02:33:08] Caller 18:  
 Hi. I'm you calling from Harker Heights, Texas?
@@ -1982,7 +1997,13 @@ Doctor Michio Kaku.
 Michio Kaku. Okay.
 
 [02:38:47] Art Bell:  
-Okay. That'd be it. So when you find that, you have struck gold. Call toll free 1-800-618-8255. Oh, Mike, you just committed the sin. We're not allowed to give last names on the air.
+Okay. That'd be it. So when you find that, you have struck gold.
+
+[02:38:52] Unknown Speaker 1 (recording):  
+Call toll free 1-800-618-8255.
+
+[02:38:57] Art Bell:  
+Uh-oh, Mike, you just committed the sin. We're not allowed to give last names on the air.
 
 [02:39:02] Caller 22 (Mike):  
 Okay.
