@@ -566,7 +566,7 @@ Yes, sir. We set a record last week at ninety seven on last Wednesday.
 97 degrees with roughly what percentage of humidity?
 
 [00:43:18] Caller 9 (Bob):  
-Roughly, it feels like a hundred and fifty percent. So much water around us, but it's upper eighties, the low nineties. Wow! Unbearable sweltering heat.
+Roughly, it feels like 150%. So much water around us, but it's upper eighties, the low nineties. Wow! Unbearable sweltering heat.
 
 [00:43:30] Art Bell:  
 That's what I've been hearing. So I guess you depend on air conditioning, and if the power down there were to fail, it would be some rough days.

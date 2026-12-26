@@ -1105,7 +1105,7 @@ Yes, the waves hit the south end of Tahiti, and a little five a little girl was 
 Wow!
 
 [01:24:03] Caller 14 (Jan):  
-The hospital was flooded. The one of the hotels, the Sofitel Ia Ora, was destroyed. Several of the overwater bungalows that they were building, the overwater restaurant and pier on the island of Huahine, there was a lot of damage to hotels and homes, and of course roads being swept away. And the island of Bora Bora, we've had quite a bit of damage there. One hotel, which is one of our top hotels, international class hotels, the Moana Beach Bora Bora, will be closed now for until maybe November. They had just added ten overwater bungalows. This is a five-star hotel, and and Maupiti, Raiatea, all of these little these islands suffered some damage. The Leeward Society Islands and the Windward Islands of the Societies.
+The hospital was flooded. The one of the hotels, the Sofitel Ia Ora, was destroyed. Several of the overwater bungalows that they were building, the overwater restaurant and pier on the island of Huahine, there was a lot of damage to hotels and homes, and of course roads being swept away. And the island of Bora Bora, we've had quite a bit of damage there. One hotel, which is one of our top hotels, international class hotels, the Moana Beach Bora Bora, will be closed now for until maybe November. They had just added 10 overwater bungalows. This is a five-star hotel, and and Maupiti, Raiatea, all of these little these islands suffered some damage. The Leeward Society Islands and the Windward Islands of the Societies.
 
 [01:25:04] Art Bell:  
 All right, Jan, that is very serious.

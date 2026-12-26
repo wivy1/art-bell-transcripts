@@ -128,7 +128,7 @@ Right.
 Then I could simply do that and go through 45 minutes of protocols to establish basic identities of the people or persons who did that. I do not need a target reference number to do but when I task this task out to my professional viewers, or I use it for a training target and instruction, then I assign it a random number so that the student or the professional does not know what the target is consciously. That keeps conscious awareness out of the picture, and so I use it as a control measure. That's all
 
 [00:22:05] Art Bell:  
-There. There are, and I know you're a stickler for controls. And then these various people are given this target reference number. They independently view the target. If I stop me when I got it wrong, and the results, in order for your company to issue a known result or something you've got a hundred percent confidence in. all six or eight have to come back with the same or nearly the same result, or how do you assess that? No,
+There. There are, and I know you're a stickler for controls. And then these various people are given this target reference number. They independently view the target. If I stop me when I got it wrong, and the results, in order for your company to issue a known result or something you've got 100% confidence in. all six or eight have to come back with the same or nearly the same result, or how do you assess that? No,
 
 [00:22:38] Ed Dames:  
 No, that's that is not right. Only two. We only need mutually corroborating data from two remote viewers, two trained remote viewers. That's it. Because the training is so rigorous, and we can trust the results, that the controls are built into that regard. When two remote viewers, two graduates, produce the same results working independently,
@@ -811,7 +811,7 @@ Now, Art, I know this sounds right out of the science fiction book, but some of 
 How much confidence do you have in this?
 
 [01:18:51] Ed Dames:  
-In the economic collapse and in the pathogen, a hundred percent. Or I wouldn't be talking about it on the show.
+In the economic collapse and in the pathogen, 100%. Or I wouldn't be talking about it on the show.
 
 [01:18:58] Art Bell:  
 Boy, I didn't have a hint this one was coming, folks.

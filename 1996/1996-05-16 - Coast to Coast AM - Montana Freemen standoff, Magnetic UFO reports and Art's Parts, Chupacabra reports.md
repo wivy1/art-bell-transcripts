@@ -2363,7 +2363,7 @@ Well, I don't buy that.
 I know I've been in court time and again.
 
 [02:46:46] Caller 40 (Matt):  
-Maybe I'm old-fashioned. Maybe I'm even naive, but I happen to believe that innocence that justice will prevail. Whether you're innocent or you are guilty, justice will prevail. Maybe not a hundred percent of the time, but in a large number of cases, the guilty really do go to jail, and the innocent really do get off.
+Maybe I'm old-fashioned. Maybe I'm even naive, but I happen to believe that innocence that justice will prevail. Whether you're innocent or you are guilty, justice will prevail. Maybe not 100% of the time, but in a large number of cases, the guilty really do go to jail, and the innocent really do get off.
 
 [02:47:17] Caller 39 (Kevin):  
 Well, that's a myth.

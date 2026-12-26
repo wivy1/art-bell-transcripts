@@ -5,7 +5,7 @@
 **Topics:** Out-of-Body Experiences, Sleep Paralysis, Unusual Animal Reports  
 
 [00:00:01] Chuck Sivertsen:  
-Paris today wore white lab coats because they're doctors and med students trying to recharge a doctors' strike, protesting the French government's plans to reduce spending on state subsidized drugs. Seventeen hospital teaching centers are on strike. This is ABC News.
+Paris today wore white lab coats because they're doctors and med students trying to recharge a doctors' strike, protesting the French government's plans to reduce spending on state subsidized drugs. 17 hospital teaching centers are on strike. This is ABC News.
 
 [00:00:44] Chuck Sivertsen:  
 For the ABC Information Network, I'm Chuck Sivertsen.

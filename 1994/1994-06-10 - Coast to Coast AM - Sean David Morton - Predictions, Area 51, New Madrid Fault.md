@@ -148,7 +148,7 @@ I'll send you a copy of it because we went through this whole thing to try to fi
 But you'll see pieces of it on Encounters because we're going to do that and say, well, this is kind of a UFO alien hoax. And then we're going to do another piece, hopefully, that's going to be an actual alien hunt. Now, here's a woman we feel is actually abducted and has the marks and has probes in her head and the whole thing. And you know, we're sort of going to stake her out like a sacrificial lamb and put cameras all around her and see if we can actually get something actually happening.
 
 [00:15:35] Art Bell:  
-I see. All right. Well, that's the negative side of it, and I'm glad you're doing that kind of work. But nevertheless, with all these things you've investigated, you still conclude with ninety percent reliability there is something going on.
+I see. All right. Well, that's the negative side of it, and I'm glad you're doing that kind of work. But nevertheless, with all these things you've investigated, you still conclude with 90% reliability there is something going on.
 
 [00:15:48] Sean David Morton:  
 Oh, there's something out there, definitely something out there. Yeah. And I, one of my probably biggest claims to fames was the investigations that I've done into into Area 51, and finding that hilltop. And I found this in May of 1991. I climbed up this hill near the base that you can actually look down on the facility, and I videotaped the facility and, you know, snuck up there several times and actually got objects coming and going and things landing and what have you. Oh yes. And of course now that hilltop has become a big deal. I mean it was, you know, the military has just confiscated 4,000 acres. They're planning on closing down Groom Road. I mean this was just because myself and my goofy friends were, you know, climbing up the top of this hill and watching things going on.
@@ -341,7 +341,7 @@ Supposedly actually took place at Area 51, back in 1955. That that big bowl-shap
 God, what a story! Do you believe all that?
 
 [00:34:27] Sean David Morton:  
-I'm about ninety percent sure that that's that that that's what's going on, and that that's what's happened. That there seems to be some kind of. I mean, I've worked with a lot of abductees, and they're picked up. They're not harmed physically. One of the reasons why we have so much hypnotic material coming out, coming out, Budd Hopkins book and John Mack book has not been really because the aliens have been meaning to harm these people. It's because they've actually been they haven't wanted them to remember the experience. So they put up a hypnotic shield, and then it's sort of like my pushing you out of an airplane, and you having the horrified experience of being pushed out of an airplane, and then hypnotizing you as if it never happened. The physical body has a cellular or sense memory of certain completely horrific events, and human beings react in a very funny way, and you know they get bothered by things. They see certain things. They begin to trigger memories, and they eventually begin to go psychotic because you've got this horrifically terrifying experience that's now being covered by a hypnotic mask,
+I'm about 90% sure that that's that that that's what's going on, and that that's what's happened. That there seems to be some kind of. I mean, I've worked with a lot of abductees, and they're picked up. They're not harmed physically. One of the reasons why we have so much hypnotic material coming out, coming out, Budd Hopkins book and John Mack book has not been really because the aliens have been meaning to harm these people. It's because they've actually been they haven't wanted them to remember the experience. So they put up a hypnotic shield, and then it's sort of like my pushing you out of an airplane, and you having the horrified experience of being pushed out of an airplane, and then hypnotizing you as if it never happened. The physical body has a cellular or sense memory of certain completely horrific events, and human beings react in a very funny way, and you know they get bothered by things. They see certain things. They begin to trigger memories, and they eventually begin to go psychotic because you've got this horrifically terrifying experience that's now being covered by a hypnotic mask,
 
 [00:35:31] Art Bell:  
 Trying to fight its way to consciousness,
@@ -365,7 +365,7 @@ Okay, well let me let me do this. Let me just finish off with the information th
 Well, you're right.
 
 [00:37:14] Sean David Morton:  
-Okay, what my what, just to polish this off, and I'm going to be talking about this at the UFO Expo West tomorrow. What I felt was is that because of the massive publicity, because of people like me going out there and physically seeing what was going on, because they were taking a lot of heat for what was going on out there. I got information that the saucers were to be moved in late 1993. That the saucers were to be moved. Area 51 was going back into the hands of the legitimate military. That they had in fact received a multi-billion-dollar infusion of funds. We were up there on the hill watching them extend the runways from I think about three and a half miles to almost five miles, laying literally cable down into the runway so that it's wider, it's longer, and it's much stronger. There have been a number of new buildings that have gone up, and they've increased troop strength there probably by fifty percent or so. There's about 2,500 new guys there.
+Okay, what my what, just to polish this off, and I'm going to be talking about this at the UFO Expo West tomorrow. What I felt was is that because of the massive publicity, because of people like me going out there and physically seeing what was going on, because they were taking a lot of heat for what was going on out there. I got information that the saucers were to be moved in late 1993. That the saucers were to be moved. Area 51 was going back into the hands of the legitimate military. That they had in fact received a multi-billion-dollar infusion of funds. We were up there on the hill watching them extend the runways from I think about three and a half miles to almost five miles, laying literally cable down into the runway so that it's wider, it's longer, and it's much stronger. There have been a number of new buildings that have gone up, and they've increased troop strength there probably by 50% or so. There's about 2,500 new guys there.
 
 [00:38:07] Art Bell:  
 What do you think they're getting ready to do?
@@ -903,7 +903,7 @@ I think a lot of people are going to be able to see them. I think it's going to 
 Is that what your time in Tibet was about?
 
 [01:25:41] Sean David Morton:  
-Yes, that had that was ninety percent of it.
+Yes, that had that was 90% of it.
 
 [01:25:44] Art Bell:  
 Boy, a lot of this is pretty chilling stuff, Sean. All right, stand by. We're going to the news at the top of the hour. We'll be right back. My guest is Sean Morton. I sense you're listening carefully. We'll be back.
@@ -942,7 +942,7 @@ Now, as far as the 50 predictions that he's put out, they did predict a massive 
 
 First off, only God knows when most of this stuff is actually going to happen. What I see is that I see I see chains of events, and I see that when one thing happens, that a number of other things other things occur.
 
-It's very much doing this kind of work when I get a vision or I where I see a picture of something happening, it's very much like channel surfing in the dark without a TV guide. It's about twenty percent inspiration and about eighty percent perspiration because when I get these flashes and these images, I try to coordinate as much information as possible to try to verify the things that I'm saying.
+It's very much doing this kind of work when I get a vision or I where I see a picture of something happening, it's very much like channel surfing in the dark without a TV guide. It's about 20% inspiration and about 80% perspiration because when I get these flashes and these images, I try to coordinate as much information as possible to try to verify the things that I'm saying.
 
 [01:31:07] Art Bell:  
 Can you in some way describe to us who do not see what you see how you see it? Do you see it in kind of a physical sense?
@@ -996,7 +996,7 @@ Okay. that basically what I can tell you is that about 72 hours ago, we sent a s
 Well, since you're in the business of predictions, how do you see this unwinding? In other words, what do you see happening?
 
 [01:35:34] Sean David Morton:  
-Okay, and like I said, this this comes from the twenty percent inspiration, eighty percent perspiration part of this here. There is, and I know this might sound like getting off another subject, but it'll come back around to it. There are a number of predictions that I have been studying along with the head of my research department, Robert Egan, of Nostradamus, and the Nostradamus quatrains specifically point to a large number of events that are going to occur in a year with a bearded star. Now this bearded star has not existed up until about a year and a half ago when we discovered Shoemaker Levy nine, and Shoemaker Levy nine is about ready to crash into Jupiter over seven days between the 18th of July and the 25th. Right.
+Okay, and like I said, this this comes from the 20% inspiration, 80% perspiration part of this here. There is, and I know this might sound like getting off another subject, but it'll come back around to it. There are a number of predictions that I have been studying along with the head of my research department, Robert Egan, of Nostradamus, and the Nostradamus quatrains specifically point to a large number of events that are going to occur in a year with a bearded star. Now this bearded star has not existed up until about a year and a half ago when we discovered Shoemaker Levy nine, and Shoemaker Levy nine is about ready to crash into Jupiter over seven days between the 18th of July and the 25th. Right.
 
 Nostradamus had a whole string of these prophecies, and when you see the photographs that I've got from JPL, this its star really looks like it's got a beard. It's got like a little pointy beard or what looks like a hat on it. And on the front page of Time magazine, they were calling it a bearded star or an angel wing comet, and that this comet was going to strike Jupiter and then cause these massive eruptions. In the research that we've been doing, we've been finding these remarkable prophecies that directly relate to the quote run of the Bearded Star unquote, which of course ends on the 25th of July.
 
@@ -2703,9 +2703,9 @@ Yahweh comes down and basically says, Look, here's the operating manual for plan
 
 They went in seven-year and seven-day cycles. You obeyed the Sabbath by resting every seventh day. Every seventh year, you repudiated all debts, freed all petty criminals, and basically gave everybody a chance to totally start over. And then every forty-ninth and fiftieth year, you not only killed all the crops under, so that the crops. Well, I'm sorry. Every seventh year, you let the land lie fallow, which means you didn't grow crops on the land. You let it rest, which broke the pest cycle and restored the topsoil.
 
-And then the most important thing was every forty-ninth and fiftieth year, you gave all the land back to the people that originally owned it. Why did you do this? Because it kept all the land and all the money and all the power from accumulating in the hands of one percent of the people.
+And then the most important thing was every forty-ninth and fiftieth year, you gave all the land back to the people that originally owned it. Why did you do this? Because it kept all the land and all the money and all the power from accumulating in the hands of 1% of the people.
 
-If you want to know what's going on in the world today, one percent of the people are owning and controlling everything. And once that happens, the revolution that occurs from everybody that doesn't have anything will be will be massive, and it will be bloody. And this country is basically at the end of its political cycle because we have not obeyed those laws. Is that clear?
+If you want to know what's going on in the world today, 1% of the people are owning and controlling everything. And once that happens, the revolution that occurs from everybody that doesn't have anything will be will be massive, and it will be bloody. And this country is basically at the end of its political cycle because we have not obeyed those laws. Is that clear?
 
 [03:18:27] Art Bell:  
 I think it is. Yes, Sean. I want to tell everybody that we they will hear you again here. We have scheduled you for Dreamland. I believe the date might be August 8th. Is that correct?

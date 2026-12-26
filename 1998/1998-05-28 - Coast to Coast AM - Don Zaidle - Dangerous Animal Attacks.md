@@ -711,7 +711,7 @@ Steve ran up, pulled the coyote off, threw it several feet, but it was up and co
 Whoa!
 
 [00:54:17] Don Zaidle:  
-Steve continued to battle the predator while his wife called 911. Police arrived and shot the coyote when it charged them. Lauren survived with over thirty puncture wounds and cuts to her head, face, and neck. Two of the wounds came within a whisker of her carotid artery and eye.
+Steve continued to battle the predator while his wife called 911. Police arrived and shot the coyote when it charged them. Lauren survived with over 30 puncture wounds and cuts to her head, face, and neck. Two of the wounds came within a whisker of her carotid artery and eye.
 
 [00:54:34] Art Bell:  
 My God! See now, I don't know if I wanted to hear this. I have so many coyotes out here, and what I've noticed mostly, Don, honestly, is that coyotes kind of skulk around and they don't want to be anywhere near you and they generally take off when they see you. But on the other hand, there have been some nights I do my broadcast from home. I'm sitting right here at home right now. Some nights there are so many of them out there, Don. They're going, you know, that noise they make.

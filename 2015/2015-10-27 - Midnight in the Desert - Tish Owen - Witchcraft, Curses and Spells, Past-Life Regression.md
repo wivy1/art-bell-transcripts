@@ -513,7 +513,7 @@ A little, I do.
 I think you know a lot, Art.
 
 [00:36:03] Art Bell:  
-Well, a little. No, a little. I mean, I picked it up. We had- there must have been a hundred little black sacks around our house hidden away in dark little corners filled with black stuff.
+Well, a little. No, a little. I mean, I picked it up. We had- there must have been 100 little black sacks around our house hidden away in dark little corners filled with black stuff.
 
 [00:36:22] Tish Owen:  
 Uh-huh.

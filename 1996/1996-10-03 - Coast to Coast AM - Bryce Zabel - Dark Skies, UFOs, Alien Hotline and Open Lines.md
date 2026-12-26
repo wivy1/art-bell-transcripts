@@ -1535,7 +1535,7 @@ Absolutely, we will hopefully incorporate all of that. Although, again, you know
 Great, I personally, I like J.T. Walsh as a character actor, and I'm glad to see him establishing something for at least a set period of time. I hope you're going to continue him as one of the main characters throughout the life of the show.
 
 [01:40:43] Bryce Zabel:  
-I think J.T. is terrific. I know that I have him for a 2-year contract, and hopefully he'll stay with us after that. But at least, let's face it, J.T. Walsh has been seen in at least fifty feature films. He's so widely recognized. Oh, exactly. But I think this is the first time where people are going to start to know the man by his name and get to see him grow as a character.
+I think J.T. is terrific. I know that I have him for a 2-year contract, and hopefully he'll stay with us after that. But at least, let's face it, J.T. Walsh has been seen in at least 50 feature films. He's so widely recognized. Oh, exactly. But I think this is the first time where people are going to start to know the man by his name and get to see him grow as a character.
 
 [01:41:07] Art Bell:  
 All right, Bryce, hang tight. We'll be right back. You're all listening to the CBC Radio Network. I'm Art Bell. Don't move.

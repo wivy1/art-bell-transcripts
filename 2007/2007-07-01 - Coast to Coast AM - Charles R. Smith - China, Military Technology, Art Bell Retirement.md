@@ -647,7 +647,7 @@ Keep in mind, Hezbollah showed up last year with a Chinese C-801 cruise missile.
 Charles, if you were the president of the United States, Charles, just out of curiosity, what would your policy be toward China?
 
 [01:13:31] Charles R. Smith:  
-The very first thing I'd do would be to shut down the three thousand Chinese army-owned companies operating here in the United States. That's a number that comes right out of the FBI. There are three thousand front companies operating here in the United States, mainly for espionage. Many of them do compete unfairly on the market for things like loans and contracts, but for the most part, they're designed for economic and military industrial espionage. I would shut them down and send them home.
+The very first thing I'd do would be to shut down the 3,000 Chinese army-owned companies operating here in the United States. That's a number that comes right out of the FBI. There are 3,000 front companies operating here in the United States, mainly for espionage. Many of them do compete unfairly on the market for things like loans and contracts, but for the most part, they're designed for economic and military industrial espionage. I would shut them down and send them home.
 
 [01:14:07] Art Bell:  
 And how would you? How would you? How would you? Under the Constitution, do that?

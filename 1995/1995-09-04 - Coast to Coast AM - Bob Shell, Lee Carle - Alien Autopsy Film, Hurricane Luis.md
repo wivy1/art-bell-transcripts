@@ -1065,7 +1065,7 @@ There's a team of French researchers right at the moment who are attempting to u
 Oh, that's fascinating.
 
 [01:01:02] Bob Shell:  
-It's not a hundred percent accurate, but it works fairly well.
+It's not 100% accurate, but it works fairly well.
 
 [01:01:05] Art Bell:  
 All right, Bob Shell, hold on. We'll be right back to you. Relax for a moment. Bob Shell, a photo analyst from Washington, D.C., he's done work for the FBI. He'll be back.

@@ -220,7 +220,7 @@ Yeah.
 I guess I would like to get into the predictive area now. There are things you would like to warn people about. What's ahead?
 
 [00:21:47] Gordon-Michael Scallion:  
-Okay. Before I begin, I'd like to preface it by indicating that one of the jobs of a futurist is to present their visions with the understanding that they're not always correct. They're not a hundred percent. I see my role much as a weather person. I see things coming. I can warn. I was a sailor when I was in Florida. I always listened to the, to weather reports because if there was going to be a storm or hurricane blowing or a spout or something, I wanted to know about it so that I could prepare for it.
+Okay. Before I begin, I'd like to preface it by indicating that one of the jobs of a futurist is to present their visions with the understanding that they're not always correct. They're not 100%. I see my role much as a weather person. I see things coming. I can warn. I was a sailor when I was in Florida. I always listened to the, to weather reports because if there was going to be a storm or hurricane blowing or a spout or something, I wanted to know about it so that I could prepare for it.
 
 [00:22:26] Art Bell:  
 Sure.

@@ -2756,7 +2756,7 @@ And I spent the night with him as he passed away because we don't have emergency
 Right.
 
 [03:16:23] Caller 31:  
-Every time I came home, I gave him fish. Cooked up the fish in the oven. He only liked it cooked. Well, the unique story about this is, Art, is that I entered a fishing derby here in Elko on Thursday, and they released ten tagged fish: nine at $100 and one at $10,000.
+Every time I came home, I gave him fish. Cooked up the fish in the oven. He only liked it cooked. Well, the unique story about this is, Art, is that I entered a fishing derby here in Elko on Thursday, and they released 10 tagged fish: nine at $100 and one at $10,000.
 
 [03:16:41] Art Bell:  
 Wow!

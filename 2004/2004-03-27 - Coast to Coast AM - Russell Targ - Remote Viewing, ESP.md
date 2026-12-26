@@ -1322,7 +1322,7 @@ I can tell you easier from the point of view of a remote viewer.
 And I was going to be second.
 
 [02:39:16] Russell Targ:  
-That is, it would be very, from a physics point of view, it would be very hard to tell whether somebody is shipping in 2 kilograms of plutonium in a lead-lined box using ordinary radiation detectors. On the other hand, a experienced remote viewer who's hired to scan cargo containers could just scan the cargo containers on the dock, and say I'd have a look at that one. That one looks like it has a problem. He may not know that it's a radiation source, but we've done experiments like that where we had said which of ten filing cabinets contains the simulated bar, or in this case, was a revolver, or which box contains the-
+That is, it would be very, from a physics point of view, it would be very hard to tell whether somebody is shipping in 2 kilograms of plutonium in a lead-lined box using ordinary radiation detectors. On the other hand, a experienced remote viewer who's hired to scan cargo containers could just scan the cargo containers on the dock, and say I'd have a look at that one. That one looks like it has a problem. He may not know that it's a radiation source, but we've done experiments like that where we had said which of 10 filing cabinets contains the simulated bar, or in this case, was a revolver, or which box contains the-
 
 [02:40:09] Art Bell:  
 And with what kind of-

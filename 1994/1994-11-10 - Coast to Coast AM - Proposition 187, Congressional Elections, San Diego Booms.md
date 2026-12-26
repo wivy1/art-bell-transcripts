@@ -992,7 +992,7 @@ Well, probably she looks like one of those people who thrives, you know, as a re
 Well, the reason I call is that I wanted to let all the gun owners out there, particularly out there in California, know that the Senate race out there between Dianne Feinstein and Huffington is not over yet.
 
 [01:11:13] Art Bell:  
-That's right. It's not over yet. There's about six hundred thousand mail-in ballots still to be counted,
+That's right. It's not over yet. There's about 600,000 mail-in ballots still to be counted,
 
 [01:11:19] Caller 16 (Raymond):  
 And they're not going to be counted till Monday, so it still can go either way,

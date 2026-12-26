@@ -3213,7 +3213,7 @@ Sure.
 And I really don't think that it's dead like you do, because just today, moderates, as they're called, moderate Republicans have been trying to work something out with Democrats.
 
 [03:13:46] Art Bell:  
-Right, but what's dead is what the president said he must have, and that is a hundred percent coverage that can never be taken away. That, believe me, is dead. Now, our president has said, maybe he doesn't mean it, that anything less than that put on his desk will draw his vengeful veto.
+Right, but what's dead is what the president said he must have, and that is 100% coverage that can never be taken away. That, believe me, is dead. Now, our president has said, maybe he doesn't mean it, that anything less than that put on his desk will draw his vengeful veto.
 
 [03:14:08] Caller 44 (Kevin):  
 But don't you think they could come up with some agreement that would say, within, say, 15 years, it's going to be worked in?

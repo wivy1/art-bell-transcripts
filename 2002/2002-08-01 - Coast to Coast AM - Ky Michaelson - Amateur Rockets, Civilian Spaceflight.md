@@ -967,16 +967,16 @@ Yeah, sure.
 That's how it works. In other words, they say, " Look, we want somebody to put rockets on this car and crashed it into the side of the mountain to to to like this urban legend, and then you get to bid on that.
 
 [01:12:05] Ky Michaelson:  
-Right. First off, that motor has approximately 1,000 pounds of thrust, and for like 15 seconds thereabouts, that that won't give you the kind of speed in a three or four thousand pound car. But I will tell you, there's a guy by the name of Bobby Tatroe. Well, he's passed away now, but and Walter Arfons that built a car called the Wingfoot Express. It had twenty four JATO bottles on, and it went just under 500 miles an hour at the salt flats. And if you look at my website, you'll see it in there.
+Right. First off, that motor has approximately 1,000 pounds of thrust, and for like 15 seconds thereabouts, that that won't give you the kind of speed in a three or four thousand pound car. But I will tell you, there's a guy by the name of Bobby Tatroe. Well, he's passed away now, but and Walter Arfons that built a car called the Wingfoot Express. It had 24 JATO bottles on, and it went just under 500 miles an hour at the salt flats. And if you look at my website, you'll see it in there.
 
 [01:12:37] Art Bell:  
 So
 
 [01:12:38] Ky Michaelson:  
-That's twenty four.
+That's 24.
 
 [01:12:39] Art Bell:  
-Yeah, twenty four JATO. Out of a matter of curiosity, when you're like in a car and you're just about to push the button on a rocket motor. What goes through your mind, like just in that split second before you go ahead and do it?
+Yeah, 24 JATO. Out of a matter of curiosity, when you're like in a car and you're just about to push the button on a rocket motor. What goes through your mind, like just in that split second before you go ahead and do it?
 
 [01:12:54] Ky Michaelson:  
 Well, I'll tell you what. Your heart's pounding, and you know it's dangerous, and it's kind of like eyeballs in and eyeballs out. You accelerate so hard that it hurts, and then the parachute deploys is about 13 g's, reverse g's, and it's scary. Years ago, there was a number of rocket cars around the country running drag strips, and a number of people were killed. Unfortunately, I knew every single one of them.

@@ -2600,7 +2600,7 @@ Yeah.
 And?
 
 [02:00:07] Caller 18 (Joe):  
-Well, I think it's a hundred percent believable.
+Well, I think it's 100% believable.
 
 [02:00:10] Art Bell:  
 You do, huh?

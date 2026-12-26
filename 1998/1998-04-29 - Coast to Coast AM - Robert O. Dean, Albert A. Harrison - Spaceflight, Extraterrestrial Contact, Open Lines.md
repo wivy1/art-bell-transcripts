@@ -1022,7 +1022,7 @@ Yes. I was wondering if the doctor thought that there had been communication alr
 All right. Actually, that's quite a good question. Is it possible that communication has occurred, and we, it simply has not been made public?
 
 [01:51:12] Albert A. Harrison:  
-Ben, it's possible, but I don't know about it. And until it's made public, I can't really do much with it. If it's already occurred, the SETI Institute and many other searchers are certainly going to a great deal of trouble and expense for nothing. So I really don't know. My guess is that it hasn't, but gee, I can't be a hundred percent confident.
+Ben, it's possible, but I don't know about it. And until it's made public, I can't really do much with it. If it's already occurred, the SETI Institute and many other searchers are certainly going to a great deal of trouble and expense for nothing. So I really don't know. My guess is that it hasn't, but gee, I can't be 100% confident.
 
 [01:51:40] Art Bell:  
 What about the possibility? And everybody talks of this of life elsewhere. Now we know from recent discoveries that the probability of planets around stars is very high, and we have begun to discover, in fact, planets surrounding other star systems. That being the case, how likely is it, or probable is it, there that there is, in fact, life out there somewhere?

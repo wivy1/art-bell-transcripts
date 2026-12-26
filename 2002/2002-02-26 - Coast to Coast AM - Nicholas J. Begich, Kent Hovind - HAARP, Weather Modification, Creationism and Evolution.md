@@ -2081,7 +2081,7 @@ No, I don't. I'm talking about thousands and thousands of species. All right, ho
 Okay, hold it, you two. Where? How many nostril beasties do we have, roughly? Anybody know?
 
 [02:07:42] Caller 12:  
-Well, there's six thousand reptile species. There are nine thousand bird species. 4,000 mammals. Let's just stay with the mammals for a second.
+Well, there's 6,000 reptile species. There are 9,000 bird species. 4,000 mammals. Let's just stay with the mammals for a second.
 
 [02:07:53] Art Bell:  
 Okay. Making a major point.

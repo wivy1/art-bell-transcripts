@@ -947,7 +947,7 @@ We have a what we call the Mexico trilogy. The first tape was produced in ’92 
 Huh.
 
 [01:26:06] Lee Elders:  
-And Voyagers has the air traffic controllers on it, the pilots. It has over a hundred UFO video clips from Mexico.
+And Voyagers has the air traffic controllers on it, the pilots. It has over 100 UFO video clips from Mexico.
 
 [01:26:16] Art Bell:  
 Wow,

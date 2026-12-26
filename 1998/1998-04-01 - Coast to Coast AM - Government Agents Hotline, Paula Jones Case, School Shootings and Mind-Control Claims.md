@@ -403,7 +403,7 @@ I'm Eric Kirschner. Seattle's fire chief is in hot water, accused by the city co
 Now, if there's more of them out there that they feel need to be done, we need to address those, and we will. But right now, in the first phase of this, is we're told that there's 1,052 buildings.
 
 [00:16:54] Eric Kirschner:  
-Four hundred high risk buildings have been mapped since the Pang tragedy, but firefighters union president Paul Harvey says that's not enough.
+400 high risk buildings have been mapped since the Pang tragedy, but firefighters union president Paul Harvey says that's not enough.
 
 [00:17:01] Paul Harvey:  
 But you know, some people can say, hey, these disasters are acts of fate, acts of God, just dumb luck. No, the reality is that for firefighters, we have to do something to make sure that what occurred there never happens again.

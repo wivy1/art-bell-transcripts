@@ -148,7 +148,7 @@ Listening to you on KAAY, and I'm calling in with just a quick update on a new C
 You too.
 
 [00:27:39] Caller 2 (Bark):  
-I am picking you up on no less than eleven channels.
+I am picking you up on no less than 11 channels.
 
 [00:27:42] Art Bell:  
 Ah ha ha.

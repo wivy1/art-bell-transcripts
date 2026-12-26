@@ -20,7 +20,7 @@ But Mr. Callis did find an anomaly that is similar to the mysterious bismuth mag
 Wow.
 
 [00:02:52] Linda Moulton Howe:  
-And in the second piece there were nineteen alternating layers. A scanning electron microscope photograph of the 19 layers that was faxed to me from the museum on Friday shows them to be pretty even in width, almost like the stripes on an American flag. Whereas our bismuth magnesium, the bismuth is very thin and the magnesium is thicker. But the layers, the whole idea is we are again in layered structure.
+And in the second piece there were 19 alternating layers. A scanning electron microscope photograph of the 19 layers that was faxed to me from the museum on Friday shows them to be pretty even in width, almost like the stripes on an American flag. Whereas our bismuth magnesium, the bismuth is very thin and the magnesium is thicker. But the layers, the whole idea is we are again in layered structure.
 
 [00:03:22] Art Bell:  
 Wow!

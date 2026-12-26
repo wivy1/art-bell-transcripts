@@ -205,7 +205,7 @@ No.
 But I think he's probably the most principled person I've heard of.
 
 [00:29:31] Art Bell:  
-Yes, even though I don't agree with all of his principles, there is no question about it. The man is principled. He's also, by the way, on all fifty state ballots, and that makes me think that people who qualify ought to get at least one shot at the debates.
+Yes, even though I don't agree with all of his principles, there is no question about it. The man is principled. He's also, by the way, on all 50 state ballots, and that makes me think that people who qualify ought to get at least one shot at the debates.
 
 [00:29:48] Caller 3 (Mark):  
 Well, I agree with that.

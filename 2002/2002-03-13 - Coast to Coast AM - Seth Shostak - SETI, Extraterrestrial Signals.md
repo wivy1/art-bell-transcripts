@@ -1044,7 +1044,7 @@ And in fact, the first planets were found right here at this telescope by a fell
 In other words, the pulsar, in its way, illuminated the fact that they were there.
 
 [01:34:46] Seth Shostak:  
-Yeah, because the pulsar is such a regular clock, it's easy to detect very slight irregularities in that clock. The clock was slowing. One of these pulsars had a clock that was kind of slowing up for a while, and then speeding up, and then slowing down, and then speeding up. And the explanation for that was that there were some planets encircling that pulsar. But in fact, we know that at least five or six percent of all stars have planets. So you know, there are at least tens of billions of planets just in our galaxy. I mean, we know all that. So what we don't know is how many of them might have life.
+Yeah, because the pulsar is such a regular clock, it's easy to detect very slight irregularities in that clock. The clock was slowing. One of these pulsars had a clock that was kind of slowing up for a while, and then speeding up, and then slowing down, and then speeding up. And the explanation for that was that there were some planets encircling that pulsar. But in fact, we know that at least 5 or 6% of all stars have planets. So you know, there are at least tens of billions of planets just in our galaxy. I mean, we know all that. So what we don't know is how many of them might have life.
 
 [01:35:19] Art Bell:  
 Well, of course we didn't know it for sure until, as you pointed out, just a few years ago. But now, it seems to me the calculations, the math, can change a little bit with the knowledge of the last, say, five years. Before that, we had to imagine planets. Now we know they're there.

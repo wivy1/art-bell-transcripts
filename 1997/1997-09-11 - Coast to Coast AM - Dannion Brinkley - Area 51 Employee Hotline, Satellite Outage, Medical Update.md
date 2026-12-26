@@ -3449,13 +3449,13 @@ Correct, meaning that it lost its orientation in the sky just slightly and start
 So in other words, it would not just have been me. It would have been everybody on the satellite I'm using, which would have been quite a considerable number of broadcast facilities, wouldn't it?
 
 [02:39:03] Tony Howell:  
-Well, even wilder than that, it was fifty channels.
+Well, even wilder than that, it was 50 channels.
 
 [02:39:08] Art Bell:  
-Fifty channels.
+50 channels.
 
 [02:39:09] Tony Howell:  
-Fifty channels on GE-1, including not including our channel, which is the network's Ku channel. Which, as everybody knows, we stayed on the air just fine. You're the one that went down.
+50 channels on GE-1, including not including our channel, which is the network's Ku channel. Which, as everybody knows, we stayed on the air just fine. You're the one that went down.
 
 [02:39:23] Art Bell:  
 Yeah, I went down. That's right. Well, then how could you? No, wait a minute. Will you use the same GE-1 to get it back to New Jersey? Right.

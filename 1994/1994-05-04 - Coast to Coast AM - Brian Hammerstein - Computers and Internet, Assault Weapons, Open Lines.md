@@ -1388,7 +1388,7 @@ There's a man who knows a little bit about things financial, and he's warning, a
 From the Kingdom of Nye, you're hearing Coast to Coast AM with Art Bell. Much more than just a talk show. To participate in the program, call toll free 1-800-618-8255. That's 1-800-618-8255. This is the CBC Radio Network.
 
 [01:27:25] Art Bell:  
-It certainly is, and I now have a map of the ten regional zones the United States is supposedly cordoned off into. And so, from that point of view, I'm now speaking to you from Area Nine, Nine Area Nine, covering areas one through ten. This is Coast to Coast AM on the CBC Radio Network.
+It certainly is, and I now have a map of the 10 regional zones the United States is supposedly cordoned off into. And so, from that point of view, I'm now speaking to you from Area Nine, Nine Area Nine, covering areas one through ten. This is Coast to Coast AM on the CBC Radio Network.
 
 Two things to note here. One, I just got a call from an affiliate, KUGR, which, in fact, I have now confirmed, is in Green River, Wyoming, and so I guess we're on the air there. Now we didn't know that, or I didn't know that, but we apparently are because we just had a call from that man who was listening to that radio station. So, hallelujah! If you're listening to KUGR, give us a call. Sometimes the way I find out about affiliates.
 

@@ -676,7 +676,7 @@ Yeah.
 All right. Anyway, with the 0.1% that we've got, how much detail did they go into about these beings, their description, and maybe even more, their motivations and what they were all about?
 
 [01:10:05] John Lash:  
-Well, they went into great detail. It is absolutely astounding what you can extract from these fifty-two fragmentary texts.
+Well, they went into great detail. It is absolutely astounding what you can extract from these 52 fragmentary texts.
 
 [01:10:15] Art Bell:  
 Well, astound me. For example.

@@ -2036,7 +2036,7 @@ Is it really?
 Yeah, I mean the cows. We have bred more cows. There are more cows and sheep on this planet. They are really the new global fauna, in a way, if you will, because we have to feed ourselves, and that the methane being produced by these is significant. It's nothing, however, compared to what we're doing with coal-fired plants and with automobiles. There is where the problem is.
 
 [02:51:14] Art Bell:  
-So you're saying that a three or four percent change, four or five percent, if that's all it is, would be enough to massively change the size of the otherwise natural occurrence.
+So you're saying that a 3 or 4% change, 4 or 5%, if that's all it is, would be enough to massively change the size of the otherwise natural occurrence.
 
 [02:51:25] Peter D. Ward:  
 Oh boy, yeah, completely. The way carbon dioxide works now, when you double the carbon dioxide volume in the atmosphere, temperature goes up about 1.5 degrees. And so every time you double it, now let's remember that this is a gas that's in trace amounts,

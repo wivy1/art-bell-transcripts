@@ -667,7 +667,7 @@ All right. I want to talk about the government cover up a little bit, but I want
 [01:01:43] Marc Davenport:  
 Well, I have two answers to that. First of all, the government didn't cover up the UFOs. We've known about it all along. You and I know about it, and so does a good portion of the population. So they haven't covered it up. It's not a secret. It's only a secret to people who don't want to believe in UFOs.
 
-The second, and of course, the Roswell crash has now been almost a hundred percent proven. There are hundreds of witnesses, and so it really isn't a secret.
+The second, and of course, the Roswell crash has now been almost 100% proven. There are hundreds of witnesses, and so it really isn't a secret.
 
 [01:02:13] Art Bell:  
 And though, even though it's sort of an open secret, the fact of the matter is they still don't admit it, and they still laugh it off, and they still deride people who say the kind of things you're saying. So there is a cover-up that continues, even though everybody knows.

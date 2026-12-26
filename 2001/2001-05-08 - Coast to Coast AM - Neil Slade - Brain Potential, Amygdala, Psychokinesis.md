@@ -1049,7 +1049,7 @@ This particular area, this bundle, this knot of nerves receives a lot of informa
 Huh.
 
 [01:34:23] Neil Slade:  
-We're talking about a hundred billion nerve cells. This is more nerve cells in this area, than held in the entire spinal cord. Now, Doctor Prinz believes that one of the functions of this area in the belly may be the storing and memory of feelings, of information, and that.
+We're talking about 100 billion nerve cells. This is more nerve cells in this area, than held in the entire spinal cord. Now, Doctor Prinz believes that one of the functions of this area in the belly may be the storing and memory of feelings, of information, and that.
 
 [01:34:57] Art Bell:  
 How about especially the food that it is processed for all its living time? In other words, it's processed what beer or whatever else it was she wanted. It's processed all of these foods, right? They go through your stomach, your intestinal tract. They just make their way all over the place, right?
@@ -1283,7 +1283,7 @@ Now the sprinkler head
 Is this the kind that goes all around or goes.
 
 [01:56:15] Neil Slade:  
-No, I'm talking about just a stationary. Well, no, really, just the stationary sprinkler head that's got about a hundred little holes in it.
+No, I'm talking about just a stationary. Well, no, really, just the stationary sprinkler head that's got about 100 little holes in it.
 
 [01:56:22] Art Bell:  
 Okay.
@@ -1439,7 +1439,7 @@ And if you're just ordering your first brain book from me, and this all comes fr
 This will actually teach them, right?
 
 [02:09:31] Neil Slade:  
-Absolutely, and we it's all the books are written so that even if you're a junior high school dropout, you'll get it, you'll understand how it works, and they're all fun. Everything is just we keep it all fun, so that's the first book to get. There's one called Brain Magic. There's a brand new one that we came out with this year called Cosmic Conversations, and we go back to the scientific data, and that actually comes with a CD of brain music. Really? There's ten brain music CDs that are now available, and you can buy individual books, which we keep very reasonably priced. They're $14.94, and they all come with a 40-minute CD now.
+Absolutely, and we it's all the books are written so that even if you're a junior high school dropout, you'll get it, you'll understand how it works, and they're all fun. Everything is just we keep it all fun, so that's the first book to get. There's one called Brain Magic. There's a brand new one that we came out with this year called Cosmic Conversations, and we go back to the scientific data, and that actually comes with a CD of brain music. Really? There's 10 brain music CDs that are now available, and you can buy individual books, which we keep very reasonably priced. They're $14.94, and they all come with a 40-minute CD now.
 
 [02:10:17] Art Bell:  
 Did you say $14.94?

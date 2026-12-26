@@ -386,7 +386,7 @@ It sort of-I think it allows for free will, and that's one of the ways that it d
 Now, just suppose, for the sake of the discussion, that you looked at my dinner tomorrow night and you saw me choking to death on a chicken bone.
 
 [00:49:10] Edward A. Dames:  
-Well, I've never been in a circumstance like that. So, on the other hand, I am going to get into discussions about an event that we believe is very large and a hundred percent likely with regard to the next use of a nuclear weapon, and it's a similar event on a grander scale.
+Well, I've never been in a circumstance like that. So, on the other hand, I am going to get into discussions about an event that we believe is very large and 100% likely with regard to the next use of a nuclear weapon, and it's a similar event on a grander scale.
 
 [00:49:33] Art Bell:  
 Well, before you do that, I want to issue my normal warning. So, let's begin with something a little easier. As I said, the Phoenix lights-I'm dying to know.

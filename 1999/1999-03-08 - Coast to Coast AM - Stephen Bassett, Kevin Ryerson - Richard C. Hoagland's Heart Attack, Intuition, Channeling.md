@@ -1088,7 +1088,7 @@ By the way, After Dark is not one of these little photocopy deals. You know, thr
 [02:02:39] Art Bell:  
 Let me also make note of two things. If you don't get enough hours of the show, or you want to get more hours of the program, a polite call or card sent to your local affiliate will probably accomplish that for you. Radio stations really do listen to their customers, you.
 
-In addition, I would like to notify you, the audience, and my board ops and the radio stations out there that carry us now, around 438 actually, that we do a prefeed, which many, many are beginning to take. Uh, quite a few large markets have begun to take it. As a matter of fact, we are now coming up on, um, topping a hundred prefeed stations.
+In addition, I would like to notify you, the audience, and my board ops and the radio stations out there that carry us now, around 438 actually, that we do a prefeed, which many, many are beginning to take. Uh, quite a few large markets have begun to take it. As a matter of fact, we are now coming up on, um, topping 100 prefeed stations.
 
 And what that means simply is that we take, for example, the show that we're doing right now, and we begin repeating that at six o'clock tomorrow night, Pacific time, or nine o'clock Eastern, so that if any station out there would like to pick up, um, a little bit earlier in the evening and run the show that you're hearing now up into the live show, uh, since so many people obviously, uh, miss the last hours of the program, they can do that.
 

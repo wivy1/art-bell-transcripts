@@ -353,7 +353,7 @@ Yeah, and no, sir.
 How did you? How did? How did you know about those circuits?
 
 [00:46:33] Caller 2:  
-Well, I, for example, when they bought sold them at half price in the drugstore, I got a lantern that has ten such lights. But if I get that close to my radio at night, it does affect the radio. And what I'd like you to do is help we people, even though it's all DC, there's no AC. You know, it's not plugged into the wall.
+Well, I, for example, when they bought sold them at half price in the drugstore, I got a lantern that has 10 such lights. But if I get that close to my radio at night, it does affect the radio. And what I'd like you to do is help we people, even though it's all DC, there's no AC. You know, it's not plugged into the wall.
 
 [00:46:53] Art Bell:  
 Right.

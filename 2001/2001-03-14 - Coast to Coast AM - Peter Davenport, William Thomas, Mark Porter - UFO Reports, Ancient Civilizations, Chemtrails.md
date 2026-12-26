@@ -990,7 +990,7 @@ All right, this is important, Art, because this is a broadcast quality documenta
 Oh, really?
 
 [02:12:59] William Thomas:  
-With thirteen color photographs, real denial-breaking photographs, probing the chemtrails conundrum. Also available from one eight hundred eight nine eight zero two eight four.
+With 13 color photographs, real denial-breaking photographs, probing the chemtrails conundrum. Also available from one eight hundred eight nine eight zero two eight four.
 
 [02:13:12] Art Bell:  
 How much is the video?
@@ -1833,7 +1833,7 @@ Yeah, for the government as a civilian. The only thing I have a question for you
 I wouldn't know the model designation. We've positively ID'd the aircraft because we've matched our videotape with the official U.S. photographs. Couldn't give you the model.
 
 [03:15:21] Caller 22 (Larry):  
-Yeah, because there's like ten different models of KCs, and I was just wondering if anyone one certain model or not. And the fact that they pass the gas to other airplanes, I mean that's their job.
+Yeah, because there's like 10 different models of KCs, and I was just wondering if anyone one certain model or not. And the fact that they pass the gas to other airplanes, I mean that's their job.
 
 [03:15:31] William Thomas:  
 Yep.

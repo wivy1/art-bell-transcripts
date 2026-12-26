@@ -715,7 +715,7 @@ Without that that comprehensive testing, no one's going to put their their.
 So what is your alternative method?
 
 [00:49:40] Caller 10 (Terrence):  
-Well, all disease has a has has a basic common denominator, which is basic chemical imbalance. If you restore chemical balance, all disease goes into remission. Always, a hundred percent of the time.
+Well, all disease has a has has a basic common denominator, which is basic chemical imbalance. If you restore chemical balance, all disease goes into remission. Always, 100% of the time.
 
 [00:49:53] Art Bell:  
 So what does that mean? You've got to eat chopped salads and stuff.

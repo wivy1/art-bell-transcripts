@@ -536,7 +536,7 @@ Yeah. Well, the natural noise emitters, you don't have to worry about too much b
 All the time, and if anybody doubts that, go outside on a nice clear night, just before sunrise, about half hour before sunrise, and just look straight up, and keep looking straight up, and you will soon see all of these satellites crossing and crossing and crossing. How many are up there? Do you have any idea?
 
 [00:37:37] Seth Shostak:  
-Yeah, well, there are on the order of ten thousand active satellites up there now. They're not all telecommunications. Some of them, who knows? But there's, it's thousands. And you know, some of them are just making weather maps, and others are DoD projects. Who knows? But there are literally thousands of these things, and every three days they, or every two days, they launch another one. So, you know, really, the best thing to do for SETI is to move the whole project to the far side of the moon.
+Yeah, well, there are on the order of 10,000 active satellites up there now. They're not all telecommunications. Some of them, who knows? But there's, it's thousands. And you know, some of them are just making weather maps, and others are DoD projects. Who knows? But there are literally thousands of these things, and every three days they, or every two days, they launch another one. So, you know, really, the best thing to do for SETI is to move the whole project to the far side of the moon.
 
 [00:38:05] Art Bell:  
 Yeah,

@@ -3336,7 +3336,7 @@ Yep,
 Yep. What is that?
 
 [02:53:54] Mr. Fidget:  
-Well, after I'd been making fidgets for about a year, I had bought four thousand key rings, and I was sitting in Denny's in Boulder, Colorado, with a friend of mine.
+Well, after I'd been making fidgets for about a year, I had bought 4,000 key rings, and I was sitting in Denny's in Boulder, Colorado, with a friend of mine.
 
 [02:54:02] Art Bell:  
 Yeah,

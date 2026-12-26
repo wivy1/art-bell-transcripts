@@ -365,7 +365,7 @@ Look, this is like reading the tea leaves back during the old Kremlin days.
 Yeah,
 
 [00:38:23] Richard C. Hoagland:  
-Where you didn't have a bug in the you know in the Kremlin, you had to figure out what they were doing by the number of trips they made to the john. But that's the way that you know this game is played. No, I think we are on the eve of something interesting. You know Arthur's comments, official concert, pictures out immediately, and the kinds of pictures we have never had. Art, this kind of data, which not only is the thermal data, but also composition. This gadget, which has fifteen different spectral bands, will actually be able to read the surface at this high resolution and tell us whether we're looking at silicates or aluminum or glass. So
+Where you didn't have a bug in the you know in the Kremlin, you had to figure out what they were doing by the number of trips they made to the john. But that's the way that you know this game is played. No, I think we are on the eve of something interesting. You know Arthur's comments, official concert, pictures out immediately, and the kinds of pictures we have never had. Art, this kind of data, which not only is the thermal data, but also composition. This gadget, which has 15 different spectral bands, will actually be able to read the surface at this high resolution and tell us whether we're looking at silicates or aluminum or glass. So
 
 [00:39:03] Art Bell:  
 Well, I mean, if they find, yeah, but if they find all of that or even a substantial portion of it, Richard, I just wonder how they're going to deal with it. Anomalous will not be at that point sufficient.

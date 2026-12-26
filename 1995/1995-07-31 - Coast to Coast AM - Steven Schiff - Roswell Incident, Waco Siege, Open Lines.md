@@ -2069,7 +2069,7 @@ I want to apologize for giving you guys the bum steer about Duane Garrett the ot
 That's all right, Todd.
 
 [02:35:55] Caller 20 (Todd):  
-Yeah, strange though. I got to thinking. Twenty-seven little pieces of unsigned paper, also indicating a depressed state of mind are given to us as Vince Foster's suicide note, unquestioned.
+Yeah, strange though. I got to thinking. 27 little pieces of unsigned paper, also indicating a depressed state of mind are given to us as Vince Foster's suicide note, unquestioned.
 
 [02:36:05] Art Bell:  
 Yes.

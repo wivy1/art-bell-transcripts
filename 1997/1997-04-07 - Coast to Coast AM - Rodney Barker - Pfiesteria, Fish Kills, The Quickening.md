@@ -80,13 +80,13 @@ I believe her name was Violetta, and you know, I got to learn about Violetta and
 Judas properties. That's appropriate, I guess. All right. So anyway.
 
 [00:11:33] Rodney Barker:  
-So anyway, how that leads to this book is is that there was a retired intelligence officer who was involved in that investigation, who said to me, "Listen, when this book is done, I'd like you to come down and visit with me in North Carolina and go fishing." And he had a boat, and this was in the fall of 1995, in October, and I went down to North Carolina to go fishing, fully expecting to have an enjoyable fishing trip, and we canceled that because I was the end of a season of fish kills in which they say some forty million fish were dying in the estuaries of North Carolina. What
+So anyway, how that leads to this book is is that there was a retired intelligence officer who was involved in that investigation, who said to me, "Listen, when this book is done, I'd like you to come down and visit with me in North Carolina and go fishing." And he had a boat, and this was in the fall of 1995, in October, and I went down to North Carolina to go fishing, fully expecting to have an enjoyable fishing trip, and we canceled that because I was the end of a season of fish kills in which they say some 40 million fish were dying in the estuaries of North Carolina. What
 
 [00:12:13] Art Bell:  
-Forty million?
+40 million?
 
 [00:12:14] Rodney Barker:  
-Forty million over the course of that summer, and I didn't know much about this, and so instead-
+40 million over the course of that summer, and I didn't know much about this, and so instead-
 
 [00:12:20] Art Bell:  
 I'm sorry to stop you, Rodney.
@@ -95,7 +95,7 @@ I'm sorry to stop you, Rodney.
 Yeah, sure.
 
 [00:12:21] Art Bell:  
-Forty million. When was that, please?
+40 million. When was that, please?
 
 [00:12:23] Rodney Barker:  
 This was the summer of 1995.
@@ -107,7 +107,7 @@ Ninety-five. So we're
 Talking just about a year and a half ago, coming up on almost two years ago.
 
 [00:12:32] Art Bell:  
-I mean, that by itself should have been a world-class headline story: forty million fish dying in the estuaries there in North Carolina. North Carolinians, prepare yourself. What you're going to hear is going to scare the hell out of you, but why wasn't that major world class news in '95?
+I mean, that by itself should have been a world-class headline story: 40 million fish dying in the estuaries there in North Carolina. North Carolinians, prepare yourself. What you're going to hear is going to scare the hell out of you, but why wasn't that major world class news in '95?
 
 [00:12:49] Rodney Barker:  
 Well, actually, I did. I mean, CNN covered it. A lot of the national media covered it. It was fragmentary, and I mean, North Carolina understandably did not did not want to have a lot of publicity out on it. But it was reported. There have been fish kills in our coastal waters for quite some time, but certainly nothing like this before. What

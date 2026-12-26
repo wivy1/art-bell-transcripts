@@ -865,7 +865,7 @@ That's oversimplified because the moon is a fairly black object, but it does ref
 It's true,
 
 [01:06:06] Alan Hale:  
-But it only-I don't remember the exact percentage here, but I think it's something like-it's less than ten percent, maybe as low as four percent of the light that the sunlight that goes on the moon. So yeah, the moon is still a bright object in our sky.
+But it only-I don't remember the exact percentage here, but I think it's something like-it's less than 10%, maybe as low as 4% of the light that the sunlight that goes on the moon. So yeah, the moon is still a bright object in our sky.
 
 [01:06:19] Art Bell:  
 You know something about our space program? If there were an object out there, and let's say we had weeks of warning, several weeks of warning might be reasonable. Are we? And it occurred right now, today we found it. Would we be able to do anything significant about it?
@@ -1336,7 +1336,7 @@ I think some of the other chain bookstores are as well. I know because I know I'
 All right, go ahead. Let's hear it.
 
 [01:35:22] Alan Hale:  
-One eight hundred three eight zero seven three two three. That's off the top of my head. I'm about ninety eight percent certain that that's correct.
+One eight hundred three eight zero seven three two three. That's off the top of my head. I'm about 98% certain that that's correct.
 
 [01:35:31] Art Bell:  
 Oh boy, it better be correct.
@@ -1411,7 +1411,7 @@ All right, hold on, and I promise, I promise, we'll lay into the phones when we 
 Call Art Bell toll free west of the Rockies at 1-800-618-8255 1-800-618-8255. East of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
 
 [01:40:46] Art Bell:  
-It absolutely is one of the great events in our sky in our time is underway right now. It is the incredible Hale-Bopp comet, and I'm telling you, and I'm going to keep telling you until I'm blue in the face. If you listen to my program about a half hour after I get off, you're going to wander outside, going to want to look to the east, bit to the north, and just up above the horizon by I don't know twenty or thirty percent or something, and there will be the most absolutely incredible sight that you have ever seen in your whole life. It really, really is that. So please take my word for it and go take a look at Hale-Bopp. So if you have a question for Alan Hale, now is a good time for you to come. Back to Dr. Alan Hale, who's been a real trooper. I know it's an hour later there, so it's getting to be pretty late. Are you normally a night? I would, I would guess you're a night person.
+It absolutely is one of the great events in our sky in our time is underway right now. It is the incredible Hale-Bopp comet, and I'm telling you, and I'm going to keep telling you until I'm blue in the face. If you listen to my program about a half hour after I get off, you're going to wander outside, going to want to look to the east, bit to the north, and just up above the horizon by I don't know 20 or 30% or something, and there will be the most absolutely incredible sight that you have ever seen in your whole life. It really, really is that. So please take my word for it and go take a look at Hale-Bopp. So if you have a question for Alan Hale, now is a good time for you to come. Back to Dr. Alan Hale, who's been a real trooper. I know it's an hour later there, so it's getting to be pretty late. Are you normally a night? I would, I would guess you're a night person.
 
 [01:41:50] Alan Hale:  
 Yeah, a spacey guys have to be, I think.

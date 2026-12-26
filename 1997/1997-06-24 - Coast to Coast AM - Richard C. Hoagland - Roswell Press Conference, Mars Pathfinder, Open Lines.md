@@ -3516,7 +3516,7 @@ Nice. Well,
 But you might want to read that article, you know, and see what you think. See how plausible it is.
 
 [03:25:37] Art Bell:  
-Huh. All right. Well, maybe I will. Maybe I'll get that chance. But the plausibility of it being government anything after yesterday goes down by about a hundred percent. It was truly an insult. So I don't know what Popular Mechanics did. Just about everybody is going to be writing about Roswell as the anniversary comes up. Why would the Air Force, why or why or why would the Air Force, come and do this just ahead of the Roswell anniversary? Ah, knowing that it would do nothing but hype the whole thing up, they did absolutely nothing to lower the noise level of those who know there was a crash at Roswell. Only to raise it. Wild card line, you're on the air. Hi.
+Huh. All right. Well, maybe I will. Maybe I'll get that chance. But the plausibility of it being government anything after yesterday goes down by about 100%. It was truly an insult. So I don't know what Popular Mechanics did. Just about everybody is going to be writing about Roswell as the anniversary comes up. Why would the Air Force, why or why or why would the Air Force, come and do this just ahead of the Roswell anniversary? Ah, knowing that it would do nothing but hype the whole thing up, they did absolutely nothing to lower the noise level of those who know there was a crash at Roswell. Only to raise it. Wild card line, you're on the air. Hi.
 
 [03:26:27] Caller 55 (Bob):  
 Good morning, Art.

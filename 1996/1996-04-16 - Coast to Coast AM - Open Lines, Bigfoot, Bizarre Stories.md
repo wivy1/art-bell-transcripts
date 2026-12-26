@@ -1221,7 +1221,7 @@ Yeah.
 And?
 
 [01:15:48] Caller 15 (Joe):  
-Well, I think it's a hundred percent believable.
+Well, I think it's 100% believable.
 
 [01:15:51] Art Bell:  
 You do, huh?

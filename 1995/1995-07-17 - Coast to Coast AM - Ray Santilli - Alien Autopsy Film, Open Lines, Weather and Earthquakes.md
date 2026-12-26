@@ -433,7 +433,7 @@ And if we say, "All right, we're going to arm the the Muslims," Serbia or what's
 Well, that may well be true now. It may be too late. I do tend to agree with that. But so, so then, so then what, sir?
 
 [00:47:59] Caller 7:  
-Well, I suggest, all right, that we use a different approach. For example, the Serbians are destroying the capital of the Bosnia and Sarajevo, where every day they lob in artillery, that we could say unilaterally, in one day with twelve Tomahawk missiles, we can take out the electricity and the sewage and the water of Belgrade.
+Well, I suggest, all right, that we use a different approach. For example, the Serbians are destroying the capital of the Bosnia and Sarajevo, where every day they lob in artillery, that we could say unilaterally, in one day with 12 Tomahawk missiles, we can take out the electricity and the sewage and the water of Belgrade.
 
 [00:48:22] Art Bell:  
 That's true.

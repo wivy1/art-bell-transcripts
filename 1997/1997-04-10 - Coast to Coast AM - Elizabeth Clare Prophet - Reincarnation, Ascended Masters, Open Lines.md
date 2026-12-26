@@ -1904,7 +1904,7 @@ Very well.
 All right. I'll mind a question about Rodney Barker. That was quite. That was probably one of your most intriguing shows I've heard. Glad liked it. My question is, did you do any more? How should I say, investigating or looking into basically his claims or what is really going on?
 
 [02:35:29] Art Bell:  
-I would say, I would say that about ninety percent of the people who responded, who had looked into this, verified that what he said is exactly true.
+I would say, I would say that about 90% of the people who responded, who had looked into this, verified that what he said is exactly true.
 
 [02:35:40] Caller 23 (Rick):  
 Well, I have to say that myself. I lived in North Carolina for a couple of years in Wilmington, the Cape Fear River, and I have friends there who I called that day, and I actually went and got one of his books. But I called and talked to them, and they verified pretty much right down the lines of everything he said. I mean, they didn't know, of course, the specifics, but I mean, my friends live in the near the ocean, or one of them lives right on the ocean, and I was just so appalled because I love seafood, and you know I've lived near the ocean most of my life, so I mean, wow! I mean, what can we do? I mean, is probably be my next question, if anything.

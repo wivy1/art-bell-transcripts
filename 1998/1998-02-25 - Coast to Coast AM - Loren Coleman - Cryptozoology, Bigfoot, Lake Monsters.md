@@ -227,7 +227,7 @@ Yeah, right. I mean, if a scientist goes out looking for a giant squid and finds
 Yeah, that's exactly right. The obvious, another obvious question is, what is Bigfoot? What in the world, if this animal exists, mammal, what is it?
 
 [00:21:48] Loren Coleman:  
-Well, there's two major schools of thought. Grover Krantz, who's an anthropologist out west and has been talking about Bigfoot and wrote a book about Bigfoot, believes that it's Gigantopithecus blacki, which is a giant ape that may be you know seven, eight, ten feet tall. Fossil finds really only exist in India and China and Vietnam. Four jawbones and about a thousand teeth. So nobody knows the real structure of this animal, but anthropologists have speculated that a ape one theory because it's really the only big primate that that seems to be around that fits that.
+Well, there's two major schools of thought. Grover Krantz, who's an anthropologist out west and has been talking about Bigfoot and wrote a book about Bigfoot, believes that it's Gigantopithecus blacki, which is a giant ape that may be you know seven, eight, ten feet tall. Fossil finds really only exist in India and China and Vietnam. Four jawbones and about 1,000 teeth. So nobody knows the real structure of this animal, but anthropologists have speculated that a ape one theory because it's really the only big primate that that seems to be around that fits that.
 
 [00:22:35] Art Bell:  
 Okay, but does it? You said giant ape, but does it? Does it seem to have human characteristics with regard to consciousness, plotting, thought? It would seem to have all those characteristics, more like a human than an animal. An ape.

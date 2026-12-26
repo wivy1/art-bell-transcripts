@@ -1205,7 +1205,7 @@ Give them a call.
 Numismatic gold. Yeah.
 
 [01:54:19] Andrew Gause:  
-Exactly. Call them up and say, you know, I want to buy gold and silver coins. Find a broker that deals in lawful issued constitutional gold and silver coins, and buy some. I mean, if you if you're not familiar with the market, familiarize yourself because we've all we've seen this so many times before that by now it's almost scientific. At that period from '77 to '80, for example, when inflation was raging, saw the average gold coin increase in value by a thousand percent.
+Exactly. Call them up and say, you know, I want to buy gold and silver coins. Find a broker that deals in lawful issued constitutional gold and silver coins, and buy some. I mean, if you if you're not familiar with the market, familiarize yourself because we've all we've seen this so many times before that by now it's almost scientific. At that period from '77 to '80, for example, when inflation was raging, saw the average gold coin increase in value by 1,000%.
 
 [01:54:49] Art Bell:  
 They should know, by the way, you have no connection whatsoever to North American Trading.

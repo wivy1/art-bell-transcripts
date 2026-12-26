@@ -388,7 +388,7 @@ I actually wrote the book. I began writing it in 1991. I finished it in 1993, an
 Oh, so if a person wanted your book right now.
 
 [00:24:01] Lee Shargel:  
-If they wanted it right now, they can get a a. The publisher is printing five thousand special editions that will be available through direct mail before they go to the bookstores, and they can get it by calling the publisher at 1-888-ORDERIT. O-R-D-E-R-I-T.
+If they wanted it right now, they can get a a. The publisher is printing 5,000 special editions that will be available through direct mail before they go to the bookstores, and they can get it by calling the publisher at 1-888-ORDERIT. O-R-D-E-R-I-T.
 
 [00:24:23] Art Bell:  
 Oh, that's a good number. 1-888-ORDERIT, huh? And the title of your book is?

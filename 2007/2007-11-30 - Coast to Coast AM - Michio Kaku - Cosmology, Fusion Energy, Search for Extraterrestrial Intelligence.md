@@ -818,7 +818,7 @@ The equipment that we have today is old; it's out of date, and we only use it pa
 So that's enough to get you excited.
 
 [01:25:18] Michio Kaku:  
-Well, I'm not sure they're going to find anything. However, this is the best bet in a generation. In a generation, you know, once in a generation we get an opportunity like this, right? Where when a billionaire decides to you know throw twenty five million your way to create three hundred fifty gigantic radio telescopes. This could set the gold standard for the search for extraterrestrial intelligence.
+Well, I'm not sure they're going to find anything. However, this is the best bet in a generation. In a generation, you know, once in a generation we get an opportunity like this, right? Where when a billionaire decides to you know throw twenty five million your way to create 350 gigantic radio telescopes. This could set the gold standard for the search for extraterrestrial intelligence.
 
 [01:25:42] Art Bell:  
 What do you think talked him into that kind of donation?
@@ -884,7 +884,7 @@ So, given these numbers, and now given the fact that our ability to scan the sta
 Okay, let's just take the numbers and the numbers of Earth-like planets that now are considered possible with what we know versus a thousand times better listening capacity. Right. What do you suppose that makes it percentage wise? Right.
 
 [01:33:31] Michio Kaku:  
-The odds are going to be even better next year when Kepler goes up in orbit. Kepler is the first American satellite to be able to detect Earth-like planets orbiting other star systems up to six hundred, and that's next year. Now we're not talking 20 years in the future. We're talking next year. The Kepler satellite will be launched by NASA. It will detect perhaps up to six hundred Earth-like planets in outer space, and we will have an existential shock looking at the night sky, realizing that many of the familiar constellations have twins of the Earth on them. That will direct the SETI project. Once we identify hundreds of Earth-like twins in outer space, we will then focus all these radio telescopes on these planets, searching for liquid water, searching for evidence of oxygen, searching for evidence of amino acids. That will focus the search rather than looking for a needle in the haystack.
+The odds are going to be even better next year when Kepler goes up in orbit. Kepler is the first American satellite to be able to detect Earth-like planets orbiting other star systems up to six hundred, and that's next year. Now we're not talking 20 years in the future. We're talking next year. The Kepler satellite will be launched by NASA. It will detect perhaps up to 600 Earth-like planets in outer space, and we will have an existential shock looking at the night sky, realizing that many of the familiar constellations have twins of the Earth on them. That will direct the SETI project. Once we identify hundreds of Earth-like twins in outer space, we will then focus all these radio telescopes on these planets, searching for liquid water, searching for evidence of oxygen, searching for evidence of amino acids. That will focus the search rather than looking for a needle in the haystack.
 
 [01:34:25] Art Bell:  
 And searching for signals, right?

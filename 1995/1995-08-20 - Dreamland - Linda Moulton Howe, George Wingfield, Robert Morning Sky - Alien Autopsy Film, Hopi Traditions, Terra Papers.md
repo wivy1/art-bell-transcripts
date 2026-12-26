@@ -39,7 +39,7 @@ And with me is George Wingfield, an English researcher who spoke with us on Drea
 Well, on film, I saw the autopsy sequence, which I'd already seen on May the 5th in London, and in addition to that, I also saw some of the debris, some of which bore hieroglyphics, and also a very strange looking, what appeared to be a control panel or some kind of setting which had the imprints of alien hands. If we accept these are six-fingered alien hands in the control panel, very strange.
 
 [00:04:51] Linda Moulton Howe:  
-Meaning that there were depressions for six finger pads, two and two, so there were twelve finger pads altogether that you could see on the film.
+Meaning that there were depressions for six finger pads, two and two, so there were 12 finger pads altogether that you could see on the film.
 
 [00:05:02] George Wingfield:  
 That's correct. Yes, there were two handprints, and these were six-fingered hands. Beyond the fingertips were what appeared to be buttons, which there were two rows of buttons in semicircular arcs beyond the fingertips, and there were a number of grooves. This is an odd-looking device, I must say.

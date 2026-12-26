@@ -1531,7 +1531,7 @@ Yes, let me get the radio turned on here, Art.
 Turn it off, please.
 
 [01:32:37] Caller 6:  
-Yes. Good morning, Art Wayne. I have a question. Perhaps Wayne can follow up on his. I mean, he's quite a fellow at paraphrasing his books. At the ways to cut the federal government back fifty percent, and with this thing on the Congress not decided, and I understand the people of the country would just as soon see the non essentials cut out. I wonder if he could paraphrase his book.
+Yes. Good morning, Art Wayne. I have a question. Perhaps Wayne can follow up on his. I mean, he's quite a fellow at paraphrasing his books. At the ways to cut the federal government back 50%, and with this thing on the Congress not decided, and I understand the people of the country would just as soon see the non essentials cut out. I wonder if he could paraphrase his book.
 
 [01:33:03] Art Bell:  
 All right.

@@ -1265,7 +1265,7 @@ I was involved as an experimenter. I designed and conducted a number of publishe
 Can you tell us about that? I had no idea you were actually involved as a viewer.
 
 [00:50:25] Marilyn Schlitz:  
-Yeah, both. Both. We tried to design the experiments so that, rather than separating ourselves and you know studying some subject out there, we thought it probably would be a good idea to learn a little bit about the phenomenon ourselves. So we designed the experiments so that the experimenters could actually be the participants in the study. And then we had to take extra precautions to make sure that we ruled out you know all the things that people might say like cheating or you know errors. The one experiment that I referred to was done in 1980, and it was done between Michigan and Rome, Italy. So it was Detroit and Rome. And what happened in that experiment is that the outbound person collected forty geographical locations or target sites.
+Yeah, both. Both. We tried to design the experiments so that, rather than separating ourselves and you know studying some subject out there, we thought it probably would be a good idea to learn a little bit about the phenomenon ourselves. So we designed the experiments so that the experimenters could actually be the participants in the study. And then we had to take extra precautions to make sure that we ruled out you know all the things that people might say like cheating or you know errors. The one experiment that I referred to was done in 1980, and it was done between Michigan and Rome, Italy. So it was Detroit and Rome. And what happened in that experiment is that the outbound person collected 40 geographical locations or target sites.
 
 [00:51:14] Art Bell:  
 Right.

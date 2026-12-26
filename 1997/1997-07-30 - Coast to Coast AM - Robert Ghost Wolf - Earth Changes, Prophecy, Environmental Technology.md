@@ -690,7 +690,7 @@ Eyewitnesses said they initially heard voices from beneath the rubble, but polic
 USA's Dale Cordier reports: One of the more outspoken proponents of California's new medicinal marijuana law is behind bars.
 
 [01:57:53] Dale Cordier:  
-Police raided a five-story, multi-million-dollar mansion in exclusive Bel Air, where they found at least five thousand pot plants being cultivated by Todd McCormick, a supporter of the state's Prop 215 that allows for the growing and use of medicinal marijuana. McCormick told reporters he thought what he was doing was legal under the new state law and was growing the pot to treat his cancer. He now faces federal charges with bail set at $100,000. Dale Cordier, USA Radio News, Los Angeles.
+Police raided a five-story, multi-million-dollar mansion in exclusive Bel Air, where they found at least 5,000 pot plants being cultivated by Todd McCormick, a supporter of the state's Prop 215 that allows for the growing and use of medicinal marijuana. McCormick told reporters he thought what he was doing was legal under the new state law and was growing the pot to treat his cancer. He now faces federal charges with bail set at $100,000. Dale Cordier, USA Radio News, Los Angeles.
 
 [01:58:23] Heather Fraley:  
 A new study says women may be able to reduce their risk of breast cancer by adopting a Japanese-style diet rich in fish oils, vegetables, and soy products, researchers say that women were able to change the composition of their breast tissue and plasma after three months on the altered diet. This is Heather Fraley on the USA Network.

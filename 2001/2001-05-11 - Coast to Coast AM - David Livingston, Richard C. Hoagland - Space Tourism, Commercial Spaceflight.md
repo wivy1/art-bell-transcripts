@@ -245,13 +245,13 @@ Well, that's why you need. Well, you have a CC Radio.
 It's a hard reception area out here.
 
 [00:31:05] Art Bell:  
-God, I guess. I don't know what else to tell you. We're going to have a transponder on C-band. I should have information on that probably first of the week, where we're going to be on C-band. But it doesn't sound like you have that. And DirecTV doesn't do anything except play a hundred channels of elevator music.
+God, I guess. I don't know what else to tell you. We're going to have a transponder on C-band. I should have information on that probably first of the week, where we're going to be on C-band. But it doesn't sound like you have that. And DirecTV doesn't do anything except play 100 channels of elevator music.
 
 [00:31:26] Caller 4:  
 Basically.
 
 [00:31:27] Art Bell:  
-I mean, they've got some channels of '60s, '70s, '80s rock, but I mean they've got about a hundred channels devoted to music, and that's true of Dish and Direct, and they don't, for some reason, put talk up there, and that absolutely blows my mind. I'm kind of glad he mentioned it. The talk format right now is the number one format in America, so you would think if you had a hundred channels that you could devote at least just one of them to the most popular format in America. Wouldn't you think that? Now I understand that there are commercials and that they run stuff that doesn't have commercials, but you tell me, as a Dish subscriber or a Direct subscriber, commercials or not, wouldn't you like to have the ability to receive the show in a venue of that sort? So I'm not sure what they're doing, why they're doing it, what's going on, but so it is. West of the Rockies, you're on the air. Good morning.
+I mean, they've got some channels of '60s, '70s, '80s rock, but I mean they've got about 100 channels devoted to music, and that's true of Dish and Direct, and they don't, for some reason, put talk up there, and that absolutely blows my mind. I'm kind of glad he mentioned it. The talk format right now is the number one format in America, so you would think if you had 100 channels that you could devote at least just one of them to the most popular format in America. Wouldn't you think that? Now I understand that there are commercials and that they run stuff that doesn't have commercials, but you tell me, as a Dish subscriber or a Direct subscriber, commercials or not, wouldn't you like to have the ability to receive the show in a venue of that sort? So I'm not sure what they're doing, why they're doing it, what's going on, but so it is. West of the Rockies, you're on the air. Good morning.
 
 [00:32:34] Caller 5 (Olin):  
 Good morning. This is Olin in Culver City, California.
@@ -272,7 +272,7 @@ We should stop these white cargo planes from spraying chemtrails that are full o
 Yep, can't eliminate that as one possibility.
 
 [00:33:08] Caller 5 (Olin):  
-Well, see the rain washes that stuff down into the rivers and the ocean, and I think a year ago Linda Moulton Howe said that ninety percent of the lobsters on the East Coast had died out.
+Well, see the rain washes that stuff down into the rivers and the ocean, and I think a year ago Linda Moulton Howe said that 90% of the lobsters on the East Coast had died out.
 
 [00:33:21] Art Bell:  
 That's right.
@@ -611,7 +611,7 @@ Well, first, I don't think using the external tanks of the shuttle is ever going
 Well, okay, I didn't really ask that. What I asked is, what is possible?
 
 [01:05:19] David Livingston:  
-Well, I think it is possible to... for the private sector to build a space station-like hotel or space station-like business park that would be open to truly free enterprise, free commerce in space, where people would utilize it just like they would use a business park here on Earth or a hotel here on Earth. If you look at the fuselage of a wide body jet, it's probably around sixty or seventy percent of the integrity needed to go into low Earth orbit.
+Well, I think it is possible to... for the private sector to build a space station-like hotel or space station-like business park that would be open to truly free enterprise, free commerce in space, where people would utilize it just like they would use a business park here on Earth or a hotel here on Earth. If you look at the fuselage of a wide body jet, it's probably around 60 or 70% of the integrity needed to go into low Earth orbit.
 
 [01:05:50] Art Bell:  
 Really?
@@ -626,7 +626,7 @@ Now let me go over that with you again. You said a commercial airliner, like a 7
 Well, or a 757, any of the wide bodies, and any of them
 
 [01:06:15] Art Bell:  
-Represent sixty or seventy percent of the total integrity it would take to be in low Earth orbit. Really?
+Represent 60 or 70% of the total integrity it would take to be in low Earth orbit. Really?
 
 [01:06:20] David Livingston:  
 Well, now I'm not an engineer, but that's what I understand from my engineering associates down at Stanford University.

@@ -1476,7 +1476,7 @@ Well, actually, the oxygen atmosphere, the the chlorophyll way of building up su
 We think of it as the best, of course.
 
 [01:30:02] David Brin:  
-Well, the amino acids that we use in our DNA happen to be the twenty amino acids that show up in every laboratory trial with every type of reducing atmosphere. Zapping it with electricity, zapping it with lightning, zapping it with ultraviolet rays-all of these experiments show that almost every type of watery environment that has energy coming into it and some kind of carbon and nitrogen in it will make amino the twenty amino acids that we use.
+Well, the amino acids that we use in our DNA happen to be the 20 amino acids that show up in every laboratory trial with every type of reducing atmosphere. Zapping it with electricity, zapping it with lightning, zapping it with ultraviolet rays-all of these experiments show that almost every type of watery environment that has energy coming into it and some kind of carbon and nitrogen in it will make amino the 20 amino acids that we use.
 
 [01:30:34] Art Bell:  
 So then, I guess you would speculate then that any life that was found would be in some way familiar or similar to ours.

@@ -1052,7 +1052,7 @@ Okay, let's do it again. Oh, you weird! Let me say that. Oh, you weird! Let me s
 Nope. I'm having a hard time with that one.
 
 [01:18:21] David John Oates:  
-Huh? Interesting. Okay. Do the one more. Oh, you weird! Let me say that. Okay. All right. Well, there's only one reverse speech show I've done that you have me to help you hear, so. Right. So we'll just move on to the next one, and you know it's an interesting. And on that point, yeah, I don't claim to be a hundred percent correct with this. You know, I mean it. It's an acquired skill that that you learn as time goes on. I mean, I think my accuracy rate is fairly high. So do I. But you know, I mean, anyone who claims they're 100% correct is needs to go and have a serious self-examination. This is an interesting reversal about Jesus himself.
+Huh? Interesting. Okay. Do the one more. Oh, you weird! Let me say that. Okay. All right. Well, there's only one reverse speech show I've done that you have me to help you hear, so. Right. So we'll just move on to the next one, and you know it's an interesting. And on that point, yeah, I don't claim to be 100% correct with this. You know, I mean it. It's an acquired skill that that you learn as time goes on. I mean, I think my accuracy rate is fairly high. So do I. But you know, I mean, anyone who claims they're 100% correct is needs to go and have a serious self-examination. This is an interesting reversal about Jesus himself.
 
 [01:19:02] Harlot (recording):  
 Jesus said, every time I say that name, well, he said, the Father in heaven knows all.

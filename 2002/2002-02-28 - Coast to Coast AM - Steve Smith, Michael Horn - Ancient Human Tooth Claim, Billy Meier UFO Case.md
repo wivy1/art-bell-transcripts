@@ -653,7 +653,7 @@ Well, you know, And Yet They Fly, my book website. We already took some of the n
 Okay, now wait a minute. I'm on and yet they fly dot com. Right. Oh, where is oh photo gallery? Okay, what a dummy. Right below this, I see it. Photo gallery and oh yes, oh yes. Click on an image to enlarge. These are spectacular photographs, folks. And I of course it's bogging down because everybody in the world is going up there right now.
 
 [01:08:16] Michael Horn:  
-Well, there's over seventy in the book. These you can tell from the book you have in your hands. They're nice color plates. It's not a cheap production. They've got over seventy color photos in there, and not only do they have color photos of the ships, which are outstanding, some of the landing tracks, the beam weapon that they loaned him.
+Well, there's over seventy in the book. These you can tell from the book you have in your hands. They're nice color plates. It's not a cheap production. They've got over 70 color photos in there, and not only do they have color photos of the ships, which are outstanding, some of the landing tracks, the beam weapon that they loaned him.
 
 [01:08:32] Art Bell:  
 Right.

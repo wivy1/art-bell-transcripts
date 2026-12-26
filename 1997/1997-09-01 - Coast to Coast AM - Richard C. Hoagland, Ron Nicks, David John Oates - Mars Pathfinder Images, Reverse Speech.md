@@ -701,7 +701,7 @@ We made nets out of Navy shot line that we use to shoot at other ships and we pu
 Yes, Alaska is a grand land that you really have to see.
 
 [01:08:54] Caller 11 (Tim):  
-I also saw an amazing sight up there. Almost eighty killer whales moving in formation with the ship.
+I also saw an amazing sight up there. Almost 80 killer whales moving in formation with the ship.
 
 [01:09:00] Art Bell:  
 Oh yes, we saw whales too. Yeah, yep, sure, no doubt about it. Seal, whale, seals. We saw a caribou. We saw all kinds of wildlife. All right,

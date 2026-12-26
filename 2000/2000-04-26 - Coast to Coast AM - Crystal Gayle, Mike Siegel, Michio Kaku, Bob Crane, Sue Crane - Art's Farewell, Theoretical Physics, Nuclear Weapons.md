@@ -725,7 +725,7 @@ Ah, yes. You can calculate the speed of it because it's sort of like taking time
 Oh!
 
 [01:27:03] Michio Kaku:  
-And like I said, we've now found two of these things, and there are three hundred such objects that are being tracked that are not yet conclusively shown to be black holes or anything.
+And like I said, we've now found two of these things, and there are 300 such objects that are being tracked that are not yet conclusively shown to be black holes or anything.
 
 [01:27:12] Art Bell:  
 Yikes!

@@ -54,7 +54,7 @@ Well, the airplanes did plow into the building. Now that's another story. I don'
 That's right. Yes.
 
 [00:27:06] Caller 1 (Jamie):  
-So that's what they said, but if you actually take it, you know, you can't. They don't even account for the middle forty-seven steel columns that were in some parts of the building 4 inches thick steel. You know, you can't. Steel doesn't like jet fuel can't melt steel.
+So that's what they said, but if you actually take it, you know, you can't. They don't even account for the middle 47 steel columns that were in some parts of the building 4 inches thick steel. You know, you can't. Steel doesn't like jet fuel can't melt steel.
 
 [00:27:23] Art Bell:  
 Oh yes,

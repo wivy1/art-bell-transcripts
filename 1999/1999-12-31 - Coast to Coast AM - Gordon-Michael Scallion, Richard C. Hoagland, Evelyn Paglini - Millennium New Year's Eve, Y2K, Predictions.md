@@ -1233,7 +1233,7 @@ Cash is still spitting out of ATMs, water is still flowing through the pipes, an
 President Clinton led the New Year's celebrations on the Mall in Washington between the Washington Monument and the Lincoln Memorial, where huge screens showed a documentary film made by Steven Spielberg, in part narrated by Mr. Clinton. People all over the world seem to be having a happy New Year so far. Here's CBS News reporter Elaine Cobbe in Paris, where 12 o'clock came seven hours ago.
 
 [02:29:29] Elaine Cobbe:  
-The show is over now. It's time to go in search of a party. An estimated 1.2 million people thronged the Champs Elysees for midnight and a stunning 90-minute music and light show. Eleven giant Ferris wheels lit up the avenue. The Eiffel Tower danced its way into the year 2000 with a dazzling fireworks display. Elaine Cobbe, CBS News, on the Champs Elysees, Paris.
+The show is over now. It's time to go in search of a party. An estimated 1.2 million people thronged the Champs Elysees for midnight and a stunning 90-minute music and light show. 11 giant Ferris wheels lit up the avenue. The Eiffel Tower danced its way into the year 2000 with a dazzling fireworks display. Elaine Cobbe, CBS News, on the Champs Elysees, Paris.
 
 [02:29:52] Dan Raviv:  
 Stay with us in 57 minutes. The New Year's moment in the Mountain Time Zone. For now, from Times Square, New York. This is CBS News.

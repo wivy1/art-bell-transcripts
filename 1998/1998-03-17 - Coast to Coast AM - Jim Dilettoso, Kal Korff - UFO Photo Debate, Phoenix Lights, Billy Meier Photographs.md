@@ -482,7 +482,7 @@ They are stills from a B movie.
 Do we know the producer, the director, and the distributor?
 
 [00:44:24] Kal Korff:  
-Rent the movie King Dinosaur, Jim. Again, get the book and look at it. If you can disprove it, go ahead. I will, as Art knows, go on and apologize and admit errors. I admit when I'm wrong. Okay, and nobody has come through here and has shown it, Jim. You haven't even looked at the book. At least I've read all the other fourteen Meier books.
+Rent the movie King Dinosaur, Jim. Again, get the book and look at it. If you can disprove it, go ahead. I will, as Art knows, go on and apologize and admit errors. I admit when I'm wrong. Okay, and nobody has come through here and has shown it, Jim. You haven't even looked at the book. At least I've read all the other 14 Meier books.
 
 [00:44:44] Jim Dilettoso:  
 I just, I am a very busy person. I have many things to do, and when I investigate your contentions, Kal, and I just don't find any merit in the methodologies. I excuse you from my agenda, and I continue on.

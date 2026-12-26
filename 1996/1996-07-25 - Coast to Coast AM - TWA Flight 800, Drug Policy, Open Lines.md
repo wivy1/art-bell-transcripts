@@ -2437,13 +2437,13 @@ We're working on it now.
 Great, because right now the station that carries your program from where I'm calling from doesn't—is gone. It stops carrying it at 5 o'clock in the morning.
 
 [02:12:54] Art Bell:  
-Oh, I see. Yes, yes, yes. It's not a sure thing yet, but they've got presently—can you imagine forty digital channels of music?
+Oh, I see. Yes, yes, yes. It's not a sure thing yet, but they've got presently—can you imagine 40 digital channels of music?
 
 [02:13:08] Caller 33:  
 Yeah, right. Yeah, I understand that.
 
 [02:13:10] Art Bell:  
-Can you imagine that? Forty digital channels of music, and we're in the middle of talking to the people at DISH Network, saying, "Hey, look, one channel of talk would really be a big attraction," and you want to sell a whole bunch of those little tiny beautiful dishes? You put talk up there, and it'll do wonders. Obviously, so yes, we're in the middle of talking to them about that now. But they are very, very, very busy people, so we're getting through to them.
+Can you imagine that? 40 digital channels of music, and we're in the middle of talking to the people at DISH Network, saying, "Hey, look, one channel of talk would really be a big attraction," and you want to sell a whole bunch of those little tiny beautiful dishes? You put talk up there, and it'll do wonders. Obviously, so yes, we're in the middle of talking to them about that now. But they are very, very, very busy people, so we're getting through to them.
 
 [02:13:40] Caller 33:  
 I got to tell you something, Art. I think that that DISH Network is a better deal than the RCA.

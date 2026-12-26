@@ -1105,10 +1105,10 @@ We don't either.
 You don't either. So, in other words, you don't sit and talk to the dead.
 
 [01:06:36] Beverly Jaegers:  
-Oh, golly, no. No, no, no. That's not. That's not part of. No, we're not asked to do that. We don't want to do that. Just because someone has died doesn't mean they have become omniscient. We work a lot with scientists. We work a lot with crime. We work with Wall Street. We work with archaeology. We work with things like that that can be proven. You know, the only ten-they say we use ten percent of our mind. Well, we're working with the other ten percent.
+Oh, golly, no. No, no, no. That's not. That's not part of. No, we're not asked to do that. We don't want to do that. Just because someone has died doesn't mean they have become omniscient. We work a lot with scientists. We work a lot with crime. We work with Wall Street. We work with archaeology. We work with things like that that can be proven. You know, the only ten-they say we use 10% of our mind. Well, we're working with the other 10%.
 
 [01:07:06] Art Bell:  
-The other ten percent. And nevertheless, you are aware that there is something that follows this physical existence. In other words, we are-we are more than just our physical.
+The other 10%. And nevertheless, you are aware that there is something that follows this physical existence. In other words, we are-we are more than just our physical.
 
 [01:07:18] Beverly Jaegers:  
 This may sound strange to you, but the first time I ever saw a ghost, I had no idea it was a ghost. I had a friend that I was associated with in Cub Scouting, we were both grandmother's, and I was down at her house quite frequently. We were coordinating programs for the scouts, and whenever I was in her kitchen, there was always this gorgeous collie lying in the doorway. And one day, when I was down there, I mentioned to her that that was pretty one of the prettiest collies I'd ever seen. And she stopped cold and looked at me, and she said, "What collie?" And I said, "That one there."
@@ -1378,7 +1378,7 @@ No, sir. I told you I work- write for a living.
 All right. What have you written that you would recommend to my listeners as the best book on the kind of topic we're talking about tonight?
 
 [01:22:21] Beverly Jaegers:  
-Well, The Psychic Paradigm is a primer. It's a good place to start. It's a good place to start looking at that other ten percent.
+Well, The Psychic Paradigm is a primer. It's a good place to start. It's a good place to start looking at that other 10%.
 
 [01:22:31] Art Bell:  
 All right.

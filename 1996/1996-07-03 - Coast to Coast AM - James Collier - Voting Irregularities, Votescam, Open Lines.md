@@ -134,7 +134,7 @@ This will later, as we'll get into this story, lead on to Watergate. But anyway,
 Well, I still don't understand what you're saying went on. In other words, I understand you're saying that the reporting was inaccurate.
 
 [00:13:37] James Collier:  
-No, the reporting was a hundred percent correct. And what went on-
+No, the reporting was 100% correct. And what went on-
 
 [00:13:42] Art Bell:  
 Well, for what they were looking at, which was not a representative sample, that's what you said, right?
@@ -146,7 +146,7 @@ Right. They had nothing. They had absolutely no input. Zero.
 Zero input.
 
 [00:13:53] James Collier:  
-And yet they had a hundred percent perfect numbers. How do you do that?
+And yet they had 100% perfect numbers. How do you do that?
 
 [00:13:58] Art Bell:  
 Well, how do you do that?

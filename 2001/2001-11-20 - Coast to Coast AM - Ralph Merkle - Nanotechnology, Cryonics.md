@@ -799,7 +799,7 @@ An optical microscope, I should say.
 Okay. So how do you, in any way that I could, that I can imagine, manipulate these small things into something that will be a functioning machine to do anything at all?
 
 [00:46:59] Ralph Merkle:  
-Well, think of it. Well, think of it this way: there are elements; they're atoms, and nature has given us the periodic table, a hundred basic elements. It includes carbon and hydrogen and nitrogen and oxygen.
+Well, think of it. Well, think of it this way: there are elements; they're atoms, and nature has given us the periodic table, 100 basic elements. It includes carbon and hydrogen and nitrogen and oxygen.
 
 [00:47:14] Art Bell:  
 Right.

@@ -278,7 +278,7 @@ Well, the reason it's slipping is because 30 years ago, our blessed, our beloved
 Wow!
 
 [00:29:19] Wayne Green:  
-And it killed off almost all of the ham radio clubs back in the nineteen late forties and all through the 1950s. We had over five thousand school radio clubs around the country, and these were responsible for getting new hams. And at those and in those days, the ARRL did a poll and they found that 80% of all newcomers to amateur radio were teenagers. Indeed, 50% we were either fourteen or fifteen years old because they were in high school, and this is where the clubs were. Well, this whole infrastructure got blown away within a year by that proposed rule change, And we've never rebuilt it.
+And it killed off almost all of the ham radio clubs back in the nineteen late forties and all through the 1950s. We had over 5,000 school radio clubs around the country, and these were responsible for getting new hams. And at those and in those days, the ARRL did a poll and they found that 80% of all newcomers to amateur radio were teenagers. Indeed, 50% we were either fourteen or fifteen years old because they were in high school, and this is where the clubs were. Well, this whole infrastructure got blown away within a year by that proposed rule change, And we've never rebuilt it.
 
 [00:30:02] Art Bell:  
 All right, it's actually something that was called incentive licensing.

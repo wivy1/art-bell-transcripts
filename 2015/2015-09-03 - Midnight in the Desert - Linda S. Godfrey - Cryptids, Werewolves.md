@@ -41,13 +41,13 @@ They look like werewolves.
 Well, if they look like one and bite like one, then they must be one.
 
 [00:12:41] Linda S. Godfrey:  
-Well, what people say is, if there was such a thing as werewolves, this would be it because they look like, except when you think about it, when most people picture a werewolf, they're thinking of something that looks at least part human. You know, at least with some trace of humanity. Really, I'd say ninety percent of the reports that people send to me don't have any sort of humanity in them, except they walk upright. But they are-they're still on their little dog feet. You know, with the hock up off the ground, they're not walking flat-footed like humans. They don't have any human characteristics, really. Although there's another set that that do. We can get into that later. It gets a little.
+Well, what people say is, if there was such a thing as werewolves, this would be it because they look like, except when you think about it, when most people picture a werewolf, they're thinking of something that looks at least part human. You know, at least with some trace of humanity. Really, I'd say 90% of the reports that people send to me don't have any sort of humanity in them, except they walk upright. But they are-they're still on their little dog feet. You know, with the hock up off the ground, they're not walking flat-footed like humans. They don't have any human characteristics, really. Although there's another set that that do. We can get into that later. It gets a little.
 
 [00:13:26] Art Bell:  
 Well, then what are they like? Really, are they? Would you describe them more like some sort of canine variation, or what?
 
 [00:13:38] Linda S. Godfrey:  
-Well, that's what I thought for a very long time, and I still, when I look at my reports, I have to say probably at least ninety percent of them show nothing more than what could be some kind of large adaptation of a timber wolf with slightly elongated paws. That's the only thing that's really different than most of them. But they have the natural canine color of eyeshine, which is the yellow, yellow, green.
+Well, that's what I thought for a very long time, and I still, when I look at my reports, I have to say probably at least 90% of them show nothing more than what could be some kind of large adaptation of a timber wolf with slightly elongated paws. That's the only thing that's really different than most of them. But they have the natural canine color of eyeshine, which is the yellow, yellow, green.
 
 [00:14:06] Art Bell:  
 Right.

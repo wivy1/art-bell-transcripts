@@ -1659,7 +1659,7 @@ Hi, my name is Hayim. I'm a religious Jew. I wanted to ask you a question that m
 Fire away.
 
 [02:38:22] Caller 15 (Hayim):  
-The sixty-seven war that Israel faced against twenty-two Arab countries.
+The sixty-seven war that Israel faced against 22 Arab countries.
 
 [02:38:27] Art Bell:  
 Yes, sir.

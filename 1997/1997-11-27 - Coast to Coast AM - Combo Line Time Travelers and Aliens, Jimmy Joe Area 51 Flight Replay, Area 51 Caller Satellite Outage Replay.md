@@ -205,10 +205,10 @@ But what happened was that this, these occurrences kept coming, and I became con
 Well, there is always that possibility.
 
 [00:17:59] Caller 2 (Jessie):  
-Would it? What the? Well, yeah. Talk to a couple of my friends. They think I'm nuts. Out in the middle of the in the cabin in the bush with the twelve sled dogs and the whole thing.
+Would it? What the? Well, yeah. Talk to a couple of my friends. They think I'm nuts. Out in the middle of the in the cabin in the bush with the 12 sled dogs and the whole thing.
 
 [00:18:10] Art Bell:  
-But you live with twelve sled dogs.
+But you live with 12 sled dogs.
 
 [00:18:13] Caller 2 (Jessie):  
 Yep.
@@ -226,7 +226,7 @@ Great life. I would like to hold you over. Can I? Can I hold you during the brea
 Sure, it's your nickel.
 
 [00:18:22] Art Bell:  
-That's my nickel. That's exactly right. It's my nickel. All right. Hold on. We'll come back to you after the break. Alone in the woods with twelve sled dogs. There are some things we can say on the radio. Listen carefully. Maybe it describes you.
+That's my nickel. That's exactly right. It's my nickel. All right. Hold on. We'll come back to you after the break. Alone in the woods with 12 sled dogs. There are some things we can say on the radio. Listen carefully. Maybe it describes you.
 
 [00:20:31] Ross Mitchell (recording):  
 You're hearing Coast to Coast AM with Art Bell. International callers may reach Art in the Kingdom of Nye by first dialing their access number to the USA, then 1-800-893-0903, 1-800-893-0903, and you may fax Art by calling area code 702-727-8499. That's area code 702-727-8499. Please limit faxes to one or two pages. Now again, here is Art Bell.

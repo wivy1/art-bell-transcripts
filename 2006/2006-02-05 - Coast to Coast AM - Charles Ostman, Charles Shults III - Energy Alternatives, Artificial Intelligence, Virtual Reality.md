@@ -1058,7 +1058,7 @@ Well, we already know that there are implants to replace the cochlea, the inner 
 Correct.
 
 [01:10:43] Charles Shults III:  
-So they have an artificial ear that generates the sensation of hearing, and it plugs right into the nervous system and generates signals that are compatible with your neurons. They also have new implants that fit in to replace damaged eyes. They use typically very thin films of ceramic material with about a hundred thousand image sensors, and they replace the retina. And the interesting thing here is, nothing says you have to stay in the visual band. You could put it in your eye so that it senses infrared, and suddenly you'd be able to see infrared spectrum.
+So they have an artificial ear that generates the sensation of hearing, and it plugs right into the nervous system and generates signals that are compatible with your neurons. They also have new implants that fit in to replace damaged eyes. They use typically very thin films of ceramic material with about 100,000 image sensors, and they replace the retina. And the interesting thing here is, nothing says you have to stay in the visual band. You could put it in your eye so that it senses infrared, and suddenly you'd be able to see infrared spectrum.
 
 [01:11:17] Art Bell:  
 That's amazing.

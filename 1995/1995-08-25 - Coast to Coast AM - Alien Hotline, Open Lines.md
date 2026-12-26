@@ -3080,7 +3080,7 @@ Carson, California, Art. Hello. How's the connection this evening?
 Actually, a little better.
 
 [02:16:21] Caller 35:  
-Well, thank you, Art. Thank you very much. I'm using an old clunky Ma Bell 1980 vintage touchtone phone with no redial, no nothing, just those twelve little keys on it.
+Well, thank you, Art. Thank you very much. I'm using an old clunky Ma Bell 1980 vintage touchtone phone with no redial, no nothing, just those 12 little keys on it.
 
 [02:16:31] Art Bell:  
 Yeah. Well, see, we broke them up. It's our fault.
