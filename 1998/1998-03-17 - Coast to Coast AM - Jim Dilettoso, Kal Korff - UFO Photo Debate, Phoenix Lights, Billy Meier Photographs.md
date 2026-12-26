@@ -1754,12 +1754,12 @@ Docc Hilford's boss is here in the building, Mister Larry Giometti.
 That's irrelevant, Jim.
 
 [02:11:20] Jim Dilettoso:  
-Docc Hilford's boss.
+Who is Docc Hilford's boss.
 
 [02:11:22] Kal Korff:  
 Art.
 
-[02:11:22] Jim Dilettoso:  
+[02:11:22] Unknown Speaker 1 (recording):  
 Call the wild card lines, area 702-727-1295.
 
 [02:11:28] Art Bell:  
@@ -1772,10 +1772,16 @@ Okay, I'm sorry.
 That I'm not going to air.
 
 [02:11:34] Kal Korff:  
-Okay, Art Docc Hilford was with Jim Dilettoso years ago. His quote is something to this effect: "It's a lie." Well, fine, Jim, but he says you're a con artist, and the tape is out there. Who is nineteen years old? I didn't record the tape. I never knew who Hilford was. I heard a copy of the tape when he was on. I. What I think it was Erskine's show, if I remember in Phoenix, his radio show.
+Okay, Art Docc Hilford was with Jim Dilettoso years ago. His quote is something to this effect—
+
+[02:11:41] Jim Dilettoso:  
+It's a lie.
+
+[02:11:42] Kal Korff:  
+Well, fine, Jim, but he says you're a con artist, and the tape is out there. Who is nineteen years old? I didn't record the tape. I never knew who Hilford was. I heard a copy of the tape when he was on. I. What I think it was Erskine's show, if I remember in Phoenix, his radio show.
 
 [02:11:59] Jim Dilettoso:  
-Part of you being on the air.
+Which was part of you being on the air.
 
 [02:12:01] Kal Korff:  
 What?

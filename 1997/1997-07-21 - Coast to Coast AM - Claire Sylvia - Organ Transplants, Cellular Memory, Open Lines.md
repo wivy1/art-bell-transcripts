@@ -2653,10 +2653,19 @@ All right, Miss Sylvia. You said you had many dreams after you had the trans—
 Call the Wild Card Lines, area 702-727-1295.
 
 [02:40:32] Art Bell:  
-Actually, uh, in a lot of ways, that's an interesting question because an 18-year-old boy might have been a listener of Howard's. You never know. That's a good one. First-time caller line, you're on the air with Claire Sylvia. Hello.
+Actually, uh, in a lot of ways, that's an interesting question because an 18-year-old boy might have been a listener of Howard's. You never know.
+
+[02:40:42] Claire Sylvia:  
+That's a good one.
+
+[02:40:43] Art Bell:  
+First-time caller line, you're on the air with Claire Sylvia. Hello.
 
 [02:40:45] Caller 34:  
-Hi. I noticed you were talking about a psychobody healer. I don't remember the exact term you used, and I found out within the last year that I have a gift for healing through therapeutic touch. I was wondering if you had used that, and if you know what the results were, how often you saw the healer, so on and so forth. Okay.
+Hi. I noticed you were talking about a psychobody healer. I don't remember the exact term you used, and I found out within the last year that I have a gift for healing through therapeutic touch. I was wondering if you had used that, and if you know what the results were, how often you saw the healer, so on and so forth.
+
+[02:41:09] Art Bell:  
+Okay.
 
 [02:41:10] Claire Sylvia:  
 No, I really haven't. While I was ill before the transplant, I worked with a psychospiritual healer, but it was not hands-on.

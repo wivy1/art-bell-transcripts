@@ -212,7 +212,7 @@ Call toll free 1-800-618-8255.
 [00:35:09] Art Bell:  
 Oh my! Well, it looks like we just went through another brief blackout, ladies and gentlemen. So we're going to have to get Terence back on the line. You may have heard a little, sort of a noise in the background, and that was indeed the blackout. So we're going to have to try to get Terence back on again, and continue to revise and look at our power situation here. We are in a power outage. So I will continue to disable things that we don't need, and we will continue to run on. Well, I'll tell you, welcome, huh? April 1st coming in like a storm, to be sure. So Terence, if you're out there listening, my friend, we're going to have to take a bit more of a break here, so that I can get you back on the line. Sorry about that, buddy. It's just one of those things. So in a moment, once again, Terence McKenna.
 
-[00:37:08] Art Bell (recording):  
+[00:37:08] Unknown Speaker 1 (recording):  
 First-time callers, call area 702-727-1222.
 
 [00:37:28] Art Bell:  
@@ -308,8 +308,8 @@ Well, I thought a lot about that. If we take the evidence seriously, the DMT sta
 [00:52:57] Art Bell:  
 Well, I guess you could either view the use of some of these hallucinogens as a peek at the other side, a peek at what lies beyond the physical, and truly lies beyond the physical. In other words, there are a lot of things that I believe our brains can do, after all, and I think it's Princeton and other prestigious universities - they're proving that the mind can affect random number generators. That we can do that. The proof is quite substantial, actually. But that's something that a conscious mind does. It's not something that a dead mind does. There are many other things that our living minds can do. For example, they can enable us to travel outside our bodies. I did it once. I know. Now it's true. You can, in effect, be outside your body. But I have not decided yet, Terence, whether that experience represents something that I will find after my mortal-
 
-[00:54:08] Art Bell (recording):  
-Do the wild thing. It's 702-727-1295.
+[00:54:08] Unknown Speaker 1 (recording):  
+Do the wild thing at 702-727-1295.
 
 [00:54:14] Art Bell:  
 Human brain, and we just lost it again. Boy, we really are just having quite a night of it here, folks. Poor Terence. After all that buildup, I'm going to have to do something and get him back on the line. There are obvious severe power difficulties going on here right now, folks. So all I can say is bear with us, and Terence will be right back.        All right. Well, we're really getting a Y2K case example out here in the Pahrump Valley right now. It's really a serious situation tonight with the power. I have no idea what's going on, but whatever it is, it's not good, and it's covering a great deal of geography. So bear with us, everybody. Once again, here's Terence. See, every time that happens, our phone connection separates, and there's Terence out in the middle of nowhere with a generator, staying right online as I drop off. Anyway, Terence, look, I did this big buildup, and then the phone went away. I was, I guess approaching what I know about the conscious mind, I know to be true, and what I wonder about, and of course, what I wonder about is whether there really is some sort of continuation. What's your view? Terence?
@@ -1110,9 +1110,9 @@ I've been listening to you for about six months now, and I love your show.
 Thank you.
 
 [02:09:17] Caller 6 (Kathy):  
-Of all-
+And of all-
 
-[02:09:18] Art Bell (recording):  
+[02:09:18] Unknown Speaker 1 (recording):  
 First-time callers, area 702-727-1222.
 
 [02:09:25] Art Bell:  
@@ -1208,7 +1208,7 @@ Definitely.
 [02:18:06] Art Bell:  
 All right, caller. Thank you. Terence, by email, can you shed some light on why some people have such apparent creative enlightenment-
 
-[02:18:17] Unknown Speaker 2 (recording):  
+[02:18:17] Unknown Speaker 1 (recording):  
 Call the Wildcard lines, area 702-727-1295.
 
 [02:18:23] Art Bell:  

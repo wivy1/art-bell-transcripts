@@ -212,7 +212,13 @@ We'll lay all that out for you right up here at the top of the hour.
 Okay, I appreciate it, Art. I'll let you get back to business.
 
 [00:31:18] Art Bell:  
-All right, take care. First time callers, call area 702-727-1222. Eric, you're not allowed to use your last name on the air.
+All right, take care.
+
+[00:31:19] Unknown Speaker 1 (recording):  
+First-time callers, call area 702-727-1222.
+
+[00:31:25] Art Bell:  
+Eric, you're not allowed to use your last name on the air.
 
 [00:31:28] Caller 5 (Eric):  
 Copy that.
@@ -496,13 +502,13 @@ We've got the time. Go ahead.
 [00:52:24] Peter Davenport:  
 Here we go.
 
-[00:52:28] Unknown Speaker 1 (recording):  
+[00:52:28] Unknown Speaker 2 (recording):  
 Okay. It was approximately 9:20 p.m. on Wednesday evening, and I live oh about a half mile from the Bangor submarine base. I was looking out a second-floor bedroom window towards the base when I noticed a circular disc-shaped object approximately three-quarter mile from my house. It was also about 300 feet above the ground, about 200 feet above the tree line. The object appeared to be 50 to 60 feet long, and was moving from a north to south direction towards the center of the Bangor submarine base. It was circular, but it was tilted at about. It seemed to be tilted at about a 35-degree angle, with the bottom towards me. And because of that tilt, there was a slight oval shape to it.
 
 [00:53:41] Peter Davenport (recording):  
 And what did you see on the bottom of it?
 
-[00:53:44] Unknown Speaker 1 (recording):  
+[00:53:44] Unknown Speaker 2 (recording):  
 The entire bottom of the craft was glowing with a white light. It wasn't a bright light that shone down to the ground. It was more just a very bright white glow, except for the center section. There was a circular area in the center that comprised about 30% of the diameter of the disc, and that center section was black.
 
 [00:54:15] Peter Davenport:  

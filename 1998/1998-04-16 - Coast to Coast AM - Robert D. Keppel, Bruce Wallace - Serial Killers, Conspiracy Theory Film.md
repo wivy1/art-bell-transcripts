@@ -212,10 +212,19 @@ Well, I self-published.
 So it is, but it is published.
 
 [00:11:50] Bruce Wallace:  
-Right, and I've and actually I've even been selling it. But this person says Bruce and I sent the CID into Hollywood with the script.
+Right, and I've and actually I've even been selling it.
 
-[00:12:00] Art Bell:  
-First-time callers, area 702-727-1222. All right. Yeah, just as soon not mention names if we can avoid it. An ex-FBI agent. How about that?
+[00:11:53] Art Bell:  
+Uh-huh.
+
+[00:11:54] Bruce Wallace:  
+But this person says Bruce and I sent the CID into Hollywood with the script.
+
+[00:12:00] Unknown Speaker 1 (recording):  
+First-time callers, area 702-727-1222.
+
+[00:12:07] Art Bell:  
+All right. Yeah, I'd just as soon not mention names if we can avoid it. An ex-FBI agent. How about that?
 
 [00:12:14] Bruce Wallace:  
 Okay.
@@ -388,20 +397,44 @@ Well, now I asked you a little bit earlier if it accurately depicted your what y
 [00:22:34] Bruce Wallace:  
 Well, but they cut certain things out and they replace it with other things. Like it's not, this isn't a conspiracy to shut down NASA. It's a conspiracy to stop drug running, and it's a conspiracy to murder anybody that tries to stop the drug running. Like the drugs coming into the airbase right next to my house.
 
-[00:22:53] Art Bell:  
+[00:22:53] Unknown Speaker 1 (recording):  
 Call the wild card lines, area 702-727-1295.
 
-[00:23:00] Bruce Wallace:  
-No, no, no, no. I just wanted to give you an example.
+[00:23:00] Art Bell:  
+No. Oh, no.
+
+[00:23:01] Bruce Wallace:  
+Well...
+
+[00:23:01] Art Bell:  
+No, no.
+
+[00:23:02] Bruce Wallace:  
+I just wanted to give you an example.
+
+[00:23:02] Art Bell:  
+No.
 
 [00:23:03] Art Bell:  
-Okay, let's give me an example by saying, a colonel. Well, don't give me his name.
+Okay, let's give me an example by saying, a colonel.
+
+[00:23:10] Bruce Wallace:  
+Well—
+
+[00:23:10] Art Bell:  
+Don't give me his name.
 
 [00:23:11] Bruce Wallace:  
 He's been on the front page of the paper, so.
 
 [00:23:13] Art Bell:  
-Nevertheless. Go ahead. Nevertheless, it doesn't matter. A colonel, what?
+Nevertheless.
+
+[00:23:14] Bruce Wallace:  
+Go ahead.
+
+[00:23:15] Art Bell:  
+Nevertheless, it doesn't matter. A colonel. A colonel, what?
 
 [00:23:21] Bruce Wallace:  
 A colonel was at a party at a friend's house of mine down in Newport Beach, with his sisters, and they were talking about how these drug flights were coming into the airbase here, and he said he was going to go public with it, and he was telling a friend of mine that's an insider on this whole Phoenix thing, this, and other people there, and then he, shortly after that, he was dead. And so the way they clean it up, the CIA cleans it up by saying that he was, you know, making an unauthorized use of aircraft, and they say so he went out killed himself because he got caught using airplanes he shouldn't have been. Ridiculous.
@@ -508,7 +541,7 @@ Yeah, but you know what I've heard. I've heard that's all baloney. That there wa
 [00:31:01] Bruce Wallace:  
 Doesn't matter. It's disinformation. The point is it is a question that everybody has. Will UN troops fire on Americans and will Americans fire on Americans? And yes, they will. They'll do anything that they're conditioned to do. Through you know, I was assistant team leader at the fourth the 306th Psyop Battalion.
 
-[00:31:29] Art Bell:  
+[00:31:29] Unknown Speaker 1 (recording):  
 Call toll free 1-800-618-8255.
 
 [00:31:36] Bruce Wallace:  
