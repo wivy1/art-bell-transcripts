@@ -59,7 +59,7 @@ All right, are you there?
 Oh, I'm here.
 
 [00:03:48] Edward A. Dames:  
-All right.
+Hold on.
 
 [00:03:49] Art Bell:  
 Okay. I can tell this is going to be much better.

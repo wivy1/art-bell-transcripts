@@ -677,7 +677,13 @@ Well, yeah, but the presumption there is that it just now is beginning to transm
 Yeah.
 
 [01:21:37] Art Bell:  
-You've got to assume that there are civilizations at various stages of development.
+You've got to assume that there are civilizations at various stages
+
+[01:21:41] Fred Alan Wolf:  
+Yeah.
+
+[01:21:41] Art Bell:  
+of development.
 
 [01:21:42] Fred Alan Wolf:  
 Yes.
