@@ -1000,14 +1000,41 @@ Doctor, he asked you if there was any danger.
 [01:01:03] Bruce Goldberg:  
 Right. Now, as far as danger, there really is not. There's nothing in the world can possibly happen to harm you, even if there was some demonic entity around or some negative poltergeist, some negative bad hair days, spirits floating around. At least the tapes that I use, I have a white light protection on that. White light protection, as funny as it sounds, will protect you from anything and anyone. So there's no possibility of danger. The only question is how fast and quickly can you leave your body, literally lift out and leave the body and go through whatever experience you want to do, and that includes, by the way, as the woman who called in earlier from Fresno, you can actually direct the travel of your soul to a location and a person you may want to visit. That takes a little bit more experience, but you can do that, and it's perfectly safe.
 
+[01:01:45] Art Bell:  
+All right?
+
 [01:01:45] Caller 3 (David):  
-Can you freak out and like lose your way?
+Can you freak out and like lose your way and not come back?
 
 [01:01:47] Bruce Goldberg:  
-No, you can't. This is not like Houdini under the ice in Detroit, you know, in 1906. You know, it doesn't happen that way. The worst that can happen. Remember, your higher self is always with you, so you're going to have a presence there that's going to get you back on the track if you think you're just wandering around. And the worst scenario is you'll just come back into the body. That's all. You'll just flip right back, and you travel the speed of light anyway, so it won't take very long. And you just wake up, or maybe fall asleep if it's late at night, and you'll just do your thing. Remember, every night that you dream, which is three hours a night, those are out of body experiences, and you do tend to wake up in the morning, right? Right. So you're having no harm, no harm, no foul. So you can't speak to other people out there and stuff. Yeah, it's telepathy, though. Don't expect to have baritones here. You know, the three tenors don't work there. It's all telepathy.
+No, you can't. This is not like Houdini under the ice in Detroit, you know, in 1906. You know, it doesn't happen that way. The worst that can happen. Remember, your higher self is always with you, so you're going to have a presence there that's going to get you back on the track if you think you're just wandering around. And the worst scenario is you'll just come back into the body. That's all. You'll just flip right back, and you travel the speed of light anyway, so it won't take very long. And you just wake up, or maybe fall asleep if it's late at night, and you'll just do your thing. Remember, every night that you dream, which is three hours a night, those are out of body experiences, and you do tend to wake up in the morning, right?
+
+[01:02:19] Caller 3 (David):  
+Right.
+
+[01:02:20] Bruce Goldberg:  
+So you're having no harm, no harm, no foul.
+
+[01:02:23] Caller 3 (David):  
+So you can't speak to other people out there and stuff?
+
+[01:02:25] Bruce Goldberg:  
+Yeah, it's telepathy, though. Don't expect to have baritones here. You know, the three tenors don't work there. It's all telepathy.
 
 [01:02:31] Art Bell:  
-All right, I have a question, Doctor. I have a question, and it is, no offense, but you say there is never danger, and I presume one of the ways you conclude that is as you point out, you go to sleep at night, you wake up in the morning. Right. I would say, what about all the people that die in their sleep?
+All right, I have a question, Doctor. I have a question,
+
+[01:02:33] Bruce Goldberg:  
+Yeah.
+
+[01:02:34] Art Bell:  
+and it is, no offense, but you say there is never danger, and I presume one of the ways you conclude that is as you point out, you go to sleep at night, you wake up in the morning.
+
+[01:02:45] Bruce Goldberg:  
+Right.
+
+[01:02:46] Art Bell:  
+I would say, what about all the people that die in their sleep?
 
 [01:02:50] Bruce Goldberg:  
 Okay, well, obviously they die in their sleep not because of the trauma of the out of body experience. They die in their sleep because their heart gives in, or because of some medical or biological reason of aging. That's just part of life. What I'm saying is that their soul is what I'm referring to, not the physical body. See, let's explain the idea of dying in sleep. It's a good point. When you awake during the day, we are what we call the beta brain wave level, the normal conscious awareness, the analytical willpower, whatever you want to call this. The alpha level, hypnosis or meditation, is considered a very relaxed state. And if you really you want to chill out, do some alpha. All right. Now, when you go to sleep at night, your only choices are unconsciousness or the REM cycle of night, which is an alpha level too, which is hypnosis. The problem is there, the REM cycle or the alpha level at night in the dreams is traumatic compared to the unconscious mind because of what you're comparing it to. So, if you're going to die in your sleep, and most people do, by the way, die in their sleep, that's equivalent to stress, whereas during the waking day it's equivalent to relaxation.
@@ -1388,13 +1415,31 @@ Well, I felt the presence, felt the evil.
 I didn't see it. I just felt it.
 
 [01:18:37] Bruce Goldberg:  
-All right, now see. Here's the problem. You if you really had a demonic entity there, I don't think we'd be having this conversation. I think this demonic entity would have done a real number on you. However, if you had an experience there of an entity that was maybe trying to communicate, but you were half in and half out, you might not be in a very receptive position and would be more concerned about the experience you were having, half in and half out, plus the presence of an entity that obviously wasn't earthbound. And I think that would fit into the category of bizarre rather than than traumatic. You see what I'm saying?
+All right, now see. Here's the problem. You if you really had a demonic entity there, I don't think we'd be having this conversation. I think this demonic entity would have done a real number on you. However, if you had an experience there of an entity that was maybe trying to communicate, but you were half in and half out, you might not be in a very receptive position and would be more concerned about the experience you were having, half in and half out, plus the presence of an entity that obviously wasn't earthbound. And I think that would fit into the category of bizarre rather than than
 
-[01:19:05] Bruce Goldberg:  
-Huh. Make sense here? Yeah. So I mean, it's a nice try, but I don't think it's cigar here. Okay. All
+[01:19:04] Caller 7:  
+Right.
+
+[01:19:04] Bruce Goldberg:  
+traumatic. You see what I'm saying?
+
+[01:19:05] Caller 7:  
+Uh-huh.
+
+[01:19:06] Bruce Goldberg:  
+Does that make sense to you?
+
+[01:19:07] Caller 7:  
+Yeah.
+
+[01:19:08] Bruce Goldberg:  
+So I mean, it's a nice try, but I don't think there's a cigar here.
+
+[01:19:11] Caller 7:  
+Okay.
 
 [01:19:11] Art Bell:  
-Right. Good try, sir.
+All right. Good try, sir. Thank you.
 
 [01:19:12] Bruce Goldberg:  
 But but the half and half out is good because you can actually learn how to go all the way with this. When you're half in and half out, you really the white light also helps. It's like it's like lubricating something. You know, the white light helps you to flip out instantly and to flip back in instantly and not be in this you know come see come so situation.

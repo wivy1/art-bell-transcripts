@@ -569,7 +569,13 @@ That's a lot of snow.
 Absolutely.
 
 [00:25:53] Art Bell:  
-Does that sound right to you, Steven, in terms of a forecast? Yeah. If you're in New Hampshire, that is.
+Does that sound right to you, Steven, in terms of a forecast?
+
+[00:25:58] Steven M. Sambol:  
+Yeah.
+
+[00:25:58] Art Bell:  
+If you're in New Hampshire, that is.
 
 [00:26:00] Steven M. Sambol:  
 Yes.
@@ -1001,7 +1007,13 @@ They're going to try through this deception to debunk the creation theory and to
 Have you ever wondered, Kathleen? What if you're wrong? What if the Zecharia Sitchins are right? What if so many others who can prove ancient civilization at a time when there should have been no humans on the planet? I want to bring some of those people on. They have very compelling arguments.
 
 [00:59:41] Kathleen A. Keating:  
-They do, don't they? Yes. And a lot of them, you start to listen to it, and it seems to make sense. But in the final analysis, it won't hold up. Just like anything else, it's going to look good for a while. But in my heart of hearts, and I know in Father Martin's heart, we knew. You just know that it isn't going to be what they say it is.
+They do, don't they?
+
+[00:59:42] Art Bell:  
+Yes.
+
+[00:59:42] Kathleen A. Keating:  
+And a lot of them, you start to listen to it, and it seems to make sense. But in the final analysis, it won't hold up. Just like anything else, it's going to look good for a while. But in my heart of hearts, and I know in Father Martin's heart, we knew. You just know that it isn't going to be what they say it is.
 
 [01:00:05] Art Bell:  
 Ah, or what about was in other words that our beginnings are not as described in the Bible, that Genesis is not the way it all began, that evolution is in fact a scientific reality.
@@ -2000,28 +2012,52 @@ Well, for a lot of people as well. Although I think the end of the world's come 
 Ah, no, just a great chastisement.
 
 [01:59:44] Kathleen A. Keating:  
-Yeah, apparently.
+Yeah, apparently. Apparently.
 
-[01:59:45] Art Bell:  
-Apparently. All right, I would like to begin to take some calls. How about that? Okay. Shall we?
+[01:59:47] Art Bell:  
+All right, I would like to begin to take some calls. How about that?
+
+[01:59:49] Kathleen A. Keating:  
+Okay.
+
+[01:59:50] Art Bell:  
+Shall we?
 
 [01:59:51] Kathleen A. Keating:  
 Sure.
 
 [01:59:51] Art Bell:  
-All right. Expect anything. I'm telling you. Oh, you bet. First-time caller line. You're on the air with Kathleen Keating. Hello. Hi. Gee, you even have greater hum than Kathleen. Oh,
+All right. Expect anything. I'm telling you.
+
+[01:59:53] Kathleen A. Keating:  
+Oh, you bet.
+
+[01:59:54] Art Bell:  
+First-time caller line. You're on the air with Kathleen Keating. Hello.
+
+[01:59:57] Caller 4 (Jonathan):  
+Hi.
+
+[01:59:58] Art Bell:  
+Gee, you even have greater hum than Kathleen.
 
 [02:00:00] Caller 4 (Jonathan):  
-I'm sorry. I could switch the phone.
+Oh, I'm sorry. I could switch the phone.
 
 [02:00:03] Art Bell:  
-If you're able to, please do. Okay.
+If you're able to, please do.
 
-[02:00:07] Caller 4 (Jonathan):  
-Give me one second.
+[02:00:06] Caller 4 (Jonathan):  
+Okay. Give me one second, okay?
 
-[02:00:07] Art Bell:  
-Okay, this must be Hum Night. Yes, we'll wait while he switches the phone and see if. I feel better now. Yeah, his hum is five times yours.
+[02:00:08] Art Bell:  
+Okay, this must be Hum Night. Yes, we'll wait while he switches the phone and see if the hum goes away.
+
+[02:00:12] Kathleen A. Keating:  
+I feel better now.
+
+[02:00:14] Art Bell:  
+Yeah, his hum is five times yours.
 
 [02:00:15] Kathleen A. Keating:  
 Yeah.
@@ -2030,7 +2066,13 @@ Yeah.
 Okay. Hello.
 
 [02:00:17] Art Bell:  
-Oh, that's so much better. Where are you?
+Oh, is that-
+
+[02:00:19] Kathleen A. Keating:  
+Wow.
+
+[02:00:19] Art Bell:  
+That's so much better. Where are you?
 
 [02:00:22] Caller 4 (Jonathan):  
 I am in St. Francis, Wisconsin.
@@ -2210,7 +2252,13 @@ If it ever comes back up.
 Well, I've taken out city grids before too, with the name of this guy. So.
 
 [02:09:40] Art Bell:  
-Have you? Yeah. All right. Well.
+Have you?
+
+[02:09:41] Kathleen A. Keating:  
+Yeah.
+
+[02:09:42] Art Bell:  
+All right. Well.
 
 [02:09:44] Kathleen A. Keating:  
 Well, I didn't. Somebody did.
@@ -3368,7 +3416,19 @@ Hi, Art. How are you doing?
 Fine.
 
 [03:03:41] Caller 22:  
-I've got a question for Kathleen. Okay. Now I've been searching for this answer for quite a while, so maybe you can help me out and try to help me to understand this. Okay, it says in the Bible, you know that the, you know, Satan was the most beautiful angel ever, right? Okay. Then he wanted to, you know, become God, you know, take over his position. Okay. Then God cast him out of heaven. That you know, that became good and evil. Okay. Now let me ask you this, and maybe you can help me. And excuse me, I'm kind of nervous here.
+I've got a question for Kathleen.
+
+[03:03:45] Kathleen A. Keating:  
+Okay.
+
+[03:03:47] Caller 22:  
+Now I've been searching for this answer for quite a while, so maybe you can help me out and try to help me to understand this. Okay, it says in the Bible, you know that the, you know, Satan was the most beautiful angel ever, right?
+
+[03:04:01] Kathleen A. Keating:  
+Mm-hmm.
+
+[03:04:01] Caller 22:  
+Okay. Then he wanted to, you know, become God, you know, take over his position. Okay. Then God cast him out of heaven. That you know, that became good and evil. Okay. Now let me ask you this, and maybe you can help me. And excuse me, I'm kind of nervous here.
 
 [03:04:21] Art Bell:  
 That's all right. Just relax and say what you want to say.
@@ -3380,7 +3440,13 @@ What I want to know is why is mankind caught up in a fight that ain't that is no
 Yes, I do, and that's a good question. I think that we are caught up in it because we choose to be. I think that it's been the design of Lucifer all along to get as many souls as possible because in his frame of mind he believes that the more souls he captures in hell will make him like God and that he will one day be let back into heaven. That's what this is all about.
 
 [03:04:58] Art Bell:  
-Maybe the devil's like the Chinese and they figure if there's a high enough population they can take a big hit and it won't matter. Right in a war.
+Maybe the devil's like the Chinese and they figure if there's a high enough population they can take a big hit and it won't matter.
+
+[03:05:07] Kathleen A. Keating:  
+Right.
+
+[03:05:07] Art Bell:  
+In a war.
 
 [03:05:08] Kathleen A. Keating:  
 Right. That's a very good way to put that.

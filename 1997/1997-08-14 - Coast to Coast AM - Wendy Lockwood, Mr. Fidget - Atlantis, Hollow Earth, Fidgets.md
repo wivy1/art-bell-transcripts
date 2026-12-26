@@ -1253,7 +1253,19 @@ I'll be as clear with you as I can. I don't believe it, and I don't disbelieve i
 You just have a forum for it then.
 
 [01:18:08] Art Bell:  
-Yeah, I'm interested in it. In other words, as I listen to this doctor, I tend to reject those people who say this is absolute baloney because too many times what has been said to be absolute baloney turns out to be tomorrow's truth. So I'm sitting here and listening. You ask me, do I believe? Do I know it to be true? No. I don't.
+Yeah, I'm interested in it. In other words, as I listen to this doctor, I tend to reject those people who say this is absolute baloney because too many times what has been said to be absolute baloney turns out to be tomorrow's truth.
+
+[01:18:24] Caller 10 (Bill):  
+Mm-hmm.
+
+[01:18:24] Art Bell:  
+So I'm sitting here and listening. You ask me, do I believe? Do I know it to be true? No.
+
+[01:18:29] Caller 10 (Bill):  
+Mm-hmm.
+
+[01:18:29] Art Bell:  
+Uh-uh. I don't.
 
 [01:18:30] Caller 10 (Bill):  
 It's interesting. I do find your show though fascinating. For you know, you have forums where you get you know different opinions and this and that.
@@ -1262,7 +1274,7 @@ It's interesting. I do find your show though fascinating. For you know, you have
 But the whole idea.
 
 [01:18:38] Caller 10 (Bill):  
-I just got to go on the record. I find this one a little hard to swallow.
+I just got to go on the record. I find this one a little hard to swallow. But thank you very much.
 
 [01:18:40] Art Bell:  
 I hear you. All right, thank you very much.
@@ -2685,10 +2697,16 @@ Okay. All right. He's on it. He's going.
 All right. All right.
 
 [02:26:27] Mr. Fidget:  
-Do it.
+He's doing it.
 
 [02:26:28] Art Bell:  
-All right. East of the Rockies, you're on the air with Mr. Fidget. Hello. If I've got the yeah. Hello there.
+All right. East of the Rockies, you're on the air with Mr. Fidget.
+
+[02:26:33] Caller 17:  
+Hello?
+
+[02:26:33] Art Bell:  
+If I've got the- yeah. Hello there.
 
 [02:26:34] Caller 17:  
 Well, I'm startled. The first time I dialed.
@@ -2697,16 +2715,22 @@ Well, I'm startled. The first time I dialed.
 Well, see, it can happen.
 
 [02:26:40] Caller 17:  
-It did. What kind of a draw? Yes. Hi.
+It can.
+
+[02:26:40] Mr. Fidget:  
+Luck of the draw.
+
+[02:26:42] Caller 17:  
+Yes. Hi.
 
 [02:26:42] Art Bell:  
 Where are you?
 
 [02:26:43] Caller 17:  
-I'm in Pittsburgh,
+I'm in Pittsburgh.
 
 [02:26:44] Art Bell:  
-Pennsylvania.
+Pennsylvania?
 
 [02:26:45] Caller 17:  
 Yes.
@@ -2715,13 +2739,19 @@ Yes.
 All right.
 
 [02:26:46] Caller 17:  
-And I was wondering if you're still negotiating with the stations here, like you had mentioned, or what was happening?
+And I was wondering if you're still negotiating with the stations here, like you had mentioned, or what was happening with that?
 
 [02:26:51] Art Bell:  
 Yes, we are.
 
 [02:26:52] Caller 17:  
-That's great. I'm tired of listening to distant stations. Yes.
+That's great. I'm tired of listening to distant
+
+[02:26:55] Art Bell:  
+Stations?
+
+[02:26:56] Caller 17:  
+Yes.
 
 [02:26:57] Art Bell:  
 Okay.
@@ -2919,7 +2949,13 @@ Thank you.
 You're welcome. West of the Rockies, you're on the air with Mr. Fidget. Hello.
 
 [02:33:47] Caller 19 (Rich):  
-Good morning. Good morning. This is Rich from San Jose. How you doing, Art? Okay. And Mr. Fidget, you're right over the hill from me there.
+Good morning. Good morning. This is Rich from San Jose. How you doing, Art?
+
+[02:33:51] Art Bell:  
+Okay.
+
+[02:33:51] Caller 19 (Rich):  
+And Mr. Fidget, you're right over the hill from me there.
 
 [02:33:52] Mr. Fidget:  
 Morning.

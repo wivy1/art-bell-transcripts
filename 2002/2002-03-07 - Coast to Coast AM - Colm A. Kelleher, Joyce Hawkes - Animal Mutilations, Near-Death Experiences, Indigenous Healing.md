@@ -1589,7 +1589,13 @@ Yeah, and other people have done that with smaller groups or only one, say one r
 Yes.
 
 [02:01:18] Joyce Hawkes:  
-And his stories about being able to move into a levitated state, correct? Yes. Jumping up and down, going, yeah, there are people who can do that.
+And his stories about being able to move into a levitated state,
+
+[02:01:25] Art Bell:  
+Correct, yes.
+
+[02:01:25] Joyce Hawkes:  
+and I was just jumping up and down, going, yeah, there are people who can do that.
 
 [02:01:30] Art Bell:  
 You believe there are?

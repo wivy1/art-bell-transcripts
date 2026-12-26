@@ -155,7 +155,13 @@ Political survival. Yeah, I don't. He's not going to be killed. It's not an assa
 All right, hold that thought. Listen, we're coming up on a break. Did you have an opportunity to view the photographs that I just got up on the website?
 
 [00:12:07] Sean David Morton:  
-Yeah, I did. I saw them this afternoon. They were the ones with the contrails, right? Yeah. They were amazing. Absolutely amazing.
+Yeah, I did. I saw them this afternoon. They were the ones with the contrails, right?
+
+[00:12:11] Art Bell:  
+Yeah.
+
+[00:12:12] Sean David Morton:  
+They were amazing. Absolutely amazing.
 
 [00:12:14] Art Bell:  
 That's what I reacted to. Even if you had not seen what I saw, believe me, folks, when I tell you, these pictures, taken obviously a second or so apart, are astounding. If any of you can figure out a way to explain them to me, and I'm sure you will try, be my guest. But they're some of the best I've seen. From the high desert, this is Coast to Coast to Sean David Morton, the guy with more hits than the Russian mafia. I don't know if that's the way I ought to promo you or not. Probably not.
@@ -554,7 +560,31 @@ Some have said as high as the 30th power. I think that's a little high, but by 1
 Is it worth asking, for example, if HAARP is affecting the weather? And I was interviewed by a radio station after I got off the air yesterday. They asked me that exact question, and I said, "I wish it was that simple because you could turn it off."
 
 [00:57:52] Sean David Morton:  
-Yes. So is it affecting the weather? Yes. And the reason it's affecting the weather is because they're doing a whole series of experiments. That I mean, there was an interview in Popular Science where they asked the guy, "Well, you know, won't these experiments affect the weather?" And the scientist bragged and said, "Well, I guess we'll see, won't we?" And it was insane. I guess we'll see. And even Popular Science was saying, "What kind of dopey macho attitude is that?" That these guys are that these guys are playing God with the weather patterns on the planet.
+Yes.
+
+[00:57:54] Art Bell:  
+So-
+
+[00:57:55] Sean David Morton:  
+Is it affecting the weather? Yes. And the reason it's affecting the weather is because they're doing a whole series of experiments. That I mean, there was an interview in Popular Science where they asked the guy, "Well, you know, won't these experiments affect the weather?" And the scientist bragged and said, "Well, I guess we'll see, won't we?"
+
+[00:58:12] Art Bell:  
+Oh, God.
+
+[00:58:13] Sean David Morton:  
+And it was insane.
+
+[00:58:14] Art Bell:  
+I guess we'll see.
+
+[00:58:15] Sean David Morton:  
+And even Popular Science was saying, "What kind of dopey macho attitude is that?"
+
+[00:58:20] Art Bell:  
+Yeah.
+
+[00:58:20] Sean David Morton:  
+That these guys are that these guys are playing God with the weather patterns on the planet.
 
 [00:58:24] Art Bell:  
 Ah, there's a lot of arrogance in science.
