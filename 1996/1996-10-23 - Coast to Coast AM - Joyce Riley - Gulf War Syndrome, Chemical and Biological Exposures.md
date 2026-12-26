@@ -1280,10 +1280,16 @@ Yes, I have invoices that show the mode of transportation is Federal Express. So
 Well, I guess they carry things as UPS and others. I mean, they don't even know what's in it. They just they carry packages from point A to point B. I get FedEx here, Federal Express all the time, just about every day at my house. So west of the Rockies, you're on the air. Hi.
 
 [01:43:57] Caller 11 (Pat):  
-Hi, Art. This is Pat from Southern Oregon. And this is kind of a little bit off the subject in way, but kind of in the same way, same line of what you've been talking about about the government's capable of. I was drafted in 1968, and I became really aware when I was in infantry training in AIT that the people around me were very low on the intelligence scale, and so I kind of checked into it. I found out that these people all had the same prefix, the first two numbers of the prefix, of the U.S. number, and it meant that no way, shape, or form could these guys ever join the service or be in it. And they drafted these guys by hundreds of thousands, trained them like the most cowboys, gave them a rifle, sent them over there to get the heads blown off. And they had a code number on it and a code name. The code name was Operation Clean Sweep, but I can't remember what the code number was. But I've had this confirmed twice by two people that were in intelligence in the service, and they talked to me and they told me that that was really what that really went on. One one guy was in the Air Force, one guy was in the
+Hi, Art. This is Pat from Southern Oregon. And this is kind of a little bit off the subject in way, but kind of in the same way, same line of what you've been talking about about the government's capable of. I was drafted in 1968, and I became really aware when I was in infantry training in AIT that the people around me were very low on the intelligence scale, and so I kind of checked into it. I found out that these people all had the same prefix, the first two numbers of the prefix, of the U.S. number, and it meant that no way, shape, or form could these guys ever join the service or be in it. And they drafted these guys by hundreds of thousands, trained them like the most cowboys, gave them a rifle, sent them over there to get the heads blown off. And they had a code number on it and a code name. The code name was Operation Clean Sweep, but I can't remember what the code number was. But I've had this confirmed twice by two people that were in intelligence in the service, and they talked to me and they told me that that was really what that really went on. One was-
 
-[01:44:48] Art Bell:  
-Army. You're right. You're kind of off off the track a little bit here. That's interesting information, but a little bit off the track. First-time caller line. You're on the air with Joyce Riley. Hello.
+[01:44:47] Art Bell:  
+Well-
+
+[01:44:47] Caller 11 (Pat):  
+One guy was in the Air Force, one guy was in the Army.
+
+[01:44:49] Art Bell:  
+You're right. You're kind of off off the track a little bit here. That's interesting information, but a little bit off the track. First-time caller line. You're on the air with Joyce Riley. Hello.
 
 [01:44:57] Caller 12 (Lori):  
 Hi, I'm Lori calling from Spring, Texas.

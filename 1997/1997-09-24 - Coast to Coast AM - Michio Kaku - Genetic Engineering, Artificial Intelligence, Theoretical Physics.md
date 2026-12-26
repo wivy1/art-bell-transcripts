@@ -1475,13 +1475,13 @@ I know a man, Dannion Brinkley, my good friend, recovering well now, by the way,
 And if you can regulate your own brain waves, then of course you can begin to type letters on a typewriter by thinking about it. And again, this is not science fiction; it's already been done. I've actually seen people do this. And again, people are trained by biofeedback to recognize patterns on a oscilloscope screen, like the letter A, for example, corresponds to a certain blip on the screen. You move your right hand, and A pops up. That can then be used to drive a typewriter. And then you can actually drive cars by thinking about it. You can put the helmet on and communicate by radio and drive a car remote control. This has already been done for people who are paraplegic who have a hard time moving their body.
 
 [02:20:25] Art Bell:  
-Oh, that is wonderful!
+Oh, that is remarkable!
 
 [02:20:26] Michio Kaku:  
-Radio enhanced telepathy, biofeedback to regulate telepathy.
+Called radio enhanced telepathy, biofeedback to regulate telepathy.
 
 [02:20:30] Art Bell:  
-Right, and I suppose thank you very much, caller. Good question. I suppose that it could be expanded. In other words, we're at the very threshold, the very beginning of learning what we can do with all that.
+All right, and I suppose... Thank you very much, caller. Good question. I suppose that it could be expanded. In other words, we're at the very threshold, the very beginning of learning what we can do with all that.
 
 [02:20:44] Michio Kaku:  
 Right. You know, we're children when it comes to the brain. You know, we haven't a foggy clue as to how the brain works, and biofeedback is the crudest way in which we can manipulate thoughts and thereby make specific patterns on an oscilloscope screen dance, and by controlling the dance on the oscilloscope screen, we can actually send thoughts via radio across thousands of miles.

@@ -3508,10 +3508,16 @@ They set up their own bank. Oh. And then they.
 Well, in other words, in other words, look. If I set up my own bank, all right, and I wrote a lien against some state senator, a senator I didn't like, or something like that. And you and wait a minute, let me finish. And and you came over to my house, and you did a bunch of work for me, and I paid you with this check, and you took it to your bank, and they laughed at you and said, "There's no money to pay you out of this." Now, would you feel that I did something wrong to you?
 
 [03:14:46] Caller 56:  
-Yeah, I'm not saying that they did do something wrong. I'm not saying that they didn't do something.
+Yeah, I'm not saying that they did do something wrong. I'm not saying that they didn't do something wrong.
 
-[03:14:53] Art Bell:  
-No, I'm just saying, would you would you feel cheated if that happened?
+[03:14:51] Art Bell:  
+No, I'm just saying, would you-
+
+[03:14:52] Caller 56:  
+I just-
+
+[03:14:52] Art Bell:  
+Would you feel cheated if that happened?
 
 [03:14:56] Caller 56:  
 Probably.

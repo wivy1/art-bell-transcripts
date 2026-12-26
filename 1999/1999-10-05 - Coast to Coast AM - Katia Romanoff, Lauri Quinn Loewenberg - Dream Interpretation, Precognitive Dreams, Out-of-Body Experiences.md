@@ -1463,10 +1463,19 @@ Oh, you do see?
 I do.
 
 [01:57:45] Katia Romanoff:  
-You believe you see? Tell me what you see.
+You believe you see? Tell me, tell me what you see.
+
+[01:57:47] Lauri Quinn Loewenberg:  
+Oh, you see.
 
 [01:57:47] Caller 7 (Faith):  
-Well, I see, you know, roads and really the, you know, some signs. It just depends on
+Well, I see, you know, roads and
+
+[01:57:51] Art Bell:  
+Really?
+
+[01:57:53] Caller 7 (Faith):  
+The, you know, some signs. It just depends on
 
 [01:57:55] Art Bell:  
 Describe a road.

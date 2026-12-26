@@ -128,7 +128,13 @@ Yeah.
 Is that so?
 
 [00:09:50] Joyce Murphy:  
-That's what I was told, and also a lot of military personnel. There's a lot of military. Military in the air. Yeah.
+That's what I was told, and also a lot of military personnel. There's a lot of military-
+
+[00:09:56] Art Bell:  
+Military?
+
+[00:09:56] Joyce Murphy:  
+In the air. Yeah.
 
 [00:09:57] Art Bell:  
 Military.

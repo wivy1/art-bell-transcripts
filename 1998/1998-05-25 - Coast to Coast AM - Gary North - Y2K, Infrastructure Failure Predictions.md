@@ -788,7 +788,7 @@ Yeah.
 Long shots. What about those?
 
 [01:18:44] Gary North:  
-The global positioning system, which is going down on August 22nd of 1999.
+They're tied to the global positioning system, which is going down on August 22nd of 1999.
 
 [01:18:51] Art Bell:  
 What?
