@@ -1897,7 +1897,7 @@ Well, I think that generalology there is God hates witchcraft. If I may quote ou
 Well, you know, I mean, what you're saying sounds really good, and I hope you're right.
 
 [02:24:08] Caller 28 (Keith):  
-Oh, I'm just. This is just a theory. You know, I'm not. You know, I'm not. Nothing's written in granite. But like Rush's ears, you didn't say, well, get some kind of, think about some kind of medical procedure that would heal his. No, you didn't do that. You just said let's just put some really good positive energy towards.
+Oh, I'm just- this is just a theory. You know, I'm not. You know, I'm not. Nothing's written in granite. But like Rush's ears, you didn't say, well, get some kind of, think about some kind of medical procedure that would heal his. No, you didn't do that. You just said let's just put some really good positive energy towards.
 
 [02:24:24] Art Bell:  
 That's correct.

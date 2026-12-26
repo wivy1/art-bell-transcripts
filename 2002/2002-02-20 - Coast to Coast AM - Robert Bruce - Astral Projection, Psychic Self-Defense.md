@@ -1136,7 +1136,7 @@ But you know what it's like, Robert. It's like standing up on top of a cliff and
 Yeah.
 
 [01:53:06] Art Bell:  
-And it's kind of like that. I could no more do that than I just. I'm not capable of it, Robert.
+And it's kind of like that. I could no more do that than I just- I'm not capable of it, Robert.
 
 [01:53:13] Robert Bruce:  
 You have the habit of having a physical body, so when you fly out or fly into the unknown, leaving your body, a lot of fear of the unknown is involved, and you can only replace that by replacing it with knowledge, talking to other people, reading about it, finding out what these symptoms are exactly, what other vibrations, why is my heart racing? Your heart isn't racing. If you hook yourself up to an ECG, you'll find your heart barely ripples, but the heart chakra, that one of your primary energy centers, which is normally involved with the OBE exit, is very, very active during the actual generation of the projected double, and it races and it feels exactly like a rapid heartbeat, very, very fast, and it's frightening.

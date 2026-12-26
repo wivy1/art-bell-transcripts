@@ -2075,7 +2075,7 @@ The idea was to get the house fixed. When they tell me the house is fixed, then 
 Yeah.
 
 [02:16:43] George Lutz:  
-So, then we were. Then the idea started to settle in that we're stuck here now. We've got this. We've got everything there. I've still got my business, and we're living in Kathy's mom's house. But life can't continue this way.
+So, then we were- then the idea started to settle in that we're stuck here now. We've got this. We've got everything there. I've still got my business, and we're living in Kathy's mom's house. But life can't continue this way.
 
 [02:17:00] Art Bell:  
 Was there a profound change when you moved to your relative's house? I mean, did was there a profound relief? Was it obviously at that point over, or was something still with you?

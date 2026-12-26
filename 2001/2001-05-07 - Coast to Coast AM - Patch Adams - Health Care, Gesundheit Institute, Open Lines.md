@@ -2888,7 +2888,7 @@ I've been meaning to ask you if you'd ever got a chance to read, oh, oh, geez, W
 Of course, I've read *The Key*. Yes.
 
 [03:02:55] Caller 28 (John):  
-And I was just. It was interesting because of the synchronicity and a lot of the guests you've been having on lately, in regard to, I think he mentioned in the book he was having a discussion with the gentleman, and the gentleman mentioned how the veil between the two worlds was about to fall.
+And I was just- it was interesting because of the synchronicity and a lot of the guests you've been having on lately, in regard to, I think he mentioned in the book he was having a discussion with the gentleman, and the gentleman mentioned how the veil between the two worlds was about to fall.
 
 [03:03:12] Art Bell:  
 Yep.

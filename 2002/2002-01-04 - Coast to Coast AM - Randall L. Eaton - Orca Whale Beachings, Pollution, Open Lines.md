@@ -597,7 +597,7 @@ It depends. I think it depends on how emotional I am. I am. It's the only way I'
 And describe one as best you can.
 
 [01:02:20] Caller 4:  
-Well, I can. I'll just. How about if I describe one at each end of the spectrum? There's been one, one or two that I've seen in incredible detail. An old man with a beard, standing over my bed, looking at me. I didn't feel scared, but I felt pretty strange. I had to acknowledge his presence. I mean, I knew he was there. He knew I was where I was, but
+Well, I can. I'll just- How about if I describe one at each end of the spectrum? There's been one, one or two that I've seen in incredible detail. An old man with a beard, standing over my bed, looking at me. I didn't feel scared, but I felt pretty strange. I had to acknowledge his presence. I mean, I knew he was there. He knew I was where I was, but
 
 [01:02:45] Art Bell:  
 Fully formed as we would see an old man with a beard in front of us?

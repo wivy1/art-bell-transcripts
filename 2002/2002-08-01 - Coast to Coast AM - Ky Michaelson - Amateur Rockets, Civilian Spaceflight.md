@@ -1909,7 +1909,7 @@ I think kind of where do you get your drive? I've heard that a lot of times.
 Uh-huh.
 
 [02:15:13] Ky Michaelson:  
-You know, I'm just. I'm a very driven person.
+You know, I'm just- I'm a very driven person.
 
 [02:15:16] Art Bell:  
 Do any of them ask if you've been psychologically profiled?

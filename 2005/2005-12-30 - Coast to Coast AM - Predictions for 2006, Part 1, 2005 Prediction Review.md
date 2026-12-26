@@ -2956,7 +2956,7 @@ Yes.
 All right.
 
 [02:07:13] Caller 55:  
-Yes. I'd like to predict that there is going to be a major earthquake that's going to. It's going to be in New York.
+Yes. I'd like to predict that there is going to be a major earthquake that's going to- it's going to be in New York.
 
 [02:07:28] Art Bell:  
 In New York?

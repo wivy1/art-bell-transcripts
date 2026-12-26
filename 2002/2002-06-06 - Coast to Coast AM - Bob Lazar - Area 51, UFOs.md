@@ -1832,7 +1832,7 @@ There are a million people hitting the United Nuclear, my United Nuclear website
 I told you.
 
 [01:38:20] Bob Lazar:  
-Yeah, so I'm going to go. There's no way I can answer all the emails, so I'm going to. I'll go ahead and generate a web page about that. So.
+Yeah, so I'm going to go. There's no way I can answer all the emails, so I'm going to- I'll go ahead and generate a web page about that. So.
 
 [01:38:29] Art Bell:  
 Well, you could either do that or give out your home phone number.

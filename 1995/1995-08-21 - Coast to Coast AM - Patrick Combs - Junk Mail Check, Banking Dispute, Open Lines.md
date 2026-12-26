@@ -2726,7 +2726,7 @@ Well, you know what? Legally, he suggested in the end they may be. In other word
 Right?
 
 [02:50:34] Art Bell:  
-Then it may be that the bank, if they can't get it from Patrick, is going to have to take legal steps to try and get the issuer to pay it. Look, I'm no attorney. I have no idea, but there is that possibility. And if that should be the case, I would imagine a lot of people are going through their trash right now, real quick. And I worry that there's going to be a lot of checks and a lot of ATM machines, and a lot of tellers are going to. There's going to be a red alert going out to every teller in the U.S. later today. Look out, here it comes.
+Then it may be that the bank, if they can't get it from Patrick, is going to have to take legal steps to try and get the issuer to pay it. Look, I'm no attorney. I have no idea, but there is that possibility. And if that should be the case, I would imagine a lot of people are going through their trash right now, real quick. And I worry that there's going to be a lot of checks and a lot of ATM machines, and a lot of tellers are going to- there's going to be a red alert going out to every teller in the U.S. later today. Look out, here it comes.
 
 [02:51:12] Caller 31:  
 But you know, as you stated, Art, and I think many of us out here, I hate that kind of junk mail, and there are people such as this little lady that we heard about, North Carolina, this elderly lady, that are fooled by this, that are taken in by it, and maybe this is what it will take to stop that nonsense. So maybe a lot of good will come out of what Patrick did, and I for one think he took the right approach. I like his attitude. He's not trying to cheat them.

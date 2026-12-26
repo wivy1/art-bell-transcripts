@@ -1668,7 +1668,7 @@ No, no, it was the moon. It's late to rise. So that was the phenomenon.
 Oh, it's late to rise. Okay.
 
 [02:30:59] Caller 6 (Richard):  
-Yeah. In other words, that it comes up. It was just. It was like the sun is chasing it. You know. But the anyway, I just thought if somebody gets a photo, it's worth a photo.
+Yeah. In other words, that it comes up. It was just- it was like the sun is chasing it. You know. But the anyway, I just thought if somebody gets a photo, it's worth a photo.
 
 [02:31:09] Art Bell:  
 All right. I appreciate the tip, and I'm sure a lot of people will go out this morning. In fact, shortly, really, and have that opportunity. It's what? Are you on the East Coast?

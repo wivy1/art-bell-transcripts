@@ -946,7 +946,7 @@ In 13 months, extinct.
 Extinct, gone. And the problem is.
 
 [00:51:39] Art Bell:  
-No, now a lot of people are going to. They're going to stop you right there, or they're going to try, and they're going to say, "Ah, come on, extinct! What's he talking about? A computer problem? Extinct? How do they become extinct from a computer glitch?"
+No, now a lot of people are going to- they're going to stop you right there, or they're going to try, and they're going to say, "Ah, come on, extinct! What's he talking about? A computer problem? Extinct? How do they become extinct from a computer glitch?"
 
 [00:51:53] Gary North:  
 Because Japanese housewives are not inscrutable. That's why this story is going to get to Japan just as it gets to everywhere else, and they're going to say, maybe, maybe it would be wise over the weekend to get a few hundred thousand yen out of that bank, put it in cash, just in case this thing doesn't work. A little prudent self-defense action.

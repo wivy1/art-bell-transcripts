@@ -2879,7 +2879,7 @@ Well, it's about a year away.
 Oh, okay.
 
 [02:41:27] Art Bell:  
-In early April of in about a year. So we're going to. It's going to be lots of comet visitation here, east of the Rockies. You're on the air. Good morning.
+In early April of in about a year. So we're going to- it's going to be lots of comet visitation here, east of the Rockies. You're on the air. Good morning.
 
 [02:41:36] Caller 29 (Sky):  
 Good morning, Arthur. Sky, New Orleans.

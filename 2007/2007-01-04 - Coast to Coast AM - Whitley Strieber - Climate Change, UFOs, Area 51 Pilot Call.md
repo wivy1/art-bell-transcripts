@@ -1139,7 +1139,7 @@ I have no idea. I know they sent somebody in from the Pentagon to talk to all of
 Green Light. All right. You said they sent somebody in to talk to you. What did that somebody say?
 
 [02:26:39] Caller 13 (Stan):  
-They were asking us what all we saw. I mean, they were. They weren't really harming us. They were just. It was more like they were trying to figure out or keep an eye on what we were doing, and we knew they weren't the Russians because we knew we're all Russian bears and their spy planes and you know trawlers and stuff were. I mean, we were sending out. You know what a P three Orion is?
+They were asking us what all we saw. I mean, they were. They weren't really harming us. They were just- it was more like they were trying to figure out or keep an eye on what we were doing, and we knew they weren't the Russians because we knew we're all Russian bears and their spy planes and you know trawlers and stuff were. I mean, we were sending out. You know what a P three Orion is?
 
 [02:27:05] Art Bell:  
 Yes.

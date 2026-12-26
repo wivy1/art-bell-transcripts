@@ -2680,7 +2680,7 @@ Hi. Hey. Hey. Hey. This is Clint from Stevens Point, Wisconsin.
 Yes, sir.
 
 [02:28:56] Caller 47 (Clint):  
-Hey, about them guys out there in Arizona. I'm just. I'm glad they caught them before it got, you know, into another standoff situation and stuff like that.
+Hey, about them guys out there in Arizona. I'm just- I'm glad they caught them before it got, you know, into another standoff situation and stuff like that.
 
 [02:29:05] Art Bell:  
 Well, or worse yet, until a bunch of innocent people were killed.

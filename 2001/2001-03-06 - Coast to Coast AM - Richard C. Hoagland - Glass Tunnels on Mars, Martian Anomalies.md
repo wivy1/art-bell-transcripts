@@ -158,7 +158,7 @@ Sorry, but I'm sticking to it. As Dr. Sagan was coming to the end of his life, a
 Well, all right. Let's not get hung up on the why.
 
 [00:13:55] Art Bell:  
-I'm not. I'm just. I'm saying that that in fact occurred.
+I'm not. I'm just- I'm saying that that in fact occurred.
 
 [00:13:58] Richard C. Hoagland:  
 We can theorize as to why these two men, as of tonight, have made extraordinary statements. Let me go to the second one because we kind of jumped out of sequence.

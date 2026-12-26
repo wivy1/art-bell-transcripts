@@ -318,7 +318,7 @@ And I just wanted to share about a 10,000-mile ghost hunt on a motorcycle. I'm g
 Okay.
 
 [00:30:37] Caller 8 (John):  
-It's going to. I'm going to try to tackle the Northwest. I hadn't been up in that area that much, but when I go down the West Coast, I'm gonna be in search for Marilyn Monroe's ghost, and then down through the in the Hollywood, California area.
+It's going to- I'm going to try to tackle the Northwest. I hadn't been up in that area that much, but when I go down the West Coast, I'm gonna be in search for Marilyn Monroe's ghost, and then down through the in the Hollywood, California area.
 
 [00:30:53] Art Bell:  
 Just a big question for you: Why do you feel as though you have to physically travel to find Marilyn's or anybody else's ghost? If you might be able to conjure them up right there in North Carolina and save yourself and others, the CO2 in the atmosphere and the gas prices.

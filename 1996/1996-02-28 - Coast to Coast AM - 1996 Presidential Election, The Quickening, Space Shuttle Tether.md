@@ -133,7 +133,7 @@ You know, the only thing. Let me. You're right. I mean, Forbes does talk about S
 Preset.
 
 [00:27:03] Art Bell:  
-Yeah, almost like a video loop. You know, you say the same thing over and over. That's not. That's not a slam. It's just. It's the way he comes across.
+Yeah, almost like a video loop. You know, you say the same thing over and over. That's not. That's not a slam. It's just- it's the way he comes across.
 
 [00:27:14] Caller 2:  
 Yeah, but isn't he the best of the Republicans? I mean, if we want to get Clinton out of there, isn't he the best hope?

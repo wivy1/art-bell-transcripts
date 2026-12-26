@@ -499,7 +499,7 @@ Yeah, yeah. Sir Ben Kingsley's role was looked at by Tom Cruise, by Ben Affleck,
 Oh no, Ben Kingsley is perfect.
 
 [00:49:04] Edward A. Dames:  
-Wait till you see him. He is an incredible actor. It was just. It was one of the highlights of my career to be able to train and work with him.
+Wait till you see him. He is an incredible actor. It was just- it was one of the highlights of my career to be able to train and work with him.
 
 [00:49:15] Art Bell:  
 Well, congratulations, and-

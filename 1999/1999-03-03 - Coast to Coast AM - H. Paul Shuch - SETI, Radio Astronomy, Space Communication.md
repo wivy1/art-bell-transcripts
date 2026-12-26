@@ -748,7 +748,7 @@ So it's out there a ways now, at least.
 Yes. 25 light years out. It hasn't probably intercepted any interesting shores yet, but who knows?
 
 [01:18:20] Art Bell:  
-It's going to mean that they've got to be listening on that frequency, at that time, for one and a half to two minutes, because that's all it's going to. That's all they're going to hear is one and a half to two minutes, huh?
+It's going to mean that they've got to be listening on that frequency, at that time, for one and a half to two minutes, because that's all it's going to- that's all they're going to hear is one and a half to two minutes, huh?
 
 [01:18:32] H. Paul Shuch:  
 For that particular transmission, yes.

@@ -950,7 +950,7 @@ That's correct.
 Is that really correct?
 
 [01:06:37] Bryan Jameison:  
-Oh yeah, yeah. A lot of it was a pretty well. It was just. It was an accepted doctrine in the early church. Pretty much got the nix put to it in 325 A.D. at the Council of Nicaea, and then it was really tacked down at the Second Council of Constantinople under Justinian.
+Oh yeah, yeah. A lot of it was a pretty well. It was just- it was an accepted doctrine in the early church. Pretty much got the nix put to it in 325 A.D. at the Council of Nicaea, and then it was really tacked down at the Second Council of Constantinople under Justinian.
 
 [01:06:56] Art Bell:  
 What do you think those debates were like? Pardon me. At the Council of Nicaea. Council of Nicaea. What do you think those debates were like?

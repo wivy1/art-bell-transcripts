@@ -3271,7 +3271,7 @@ Uh-huh.
 You know, I'm starting to. The two of you sound the same. I'm losing it.
 
 [04:27:45] Caller 27 (Alma):  
-No, I have. I just. I've been ill, and I still have a sore throat. A husky voice. Normally, I don't sound like this.
+No, I have. I just- I've been ill, and I still have a sore throat. A husky voice. Normally, I don't sound like this.
 
 [04:27:52] Art Bell:  
 I see. All right.

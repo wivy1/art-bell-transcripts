@@ -1880,7 +1880,7 @@ Yes.
 And that's when you began to have reservations about what you were doing.
 
 [02:40:44] Dan Sherman:  
-Yes, and I'll be honest. I mean, I wasn't happy in the military and other aspects too. My job was great. I like my job, my regular job, but I just there were other aspects of it, and I did want to get out. But that was the straw that that hit the camel's back there. I mean, the whole abduction scenarios, and then I started feeling really, really bad about that. I started to get really depressed about it, and then the captain telling me that I wasn't getting out. That was just. Was just a culmination, you know, of a lot of things.
+Yes, and I'll be honest. I mean, I wasn't happy in the military and other aspects too. My job was great. I like my job, my regular job, but I just there were other aspects of it, and I did want to get out. But that was the straw that that hit the camel's back there. I mean, the whole abduction scenarios, and then I started feeling really, really bad about that. I started to get really depressed about it, and then the captain telling me that I wasn't getting out. That was just- was just a culmination, you know, of a lot of things.
 
 [02:41:21] Art Bell:  
 All right, Dan, we've got one more hour, and it's all yours if you want it. Can you handle another hour?

@@ -290,7 +290,7 @@ We have, Art. We have a big. We have one of the largest Gulf Breeze conferences,
 Let's be frank about it. I said I was too tired.
 
 [00:24:55] Vicki Lyons:  
-But this is going to. We've decided that we are going to expand our sky watches. We normally have a sky watch, and the last four out of five conferences we have had sightings. So this time we have expanded, and we're going to have a sky watch every night, and we're going to do exactly what you are talking about. We're going to get our conference attendees out on the beach, volunteers, and we're going to very, very seriously sky watch and be ready for whatever happens.
+But this is going to- we've decided that we are going to expand our sky watches. We normally have a sky watch, and the last four out of five conferences we have had sightings. So this time we have expanded, and we're going to have a sky watch every night, and we're going to do exactly what you are talking about. We're going to get our conference attendees out on the beach, volunteers, and we're going to very, very seriously sky watch and be ready for whatever happens.
 
 [00:25:23] Art Bell:  
 Well, I have the ability to gather millions of people at any single moment, and have a very serious mass communication. The last time I tried it, we had Phoenix. Actually, the last time I tried it, we had Las Vegas, and the time prior to that, we had the Phoenix appearances. And it just makes sense to me that if they communicate telepathically, a mass telepathic communication from Earth is likely to produce results.

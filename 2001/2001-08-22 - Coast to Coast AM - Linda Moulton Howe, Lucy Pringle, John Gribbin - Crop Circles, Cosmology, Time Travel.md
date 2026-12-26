@@ -846,7 +846,7 @@ Oh yeah, absolutely.
 It's a face.
 
 [01:56:09] Caller 2:  
-Absolutely. And I'm just. I'm just saying. You know, it. It looks kind of like what Phillip Krapf describes as the as what the Verdants look like.
+Absolutely. And I'm just- I'm just saying. You know, it. It looks kind of like what Phillip Krapf describes as the as what the Verdants look like.
 
 [01:56:19] Art Bell:  
 So in other words, as a matter of fact, you're right. It is now. So getting a face like this, if you believe this line of reasoning, would be almost an immediate precursor to some kind of contact.

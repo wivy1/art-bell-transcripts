@@ -1166,7 +1166,7 @@ The seismic team, oddly enough, from your last call is Norwegian. That is the pe
 Right.
 
 [01:19:42] Caller 10 (John):  
-So we were. This was this occurred on the 28th of December at about 17:30 local time in Trinidad. We were doing a transect heading essentially west, going back toward the island of Trinidad. About 30 miles offshore, the water depth was about 120 to 130 meters at that point.
+So we were- this was this occurred on the 28th of December at about 17:30 local time in Trinidad. We were doing a transect heading essentially west, going back toward the island of Trinidad. About 30 miles offshore, the water depth was about 120 to 130 meters at that point.
 
 [01:20:08] Art Bell:  
 Right.

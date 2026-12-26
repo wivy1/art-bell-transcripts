@@ -590,7 +590,7 @@ Boy, it is a wonderful resource, isn't it?
 It is.
 
 [00:54:14] Art Bell:  
-All right. Well, I'm going to. What I'm going to do is, when we get back, I'll let you give out your web address if you would like, and we'll also tell people how to get. And there's a lot of good information in the Area 51 Viewer's Guide. Tells you how to get there, what to watch out for, what to be careful of, what you might see, where you might best see it, how to avoid getting arrested, all kinds of cool things about Area 51. That is the topic, Glenn Campbell, my guest. You're listening to Dreamland.
+All right. Well, I'm going to- what I'm going to do is, when we get back, I'll let you give out your web address if you would like, and we'll also tell people how to get. And there's a lot of good information in the Area 51 Viewer's Guide. Tells you how to get there, what to watch out for, what to be careful of, what you might see, where you might best see it, how to avoid getting arrested, all kinds of cool things about Area 51. That is the topic, Glenn Campbell, my guest. You're listening to Dreamland.
 
 [00:55:03] Art Bell:  
 All right, listen carefully to the numbers. We're about to open the phone lines.

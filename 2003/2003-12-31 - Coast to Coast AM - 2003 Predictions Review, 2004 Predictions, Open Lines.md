@@ -2404,7 +2404,7 @@ Okay. Now this was a premonition I had two nights ago. It was a dream. Okay. I w
 First-time callers, area code 775-727-1222.
 
 [01:48:48] Art Bell:  
-No, no, see, I'm not going to let you air that. I, I'm going to. I'll tell you what I'll do. Let's see. I'm going to record it. But that's all. I'm not going to air it. I asked some time ago at the beginning of the program that people not predict other people's deaths, and that's just what he did. So, no, no. West of the Rockies, you're on the air. Hello.
+No, no, see, I'm not going to let you air that. I, I'm going to- I'll tell you what I'll do. Let's see. I'm going to record it. But that's all. I'm not going to air it. I asked some time ago at the beginning of the program that people not predict other people's deaths, and that's just what he did. So, no, no. West of the Rockies, you're on the air. Hello.
 
 [01:49:27] Caller 37 (Charlie):  
 Oh, I'm Charlie on Kauai listening to KQNG, KONG

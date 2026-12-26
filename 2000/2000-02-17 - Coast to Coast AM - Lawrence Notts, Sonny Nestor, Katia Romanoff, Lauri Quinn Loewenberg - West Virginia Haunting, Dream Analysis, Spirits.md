@@ -2690,7 +2690,7 @@ All right.
 Could be the Trinity if you're a Christian.
 
 [02:38:41] Art Bell:  
-Listen, ladies, I am going to. We're going to do another show very shortly. I want to get one hour of open lines in, so I'm going to end it in this hour, and I'm going to thank the two of you so much, and I want you to be able to plug. I know you've got a website called the Dream Zone, right? www.thedreamzone.com.
+Listen, ladies, I am going to- we're going to do another show very shortly. I want to get one hour of open lines in, so I'm going to end it in this hour, and I'm going to thank the two of you so much, and I want you to be able to plug. I know you've got a website called the Dream Zone, right? www.thedreamzone.com.
 
 [02:39:00] Lauri Quinn Loewenberg:  
 Yeah.

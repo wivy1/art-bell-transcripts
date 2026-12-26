@@ -62,7 +62,7 @@ Absolutely, yeah. So I listen to KOMO. So my question is to you. I've been liste
 Ah, that's all right. Let your dog go crazy. I can handle it. What is your weird experience?
 
 [00:10:01] Caller 1:  
-Okay, well, Edmonton is, I guess, kind of the prairies. I don't know if you've ever been in northern Canada. It's kind of the prairies. Lots of big river valleys and run a river valley here. And this was a couple years ago in the wintertime, and I was out tobogganing with some friends, and it was I don't know, not very cold outside, maybe minus ten. I'm not sure Fahrenheit. Sorry, excuse my ignorance, but I only know Celsius. But we were out tobogganing, and all of a sudden the sky just. This is about ten o'clock at night, and the sky just lit up, right?
+Okay, well, Edmonton is, I guess, kind of the prairies. I don't know if you've ever been in northern Canada. It's kind of the prairies. Lots of big river valleys and run a river valley here. And this was a couple years ago in the wintertime, and I was out tobogganing with some friends, and it was I don't know, not very cold outside, maybe minus ten. I'm not sure Fahrenheit. Sorry, excuse my ignorance, but I only know Celsius. But we were out tobogganing, and all of a sudden the sky just- this is about ten o'clock at night, and the sky just lit up, right?
 
 [00:10:30] Art Bell:  
 Right.

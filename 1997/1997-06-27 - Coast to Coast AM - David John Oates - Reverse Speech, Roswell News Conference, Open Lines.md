@@ -1150,7 +1150,7 @@ Oh, that's fine. I bow down.
 Wow. Sell the babble. Oh, God, I love that.
 
 [01:36:38] David John Oates:  
-I'm just. I'm just documenting what I hear and applying the independent unbiased protocols I can. So, all right, let's move on. We faked it; it's not true. Sell the bow, the babble. I'll buy that. And now we get into a little bit of the motivations of why they're doing this.
+I'm just- I'm just documenting what I hear and applying the independent unbiased protocols I can. So, all right, let's move on. We faked it; it's not true. Sell the bow, the babble. I'll buy that. And now we get into a little bit of the motivations of why they're doing this.
 
 [01:37:02] John Haynes (recording):  
 Bodies observed in the New Mexico desert were probably test dummies that were carried aloft by U.S. Air Force high altitude balloons for scientific research.

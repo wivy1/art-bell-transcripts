@@ -1888,7 +1888,7 @@ First of all, how is somebody to believe that you are the chosen one? That out o
 Good question.
 
 [02:30:45] Alex Collier:  
-Okay, well, sir, I don't consider myself chosen. In fact, I consider it quite a burden to be perfectly honest with you. I'm not the only one. There are other races having extraterrestrial contact with other people. Example: Billy Meier, another gentleman that Sean David Morton is working with out of Florida, Adrain. There are many other people who have yet to come forward, who are having contact. I'm not chosen. There's nothing special about me at all. I think I was just. I'm just a person who is willing to make certain sacrifices for the betterment of all.
+Okay, well, sir, I don't consider myself chosen. In fact, I consider it quite a burden to be perfectly honest with you. I'm not the only one. There are other races having extraterrestrial contact with other people. Example: Billy Meier, another gentleman that Sean David Morton is working with out of Florida, Adrain. There are many other people who have yet to come forward, who are having contact. I'm not chosen. There's nothing special about me at all. I think I was just- I'm just a person who is willing to make certain sacrifices for the betterment of all.
 
 [02:31:29] Art Bell:  
 Well, yeah, but you mentioned another gentleman who also received similar messages, who in effect refused to pass these messages on.

@@ -1083,7 +1083,7 @@ Would be found in the Grand Canyon.
 Really.
 
 [01:14:50] Caller 22 (Steve):  
-Yes. I. It just. It really freaked me out because. I do a lot of studying for the Native American tribes, and one of my theories is the Mayans. The Lakota Sioux is one of the descendants of some of the Mayan civilizations.
+Yes. I. It just- it really freaked me out because. I do a lot of studying for the Native American tribes, and one of my theories is the Mayans. The Lakota Sioux is one of the descendants of some of the Mayan civilizations.
 
 [01:15:07] Art Bell:  
 Right.

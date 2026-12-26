@@ -269,7 +269,7 @@ Right.
 I think that's what's going to lead to you're going to have oversight committees and this and that and the other, and that's just going to lead to what we had in Vietnam. You do not let politicians fight wars. You let the generals fight the wars.
 
 [00:34:56] Art Bell:  
-Well, I'll tell you what, my friend. Imagining that the FBI, the CIA, all these other lettered agencies that are responsible for our security, there's so much interagency fighting and jealousy and competition, and this idea is going to hit them like a hunk of lead over the head. I'm telling you, they're going to. There's going to be a big fight.
+Well, I'll tell you what, my friend. Imagining that the FBI, the CIA, all these other lettered agencies that are responsible for our security, there's so much interagency fighting and jealousy and competition, and this idea is going to hit them like a hunk of lead over the head. I'm telling you, they're going to- there's going to be a big fight.
 
 [00:35:20] Caller 4:  
 That's true. I'd love to kind of change the subject and share with you what my mother told me about a near-death experience she had when I was born.
