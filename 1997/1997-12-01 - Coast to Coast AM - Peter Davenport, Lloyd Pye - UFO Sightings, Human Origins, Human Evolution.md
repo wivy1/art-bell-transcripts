@@ -188,7 +188,7 @@ Good enough, Peter. Thank you.
 Thank you very much, Art.
 
 [00:24:23] Art Bell:  
-You take care, Peter Davenport at the National UFO Reporting Center in Seattle. Now let us peruse a little bit of the news. In West Paducah, Kentucky, three students now are dead. In the beginning, it was today another died, and then about an hour ago a third died. Five others injured. When a 14-year-old boy opened fire in a high school lobby at the end of a prayer meeting, a prayer meeting. Now, he apparently had warned a bunch of the students that something big was going to happen, warned them away from this prayer meeting. So he was already planning something at this point, and was and he was beginning to warn people. And several, in warnings, didn't go. Well, he did, with a 22 caliber handgun, semi-auto, three spare clips of ammo, two rifles, and two shotguns, which he had claimed he was going to use as props for a science project. So they let him in. If this is not quickening news, then I don't know what is. Maybe the second story tracking in Tennessee: a father walked into the police and confessed that he killed his four children. Anybody have any idea what's going on out there? We appear to be eating our young alive, they appear to be eating each other alive. It's horrid. AIDS Day today, they say now thirty million infected. That would be one in one hundred, I guess. That's quite remarkable, one in one hundred worldwide. I don't know. It's out of control. This is roughly double the number that they thought were infected. And so you've got to wonder, how do they decide that twice the number of people are infected with AIDS than previously thought. How do they figure that out? Are they doing this in private studies with people who go in for surgery? I know they test there. I've been kind of puzzling about that. How they suddenly decide that double the number of people are infected than originally thought. Now, I have not yet read the U.S. News & World Report November 24 edition, but apparently there's an article in there about some sort of a danger in our food supply, and I wonder if this article try and get hold of it, references the Ed Dames type Ebola AIDS virus that he talked about in cattle. So I wanted to touch on that. Then this from a listener in Spokane. Art, top of the hour news. Scientists have discovered a new deadly virus in a remote section of Zaire. It seems to breed these things, doesn't it? The virus has been named the monkey pox virus. It is in some way related to smallpox. Scientists are not sure how fast the virus can be spread, and of course the way that it can be J W, who sent this, said, "Is this the one?" So there you have it. I am going to take some calls between now and the top of the hour on any topic you want to talk about. And at the top of the hour, we are going to talk about who we are, where we came from. This is one of the most basic questions that I think most human beings would want to ask if they had some all-powerful being, the Creator, the person or persons capable of answering this question. We all want to know where did we come from as human beings? Were we created by God? Did we evolve with the hand of God involved? Is nature really God? Did we come out of some sort of soup in Africa? Well, I've got a man who will address all of this for you at the top of the hour, Lloyd Pye. It should be more than just a little interesting. And one more time before I pick up lines here, and I'm about to, I will tell you that that I'm offering. Everybody's been waiting all year long, and this is it. This is it. The art of talk and The Quickening, the two books I've written, are available now. Through Christmas, maybe, depending on supplies, you can get autographed copies. Now, this is the last time. This is the last time I'm going to do this. I did promise earlier in the year that I would do it. So, if you want an autographed copy of either one or both of those books, call right now because they have operators lounging around. 1-800-864-7991. This is the Christmas final to get an autographed copy of the book, and that's going to be it. 1-800-864-7991. East of the Rockies, you're on the air. Good morning.
+You take care, Peter Davenport at the National UFO Reporting Center in Seattle. Now let us peruse a little bit of the news. In West Paducah, Kentucky, three students now are dead. In the beginning, it was one. Then earlier today another died, and then about an hour ago a third died. Five others injured. When a 14-year-old boy opened fire in a high school lobby at the end of a prayer meeting, a prayer meeting. Now, he apparently had warned a bunch of the students that something big was going to happen, warned them away from this prayer meeting. So he was already planning something at this point, and he was beginning to warn people. And several, in fact, based on his warnings, didn't go. Well, he did, with a 22 caliber handgun, semi-auto, three spare clips of ammo, two rifles, and two shotguns, which he had claimed he was going to use as props for a science project. So they let him in. If this is not quickening news, then I don't know what is. Maybe the second story tracking in Tennessee: a father walked into the police and confessed that he killed his four children. Anybody have any idea what's going on out there? We appear to be eating our young alive, they appear to be eating each other alive. It's horrid. AIDS Day today, they say now thirty million infected. That would be one in one hundred, I guess. That's quite remarkable, one in one hundred worldwide. I don't know. It's out of control. This is roughly double the number that they thought were infected. And so you've got to wonder, how do they decide that twice the number of people are infected with AIDS than previously thought. How do they figure that out? Are they doing this in private studies with people who go in for surgery? I know they test there. I've been kind of puzzling about that. How they suddenly decide that double the number of people are infected than originally thought. Now, I have not yet read the U.S. News & World Report November 24 edition, but apparently there's an article in there about some sort of a danger in our food supply, and I wonder if this article - I'm going to try and get hold of it - references the Ed Dames type Ebola AIDS virus that he talked about in cattle. So I wanted to touch on that. Then this from a listener in Spokane. Art, top of the hour news. Scientists have discovered a new deadly virus in a remote section of Zaire. It seems to breed these things, doesn't it? The virus has been named the monkey pox virus. It is in some way related to smallpox. Scientists are not sure how fast the virus can be spread, and of course the way that it can be spread. And J W, who sent this, said, "Is this the one?" So there you have it. I am going to take some calls between now and the top of the hour on any topic you want to talk about. And at the top of the hour, we are going to talk about who we are, where we came from. This is one of the most basic questions that I think most human beings would want to ask if they had some all-powerful being, the Creator, the person or persons capable of answering this question. We all want to know where did we come from as human beings? Were we created by God? Did we evolve with the hand of God involved? Is nature really God? Did we come out of some sort of soup in Africa? Well, I've got a man who will address all of this for you at the top of the hour, Lloyd Pye. It should be more than just a little interesting. And one more time before I pick up lines here, and I'm about to, I will tell you that that I'm offering. Everybody's been waiting all year long, and this is it. This is it. The art of talk and The Quickening, the two books I've written, are available now. Through Christmas, maybe, depending on supplies, you can get autographed copies. Now, this is the last time. This is the last time I'm going to do this. I did promise earlier in the year that I would do it. So, if you want an autographed copy of either one or both of those books, call right now because they have operators lounging around. 1-800-864-7991. This is the Christmas final to get an autographed copy of the book, and that's going to be it. 1-800-864-7991. East of the Rockies, you're on the air. Good morning.
 
 [00:30:58] Caller 1 (Dorothy):  
 Ah hi, Art.
@@ -566,10 +566,16 @@ Okay. And one more thing. Have you ever had anyone on your show regarding the HI
 Ah, well, I had Dr. Duesberg on.
 
 [00:44:08] Caller 7 (Robert):  
-You did. Oh yes. Oh, that's great. Have you ever heard of the book The AIDS War by John
+You did?
 
-[00:44:16] Art Bell:  
-Very familiar. What do you think about this doubling of the numbers? Are you surprised?
+[00:44:09] Art Bell:  
+Oh yes.
+
+[00:44:10] Caller 7 (Robert):  
+Oh, that's great. Have you ever heard of the book The AIDS War by John Lauritsen?
+
+[00:44:14] Art Bell:  
+Yes. Yes, I'm very familiar. What do you think about this doubling of the numbers? Are you surprised?
 
 [00:44:22] Caller 7 (Robert):  
 You know, I'm not surprised because I think the AIDS industry is getting rather desperate as more and more people find out what I consider to be the truth. They're getting worried.
@@ -587,7 +593,7 @@ Well, they have definitely though isolated the HIV virus. Now I know exactly wha
 Art Bell is talking to first-time callers at area code 702-727-1222. That's area code 702-727-1222. This is Coast to Coast AM with Art Bell from the Kingdom of Nye. That's the place. Here is Art.
 
 [00:46:17] Art Bell:  
-Now again, here I am. Good morning, everybody. Where do you suppose we came from? It is one of the great questions that all mankind would like answered. Did we evolve? Created? Was there this slow evolution that occurred over thousands of years, hundreds of thousands, millions? These are questions that are argued and argued and argued, and every side, of course, says the science is on my side. My guest in a moment will endeavor to answer all of this. His name is Lloyd Pye, and he has written a book called "Everything You Know Is Wrong." All about human evolution. He's an interesting guy, and I think you're going to enjoy this. So if I were you, I'd buckle in. Now, I have succeeded in getting my myself behind commercially, so let me catch up. How are you going to shop this Christmas? You're going to go out and fight the crowds, get in the malls, fight those wild women. Have you ever seen that it's like a feeding frenzy sometimes at the malls? And it's been that way after Thanksgiving. The alternative is shopping by telephone, by mail. You don't even have to leave the house. You don't have to hassle parking, and you don't have to dive into the crowds. I suggest a Baygen Christmas. The Baygen FreePlay radio is uncontestably the best emergency radio ever made. It's also a very good regular radio. No batteries. Don't plug it into the wall. It's got a crank on the side. Inside, the Baylis clockwork generator. And here's the bottom line. It weighs seven pounds. It's full size portable. Got a crank on the outside. It turns the Baylis clockwork generator. So you crank it for 30 seconds, and then this radio plays AM, FM, shortwave for 30 minutes. 30 minutes, folks. Here's the deal. Buy one Baygen, the price is $119.95. Buy two, it's $109.95. Buy three or more. Now this is the way you ought to go, and the price is down to $99.95 each. And if you buy three, they will even gift wrap them for you. Hint, hint. Call Bob Crane in the morning and get three on the way. The number is 1-800-522-8863. That's 1-800-522-8863. The C. Crane Company. For Christmas, I'm sure that you've got at least one or two already have everything kind of people on your Christmas list, right? Well, I'll bet they don't have their own private star, Oprah Winfrey, Tom Cruise, and many other celebrities have got theirs, and now you can actually have a star officially named for someone on your gift list. I've got my own star, so does my wife. We can go out at night, look up at the sky, and say, "There's Art Bell gazing down from the heavens." And look, look, look! For $55, you can have a star named for whomever you wish. All you do is call the International Star Registry now at 1-800-282-3333. They'll send a beautiful, full color parchment certificate of record. It is beautiful. Sky charts to help locate the star, and a fascinating booklet on astronomy. The new star name is entered in the registry's book, and recorded with the U.S. Copyright Office. For more information, call toll free 1-800-282-3333. That's 1-800-282-3333. This year, give a gift that's truly out of this world. Out of this world indeed. And graduated from, I guess it's Amite High School in Amite, Louisiana. Am I getting that name wrong?
+Now again, here I am. Good morning, everybody. Where do you suppose we came from? It is one of the great questions that all mankind would like answered. Did we evolve? Were we created? Was there this slow evolution that occurred over thousands of years, hundreds of thousands, millions? These are questions that are argued and argued and argued, and every side, of course, says the science is on my side. My guest in a moment will endeavor to answer all of this. His name is Lloyd Pye, and he has written a book called "Everything You Know Is Wrong." All about human evolution. He's an interesting guy, and I think you're going to enjoy this. So if I were you, I'd buckle in. Now, I have succeeded in getting my myself behind commercially, so let me catch up. How are you going to shop this Christmas? You're going to go out and fight the crowds, get in the malls, fight those wild women. Have you ever seen that it's like a feeding frenzy sometimes at the malls? And it's been that way after Thanksgiving. The alternative is shopping by telephone, by mail. You don't even have to leave the house. You don't have to hassle parking, and you don't have to dive into the crowds. I suggest a Baygen Christmas. The Baygen FreePlay radio is uncontestably the best emergency radio ever made. It's also a very good regular radio. No batteries. Don't plug it into the wall. It's got a crank on the side. Inside, the Baylis clockwork generator. And here's the bottom line. It weighs seven pounds. It's full size portable. Got a crank on the outside. It turns the Baylis clockwork generator. So you crank it for 30 seconds, and then this radio plays AM, FM, shortwave for 30 minutes. 30 minutes, folks. Here's the deal. Buy one Baygen, the price is $119.95. Buy two, it's $109.95. Buy three or more. Now this is the way you ought to go, and the price is down to $99.95 each. And if you buy three, they will even gift wrap them for you. Hint, hint. Call Bob Crane in the morning and get three on the way. The number is 1-800-522-8863. That's 1-800-522-8863. The C. Crane Company. For Christmas, I'm sure that you've got at least one or two already have everything kind of people on your Christmas list, right? Well, I'll bet they don't have their own private star, Oprah Winfrey, Tom Cruise, and many other celebrities have got theirs, and now you can actually have a star officially named for someone on your gift list. I've got my own star, so does my wife. We can go out at night, look up at the sky, and say, "There's Art Bell gazing down from the heavens." And look, look, look! For $55, you can have a star named for whomever you wish. All you do is call the International Star Registry now at 1-800-282-3333. They'll send a beautiful, full color parchment certificate of record. It is beautiful. Sky charts to help locate the star, and a fascinating booklet on astronomy. The new star name is entered in the registry's book, and recorded with the U.S. Copyright Office. For more information, call toll free 1-800-282-3333. That's 1-800-282-3333. This year, give a gift that's truly out of this world. Out of this world indeed. And graduated from, I guess it's Amite High School in Amite, Louisiana. Am I getting that name wrong?
 
 [00:50:44] Lloyd Pye:  
 Actually, yours. It's called Amite.
@@ -737,16 +743,28 @@ Hold it, hold it right there. We're at the bottom of the hour, so we'll get back
 Art Bell is taking your calls on the Wildcard Line at area code 702-727-1295. That's 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
 
 [01:08:10] Art Bell:  
-It is, and we will go back four and one half billion years ago and discern from what life came, in Lloyd Pye's opinion. And of course, we will take your calls eventually. But this is one fascinating topic. I guess it is actually one of mankind's oldest questions: whence we came. I have written two books called The Art of Talk, and of course, more recently, The Quickening, which is on the New York Times business bestseller list, number four or five, something like that. And all year long, I have said the final time that I'm going to sign books is going to be Christmas. That time is now. They've actually still got The Art of Talk. It is the first one I wrote about. Oh, talk radio and my beginnings and all the photographs showing my parents and my history and blah blah blah blah. It was autobiographical, and I think quite a good book and extremely blunt. It still has me in trouble. And my second one, of course, The Quickening. And so here's the deal: between now and Christmas only, or until we run out, which is a distinct possibility way before Christmas, you can get my books individually for autographed copies, mind you, $24.95 plus shipping and handling. Ah, or you can get them both and save money at $52.90, which includes shipping and handling. And I'm just going to give you the number. And I'm telling you, when supplies are gone. They're gone. That's it. I did promise I would make that offer at Christmas time. That time is now. The number is 1-800-864-7991. 1-800-864-7991. Back now to Lloyd Pye. Lloyd, four and one half billion years ago, what was the Earth like?
+It is, and we will go back four and one half billion years ago and try and discern from what life came, in Lloyd Pye's opinion. And of course, we will take your calls eventually. But this is one fascinating topic. I guess it is actually one of mankind's oldest questions: whence we came. I have written two books called The Art of Talk, and of course, more recently, The Quickening, which is on the New York Times business bestseller list, number four or five, something like that. And all year long, I have said the final time that I'm going to sign books is going to be Christmas. That time is now. They've actually still got The Art of Talk. It is the first one I wrote about. Oh, talk radio and my beginnings and all the photographs showing my parents and my history and blah blah blah blah. It was autobiographical, and I think quite a good book and extremely blunt. It still has me in trouble. And my second one, of course, The Quickening. And so here's the deal: between now and Christmas only, or until we run out, which is a distinct possibility way before Christmas, you can get my books individually for autographed copies, mind you, $24.95 plus shipping and handling. Ah, or you can get them both and save money at $52.90, which includes shipping and handling. And I'm just going to give you the number. And I'm telling you, when supplies are gone. They're gone. That's it. I did promise I would make that offer at Christmas time. That time is now. The number is 1-800-864-7991. 1-800-864-7991. Back now to Lloyd Pye. Lloyd, four and one half billion years ago, what was the Earth like?
 
 [01:10:09] Lloyd Pye:  
-Four and one half billion years ago, the Earth was just coalescing out of the primordial cloud. It was. It had taken its shape. The sun had ignited, but it was basically a seething mass of lava. And about five hundred million years later, at around four billion years, it was essentially the same. But it was well into the cooling process. So we had some hardening crust, we had some steam, we had some water. You know, it was beginning to cool down, and that's 4 billion years ago is when life first came out. It might help if we go over what we're all taught. I was taught this thirty, forty years ago, and everyone's been taught this since. We're all taught that life began in the early primordial seas when we had oceans. I'm sure everyone out there listening will remember that. That somehow inorganic molecules floating around in that that prebiotic soup or prebiotic sea found themselves somehow on a kind of chemical yellow brick road that allowed them to skip along, linking electrons and forming themselves into ever more complex inorganic molecules until somehow they reached a magic threshold and were struck by. I was taught a lightning bolt. Other people are taught other things that somehow triggered them into a living thing, swirled them into a living thing. Lightning bolt hits them, and whammo, you have this alive creature. Now that has been analyzed in as much as the very largest single group of inorganic molecules compares to the very smallest conceivable, like we were talking about a virus, the very smallest conceivable actually living thing that that wasn't a virus that actually could reproduce and could feed itself out of its environment. The very largest inorganic molecule compares to the very smallest living thing, the way a small rural village would compare to New York City in terms of complexity. It's just there's no way that that happened. It has been analogized thusly by saying that the likelihood of that it's called spontaneous animation. The real true likelihood of spontaneous animation is equivalent to a tornado sweeping through a junkyard and correctly assembling a Boeing 747 from the materials therein. So it didn't happen that way. The odds on it are just so astronomical. But over and above the fact that it couldn't happen the way we are taught, it didn't happen because everyone that knows anything about this knows that the first life form to actually appear on Earth was a bacteria, not a virus or a virus level living thing. Right. A very advanced creature, relatively speaking, a single cell bacteria, nonetheless, with but without a nucleus, so it's called a prokaryote, prokaryotic bacteria. Now they exist today, four billion years later, in fundamentally the same forms that they existed in when they first came. Basically unchanged. Basically unchanged, blue-green algae, cyanobacteria. There are some other kinds as well. What's interesting about it is not one kind came. Everyone would assume, well, yeah, well, if when life started, surely it was one kind. They have recently found out within the last decade that two kinds came, not one, two. The archaea and the true bacteria. So that was a big shock. Needless to say, that what they had assumed for a very long time was one kind of creature. When they got able to break it down into its at its DNA level, they found that whoa, we've got two things here, not one, two, and that's your first living life form. They have maybe several hundred strands of DNA. They were filled with ribosomes, which are in fact the size of viruses. So, there were hundreds of times bigger than viruses. So, this is a well advanced creature that comes to Earth. So that tells us right away that the first life to come to Earth certainly did not develop here. There was no time for it. Certainly, it couldn't have gotten to that level of complexity in five hundred million and only five hundred million years in nothing basically but lava as a in an incubator. So it just didn't happen. Now, because there are those
+Four and one half billion years ago, the Earth was just coalescing out of the primordial cloud. It was. It had taken its shape. The sun had ignited, but it was basically a seething mass of lava. And about five hundred million years later, at around four billion years, it was essentially the same. But it was well into the cooling process. So we had some hardening crust, we had some steam, we had some water. You know, it was beginning to cool down, and that's 4 billion years ago is when life first came out. It might help if we go over what we're all taught. I was taught this thirty, forty years ago, and everyone's been taught this since. We're all taught that life began in the early primordial seas when we had oceans. I'm sure everyone out there listening will remember that. That somehow inorganic molecules floating around in that that prebiotic soup or prebiotic sea found themselves somehow on a kind of chemical yellow brick road that allowed them to skip along, linking electrons and forming themselves into ever more complex inorganic molecules until somehow they reached a magic threshold and were struck by. I was taught a lightning bolt. Other people are taught other things that somehow triggered them into a living thing, swirled them into a living thing. Lightning bolt hits them, and whammo, you have this alive creature. Now that has been analyzed in as much as the very largest single group of inorganic molecules compares to the very smallest conceivable, like we were talking about a virus, the very smallest conceivable actually living thing that that wasn't a virus that actually could reproduce and could feed itself out of its environment. The very largest inorganic molecule compares to the very smallest living thing, the way a small rural village would compare to New York City in terms of complexity. It's just there's no way that that happened. It has been analogized thusly by saying that the likelihood of that it's called spontaneous animation. The real true likelihood of spontaneous animation is equivalent to a tornado sweeping through a junkyard and correctly assembling a Boeing 747 from the materials therein. So it didn't happen that way. The odds on it are just so astronomical. But over and above the fact that it couldn't happen the way we are taught, it didn't happen because everyone that knows anything about this knows that the first life form to actually appear on Earth was a bacteria, not a virus or a virus level living thing.
+
+[01:13:06] Art Bell:  
+Right.
+
+[01:13:07] Lloyd Pye:  
+A very advanced creature, relatively speaking, a single cell bacteria, nonetheless, with but without a nucleus, so it's called a prokaryote, prokaryotic bacteria. Now they exist today, four billion years later, in fundamentally the same forms that they existed in when they first came.
+
+[01:13:28] Art Bell:  
+Basically unchanged.
+
+[01:13:29] Lloyd Pye:  
+Basically unchanged, blue-green algae, cyanobacteria. There are some other kinds as well. What's interesting about it is not one kind came. Everyone would assume, well, yeah, well, if when life started, surely it was one kind. They have recently found out within the last decade that two kinds came, not one, two. The archaea and the true bacteria. So that was a big shock. Needless to say, that what they had assumed for a very long time was one kind of creature. When they got able to break it down into its at its DNA level, they found that whoa, we've got two things here, not one, two, and that's your first living life form. They have maybe several hundred strands of DNA. They were filled with ribosomes, which are in fact the size of viruses. So, there were hundreds of times bigger than viruses. So, this is a well advanced creature that comes to Earth. So that tells us right away that the first life to come to Earth certainly did not develop here. There was no time for it. Certainly, it couldn't have gotten to that level of complexity in five hundred million and only five hundred million years in nothing basically but lava as a in an incubator. So it just didn't happen. Now, because I-
 
 [01:14:49] Art Bell:  
-Who would say, now you are arguing creation.
+See, there are those who would say, "Now you are arguing creation."
 
 [01:14:52] Lloyd Pye:  
-Well, I'm just saying that it did. Life did not come here the way we are taught. That's all I'm really saying. I'm saying that it did come here obviously from someplace else, and wherever it came from, it existed millions, billions of years earlier than when we first appeared on Earth. That's all I'm saying.
+Well, no, I'm just saying that it did- Life did not come here the way we are taught. That's all I'm really saying. I'm saying that it did come here obviously from someplace else, and wherever it came from, it existed millions, billions of years earlier than when we first appeared on Earth. That's all I'm saying.
 
 [01:15:17] Art Bell:  
 Okay.
@@ -1585,41 +1603,53 @@ Oh, okay. Well, if he wants to see the translations Samuel Kramer did, is good I
 [02:49:16] Art Bell:  
 Okay, first time caller line, you're on the air with Lloyd Pye. Good morning.
 
-[02:49:20] Caller 16:  
+[02:49:20] Caller 16 (Tommy Boy Malloy):  
 Hey, Mr. Bell.
 
 [02:49:21] Art Bell:  
 Yes.
 
-[02:49:22] Caller 16:  
+[02:49:22] Caller 16 (Tommy Boy Malloy):  
 I'm a little disappointed in you.
 
 [02:49:24] Art Bell:  
 Well, that happens all the time.
 
-[02:49:26] Caller 16:  
-It's all right though.
+[02:49:26] Caller 16 (Tommy Boy Malloy):  
+Yeah, it's all right though.
 
 [02:49:27] Art Bell:  
 Where are you?
 
-[02:49:28] Caller 16:  
+[02:49:28] Caller 16 (Tommy Boy Malloy):  
 I'm in Brooklyn.
 
 [02:49:29] Art Bell:  
 And what is your disappointment?
 
-[02:49:31] Caller 16:  
-No, it's really nothing, but since the last time I spoke to you, guys with the sunglasses have been following me. Well, hey, let's help you, boy Malloy. Help me, Mister Bell. Help me.
+[02:49:31] Caller 16 (Tommy Boy Malloy):  
+No, it's really nothing, but since the last time I spoke to you, guys with the sunglasses have been following me.
+
+[02:49:39] Art Bell:  
+Well, hey, listen-
+
+[02:49:41] Caller 16 (Tommy Boy Malloy):  
+Tommy Boy Malloy. Help me, Mister Bell. Help me.
 
 [02:49:44] Art Bell:  
 Yeah, anything for my guest, sir?
 
-[02:49:46] Caller 16:  
+[02:49:46] Caller 16 (Tommy Boy Malloy):  
 They're coming to get me. What do I do?
 
 [02:49:49] Art Bell:  
-Anything for my guests, sir? Ah, no. Okay, see you later. Wildcard line, you're on the air with Lloyd Pye. Good morning.
+Anything for my guest, sir?
+
+[02:49:51] Caller 16 (Tommy Boy Malloy):  
+Ah, no.
+
+[02:49:52] Art Bell:  
+Okay, see you later. Wildcard line, you're on the air with Lloyd Pye. Good morning.
 
 [02:49:56] Caller 17:  
 Good morning from Los Angeles. Listen to KABC.
@@ -1628,13 +1658,31 @@ Good morning from Los Angeles. Listen to KABC.
 Yes, sir.
 
 [02:50:00] Caller 17:  
-I agree with Mr. Pye. In some sense, there are life forms that are introduced in this world from you know outside sources such as diatoms in the Mesozoic. But the one question I have for him. Anakis, or whatever you want to call them, or that, yeah, are that far ahead of us in technology, knowledge, and so on, if they were in search of gold, and this is a common thread I find in extraterrestrials coming to the Earth to find something. If they're that far technologically ahead of us, why couldn't they transmute their own metals into gold without coming to another world?
+I agree with Mr. Pye. In some sense, there are life forms that are introduced in this world from you know outside sources such as diatoms in the Mesozoic. But the one question I have for him: if these Anakis, or whatever you want to call them, are that-
+
+[02:50:19] Lloyd Pye:  
+Anunnaki.
+
+[02:50:20] Caller 17:  
+Yeah, are that far ahead of us in technology, knowledge, and so on,
+
+[02:50:26] Lloyd Pye:  
+Right.
+
+[02:50:27] Caller 17:  
+If they were in search of gold, and this is a common thread I find in extraterrestrials coming to the Earth to find something. If they're that far technologically ahead of us, why couldn't they transmute their own metals into gold without coming to another world?
 
 [02:50:45] Art Bell:  
 A very reasonable question.
 
 [02:50:47] Lloyd Pye:  
-Actually, when I speak, that's one of the two fundamentals about the gold question: why didn't they transmute, and why did they have to dig it out? Well, you have to dig it out because it's in ore, and there's nobody that we found a better way to do it. As far as transmuting, that to my knowledge is still just a theory and has not been proved as a fact. And I am not going to sit in judgment of them. Maybe it is in fact impossible. Now if it's if it is possible, then that's a very good argument. Why didn't they? Maybe they didn't know how to do it, or maybe in the end it is in fact impossible. I don't know. All I can tell you is what the Sumerians said. The evidence is all around us that they were here. I think not only in our evidence in our bodies, in our genes, but the evidence of the megaliths that stand around the world, which we haven't mentioned yet, which are clearly their fingerprints or their footprints or whatever you want to call it, that they were in fact here and they did create edifices, so we have to go with basically what we're told. We're told they were here. We're told they had to come for gold, and until somebody actually transmutes something into gold, I'm going to believe that they knew more about it than I do.
+Actually, when I speak, that's one of the two fundamentals about the gold question: why didn't they transmute, and why did they have to dig it out?
+
+[02:50:55] Art Bell:  
+Well? What's the an-
+
+[02:50:55] Lloyd Pye:  
+You have to dig it out because it's in ore, and there's nobody that we know has found a better way to do it. As far as transmuting, that to my knowledge is still just a theory and has not been proved as a fact. And I am not going to sit in judgment of them. Maybe it is in fact impossible. Now if it's if it is possible, then that's a very good argument. Why didn't they? Maybe they didn't know how to do it, or maybe in the end it is in fact impossible. I don't know. All I can tell you is what the Sumerians said. The evidence is all around us that they were here. I think not only in our evidence in our bodies, in our genes, but the evidence of the megaliths that stand around the world, which we haven't mentioned yet, which are clearly their fingerprints or their footprints or whatever you want to call it, that they were in fact here and they did create edifices, so we have to go with basically what we're told. We're told they were here. We're told they had to come for gold, and until somebody actually transmutes something into gold, I'm going to believe that they knew more about it than I do.
 
 [02:51:59] Art Bell:  
 Are you willing to allow for the fact that your basic theory regarding how we got here is correct, but that the details with regard to the Sumerians and the 12th planet and Sitchin's work and all the rest of it could be wrong? In other words, there could be another answer which wraps into your basic theory.
@@ -1778,16 +1826,34 @@ Well, I could think of a lot of good reasons.
 What would the advantage be to them?
 
 [03:05:06] Caller 19 (Paul):  
-Well, if you're an alien and you come to this planet and you want to create an oppressive or confusing atmosphere for the people, or you know, you say, look, I have a lot of power. You know, I'm an alien, and look, we created you, and we're here for the gold, and you do this for us, and that sort of thing. So, so I really I tend to disagree with your theory on well, let's just call if you will for a minute.
+Well, if you're an alien and you come to this planet and you want to create an oppressive or confusing atmosphere for the people, or you know, you say, look, I have a lot of power. You know, I'm an alien, and look, we created you, and we're here for the gold, and you do this for us, and that sort of thing. So, so I really I tend to disagree with your theory on spiritual or metaphysical ground.
+
+[03:05:32] Lloyd Pye:  
+Well, let's just- Paul, if you will for a minute-
+
+[03:05:34] Caller 19 (Paul):  
+But that- Hold on, let-
 
 [03:05:34] Lloyd Pye:  
-Let's go back and look at one of the factual matters that we discussed earlier, and maybe you didn't hear it. Yes, what the Anunnaki told the Sumerians is, we made you, we made you around 200 to 250 thousand years ago, and we made you in southern Africa to dig our gold. And our geneticists in the late 1980s discovered that in fact our genes, which are absolutely inviolable, say we were in fact created around 200 to 250 thousand years ago in southern Africa. So I take that as evidence that they were telling the truth at least in that instance, and that's the one that counts.
+Let's go back and look at one of the factual matters that we discussed earlier, and maybe you didn't hear it.
+
+[03:05:40] Caller 19 (Paul):  
+Yes.
+
+[03:05:40] Lloyd Pye:  
+What the Anunnaki told the Sumerians is, we made you, we made you around 200 to 250 thousand years ago, and we made you in southern Africa to dig our gold. And our geneticists in the late 1980s discovered that in fact our genes, which are absolutely inviolable, say we were in fact created around 200 to 250 thousand years ago in southern Africa. So I take that as evidence that they were telling the truth at least in that instance, and that's the one that counts.
 
 [03:06:12] Caller 19 (Paul):  
-Well, no, it isn't because the fundamental theory is this thing about how we were made as slaves to dig the gold, and that's where I have the problem.
+Well, no, it isn't because the fundamental to your theory is this thing about how we were made as slaves to dig the gold, and that's where I have the problem.
 
 [03:06:20] Lloyd Pye:  
-The fundamentals of my theory are that we are a genetically engineered species. Why they did it is not as important as the fact that they did it, and I think the evidence is fairly overwhelming that they did do it. Well, leave their reasons out of it. If that's not, if that's a problem for you,
+The fundamentals of my theory are that we are a genetically engineered species. Why they did it is not as important as the fact that they did it, and I think the evidence is fairly overwhelming that they did do it.
+
+[03:06:32] Caller 19 (Paul):  
+Well, I-
+
+[03:06:32] Lloyd Pye:  
+Leave their reasons out of it. If that's not, if that's a problem for you,
 
 [03:06:35] Caller 19 (Paul):  
 Well, well, I would rather believe that we're free spiritual beings, just as free as any planetary race or any alien, and you know that's sort of what I tend to hang my hat on.
@@ -1798,11 +1864,23 @@ Well, basically we are now. I mean, they're not over here overseeing us the way 
 [03:06:55] Caller 19 (Paul):  
 Those are theories that you have, and your theory has you know gets the respect that it deserves. And I appreciate your questioning the paradigms that we generally accept. But I would rather go for the free soul theory.
 
+[03:07:09] Lloyd Pye:  
+You're certainly welcome to do that.
+
+[03:07:09] Art Bell:  
+Well-
+
 [03:07:09] Caller 19 (Paul):  
 That's what I hang my hat on.
 
 [03:07:10] Art Bell:  
-Yes, you're welcome to do that. Absolutely welcome to do that. This is simply food for thought. East of the Rockies, you're on the air with Lloyd Pye.
+Yes, you're welcome to do that.
+
+[03:07:12] Lloyd Pye:  
+Absolutely.
+
+[03:07:13] Art Bell:  
+Absolutely welcome to do that. This is simply food for thought. East of the Rockies, you're on the air with Lloyd Pye.
 
 [03:07:18] Caller 20:  
 Hello, gentlemen. Good evening.

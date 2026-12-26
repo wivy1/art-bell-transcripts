@@ -536,10 +536,16 @@ Okay. Art, a pleasure is all I could say.
 Thank you.
 
 [00:37:29] Caller 7:  
-I've got to tell you, the way I found out about your station was through a book called Alien Encounters, written by Chuck Missler,
+I've got to tell you, the way I found out about your station was through a book called Alien Encounters,
+
+[00:37:40] Art Bell:  
+Really?
+
+[00:37:41] Caller 7:  
+Written by Chuck Mills-ler.
 
 [00:37:42] Art Bell:  
-Missler,
+Missler.
 
 [00:37:44] Caller 7:  
 Missler, correct, and Mark Eastman,
@@ -551,7 +557,7 @@ And Mark Eastman. Yes, I've had them both on the show once.
 Ah, I wish I had seen that or heard that. Bit nervous here.
 
 [00:37:53] Art Bell:  
-They wrote about me in their book.
+They wrote about me in their book?
 
 [00:37:55] Caller 7:  
 Yes, in fact, there's a chapter 8, called "The Quickening."
@@ -560,7 +566,7 @@ Yes, in fact, there's a chapter 8, called "The Quickening."
 You're kidding.
 
 [00:38:02] Caller 7:  
-It's a reference to you, and then there is, it says, "The Quickening" in 1995, where Bell, late night radio talk show host, coined a term to describe the accelerating pace of events in the last few years. He called it the quickening, and it goes on. And I'm not going to read it all, but toward the end it says, "Bell is careful not to interpret the signs that he sees. He well recognizes the wide variety of religious and scientific and philosophical options among his listeners, and is a master at balancing the tightrope."
+And it's a reference to you, and then there is, it says, "The Quickening" in 1995, where Bell, late night radio talk show host, coined a term to describe the accelerating pace of events in the last few years. He called it the quickening, and it goes on. And I'm not going to read it all, but toward the end it says, "Bell is careful not to interpret the signs that he sees. He well recognizes the wide variety of religious and scientific and philosophical options among his listeners, and is a master at balancing the tightrope."
 
 [00:38:42] Art Bell:  
 Well, that was a well. That's well said, and that's exactly correct. I'm a talk show host. I'm not a prophet. I interview prophets. I'm not a seer. I interview seers, and all that genre of folk, people who have had NDEs. You name it, I do it.
@@ -788,7 +794,7 @@ Can you say how? It's very typical spy business. Because first of all, I need to
 And what did you look for? Did you look for people who were in financial trouble, people who were in some way dissatisfied with their jobs, or what constituted a good prospect for recruitment?
 
 [00:59:31] Stanislav Lunev:  
-Already answered your question because, of course, we look for people who is not satisfied by his living conditions, by his life, by his bosses or somebody else who need extra money. And in his mind, he was or is not strongly opposed possibility to sell his secrets for money, which he needs. And let's say that in Washington they see it's not so difficult mission because in that area actually every other is working for American government and has very interesting confirmation for foreign intelligence.
+Actually, you already answered your question because, of course, we look for people who is not satisfied by his living conditions, by his life, by his bosses or somebody else who need extra money. And in his mind, he was or is not strongly opposed possibility to sell his secrets for money, which he needs. And let's say that in Washington, D.C., it's not so difficult mission because in that area actually every other is working for American government and has very interesting confirmation for foreign intelligence.
 
 [01:00:21] Art Bell:  
 So you did this not only in America but worldwide for 20 years.
@@ -902,7 +908,7 @@ Yes.
 So you had a chance to compare our intelligence services, as they debriefed you, to Russian intelligence services. Is there a big difference?
 
 [01:09:55] Stanislav Lunev:  
-I don't think that it was a very good experience in compare of Russian and American special services in time of my debriefing because in defector position you cannot collect real information about your adversary former adversary but my previous service my previous intelligence business it was very good evidence and how American intelligence is working worldwide so I can compare Russian and American intelligence my whole practice and experience as an intelligence officer.
+I don't think that it was a very good experience in compare of Russian and American special services in time of my debriefing because in defector position you cannot collect real information about your adversary former adversary but my previous service my previous intelligence business it was very good evidence and how American intelligence is working worldwide so I can compare Russian and American intelligence communities from my whole practice and experience as an intelligence officer.
 
 [01:10:56] Art Bell:  
 Yes, and you think they are very much the same?
@@ -1196,7 +1202,7 @@ Yes. They of course trying to make business by cheating people, lying somewhere 
 Well, we hear rumors in the United States of 100 Russian suitcase-sized nuclear weapons. That 100 of those are someplace, and of course, with all the money trouble in Russia, we worry that other nuclear weapons have left Russia and are going to the hands of terrorists around the world. Do you believe that is happening?
 
 [01:43:08] Stanislav Lunev:  
-Not now, because this tactical nuclear devices, named by nuclear briefcases, they were designed in former Soviet Union by special for special operation forces commanders, and could be used by these commanders on the hostile territories in time of future nuclear war against targets which are highly protected and cannot destroyed by regular nuclear missile strike. But they are in hands of special operation forces commanders, not terrorists, and could be used only by the request of Russian Federation government. To terrorists will get an access to these devices, I don't believe it. And according my information, these devices are in hands of military, not terrorists. And for international terrorists to get this access, it would be extremely difficult or impossible.
+Not now, because this tactical nuclear devices, named by nuclear briefcases, they were designed in former Soviet Union by special for special operation forces commanders, and could be used by these commanders on the hostile territories in time of future nuclear war against targets which are highly protected and cannot destroyed by regular nuclear missile strike. But they are in hands of special operation forces commanders, not terrorists, and could be used only by the request of Russian Federation government. To believe that international terrorists will get an access to these devices, I don't believe it. And according my information, these devices are in hands of military, not terrorists. And for international terrorists to get this access, it would be extremely difficult or impossible.
 
 [01:44:22] Art Bell:  
 You think the same thing is true of chemical weapons and biological weapons?
@@ -1208,7 +1214,7 @@ Yes, because these types of weapons could be used special operation forces comma
 Here in the United States, during Ronald Reagan's administration, we had a very big military buildup. The Soviet Union began to fall apart about when President Reagan was talking about Star Wars, about the Star Wars program. That's about the time that the Soviet Union began to fall apart and break apart. Do you believe that the threat of an arms race into space is what made the Soviets finally say, "We can't afford this anymore," so we've got to go underground?
 
 [01:45:30] Stanislav Lunev:  
-From movement of arms race from space to underground?
+You mean from movement of arms race from space to underground?
 
 [01:45:37] Art Bell:  
 Well, I mean that President Reagan was talking about spending so much money putting up this Star Wars that many people in America believe that the Soviets looked at what he was doing and said, "Look, we just cannot afford to keep up anymore, so we give up."
@@ -1493,7 +1499,7 @@ Again, I'm going to ask you this question. I know it's a very hard question, but
 For me, once more, it's very difficult to answer this question because I need to have information for the decision-making process. But Art, please trust me that in this country you have enough smart people who plan American activity for any possible development worldwide. And in your Department of Defense, I think there are very good plans how to react for any possible changes in Russian Federation, include possibility of coup, revolt, social unrest, and all other possible developments.
 
 [02:22:30] Art Bell:  
-Boris Yeltsin were to die today, there is no constitutional succession in place, and it would be power would be up for grabs. Is that right?
+So if Boris Yeltsin were to die today, there is no constitutional succession in place, and it would be power would be up for grabs. Is that right?
 
 [02:22:44] Stanislav Lunev:  
 Yes, but keep in mind one more point: that according to Russian Constitution, if something happened now with Yeltsin, his constitutional successor would be his former prime minister, which was fired two weeks ago.
@@ -1679,7 +1685,13 @@ Good point. Yes, but in time, when this control is not so stable by itself or in
 Our president, of course, was just in Moscow and meeting with Boris Yeltsin, and it seems like they reached some kind of arms agreement, which I'm sure you believe the Russian government will make promises about but never follow through on. I see that meeting as completely useless. Do you?
 
 [02:45:07] Stanislav Lunev:  
-Summit was strange from the beginning. Yes, because I understand that American administration tried to use this summit for especially to have some kind of agreement of Russian non-participation in proliferation of mass destruction weapons, in Russian participation in liquidating of international conflicts, and for fighting against international terrorism, sanctions, kills. So it looks like America try to use once more direct meeting with Russian President Boris Yeltsin, asking Russia to carry not so dangerous policy, which is carrying now by Russian government. But from the beginning, for me, it was very strange that this meeting would be with Putin, who is absolutely unresponsible, giving a lot of promises but never fulfills promises. So it was fruitless from the beginning, and result of this summit, I never saw the same summit which didn't have any practical results.
+For me, this summit was strange from the beginning.
+
+[02:45:16] Art Bell:  
+Yes.
+
+[02:45:17] Stanislav Lunev:  
+Because I understand that American administration tried to use this summit for especially to have some kind of agreement of Russian non-participation in proliferation of mass destruction weapons, in Russian participation in liquidating of international conflicts, and for fighting against international terrorism or something else. So it looks like America try to use once more direct meeting with Russian President Boris Yeltsin, asking Russia to carry not so dangerous policy, which is carrying now by Russian government. But from the beginning, for me, it was very strange that this meeting would be with person, who is absolutely unresponsible, giving a lot of promises but never fulfills promises. So it was fruitless from the beginning, and result of this summit, I never saw the same summit which didn't have any practical results.
 
 [02:46:43] Art Bell:  
 May I ask you this? During the time before you defected to this country, were you for a period of time a double agent?
