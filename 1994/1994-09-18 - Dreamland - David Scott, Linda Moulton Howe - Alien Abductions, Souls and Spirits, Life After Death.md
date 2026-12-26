@@ -217,7 +217,7 @@ Now, I just finished reading a book called "Wanderer in Spirit Lands." It's a- b
 Yes, they're not very widely publicized, David. But I was going to bring that up. There are a number of people who have had NDEs and claim, quietly, as you can imagine they would, they went instead to a hell.
 
 [00:26:30] David Scott:  
-Yes, I just completed a book that a friend of mine suggested to me. It's called "To Hell and Back" by a man who who actually died and went to hell, called Maurice- Doctor Maurice S. Rawlings.
+Yes, I just completed a book that a friend of mine suggested to me. It's called "To Hell and Back" by a man who actually died and went to hell, called Maurice- Doctor Maurice S. Rawlings.
 
 In his book, I wouldn't really highly recommend it because it doesn't go into the depth that you would think it would. It has an agenda to it, and his agenda in the book is to literally scare, scare, scare the hell out of you, but he describes several instances in which people died, and instead of waking up in a brilliant paradise pasture, they were in hell, and they- their experience so terrified them that they wouldn't talk about it, they- when they got back in their bodies. Or there was one instance in there where on the operating table the guy was resuscitated, and he begged the doctors, "Don't let me die! Don't let me die! I am in hell!" And you know that sort of experience lets you understand that what we do here is so much the more important.
 

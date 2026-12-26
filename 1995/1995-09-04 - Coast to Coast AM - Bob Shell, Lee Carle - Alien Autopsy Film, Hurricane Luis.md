@@ -3464,7 +3464,7 @@ Okay.
 But he's going to come back on this program and air it soon as he can.
 
 [03:13:25] Caller 29 (Ed):  
-Okay, I wasn't able to get on while Bob Shell was still on, but I believe some some place in the original Santilli releases it does mention that this photographer was involved with the Trinity, atom bomb photography.
+Okay, I wasn't able to get on while Bob Shell was still on, but I believe some place in the original Santilli releases it does mention that this photographer was involved with the Trinity, atom bomb photography.
 
 [03:13:39] Art Bell:  
 Well, that could easily have been. I mean, he was obviously a premier photographer for the armed services, or he wouldn't have been involved in this kind of project.

@@ -1002,7 +1002,7 @@ So,
 But I have never been able to allow or encourage someone to levitate, and that would really be fun.
 
 [01:13:15] Art Bell:  
-Ah, it sure would, caller. Thank you. That was a very, very good question, and I've got one to follow it up, Elaine. Before the top of the hour here, the ability to levitate, psychic abilities to - you know, this business about remote viewing and all the rest of it. These, these kinds of powers, do you believe, Elaine, that these powers are latent in us, and in fact are becoming less with modern industrialized society, or that these powers are developing now as we continue by our standards a very slow process of evolution? 
+Ah, it sure would, caller. Thank you. That was a very, very good question, and I've got one to follow it up, Elaine. Before the top of the hour here, the ability to levitate, psychic abilities to - you know, this business about remote viewing and all the rest of it. These kinds of powers, do you believe, Elaine, that these powers are latent in us, and in fact are becoming less with modern industrialized society, or that these powers are developing now as we continue by our standards a very slow process of evolution? 
 
 In other words, in other words, are they coming or going?
 

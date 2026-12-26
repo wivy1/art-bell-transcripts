@@ -597,7 +597,7 @@ Yes, I am.
 Good. Good. Fascinating stuff. I want to jump ahead to something, and then we're going to come back again to time travel. But I want to ask you about the men in black. I've been wanting to ask a number of guests about that, and I see that it's one of your categories of interest. So, who are they? What do they do? Where are they from?
 
 [00:54:42] Marc Davenport:  
-Well, probably a number of your listeners have had a UFO sighting. They've seen one of these things. Maybe they've been driving down a back country road in the middle of the night and they saw one of these things and didn't know what it was. They went home, went to bed, never told a soul about it. The next day, some some men in black suits come and knock on their door, and they say, "You didn't see a UFO last night." And besides, don't tell anybody.
+Well, probably a number of your listeners have had a UFO sighting. They've seen one of these things. Maybe they've been driving down a back country road in the middle of the night and they saw one of these things and didn't know what it was. They went home, went to bed, never told a soul about it. The next day, some men in black suits come and knock on their door, and they say, "You didn't see a UFO last night." And besides, don't tell anybody.
 
 These are the men in black. They're very enigmatic characters who do all sorts of strange things like this. Generally, they threaten people. They want any evidence that you may have, especially photographs or pieces of metal or anything like that.
 

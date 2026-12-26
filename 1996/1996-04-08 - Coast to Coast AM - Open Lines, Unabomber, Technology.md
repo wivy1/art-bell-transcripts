@@ -2364,7 +2364,7 @@ And a lot of people don't for a second believe it.
 Anyways, I appreciate that. I just wanted to say hi and thanks again.
 
 [02:19:58] Art Bell:  
-All right, thank you. A lot of people don't believe we ever went to the moon. So there you are. It's really neat seeing Bruce of the IRC chat channel, who apparently got himself a two-way video. And this this hour, for the remainder of this hour, I'm going to leave the two-way Vidian system up. Bruce looks like pretty hefty dude, actually. He's and I and I'll tell you how good it is, Bruce. I can see that you're wearing a T-shirt from the book signing. Uh-huh. Wall card line, you're on the air. Hello.
+All right, thank you. A lot of people don't believe we ever went to the moon. So there you are. It's really neat seeing Bruce of the IRC chat channel, who apparently got himself a two-way video. And this hour, for the remainder of this hour, I'm going to leave the two-way Vidian system up. Bruce looks like pretty hefty dude, actually. He's and I and I'll tell you how good it is, Bruce. I can see that you're wearing a T-shirt from the book signing. Uh-huh. Wall card line, you're on the air. Hello.
 
 [02:20:33] Caller 31:  
 Good morning, sir.

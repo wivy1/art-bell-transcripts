@@ -507,7 +507,7 @@ Typical. You're right. Typical oval, oval-looking shape, disc-shaped kind of obj
 My God, you know that's kind of like taking a high-powered pistol and pumping six shots into somebody in front of you and having them smile at you. Yeah. Oh, oh, oh. I mean, what, what, Robert? If you know, was the authorizing rationale to fire at something like this in the first place? Many of us have wondered about this. I mean, presumably something oval-shaped, defying gravity, having come light years to get here, probably wouldn't be something you want to shoot at. Mostly.
 
 [00:45:34] Robert Collins:  
-Well, I don't know the mentality of the people who made that decision. I don't. I don't know how much they knew about what the Air Force knew, starting from 1947, that period in 1959, right? I don't know who the bureaucrats were in the Pentagon that said, "Yeah, go ahead and try it." Maybe they just want to see how their new weapon systems work would affect these these UFOs.
+Well, I don't know the mentality of the people who made that decision. I don't. I don't know how much they knew about what the Air Force knew, starting from 1947, that period in 1959, right? I don't know who the bureaucrats were in the Pentagon that said, "Yeah, go ahead and try it." Maybe they just want to see how their new weapon systems work would affect these UFOs.
 
 [00:46:00] Art Bell:  
 Remember, UFOs are not a threat to national security.

@@ -1428,7 +1428,7 @@ I don't remember.
 Her name's Juliet. You must have seen all the Romeo and Juliet movies?
 
 [02:07:15] Caller 5 (Juliet):  
-Yeah, there's a few funky movies out there though. Different versions of Romeo and Juliet. Kind of strange. Some some of them are like, you catch them on the Sci Fi Channel at four o'clock in the morning. It's the truth.
+Yeah, there's a few funky movies out there though. Different versions of Romeo and Juliet. Kind of strange. Some of them are like, you catch them on the Sci Fi Channel at four o'clock in the morning. It's the truth.
 
 [02:07:28] Art Bell:  
 Yes.

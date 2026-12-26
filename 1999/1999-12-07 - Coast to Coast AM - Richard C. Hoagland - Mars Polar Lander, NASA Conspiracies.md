@@ -143,7 +143,7 @@ Right.
 Turned out that it actually was a battery case that burst.
 
 [00:11:26] Art Bell:  
-Well, this this will help you folks if you have the dish system or Direct TV or RCA, one of those. You know that if you are just a little tiny bit off the right place, pointed at the satellite in geosynchronous orbit, your picture goes away. You get nothing
+Well, this will help you folks if you have the dish system or Direct TV or RCA, one of those. You know that if you are just a little tiny bit off the right place, pointed at the satellite in geosynchronous orbit, your picture goes away. You get nothing
 
 [00:11:44] Richard C. Hoagland:  
 Because the beams are very narrow.

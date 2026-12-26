@@ -257,7 +257,7 @@ All right, so then...
 [00:21:15] Kevin Randle:  
 We're going to research.
 
-There's another case from Ubatuba, Brazil, in 1957 where bits of metal were picked up and analyzed by the Brazilian government, who said it was magnesium of a purity unobtainable at Earth at the time. Those, that metal was analyzed again by Condon, who, who said, "Well, the sample we looked at wasn't that pure. Therefore, the whole, all the samples were not that pure," which is a conclusion that scientifically they couldn't draw.
+There's another case from Ubatuba, Brazil, in 1957 where bits of metal were picked up and analyzed by the Brazilian government, who said it was magnesium of a purity unobtainable at Earth at the time. Those, that metal was analyzed again by Condon, who said, "Well, the sample we looked at wasn't that pure. Therefore, the whole, all the samples were not that pure," which is a conclusion that scientifically they couldn't draw.
 
 [00:21:40] Art Bell:  
 All right, so all right, we're at the bottom of the hour, Kevin. We've got to pause here. So, in conclusion for this half hour, Roswell is definitely the best documented case, yes?

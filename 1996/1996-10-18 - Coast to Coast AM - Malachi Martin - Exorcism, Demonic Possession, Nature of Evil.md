@@ -2332,7 +2332,7 @@ Merit a greater place in heaven. I can merit a greater closeness to God, and I k
 So then, to avoid it by taking your own life is to exclude yourself from His company.
 
 [03:42:38] Malachi Martin:  
-That's right. That's right. Now, I do not exclude at all, Art. I must tell you this much: I do not exclude that, for instance, if I proceed to take cyanide or something, you know, some some suicidal act. I do not exclude that before I die, God can touch my heart and make me repent of it, even though I can't, I can't undo what I've done.
+That's right. That's right. Now, I do not exclude at all, Art. I must tell you this much: I do not exclude that, for instance, if I proceed to take cyanide or something, you know, some suicidal act. I do not exclude that before I die, God can touch my heart and make me repent of it, even though I can't, I can't undo what I've done.
 
 [03:43:02] Art Bell:  
 In other words, redemption always possible even at the last second?

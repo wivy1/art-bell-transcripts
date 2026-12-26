@@ -2294,7 +2294,7 @@ Okay, it's October 25th, which is a Saturday.
 It's two weeks from now.
 
 [02:10:53] Michael Heiser:  
-Yep. Boy, it seems just so short. It's an all day event, eight in the morning till nine at night. Eight o'clock is the registration on site. By the way, and we'll go into the wee hours of the night, so to speak. The number again is 262-595-2200. That's what you call to register, and the cost-I don't think I mentioned the cost last time-is $25. Now this this is an all-day pass and two catered meals, so I mean you just can't beat it.
+Yep. Boy, it seems just so short. It's an all day event, eight in the morning till nine at night. Eight o'clock is the registration on site. By the way, and we'll go into the wee hours of the night, so to speak. The number again is 262-595-2200. That's what you call to register, and the cost-I don't think I mentioned the cost last time-is $25. Now this is an all-day pass and two catered meals, so I mean you just can't beat it.
 
 [02:11:30] Art Bell:  
 Okay. All right. All right.

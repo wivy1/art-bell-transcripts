@@ -862,7 +862,7 @@ She shot the heck out of it. We got a lot of great shots of it, and I mean, it's
 Yeah, I'm sure it was a logistical nightmare. All of that wasn't it?
 
 [01:52:24] Peter von Puttkamer:  
-Yes, absolutely. And we made another discovery, which was quite fascinating, is that we sent one of our cameramen, who who was a ex Czech Army guy, who I had no hesitation in, and said, "Nash, go down that hole, follow that caver down that hole." And so they're crawling on their hands and knees through miles of tunnels. And in this cave, the ceiling, if you so much as tap it with your head, pieces of the ceiling flake off and fall down all around you.
+Yes, absolutely. And we made another discovery, which was quite fascinating, is that we sent one of our cameramen, who was a ex Czech Army guy, who I had no hesitation in, and said, "Nash, go down that hole, follow that caver down that hole." And so they're crawling on their hands and knees through miles of tunnels. And in this cave, the ceiling, if you so much as tap it with your head, pieces of the ceiling flake off and fall down all around you.
 
 [01:53:00] Art Bell:  
 Not my kind of place.

@@ -661,7 +661,7 @@ All right. Listen, I'll take a look. If it's cool, I'll put it up on the web pag
 All right. Thanks.
 
 [00:49:54] Art Bell:  
-All right. Thank you. Who knows? The trouble with photographs now is that any manner of manipulation is possible. You can do just about anything with a good scanner and a computer and a good program. I can do it. So I know it can be done, and it makes nearly all photographs suspect. And besides that, no matter how good or bad they are, there will be about half the people who who will say, "Oh, you know, I went down to pixel level and I can clearly see this is a fake," and the other half will believe it. It's the way it is today. Isn't that a shame? Used to be back in the day days, Polaroids. You know, if you got a picture, why it was probably the real thing. Today, who knows? West of the Rockies, you're on the air.
+All right. Thank you. Who knows? The trouble with photographs now is that any manner of manipulation is possible. You can do just about anything with a good scanner and a computer and a good program. I can do it. So I know it can be done, and it makes nearly all photographs suspect. And besides that, no matter how good or bad they are, there will be about half the people who will say, "Oh, you know, I went down to pixel level and I can clearly see this is a fake," and the other half will believe it. It's the way it is today. Isn't that a shame? Used to be back in the day days, Polaroids. You know, if you got a picture, why it was probably the real thing. Today, who knows? West of the Rockies, you're on the air.
 
 [00:50:45] Caller 11 (Mark):  
 Hi, Art.

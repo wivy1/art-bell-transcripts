@@ -2837,7 +2837,7 @@ He's swallowing my finger. Oh man. Ah, geez. Well, it doesn't sound like a good 
 Right. He was calling nine one one because he was stuck in the window of a house he was breaking into.
 
 [01:51:36] Art Bell:  
-I, I will listen to this again because we got it kind of out of context. But why? You know, can you imagine Breaking into a house, getting halfway in and calling nine one one.
+I will listen to this again because we got it kind of out of context. But why? You know, can you imagine Breaking into a house, getting halfway in and calling nine one one.
 
 [01:51:49] Unknown Speaker 18 (recording):  
 Police and fire, do you have an emergency?

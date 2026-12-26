@@ -1826,7 +1826,7 @@ I wouldn't even call it a dream. It's almost as though they were experiences. Yo
 Well, I'll say this to you. You know, I've been doing the show now in this mode. You know, talking about this kind of thing for a lot of years, and in the latter years of doing it, I have really begun to experience personally a lot of paranormal things. You put in the paranormal basket.
 
 [01:51:43] Katia Romanoff:  
-Yes, we talked about this the last time we were on, and I I really believe there's in your profession you cannot help but encounter this because you are an example for others and you communicate. You're a mouthpiece for the metaphysical realm.
+Yes, we talked about this the last time we were on, and I really believe there's in your profession you cannot help but encounter this because you are an example for others and you communicate. You're a mouthpiece for the metaphysical realm.
 
 [01:51:58] Art Bell:  
 That's what I am a mouthpiece.

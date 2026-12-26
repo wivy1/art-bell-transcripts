@@ -1660,7 +1660,7 @@ Yeah, because I know the last time Richard was on, he said he there were some pr
 Well, I'm sure we'll have him on the air.
 
 [02:46:57] Caller 15 (Vince):  
-You know, those those NASA reversals were unbelievable the last time last July, I think, when they first came out. The two guys that were on your program?
+You know, those NASA reversals were unbelievable the last time last July, I think, when they first came out. The two guys that were on your program?
 
 [02:47:05] Art Bell:  
 Yes.

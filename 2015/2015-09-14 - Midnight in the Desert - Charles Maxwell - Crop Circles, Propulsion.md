@@ -230,7 +230,7 @@ A D-notice is something that's issued in England, which is where the they litera
 Yes, I understand a lot of that goes on in Great Britain.
 
 [00:32:45] Charles Maxwell:  
-So now there's disputes about this. For instance, Nick Pope, who was who did used to work with the Ministry of Defence, had said, look, there was no D-notice. But again, we have radio personalities who who really had no official official connection with the crop circles, confirming that in fact they were told to shut down there.
+So now there's disputes about this. For instance, Nick Pope, who was who did used to work with the Ministry of Defence, had said, look, there was no D-notice. But again, we have radio personalities who really had no official official connection with the crop circles, confirming that in fact they were told to shut down there.
 
 [00:33:06] Art Bell:  
 Confirming it based on what though?

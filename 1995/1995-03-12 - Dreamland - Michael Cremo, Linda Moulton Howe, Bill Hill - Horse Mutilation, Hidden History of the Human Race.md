@@ -854,7 +854,7 @@ And then, and then, if that doesn't work, then you get the heavier kinds of supp
 So you're saying traditional science, traditional science will collapse the way communism did, all at once, nearly with no warning. [unclear: Jum] boom, the fences come down. Is that right?
 
 [01:10:10] Michael Cremo:  
-Because there are so many people who do not believe in it anymore. There are so many cracks in the consensus. There are so many independent scholars investigating these things and counter- And as I said, so many organized attempts by scholars who, who are a little bit more independent to investigate these subjects, so I think the combined weight of that will eventually bring about a collapse of the current paradigm, the current consensus.
+Because there are so many people who do not believe in it anymore. There are so many cracks in the consensus. There are so many independent scholars investigating these things and counter- And as I said, so many organized attempts by scholars who are a little bit more independent to investigate these subjects, so I think the combined weight of that will eventually bring about a collapse of the current paradigm, the current consensus.
 
 [01:10:40] Art Bell:  
 All right.

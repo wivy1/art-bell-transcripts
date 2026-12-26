@@ -29,7 +29,7 @@ What got you interested in researching people who saw?
 Well, I started off in my adult life as an opera singer, and in those moments of ecstatic singing with the orchestra raging and all of that, I would have moments of almost a spiritual experience while singing, and it became, after a time, more interesting to me to study what was the nature of that inside myself. And so I left opera and began a search that took me about three times around the world, and continually takes me traveling around the world to examine religious movements, prophetic, and paranormal traditions in an attempt to seek the truth about myself and the mystery of the universe.
 
 [00:01:56] Art Bell:  
-That that's interesting by itself. What do you think it was, John, about singing that would cause you to, in effect, go into an altered state?
+That's interesting by itself. What do you think it was, John, about singing that would cause you to, in effect, go into an altered state?
 
 [00:02:06] John Hogue:  
 I guess. Well, I can only speak for myself, and simply when singing, singing has a way of taking you naturally into your heart, and mystics often talk about how the mind is the farthest layer of ourselves away from our truth, the heart being the doorway to the being. And I found that with music, especially classical music, it always gave me orgasmic experiences of life. And I realized that I started asking the question, Well, why why can't I have an orgasmic experience of life every moment? And so I kind of lowered the gauntlet on that idea, and I've been seeking answers to that ever since.

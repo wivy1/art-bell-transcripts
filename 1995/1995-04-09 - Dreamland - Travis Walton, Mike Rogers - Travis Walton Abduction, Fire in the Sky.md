@@ -171,7 +171,7 @@ Yeah, that's the way it was. See, there was just no other way out of there, and 
 All right. And somebody yelled to stop the car. Was that you, Travis?
 
 [00:06:25] Travis Walton:  
-Yeah. Yeah. I guess it was me. As soon as we got around this, this group of trees, this thicket, to where we could see the source of this, somebody in the back yelled out, "It's a spaceship," or something like that.
+Yeah. Yeah. I guess it was me. As soon as we got around this group of trees, this thicket, to where we could see the source of this, somebody in the back yelled out, "It's a spaceship," or something like that.
 
 And, I mean, it was unmistakable. It was so close that, you know, I mean, everybody knew what it was right off the bat. Nobody needed to say what it was.
 

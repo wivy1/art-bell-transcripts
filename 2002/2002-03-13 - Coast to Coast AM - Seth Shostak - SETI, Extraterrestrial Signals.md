@@ -486,7 +486,7 @@ That's right.
 And then it ended up that there were four planes, and they were, and they talked about a fifth plane.
 
 [00:41:38] Art Bell:  
-Well, yeah, the news, you know, when it breaks, they always get it wrong, and so that that's not a surprise. But but you know, again, this is very, it seems very conspiratorial, you know. But where are the photographs? And now, I know they released something of something blurring and going into Pentagon, but really, find some ground photographs for me with pieces of an airplane.
+Well, yeah, the news, you know, when it breaks, they always get it wrong, and so that's not a surprise. But but you know, again, this is very, it seems very conspiratorial, you know. But where are the photographs? And now, I know they released something of something blurring and going into Pentagon, but really, find some ground photographs for me with pieces of an airplane.
 
 [00:42:05] Caller 8 (Steve):  
 Well, here's what I keep coming back to. People talk about that these planes had to have help in order to topple those towers.

@@ -1096,7 +1096,7 @@ Yeah, that would definitely be the pits.
 What I had, I'll tell you how I found out about it. I had a internet message, which purported to be a ARRL bulletin. Now, you know, not everything you get on the internet can be trusted. So I'm I can't absolutely and won't absolutely confirm this is so. But if it's so, I'm going to go ballistic.
 
 [02:07:20] Caller 14 (Mike):  
-Yeah, that that would definitely be bad. On a another note, I heard Charlie's little call this this evening and
+Yeah, that that would definitely be bad. On a another note, I heard Charlie's little call this evening and
 
 [02:07:28] Art Bell:  
 Yeah, that's it. Little call right?

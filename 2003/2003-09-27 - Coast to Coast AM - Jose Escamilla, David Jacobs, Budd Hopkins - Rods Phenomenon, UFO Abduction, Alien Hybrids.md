@@ -1183,7 +1183,7 @@ Yes, and that stopped it. That stopped it. That was a zero abduction event. That
 Well, so they took one look at her, and they said, "We're out of here."
 
 [02:05:28] David Jacobs:  
-They asked her why she was doing that, and they told her this was not good. She shouldn't do this, and they told her not to do it. And she and first they wanted her to remove the string, and she said she couldn't. And then they told her this was very bad, and she shouldn't do this. And they came back the next night, and she had trussed herself up again, and they once again gave her this this stern you know talking to about how this was bad, and she did it again the third night, and on the third night, she bargained with them, and she said, "Listen, I will not do this anymore. If number one, you allow me to remember more than what I'm remembering.
+They asked her why she was doing that, and they told her this was not good. She shouldn't do this, and they told her not to do it. And she and first they wanted her to remove the string, and she said she couldn't. And then they told her this was very bad, and she shouldn't do this. And they came back the next night, and she had trussed herself up again, and they once again gave her this stern you know talking to about how this was bad, and she did it again the third night, and on the third night, she bargained with them, and she said, "Listen, I will not do this anymore. If number one, you allow me to remember more than what I'm remembering.
 
 [02:06:04] Art Bell:  
 Yes.

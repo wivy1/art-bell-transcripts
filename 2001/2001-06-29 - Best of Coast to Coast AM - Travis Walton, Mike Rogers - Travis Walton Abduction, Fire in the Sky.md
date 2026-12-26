@@ -157,7 +157,7 @@ Yeah, that's the way it was. See, there was just no other way out of there, and 
 All right, and somebody yelled to stop the car. Was that you, Travis?
 
 [00:06:54] Travis Walton:  
-Yeah, yeah, I guess it was me. As soon as we got around this, this group of trees, the thicket, to where we could see the source of this, somebody in the back yelled out, "It's a spaceship," or something like that. And I mean, it was unmistakable. It was so close that you know, I mean, everybody knew what it was right off the bat. Nobody needed to say what it was.
+Yeah, yeah, I guess it was me. As soon as we got around this group of trees, the thicket, to where we could see the source of this, somebody in the back yelled out, "It's a spaceship," or something like that. And I mean, it was unmistakable. It was so close that you know, I mean, everybody knew what it was right off the bat. Nobody needed to say what it was.
 
 [00:07:26] Art Bell:  
 Okay, in the movie, and again, it's—you know, I'll tell you what the movie did, or I'm sure you know what the movie did. They showed it to be a craft, but then at other times they showed it to be sort of a living light, almost. Did they get that right, or how would you describe what you saw?
