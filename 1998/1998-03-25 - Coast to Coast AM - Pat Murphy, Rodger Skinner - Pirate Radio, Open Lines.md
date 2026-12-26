@@ -973,7 +973,13 @@ Yes, there has.
 Well, thank you. I just wanted to make sure that you.
 
 [00:47:24] Art Bell:  
-I'm glad you mentioned it. Thank you. Yes, I was aware of it. Very sad. And it brings up a topic that I'd rather not venture into right at the moment. We're actually doing a lot of interesting research in this area. First-time callers, area 702-727-1222. Thank you. First-time caller line, you're on the air. Good morning.
+I'm glad you mentioned it. Thank you. Yes, I was aware of it. Very sad. And it brings up a topic that I'd rather not venture into right at the moment. We're actually doing a lot of interesting research in this area.
+
+[00:47:42] Unknown Speaker 1 (recording):  
+First-time callers, area 702-727-1222.
+
+[00:47:48] Art Bell:  
+Thank you. First-time caller line, you're on the air. Good morning.
 
 [00:47:52] Caller 8 (Ed):  
 Good morning, Art.
@@ -1555,13 +1561,16 @@ All right, well, if you actually see one, communicate to me, and I'll abide by w
 Hey, most definitely. Like I say, I'm going to be set up to go out here any day, go out and check this out, and like I said, I'd love to see it myself. And if I can get some proof myself, believe you me, you're going to be the first one I'm going to tell.
 
 [01:12:36] Art Bell:  
-All right, believe you me, it'll be the first website it'll go up on too. And I mean, boom, like that. I think there's a pretty good probability that a creature exists, or continues to exist. There are many possibilities, or exists in some sort of parallel universe. And occasionally things get mixed up, and things slide through and find portals, and or any of the above. But that there is a reason for all these stories. I think that's possible. Call the Wild Card Line, area 702-727-1295,
+All right, believe you me, it'll be the first website it'll go up on too. And I mean, boom, like that. I think there's a pretty good probability that a creature exists, or continues to exist. There are many possibilities, or exists in some sort of parallel universe. And occasionally things get mixed up, and things slide through and find portals, and or any of the above. But that there is a reason for all these stories. I think that's possible.
+
+[01:13:10] Unknown Speaker 1 (recording):  
+Call the Wild Card Lines, area 702-727-1295.
 
 [01:13:15] Caller 15 (Mel):  
 Arizona.
 
 [01:13:16] Art Bell:  
-Well, now say I had to bleep that out. You're not allowed to use your last name, Mel, on the air. But let's start again. Your name is Mel, and you're in Flagstaff.
+Well, now see, I had to bleep that out. You're not allowed to use your last name, Mel, on the air. But let's start again. Your name is Mel, and you're in Flagstaff.
 
 [01:13:26] Caller 15 (Mel):  
 Yeah, Mesa.
@@ -1641,9 +1650,19 @@ Yep.
 I'm going to get the book. I couldn't get through to you, but gosh, the question I would like to ask him, and I guess the answer may be in the book, is that perhaps when you do converse with an alien, the wrong thing to ask him would be where are you from. I'm pretty sure that you would get a more precise answer if you ask when are you from.
 
 [01:15:30] Art Bell:  
-All right, thank you. Well, if you believe in Einstein's laws, then that might be a more appropriate question presently, if indeed the speed of light can never be exceeded, either by trickery, as in jumping across, or in simply exceeding it and breaking a law that many things cannot be broken. If that law stands, then it's a pretty sad situation for us, because we're going to have to stay home. Now that doesn't mean only on Earth, but frankly, for human beings, most of the planets in our system are not that flesh-friendly. So, we all have to hope that the speed of light, in some manner, through trickery or through reality, may be exceeded. Otherwise, we're we're not.
+All right, thank you. Well, if you believe in Einstein's laws, then that might be a more appropriate question presently, if indeed the speed of light can never be exceeded, either by trickery, as in jumping across, or in simply exceeding it and breaking a law that many things cannot be broken. If that law stands, then it's a pretty sad situation for us, because we're going to have to stay home. Now that doesn't mean only on Earth, but frankly, for human beings, most of the planets in our system are not that flesh-friendly. So, we all have to hope that the speed of light, in some manner, through trickery or through reality, may be exceeded. Otherwise, we're we're not-
 
-Call toll free 1-800-618-8255. Oh, you gave your look. Now, why is everybody suddenly giving their last name? Oh, you're not allowed to give your last name on the air, dear. What is your first name only, please?
+[01:16:33] Unknown Speaker 1 (recording):  
+Call toll free 1-800-618-8255.
+
+[01:16:38] Art Bell:  
+Oh, you gave your l- Now, why is everybody suddenly
+
+[01:16:40] Caller 16 (Joy):  
+Joy!
+
+[01:16:40] Art Bell:  
+Giving their last name? Oh, you're not allowed to give your last name on the air, dear. What is your first name only, please?
 
 [01:16:46] Caller 16 (Joy):  
 Joy.
