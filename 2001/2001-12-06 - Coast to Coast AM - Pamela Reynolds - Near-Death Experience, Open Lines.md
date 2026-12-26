@@ -479,7 +479,13 @@ You sure can't take it with you. Anyway, I'll get to my point. I like you. Prior
 I'm not that special. You're not that special. I think that the whole thing at Princeton proves it. There's some sort of mass understanding. Yeah, for two weeks before it, I kept saying every night, "I'm telling you, man, something big is coming." I can feel it. I just feel this pending doom, and I kept saying it, and boom, there it was. That's not to say I predicted it. I just felt a mass, whatever it was, we all felt.
 
 [00:35:15] Caller 8 (Eric):  
-Yeah, exactly, and I felt the same thing. And here's why I'm calling. I'm starting to freak out again, and I'm starting to feel this again. Yeah, I know. I'm, you know, here's the thing. What I've noticed lately is, you know, for the last month or since September 11th, we've had this great upspringing of instant patriotism and people flying flags and
+Yeah, exactly, and I felt the same thing. And here's why I'm calling. I'm starting to freak out again, and I'm starting to feel this again.
+
+[00:35:25] Art Bell:  
+Yeah, I know.
+
+[00:35:26] Caller 8 (Eric):  
+I'm, you know, here's the thing. What I've noticed lately is, you know, for the last month or since September 11th, we've had this great upspringing of instant patriotism and people flying flags and
 
 [00:35:40] Art Bell:  
 Right

@@ -380,13 +380,13 @@ Okay, and it's the same principle. You're repeating the image over and over agai
 Video cameras, yes,
 
 [00:55:31] Gary E. Schwartz:  
-Where you can slow the process down in real time, so you can make it take a picture. Let's say every second, every
+Where you can slow the process down in real time, so you can make it take a picture. Let's say every second.
 
 [00:55:37] Art Bell:  
-Right
+Every, right, frame at a time.
 
 [00:55:38] Gary E. Schwartz:  
-Frame. What you'll then actually do is see the accumulation of each of those little squares, each of the image within the image within the image within the image.
+What you'll then actually do is see the accumulation of each of those little squares, each of the image within the image within the image within the image.
 
 [00:55:48] Art Bell:  
 In other words, you will see it begin to cascade.

@@ -684,13 +684,19 @@ So the thing that the water is doing apparently is filling cracks in the surface
 When you heard about Larsen B and saw the I guess first photographs and word first reached you it couldn't have been that long ago of course
 
 [01:29:02] Christina L. Hulbe:  
-I know
+Uh, no.
 
 [01:29:03] Art Bell:  
 What did you do? Did you go, "I knew it," or "I thought so," or "Oh, my God"?
 
 [01:29:10] Christina L. Hulbe:  
-Ah it's combination of all of them all of them huh yeah without a doubt you know it's an exciting thing to you know to have a project or a topic that you've been working on for a number of years to have this kind of you know validation that the theory that you've been working on seems to be the right one. That's very exciting, and you know it's a dramatic event. It's really spectacular to see. I'm looking now at the March 7 image, the last one in that animation, the true color, the MODIS satellite imagery, and it's just incredible. No,
+Ah, it's combination of all of them, actually.
+
+[01:29:12] Art Bell:  
+All of them, huh?
+
+[01:29:13] Christina L. Hulbe:  
+Yeah, without a doubt you know it's an exciting thing to you know to have a project or a topic that you've been working on for a number of years to have this kind of you know validation that the theory that you've been working on seems to be the right one. That's very exciting, and you know it's a dramatic event. It's really spectacular to see. I'm looking now at the March 7 image, the last one in that animation, the true color, the MODIS satellite imagery, and it's just incredible. No,
 
 [01:29:47] Art Bell:  
 I know

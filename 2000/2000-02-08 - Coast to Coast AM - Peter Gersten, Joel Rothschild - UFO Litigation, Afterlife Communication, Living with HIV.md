@@ -1814,10 +1814,10 @@ Wanted to tell people that, and I tell people that, but
 I know
 
 [02:26:17] Caller 10 (Gemma):  
-It sounds silly.
+It sounds silly. Your cat?
 
 [02:26:18] Art Bell:  
-Your cat? No, it doesn't sound silly.
+No, it doesn't sound silly.
 
 [02:26:20] Joel Rothschild:  
 Well, see, that's the reluctant sensibility, not wanting to tell. I mean, I still have it. I mean, here I have this book out, and I still, it's still difficult to share these stories at times.

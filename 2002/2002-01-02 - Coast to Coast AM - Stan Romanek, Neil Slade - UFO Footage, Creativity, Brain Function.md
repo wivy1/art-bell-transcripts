@@ -1964,7 +1964,13 @@ Because you're all consumed with fight or flight and with oh my God, anthrax, an
 Absolutely
 
 [02:14:43] Art Bell:  
-My family's in danger, I'm in danger, our country's at war. You got it. A definite switchback.
+My family's in danger, I'm in danger, our country's at war.
+
+[02:14:46] Neil Slade:  
+You got it.
+
+[02:14:47] Art Bell:  
+That's a definite switchback.
 
 [02:14:49] Neil Slade:  
 I did a survey on my email list, and I have an email list with we're getting near 5,000 people on it now. And I said, what concerns you most these days? And the two things, and I listed a whole bunch of things. The two things that came up was money, which is always a concern with people, I think, and fear. Fear.

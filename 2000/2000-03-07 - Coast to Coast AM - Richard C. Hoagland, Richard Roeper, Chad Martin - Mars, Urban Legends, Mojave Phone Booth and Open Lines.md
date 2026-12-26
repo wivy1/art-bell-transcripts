@@ -1682,7 +1682,13 @@ It does. It does, and it's on Snopes. So that and two like urban legends, and th
 Oh my God!
 
 [01:50:28] Richard Roeper:  
-Yeah, the tainted needles in the payphones is a popular new, relatively new urban legend, and that's one of the rare cases where the urban legend has been copied by real life. There were a couple of pranksters in West Virginia last year who did start leaving needles, not tainted with any deadly disease, but they did think it was funny to leave some hypodermic needles in the slots of some payphones. Oh! In response to the police saying that it was an urban legend in the first place, so now it's true, but it's only true because they heard it as a rumor.
+Yeah, the tainted needles in the payphones is a popular new, relatively new urban legend, and that's one of the rare cases where the urban legend has been copied by real life. There were a couple of pranksters in West Virginia last year who did start leaving needles, not tainted with any deadly disease, but they did think it was funny to leave some hypodermic needles in the slots of some payphones.
+
+[01:50:51] Art Bell:  
+Oh!
+
+[01:50:51] Richard Roeper:  
+In response to the police saying that it was an urban legend in the first place, so now it's true, but it's only true because they heard it as a rumor.
 
 [01:50:58] Art Bell:  
 Now there was a movie about urban legends, in which the plot was some character acting out all the urban legends,
@@ -1694,7 +1700,7 @@ Right
 For real?
 
 [01:51:09] Richard Roeper:  
-Yeah, and the movie was simply called Urban Legend. And actually, there's a they're making the sequel as we speak. Urban Legend Two will be out this summer. And I don't have anything technically to do with the movies, but you know, it's kind of a clever idea.
+Right. Yeah, and the movie was simply called Urban Legend. And actually, there's a they're making the sequel as we speak. Urban Legend Two will be out this summer. And I don't have anything technically to do with the movies, but you know, it's kind of a clever idea.
 
 [01:51:20] Art Bell:  
 You should be a consultant.

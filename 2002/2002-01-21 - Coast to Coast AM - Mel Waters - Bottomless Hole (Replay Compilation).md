@@ -3864,16 +3864,34 @@ With a parcel of money.
 They, I'll tell you, they basically gave me $250,000 a month for the property.
 
 [02:32:49] Art Bell:  
-$250,000 a month, my God! And so you were, and I know you were in Australia because you sent me
+$250,000 a month, my God! And so you were, and I know you were in Australia
+
+[02:32:55] Mel Waters:  
+Mm-hmm.
+
+[02:32:55] Art Bell:  
+Because you sent me
 
 [02:32:56] Mel Waters:  
 Absolutely
 
 [02:32:56] Art Bell:  
-A number of emails, which I did mention to my audience from Australia. I mean, there was no question where it was from. It was from Australia.
+A number of emails, which I did mention to my audience
+
+[02:33:00] Mel Waters:  
+Uh-huh.
+
+[02:33:00] Art Bell:  
+From Australia.
+
+[02:33:01] Mel Waters:  
+Yeah.
+
+[02:33:01] Art Bell:  
+I mean, there was no question where it was from. It was from Australia.
 
 [02:33:03] Mel Waters:  
-No, no, no. I was set up in Australia. I had, I actually for a good while lived out there in Perth, which I loved living in Perth.
+Oh, no, no, no. I was set up in Australia. I had, I actually for a good while lived out there in Perth, which I loved living in Perth.
 
 [02:33:13] Art Bell:  
 In Perth.

@@ -1196,16 +1196,16 @@ I hear that. All right, we're going to cover a million things tonight, Ed. But y
 I was saying that what Nostradamus
 
 [01:31:12] Art Bell:  
-Yes
+Yes, I know.
 
 [01:31:13] Edward A. Dames:  
 Was looking at.
 
 [01:31:14] Art Bell:  
-That's right. Well, that's right. The
+That's right. Well, that's right.
 
 [01:31:15] Edward A. Dames:  
-King of terror.
+The king of terror.
 
 [01:31:16] Art Bell:  
 That's right. You are actually remote viewing Nostradamus's quatrain.

@@ -1572,7 +1572,13 @@ Yes, I do.
 All right. Number four now.
 
 [02:50:56] Caller 7 (Ron):  
-It has to do with a part of your problem of being a media person and presenting the truth, people are going to take potshots at you, so to speak, with propaganda and such. I think the whole Heaven's Gate hailbop thing was a perfect example of that.
+It has to do with a part of your problem of being a media person and presenting the truth, people are going to take potshots at you, so to speak, with propaganda and such. I think the whole Heaven's Gate
+
+[02:51:10] Art Bell:  
+Hmm.
+
+[02:51:10] Caller 7 (Ron):  
+Hale-Bopp thing was a perfect example of that.
 
 [02:51:12] Art Bell:  
 I know

@@ -1001,7 +1001,13 @@ Well, here's what it is. There's a nervous system in the belly, and we're talkin
 Our intestinal brain is more like a Commodore 64?
 
 [01:30:08] Neil Slade:  
-Well, yes, because the biological belly brain is a relic of the distant past, when at a time when the most important thing in life was eating, as opposed to thinking. Okay, now you know millions of years before the dinosaurs. Okay, thinking about tomorrow was distinctly less important than finding the good grub for today. For example, these primitive animals had another concern, and the main concern was keeping their belly full. Okay. Now, when they
+Well, yes, because the biological belly brain is a relic of the distant past, when at a time when the most important thing in life was eating, as opposed to thinking. Okay, now you know millions of years before the dinosaurs. Okay, thinking about tomorrow was distinctly less important than finding the good grub for today. For example, these primitive animals had another concern, and the main concern was keeping their belly full. Okay. Now,
+
+[01:30:46] Art Bell:  
+Oh yes.
+
+[01:30:46] Neil Slade:  
+When they
 
 [01:30:47] Art Bell:  
 Absolutely

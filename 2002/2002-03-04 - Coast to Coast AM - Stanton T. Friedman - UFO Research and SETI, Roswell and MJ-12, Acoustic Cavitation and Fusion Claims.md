@@ -1958,7 +1958,7 @@ I would like to ask the man, the professor, why he thinks that they the there's 
 All right. Well, she obviously listened earlier, and we sort of
 
 [02:19:30] Stanton T. Friedman:  
-Yeah
+Yeah, we did touch upon-
 
 [02:19:30] Art Bell:  
 We touched on that, but it's an eternally good question, and that is that we did quickly, of course, back away, and we've never gone back, and we

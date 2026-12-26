@@ -1240,7 +1240,13 @@ For simple or for some diseases by
 Yes
 
 [01:08:28] Caller 19 (John):  
-Manipulating the genes. Yes. Osama's got what 52 kids or something like that.
+Manipulating the genes.
+
+[01:08:30] Art Bell:  
+Yes.
+
+[01:08:30] Caller 19 (John):  
+Osama's got what 52 kids or something like that.
 
 [01:08:33] Art Bell:  
 I hear he's very prolific. Yes.

@@ -3608,13 +3608,13 @@ And trying to explain it
 That kind of wonderment and multiple police departments being involved over a star? I don't think so.
 
 [02:28:21] Kenny Young:  
-Right what engendered this incident to begin with is what I'd like to know.
+Right what engendered this incident to begin with is what I'd like to know. Yeah, if there, if it did degenerate to a situation involving misidentification of stars. What's happened initially to start all this with the citizen reports to the 911 center?
 
-[02:28:27] Art Bell:  
-Yeah
+[02:28:38] Art Bell:  
+Yeah.
 
-[02:28:27] Kenny Young:  
-If there if it did degenerate to a situation involving misidentification of stars. What's happened initially to start all this with the citizen reports to the 911 center? Yeah, you know.
+[02:28:39] Kenny Young:  
+You know.
 
 [02:28:41] Art Bell:  
 Yeah, I don't buy any of that. West of the Rockies, you're on the air with Kenny Young and Art Bell. Where are you, please?

@@ -837,13 +837,13 @@ And like you don't have on you don't have on video, like you floating around the
 No
 
 [01:15:18] Matthew Alper:  
-Okay.
+Ah, okay.
 
 [01:15:19] Art Bell:  
-So
+No.
 
 [01:15:19] Matthew Alper:  
-You've experienced a sensation where you've believed you've been out of your body.
+So you've experienced a sensation where you've believed you've been out of your body.
 
 [01:15:22] Art Bell:  
 I've been dreaming all my life. I know what dreams are, even odd and bizarre dreams. I know that I've been dreaming, and I know that one time, Matthew, I left my body.

@@ -1761,7 +1761,25 @@ No, no, wave energy doesn't produce huge amounts of amperage.
 Okay, well,
 
 [03:02:36] Caller 24 (Harvey):  
-How did because because it's it's the wave energy is the lap of the wave, which just is just like a little paddle. Sure. I my my invention it's the actual it's the weight of the ocean the differential from high tide to low tide. Oh yes. You take the weight of the ocean.
+How did because because it's it's the wave energy is the lap of the wave,
+
+[03:02:41] Eugene Mallove:  
+Mm-hmm.
+
+[03:02:41] Caller 24 (Harvey):  
+Which just is just like a little paddle.
+
+[03:02:44] Eugene Mallove:  
+Sure.
+
+[03:02:44] Caller 24 (Harvey):  
+I my my invention it's the actual it's the weight of the ocean the differential from high tide to low tide.
+
+[03:02:51] Eugene Mallove:  
+Oh yes.
+
+[03:02:52] Caller 24 (Harvey):  
+You take the weight of the ocean.
 
 [03:02:52] Eugene Mallove:  
 Yeah.
@@ -1773,19 +1791,43 @@ And I got it from high to low tide of course, and it's it's a patent it's a U.S.
 Sure.
 
 [03:02:58] Caller 24 (Harvey):  
-And by taking a differential, you just briefly-if you take a pie plate, but multiply it times a hundred thousand, the size of a football field or a tennis court-and you put that pie plate on the at the at the on the water at low tide, sure-and you allow the tide to come up,
+And by taking a differential, you just briefly-if you take a pie plate, but multiply it times a hundred thousand, the size of a football field
+
+[03:03:09] Eugene Mallove:  
+Yeah, yeah.
+
+[03:03:09] Caller 24 (Harvey):  
+Or a tennis court
+
+[03:03:10] Eugene Mallove:  
+Yeah.
+
+[03:03:10] Caller 24 (Harvey):  
+And you put that pie plate on the at the at the on the water at low tide,
+
+[03:03:15] Eugene Mallove:  
+Sure.
+
+[03:03:15] Caller 24 (Harvey):  
+And you allow the tide to come up,
 
 [03:03:16] Eugene Mallove:  
 Sure
 
 [03:03:17] Caller 24 (Harvey):  
--and When that pie lifts, lifts
+And when that pie plate is-
 
 [03:03:19] Eugene Mallove:  
-The pie plate,
+It lifts. It lifts the pie plate.
 
 [03:03:20] Caller 24 (Harvey):  
-Right at the stroke of high tide, yeah-you allow the pie plate to become awash in the water,
+Right. At the stroke of high tide,
+
+[03:03:22] Eugene Mallove:  
+Yeah.
+
+[03:03:22] Caller 24 (Harvey):  
+You allow the pie plate to become awash in the water,
 
 [03:03:25] Eugene Mallove:  
 Yeah.
@@ -1797,7 +1839,13 @@ So now it's sitting in the water like a boat,
 Yeah.
 
 [03:03:29] Caller 24 (Harvey):  
-And you hold it in place as the tide goes out. You hold it in place with a stanchion or chains...
+And you hold it in place as the tide goes out.
+
+[03:03:32] Eugene Mallove:  
+Yeah.
+
+[03:03:32] Caller 24 (Harvey):  
+You hold it in place with a stanchion or chains...
 
 [03:03:34] Eugene Mallove:  
 Sure, whatever.

@@ -1213,10 +1213,16 @@ it actually act like a stopper in a drain, and that's actually what happened in 
 Well, it was sure a mess. God, I've seen the pictures. It's just been-it's been horrible.
 
 [02:15:00] Caller 2 (John):  
-It's been terrible, and a victim of another catastrophe, claimed in a hailstorm two weeks before.
+It's been terrible.
+
+[02:15:01] Art Bell:  
+Yeah.
+
+[02:15:01] Caller 2 (John):  
+And a victim of another catastrophe, claimed in a hailstorm two weeks before.
 
 [02:15:06] Art Bell:  
-I know
+Mm-hmm. I know.
 
 [02:15:07] Caller 2 (John):  
 James, James Wilkie, before I forget, said to say hello to you.

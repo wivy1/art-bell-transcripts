@@ -2089,7 +2089,7 @@ And I've read it twice, actually.
 Well, I happen to agree with Dr. Jacobs. I, you know, I know there are a lot of people out there who think these visitors inevitably are going to be advanced, spiritually pure, wonderful creatures who are going to lead us into the golden age. However, I don't think so. I think there's every possibility they could have ill intentions, and all of history on Earth proves that every culture we've touched we've polluted, and or ruined. So why would we think that our culture being touched would be such a good thing?
 
 [02:10:20] Caller 31 (Paul):  
-Yeah, and he's very well. He's very serious. Anyone who's read his book, he's very
+Yeah, and he's very- Well, he's very serious. Anyone who's read his book, he's very
 
 [02:10:26] Art Bell:  
 Oh yeah

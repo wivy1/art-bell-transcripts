@@ -2188,7 +2188,13 @@ Oh yeah, of course.
 No
 
 [03:07:40] Caller 6 (Joel):  
-Question about that. Mike, two quick questions. First is, Doctor Klatz, do you know about Deprenyl Citrate and the FDA not only not approving it, but now banning it from even being produced and sold, and even in shipments?
+There's no question about that.
+
+[03:07:42] Art Bell:  
+Yeah.
+
+[03:07:43] Caller 6 (Joel):  
+Mike, two quick questions. First is, Doctor Klatz, do you know about Deprenyl Citrate and the FDA not only not approving it, but now banning it from even being produced and sold, and even in shipments?
 
 [03:07:54] Ronald Klatz:  
 No, that's not correct. Deprenyl is sold, and it's FDA approved, and it's sold under the name Eldepryl,

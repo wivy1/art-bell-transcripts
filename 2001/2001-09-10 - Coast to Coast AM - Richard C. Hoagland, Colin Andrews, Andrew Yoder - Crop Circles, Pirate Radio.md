@@ -1013,7 +1013,7 @@ Well, profile one of these guys or gals for me. I mean, what are these people li
 It's an interesting concept, and that's one of the things that people always wonder is you know that's one of the fascinations really with listening to pirate radio is why is somebody doing this. And sometimes it's just creativity. Some of these people are actually professional radio DJs or engineers and they don't get to do what they would normally like to do on the air.
 
 [01:13:54] Art Bell:  
-Yeah
+Yes.
 
 [01:13:55] Andrew Yoder:  
 So they pirate. And there are other people who have a particular axe to grind one way or another and whether it's political or social or whatever and they get on the air for that reason. And some people just are hobbyists whether it's audio or music or whatever, and just like assembling the programs, and it's always a risk for these people to go out there and broadcast.

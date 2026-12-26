@@ -2441,7 +2441,7 @@ And how Richard put it so bluntly, the whole politics of the situation boils dow
 Yeah. Well, we're still around the world every day now, killing each other because of
 
 [02:41:43] Caller 13:  
-Exactly
+Exactly, yeah.
 
 [02:41:44] Art Bell:  
 Religion. You know, everybody kills in the name of their god, right?

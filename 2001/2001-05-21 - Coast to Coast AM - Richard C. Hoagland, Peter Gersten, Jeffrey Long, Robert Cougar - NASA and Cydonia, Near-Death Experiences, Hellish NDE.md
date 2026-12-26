@@ -2563,13 +2563,25 @@ Thank you.
 I've had a near-death experience. Maybe not so near as others. I've had situations where I could have lost my life very easily. I kind of question why sometimes that I did live. In one sense, and in another deeper sense, I realize a sense of purpose, not just for my life, but for all life. And one thing I heard you mention just most recently is that something didn't click with you. Now, I just want to touch on that briefly.
 
 [03:10:34] Art Bell:  
-Well, the lady gave me the standard. You know, we had paradise, and then we had free will, and then they took the big bite of the apple, and then we tossed out and all that.
+Well, the lady gave me the standard. You know, we had paradise, and then we had free will, and then they took the big bite of the apple, and then we
+
+[03:10:43] Caller 16 (Dana):  
+Right.
+
+[03:10:43] Art Bell:  
+Tossed out and all that.
 
 [03:10:44] Caller 16 (Dana):  
-Right
+Right. Now, oddly-
 
 [03:10:45] Art Bell:  
-Now, oddly, seems like an insidious plan for mankind, if you ask me.
+Seems like an insidious plan for mankind,
+
+[03:10:48] Caller 16 (Dana):  
+Yes.
+
+[03:10:48] Art Bell:  
+If you ask me.
 
 [03:10:49] Caller 16 (Dana):  
 Yeah, great, great cue. My thoughts sometimes get scattered as much. Well, the thing is, is this is as far as that. As far as making a point there, I'd have to say that you know God being let's assume, of course, for a moment here, that whether he be the God of the Bible or this or the Koran or what have you, a perfect God, a holy God, creating something, he'd speak it into existence according to you know some teachings. He would have to, in order to get a creature that wasn't, for instance, if you will, pre-programmed like his creations in heaven that haven't faced this ying and this yang, this haven't faced a choice, and they're kind of automated about in his presence. To get a being that has a free will, there has to be the ying to the yang. It as it's told that Lucifer was one of the like the highest angels.

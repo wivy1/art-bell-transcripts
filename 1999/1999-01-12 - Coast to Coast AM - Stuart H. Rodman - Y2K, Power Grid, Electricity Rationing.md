@@ -971,10 +971,10 @@ Though, Art, too, you'll see. Mission critical is the issue that's discussed by 
 So they have identified with certainty some black box regulator-type-
 
 [00:55:32] Stuart H. Rodman:  
-Right
+Right. Regulators.
 
 [00:55:32] Art Bell:  
-Regulators equipment and other things I guess too?
+Equipment and other things I guess too?
 
 [00:55:37] Stuart H. Rodman:  
 Other things which are very important to know about.

@@ -381,7 +381,13 @@ But you know, there's a little story about that that film that I've heard. I am 
 Really?
 
 [00:24:48] Peter Davenport:  
-Yeah. And apparently he declined it, but he did make a recommendation for another actor in the role. It was a gentleman whom I believe he had met in Alaska, with whom he had gone fishing. He was his fishing guide, I believe. Again, I can't confirm this. Up in Alaska, and his name, little known name at the time, was that of James Arness, who of course played the role of Matt Dillon in
+Yeah. And apparently he declined it, but he did make a recommendation for another actor in the role. It was a gentleman whom I believe he had met in Alaska, with whom he had gone fishing. He was his fishing guide, I believe. Again, I can't confirm this. Up in Alaska, and his name, little known name at the time, was that of James Arness, who of course
+
+[00:25:14] Art Bell:  
+Of course.
+
+[00:25:15] Peter Davenport:  
+Played the role of Matt Dillon in
 
 [00:25:16] Art Bell:  
 Of course

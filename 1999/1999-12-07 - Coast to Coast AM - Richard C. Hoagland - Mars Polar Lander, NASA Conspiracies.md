@@ -164,7 +164,13 @@ Now, in this case, the beam on the antenna on this Polar Lander is supposed to b
 Sure.
 
 [00:12:23] Richard C. Hoagland:  
-The first thing they did was to switch. They sent a command which took several minutes at the speed of light to get there from Goldstone, California. I think was the antenna that was pointing in that direction that afternoon. And then about 30 or 40 minutes later, they got confirmation that lo and behold, the spacecraft was still there. The computer, when it got this, remember primitive computer by today's standards, incredibly primitive. Properly switched from the high gain, which was hopelessly mispointed because the spacecraft was rolling,
+The first thing they did was to switch. They sent a command which took several minutes at the speed of light to get there from Goldstone, California. I think was the antenna that was pointing in that direction that afternoon. And then about 30 or 40 minutes later, they got confirmation that lo and behold, the spacecraft was still there. The computer, when it got this, remember primitive computer by today's standards, incredibly primitive. Properly switched from the high gain, which was hopelessly mispointed
+
+[00:12:51] Art Bell:  
+Right.
+
+[00:12:51] Richard C. Hoagland:  
+Because the spacecraft was rolling,
 
 [00:12:52] Art Bell:  
 Right
@@ -1568,13 +1574,19 @@ What does this person mean?
 I don't know.
 
 [02:01:43] Richard C. Hoagland:  
-I you know it's like if you want to put your head in the sand if you don't want to go where we're going fine, but don't deny the actual documentation that we have assembled, which is available for anybody. The last caller who said just go to the web, yeah, do a search on Parsons. The web is an extraordinary tool.
+I you know it's like if you want to put your head in the sand if you don't want to go where we're going fine, but don't deny the actual documentation that we have assembled, which is available for anybody. The last caller who said just go to the web,
+
+[02:01:58] Art Bell:  
+Yeah.
+
+[02:01:59] Richard C. Hoagland:  
+Do a search on Parsons. The web is an extraordinary tool.
 
 [02:02:02] Art Bell:  
-Certainly
+Certainly is.
 
 [02:02:03] Richard C. Hoagland:  
-Is. I was fascinated last night during the debate between McCain and Orrin Hatch, to see McCain trying to enlist Hatch in an effort, which was really a kind of a dig at George W. Bush, when McCain said that most governors do not want to tax the internet, they don't want to, you know, put a lid on this extraordinary genie.
+I was fascinated last night during the debate between McCain and Orrin Hatch, to see McCain trying to enlist Hatch in an effort, which was really a kind of a dig at George W. Bush, when McCain said that most governors do not want to tax the internet, they don't want to, you know, put a lid on this extraordinary genie.
 
 [02:02:23] Art Bell:  
 That's right.

@@ -1556,7 +1556,7 @@ So there is a Satan. There is a
 Absolutely
 
 [01:47:24] Art Bell:  
-A hell.
+A hell. It's a real thing.
 
 [01:47:25] Hal Lindsey:  
 Jesus said, "What shall it profit a man if he gain the whole world and lose his soul? What shall he give in exchange for his soul?" I don't think God is stupid. I don't think God would have gone to such extreme means to redeem a man by dying in his place if there wasn't something horrible to be rescued from, and then to make that pardon He purchased for us free to anyone who will just accept it. He's not excluding anybody. He's gone to every, he's done every possible thing he can to make it free, and so if a man rejects it, he's excluding himself, and so you know I just when I look at death, I look at something that is a very permanent, very you know very scary unless you have some assurance that you know where you're going.
