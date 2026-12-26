@@ -1270,7 +1270,7 @@ That's very different than simply going door to door randomly, sort of a knock, 
 
 What about you? We're also talking about the postal service distributing a national identification card, because that has now been proposed, and I wonder how you feel about it. If it would cut down on illegal immigration, which it would; if it would cut down on government fraud, which it would; would you accept such a card, or would you basically regard it as the mark of the beastie.
 
-Then there's Denny's, a 46 million dollar settlement for alleged, or now admitted. Actually, they're paying the $46 million without admitting it. But it was in settlement for alleged discrimination. Wonder how you feel about that.
+Then there's Denny's, a $46 million settlement for alleged, or now admitted. Actually, they're paying the $46 million without admitting it. But it was in settlement for alleged discrimination. Wonder how you feel about that.
 
 The Trade Center Group, four of them, going away for ever and ever.
 

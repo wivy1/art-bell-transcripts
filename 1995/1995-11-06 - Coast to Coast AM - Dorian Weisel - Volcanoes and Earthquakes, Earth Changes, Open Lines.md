@@ -1500,13 +1500,13 @@ Yeah.
 Yeah. The shelf broke off. That was before it broke off. It's gone. It's a floating iceberg, and it's melting. And I have recently read scientific accounts of what just without the mankind part of this, what we know about these cycles of the freezing and the releasing it back into water of water, and it's now understood that when the water releases, let's say the Earth is warming, we understand that generically we are warming a very small amount all the time, and as that's happening, we are coming out of an ice age, and there's something like 300 feet of ocean level fluctuation between ice age and thawing, and ice age and thawing, and we've only released about 100 feet of that 300 feet as we're coming out of the ice age that we're coming out of. Thus, we are destined to have something like 200 feet of ocean rise without all these other discussions. Just forget the other ones.
 
 [01:57:19] Art Bell:  
-Wait, wait a minute. Let me get this straight. Hold it, Dorian. Let me get it straight. Two hundred feet of ocean rise.
+Wait, wait a minute. Let me get this straight. Hold it, Dorian. Let me get it straight. 200 feet of ocean rise.
 
 [01:57:26] Dorian Weisel:  
 Yes.
 
 [01:57:28] Art Bell:  
-Two hundred feet.
+200 feet.
 
 [01:57:28] Dorian Weisel:  
 It is just built into the plan, not in your lifetime necessarily, but built in the plan. But scientists now say, when they look at what is the mechanism that releases that water, how fast does it happen? They're saying, wow, we see evidence of hundred foot, two hundred foot changes in sea level in five years, and when the scientists that have came out with their thought their theories about the ozone depletion, what was seventy five somewhere in that region, they said if our theories are correct, the very first real tangible absolute sign we will see is when the ice shelves in Antarctica start to break up.

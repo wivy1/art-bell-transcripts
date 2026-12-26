@@ -86,7 +86,7 @@ That we've been broadcasting.
 That we've been broadcasting with really powerful high-frequency transmitters. I mean, there has been radio for 100 years, but sure. So it's the last 50 years, and you know that's something to think about for people who think that the aliens might be trying to get in touch because that means they'd have to be pretty nearby to have any real reason to get in touch. Because if they're more than 50 light years away, of course they won't know we're here.
 
 [00:10:23] Art Bell:  
-Actually, let's assume they're fifty light years out. That means at 50 light years, the first signals from Earth are just arriving. If I've got this correct,
+Actually, let's assume they're 50 light years out. That means at 50 light years, the first signals from Earth are just arriving. If I've got this correct,
 
 [00:10:33] Seth Shostak:  
 That's correct.

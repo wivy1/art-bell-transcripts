@@ -857,7 +857,7 @@ Yeah, odds of coming back always important.
 Yes, that's true. You're dealing with probably somewhere between $50,000 to $100,000 apiece if you're going anywhere outside of the Americas. You're going to be dealing with over $100,000 per man.
 
 [01:01:42] Art Bell:  
-Okay, so we're already up around $700,000, three quarters of a million dollars or more.
+Okay, so we're already up around $700,000, $750,000 or more.
 
 [01:01:47] Gabriel:  
 One point- one point three million.

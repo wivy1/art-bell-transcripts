@@ -1055,7 +1055,7 @@ Yeah, yeah, and that gets back to that. You just jogged me on the original point
 Yeah, it's kind of like sitting there and demanding of God that He supply immediate proof of His existence to you, or you're going to stop believing.
 
 [01:41:09] John Ronner:  
-Oh, sure, and I think that a lot of the mystery and the challenge of life would be removed. One of the things that I, you know, we didn't touch on this earlier when we were this why you asked the question why do angels go on vacation? And one point that I didn't make was that a lot of people argue that our existence here is a great adventure, and if any time you're going to have a great adventure, things have to go wrong. If every time you did a show, you had a hundred percent rating, whether it was a great show or a middling show or bad show, you'd be bored stiff after a few days.
+Oh, sure, and I think that a lot of the mystery and the challenge of life would be removed. One of the things that I, you know, we didn't touch on this earlier when we were this why you asked the question why do angels go on vacation? And one point that I didn't make was that a lot of people argue that our existence here is a great adventure, and if any time you're going to have a great adventure, things have to go wrong. If every time you did a show, you had a 100% rating, whether it was a great show or a middling show or bad show, you'd be bored stiff after a few days.
 
 [01:41:41] Art Bell:  
 That's true, John. We'll be right back with whatever it is we've got going right now, and it's good. Stay right there.

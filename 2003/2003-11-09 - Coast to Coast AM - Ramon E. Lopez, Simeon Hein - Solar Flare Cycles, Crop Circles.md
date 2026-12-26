@@ -1626,7 +1626,7 @@ You disturb the force. Yes, doctor. Hold on, we're here at the top of the hour. 
 Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [02:10:50] Art Bell:  
-It is indeed. I just popped up a new webcam image for you. A new photograph of me sitting here doing the program. You might enjoy that. Here in the last hour, Doctor Simeon Hein is my guest, and we're about to open the lines for Doctor Hein. He said a lot of incredible things, really incredible things tonight about crop circles, what we believe about them, what we don't believe about them, what he's discovered about them, and some of it is pretty fantastic stuff, to be sure. I never in a million years would have imagined, frankly, that some of those intricate ten-acre formations made over such a short time possibly could have been man-made. But he says yes, and then he also says the same anomalous effects are present in those as the ones made by well, whoever they are. So we've got a lot to deal with. If you have a question, that's what phones are for. All right. Once again, Doctor Simeon Hein. Doctor, from Ryan in Mesa, Arizona. This is kind of intriguing. You know, I get these little computer messages as we go, and he blasted me this one. Art, since sound is energy, what if the changes in voltage read by these instruments are indicative of some sort of inaudible sound? Different levels of energy equal different frequencies of sound. Are the spheres being called to the circles by these sounds?
+It is indeed. I just popped up a new webcam image for you. A new photograph of me sitting here doing the program. You might enjoy that. Here in the last hour, Doctor Simeon Hein is my guest, and we're about to open the lines for Doctor Hein. He said a lot of incredible things, really incredible things tonight about crop circles, what we believe about them, what we don't believe about them, what he's discovered about them, and some of it is pretty fantastic stuff, to be sure. I never in a million years would have imagined, frankly, that some of those intricate 10-acre formations made over such a short time possibly could have been man-made. But he says yes, and then he also says the same anomalous effects are present in those as the ones made by well, whoever they are. So we've got a lot to deal with. If you have a question, that's what phones are for. All right. Once again, Doctor Simeon Hein. Doctor, from Ryan in Mesa, Arizona. This is kind of intriguing. You know, I get these little computer messages as we go, and he blasted me this one. Art, since sound is energy, what if the changes in voltage read by these instruments are indicative of some sort of inaudible sound? Different levels of energy equal different frequencies of sound. Are the spheres being called to the circles by these sounds?
 
 [02:12:33] Simeon Hein:  
 I like it.
@@ -1815,7 +1815,7 @@ Okay,
 And various protocols, geometric protocols, have been thrown at them, and it has been discovered that every single one of these formations squares the circle. Now, this is one of the most important ancient exercises in sacred geometry.
 
 [02:25:40] Art Bell:  
-Michael and Dr. Hein, look, it's either been demonstrated by a group of people that they can do one of these ten-acre intricate monsters, or it hasn't. Is it possible that humans can do it physically? Can do it in some of the times that we've seen these things done, or not?
+Michael and Dr. Hein, look, it's either been demonstrated by a group of people that they can do one of these 10-acre intricate monsters, or it hasn't. Is it possible that humans can do it physically? Can do it in some of the times that we've seen these things done, or not?
 
 [02:26:01] Michael Glickman:  
 No.
@@ -1992,7 +1992,7 @@ All right. Listen, Michael. Thank you for being here this evening. I think you'v
 Yes,
 
 [02:39:10] Art Bell:  
-Have you had it? I'm just asking you straight out now. Have you personally gone up on a hill or wherever you were, and have you seen somebody make a ten-acre, a complicated, precise monster the likes of which we've all seen? Have you seen humans do that or not?
+Have you had it? I'm just asking you straight out now. Have you personally gone up on a hill or wherever you were, and have you seen somebody make a 10-acre, a complicated, precise monster the likes of which we've all seen? Have you seen humans do that or not?
 
 [02:39:34] Simeon Hein:  
 I haven't seen a 10-acre one.

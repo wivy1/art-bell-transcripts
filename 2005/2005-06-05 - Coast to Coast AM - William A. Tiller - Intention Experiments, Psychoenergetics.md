@@ -245,7 +245,7 @@ Well, there is that, and its anti-nausea factor allegedly. There are those who a
 Well, it's God's gift to the earth, and I'm also bringing up these issues. Besides that, about hemp ethanol, they can produce eight to ten times more ethanol than corn can produce, and they say that the pulp factor-if you do one acre of trees per acre-that a one acre of hemp can do four times the amount of pulp.
 
 [00:25:18] Art Bell:  
-Oh, sir, the Wall Street Journal did a very comprehensive article on hemp, and if we would be allowed to grow hemp and for all its uses in the U.S., it would bring a hundred. I'm sorry, $500 billion in revenue to the U.S. government. That's half a trillion dollars, my friend.
+Oh, sir, the Wall Street Journal did a very comprehensive article on hemp, and if we would be allowed to grow hemp and for all its uses in the U.S., it would bring a hundred. I'm sorry, $500 billion in revenue to the U.S. government. That's $500 billion, my friend.
 
 [00:25:40] Caller 5 (JD):  
 Into the economics.

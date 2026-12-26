@@ -2375,7 +2375,7 @@ We're coming along there with an electromagnetic reader, following the caverns j
 Yes,
 
 [02:09:00] Glenn Kimball:  
-Instead of going down with a little indentations, it went straight to the top of the graph, squared off, and came back down on the other side of this round square. It maxed out for a period of about fourteen feet, almost like you were standing over a nuclear weapon.
+Instead of going down with a little indentations, it went straight to the top of the graph, squared off, and came back down on the other side of this round square. It maxed out for a period of about 14 feet, almost like you were standing over a nuclear weapon.
 
 [02:09:24] Art Bell:  
 Of course, you really cannot be sure.

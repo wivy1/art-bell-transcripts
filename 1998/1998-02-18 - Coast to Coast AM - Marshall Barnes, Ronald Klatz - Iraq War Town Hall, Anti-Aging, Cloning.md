@@ -1184,10 +1184,10 @@ And so they hook you up to something like that?
 Well, yes, and we do that on a biochemical basis, and we measure these, you know, 100 plus tests, and they can tell us how well each organ system of the body is aging. That's And when you can do that every six months, you can see a trend, and you can see are you aging prematurely, or are you aging, you know, optimally? Perhaps your heart is aging at a more rapid rate than your liver or your lungs or your kidneys, in which case we focus all of our therapies on trying to protect your heart.
 
 [01:56:34] Art Bell:  
-And that can be done now for a thousand dollars a year.
+And that can be done now for $1,000 a year.
 
 [01:56:38] Ronald Klatz:  
-Well, no, you can get started for a thousand dollars a year. To do the whole program starts, you know, with all the diagnostics and everything else, about $4,000 a year. And if you want to add in the hormone replacement therapy, growth hormone is probably the most expensive of the group. You're up to about ten thousand, twelve thousand dollars a year. But again, you know, what's that worth? If that's going to buy you an extra, you know, six months or a year of lifespan, or perhaps a whole lot more. If we're right about being 30 years from immortality, then it's a very, very intelligent investment.
+Well, no, you can get started for $1,000 a year. To do the whole program starts, you know, with all the diagnostics and everything else, about $4,000 a year. And if you want to add in the hormone replacement therapy, growth hormone is probably the most expensive of the group. You're up to about ten thousand, twelve thousand dollars a year. But again, you know, what's that worth? If that's going to buy you an extra, you know, six months or a year of lifespan, or perhaps a whole lot more. If we're right about being 30 years from immortality, then it's a very, very intelligent investment.
 
 [01:57:13] Art Bell:  
 All right. On behalf of all the people out there who don't live by all the proper rules, nutrition, exercise, and all the rest of it, somebody who might smoke, eat an occasional quarter pounder, that sort of thing, could they begin this regimen that you have discussed?

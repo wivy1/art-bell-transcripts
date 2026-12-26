@@ -3669,7 +3669,7 @@ All right.
 You had suggested a scenario of where the bubble in the economy is could possibly burst, and I'm looking that even if my money is in offshore banks, that's not going to do any good there. Are what are you invested in these days?
 
 [02:59:07] Edmund Pankau:  
-Well, here's possibilities. Number one, real estate, particularly real estate in good solid areas and places is always going to be a good investment. It's funny, a lot of people are selling their real estate in Honduras right now because of the hurricane. Well, the hurricane wasn't really near as bad and near as wide as people thought. So the smart people are now buying property in Honduras for fifty cents on the dollar.
+Well, here's possibilities. Number one, real estate, particularly real estate in good solid areas and places is always going to be a good investment. It's funny, a lot of people are selling their real estate in Honduras right now because of the hurricane. Well, the hurricane wasn't really near as bad and near as wide as people thought. So the smart people are now buying property in Honduras for 50¢ on the dollar.
 
 [02:59:39] Caller 30:  
 Wow!

@@ -1112,7 +1112,7 @@ That's why when I wrote one second after, I was thinking top down, still of hopi
 I also have a water well in the ground. That's where we get our water, Professor, and the battery backup and the alternative energy that I've got: wind generator and solar panels. Pull will drive the of the pump in the ground, so I have water, and the and water probably is going to be your first, most important asset. Without water, you don't live.
 
 [01:41:25] William R. Forstchen:  
-The first thing anybody should go out and get tomorrow if they're not if they're saying okay, I'm going to start, go to Walmart, any camping supply store for twenty or twenty five bucks, you can get a basic water filter system that will protect you from almost any waterborne disease. Right. Or even just get a gallon of bleach and several drops per. It's either a pint or a quart. Ain't going to taste good, but at least you're not going to come down with some gastrointestinal disaster three to five days ahead.
+The first thing anybody should go out and get tomorrow if they're not if they're saying okay, I'm going to start, go to Walmart, any camping supply store for 20 or 25 bucks, you can get a basic water filter system that will protect you from almost any waterborne disease. Right. Or even just get a gallon of bleach and several drops per. It's either a pint or a quart. Ain't going to taste good, but at least you're not going to come down with some gastrointestinal disaster three to five days ahead.
 
 [01:41:58] Art Bell:  
 Right now, the likelihood of any of this occurring, as I mentioned, and I'm going to mention again, if North Korea did something, I mean the good old days, the mad days, I miss them. Now we have-

@@ -892,7 +892,7 @@ Well, it just kind of works out that way. There's more politicians that are lawy
 Yes. Well, now here's a question for you. You said how much money? $500 million to a billion somewhere.
 
 [01:03:52] Edmund Pankau:  
-Right. There's somewhere between $350 million to a billion dollars plus. He's walking around with gold bars and as much as $10 million worth of diamonds.
+Right. There's somewhere between $350 million to $1 billion plus. He's walking around with gold bars and as much as $10 million worth of diamonds.
 
 [01:04:04] Art Bell:  
 Really.

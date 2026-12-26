@@ -1820,7 +1820,7 @@ Really?
 And the deadbeat won't pay up. Yeah, so I'm. I hope he's listening tonight because I'm coming after him.
 
 [01:56:34] Art Bell:  
-I got you all right. A thousand bucks. Oh boy. All right, east of the Rockies, you're on the air. Top of the morning.
+I got you all right. 1,000 bucks. Oh boy. All right, east of the Rockies, you're on the air. Top of the morning.
 
 [01:56:42] Caller 7:  
 Hi, Art.

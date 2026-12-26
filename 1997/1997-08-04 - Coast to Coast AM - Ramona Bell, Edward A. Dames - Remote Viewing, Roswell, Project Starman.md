@@ -158,7 +158,7 @@ Well, we could do another vampire line, but I've never done a Men in Black line.
 Well, I'll be listening to it, and you'll be responsible for more sleepless nights.
 
 [00:30:49] Art Bell:  
-All right, my friend. Thank you. Ten-dollar phone. Sounded like a $10 phone. People, listen to me when I tell you, use care in the selection of your telephones. Cheap telephones sound cheap. West of the Rockies, you're on the air. Good morning. Going once, going twice, gone. First-time caller line, you're on the air. Hi.
+All right, my friend. Thank you. $10 phone. Sounded like a $10 phone. People, listen to me when I tell you, use care in the selection of your telephones. Cheap telephones sound cheap. West of the Rockies, you're on the air. Good morning. Going once, going twice, gone. First-time caller line, you're on the air. Hi.
 
 [00:31:16] Caller 3 (Claire):  
 Hi.
