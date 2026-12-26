@@ -1399,7 +1399,13 @@ I do want to say something to you.
 Yeah.
 
 [01:16:36] Art Bell:  
-You actually, in a lot of ways, Peoria would be a target. You know, it really would because even the terrorists probably know they know a lot about America. I mean, they've had people over here training and stuff, right? Right. So they've heard does it play in Peoria? They've heard that. They've heard that phrase, and so they've got to know that if they were to hit something as you know apple pie and mother and so forth as Peoria, that they would really affect the psyche of all Americans, and they would. So I wouldn't, you know, I wouldn't. I mean, for now, you're an island of peace, but
+You actually, in a lot of ways, Peoria would be a target. You know, it really would because even the terrorists probably know they know a lot about America. I mean, they've had people over here training and stuff, right?
+
+[01:16:51] Caller 23 (Jeff):  
+Right.
+
+[01:16:51] Art Bell:  
+So they've heard "Does it play in Peoria?" They've heard that. They've heard that phrase, and so they've got to know that if they were to hit something as you know apple pie and mother and so forth as Peoria, that they would really affect the psyche of all Americans, and they would. So I wouldn't, you know, I wouldn't. I mean, for now, you're an island of peace, but
 
 [01:17:17] Caller 23 (Jeff):  
 It would be a stab to the heart of the heartland.
@@ -1813,7 +1819,7 @@ Janet. And what sort of idea do you have, Janet?
 Well, I think that we need to look at the actual source and cause of the war, and address that.
 
 [01:35:46] Art Bell:  
-Say that again, please. We have.
+Say that again, please. We have to what?
 
 [01:35:47] Caller 27 (Janet):  
 We need to address the cause
@@ -1825,10 +1831,22 @@ Of the war.
 The reason for the war.
 
 [01:35:54] Art Bell:  
-Uh huh. What if the reason is just basically that Osama bin Laden and company want us dead? Yeah. What if that? What if it turns out that's the reason?
+Uh huh. What if the reason is just basically that Osama bin Laden and company want us dead?
+
+[01:36:00] Caller 27 (Janet):  
+Well-
+
+[01:36:00] Art Bell:  
+What if that- What if it turns out that's the reason?
 
 [01:36:03] Caller 27 (Janet):  
-That is not the reason. No. We are after power and control of their oil. It's their oil, and we're over there.
+That is not the reason.
+
+[01:36:05] Art Bell:  
+No?
+
+[01:36:06] Caller 27 (Janet):  
+We are after power and control of their oil. It's their oil, and we're over there.
 
 [01:36:17] Art Bell:  
 Well, we're buying it from them.
@@ -2545,10 +2563,10 @@ Well, I, you know, I've seen a lot of pictures now of Afghanistan. That's one co
 Well, they say they want to move to Arizona. If it's like Arizona, we may want to move there.
 
 [02:04:09] Art Bell:  
-All right, sir. Thank you very much. Colonize, maybe go back to the old days, like in what was it, the 1800s, wasn't it, when they had the land rushes and races and grabs, and you could get yourself a piece of land and a mule and what whatever, and sort of build maybe we could build apartments. The Israelis are good at doing that, building on new land. We could enlist the Israelis to help us, and they would simply build Afghanistan into a bedroom community. East of the Rockies, you're on the air.
+All right, sir. Thank you very much. Colonize, maybe go back to the old days, like in what was it, the 1800s, wasn't it, when they had the land rushes and races and grabs, and you could get yourself a piece of land and a mule and what whatever, and sort of build maybe we could build apartments. The Israelis are good at doing that, building on new land. We could enlist the Israelis to help us, and they would simply build Afghanistan into a bedroom community. East of the Rockies, you're on the air. Hi.
 
 [02:04:46] Caller 37 (Matt):  
-Hi. Hi, my name is Matt.
+Hi. My name is Matt.
 
 [02:04:48] Art Bell:  
 Yes, you're on a cell phone.
@@ -2560,7 +2578,13 @@ Yes.
 And somewhat distorted, but proceed.
 
 [02:04:53] Caller 37 (Matt):  
-Okay. Am I on the air? Yes. Okay, my name is Matt. I'm from your grand city, New York City. I'm a limo driver. I like your show. I love your show.
+Okay. Am I on or no?
+
+[02:04:56] Art Bell:  
+Yes.
+
+[02:04:57] Caller 37 (Matt):  
+Okay, my name is Matt. I'm from your Ground Zero, New York City. I'm a limo driver. I like your show. I love your show.
 
 [02:05:03] Art Bell:  
 Thank you, but listen, you've got a real bad connection.

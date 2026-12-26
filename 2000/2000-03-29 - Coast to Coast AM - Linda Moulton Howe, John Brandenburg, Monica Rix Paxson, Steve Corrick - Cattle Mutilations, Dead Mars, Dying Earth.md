@@ -2387,13 +2387,28 @@ Hi. You guys were mentioning, you know, Dead Mars, Dying Earth. I was just wonde
 Ah, yes, I've heard the name.
 
 [02:55:30] Caller 2 (Troy):  
-You've heard of the name? Yes. Okay. And actually, I'm surprised I haven't seen him in your list of previous guests, Art.
+You've heard of the name?
 
-[02:55:38] Steve Corrick:  
-Well, if you tell us a little bit more about John Searl's work,
+[02:55:31] Art Bell:  
+Yes.
+
+[02:55:32] Caller 2 (Troy):  
+Okay. And actually,
+
+[02:55:33] Art Bell:  
+Have you two?
+
+[02:55:34] Caller 2 (Troy):  
+I'm surprised I haven't seen him in your, in your list of previous guests, Art.
+
+[02:55:39] Art Bell:  
+Well, if you, if you-
+
+[02:55:39] Steve Corrick:  
+No, I haven't. Tell us a little bit more about John Searl's work.
 
 [02:55:41] Art Bell:  
-Yeah. If you have a contact number for him, Searl, send it to me, and I'd be glad to contact him.
+Yeah. If you have a contact number for him, sir, send it to me, and I'd be glad to contact him.
 
 [02:55:45] Caller 2 (Troy):  
 Oh well, I've emailed you a couple times. I haven't got any response back from you. I was just wondering because if you know all the talk about the oil prices going up, the gas prices going up.
@@ -2411,13 +2426,31 @@ No, explain it for us.
 Well, actually, from what I understand, and I've had pretty close contact with him a few years ago. Actually, I called him directly. He in the '40s he created. From what I've been told, he has created. He was first created what was called a Searl Effect Generator, SEG, and what it does is it. The lowdown of it is it creates energy, and it creates energy with no input.
 
 [02:56:28] Art Bell:  
-Well, see, the problem with that is the problem with that is, that nothing creates energy with no input. That
+Well-
+
+[02:56:30] Caller 2 (Troy):  
+And, and it does that-
+
+[02:56:30] Art Bell:  
+See, the problem with that is, the problem with that is, that nothing creates energy with no input. That-
 
 [02:56:36] Caller 2 (Troy):  
-Well, that would be the normal consensus. But see, that's the whole thing. He doesn't think like other people think, and that's why he's met with a lot of opposition. From what I've been told, he was even thrown in jail because the board.
+That, that, well, that would be the normal consensus. But see, that's the whole thing. He doesn't think like other people think, and that's why he's met with a lot of opposition.
+
+[02:56:45] Art Bell:  
+Uh-huh.
+
+[02:56:45] Caller 2 (Troy):  
+From what I've been told, he was even thrown in jail because the board-
 
 [02:56:48] Art Bell:  
-Thrown in jail? Yeah. Well, that's the old story. You know, again, I would be happy to interview him, sir. In fact, I want to hold you over. All right.
+Thrown in jail. Yeah. Well, that's the old story.
+
+[02:56:51] Caller 2 (Troy):  
+Yeah.
+
+[02:56:51] Art Bell:  
+You know, again, I would be happy to interview him, sir. In fact, I want to hold you over. All right.
 
 [02:56:55] Caller 2 (Troy):  
 Sure, no problem.

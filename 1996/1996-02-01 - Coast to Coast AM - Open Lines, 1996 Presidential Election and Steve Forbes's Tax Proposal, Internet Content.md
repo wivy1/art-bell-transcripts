@@ -2249,13 +2249,25 @@ I was busy playing with my little boy.
 Yeah, I understand.
 
 [01:47:04] Caller 22:  
-Yeah, so hey, you got to get down there sometime because there's a lot of ruins down there, Mayan ruins, and they got a big calendar out at Caracol, the one out by Coppola's place, Ramblersport Coppola has a. Well,
+Yeah, so hey, you got to get down there sometime because there's a lot of ruins down there, Mayan ruins, and they got a big calendar out at Caracol, the one out by Coppola's place.
 
 [01:47:13] Art Bell:  
-I've been thinking of going down to Cusco in Peru.
+Mm-hmm.
+
+[01:47:13] Caller 22:  
+Francis Ford Coppola has a place out there.
+
+[01:47:13] Art Bell:  
+Well, I've been thinking of going down to Cusco in Peru.
 
 [01:47:18] Caller 22:  
-Oh, you gonna want to go up there to what's the name of that? Was it Inca? Yes. Ruins up there.
+Mm-hmm. Oh, you gonna want to go up there to what's the name of that? Was it Inca?
+
+[01:47:24] Art Bell:  
+Yes.
+
+[01:47:24] Caller 22:  
+Inca ruins up there?
 
 [01:47:26] Art Bell:  
 Yes. Oh, yes.

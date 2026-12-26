@@ -789,7 +789,13 @@ That's me.
 No, it's not.
 
 [00:53:32] Art Bell (recording):  
-Oh well. So you think I'm just kidding? Yeah. Darn. I try and tell people I'm Art Bell all the time. You know, and sometimes they believe me and sometimes they don't. But looks like you caught me.
+Oh well. So you think I'm just kidding you?
+
+[00:53:37] Caller 4 (recording):  
+Yeah.
+
+[00:53:38] Art Bell (recording):  
+Darn. I try and tell people I'm Art Bell all the time. You know, and sometimes they believe me and sometimes they don't. But looks like you caught me.
 
 [00:54:03] Jason Walker:  
 USA Radio Network News. I'm Jason Walker. The only man indicted as a September 11th conspirator has been to court, and he wasn't quiet. That story from USA's Connie Lawn.
@@ -1800,13 +1806,13 @@ Dannion Brinkley has had three, either death or near death experiences. I was wi
 Tell you a couple things I know about Dannion Brinkley. All right. In the years that I've known Dan, and that's quite a few now, all he's been doing is hospice work. In other words, Dan has been spending all his time with people who are dying. That's what he's done ever since I've known him. Now, I guess there may have been an interim period. I don't know. We'll find out in a minute. But that's what he's done. He spent all his time with the dying. He goes to veterans who are dying. He goes to people who are dying from all walks of life, particularly veterans. But that's what he's done with all of his time. He's ignored a lot of worldly things, like the IRS. Right, Dan.
 
 [02:06:01] Dannion Brinkley:  
-Yeah, they even finally got an answering machine, Art.
+Yeah, they even finally got an answering machine, Art. You know? Right.
 
 [02:06:06] Art Bell:  
-You know, right? Yeah. So
+Yeah. So-
 
 [02:06:07] Dannion Brinkley:  
-Because, but it was a means to an ends, Art. Remember when you had three of them? Raymond came along and blew the open heart sur. When I had to have open heart surgery, because he got me to come come back. Then you came along during the third one and created this prayer stuff, which you knew. I know, innately, you and Ramona had to have known that what happened in the nature of that prayer in the third near death experience would be something that would make me come back no matter what, because it was just too cool.
+Because, it- But it was a means to an ends, Art. Remember when you had three of them? Raymond came along and blew the open heart sur. When I had to have open heart surgery, because he got me to come come back. Then you came along during the third one and created this prayer stuff, which you knew. I know, innately, you and Ramona had to have known that what happened in the nature of that prayer in the third near death experience would be something that would make me come back no matter what, because it was just too cool.
 
 [02:06:37] Art Bell:  
 Well, I just know it really happened. Rhonda in Texas asks this. Apparently, there was something about a bed. You were told to create centers, but something also about a bed. Now Edgar Cayce also had a very similar vision involving a bed.
@@ -2460,19 +2466,25 @@ You can achieve it. If you really want a life, you can achieve it. And I want a 
 Okay, but caller, what do you think is holding you up?
 
 [02:48:25] Caller 16:  
-Well, I'm disabled. I don't have the money to. I'm supposed to build a spiritual retreat 60 miles southwest to here, and I have just
+Well, I'm disabled. I don't have the money to. I'm supposed to build a spiritual retreat 60 miles southwest to here, and I have-
 
 [02:48:32] Dannion Brinkley:  
-Like me, doesn't it, Art? I was dead, completely paralyzed, and I had to build a spiritual retreat. Did you have a near-death experience?
+Sounds just like me, doesn't it, Art? I was dead,
+
+[02:48:34] Art Bell:  
+Uh-huh.
+
+[02:48:35] Dannion Brinkley:  
+Completely paralyzed, and I had to build a spiritual retreat. Did you have a near-death experience?
 
 [02:48:40] Caller 16:  
 Very similar. I had an enlightenment experience on November 27th.
 
 [02:48:44] Dannion Brinkley:  
-Don't you just don't you just hate how they do that to us? Don't you just hate it?
+Oh, God. Don't you just, don't you just hate how they do that to us? Don't you just hate it?
 
-[02:48:46] Caller 16:  
-I do look forward to talking with you another time. The I don't have a computer, but I'll.
+[02:48:49] Caller 16:  
+I do look forward to talking with you another time. The- I don't have a computer, but I'll-
 
 [02:48:56] Dannion Brinkley:  
 Post Office Box nineteen nineteen Aiken, South Carolina.

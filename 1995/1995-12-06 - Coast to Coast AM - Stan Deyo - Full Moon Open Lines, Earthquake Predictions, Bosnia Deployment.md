@@ -688,22 +688,28 @@ Well, Muslims are- Oh, are they going to come down? How do I know? No, they're n
 [01:09:29] Caller 12 (Joe):  
 What about?
 
-Do you think that they'll spread their own terrorists? You know, like maybe mortar their own troops, mortar some of our troops, and then put some Serb scarfs down and braids down and stuff, and blame it on the Serbs?
+Do you think that they'll spread their own terrorists? You know, like maybe mortar their own troops, mortar some of our troops, and then put some Serb scarfs down and, and berets down and stuff, and blame it on the Serbs? Like-
 
 [01:09:43] Art Bell:  
-Yes, I think so. Yes. Do I think that one faction will do something and try to blame it on the other? Yes. Don't have to be a brain surgeon to figure that one out. So obviously there's going to be trouble. I do agree with the factsor a little while ago. Once we go over there, once our military moves and we get people there, anybody who shoots at us had better be ready to be buried on the spot. As far as I'm concerned, that's the way we better react. That's the only way we can react. And it'll probably be an overreaction, but we're going to have to do that, and we're going to have to. And by God, we better be ready to do it, not just with words, but with deeds. So anybody taking a pot shot at, and it's going to happen at us over there, had better learn very quickly that they will die. You know, I don't know of any other way to put it. Wild card line, you're on the air.
+Yes, I, I think so. Yes. Do I think that one faction will do something and try to blame it on the other? Yes. Don't have to be a brain surgeon to figure that one out. So obviously there's going to be trouble. I do agree with the faxer a little while ago. Once we go over there, once our military moves and we get people there, anybody who shoots at us had better be ready to be buried on the spot. As far as I'm concerned, that's the way we better react. That's the only way we can react. And it'll probably be an overreaction, but we're going to have to do that, and we're going to have to. And by God, we better be ready to do it, not just with words, but with deeds. So anybody taking a pot shot at, and it's going to happen at us over there, had better learn very quickly that they will die. You know, I don't know of any other way to put it. Wild card line, you're on the air.
 
 [01:10:44] Caller 13:  
-Good
+KQMS, Redding, California.
 
 [01:10:46] Art Bell:  
-Morning.
+Good morning.
 
 [01:10:47] Caller 13:  
 You know what, Arthur?
 
 [01:10:48] Art Bell:  
-I know a lot of things, dear. What do you have in mind?
+I know a lot of things, dear.
+
+[01:10:50] Caller 13:  
+I know.
+
+[01:10:50] Art Bell:  
+What, what do you have in mind?
 
 [01:10:51] Caller 13:  
 I can feel your feelings. Isn't that weird?
@@ -1093,25 +1099,31 @@ Hey, this is Charlie, liberal in California.
 Of course.
 
 [01:36:02] Caller 21 (Charlie Liberal):  
-First of all, that two points. Quick thing, laugh. Let me say. Let me say. First of all, that. Oh, Newt's really getting it, isn't he? Yes. This is what the extremists deserve. They deserve what's happening to Newt Gingrich. They're the ones that put him there, and this is what's happening to him.
+First of all, that two points. Quick thing, laugh. Let me say. Let me say. First of all, that. Oh, Newt's really getting it, isn't he?
+
+[01:36:11] Art Bell:  
+Yes.
+
+[01:36:11] Caller 21 (Charlie Liberal):  
+Yeah.
+
+[01:36:12] Art Bell:  
+Yes.
+
+[01:36:12] Caller 21 (Charlie Liberal):  
+This is what the- This is what the extremists deserve. They deserve what's happening to Newt Gingrich. They're the ones that put him there, and this is what's happening to him.
 
 [01:36:21] Art Bell:  
 Did you think Jim Wright deserved everything that occurred to him?
 
 [01:36:24] Caller 21 (Charlie Liberal):  
-Well, the thing about Newt Jim Wright is that he wasn't an extremist. He was a moderate Democrat.
+Well, the thing about Newt- Jim Wright is that he wasn't an extremist. He was a moderate Democrat.
 
 [01:36:29] Art Bell:  
-Well,
+Well-
 
 [01:36:30] Caller 21 (Charlie Liberal):  
-You have.
-
-[01:36:31] Art Bell:  
-Yeah, and
-
-[01:36:31] Caller 21 (Charlie Liberal):  
-The Republicans.
+Well, you have- Yeah, and the Republicans-
 
 [01:36:32] Art Bell:  
 Yeah, Charlie, but that's like saying one person's patriot is another person's terrorist. Come on.

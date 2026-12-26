@@ -35,13 +35,31 @@ Well, He could say, "No, I don't want to answer." I mean,
 No, no, no, no. The presumption of the question, sir, is that He would answer you no matter what you asked.
 
 [00:16:03] Caller 1:  
-Okay, my question then would be: Would you allow me to live for the length of time it would take you to tell me everything that has happened and everything that will happen in the universe? No. Oh, I thought he had to answer it, there. Yep, you got your answer. Oh, okay. The answer was no.
+Okay, my question then would be: Would you allow me to live for the length of time it would take you to tell me everything that has happened and everything that will happen in the universe?
+
+[00:16:15] Art Bell:  
+No.
+
+[00:16:17] Caller 1:  
+Oh, I thought he had to answer it, there.
+
+[00:16:19] Art Bell:  
+Yep, you got your answer.
+
+[00:16:20] Caller 1:  
+Oh, okay.
+
+[00:16:21] Art Bell:  
+The answer was no.
+
+[00:16:22] Caller 1:  
+The answer was no.
 
 [00:16:24] Art Bell:  
-Now, I, you know, I said the answer would be. I really, I can't presume to, you know, answer for God, of course, but I would presume that would be the answer. We are mortal, and so you could ask, but I think the answer would be a resounding
+Now, I, you know, I said the answer would be. I really, I can't presume to, you know, answer for God, of course, but I would presume that would be the answer. We are mortal, and so you could ask, but I think the answer would be a resounding mm-mm.
 
-[00:16:39] Caller 1:  
-Mm mm. Even if you ask him, what day is it?
+[00:16:40] Caller 1:  
+Even if you ask him, "What day is it?" Could you tell me?
 
 [00:16:42] Art Bell:  
 This is knowledge. This is knowledge that will come to you when you come to me. How about that?
@@ -50,7 +68,13 @@ This is knowledge. This is knowledge that will come to you when you come to me. 
 Yes.
 
 [00:16:48] Caller 1:  
-As far as that tax, how are they going to tell? For instance, a friend of mine recently got a male, got a female, just platonic relationship roommate. How are they going to tell whether they're a couple? Cameras. And in that case, what if it's you know a gay couple? Are they going to give them a you know like a special exemption since they're not married and they can't force?
+As far as that tax, how are they going to tell? For instance, a friend of mine recently got a male, got a female, just platonic relationship roommate. How are they going to tell whether they're a couple?
+
+[00:17:01] Art Bell:  
+Cameras.
+
+[00:17:02] Caller 1:  
+And in that case, what if it's you know a gay couple? Are they going to give them a you know like a special exemption since they're not married and they can't force them to be married?
 
 [00:17:11] Art Bell:  
 Well, I suppose if it is a sin tax, then one might presume it would be more in that case, but again, there would have to be cameras, because you might claim that it was platonic. They would have to know, right?
@@ -874,19 +898,19 @@ Hello, Stan. I'm in Fort Lauderdale.
 Fort Lauderdale, Florida. All right.
 
 [01:13:35] Caller 12:  
-Yeah, Stan. Back to your the issue of temperature variances. Yeah. I'm an Everglades enthusiast. Pretty big one. I'm there every day almost. And something I've noticed over the last two weeks to a month, something I can't explain is really heated water. Is this something I could feel?
+Yeah, Stan. Back to your the issue of temperature variances.
+
+[01:13:42] Stan Deyo:  
+Yeah.
+
+[01:13:42] Caller 12:  
+I'm an Everglades enthusiast. Pretty big one. I'm there every day almost. And something I've noticed over the last two weeks to a month, something I can't explain is really heated water. Is this something I could feel? Is that possible?
 
 [01:13:55] Stan Deyo:  
-Is that possible? Yes. What you're talking about is probably hotter than the norm.
+Yes. What you're talking about is probably hotter than the, than the, the norm.
 
 [01:14:01] Caller 12:  
-Yeah,
-
-[01:14:01] Stan Deyo:  
-Because I'm I'm
-
-[01:14:02] Caller 12:  
-There every day. I noticed that.
+Yeah, because I'm, I'm there every day. I noticed that.
 
 [01:14:05] Stan Deyo:  
 The temperatures we normally see on the naval charts are about plus or minus 3 degrees C, or a maximum spread of about 6 degrees centigrade.
@@ -1533,7 +1557,13 @@ About 30 feet.
 Yep.
 
 [01:45:27] Caller 22:  
-Do you know the one that you said that the U.S. might have? Yeah. How big that one might be-the one with the hole in the middle.
+Do you know the one that you said that the U.S. might have?
+
+[01:45:32] Stan Deyo:  
+Yeah.
+
+[01:45:32] Caller 22:  
+How big that one might be? The one with the hole in the middle?
 
 [01:45:38] Stan Deyo:  
 Yes, it's around that size. But again, look-I've been out of the program for a long time, and I'm sure that during the technology, they could have built bigger and smaller ones. You know, and and and there again, how many of the things that are reported in the skies are man-made, and how many are not? It's such a hard question to answer, isn't it?

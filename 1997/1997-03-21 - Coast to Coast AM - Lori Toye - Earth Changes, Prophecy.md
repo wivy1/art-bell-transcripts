@@ -668,16 +668,19 @@ It'd be a major challenge.
 Yeah. Would you ask Lori? I'm reading you faxes that are pouring in. Would you ask Lori about the thought of how all of the prophecies are connected to a group over soul, sort of an overall consciousness. Consciousness. I'm sorry. In other words, as we are matter and spirit, therefore we as a whole do encompass the earth, and the earth is also matter, so it is spirit. You know the concept of Mother Earth, and we are part of that.
 
 [01:01:10] Lori Toye:  
-Are they talking about holographic reality? Is that kind of where they're?
+Are they talking about holographic reality? Is that kind of where they're-
 
 [01:01:14] Art Bell:  
-I guess so.
-
-[01:01:15] Art Bell:  
-Yeah, I guess so.
+I guess so. Yeah, I guess so.
 
 [01:01:15] Lori Toye:  
-Yeah, well, did our thoughts create the nature reality? Yes. I've always, I know that that is true, and that's why, of course, I always, you know, indicate that you know this is not an inevitability because if that is indeed true, as scientists are proving more and more each day, perhaps maybe our thoughts even can change the most catastrophic of events. Even.
+Yeah, well, did our thoughts create the nature reality?
+
+[01:01:19] Art Bell:  
+Yes.
+
+[01:01:19] Lori Toye:  
+I've always, I know that that is true, and that's why, of course, I always, you know, indicate that you know this is not an inevitability because if that is indeed true, as scientists are proving more and more each day, perhaps maybe our thoughts even can change the most catastrophic of events. Even.
 
 [01:01:41] Art Bell:  
 I want to ask you. I want to ask you about a very personal worry, and I've thought about it, and I bet you have too, and that is that when you go public as a prophet and you predict truly catastrophic earth changes of the kind that you are predicting. That you're going to cause them to occur.
@@ -1508,16 +1511,40 @@ As in the dance that's going on in the sky tonight.
 Yes, absolutely, and so I've often thought, well, are they coming? Are they coming from another place? Are they coming from another dimension? That I'm not clear on yet. All I know is that it's prophecy that they will appear. I don't know how it's going to happen, but it's prophecy that they will appear.
 
 [01:52:51] Caller 8 (Albert):  
-Sure. Did they give you any information on, you know, some? I noticed on your map here that you have Ascension Valley is where this timelessness will be established. A mountain located close by will serve as a portal. Yeah,
+Sure. Did they give you any information on, you know, some? I noticed on your map here that you have Ascension Valley is where this timelessness will be established. A mountain located close by will serve as a porter-
 
 [01:53:03] Lori Toye:  
+Yeah, and-
+
+[01:53:03] Caller 8 (Albert):  
+Portal.
+
+[01:53:04] Lori Toye:  
 And that was just one location. They said that many of those locations will be located across the planet during and after the times of changes.
 
 [01:53:12] Caller 8 (Albert):  
-Okay, that's that was one of my questions, yeah, because I feel different people want to know about an ascension or maybe even a rapture, and then others will probably will be working within these cities of being part of the growth.
+Mm-hmm. Okay, that's, that was one of my questions, yeah, because I feel different people want to know about an ascension or maybe even a rapture, and then others will probably will be working within these cities of being part of the growth.
 
 [01:53:24] Lori Toye:  
-Well, you know what's sort of interesting about that Ascension Valley. This is just updated information. It's been discovered that there are. Have you heard of the work of David Hudson? Mm-hmm. And subatomic monatomic monatomic elements and its ability to actually accelerate the body. Mm-hmm. Anyway, they've discovered that Ascension Valley itself. These are people who write into me all the time.
+Well, you know what's sort of interesting about that Ascension Valley. This is just updated information. It's been discovered that there are. Have you heard of the work of David Hudson?
+
+[01:53:35] Caller 8 (Albert):  
+Hmm. Sounds familiar.
+
+[01:53:36] Lori Toye:  
+And monato- Subatomic monato- Monatomic elements
+
+[01:53:41] Caller 8 (Albert):  
+Mm-hmm.
+
+[01:53:42] Lori Toye:  
+And its ability to actually accelerate the body.
+
+[01:53:45] Caller 8 (Albert):  
+Mm-hmm.
+
+[01:53:46] Lori Toye:  
+Anyway, they've discovered that Ascension Valley itself. These are people who write into me all the time.
 
 [01:53:52] Caller 8 (Albert):  
 I am wearing Dr. Fred Bell's Palladian necklace.
@@ -1526,10 +1553,10 @@ I am wearing Dr. Fred Bell's Palladian necklace.
 Anyway, they discovered that the same elements are contained there as the elements that David Hudson is doing his incredible research with right now.
 
 [01:54:07] Art Bell:  
-All right, let's move on west of the Rockies. You're on the air with Lori Toye.
+All right, let's move on west of the Rockies. You're on the air with Lori Toye. Good morning.
 
 [01:54:12] Caller 9 (Smoker Dave):  
-Good morning. Good morning, Art. Good morning, Lori.
+Good morning, Art. Good morning, Lori.
 
 [01:54:13] Lori Toye:  
 Good morning.

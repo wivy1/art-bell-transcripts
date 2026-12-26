@@ -59,7 +59,13 @@ Oh, I was watching C-SPAN all day. Did you see any of it today?
 No, not even a little. Why? What did they have?
 
 [00:16:08] Caller 2 (Curtis):  
-Oh, it was very interesting. They had the sub a new subcommittee for human rights issues, dealing with sealed documents about Honduras and Guatemala. Guatemala? Yeah. Well, however you pronounce it. And President Kennedy and all that. So it was weird. Like they're gonna really open the files finally.
+Oh, it was very interesting. They had the sub a new subcommittee for human rights issues, dealing with sealed documents about Honduras and Guatema- Guadalamala.
+
+[00:16:25] Art Bell:  
+Guatemala?
+
+[00:16:26] Caller 2 (Curtis):  
+Yeah. Well, however you pronounce it. And President Kennedy and all that. So it was weird. Like they're gonna really open the files finally.
 
 [00:16:34] Art Bell:  
 You mean on Kennedy? They're gonna open the files on what? Kennedy?
@@ -1024,7 +1030,19 @@ Believable
 Should be not discernible as disinformation. So part of what one is faced with is putting together a perspective of multiple sources against the fabric of a world view or a background and that doesn't sound very pragmatic.
 
 [01:17:39] Art Bell:  
-Well, I could give you a really good example of what I thought was disinformation. You remember the whole Hale-Bopp thing with Courtney Brown, Professor Brown? Yes. I am convinced to this day. Of course, Courtney Brown will not reveal where he got the photographs or anything else, but I am convinced that was disinformation, intentional disinformation.
+Well, I could give you a really good example of what I thought was disinformation. You remember the whole Hale-Bopp thing with Courtney Brown?
+
+[01:17:47] Chuck Missler:  
+Mm-hmm.
+
+[01:17:48] Art Bell:  
+Professor Brown?
+
+[01:17:49] Mark Eastman:  
+Yes.
+
+[01:17:50] Art Bell:  
+I am convinced to this day. Of course, Courtney Brown will not reveal where he got the photographs or anything else, but I am convinced that was disinformation, intentional disinformation.
 
 [01:18:02] Mark Eastman:  
 And it may have been planted, Art, to hurt you.

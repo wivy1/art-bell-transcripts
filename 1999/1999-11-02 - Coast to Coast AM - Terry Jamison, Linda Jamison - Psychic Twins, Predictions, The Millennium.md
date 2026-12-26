@@ -3086,37 +3086,43 @@ Ah, yes, I did.
 Did you happen to catch the commercial where they actually had, they had a guy walk into a supermarket, he ended up stealing a whole bunch of food. It looked like he was stealing. He walks out of the supermarket and all of a sudden a security guy touches him and says, "Sir, you forgot your receipt."
 
 [02:45:05] Art Bell:  
-Yeah, I saw it. And the implication was that he had stolen all of this, and the security guy was about to bust him, but instead he just said, "Sir, you forgot your receipt." Now, what that commercial was saying is that it it's not going to. Soon there won't be any checkout. You just walk past the sensors. It records everything. It debits your account. Cashless society. The whole thing, right?
+Yeah, I saw it. And the implication was that he had stolen all of this, and the security guy was about to bust him, but instead he just said, "Sir, you forgot your receipt." Now, what that commercial was saying is that it it's not going to. Soon there won't be any checkout. You just walk past the sensors. It records everything. It debits your account.
+
+[02:45:28] Caller 41 (Brian):  
+Mm-hmm.
+
+[02:45:29] Art Bell:  
+Cashless society. The whole thing, right?
 
 [02:45:31] Caller 41 (Brian):  
-Yeah, that it
+Yeah, that, it just, it scared the heck out of me.
 
-[02:45:32] Art Bell:  
-Just it
+[02:45:34] Art Bell:  
+Really?
 
-[02:45:33] Caller 41 (Brian):  
-Scared the heck out of me. Really? I mean, is that that you think?
+[02:45:35] Caller 41 (Brian):  
+I mean, is that, that you think-
 
 [02:45:37] Art Bell:  
 I think that would be awfully convenient.
 
 [02:45:39] Caller 41 (Brian):  
-Do you think that's pertaining to the revelation? No. The mark.
+Do you think that's pertaining to the Revelation?
+
+[02:45:43] Art Bell:  
+No.
+
+[02:45:43] Caller 41 (Brian):  
+About the mark?
 
 [02:45:44] Art Bell:  
 No.
 
 [02:45:45] Caller 41 (Brian):  
-About how people can't buy or sell goods unless they have the mark.
+About how people can't buy or sell goods unless they have the mark?
 
 [02:45:50] Art Bell:  
-No,
-
-[02:45:51] Caller 41 (Brian):  
-I mean it might.
-
-[02:45:52] Art Bell:  
-I'm not a.
+No. I mean, it might. I'm not a biblical expert.
 
 [02:45:54] Caller 41 (Brian):  
 Well, how would they actually be able to tell? Like it's you. That's what I don't know.
@@ -3143,10 +3149,10 @@ Well, yeah, but the convenience is, you know, where's the balance between conven
 Well, see why if you go and you shop for a bunch of stuff and you walk out with it and your account is automatically charged, Why is that going to send you to hell?
 
 [02:46:32] Caller 41 (Brian):  
-Well, I'm just saying in Revelation you're not supposed to get the mark. Supposedly the mark of the beast, and it's the mark of the beast, meaning that you can't buy yourself goods unless you have it. I would assume that that's what they're talking about. Where if you walk out of a store, you don't show them a card or anything.
+Well, I'm just saying in Revelation you're not supposed to get the mark. Supposedly the mark of the beast, and it's the mark of the beast, meaning that you can't buy or sell goods unless you have it. I would assume that that's what they're talking about. Where if you walk out of a store, you don't show them a card or anything.
 
 [02:46:48] Art Bell:  
-It was. I admit it was a very interesting commercial. Yes, I saw it. All right, we'll toss that out to the audience. He's right. That's exactly what it was. It showed a fellow just apparently stealing. He wasn't really stealing, even though it kind of looked like he was stealing. And he walked out, and the security guy said, "Sir, you forgot your receipt." When everybody thought he was about to get popped, or. theft, but no, everything had been recorded and debited, and he'd simply forgotten his receipt. So it was sort of sending a message, I guess. West of the Rockies, you're on the air. Hi,
+It was. I admit it was a very interesting commercial. Yes, I saw it. All right, we'll toss that out to the audience. He's right. That's exactly what it was. It showed a fellow just apparently stealing. He wasn't really stealing, even though it kind of looked like he was stealing. And he walked out, and the security guy said, "Sir, you forgot your receipt." When everybody thought he was about to get popped for theft, but no, everything had been recorded and debited, and he'd simply forgotten his receipt. So it was sort of sending a message, I guess. West of the Rockies, you're on the air. Hi,
 
 [02:47:30] Caller 42 (Olin):  
 Hi there. This is Olin in Culver City, California.
@@ -3299,7 +3305,19 @@ To prove a point that I care more for my animals than for measly $400 that was s
 Oh boy, I'll tell you.
 
 [02:55:13] Caller 43:  
-I hit the international news. Ah, I'll really? Yes. I can only imagine what United Press International wire service.
+And I hit the international news.
+
+[02:55:15] Art Bell:  
+Ah, I'll, I'll- Really?
+
+[02:55:17] Caller 43:  
+Yes.
+
+[02:55:17] Art Bell:  
+I can only imagine what-
+
+[02:55:18] Caller 43:  
+The United Press International wire service.
 
 [02:55:20] Art Bell:  
 I can only imagine what Judge Judy would say about that.
