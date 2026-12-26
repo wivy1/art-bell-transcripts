@@ -1889,7 +1889,7 @@ Those are little tiny, almost cellular size machines that
 Uh-huh.
 
 [01:55:27] Art Bell:  
-Ultimately would be able to be injected into your body, as an example—
+Ultimately would be able to be injected into your body, as an example-
 
 [01:55:31] Caller 4:  
 Wild.
@@ -1901,7 +1901,7 @@ And and go in and fix you.
 Wild. Okay, well, thanks a lot.
 
 [01:55:38] Art Bell:  
-Right, nanotechnology, fascinating stuff. We did a number of interviews on nanotechnology and what it may eventually do, and it is really, really wild. West of the Rock—
+Right, nanotechnology, fascinating stuff. We did a number of interviews on nanotechnology and what it may eventually do, and it is really, really wild. West of the Rock-
 
 [01:55:50] Unknown Speaker 8 (recording):  
 First-time callers, area 702-727-1222.
@@ -2930,7 +2930,7 @@ In San Diego.
 Okay.
 
 [02:45:39] Caller 18:  
-First-time caller, long, long-time—
+First-time caller, long, long-time-
 
 [02:45:40] Art Bell:  
 KFMB. Yes.

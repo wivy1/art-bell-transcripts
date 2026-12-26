@@ -541,7 +541,7 @@ Oh, it's, it's funny.
 I really enjoy your program.
 
 [01:00:36] Art Bell:  
-Well, look—
+Well, look-
 
 [01:00:36] Caller 10 (Ray):  
 I just want to tell you one thing. Do you advertise that Gold Rose on radio?
@@ -2602,13 +2602,13 @@ Yeah. Yes. Are you there?
 Yes, I'm here.
 
 [02:24:13] Art Bell:  
-Okay. Turn your, turn your—
+Okay. Turn your, turn your-
 
 [02:24:14] Caller 33 (Michael):  
 Turn you down.
 
 [02:24:15] Art Bell:  
-Yeah. Turn the—
+Yeah. Turn the-
 
 [02:24:16] Caller 33 (Michael):  
 Turn you off.
@@ -3682,10 +3682,10 @@ By the way, that's one. One. One thing you should do is concentrate on the topic
 I have.
 
 [03:12:29] Caller 49:  
-And... and concentrate on—
+And... and concentrate on-
 
 [03:12:30] Art Bell:  
-If you're a listener—
+If you're a listener-
 
 [03:12:32] Caller 49:  
 On the unknown.
@@ -3694,7 +3694,7 @@ On the unknown.
 Well, if you're a listener, you know that.
 
 [03:12:35] Caller 49:  
-Well, no, I'm. I'm. You know, I'm. This is really my second night listening, but I've been familiar with you from certain people. Number one—
+Well, no, I'm. I'm. You know, I'm. This is really my second night listening, but I've been familiar with you from certain people. Number one-
 
 [03:12:43] Art Bell:  
 Word of mouth, huh?
@@ -3706,10 +3706,10 @@ Okay, number one, this vampire stuff. A lot of this stuff. I'm sure you're a sma
 I don't understand that at all.
 
 [03:12:55] Caller 49:  
-Well, okay then. You you must You must be able to understand patterns in people's voice and actions. For instance, look at the—
+Well, okay then. You you must You must be able to understand patterns in people's voice and actions. For instance, look at the-
 
 [03:13:06] Art Bell:  
-No, you, you can understand that. In other words, that's your—
+No, you, you can understand that. In other words, that's your-
 
 [03:13:08] Caller 49:  
 Well, it all depends. I mean, you understand that the smarter the person is, the easier it is to recognize patterns.

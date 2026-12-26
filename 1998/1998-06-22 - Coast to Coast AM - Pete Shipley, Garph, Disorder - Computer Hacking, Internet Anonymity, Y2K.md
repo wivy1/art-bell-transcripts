@@ -2576,7 +2576,7 @@ All right. So he's hacking into the phone company. Is that right?
 Garph is not a phone guy.
 
 [02:41:00] Caller 11 (Hank):  
-I mean, I'm just wondering—
+I mean, I'm just wondering-
 
 [02:41:00] Disorder:  
 Hypothetically.
@@ -3416,7 +3416,7 @@ Can you repeat the question?
 Yeah, sure. He said, "How can hacking be against the law? Isn't the First Amendment on your side?"
 
 [03:13:00] Pete Shipley:  
-Actually—
+Actually-
 
 [03:13:01] Unknown Speaker 6 (recording):  
 Do the wild thing at 702-727-1295.

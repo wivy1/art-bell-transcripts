@@ -3349,7 +3349,7 @@ Thank you, my friend. Take care.
 All right, bye.
 
 [03:06:42] Art Bell:  
-Ah, yes. Oh—
+Ah, yes. Oh-
 
 [03:06:44] Unknown Speaker 1 (recording):  
 First-time callers, call area 702-727-1222.

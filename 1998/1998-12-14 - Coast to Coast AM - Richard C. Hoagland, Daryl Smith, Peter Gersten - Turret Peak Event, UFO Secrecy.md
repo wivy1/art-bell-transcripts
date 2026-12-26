@@ -2085,7 +2085,7 @@ Hi. I have a question. This is Ronaldo in Denver.
 Yes, sir.
 
 [02:22:00] Caller 7 (Ronaldo):  
-And you sound like just the person to answer this for me. This has been on my mind for a long time. Now bear with me. This is kind of complicated. But if let's just say I was standing in the seventh dimension of the fourth—
+And you sound like just the person to answer this for me. This has been on my mind for a long time. Now bear with me. This is kind of complicated. But if let's just say I was standing in the seventh dimension of the fourth-
 
 [02:22:11] Unknown Speaker 1 (recording):  
 Call the wildcard lines. Area 702-727-1295.

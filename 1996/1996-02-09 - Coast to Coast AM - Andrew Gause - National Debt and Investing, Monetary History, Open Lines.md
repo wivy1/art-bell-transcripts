@@ -2970,7 +2970,7 @@ I know they do.
 A lot of people sell gold.
 
 [02:49:44] Caller 34 (Jim):  
-Yeah, but gold is only suppose— Well, I shouldn't say this. I'm a CPA.
+Yeah, but gold is only suppose- Well, I shouldn't say this. I'm a CPA.
 
 [02:49:49] Unknown Speaker 1 (recording):  
 Call the Wild Card Lines, area 702-727-1295.

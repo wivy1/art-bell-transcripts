@@ -2384,7 +2384,7 @@ Call toll free 1-800-618-8255.
 David mentioned first.
 
 [03:07:02] Art Bell:  
-I'm sorry, Francis. I had to bleep that out because we don't allow last names on the air. So let's—
+I'm sorry, Francis. I had to bleep that out because we don't allow last names on the air. So let's-
 
 [03:07:07] Caller 12 (Francis):  
 Oh, okay.
@@ -2456,7 +2456,7 @@ The fittings. You know, like we have bee nut fittings and we have quick disconne
 Yes.
 
 [03:09:26] David Adair:  
-This thing's fittings. I don't know how to say this on radio, but it gave a whole new definition to male and female fittings. The female fitting looked like a—
+This thing's fittings. I don't know how to say this on radio, but it gave a whole new definition to male and female fittings. The female fitting looked like a-
 
 [03:09:38] Unknown Speaker 1 (recording):  
 First-time callers call area 702-727-1222.
@@ -2468,7 +2468,7 @@ Slid in, and when they did, there was two. Two of the couplings were still faste
 Let's just shorten that to male and female organs.
 
 [03:09:56] David Adair:  
-Okay, I'm sorry. It's the science in me, but—
+Okay, I'm sorry. It's the science in me, but-
 
 [03:09:58] Art Bell:  
 That's right.

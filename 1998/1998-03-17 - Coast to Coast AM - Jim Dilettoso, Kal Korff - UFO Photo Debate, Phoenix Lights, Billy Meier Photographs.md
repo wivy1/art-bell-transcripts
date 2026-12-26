@@ -1772,7 +1772,7 @@ Okay, I'm sorry.
 That I'm not going to air.
 
 [02:11:34] Kal Korff:  
-Okay, Art Docc Hilford was with Jim Dilettoso years ago. His quote is something to this effect—
+Okay, Art Docc Hilford was with Jim Dilettoso years ago. His quote is something to this effect-
 
 [02:11:41] Jim Dilettoso:  
 It's a lie.

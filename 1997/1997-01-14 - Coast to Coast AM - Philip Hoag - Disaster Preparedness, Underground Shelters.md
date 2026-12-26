@@ -2380,7 +2380,7 @@ Okay?
 Okay, okay.
 
 [02:33:13] Art Bell:  
-Let's just say you were working at—
+Let's just say you were working at-
 
 [02:33:13] Caller 26:  
 I was working in a restaurant that made hamburgers, and you could see all the chefs from the restaurant. And so one of the customers complained because it was a black cook, so they fired him. So the next night we all went down, and there was like this little, well, it's a big fat statue in front of the restaurant, you know, of the guy holding a hamburger. So we painted it dark brown, and we gave him big lips, and the guy got on with his life after that.

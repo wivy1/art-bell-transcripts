@@ -419,7 +419,7 @@ No.
 Okay, let's give me an example by saying, a colonel.
 
 [00:23:10] Bruce Wallace:  
-Well—
+Well-
 
 [00:23:10] Art Bell:  
 Don't give me his name.

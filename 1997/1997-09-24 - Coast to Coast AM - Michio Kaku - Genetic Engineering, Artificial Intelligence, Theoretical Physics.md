@@ -1586,7 +1586,7 @@ No.
 So far, we have not seen anything like that. So far, stars are born, stars die. We haven't seen any stars accelerate their death. However, if you have Dyson spheres, then of course these stars are invisible. They're covered completely, and the civilization simply soaks up all the energy of the star, and we wouldn't even know it. Okay, so far we have not seen that, and hopefully I hope that our sun is not a gas station for some gas guzzler that wants to come by and strip the sun of most of its energy so he can propel himself to the next star system.
 
 [02:28:11] Art Bell:  
-Exactly. East of the Rock—
+Exactly. East of the Rock-
 
 [02:28:13] Unknown Speaker 3 (recording):  
 First-time callers call area 702-727-1222.
