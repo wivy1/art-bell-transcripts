@@ -1925,7 +1925,7 @@ Yes. Okay. And if somebody wants to sign up for the PAN training, it's very simp
 Thank you, sir.
 
 [02:17:05] Caller 16:  
-All right. My question is this: You know, the the Bible thumpers rant and rave about demon possession. The real scary thing is angelic possession, and you've touched on this. How widespread is it, and how afraid should we be?
+All right. My question is this: You know, the Bible thumpers rant and rave about demon possession. The real scary thing is angelic possession, and you've touched on this. How widespread is it, and how afraid should we be?
 
 [02:17:22] Art Bell:  
 All right.

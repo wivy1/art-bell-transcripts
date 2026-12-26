@@ -1978,7 +1978,7 @@ Oh, absolutely, sir.
 Yes, sir.
 
 [02:23:54] Caller 28 (George):  
-Before I get to the the Colorado thing, I don't know if this makes any difference to you, but on our local news here, it said that that young man killed himself because he was rejected from both Yale and Harvard law schools.
+Before I get to the Colorado thing, I don't know if this makes any difference to you, but on our local news here, it said that that young man killed himself because he was rejected from both Yale and Harvard law schools.
 
 [02:24:09] Art Bell:  
 Oh, now I had not heard that.
@@ -3262,7 +3262,7 @@ His wife and kid will be taken care of and everything. That is really terrible, 
 No, I well tell me if you're familiar with the music. Is it depressing? Is it does it sort of chronicle? diminishing returns for the current generation?
 
 [03:21:03] Caller 50:  
-Not necessarily. They just, I don't know. You know, the the last 10 years have been kind of depressing all the way around, as far as just the news. Watching the news on the TV, and if you sing about anything to do with current events or anything to do with the social issues of the time, especially right now, you're going to be singing about a certain amount of depressing things. You know what I mean?
+Not necessarily. They just, I don't know. You know, the last 10 years have been kind of depressing all the way around, as far as just the news. Watching the news on the TV, and if you sing about anything to do with current events or anything to do with the social issues of the time, especially right now, you're going to be singing about a certain amount of depressing things. You know what I mean?
 
 [03:21:25] Art Bell:  
 I guess to sing about today is to sing about some depressing stuff. Yeah,

@@ -209,7 +209,7 @@ Right. Right. Okay. Glad to tell you privately. I'm trying to hold it as a surpr
 Well, actually, I've kind of renewed my interest in it. My second book, I had a whole couple of chapters on Atlantis and where it would be today, where it is today, from information we got out of the oil exploration files and microfilm from over in Saudi Arabia.
 
 [00:25:50] Stan Deyo:  
-And I just got an email here last week from some guy over in Dubai that I think he listens to your program somehow or another. I don't know how, but he was telling me that you'd been talking about that, and he knew I'd written about it, and it was somewhere near Saudi Arabia or the Persian Gulf that that I'd stated. And so we've entered into a discourse to try to figure out how to spur some of the Saudi rich houses or the the Bahrainis to let a group come back in and show them where their national treasure is all of Atlantis there, the whole Saudi Peninsula.
+And I just got an email here last week from some guy over in Dubai that I think he listens to your program somehow or another. I don't know how, but he was telling me that you'd been talking about that, and he knew I'd written about it, and it was somewhere near Saudi Arabia or the Persian Gulf that that I'd stated. And so we've entered into a discourse to try to figure out how to spur some of the Saudi rich houses or the Bahrainis to let a group come back in and show them where their national treasure is all of Atlantis there, the whole Saudi Peninsula.
 
 [00:26:22] Art Bell:  
 That would certainly be a national treasure, all right. Well, although I imagine were it to suddenly rise, Stan, there'd probably be a war over people trying to plant flags on it.
@@ -739,7 +739,7 @@ The Townsend Brown effect, the Biefeld-Brown effect.
 That's right. And so I thought I would read you that part of the report, fairly striking from Carnegie, and see if you agreed with that assessment.
 
 [01:03:48] Stan Deyo:  
-Well, the assessment I can't argue with because I haven't had anything to like any testing to do myself. But I will go later after we get off the air. I've got Townsend Brown's lab notes from the time when he was in the Bonson Corporation in Salem, just after the the French experiments. And I do remember they were playing with a number of metals in their devices there. And I have the film, the 51-minute 16-millimeter color film from the lab day by day during that period of 1958 to 59, late 59. So I will try to see what I can dig up off the blackboards there and off of the notebooks.
+Well, the assessment I can't argue with because I haven't had anything to like any testing to do myself. But I will go later after we get off the air. I've got Townsend Brown's lab notes from the time when he was in the Bonson Corporation in Salem, just after the French experiments. And I do remember they were playing with a number of metals in their devices there. And I have the film, the 51-minute 16-millimeter color film from the lab day by day during that period of 1958 to 59, late 59. So I will try to see what I can dig up off the blackboards there and off of the notebooks.
 
 [01:04:27] Art Bell:  
 Okay, well this this coincides, Stan, with everything we've been hearing from people who know about such things and have been writing to us, they all say what you've got is a diamagnetic material.
@@ -3480,7 +3480,7 @@ Weird atmospheric conditions.
 Yeah, like they can't find anything man-made. Well, let's say that, like a tornado, it just they do drop and they do touch, and it's not uncommon for more than
 
 [03:02:41] Art Bell:  
-One. Well, okay, let's take the the Stonehenge crop circle for an example. Okay, this occurred in a 15-minute period during daylight.
+One. Well, okay, let's take the Stonehenge crop circle for an example. Okay, this occurred in a 15-minute period during daylight.
 
 [03:02:52] Art Bell:  
 All right, it is comprised of 151 circles. Now that would be some tornado.

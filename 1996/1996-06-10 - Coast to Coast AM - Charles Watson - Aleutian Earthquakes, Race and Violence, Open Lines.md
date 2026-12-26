@@ -3314,7 +3314,7 @@ And yet, I have never seen a cow not want to mate with another cow because it wa
 Sorry to hear that.
 
 [02:59:52] Caller 40 (Steve):  
-Yeah, the callers that you've had in tonight that claim that they are Christian and at the same time supremacist. Yes, everything in the the Bible basically defies that, as you have pointed out. God is no respecter of persons. Jesus himself said to go you into all the world, and so there's just nothing that I can see that would support their beliefs at all. And you know how they can claim to be supremacist on one hand, and yet Christian on the other is just.
+Yeah, the callers that you've had in tonight that claim that they are Christian and at the same time supremacist. Yes, everything in the Bible basically defies that, as you have pointed out. God is no respecter of persons. Jesus himself said to go you into all the world, and so there's just nothing that I can see that would support their beliefs at all. And you know how they can claim to be supremacist on one hand, and yet Christian on the other is just.
 
 [03:00:27] Art Bell:  
 I know. I Don't I don't compute it.

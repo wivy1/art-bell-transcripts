@@ -382,7 +382,7 @@ Your mention of virus is exactly what what I'm afraid of. If they're covering it
 It's well, that too is a good point. I mean, once it's too late, it's too late. Particularly if they have nothing, they can do about it.
 
 [00:38:16] Caller 6 (Derek):  
-Right. I mean, we were supposed to have won the war, or we're still in, we're still technically at war. But we left Saddam Hussein there. We backed out. We, you know, we went in there and then we backed out and we left him. One of the main things the the United States was saying is we're going to take Saddam out. We're going to take him out. We're going to take him out. You know, we were adamant about it.
+Right. I mean, we were supposed to have won the war, or we're still in, we're still technically at war. But we left Saddam Hussein there. We backed out. We, you know, we went in there and then we backed out and we left him. One of the main things the United States was saying is we're going to take Saddam out. We're going to take him out. We're going to take him out. You know, we were adamant about it.
 
 [00:38:37] Art Bell:  
 Well, look, let's use a little logic here. We all know quite a bit about Saddam. You know, he has his relatives killed. That kind of he's that kind of guy, right? So we're in the middle of kicking his ass in the Gulf War, and we were really kicking.

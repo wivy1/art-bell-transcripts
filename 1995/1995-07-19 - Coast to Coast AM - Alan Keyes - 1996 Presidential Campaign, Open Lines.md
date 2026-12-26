@@ -169,7 +169,7 @@ That's right. So the mother cannot be forced to give up her life, and since she 
 That does not mean that one could not counsel her as to what the moral choice might be, especially as a parent. You know, I think parents, when we put ourselves in the way of having children, are also putting ourselves in the way of the obligation to risk our lives for their sake. But that is not something I believe that the state can coerce. And so, in that situation, you have to make, in this case, an exception where the there is a direct threat to the physical life of the mother.
 
 [00:14:22] Art Bell:  
-All right, you are very strictly then pro-life. I think we've defined that here in the last few moments. Suppose you were to be the Republican candidate running against Bill Clinton. The polls all show, and the the American liberal press constantly repeats them, that about two-thirds of the American people are pro-choice.
+All right, you are very strictly then pro-life. I think we've defined that here in the last few moments. Suppose you were to be the Republican candidate running against Bill Clinton. The polls all show, and the American liberal press constantly repeats them, that about two-thirds of the American people are pro-choice.
 
 [00:14:46] Alan Keyes:  
 That's not true. The only way they reach that figure is by including as pro-choice rape, incest, life of the mother exception makers, and they are not pro-choice. They are pro-life.

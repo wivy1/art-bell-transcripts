@@ -128,7 +128,7 @@ I want to tell you about something that happened to me when I was in the Philipp
 Okay.
 
 [00:31:43] Caller 3 (Will):  
-In 1980, a friend of mine and I we were skating around. I was stationed up at the Navy Hospital at Subic Bay, and we were skating around the hospital, a circular road around the hospital, just skating. And then he went in. I said, "Well, I'm going to go around one more time." And I went around that last time, and when I got back in front of the barracks, a huge light shined down on me. It just appeared from nowhere. just a huge light, shining down on me. I looked up, and all I could see was this bright light. That I didn't hear any noise, I didn't feel any air, as if it was a helicopter, and it just sat there in the middle of the sky.
+In 1980, a friend of mine and I we were skating around. I was stationed up at the Navy Hospital at Subic Bay, and we were skating around the hospital, a circular road around the hospital, just skating. And then he went in. I said, "Well, I'm going to go around one more time." And I went around that last time, and when I got back in front of the barracks, a huge light shined down on me. It just appeared from nowhere. Just a huge light, shining down on me. I looked up, and all I could see was this bright light. That I didn't hear any noise, I didn't feel any air, as if it was a helicopter, and it just sat there in the middle of the sky.
 
 [00:32:29] Art Bell:  
 That's odd.

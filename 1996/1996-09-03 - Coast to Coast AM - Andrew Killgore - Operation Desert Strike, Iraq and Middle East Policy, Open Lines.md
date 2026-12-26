@@ -38,7 +38,7 @@ Oh, I'd say at least probably. 60% political, I would guess. I I don't
 Oh.
 
 [00:09:06] Andrew Killgore:  
-I don't think this constitutes any military threat to anybody at this point, except that Saddam Hussein has a uniquely terrible reputation as a ruthless killer. But the you know what this is not the the Iraqi invasion of Kuwait. After all, this is Iraqi territory he has moved into, and the no fly zone or this area where Kurds are supposed to be protected. I don't think it applied to military to ground forces. So far as I can remember, I don't have the resolution, a UN resolution, in front of me.
+I don't think this constitutes any military threat to anybody at this point, except that Saddam Hussein has a uniquely terrible reputation as a ruthless killer. But the you know what this is not the Iraqi invasion of Kuwait. After all, this is Iraqi territory he has moved into, and the no fly zone or this area where Kurds are supposed to be protected. I don't think it applied to military to ground forces. So far as I can remember, I don't have the resolution, a UN resolution, in front of me.
 
 [00:09:54] Art Bell:  
 No, it did not. It applied only to aircraft,
@@ -80,7 +80,7 @@ Well, that is, I think, unstated. There has been an unstated goal of trying to b
 Yes,
 
 [00:15:50] Andrew Killgore:  
-Oh, of course. All jumbled up together. Yes, with no fighting capability, just a ten thousand vehicle traffic jam with the Iraqis fleeing. We stopped hitting them, I think, just because it well, it looked like a turkey shoot. It didn't look like they had any chance whatever of defending themselves. And also the the UN resolution that we were under, which we were operating with the coalition that President George Bush put together, that goal was to, as clearly stated, was to get the Iraqi military out of Kuwait,
+Oh, of course. All jumbled up together. Yes, with no fighting capability, just a ten thousand vehicle traffic jam with the Iraqis fleeing. We stopped hitting them, I think, just because it well, it looked like a turkey shoot. It didn't look like they had any chance whatever of defending themselves. And also the UN resolution that we were under, which we were operating with the coalition that President George Bush put together, that goal was to, as clearly stated, was to get the Iraqi military out of Kuwait,
 
 [00:16:31] Art Bell:  
 Right,
@@ -206,7 +206,7 @@ No question about it. We've said-
 Saudi Arabia’s got the most, Iraq probably next.
 
 [00:27:48] Art Bell:  
-We've said again and again we would go to war to protect access to it. Mr. Ambassador, let's go to the end of the the Iraq war. You spoke to that before the bottom of the hour, and you talked about how the Iraqis looked after the war. And I remember statements from Schwarzkopf, from our president, from all forms of people in our government saying that for humanitarian reasons we were ceasing the conflict. Well, there's very little humanitarian about wars. Period, and it's a puzzlement to many why we didn't wipe out the Republican Guard and get the job done. Now, my question to you is: Was it really that we were being humanitarian, or were we more concerned over the strategic political situation? In other words, that Iran would have an opportunity to fill a power vacuum very quickly? Oh,
+We've said again and again we would go to war to protect access to it. Mr. Ambassador, let's go to the end of the Iraq war. You spoke to that before the bottom of the hour, and you talked about how the Iraqis looked after the war. And I remember statements from Schwarzkopf, from our president, from all forms of people in our government saying that for humanitarian reasons we were ceasing the conflict. Well, there's very little humanitarian about wars. Period, and it's a puzzlement to many why we didn't wipe out the Republican Guard and get the job done. Now, my question to you is: Was it really that we were being humanitarian, or were we more concerned over the strategic political situation? In other words, that Iran would have an opportunity to fill a power vacuum very quickly? Oh,
 
 [00:28:45] Andrew Killgore:  
 This is this is this is a key matter you've mentioned there.
@@ -245,7 +245,7 @@ And we have the Iraqi army. We've damaged them very severely. I don't know how m
 Well, we know that now, and we know he will continue and worse, and so that's why I can't quite calculate what we're doing this time. We're either trying to make him very angry, or we are preparing the skies above Iraq for a more general invasion. And it seems to me that we should have done that first time because now we've got a gaping hole. No, make that holes in what used to be the coalition. In other words, politically, we can. I'm not so sure we could get away with going in and virtually taking Iraq and dividing it up as you suggested. We could have done that once, but not now.
 
 [00:32:57] Andrew Killgore:  
-No, the manpower involved with the president and the the Defense Department, our whole government, would have to think long and hard before we did anything like that? I I don't I think we would endanger. You know, our reputation in the Middle East is not as as good as we it might be, and we are saddled as I observed when I was an active diplomat out in the Arab world. We are constantly criticized for being too too pro-Israeli and working against the Arabs. That's part of it. Part of it is that in Saudi Arabia and other rather conservative Muslim countries, they are uneasy about sort of the secular. drive and thrust of U.S. society-we're worried about that. Makes people uneasy about us. Fear that American, sort of the forces emanating from America, slowly undermine and endanger their way of life. So we've got quite a burden. Is that now they admire us too? Though don't I'm not. I don't give a false impression.
+No, the manpower involved with the president and the Defense Department, our whole government, would have to think long and hard before we did anything like that? I I don't I think we would endanger. You know, our reputation in the Middle East is not as as good as we it might be, and we are saddled as I observed when I was an active diplomat out in the Arab world. We are constantly criticized for being too too pro-Israeli and working against the Arabs. That's part of it. Part of it is that in Saudi Arabia and other rather conservative Muslim countries, they are uneasy about sort of the secular. drive and thrust of U.S. society-we're worried about that. Makes people uneasy about us. Fear that American, sort of the forces emanating from America, slowly undermine and endanger their way of life. So we've got quite a burden. Is that now they admire us too? Though don't I'm not. I don't give a false impression.
 
 [00:34:09] Art Bell:  
 All right, well, but let me stop you for a second. As you know, a bomb went off and killed a lot of Americans in Saudi Arabia. They have been conspicuously silent this time, not saying a word. Saudi Arabia probably is the prime example of what you just discussed-a nation that fears Western ways, polluting their otherwise pure society. In fact, that is probably their greatest fear, and one of the reasons the Americans died over there. And is that why they kept their mouths shut through all of this thus far?
@@ -554,7 +554,7 @@ All right. Well, yeah, that's one question, and again, the other is there. They 
 I think I agree with you, Art. As the caller said, they are a sort of a uniquely malevolent kind of star. It's a they're divided among all these countries out there. Neither kind, not a single one of those countries with any considerable Kurdish population is going to agree to an independent Kurdistan because that would mean they lose part of their country. No, it's and they are divided and rivalries of other rivalries get get for example Arab-Iranian rivalry is involved in this very situation that's happening in northern Iraq now. No, it's a sad show for them. And the Kurds are very attractive people, tough mountain people. I used to know a lot of them when I was in Baghdad. I like them, and of course, hundreds of thousands of Kurds live in Baghdad.
 
 [00:58:10] Art Bell:  
-Well, I would say that the the Syrians will have had the Golan Heights back for years and years, if not generations, before the Kurds get their homeland.
+Well, I would say that the Syrians will have had the Golan Heights back for years and years, if not generations, before the Kurds get their homeland.
 
 [00:58:19] Andrew Killgore:  
 Yes, I think that's right too. I think sort of a political settlement to the Arab-Israel issue is certainly forced. I think coming in the foreseeable future and and the Kurdish thing. No, I don't know. I just the caller. He is exactly as it is. It's a sad show.
@@ -1409,7 +1409,7 @@ Oh, that was my two. My only two points, except other than, go Cubs.
 The year the Cubs are going to win, and I have the feeling.
 
 [01:58:31] Art Bell:  
-All right, thanks very much for the call. I had a very good weekend of football betting, by the way. Three out of four, not bad, huh? The only one I missed was the the Raiders. I was disheartened by the Raiders' performance, and I expected more out of them in their first game of the season. The other three I called, but I just I missed that Raiders game. I just know what happened to the Raiders. Back in Oakland, they should get mean again. Not just get penalties, but get mean. This is CBC.
+All right, thanks very much for the call. I had a very good weekend of football betting, by the way. Three out of four, not bad, huh? The only one I missed was the Raiders. I was disheartened by the Raiders' performance, and I expected more out of them in their first game of the season. The other three I called, but I just I missed that Raiders game. I just know what happened to the Raiders. Back in Oakland, they should get mean again. Not just get penalties, but get mean. This is CBC.
 
 [01:59:39] Ross Mitchell (recording):  
 Call Art Bell toll free west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.

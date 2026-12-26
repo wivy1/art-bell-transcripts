@@ -2021,7 +2021,7 @@ Yeah.
 I sent you the I sent you the link and email. I was wondering if you got it.
 
 [03:04:08] Art Bell:  
-Hold on, hold on, hold on a sec. We're getting kind of an echo here. let's try it again. I will I'll take a look. I have not seen it yet, but I've got so much email.
+Hold on, hold on, hold on a sec. We're getting kind of an echo here. Let's try it again. I will I'll take a look. I have not seen it yet, but I've got so much email.
 
 [03:04:17] Caller 17 (Thor):  
 Right, right. That's why I'm telling you the subject is just plain Thor. T H O R.

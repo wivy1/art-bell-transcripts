@@ -1237,7 +1237,7 @@ If you check the latitude of those earthquakes, and you check the latitude of th
 That is very interesting. I hadn't thought of that. I thought maybe it was just a couple of old mine shafts caved in.
 
 [01:40:54] Art Bell:  
-I'll tell you. You get a globe and you plot those earthquakes, and then you look across at the the latitude, about 850 miles north of Tokyo. Take a look, see. You're in for a major surprise. We're here at the bottom of the hour. We're going to break. I'm Art Bell, and this is Coast to Coast AM.
+I'll tell you. You get a globe and you plot those earthquakes, and then you look across at the latitude, about 850 miles north of Tokyo. Take a look, see. You're in for a major surprise. We're here at the bottom of the hour. We're going to break. I'm Art Bell, and this is Coast to Coast AM.
 
 [01:43:16] Art Bell:  
 Good morning, everybody. Good to be here. For the lady who wanted the Cusco, you're hearing it now. This is Cusco. It's all over my show. And this is from Apurimac, Apurimac One, as a matter of fact, and yes, the lady was right. That is me. I fell in love with that music. Absolutely fell in love with it. It's wonderful. Back to the phones again. Wildcard line, you're on the air. Good morning.
@@ -1931,7 +1931,7 @@ Well, it's not really volcanic. It's 400 degrees Fahrenheit water that squirts o
 Now,
 
 [02:12:46] Stan Deyo:  
-In the northeastern Pacific Ocean, off the Oregon-Washington coast, there've been reports of up to 1,100 little little vents like this being cataloged since '79. they bring up water from way deep down in the Earth's surface, maybe 15 miles or so down, where the the Moho discontinuity is, and just above that, there's there seems to be a shell of water. The Russians reckon, which has superheated water and metals dissolved in it, and it gushes up through holes in the bottom of the ocean floor. Now, this wouldn't mean much except that about a week ago, a report came into Nexus Magazine, and we are going to print this story in the next issue. Here in Australia, two years ago, a competent scientific group discovered what they think is proof that the Earth is contracting rapidly by geological standards.
+In the northeastern Pacific Ocean, off the Oregon-Washington coast, there've been reports of up to 1,100 little little vents like this being cataloged since '79. they bring up water from way deep down in the Earth's surface, maybe 15 miles or so down, where the Moho discontinuity is, and just above that, there's there seems to be a shell of water. The Russians reckon, which has superheated water and metals dissolved in it, and it gushes up through holes in the bottom of the ocean floor. Now, this wouldn't mean much except that about a week ago, a report came into Nexus Magazine, and we are going to print this story in the next issue. Here in Australia, two years ago, a competent scientific group discovered what they think is proof that the Earth is contracting rapidly by geological standards.
 
 [02:13:43] Art Bell:  
 This

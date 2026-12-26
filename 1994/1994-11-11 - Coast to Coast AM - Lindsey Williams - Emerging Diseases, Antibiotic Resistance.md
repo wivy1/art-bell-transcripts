@@ -58,7 +58,7 @@ It said after the syndrome takes hold, it is not easy to control it. Supportive 
 All right, talk to us about the- what is the hantavirus?
 
 [00:06:54] Lindsey Williams:  
-Well, the hantavirus was better known as the Four Corners mystery illness. It was announced for the first time approximately six months ago in the area between northern Arizona, the Indian reservation in Utah, and New Mexico. There had never even been a culture grown of it. They thought they had an epidemic on their hands, which they did. They had no known drug whatsoever that would stop it. And the the Center for Disease Control immediately went into action, tried to figure out what it was. It took them days to ever name it, called it finally the hantavirus. Now it has literally spread across America, and they're everything but saying there's nothing we can do about it unless you catch it within the first 24 hours.
+Well, the hantavirus was better known as the Four Corners mystery illness. It was announced for the first time approximately six months ago in the area between northern Arizona, the Indian reservation in Utah, and New Mexico. There had never even been a culture grown of it. They thought they had an epidemic on their hands, which they did. They had no known drug whatsoever that would stop it. And the Center for Disease Control immediately went into action, tried to figure out what it was. It took them days to ever name it, called it finally the hantavirus. Now it has literally spread across America, and they're everything but saying there's nothing we can do about it unless you catch it within the first 24 hours.
 
 [00:07:34] Art Bell:  
 How is it transferred?

@@ -468,7 +468,7 @@ My sense is is that I expected that to go off last year, the last quarter of las
 Moving east, you have predicted... Brace yourselves, everybody. On the New Madrid fault or New Madrid vault in the '95-'96 span to be hit by a magnitude 9.0 earthquake plus or minus 0.5, yes?
 
 [00:45:56] Gordon-Michael Scallion:  
-Yes, and that one I may have to update soon because since I published that that particular prediction, it's been several months, and I have seen visions very recently that that are getting intense. I think it will be a larger quake than that. Now that area in in the in 1812, I believe it was in that range. Anyway, they had a tremendous quake there, so it's an area that's waiting to go. I believe it will occur after, however, the the L.A. quakes begin. So I see that later, and that's why I thought '96.
+Yes, and that one I may have to update soon because since I published that that particular prediction, it's been several months, and I have seen visions very recently that that are getting intense. I think it will be a larger quake than that. Now that area in in the in 1812, I believe it was in that range. Anyway, they had a tremendous quake there, so it's an area that's waiting to go. I believe it will occur after, however, the L.A. quakes begin. So I see that later, and that's why I thought '96.
 
 [00:46:41] Art Bell:  
 You additionally see political changes. You see eventually 13 states seceding from the Union, beginning with Texas. Is that correct?
@@ -476,7 +476,7 @@ You additionally see political changes. You see eventually 13 states seceding fr
 [00:46:52] Gordon-Michael Scallion:  
 I see. I see thirteen colonies, not thirteen states seceding. But I see when I look to the future, '98 to 2001, I see that there's been a complete change in our geophysical structure of the United States, which would require new maps. And I also see a new economic structure and a new political structure. And what I see is is colonies where several states band together.
 
-This happens and is created because of two factors. One is that the the United States can't, and even now it can't, handle the debt service that it has. Every time one of these natural disasters occurs, it's another ten or twenty billion dollars. You can't get insurance in many places now, in the West Coast, and this is going to just get worse. So I see as part of part of that, and also part of the fact that earthquakes have just caused such a condition that states have to band together and they become colonies.
+This happens and is created because of two factors. One is that the United States can't, and even now it can't, handle the debt service that it has. Every time one of these natural disasters occurs, it's another ten or twenty billion dollars. You can't get insurance in many places now, in the West Coast, and this is going to just get worse. So I see as part of part of that, and also part of the fact that earthquakes have just caused such a condition that states have to band together and they become colonies.
 
 We still have a presidential figure, but the colonies are independent, and we move more to a different- there's a new commodities exchanges that's not in New York City anymore, and colonies actually barter between each other through this exchange more for real goods, which is silver, gold, or or commodities of one one form or another.
 

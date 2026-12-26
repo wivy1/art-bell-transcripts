@@ -251,7 +251,7 @@ Mm-hmm.
 And so anyway, the other thing that I'm thinking of that is similar is in the Great Pyramid. Now there's a little bit of misunderstanding about the Great Pyramid. You do not see prophecies inscribed in there, but there's a chronological timeline that's been gone over with a fine tooth comb by all kinds of researchers and people, so it's beyond a doubt that there is this timeline, and so when you get up into the uppermost chamber, it's been progressing like a month, an inch for a month, and then it changes at a certain point. Anyway, the midpoint of the king's chamber translates out to the date of 1945, when the first atomic testing was done.
 
 [00:31:09] Moira Timms:  
-And so after that, you know, when you come up against the wall, it's 1953, and so there is a sense that by 1953, the the planetary karma had been set by that time. A lot of the Mayan calendric things cite 1983 as a key year in the world. When
+And so after that, you know, when you come up against the wall, it's 1953, and so there is a sense that by 1953, the planetary karma had been set by that time. A lot of the Mayan calendric things cite 1983 as a key year in the world. When
 
 [00:31:28] Art Bell:  
 When you say set, Do you mean that whatever, in other words, whatever we're going to go on to, we are going to go on to. There is no turning back. The direction at that point is clear. Is that what you mean?

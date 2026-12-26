@@ -1173,7 +1173,7 @@ Because, well, given its proximity to the coast of Australia, it's only about 50
 I believe so. All right. Thank you very much.
 
 [02:24:27] Art Bell:  
-Okay, Cola. Thank you. We don't have a whole lot of time left, Gordon. We could take calls for a million years here, or at least another a thousand. But let me do it one more time. Your book is Notes from the Cosmos, and it's available in bookstores. We think nationwide, certainly `Amazon.com` and you may make a phone call and get a copy on the way. It's area code 603-363-4164. And with that, is there anything else you'd like to tell everybody? I mean, it is a fairly momentous. The new millennium is about to crash over the the Midwest time zone in a few moments. Anything you want to tell everybody?
+Okay, Cola. Thank you. We don't have a whole lot of time left, Gordon. We could take calls for a million years here, or at least another a thousand. But let me do it one more time. Your book is Notes from the Cosmos, and it's available in bookstores. We think nationwide, certainly `Amazon.com` and you may make a phone call and get a copy on the way. It's area code 603-363-4164. And with that, is there anything else you'd like to tell everybody? I mean, it is a fairly momentous. The new millennium is about to crash over the Midwest time zone in a few moments. Anything you want to tell everybody?
 
 [02:25:11] Gordon-Michael Scallion:  
 I'm very, you know, especially tonight watching CNN go through the different time zones and seeing that you know for these moments there's kind of an international unity, you know, that that goes beyond politics and religion. It's a universal celebration, and so I'm very hopeful about things that I'm seeing. I do know that we are going to make great spiritual strides in the next year. Amazingly so, and it does not mean that everything will stop because it's the end of the cycles that we're going to see challenges and difficulties, but the potential for personal growth will be greater than it's ever been in our lifetime.
@@ -1338,7 +1338,7 @@ Yeah, and we both have things buried in the desert too.
 Yeah.
 
 [02:43:45] Art Bell:  
-Yes, in the sense, right? Yes, I know. Well, it's great. You know, it's great to hear from Israel on this night, and I watched the the Middle East celebrations, and thank God, or Allah, or whoever you want to thank, it all seemed to go peacefully well.
+Yes, in the sense, right? Yes, I know. Well, it's great. You know, it's great to hear from Israel on this night, and I watched the Middle East celebrations, and thank God, or Allah, or whoever you want to thank, it all seemed to go peacefully well.
 
 [02:44:06] Caller 4:  
 Yes, I prepared for Y2K. I was one of the only people I knew who was preparing. Although it turns out, reading the newspaper the past day or two, a lot of other people have been secretly preparing as well, and I had neighbors over. The clock struck midnight. The lights stayed on. They all turned and looked at me like, "You chicken little, you!" The sky did not fall. But we'll see. Another couple of days, we'll see if I was right or not.
@@ -2480,7 +2480,7 @@ Well, that would really be something, wouldn't it? Fifteen thousand. All right. 
 We get a lot of letters from customers about prems and PMS. Here's one from Debbie of California.
 
 [03:35:59] Art Bell:  
-Well, now that is dated copy. Just a few more days until Y2K. Well, actually, out here just a few more minutes. Actually, and across most of the nation, already has occurred that dated copy. But the concept remains sound. Of course, I am just over the hill from Las Vegas, Nevada, which is probably going to be the next focus. As they come out here to the the West Coast, they're going to look at Las Vegas. And right now on the Strip, man, I'll bet you it is ripping. And they're going to be showing photographs of that. There's going to be a lot of people on the Strip. That's going to be a wild time. Just over the hill from me. All right, we are taking predictions and doing whatever else. If you're somewhere far away, get hold of the AT&T operator, and have her call 800-893-0903. That's 800-893-0903, and we'll take your comments on what's going on. No, West of the Rockies, you're on the air.
+Well, now that is dated copy. Just a few more days until Y2K. Well, actually, out here just a few more minutes. Actually, and across most of the nation, already has occurred that dated copy. But the concept remains sound. Of course, I am just over the hill from Las Vegas, Nevada, which is probably going to be the next focus. As they come out here to the West Coast, they're going to look at Las Vegas. And right now on the Strip, man, I'll bet you it is ripping. And they're going to be showing photographs of that. There's going to be a lot of people on the Strip. That's going to be a wild time. Just over the hill from me. All right, we are taking predictions and doing whatever else. If you're somewhere far away, get hold of the AT&T operator, and have her call 800-893-0903. That's 800-893-0903, and we'll take your comments on what's going on. No, West of the Rockies, you're on the air.
 
 [03:37:07] Caller 16 (Anthony):  
 Hi, hi.

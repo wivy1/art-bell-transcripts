@@ -1151,7 +1151,7 @@ And they decided, as sort of a kind of almost a stunt, but in any case, as part 
 Yeah,
 
 [01:25:27] Seth Shostak:  
-Million watt. and by the way, when you combine that with the gain of this antenna, which we discussed earlier, that means it's equivalent to roughly a ten trillion watt transmitter.
+Million watt. And by the way, when you combine that with the gain of this antenna, which we discussed earlier, that means it's equivalent to roughly a ten trillion watt transmitter.
 
 [01:25:39] Art Bell:  
 Ten trillion watts. Yeah,

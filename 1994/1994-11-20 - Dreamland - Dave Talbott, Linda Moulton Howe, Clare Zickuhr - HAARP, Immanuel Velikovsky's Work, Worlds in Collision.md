@@ -303,7 +303,7 @@ I have found that this has evolved into a lifelong research just to collate the 
 All right, well, let us do that. What about right here on Earth? I mean, the dinosaurs were, now they are not. Does Velikovsky have an explanation for the dinosaurs' exit?
 
 [00:35:37] Dave Talbott:  
-He doesn't have a specific explanation for the dinosaurs' exit because that was, of course, a considerable time prior to the the Venus catastrophe and the Mars catastrophe episodes. But he argued in Earth in Upheaval that there have been major catastrophes going far, far back in time. The extinction of the dinosaurs, now said to have been now said to have involved a catastrophic event, is very Velikovskian in sound.
+He doesn't have a specific explanation for the dinosaurs' exit because that was, of course, a considerable time prior to the Venus catastrophe and the Mars catastrophe episodes. But he argued in Earth in Upheaval that there have been major catastrophes going far, far back in time. The extinction of the dinosaurs, now said to have been now said to have involved a catastrophic event, is very Velikovskian in sound.
 
 [00:36:11] Art Bell:  
 It certainly is. All right, Dave. Hold on, we're at the top of the hour. We're going to break for news. We'll be right back. Dave Talbott is my guest. Velikovsky reconsidered right here tonight. Good morning, everybody. Good morning. That's my regular syndicated show speaking out. Good evening, everybody. This is Dreamland, and I'm Art Bell.

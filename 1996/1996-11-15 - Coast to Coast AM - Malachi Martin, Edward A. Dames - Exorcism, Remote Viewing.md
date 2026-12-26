@@ -2785,7 +2785,7 @@ But the implication is that these Catholic times are coming to an end.
 Yeah.
 
 [02:48:15] Malachi Martin:  
-And Catholic times meant a period of time, roughly since the year 400 A.D. 325 to be exact, but 400 A.D. when Catholicism grew to be very important and integral to Western civilization. In fact, it created a Western civilization. That period is coming to an end because this civilization is no longer Christian, and is the Church itself is being marginalized, and sent into a new form of the catacombs. Now, the the Pope was always first among equals, but he always had that little extra thing called the Petrine privilege, and that that I think is going to stay.
+And Catholic times meant a period of time, roughly since the year 400 A.D. 325 to be exact, but 400 A.D. when Catholicism grew to be very important and integral to Western civilization. In fact, it created a Western civilization. That period is coming to an end because this civilization is no longer Christian, and is the Church itself is being marginalized, and sent into a new form of the catacombs. Now, the Pope was always first among equals, but he always had that little extra thing called the Petrine privilege, and that that I think is going to stay.
 
 [02:48:56] Caller 14 (Joan):  
 Yes.

@@ -1670,7 +1670,7 @@ The person who hosts attends for free. The one that Jenny attended after her exp
 Okay, how many of these have you done?
 
 [02:12:09] Bruce Moen:  
-Oh, probably somewhere in the neighborhood of 35. I've done this all over the states. I've done my workshops several times in Australia, in Korea, Ireland, Germany. The the Korean one was interesting in that I didn't speak a word of Korean, and most of the people in the room didn't speak a word of English, so it was done through a translator. And and it was one of the early workshops I did, and I was quite surprised that none of those people understood a word I said. They only understood the interpreter, and yet they all had experiences in some cases similar to Jenny's.
+Oh, probably somewhere in the neighborhood of 35. I've done this all over the states. I've done my workshops several times in Australia, in Korea, Ireland, Germany. The Korean one was interesting in that I didn't speak a word of Korean, and most of the people in the room didn't speak a word of English, so it was done through a translator. And and it was one of the early workshops I did, and I was quite surprised that none of those people understood a word I said. They only understood the interpreter, and yet they all had experiences in some cases similar to Jenny's.
 
 [02:12:51] Art Bell:  
 That's amazing. All right, wildcard line. You're on the air with Bruce Moen. Hello.

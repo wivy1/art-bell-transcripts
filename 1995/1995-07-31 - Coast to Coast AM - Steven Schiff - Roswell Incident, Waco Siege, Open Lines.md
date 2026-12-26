@@ -374,7 +374,7 @@ Too, unfortunately, we don't have them.
 I too have a military background, and so I'll ask you this: How likely or how unusual a circumstance is it that records covering that period of a time for any base would be without authority or known authority destroyed? How unusual is it for this to have been done?
 
 [00:28:21] Steven Schiff:  
-Well, the I I can't really say. This goes back before my military career. The the GAO estimated after talking with the Air Force archivists that the records were in fact destroyed over 40 years ago. The records were probably destroyed, you know, before they said about 1956. So we don't know exactly when. So I don't know how common it was to be destroying records that perhaps shouldn't have been destroyed more than 40 years ago. A major problem, of course, is since the GAO has estimated that they were destroyed decades ago, they have really suggested no way of going further into this. I mean, it's not as if I can just call somebody into a congressional hearing and say, "Why did you destroy these day before yesterday?" It appears that they were destroyed decades ago, and we don't have an answer.
+Well, the I I can't really say. This goes back before my military career. The GAO estimated after talking with the Air Force archivists that the records were in fact destroyed over 40 years ago. The records were probably destroyed, you know, before they said about 1956. So we don't know exactly when. So I don't know how common it was to be destroying records that perhaps shouldn't have been destroyed more than 40 years ago. A major problem, of course, is since the GAO has estimated that they were destroyed decades ago, they have really suggested no way of going further into this. I mean, it's not as if I can just call somebody into a congressional hearing and say, "Why did you destroy these day before yesterday?" It appears that they were destroyed decades ago, and we don't have an answer.
 
 The Air Force implies that the destruction of records during this era was common. The only example they cite was Roswell for the year 1950, but they they and in fact the batches were in the records were destroyed from late 46 to early 49, and then the Air Force says 1950 was destroyed, and that's their explanation. And I simply am unable to take it any further.
 
@@ -1929,7 +1929,7 @@ No, I'm not sure about that. I would suspect you are correct. I remember running
 [02:29:53] Caller 18 (Libertarian Nationalist):  
 Yeah, well, it teared my eyes up a little bit, but I didn't feel any discomfort or any throat constriction, or it affected different people differently, but I think the administration is putting out that line with a complicit media that this is tear gas when, in fact, it's not the CS gas.
 
-Art, I haven't seen any of the hearings, but from what I've heard, the the Republicans haven't exactly been going for the jugular.
+Art, I haven't seen any of the hearings, but from what I've heard, the Republicans haven't exactly been going for the jugular.
 
 [02:30:22] Art Bell:  
 Well, well, I would say that's accurate. Yes, but the jugular is up toward the upper part of the body.

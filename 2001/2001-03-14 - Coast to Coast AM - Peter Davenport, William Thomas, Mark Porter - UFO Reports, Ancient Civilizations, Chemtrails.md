@@ -1353,7 +1353,7 @@ And HAARP may, in fact, be working on weather modification. It's one of the stat
 Oh, absolutely. I've interviewed Dr. Bernard Eastlund and have examined his patents, and he concurs, as the patent does, that the one of the primary purposes of HAARP is weather modification, moving the jet stream around. The Soviets did that back in the oh seventy eight, and nearly killed me. I was sailing off the California coast, and something called the Woodpecker seven transmitters located near a place called Chernobyl, were activated. They did move the jet stream and caused a hurricane. I have the satellite photograph of that storm. I went through that with my mate. We were ninety hours.
 
 [02:37:14] Art Bell:  
-People say you're crazy as a loon, but you're not because the the Russians actually offered to produce a cyclone to put out the fires in Southeast Asia. They said they'd do one for free, and after that, they charge for it. I mean, they really did do that. That's the truth. People tend to not believe this sort of thing, and and our president. Read my lips. No new energy. All right. First time caller line. You're on the air with William Thomas. Hello. Hello.
+People say you're crazy as a loon, but you're not because the Russians actually offered to produce a cyclone to put out the fires in Southeast Asia. They said they'd do one for free, and after that, they charge for it. I mean, they really did do that. That's the truth. People tend to not believe this sort of thing, and and our president. Read my lips. No new energy. All right. First time caller line. You're on the air with William Thomas. Hello. Hello.
 
 [02:37:40] Caller 13 (Rick):  
 Hello, Art.

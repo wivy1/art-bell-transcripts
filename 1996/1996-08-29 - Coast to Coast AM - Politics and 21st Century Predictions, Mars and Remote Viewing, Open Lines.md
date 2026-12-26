@@ -1172,7 +1172,7 @@ Okay. There will be a multitude of ham clubs in Denver, and rather than referrin
 Okay. And as far as your question goes, I'd rather go forward in time if
 
 [01:23:49] Art Bell:  
-I had a time machine. Ah, yeah. Since we're talking about bridges, and the the Democrats have pinned the bridge to the past on Dole, and the bridge to the future on Clinton, I started idly wondering if you could go forward or in reverse, but only one of the directions. Which way you'd go?
+I had a time machine. Ah, yeah. Since we're talking about bridges, and the Democrats have pinned the bridge to the past on Dole, and the bridge to the future on Clinton, I started idly wondering if you could go forward or in reverse, but only one of the directions. Which way you'd go?
 
 [01:24:08] Caller 25 (Forrest):  
 Well, forward, but not with Clinton, because that's inherently backwards. I Think.

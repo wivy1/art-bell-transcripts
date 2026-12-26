@@ -1625,7 +1625,7 @@ I think George heard me in Florida when I discovered what I was looking at. Beca
 Well, when do you do you have any sense of the source in China? You probably wouldn't. I mean, is it another guy like you?
 
 [01:38:09] Clif High:  
-No, no, we know we know precisely where it's going. We know where because of the Chinese. By the way, the way they approached it was to have their spiders use other than SMT, other than usual email connections. See, mine used to email me the data back. theirs doesn't use email; it sends it back through a regular IP channel, and so had certain clues as to where it was going. And so we actually found the place in central China where it was headed to, which turned out to be a military city.
+No, no, we know we know precisely where it's going. We know where because of the Chinese. By the way, the way they approached it was to have their spiders use other than SMT, other than usual email connections. See, mine used to email me the data back. Theirs doesn't use email; it sends it back through a regular IP channel, and so had certain clues as to where it was going. And so we actually found the place in central China where it was headed to, which turned out to be a military city.
 
 [01:38:40] Art Bell:  
 Really?

@@ -1179,7 +1179,7 @@ I know. Congratulations. I envy the people in Washington.
 But
 
 [01:15:23] Caller 16:  
-That's also what I was talking about. He was, Charlie was complaining about the the Clinton White House and the drug deal. Well, the problem is it's random drug testing. And my position, my career, I'm subjected to random alcohol and drug testing.
+That's also what I was talking about. He was, Charlie was complaining about the Clinton White House and the drug deal. Well, the problem is it's random drug testing. And my position, my career, I'm subjected to random alcohol and drug testing.
 
 [01:15:41] Art Bell:  
 Really?

@@ -1298,7 +1298,7 @@ That's going-
 Hey, we can even do the Nazi question if you-
 
 [01:28:34] Art Bell:  
-Oh yeah! Listen, you know, there actually, referring to what the caller said, there was a lot of strange stories that have come out of the the Third Reich era about UFOs and all kinds of strange things.
+Oh yeah! Listen, you know, there actually, referring to what the caller said, there was a lot of strange stories that have come out of the Third Reich era about UFOs and all kinds of strange things.
 
 [01:28:48] Bryce Zabel:  
 You bet. In fact, I'll tell you that as we were shooting the pilot film, NBC gave us an order for six backup scripts, and so one of the backup scripts that we wrote was an episode called "Hostile Convergence" about the Socorro, New Mexico landing of 1964, where a police officer named Lonnie Zamora had actually seen something land, and our explanation for what landed in Socorro, New Mexico, was a Nazi saucer in that script, and interestingly enough, of all the crazy, odd, bizarre ideas that I have floated and hope to float in the future past studio and network executives, this was the one where they said, "Well, nobody could ever believe that. How could you say that? That's just too outrageous." And so, there will be no Nazi saucers on Dark Skies.
@@ -1829,7 +1829,7 @@ You know me in TV.
 Listen, I
 
 [01:54:44] Bryce Zabel:  
-I we would be, you know, if if Art would not take offense, I would think that at some day we would love to have some influential person broadcasting out of the the Nevada desert and make a character out of that.
+I we would be, you know, if if Art would not take offense, I would think that at some day we would love to have some influential person broadcasting out of the Nevada desert and make a character out of that.
 
 [01:55:00] Art Bell:  
 And

@@ -2591,7 +2591,7 @@ Jerry Black is one of Philip Klass's associates, so to speak. At least he used t
 Well, Phil Klass is probably one of the biggest debunkers around. There's no question about it. So he was in the Klass camp.
 
 [02:43:05] Travis Walton:  
-Yeah, he certainly was, and that's the way he approached the makers of the film. But it didn't take him very long after talking to Tracy, and then finally me and Travis, and and eventually Jerry Black set off about conducting his own investigation. Yeah, he found out that you know he'd been handed a bill of goods that Class had told him a bunch of things that just simply weren't true. Nevertheless, because he went back to the same people and spoke to the sheriff, he spoke to the the Forest Service, the polygraph operators, and all this, and found out, hey, this stuff was baloney.
+Yeah, he certainly was, and that's the way he approached the makers of the film. But it didn't take him very long after talking to Tracy, and then finally me and Travis, and and eventually Jerry Black set off about conducting his own investigation. Yeah, he found out that you know he'd been handed a bill of goods that Class had told him a bunch of things that just simply weren't true. Nevertheless, because he went back to the same people and spoke to the sheriff, he spoke to the Forest Service, the polygraph operators, and all this, and found out, hey, this stuff was baloney.
 
 [02:43:40] Art Bell:  
 So the well, this is very interesting. So he decided apparently that he wanted to talk you guys into doing another lie detector test. Is that right?

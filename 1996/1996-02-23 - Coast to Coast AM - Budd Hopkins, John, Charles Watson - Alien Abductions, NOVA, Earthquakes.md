@@ -681,7 +681,7 @@ We don't get many of these, and I got in the business because I just I get goose
 So why is the mass media, which has reported in the past on quakes of far less magnitude. Ignoring why is the mass media suddenly ignoring these major events? What's going on here, Charles?
 
 [01:23:25] Charles Watson:  
-I'm not sure. I really don't know. But it's kind of silly that when you get a quake of this magnitude, they they don't report it. They did report the the Kuril Island quake. I saw that one on CNN.
+I'm not sure. I really don't know. But it's kind of silly that when you get a quake of this magnitude, they they don't report it. They did report the Kuril Island quake. I saw that one on CNN.
 
 [01:23:37] Art Bell:  
 Indeed, they did.

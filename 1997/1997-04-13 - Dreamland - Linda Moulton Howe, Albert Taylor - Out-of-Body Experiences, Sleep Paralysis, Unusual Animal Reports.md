@@ -101,7 +101,7 @@ That's right.
 So if it hit an airplane, it would be an utter absolute accident.
 
 [00:17:55] Linda Moulton Howe:  
-Well, it would be extraordinary, and as the the NTSB guy said there is no precedent. FAA, there was no real precedent for a commercial airliner to be reporting a missile-like object cruising. Now it may have been a Walla Walla Island missile, and it may have been that it was maybe something had gone awry. But I'm speaking tonight about a pattern of events here, and I haven't even concluded of objects that are being described by highly trained commercial and and other aviation pilots as looking like rockets or missiles. And when you have a report from four crews of something described as a missile or rocket over New York City, I think that we all should be keeping track of this more carefully.
+Well, it would be extraordinary, and as the NTSB guy said there is no precedent. FAA, there was no real precedent for a commercial airliner to be reporting a missile-like object cruising. Now it may have been a Walla Walla Island missile, and it may have been that it was maybe something had gone awry. But I'm speaking tonight about a pattern of events here, and I haven't even concluded of objects that are being described by highly trained commercial and and other aviation pilots as looking like rockets or missiles. And when you have a report from four crews of something described as a missile or rocket over New York City, I think that we all should be keeping track of this more carefully.
 
 [00:18:40] Art Bell:  
 Oh, I do too.

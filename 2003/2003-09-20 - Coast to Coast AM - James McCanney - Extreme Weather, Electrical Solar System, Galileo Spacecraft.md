@@ -1796,7 +1796,7 @@ And there's two ways to do that. The eight hundred number, which is active, 800-
 Okay. People are really slow on numbers. Yeah, half of them are half asleep right now, next to their bed and stuff, and they're turning on the light. So that number is 1-800-289-2891, and that's live right now?
 
 [02:33:05] James McCanney:  
-That is live right now, and the the price is $28 for the two book set, and people can mention that if they want the pamphlet, they could add, I believe it's $5 for the *Surviving Planet X Passage* pamphlet, and through the eight hundred number. The other way is by mail order, and that's to the address J M C C, just those four letters J M C C, P O Box fifty eight five eight, Navarre N A V A R R E, Minnesota is MN.
+That is live right now, and the price is $28 for the two book set, and people can mention that if they want the pamphlet, they could add, I believe it's $5 for the *Surviving Planet X Passage* pamphlet, and through the eight hundred number. The other way is by mail order, and that's to the address J M C C, just those four letters J M C C, P O Box fifty eight five eight, Navarre N A V A R R E, Minnesota is MN.
 
 [02:33:46] Art Bell:  
 Good thing most people can't spell it,

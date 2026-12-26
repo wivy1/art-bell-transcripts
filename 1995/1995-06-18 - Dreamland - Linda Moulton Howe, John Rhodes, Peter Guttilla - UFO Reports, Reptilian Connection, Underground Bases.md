@@ -431,9 +431,9 @@ Right.
 [00:38:05] John Rhodes:  
 But yes, the serpent actually exemplifies both the positive and negative religious implications.
 
-We look at first of all that the the Japanese and the Chinese revere the serpent or the snake as and the dragon as being something very benevolent, while at the same time we're told through our own religions that the being who stood in the Garden of Eden, and remember, it was the only reference in the Holy Bible that that we could even talk to animals was that of a reptilian, and this reptilian was smart enough to start teaching us.
+We look at first of all that the Japanese and the Chinese revere the serpent or the snake as and the dragon as being something very benevolent, while at the same time we're told through our own religions that the being who stood in the Garden of Eden, and remember, it was the only reference in the Holy Bible that that we could even talk to animals was that of a reptilian, and this reptilian was smart enough to start teaching us.
 
-And when you look at the connections between the the Sumerian texts talking about Enlil or E, having being a divine being from an extraterrestrial being who was involved with the genetic manipulation of man, and he lived in a supposedly he lived in a place called Snake Marsh, and he was the one that that had taken a branch of the mammalian man and mixed it with some of the reptilian being, and the place where he lived, of course, was Snake Marsh, like I said. But you could think of a place where snakes live as a den, and then we come back to looking at the biblical explanation in Genesis where they talk about the reptilian being in a place called Eden and giving man knowledge.
+And when you look at the connections between the Sumerian texts talking about Enlil or E, having being a divine being from an extraterrestrial being who was involved with the genetic manipulation of man, and he lived in a supposedly he lived in a place called Snake Marsh, and he was the one that that had taken a branch of the mammalian man and mixed it with some of the reptilian being, and the place where he lived, of course, was Snake Marsh, like I said. But you could think of a place where snakes live as a den, and then we come back to looking at the biblical explanation in Genesis where they talk about the reptilian being in a place called Eden and giving man knowledge.
 
 [00:39:33] Art Bell:  
 Huh, Eden.
@@ -935,7 +935,7 @@ And during these times, these things will be revealed, as will the reptilian lif
 Oh, yes.
 
 [01:25:25] John Rhodes:  
-The astronomical calendar. But then also there are many relations between him and what we know of as the Christ. As a matter of fact, some people, like the the Mormons of today's religions, believe that Quetzalcoatl was Christ reincarnate because he was just so benevolent in a very violent area?
+The astronomical calendar. But then also there are many relations between him and what we know of as the Christ. As a matter of fact, some people, like the Mormons of today's religions, believe that Quetzalcoatl was Christ reincarnate because he was just so benevolent in a very violent area?
 
 Anyway, through my research, I've realized through studying ancient archaeology and architecture, like in The Art and Architecture of Ancient America by George Kubler, he says that the most ancient of all archaeological ruins that are circular in formation are the result of the presence of the cult of Quetzalcoatl. That being, Quetzalcoatl means the feathered serpent, the being of the feathered serpent.
 

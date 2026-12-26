@@ -3217,7 +3217,7 @@ Yeah, because you'll think you sound terrible.
 Oh, well, I'm well aware of that. That's why you have the job where you get paid for this.
 
 [02:43:01] Art Bell:  
-That's right. I don't listen to my own voice. I don't listen to my own show. I don't do it. I can't handle it. Thank you very much for the call. For some reason, listening to my own voice kills me. And if you doubt that I'm- try it. Go ahead, do what he said. Call me up, and record your call and listen back to it. You'll be sorry. line, you're on the air. Hi.
+That's right. I don't listen to my own voice. I don't listen to my own show. I don't do it. I can't handle it. Thank you very much for the call. For some reason, listening to my own voice kills me. And if you doubt that I'm- try it. Go ahead, do what he said. Call me up, and record your call and listen back to it. You'll be sorry. Line, you're on the air. Hi.
 
 [02:43:35] Caller 45:  
 Hi, Art. Out here in your 200th station, KMPC.

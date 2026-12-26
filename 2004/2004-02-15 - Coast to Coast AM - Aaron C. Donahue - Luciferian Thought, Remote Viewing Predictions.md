@@ -608,7 +608,7 @@ Yeah, and here's on the immortality thing.
 Yes,
 
 [00:42:04] Caller 10:  
-My guess is that it seems like they cracked the the DNA code a lot sooner.
+My guess is that it seems like they cracked the DNA code a lot sooner.
 
 [00:42:12] Art Bell:  
 They certainly did. One quick question, because we're at the end of the time here. Would you want to be immortal?

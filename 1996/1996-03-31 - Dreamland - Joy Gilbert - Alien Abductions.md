@@ -1011,7 +1011,7 @@ No, I said you sound like one too, Joy.
 Yeah, I feel like one. You know.
 
 [00:56:55] Art Bell:  
-Yeah, I'm not going any further with this. East of the Rockies, you're on the air with Joy Gilbert. not. That was a click and a crunch and a squeal. West of the Rockies, you're on the air with Joy Gilbert.
+Yeah, I'm not going any further with this. East of the Rockies, you're on the air with Joy Gilbert. Not. That was a click and a crunch and a squeal. West of the Rockies, you're on the air with Joy Gilbert.
 
 [00:57:07] Caller 5:  
 I have two questions, really quick. What did she think of the Zecharia Sitchin's theories about the end? The oh, everything from the 3,600 year old comet going by.

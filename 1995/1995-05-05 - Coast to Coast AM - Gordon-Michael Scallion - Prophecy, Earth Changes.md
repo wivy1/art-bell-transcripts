@@ -672,7 +672,7 @@ Yeah, this is saddening because it it the China and the Texas events. We immedia
 Right?
 
 [01:01:31] Gordon-Michael Scallion:  
-But weather is going to be ongoing. And what's happened is that the mechanism that's driving all of these changes is due to a change internal to the Earth. The the Earth's core itself, I believe, is shifting its position, and it's modifying weather patterns.
+But weather is going to be ongoing. And what's happened is that the mechanism that's driving all of these changes is due to a change internal to the Earth. The Earth's core itself, I believe, is shifting its position, and it's modifying weather patterns.
 
 I did a report several years ago that I believe that in the Pacific, especially around Easter Island, a large area of volcanism is occurring, and I believe that that's also what creates El Niños. And I believe it. Then that's one place in the world. There's another place in the Indian Ocean where I believe it's also occurring, not too far from Sri Lanka, in fact. And I think that those mechanisms are altering weather patterns. We're also seeing fluctuations in the magnetic field. We know that it's not stable.
 
@@ -1447,7 +1447,7 @@ I was watching them cut holes, and they used a form of a laser. Is the only way 
 But that implies a technological civilization that did not exist, and that implies that there have been previous civilizations on this very Earth, really, that have come and gone. Yes? No?
 
 [02:16:15] Gordon-Michael Scallion:  
-Yeah. For me, you know, and I have a technical background, so I tend to look at things a little differently. And and when if you if you go into that pyramid, and I was there, I wondered. I actually wondered how many Egyptologists actually have gone inside and spent the kind of time I did inside of the Great Pyramid because if you went to the the Grand Gallery there and observed the magnificence of this gallery, 30 feet high, stones weighing up to 50 tons, polished, perfectly straight, you can see the you can see tracks that have been cut and grooved in the thing. Perfect.
+Yeah. For me, you know, and I have a technical background, so I tend to look at things a little differently. And and when if you if you go into that pyramid, and I was there, I wondered. I actually wondered how many Egyptologists actually have gone inside and spent the kind of time I did inside of the Great Pyramid because if you went to the Grand Gallery there and observed the magnificence of this gallery, 30 feet high, stones weighing up to 50 tons, polished, perfectly straight, you can see the you can see tracks that have been cut and grooved in the thing. Perfect.
 
 I mean, everything is is perfect. And you look at this thing and you say, there is. I mean, we could not construct that today. The Japanese tried to do a scale model there right on the plateau and gave up.
 

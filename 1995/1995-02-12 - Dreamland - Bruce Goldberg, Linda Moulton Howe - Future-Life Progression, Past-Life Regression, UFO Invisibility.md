@@ -32,7 +32,7 @@ Now, if there are any Dreamland listeners in the Alabama area who hear about unu
 All right, we're on the air in Birmingham. Is it close to that?
 
 [00:05:38] Linda Moulton Howe:  
-Birmingham and Mobile. I don't know what the mileage is, but hopefully, Birmingham listeners, maybe if you hear about something in the the Mobile area, you can contact me because it's one of the big challenges getting information out of even local areas, let alone the states.
+Birmingham and Mobile. I don't know what the mileage is, but hopefully, Birmingham listeners, maybe if you hear about something in the Mobile area, you can contact me because it's one of the big challenges getting information out of even local areas, let alone the states.
 
 [00:05:58] Art Bell:  
 Right.

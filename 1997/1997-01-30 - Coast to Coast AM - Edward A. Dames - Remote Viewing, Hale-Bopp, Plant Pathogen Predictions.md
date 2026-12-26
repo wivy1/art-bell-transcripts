@@ -550,7 +550,7 @@ I understand, but let's look at it this way: whoever did it, as you pointed out,
 Well, if they're if they hear if they're within earshot of our voices, they should be squirming a little bit right now. If they know who Psi Tech is.
 
 [00:58:45] Art Bell:  
-I would certainly think so. Psi Tech has in the past, for example, located gas canisters back during the the Iraq War. Didn't didn't you?
+I would certainly think so. Psi Tech has in the past, for example, located gas canisters back during the Iraq War. Didn't didn't you?
 
 [00:58:56] Ed Dames:  
 We not only located the biological warfare or chemical canisters. We entered the bunker, the command bunker of Saddam Hussein, and downloaded all his battle plans. Then we went into his mind for the National Security Council and downloaded his intent. Then we went deeper and looked at his emotional state and how he got there from childhood.
@@ -901,7 +901,7 @@ Well, I mean that if if that had been the case, if if Psi Tech had been, we don'
 What were you when this whole Courtney Brown thing was coming down, and you were listening to it, hearing about it? What were your reactions, Ed?
 
 [01:30:31] Ed Dames:  
-You know, I already knew what would happen a year earlier, having remote viewed the future of the the Farsight Institute, and so I knew essentially what would happen. It was just a matter of time. So I felt very sorry for Courtney, more sorry than I did angry.
+You know, I already knew what would happen a year earlier, having remote viewed the future of the Farsight Institute, and so I knew essentially what would happen. It was just a matter of time. So I felt very sorry for Courtney, more sorry than I did angry.
 
 [01:30:52] Art Bell:  
 I guess it's too early since you haven't done the work to ask you what a number of factors are asking, and that is if Courtney was set up or had knowledge. That I guess is going to take a quite a session for you to determine.

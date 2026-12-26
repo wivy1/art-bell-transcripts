@@ -1741,7 +1741,7 @@ Yeah, if if there really was a God, I seem to think that it well there is. It's 
 Yeah, let me try a little reverse thing with you. Maybe this will help answer it. And anybody else who wants to try this is welcome to too. If you were God, and you looked down on what was going on all around us today, What would you do?
 
 [02:23:38] Caller 17 (Rittmeister Gerhard):  
-I would say there's too many people. I would say that what's going on is kind of like what these scientists, in years gone by, have seen when there was too many rats in the cage. You know, it's just all this goofy stuff starts happening. You know, I would say that if there really is a god, it would be more along the lines of what the the Native Americans in the Southwest felt. It most certainly would not be the god of a band of desert wandering, flea bitten, camel jockey mass murderers that we now call the ancient Hebrews, which through a series of bizarre historical accidents,
+I would say there's too many people. I would say that what's going on is kind of like what these scientists, in years gone by, have seen when there was too many rats in the cage. You know, it's just all this goofy stuff starts happening. You know, I would say that if there really is a god, it would be more along the lines of what the Native Americans in the Southwest felt. It most certainly would not be the god of a band of desert wandering, flea bitten, camel jockey mass murderers that we now call the ancient Hebrews, which through a series of bizarre historical accidents,
 
 [02:24:22] Art Bell:  
 Aren't you being a little rough on them?

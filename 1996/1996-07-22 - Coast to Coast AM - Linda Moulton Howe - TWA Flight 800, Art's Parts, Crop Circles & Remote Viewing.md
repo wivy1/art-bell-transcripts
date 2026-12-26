@@ -3950,7 +3950,7 @@ All right, sir.
 Well,
 
 [03:07:03] Art Bell:  
-Thank you. Take care. Now, everybody knows about the the IRC chat channels in the undernet, but what you guys don't know is where I spend all my time. I spend all my time on the side net, the new side net. Any of you know about that? Probably not. East of the Rockies, you're on the air.
+Thank you. Take care. Now, everybody knows about the IRC chat channels in the undernet, but what you guys don't know is where I spend all my time. I spend all my time on the side net, the new side net. Any of you know about that? Probably not. East of the Rockies, you're on the air.
 
 [03:07:25] Caller 55 (Nathan):  
 Yes. Hello, Art. Love your show.

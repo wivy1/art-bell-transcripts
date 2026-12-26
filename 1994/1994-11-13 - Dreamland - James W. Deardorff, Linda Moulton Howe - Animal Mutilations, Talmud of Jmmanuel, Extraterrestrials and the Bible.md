@@ -942,7 +942,7 @@ Thank you.
 [01:09:43] Caller 5:  
 And Professor Deardorff, I'm enjoying your presentation very much.
 
-And my question is: Is there anything in the Talmud of Jmmanuel that speaks to the the Gnostic belief that the agency in the Old Testament wasn't the true God, that he was the demiurge?
+And my question is: Is there anything in the Talmud of Jmmanuel that speaks to the Gnostic belief that the agency in the Old Testament wasn't the true God, that he was the demiurge?
 
 [01:10:02] James W. Deardorff:  
 Well, yes, not really in terms of demiurge, which doesn't get mentioned in the Talmud of Jmmanuel. But it suggests that most most of the times in the Old Testament, where a voice is speaking to some prophet or God or an angel appears in a burning bush, that sort of thing, that this was an extraterrestrial UFO event going on, like the wheel and wheel seen by Ezekiel, and experiences in that book of the Old Testament.

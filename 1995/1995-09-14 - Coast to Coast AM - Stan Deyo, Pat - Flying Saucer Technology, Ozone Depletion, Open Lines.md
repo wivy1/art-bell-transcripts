@@ -460,7 +460,7 @@ All right. All right. Okay. Well, I'll do that, and I won't do it just now. I'll
 Yeah. Oh, that. Please. Yes. All right. Now, I would like to let the audience ask you a couple of questions. They're very obviously very anxious to do that. So I'm going to put it with what time we have left, and I'm going to carry it till the top of the hour.
 
 [00:59:23] Stan Deyo:  
-All right. You want me to read in the questions they've been asking over the the IRC because my board is absolutely flooded here.
+All right. You want me to read in the questions they've been asking over the IRC because my board is absolutely flooded here.
 
 [00:59:29] Art Bell:  
 I'm sure it is. Sure. If you want to answer a couple of the good ones, go ahead.
@@ -1640,7 +1640,7 @@ How the yard did she in San Francisco.
 How you doing?
 
 [02:30:46] Caller 22:  
-I just got off the the FM band. You were on the radio tonight in other areas besides when you're on live. It's pretty amazing. You're just nationwide news. KPFA is the station in Berkeley and they have a program running for many years called Over the Edge. It's run by guys who are part of a kind of a radio troupe performance band called Negativland.
+I just got off the FM band. You were on the radio tonight in other areas besides when you're on live. It's pretty amazing. You're just nationwide news. KPFA is the station in Berkeley and they have a program running for many years called Over the Edge. It's run by guys who are part of a kind of a radio troupe performance band called Negativland.
 
 [02:31:07] Art Bell:  
 You know what I've heard about this?

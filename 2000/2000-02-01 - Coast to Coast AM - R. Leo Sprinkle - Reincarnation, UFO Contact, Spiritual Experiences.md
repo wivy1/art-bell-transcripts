@@ -173,7 +173,7 @@ And then the movie that he and his wife wrote, of course, showed what his game h
 Hiding the physical evidence. What's the best? I hold on to some physical evidence myself, Professor, and have had it for quite some time. It's material that nobody can explain, nobody can duplicate. Really, an interesting material. How much more physical evidence is out there?
 
 [00:24:35] R. Leo Sprinkle:  
-I don't know personally. I've seen some artifacts of the the National Enquirer UFO panel: J. Allen Hynek and Harder and Salisbury others. We would get artifacts from time to time, and the various laboratories would not be able to explain what the metallic substances were.
+I don't know personally. I've seen some artifacts of the National Enquirer UFO panel: J. Allen Hynek and Harder and Salisbury others. We would get artifacts from time to time, and the various laboratories would not be able to explain what the metallic substances were.
 
 [00:24:55] Art Bell:  
 Precisely.

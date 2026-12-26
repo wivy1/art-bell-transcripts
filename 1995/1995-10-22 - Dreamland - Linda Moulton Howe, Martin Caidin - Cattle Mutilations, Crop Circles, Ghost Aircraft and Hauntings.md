@@ -592,7 +592,7 @@ Chased them in B-25s, and they're extraordinary. Now, some of the astronauts rep
 Right.
 
 [01:03:40] Martin Caidin:  
-But there's so much in between all this that I think you're going to find fascinating because I spent first with the the Continental Air Command of the U.S. Air Force working with General Stratemeyer. I did some of the very first investigations. Now, I fly as I mentioned. I and in addition to the planes that we fly here, I've owned a couple of Messerschmitts a Ju 52 in which I set some world records. I had my own B-17, T-33 jet fighter, so that it's a combination of collecting everything all around me plus what I've seen myself and what I experienced myself.
+But there's so much in between all this that I think you're going to find fascinating because I spent first with the Continental Air Command of the U.S. Air Force working with General Stratemeyer. I did some of the very first investigations. Now, I fly as I mentioned. I and in addition to the planes that we fly here, I've owned a couple of Messerschmitts a Ju 52 in which I set some world records. I had my own B-17, T-33 jet fighter, so that it's a combination of collecting everything all around me plus what I've seen myself and what I experienced myself.
 
 [01:04:20] Art Bell:  
 You said you tried to ram something.

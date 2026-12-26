@@ -414,7 +414,7 @@ and but you know we've been down there in Compton since the riots, for example. 
 
 I say that those types of things, those types of capabilities, have to be spelled out in other cities.
 
-This was just done by churches and contributions by corporations and so forth. It wasn't done by the state. wasn't done by the city. This is just a bunch of ministers and some Scientology ministers of different faiths getting together, using the technology of how to study and dealing with the issues, and also dealing with drugs. There are solutions, but they have to be implemented. And if not, yes, you're going to have a deterioration.
+This was just done by churches and contributions by corporations and so forth. It wasn't done by the state. Wasn't done by the city. This is just a bunch of ministers and some Scientology ministers of different faiths getting together, using the technology of how to study and dealing with the issues, and also dealing with drugs. There are solutions, but they have to be implemented. And if not, yes, you're going to have a deterioration.
 
 [00:51:20] Art Bell:  
 All right. Well, sounds good. L. Why do people write books like L. Ron Hubbard: Messiah or Madman?

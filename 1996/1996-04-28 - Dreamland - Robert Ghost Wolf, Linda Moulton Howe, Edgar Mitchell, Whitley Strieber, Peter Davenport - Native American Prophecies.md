@@ -1033,7 +1033,7 @@ Do you know his work or?
 No, I'm not that familiar with his work.
 
 [01:35:26] Caller 7 (Mark):  
-Okay, I'd like to also mention that the the Blue Star Kachinas also appear in pairs. And would it be safe to say that while Hayu Katakii was buzzing through the Dippers, Hill Bob could be seen in Sagittarius?
+Okay, I'd like to also mention that the Blue Star Kachinas also appear in pairs. And would it be safe to say that while Hayu Katakii was buzzing through the Dippers, Hill Bob could be seen in Sagittarius?
 
 [01:35:40] Robert Ghost Wolf:  
 Correct.
@@ -1051,7 +1051,7 @@ Yes, I do.
 Well, that rushes things right along. You're on the air with Robert Ghost Wolf.
 
 [01:36:00] Caller 8 (Dave):  
-Hello. Yeah, Robert, this is Dave in Poulsbo. I was going to ask you a question about the the Hopi dancing star. Is that the one that we're talking about, where we're getting the four different stars at once?
+Hello. Yeah, Robert, this is Dave in Poulsbo. I was going to ask you a question about the Hopi dancing star. Is that the one that we're talking about, where we're getting the four different stars at once?
 
 [01:36:13] Robert Ghost Wolf:  
 No, that's not the one we're talking about.

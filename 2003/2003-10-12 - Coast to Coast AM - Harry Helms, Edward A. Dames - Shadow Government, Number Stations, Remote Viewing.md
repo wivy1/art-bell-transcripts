@@ -1224,7 +1224,7 @@ Okay, but the other reason is less known, and that is because it gives away or t
 Yeah.
 
 [01:34:20] Edward A. Dames:  
-Let's say, for instance, the U.S. had a a secret project to assassinate the leaders of the the U.K. or Australia, and that we felt for some reason that we need to take out the prime ministers of those countries or the presidents of those countries. Now you wouldn't want history to know about that, would you?
+Let's say, for instance, the U.S. had a a secret project to assassinate the leaders of the U.K. or Australia, and that we felt for some reason that we need to take out the prime ministers of those countries or the presidents of those countries. Now you wouldn't want history to know about that, would you?
 
 [01:34:41] Art Bell:  
 No, but I think it would be more likely France.
@@ -1552,7 +1552,7 @@ It's a fait accompli. It's going to happen. Yeah.
 Well, I'd have to say, Ed, I'd have to say it's much more likely to happen today than it was 6 years ago when you first began to talk about it. God, heaven knows they've got the. the weapons
 
 [01:55:32] Edward A. Dames:  
-And so the event those events those classes of events are so big they're very they're quite easy to remote view they're quite easy to describe, and I think that there's one or two scenarios in which this may happen. There, the the North Koreans will up the level of nuclear blackmail by testing a nuclear weapon, and I've said that 2 years ago on your program. It looks like they're going to test one, and it might be open air. Believe it or not, and that may evoke a response that causes them to use a weapon in anger against U.S. forces on the peninsula.
+And so the event those events those classes of events are so big they're very they're quite easy to remote view they're quite easy to describe, and I think that there's one or two scenarios in which this may happen. There, the North Koreans will up the level of nuclear blackmail by testing a nuclear weapon, and I've said that 2 years ago on your program. It looks like they're going to test one, and it might be open air. Believe it or not, and that may evoke a response that causes them to use a weapon in anger against U.S. forces on the peninsula.
 
 [01:56:10] Art Bell:  
 Yeah, if they tested above ground, it would evoke a response. All right,

@@ -2861,7 +2861,7 @@ Yeah,
 And it's a radio transmitter.
 
 [02:28:17] Caller 18 (Debbie):  
-A colonel that had been in the the Air Force for 20 years with an impeccable record.
+A colonel that had been in the Air Force for 20 years with an impeccable record.
 
 [02:28:23] Art Bell:  
 Right.

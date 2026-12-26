@@ -745,7 +745,7 @@ But but, Jordan, of course they have the Catholic- The bishops, I think, just ma
 [01:02:35] Jordan Maxwell:  
 Absolutely, but I'm saying it is even involved on a far more esoteric level. It's a far more deeper level. Has the Vatican been involved in the politics of Europe? It has engaged itself in the murder and the violence in the Europe in revolutions. We know that the Jesuits are guilty of all sorts of intrigue and government. I am sure there's a lot of blood that has been shed during the Middle Ages, during the Reformation, the Inquisitions.
 
-As a matter of fact, I believe that the Catholic Church became, and I didn't bring the the Catholic Church up, but since it's been brought up, let me say this: I believe that the Catholic Church is a very wealthy organization. It is a very prominent theological institution in the world, for the very reason that at a time, a certain periods in history, you had to be a Catholic or you were beheaded, you were put to death on the stake and burned at the stake, and and until such time as we find out how these great religious institutions got to be great and large, because of violence and bloodshed and murder, there is nothing holy about how the Catholic Church got to be a great empire, it's got to be that way by being-
+As a matter of fact, I believe that the Catholic Church became, and I didn't bring the Catholic Church up, but since it's been brought up, let me say this: I believe that the Catholic Church is a very wealthy organization. It is a very prominent theological institution in the world, for the very reason that at a time, a certain periods in history, you had to be a Catholic or you were beheaded, you were put to death on the stake and burned at the stake, and and until such time as we find out how these great religious institutions got to be great and large, because of violence and bloodshed and murder, there is nothing holy about how the Catholic Church got to be a great empire, it's got to be that way by being-
 
 [01:03:48] Art Bell:  
 Yeah, Jordan, you seem to be angry at religion?
@@ -836,13 +836,13 @@ Mr. Maxwell, I've been listening to your conversations tonight with great intere
 [01:10:02] Jordan Maxwell:  
 Oh yes, yes, I have seen the same thing, and that's been known and commented on by many authors and writers and researchers in the field, that many of the names of prominent members that were known to be members of certain secret societies in Europe, their names keep turning up in American societies, and and we can trace that kind of thing for at least those records that we do have of these societies. So you're right, yes, there is a - connections can be made between individuals.
 
-For instance, the CFR, the the Council on Foreign Relations in our country, it's not a secret society as such, but it is a semi-secret order in that we don't know and we're not privy to know all of its workings behind the scenes.
+For instance, the CFR, the Council on Foreign Relations in our country, it's not a secret society as such, but it is a semi-secret order in that we don't know and we're not privy to know all of its workings behind the scenes.
 
 [01:10:48] Art Bell:  
 All right, are the guys and gals in the CFR also likely to be the same ones dancing about the owl?
 
 [01:10:55] Jordan Maxwell:  
-No, I don't think so. I think some of them may be, but we know that the the CFR is connected to something in England called the British Institute or the Royal Institute for International Affairs.
+No, I don't think so. I think some of them may be, but we know that the CFR is connected to something in England called the British Institute or the Royal Institute for International Affairs.
 
 You've got to know that any time you're talking about big money, big government, and political power, you've got to know that there are going to be fraternal orders and special interest groups involved in this kind of thing.
 
