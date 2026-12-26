@@ -1130,13 +1130,13 @@ For the Bush administration.
 Absolutely.
 
 [01:30:58] Matt Savinar:  
-The invasion, though, has gone so badly and it's been so botched that the that Iraq oil, Iraq's only producing now about I think about 50%. The number changes every day because there's pipeline attacks almost daily. They're probably I think only bringing up producing about 50%, but don't quote me on that because I haven't checked in the.
+The invasion, though, has gone so badly and it's been so botched that the that Iraq oil, Iraq's only producing now about I think about 50%. The number changes every day because there's pipeline attacks almost daily. They're probably I think only bringing up producing about 50%, but don't quote me on that because I haven't checked in the past week.
 
 [01:31:15] Art Bell:  
 You mean 50% of pre-war production?
 
 [01:31:19] Matt Savinar:  
-I think it's fifty. You know, I can't say right off the top of my head. I'd have to go look it up. But they're at far. They're what they're pumping out right now is far less than what they're capable of pumping out. It's far less than what the Bush administration had hoped that they would be pumping out.
+I think it's fifty - ah, God, you know, I can't say right off the top of my head. I'd have to go look it up. But they're at far. They're what they're pumping out right now is far less than what they're capable of pumping out. It's far less than what the Bush administration had hoped that they would be pumping out.
 
 [01:31:33] Art Bell:  
 Well, we said we were preserving the oil for the future of the people of Iraq.

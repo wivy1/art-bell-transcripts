@@ -59,7 +59,10 @@ Oh, that I mean that's again. At this point, there has been no cyanide per se fo
 So what you're saying is that the number of 520 or so could be even much greater.
 
 [00:12:02] Stephen Jackson (recording):  
-Oh, there's no doubt in my mind that that number of 500 doesn't probably represent 10.
+Oh, there's no doubt in my mind that that number of 500 doesn't probably represent 10%.
+
+[00:12:09] Art Bell:  
+Wow.
 
 [00:12:09] Linda Moulton Howe (recording):  
 Oh my gosh!
@@ -70,8 +73,11 @@ Yeah, that 500 number is extremely misleading because you know you have I have c
 [00:12:38] Art Bell:  
 My gosh!
 
-[00:12:39] Stephen Jackson (recording):  
-Jesus! And they have submitted probably four of the early embryonic loss fetuses to the diagnostic laboratory.
+[00:12:39] Linda Moulton Howe (recording):  
+Gee!
+
+[00:12:40] Stephen Jackson (recording):  
+And they have submitted probably four of the early embryonic loss fetuses to the diagnostic laboratory.
 
 [00:12:48] Linda Moulton Howe (recording):  
 Now, what kind of an impact are you going to see next year in terms of these losses, and what happens in 2002 to 2003?

@@ -655,10 +655,22 @@ Okay, this is the big thing with Iraq. We have been tracking, and I've got to gi
 Okay, that makes sense. I'm sure we would do that.
 
 [01:22:18] Sean David Morton:  
-Thing I'm most afraid of is that we and I pray to God that this doesn't happen. But I would say that there's probably a 75 likelihood that we will use low grade tactical nuclear weapons.
+Thing I'm most afraid of is that we and I pray to God that this doesn't happen. But I would say that there's probably a 75% likelihood that we will use low grade -
+
+[01:22:28] Art Bell:  
+Nukes.
+
+[01:22:28] Sean David Morton:  
+Tactical nuclear weapons.
 
 [01:22:29] Art Bell:  
-I knew it. In other words, they use anthrax. They use some other biological agent. We answer with nukes.
+I knew it.
+
+[01:22:30] Sean David Morton:  
+Against the Iraqis.
+
+[01:22:31] Art Bell:  
+In other words, they use anthrax. They use some other biological agent. We answer with nukes.
 
 [01:22:35] Sean David Morton:  
 Well, and but these nukes are what they call Excalibur nukes. And what the Excalibur nukes do is that they climb on a spike and then they come in at a 45-degree angle. And they've got boron noses on the front of these things. And what they do is when they strike the ground, they drill several hundred feet into the ground and actually deliver the nuclear kilotonnage hundreds of feet underground.

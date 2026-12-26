@@ -543,15 +543,19 @@ Well, I believe a process called a herping is how it's referred to here locally.
 For the audience, if you could explain that, for example, if an atomic bomb went off, use that analogy.
 
 [01:05:33] Brent:  
-Oh, okay. Well, part of the wonders of the atomic bomb is that the materials are compressed by an explosive device to get it to the right density, which is higher than one would expect to see in nature. And while we don't use the same process with explosive for HERFing, it is possible to use a very large press and a very rapid acceleration to squeeze material into 100 theoretical density. Now, most of your material have small air pockets or porosity associated with them, so they're not quite 100 theoretically dense. If you had a process that could somehow go beyond this 100, and then cool the material fast enough, you would able to be able to freeze the atoms in a tighter structure.
+Oh, okay. Well, part of the wonders of the atomic bomb is that the materials are compressed by an explosive device to get it to the right density, which is higher than one would expect to see in nature. And while we don't use the same process with explosive for HERFing, it is possible to use a very large press and a very rapid acceleration to squeeze material into 100% theoretical density. Now, most of your material have small air pockets or porosity associated with them, so they're not quite 100% theoretically dense. If you had a process that could somehow go beyond this 100%, and then cool the material fast enough, you would able to be able to freeze the atoms in a tighter structure.
 
 [01:06:30] Art Bell:  
 Can we do that now?
 
 [01:06:31] Brent:  
-Not that I know of. The problem is the ability to withdraw the heat from the material. So the best I've seen is 100 theoretical density. So, if you've got somebody that come up with a, if it turns out to be aluminum, and 60% greater density, you've got a process that I'm not aware of here on Earth.
+Not that I know of. The problem is the ability to withdraw the heat from the material. So the best I've seen is 100% theoretical density. So, if you've got somebody that come up with a, if it turns out to be aluminum, and 60% greater density, you've got a process that I'm not aware of here on -
 
-Yeah,
+[01:06:58] Art Bell:  
+Earth.
+
+[01:06:58] Brent:  
+Yeah.
 
 [01:06:59] Art Bell:  
 This is so hard to talk about because when when people, you know, they listen casually, but what we're really saying here, or maybe we're afraid to say it, is that this really may be from elsewhere.

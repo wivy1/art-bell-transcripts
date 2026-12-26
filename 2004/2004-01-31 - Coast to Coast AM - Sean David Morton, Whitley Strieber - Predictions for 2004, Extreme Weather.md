@@ -1239,7 +1239,19 @@ Yeah, who would you know? His I think his exact quote was, "You know, who would 
 Well, why did you believe him? I mean, there are people with delusions and paranoia that feel exactly the kind of thing you're talking about. This man claims he felt.
 
 [02:07:10] Sean David Morton:  
-Once again, there were companies that he mentioned that I researched that turned out to be everything that I could get my hands on that I could actually research that I could you know that had some sort of basis and hard concrete fact that turned out to be absolutely 100 true, including my making a huge amount of money off a company that he mentioned down in San Diego that was in the process of downloading a huge amount of technology that they were working on at places like Area 51, as an example.
+Once again, there were companies that he mentioned that I researched that turned out to be everything that I could get my hands on that I could actually research that I could you know that had some sort of basis in hard concrete fact -
+
+[02:07:20] Art Bell:  
+Yes.
+
+[02:07:20] Sean David Morton:  
+That turned out to be absolutely 100% true,
+
+[02:07:22] Art Bell:  
+Mm.
+
+[02:07:22] Sean David Morton:  
+Including my making a huge amount of money off a company that he mentioned down in San Diego that was in the process of downloading a huge amount of technology that they were working on at places like Area 51, as an example.
 
 [02:07:34] Art Bell:  
 Well, that's very convincing.

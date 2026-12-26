@@ -1698,10 +1698,16 @@ If they want to stop a story,
 Yeah,
 
 [01:38:56] Art Bell:  
-That damn story dies. It never gets on the air. Period. They stop it. They have the power to stop it. How about in Canada?
+That damn story dies. It never gets on the air. Period.
+
+[01:38:59] John A. Nolan:  
+Exactly.
+
+[01:38:59] Art Bell:  
+They stop it. They have the power to stop it. How about in Canada?
 
 [01:39:01] John A. Nolan:  
-I'm not 100 certain, but I believe that it's very close. Although you know the Canadians are in many respects a little bit more iconoclastic than the average Brit. That's just my experience. A little bit more, a little bit more cowboyish. A little bit more like Americans than they are Brits. But still, the fundamental aspects of their laws relate to the British model as opposed to the American model.
+I'm not 100% certain, but I believe that it's very close. Although you know the Canadians are in many respects a little bit more iconoclastic than the average Brit. That's just my experience. A little bit more, a little bit more cowboyish. A little bit more like Americans than they are Brits. But still, the fundamental aspects of their laws relate to the British model as opposed to the American model.
 
 [01:39:30] Art Bell:  
 Yeah, that's exactly what I thought. Thank you. West of the Rockies, you're on the air with John A. Nolan.

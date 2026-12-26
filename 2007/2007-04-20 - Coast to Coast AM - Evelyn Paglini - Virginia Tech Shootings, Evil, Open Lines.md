@@ -779,10 +779,16 @@ The planet has been warming for how long?
 Well, depends on I suppose who you listen to, but certainly in the last several decades, I think there is scientific consensus.
 
 [01:28:16] Caller 13 (Don):  
-I think would be the scientific consensus.
+Since the last ice age, I think, I think would be the scientific consensus.
 
 [01:28:19] Art Bell:  
-I'm not sure about that. They talk about the last several decades with respect to wait a minute with respect to the additional I think she said 50 that she attributes to man's hand beyond normal cyclical change.
+I'm not sure about that. They talk about the last several decades with respect to -
+
+[01:28:23] Caller 13 (Don):  
+Well -
+
+[01:28:23] Art Bell:  
+Wait a minute, with respect to the additional I think she said 50% that she attributes to man's hand beyond normal cyclical change.
 
 [01:28:34] Caller 13 (Don):  
 Yeah. Okay. But the planet has been warming since the last ice age on a consistent basis. And my point is, how do we know we haven't reached the tipping point because of the constant warming since last ice age?

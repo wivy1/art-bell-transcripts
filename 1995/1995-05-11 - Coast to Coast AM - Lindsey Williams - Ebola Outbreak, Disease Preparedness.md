@@ -375,9 +375,15 @@ No, no. 10% of the people live. 90% die.
 Yeah, but if 10% live, there's a reason why.
 
 [00:36:46] Lindsey Williams:  
-There's a reason why, because we have in these bodies what is known as an immune system. Yep. And if that immune system is strong enough, the person can overcome.
+There's a reason why, because we have in these bodies what is known as an immune system.
 
-In fact, on the front page of USA Today, March - Thursday, March 30, 1995, there is given a cure for AIDS. Now I stated this this morning to Barry Youngs, and he sat there with a blank stare and looked at me.
+[00:36:52] Art Bell:  
+Yep.
+
+[00:36:52] Lindsey Williams:  
+And if that immune system is strong enough, the person can overcome.
+
+In fact, on the front page of USA Today, March - Thursday, March 30, 1995, there is given a cure for AIDS. Now I stated this this morning on Barry Young show, and he sat there with a blank stare and looked at me.
 
 [00:37:10] Art Bell:  
 I, I - well, if you could see me, you'd see the same blank stare.
@@ -395,15 +401,21 @@ There's a cure for AIDS. It's in the blue box down at the bottom, and the title 
 It's true. No, that's true.
 
 [00:37:27] Lindsey Williams:  
-And it said that two infants had parent - a mother had AIDS. They were positive when they were born.
+And it said that two infants had parent - a mother who had AIDS. They were positive when they were born.
 
-[00:37:33] Unknown Speaker 1:  
-And
+[00:37:33] Art Bell:  
+And went negative.
 
 [00:37:33] Lindsey Williams:  
-I'm going to read the statement right out of the USA Today. "A small amount of virus infected the baby, fought by a maturing immune system."
+I'm going to read the statement right out of the USA Today.
 
-So now those who are in the listening audience tonight, I know that we have raised some inbred fears, possibly with by what we've said. But you don't have to be amongst the 90. You can be amongst the 10. And that fear can be dispelled by taking certain precautions now before you come in contact with it. The body's own immune system can overcome contact with any known virus, bacteria, or fungus, and I definitely want people to understand that in the listening audience tonight, you don't have to die of this if it happens to come to America.
+[00:37:37] Art Bell:  
+Well -
+
+[00:37:37] Lindsey Williams:  
+"A small amount of virus infected the baby, fought by a maturing immune system."
+
+So now those who are in the listening audience tonight, I know that we have raised some inbred fears, possibly with by what we've said. But you don't have to be amongst the 90%. You can be amongst the 10%. And that fear can be dispelled by taking certain precautions now before you come in contact with it. The body's own immune system can overcome contact with any known virus, bacteria, or fungus, and I definitely want people to understand that in the listening audience tonight, you don't have to die of this if it happens to come to America.
 
 [00:38:25] Art Bell:  
 Well, let us begin with what you think the percentage of fatality would be if it flashed across this country right now.
