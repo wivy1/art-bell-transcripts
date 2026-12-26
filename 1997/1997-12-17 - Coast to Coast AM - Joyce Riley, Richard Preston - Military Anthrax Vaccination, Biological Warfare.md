@@ -1864,13 +1864,25 @@ No kidding.
 County. No kidding. So this is what I'm saying, Art. The earth is going through these changes. The North Pole will be where the North Pole should be. The South Pole where it should should be in this new age.
 
 [02:56:26] Art Bell:  
-All right. Well, you know what? You're exactly right. What she's saying is, what so many of my guests have said. Now, when there's going to be an earthquake or a big event, some sort of large earth-changing event, atmospheric, geophysical, whatever it's going to be, animals, dogs, cats, birds, they all sense it. They feel it, intuitively. They know it. We are no different. The only difference is that in our modern civilization, we have sort of. Let's see how to put this. The signal-to-noise ratio has overcome us a little bit. There is too much noise going on, and so these very basic and elemental feelings that we should feel and understand, that would give us warning, as the animals have it, are buried under all this noise of modern civilization. So the lady standing there doing her dishes in Philadelphia, having this ill feeling come over her. Ah, simply feels what animals feel, prior to an event. So she is exactly correct, precisely correct. I don't know what we do about this. I don't know that it would make a great deal of difference for us to know, but it is kind of an early warning system that I think we have. Simply slipped out of west of the Rockies. You're on the air.
+All right. Well, you know what? You're exactly right. What she's saying is, what so many of my guests have said. Now, when there's going to be an earthquake or a big event, some sort of large earth-changing event, atmospheric, geophysical, whatever it's going to be, animals, dogs, cats, birds, they all sense it. They feel it, intuitively. They know it. We are no different. The only difference is that in our modern civilization, we have sort of. Let's see how to put this. The signal-to-noise ratio has overcome us a little bit. There is too much noise going on, and so these very basic and elemental feelings that we should feel and understand, that would give us warning, as the animals have it, are buried under all this noise of modern civilization. So the lady standing there doing her dishes in Philadelphia, having this ill feeling come over her. Ah, simply feels what animals feel, prior to an event. So she is exactly correct, precisely correct. I don't know what we do about this. I don't know that it would make a great deal of difference for us to know, but it is kind of an early warning system that I think we have. Simply slipped out of. West of the Rockies. You're on the air. Hi.
 
 [02:58:02] Caller 20:  
-Hi. Hi. I wanted to follow up on the last caller on the Richard Preston segment. Yes. And recommend a couple books to listeners regarding chemical biological weaponry. I think probably the most famous, although it might be a little obscure to some of the listeners, is a higher form of killing, subtitled " The Secret Story of Chemical and Biological Warfare" by Robert Harris.
+Hi. I wanted to follow up on the last caller on the Richard Preston segment.
+
+[02:58:10] Art Bell:  
+Yes.
+
+[02:58:10] Caller 20:  
+And recommend a couple books to listeners regarding chemical biological weaponry. I think probably the most famous, although it might be a little obscure to some of the listeners, is a higher form of killing, subtitled " The Secret Story of Chemical and Biological Warfare" by Robert Harris.
 
 [02:58:33] Art Bell:  
-A higher form of killing. What a nice title! It's a more efficient way of killing, I suppose.
+A higher form of killing.
+
+[02:58:35] Caller 20:  
+And Jeremy Paxman.
+
+[02:58:35] Art Bell:  
+What a nice title! It's a more efficient way of killing, I suppose.
 
 [02:58:39] Caller 20:  
 The second
@@ -1885,13 +1897,19 @@ title is
 kind of like NASA: cheaper, faster.
 
 [02:58:44] Caller 20:  
-Yeah. The second title is " Clouds of Secrecy," subtitled " The Army's Germ Warfare Tests Over Populated Areas" by Leonard Cole. Yes. I had presented you in your book signing at Encinitas with a list of researchers, and I was curious if you had any chance to contact any of them, John Judge.
+Yeah. The second title is " Clouds of Secrecy," subtitled " The Army's Germ Warfare Tests Over Populated Areas" by Leonard Cole.
+
+[02:58:54] Art Bell:  
+Yes.
+
+[02:58:57] Caller 20:  
+I had presented you in your book signing at Encinitas with a list of researchers, and I was curious if you had any chance to contact any of them, John Judge, Alex Constantine.
 
 [02:59:07] Art Bell:  
-Oh yes, we have all that, and it is on our list, which is a long list indeed. But yes, we have it. Thank you, and yes, we will be contacting
+Oh yes, we have all that, and it is on our list, which is a long list indeed. But yes, we have it. Thank you, and yes, we will be contacting them.
 
 [02:59:15] Caller 20:  
-because he mentions you, Alex Constantine, one of the researchers in his recent book, Virtual Government.
+Because he mentions you, Alex Constantine, one of the researchers in his recent book, Virtual Government.
 
 [02:59:21] Art Bell:  
 Yes,

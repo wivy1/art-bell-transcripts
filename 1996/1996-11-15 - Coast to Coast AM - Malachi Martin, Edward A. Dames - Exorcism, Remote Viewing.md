@@ -332,16 +332,28 @@ That's right, it does exactly. That's where the difficulty arises. That's exactl
 That must have been a very sad personal time for the Pope.
 
 [00:36:06] Malachi Martin:  
-It was dreadful. Yes, it was, and it was dangerous, and it seared his soul, and it left an indelible mark. Mark, I have always wondered all my life, which are deeper: the wounds of reality that scar my body and my mind, or the deeper wounds to my very being from my own errors and sins? I
+It was dreadful. Yes, it was, and it was dangerous, and it seared his soul, and it left an indelible mark. Mark, Art, I have always wondered all my life, which are deeper: the wounds of reality that scar my body and my mind, or the deeper wounds to my very being from my own errors and sins?
+
+[00:36:29] Art Bell:  
+I imagine...
+
+[00:36:29] Malachi Martin:  
+'Cause they are wounds.
 
 [00:36:30] Art Bell:  
-Imagine we wonder about these things all the time we are on this earth.
+I imagine we wonder about these things all the time we are on this earth.
 
 [00:36:34] Malachi Martin:  
 I imagine if we are humble at all, if we are realistic and stop having too many illusions, I suppose the great thing is not to be.
 
 [00:36:42] Art Bell:  
-Doctor, I've got to show to you. There, we'll be right back, and when we come back, Major Dames, I'm Art Bell. Well, okay, everybody, buckle down. We're entering unknown territory here. My guest is Dr. Malachi Martin, and he'll be back in a moment. And when he is with us, we'll be side texts Ed Dames. Dr. Martin on the program last time was asked about remote viewing. His comment was, "It was nitroglycerin for the soul," and I think we'll take that matter up in a moment. Now, to the matter at hand, my guest, Dr. Malachi Martin. Doctor, welcome back.
+Doctor, I've got to... I've got to halt you there.
+
+[00:36:44] Malachi Martin:  
+Sure.
+
+[00:36:45] Art Bell:  
+We'll be right back, and when we come back, Major Dames, I'm Art Bell. Well, okay, everybody, buckle down. We're entering unknown territory here. My guest is Dr. Malachi Martin, and he'll be back in a moment. And when he is, with us will be PSI TECH's Ed Dames. Dr. Martin on the program last time was asked about remote viewing. His comment was, "It was nitroglycerin for the soul," and I think we'll take that matter up in a moment. Now, to the matter at hand, my guest, Dr. Malachi Martin. Doctor, welcome back.
 
 [00:37:36] Malachi Martin:  
 Thank you very much, Art. Thank you for having me. It's a pleasure.
@@ -482,11 +494,9 @@ Yes.
 What I would like to tell you is some of the things that this has done for me personally.
 
 [00:44:36] Malachi Martin:  
-Yes. Could would you share
+Yes. Could... would you share that?
 
 [00:44:38] Edward A. Dames:  
-That?
-
 I would be glad to. I no longer am. I no longer require. I feel I do not require faith. I'm no longer what one would call a man of faith.
 
 [00:44:50] Malachi Martin:  
@@ -1099,25 +1109,25 @@ Which they do. So your attitude is basically boils down to just don't do it.
 Just don't do it. To educate the human being to know that you haven't got to do it all the time, and when you do it, it must be done within a reasoned existence. You must be able to afford the child, and you must be able to afford the education, and all the other human considerations that make a responsible citizen.
 
 [01:43:14] Art Bell:  
-That's asking a lot of it
+That's asking a lot of...
 
 [01:43:16] Malachi Martin:  
-Is
+It is. It is.
 
 [01:43:16] Art Bell:  
-Of a person indeed. It
+Of a person indeed.
 
 [01:43:18] Malachi Martin:  
-Is an awful lot, and there are going to be accidents along the way and violations. But we have remedies for those too.
+It is an awful lot, and there are going to be accidents along the way and violations. But we have remedies for those too.
 
 [01:43:24] Art Bell:  
-All right. Very traditional indeed. All right. Yes,
+All right. Very traditional indeed. All right.
 
 [01:43:27] Malachi Martin:  
-It
+Yes, it is, Art.
 
 [01:43:27] Art Bell:  
-Is. Yes. All right. Let us see if you are also traditional in the area of marriage for priests.
+Yes. All right. Let us see if you are also traditional in the area of marriage for priests.
 
 [01:43:34] Malachi Martin:  
 Yes.
@@ -1268,17 +1278,20 @@ Yes.
 [01:56:50] Malachi Martin:  
 That's a different question completely. I must say, it's a trap into which I've seen so many so-called eminent bishops, theologians fall that they finally reduce them to saying, just because you have testicles, you can become a priest.
 
-[01:57:06] Art Bell:  
-You
-
 [01:57:07] Malachi Martin:  
-Know, it comes down to that, because you ask them why. There was one man to give you an example of the difficulty, and it does illustrate for our listeners. There was one bishop who was very adamant, but he's an Anglican bishop, but a very celibate man and a very good bishop, by the way. He's in Canada, and he finally was blatteringly reduced to saying that no, unless you're male, you can't be a priest, and that determines your ability to become a priest. Of course, which is a dreadful conclusion, because then reduces the whole question of priesthood to physical things. And there's nothing wrong with the physical things, except one would have thought it was a higher reason that you became
+You know, it comes down to that, because you ask them why. There was one man to give you an example of the difficulty, and it does illustrate for our listeners. There was one bishop who was very adamant, but he's an Anglican bishop, but a very celibate man and a very good bishop, by the way. He's in Canada, and he finally was blatteringly reduced to saying that no, unless you're male, you can't be a priest, and that determines your ability to become a priest. Of course, which is a dreadful conclusion, because then reduces the whole question of priesthood to physical things. And there's nothing wrong with the physical things, except one would have thought it was a higher reason that you became
 
 [01:57:45] Art Bell:  
 Well, what is the higher reason? In other words, why may a woman not be a priest?
 
 [01:57:50] Malachi Martin:  
-Well, I'll tell you why a woman, a female, God has arranged, as the Church says, that women do not become priests. It's for the very same reason, and I'm not really dodging the question. I'm giving you the reason. It is a very profound reason, and let the time allows us to at least delve into it. Sure. It's this. For instance, Christianity says God the Son became man. Christianity also says, by implication, God the Father could not have become man, and God the Holy Ghost could not have become man. And the reason is this: it's the nature of God, the nature of the Trinity. The Son can be generated, can be born. The Father was never born, and the Holy Ghost was never born. Their natures, their their person, their personalities, are such that they being born in any sense doesn't fit in with their personalities, whereas it does with the Son. He's the Son. He's generated by his Father and his Mother, usually. Now, the basic reason is this: that within creation, as a Catholic sees it traditionally, only a man pictures Will reflect, reproduces the function that Jesus chiefly filled, namely as high priest. A woman does something else. She actually is the source of eternity. She is the source of future generations. She is the source of love and marital bonding. But she is, she is not, she doesn't reproduce at all. Her function is not to reproduce the functions that Christ had as high priest. It's as simple as that, and it's as as as complicated as that. It's a long consideration, and there's deep theological reason buried there, and it's very hard to give it in a few words. But that's the essence of it: that only a male reproduces, and not because he's a male, but because he's a son, he is generated. And the son, Jesus himself, was generated by the Father in eternity, and he was generated in Mary's womb by the Holy Spirit. He reproduces that condition, that origin, that personality of the son, and therefore he can he can reproduce. Therefore, the functions of that son as high priest. That's the essence of the theology of priesthood, and of course it doesn't apply to women. Women have a greater, in the eyes of Christian theology, they have a more noble function, and they they conceive.
+Well, I'll tell you why a woman, a female, God has arranged, as the Church says, that women do not become priests. It's for the very same reason, and I'm not really dodging the question. I'm giving you the reason. It is a very profound reason, and let's hope the time allows us to at least delve into it.
+
+[01:58:14] Art Bell:  
+Sure.
+
+[01:58:15] Malachi Martin:  
+It's this. For instance, Christianity says God the Son became man. Christianity also says, by implication, God the Father could not have become man, and God the Holy Ghost could not have become man. And the reason is this: it's the nature of God, the nature of the Trinity. The Son can be generated, can be born. The Father was never born, and the Holy Ghost was never born. Their natures, their their person, their personalities, are such that they being born in any sense doesn't fit in with their personalities, whereas it does with the Son. He's the Son. He's generated by his Father and his Mother, usually. Now, the basic reason is this: that within creation, as a Catholic sees it traditionally, only a man pictures Will reflect, reproduces the function that Jesus chiefly filled, namely as high priest. A woman does something else. She actually is the source of eternity. She is the source of future generations. She is the source of love and marital bonding. But she is, she is not, she doesn't reproduce at all. Her function is not to reproduce the functions that Christ had as high priest. It's as simple as that, and it's as as as complicated as that. It's a long consideration, and there's deep theological reason buried there, and it's very hard to give it in a few words. But that's the essence of it: that only a male reproduces, and not because he's a male, but because he's a son, he is generated. And the son, Jesus himself, was generated by the Father in eternity, and he was generated in Mary's womb by the Holy Spirit. He reproduces that condition, that origin, that personality of the son, and therefore he can he can reproduce. Therefore, the functions of that son as high priest. That's the essence of the theology of priesthood, and of course it doesn't apply to women. Women have a greater, in the eyes of Christian theology, they have a more noble function, and they they conceive.
 
 [02:00:54] Art Bell:  
 You're a very traditional priest, aren't you?

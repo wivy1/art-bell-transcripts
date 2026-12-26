@@ -458,25 +458,13 @@ All right, and the 800 number is 1-800-556-0391. By the way, are there any time 
 Well, I think by default, I'm back in the position of having to defend it. But what I'm defending is the idea of remote viewing. I'm not defending technical remote viewing, which is what we developed as a military tool and what I employ in my company operations. Courtney Brown, as as many of your listeners know, was one of my students, and what he chose to do with the with his new his nascent skills was to put together an institute, which I thought was very very odd, being a new graduate, I think that would be tantamount to someone with a baccalaureate putting together a university. And nevertheless, he did that. But that's not the problem. The problem was that he abandoned all of the rigor, the essential rigor that we teach in our introductory training tape, and he threw it out the door. Not only did he do that, but two of my other students, one a physician, medical doctor, who was a teacher at that institute and should have known better, also threw threw out the protocols. And I, you know, there's an analogy here. I asked myself the other day, why am I upset at Courtney? And I thought about it. There was I knew I was upset, but I couldn't put my finger on exactly why until I remembered something. About eight years ago, I was on an airliner, and I was talking to a young flight attendant, a young man about in his early 20s. And in response to his question about what I did for a living, I told him what I did, and
 
 [00:50:36] Ed Dames:  
-I enjoyed I enjoy as always talking about my work. It's very interesting. And instead of the barrage of questions that I normally get when I talk about Psi Tech and technical remote viewing, this young man looked at me and he said, "I knew people could do this," and he didn't ask me any questions. And I watched him for the remainder of the flight, walk up and down, and just in another world. And what I realized was that what what Courtney has done is he's taken away people's hope
-
-[00:51:12] Art Bell:  
-Because this
-
-[00:51:13] Ed Dames:  
-Gave
-
-[00:51:13] Art Bell:  
-People a great deal of hope. Just like that
-
-[00:51:15] Ed Dames:  
-Young man, someone told him that this could be done. They knew people could do it, and now somebody was telling him, "Yes, it's true." And what I think Courtney did was he threw away that hope in the minds of a lot of people. I think that these training tapes are very timely to say the least, very serendipitous. That
+I enjoyed I enjoy as always talking about my work. It's very interesting. And instead of the barrage of questions that I normally get when I talk about Psi Tech and technical remote viewing, this young man looked at me and he said, "I knew people could do this," and he didn't ask me any questions. And I watched him for the remainder of the flight, walk up and down, and just in another world. And what I realized was that what what Courtney has done is he's taken away people's hope because this gave people a great deal of hope. Just like that young man, someone told him that this could be done. They knew people could do it, and now somebody was telling him, "Yes, it's true." And what I think Courtney did was he threw away that hope in the minds of a lot of people. I think that these training tapes are very timely to say the least, very serendipitous.
 
 [00:51:33] Art Bell:  
-The
+Mm-hmm.
 
-[00:51:34] Ed Dames:  
-Hale-Bopp fiasco what made me livid. It was the wrong way to target something. A professional team of viewers would have known immediately that something was awry. I felt so bad for the instructors at Farsight Institute. I went onto their website and instruct them how to target properly. Target that so-called companion to not assume to simply take a photograph, the one that they had to put a circle. Then this is the actually the very unambiguous way that we can target something. To draw a circle around the photograph of the so-called companion, and call that the target. And if if it is not a real thing, and in this case it apparently wasn't, what the remote a professional remote viewer will do is start to download information and write down sketches of somebody sitting in a room somewhere, hunched over a photograph or or a light table, instead of being out in space somewhere.
+[00:51:35] Ed Dames:  
+That... the Hale-Bopp fiasco made me livid. It was the wrong way to target something. A professional team of viewers would have known immediately that something was awry. I felt so bad for the instructors at Farsight Institute. I went onto their website and instruct them how to target properly. Target that so-called companion to not assume to simply take a photograph, the one that they had to put a circle. Then this is the actually the very unambiguous way that we can target something. To draw a circle around the photograph of the so-called companion, and call that the target. And if if it is not a real thing, and in this case it apparently wasn't, what the remote a professional remote viewer will do is start to download information and write down sketches of somebody sitting in a room somewhere, hunched over a photograph or or a light table, instead of being out in space somewhere.
 
 [00:52:40] Art Bell:  
 In other words, you would get the view of somebody committing a fraud
@@ -1246,19 +1234,22 @@ Uh huh. It shows what afterlife is like. it. This doctor had his wife die. He wa
 Remote viewing?
 
 [01:57:24] Caller 3:  
-No, it was she was a medium.
+No, it was she was a media.
 
 [01:57:28] Ed Dames:  
 A medium.
 
-[01:57:28] Caller 3:  
-A
+[01:57:29] Art Bell:  
+A medium.
 
-[01:57:29] Ross Mitchell:  
+[01:57:29] Caller 3:  
 Medium.
 
+[01:57:30] Art Bell:  
+All right.
+
 [01:57:30] Caller 3:  
-All right. He said, "Okay, I'll go and listen." And he tried to trick him because he had a lot of secrets between his wife when he was alive.
+And he said, "Okay, I'll go and listen." And he tried to trick him because he had a lot of secrets between his wife when he was alive.
 
 [01:57:39] Art Bell:  
 Right.

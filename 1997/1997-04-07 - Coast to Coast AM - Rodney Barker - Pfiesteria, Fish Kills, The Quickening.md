@@ -218,10 +218,22 @@ No. This has to be the theory right now, and there's also precedent for these or
 This is such a terribly serious story that
 
 [00:22:17] Rodney Barker:  
-I want to
+Yeah.
 
 [00:22:17] Art Bell:  
-Be very careful to delineate between what we know and what is theory.
+I want to be very careful
+
+[00:22:18] Rodney Barker:  
+Yeah.
+
+[00:22:18] Art Bell:  
+To delineate between what we know and what
+
+[00:22:21] Rodney Barker:  
+Right.
+
+[00:22:21] Art Bell:  
+Is theory.
 
 [00:22:22] Rodney Barker:  
 I appreciate that, and I do too. So, I mean, right now they have found it almost everywhere they've looked. Biologists. water biologists, have asked for Dr. Burkholder to come and either teach them how to identify this organism, or they have sent her samples where they are having mysterious die-offs of fish that are unexplained by normal circumstances, and even physicians are contacting her where they are seeing mysterious medical syndromes that sound similar to the kind that those exposed to this organism are exhibiting.
@@ -290,13 +302,13 @@ Well, now, all right, I'll tell you. I was on Good Morning America a week and a 
 Well, no, wait. You debated with public health officials.
 
 [00:29:43] Rodney Barker:  
-Yeah, yeah. What was
+Yeah, yeah.
 
 [00:29:44] Art Bell:  
-Their side of it? What
+What was their side of it? What were they...
 
 [00:29:45] Rodney Barker:  
-Were they? Well, they came. They came on and said that I was exaggerating the fear and that it was not as pronounced as I made it the case to be. And I refuted them with a letter I'm looking at right now that they had not even been aware of, and that was, is that 110 physicians three weeks ago wrote to Vice President Al Gore, saying that these are physicians from the coastal counties of North Carolina, saying physicians are notoriously uninvolved politically. However, we are seeing medical syndromes we do not understand. We feel they are connected to the rivers and to this organism there, and they are asking on that national level, Al Gore, because he has a history of being interested in environmental issues, to become involved in this issue.
+Well, they came. They came on and said that I was exaggerating the fear and that it was not as pronounced as I made it the case to be. And I refuted them with a letter I'm looking at right now that they had not even been aware of, and that was, is that 110 physicians three weeks ago wrote to Vice President Al Gore, saying that these are physicians from the coastal counties of North Carolina, saying physicians are notoriously uninvolved politically. However, we are seeing medical syndromes we do not understand. We feel they are connected to the rivers and to this organism there, and they are asking on that national level, Al Gore, because he has a history of being interested in environmental issues, to become involved in this issue.
 
 [00:30:32] Art Bell:  
 110 physicians from North Carolina.
@@ -521,16 +533,16 @@ Well, let's hear it.
 Okay, physicians are usually notoriously uninvolved in political or environmental issues. An environmental issue is now, however, threatening the people of our community in Newburn, North Carolina. As doctors, we feel the need to speak out as advocates of our patients to protect them from possible health risk, which in this case involves exposure to our coastal rivers. The pollution in our rivers has caused an overgrowth of several organisms, one known as Pisciria, which has been implicated not only in fish kills, fish kills, but in mammalian neurological dysfunction. And it goes on to call upon Dr. Al Gore to get involved and show a concern about this problem,
 
 [00:51:00] Art Bell:  
-And that's 100 physicians.
+And that's 100 physicians in North Carolina?
 
 [00:51:01] Rodney Barker:  
 110 physicians
 
 [00:51:03] Art Bell:  
-Signed this
+110.
 
 [00:51:03] Rodney Barker:  
-From three coastal counties.
+Signed this from three coastal counties.
 
 [00:51:05] Art Bell:  
 Oh my God! All right, would you go swimming in those waters?
@@ -581,10 +593,16 @@ I think it's pushing back.
 Yeah, and the question is, you know, what does it look like? Will we recognize it, and how will we respond? And I think some of the things that your listeners are sending in tonight, some of the things that both you are concerned about and I am, are examples of the Earth striking back.
 
 [00:56:45] Art Bell:  
-All right, look, they took some of this animal you're calling it, yeah, and and did what with a petri dish with human
+All right, look, they took some of this animal you're calling it...
+
+[00:56:51] Rodney Barker:  
+Yeah.
+
+[00:56:51] Art Bell:  
+And and did what with a petri dish with human blood?
 
 [00:56:54] Rodney Barker:  
-Blood? What happened was, and yeah, the news gets worse in terms of they still do not know the full range of human health effects here because the toxins of this organism have not been characterized yet. And typically, marine toxins are released in suites. That's S U I T E S. The brevetoxin that causes red tide. There are six different toxins there. They think there are at least this many here, and that means six different ways. At least it can get you six different manifestations. I mean, some may target the liver, some the lungs, some the heart, some the central nervous system. So they just they still don't have all the answers in here. But what you're asking me about is something that they do know, and that is is when the assistant to this Dr. Joanne Burkholder at North Carolina State, who discovered this organism, when he finally recovered his mental abilities, this is after three or four months of being out of the lab because he had inhaled its toxins. He came back into the lab one night, and he wanted to see if it affected human blood. And I go into this in the book, the dramatic incident is he goes in there and he takes a sample from his hand. He puts it under the microscope, puts it on a slide. He puts the water with this organism in it, and he watches, and he watches this organism literally swarm around his blood cells like a vampire and suck all his blood cells of the internal contents. And they went from one blood cell to the next blood cell to the next until all were consumed.
+Well, what, what happened was, and yeah, the news gets worse in terms of they still do not know the full range of human health effects here because the toxins of this organism have not been characterized yet. And typically, marine toxins are released in suites. That's S U I T E S. The brevetoxin that causes red tide. There are six different toxins there. They think there are at least this many here, and that means six different ways. At least it can get you six different manifestations. I mean, some may target the liver, some the lungs, some the heart, some the central nervous system. So they just they still don't have all the answers in here. But what you're asking me about is something that they do know, and that is is when the assistant to this Dr. Joanne Burkholder at North Carolina State, who discovered this organism, when he finally recovered his mental abilities, this is after three or four months of being out of the lab because he had inhaled its toxins. He came back into the lab one night, and he wanted to see if it affected human blood. And I go into this in the book, the dramatic incident is he goes in there and he takes a sample from his hand. He puts it under the microscope, puts it on a slide. He puts the water with this organism in it, and he watches, and he watches this organism literally swarm around his blood cells like a vampire and suck all his blood cells of the internal contents. And they went from one blood cell to the next blood cell to the next until all were consumed.
 
 [00:58:31] Art Bell:  
 Until all were consumed. Oh my God! You know, again, this is so alarming to people that I want to be very sure that everybody understands that we're not just feeding them some sort of science fiction.
@@ -704,13 +722,25 @@ All right, and we should be clear that this new or old organism, this horrible t
 Well, I mean, it does not kill them. The lethality is not directly related. Where you can say, "Well, you're exposed to this. You take it in your system. You are going to die." Other than the you compromise immune system. We don't. Again, we don't know what all it does, and that's what we shouldn't be in this position of ignorance because this was brought to the attention of the health authorities, you know, three years ago, and we still don't know answers, and they are still doing studies. All is know. This is everything we learned about it is disturbing. It gets worse.
 
 [01:07:57] Art Bell:  
-All right, Rodney. If they
+All right, if they...
 
-[01:07:58] Rodney Barker:  
-Have
+[01:07:57] Rodney Barker:  
+Not even characterized the toxins.
 
 [01:07:58] Art Bell:  
-A very bad year in North Carolina, meaning it gets very hot, very hot, probably with hurricanes roaring in, how is that going to affect this?
+Rodney, if they have a very bad year in North Carolina,
+
+[01:08:03] Rodney Barker:  
+Yeah, boy.
+
+[01:08:03] Art Bell:  
+Meaning it gets very hot,
+
+[01:08:05] Rodney Barker:  
+Mm-hmm.
+
+[01:08:05] Art Bell:  
+Very hot, probably with hurricanes roaring in, how is that going to affect this?
 
 [01:08:10] Rodney Barker:  
 Well, I mean, they've been talking about that. Is if we don't act as a result of the publicity generated by this book, and then we have on top of that another bad summer. You know, we are in real trouble here. So we need to begin to start doing things, and that's why I, when I was there, I really tried to give the book somewhat of a positive spin, and said the North Carolinians really, you know, this is a challenge and an opportunity. You can set an example for other states by how you handle this situation, because there will be a paperback, and that paperback will have an updated chapter of what North Carolina has done since this book has come out. But if you have another bad summer and you don't begin to act on this book, you know, then that's that could really spell major economic problems. Well,
@@ -896,7 +926,13 @@ I'm really enjoying hearing you. There's so many things I could ask you, but let
 Sure.
 
 [01:24:05] Caller 5 (Robert):  
-First of all, after I mention the main subject, I'm hoping maybe you could tell us, because we can't really depend on politicians and their agendas. What we could do to come together in hopes that we can turn things around? Pressure. Yeah, if it's not too little, too late. But are you familiar with the red tide, the Salton Sea in Southern California?
+First of all, after I mention the main subject, I'm hoping maybe you could tell us, because we can't really depend on politicians and their agendas. What we could do to come together in hopes that we can turn things around?
+
+[01:24:21] Art Bell:  
+Pressure.
+
+[01:24:22] Caller 5 (Robert):  
+Yeah, if it's not too little, too late. But are you familiar with the red tide, the Salton Sea in Southern California?
 
 [01:24:29] Rodney Barker:  
 Yeah. Go ahead. Go ahead and tell us more about it. I'd like to hear what you.
@@ -905,16 +941,22 @@ Yeah. Go ahead. Go ahead and tell us more about it. I'd like to hear what you.
 They've had it several times. I drove by there not too many years ago. All the fish were floating.
 
 [01:24:37] Rodney Barker:  
-The
+Mm-hmm.
 
 [01:24:38] Caller 5 (Robert):  
-Stench was terrible. The people were were sick. The birds were getting sick.
+The stench was terrible. The people were were sick. The birds were getting sick.
 
 [01:24:41] Rodney Barker:  
 Yeah, birds are falling out of the air.
 
 [01:24:43] Caller 5 (Robert):  
-Yes, sir. I was just wondering if you knew much about that and what the cause is.
+Yes, sir. I was just wondering if you knew much about that
+
+[01:24:46] Rodney Barker:  
+Yeah, I do.
+
+[01:24:46] Caller 5 (Robert):  
+And what the cause is.
 
 [01:24:47] Rodney Barker:  
 Yeah, well, I know that it's been linked to what is called the fertilization of the coastal waters, which is causing various microorganism cells to turn toxic, and then it works its way up the food chain. And you've had that problem here. You had a die-off in '91 of pelicans that were feeding on anchovies that had then were feeding on toxic diatoms, and so California has had its bouts, as well as the whole Pacific Coast has, with these marine organisms turning toxic, and in this case, as we said, working its way up the food chain.

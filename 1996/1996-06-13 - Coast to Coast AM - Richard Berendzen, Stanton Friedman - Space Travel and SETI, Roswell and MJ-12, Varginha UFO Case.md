@@ -953,13 +953,13 @@ Did it this goddess of love globally warm?
 It sure as heck did. It got so warm that it's now 900 degrees Fahrenheit on its surface,
 
 [01:34:39] Art Bell:  
-And
+Hmm.
 
 [01:34:40] Richard Berendzen:  
-Your oven only gets to 500 degrees. It is so hot that it would melt lead, and moreover, the atmosphere is so dense above it. It's 90 times the density of ours, 90 bar. So it'd be something like going down into the ocean at 300 feet, and you know what the pressure is if you go to the deep end of a swimming pool. Now imagine going to 300 feet, and it's pretty unwatchable place.
+And your oven only gets to 500 degrees. It is so hot that it would melt lead, and moreover, the atmosphere is so dense above it. It's 90 times the density of ours, 90 bar. So it'd be something like going down into the ocean at 300 feet, and you know what the pressure is if you go to the deep end of a swimming pool. Now imagine going to 300 feet, and it's pretty obnoxious place.
 
 [01:35:05] Art Bell:  
-A true ear-popping experience.
+A true... a true ear-popping experience.
 
 [01:35:07] Richard Berendzen:  
 It is. Now, how did it get to that? How did it get to that dreadful state? We think that what happened was that in the early days of Venus there was volcanism, and the volcanoes blew out carbon dioxide, they blew out nitrogen, they blew out water, and many other things, and that's what volcanoes typically do. The water, however, because Venus is close to the sun, broke apart, and the little hydrogen atoms, the lightest elements of all, were moving around so fast that they simply escaped from Venus. And once a planet has lost its water, you can't get it back; it's gone. So the hydrogen is gone. You're left with the oxygen, which can combine with the carbon into make into the carbonate rocks or to make carbon dioxide atmosphere, and that's how it got this thick smoggy carbon dioxide atmosphere, which then trapped the radiation under it-the famous greenhouse effect-which heated up the surface even more, pumped out even more of the gasses, which led to even more carbon dioxide. It was a runaway greenhouse effect, and that is certainly not a direction we want our own planet to go.
@@ -1297,10 +1297,10 @@ No, no. The opposition was a writer, a very clever writer, who also seemed to be
 Congratulations, you won.
 
 [02:05:17] Stanton Friedman:  
-Yeah, you know what surprised me? I did 40 interviews during that two week period. Radio, television, newspapers, whatever. There was a publicist going crazy, arranging all these things all over England, and I found that 98% of the English journalists knew nothing about the subject. Many of my audiences, none of them had read any of the five large-scale scientific studies that I discussed. So, even though there are some fine English ufologists, this was by and large a country which hasn't heard about the science side of things. So to get 60% under those circumstances of, I mean, a pretty good audience at Oxford University, was very pleasing to my partner and I. Why
+Yeah, you know what surprised me? I did 40 interviews during that two week period. Radio, television, newspapers, whatever. There was a publicist going crazy, arranging all these things all over England, and I found that 98% of the English journalists knew nothing about the subject. Many of my audiences, none of them had read any of the five large-scale scientific studies that I discussed. So, even though there are some fine English ufologists, this was by and large a country which hasn't heard about the science side of things. So to get 60% under those circumstances of, I mean, a pretty good audience at Oxford University, was very pleasing to my partner and I.
 
 [02:06:02] Art Bell:  
-Do you think they're so generally uninformed on the subject? There,
+Why do you think they're so generally uninformed on the subject there?
 
 [02:06:06] Stanton Friedman:  
 There is very much an attitude on the part of the what I call the ancient academics, the fossilized physicists of the country, the journalists, that there's nothing to this subject, and very few scientists over there have spoken out at all, and so
@@ -1396,13 +1396,13 @@ Sure.
 In the Los Angeles Herald Express, full width headline: Army finds flying saucer. It was all over the place in evening papers. And I stress the evening because of the timing of the press release, July 8th, 1947. The cover story went out five hours later from Fort Worth, Texas, from General Ramy. Next day's papers said, Ramy empties Roswell saucer, and that was the end until I got involved more than 30 years later. So, Major Marcel never sought attention. He talked to people who contacted him. I gave his name and number to several media people, did some television interviews, all that sort of thing, but he did not seek attention. And a noisy negativeist in England said Major Marcel sold his story to the National Enquirer,
 
 [02:14:02] Stanton Friedman:  
-Which is hogwash! There was an article in the Enquirer, 1980, after Bill Moore and I had talked to over 60 people, the Air Force, the villain in the piece, if you will, which has been playing hardball about Roswell the last couple of years after totally ignoring it for 40 some years, tells us that the story came to light when a tabloid, the National Enquirer, carried an article saying that Major Marcel was claiming that he recovered wreckage of a flying saucer in 1947. Also Also in 1978, a UFO researcher, Stanton Friedman, they can't say nuclear physicist,
+Which is hogwash! There was an article in the Enquirer, 1980, after Bill Moore and I had talked to over 60 people, the Air Force, the villain in the piece, if you will, which has been playing hardball about Roswell the last couple of years after totally ignoring it for 40 some years, tells us that the story came to light when a tabloid, the National Enquirer, carried an article saying that Major Marcel was claiming that he recovered wreckage of a flying saucer in 1947. Also Also in 1978, a UFO researcher, Stanton Friedman, they can't say nuclear physicist, you see.
 
 [02:14:40] Art Bell:  
-You
+Mm.
 
 [02:14:41] Stanton Friedman:  
-See, that would spoil the story.
+That would spoil the story.
 
 [02:14:42] Art Bell:  
 Yes,

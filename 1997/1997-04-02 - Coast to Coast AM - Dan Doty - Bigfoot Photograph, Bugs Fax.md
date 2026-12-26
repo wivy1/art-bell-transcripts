@@ -196,13 +196,7 @@ Oh man.
 Because I knew after we started going in the woods, Ace gave me the sound equipment. I put that on. I could hear everything-you know, leaves blowing, the whole bit.
 
 [00:07:39] Art Bell:  
-Did you actually get the sound
-
-[00:07:42] Dan Doty:  
-On
-
-[00:07:42] Art Bell:  
-Tape?
+Did you actually get the sound on tape?
 
 [00:07:43] Dan Doty:  
 No, we didn't.
@@ -223,10 +217,10 @@ Oh yes,
 You've heard them.
 
 [00:07:54] Dan Doty:  
-Scream and
+Scream and talk.
 
 [00:07:54] Art Bell:  
-Talk. exactly. Listen, this is the first one. I think it's a little less credible. Pretty horrible stuff. Now, to me, that one-that one, one, Dan, has always sounded kind of like a human in the tortures of hell somewhere, something like that.
+Exactly. Listen, this is the first one. I think it's a little less credible. Pretty horrible stuff. Now, to me, that one-that one, one, Dan, has always sounded kind of like a human in the tortures of hell somewhere, something like that.
 
 [00:08:22] Dan Doty:  
 I think I've heard that sound before too. You do from a movie called Legend of Boggy Creek.

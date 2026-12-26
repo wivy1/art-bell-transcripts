@@ -80,28 +80,58 @@ Yes.
 And all of the participants in this project who worked this blind, they did not know what the target is the same way that we train. They sketched people sitting in front of a television. That's it. Not a winner of an election, and that is the way that the collective unconscious or the matrix. And by the way, we used that term long before the movie did. Told us that the outcome had not yet been determined as far as we're concerned.
 
 [00:11:32] Art Bell:  
-Well, what was the what did that mean? People sitting in front of a TV, they were watching the election results.
+Well, what was the what did that mean? People sitting in front of a TV, they were watching the election results come in, or...
 
 [00:11:38] Edward A. Dames:  
-To me, that's right. They were just watching election results, and that's how the matrix. That's the symbol that the matrix chose for us to sketch to allow to let us know that the problem had not yet worked itself out. So, in terms of all the decisions by many numbers of people, that's why it's so much easier to remote view. geological events or material failures or something like that in an engineering sense than it is to remote view the outcome of an election where so many individual decisions are necessary for a threshold event to
+That's right. They were just watching election results, and that's how the matrix. That's the symbol that the matrix chose for us to sketch to allow to let us know that the problem had not yet worked itself out. So, in terms of all the decisions by many numbers of people, that's why it's so much easier to remote view geological events or material failures or something like that in an engineering sense than it is to remote view the outcome of an election where so many individual decisions are necessary for a threshold event to be reached.
 
 [00:12:21] Art Bell:  
-Be reached. Let's take an event that just occurred down in Australia, where something has crashed into a reservoir. I heard that report. Yeah. Right. Okay. Good. So something serious crashed into a reservoir and. Gyra. That's right, and they have no idea what it is. They have guards there. It may have come from the sky. People saw something flash from the sky. That would be an event. How hard would that be to remote view? A piece of cake, or
+Let's take an event that just occurred down in Australia, where something has crashed into a reservoir.
+
+[00:12:28] Edward A. Dames:  
+I heard that report.
+
+[00:12:29] Art Bell:  
+Yeah. Right. Okay. Good. So something serious crashed into a reservoir and...
+
+[00:12:35] Edward A. Dames:  
+Guyra.
+
+[00:12:36] Art Bell:  
+That's right, and they have no idea what it is. They have guards there. It may have come from the sky. People saw something flash from the sky. That would be an event. How hard would that be to remote view?
 
 [00:12:49] Edward A. Dames:  
-An absolute piece of cake. In fact, what I might do tonight during your breaks is, if I can here, I might remote view that for you. The danger there is that when a person remote views, if I engage in this, I it takes a few minutes for my conscious awareness to pop back all the way to a left brain modality. So I'm bilocating. Half of my conscious awareness would be on the target, that is the event at Gaia, and the other half would be attempting to communicate with you.
+A piece of cake, Art. An absolute piece of cake. In fact, what I might do tonight during your breaks is, if I can here, I might remote view that for you. The danger there is that when a person remote views, if I engage in this, I it takes a few minutes for my conscious awareness to pop back all the way to a left brain modality. So I'm bilocating. Half of my conscious awareness would be on the target, that is,
+
+[00:13:20] Art Bell:  
+Mm.
+
+[00:13:20] Edward A. Dames:  
+The event at Guyra, and the other half would be attempting to communicate with you.
 
 [00:13:26] Art Bell:  
 For sure, you're in a kind of a stress situation where you're on the air and and your mind would be on the program. So, but but you're well trained enough that you could potentially do it.
 
 [00:13:36] Edward A. Dames:  
-Yes, in fact, I might get that a crack tonight. That would be a fun thing for me to do because I have a lot of fun in my work too. It's a very powerful tool, but it's still it is fun. That's why this this month marks the tenth anniversary since I founded the company 10 years ago. So we're looking at what we want to do for the next 10 years, and I'd like to take the Doctor Doom hat off, although it's kind of glued to my head. I think my head has grown into
+Yes, in fact, I might get that a crack tonight. That would be a fun thing for me to do because I have a lot of fun in my work too. It's a very powerful tool, but it's still it is fun. That's why this this month marks the tenth anniversary since I founded the company 10 years ago. So we're looking at what we want to do for the next 10 years, and I'd like to take the Doctor Doom hat off, although it's kind of glued to my head.
+
+[00:14:00] Art Bell:  
+Yeah.
+
+[00:14:00] Edward A. Dames:  
+I think my head has grown into it.
 
 [00:14:03] Art Bell:  
-It. Well, look, it's not your fault. I mean, we are in very turbulent times. The millennium is about to change. Y2K looms. The sun is going berserk. A lot of things are happening, and you can't help. It's like the news. The news really can't help reporting what happens if it's sort of negative. Most news is negative. That's what people are interested in, and so it's really the same for you. If you see a negative event in the future, then you got to tell. I mean, you got to tell it like it is, right? That's
+Well, look, it's not your fault. I mean, we are in very turbulent times. The millennium is about to change. Y2K looms. The sun is going berserk. A lot of things are happening, and you can't help. It's like the news. The news really can't help reporting what happens if it's sort of negative. Most news is negative. That's what people are interested in, and so it's really the same for you. If you see a negative event in the future, then you got to tell. I mean, you got to tell it like it is, right?
 
 [00:14:43] Edward A. Dames:  
-Correct. We've been trying to shift our focus, however, onto some some positive events, and we had there is one that I'll talk about tonight. All right. Unfortunately, there are some others that are right.
+That's correct. We've been trying to shift our focus, however, onto some some positive events, and we had there is one that I'll talk about tonight.
+
+[00:14:52] Art Bell:  
+All right. Hold, hold...
+
+[00:14:53] Edward A. Dames:  
+Unfortunately, there are some others that are less than positive.
 
 [00:14:56] Art Bell:  
 No doubt. Hold it right there. We'll be right back. Ed Dames is my guest, and we’re going to ask about the Super Bowl winner. What do you think? Jacksonville?
@@ -374,16 +404,16 @@ I I wouldn't. I just don't want to talk about on the air. There's no need to fri
 But go ahead and tell us what it's going to be and
 
 [00:39:18] Edward A. Dames:  
-When. I stumbled across this in my work about a week ago. I did not want to look at. I was not involved in counterterrorism and predictive intelligence. This is what how remote viewing started in the military. It was a predictive intelligence tool. Intelligence is useless unless it's really a predictive tool. Who wants to know what happened after the fact? So we use this to take a look at what is going down out there in terms of potential enemies or threats, and PsiTech for a number of years, we looked at counterterrorism things, and I stumble across this one about a week ago. It involves an Islamic militant terrorist group that will... is planning with a very high likelihood, I might add, to employ rocket-propelled grenades and automatic weapons against a certain area of a North American city. The kill zone is one that is very well known. It's the center mass this this kill zone where this ambush this ambush cable will take place is a very well known place. And since this is the Christmas season, I am not I just don't want to I don't want to put this out on the air, but it is important enough to have to notify certain authorities, and that's being done. I'll send you a copy
+When. I stumbled across this in my work about a week ago. I did not want to look at. I was not involved in counterterrorism and predictive intelligence. This is what how remote viewing started in the military. It was a predictive intelligence tool. Intelligence is useless unless it's really a predictive tool. Who wants to know what happened after the fact? So we use this to take a look at what is going down out there in terms of potential enemies or threats, and PsiTech for a number of years, we looked at counterterrorism things, and I stumble across this one about a week ago. It involves an Islamic militant terrorist group that will... is planning with a very high likelihood, I might add, to employ rocket-propelled grenades and automatic weapons against a certain area of a North American city. The kill zone is one that is very well known. It's the center mass this this kill zone where this ambush this ambush cable will take place is a very well known place. And since this is the Christmas season, I am not I just don't want to I don't want to put this out on the air, but it is important enough to have to notify certain authorities, and that's being done. I'll send you a copy of that.
 
 [00:40:57] Art Bell:  
-Of that. Well, I have enough right here with regard to what you sent me to put it in a sealed envelope. I'm not sure what I'll do with it. Maybe I'll mail it to Keith Rowland or something. I don't know. Somebody and just keep it and hold it because you have given me the location. Now there would be no service to the people to give them any more details. It would just panic people, and I don't want to do that. How significant? How serious? How many casualties? What kind of scale of incident are you talking
+Well, I have enough right here with regard to what you sent me to put it in a sealed envelope. I'm not sure what I'll do with it. Maybe I'll mail it to Keith Rowland or something. I don't know. Somebody and just keep it and hold it because you have given me the location. Now there would be no service to the people to give them any more details. It would just panic people, and I don't want to do that. How significant? How serious? How many casualties? What kind of scale of incident are you talking about?
 
 [00:41:32] Edward A. Dames:  
-About? Oh, I think we're looking at something less than Kansas City bombing or the World Trade Center bombing.
+Oh, I think we're looking at something less than Kansas City bombing or the World Trade Center bombing. Something...
 
 [00:41:42] Art Bell:  
-Something. I think you probably meant Oklahoma City.
+I think you probably meant Oklahoma City.
 
 [00:41:45] Edward A. Dames:  
 Yeah. Yes, Oklahoma City.
@@ -395,7 +425,13 @@ Less than that, and less than the Trade Center.
 Yes, more of a more of a symbolic symbolic event. Ramadan starts Thursday, generally speaking, and Christmas this month, so.
 
 [00:42:03] Art Bell:  
-People are always saying, "Well, you know, you never give specifics." Well, actually, you have. It's just that, and I agree with you. This should not be put on the air. No, it's not responsible.
+People are always saying, "Well, you know, you never give specifics." Well, actually, you have. It's just that, and I agree with you. This should not be put on the air.
+
+[00:42:11] Edward A. Dames:  
+No.
+
+[00:42:12] Art Bell:  
+It's not responsible.
 
 [00:42:13] Edward A. Dames:  
 But it will be. It does appear to employ rocket-propelled grenades, perhaps even Stingers, but it looks like RPGs and automatic weapons and a crossfire, an actual ambush zone.
@@ -515,19 +551,61 @@ Yeah, that's a good thing to say to them.
 And and I think that this is you know all of this doom and gloom is is not necessarily a bad thing. It might be a wake up call.
 
 [01:03:18] Art Bell:  
-I know that's what the Hopi say too. Yeah, it's not necessarily a bad thing, but that depends on your point of view. I agree. In other words, for a lot of people, there's going to be some bad hair days. Yeah. Yeah. I agree. All right. Two questions that I know you're not going to be able to answer, but I've got to read them because I'm getting droves of faxes and email. Art, please ask Ed to go into some detail about the contrails, please. They're now a daily occurrence here in Boise, Idaho. I saw them on the NFL Sunday while watching the St. Louis Rams. Carolina Panther is a ground level shot. Cut the top of the stadium and the sky, and the contrails were streaked all across the stadium sky. This is now so obvious it's being put in our face. Please, what is it?
+I know that's what the Hopi say too.
+
+[01:03:19] Edward A. Dames:  
+Mm-hmm.
+
+[01:03:20] Art Bell:  
+Yeah, it's not necessarily a bad thing, but that depends on your point of view.
+
+[01:03:25] Edward A. Dames:  
+I agree.
+
+[01:03:27] Art Bell:  
+In other words, for a lot of people, there's going to be some bad hair days.
+
+[01:03:31] Edward A. Dames:  
+Yes.
+
+[01:03:31] Art Bell:  
+Yeah.
+
+[01:03:32] Edward A. Dames:  
+I agree also.
+
+[01:03:33] Art Bell:  
+All right. Two questions that I know you're not going to be able to answer, but I've got to read them because I'm getting droves of faxes and email. Art, please ask Ed to go into some detail about the contrails, please. They're now a daily occurrence here in Boise, Idaho. I saw them on the NFL Sunday while watching the St. Louis Rams, Carolina Panthers. A ground level shot caught the top of the stadium and the sky, and the contrails were streaked all across the stadium sky. This is now so obvious it's being put in our face. Please, what is it?
 
 [01:04:10] Edward A. Dames:  
-Art, this is one of the few times in the more than three years that I have done your show, where, again, that I cannot comment on what some of those contrails are. And I'll reiterate what I've said in two of your past programs was on the air. That is because one of the some of the contrails are part of a defense program to protect this country. If I were to tell your listeners and yourself what what this program was, it would breach. Number one, I would go to jail very quickly. Would not pass go, not collect two hundred, and number two, your listeners would be very angry at me
+Art, this is one of the few times in the more than three years that I have done your show, where, again, that I cannot comment on what some of those contrails are. And I'll reiterate what I've said in two of your past programs was on the air. That is because one of the some of the contrails are part of a defense program to protect this country. If I were to tell your listeners and yourself what what this program was,
+
+[01:04:52] Art Bell:  
+It would breach...
+
+[01:04:53] Edward A. Dames:  
+Number one, I would go to jail very quickly.
+
+[01:04:56] Art Bell:  
+Yeah.
+
+[01:04:56] Edward A. Dames:  
+Would not pass go, not collect two hundred, and number two, your listeners would be very angry at me
 
 [01:05:03] Art Bell:  
-Because I
+Okay.
 
 [01:05:03] Edward A. Dames:  
-Would have given away.
+Because I would have given away...
 
 [01:05:05] Art Bell:  
-Let's dissect this a little bit. You said you'd go to jail. Yes. Now, is this information regarding the contrails that you acquired by remote viewing, or is it a combination of remote viewing and actual knowledge?
+Let's dissect this a little bit. You said you'd go to jail.
+
+[01:05:08] Edward A. Dames:  
+Yes.
+
+[01:05:08] Art Bell:  
+Now, is this information regarding the contrails that you acquired by remote viewing, or is it a combination of remote viewing and actual knowledge?
 
 [01:05:19] Edward A. Dames:  
 It's a combination of remote viewing and actual knowledge of a real program that is highly classified.
@@ -539,7 +617,34 @@ Yeah, well, you'd go to jail then. You're right.
 Is there some reassurance that you can give people, or maybe you've already done that by saying that it is a defense matter?
 
 [01:05:39] Edward A. Dames:  
-No, no, it is not a reassuring matter because if I told you why our government was doing this, I'd be angry. You would be even more. You would be very unreassured because the reason they're doing it is a tactic of desperation, and I just can't go into that. Art. All right. I know. I knew that. Now this first time, you know. You have to cut me some slack in this. This is the first time on your show, I think. It's true. I have said I cannot talk about this. I know. Every other instance on Aurora, advanced deep space propulsion projects, electrogravitational vehicles, those kinds of things, I was able to say I got this through remote viewing. But in this case, it is something that that I was part and parcel of in terms of intelligence collection. While I worked the levels of Office of Secretary of Defense as a scientific and technical intelligence collection officer. Offset.
+No, no, it is not a reassuring matter because if I told you why our government was doing this,
+
+[01:05:46] Art Bell:  
+I'd be angry.
+
+[01:05:46] Edward A. Dames:  
+You would be even more. You would be very unreassured because the reason they're doing it is a tactic of desperation, and I just can't go into that, Art.
+
+[01:05:58] Art Bell:  
+All right. I know. I knew that.
+
+[01:05:59] Edward A. Dames:  
+Now this is the first time, you know. You have to cut me some slack in this. This is the first time on your show, I think.
+
+[01:06:05] Art Bell:  
+It's true.
+
+[01:06:05] Edward A. Dames:  
+I have said I cannot talk about this.
+
+[01:06:07] Art Bell:  
+I know.
+
+[01:06:07] Edward A. Dames:  
+Every other instance on Aurora, advanced deep space propulsion projects, electrogravitational vehicles, those kinds of things, I was able to say I got this through remote viewing. But in this case, it is something that that I was part and parcel of in terms of intelligence collection while I worked at the levels of Office of Secretary of Defense as a scientific and technical intelligence collection officer.
+
+[01:06:32] Art Bell:  
+Enough said.
 
 [01:06:33] Art Bell:  
 All right. This then. Art. What about the people who could avoid being killed by knowing when and where to avoid the terrorist act predicted by Mr. Dames? seems irresponsible not to give out this information. Ron in Mountain View, California.
