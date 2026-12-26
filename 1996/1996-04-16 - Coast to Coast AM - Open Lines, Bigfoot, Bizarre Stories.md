@@ -798,7 +798,7 @@ Oh, that was going to be my question. It was covered with hair.
 Right, had a kind of a brownish red hair.
 
 [00:57:30] Art Bell:  
-Brownish red. And you estimated the weight? I think the the male about three hundred and fifty pounds, the female about three hundred, huh?
+Brownish red. And you estimated the weight? I think the male about three hundred and fifty pounds, the female about three hundred, huh?
 
 [00:57:40] Caller 11 (Bugs):  
 Something in that neighborhood.
@@ -2564,7 +2564,7 @@ Yeah, they did have a 243, and that's very much believable.
 So so maybe you know if there was three of them, maybe they had different weapons for different possible applications. I don't know. I'm not a hunter, so I don't know.
 
 [02:25:49] Caller 38 (Mark):  
-Yeah, well, and and that that may very well be. I don't really know why they'd have a 300 with him, but in any event, and also like that policeman was saying, the bullet weights. I did a little looking while I was listening to that, and it it didn't. It just sounded bogus, and I tell you, I couldn't find anything anything as big as what they were saying for either caliber.
+Yeah, well, and that that may very well be. I don't really know why they'd have a 300 with him, but in any event, and also like that policeman was saying, the bullet weights. I did a little looking while I was listening to that, and it it didn't. It just sounded bogus, and I tell you, I couldn't find anything anything as big as what they were saying for either caliber.
 
 [02:26:09] Art Bell:  
 Well, he could have more easily, in the thread of his story, just told us the caliber he was using without telling us that he had loaded them to a certain to this degree. In other words, he didn't have to add that to the story. He could have left it at we use the following following calibers, right?

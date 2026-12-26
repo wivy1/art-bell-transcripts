@@ -3708,7 +3708,7 @@ Yeah, in fact, I've been getting a lot of email on that last couple days. I'm no
 Right.
 
 [02:17:56] John Draper:  
-And and when the server, when you make the connection with the server, you run this program called a CGI program, and it's a program that runs on the server, not on the client, and it sends back various different things to your client, which is your Netscape program on your machine.
+And when the server, when you make the connection with the server, you run this program called a CGI program, and it's a program that runs on the server, not on the client, and it sends back various different things to your client, which is your Netscape program on your machine.
 
 [02:18:15] Art Bell:  
 So, in other words, what it's doing to cut it short here is that the website is actually making inquiries and getting information from your computer. Do you believe that that is going on, John?
@@ -4477,7 +4477,7 @@ And it was quite interesting. The writer, who wrote the movie, actually says he 
 They took their hints from it.
 
 [02:43:12] John Draper:  
-Yeah, and and the very next day, when after the movie was shown or debuted, I got interviewed on This Morning America.
+Yeah, and the very next day, when after the movie was shown or debuted, I got interviewed on This Morning America.
 
 [02:43:22] Art Bell:  
 Really?

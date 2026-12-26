@@ -1660,7 +1660,7 @@ First, a comment and a couple brief questions. Something that you can do to enco
 All right.
 
 [02:11:22] Albert Taylor:  
-No, I have not had any experience with UFOs or spacecraft. Robert Monroe did write about it in his, I think it was his last book, about an encounter that he did have. What the things that I have been experiencing lately are totally non-physical. I've been going to totally non-physical locations, and and and you know, in the beginning, it was fun time, but slowly things have changed to school time, and now I'm going through a period where I think I'm being taught a lot of things, and that usually happens on these non-physical areas.
+No, I have not had any experience with UFOs or spacecraft. Robert Monroe did write about it in his, I think it was his last book, about an encounter that he did have. What the things that I have been experiencing lately are totally non-physical. I've been going to totally non-physical locations, and you know, in the beginning, it was fun time, but slowly things have changed to school time, and now I'm going through a period where I think I'm being taught a lot of things, and that usually happens on these non-physical areas.
 
 [02:11:57] Caller 7 (Chris):  
 Mm-hmm. And also, you said that some are able to see and recognize where a certain entity is. And on two separate occasions, I have had an experience where I first felt intrigued that an entity was in a certain area in my home. So I concentrated and focused on that area and noticed a misty aura sphere inside a larger misty sphere. And have you heard of any similar instances like this?

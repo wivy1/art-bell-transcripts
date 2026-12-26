@@ -979,7 +979,7 @@ Yeah, there was nothing left once it came back from around the sun. There was no
 All right, there have been reports of radio emissions, and I'm not now talking about the unambiguous intelligence signals that once said to be coming from it. I'm talking about in the spectrum certain radio emissions. Is is that is that accurate? Have you heard that?
 
 [01:12:25] Alan Hale:  
-Yes. And and almost all objects in space emit radio waves. The sun, Jupiter, numerous stars, and so on, and comets as well. In fact, as the comet is getting closer to the sun and starts to feel sun's heat, we have some physical and chemical activity going on, and some of the emissions that we see are actually in the radio part of the spectrum. In fact, it was observations in that part of the spectrum which were the first indications we had that it was carbon monoxide that was giving and producing the activity. We detected carbon monoxide lines in the radio part of the spectrum.
+Yes. And almost all objects in space emit radio waves. The sun, Jupiter, numerous stars, and so on, and comets as well. In fact, as the comet is getting closer to the sun and starts to feel sun's heat, we have some physical and chemical activity going on, and some of the emissions that we see are actually in the radio part of the spectrum. In fact, it was observations in that part of the spectrum which were the first indications we had that it was carbon monoxide that was giving and producing the activity. We detected carbon monoxide lines in the radio part of the spectrum.
 
 [01:13:01] Art Bell:  
 Can you tell us what part of the radio spectrum those emissions were most easily observed in?
@@ -2985,7 +2985,7 @@ Okay. And the main reason I called though was I don't know if I've only been lis
 Ooh, that sounds cruel.
 
 [02:50:32] Caller 24:  
-Yeah. Well, that's what we learned when you know when he would be bad in the house. But me and my mom were sitting upstairs, and and and well, we saw him come out of the kitchen, and normally we you know we have hardwood floors and tile floors, and normally you know we can hear his nails on the floor.
+Yeah. Well, that's what we learned when you know when he would be bad in the house. But me and my mom were sitting upstairs, and well, we saw him come out of the kitchen, and normally we you know we have hardwood floors and tile floors, and normally you know we can hear his nails on the floor.
 
 [02:50:57] Art Bell:  
 Yeah.

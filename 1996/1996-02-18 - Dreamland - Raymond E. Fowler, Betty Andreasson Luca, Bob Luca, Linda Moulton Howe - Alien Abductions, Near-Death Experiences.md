@@ -576,7 +576,7 @@ So the little red light's on.
 Mm-hmm.
 
 [01:12:09] Art Bell:  
-Uh-huh. And and Betty, I take it you're half full glass on that.
+Uh-huh. And Betty, I take it you're half full glass on that.
 
 [01:12:14] Betty Andreasson Luca:  
 Well, I feel that there will be many that will show that love, that will find the truth and the light and the Lord and will help so many different people. And in the UFO phenomenon, there are many people that are feeling because the reason for their abduction or encounter is because in the latter days that they will come together and they will be able to help others. I believe also that, like Bob said, the greed is there, and this is why a lot of governments all over the world they're all they're interested in the military power, power, power. It's such a power struggle, and this is half of our problem.

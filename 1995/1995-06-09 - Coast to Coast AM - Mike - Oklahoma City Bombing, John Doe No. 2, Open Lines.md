@@ -1277,7 +1277,7 @@ Well, actually, I've done work for- for- I own a detective agency, of course, he
 All right, that's a perfect answer, and I appreciate it. Now, now, Mike, if you would capsulize for us how you came to the point where you are right now on my program this morning. In other words, all this investigation. What have you done?
 
 [01:37:30] Mike:  
-Basically, we've taken some information as check out leads as people call the news channel up. We've tried to confirm, you know, try to see if they're good leads. Not- we've- we did out a lot of bad leads, a lot of things, you know, bad things that we could definitely knew were you know learned were false, and we stuck with what we could prove and what we could confirm and triple source and and you know source more than once.
+Basically, we've taken some information as check out leads as people call the news channel up. We've tried to confirm, you know, try to see if they're good leads. Not- we've- we did out a lot of bad leads, a lot of things, you know, bad things that we could definitely knew were you know learned were false, and we stuck with what we could prove and what we could confirm and triple source and you know source more than once.
 
 [01:37:55] Art Bell:  
 In other words, the witnesses that Channel Four put on television, for example, in shadow. I've got to run you back through this. You sat them down with as many as 20 photographs in a lineup, and you had them pick out, using very careful methods. You had them pick out, and they did pick out this one photograph of this person you believe to be John Doe No. 2. They picked this out, right?
@@ -1353,7 +1353,7 @@ I personally, I don't care. I hope everybody gets it and wants it because the tr
 They sure did.
 
 [01:43:06] Mike:  
-And it was, it was, it's not a, you know, it's a crime against the people of the United States. Period. And and no matter what city it was, Art, I don't, you know, heaven forbid this never happened again, or I'm, you know, I, I wouldn't wish this on any city. We'd be there to investigate it. It just so happened that it was in our backyard.
+And it was, it was, it's not a, you know, it's a crime against the people of the United States. Period. And no matter what city it was, Art, I don't, you know, heaven forbid this never happened again, or I'm, you know, I, I wouldn't wish this on any city. We'd be there to investigate it. It just so happened that it was in our backyard.
 
 [01:43:25] Art Bell:  
 How much investigation? How many hours do you think you put in on this so far, Mike?
@@ -1513,7 +1513,7 @@ And right now, the truth, as your investigation has shown, is leading in a very,
 [01:53:24] Mike:  
 I tell you, it's beyond strong. It's as far as we're going on our investigation, Art. You just do the investigation and keep an unbiased, you know, objective view. And then, you know, after a day, you're looking and you're looking at all your sources. And as an investigator, I kind of have to step back once in a while and regroup in my thoughts and my thinking for this.
 
-I just it's hard to imagine that if if this if our John Doe No. 2 lookalike ends up being arrested and charged for this and say ultimately convicted for this, I don't want to convict the man, but I'm you know, what who's to say? Then the just the scope and and the reality is just starting to set in. Not only with myself, but with Jayna Davis, because we've been able to source so many things on this that we have to catch ourselves and really grab on and realize that we're, you know, either way this goes, if it goes by the wayside, it was a hell of an investigation, and we were very thorough. Fine, if it goes the way, you know, it looks to be going to me, then you know, I just can't imagine the scope,
+I just it's hard to imagine that if if this if our John Doe No. 2 lookalike ends up being arrested and charged for this and say ultimately convicted for this, I don't want to convict the man, but I'm you know, what who's to say? Then the just the scope and the reality is just starting to set in. Not only with myself, but with Jayna Davis, because we've been able to source so many things on this that we have to catch ourselves and really grab on and realize that we're, you know, either way this goes, if it goes by the wayside, it was a hell of an investigation, and we were very thorough. Fine, if it goes the way, you know, it looks to be going to me, then you know, I just can't imagine the scope,
 
 and you know, I was trying to compare it to something, you know, relative to this, and the only thing I can almost think of would be like the Bernstein and Woodward Watergate deal, I mean, and I would think this is a hell of a lot higher in scope, you know. Personally, in my mind,
 
@@ -1631,7 +1631,7 @@ It is my dog at the window. My goodness. Okay,
 Okay, that's good. Glad to hear it. But, but in fact, if there are deep international connections to this story, in the early stages of your investigation, Mike, there certainly would have been great personal danger for the two of you, and I'm sure that occurred to you.
 
 [01:59:07] Mike:  
-Oh, it, it has, and we discuss it. We feel that since you know it's come out on TV, if there turns out to be, we- I think we've helped our, you know, helped make it more broad and more aware, and, and I think we've helped our chances on safety by coming out. To be completely honest with you, personally.
+Oh, it, it has, and we discuss it. We feel that since you know it's come out on TV, if there turns out to be, we- I think we've helped our, you know, helped make it more broad and more aware, and I think we've helped our chances on safety by coming out. To be completely honest with you, personally.
 
 [01:59:26] Art Bell:  
 Yes. Yes. Oh, I, I couldn't agree more. First-time caller line, you're on the air with Mike.
@@ -2085,7 +2085,7 @@ All right, but let all right, hold it. Let me stop you there for a second. The w
 Okay, I was just thinking that there might be still some Vietnam veterans and maybe some people that really got hurt in the Persian Gulf War. That was, you know, in the Air Force, still had access to, I'll just call it high-powered weapons that could possibly go over and say, hey, you know, Baghdad doesn't need to exist anymore.
 
 [02:25:58] Art Bell:  
-Oh, I see. Well, you mean an assault from Vietnam vets on Baghdad? No, I don't think so. You mean as a result of this, or that that might inflame that? I don't think so. Your question, your initial question, was a good one, and I'm glad that you asked it. There, I have certain indications that he is who he says he is. I don't have the usual double verification that he is who he says he is. So you're absolutely right. He could be a plant, but I don't think so. And and and beyond that, if anything, he was as cautious as, and certainly was consistent with the report as we know it from KFOR Television. Heard channel four. So my inclination is to believe that he is exactly who he says he is, and I think we got the straight stuff. But you know, that's my judgment. East of the Rockies, you're on the air. Hello. Going once, going twice, gone.
+Oh, I see. Well, you mean an assault from Vietnam vets on Baghdad? No, I don't think so. You mean as a result of this, or that that might inflame that? I don't think so. Your question, your initial question, was a good one, and I'm glad that you asked it. There, I have certain indications that he is who he says he is. I don't have the usual double verification that he is who he says he is. So you're absolutely right. He could be a plant, but I don't think so. And beyond that, if anything, he was as cautious as, and certainly was consistent with the report as we know it from KFOR Television. Heard channel four. So my inclination is to believe that he is exactly who he says he is, and I think we got the straight stuff. But you know, that's my judgment. East of the Rockies, you're on the air. Hello. Going once, going twice, gone.
 
 [02:27:09] Caller 21:  
 Yeah, good morning, Art. I'm calling from KEX, Portland.
@@ -2271,7 +2271,7 @@ How you doing?
 Fine.
 
 [02:37:30] Caller 26 (Charles):  
-Art, I have a question. You know, we were talking about the, the guy from Iraq. I suppose- Doesn't he have a- Does- How did he get a visa? Get from Iraq to America?
+Art, I have a question. You know, we were talking about the guy from Iraq. I suppose- Doesn't he have a- Does- How did he get a visa? Get from Iraq to America?
 
 [02:37:47] Art Bell:  
 Sir. Sir, you're asking me a question I don't have the answer to. I, I will tell you this. I believe that at the very beginning of the Desert Storm War, we dropped a lot of leaflets behind the lines of the Iraqi soldiers, telling them-

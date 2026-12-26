@@ -79,7 +79,7 @@ How do we know he said that?
 We have him on videotape.
 
 [00:07:51] Art Bell:  
-Oh, and and he admits this on videotape.
+Oh, and he admits this on videotape.
 
 [00:07:55] Kevin Randle:  
 Yes, he does. See, that's where this story has diverged from your normal UFO story, is that there are a large number of witnesses, and a lot of them who are in positions of power in 1947. We can demonstrate it by the records of who they were, and we have those statements on audio and videotape.
@@ -290,7 +290,7 @@ We believe, based on the eyewitness testimony, the people we've talked to, that 
 I, I don't, I don't see it that way, Kevin. I could understand, for example, they would have an experimental craft up and it would crash. Then it would make sense. The government certainly would cover it up. Why, you know? So it does seem to me the burden of proof is that it was extraterrestrial in origin, not that there was a crash, because that could easily have occurred.
 
 [00:24:41] Kevin Randle:  
-I think the point is there was a cover-up that took place, and it persists today. We've tried to research as carefully as possible all the alternative explanations. We looked into the, the Northrop Flying Wing, for example, because one researcher suggested that was what crashed there. We found it couldn't possibly have been. We looked at the rocket research out of White Sands. Nothing there to account for it.
+I think the point is there was a cover-up that took place, and it persists today. We've tried to research as carefully as possible all the alternative explanations. We looked into the Northrop Flying Wing, for example, because one researcher suggested that was what crashed there. We found it couldn't possibly have been. We looked at the rocket research out of White Sands. Nothing there to account for it.
 
 We looked into the balloon launchings of various projects, including Project Mogul, which was this idea that if you could put an instrument package into this acoustical level in the atmosphere, like the acoustical level in the ocean, they could monitor Soviet atomic experiments, and they couldn't discover a way of doing that, and they couldn't find the acoustical lever- level. So Project Mogul doesn't exist.
 
@@ -376,7 +376,7 @@ All right, fine. So we've established all this. The government probably knows ab
 [00:33:02] Kevin Randle:  
 Well, as I said, one of the ways we get it open is is to convince the media to look into it and start pressing it. If we cannot convince the media, we'll never be able to create the pressure for Congress to act. If if we can blow it off by saying, "Well, you know, it's just it's just a bunch of kooks, and we don't have to worry about it," or "I'm too sophisticated to believe in this stuff," we're never going to get anywhere.
 
-But if we can convince people that the level of research is high enough and the documentation is good enough, then we can apply that pressure to the proper individuals in Congress. And and Congressman Schiff and the GAO investigation is certainly a step in the right direction. The work being done by Senator Jeff Bingaman and other senators to find out what's going on with Moon Dust is a step in the right direction.
+But if we can convince people that the level of research is high enough and the documentation is good enough, then we can apply that pressure to the proper individuals in Congress. And Congressman Schiff and the GAO investigation is certainly a step in the right direction. The work being done by Senator Jeff Bingaman and other senators to find out what's going on with Moon Dust is a step in the right direction.
 
 [00:33:42] Art Bell:  
 All right. What about Hazel O'Leary, who has released all this information in the administration about past atomic experiments, plutonium injections, and all the rest of the horrible stuff? They've released that. So then, why not this?
@@ -398,7 +398,7 @@ All right. Well, what- Right. But what about what about all of the years of repo
 [00:36:02] Kevin Randle:  
 Oh, absolutely correct, and that may be part of our problem, or they haven't figured out the codes, if you will, of of the of the spacecraft. They don't know how to make it work yet. They don't know how to create the metal.
 
-If we- we, we have descriptions of metal at the debris field at Roswell that when you picked it up and and you folded up into a ball, it would unfold itself without a sign sign of a crease. What does that do to the body shop? The next time you have a fender-bender in the car, you back up and the fender repairs itself. So there are all kinds of questions that that need to be addressed about what would be the ramifications after we learn the truth.
+If we- we, we have descriptions of metal at the debris field at Roswell that when you picked it up and you folded up into a ball, it would unfold itself without a sign sign of a crease. What does that do to the body shop? The next time you have a fender-bender in the car, you back up and the fender repairs itself. So there are all kinds of questions that that need to be addressed about what would be the ramifications after we learn the truth.
 
 But at some point, we're going to know the truth. Something is going to happen, and it's going to be proven beyond a shadow of a doubt. And yet, there are people today who "know" that we never landed on the moon. "It was all a Hollywood trick."
 
@@ -1763,7 +1763,7 @@ All right, Doc. All right, Doc. We're in the same old rut here. We're doing what
 [02:05:20] Caller 23 (Doctor Democrat):  
 Well, I don't want to do anything about it because I'm not worried about it because it's going to hurt the Republicans in the elections. So I hope they keep it up and escalate it myself. But I'm just bringing out the facts of life.
 
-And as far as Limbaugh goes, he'll throw out anything across the radio. He won't exactly say, you know, "I got evidence. I think it's 100% true." But what he'll say, he'll just throw out anything that some hobo in Arkansas will bring up. Any allegation that has no evidence that's unfounded, he'll throw it out there to try to make people think it's true because so many people think Limbaugh is God. You know, all the dittoheads out there. They think that they're brainwashed is what they are. And, and believe me, I don't want to do anything about it.
+And as far as Limbaugh goes, he'll throw out anything across the radio. He won't exactly say, you know, "I got evidence. I think it's 100% true." But what he'll say, he'll just throw out anything that some hobo in Arkansas will bring up. Any allegation that has no evidence that's unfounded, he'll throw it out there to try to make people think it's true because so many people think Limbaugh is God. You know, all the dittoheads out there. They think that they're brainwashed is what they are. And believe me, I don't want to do anything about it.
 
 [02:06:01] Art Bell:  
 You don't want to do anything about it?
@@ -2927,7 +2927,7 @@ I first of all like to say it's very bad- very too bad about that airplane that 
 No, the crew is dead. No, nobody on the ground was killed, though.
 
 [03:02:00] Caller 40 (Nathan):  
-Then I hope their families are all right and and everything of that nature.
+Then I hope their families are all right and everything of that nature.
 
 [03:02:04] Art Bell:  
 And generally, if a B-52 comes down in any sort of populated area, anybody generally on the ground does not live through the experience.

@@ -746,7 +746,7 @@ Nor am I.
 This would be the first time.
 
 [01:08:57] Caller 2 (Jack):  
-Okay, what what this Stelatron thing is that he built is it picks up the the bio senses off a plant like like when you play music on a flower or is telling how the flower reacts to it and so forth. This is what this stelatron is, and he's took all kinds of different readings off a plant. And in the article, in the commentary, I seen about this. He talked about being able to point this stelatron up into the sky and picked up all kinds of different types of signals. And I this is the only person I've ever heard of that's using any kind of instruments of this type to get any kind of readings off of any. Well, he don't. He didn't say what it was.
+Okay, what what this Stelatron thing is that he built is it picks up the bio senses off a plant like like when you play music on a flower or is telling how the flower reacts to it and so forth. This is what this stelatron is, and he's took all kinds of different readings off a plant. And in the article, in the commentary, I seen about this. He talked about being able to point this stelatron up into the sky and picked up all kinds of different types of signals. And I this is the only person I've ever heard of that's using any kind of instruments of this type to get any kind of readings off of any. Well, he don't. He didn't say what it was.
 
 [01:09:47] Art Bell:  
 What did you think of the photographs of what John has done?

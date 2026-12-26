@@ -1581,7 +1581,7 @@ Yeah.
 How big that one might be? The one with the hole in the middle?
 
 [01:45:38] Stan Deyo:  
-Yes, it's around that size. But again, look-I've been out of the program for a long time, and I'm sure that during the technology, they could have built bigger and smaller ones. You know, and and and there again, how many of the things that are reported in the skies are man-made, and how many are not? It's such a hard question to answer, isn't it?
+Yes, it's around that size. But again, look-I've been out of the program for a long time, and I'm sure that during the technology, they could have built bigger and smaller ones. You know, and there again, how many of the things that are reported in the skies are man-made, and how many are not? It's such a hard question to answer, isn't it?
 
 [01:46:00] Caller 22:  
 Yeah, it is.
@@ -2880,7 +2880,7 @@ I-that's news to me. And that's right when I turned in or tuned in was when he w
 Yeah, scientist Dr. Levengood. Everybody's saying it is not a hoax.
 
 [02:40:56] Caller 43:  
-Wow. Now, I know you've talked about them before about the the English crop circles, and
+Wow. Now, I know you've talked about them before about the English crop circles, and
 
 [02:41:04] Art Bell:  
 They're yeah, they're particularly impressive. I mean, they simply could not have been made by man. Period.

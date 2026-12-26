@@ -993,7 +993,7 @@ And I just wanted to clarify something. A while back you had a show. It was abou
 Yes, I recall.
 
 [01:44:17] Caller 18:  
-And and in regards to that, I just wanted to just make a distinction between Louis Farrakhan and Jesse Jackson from my political perspective.
+And in regards to that, I just wanted to just make a distinction between Louis Farrakhan and Jesse Jackson from my political perspective.
 
 [01:44:27] Art Bell:  
 All right.
@@ -1824,7 +1824,7 @@ Well, I hadn't heard it before, and it was interesting to me because you held ov
 Yes, sir.
 
 [02:33:42] Caller 30 (Dan):  
-And and correct me if I'm wrong, but didn't he mention something about volcanic activity with Vesuvius?
+And correct me if I'm wrong, but didn't he mention something about volcanic activity with Vesuvius?
 
 [02:33:49] Art Bell:  
 Yes, sir.

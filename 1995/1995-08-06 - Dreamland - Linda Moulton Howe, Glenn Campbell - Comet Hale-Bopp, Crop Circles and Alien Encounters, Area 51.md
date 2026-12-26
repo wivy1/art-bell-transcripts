@@ -238,7 +238,7 @@ Unfortunately, no. The majority of the stories that I hear come from, frankly, f
 Well, that's true.
 
 [00:24:27] Glenn Campbell:  
-The work the local people there have lots of stories of F-117 the the stealth fighter flying over before this was made public, and the B-2 flying over. The this community I see is no different from any other rural community. You have believers, you have disbelievers. The real stories are not coming from there. The more interesting stories are coming from people who claim to have worked there or worked in some capacity in this restricted zone.
+The work the local people there have lots of stories of F-117 the stealth fighter flying over before this was made public, and the B-2 flying over. The this community I see is no different from any other rural community. You have believers, you have disbelievers. The real stories are not coming from there. The more interesting stories are coming from people who claim to have worked there or worked in some capacity in this restricted zone.
 
 [00:24:55] Art Bell:  
 All right, let's. Yeah, let's go. I was going to say, let's go back to Bob Lazar. You've had plenty of opportunity to review his story. How do you feel about it?
@@ -776,7 +776,7 @@ No, and this is the point where we give him this name of Jarod. That is not his 
 Oh, okay.
 
 [01:05:48] Glenn Campbell:  
-And, and it's interesting. We're not trying to protect him here from the government.
+And it's interesting. We're not trying to protect him here from the government.
 
 [01:05:53] Art Bell:  
 I know. I listen. I don't blame him. In his position, I wouldn't do it either. The press would descend on him. Life would change.

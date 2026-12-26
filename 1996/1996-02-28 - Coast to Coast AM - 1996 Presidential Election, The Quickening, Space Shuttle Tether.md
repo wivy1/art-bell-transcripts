@@ -991,7 +991,7 @@ Something's rotten in outer space, sir.
 Yeah.
 
 [01:12:30] Art Bell:  
-I appreciate your call. Thank you. Now there may be something obvious that I'm missing here, but I don't get any of it. I mean, I get that they could string a satellite out on a very long tether, and they would almost, in order to bring it taut, seems to me they'd almost have to move away from it, or set the satellite when they released it in a slightly lower orbit, so that eventually there would be tension. There would be a delta, a difference between the two orbits, and that would, on naturally, taken out. So what? What in the world? And and then too, if it was strong enough that it would actually snap that tether, and I saw it was a pretty thick tether. Wouldn't that have jerked the shuttle, a capsule, literally out of orbit, or sent it tumbling? Wouldn't that kind of force have affected them in some a very major way. It is quite a mystery, actually. West of the Rockies, you're on the air. Hello.
+I appreciate your call. Thank you. Now there may be something obvious that I'm missing here, but I don't get any of it. I mean, I get that they could string a satellite out on a very long tether, and they would almost, in order to bring it taut, seems to me they'd almost have to move away from it, or set the satellite when they released it in a slightly lower orbit, so that eventually there would be tension. There would be a delta, a difference between the two orbits, and that would, on naturally, taken out. So what? What in the world? And then too, if it was strong enough that it would actually snap that tether, and I saw it was a pretty thick tether. Wouldn't that have jerked the shuttle, a capsule, literally out of orbit, or sent it tumbling? Wouldn't that kind of force have affected them in some a very major way. It is quite a mystery, actually. West of the Rockies, you're on the air. Hello.
 
 [01:13:48] Caller 15:  
 Hello, Art. I'm calling from Washington State. Yes. And you know, lots of us don't even have Touch-Tone phones, but much less those computers, so that we can see you and your cats. And I wondered if you'd tell me what you look like.
@@ -2272,7 +2272,7 @@ Genetic. Yeah, it's the only way you get to the ninety-ninth degree. You don't t
 Right.
 
 [02:16:56] Art Bell:  
-And and I can't really go into it.
+And I can't really go into it.
 
 [02:16:59] Caller 30 (R. J.):  
 Right.

@@ -379,7 +379,7 @@ Now I've been doing talk radio. This program, well, I guess not this one, for se
 [00:51:40] Robert Morning Sky:  
 Yes, I absolutely agree. Again, I don't want to speak for the Hopi Nation, but, but can certainly draw from some of the prophecies and some of, as a matter of fact, other Native American tribes. There is as, and I think the term is appropriate, a quickening. I think that, and I'm sure your, your, your faxer is not going to want to hear that. Mother Earth, man's own consciousness, and I'm going to suggest that a consciousness that is is within the stars, it is building up, and I certainly believe that.
 
-Again, let me go out on a limb, but I'm sure that some of your readers familiar, or excuse me, listeners familiar with the the Mayan calendar and other writings, that certainly the year 2012 seems to be pivotal, and the pivotal, and the... I mean, we're on the downhill side. We're beginning to accelerate and pick up. We're going to see tremendous changes, and and I am, I don't want to get into earth changes. I am am not glib as others might be, but I am going to suggest that we are going to be witness to unusual phenomena from the weather to land changes, but in particular to the way in which man, as a whole, is acting in many many ways. There are going to be I'm going to suggest unusual phenomena, unusual new illnesses, unusual new viruses. We already
+Again, let me go out on a limb, but I'm sure that some of your readers familiar, or excuse me, listeners familiar with the the Mayan calendar and other writings, that certainly the year 2012 seems to be pivotal, and the pivotal, and the... I mean, we're on the downhill side. We're beginning to accelerate and pick up. We're going to see tremendous changes, and I am, I don't want to get into earth changes. I am am not glib as others might be, but I am going to suggest that we are going to be witness to unusual phenomena from the weather to land changes, but in particular to the way in which man, as a whole, is acting in many many ways. There are going to be I'm going to suggest unusual phenomena, unusual new illnesses, unusual new viruses. We already
 
 [00:53:59] Art Bell:  
 Have them.
@@ -438,7 +438,7 @@ How many will survive? Well, how many people will open their eyes? How many peop
 Do you venture forth and stick your neck out to a date, to a time, or is it just sort of a general trending toward the end with no specific end date?
 
 [01:07:29] Robert Morning Sky:  
-No, I as my grandfather, I'm probably my grandfather, Dareany. I'm probably foolish enough to say that, and I believe that I am supported by the, the Mayan calendar and other peoples across the globe, ancient societies. That certainly the year 2012 is very, very significant.
+No, I as my grandfather, I'm probably my grandfather, Dareany. I'm probably foolish enough to say that, and I believe that I am supported by the Mayan calendar and other peoples across the globe, ancient societies. That certainly the year 2012 is very, very significant.
 
 I am not trying to suggest that I can prophesize or predict the Hopi the Hopi way of life, the ancients' way of life is actually based on patterns. If every 10 years you have a major rainfall, it is safe then to predict that 10 years ahead, based on a pattern, there will be a rainfall, and so I'm going to suggest that the ancient peoples, from the Egyptians to the Hopi, to even you know societies that have disappeared, have seen the patterns, and that the year 2012 is not some psychic or intuitive date, but in fact is established in a pattern.
 
@@ -488,7 +488,7 @@ I would suggest that it is probably easier to get in touch with a female essence
 And well, is femininity even the right term? Maybe just not in intuition or the intuitive ability.
 
 [01:13:24] Robert Morning Sky:  
-That's... I really, I think you're correct. I think that's true. I really have a tough time with the labels male, female, femininity, and certainly passive and aggressive, the intuitive and and the logical, those kind of things. I think are appropriate. So I do agree with that. Yes.
+That's... I really, I think you're correct. I think that's true. I really have a tough time with the labels male, female, femininity, and certainly passive and aggressive, the intuitive and the logical, those kind of things. I think are appropriate. So I do agree with that. Yes.
 
 [01:13:40] Art Bell:  
 All right. On my first-time caller line, you're on the air with Robert Morning Sky. Hi.
@@ -613,7 +613,7 @@ It's more stories. You know, I kind of find it a little arrogant of you to assum
 
 I will vision quest with you anytime, anywhere in the world, you name the date and the place, and I'll fly there. I'm open to amazing possibilities. You don't know what's happened to me in my lifetime, so you certainly can't make conclusions about my perception. And if you want to say that all you've done, I feel, is present a suggestion that what we think of as life is not quite what we what it could or should be. That life contains more than what we think it is. And again, if that's what you think, say so, but don't say it the same thing. That makes me greater than a bowling ball because we're both a compilation of earthly materials, silicone, water, whatever matter you want to put into it. We're all atoms and molecules in the end run.
 
-But what is it that makes me greater than my bowling ball? What is it that gives me intelligence? What is it that gives me the ability to perceive my universe, register it, and communicate it with others of my type? And and still, you presented nothing to say that the Earth is alive. Merely that what we consider alive is is much greater. That all the wonders of the universe are actually contained within living.
+But what is it that makes me greater than my bowling ball? What is it that gives me intelligence? What is it that gives me the ability to perceive my universe, register it, and communicate it with others of my type? And still, you presented nothing to say that the Earth is alive. Merely that what we consider alive is is much greater. That all the wonders of the universe are actually contained within living.
 
 And I still assert that you really are claiming that the Earth is speaking. You even said earlier that the Earth is hurting. Those were your words, and that probably the answer to why it's hurting is contained within your book that you're trying to sell tonight.
 

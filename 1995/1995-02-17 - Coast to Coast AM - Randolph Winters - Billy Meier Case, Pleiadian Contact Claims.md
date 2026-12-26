@@ -534,7 +534,7 @@ So any of our computer friends, because I want everybody to see them. Anybody th
 [00:44:17] Art Bell:  
 All right. Well, I think it is very, very important because a lot hangs on these photographs. A lot of, you know, with regard to the credibility. I mean, the average guy sitting out there going, "Oh, come on," but these really are pretty impressive photographs, folks. I'm sitting here looking at them right now. These are new Pleiadian beam ship photographs, and I'd like to understand a little more about the people that took them.
 
-We're headed toward the top of the hour here, so we're going to pause, and then when we come back, I'm going to open up the telephone lines so people can ask you questions. And I imagine there will be many. I'm sure there's much I missed, and, and we'll let folks interact with you. How would that be?
+We're headed toward the top of the hour here, so we're going to pause, and then when we come back, I'm going to open up the telephone lines so people can ask you questions. And I imagine there will be many. I'm sure there's much I missed, and we'll let folks interact with you. How would that be?
 
 [00:45:00] Randolph Winters:  
 Fine. I just returned from a visit with the people down in Florida, and there's quite a story to tell. They're taking more photos, and just recently the group down there has had some experiences of their own, which we'll tell everybody about in the next hour, and it's becoming quite fascinating.
@@ -724,7 +724,7 @@ He, he probably caused the current baseball strike, huh?
 Well, he made a prediction that the Miami Dolphins would become the most winningest team in the history of football.
 
 [00:59:41] Art Bell:  
-And now he lives in Las Vegas, no doubt, and, and makes wagers. All right, on the wild card line, you're on the air with Randolph Winters. Hello.
+And now he lives in Las Vegas, no doubt, and makes wagers. All right, on the wild card line, you're on the air with Randolph Winters. Hello.
 
 [00:59:51] Caller 3:  
 Hi there. I have a real quick question, Randolph. Did I understand you to say that Billy Meier had been in a similar role in previous lifetimes on Earth?
@@ -891,7 +891,7 @@ Billy is still alive. He still lives in Schmidrüti, Switzerland. He's frankly n
 Are you now a disciple of Billy Meier?
 
 [01:13:01] Randolph Winters:  
-No, I don't. I was never quite a disciple. As a matter of fact, I went going over there. I made three trips over there over a three-year period to stay for several months each time to learn what I could. It was just for my own path. And, and getting involved with the group over there. I became a member and finally caught myself getting caught up in member stuff. You know, being only being able to do this, only being able to talk about Billy material, and so I quit.
+No, I don't. I was never quite a disciple. As a matter of fact, I went going over there. I made three trips over there over a three-year period to stay for several months each time to learn what I could. It was just for my own path. And getting involved with the group over there. I became a member and finally caught myself getting caught up in member stuff. You know, being only being able to do this, only being able to talk about Billy material, and so I quit.
 
 And I'm not a follower type. I'm not much for one to get into groups in that kind of close-minded situation, so once I quit the group, which was in '90, that kind of cut me off from privileged information from the group. So I haven't gone over there since.
 

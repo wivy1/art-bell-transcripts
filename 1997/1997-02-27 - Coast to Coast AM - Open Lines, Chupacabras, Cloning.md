@@ -367,7 +367,7 @@ Not only money, but there is another thing that occurs. Once a cover up begins, 
 Oh God.
 
 [00:37:35] Art Bell:  
-Yeah, right. And and here's here's one other thing. If you listen very carefully to the officials who comment on the Gulf War illness, all they ever comment on is is gas.
+Yeah, right. And here's here's one other thing. If you listen very carefully to the officials who comment on the Gulf War illness, all they ever comment on is is gas.
 
 [00:37:48] Caller 6 (Derek):  
 Is is gas and not chemical.

@@ -1634,7 +1634,7 @@ No, no, it was actually an entertainment show. It nothing. It wasn't really that
 Mm-hmm.
 
 [01:50:20] Caller 34 (Mike):  
-But the next day, the guy was called The CEO was called to Washington after the the crash of 800. And basically...
+But the next day, the guy was called The CEO was called to Washington after the crash of 800. And basically...
 
 [01:50:29] Art Bell:  
 Oh, you mean the CEO of TWA?

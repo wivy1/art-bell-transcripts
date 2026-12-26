@@ -3201,7 +3201,7 @@ Okay, well, just every night.
 But I'm just saying, you know, I've never accidentally peed on the toilet seat and you know gone whoops the next morning when I woke up and realized what happened. I've never ever forgotten to put the toilet seat up. You know, I just don't understand how they can do that.
 
 [03:17:53] Art Bell:  
-I have never fallen in. I would say that never. And and I guess it can be done if you stagger in totally asleep. I can imagine it could occur.
+I have never fallen in. I would say that never. And I guess it can be done if you stagger in totally asleep. I can imagine it could occur.
 
 [03:18:03] Caller 26 (Mike):  
 You'd have to be pretty asleep, I imagine.

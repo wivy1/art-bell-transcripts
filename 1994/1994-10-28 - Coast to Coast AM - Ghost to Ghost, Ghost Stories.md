@@ -1168,7 +1168,7 @@ Listen to me. I'm telling you, I've heard privately told, not for attribution, s
 Oh, okay.
 
 [01:17:51] Art Bell:  
-And and it's because of that particular crash and a few others. And-
+And it's because of that particular crash and a few others. And-
 
 [01:17:56] Caller 17:  
 Well, they cannibalize the parts, don't they, and put them in the other aircraft?
@@ -2194,7 +2194,7 @@ Yes, in the dream.
 Yes, all right.
 
 [02:29:16] Caller 33 (Mike):  
-And- and he had just died this past year, also. And then following behind him was his girlfriend's grandmother.
+And he had just died this past year, also. And then following behind him was his girlfriend's grandmother.
 
 [02:29:29] Art Bell:  
 Kind of a march of the dead.

@@ -1680,7 +1680,7 @@ First of all, I felt that that your guest, Mr. Harry Browne, although he is a di
 Yeah, but that's a fair comment. I mean, he's not there yet. He doesn't know. And frankly, I'm not even convinced presidents know generally.
 
 [03:18:34] Caller 20:  
-Well, I'm not. I'm not either. But I mean, I am convinced as a regular Joe that there are many files and and you know, Project Blue Book. That was a public affair, and that's a file. That's a big file, you know. And I felt that he was mocking our intelligence. And another beef I have with you is that you said that 65 of you know almost seven out of every ten children born in L.A. County are the L.A. County Hospital. Oh, that’s one specific hospital?
+Well, I'm not. I'm not either. But I mean, I am convinced as a regular Joe that there are many files and you know, Project Blue Book. That was a public affair, and that's a file. That's a big file, you know. And I felt that he was mocking our intelligence. And another beef I have with you is that you said that 65 of you know almost seven out of every ten children born in L.A. County are the L.A. County Hospital. Oh, that’s one specific hospital?
 
 [03:19:03] Art Bell:  
 L.A. County Hospital.

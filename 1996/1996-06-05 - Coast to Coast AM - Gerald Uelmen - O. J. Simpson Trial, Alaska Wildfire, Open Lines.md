@@ -1638,7 +1638,7 @@ Oh yes.
 I've been trying to get in. I want to know. You say you really don't know which way you'd go on that if it was your family.
 
 [02:10:26] Art Bell:  
-Yeah, if it was a family member, I have no fixed easy answer for you. And and you know I've thought about it since we did that show. Yeah. I still don't have a fixed, easy answer.
+Yeah, if it was a family member, I have no fixed easy answer for you. And you know I've thought about it since we did that show. Yeah. I still don't have a fixed, easy answer.
 
 [02:10:35] Caller 24:  
 Okay, well, you know, I understand that you you're not for it, really, but you no, I'm not. Okay, what if you had a daughter and she wanted you to give her away?

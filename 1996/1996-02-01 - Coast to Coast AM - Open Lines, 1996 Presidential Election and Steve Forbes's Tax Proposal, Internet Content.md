@@ -3805,7 +3805,7 @@ Are are actually interfacing through areas and finding out that it is a minor an
 Sure.
 
 [02:58:46] Caller 37 (Mark):  
-And and it causes a big problem with us on the internet because the majority of the net are really responsible net citizens and community citizens.
+And it causes a big problem with us on the internet because the majority of the net are really responsible net citizens and community citizens.
 
 [02:58:56] Art Bell:  
 That's right.

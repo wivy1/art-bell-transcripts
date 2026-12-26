@@ -268,7 +268,7 @@ On the debris field, according to Jesse Marcel, the debris field continued for t
 Wow!
 
 [00:22:38] Kevin Randle:  
-It was two to three hundred feet wide and, and stretched for three quarters of a mile. And in fact, the reason the deep debris field is so large is because I said something to the director. So the next day, I found myself walking way out into the desert, dropping debris here and there with a number of other people. And Paul Davids, the executive producer, suggested, "Well, maybe the director was getting even with you for, for shooting your mouth off. You should have told him the debris field wasn't large enough." So-
+It was two to three hundred feet wide and stretched for three quarters of a mile. And in fact, the reason the deep debris field is so large is because I said something to the director. So the next day, I found myself walking way out into the desert, dropping debris here and there with a number of other people. And Paul Davids, the executive producer, suggested, "Well, maybe the director was getting even with you for, for shooting your mouth off. You should have told him the debris field wasn't large enough." So-
 
 [00:23:03] Art Bell:  
 Yes. All right. Let's back up a little bit and have you tell the story of the truth about what occurred at Roswell as best you've been able to determine it. And how did you determine what the truth was? By the way, series of interviews, no doubt?
@@ -728,7 +728,7 @@ You are listening to North America
 [00:58:16] Kevin Randle:  
 To make money, but they had actually done a lot of research into it and come to these startling conclusions, if you will. 
 
-So what we have to do is convince the media and convince the public this is an area of legitimacy. It's not the area of crackpots and drunks and and that sort of thing. And I did a radio program just last week, and someone called in with his UFO sighting. And the host said, "Well, what were you drinking?" I thought, "Well, that's that's interesting because here we have the same problem we've always had. If you see a flying saucer, you must be drinking something.
+So what we have to do is convince the media and convince the public this is an area of legitimacy. It's not the area of crackpots and drunks and that sort of thing. And I did a radio program just last week, and someone called in with his UFO sighting. And the host said, "Well, what were you drinking?" I thought, "Well, that's that's interesting because here we have the same problem we've always had. If you see a flying saucer, you must be drinking something.
 
 [00:58:48] Art Bell:  
 Yeah, that's right.
@@ -1035,7 +1035,7 @@ But, but what, what was the time travel aspect? The time travel aspect, I think,
 Where you think they would be from?
 
 [01:15:49] Kevin Randle:  
-Then- oh, I- there is nothing that we have that gives us a clue based on the evidence that we got from Roswell and what the witnesses could tell us about it. The only clue that I've ever heard that, that suggests anything, of course, was the Betty Hill star map that suggested Zeta 1, Zeta 2 Reticuli, and I don't think that's a, a real good clue. It's an interesting clue, but I don't think it's a very good one. So we really don't know where they're from.
+Then- oh, I- there is nothing that we have that gives us a clue based on the evidence that we got from Roswell and what the witnesses could tell us about it. The only clue that I've ever heard that, that suggests anything, of course, was the Betty Hill star map that suggested Zeta 1, Zeta 2 Reticuli, and I don't think that's a real good clue. It's an interesting clue, but I don't think it's a very good one. So we really don't know where they're from.
 
 The question becomes: Is- if you can travel interstellar distances, does the length of, of the, of the trip become relevant? In other words, is it as easy to travel eight or ten light years as it would be 100 light years or 200 light years? And if that's the case, then of course it could be from practically anywhere.
 
@@ -1248,7 +1248,7 @@ I have seen no evidence that would convince me that this, this takes place. I'd 
 All right, from Greg in Seattle, why weren't the archaeologists who were near the crash site presented in the movie? They didn't reference them in the movie.
 
 [01:32:40] Kevin Randle:  
-I think that was probably just there was only so much they could do in the movie. And and you know, frankly, I would have liked to see them do a lot more in the movie. And everybody I've talked to seems to wish the movie had been longer.
+I think that was probably just there was only so much they could do in the movie. And you know, frankly, I would have liked to see them do a lot more in the movie. And everybody I've talked to seems to wish the movie had been longer.
 
 [01:32:52] Art Bell:  
 All right. The end of the movie, Jesse. Remember the gentleman who met with Jesse Marcel in the empty hangar? Now with Townsend character, Martin Sheen,

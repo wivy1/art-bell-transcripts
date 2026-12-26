@@ -1403,7 +1403,7 @@ All right. Now, the people, the target people. Some of them are pleased. Some of
 As you know, we have just launched a probe toward Mars.
 
 [02:28:37] Courtney Brown:  
-Oh yeah, and and we will find out very soon. Mars is not a dead planet. The beings that still are survivors of that ancient civilization, they would like it to be a dead planet. They'd like to get off there. They will be getting off there. But that's one of the great transitions that's coming to us in the coming months. Anyway, then the viewer goes on to say that it seems that the target object itself, meaning the big object in the sky, seems to represent a new beginning. Even though some view it as the end. Wow, this is fun. It's advanced and it's helping and it's necessary, and it's relevant now also, and the origination. No, look at this. I saw this before, and I was just my jaw dropped when I saw this. The viewer said the viewer cued on the origination point of this object,
+Oh yeah, and we will find out very soon. Mars is not a dead planet. The beings that still are survivors of that ancient civilization, they would like it to be a dead planet. They'd like to get off there. They will be getting off there. But that's one of the great transitions that's coming to us in the coming months. Anyway, then the viewer goes on to say that it seems that the target object itself, meaning the big object in the sky, seems to represent a new beginning. Even though some view it as the end. Wow, this is fun. It's advanced and it's helping and it's necessary, and it's relevant now also, and the origination. No, look at this. I saw this before, and I was just my jaw dropped when I saw this. The viewer said the viewer cued on the origination point of this object,
 
 [02:29:28] Art Bell:  
 And

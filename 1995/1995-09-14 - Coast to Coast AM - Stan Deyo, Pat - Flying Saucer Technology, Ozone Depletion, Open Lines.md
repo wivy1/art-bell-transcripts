@@ -328,7 +328,7 @@ Well, so then apparently they did find out that you were dabbling in technology 
 That's correct.
 
 [00:46:48] Art Bell:  
-And and tell the people one more time, if you would, as in the best layman's terms that you can muster up, what kind of craft we have now? What are called flying saucers? Ours, not theirs.
+And tell the people one more time, if you would, as in the best layman's terms that you can muster up, what kind of craft we have now? What are called flying saucers? Ours, not theirs.
 
 [00:47:01] Stan Deyo:  
 Okay, the ones that we have made are in two categories: aircraft which move the air electrically around the aircraft to make it suck itself forward, or electromagnetically, which uses electricity and magnetism in certain flowing patterns in and around and through the craft to make it move relative to gravity or to inertial fields. Is that too technical?
@@ -358,7 +358,7 @@ I'm sure.
 All right, sorry. Repeat your question.
 
 [00:48:35] Art Bell:  
-My question was, it was it a a bending of space, or is that the way you would describe it? A bending of space or jumping across?
+My question was, it was it a bending of space, or is that the way you would describe it? A bending of space or jumping across?
 
 [00:48:45] Stan Deyo:  
 Yeah, as far as I can understand, it's in line with Einstein was postulating that we can have mass operating in the same area but at different frequencies. Certainly, light can be bent using these pulsed overlapping fields. I've seen that myself in the lab. Beyond that, I can only guess that it's something like the hyperspace jump that you see in the Sci-Fi channels or you know Star Trek or something like that, like a warp of space. If that is the case, theoretically, even light is not a limit velocity.
@@ -391,7 +391,7 @@ Oh yeah, I've seen his tapes.
 All right. Good. Bob Lazar also describes technology somewhat similar to what you are describing. He claims to have worked on, or claims to have been back engineering what he thought. I say again, what he thought were alien spacecraft. Is it possible that what he was working on was an experiment of a craft that is is indeed ours, not theirs?
 
 [00:53:11] Stan Deyo:  
-Possible, but look, I tend to believe that we have other beings here. Understand, before 1952, the the we didn't have these things, but we had reports of them. Okay, I mean there have been reports and sightings and contacts for hundreds of years in our history. The crash in 1898, I think it was, in Texas, of the UFO that hit the water tower in that small town and came down. These things would indicate that they've been here before we built them. So he may have actually been back engineering some little critter's craft. I don't know. The biblical accounts and and the Vedic accounts and the Sumerian accounts talk about humanoids with superpowers, so they look like us.
+Possible, but look, I tend to believe that we have other beings here. Understand, before 1952, the the we didn't have these things, but we had reports of them. Okay, I mean there have been reports and sightings and contacts for hundreds of years in our history. The crash in 1898, I think it was, in Texas, of the UFO that hit the water tower in that small town and came down. These things would indicate that they've been here before we built them. So he may have actually been back engineering some little critter's craft. I don't know. The biblical accounts and the Vedic accounts and the Sumerian accounts talk about humanoids with superpowers, so they look like us.
 
 [00:53:59] Art Bell:  
 Yes. you are you there?
@@ -1766,7 +1766,7 @@ Yeah. Well, I think eventually we'll be regarded about as the English are in Ire
 Well, obviously we will be hated. We're already hated around the world to a large extent. Some of it good cause, but it's an absolute no win situation, and no American should die over there.
 
 [02:38:02] Art Bell:  
-Well, I'm with you there. I've got to run, sir. Thank you. Thank you, and good night. I think a lot of Americans are going to be asking themselves their offspring go off to police the peace in a very dangerous place. How much business we have doing this, and and we are now guaranteeing 18,000 troops to go in if they manage to get this peace thing on. It's really insanity. It's insanity when you step back and you look at it. I suppose some steps from a humanitarian point of view are justified, but this, the larger, the larger question, and the years ahead are going to be a terror if we proceed as we appear appear to be right now. East of the Rockies, you're on the air. Hi.
+Well, I'm with you there. I've got to run, sir. Thank you. Thank you, and good night. I think a lot of Americans are going to be asking themselves their offspring go off to police the peace in a very dangerous place. How much business we have doing this, and we are now guaranteeing 18,000 troops to go in if they manage to get this peace thing on. It's really insanity. It's insanity when you step back and you look at it. I suppose some steps from a humanitarian point of view are justified, but this, the larger, the larger question, and the years ahead are going to be a terror if we proceed as we appear appear to be right now. East of the Rockies, you're on the air. Hi.
 
 [02:39:04] Caller 24:  
 Good morning. How are you?

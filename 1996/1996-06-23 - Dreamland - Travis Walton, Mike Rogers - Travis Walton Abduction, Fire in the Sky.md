@@ -929,7 +929,7 @@ Psychiatrist's presence.
 All right, and so they began. They put you under, and they took you back, hoping to retrieve the details of what now obviously did occur.
 
 [01:06:11] Travis Walton:  
-Yeah, and and up to that point, I was just just so incredibly traumatized. I hadn't told the entire story to anyone-not the sheriff, not my brother, not anyone-and it was just just too traumatic. Every time I tried to talk about it, I broke down, and I could just just barely get it out.
+Yeah, and up to that point, I was just just so incredibly traumatized. I hadn't told the entire story to anyone-not the sheriff, not my brother, not anyone-and it was just just too traumatic. Every time I tried to talk about it, I broke down, and I could just just barely get it out.
 
 [01:06:27] Art Bell:  
 I remember the last time, in fact, we did an interview with you. You could barely get it out, Travis.

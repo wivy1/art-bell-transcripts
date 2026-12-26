@@ -107,7 +107,7 @@ Ab, I mean, really ridiculously gigantic.
 Yes.
 
 [00:17:23] Art Bell:  
-And and so we've got these photographs. We'll let people go look at them again, folks. When you see them, they're pixelated, of course, as anything taken from this altitude would be, but if you've been listening to Peter, this object actually then casts a shadow, be a way to put it, on the Earth.
+And so we've got these photographs. We'll let people go look at them again, folks. When you see them, they're pixelated, of course, as anything taken from this altitude would be, but if you've been listening to Peter, this object actually then casts a shadow, be a way to put it, on the Earth.
 
 [00:17:44] Peter Davenport:  
 Yes. The other thing that he apprised me of, he gave me some technical information about satellites. I really know very little about satellites, but he said that the typical scan time, that is the exposure time of a photograph like this, is about a thousandth of a second.

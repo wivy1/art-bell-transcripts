@@ -797,7 +797,7 @@ Well, seismic windows has been around for a long time, and but it's a as a scien
 I try to tell my audience, Charles, that I you know I too I'm a friend of Gordon's, and I've had as many off air conversations with the man as I have on, and he's no different off the air than he is on. His sincerity, the reason he's doing this, the level of feeling that he has, his record of accuracy, all of this comes crashing through to me in a private conversation with him, and a lot of people I keep feeling the need to say that to people who hear him on the air because I have no way of knowing whether people can perceive earthquakes, but if anybody can, he can. And if anybody is sincere, it's Gordon Michael.
 
 [01:31:34] Charles Watson:  
-You know, and he's got touches with all the other leading people that do the same thing. And so he's calling Abramson, he's calling other people, and checking with them what do you feel like. And I wouldn't say all of them, but a large majority of them have some sort of tie with Gordon. And and I think the network that he's building to alert people to this is in that field is great.
+You know, and he's got touches with all the other leading people that do the same thing. And so he's calling Abramson, he's calling other people, and checking with them what do you feel like. And I wouldn't say all of them, but a large majority of them have some sort of tie with Gordon. And I think the network that he's building to alert people to this is in that field is great.
 
 [01:32:02] Art Bell:  
 All right.

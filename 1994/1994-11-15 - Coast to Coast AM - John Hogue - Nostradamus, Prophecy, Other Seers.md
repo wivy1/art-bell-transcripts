@@ -2077,7 +2077,7 @@ Well, it's based on the Garden of the World, which has been interpreted since th
 Or the Garden State, New Jersey.
 
 [02:56:18] John Hogue:  
-Yeah, and and also the fact that well, the potential the quatrain numbering of 97 could mean 1997 as a window around that time. But New City could also apply. There's there's a the latitude 45 is where this city is supposed to be. And when I look at a good map of the world, there's only one major city that even comes close to exactly being under latitude 45, and that's Belgrade in Serbia. And in fact, the northern new suburb, Novi Beograd, New Belgrade, New City, if you like, is even closer. So I threw out in The New Revelations, the new interpretations, saying, you know, all New York City interpretations aside, maybe it's talking about Belgrade.
+Yeah, and also the fact that well, the potential the quatrain numbering of 97 could mean 1997 as a window around that time. But New City could also apply. There's there's a the latitude 45 is where this city is supposed to be. And when I look at a good map of the world, there's only one major city that even comes close to exactly being under latitude 45, and that's Belgrade in Serbia. And in fact, the northern new suburb, Novi Beograd, New Belgrade, New City, if you like, is even closer. So I threw out in The New Revelations, the new interpretations, saying, you know, all New York City interpretations aside, maybe it's talking about Belgrade.
 
 [02:57:09] Art Bell:  
 Maybe it is. Do you believe that within the next year, this world will turn on its axis, causing massive changes?
@@ -2126,7 +2126,7 @@ The- the thing that I see is that the there's a very great opportunity for Ameri
 So, so, so, John, do you predict that the Republicans will blow it? In other words, they will, they will, they will take this mandate to mean let's go for a good hard shift to the right instead of let's govern in the center.
 
 [03:00:52] John Hogue:  
-Yes, I do. Unfortunately, I would like to be optimistic and think that they will follow more Bob Dole's point of view about that contract. But I think Newt's point of view is going to win out, and and extreme elements of the party are going to have a very divisive, maybe even split the Republican Party.
+Yes, I do. Unfortunately, I would like to be optimistic and think that they will follow more Bob Dole's point of view about that contract. But I think Newt's point of view is going to win out, and extreme elements of the party are going to have a very divisive, maybe even split the Republican Party.
 
 It would be unfortunate. I would love to see that there be a balance, but I think what will come out of the next two years is the American people will neither be extreme right or extreme left. They will see the real revolution lies within being in the center.
 

@@ -2392,7 +2392,7 @@ Well, you know, if Bob Dole, the biggest weapon he could have would be to bring 
 And he's already said he's not going to do that.
 
 [02:51:46] Caller 36 (Eric):  
-Yeah, and and he can't do that because people view that as mudslinging, even if it's true, they view it as mudslinging and think of it negatively, even if it is true.
+Yeah, and he can't do that because people view that as mudslinging, even if it's true, they view it as mudslinging and think of it negatively, even if it is true.
 
 [02:51:54] Art Bell:  
 Mm-hmm.

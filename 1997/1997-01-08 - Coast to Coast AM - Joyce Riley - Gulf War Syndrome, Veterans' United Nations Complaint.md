@@ -367,7 +367,7 @@ Sarin.
 Yes, and we thought these weren't used, and we thought he just left them on the battlefield for the fun of it.
 
 [00:57:38] Art Bell:  
-Yeah, I know. Actually, there was a story about some UN guys who drilled a hole. I think we talked about this last time into the warhead of a a Scud and sarin came pouring out, sarin gas.
+Yeah, I know. Actually, there was a story about some UN guys who drilled a hole. I think we talked about this last time into the warhead of a Scud and sarin came pouring out, sarin gas.
 
 [00:57:53] Joyce Riley:  
 Wow, that sounds like a government employee to me that would do that. Yeah,

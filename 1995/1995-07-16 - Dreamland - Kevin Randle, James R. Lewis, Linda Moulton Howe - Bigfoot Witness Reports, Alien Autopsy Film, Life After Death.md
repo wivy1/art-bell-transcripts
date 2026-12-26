@@ -365,7 +365,7 @@ It's - I think what's happened is that a lot of the population now, the baby boo
 That's right. That's right.
 
 [00:23:48] James R. Lewis:  
-And and as a consequence, there's a renewed interest in the afterlife. And if you go into any large bookstore now, you'll find quite a number of new, brand new books on the afterlife.
+And as a consequence, there's a renewed interest in the afterlife. And if you go into any large bookstore now, you'll find quite a number of new, brand new books on the afterlife.
 
 [00:24:02] Art Bell:  
 Okay, well we'll come back to the details. But as a man who has collated all you know this great body of evidence and sounds very articulate and intelligent, I'm asking you honestly, are you convinced there is one?
@@ -875,7 +875,7 @@ In the contemporary angel literature, that that boundary gets not just confused,
 Does this mean I might get wings? I mean, I've always said I kind of always envisioned. I like the wing part of it, but
 
 [01:05:29] James R. Lewis:  
-Well, I don't know. I mean, I think the wings are symbolic, symbolic of the of power and and spiritual flight and all of that. I don't think that that's meant to be taken quite so literally.
+Well, I don't know. I mean, I think the wings are symbolic, symbolic of the of power and spiritual flight and all of that. I don't think that that's meant to be taken quite so literally.
 
 [01:05:41] Art Bell:  
 I see. Let's take a couple of calls for the fun of it. See what's going on here. East of the Rockies, you're on the air with Doctor Lewis. Where are you calling from, please? Yes, it is. Where are you calling from?

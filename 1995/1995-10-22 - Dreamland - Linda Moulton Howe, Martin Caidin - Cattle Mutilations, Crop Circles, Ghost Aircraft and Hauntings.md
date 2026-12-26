@@ -518,7 +518,7 @@ Now, when they took the ten bodies out of the airplane, it burst into flames wit
 Now, maybe this will take you out of your field, or maybe not. But when you relate these kind of stories about things that have occurred in the air, do you think that odd things like this are more frequent in the world of aviation than they are here on the ground? Because we get a million ghost stories every year. I mean, is it something that just is occurring everywhere, or more frequent in aviation?
 
 [00:53:32] Martin Caidin:  
-It is much more frequent in aviation. There is a matter of the tremendous energy that's set off by airplanes moving at 200 to 600 thousand miles an hour, and that causes fluctuations in whatever field of energy in which we exist. And it's happening so many times, and happening again and again and again. Look, I flew through the Bermuda Triangle, maybe 500. Maybe 500 times, 497 were absolutely calm. The other three were hell on wheels. We came the last time we did this was in a a Consolidated PBY Catalina flying boat. We flew a B7. We flew the PBY over to Europe to reenact the flight of the NC-4 in 1919. And on the way back from the Azores, we stopped in Bermuda. I picked up my wife and some other guy's wife, and we continued on toward Jacksonville. We were about two hours out of Jacksonville when suddenly the sky began to turn yellow, and weather had been perfect all this time.
+It is much more frequent in aviation. There is a matter of the tremendous energy that's set off by airplanes moving at 200 to 600 thousand miles an hour, and that causes fluctuations in whatever field of energy in which we exist. And it's happening so many times, and happening again and again and again. Look, I flew through the Bermuda Triangle, maybe 500. Maybe 500 times, 497 were absolutely calm. The other three were hell on wheels. We came the last time we did this was in a Consolidated PBY Catalina flying boat. We flew a B7. We flew the PBY over to Europe to reenact the flight of the NC-4 in 1919. And on the way back from the Azores, we stopped in Bermuda. I picked up my wife and some other guy's wife, and we continued on toward Jacksonville. We were about two hours out of Jacksonville when suddenly the sky began to turn yellow, and weather had been perfect all this time.
 
 [00:54:42] Art Bell:  
 Yellow,
@@ -709,7 +709,7 @@ Yeah. Hi. The thing is, is and this is probably for your guest. I had had a nice
 Yes, I know it.
 
 [01:09:17] Caller 2 (Jack):  
-Research, and he was kind enough to give me a tape and a lot of the literature. Anyway, he feels, and I kind of feel maybe that the the Air Force or somewhere in the military they have a fantastic ability to do holographic work and possibly because you can do a space image, you can do it against the clouds, and that may or may not be. It's a question for you. And then the next one is.
+Research, and he was kind enough to give me a tape and a lot of the literature. Anyway, he feels, and I kind of feel maybe that the Air Force or somewhere in the military they have a fantastic ability to do holographic work and possibly because you can do a space image, you can do it against the clouds, and that may or may not be. It's a question for you. And then the next one is.
 
 [01:09:42] Art Bell:  
 Well, wait a minute before you move on to the next one. How would you work the holographic scheme into the World War Two things that Martin was talking about?

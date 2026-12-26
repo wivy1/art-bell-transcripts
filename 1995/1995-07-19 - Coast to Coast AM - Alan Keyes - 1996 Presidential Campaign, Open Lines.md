@@ -2934,7 +2934,7 @@ It's on, it's on your commercial on Cusco.
 Yes.
 
 [03:08:26] Caller 36:  
-I had bought the, the one record, Apurimac II, for myself and my grandson for graduation.
+I had bought the one record, Apurimac II, for myself and my grandson for graduation.
 
 [03:08:34] Art Bell:  
 Yes.

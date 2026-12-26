@@ -1978,7 +1978,7 @@ And your question and your comments about it.
 Yes.
 
 [01:59:29] Caller 36:  
-What I've always wondered, and and yes, I do get overwhelmed by technology. You know, like I just want to pick up my phone and use it. I don't want to have to think about who has the lowest rate. I don't want to buy my. You know what I mean?
+What I've always wondered, and yes, I do get overwhelmed by technology. You know, like I just want to pick up my phone and use it. I don't want to have to think about who has the lowest rate. I don't want to buy my. You know what I mean?
 
 [01:59:42] Art Bell:  
 Oh, you mean the argument of the phone companies?

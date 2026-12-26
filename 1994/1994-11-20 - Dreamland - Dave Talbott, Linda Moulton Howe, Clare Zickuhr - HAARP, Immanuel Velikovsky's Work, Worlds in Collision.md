@@ -941,7 +941,7 @@ Oh yeah.
 That's a good point.
 
 [01:27:29] Dave Talbott:  
-Oh yes. And and now there was a there was, of course, a pervasive myth across India of the ancient central light of heaven, Brahma. Brahma was remembered as the light which achieved the center and and rose and sat no more, and presided over a golden age.
+Oh yes. And now there was a there was, of course, a pervasive myth across India of the ancient central light of heaven, Brahma. Brahma was remembered as the light which achieved the center and and rose and sat no more, and presided over a golden age.
 
 Now that age of perfection ended in a sweeping catastrophe, and it's really a myth that corresponds perfectly with the myths of other ages, with the myths of golden ages around the world.
 

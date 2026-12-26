@@ -879,9 +879,9 @@ And as a result of that, I came into Scientology after I'd looked at so many oth
 I see. Well, I think they finally lost me when I moved someplace. I see. On the wild card line, you're on the air with the Reverend Jentzsch. Hello.
 
 [01:23:04] Caller 13:  
-Yes, Reverend. Yes, Wichita, Kansas. Here. Hi. Question for you: There's been movements, you know, in the past 100 years, theosophical society. Different groups that have put together Eastern religions with either Western science or what have you, and there's tons of interpretations, like the gentleman called about the Urantia book and and what have you.
+Yes, Reverend. Yes, Wichita, Kansas. Here. Hi. Question for you: There's been movements, you know, in the past 100 years, theosophical society. Different groups that have put together Eastern religions with either Western science or what have you, and there's tons of interpretations, like the gentleman called about the Urantia book and what have you.
 
-But the traditional religions, like Buddhism, Hinduism, Christianity, have all had traditions that have led people to be what you would call realized or saints or whatever. Will Scientology produce people of that stature whose writings will endure for thousands or hundreds of years? And and does it lead to realization, or is it just more of a social and comfort fitting into Western society? And also, do you believe in evolution, or do you believe man was primordially perfect, and or do you believe he's evolving?
+But the traditional religions, like Buddhism, Hinduism, Christianity, have all had traditions that have led people to be what you would call realized or saints or whatever. Will Scientology produce people of that stature whose writings will endure for thousands or hundreds of years? And does it lead to realization, or is it just more of a social and comfort fitting into Western society? And also, do you believe in evolution, or do you believe man was primordially perfect, and or do you believe he's evolving?
 
 [01:24:07] Art Bell:  
 All right,

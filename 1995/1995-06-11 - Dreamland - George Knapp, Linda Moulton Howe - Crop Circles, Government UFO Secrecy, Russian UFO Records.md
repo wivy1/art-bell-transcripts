@@ -807,7 +807,7 @@ It seems to me, especially within the last 10 years, like we've almost been in a
 [01:06:36] George Knapp:  
 Well, I'd agree with you, and Art and I discussed it a little bit earlier. That, whether or not there really is a program like that, it sure seems like it.
 
-And and you know, the more research I've done into this, is the more sympathetic I become to the government's position. I mean, I don't appreciate some of the tactics that they've used over the years, but it could very well be they're in possession of some really sensitive information about a phenomenon that that really would disrupt society, that would really shake us right to our bones, our roots, or whatever, and they don't know what to do with it.
+And you know, the more research I've done into this, is the more sympathetic I become to the government's position. I mean, I don't appreciate some of the tactics that they've used over the years, but it could very well be they're in possession of some really sensitive information about a phenomenon that that really would disrupt society, that would really shake us right to our bones, our roots, or whatever, and they don't know what to do with it.
 
 [01:07:07] Art Bell:  
 You would think this would be a matter of gigantic international contention. In other words, if there are weapons possibilities in the technology, and you have to imagine there would be a big race between the U.S. and any other power to get hold of and develop that technology.
@@ -845,7 +845,7 @@ Well, we are.
 Apparently so. Are you there? Well, I guess not. Let's try it over here. West of the Rockies, you're on the air. Oh, oh, oh, George, this- we're not having trouble. This is my fault. It's my fault. Is there anybody on the West of the Rockies line? Hello.
 
 [01:08:48] Caller 6:  
-Hi. Yes. Hi, Art and George. I was wondering, have you ever made a connection between UFO sightings and like nature occurrences that have been happening lately, like large hail falling and floods and and psychic predictions that they say that there's going to be a lot of changes in the United States and around the world?
+Hi. Yes. Hi, Art and George. I was wondering, have you ever made a connection between UFO sightings and like nature occurrences that have been happening lately, like large hail falling and floods and psychic predictions that they say that there's going to be a lot of changes in the United States and around the world?
 
 [01:09:07] Art Bell:  
 Yeah, I'm really glad you asked. George, I know everybody always talks about it, does nothing about it, but the weather this year is arguably stranger than it ever has been. Giant reports of hail everywhere, high winds. We've had them here in the desert. We get high winds, but I mean, it's been a crazy year.

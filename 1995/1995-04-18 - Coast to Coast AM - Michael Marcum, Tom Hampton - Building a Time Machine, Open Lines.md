@@ -229,7 +229,7 @@ A CD laser. So you tore apart a CD player.
 Yeah.
 
 [00:10:19] Art Bell:  
-And, and so then you got the laser. Did it do what you wanted it to do? You know, start the spark.
+And so then you got the laser. Did it do what you wanted it to do? You know, start the spark.
 
 [00:10:30] Michael Marcum:  
 Yeah, it's, it's like, had some other effects I didn't expect.
@@ -3656,7 +3656,7 @@ And was looking at me. Well, I'm working on the assumption that these wild anima
 Yes, sir.
 
 [02:41:38] Caller 32 (John):  
-And and here I'm looking at this thing, just scared the daylights out of me. So I had my motor running, I had the radio playing, and it was unconcerned. So I just put my car in gear and I took off down the road. And here this old bird was flying out in front of me and off to the side and back and forth. And I went up to the end of the road. There's a cul-de-sac there, and I turned around and it flew around me and went down into the canyon into the valley.
+And here I'm looking at this thing, just scared the daylights out of me. So I had my motor running, I had the radio playing, and it was unconcerned. So I just put my car in gear and I took off down the road. And here this old bird was flying out in front of me and off to the side and back and forth. And I went up to the end of the road. There's a cul-de-sac there, and I turned around and it flew around me and went down into the canyon into the valley.
 
 So I drove back around the residential area a little bit, trying to figure it out. And I drove back to where I was sitting before, and I sit there in the dark. And darn if he didn't come back again.
 

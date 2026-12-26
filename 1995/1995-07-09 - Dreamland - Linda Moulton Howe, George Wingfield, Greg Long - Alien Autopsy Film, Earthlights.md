@@ -801,7 +801,7 @@ Well, there is a problem with something following an automobile. Typically, ball
 
 There are accounts in the UFO literature of balls that do follow automobiles for miles and miles. We've got a problem here though with the weather. Certainly, it's possible for ball lightning to enter into an automobile if there is some kind of crack between the window and the door or that kind of thing. So it has to be researched more.
 
-The the loss of time that fits the missing time phenomenon in with abductions. At the same time, perhaps there's the automobile. Although if they were driving and lost consciousness for 30 minutes, I would tend to think they would have driven off the road. So
+The loss of time that fits the missing time phenomenon in with abductions. At the same time, perhaps there's the automobile. Although if they were driving and lost consciousness for 30 minutes, I would tend to think they would have driven off the road. So
 
 [01:29:33] Caller 6 (Dorothy):  
 Well, they thought they that they had just continued on their way. So when I reminded them, when the electric went off, there had been a good half hour to 45 minutes.
@@ -847,7 +847,7 @@ Question for Greg Long. Yes, or not a question. You were talking about ghost lig
 Back in the late '50s, down around Carthage, Joplin, Missouri, they had some ghost lights out in the hinterlands. Even had a little telescope set up. You can put a quarter in and view them. And we had a kid there in high school named Bill Underwood who made that his science project, and he studied them and used very powerful refractive optics and resolved the images of the ghost lights. And it turned out that they were made by headlights on a highway, some miles away.
 
 [01:33:04] Greg Long:  
-Yeah, I'm familiar with that study. The Marfa lights in Texas. People have been looking at those as well, and and are looking at the idea that headlights are actually being observed at some distance and being distorted through haze or simply distance and are being resolved with the human eye as balls of light. So there are some explanations for these things. That might not explain everything.
+Yeah, I'm familiar with that study. The Marfa lights in Texas. People have been looking at those as well, and are looking at the idea that headlights are actually being observed at some distance and being distorted through haze or simply distance and are being resolved with the human eye as balls of light. So there are some explanations for these things. That might not explain everything.
 
 [01:33:26] Unknown Speaker 4:  
 Excuse me.
@@ -892,7 +892,7 @@ Yes, I am.
 Have you been tempted, Greg, in your years of investigation, or maybe it's happened? I'm sure it has. From moving to a an investigation of what seemed to be lights or lights in the sky or balls or whatever they are, to so many reports of objects, I ask that because of my own experience. I mean, Greg, what I saw wasn't a ball light. There was no mistaking what it was. Well, I mean, there was, but it was something. It was either technology that we don't even hint at that we have, or it was from somewhere else. That's what I saw.
 
 [01:39:29] Greg Long:  
-Yeah, I know what you're saying because they were looking looking at it. One of them is is lights, you know, lights in the sky and balls of light and and that kind of thing. And of course the structured objects and that and that sort of thing. Yeah, I guess I would say I have been tempted in that. It's hard to make a connection between the two, and yet in cases where balls of light might have been seen in concentrated areas like Yakima, there have also been in some cases structured objects that have been observed.
+Yeah, I know what you're saying because they were looking looking at it. One of them is is lights, you know, lights in the sky and balls of light and that kind of thing. And of course the structured objects and that and that sort of thing. Yeah, I guess I would say I have been tempted in that. It's hard to make a connection between the two, and yet in cases where balls of light might have been seen in concentrated areas like Yakima, there have also been in some cases structured objects that have been observed.
 
 You know, in my study, I did uncover sightings that these fire lookouts had of some silver shaped cigars and disc shaped objects, and so you have to ask yourself whether these are definitely two distinct phenomena. One of them natural, and one of them that is manufactured. You know, either on this planet or from another one. And it's very frustrating because when I hear of sightings such as yourself and others others have of boomerangs and triangles and this kind of thing, you tend to want to think. Well, they must be manned by someone. They must be from some other planet.
 

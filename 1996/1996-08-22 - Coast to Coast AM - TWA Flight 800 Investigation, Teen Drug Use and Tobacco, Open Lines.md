@@ -1993,7 +1993,7 @@ Yeah.
 It makes you stupid, and it doesn't. And actually, for me, and this is the truth, aspirin relieves pain better than Percodan.
 
 [02:31:21] Caller 29 (Joel):  
-Right. Yeah, and and you know, here I am. I'm laid up in the hospital, and they've got me set up so I could even give myself a shot of it, you know, every five minutes or so.
+Right. Yeah, and you know, here I am. I'm laid up in the hospital, and they've got me set up so I could even give myself a shot of it, you know, every five minutes or so.
 
 [02:31:29] Art Bell:  
 Right. That's a new way of doing it.

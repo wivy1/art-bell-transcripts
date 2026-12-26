@@ -1998,7 +1998,7 @@ They had more guns and more people.
 Yeah, I know, but they had to have some kind of legal paper in their hand, right?
 
 [01:34:49] Pat Murphy:  
-And and if you look at the search warrant, I did see the search warrant which they did have.
+And if you look at the search warrant, I did see the search warrant which they did have.
 
 [01:34:54] Art Bell:  
 Okay.

@@ -410,7 +410,7 @@ No, but I'm not really sure that who to vote for. I probably vote Libertarian ju
 I wish I had a good argument against that. I mean, Bob Dole is arguably different than Bill Clinton, but in the final, the true, really at the end of the road, I'm not sure there is a gigantic difference or that there would be. So I have the same feelings, and the American people just sort of seem disenchanted, as if, oh well, what can I do?
 
 [00:39:44] Caller 9 (David):  
-Yeah, you know, and and when Bill Clinton he first took office, he was promising to give us a bunch of jobs, you know, sort of like a a new new deal, rebuilding our infrastructure, and I never heard anything about that after he got elected, and there were all kinds of promises made during his campaign, you know, and I was kind of excited about that whole thing, and it just fizzled out, you know.
+Yeah, you know, and when Bill Clinton he first took office, he was promising to give us a bunch of jobs, you know, sort of like a a new new deal, rebuilding our infrastructure, and I never heard anything about that after he got elected, and there were all kinds of promises made during his campaign, you know, and I was kind of excited about that whole thing, and it just fizzled out, you know.
 
 [00:40:07] Art Bell:  
 Right, I know, sir.

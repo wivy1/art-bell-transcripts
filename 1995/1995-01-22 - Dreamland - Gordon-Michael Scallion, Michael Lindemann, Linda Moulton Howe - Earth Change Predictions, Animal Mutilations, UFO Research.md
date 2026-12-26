@@ -199,7 +199,7 @@ No, I haven't.
 No.
 
 [00:20:03] Gordon-Michael Scallion:  
-Very selfishly, there isn't a night that goes by when I don't say a prayer that I wish that I would see something different. I mean, there's so many positive things in the world, and and I really, you know, given my druthers, I would focus a lot on the positives, on the positive, and and in particular in children, which is a -
+Very selfishly, there isn't a night that goes by when I don't say a prayer that I wish that I would see something different. I mean, there's so many positive things in the world, and I really, you know, given my druthers, I would focus a lot on the positives, on the positive, and in particular in children, which is a -
 
 [00:20:25] Art Bell:  
 Right, Gordon, and I understand. We've got a break right here. We'll be right back.
@@ -258,7 +258,7 @@ And I'm not going to read them. I'll allow you to go ahead and give us the highl
 [00:23:56] Gordon-Michael Scallion:  
 Okay. Probably would be helpful is to is to get an overview, view of the year first, like a little capsule. 1995 is going to be perhaps the most dynamic year. It's obviously already started that way from a geophysical point of view, but there's a lot more dynamics coming this year.
 
-In the 14 or 15 years that I've been seeing visions, the ones that I saw in December, which is the ones that I published in January, were so vivid, so clear, and, and there's some - it's not all gloom and doom. There's some very positive things that are going to happen this year.
+In the 14 or 15 years that I've been seeing visions, the ones that I saw in December, which is the ones that I published in January, were so vivid, so clear, and there's some - it's not all gloom and doom. There's some very positive things that are going to happen this year.
 
 The things that are going to happen that people need to know about is that the weather patterns that we've been seeing - this erratic weather patterns.
 
@@ -266,7 +266,7 @@ The things that are going to happen that people need to know about is that the w
 Yes.
 
 [00:24:48] Gordon-Michael Scallion:  
-These are going to increase significantly. So, so people who, especially in the the Northwest, Oregon, Washington coastal areas, and also Southern California, from L.A. down to the San Diego, those areas in particular, weather-wise, are going to go through a constant stress conditions. Rain is the keynote that I that I see for 1995 - massive flooding. And instead of when we had the floodings in the Mississippi, we're going to see floodings now throughout the country.
+These are going to increase significantly. So, so people who, especially in the Northwest, Oregon, Washington coastal areas, and also Southern California, from L.A. down to the San Diego, those areas in particular, weather-wise, are going to go through a constant stress conditions. Rain is the keynote that I that I see for 1995 - massive flooding. And instead of when we had the floodings in the Mississippi, we're going to see floodings now throughout the country.
 
 We're also going to move to three seasons in many parts of the country in 1995 instead of having four seasons.
 
@@ -274,7 +274,7 @@ We're also going to move to three seasons in many parts of the country in 1995 i
 Three seasons?
 
 [00:25:36] Gordon-Michael Scallion:  
-Like New England, for example, has four seasons. We're only going to have three in '95. The weather is going to change that much. The, the temperatures. One of the predictions I had made back in December 7th was that we were going to see a winter where we were going to break weather records, day after day. That it was just going to be running warmer and warmer and warmer, followed by rains, and so we're going to see that. We're going to see that in the Northeast. We're going to see that in the, the Southeast part of the country as well.
+Like New England, for example, has four seasons. We're only going to have three in '95. The weather is going to change that much. The, the temperatures. One of the predictions I had made back in December 7th was that we were going to see a winter where we were going to break weather records, day after day. That it was just going to be running warmer and warmer and warmer, followed by rains, and so we're going to see that. We're going to see that in the Northeast. We're going to see that in the Southeast part of the country as well.
 
 So major weather pattern changes and the keynote, if we were to look at in 1996, looking back, and we were to say, "What was '95 like?" we would say it was the year of the wind, because all I see visions of are constant rain, driven by by strong winds, massive tornadoes. Whatever we experienced, the total number of tornadoes and cyclones and things of that nature, and in any year in recorded history, '95 will exceed those significantly. So, so we're going to be seeing a lot of wind damage. So the weather elements are all going to change, and it's going to be a constant thing rather than a sporadic thing.
 
@@ -300,7 +300,7 @@ So, what I've learned is that these three visions are three aspects of the same 
 Do you interpret then the brightest one as the most probable reality?
 
 [00:28:35] Gordon-Michael Scallion:  
-Yes, and and then eventually what happens is that if I see a - I see many visions that I don't see again, and I don't publish those. I only publish the visions that I see at least three times. If I see the same vision three times over a period of weeks or months or even years, then I will publish it.
+Yes, and then eventually what happens is that if I see a - I see many visions that I don't see again, and I don't publish those. I only publish the visions that I see at least three times. If I see the same vision three times over a period of weeks or months or even years, then I will publish it.
 
 I've learned. Usually by the time I see it for the third time, it's usually just one screen, and the other two screens are kind of a grayish color, and kind of washed out in less detail. And what that tells me is that the other two probabilities no longer are there. That, that the - that what I'm seeing is probably going to occur.
 

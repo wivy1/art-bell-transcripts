@@ -2148,7 +2148,7 @@ So tell them how to get it.
 [01:41:44] James Collier:  
 All right. The book is Votescam: The Stealing of America, and it's James and Kenneth Collier. You can go to your bookstore and they'll order it for you. If if not, you can call it a eight hundred number with your credit card. It's 1-800-888-9999. That's really easy to remember. Or Victoria House Press in New York City. It's in the phone book if you don't have a pencil.
 
-Like Queen Victoria, Victoria House Press, and the the book's 10 bucks and the tape is twenty. And you can only get the tape through Victoria House in New York City. Just send them a check. And the address is sixty seven Wall Street, sixty seven Wall Street, like where the money is, Suite two four one one, Suite twenty four eleven, and that's New York one triple zero five one zero zero zero five.
+Like Queen Victoria, Victoria House Press, and the book's 10 bucks and the tape is twenty. And you can only get the tape through Victoria House in New York City. Just send them a check. And the address is sixty seven Wall Street, sixty seven Wall Street, like where the money is, Suite two four one one, Suite twenty four eleven, and that's New York one triple zero five one zero zero zero five.
 
 [01:42:37] Art Bell:  
 All right, good. All right,

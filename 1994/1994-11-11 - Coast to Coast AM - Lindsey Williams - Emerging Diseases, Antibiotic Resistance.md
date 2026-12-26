@@ -807,7 +807,7 @@ Yes, yes, yes.
 Oh, it definitely is a reality. It is still active, and quite interestingly, it is another mutation. Now they say it's been around for a long time.
 
 [01:11:58] Art Bell:  
-Ah, that's it. I have this feeling they're lying to us about this stuff. It just-it just is too weird, Lindsey. And, and, and I'm- I think they would automatically lie. In other words, they want to, at any cost, it seems like, or even the cost of the whole human race someday, avoid panicking the people.
+Ah, that's it. I have this feeling they're lying to us about this stuff. It just-it just is too weird, Lindsey. And I'm- I think they would automatically lie. In other words, they want to, at any cost, it seems like, or even the cost of the whole human race someday, avoid panicking the people.
 
 [01:12:17] Lindsey Williams:  
 Well, yes, and of course, let me read two articles that I just pulled out here, just briefly tell you what they said. The first article that ever came out on that was June the 10th, 1994, and it was oh, let's see, I guess it was a day prior to that. No, the New York Times first article ever came out with it, and they announced it on September the 8th, 1994, and they said that the flesh-eating disease virus. The very following day, or just a few days later, they came out with another report and said it's a bacteria. Then they came out later, after they had time to grow some cultures, and said that it's a bacteria that contains a virus.

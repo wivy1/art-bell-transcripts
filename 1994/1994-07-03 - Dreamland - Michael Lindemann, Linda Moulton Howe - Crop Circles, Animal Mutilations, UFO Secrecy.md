@@ -353,7 +353,7 @@ We have dozens and dozens of witnesses who say, "I refuse any longer. I have alw
 Yes.
 
 [00:35:18] Michael Lindemann:  
-So, so, so, "Dang those vows! I'm going to talk." We have, of course, hundreds of people saying that they are having these experiences, face-to-face experiences. We have, as Linda so eloquently reports, week after week, we have these extraordinary mutilations, and and I, for one, second Linda 100% when she says that when you add up the evidence and ask who could possibly be doing this, it, it boils down to, it looks an awful lot like it must be aliens. Maybe we can get back to that. But the point here is-
+So, so, so, "Dang those vows! I'm going to talk." We have, of course, hundreds of people saying that they are having these experiences, face-to-face experiences. We have, as Linda so eloquently reports, week after week, we have these extraordinary mutilations, and I, for one, second Linda 100% when she says that when you add up the evidence and ask who could possibly be doing this, it, it boils down to, it looks an awful lot like it must be aliens. Maybe we can get back to that. But the point here is-
 
 [00:35:48] Art Bell:  
 Let me just stop you long enough to say, did you- you know, her report tonight was particularly interesting? I could never make the connection with the helicopters because that would mean government. But her little story about frequencies monitored and units dispatched in areas of activity, all of a sudden, that made some sense, Michael.
@@ -390,7 +390,7 @@ Which is the proposition that they've always been here, or they've been here one
 Absolutely.
 
 [00:38:59] Michael Lindemann:  
-And, and today, as we all know, abduction is the centerpiece issue of UFO research. And anyone, even the very conservative organization such as the Center for UFO Studies in Chicago, which, you know, by any stretch is a conservative UFO research group, they're, they're, you know, they're on the bandwagon with abduction. Today we have the most astounding abduction tales being taken very seriously by Harvard professors and so forth. And so we have to say, well, this this topic has come of age.
+And today, as we all know, abduction is the centerpiece issue of UFO research. And anyone, even the very conservative organization such as the Center for UFO Studies in Chicago, which, you know, by any stretch is a conservative UFO research group, they're, they're, you know, they're on the bandwagon with abduction. Today we have the most astounding abduction tales being taken very seriously by Harvard professors and so forth. And so we have to say, well, this this topic has come of age.
 
 [00:39:31] Art Bell:  
 By the way, John Mack is going to be a guest on the program in the next few weeks.
@@ -1361,7 +1361,7 @@ Okay. He's a, an anthropologist, professor of anthropology at the University of 
 Right.
 
 [01:49:21] Caller 11 (Mike):  
-And he has amassed - he's been studying the, the Sasquatch phenomena for a long time, and it seems now that there's several scientists that are no longer looking at the Sasquatch phenomena as 'let's prove its existence,' you know, an anthropological standpoint. It's now being studied in a zoological standpoint.
+And he has amassed - he's been studying the Sasquatch phenomena for a long time, and it seems now that there's several scientists that are no longer looking at the Sasquatch phenomena as 'let's prove its existence,' you know, an anthropological standpoint. It's now being studied in a zoological standpoint.
 
 [01:49:40] Michael Lindemann:  
 Right. What is it?

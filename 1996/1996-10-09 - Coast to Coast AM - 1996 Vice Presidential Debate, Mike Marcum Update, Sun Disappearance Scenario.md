@@ -620,7 +620,7 @@ Well, hello there.
 Well, I've been.
 
 [01:04:17] Art Bell:  
-I've got a. I've got a request of you. If you have criticisms of me, I don't mind at all. But I would. I would rather that you bring them to me than airing them on other talk shows. All right. I listen to other talk shows, and I and I hear you, and and you know I do. Sure. And I consider that kind of, frankly, a cheap shot.
+I've got a. I've got a request of you. If you have criticisms of me, I don't mind at all. But I would. I would rather that you bring them to me than airing them on other talk shows. All right. I listen to other talk shows, and I and I hear you, and you know I do. Sure. And I consider that kind of, frankly, a cheap shot.
 
 [01:04:46] Caller 10 (Radio Free America):  
 You've taken your cheap shots too.
@@ -2695,7 +2695,7 @@ And so, to me, when I heard that, this only gave more proof to my own belief in 
 Well, That's good.
 
 [02:48:16] Caller 39 (the Shadow):  
-And so, but I was surprised that it was not even discussed or didn't come up hardly at all that that that that morning. And so that's reason why I called in to say, gave my two cents in that. Hey, as a a Christian and person who believes in creationism, does not believe in evolution. That
+And so, but I was surprised that it was not even discussed or didn't come up hardly at all that that that that morning. And so that's reason why I called in to say, gave my two cents in that. Hey, as a Christian and person who believes in creationism, does not believe in evolution. That
 
 [02:48:35] Art Bell:  
 We're not connected to those stupid Neanderthals, anyhow, right?

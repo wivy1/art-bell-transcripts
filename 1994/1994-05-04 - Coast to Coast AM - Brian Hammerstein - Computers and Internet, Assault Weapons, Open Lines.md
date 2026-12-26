@@ -310,7 +310,7 @@ Then you wouldn't have the computer to use. As far as the SX/DX processor questi
 But Brian, isn't that kind of part of the creep business? And isn't a lot of it ridiculous? In other words, if I've got a computer and I can load Windows in in 10 or 15 seconds. Do I need to be able to load it in eight, or is it just some sort of perverse personal satisfaction? In other words, is there at some point is there a real reason for more speed, or is it just sort of I want to have it?
 
 [00:27:59] Brian Hammerstein:  
-Well, you know, IBM did a study a couple years ago that showed that every decrease in the response time increases the comprehension and comfort that you have with the system. So you get less tired if the system is responding more quickly. But you really have to make that decision yourself. If you're in a position to spend the extra $500 to have a faster system, then you can do it. If you only use the system occasionally, if you're just using it for word processing, if it's your first computer, you probably won't notice if you get one of the slower systems. So the the four eighty six SX twenty fives, for example, that you see being sold for around $1,000 would be quite adequate.
+Well, you know, IBM did a study a couple years ago that showed that every decrease in the response time increases the comprehension and comfort that you have with the system. So you get less tired if the system is responding more quickly. But you really have to make that decision yourself. If you're in a position to spend the extra $500 to have a faster system, then you can do it. If you only use the system occasionally, if you're just using it for word processing, if it's your first computer, you probably won't notice if you get one of the slower systems. So the four eighty six SX twenty fives, for example, that you see being sold for around $1,000 would be quite adequate.
 
 [00:28:42] Art Bell:  
 They really are very fast, aren't they?
@@ -896,7 +896,7 @@ They told me that wasn't breaking entering since our door was not fully closed a
 Oh, gee. Oh, I'm sorry, sir.
 
 [01:08:32] Caller 10:  
-I called it. I go to the attendant. I've had four calls to the chief of police here, who will not return my calls, and everything else. And and now we're I'm sure we're flagged in the computer as troublemakers.
+I called it. I go to the attendant. I've had four calls to the chief of police here, who will not return my calls, and everything else. And now we're I'm sure we're flagged in the computer as troublemakers.
 
 [01:08:42] Art Bell:  
 Yeah.
@@ -3974,7 +3974,7 @@ Of course not.
 But yeah, they said that there's no evidence that you know that any murder was you know involved or any foul play was involved. So you know, but we still haven't got the autopsy report.
 
 [03:15:09] Art Bell:  
-Yeah, I know, and and you know what? I wish these Sunday shows would have that smiling Texan some more and ask him about the autopsy report. Why don't they follow up on that?
+Yeah, I know, and you know what? I wish these Sunday shows would have that smiling Texan some more and ask him about the autopsy report. Why don't they follow up on that?
 
 [03:15:20] Caller 54:  
 Because it's murder, I think. But anyway, you know, they should have nicknamed they should have named that that CNN deal a global forum.

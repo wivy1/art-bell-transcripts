@@ -4849,7 +4849,7 @@ What do you think they're going to do with the DNA now?
 Well, I'm a paleontology intern at the South Carolina State Museum, and I had a chance to talk to the scientist who found it. And he says it's extremely fragmentary, and their best bet would be able, they might be able to figure out whether or not there's a genetic link between dinosaurs and birds, might be able to confirm all the theories.
 
 [03:07:32] Art Bell:  
-And and maybe use a little bird DNA to splice.
+And maybe use a little bird DNA to splice.
 
 [03:07:36] Caller 68 (David):  
 Well,

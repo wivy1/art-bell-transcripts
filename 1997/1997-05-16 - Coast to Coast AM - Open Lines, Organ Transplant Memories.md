@@ -427,7 +427,7 @@ Huh?
 Send him along.
 
 [00:35:26] Caller 6 (Wes):  
-I'll certainly send him, and I'll send everything that I think you would kind of need to kind of brief and and you know to kind of build up to it on it, and that would just be really interesting. I just like to see his responses responses about him.
+I'll certainly send him, and I'll send everything that I think you would kind of need to kind of brief and you know to kind of build up to it on it, and that would just be really interesting. I just like to see his responses responses about him.
 
 [00:35:39] Art Bell:  
 You know what? You know what I would like to hear him comment on?
@@ -1065,7 +1065,7 @@ And it says here that the spiritual part of man is distinct from the physical pa
 Ah, see, I'm right. What do they know? I mean, what if it is not distinct in every way from your physical self? What if, in your DNA structure, your RNA, at the molecular level, you are who you are, and when you transplant a piece of you to somebody else, a piece of you goes along for real.
 
 [01:11:42] Caller 14:  
-Yeah, well, you know, and and you're asking if is is it moral, you know, to take parts from one body and give to the other?
+Yeah, well, you know, and you're asking if is is it moral, you know, to take parts from one body and give to the other?
 
 [01:11:50] Art Bell:  
 And I think my answer is if they're harvested after death, that's really important. And lately, I've been hearing some disturbing news about harvesting prior to death, assuming that it's done after brain death, then I think there is-I think there is a moral stand you could take that would say that if part of me saved the life and continued the life of somebody else, that's a good thing, not a bad thing.

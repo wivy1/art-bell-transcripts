@@ -694,7 +694,7 @@ So we know about actually two now, and of course, poor David Oates, who's lost h
 Correct. I spent about four hours today with David at the house, going over the remains. There's, I was hoping and looking for any type of evidence or testimony that it wasn't arson, and instead it just continued to show the factors that it was.
 
 [00:43:16] Art Bell:  
-Yes, and and there's something that I'm going to make public that I maybe I shouldn't, but I should because it ties it all together. David's public presentations of reverse speech have mostly been celebrities and politicians and that sort of thing, dangerous as that might be, it's not generally known that David has done a great deal of work for the UFO community with reverse speech.
+Yes, and there's something that I'm going to make public that I maybe I shouldn't, but I should because it ties it all together. David's public presentations of reverse speech have mostly been celebrities and politicians and that sort of thing, dangerous as that might be, it's not generally known that David has done a great deal of work for the UFO community with reverse speech.
 
 [00:43:43] Guy Kirkwood:  
 Yeah, he has some significant evidence to bring to bear, which he has not done because he doesn't feel it it's going to aid and abet his efforts.

@@ -392,7 +392,7 @@ There are several reasons. One, for one thing, when he got out of service, he st
 Oh.
 
 [00:49:01] Lyn Buchanan:  
-While it was still classified, he is making claims that he ran the project, that he started the project, that it was you know that he briefed the president and and I mean these are laughable things. It just didn't happen.
+While it was still classified, he is making claims that he ran the project, that he started the project, that it was you know that he briefed the president and I mean these are laughable things. It just didn't happen.
 
 [00:49:17] Art Bell:  
 Not true. You say not true.
@@ -494,7 +494,7 @@ As it stands, he's basically a magician, a sleight of hand and sleight of mind. 
 So forth. Okay, but if yes, but if if the controls were set up independently from Mr. Randi, then he wouldn't participate. That's and so that's why he wouldn't come on the program.
 
 [00:55:35] Joseph McMoneagle:  
-Sure, right. This is Joe. I'd like to say something about that. He doesn't accept the current scientific controls that have been verified, proven, and used across nine to eleven labs in the world, and so he's not hardly going to come on your show, Art, and and establish a valid or reasonable protocol and allow someone to attempt to do the remote viewing. So I have to support Ed in this because he really hasn't been proffered the opportunity to demonstrate under an appropriate protocol.
+Sure, right. This is Joe. I'd like to say something about that. He doesn't accept the current scientific controls that have been verified, proven, and used across nine to eleven labs in the world, and so he's not hardly going to come on your show, Art, and establish a valid or reasonable protocol and allow someone to attempt to do the remote viewing. So I have to support Ed in this because he really hasn't been proffered the opportunity to demonstrate under an appropriate protocol.
 
 [00:56:11] Art Bell:  
 Well, basically, the Amazing Randi wrote back to me and said, "I won't come on your program because I can't be in the studio with you." Well, either is Ed Dames. He's on the phone. He said further, CNN has made yourself and myself an offer to do a weekly program. It is true. CNN has approached me and has approached Randi to do a kind of point-counterpoint program, and I feel it would water down that program, and so I don't want to come on your show. All reasons that I considered unreasonable in terms of trying to set something up to really meet this challenge.

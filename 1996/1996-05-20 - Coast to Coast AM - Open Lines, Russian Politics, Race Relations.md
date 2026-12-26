@@ -148,7 +148,7 @@ And I'm sort of glad that we can now extend full citizenship to all law-abiding 
 Well, I wonder about that.
 
 [00:29:14] Caller 2 (Buzz the Radio Spy):  
-Well, there is a gay activist who has a a weekly talk show here,
+Well, there is a gay activist who has a weekly talk show here,
 
 [00:29:20] Art Bell:  
 And
@@ -2483,7 +2483,7 @@ You know, what makes America great is we've got the best of all of this, all of 
 Yeah, but the last good example of that was World War II, and arguably, it's been getting worse, not better. And I puzzle at that.
 
 [02:21:08] Caller 35 (Leonard):  
-Well, Art, you know, there are people out there that make big bucks when they find people that just choose to follow for no good reason, you know, and and spend their money and devote their time for no good reason. I mean, you know, it's money. It's money.
+Well, Art, you know, there are people out there that make big bucks when they find people that just choose to follow for no good reason, you know, and spend their money and devote their time for no good reason. I mean, you know, it's money. It's money.
 
 [02:21:36] Art Bell:  
 Maybe it's money. I don't know. It's hatred, and it's building. And I just maybe it is money. Maybe it seems like money is at the bottom of most stuff, but

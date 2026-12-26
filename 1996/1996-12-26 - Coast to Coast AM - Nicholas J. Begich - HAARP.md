@@ -263,7 +263,7 @@ You know, there really wasn't much in you know in that body of data. But what we
 You know, doctor, there was a day in America when I thought anybody who would suggest the American government would experiment on its own was out of their mind-you know, conspiracy nutcase stuff-but I'm sorry to say we have evidence that it's already occurred with plutonium given to children and pregnant women and all kinds of people. They just settled the lawsuit. Now we hear about this business: biological, chemical testing-they haven't been done on the population. And here we have a technology you're talking about that isn't even covered by regulation.
 
 [00:33:33] Nicholas J. Begich:  
-Right, and you know, and and even when they are covered, this is a really important part, and we cover this within our book as well. And everything that we're speaking about, we footnote, which is I think important when you cover these kind of topics
+Right, and you know, and even when they are covered, this is a really important part, and we cover this within our book as well. And everything that we're speaking about, we footnote, which is I think important when you cover these kind of topics
 
 [00:33:43] Art Bell:  
 Because absolutely

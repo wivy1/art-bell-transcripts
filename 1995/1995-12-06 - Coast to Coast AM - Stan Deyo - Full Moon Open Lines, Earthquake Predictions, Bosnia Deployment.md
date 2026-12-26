@@ -81,7 +81,7 @@ And
 I'll let you know. But we're going to repeat the show down line somewhere.
 
 [00:23:40] Caller 1:  
-Oh well, then then I'll let someone else call and and talk with you. Then I appreciate it, and I'll be listening for it.
+Oh well, then then I'll let someone else call and talk with you. Then I appreciate it, and I'll be listening for it.
 
 [00:23:47] Art Bell:  
 All right, sir. Thank you. A lot of people were really fascinated with that, and Wayne has had thousands of faxes and phone calls since the show, as have so many of our guests. I'll tell you another guest I'm working on right now. I'm the man. The man actually. The man who. Well, I just lost my train of thought. I got a. I've got that schedule handed to me. Let me see. Okay, yes, here it is. New Year's Day, Monday night, Tuesday morning. I take the day off every year. I take one day at Christmas and one day at New Year's, and we do a Dreamland repeat. So this will give. I'll give you the schedule anyway. You want to know what's going to happen?
@@ -925,7 +925,7 @@ Richard Hoagland and Scallion. You had Richard Hoagland on, and at one point you
 I don't know. You'd have to ask Richard.
 
 [01:18:19] Caller 16:  
-Oh, okay. I don't. But anyway, it's great. You have all these people on, and and Moira too. She was great, and you're having Brian O'Leary on. That's really cool. I have him on video.
+Oh, okay. I don't. But anyway, it's great. You have all these people on, and Moira too. She was great, and you're having Brian O'Leary on. That's really cool. I have him on video.
 
 [01:18:30] Art Bell:  
 Coming up, coming up this Sunday. Yes. Thank you very much. He is a former astronaut, though he did not make it into space. He was scheduled to go on the Mars mission, the one we canceled. We'll be right back. West of the Rockies, you're on the air.

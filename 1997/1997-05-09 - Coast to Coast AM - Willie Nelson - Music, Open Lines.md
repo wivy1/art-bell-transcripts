@@ -448,7 +448,7 @@ Texas.
 Texas. Figure she's listening to you?
 
 [00:33:43] Willie Nelson:  
-Probably not. She runs a Montessori school there in Texas, and and you know she's probably in bed sleeping.
+Probably not. She runs a Montessori school there in Texas, and you know she's probably in bed sleeping.
 
 [00:33:50] Art Bell:  
 In bed sleeping, yeah. My wife is, you know, I believe in the soulmate thing. Me

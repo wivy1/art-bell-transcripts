@@ -1056,7 +1056,7 @@ Hi. Yes. Good evening, both you gentlemen. You know, I, on the other hand, reall
 Yes, the mind aware. But you know people feel this enormous amount of love and that's how they describe it. What they don't really really realize is they're feeling themselves for the first time, you know, in about 70 or 80 years.
 
 [01:49:15] Caller 4 (Jack):  
-Yes, and another thing that that you are in agreement with this book from the eighth century is is that the mind does not die. And and I have one simple question to ask you, basically, and what will help or me.
+Yes, and another thing that that you are in agreement with this book from the eighth century is is that the mind does not die. And I have one simple question to ask you, basically, and what will help or me.
 
 [01:49:30] Dannion Brinkley:  
 Hospice work.

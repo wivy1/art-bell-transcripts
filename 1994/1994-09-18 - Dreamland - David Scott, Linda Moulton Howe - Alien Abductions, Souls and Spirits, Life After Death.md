@@ -377,7 +377,7 @@ Now, see, now also the Bible was specifically written for one purpose, and that 
 That's right.
 
 [00:38:23] David Scott:  
-You see, and the- the Bible is specifically designed to put people on the path, the path of spirituality, and to find the truth themselves. Anything I'm telling you, Art, you can find out for yourself. There's nothing I'm saying that you can't go out and find out for yourself.
+You see, and the Bible is specifically designed to put people on the path, the path of spirituality, and to find the truth themselves. Anything I'm telling you, Art, you can find out for yourself. There's nothing I'm saying that you can't go out and find out for yourself.
 
 [00:38:41] Art Bell:  
 Would you describe what your- what you believe and the avenues you pursue as kind of a New Wave-y sort of thing?
@@ -546,7 +546,7 @@ Oh boy.
 [00:49:18] David Scott:  
 And he lingered on for about seven months after the diagnosis.
 
-Well, towards the end, I was sitting in his room and I was holding his hand, and his father was in the room with us. And- and he opened his eyes and looked up in the corner of the room. He says, "Dad, they're here."
+Well, towards the end, I was sitting in his room and I was holding his hand, and his father was in the room with us. And he opened his eyes and looked up in the corner of the room. He says, "Dad, they're here."
 
 [00:49:42] Art Bell:  
 They're here?

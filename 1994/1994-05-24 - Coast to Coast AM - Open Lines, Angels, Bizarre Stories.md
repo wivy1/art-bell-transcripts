@@ -1720,7 +1720,7 @@ Right. Exactly. Exactly. I am not in favor of it either. But the thing is, is if
 It is.
 
 [01:46:35] Caller 21 (Tony):  
-It is. It is. And and you know, as far as government goes, I think that we need to support our country because it is our country. At the same time, it is our right, if you want to call it a birthright, it may be an inalienable right to criticize it because government is a necessary evil, and we need to limit it. You know, that's our duty as citizens is to limit our government.
+It is. It is. And you know, as far as government goes, I think that we need to support our country because it is our country. At the same time, it is our right, if you want to call it a birthright, it may be an inalienable right to criticize it because government is a necessary evil, and we need to limit it. You know, that's our duty as citizens is to limit our government.
 
 [01:46:56] Art Bell:  
 I agree. I agree again.

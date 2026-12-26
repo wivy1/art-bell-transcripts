@@ -1892,7 +1892,7 @@ We don't talk about daddy. My folks divorced before.
 I see.
 
 [01:52:13] Caller 18:  
-Earlier, and my father wound up with custody, and mother. Well, she went through a period of alcoholism, and and you know a lot of problems, and doesn't she remembers less about the time than I do, which is not much.
+Earlier, and my father wound up with custody, and mother. Well, she went through a period of alcoholism, and you know a lot of problems, and doesn't she remembers less about the time than I do, which is not much.
 
 [01:52:27] Art Bell:  
 Hmm.

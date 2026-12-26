@@ -237,7 +237,7 @@ That's the synergy factor.
 Okay.
 
 [00:26:22] Krsanna Duran:  
-And and my bottom line theory, which is working and and the evidence that it that it it's a workable theory is that it's actually predicting an incredible events, is that the reason that Thoth, the Lord of Astronomy and Calendrics, who was a planetary scientist, used the number fifty-two is because it's the number of synergy of this solar system, and that there's an underlying cycle of fifty-two in this solar system, and that's the reason you get Shoemaker-Levy colliding with Jupiter. That's 52 days after an eclipse. Is it's not the eclipse didn't cause the comets to collide, but what what but the.
+And my bottom line theory, which is working and and the evidence that it that it it's a workable theory is that it's actually predicting an incredible events, is that the reason that Thoth, the Lord of Astronomy and Calendrics, who was a planetary scientist, used the number fifty-two is because it's the number of synergy of this solar system, and that there's an underlying cycle of fifty-two in this solar system, and that's the reason you get Shoemaker-Levy colliding with Jupiter. That's 52 days after an eclipse. Is it's not the eclipse didn't cause the comets to collide, but what what but the.
 
 [00:27:03] Art Bell:  
 Couldn't I? But couldn't I play these games? In other words, at fifty-two, I could look back for something that occurred and say, well, all right, this occurred 52 days ago, so that means this. In other words, how do you prove-
@@ -714,7 +714,7 @@ And that that the sun is going through a phase shift.
 Huh.
 
 [00:53:17] Krsanna Duran:  
-And and so it's causing a corresponding shift in electrical potential on this planet, which is causing the magnetics to go haywire.
+And so it's causing a corresponding shift in electrical potential on this planet, which is causing the magnetics to go haywire.
 
 [00:53:24] Art Bell:  
 Which is causing people to go haywire.
@@ -3751,7 +3751,7 @@ Maybe, hey, maybe all mothers sound the same. Do you think that could be true?
 When there's love in their voice, you can just hear it. She just seems to love you to pieces.
 
 [02:58:03] Jane Bell:  
-I do, I do, and and that was a very nice thing to say that I reminded you of your mother.
+I do, I do, and that was a very nice thing to say that I reminded you of your mother.
 
 [02:58:08] Caller 48:  
 Oh, thank you very much, and I'd like to say one more thing. It's 35 degrees below zero up here without the wind chill.

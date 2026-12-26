@@ -958,7 +958,7 @@ Well, it's not for them to decide when the point has been reached. It's for each
 Yes, sir. But my point was that if many such decisions had already been made, then surely the militias, which are the point guys in watchfulness, would be rushing to the assistance of these freemen, so-called.
 
 [01:14:11] Caller 16 (Tim):  
-Right, you're right, and and because they haven't, that shows you that most most likely the militia have not have not decided that the point has been reached.
+Right, you're right, and because they haven't, that shows you that most most likely the militia have not have not decided that the point has been reached.
 
 [01:14:19] Art Bell:  
 And if they haven't, we're behind them. I'm sure in making that decision. So if the militia has not made that decision, then what should be done? Should these men then be brought to just justice as you would be or I would be?

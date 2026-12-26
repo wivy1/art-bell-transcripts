@@ -804,7 +804,7 @@ Why?
 I just don't believe. I think the country is so tenuous right now that people are so angry. We now know for sure that a Waco can happen. We now know that an Idaho can happen. I don't think the people are going to tolerate that anymore. I think any sort of armed coercion on the part of the federal government would probably precipitate their demise.
 
 [01:15:41] Art Bell:  
-They don't want that. We don't want. I actually agree with you on that. I think there could not be another Waco, and I guess I've got a lot of faith in the American people, and I guess you do too. And I think they simply would not tolerate it, and there'd be a lot of people actually physically beginning to move if something like that developed. But if there's a Waco, and if there's a a Randy Weaver in Idaho, there can be a Colorado too.
+They don't want that. We don't want. I actually agree with you on that. I think there could not be another Waco, and I guess I've got a lot of faith in the American people, and I guess you do too. And I think they simply would not tolerate it, and there'd be a lot of people actually physically beginning to move if something like that developed. But if there's a Waco, and if there's a Randy Weaver in Idaho, there can be a Colorado too.
 
 [01:16:05] Charles Duke:  
 Well, there can. I just, I'm with you, Art. I have. I think the American spirit is is something you you could never kill it anyway. This was something beautiful we started here, and you're not going to kill this spirit. The only thing you can do is is suppress it, perhaps, but you can't kill it. And now that we know that the atrocities of Waco, I believe that the American people are ready to move.
@@ -1187,7 +1187,7 @@ Well, we're you know a member of the union. We're not. I don't think the other s
 Yes.
 
 [01:36:23] Charles Duke:  
-I think the other states would rally to our defense. I'm hoping they would. I know that in the case of California and and New Jersey, they're ready to stand with us, and I think other states might be willing to do that as well. I think they'd have a hard time putting any unreasonable pressure on Colorado. I think there will be pressure at some point, and we just have to hold firm on what what is our constitutional right.
+I think the other states would rally to our defense. I'm hoping they would. I know that in the case of California and New Jersey, they're ready to stand with us, and I think other states might be willing to do that as well. I think they'd have a hard time putting any unreasonable pressure on Colorado. I think there will be pressure at some point, and we just have to hold firm on what what is our constitutional right.
 
 This is not something that we're claiming that is beyond. I think that's the one of the beauties of it. People say, "Gosh, isn't that confrontational?" But it is our Constitution, and we live under that, and it is the document that should be guiding all legislation from Washington to your state capitals. And so, you're really not claiming anything that doesn't belong to you.
 
@@ -2237,7 +2237,7 @@ It makes you want to smile. It's heavy guitars, loud, violent, basically. It's a
 Yeah. And well, that's pretty pretty black stuff, isn't it?
 
 [02:34:18] Caller 30 (Henry):  
-Yeah, and and you know, look how that relates to what's going on politically in this country right now. So it's not just gangster rap. I mean, grunge is mostly a white kid thing, but it's violent in its own way.
+Yeah, and you know, look how that relates to what's going on politically in this country right now. So it's not just gangster rap. I mean, grunge is mostly a white kid thing, but it's violent in its own way.
 
 [02:34:31] Art Bell:  
 Well, then it is a reflection of our society.

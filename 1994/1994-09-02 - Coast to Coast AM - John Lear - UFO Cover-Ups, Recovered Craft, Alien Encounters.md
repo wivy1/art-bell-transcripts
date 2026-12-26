@@ -1690,7 +1690,7 @@ Well, let me tell you.
 I'm not properly asking. In other words, why why do God and UFOs and the aliens have to be mutually exclusive?
 
 [02:01:11] John Lear:  
-They don't. But let me tell you a story that that Bob Lazar told me once. We're talking about the universe and and the ramifications of it all, and and he's telling me about the theory that the universe expands until it can't go any further, and then it starts contracting. And time reverses, and everything comes down to its original size, less than an atom size, and then starts spreading out the other direction. Whereas things only exist that travel faster than speed of light, and so we came to the conclusion. Now, whoever made that, that's God.
+They don't. But let me tell you a story that that Bob Lazar told me once. We're talking about the universe and the ramifications of it all, and he's telling me about the theory that the universe expands until it can't go any further, and then it starts contracting. And time reverses, and everything comes down to its original size, less than an atom size, and then starts spreading out the other direction. Whereas things only exist that travel faster than speed of light, and so we came to the conclusion. Now, whoever made that, that's God.
 
 [02:01:53] Art Bell:  
 Whoever made that, that's God. Okay, well, I hope that serves as an answer to his question. You're on the air, Coast to Coast AM with John Lear. Where are you calling from, please?

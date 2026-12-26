@@ -425,7 +425,7 @@ And the crafts, you know, the ones that I see him in are usually very, very larg
 Similar to the descriptions given by other abductees.
 
 [00:38:53] Katharina Wilson:  
-Yeah, yeah, and and like the glass box situations are usually during the presentation of infants and children. They present- present a lot of these babies and infants in glass boxes, and that was a very vivid experience with the doctor. He was presenting me this black infant in a glass box and told me that this was my baby. And-
+Yeah, yeah, and like the glass box situations are usually during the presentation of infants and children. They present- present a lot of these babies and infants in glass boxes, and that was a very vivid experience with the doctor. He was presenting me this black infant in a glass box and told me that this was my baby. And-
 
 [00:39:16] Art Bell:  
 And it was a black child?
@@ -1367,7 +1367,7 @@ Katharina. I almost share her feeling of unease about the way you presented this
 [01:42:25] Katharina Wilson:  
 Well, that that is what I feel my role is, my involvement in all of this, and that's the one thing I'm pretty darn sure of is that, you know, I feel like I'm supposed to be some kind of spokesperson or an educator, and I try to remain neutral and I try to present both sides of you know whatever of the information that I have, and I try to do it in a neutral way.
 
-You know I can get all upset and hate the aliens and and you know instill a lot of fear and negativity in everybody, but I don't see that as being very productive.
+You know I can get all upset and hate the aliens and you know instill a lot of fear and negativity in everybody, but I don't see that as being very productive.
 
 [01:43:01] Art Bell:  
 All right.
@@ -1433,7 +1433,7 @@ I have no idea why somebody wouldn't want to remember if they were a member of a
 All right. Well, again, I noticed, Katharina, that the way you're approaching all this is almost from a third party point of view, almost from an alien point of view, almost as if to say to the audience, "Don't worry about all this." Your attitude says, "Don't worry about this," or that it's all right.
 
 [01:47:56] Katharina Wilson:  
-I'm not saying it's all right, and don't, I don't mean to imply that I'm saying you know what's happening is okay. But I don't want people to expect me to be because I'm a woman and I'm an abductee. I am not going to view myself as a victim. And if people don't like my presentation or uncomfortable with the neutrality of that, that's because they're trying to place me in a category where oh it should be poor Katharina, all she's been through. Yeah, I went through that, and and I'm really glad I'm not there anymore because it's not fun to wallow around in, in, you know, self-pity.
+I'm not saying it's all right, and don't, I don't mean to imply that I'm saying you know what's happening is okay. But I don't want people to expect me to be because I'm a woman and I'm an abductee. I am not going to view myself as a victim. And if people don't like my presentation or uncomfortable with the neutrality of that, that's because they're trying to place me in a category where oh it should be poor Katharina, all she's been through. Yeah, I went through that, and I'm really glad I'm not there anymore because it's not fun to wallow around in, in, you know, self-pity.
 
 I'm an abductee. I'm having experiences. You know, I know I have free will. I don't. I'm not a weak-willed person because I'm being abducted. You know, I'm trying to present the information. I'm not going to get emotional about it because that doesn't do anybody any good, and I don't want people to view me as a victim, and I don't want people to feel sorry for me. And that's my presentation. I've been there. I'm not going to go back.
 
@@ -1665,7 +1665,7 @@ Yeah, I think people are used to viewing- we're in an age of victimization. I me
 I know.
 
 [02:02:27] Katharina Wilson:  
-You know, before. I mean, the '90s are the the decade of victimization, and
+You know, before. I mean, the '90s are the decade of victimization, and
 
 [02:02:31] Art Bell:  
 Well, don't be one, Katharina. We've got to go.

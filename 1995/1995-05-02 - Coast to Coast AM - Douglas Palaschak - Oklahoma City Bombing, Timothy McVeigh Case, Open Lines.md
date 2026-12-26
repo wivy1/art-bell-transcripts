@@ -371,7 +371,7 @@ All right, all right. We'll hold it there. I take it that part of your defense o
 I think that's ultimate clear. In fact, you predicted, I believe, before Timothy McVeigh even made it clear. Oh, and he didn't make it clear. I'm sorry.
 
 [00:26:00] Art Bell:  
-Well, there have been other witnesses who have said that was his motive. So yes, we're pretty sure at this point. But you would you would no doubt argue he was trying. He's a political- excuse me, a prisoner of war, and and that he was trying to send a message, no more Wacos, or this shall not happen again, or this was the rough equivalent, you would argue, of throwing tea, right?
+Well, there have been other witnesses who have said that was his motive. So yes, we're pretty sure at this point. But you would you would no doubt argue he was trying. He's a political- excuse me, a prisoner of war, and that he was trying to send a message, no more Wacos, or this shall not happen again, or this was the rough equivalent, you would argue, of throwing tea, right?
 
 [00:26:23] Douglas Palaschak:  
 Yes.
@@ -888,7 +888,7 @@ All right, you know, thank you, caller. Douglas, you sound a lot like I would ex
 Well, that's why.
 
 [00:51:53] Art Bell:  
-And you know, and wait a minute, Douglas. Let me finish. Then I'll let you go. And to me, that sounds like war. That sounds like revolution. And I say to you, and McVeigh, and anybody else of that sort, that you know, we'll lose it all. Do you? You know, have you done any study of revolutions and, and generally how they're betrayed?
+And you know, and wait a minute, Douglas. Let me finish. Then I'll let you go. And to me, that sounds like war. That sounds like revolution. And I say to you, and McVeigh, and anybody else of that sort, that you know, we'll lose it all. Do you? You know, have you done any study of revolutions and generally how they're betrayed?
 
 Everybody will hold up the Constitution and say, "By God, we're going to go out there and kill, so we can bring back this country to its constitutional foundations." Everybody argues the Constitution on their side, but if, if we go into civil war in this country, Douglas, we're not coming out the other side looking at all like anything we recognize today.
 
@@ -1928,7 +1928,7 @@ All right. There's three points here that I have. The first one, you know, I'd l
 
 Then there's another point I'd like to cover in a minute, dealing with something you said, Art, later- earlier, about your uneasiness about attorneys and the way they do certain things. I- yeah, yes, yeah, yes, yes, yes.
 
-Okay, there's another point here though that really has been bothering me for some time here as I've heard this case, and I really wanted to get through on this thing. This issue of the well, not only the Waco and the kids there, but McVeigh. It seems to me that when he went to the place there and and and bombed it and so forth. I don't think that he knew that there were kids involved. Now this is an issue that I don't think has really been raised or addressed. But if you stop and think about it, first of all, I've been to a lot of federal buildings. I know.
+Okay, there's another point here though that really has been bothering me for some time here as I've heard this case, and I really wanted to get through on this thing. This issue of the well, not only the Waco and the kids there, but McVeigh. It seems to me that when he went to the place there and bombed it and so forth. I don't think that he knew that there were kids involved. Now this is an issue that I don't think has really been raised or addressed. But if you stop and think about it, first of all, I've been to a lot of federal buildings. I know.
 
 [01:44:29] Art Bell:  
 Right, right. We're not going anywhere with this argument. My contention would be McVeigh knew exactly how to kill as many people as possible. Whether or not he knew there were children, he knew damn well that at 9 o'clock in the morning, in the middle of Oklahoma City, he was going to kill a lot of people. And I see no argument the other way. East of the Rockies, you're on the air with Douglas.
@@ -2517,7 +2517,7 @@ All right. Well, I sure agree with that. I hope you were listening to what I sai
 In other words, I don't think it's ended here. I mean, how do you read what the president did? Promoting this guy who was censured because of Waco, censured because of Waco, promotes him to Assistant FBI Director. He's the same guy who's in charge of the Oklahoma City bombing. The same guy, who was at Waco. Now, again, I'm not taking away from this man's qualifications. He may be a hell of a law enforcement officer, and the word that comes from the FBI is that he is. But this is such an obvious, horrible, terrible sign from the White House to allow this to occur. I mean, it's almost like a declaration of war by proxy. This guy is going to go after the militias. It's really not hard to imagine that, is it? And what do you think's going to happen when they go after the militias? What do you think is going to happen? East of the Rockies, you're on the air.
 
 [02:30:09] Caller 44:  
-Hi, Art. Let me turn my radio off. First of all, I heard bits and pieces of that attorney, and I, I just hope McVeigh is tried, you know, and gets a fair trial and and and a good and a good decision comes from it. Second of all, I just got done hearing you describe other countries in the world that are oppressive.
+Hi, Art. Let me turn my radio off. First of all, I heard bits and pieces of that attorney, and I, I just hope McVeigh is tried, you know, and gets a fair trial and a good and a good decision comes from it. Second of all, I just got done hearing you describe other countries in the world that are oppressive.
 
 [02:30:32] Art Bell:  
 Ma'am, there's there's there's more of them than not. I mean, they have-
@@ -2571,7 +2571,7 @@ While you were talking,
 Well, was, was-
 
 [02:32:38] Caller 44:  
-I think there's a lot of chaos being created in our country, and and the government is coming in and in the calvary, bringing the remedy.
+I think there's a lot of chaos being created in our country, and the government is coming in and in the calvary, bringing the remedy.
 
 [02:32:45] Art Bell:  
 All right, thank you. All right, well, you're right, ma'am. You're right. You I I can't force you to say it, but I certainly do, absolutely without question, conclude that that's what you meant. East of the Rockies, you're on the air.
@@ -2784,7 +2784,7 @@ Right. Exactly.
 Okay. It was classic, and yes, we will repeat it.
 
 [02:53:30] Caller 48 (Dave):  
-Very unusual. I'm speaking now as a generally a patient supporter of the president, but when I saw on the news tonight how he elevated that individual to head the FBI, thing, I I was almost my my jaw dropped, and I was really kind of aghast, and and kind of felt helpless at what what the way you've described it.
+Very unusual. I'm speaking now as a generally a patient supporter of the president, but when I saw on the news tonight how he elevated that individual to head the FBI, thing, I I was almost my my jaw dropped, and I was really kind of aghast, and kind of felt helpless at what what the way you've described it.
 
 [02:53:55] Art Bell:  
 I just said to myself, I just said, yeah, I said to myself, oh my God, you know this is going to constitute an overreaction, and that's all these patriot quote unquote groups are going to need. Exactly. And and and the war is on. If it hasn't already begun, then it's about to.

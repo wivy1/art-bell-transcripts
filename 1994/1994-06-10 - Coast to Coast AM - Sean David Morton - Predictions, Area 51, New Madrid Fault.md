@@ -239,7 +239,7 @@ Yes, and I'm telling you, Sean, there are weird things in the sky.
 You ever get any heat from those guys for things you talk about on your show?
 
 [00:22:18] Art Bell:  
-No, no. And and if I were them, I wouldn't put heat on me because then I'd just squawk all the more. So no, I don't expect it. But you never know. I mean, we could go silent here any time, and I could be getting hauled away by men in black or something. Anyway, you were describing it. I'll tell you, Sean. I saw a craft. I saw a really serious craft right out here. It was a triangle shape. I'm sure you've heard me talk about it.
+No, no. And if I were them, I wouldn't put heat on me because then I'd just squawk all the more. So no, I don't expect it. But you never know. I mean, we could go silent here any time, and I could be getting hauled away by men in black or something. Anyway, you were describing it. I'll tell you, Sean. I saw a craft. I saw a really serious craft right out here. It was a triangle shape. I'm sure you've heard me talk about it.
 
 [00:22:47] Sean David Morton:  
 Uh huh.

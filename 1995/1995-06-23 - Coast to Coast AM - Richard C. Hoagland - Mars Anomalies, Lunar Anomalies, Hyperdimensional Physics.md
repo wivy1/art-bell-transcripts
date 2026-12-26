@@ -1307,7 +1307,7 @@ An old colleague of mine, Lyman Spitzer at Princeton, had been the founder of th
 I recall a Reader's Digest article which went to great pains to explain the tremendous detail and tolerance work they were doing on that mirror.
 
 [01:21:27] Richard C. Hoagland:  
-Oh yeah, Perkin-Elmer was supposed to have designed it, you know, ground it and polished it. And you know, these are techniques and technologies that are hundreds of years old. They've been upgraded. Like for instance, the the simple amateur test to see how well your mirror is-
+Oh yeah, Perkin-Elmer was supposed to have designed it, you know, ground it and polished it. And you know, these are techniques and technologies that are hundreds of years old. They've been upgraded. Like for instance, the simple amateur test to see how well your mirror is-
 
 [01:21:43] Art Bell:  
 Yes.
@@ -2057,7 +2057,7 @@ Well, the data is showing us.
 I'm sure it's true.
 
 [01:52:23] Richard C. Hoagland:  
-You know, and, and the question is, when are we going to get mad enough to take back control of NASA and establish the Space Act, which is an extraordinary important document, which was supposed to guarantee openness and accountability.
+You know, and the question is, when are we going to get mad enough to take back control of NASA and establish the Space Act, which is an extraordinary important document, which was supposed to guarantee openness and accountability.
 
 [01:52:35] Art Bell:  
 But you're saying, on the one hand, we can take control. On the other hand, you're telling us, even the president may have gone over and seen a bunch of junk. In other words, they lied to him. So that is

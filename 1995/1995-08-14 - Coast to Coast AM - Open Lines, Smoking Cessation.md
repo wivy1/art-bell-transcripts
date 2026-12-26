@@ -3342,7 +3342,7 @@ Sure,
 Sure. But- or is it, is it, is it like a cosmic rock that you would skip across a pond?
 
 [02:47:23] Caller 46 (Bill):  
-Yeah, and and we don't really have much way of knowing right now. But I really do think it'd be interesting to see it slam into the moon.
+Yeah, and we don't really have much way of knowing right now. But I really do think it'd be interesting to see it slam into the moon.
 
 [02:47:31] Art Bell:  
 I, I don't know about that.
@@ -3404,7 +3404,7 @@ She was kind of flabbergasted. She didn't know what to say.
 Well, it just- you know, it, it really doesn't make sense unless there was some way to have a Braille readout so that you knew what you were doing. It doesn't make sense.
 
 [02:49:53] Caller 47 (Marty):  
-Yeah, I mean I actually agree. I think that what they should do in a situation like that is make maybe actually make a Braille pamphlet up and you know telling you what the functions of the ATM are and and what the you know what you will be asked to do when you-
+Yeah, I mean I actually agree. I think that what they should do in a situation like that is make maybe actually make a Braille pamphlet up and you know telling you what the functions of the ATM are and what the you know what you will be asked to do when you-
 
 [02:50:11] Art Bell:  
 Now I've got an idea. How about this? This would be technically feasible, that the ATM on request would give you voice commands of what is being digitally read out. Now there is an idea.

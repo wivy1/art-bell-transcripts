@@ -1131,7 +1131,7 @@ Well, I think that what Whitley Strieber said. A lot of his books, if you read h
 Yes.
 
 [01:02:47] Caller 7 (Larry):  
-And and as the experience works itself out, I mean, essentially, that's his main message: is find joy.
+And as the experience works itself out, I mean, essentially, that's his main message: is find joy.
 
 [01:02:57] Art Bell:  
 No, I well I I don't know about that. Yes and no. Yes, he does say something like that.

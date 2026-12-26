@@ -2064,7 +2064,7 @@ I did it voluntarily. I don't have a job. I work for myself. And you said you sa
 Yes.
 
 [01:52:10] Caller 34:  
-And and I'm a songwriter.
+And I'm a songwriter.
 
 [01:52:12] Art Bell:  
 You see, songwriters, musicians, people who put together computer software, people who write novels. Tom Clancy, for example. I was talking to Clancy the other day. He stays up late and writes and writes and writes. It's the creative time.
@@ -3384,7 +3384,7 @@ I saw the picture.
 Yeah, I think there's something out there. Yes.
 
 [02:54:13] Caller 52 (Al):  
-Okay, and and number two, do most of the attacks happen at night?
+Okay, and number two, do most of the attacks happen at night?
 
 [02:54:17] Art Bell:  
 Yes.

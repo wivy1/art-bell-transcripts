@@ -2518,7 +2518,7 @@ That's one of the interesting properties of light, though.
 All right.
 
 [03:13:33] Caller 34 (Mike):  
-And, and that's from my college physics books. And as a matter of fact, they use that exact example.
+And that's from my college physics books. And as a matter of fact, they use that exact example.
 
 [03:13:39] Art Bell:  
 Mm-hmm.

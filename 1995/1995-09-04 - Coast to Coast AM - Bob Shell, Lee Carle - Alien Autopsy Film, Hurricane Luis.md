@@ -845,7 +845,7 @@ Right.
 So, you know, that adds so much to the credibility of this whole thing. Then why in God's name hasn't Fox come to you to extend the story and the credibility of what they've got?
 
 [00:48:36] Bob Shell:  
-Fox, Fox, and I have had a sort of a, I would say, rocky relationship on this from the beginning. I was quite surprised when I saw the, the TV special the first time because I had been promised repeatedly that I would have a credit in the end credits of the film, and when I saw, saw the program, it wasn't there. Fox has been pushing me to do things faster than I'm comfortable to do them.
+Fox, Fox, and I have had a sort of a, I would say, rocky relationship on this from the beginning. I was quite surprised when I saw the TV special the first time because I had been promised repeatedly that I would have a credit in the end credits of the film, and when I saw, saw the program, it wasn't there. Fox has been pushing me to do things faster than I'm comfortable to do them.
 
 [00:49:02] Art Bell:  
 I see.
@@ -2620,7 +2620,7 @@ I think that back in the '40s and the '50s, there could have been a credible arg
 However, the one reason that I could see where military intelligence people and folks of that ilk would still want to covet this information, if such is true, is because think of this: if they have even a small bit of remnants of some kind of craft, you know, bits of burned metal, or for that matter, even just a chunk of a spacecraft with its propulsion system intact, et cetera, imagine the military potential. In other words, this is technology that would be coveted.
 
 [02:40:07] Art Bell:  
-Well, and try- and they would attempt to back engineer, and may already have done so. What, what I would say is this, sir: I thought Bob Shell was right on the money when he said, "Look, the government is not going to talk about something that it cannot control." Absolutely correct. We like to think that we are in control of our skies, the space above the United States, certainly our land, and, and, and our immediate atmosphere and to not be in control is something the military just could never admit.
+Well, and try- and they would attempt to back engineer, and may already have done so. What, what I would say is this, sir: I thought Bob Shell was right on the money when he said, "Look, the government is not going to talk about something that it cannot control." Absolutely correct. We like to think that we are in control of our skies, the space above the United States, certainly our land, and our immediate atmosphere and to not be in control is something the military just could never admit.
 
 [02:40:37] Caller 20 (Charles):  
 Or, or think of one other possibility. Sort of, I agree with you. But in parallel to that, also consider that this is like a trump card they want to keep up their sleeve. In other words, if there are ever another major military confrontation that would require technological prowess beyond what we currently have already shown publicly, this would be like the ultimate trump card. We had some sort of anti-gravitational propulsion system or whatever. This is the kind of thing that they wouldn't want to admit to until they really had to expose it for some sort of crucial need.

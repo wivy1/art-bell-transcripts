@@ -547,7 +547,7 @@ And b,
 I mean, in other words, I want to be careful here. I am a survivalist. In other words, to me, having certain things on hand for an emergency is not exactly the way you think of a survivalist. You know, I don't go marching about in fatigues waiting for the bigun. But I've got medical supplies. I've got food supplies. I've got weapons. I've got the things that somebody would need if they needed them, if you know what I mean. So I think it's just practical.
 
 [01:06:08] Caller 8 (Don):  
-Yes, sir. And and second part to that, I was wondering, how does ham radio? How do you think ham radio fits into that picture?
+Yes, sir. And second part to that, I was wondering, how does ham radio? How do you think ham radio fits into that picture?
 
 [01:06:17] Art Bell:  
 Very well, thank you. In other words, yeah, I'm a ham radio operator. In any disaster, in any disruption, for all of history that you know, we have had hams. Hams have been an integral part of it. Many times when no other communication gets out, I mean, no other, hams do. End of story.
@@ -2467,7 +2467,7 @@ So on KFOR, they had a on channel four in Oklahoma City.
 Right.
 
 [03:36:09] Caller 32:  
-They did a a follow-up piece on channel nine's interview with John Doe No. 2.
+They did a follow-up piece on channel nine's interview with John Doe No. 2.
 
 [03:36:15] Art Bell:  
 Right.

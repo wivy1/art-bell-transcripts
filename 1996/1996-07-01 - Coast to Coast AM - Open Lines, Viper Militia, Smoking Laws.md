@@ -109,7 +109,7 @@ Yeah. Like I said last time I called you, Bill Clinton is getting is getting har
 [00:28:58] Art Bell:  
 Well, they have sounded a little that way over the last a couple of years.
 
-Well, you know, and and I went through the litany of things, and I understand the Republicans desperately dislike Bill Clinton, but there's been an error made here, and that is again that in doing so much all the time, this constant pounding, when something really serious does come along, people just don't grasp it.
+Well, you know, and I went through the litany of things, and I understand the Republicans desperately dislike Bill Clinton, but there's been an error made here, and that is again that in doing so much all the time, this constant pounding, when something really serious does come along, people just don't grasp it.
 
 [00:29:27] Caller 2 (American Observer):  
 Exactly, exactly. I remember when Bill Clinton was before he even got nominated, he was heard to be a favorite of the Democratic Party. There were people at my job at the time, hardcore Republicans here in Texas, who were already digging up the dirt, bringing out the political jokes. I mean, it was like it was highly organized. They were already berating the man.

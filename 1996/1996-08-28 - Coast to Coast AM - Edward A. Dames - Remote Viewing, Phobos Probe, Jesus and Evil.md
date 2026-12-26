@@ -98,7 +98,7 @@ All right, the last time you were on the program, you clearly said before any of
 I did.
 
 [00:06:57] Art Bell:  
-You sure did, and and sure enough, all hell broke loose while I was on vacation with regard to Mars and the meteorite and life and all the rest of it. Is there anything else you can tell us about Mars or what is yet to come?
+You sure did, and sure enough, all hell broke loose while I was on vacation with regard to Mars and the meteorite and life and all the rest of it. Is there anything else you can tell us about Mars or what is yet to come?
 
 [00:07:15] Edward A. Dames:  
 There's some very significant events to come in association with Mars. We planned that announcement, of course, that breakthrough to occur while you were on vacation. Ah, no, just kidding. Thanks. If you look at PSI TECH's website, our Transition Three Thousand website, you'll notice that there's a new report that's up and available to the public.
@@ -737,7 +737,7 @@ You mean? Do we discern other remote viewers looking at the same thing?
 That's right.
 
 [01:05:20] Edward A. Dames:  
-Not lately. The only time that this has occurred was with regard to a a UFO event, and in that case, we did we did perceive an intelligence that was connected with observing this event. And when we tracked that intelligence back to its source, it turned out to be our Russian counterparts. That was the only time I've run into something like that.
+Not lately. The only time that this has occurred was with regard to a UFO event, and in that case, we did we did perceive an intelligence that was connected with observing this event. And when we tracked that intelligence back to its source, it turned out to be our Russian counterparts. That was the only time I've run into something like that.
 
 [01:05:55] Art Bell:  
 What What effect would that have on a remote viewer to be sitting there working on a target? and to run into another remote viewer-would it be a shock, a surprise, a non-event, just something they would note, or how would it affect somebody in the middle of a remote viewing session?

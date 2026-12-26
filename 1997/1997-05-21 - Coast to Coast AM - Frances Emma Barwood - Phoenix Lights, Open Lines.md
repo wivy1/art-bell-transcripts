@@ -1356,7 +1356,7 @@ Correct.
 That is the point. It's not the adultery. It's not anything else. She took a oath and she broke it, and that should be the bottom line.
 
 [01:37:59] Art Bell:  
-All right, but bottom lines are rarely black and or white. And and you know here's a truth for you to think about. Okay, a lot of male B-52 pilots, F-16 pilots, F-14 pilots, F-15 pilots, they've been out. Look, these are jocks, you know. They do. They're very special people, and a lot of them will bed down anything that moves and wears a skirt. And there have been a lot of, I'm telling you the truth here, whether you want to hear it or not. There have been a lot of instances in which they've been called on screwing around, because they're hot dogs. That's just what they are, in the air and on the ground. And frankly, a lot of it has been allowed to slide. So, you know, if that if that's if that's all that was going on, then I don't think she's getting equal treatment.
+All right, but bottom lines are rarely black and or white. And you know here's a truth for you to think about. Okay, a lot of male B-52 pilots, F-16 pilots, F-14 pilots, F-15 pilots, they've been out. Look, these are jocks, you know. They do. They're very special people, and a lot of them will bed down anything that moves and wears a skirt. And there have been a lot of, I'm telling you the truth here, whether you want to hear it or not. There have been a lot of instances in which they've been called on screwing around, because they're hot dogs. That's just what they are, in the air and on the ground. And frankly, a lot of it has been allowed to slide. So, you know, if that if that's if that's all that was going on, then I don't think she's getting equal treatment.
 
 [01:38:59] Caller 11:  
 She's not getting equal treatment if that's been going on. But but well, I've understood it.
@@ -2402,7 +2402,7 @@ Good morning. This is Kathy in Boise. Hi, Art.
 Hi.
 
 [02:33:56] Caller 23 (Kathy):  
-I missed your show last night. The first couple hours, I have a question and a couple comments. Can you tell me who your guest was and and you know where does she come from? Where does she get her information?
+I missed your show last night. The first couple hours, I have a question and a couple comments. Can you tell me who your guest was and you know where does she come from? Where does she get her information?
 
 [02:34:07] Art Bell:  
 She well, she's in Eastern Canada, and she acquired her own information through investigation. And I take it you know generally what the subject was.
@@ -3100,7 +3100,7 @@ You'd have trouble with one bomb.
 Right.
 
 [03:08:22] Art Bell:  
-And and you could only use it once, and then everybody else would laugh at you.
+And you could only use it once, and then everybody else would laugh at you.
 
 [03:08:25] Caller 30 (Morris):  
 This is true. Now I got another question for you. The thing that happened in Arizona.

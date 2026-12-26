@@ -1150,7 +1150,7 @@ All right, ma'am.
 Thank you. Let me let me just say one other thing. Had you married a man of your own race, you may have been forced to deal with unresolved conflicts with your dad.
 
 [01:25:22] Caller 4:  
-Oh well, okay. I disagree with you, sir. And and I just I find a tremendous amount of personal paranoia around some of the things. I mean, that's I hear a tremendous amount of paranoia in some of your responses, and I, you know, I was just questioning that. Thank you, Art. I appreciate you allowing me the time.
+Oh well, okay. I disagree with you, sir. And I just I find a tremendous amount of personal paranoia around some of the things. I mean, that's I hear a tremendous amount of paranoia in some of your responses, and I, you know, I was just questioning that. Thank you, Art. I appreciate you allowing me the time.
 
 [01:25:46] Emmanuel McLittle:  
 The best of luck to you, lady.

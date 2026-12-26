@@ -184,7 +184,7 @@ Yeah. In other words, there seemed to be what we would term foot dragging in the
 All right.
 
 [00:17:00] Richard C. Hoagland:  
-And and you know that the major crime is not the crime; it's always the cover up of the crime.
+And you know that the major crime is not the crime; it's always the cover up of the crime.
 
 [00:17:06] Art Bell:  
 Sure.
@@ -829,7 +829,7 @@ Now, Sarah McClendon, you know, this is a person I really admire as one of the f
 You bet.
 
 [01:11:58] Richard C. Hoagland:  
-Sarah McClendon initially was not interested at all in coming. When my press people called her up, she says, "Mars, Mars. I don't know why I care about Mars. I care about people and stuff here on Earth." And she really was fighting. And and my press person put me on the phone on a conference call. In 30 seconds, Art, she agreed to come. She said, "This is the most important thing I can do." She came in a wheelchair this morning. She didn't wasn't feeling well. She was looking with an eagle eye at these pictures. She has now invited me to come back to Washington next week on the twenty seventh and present this data to her group of investigative reporters that she is schooling at the National Press Club, and she's even going to take me to dinner.
+Sarah McClendon initially was not interested at all in coming. When my press people called her up, she says, "Mars, Mars. I don't know why I care about Mars. I care about people and stuff here on Earth." And she really was fighting. And my press person put me on the phone on a conference call. In 30 seconds, Art, she agreed to come. She said, "This is the most important thing I can do." She came in a wheelchair this morning. She didn't wasn't feeling well. She was looking with an eagle eye at these pictures. She has now invited me to come back to Washington next week on the twenty seventh and present this data to her group of investigative reporters that she is schooling at the National Press Club, and she's even going to take me to dinner.
 
 [01:12:45] Art Bell:  
 Well, then maybe there has been something significant that has come from this.
@@ -2717,7 +2717,7 @@ Yeah, yeah. Well, anyway, no, there's a couple of reasons I called. First of all
 Well, there actually are, and the Wall Street Journal has estimated there'd be $500 billion injected into the economy every year from it.
 
 [03:18:04] Caller 29 (London):  
-Yeah, right. And and you know besides the medicinal purposes and fuel generating purposes, there's a million. There's you know there's there's countless. But on the gun control issue, I understand you're a pro pro gun.
+Yeah, right. And you know besides the medicinal purposes and fuel generating purposes, there's a million. There's you know there's there's countless. But on the gun control issue, I understand you're a pro pro gun.
 
 [03:18:19] Art Bell:  
 I am, yes.

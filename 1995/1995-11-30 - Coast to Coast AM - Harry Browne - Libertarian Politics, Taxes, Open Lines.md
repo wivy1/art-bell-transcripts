@@ -2023,7 +2023,7 @@ You are seeing Venus.
 That is Venus?
 
 [03:00:23] Art Bell:  
-Yes, and and it is not actually moving. However, listen to me now.
+Yes, and it is not actually moving. However, listen to me now.
 
 [03:00:29] Caller 23:  
 Okay.
@@ -2047,7 +2047,7 @@ Like it dips down and comes back up. But that is that is sir sir that is an opti
 Thank you very much, Art. You just made me feel a lot better.
 
 [03:00:48] Art Bell:  
-All right. Have a good morning. If you sit there and stare at Venus, it really does appear to be moving. There is no question about it. Venus is reported frequently as a UFO, and and your eyes do that. It is an optical conclusion. Wildcard line, you're on the air. Hi.
+All right. Have a good morning. If you sit there and stare at Venus, it really does appear to be moving. There is no question about it. Venus is reported frequently as a UFO, and your eyes do that. It is an optical conclusion. Wildcard line, you're on the air. Hi.
 
 [03:01:12] Caller 24:  
 Hi, Art. This is Apple Valley. Long time no caller.

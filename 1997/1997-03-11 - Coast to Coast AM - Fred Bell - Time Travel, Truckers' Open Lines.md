@@ -137,7 +137,7 @@ I want to know something about them.
 Yeah. Well, I'll just give you a brief brief description of the body. The body has seven different glands inside of it called endocrine glands, and each one of these endocrine glands has hormones in it, and these hormones represent a level of consciousness. So each level of consciousness is represented in the seven endocrine glands because there are seven levels of consciousness and seven sets of hormones. When these hormones go into the bloodstream, they go up to the brain. When they go up to the brain, they switch synapses called receptors and effectors. The receptor is a synapse that's normally open, and when the hormone crosses the blood-brain barrier, it closes it, causing an electrical current to flow. And when there's another synapse that's normally closed, and when the hormone arrives there, it opens it, and that's called the effector. So this closing on and closing off of signals creates an electrical flow because the brain has solutions in it that are like electrolytes, which is a whole other story. I have to tell you the story about that sometime. And radiation in the Japanese in World War II we went through at the University of Michigan, experimenting, but anyway. So what happens is these receptors start turning on and turning off electrical currents that go down through the spinal cord. When they go down through the spinal cord, they go down through the different axons. These are wires in the body that are sodium, potassium, phosphorus pumps, and they create electrical flow. You have 72,000 major wires going from the base of the spine down through the spinal cord. This flow, this flow of energy, creates a magnetic field around the body. Anytime you have a wire with electricity moving through it, you'll have magnetism at right angles. There's no difference in the human being, right?
 
 [00:11:49] Art Bell:  
-Right, and and so that is the aura, that which is captured on Kirlian photography, is that
+Right, and so that is the aura, that which is captured on Kirlian photography, is that
 
 [00:11:55] Fred Bell:  
 Right? Right, and Kirlian photography, depending on When the body is made up of oxygen, hydrogen, hydrogen, and carbon, three three gases and a solid. So depending on the frequency of the hydrogen atom, because the hydrogen atom is most keyed, will show up what frequency of the color is that comes out on the human aura.
@@ -1155,7 +1155,7 @@ Fifty-three.
 Fifty-three. I don't suppose you ran across a guy by the name of Jerry Garcia in your travels.
 
 [01:04:38] Fred Bell:  
-Oh no! The only one I know is from the the band, you know.
+Oh no! The only one I know is from the band, you know.
 
 [01:04:41] Caller 1:  
 Mhm. Oh, so you do know him?
@@ -1239,7 +1239,7 @@ Right, right. Souls grow from group oversouls. So what happens is, now, remember
 Yes.
 
 [01:08:12] Fred Bell:  
-Well, it's a higher intensity, so as more energy, more souls, more ideas, more idea machines like the brain are being put into one pot with being planet Earth, and as this planet Earth rotates around the Pleiades, it diagrams a a path of actual fourth dimensional consciousness or time travel.
+Well, it's a higher intensity, so as more energy, more souls, more ideas, more idea machines like the brain are being put into one pot with being planet Earth, and as this planet Earth rotates around the Pleiades, it diagrams a path of actual fourth dimensional consciousness or time travel.
 
 [01:08:31] Art Bell:  
 Did you know Dr. Timothy Leary?
@@ -1422,7 +1422,7 @@ And Gary Schultz took a picture, went up there at Tonopah, you know, up there at
 Tonopah,
 
 [01:18:38] Fred Bell:  
-Yes. That that craft is a two-man craft that uses a small plutonium reactor located in the base of the ship, that's why it's got so much lead shielding around it. And what this plutonium does is produces a large amount of electrical current, which then goes directly into cells, capacitors like ceramic capacitors, in the bottom of the ship. And the the word in physics is called the Seebeck effect. And what they're creating is a non-polarized magnetic field that's very powerful in nature, which gives it a a anti-gravity type effect.
+Yes. That that craft is a two-man craft that uses a small plutonium reactor located in the base of the ship, that's why it's got so much lead shielding around it. And what this plutonium does is produces a large amount of electrical current, which then goes directly into cells, capacitors like ceramic capacitors, in the bottom of the ship. And the word in physics is called the Seebeck effect. And what they're creating is a non-polarized magnetic field that's very powerful in nature, which gives it a a anti-gravity type effect.
 
 [01:19:12] Art Bell:  
 See, what you- What-
@@ -2039,7 +2039,7 @@ Yeah, Art. I just wanted to tell you make sure you get a USA Today today. Hale-B
 Good.
 
 [01:52:57] Caller 11:  
-USA Today. Also, I heard on another local talk show here in Dallas, Texas, there was a woman last night who was talking about aspartame and NutraSweet, and she claimed that that's what's causing the the Persian Gulf illness that the diet sodas that the people sent over sat out in the sun and it cooked the NutraSweet and turned it into a poison. And it
+USA Today. Also, I heard on another local talk show here in Dallas, Texas, there was a woman last night who was talking about aspartame and NutraSweet, and she claimed that that's what's causing the Persian Gulf illness that the diet sodas that the people sent over sat out in the sun and it cooked the NutraSweet and turned it into a poison. And it
 
 [01:53:24] Art Bell:  
 Well, then if that's true, then there ought to be a lot of it going on here a long time ago because they leave sodas in the sun.

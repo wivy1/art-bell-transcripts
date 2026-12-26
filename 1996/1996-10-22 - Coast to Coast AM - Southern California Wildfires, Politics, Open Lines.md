@@ -747,7 +747,7 @@ Freud in there somewhere, I guess.
 Yeah, kind of a Freudian reverse speech,
 
 [00:37:03] Art Bell:  
-Maybe. Maybe so. Coming out the the front way,
+Maybe. Maybe so. Coming out the front way,
 
 [00:37:05] Caller 10:  
 Yeah. So I thought that was kind of humorous, and I wanted to share that with you.
@@ -1617,7 +1617,7 @@ Yeah, but you know, the one one problem we got though is that most Republicans a
 Oh, I sure did.
 
 [01:10:43] Caller 23 (Brett):  
-Yeah, and and you have to wonder about Newt Gingrich too.
+Yeah, and you have to wonder about Newt Gingrich too.
 
 [01:10:46] Art Bell:  
 Well, sir, I'm wondering of late about both parties, and I'm not too happy with either one. But I'm a practical person, and I have concluded Bill Clinton is indeed going to be reelected, so I'm voting a Republican Congress.
@@ -1713,7 +1713,7 @@ Okay, and just one thing: when you had the two candidates from the other parties
 Yes.
 
 [01:14:36] Caller 24:  
-Thing that I'm scared about that, this guy gets in here. If he, if they have their way, you can imagine, the the sweatshops, 13-year-old girls working 12-hour shifts. A lot of safety features will go out the window. Let alone legalizing drugs, which I think is crazy.
+Thing that I'm scared about that, this guy gets in here. If he, if they have their way, you can imagine, the sweatshops, 13-year-old girls working 12-hour shifts. A lot of safety features will go out the window. Let alone legalizing drugs, which I think is crazy.
 
 [01:14:54] Art Bell:  
 I we have

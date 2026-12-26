@@ -3034,7 +3034,7 @@ But you'd never know.
 That's true.
 
 [02:27:29] Art Bell:  
-And, and one day before you know it, you're going to be a Stepford wife. Do you know what that is?
+And one day before you know it, you're going to be a Stepford wife. Do you know what that is?
 
 [02:27:34] Caller 37 (Nikki):  
 No.
@@ -4195,7 +4195,7 @@ Yeah, but I just think it maybe because of that frigate situation, knocking down
 Well, if it turns out to be state-sponsored terrorism, and they actually pin it, for example, on Iran, there will be military action. Bill Clinton, Bob Dole, whoever is in the White House, will have no choice. There will be military action.
 
 [03:11:32] Caller 53 (Russ):  
-Yeah, I would think so. I would certainly hope so, and and I know that, you know, this terrorism seems to get out of hand, and it's just getting worse and worse.
+Yeah, I would think so. I would certainly hope so, and I know that, you know, this terrorism seems to get out of hand, and it's just getting worse and worse.
 
 [03:11:41] Art Bell:  
 Now, the real thing to be worried about is that it's homegrown.

@@ -220,7 +220,7 @@ Yes.
 Yes.
 
 [00:09:41] Chuck Shramek:  
-And that odd shuffle. So there's something going on, and and you know, I followed the web. I sensed back in May that there's stuff going on here because the good pictures started disappearing.
+And that odd shuffle. So there's something going on, and you know, I followed the web. I sensed back in May that there's stuff going on here because the good pictures started disappearing.
 
 [00:09:53] Unknown Speaker 1:  
 Yeah,

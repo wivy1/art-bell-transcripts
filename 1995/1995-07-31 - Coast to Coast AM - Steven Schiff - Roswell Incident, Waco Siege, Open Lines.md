@@ -238,7 +238,7 @@ I wouldn't know, but I don't think you have the number of people who said securi
 
 What the Air Force said the crashed vehicle was was still a balloon, but a much different balloon than a weather balloon, as they describe it. They described it as a then classified military project to determine if the Soviets were exploding nuclear weapons in the atmosphere, and as they described it, this balloon is greatly larger than a weather balloon because it's intended for high altitude flight, higher than weather balloons go, and it carried equipment different than a radar tracking device, simply which is what a weather balloon would carry.
 
-Again, as I understand it, and and in September of 1994, the Air Force said, you know, this is what it was. It was not a weather balloon, and and just to again briefly state this, because I know many of your listeners are not from New Mexico.
+Again, as I understand it, and in September of 1994, the Air Force said, you know, this is what it was. It was not a weather balloon, and just to again briefly state this, because I know many of your listeners are not from New Mexico.
 
 [00:19:06] Art Bell:  
 Right.
@@ -766,7 +766,7 @@ The Bureau of Alcohol, Tobacco, and Firearms, which did the original raid on Feb
 Yes.
 
 [00:57:23] Steven Schiff:  
-And Secretary Bentsen, whom I greatly admire in many respects, but his testimony I was astounded by it. His testimony was when he got that memo, he did absolutely nothing. I mean, just did nothing. Essentially threw it away. And and the reason he gave was it wasn't our problem anymore. I mean, this had been turned over to the Department of Justice, and it was no longer a Treasury responsibility. Now, that's sort of like the proverbial waiter saying, "That's not my table." I mean, it's not even
+And Secretary Bentsen, whom I greatly admire in many respects, but his testimony I was astounded by it. His testimony was when he got that memo, he did absolutely nothing. I mean, just did nothing. Essentially threw it away. And the reason he gave was it wasn't our problem anymore. I mean, this had been turned over to the Department of Justice, and it was no longer a Treasury responsibility. Now, that's sort of like the proverbial waiter saying, "That's not my table." I mean, it's not even
 
 [00:57:56] Art Bell:  
 The polite equivalent of "We're passing this on to the archive department."
@@ -1013,7 +1013,7 @@ And I think one of the purposes of the Waco hearings is the idea that Congress i
 That's one thing I can say about the television media is that you know we have these live hearings. As far as everything else, the news and everything else, I think it's pretty much worthless to trust the media, the television in particular. I think they do everything they can to distort things or just spin things the way they want.
 
 [01:20:24] Steven Schiff:  
-Well, let me tell you, I think I hope that people have had the opportunity to watch these hearings as much as possible in live form or or word for word form. I mean, and that's because I think that there was a deliberate intention to manipulate the media in this particular case. And and Art, I've got an example or two if I got time here.
+Well, let me tell you, I think I hope that people have had the opportunity to watch these hearings as much as possible in live form or or word for word form. I mean, and that's because I think that there was a deliberate intention to manipulate the media in this particular case. And Art, I've got an example or two if I got time here.
 
 [01:20:49] Art Bell:  
 All right.
@@ -2564,7 +2564,7 @@ Hi, Art. I'm calling from Fairbanks.
 Fairbanks, Alaska. Yes.
 
 [03:00:13] Caller 27:  
-One thing that really bothers me, and and I haven't heard anybody really comment on. Maybe I've just missed it, but I get very angry and tired of hearing the cop-out by Doc Democrat, people such as that, saying, "Well, Janet Reno didn't know what the gas was all about." Why? I mean, this is a lady that is the top decision maker, and she they are going to allow whether it be Congress or anyone else to use a cop out. I didn't know what it was, and then they keep referring to the fact that her biggest concern was molestation of the children. That would have been a concern of mine had I been the proper law enforcement agency that should have been looking into that. But that is not a federal offense. That feds crossed the line to go after child molester. That would have been the Texas Rangers or the police officers within that area, which had checked on it and had found no sign of it.
+One thing that really bothers me, and I haven't heard anybody really comment on. Maybe I've just missed it, but I get very angry and tired of hearing the cop-out by Doc Democrat, people such as that, saying, "Well, Janet Reno didn't know what the gas was all about." Why? I mean, this is a lady that is the top decision maker, and she they are going to allow whether it be Congress or anyone else to use a cop out. I didn't know what it was, and then they keep referring to the fact that her biggest concern was molestation of the children. That would have been a concern of mine had I been the proper law enforcement agency that should have been looking into that. But that is not a federal offense. That feds crossed the line to go after child molester. That would have been the Texas Rangers or the police officers within that area, which had checked on it and had found no sign of it.
 
 [03:01:13] Art Bell:  
 I know, but even even whether you're talking about allegations of child abuse or you're talking about possible weapons violations, none of it, none of it justifies all the people killed.

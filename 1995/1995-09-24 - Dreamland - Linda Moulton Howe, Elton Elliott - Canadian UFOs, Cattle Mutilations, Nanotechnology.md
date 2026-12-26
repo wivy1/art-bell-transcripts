@@ -326,7 +326,7 @@ Do you understand hyperdimensional physics?
 Only, only vaguely. I've had Richard explain it to me a number of times, and I can't tell you that I fully grasped it. I've got sort of an outline of an idea of what he's talking about, but fully, no.
 
 [00:24:13] Caller 1:  
-Yeah. The last time he had him on the air, he was he spent a lot of time discussing his problems that he's having with our government and and trying to get information and trying to get things done. But he didn't spend a whole lot of time discussing hyperdimensional physics. And I was just hoping that next time he would.
+Yeah. The last time he had him on the air, he was he spent a lot of time discussing his problems that he's having with our government and trying to get information and trying to get things done. But he didn't spend a whole lot of time discussing hyperdimensional physics. And I was just hoping that next time he would.
 
 [00:24:27] Art Bell:  
 Well, we'll see what we can do. Whether he can bring it down to it's very difficult to bring it down a very complex subject to the level that a relative layman can understand. East of the Rockies, you're on the air. Hello.
@@ -940,7 +940,7 @@ Hello.
 Yeah, like the man was saying, we want to learn about the cell. We can build little nanobots, like use them like as Isaac Asimov's Fantastic Voyage, and put them inside the cell to monitor exactly what is going on, when, and how, and have them communicate with a teraflop computer outside.
 
 [01:09:19] Elton Elliott:  
-Absolutely, absolutely. It's one of the areas that's a perfect, it's a perfect application for that. That and and virtual reality to help model some of it.
+Absolutely, absolutely. It's one of the areas that's a perfect, it's a perfect application for that. That and virtual reality to help model some of it.
 
 [01:09:30] Art Bell:  
 Yeah, you know, I really almost wish that I believed as that one somewhat nanocritical caller of a few moments ago believed. I think that those who presently are into computers and have even some basic understanding of what's being done right now with the current technology, the Pentium chip. Those people are able then to make the leap more easily and understand what it is you're talking about, and the unavoidable reality of it. I think east of the Rockies, you're on the air with Elton Elliott. Hi.

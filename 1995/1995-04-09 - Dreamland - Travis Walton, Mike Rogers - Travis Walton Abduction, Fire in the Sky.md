@@ -71,7 +71,7 @@ Okay. I guess at the time also, the movie went into the thing that you had some 
 The movie took a few liberties. I wasn't really having financial troubles. I was having troubles trying to live the American dream and have quite as much as I wanted, I guess.
 
 [00:02:31] Art Bell:  
-Mm-hmm. And, and then it covered a little piece where Travis drove up on a motorcycle and wanted to start a motorcycle shop there. Is that right, Travis?
+Mm-hmm. And then it covered a little piece where Travis drove up on a motorcycle and wanted to start a motorcycle shop there. Is that right, Travis?
 
 [00:02:39] Travis Walton:  
 Yeah.
@@ -113,7 +113,7 @@ Okay. Then you, on the way down, I guess, you both saw something, some sort of g
 Well, we could see it through the trees, and, you know, first we didn't know really what it was. We thought it might be a forest fire, but it was more of a golden color rather than a red color.
 
 [00:04:10] Art Bell:  
-And, and then it apparently moved?
+And then it apparently moved?
 
 [00:04:14] Travis Walton:  
 Well-
@@ -402,7 +402,7 @@ No.
 [00:16:39] Mike Rogers:  
 And I, I said, you know, finally we- you know, "We're going to have to go back." You know, and somebody in the back, Allen, I think, yells out, "What?" You know, we- we left Travis back there, and, you know, he- he certainly looked hurt. We need to go back.
 
-And of course, you know, a quarter of a mile down the road, it didn't take very long to get there at the speed I was traveling, and- and this is not something that took- well, they started arguing about this, and after a couple of minutes, we got out of the truck, all of us but one, I think, and we stood out there on the other side- the truck- side of the truck, away from this thing, because I'd made a left-hand turn, and now this thing was looking back to the north and across through the forest there, and I really couldn't see any, any light or anything at all. We'd put enough distance between us and the forest was thick enough through the quarter mile of foliage there that we couldn't see a thing.
+And of course, you know, a quarter of a mile down the road, it didn't take very long to get there at the speed I was traveling, and this is not something that took- well, they started arguing about this, and after a couple of minutes, we got out of the truck, all of us but one, I think, and we stood out there on the other side- the truck- side of the truck, away from this thing, because I'd made a left-hand turn, and now this thing was looking back to the north and across through the forest there, and I really couldn't see any, any light or anything at all. We'd put enough distance between us and the forest was thick enough through the quarter mile of foliage there that we couldn't see a thing.
 
 [00:17:44] Art Bell:  
 Yeah, dark again.
@@ -572,7 +572,7 @@ Yeah, I just knew that we needed to look for him before the authorities were not
 Yeah.
 
 [00:28:14] Mike Rogers:  
-And, and that was my feeling. So this was a discussion on the way back into town, and so by the time we got there, it was Ken Peterson that called, and the reason he called was because he was very firm. He was the guy in the movie that was even though they changed his name- he was depicted as the choir boy, the, the steadfast-
+And that was my feeling. So this was a discussion on the way back into town, and so by the time we got there, it was Ken Peterson that called, and the reason he called was because he was very firm. He was the guy in the movie that was even though they changed his name- he was depicted as the choir boy, the, the steadfast-
 
 [00:28:34] Art Bell:  
 The church-going fellow.
@@ -961,7 +961,7 @@ There was no National Enquirer in the truck that day, you know.
 Oh, really? Now, see, that- had I been you, Travis, or or you, Mike, I'd have been really angry about that because the clear implication was you guys were sitting around the truck, yucking it up, drinking some beer or something, and read this story and decided to perpetrate a hoax. That was the clear implication, wasn't it?
 
 [00:49:07] Travis Walton:  
-Yeah. Well, you know, that was the reason they threw that in there was to add suspicion, and the movie, you know, ignored a lot of you know corroborating evidence and and threw in a lot of suspicious things that never really even happened.
+Yeah. Well, you know, that was the reason they threw that in there was to add suspicion, and the movie, you know, ignored a lot of you know corroborating evidence and threw in a lot of suspicious things that never really even happened.
 
 [00:49:21] Art Bell:  
 Yeah, but that one would have made me angry. Would have made me angry because it cast doubt on all of your characters.
@@ -1487,7 +1487,7 @@ Well, see, this is where I kind of got left out. Everything that happened when T
 I didn't even know that he was returned for almost a whole day after he had actually been returned. I- nobody had even told me for a long time. Of course, when I did learn of it, you know, I was elated. I was, I was thrilled. I was, I was relieved. You know, and-
 
 [01:15:57] Travis Walton:  
-Well, you see, what happened at the time was my brother had been watching what had been happening to my mother and and the way the police and the media were just unmerciful. You know, she'd had to be sedated and and the kinds of things that were being done to the family and in the community and everything. They just felt that, you know, he said, "Oh, that mob is not going to get hold of this guy."
+Well, you see, what happened at the time was my brother had been watching what had been happening to my mother and the way the police and the media were just unmerciful. You know, she'd had to be sedated and the kinds of things that were being done to the family and in the community and everything. They just felt that, you know, he said, "Oh, that mob is not going to get hold of this guy."
 
 [01:16:20] Art Bell:  
 How, how were they treating it in the media, Travis? Well, you must have read all the clippings now. Were they making a big joke out of it? Was it a murder mystery in the media? What were they doing?
@@ -1669,7 +1669,7 @@ You know, in retrospect, I have to say that I was returned alive and whole.
 As you think back over it now, and I understand at the time you'd be terrified. Hell, who wouldn't? But as you look back on it now, did you get good treatment? Really, I mean, your your terror was your own, not really produced by what they were doing.
 
 [01:25:18] Travis Walton:  
-Yeah, and and the pain I was feeling, you know, they weren't actually inflicting that on me. That was something that I had when I came too, but I just sort of combined, you know, connected that with them.
+Yeah, and the pain I was feeling, you know, they weren't actually inflicting that on me. That was something that I had when I came too, but I just sort of combined, you know, connected that with them.
 
 [01:25:30] Art Bell:  
 Was it a total? Can you describe that pain? Was it like a whole body pain, or just certain parts of your body, or what?
@@ -1696,7 +1696,7 @@ Married to Mike's sister?
 Yeah, we were dating at the time this happened.
 
 [01:25:59] Art Bell:  
-Right. And and so you got married, and until at least now, living happily ever after.
+Right. And so you got married, and until at least now, living happily ever after.
 
 [01:26:05] Travis Walton:  
 Yeah.
@@ -1839,7 +1839,7 @@ Yeah.
 Well, you're both-
 
 [01:33:38] Travis Walton:  
-You know, and and a lot of people here in the town, you know, over the years, it's grown more and more in favor of it because, as one theory after another just sort of fades away, I mean the evidence against it comes forward. You know, people are faced- forced to face the facts, and and you know belief has grown.
+You know, and and a lot of people here in the town, you know, over the years, it's grown more and more in favor of it because, as one theory after another just sort of fades away, I mean the evidence against it comes forward. You know, people are faced- forced to face the facts, and you know belief has grown.
 
 [01:33:59] Art Bell:  
 Well, I imagine it would, particularly with the latest lie detector tests.

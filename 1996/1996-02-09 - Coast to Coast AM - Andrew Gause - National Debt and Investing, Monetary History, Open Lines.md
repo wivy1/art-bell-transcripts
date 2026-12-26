@@ -1613,7 +1613,7 @@ Yes,
 Indeed, and the hot dogs on the right and the hot dogs on the left are running at each other like a big old freight train, and somebody's going to ignite this pretty soon, and I'm scared to death of what it might produce.
 
 [01:45:43] Andrew Gause:  
-Good point, and and you know it's funny that the extremist militia guys are the ones that get all the press. I know several militia leaders who are ex-military men, sober, sound-thinking individuals that you would have no trouble dealing with on a one-to-one basis, and if you found out that they were militia members, you'd be shocked. But the people that seem to get all the press and all the publicity are those extremist fringe groups that can somehow discredit the entire movement by their thoughtless action.
+Good point, and you know it's funny that the extremist militia guys are the ones that get all the press. I know several militia leaders who are ex-military men, sober, sound-thinking individuals that you would have no trouble dealing with on a one-to-one basis, and if you found out that they were militia members, you'd be shocked. But the people that seem to get all the press and all the publicity are those extremist fringe groups that can somehow discredit the entire movement by their thoughtless action.
 
 [01:46:12] Art Bell:  
 All right, look, you've been a really good sport, and you've answered just about everything very directly. So I'm going to give you another chance to plug. You send out information to people, right?
@@ -2159,7 +2159,7 @@ You can go sell it to just about any coin dealer.
 Okay, and my second question was-is just this is way off the topic, but somebody was talking about the savings and loan scandal. I don't know anything about it, and I was wondering if you kind of-I'll hang up and just.
 
 [02:06:09] Art Bell:  
-Okay, well that's way old news now. Thank you. What happened basically is that the savings and loan institutions were deregulated, so that they could begin to themselves invest money in risky ventures. They did, and a lot of them lost their shirts, and and actually what they lost was the taxpayers' shirts because we the ones had to pony up the money to guarantee, you know, they had they had guarantees. I mean, they were like banks. It shouldn't have been allowed to gamble that way, but they did. And then when it broke down, we, the American public, had to come up with a way to give the American people's money back. The only flaw in the whole system, in the first place, was the guarantee. There shouldn't have been any 100% guarantee. When you and I go gamble, our money in the stock market or whatever we're going to do with it, we take a chance, right? You can make a lot of money, you can lose a lot of money. That's the way it works, both ways. The S&L scandal occurred because there were guarantees in place, and then we allowed them to go out and gamble this money, and many did, and they lost. And then the American taxpayer lost. So, in a nutshell, that's the scandal. The scandal is that it was all guaranteed. First-time caller line, you're on the air.
+Okay, well that's way old news now. Thank you. What happened basically is that the savings and loan institutions were deregulated, so that they could begin to themselves invest money in risky ventures. They did, and a lot of them lost their shirts, and actually what they lost was the taxpayers' shirts because we the ones had to pony up the money to guarantee, you know, they had they had guarantees. I mean, they were like banks. It shouldn't have been allowed to gamble that way, but they did. And then when it broke down, we, the American public, had to come up with a way to give the American people's money back. The only flaw in the whole system, in the first place, was the guarantee. There shouldn't have been any 100% guarantee. When you and I go gamble, our money in the stock market or whatever we're going to do with it, we take a chance, right? You can make a lot of money, you can lose a lot of money. That's the way it works, both ways. The S&L scandal occurred because there were guarantees in place, and then we allowed them to go out and gamble this money, and many did, and they lost. And then the American taxpayer lost. So, in a nutshell, that's the scandal. The scandal is that it was all guaranteed. First-time caller line, you're on the air.
 
 [02:07:47] Caller 23 (Steve):  
 Hi, Art.
@@ -2274,7 +2274,7 @@ And and that's the only reason why he's supported and held to such a height as h
 Well, anyway, your best guess is that it will be Dole out of Iowa.
 
 [02:13:29] Caller 24 (Steve):  
-I think so, and and Buchanan number two and three. It could be Forbes or possibly even Alexander. I expect Gramm to come in somewhere around fifth.
+I think so, and Buchanan number two and three. It could be Forbes or possibly even Alexander. I expect Gramm to come in somewhere around fifth.
 
 [02:13:41] Art Bell:  
 Well, that'll be the end of Gramm.

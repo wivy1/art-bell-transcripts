@@ -292,7 +292,7 @@ Okay, but other than that, I'm kind of tired hearing about the Freemen.
 Oh yes.
 
 [00:31:53] Caller 4:  
-And and what about the alien hotline? I haven't heard that. Yeah,
+And what about the alien hotline? I haven't heard that. Yeah,
 
 [00:32:00] Art Bell:  
 I haven't done one of those in a long, long time. Have I?
@@ -661,7 +661,7 @@ Well, well, so then we shouldn't feed their egos by giving them exactly what the
 Right, but if the United States doesn't control this, I mean, why can't anybody else do it? I mean, that's what it shows is that anyone can do this and basically almost get away with it.
 
 [00:44:51] Art Bell:  
-Well, that's right, exactly right, and and we shouldn't be establishing that precedent, should we?
+Well, that's right, exactly right, and we shouldn't be establishing that precedent, should we?
 
 [00:44:59] Caller 10:  
 Well,
@@ -2673,7 +2673,7 @@ I have thought for some time that there have been has been like an increase in t
 Right.
 
 [02:26:04] Caller 37:  
-And I think that the effect in the earth plane, if you will, that that happens is that if you have been searching for the truth and if your consciousness has been raised because of it, I think that the quickening will enlighten you more and more, make you more and more aware of the truth. And I think that if you have not been, if you've been dodging the truth, and if you've been not really doing what you're supposed to do in the Earth existence, and that is to learn and to be, I think that it'll have a destructive effect on you, where you become out of control and perhaps flip out, if you will, and and you know just commit mayhem, you know, go nuts, get on drugs.
+And I think that the effect in the earth plane, if you will, that that happens is that if you have been searching for the truth and if your consciousness has been raised because of it, I think that the quickening will enlighten you more and more, make you more and more aware of the truth. And I think that if you have not been, if you've been dodging the truth, and if you've been not really doing what you're supposed to do in the Earth existence, and that is to learn and to be, I think that it'll have a destructive effect on you, where you become out of control and perhaps flip out, if you will, and you know just commit mayhem, you know, go nuts, get on drugs.
 
 [02:26:55] Art Bell:  
 No, we've got a lot of people doing all of the latter, don't we?
@@ -2793,7 +2793,7 @@ Our inflation, our recent inflation began then. The stock market shot up over fi
 Yes,
 
 [02:32:26] Caller 39 (Gary):  
-And I understand that the international dollar was out just before the the domestic dollar was out.
+And I understand that the international dollar was out just before the domestic dollar was out.
 
 [02:32:32] Art Bell:  
 That is what I'm hearing. Yes,

@@ -574,7 +574,7 @@ She still maintains- still, she is still sticking by her guns, and she and I wer
 I know Sightings, of course.
 
 [00:53:08] Michael Cremo:  
-Right, and and she's trying to get that message out. Now, this, this is one example of some very direct suppression that's going on.
+Right, and she's trying to get that message out. Now, this, this is one example of some very direct suppression that's going on.
 
 In another field, this Dr. John Mack, who's a psychiatrist at Harvard University.
 
@@ -615,10 +615,10 @@ And what procedure is that?
 He has until, according to the communications I saw, he has until March 15th to offer a defense. And I think researchers around the country who are sympathetic to him are being asked to write to the administration, the- of Harvard University, in support of him.
 
 [00:55:12] Art Bell:  
-I'm so sorry to hear about that. I'm so sorry to hear about that. I thought we had taken a step forward, and this sounds like one, maybe two, to the, the rear.
+I'm so sorry to hear about that. I'm so sorry to hear about that. I thought we had taken a step forward, and this sounds like one, maybe two, to the rear.
 
 [00:55:23] Michael Cremo:  
-Yeah, Art, and and this is- these are the things that convinced me that it isn't so hard to see why evidence that goes against the standard views can be suppressed in other areas as well.
+Yeah, Art, and this is- these are the things that convinced me that it isn't so hard to see why evidence that goes against the standard views can be suppressed in other areas as well.
 
 [00:55:45] Art Bell:  
 It's a pretty good example, all right. And I'm sorry to hear it. All right, I would like to begin taking some calls, if you would. Boy, that's really shocking news about Professor Mack. I- but when did you get that news?
@@ -681,7 +681,7 @@ I'm not familiar with all the details of his idea. What I will say is, I think o
 How much credibility do you give to channelers, Michael?
 
 [00:59:58] Michael Cremo:  
-Well, it all depends. Practically every communication that we have from higher dimensions, you could say, is in one way or other channeled. Now, you may call it divine inspiration or the, the Holy Spirit speaking through someone, but I think channeling as a phenomenon, as a way of getting information from the higher levels in the hierarchy, is a very well-established fact.
+Well, it all depends. Practically every communication that we have from higher dimensions, you could say, is in one way or other channeled. Now, you may call it divine inspiration or the Holy Spirit speaking through someone, but I think channeling as a phenomenon, as a way of getting information from the higher levels in the hierarchy, is a very well-established fact.
 
 Now, now what may be coming through those channels, I think we have to judge because sometimes you may be getting disinformation. I think this happens in many of the UFO communication.
 
@@ -1107,13 +1107,13 @@ From the reports that you get from many ancient writings, it would appear they h
 So, from varieties of sources, whether we're talking about archaeology or ancient writings, it would appear that civilizations in the very, very distant past may have had technologies superior to those of today, even.
 
 [01:25:10] Caller 10:  
-Okay, and, and those technologies, would you know if they were more tied in with the natural forces of the earth rather than an artificial type of technology?
+Okay, and those technologies, would you know if they were more tied in with the natural forces of the earth rather than an artificial type of technology?
 
 [01:25:19] Art Bell:  
 All right, that's good. In other words, were they in tune with the planet in some way that we were not, or presently are not, Michael?
 
 [01:25:28] Michael Cremo:  
-Yes. Even if you go back a little bit in recorded history to the times of the, the Greeks and the Romans and personalities like that, you'll find that many times they got their technologies from higher beings. They didn't build factories on this planet to build them, but they would communicate with higher beings and receive technologies, more advanced technologies from them. So that kind of technology exchange has a long history on our planet, and may still be going on today, for all we know.
+Yes. Even if you go back a little bit in recorded history to the times of the Greeks and the Romans and personalities like that, you'll find that many times they got their technologies from higher beings. They didn't build factories on this planet to build them, but they would communicate with higher beings and receive technologies, more advanced technologies from them. So that kind of technology exchange has a long history on our planet, and may still be going on today, for all we know.
 
 [01:26:06] Art Bell:  
 Faxed question for you, Michael. Do you think there's any indication that these extraterrestrial intelligences have guided or interfered with human history? Are you familiar with the book called The Gods of Eden by William Bramley?

@@ -917,7 +917,7 @@ So there won't be no prosecution.
 Yeah, hung. They're just going to be hung on the spot.
 
 [01:53:02] Caller 9 (Steve):  
-Okay, and and also that this cloning thing.
+Okay, and also that this cloning thing.
 
 [01:53:05] Art Bell:  
 Yes.

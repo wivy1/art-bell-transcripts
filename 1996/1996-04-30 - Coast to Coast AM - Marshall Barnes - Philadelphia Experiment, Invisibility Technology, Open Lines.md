@@ -676,7 +676,7 @@ Hello, Marshall. My name is David. I want to make a comment and then ask you a q
 But not not with respect to UFOs. It did not. Well, it came up with respect to real research and real aircraft that exist now.
 
 [00:54:11] Caller 5 (David):  
-Right, and and that's what I'm talking about. When I was growing up, my father was a test pilot, and he worked on a lot of black projects, which I've only found out in later years. One one time, around 1973, we were on an air force base where there are a lot of those kind of projects going on, even now. And we were walking at night to the store, and we saw bright lights in the sky. A pattern of blue lights, and they seemed to hover for a while, and then took off instantaneously, out of sight. And as soon as we got to the store, my father used the payphone to place a call to report that sighting. And I know that if it had been any one of the black projects that were going on at that time in that area, that that wouldn't have happened. And that has always made me somewhat of a believer, although I'm skeptical about a lot of the reports. But anyway,
+Right, and that's what I'm talking about. When I was growing up, my father was a test pilot, and he worked on a lot of black projects, which I've only found out in later years. One one time, around 1973, we were on an air force base where there are a lot of those kind of projects going on, even now. And we were walking at night to the store, and we saw bright lights in the sky. A pattern of blue lights, and they seemed to hover for a while, and then took off instantaneously, out of sight. And as soon as we got to the store, my father used the payphone to place a call to report that sighting. And I know that if it had been any one of the black projects that were going on at that time in that area, that that wouldn't have happened. And that has always made me somewhat of a believer, although I'm skeptical about a lot of the reports. But anyway,
 
 [00:55:28] Art Bell:  
 But a believer in what
@@ -1303,7 +1303,7 @@ Okay. John,
 Men showed up a few minutes later.
 
 [01:32:48] Caller 14:  
-Right, and and they took me. They took me to a building and threatened me. I'm afraid my phones are tapped, and that's all I can say. But my friend John, his family is on a crusade trying to find him, and he hasn't been heard from since.
+Right, and they took me. They took me to a building and threatened me. I'm afraid my phones are tapped, and that's all I can say. But my friend John, his family is on a crusade trying to find him, and he hasn't been heard from since.
 
 [01:33:03] Art Bell:  
 Now, were you watching him when he disappeared?

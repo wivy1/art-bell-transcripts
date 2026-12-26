@@ -3650,7 +3650,7 @@ And toward the east, a light appeared. It was the same hue, the same size. And a
 Oof.
 
 [03:02:57] Caller 42 (Steve):  
-And and we watched it crash, and it and it crashed. It was heading right for the place where these lights were that I had seen before.
+And we watched it crash, and it and it crashed. It was heading right for the place where these lights were that I had seen before.
 
 [03:03:07] Art Bell:  
 Wow! So it was a real crash?

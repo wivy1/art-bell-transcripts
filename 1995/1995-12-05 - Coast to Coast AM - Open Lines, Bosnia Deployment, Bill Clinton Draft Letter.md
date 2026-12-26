@@ -265,7 +265,7 @@ Because, like, I have friend. I'm a musician, okay.
 Okay.
 
 [00:35:20] Caller 4 (Michael):  
-And and I'm struggling, to like try to put some good music out that, especially on the caliber of like some of the people that you play, you know, with that you endorse and so far and you know so forth and so on.
+And I'm struggling, to like try to put some good music out that, especially on the caliber of like some of the people that you play, you know, with that you endorse and so far and you know so forth and so on.
 
 [00:35:34] Art Bell:  
 Well, there's a lot of struggling musicians and artists out there.
@@ -1545,7 +1545,7 @@ Well, there's going to be trouble.
 Yeah, there's definitely going to be trouble. Wars are in anything but trouble.
 
 [01:47:57] Art Bell:  
-Yeah. Yeah, and and this war isn't over. I mean, it's like because they initial and we bombed them to initial in Dayton, and then we're going to continue that threat to get them to sign in Paris. We think it's over, but I don't think they think it's over, and that they're the ones that count.
+Yeah. Yeah, and this war isn't over. I mean, it's like because they initial and we bombed them to initial in Dayton, and then we're going to continue that threat to get them to sign in Paris. We think it's over, but I don't think they think it's over, and that they're the ones that count.
 
 [01:48:14] Caller 23:  
 Just one more question, a little bit more closer to home.
@@ -1986,7 +1986,7 @@ I did it for about six or seven minutes. And what I did is, and I, you know, I r
 No, I understand it. You know, there's there aren't a lot of idiots out there.
 
 [02:02:17] Art Bell:  
-And and you know, it was at a high rate of speed too,
+And you know, it was at a high rate of speed too,
 
 [02:02:20] Caller 26 (Mike):  
 Mm-hmm.
@@ -2679,7 +2679,7 @@ Well, I was very fortunate being a musician for most of my life. I got to meet h
 Really?
 
 [02:30:12] Caller 34 (Mike):  
-And and it was she was one of those type of people that I don't know. It was very you just wanted to be in the room with her. Oh. And it was only for about maybe 10 minutes or so because I happened to be at a party that that some managers were throwing.
+And it was she was one of those type of people that I don't know. It was very you just wanted to be in the room with her. Oh. And it was only for about maybe 10 minutes or so because I happened to be at a party that that some managers were throwing.
 
 [02:30:31] Art Bell:  
 There are certain things you remember all your life. I once got to kiss Olivia Newton-John.
@@ -2910,7 +2910,7 @@ I was there from '84 to '88.
 Righty.
 
 [02:40:09] Art Bell:  
-Take care. No, I'm not going to do it. And I really, really, really hate turning these things down all the time. You know, makes me feel like a poop. But I have learned that. I have learned that I don't like TV, and I don't like going out and doing shows in front of audiences and that kind of thing. It's just it's a quirk of mine, and I am best when I am in my own element. I am best when I am not thinking, for example, about a big audience out there. You know, I don't do that, even though I know there's a lot of radio stations and millions of people. I block it out, and it's sort of like I talk to you one at one at a time, or like I'm talking to one person. But when the reality, it's like I went on vacation. I was talking to somebody about this yesterday. I went on vacation to Mazatlan. When I did, I went down to LAX. When I flew into LAX, and I looked out the airplane window down at Los Angeles below me. It totally freaked me out. I said, "I'm on the air there." Oh man, how do I do it? And it freaked me out. And then at LAX, I had a lot of time. You know, you always have time at LAX, unfortunately. So I went out, you know, and smoked my cigarette, sitting in front of LAX, and I was watching the people. They were running, most of them, and moving very fast. And I just sat there quietly next to the ashtray, exiled from those inside because I wanted to smoke and I didn't want to go to their glass enclosure, stupid glass enclosure. So I watched, and there were millions of people, and I sat there and I thought, how do I do it? You know, if I had to really see these people, I couldn't do it. And so when I'm in front of an audience, or I realize, or I begin to think about the size of the audience, it totally screws me up. And it doesn't take much. And a camera in here, that'd do it. Screw me up totally. So I don't do it. I just sort of live within my world and my own little zone of comfort here, and try not to think about it all. And and then it works. And if I think about it or over intellectualize it, which is something I tend to do, it it gets me, bites me right in the butt. First-time caller line, you're on the air.
+Take care. No, I'm not going to do it. And I really, really, really hate turning these things down all the time. You know, makes me feel like a poop. But I have learned that. I have learned that I don't like TV, and I don't like going out and doing shows in front of audiences and that kind of thing. It's just it's a quirk of mine, and I am best when I am in my own element. I am best when I am not thinking, for example, about a big audience out there. You know, I don't do that, even though I know there's a lot of radio stations and millions of people. I block it out, and it's sort of like I talk to you one at one at a time, or like I'm talking to one person. But when the reality, it's like I went on vacation. I was talking to somebody about this yesterday. I went on vacation to Mazatlan. When I did, I went down to LAX. When I flew into LAX, and I looked out the airplane window down at Los Angeles below me. It totally freaked me out. I said, "I'm on the air there." Oh man, how do I do it? And it freaked me out. And then at LAX, I had a lot of time. You know, you always have time at LAX, unfortunately. So I went out, you know, and smoked my cigarette, sitting in front of LAX, and I was watching the people. They were running, most of them, and moving very fast. And I just sat there quietly next to the ashtray, exiled from those inside because I wanted to smoke and I didn't want to go to their glass enclosure, stupid glass enclosure. So I watched, and there were millions of people, and I sat there and I thought, how do I do it? You know, if I had to really see these people, I couldn't do it. And so when I'm in front of an audience, or I realize, or I begin to think about the size of the audience, it totally screws me up. And it doesn't take much. And a camera in here, that'd do it. Screw me up totally. So I don't do it. I just sort of live within my world and my own little zone of comfort here, and try not to think about it all. And then it works. And if I think about it or over intellectualize it, which is something I tend to do, it it gets me, bites me right in the butt. First-time caller line, you're on the air.
 
 [02:42:51] Caller 37:  
 I'd like to revisit the Bosnia subject, okay, and tell you about the way I have interpreted this thing over the last couple of years. It's been obvious through the newspapers and is reported widely that the Serbs have always had superior firepower.

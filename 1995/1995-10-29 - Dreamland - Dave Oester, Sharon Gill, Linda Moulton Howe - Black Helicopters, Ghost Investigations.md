@@ -433,7 +433,7 @@ Sometimes size like, like a size of a basketball or football.
 Ooh, that's really interesting.
 
 [00:30:01] Dave Oester:  
-And, and they're, they're not shapes like, like, like a human type shape. They're just they're I guess a better description like a basketball or football's in size. But you go all the way around them and you move away 12, 15 inches, it drops right down to essentially zero the background noise. And yet when you go right directly in center, it pops right up to you know 400, 500% increase.
+And they're, they're not shapes like, like, like a human type shape. They're just they're I guess a better description like a basketball or football's in size. But you go all the way around them and you move away 12, 15 inches, it drops right down to essentially zero the background noise. And yet when you go right directly in center, it pops right up to you know 400, 500% increase.
 
 [00:30:27] Art Bell:  
 Is there anything? I've heard many stories, of course. Of - I'll tell you what, we'll hold this for a break. But what I want to ask when I come back, you two, is about the reported chills or cold, even cold to the degree that somebody can see their breath. That kind of cold that goes along with the presence of whatever it is we're talking about here.
@@ -1366,7 +1366,7 @@ You know, and that's one of the first things you have to learn. And I think they
 Or and then you also stressed attitude. In other words, be respectful, be reverential, do not insult the entity.
 
 [01:35:10] Dave Oester:  
-Absolutely, the same way. The same way. If you walked into, for example, the, the Alamo in, you know, in San Antonio.
+Absolutely, the same way. The same way. If you walked into, for example, the Alamo in, you know, in San Antonio.
 
 [01:35:17] Art Bell:  
 Yes.

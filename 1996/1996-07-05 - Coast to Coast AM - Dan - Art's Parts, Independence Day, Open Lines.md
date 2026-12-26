@@ -424,7 +424,7 @@ I heard that. I've also heard, and I'm asking people to listen. I got a fax from
 Really?
 
 [00:37:27] Art Bell:  
-Yeah. And and so I'm asking that people would go to ID4 listen for that so we can see if it is true.
+Yeah. And so I'm asking that people would go to ID4 listen for that so we can see if it is true.
 
 [00:37:33] Caller 6:  
 Well, I'm going back to see it Sunday, and I'll make a special.

@@ -809,7 +809,7 @@ Well, so far, you know, it seems to be that way. And I also you know think that.
 Well, as you move through the years, I think the caller made a very good point about the music. You're already utilizing it, aren't you, at every opportunity to sort of date the time along with the cars and everything else, you have to.
 
 [01:00:02] Bryce Zabel:  
-There's just nothing better art than music to set the time, and and one of the great, powerful things that Dark Skies can do to try to invoke its time place is to use music, and also just our our our set decoration, the the clothes. We've got the cool sunglasses, the cool hairstyles, the cool cars, and I think that that the totality of it, all the newscast, the the this the milieu that we create every week is at least taking you to a place that for those of you who lived in the '60s, you haven't been there for a while, and for those of us, you know, for other people who weren't, you know, conscious, I guess, in the '60s, it gives them a chance to to go there and for the first time.
+There's just nothing better art than music to set the time, and and one of the great, powerful things that Dark Skies can do to try to invoke its time place is to use music, and also just our our our set decoration, the clothes. We've got the cool sunglasses, the cool hairstyles, the cool cars, and I think that that the totality of it, all the newscast, the the this the milieu that we create every week is at least taking you to a place that for those of you who lived in the '60s, you haven't been there for a while, and for those of us, you know, for other people who weren't, you know, conscious, I guess, in the '60s, it gives them a chance to to go there and for the first time.
 
 [01:00:45] Art Bell:  
 What about mini skirts?
@@ -1694,7 +1694,7 @@ Right. We can always fall back on that. So our intent would be to get into it. I
 It is, and it suggests the idea that there is now life on Mars below the surface, and in fact, life here below a mountain in New Mexico. So there, there are a million directions that you can go, and if you were to listen to people like the people that are calling tonight, probably a million ideas. Where do you get your ideas, Bryce?
 
 [01:46:39] Bryce Zabel:  
-Well, I'll take them wherever I can get them, and I'll probably use some of these tonight as well. But as to how we actually began to lay out the series, what Brent and I did is we created this timeline, and what we did is we divided it into three sections. And the first was just plain historical events, so we literally went through a lot of these chronology books and just plugged in thousands of events, and then we went through every UFO book we could get our hands on, all the blue book cases, and and you know all kinds of events, plug them in, and then we started to look for matchups between things and connections that people haven't seen before, and created our third column, which is our Dark Skies interpretation of events.
+Well, I'll take them wherever I can get them, and I'll probably use some of these tonight as well. But as to how we actually began to lay out the series, what Brent and I did is we created this timeline, and what we did is we divided it into three sections. And the first was just plain historical events, so we literally went through a lot of these chronology books and just plugged in thousands of events, and then we went through every UFO book we could get our hands on, all the blue book cases, and you know all kinds of events, plug them in, and then we started to look for matchups between things and connections that people haven't seen before, and created our third column, which is our Dark Skies interpretation of events.
 
 [01:47:24] Art Bell:  
 What happens when Dark Skies gets to Vietnam?
@@ -2558,7 +2558,7 @@ Yeah, I suppose not. Yeah.
 Well, I appreciate the comment. How is Saskatchewan this morning?
 
 [02:24:53] Caller 27:  
-Not bad. Little nice and calm, and and oh, a little cool. Maybe about thirty-two or something.
+Not bad. Little nice and calm, and oh, a little cool. Maybe about thirty-two or something.
 
 [02:25:03] Art Bell:  
 That is a little cool.

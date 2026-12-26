@@ -2108,7 +2108,7 @@ I heard something that has become extremely common today. And you know, you aske
 Yes.
 
 [02:19:02] Caller 25 (Andy):  
-When we have a culture where the dissemination of information is exploding, and and you know, at a moment's glance, you might think, well, this should allow us to be more educated and enlightened. And what I see over and over again, and especially with this last caller, is that a lot of people today seem to be extremely committed to their current opinions, even though they seem to be unable to substantiate them.
+When we have a culture where the dissemination of information is exploding, and you know, at a moment's glance, you might think, well, this should allow us to be more educated and enlightened. And what I see over and over again, and especially with this last caller, is that a lot of people today seem to be extremely committed to their current opinions, even though they seem to be unable to substantiate them.
 
 [02:19:30] Art Bell:  
 Yeah, it doesn't matter. It doesn't matter, and they will throw back general arguments like, "Well, if you understood about our founding fathers, if you understood about our Constitution, if you understood about common law, if you understood that the Sixteenth Amendment was never ratified, I could really go on with a list. If you understood about the Federal Reserve, about our fiat money, I could make you a whole list. Then you would understand what the free men are doing."
@@ -3101,7 +3101,7 @@ That's right. And we should all own slaves too, like the founding fathers did.
 I think that I think that you're consistent, Steve.
 
 [03:17:26] Caller 39 (Steve):  
-That's right. And and I'd like to put a bid on the guy who believes that technology is the work of the devil.
+That's right. And I'd like to put a bid on the guy who believes that technology is the work of the devil.
 
 [03:17:34] Art Bell:  
 Yes.

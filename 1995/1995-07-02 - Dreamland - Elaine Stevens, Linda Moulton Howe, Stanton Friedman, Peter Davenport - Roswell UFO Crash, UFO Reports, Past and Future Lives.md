@@ -509,7 +509,7 @@ If I were a pincushion, I'd be full. That's okay. I don't mind. What do you run 
 [00:48:24] Elaine Stevens:  
 Well, I've gotten used to it. Consider the fact that the first work I did and was drawn to as a hypnotist was to work with exploring past lives. I've gotten. I've been. I don't know. Sort of ridiculed or looked down upon. People have been disdainful with my personal belief system and how I conduct my life, and that's fine. I work from my own belief system, and that sustains me. I really don't care what other people think.
 
-If each of us needs to create whatever belief system works for us, and if we differ, we're going to differ. That's okay. We can agree to disagree. I no longer get into Mexican standoffs with people and and going to fight them to the death over it. I don't care if people believe they've lived past lives or not. The second chapter in my book is titled "I Think I Made That Up."
+If each of us needs to create whatever belief system works for us, and if we differ, we're going to differ. That's okay. We can agree to disagree. I no longer get into Mexican standoffs with people and going to fight them to the death over it. I don't care if people believe they've lived past lives or not. The second chapter in my book is titled "I Think I Made That Up."
 
 [00:49:26] Art Bell:  
 Do you know Dr. Bruce Goldberg or know of his work?

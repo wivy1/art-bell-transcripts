@@ -596,7 +596,7 @@ Well, let's not put Robert on the spot here for a moment. Let me number one ment
 All right. Well, a very quick response would be yeah, but if you're wrong, it'll bite you in the butt for sure.
 
 [01:05:40] Robert Morning Sky:  
-There are days it's going to bite you in the butt and next day it's going to lick you on the cheek and and that is the you know the idea that a truth is universal and unchanging is one of the things that is going to be very difficult to deal with truths change the bear changes daily.
+There are days it's going to bite you in the butt and next day it's going to lick you on the cheek and that is the you know the idea that a truth is universal and unchanging is one of the things that is going to be very difficult to deal with truths change the bear changes daily.
 
 [01:05:54] Art Bell:  
 Yes, sir. On the wildcard line, you're on the air with Robert Morning Sky. Hello.

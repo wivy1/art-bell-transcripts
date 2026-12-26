@@ -174,7 +174,7 @@ That's right.
 Bob Bodell. Now he he was just a he's just a you could tell when you listened to him just an average guy. But here's somebody who lost lost three days on a trip from Tampa to New York. Have you ever heard of such a thing?
 
 [00:09:43] Bill Miller:  
-Yes, and and Bob is an excellent example of a professional boat captain. He keeps meticulous log entries. He's paying attention to what's going on. He's not easily flapped, and yet here the man, and he's made this trip several times. All of a sudden, he's missing three days, and he's a good example of what is known as the missing time phenomena. And I think frequently that's been attributed to UFO abductees. So perhaps Bob has been a victim of abduction. I don't know.
+Yes, and Bob is an excellent example of a professional boat captain. He keeps meticulous log entries. He's paying attention to what's going on. He's not easily flapped, and yet here the man, and he's made this trip several times. All of a sudden, he's missing three days, and he's a good example of what is known as the missing time phenomena. And I think frequently that's been attributed to UFO abductees. So perhaps Bob has been a victim of abduction. I don't know.
 
 [00:10:14] Art Bell:  
 Perhaps. But also, we hear about this mist and the compass business in the Bermuda Triangle.

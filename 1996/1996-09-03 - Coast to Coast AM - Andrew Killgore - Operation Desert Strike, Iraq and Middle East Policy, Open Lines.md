@@ -1910,7 +1910,7 @@ Well, I don't I don't think I think it's pretty well common knowledge. Well, we 
 Well, look, McDougal is said to be singing. So if they're joint at the hip, we'll find out about that.
 
 [02:25:37] Caller 21:  
-Yeah, and and that's another thing. If McDougal is singing and he doesn't win, and Bob Dole does win, Bob Dole's not going to pardon him like Al Gore would do.
+Yeah, and that's another thing. If McDougal is singing and he doesn't win, and Bob Dole does win, Bob Dole's not going to pardon him like Al Gore would do.
 
 [02:25:47] Art Bell:  
 That's for damn sure.
@@ -2504,7 +2504,7 @@ Yeah, but it was a local affiliate that did that. You don't understand what I'm.
 I do, but according to the caller, now I'm not in L.A. I didn't see it, but according to the caller, he said the network broke in.
 
 [02:55:42] Caller 30 (Charlie):  
-Right, and and it was a local affiliate because I see that here on local television, for instance, where we live.
+Right, and it was a local affiliate because I see that here on local television, for instance, where we live.
 
 [02:55:51] Art Bell:  
 Well, okay, then if that's true, you're even imagining a bigger, a conspiracy because think how many local affiliates would have to decide that. My goodness, we can't let the president be exposed to this Morris story. Quick, let's break in and talk about the second attack on Iraq. That would require lots of local affiliates doing it, right?

@@ -239,7 +239,7 @@ If this were if he were I mean if you were he or if you wanted to drop off the f
 How frequently are ethics an issue in remote viewing? In other words, how many time, what percentage of the time when people or companies, individuals come to you and they want you to do a job, how many times does it appear to be an ethical problem to you?
 
 [00:31:10] Ed Dames:  
-It's an increasingly greater question. It was a a non problem in the in when we were a military team. Our our operations were our operations, and whether if we were remote viewing a terrorist or a foreign leader to drop a bomb on them, we would do it if we were remote viewing the location of a hostage to for Delta Force to free them. Then we would do it. We were always politically correct. Now, in the commercial environment, my company was founded in 1989. Ethics have been an increasingly graded concern, and what we found is that we've had to establish boundaries. Our own ethics come to play in this. For instance, we have some celebrities that we use as training targets because of the impact that the trainees receive when they see what the target is. You're trying to
+It's an increasingly greater question. It was a non problem in the in when we were a military team. Our our operations were our operations, and whether if we were remote viewing a terrorist or a foreign leader to drop a bomb on them, we would do it if we were remote viewing the location of a hostage to for Delta Force to free them. Then we would do it. We were always politically correct. Now, in the commercial environment, my company was founded in 1989. Ethics have been an increasingly graded concern, and what we found is that we've had to establish boundaries. Our own ethics come to play in this. For instance, we have some celebrities that we use as training targets because of the impact that the trainees receive when they see what the target is. You're trying to
 
 [00:32:11] Art Bell:  
 You're trying to prove this to the public, and that's why you're doing these high profile things.
@@ -1315,7 +1315,7 @@ It would appear to be.
 So, so there really must be that must be the soul. What they call in that article the soul substance.
 
 [02:01:18] Ed Dames:  
-I can't confirm the the study article. I can just tell you that when you die, based upon what we know, it's your soul is escorted away, and the little blue flicker that you see, impure and dark in the room, when somebody dies, is is the escort service, so to speak, or it's what we see, and our- we're bandwidth-limited in terms of our vision. It's the part that we see that extends into our vision band.
+I can't confirm the study article. I can just tell you that when you die, based upon what we know, it's your soul is escorted away, and the little blue flicker that you see, impure and dark in the room, when somebody dies, is is the escort service, so to speak, or it's what we see, and our- we're bandwidth-limited in terms of our vision. It's the part that we see that extends into our vision band.
 
 [02:01:44] Art Bell:  
 An angel, another word. Yes, that's word we're using. An entity that is not nor has

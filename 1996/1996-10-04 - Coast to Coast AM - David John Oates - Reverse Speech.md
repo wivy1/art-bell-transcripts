@@ -1576,7 +1576,7 @@ All right, happy birthday! All right, look, I'm going to just let you wander now
 Okay.
 
 [01:21:09] Art Bell:  
-And and just give us examples of whatever you've got.
+And just give us examples of whatever you've got.
 
 [01:21:12] David John Oates:  
 Well, there's hundreds of them, thousands. Let's move on to Robert Tilton. I've had this one queued up three or four times to play, and we've moved away from it. Robert Tilton were very well known TV evangelists. I've got to tell you, televangelists do not come off very well in reverse speech.

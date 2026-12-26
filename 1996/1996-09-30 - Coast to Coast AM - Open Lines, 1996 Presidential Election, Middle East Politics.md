@@ -1971,7 +1971,7 @@ Your son told you about it.
 Yes, he told me about it, and I've been listening to you ever since. And this is the first time I got through to you.
 
 [02:08:56] Art Bell:  
-Well, we're sure glad to be on down there, and back on, I guess, down there. And I'm sorry, the the old affiliate decided that they would.
+Well, we're sure glad to be on down there, and back on, I guess, down there. And I'm sorry, the old affiliate decided that they would.
 
 [02:09:06] Caller 29 (Frank):  
 Yeah, they went to all blues music.
@@ -2373,7 +2373,7 @@ I have, yes.
 It was all over the world.
 
 [02:23:29] Art Bell:  
-Yes, yes, and and so they're sort of going on the volunteer system then.
+Yes, yes, and so they're sort of going on the volunteer system then.
 
 [02:23:35] Caller 35:  
 No, it became legislation. It was made legislation to hand in certain caliber weapons. Oh man. And so forth, and. Well, listen. I didn't want to.

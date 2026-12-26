@@ -467,7 +467,7 @@ Yes.
 Are we feeling the precursors to that now?
 
 [00:37:25] Larry Wilson:  
-I believe so, and and the movement of the tectonic plates, as you were just mentioning with the earthquakes. You it's in New Zealand, whether it's off the coast of Australia or in New in in Mexico or in Iran or China, the movement of these plates, these great land masses, or even the sub ocean land mass, is ominous.
+I believe so, and the movement of the tectonic plates, as you were just mentioning with the earthquakes. You it's in New Zealand, whether it's off the coast of Australia or in New in in Mexico or in Iran or China, the movement of these plates, these great land masses, or even the sub ocean land mass, is ominous.
 
 [00:38:00] Art Bell:  
 So, how do you come at this? Do you think that this is written in stone? Earlier, you said this might not happen. This is kind of a qualifier. I mean, if the trumpets are blowing, the trumpets are blowing, Larry, as I understand biblical prophecy or revelations, once the tune begins to play, it's playing, isn't it?

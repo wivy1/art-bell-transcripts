@@ -1058,7 +1058,7 @@ No abortion at any stage. No, is not justified. Even the extreme cases that one 
 Incest.
 
 [01:34:49] Malachi Martin:  
-Incest. No, no. There's no way I can sanction the killing of a human life, in any sense. That applies to capital punishment as well as everything else. Even though I share the indignation, the general of the population, when somebody is really a a killer. You know what I mean?
+Incest. No, no. There's no way I can sanction the killing of a human life, in any sense. That applies to capital punishment as well as everything else. Even though I share the indignation, the general of the population, when somebody is really a killer. You know what I mean?
 
 [01:35:05] Art Bell:  
 Mm-hmm.
@@ -1555,7 +1555,7 @@ And it was interesting to me that the new version of the Psalms,
 Yes.
 
 [02:08:39] Caller 1:  
-For the the Catholic Americans,
+For the Catholic Americans,
 
 [02:08:41] Malachi Martin:  
 Yes.

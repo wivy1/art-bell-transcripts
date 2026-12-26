@@ -161,7 +161,7 @@ And they're going to look at you and they're going to listen to you, and what yo
 You should not be joyful at taking one more punk off the streets.
 
 [00:15:13] Alexander Jason:  
-That's right, and and perhaps that's your feeling. And perhaps I would agree with you, but you cannot communicate that. If it looks like you did this, you were eager to shoot somebody. You're going to be in trouble.
+That's right, and perhaps that's your feeling. And perhaps I would agree with you, but you cannot communicate that. If it looks like you did this, you were eager to shoot somebody. You're going to be in trouble.
 
 [00:15:24] Art Bell:  
 Well, the classic case: somebody's breaking into your house. All right, you've got a gun. It's dark. You don't know what they've got. You're not a trained person with a firearm, but they're breaking into your house. You shoot them. They fall down on your rug. You call the police. Then what?

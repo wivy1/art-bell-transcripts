@@ -2397,7 +2397,7 @@ And his law partner was murdered in South Africa on the same day. Another very u
 Mm-hmm.
 
 [02:21:26] Caller 31:  
-And and now this guy who was the first story was that he was the air traffic controller, and the second story was that he was in charge of the maintenance of the radio navigation equipment. He has committed suicide. And at first we heard that there were black box found, and then we found out no, there was no black box found.
+And now this guy who was the first story was that he was the air traffic controller, and the second story was that he was in charge of the maintenance of the radio navigation equipment. He has committed suicide. And at first we heard that there were black box found, and then we found out no, there was no black box found.
 
 [02:21:47] Art Bell:  
 I never heard that there was any black box found. From the very get go, they said this version of the 737 does a military version does not carry a black box.

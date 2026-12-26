@@ -1120,7 +1120,7 @@ Well, yeah, that's true. But the way the story was done and the witnesses and so
 But again, Art, it's a piece of technology that we the people should enjoy. It's a piece of the technology that Tesla never really put to paper where somebody could discover how he was doing it. But at the given rate of these oscillations in this package, it was supposed to exceed the speed of light, and in that case, now we're talking of something that is oscillating somewhere in the area of 1 trillion cycles per second.
 
 [01:24:51] Art Bell:  
-Let me give you a theory, just based on everything you've told me about Tesla. So much of his invention seems to be technology that either we cannot reproduce today, or has been snatched away from the government, or is otherwise, otherwise cannot be demonstrated today. It's almost as though Mr. Tesla was communicating with somebody or something from somewhere else. And, and, and what about that?
+Let me give you a theory, just based on everything you've told me about Tesla. So much of his invention seems to be technology that either we cannot reproduce today, or has been snatched away from the government, or is otherwise, otherwise cannot be demonstrated today. It's almost as though Mr. Tesla was communicating with somebody or something from somewhere else. And what about that?
 
 [01:25:25] J.W. McGinnis:  
 Well, listen, here in our day-to-day lives, can have monstrous upon us, and a demonstration of this here is in resonance and power. Any time that we develop a specific resonance, and we can allow that resonance to propagate, it gets stronger and stronger. It can become an immense force, both for energy and transportation and destruction.

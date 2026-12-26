@@ -726,7 +726,7 @@ You got it.
 Then I don't know. I might give my back up a little bit. That's about what's happening.
 
 [01:07:45] Patrick Combs:  
-You got it. You put your finger on it. I put it in these words. I put it like this. You know, they would have the money back already if when they first called me, they were nice, friendly, and that's where this whole you know take me to lunch thing came from because I almost imagined that they would. I thought twelve years at their bank, you know, they will when they find out that they legally lost money, they're going to get a VP to call me and treat me really nice and then you know and and thank me for not spending the money right away. Now, but but I'm I refuse to give that check back under circumstances where I'm being intimidated, where I'm where I'm where they're trying to make me give it back out of fear.
+You got it. You put your finger on it. I put it in these words. I put it like this. You know, they would have the money back already if when they first called me, they were nice, friendly, and that's where this whole you know take me to lunch thing came from because I almost imagined that they would. I thought twelve years at their bank, you know, they will when they find out that they legally lost money, they're going to get a VP to call me and treat me really nice and then you know and thank me for not spending the money right away. Now, but but I'm I refuse to give that check back under circumstances where I'm being intimidated, where I'm where I'm where they're trying to make me give it back out of fear.
 
 [01:08:25] Art Bell:  
 I mean, you could have gone down and at least got yourself a brand new 100 megahertz Pentium or something like that.
@@ -1300,7 +1300,7 @@ Well, but what does that have to do with the bank? He's punishing the bank becau
 Well, in other words, ultimately he could prove his point. He says the law is on his side in that the words non negotiable don't mean a damn thing. Now, if that's right, that means people are going to have to stop sending out that kind of junk mail.
 
 [01:37:14] Caller 11 (Troy):  
-Well, and and maybe he has a point to make, but this is that is not this is not like he set out on a mission. He has fallen into finding some way to rationalize what he's done.
+Well, and maybe he has a point to make, but this is that is not this is not like he set out on a mission. He has fallen into finding some way to rationalize what he's done.
 
 [01:37:24] Art Bell:  
 Well, that could be. And

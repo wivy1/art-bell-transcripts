@@ -82,7 +82,7 @@ I'm just wondering, and I don't know for sure. This is not a field in which I am
 All right, let me talk to some- about something for a second that I think you are somewhat familiar with. My Area 51. I say my Area 51 because it is just adjacent to me here. Jordan, what are they doing there?
 
 [00:07:59] Jordan Maxwell:  
-Well, I'll tell you. I went up to see Pat and- and Joe, good friends of mine, up at Little A'Le'Inn, and I took two friends with me, Paul Tice, a publisher, and Ivy West, a lady from Hawaii who has a radio show. And she happened to be in town at the time I was going- and I was on my way to speak at- at Mesquite, I believe it was, and I was speaking at a UFO Congress there. And this was the first weekend in December.
+Well, I'll tell you. I went up to see Pat and Joe, good friends of mine, up at Little A'Le'Inn, and I took two friends with me, Paul Tice, a publisher, and Ivy West, a lady from Hawaii who has a radio show. And she happened to be in town at the time I was going- and I was on my way to speak at- at Mesquite, I believe it was, and I was speaking at a UFO Congress there. And this was the first weekend in December.
 
 And on our way back on a Sunday morning, the three of us decided that we would go up to Area 51 because the three of us had never been there. One- we met and we had a lunch up there and talked with the people, and then when they were closing up that night, the Little A'Le'Inn, I asked Joe, "Well, where do we go to see UFOs?" And so he said, "Well, if you're going to see anything, go out to the right, go out on the highway, turn right and go a couple of miles, and you'll see a black mailbox."
 
@@ -318,7 +318,7 @@ I mean, why would there, in law enforcement today in this country, federal, stat
 Wait a minute, Jordan. Wait a minute. Why would a Criminal Conspiracies Division imply that that group themselves was a criminal conspiracy? In other words, they are organized to try and find criminal conspiracies, and it doesn't take too much imagination to know that criminals conspire.
 
 [00:32:18] Jordan Maxwell:  
-Well, then you've just answered what I said. I'm not saying that the entire world is in the hands of one group or one one group of societies, but I'm saying that the concept of a criminal conspiracy is something that we have always dealt with. There have always been brotherhoods and secret societies and fraternal orders, the assassins and and the religious orders. We know that these things go on throughout the world. They always have.
+Well, then you've just answered what I said. I'm not saying that the entire world is in the hands of one group or one one group of societies, but I'm saying that the concept of a criminal conspiracy is something that we have always dealt with. There have always been brotherhoods and secret societies and fraternal orders, the assassins and the religious orders. We know that these things go on throughout the world. They always have.
 
 I'm just saying that it's logical to me that if there are many other smaller societies manipulating or causing chaos or causing disruption, why couldn't there be an organized effort on the part of very powerful people who have the money and the background and the experience to frighten people into doing things that they would not ordinarily do? All right. We know Hitler did that.
 
@@ -834,7 +834,7 @@ Ah, fine.
 Mr. Maxwell, I've been listening to your conversations tonight with great interest. I was wondering, in my readings of all this, and I've been reading about this for a number of years, not as many as you. It seems to me, and I've never really been able to put my finger on it, but it seems to be that there's an interlocking between these organizations, not necessarily one all-encompassing organization as Art would like to put his finger on, but that individuals from one group belong to organization, another group belong to another group, and that the ideas and the personnel kind of interlock in a network.
 
 [01:10:02] Jordan Maxwell:  
-Oh yes, yes, I have seen the same thing, and that's been known and commented on by many authors and writers and researchers in the field, that many of the names of prominent members that were known to be members of certain secret societies in Europe, their names keep turning up in American societies, and and we can trace that kind of thing for at least those records that we do have of these societies. So you're right, yes, there is a - connections can be made between individuals.
+Oh yes, yes, I have seen the same thing, and that's been known and commented on by many authors and writers and researchers in the field, that many of the names of prominent members that were known to be members of certain secret societies in Europe, their names keep turning up in American societies, and we can trace that kind of thing for at least those records that we do have of these societies. So you're right, yes, there is a - connections can be made between individuals.
 
 For instance, the CFR, the Council on Foreign Relations in our country, it's not a secret society as such, but it is a semi-secret order in that we don't know and we're not privy to know all of its workings behind the scenes.
 

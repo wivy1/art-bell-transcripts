@@ -281,7 +281,7 @@ Well, let me start with that, and then Ray can also talk about how that works on
 But that that still is when you're talking talking about grants. That's public money, yes.
 
 [00:32:50] Don Savage:  
-Yes, and and the reason that they would have that proprietary period of, in some cases, six months to a year. I think a year is the longest I've ever heard, and we're trying to move away from that as much as we can. But it's still it's a very cost effective and fair way of doing science, in that it gives the scientists who have spent in some cases a decade or more of their career building this instrument, putting a science team together,
+Yes, and the reason that they would have that proprietary period of, in some cases, six months to a year. I think a year is the longest I've ever heard, and we're trying to move away from that as much as we can. But it's still it's a very cost effective and fair way of doing science, in that it gives the scientists who have spent in some cases a decade or more of their career building this instrument, putting a science team together,
 
 [00:33:18] Art Bell:  
 Yes,

@@ -741,7 +741,7 @@ Yes. Yeah.
 Do you think there is good substance to it? I understand you want to do more research. You seem more hesitant today about it than you have in past.
 
 [00:50:10] Wayne Green:  
-Well, because of Dr. William Douglass, and as I say, here is a chap who puts out a newsletter called The Second Opinion, and I have not found him wrong on other things. He is on board with dental amalgam being a deadly poison, with root canals being poison, really, and you know, and and aspartame being a poison, a NutraSweet, et cetera. And I agree with him on all of these things, even though he's way out in left field as far as much of the medical community is concerned. All right.
+Well, because of Dr. William Douglass, and as I say, here is a chap who puts out a newsletter called The Second Opinion, and I have not found him wrong on other things. He is on board with dental amalgam being a deadly poison, with root canals being poison, really, and you know, and aspartame being a poison, a NutraSweet, et cetera. And I agree with him on all of these things, even though he's way out in left field as far as much of the medical community is concerned. All right.
 
 [00:50:46] Art Bell:  
 Well, then, what is he saying about colloidal silver?

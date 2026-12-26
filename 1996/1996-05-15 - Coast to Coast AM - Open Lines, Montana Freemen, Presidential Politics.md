@@ -2854,7 +2854,7 @@ I mean, well, yeah, they are. But look at, they've just recently admitted about 
 Yes.
 
 [02:44:37] Caller 45 (Carla):  
-Okay, and and also about there's a disease that the veterans have that have come over from Desert Storm that have come home that are bringing it to their families.
+Okay, and also about there's a disease that the veterans have that have come over from Desert Storm that have come home that are bringing it to their families.
 
 [02:44:47] Art Bell:  
 Yes.

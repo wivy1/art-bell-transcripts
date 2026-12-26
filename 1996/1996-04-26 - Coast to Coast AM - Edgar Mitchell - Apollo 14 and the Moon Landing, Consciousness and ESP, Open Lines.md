@@ -1113,7 +1113,7 @@ People would just literally freak. I mean, total anarchy would just take over in
 You know. Well, I hate to believe that, but I'm afraid I do.
 
 [01:14:39] Caller 22 (CJ):  
-I think enough people would just literally lose it because of it. I mean, there'd be people jumping out of windows for starters, and and you know, another percentage of people would be running out, robbing banks, and headed for the hills.
+I think enough people would just literally lose it because of it. I mean, there'd be people jumping out of windows for starters, and you know, another percentage of people would be running out, robbing banks, and headed for the hills.
 
 [01:14:51] Art Bell:  
 Mm-hmm.
@@ -1536,7 +1536,7 @@ So you had arranged, I guess, with somebody on Earth to be receiving, and you we
 No, I did it four different times. Planned to do it more than that, but I've had time to do it four different times during my rest period. It took about seven minutes each time to organize the standard Zener symbols, in accordance with random numbers selected from a random number table, and copied onto my knee pad, and I organized the symbols according to random orientation of the numbers one, two, three, four, five, and then simply thought about each symbol in turn for 15 seconds.
 
 [01:44:51] Art Bell:  
-And and the result was that it would have been one in three thousand. It could have been
+And the result was that it would have been one in three thousand. It could have been
 
 [01:44:56] Edgar Mitchell:  
 That chance could have produced that result.

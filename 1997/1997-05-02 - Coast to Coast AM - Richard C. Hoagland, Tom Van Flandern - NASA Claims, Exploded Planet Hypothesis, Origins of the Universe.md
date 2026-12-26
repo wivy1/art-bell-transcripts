@@ -1994,7 +1994,7 @@ All right. What I would like to do this hour, if I can, Richard, is you know we 
 Let me clear up just a couple of points.
 
 [02:35:48] Art Bell:  
-All right, and and then let's do that.
+All right, and then let's do that.
 
 [02:35:51] Richard C. Hoagland:  
 All right. I've been calculating while we've been talking the Hubble resolution.

@@ -2321,7 +2321,7 @@ Well, let me put it to you this way: we've got a magic act in Las Vegas.
 Oh yeah, the tiger.
 
 [02:44:05] Art Bell:  
-Mm-hmm. And and and their pets, and I'm sure they're very friendly animals, but I wouldn't know that if I were to encounter one, you know, like in a hotel there in Las Vegas.
+Mm-hmm. And their pets, and I'm sure they're very friendly animals, but I wouldn't know that if I were to encounter one, you know, like in a hotel there in Las Vegas.
 
 [02:44:16] Caller 40 (Debbie Conservative):  
 Uh-huh.

@@ -482,7 +482,7 @@ I think the devil did it. Well, let me finish up real quick.
 Right.
 
 [00:28:14] Caller 4 (Jeff):  
-And so I go into this terrifying apparition, and and I did I did kind of want to capitulate, but I was so confused. I think that's what really saved me. And all of a sudden, I started feeling a light from behind me. I felt the heat from the light first, then I noticed the light shining on the backs of my arms, and I was and I got confidence. I said, "No, I don't have to. I don't have to capitulate to this this bully." And and all the time he's raging and gnashing his teeth and and telling how he's going to rip my heart out and and you know do all these disgusting things to me. And I said, "No, you're not." And I held my hands up as he approached me, just actually just physically to try to ward him off, like I had any chance of doing that.
+And so I go into this terrifying apparition, and I did I did kind of want to capitulate, but I was so confused. I think that's what really saved me. And all of a sudden, I started feeling a light from behind me. I felt the heat from the light first, then I noticed the light shining on the backs of my arms, and I was and I got confidence. I said, "No, I don't have to. I don't have to capitulate to this this bully." And and all the time he's raging and gnashing his teeth and and telling how he's going to rip my heart out and and you know do all these disgusting things to me. And I said, "No, you're not." And I held my hands up as he approached me, just actually just physically to try to ward him off, like I had any chance of doing that.
 
 [00:28:56] Art Bell:  
 Right.
@@ -1444,7 +1444,7 @@ Oh, absolutely! It's they're they're defacing part of our ocean. I mean, part of
 So what's another bomb compared to what Mother Earth can do, huh?
 
 [01:52:27] Dorian Weisel:  
-Well, I actually think we give ourselves a lot of significance in that Mother Earth picture, which we really don't deserve. We are living here as part of a biological experience that's sort of a transient thing. That it's amazing that it keeps coming back, but the Earth is trying to freeze, and and the biology, the atmosphere has created a stability. But realistically, we know that it goes away, and then it regrows and becomes stable again. But the Earth's entire long term, you know, direction is towards colder and colder and colder.
+Well, I actually think we give ourselves a lot of significance in that Mother Earth picture, which we really don't deserve. We are living here as part of a biological experience that's sort of a transient thing. That it's amazing that it keeps coming back, but the Earth is trying to freeze, and the biology, the atmosphere has created a stability. But realistically, we know that it goes away, and then it regrows and becomes stable again. But the Earth's entire long term, you know, direction is towards colder and colder and colder.
 
 [01:53:03] Art Bell:  
 All right, let me stop you there and go to the wildcard line. You're on the air with Dorian Weisel. Hi.

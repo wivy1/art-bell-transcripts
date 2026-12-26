@@ -542,7 +542,7 @@ For instance, now I'm not going to get into Darwin, although we could get into i
 Mankind was asexual and a primal glob of ooze.
 
 [00:40:09] Lori Toye:  
-And this was during a time, and we're going to call this time Lemuria. And and at that particular time, I'm not saying that the body represented the consciousness because the consciousness was very full. It was in essence divine.
+And this was during a time, and we're going to call this time Lemuria. And at that particular time, I'm not saying that the body represented the consciousness because the consciousness was very full. It was in essence divine.
 
 And but the body itself had to devote all of its mind, mind power, mind energy to just the running and the working of the body, so that the body could actually, the heart would beat, the liver would work.
 
@@ -1151,7 +1151,7 @@ This is a very common thing, and I think where we're at now in terms of evolutio
 You think it's a natural function.
 
 [01:17:06] Lori Toye:  
-It's a natural function, and and we limit it by our labels, and and like I said before, I mean this is a natural thing that happens to us, I think just by nature, the fact of the lifestyles that we're leading right now do everything to shut down the natural part of us that is part of this life giving force. I think that there are many prophets out there, many prophetic people.
+It's a natural function, and we limit it by our labels, and like I said before, I mean this is a natural thing that happens to us, I think just by nature, the fact of the lifestyles that we're leading right now do everything to shut down the natural part of us that is part of this life giving force. I think that there are many prophets out there, many prophetic people.
 
 [01:17:33] Art Bell:  
 All right, well, let us try another one of them here on our toll-free line. You're on the air with Lori Toye.
@@ -1455,7 +1455,7 @@ That's right. Collective thought and feeling. That is what is known as holograph
 
 There's a fabulous book out, and I won't get too deep into it because I'm not an expert on it. But it's called The Holographic Universe by Michael Talbot, and it talks about how mind creates. He gives instances over and over and over again of thought creating.
 
-What it was basically is that he worked with the nuclear physicist Bohm, and and they came across some very interesting studies in their laboratory with consciousness and creating.
+What it was basically is that he worked with the nuclear physicist Bohm, and they came across some very interesting studies in their laboratory with consciousness and creating.
 
 And they set up two microscopes, and they were studying the movement of subatomic particles. And on one they had a computer eye, and they noticed that there was no motion. Then the other one they always viewed through the human eye, and they noticed that when the human eye went over to the one that was allocated for it, then there was movement.
 
@@ -1580,7 +1580,7 @@ We're all needed.
 All right. On the toll-free line, you're on the air. Hello.
 
 [01:37:53] Caller 16:  
-Yes, I'm calling from KSD, St. Louis. I'm sort of like you are. I think I'm searching for something, but I'm not sure that this was it. For example, when you had Neil Chase on, he would answer a question. You'd ask a question, he had an answer. It was a clear, concise answer that we can understand. Somehow, I'm not really hearing any answers to any of the questions, even the simple one like, "What are these Golden Age cities?" And I want something to grasp onto, but I'm not hearing it here. Instead, I think I'm hearing Tammy Faye Bakker, and and I think I'm hearing a, you know, I think it's just rhetoric. I think I'm hearing, "Send me your money, and I'll get along fine." But it's not answering my questions.
+Yes, I'm calling from KSD, St. Louis. I'm sort of like you are. I think I'm searching for something, but I'm not sure that this was it. For example, when you had Neil Chase on, he would answer a question. You'd ask a question, he had an answer. It was a clear, concise answer that we can understand. Somehow, I'm not really hearing any answers to any of the questions, even the simple one like, "What are these Golden Age cities?" And I want something to grasp onto, but I'm not hearing it here. Instead, I think I'm hearing Tammy Faye Bakker, and I think I'm hearing a, you know, I think it's just rhetoric. I think I'm hearing, "Send me your money, and I'll get along fine." But it's not answering my questions.
 
 [01:38:41] Art Bell:  
 All right, let's ask that specific question. What are these Golden Age cities, Lori?
@@ -2007,7 +2007,7 @@ Well, but but you're putting us on a level of being of it, and I think it's also
 Yes, all right, ma'am. Thank you. Yes, I guess there are many ways of looking at it.
 
 [01:59:42] Lori Toye:  
-There really are, and and I get what she's saying. She's saying there's a divine plan that's not
+There really are, and I get what she's saying. She's saying there's a divine plan that's not
 
 [01:59:47] Art Bell:  
 Not in our hands, not in our hands, and that we can think about it all day and all night and wish and hope and love, and still whatever's the divine plan is what's to be.

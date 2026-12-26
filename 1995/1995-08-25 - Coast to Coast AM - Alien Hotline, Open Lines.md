@@ -1858,7 +1858,7 @@ And I don't know if you remember a series that was on last fall. It was called V
 Well, I can go back further than that to a movie called The Forbin Project.
 
 [01:30:27] Caller 23 (Susan):  
-Okay. Yeah. Yeah. Well, the, the series VR.5, I thought was really very- it was fascinating. I don't know if it's coming back on this fall, but, but, you know, it's- it is something to think about because the way it's going. I mean, to think you could get into different situations and just.
+Okay. Yeah. Yeah. Well, the series VR.5, I thought was really very- it was fascinating. I don't know if it's coming back on this fall, but, but, you know, it's- it is something to think about because the way it's going. I mean, to think you could get into different situations and just.
 
 [01:30:43] Art Bell:  
 You know what I think? I think that if a computer or the web, even or the internet, attained some sort of consciousness,
@@ -3297,7 +3297,7 @@ I saw it. I was working third shift at Penn State Erie, and myself and eight oth
 Wow!
 
 [02:28:05] Caller 38 (Ron):  
-And, and out of that light came this large fireball.
+And out of that light came this large fireball.
 
 [02:28:11] Art Bell:  
 Yeah, you're about the second or third person from Erie. Apparently, it was quite a sight in Erie.

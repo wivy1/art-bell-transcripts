@@ -2180,7 +2180,7 @@ I'm not charging you. I'm just saying I'm recalling some of the things.
 In the end, sir. In the end, in the end, sir, it doesn't matter who the hell it is. Whether it's it really doesn't. Whether it's a nutball, right wing, left wing, middle wing groups, nutball groups doing this, or it's wild card people in agencies, BATF or whoever, it doesn't matter. If this is the direction we're headed, the collision is inevitable, and the result is inevitable.
 
 [02:50:17] Caller 25 (Vern):  
-Yes, and and the moral fiber of a people is at stake. I mean, is a factor here.
+Yes, and the moral fiber of a people is at stake. I mean, is a factor here.
 
 [02:50:23] Art Bell:  
 Absolutely, sir. Our whole, thank you very much. Our whole way of life, our whole, the whole idea that is America is at stake. Everything. It's all on the line ultimately. And if we continue the way we are now, we're going to turn ourselves into another Yugoslavia or worse.
