@@ -509,7 +509,7 @@ Listen, glad you had a good time, and thanks.
 Okay, you bet. Take care. We are presently dubbing from eight millimeter to VHS, and when I get the VHS dubbed here shortly, I'll probably put it up on streaming video for you to see. And you can see what we saw, at least a great deal of it at Mackinac. I had my camcorder going, so we'll probably put that up for you in a little bit. Coming up shortly, the Jamison twins, and they are psychic twins, and they're going to have some prophecy for us. And prophecy is something we're going to be doing a lot of as we head toward the two thousand year mark. Two thousand years, can you imagine that? Anyway, that's coming up next from the High Desert. I'm Art Bell. This is Coast to Coast AM.
 
 [00:45:24] Art Bell:  
-Good morning, everybody. We continue to play oldies, music of this recent music that is relatively of this millennium. As we prepare to turn the clock toward two thousand, this is already November. Can you believe it? Well, we've got a likely pair coming up for the millennium. They actually call themselves the Millennium Twins. They are the Jamison Twins, and they are known the world over as the Psychic Twins. They're also accomplished painters, comedians, singers, songwriters, producers, designers, models.
+Good morning, everybody. We continue to play oldies, music of this recent music that is relatively of this millennium. As we prepare to turn the clock toward 2000, this is already November. Can you believe it? Well, we've got a likely pair coming up for the millennium. They actually call themselves the Millennium Twins. They are the Jamison Twins, and they are known the world over as the Psychic Twins. They're also accomplished painters, comedians, singers, songwriters, producers, designers, models.
 
 [00:46:03] Art Bell:  
 Yeah,
@@ -2271,10 +2271,10 @@ Yeah, it's really interesting.
 Okay.
 
 [02:06:48] Caller 27 (Marty):  
-And also for the twins, what do you foresee happening May third of two thousand when seven planets line up in the sign of Taurus?
+And also for the twins, what do you foresee happening May 3rd of 2000 when seven planets line up in the sign of Taurus?
 
 [02:06:58] Unknown Speaker 57:  
-Okay, good question. Around May of two thousand, we saw a possible stock market dive, a possible crash.
+Okay, good question. Around May of 2000, we saw a possible stock market dive, a possible crash.
 
 [02:07:07] Unknown Speaker 58:  
 It's a very chaotic time, Marty.
@@ -2286,7 +2286,7 @@ Huh.
 May 3rd is a powerful day, astrologically, I understand, and that is going to create tumult on this planet.
 
 [02:07:17] Art Bell:  
-Well, I thought it was May 5th actually. I think it's May fifth of two thousand when all the planets align.
+Well, I thought it was May 5th actually. I think it's May 5th of 2000 when all the planets align.
 
 [02:07:24] Unknown Speaker 57:  
 Marty. Oh well.
@@ -2295,7 +2295,7 @@ Marty. Oh well.
 No, I think it's May 5th.
 
 [02:07:30] Art Bell:  
-Pretty sure that's the date of alignment. Wow. May fifth of two thousand. West of the Rockies, you're on the air with the Jamison twins. Hello.
+Pretty sure that's the date of alignment. Wow. May 5th of 2000. West of the Rockies, you're on the air with the Jamison twins. Hello.
 
 [02:07:38] Caller 28 (James):  
 Hi, Art. How you doing?

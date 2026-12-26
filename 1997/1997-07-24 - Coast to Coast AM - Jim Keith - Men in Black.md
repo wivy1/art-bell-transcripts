@@ -455,7 +455,7 @@ Yeah.
 Mm. Wow.
 
 [00:53:19] Jim Keith:  
-Yeah. And apparently this story had a good deal of currency among UFO buffs back then. But you know the Men in Black were really quite apparent right at the beginning of UFO research around forty seven through the early '50s. In fact, the one of the earliest encounters that took place 13 days before the famous Kenneth Arnold encounter, where he saw the UFOs over I think it was Mount Rainier, was the Maury Island affair, and that was the sighting of three donut shaped UFOs that allegedly dropped metal and slag upon a boat near Tacoma, and after this took place, a man in black the following day contacted the leading witness, man named Harold Dahl, and told him to keep his mouth shut about it. So, so it goes right back to the beginning of UFO research.
+Yeah. And apparently this story had a good deal of currency among UFO buffs back then. But you know the Men in Black were really quite apparent right at the beginning of UFO research around '47 through the early '50s. In fact, the one of the earliest encounters that took place 13 days before the famous Kenneth Arnold encounter, where he saw the UFOs over I think it was Mount Rainier, was the Maury Island affair, and that was the sighting of three donut shaped UFOs that allegedly dropped metal and slag upon a boat near Tacoma, and after this took place, a man in black the following day contacted the leading witness, man named Harold Dahl, and told him to keep his mouth shut about it. So, so it goes right back to the beginning of UFO research.
 
 [00:54:12] Art Bell:  
 You did say donut shaped, didn't you?

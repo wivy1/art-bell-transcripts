@@ -1345,7 +1345,7 @@ And he was told there'll be no leave between November and March of 2000.
 Wow!
 
 [01:05:40] Caller 16:  
-And he's kind of a bit of a naive guy, and he says, "Well, why? That seems to be a little bit in the future tense." He says, "Why would that be?" And they said, " Well, we're just going to tell you now that you will probably be either in riot control, curfew enforcement, or Bosnia,
+And he's kind of a bit of a naive guy, and he says, "Well, why? That seems to be a little bit in the future tense." He says, "Why would that be?" And they said, "Well, we're just going to tell you now that you will probably be either in riot control, curfew enforcement, or Bosnia,
 
 [01:05:59] Art Bell:  
 Or Bosnia,

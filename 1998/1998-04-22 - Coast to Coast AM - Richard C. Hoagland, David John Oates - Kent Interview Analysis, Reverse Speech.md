@@ -305,7 +305,7 @@ And then he started telling me about his brother and the documents and the fact 
 Yes.
 
 [00:24:32] Richard C. Hoagland:  
-He said, "Well, they're really after him because he took some pages out of a log." And I said, "Wait a minute, Kent." I said, "Just hold it there." I said, "This is a scam." I said, " This is an inside job. You're being put up to this. You're not a totally willing participant, but this is a number to basically attack Bell's credibility and mine. Well, there was this stunned silence in the phone booth. It was like I'd thrown a hand grenade into the small confined space of the phone booth. And then Kent said, after a very long pause, " How did you know?" And I said, "Because I said we reversed you." And he said, "Oh," and I can't use what he said.
+He said, "Well, they're really after him because he took some pages out of a log." And I said, "Wait a minute, Kent." I said, "Just hold it there." I said, "This is a scam." I said, " This is an inside job. You're being put up to this. You're not a totally willing participant, but this is a number to basically attack Bell's credibility and mine. Well, there was this stunned silence in the phone booth. It was like I'd thrown a hand grenade into the small confined space of the phone booth. And then Kent said, after a very long pause, "How did you know?" And I said, "Because I said we reversed you." And he said, "Oh," and I can't use what he said.
 
 [00:25:19] Art Bell:  
 Oh shoot!

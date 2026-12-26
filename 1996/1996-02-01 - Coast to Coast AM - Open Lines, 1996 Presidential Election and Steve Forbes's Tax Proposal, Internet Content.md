@@ -681,7 +681,7 @@ All right. I think you're counting on a lot of people voting. Who, if there's on
 You're talking vote fraud.
 
 [00:47:09] Caller 6:  
-Yeah, I really am. Yeah, and I think it happens. Everybody goes, "Oh, dare! How dare you say that? "
+Yeah, I really am. Yeah, and I think it happens. Everybody goes, "Oh, dare! How dare you say that?"
 
 [00:47:14] Art Bell:  
 I don't. Well, I generally don't believe it. There is vote fraud on a wide scale.

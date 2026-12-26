@@ -1022,7 +1022,7 @@ Yes, she was a very well-known journalist at the time.
 And I would love to. I don't know what happened to the manuscript of the book that she was working on. It never got out.
 
 [01:13:21] Caller 7 (Pat):  
-Yeah, but she was. She had indeed reported in one of her columns at one point. This was in Britain. A rumor that she had heard from someone in British top brass about the British military having inspected a crashed saucer, and that was as early as the early '50s. And very few people have have attempted to tie that together or wondered about the possible connection with Jack Ruby. But it's good to know that you're going to be going in that direction.
+Yeah, but she was. She had indeed reported in one of her columns at one point. This was in Britain. A rumor that she had heard from someone in British top brass about the British military having inspected a crashed saucer, and that was as early as the early '50s. And very few people have attempted to tie that together or wondered about the possible connection with Jack Ruby. But it's good to know that you're going to be going in that direction.
 
 [01:13:51] Bryce Zabel:  
 You know what happens is that when you start to you know develop one episode after another and characters that work come back, or for example, you cast a particularly terrific actor and you want to use him more. So, for example, a year ago, I probably wouldn't have told you that Jack Ruby was going to become the main character that he's becoming. But not only have we found so many interesting connections for the guy, but we also love the actor that plays him, and we'll be using the entire Jack Ruby storyline. And it's fascinating. I mean, he tried to kill himself in prison. He was killed mysteriously in prison.
@@ -2966,7 +2966,7 @@ Yes. Well, next hour we do it. Okay. It's going to be listening. Yeah. All right
 From the kingdom of Nye, this is Coast to Coast AM with Art Bell on the CBC Radio Network.
 
 [02:43:54] Art Bell:  
-That ought to get us started. Yes, we're going to open the alien line. Only if you are an alien should you call our alien line. Everybody else, lay off. Exclusively and aliens only. On the off chance that somebody has has come down on a on the back of a green fireball, the number to call is area code 702-727-1222. If you are but a mere earthling, don't bother calling that number. So this hour, aliens only at that number. It should be interesting. Here we go. The first attempt. On our alien line, you're on the air. Good morning.
+That ought to get us started. Yes, we're going to open the alien line. Only if you are an alien should you call our alien line. Everybody else, lay off. Exclusively and aliens only. On the off chance that somebody has come down on a on the back of a green fireball, the number to call is area code 702-727-1222. If you are but a mere earthling, don't bother calling that number. So this hour, aliens only at that number. It should be interesting. Here we go. The first attempt. On our alien line, you're on the air. Good morning.
 
 [02:44:39] Caller 36 (Sasha):  
 Good afternoon.

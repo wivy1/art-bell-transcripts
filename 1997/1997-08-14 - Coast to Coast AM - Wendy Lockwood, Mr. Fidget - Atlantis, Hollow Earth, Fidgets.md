@@ -1298,7 +1298,7 @@ Small bites at a time, huh? Well, you've given us a big bite though. No, but God
 I've laid it all out there, and you just pick what you want out of it.
 
 [01:19:02] Art Bell:  
-See, that's hard for me too. That's like somebody saying, "Here's Catholicism. Take what you want. You reject the rest. " Most Catholics will say, "You can't do that. That's cherry picking. You can't do that either. You believe or you don't believe. " But you're easier than that, huh?
+See, that's hard for me too. That's like somebody saying, "Here's Catholicism. Take what you want. You reject the rest." Most Catholics will say, "You can't do that. That's cherry picking. You can't do that either. You believe or you don't believe." But you're easier than that, huh?
 
 [01:19:19] Wendy Lockwood:  
 Oh, definitely, because life is supposed to flow and is supposed to be very flexible, and we take only what fits into our sense of reasoning. And in the beginning, when we first start to learn things, like now, a lot of people out there are beginning to learn this. No, they can't. They can't believe it, and I didn't either when I first heard about it. We can't believe anything until we learn more about it. We can't make any sense out of anything until we learn more about it.
@@ -4266,7 +4266,7 @@ Oh, I can't blame you. I would have called in too, and I'm glad you did. And you
 Nor do we know that it was.
 
 [03:21:16] Mr. Fidget:  
-The other morning I had honors, and Art asked me right before he hung up, " What would I do if he didn't show up? Did you have any idea you were going to take the following night off, Art?
+The other morning I had honors, and Art asked me right before he hung up, "What would I do if he didn't show up? Did you have any idea you were going to take the following night off, Art?
 
 [03:21:23] Art Bell:  
 No.

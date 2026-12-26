@@ -389,7 +389,7 @@ All right, what is what is Dulce? The building of Dulce.
 [00:37:33] John Lear:  
 Dulce was an underground base that that's still active. It's on the Colorado-New Mexico border in the near the town of Dulce. It's completely underground. It's my understanding. It's about thousand to 1,500 feet underground, and it's where supposedly the CIA and the aliens do joint genetic experiments.
 
-I've been out to Dulce. I've talked with Gabe Valdez, who was head of the Highway Patrol, New Mexico Highway Patrol, and his area was Dulce. I spent two evenings with him, driving around the entire area, heard all his stories about all the craft he'd seen, and the evidence that Dulce was was in fact there, and there's no question in my mind that it was there, and that it still is there.
+I've been out to Dulce. I've talked with Gabe Valdez, who was head of the Highway Patrol, New Mexico Highway Patrol, and his area was Dulce. I spent two evenings with him, driving around the entire area, heard all his stories about all the craft he'd seen, and the evidence that Dulce was in fact there, and there's no question in my mind that it was there, and that it still is there.
 
 And there's a story that'll come up later the what's called the Dulce incident, which happened in 1979 when we get up to that part of the timeline.
 
@@ -652,7 +652,7 @@ Then the Eisenhower briefing leaked to Hollywood producer and friend of Bill Moo
 [01:00:18] John Lear:  
 Yeah, that was Jaime Shandera, and one day he received in the mail this film which was undeveloped, which he had developed, and it was it was the Eisenhower briefing as we've come to know it, and it was supposedly the briefing that Eisenhower got when he became president on the alien situation. It told the members of- told about the Roswell crash. It told what there- It told the original members of MJ-12 and what they plan to do with it. It's a very interesting document.
 
-Now, people say it ain't true, and I say the information was definitely true. Not necessarily that the document itself was was a legitimate document.
+Now, people say it ain't true, and I say the information was definitely true. Not necessarily that the document itself was a legitimate document.
 
 [01:00:59] Art Bell:  
 All right. All right. Then you say 1985. My interest begins. Actually, it began a little earlier than that. What What made you write that, John? Why 1985?
@@ -2495,7 +2495,7 @@ Morning, Art. Cliff in Glendale, Arizona, KFYI.
 Yes, sir.
 
 [02:37:43] Caller 30 (Cliff):  
-I was wondering if John might have privileged information that might give us a clue to our future. Have, have we been told anything that might tell us where we're headed?
+I was wondering if John might have privileged information that might give us a clue to our future. Have we been told anything that might tell us where we're headed?
 
 [02:37:58] Art Bell:  
 Oh,

@@ -92,7 +92,7 @@ I made the cat.
 Yeah, I heard you. I just said I'm saying like, how could you do that?
 
 [00:09:09] Amarillo Slim:  
-Well, all trappers don't wear fur caps. And early that minister had been playing some high guy. And one evening, we always went to the office bar that way in a lounge there in New York. And when we did that, if anyone had a phone call, they'd say, "Where are you?" Well, we was always at the office. You know what I'm saying? So now I had given a newspaper kid a fifty-dollar bill that morning and told him to catch me a cat. He said, "What kind?" I said, " Just a grown cat. I don't care if it's, I don't care if what it is. If it's just a grown cat, not a baby kitten. So he caught me a cat, and I had stationed this gentleman on the outside of the booth where he'd be sure and seeing. Had he been unable to see him, I would have pointed him out to him. But he saw this kid threw this cat in the lounge where we were. It was the office, and he said, "My God, what's a cur cat like that doing in a nice place like this?" So I leaned completely over him and saw the cat, and I said, "That's a real smart cat," and just sat back down. And he grabbed me by the shoulder and he said, "What do you mean, a smart cat?" I said, "You can tell by the width of the distance between his ears that he's real intelligent." Well, I'm a non-drinking stiff, so I was drinking a Coca-Cola, which wasn't out of line. And I said, "Well, like I bet, I can make that cat pick up this Coke bottle and take it up there on that parking lot and put it on top of your car." Well, man, you could hear a mouse wet on cotton. It got just as quiet in that building. So naturally, they sent and got a yellow legal pad and they wrote out stipulations as to what you could and couldn't do. You know what I'm saying?
+Well, all trappers don't wear fur caps. And early that minister had been playing some high guy. And one evening, we always went to the office bar that way in a lounge there in New York. And when we did that, if anyone had a phone call, they'd say, "Where are you?" Well, we was always at the office. You know what I'm saying? So now I had given a newspaper kid a fifty-dollar bill that morning and told him to catch me a cat. He said, "What kind?" I said, "Just a grown cat. I don't care if it's, I don't care if what it is. If it's just a grown cat, not a baby kitten. So he caught me a cat, and I had stationed this gentleman on the outside of the booth where he'd be sure and seeing. Had he been unable to see him, I would have pointed him out to him. But he saw this kid threw this cat in the lounge where we were. It was the office, and he said, "My God, what's a cur cat like that doing in a nice place like this?" So I leaned completely over him and saw the cat, and I said, "That's a real smart cat," and just sat back down. And he grabbed me by the shoulder and he said, "What do you mean, a smart cat?" I said, "You can tell by the width of the distance between his ears that he's real intelligent." Well, I'm a non-drinking stiff, so I was drinking a Coca-Cola, which wasn't out of line. And I said, "Well, like I bet, I can make that cat pick up this Coke bottle and take it up there on that parking lot and put it on top of your car." Well, man, you could hear a mouse wet on cotton. It got just as quiet in that building. So naturally, they sent and got a yellow legal pad and they wrote out stipulations as to what you could and couldn't do. You know what I'm saying?
 
 [00:10:52] Art Bell:  
 Yeah, the way the bet would come down, sir. I'm taking it. You mean the outline of the bet, exactly how it would come down?
@@ -320,7 +320,7 @@ Well, I put five of those sugar cubes out there on this bench.
 Five.
 
 [00:23:52] Amarillo Slim:  
-And he said, "What? What do you mean?" I said, "Well, you see those flies." I said, " I'll bet I can tell you which one those sugar cubes, the fly lands on.
+And he said, "What? What do you mean?" I said, "Well, you see those flies." I said, "I'll bet I can tell you which one those sugar cubes, the fly lands on.
 
 [00:24:02] Art Bell:  
 Yeah.
@@ -434,13 +434,13 @@ When we sat down to play, she played me a $100,000 freezeout. We, you had to pla
 Sure.
 
 [00:31:59] Amarillo Slim:  
-So prior to playing, they're going after the chips. Well, it takes a little while to get a couple hundred thousand dollars worth of chips and get a couple of decks and the dealer and everything. So as I said, I'm a coffee hound anyway. I said, Betty, I'm going to have a cup of coffee. Would you like something to drink? She said, Well, thank you." Slim said, "I would. I'd like some hot tea." So they brought her some hot tea. While they're getting all this ready, and I'd finished my coffee, I looked at her and I said, "Betty, how was your tea?" " Ooh, the tea was very nice, Slim. Thank you very much. I enjoyed it." Well, in about 40 minutes after that, well, a pot come up that a show dog couldn't jump over. I mean, it's really in technicolor. You know what I'm saying?
+So prior to playing, they're going after the chips. Well, it takes a little while to get a couple hundred thousand dollars worth of chips and get a couple of decks and the dealer and everything. So as I said, I'm a coffee hound anyway. I said, Betty, I'm going to have a cup of coffee. Would you like something to drink? She said, Well, thank you." Slim said, "I would. I'd like some hot tea." So they brought her some hot tea. While they're getting all this ready, and I'd finished my coffee, I looked at her and I said, "Betty, how was your tea?" "Ooh, the tea was very nice, Slim. Thank you very much. I enjoyed it." Well, in about 40 minutes after that, well, a pot come up that a show dog couldn't jump over. I mean, it's really in technicolor. You know what I'm saying?
 
 [00:32:40] Art Bell:  
 Yeah.
 
 [00:32:41] Amarillo Slim:  
-So I say to her, "Betty, how do you like your hand?" She said, " Oh, Slim, this is a real good hand. I know that won't grow lies. You understand? That's not what she said about that tea. That was on the square. You know, she didn't know that was a trick for her.
+So I say to her, "Betty, how do you like your hand?" She said, "Oh, Slim, this is a real good hand. I know that won't grow lies. You understand? That's not what she said about that tea. That was on the square. You know, she didn't know that was a trick for her.
 
 [00:32:57] Art Bell:  
 Oh, that's a tell.
@@ -596,7 +596,7 @@ I'll tell you what I did. One day I beat him down in Dallas playing golf with a 
 A bow and arrow.
 
 [00:39:50] Amarillo Slim:  
-So now I thrashed his little panny. So I was the guest speaker at the poleball banquet that night. After we got through yakking up there and everything, he would come around. He said, "Gee, West, Slim, is there anything we can do?" I said, "Well, I don't know." I said, "There's a map of the United States in the telephone. Call somebody. I play nearly everything there is." He said, "Well, I hate to leave here." So now I remembered some things I had done before, and I said, "How many people's in here?" He looked around and he's West Anatole in one of those big banquet rooms. He said, "Probably 150." Why? I said, " You poll them, not me, and I'll bet out of the first 30 people you go to, two of 'em's got the same birthday. Yeah, brother, the wheel run off. Everybody in that building except two people. One was a, well, he was a big shot official with the NFL, and the other one was an NFL owner. Bet me something they might have just bet six hundred or a few hundred or a few thousand. But everybody bet. Well, sure enough, the eighteenth person that they went to had the same birthday as the second one.
+So now I thrashed his little panny. So I was the guest speaker at the poleball banquet that night. After we got through yakking up there and everything, he would come around. He said, "Gee, West, Slim, is there anything we can do?" I said, "Well, I don't know." I said, "There's a map of the United States in the telephone. Call somebody. I play nearly everything there is." He said, "Well, I hate to leave here." So now I remembered some things I had done before, and I said, "How many people's in here?" He looked around and he's West Anatole in one of those big banquet rooms. He said, "Probably 150." Why? I said, "You poll them, not me, and I'll bet out of the first 30 people you go to, two of 'em's got the same birthday. Yeah, brother, the wheel run off. Everybody in that building except two people. One was a, well, he was a big shot official with the NFL, and the other one was an NFL owner. Bet me something they might have just bet six hundred or a few hundred or a few thousand. But everybody bet. Well, sure enough, the eighteenth person that they went to had the same birthday as the second one.
 
 [00:40:57] Art Bell:  
 Did you know that beforehand?
@@ -614,7 +614,7 @@ So he's insinuating there's something wrong with it.
 Yeah.
 
 [00:41:12] Amarillo Slim:  
-So I scolded him and had him pick my stuff up and it to me, and I said, " Well, it's obvious you think there was something wrong with it. So let me tell you what, do. You think of some place we can go? I said we'll go to a theater, a bowling alley, the police station, anywhere there's 30 people. We'll bet again. Now one of the wise guys that was down there says, 'Hell, why don't we call thirty taxi cabs?' I said, 'Y'all call them, and we won't ask them nothing. In Texas, they've got a little identity badge that hangs over that visor.'
+So I scolded him and had him pick my stuff up and it to me, and I said, "Well, it's obvious you think there was something wrong with it. So let me tell you what, do. You think of some place we can go? I said we'll go to a theater, a bowling alley, the police station, anywhere there's 30 people. We'll bet again. Now one of the wise guys that was down there says, 'Hell, why don't we call thirty taxi cabs?' I said, 'Y'all call them, and we won't ask them nothing. In Texas, they've got a little identity badge that hangs over that visor.'
 
 [00:41:45] Art Bell:  
 We're almost out of time here, y'all.

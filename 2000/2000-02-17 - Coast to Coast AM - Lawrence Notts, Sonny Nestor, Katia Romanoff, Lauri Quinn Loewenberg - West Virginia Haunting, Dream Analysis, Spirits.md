@@ -542,7 +542,7 @@ One.
 So you now believe there are what more? There's more than one.
 
 [00:26:42] Lawrence Notts:  
-There was two sent back to replace it. She told me, she told me that she had been learning this exorcism, and said, " Now I got to warn you that she may get two back in place of one. If I do defeat it and get it out of here, there'll be there'll be some more sent to be could be some more replacements that I don't know. Said only, only time will tell.
+There was two sent back to replace it. She told me, she told me that she had been learning this exorcism, and said, "Now I got to warn you that she may get two back in place of one. If I do defeat it and get it out of here, there'll be there'll be some more sent to be could be some more replacements that I don't know. Said only, only time will tell.
 
 [00:27:03] Art Bell:  
 So, so she came. She did an exorcism. That spirit left, and two more arrived.
@@ -833,7 +833,7 @@ I'm forty-nine.
 Forty-nine. during any of this, Lawrence, did you worry that you might get killed?
 
 [00:47:29] Lawrence Notts:  
-Well, yes, it was it was frightful. After I talked to Todd Barker, I sort of tried to laugh it off, and he said, "Don't take this as a joke." He said, " These things, when they show up, he said, ' They more showed up in the United States this year than ever before.' But he said, "When they get tired playing mind games with, he said, ' They'll kill you.'" He says, "It's not unusual to have several people killed where these things is at." And that's that. gave me a new outlook on things, and I said, "Well, what can I do to save myself?" He said, "I can't guarantee you nothing, but wear a cross." He said, "Everybody messes with demon ghosts wears crosses." He said, " I can't guarantee it won't keep you alive, but he said, '
+Well, yes, it was it was frightful. After I talked to Todd Barker, I sort of tried to laugh it off, and he said, "Don't take this as a joke." He said, "These things, when they show up, he said, 'They more showed up in the United States this year than ever before.' But he said, "When they get tired playing mind games with, he said, 'They'll kill you.'" He says, "It's not unusual to have several people killed where these things is at." And that's that. gave me a new outlook on things, and I said, "Well, what can I do to save myself?" He said, "I can't guarantee you nothing, but wear a cross." He said, "Everybody messes with demon ghosts wears crosses." He said, "I can't guarantee it won't keep you alive, but he said, '
 
 [00:48:17] Art Bell:  
 No,
@@ -2906,7 +2906,7 @@ So, anyways, he said it was two o'clock in the afternoon. He said, "Beautiful da
 Yeah.
 
 [02:58:25] Caller 8 (Missing Learjet Tim):  
-And they said, " Well, this is the way it works. Not speaking for NASA, but as a group, we're on the shuttle. If we want to do something, we get together, we have a discussion, and if we decide that we're not going to do it as a group, we make the decision, and that's the way it works. So we're not moving camp. So he just let it ride, and he waited till two o'clock that morning.
+And they said, "Well, this is the way it works. Not speaking for NASA, but as a group, we're on the shuttle. If we want to do something, we get together, we have a discussion, and if we decide that we're not going to do it as a group, we make the decision, and that's the way it works. So we're not moving camp. So he just let it ride, and he waited till two o'clock that morning.
 
 [02:58:45] Art Bell:  
 Yes.

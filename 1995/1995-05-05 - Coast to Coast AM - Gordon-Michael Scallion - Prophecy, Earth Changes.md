@@ -995,7 +995,7 @@ Yeah. And I think it's because at at the at the superconscious level, everything
 All right. Let me stop everything for a moment. You have got various materials. You have your Earth Changes map. I know that is available. And what else do you have that people can get, and how do they get it?
 
 [01:34:51] Gordon-Michael Scallion:  
-Okay. Probably the most. There's two things that I think are that are important to have. One is a the Future Map of the United States is is a large wall map. It's in full color and and it shows and it gives the warning signs for these changes to happen. So the map has not changed appreciably for several years.
+Okay. Probably the most. There's two things that I think are that are important to have. One is a the Future Map of the United States is a large wall map. It's in full color and and it shows and it gives the warning signs for these changes to happen. So the map has not changed appreciably for several years.
 
 [01:35:13] Art Bell:  
 So so it's so it's even better than just a map. In other words, it is a map, but then within that map, it will show you what to look for before that change occurs.
@@ -1076,7 +1076,7 @@ The news break, apparently, in the last few moments, is begin- has begun to repo
 All right, back now to Gordon-Michael Scallion. Good heavens to Betsy, Gordon. 5.6 in Indonesia. I'm getting faxes like crazy about it. Where does that fit in?
 
 [01:42:13] Gordon-Michael Scallion:  
-That area, that general area, has been active. Of course, it's, you know, the Philippines is, is some distance to the north of that, but it's that same region. It's part of the- you know, it's the Indian Ocean region area there, and it fits in in that it that same cycle that we talked about earlier. But the magnitudes are lower. The ones that I've been looking for is the ones that begin that are greater than seven.
+That area, that general area, has been active. Of course, it's, you know, the Philippines is some distance to the north of that, but it's that same region. It's part of the- you know, it's the Indian Ocean region area there, and it fits in in that it that same cycle that we talked about earlier. But the magnitudes are lower. The ones that I've been looking for is the ones that begin that are greater than seven.
 
 [01:42:43] Art Bell:  
 But we're in a cycle.
@@ -1177,7 +1177,7 @@ And so the variable that I see is even though these landmasses are occurring, th
 Gordon, you said that you see the future world as some sort of peaceful place. Assuming all this occurs, and I'm not here, and a lot of other people aren't going to be here, is it going to be a good world? This next world after all of this,
 
 [01:52:30] Gordon-Michael Scallion:  
-The one saving thing of- for me personally. Living with this every day is is difficult at best for anybody. And so when I when other people share their experiences with me, I really understand what they're going through. What I do see is that if we can imagine what we would want the world to be,
+The one saving thing of- for me personally. Living with this every day is difficult at best for anybody. And so when I when other people share their experiences with me, I really understand what they're going through. What I do see is that if we can imagine what we would want the world to be,
 
 [01:52:51] Art Bell:  
 Yes,
@@ -1189,7 +1189,7 @@ It truly is what I see. And I remember from my religious training, you know abou
 I could imagine a new respect for Mother Earth, a new understand Mother Earth after events of those magnitudes.
 
 [01:53:24] Gordon-Michael Scallion:  
-It's different. The whole weather patterns have changed, so everything is is a very temperate climate, and so the weather is totally different, and the sky is different. The colors are totally different. It would be like you. It would be like you went to another world.
+It's different. The whole weather patterns have changed, so everything is a very temperate climate, and so the weather is totally different, and the sky is different. The colors are totally different. It would be like you. It would be like you went to another world.
 
 There's obviously the the population is clearly less, but I don't know how much less. But I do know that people are living 200 to 300 years, and I know that people at birth have high psychic spiritual abilities that are just natural. I know there's If you look in the sky, there's two suns and not one. The second one is not as large.
 
@@ -1229,7 +1229,7 @@ So if you were to- you were to look at what you see for the future of this count
 [01:56:30] Gordon-Michael Scallion:  
 Well, I'm there. I could live anywhere in the world, and I've chosen this area. The reason, and there's many, there's many areas in my Future Map of the United States. If you look at the contours, and I suggest that people take about a 50- to 100-mile radius inside of that of the lines that I put, what the new coastline is, like and find places in there.
 
-The southeast portion of the United States is excellent, some of the best portions of Ohio, West Virginia, Virginia, North Carolina, and South Carolina, mostly, again away from the coastline, those are good areas. Good portions. So that's a dynamic area. Portions of Pennsylvania are dynamic areas. Nebraska and and Kansas are going to be very significant, as as will Iowa. You can almost- New Mexico itself is is an area that is probably going to expand, and in many ways, it's going to become the new entertainment capital very soon. In fact, Hollywood will move there. And
+The southeast portion of the United States is excellent, some of the best portions of Ohio, West Virginia, Virginia, North Carolina, and South Carolina, mostly, again away from the coastline, those are good areas. Good portions. So that's a dynamic area. Portions of Pennsylvania are dynamic areas. Nebraska and and Kansas are going to be very significant, as as will Iowa. You can almost- New Mexico itself is an area that is probably going to expand, and in many ways, it's going to become the new entertainment capital very soon. In fact, Hollywood will move there. And
 
 [01:57:37] Art Bell:  
 Gordon, you can almost close your eyes, and as you picture the fracture you talk about in the big one in the center of the United States, you can easily see why what you're saying would occur to the coasts would occur. I can picture that in my mind. Gordon, stay right where you are. Gordon-Michael Scallion is my guest. It's a rough message. If you want more, there'll be more in a moment.
@@ -1480,7 +1480,7 @@ In in what it did, however, is it immediately started, and and other things have
 
 Most of the plants are old and are in trouble right now, anyways. But this kind of does it, and there's an amazing breakthrough in technology that I believe is already been is already been developed, and I think it's being used, but I think it will service for general use, and that's the way to take our nuclear stockpile, and it neutralizes it. It's an incredible technology, and I've seen a vision of that. So the nuclear waste gets gets cleaned up very very quickly as a result of this plant that they built to do that, and they've they built several of them.
 
-The the chemicals and many of those things that's another story. I see much of the water being tainted. Most of the problems I see is that salt water leaches into freshwater systems. The water is is going to be the the number one prime problem. It will be the price of gold currently, and that's what we're going to see here.
+The the chemicals and many of those things that's another story. I see much of the water being tainted. Most of the problems I see is that salt water leaches into freshwater systems. The water is going to be the the number one prime problem. It will be the price of gold currently, and that's what we're going to see here.
 
 [02:20:14] Art Bell:  
 Water water, worth the price of gold.
@@ -1686,7 +1686,7 @@ That'll be announced in the Earth Changes Report, and that number again is 1-800
 For the individual, just a couple of more words. One more moment. For some, anybody out there, any individual person, what do you advise them?
 
 [02:35:31] Gordon-Michael Scallion:  
-The most important thing you can do today is really learn to trust within. You have to learn to trust the gut feeling. Business people will say, "I I bought that land because it was a gut feeling. I bought that stock because it was gut feeling. I moved out here on on a gut." That gut is is intuition.
+The most important thing you can do today is really learn to trust within. You have to learn to trust the gut feeling. Business people will say, "I I bought that land because it was a gut feeling. I bought that stock because it was gut feeling. I moved out here on on a gut." That gut is intuition.
 
 The two things that I see that are going to make a difference for people to get through these times is one is you are going to really have to start trusting your intuition. Absorb everything you get out there, and then in your quiet space, sort out based on your feelings of what's real and what's not real.
 

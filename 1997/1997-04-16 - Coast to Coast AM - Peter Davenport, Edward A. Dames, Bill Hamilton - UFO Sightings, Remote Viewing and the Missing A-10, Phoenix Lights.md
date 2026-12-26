@@ -1184,7 +1184,7 @@ Now, where would they be at this juncture? We have most of the land-based system
 That is an interesting question. My understanding is that a lot of the Russian subs are dry docked. Some of them remain active. I guess some of the top of the line stuff remains active for whatever reason. And that's about all I could tell you. I, you know, it's kind of information out of Russia is very scattered, and I don't know what they're doing militarily.
 
 [01:31:03] Edward A. Dames:  
-The Russians were no slumps when it came to military technology, as you know, yes, they lost the economic war, but they did not by any means lose the strategic war. In fact, some of their military capabilities were extremely brilliant. The SS eighteen is is a good case in point. One of the best ICBMs ever made was one of the most formidable threats to this country until the end of the Cold War. But the Soviets had their own SDI program, or really a response to our SDI program.
+The Russians were no slumps when it came to military technology, as you know, yes, they lost the economic war, but they did not by any means lose the strategic war. In fact, some of their military capabilities were extremely brilliant. The SS eighteen is a good case in point. One of the best ICBMs ever made was one of the most formidable threats to this country until the end of the Cold War. But the Soviets had their own SDI program, or really a response to our SDI program.
 
 [01:31:44] Art Bell:  
 Right.
@@ -1535,7 +1535,7 @@ Well, sure, but it wouldn't be the only base capable of responding to an object 
 Oh, that's true. And now I know that on that particular night, a very large object was seen over Bear Valley, California, and also over Las Vegas. We have some reports that say this formation of lights was seen over Vegas. So, I mean, even Nellis could have responded to it.
 
 [01:57:59] Art Bell:  
-Sure. So, to sum up, something very strange is is going on at the moment, and it seems to be continuing to do so. And by the way, Bill, I had a whole rash calls. I mean, full half hour before I went on the air tonight, my phones were all lit up. People in the Tucson area reporting tonight seeing objects, lights that they could not identify, moving in ways that lights should not move.
+Sure. So, to sum up, something very strange is going on at the moment, and it seems to be continuing to do so. And by the way, Bill, I had a whole rash calls. I mean, full half hour before I went on the air tonight, my phones were all lit up. People in the Tucson area reporting tonight seeing objects, lights that they could not identify, moving in ways that lights should not move.
 
 [01:58:29] Bill Hamilton:  
 Well, you know, I had a report that on May 22nd at five o'clock in the morning there was a V-shaped formation of 30 lights seen moving north. Then just received a report earlier tonight that Saturday night there were lights seen in Tucson and jets went up to chase them.

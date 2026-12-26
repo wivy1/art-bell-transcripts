@@ -751,7 +751,7 @@ And they had the little holes, and you would blow, and they you played a little 
 Right.
 
 [00:45:04] Caller 6 (Cindy):  
-And on like hot dog packages, they have the little Wienermobile on. If you ever looked at the front of Oscar Mayer hot dog package. Well, anyway, so that was our family's joke growing up as kids. We always had these red Weenie whistles in the '60s and '70s, all over the house, and we played a little song, and that was just our little family thing. So fast forward to, and my father passes away, and I call my sister, and I told my sister that my father had died. She lived in St. Louis, so she was driving up to Iowa to go to the funeral, and when she got to the funeral, I was already there, and she just kind of looked upset and kind of bewildered, and I talked to her, and I said, "Well, what's you know what's wrong? Besides, we're coming to the funeral," and she said, " Cindy, the weirdest thing has happened. She goes on my way, driving from St. Louis to Iowa. As I was driving down the highway, this huge Wienermobile was driving toward me, the promotional car.
+And on like hot dog packages, they have the little Wienermobile on. If you ever looked at the front of Oscar Mayer hot dog package. Well, anyway, so that was our family's joke growing up as kids. We always had these red Weenie whistles in the '60s and '70s, all over the house, and we played a little song, and that was just our little family thing. So fast forward to, and my father passes away, and I call my sister, and I told my sister that my father had died. She lived in St. Louis, so she was driving up to Iowa to go to the funeral, and when she got to the funeral, I was already there, and she just kind of looked upset and kind of bewildered, and I talked to her, and I said, "Well, what's you know what's wrong? Besides, we're coming to the funeral," and she said, "Cindy, the weirdest thing has happened. She goes on my way, driving from St. Louis to Iowa. As I was driving down the highway, this huge Wienermobile was driving toward me, the promotional car.
 
 [00:45:58] Art Bell:  
 Yes.
@@ -865,7 +865,7 @@ And where I work is a very old building. It's over 100 years old. We celebrated 
 A young boy out of nowhere. I mean, this is a place where older people are assisted living, right? So
 
 [00:50:47] Caller 7 (Colleen):  
-Right. There shouldn't be any children. At first, I thought it was a family visiting, and this little boy was part of the family. So as I would go up to investigate this little boy who was bugging them so much, I would say, " Well, please tell me where he is, and I'll go talk to the family and see if they can keep him in better control.
+Right. There shouldn't be any children. At first, I thought it was a family visiting, and this little boy was part of the family. So as I would go up to investigate this little boy who was bugging them so much, I would say, "Well, please tell me where he is, and I'll go talk to the family and see if they can keep him in better control.
 
 [00:51:03] Art Bell:  
 Sure.
@@ -883,7 +883,7 @@ That's correct.
 Okay.
 
 [00:51:18] Caller 7 (Colleen):  
-So I started to get the hair rising on the back of my neck, thinking, "Okay, am I the one, you know, seeing weird or feeling weird here? Is it just, you know, is it somebody else?" But I would talk to employees who've worked there for over 20 years and say, "You know, the weirdest thing happened to me today," and I would tell my story, and they'd be like, "Ah, so you're going to get to see the little boy too?" And I said, "Well, what do you mean?" And they said, " Well, this little boy has been showing himself, you know, at least as long as we've been here, and probably longer. And what we think he is is, or who we think he is, is the young son of the bride who the home was given to. Because apparently, she had several boys, and the youngest one had died at an early age. We don't know what from, but it's a little weird when you're walking down the hall and you see the elevator door pop open and no one's there.
+So I started to get the hair rising on the back of my neck, thinking, "Okay, am I the one, you know, seeing weird or feeling weird here? Is it just, you know, is it somebody else?" But I would talk to employees who've worked there for over 20 years and say, "You know, the weirdest thing happened to me today," and I would tell my story, and they'd be like, "Ah, so you're going to get to see the little boy too?" And I said, "Well, what do you mean?" And they said, "Well, this little boy has been showing himself, you know, at least as long as we've been here, and probably longer. And what we think he is is, or who we think he is, is the young son of the bride who the home was given to. Because apparently, she had several boys, and the youngest one had died at an early age. We don't know what from, but it's a little weird when you're walking down the hall and you see the elevator door pop open and no one's there.
 
 [00:52:08] Art Bell:  
 Yeah, well, you see, it does seem as though we tend to stay in the surroundings of the place where we died. So actually, that does make sense. Did you ever see this young boy yourself?
@@ -2572,7 +2572,7 @@ Well, Tony had a real sense of humor.
 Obviously,
 
 [02:34:54] Caller 26 (Dwayne):  
-Laugh, laugh constantly, and he was laughing just like Tony was in real life. And I said, "Tony, what happened? How you do that?" And he says, "Didn't you hear? I'm dead." And I said, "What do you mean you're dead? You're sitting right here." He said, "No," he says, " I'm dead, but I told you I was going to stick around, and he wanted me to tell his wife that everything was okay, that he was just as happy and alive as he was in real life.
+Laugh, laugh constantly, and he was laughing just like Tony was in real life. And I said, "Tony, what happened? How you do that?" And he says, "Didn't you hear? I'm dead." And I said, "What do you mean you're dead? You're sitting right here." He said, "No," he says, "I'm dead, but I told you I was going to stick around, and he wanted me to tell his wife that everything was okay, that he was just as happy and alive as he was in real life.
 
 [02:35:27] Art Bell:  
 Yeah, right. And through all this, how are you holding up? I mean,

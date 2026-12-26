@@ -259,7 +259,7 @@ Al, it shall be then. All right, Al. So many people have shared this experience 
 Exactly.
 
 [00:32:02] Art Bell:  
-Now I got some other calls. Then the other calls started coming, and people said, " Hey, look, I put my hand down, or my hand felt like it was falling through the bed, and others have said I felt myself rise out of my body, and these these are people who let it go.
+Now I got some other calls. Then the other calls started coming, and people said, "Hey, look, I put my hand down, or my hand felt like it was falling through the bed, and others have said I felt myself rise out of my body, and these these are people who let it go.
 
 [00:32:22] Albert Taylor:  
 Right.
@@ -679,7 +679,7 @@ I see.
 You have far more control. Far more.
 
 [01:10:37] Art Bell:  
-All right. Let's say that I'm, and this is going to be the majority of the audience. All right, Albert. I'm interested. I have this sleep paralysis. It's been occurring. It's been bothering me. It's been scaring the hell out of me. And I decide to take your advice, and I come to you, Albert, and I say, " All right, look, I'm willing to give it a try. It's been scaring me. This sounds interesting. How do I do it?
+All right. Let's say that I'm, and this is going to be the majority of the audience. All right, Albert. I'm interested. I have this sleep paralysis. It's been occurring. It's been bothering me. It's been scaring the hell out of me. And I decide to take your advice, and I come to you, Albert, and I say, "All right, look, I'm willing to give it a try. It's been scaring me. This sounds interesting. How do I do it?
 
 [01:11:03] Albert Taylor:  
 Okay. Well, the first thing I would say, you know, in my book, in chapter 14, I dedicate the whole entire chapter on how to do it, and I also dedicate a portion of the chapter on how to induce the paralysis in case you don't. You know you want to make it happen, which a lot of people once they find out what it is, they do. But what I can first I want to explain what the paralysis is and when and what it is not. First of all, it's not a defect. It's not neurological problems or something like that or breathing problems. What it is is right now as we're awake in the physical world, we're very our spirit and our body are very tightly connected. But in the sleep during sleep when we go to sleep, the body falls asleep and as it does, it kind of releases its grip on the spirit. But the spirit hasn't moved anywhere or the astral form hasn't moved anywhere. Your consciousness
@@ -994,7 +994,7 @@ You know, I'm not afraid of death, so that really doesn't bother me. I just don'
 Naturally,
 
 [01:36:16] Albert Taylor:  
-No, but it doesn't. It doesn't scare me at all. As a matter of fact, I was sitting in an IANDS meeting recently, and there were a bunch of you know these people who've had near death experience who are psychic, and they were saying there's going to be volcanic eruptions, there's going to be tidal waves, earthquakes, and all that. And I raised my hand and I said, "Excuse me, can I say something?" And they said, "Sure, Al." And I said, " You know, the worst thing that could possibly ever happen to us is that we all end up in a permanent out of body state, and that's not really that bad. So that's how I look at it.
+No, but it doesn't. It doesn't scare me at all. As a matter of fact, I was sitting in an IANDS meeting recently, and there were a bunch of you know these people who've had near death experience who are psychic, and they were saying there's going to be volcanic eruptions, there's going to be tidal waves, earthquakes, and all that. And I raised my hand and I said, "Excuse me, can I say something?" And they said, "Sure, Al." And I said, "You know, the worst thing that could possibly ever happen to us is that we all end up in a permanent out of body state, and that's not really that bad. So that's how I look at it.
 
 [01:36:49] Albert Taylor:  
 Doesn't matter what happens, you're still going to survive.

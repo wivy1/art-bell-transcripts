@@ -43,7 +43,7 @@ And if you dip it in there for two minutes, it should be a pretty good photograp
 Well, now wait a minute. I don't know about that because I when when I wrote my book, you know, the art of talk book I wrote, I got a lot of old photographs from my mom and my dad when they were in the Marine Corps, and they frankly looked exactly like this photograph in terms of the yellowed oldness, almost identical.
 
 [00:24:51] Caller 1:  
-Putting it in the fixer solution for about two seconds will do almost the same thing. Does does the photograph look like there's any like the gloss on it? Does it look like it's kind of tattered or
+Putting it in the fixer solution for about two seconds will do almost the same thing. Does the photograph look like there's any like the gloss on it? Does it look like it's kind of tattered or
 
 [00:25:05] Art Bell:  
 Yeah, wrinkled would be the word.
@@ -181,7 +181,7 @@ I'm 26.
 Oh, thank you. I love you.
 
 [00:31:30] Art Bell:  
-Love you. Do do a lot of people tell you that?
+Love you. Do a lot of people tell you that?
 
 [00:31:34] Caller 3 (Don):  
 Oh yeah, I get that quite a lot actually.

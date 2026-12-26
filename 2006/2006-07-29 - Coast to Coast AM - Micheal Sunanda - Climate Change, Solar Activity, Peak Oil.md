@@ -531,7 +531,7 @@ Multiple causes. Multiple causes. And I, I don't believe in the one cause theory
 Well, I think it was the army that said they would control the weather within another 50 years or something like that.
 
 [01:11:49] Micheal Sunanda:  
-No, they've been doing this for decades. It's nothing new. In fact, all yes. See, the thing about a lot of what they say they're going to do, I've been tracking predictions ever since I was into Fuller in the '70s. He died in eighty three, and he was also an empirist. And he his geodesic domes were used in the military first in the '50s in the dew lines up in the Arctic Circle, and you still see radar in geodesic domes. They were the first ones to use his domes in the industry in America.
+No, they've been doing this for decades. It's nothing new. In fact, all yes. See, the thing about a lot of what they say they're going to do, I've been tracking predictions ever since I was into Fuller in the '70s. He died in '83, and he was also an empirist. And he his geodesic domes were used in the military first in the '50s in the dew lines up in the Arctic Circle, and you still see radar in geodesic domes. They were the first ones to use his domes in the industry in America.
 
 [01:12:21] Art Bell:  
 Right,

@@ -1353,7 +1353,7 @@ But really, no, no, real, no, no, no. What he said was that, for example, they h
 That's
 
 [02:09:57] Art Bell:  
-Right, and they later verified that he was dead. On the money, the former head of the Navy said, "I saw the man on screen say, ' Look, yes, these programs are underway,' and he wouldn't answer one other question. He said, ' I will not answer that,' and very directly. So, is there is there real substance to this? The answer is yes. I know, strikes me the same way. Thanks for the call.
+Right, and they later verified that he was dead. On the money, the former head of the Navy said, "I saw the man on screen say, 'Look, yes, these programs are underway,' and he wouldn't answer one other question. He said, 'I will not answer that,' and very directly. So, is there is there real substance to this? The answer is yes. I know, strikes me the same way. Thanks for the call.
 
 [02:10:28] Caller 1 (Dan):  
 Thank you very much.

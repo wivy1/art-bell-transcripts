@@ -2885,7 +2885,7 @@ Oh, I'm sorry, ghost picture.
 Ghost. How far back is it?
 
 [02:50:17] Caller 11:  
-It's on page I think two.
+It's on page I think 2.
 
 [02:50:20] Art Bell:  
 Page 2.

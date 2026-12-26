@@ -952,7 +952,7 @@ I'm not sure. That's something that I'm trying to follow up.
 Or more interestingly, even perhaps would be what would the recommendations be if you encounter a UFO? Do the following.
 
 [00:52:54] Nick Pope:  
-Yeah, I think the first thing is is almost before you get to the UFO encounter to make sure that air traffic control is properly looking out for uncorrelated targets. And again, it disturbed me. I spoke obviously predominantly to military radar experts. Yes, and and very often these were people that I would enlist in my investigations. Of course, because one of the first questions in any UFO investigation in the military is, was it tracked on radar? And I would have radar tapes impounded and sent to me. But you know, I heard many times people say, "Well, we get these fireballs on on our radars from time to time. Really? They come in. They do speeds of say 20,000 miles an hour, and then they just disappear. And I said, "How do you know that they're fireballs? " And the answer was, " Well, because they go very fast. "
+Yeah, I think the first thing is is almost before you get to the UFO encounter to make sure that air traffic control is properly looking out for uncorrelated targets. And again, it disturbed me. I spoke obviously predominantly to military radar experts. Yes, and and very often these were people that I would enlist in my investigations. Of course, because one of the first questions in any UFO investigation in the military is, was it tracked on radar? And I would have radar tapes impounded and sent to me. But you know, I heard many times people say, "Well, we get these fireballs on on our radars from time to time. Really? They come in. They do speeds of say 20,000 miles an hour, and then they just disappear. And I said, "How do you know that they're fireballs?" And the answer was, "Well, because they go very fast."
 
 [00:53:51] Art Bell:  
 That that was it, huh?
@@ -1242,7 +1242,7 @@ That's fascinating. So, no, we don't. Do you? Was honestly was a response.
 I'm that's paraphrasing it, but that's certainly what was relayed to me.
 
 [01:12:59] Art Bell:  
-I don't think so. Having seen it personally, I do believe that the odds are very heavily that it was an extraterrestrial craft. And and by the way, the newspaper reports with regard to the object that I saw, Nick, came out. Oh, I don't know, about a week later in our newspaper. Many people, not just myself and my wife, had seen this, but many people here in the valley, and they contacted the military. And and the military's response was really funny. They the newspaper article said, " yes. The military said there had been a secret mission which may have overflown the Pahrump Valley where I live here, and that the aircraft involved was a C-130.
+I don't think so. Having seen it personally, I do believe that the odds are very heavily that it was an extraterrestrial craft. And and by the way, the newspaper reports with regard to the object that I saw, Nick, came out. Oh, I don't know, about a week later in our newspaper. Many people, not just myself and my wife, had seen this, but many people here in the valley, and they contacted the military. And and the military's response was really funny. They the newspaper article said, "yes. The military said there had been a secret mission which may have overflown the Pahrump Valley where I live here, and that the aircraft involved was a C-130.
 
 [01:13:39] Nick Pope:  
 Yeah.

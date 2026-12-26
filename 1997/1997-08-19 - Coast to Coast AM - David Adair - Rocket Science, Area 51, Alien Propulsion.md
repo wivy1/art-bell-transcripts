@@ -458,7 +458,7 @@ Yeah, that's produced out by the technology transfer divisions of NASA. That's w
 In other words, somebody in private industry who figures the vacuum of space would produce something that would lead to industry and a lot of money.
 
 [00:37:56] David Adair:  
-Well, yeah. Well, let me show you a good example of TTC. I went to a very large chicken manufacturer of the client, and you tell them, "How do you guys?" Well, first I asked and said, "How long does it take a fertilized embryo to go from an embryo to a chick?" And they said, " Well, about 27 seven days. I said well let's rack up a bunch of fertilized eggs and put them in a gas canister, send them up in orbit, and let it run full duration. When it comes back, there's some possibilities we know that we can do already from some previous programs. We can alter DNA while it's being formed up there in the weightless environment. When the RNA factory links are welded together by the enzymes, you can start changing coding. Now why would you want to do that? Well chickens are killed by certain chicken diseases here on Earth that cost the poultry industry billions of dollars annual loss. So you bring these chickens back. Guess what? They're immune to that disease. You interbreed them with the other chickens, and eventually you got a whole string of chickens that are no longer affected by that disease.
+Well, yeah. Well, let me show you a good example of TTC. I went to a very large chicken manufacturer of the client, and you tell them, "How do you guys?" Well, first I asked and said, "How long does it take a fertilized embryo to go from an embryo to a chick?" And they said, "Well, about 27 seven days. I said well let's rack up a bunch of fertilized eggs and put them in a gas canister, send them up in orbit, and let it run full duration. When it comes back, there's some possibilities we know that we can do already from some previous programs. We can alter DNA while it's being formed up there in the weightless environment. When the RNA factory links are welded together by the enzymes, you can start changing coding. Now why would you want to do that? Well chickens are killed by certain chicken diseases here on Earth that cost the poultry industry billions of dollars annual loss. So you bring these chickens back. Guess what? They're immune to that disease. You interbreed them with the other chickens, and eventually you got a whole string of chickens that are no longer affected by that disease.
 
 [00:38:59] Art Bell:  
 Or the chicken that eats Toledo. Yeah.
@@ -470,7 +470,7 @@ Well, I'm going to be your balancer. Yeah, that's not too. That's not too funny.
 I know.
 
 [00:39:08] David Adair:  
-If you could have a chicken to grow up size of a German Shepherd, maybe have four legs, and you wonder how it tastes, you'll never know because you can't catch it. Right. However, on the more serious corporate side, I told him I said, " Okay, the chicken could be normal, could be deformed, or we can have a positive DNA change for a good chicken, or if nothing else, when you come back home, it's the first high level multi organism went full term in space, and when you come back here, you'll get a billion dollars worth of free publicity through the news, and you'll blow Ronald McDonald out with Chicken McNugget. But well, they signed before that, we could even get out the door, and unfortunately that project was on Challenger.
+If you could have a chicken to grow up size of a German Shepherd, maybe have four legs, and you wonder how it tastes, you'll never know because you can't catch it. Right. However, on the more serious corporate side, I told him I said, "Okay, the chicken could be normal, could be deformed, or we can have a positive DNA change for a good chicken, or if nothing else, when you come back home, it's the first high level multi organism went full term in space, and when you come back here, you'll get a billion dollars worth of free publicity through the news, and you'll blow Ronald McDonald out with Chicken McNugget. But well, they signed before that, we could even get out the door, and unfortunately that project was on Challenger.
 
 [00:39:50] Art Bell:  
 Space- Oh, oh my God, it was on Challenger.
@@ -491,7 +491,7 @@ Fascinating. All right, hold tight, we're at the top of the hour, and we will be
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222.
 
 [00:41:46] Art Bell:  
-Good morning everybody. We're talking about space and we're just getting started. My guest is David Adair. He's a rocket scientist. We'll get back to him in a moment. It says, " No art, don't do it. Art rockets that blew up, broken bones, hang gliding. Don't try ultralights. Take it from an ex rocket builder. I used FFG grade gunpowder. An ex hang glider pilot. I flew ultralight products in Pacific Windcraft and ex ultralight pilot. With your record art, you will kill yourself. Have fun. Stay away from the trees and remember, ultralight engines love to quit working at very inappropriate times. Yeah, but I want to fly. Really, really, really want to fly. Here once again is David Adair. David. Hi.
+Good morning everybody. We're talking about space and we're just getting started. My guest is David Adair. He's a rocket scientist. We'll get back to him in a moment. It says, "No art, don't do it. Art rockets that blew up, broken bones, hang gliding. Don't try ultralights. Take it from an ex rocket builder. I used FFG grade gunpowder. An ex hang glider pilot. I flew ultralight products in Pacific Windcraft and ex ultralight pilot. With your record art, you will kill yourself. Have fun. Stay away from the trees and remember, ultralight engines love to quit working at very inappropriate times. Yeah, but I want to fly. Really, really, really want to fly. Here once again is David Adair. David. Hi.
 
 [00:42:45] David Adair:  
 Hey, Art.
@@ -860,7 +860,7 @@ And then the congressman jumped in. He was really helpful in that area, and so h
 But so you went to White Sands.
 
 [01:11:33] David Adair:  
-Yeah, we end up at White Sands. We land there. Von Braun told me be careful of some people I might run into, and he kind of gave me some warnings about some things. And even LeMay stayed back at Wright Patterson. He told me if be careful. He said, " Boy, you're getting in some very touchy areas. He said you could be in trouble. What I do wrong? Actually, you did nothing wrong, but it's what you're building that could be a real problem. So it started getting a little. I could sense something was not right. So I had told my dad previously that he always smoked a pipe, and I said, " If anything goes bad, I call you. Tell you just light your pipe, take it easy. I want you to burn everything in the shop, in the lab, everything. Tear up the models, the prototypes, just crush nothing left.
+Yeah, we end up at White Sands. We land there. Von Braun told me be careful of some people I might run into, and he kind of gave me some warnings about some things. And even LeMay stayed back at Wright Patterson. He told me if be careful. He said, "Boy, you're getting in some very touchy areas. He said you could be in trouble. What I do wrong? Actually, you did nothing wrong, but it's what you're building that could be a real problem. So it started getting a little. I could sense something was not right. So I had told my dad previously that he always smoked a pipe, and I said, "If anything goes bad, I call you. Tell you just light your pipe, take it easy. I want you to burn everything in the shop, in the lab, everything. Tear up the models, the prototypes, just crush nothing left.
 
 [01:12:26] Art Bell:  
 Yeah.
@@ -1100,7 +1100,7 @@ When they pulled these tarps back, here sits a thing that's a twin of my engine,
 Oh my.
 
 [01:32:02] David Adair:  
-And I'm going holy cow, man! And I was kind of definitely impressed and kind of disappointed. I thought I would had an edge on this engine, but obviously I didn't. And they pull it all back and they're asking me to take a look at it. And I went, "God, this is fantastic! Look at the size of this thing." So they said, "Yeah, we've we got some problems with, didn't we? Wonder if you could give us some clues on some things." And I start thinking, "Well, you know, is this your engine?" They go, "Oh yeah, our people have been working on it, but the people's working on are somewhere else right now, and we just like to have your input." And I'm going, "Something's wrong with this picture." So I went, "Okay." So I asked him. I said, "You know, we're getting ready to launch Apollo 14 at this time. This is June 20th, 1971." And I go, " Why does he keep using liquid fuel engines when you guys got this thing? He said, "Well, we're still got some problems with it." And he said, "You want to? You do want to help your country, don't you, son?" I went, "Yes, sir, I do." You know, I listened to Anita Bryant, and so I just played. You know, okay, yes, sir, I'd be glad to help my country. So they said, "Fine." Won't you take a look at the thing? I walked away. You know, yeah, you're lying. So I get to the engine, and the first thing I've noticed is really strange is there's a shadow in the engine. Now there's no shadows on the floors anywhere. So how can we get a shadow in the engine?
+And I'm going holy cow, man! And I was kind of definitely impressed and kind of disappointed. I thought I would had an edge on this engine, but obviously I didn't. And they pull it all back and they're asking me to take a look at it. And I went, "God, this is fantastic! Look at the size of this thing." So they said, "Yeah, we've we got some problems with, didn't we? Wonder if you could give us some clues on some things." And I start thinking, "Well, you know, is this your engine?" They go, "Oh yeah, our people have been working on it, but the people's working on are somewhere else right now, and we just like to have your input." And I'm going, "Something's wrong with this picture." So I went, "Okay." So I asked him. I said, "You know, we're getting ready to launch Apollo 14 at this time. This is June 20th, 1971." And I go, "Why does he keep using liquid fuel engines when you guys got this thing? He said, "Well, we're still got some problems with it." And he said, "You want to? You do want to help your country, don't you, son?" I went, "Yes, sir, I do." You know, I listened to Anita Bryant, and so I just played. You know, okay, yes, sir, I'd be glad to help my country. So they said, "Fine." Won't you take a look at the thing? I walked away. You know, yeah, you're lying. So I get to the engine, and the first thing I've noticed is really strange is there's a shadow in the engine. Now there's no shadows on the floors anywhere. So how can we get a shadow in the engine?
 
 [01:33:35] Art Bell:  
 Yeah.
@@ -1178,7 +1178,7 @@ I don't care if it's sitting there broken; it's still an amazing thing to look a
 Yeah,
 
 [01:43:15] David Adair:  
-Now they look like a hurricane or tornado ripping through the alloy. Wow. And I'm going. It hit me right then. I went, " Oh God, it's not heat sensitive alloy. It's picking up something else. It is picking up mental waves. This engine is a symbiotic.
+Now they look like a hurricane or tornado ripping through the alloy. Wow. And I'm going. It hit me right then. I went, "Oh God, it's not heat sensitive alloy. It's picking up something else. It is picking up mental waves. This engine is a symbiotic.
 
 [01:43:35] Art Bell:  
 It was responding to what you were thinking.
@@ -1328,7 +1328,7 @@ Absolutely.
 David, I'm curious. What kind of reaction did you get when you told this story?
 
 [01:55:00] David Adair:  
-Well, one of the senators came up to me and says, " In the name of God, which one of these things do we tackle first? Let's see. You're standing on top of an alien engine inside an Air Force base that doesn't exist, and with a twin engine that you built that matches the alien craft engine. I went, " Yeah, it's three different ones. Which one you want to pick and work on first, Val? You know, I personally don't care whether people believe me or not. I lived it. I know it. And the paper trail that satisfied Congress, and here I am.
+Well, one of the senators came up to me and says, "In the name of God, which one of these things do we tackle first? Let's see. You're standing on top of an alien engine inside an Air Force base that doesn't exist, and with a twin engine that you built that matches the alien craft engine. I went, "Yeah, it's three different ones. Which one you want to pick and work on first, Val? You know, I personally don't care whether people believe me or not. I lived it. I know it. And the paper trail that satisfied Congress, and here I am.
 
 [01:55:31] Art Bell:  
 Well, the only thing I know for sure is they're lying their butts off about Area 51. Right, there's a photograph. I've got it.
@@ -1778,7 +1778,7 @@ It was in Nashville, North Carolina. Nashville. Nashville, yeah, and of all thin
 I know what that is, yes,
 
 [02:30:36] David Adair:  
-Some kind of metaphysical thing. And I told the guy, I said, "Oh, God, don't tell them anything about me." I said, " I just put a baseball cap on, had raggedy clothes, and I said, "I'll set you like that." Just tell him I'm a roadie. And so we were okay until some guy sitting there, he's kind of leader. He turned around to me. He said, "Who is your channel or chandler or do you channel something like that?" And I went HBO Cinemax.
+Some kind of metaphysical thing. And I told the guy, I said, "Oh, God, don't tell them anything about me." I said, "I just put a baseball cap on, had raggedy clothes, and I said, "I'll set you like that." Just tell him I'm a roadie. And so we were okay until some guy sitting there, he's kind of leader. He turned around to me. He said, "Who is your channel or chandler or do you channel something like that?" And I went HBO Cinemax.
 
 [02:31:02] Art Bell:  
 I've got to remember that response.
@@ -2705,7 +2705,7 @@ There's no question about it. STS-80, the video that I have shows things going o
 Right. Steve Greer showed it to me, and I'm telling you, I couldn't believe.
 
 [03:22:10] Caller 18 (Frank):  
-I called up some friends at NASA, and I said, "Ice particles." I said, " Come on, guys, you got to come up with better lying that. That was so bad. It's not working out here.
+I called up some friends at NASA, and I said, "Ice particles." I said, "Come on, guys, you got to come up with better lying that. That was so bad. It's not working out here.
 
 [03:22:18] David Adair:  
 Yeah, not

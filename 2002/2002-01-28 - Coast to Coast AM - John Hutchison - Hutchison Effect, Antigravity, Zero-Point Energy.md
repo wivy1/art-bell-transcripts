@@ -729,7 +729,7 @@ Ah, yes. The distance was up to 300 feet away, and that was confirmed to me by a
 300 feet.
 
 [00:37:22] John Hutchison:  
-300 feet away from the lab itself. He approached me and said, " These are the measurements I got. I don't know what they mean." I said, "Well, that's very interesting. I'll take them in consideration.
+300 feet away from the lab itself. He approached me and said, "These are the measurements I got. I don't know what they mean." I said, "Well, that's very interesting. I'll take them in consideration.
 
 [00:37:33] Art Bell:  
 All right. What about a directional aspect? In other words, I would think one of the first things they would try and do is to focus and direct the effect, the Hutchison effect.
@@ -963,7 +963,7 @@ Just floating there, sitting there, floating. And you could actually take a inst
 Ah, this is just so absolutely incredible. Yeah, I guess how many people just flat, even though they see it, you know, even though they see it, well, they just don't believe it.
 
 [00:51:43] John Hutchison:  
-I don't know. People get very excited with it. I had a defense contracts lawyer friend who was just in Vancouver for a short time, who kept talking to me, and I was trying to show him that the results were going on. But he said, " I said, well, let's just shut it off now, okay?" And he said, "This is the most exciting thing I ever seen. Here's a hundred dollars.
+I don't know. People get very excited with it. I had a defense contracts lawyer friend who was just in Vancouver for a short time, who kept talking to me, and I was trying to show him that the results were going on. But he said, "I said, well, let's just shut it off now, okay?" And he said, "This is the most exciting thing I ever seen. Here's a hundred dollars.
 
 [00:52:05] Art Bell:  
 Here's a hundred dollars."
@@ -1262,7 +1262,7 @@ Yep.
 For what?
 
 [01:05:45] John Hutchison:  
-For having this laboratory. Ah. I don't know why. However, when I had to come back here, I did meet the representative Richard Glue of the Environment Protection Agency, and he showed me all these documents, which he actually gave them to me, showing all the procedures and things that went on when I was away about this laboratory. And basically, he said, " Well, this is something I can tell my grandchildren," kind of thing. About and I said, "Okay, but you said you have some of it in storage for me, which he did have, and that was all the test equipment with the PCBs. Anything related to Tesla was gone, and anything related to Tesla was gone, totally gone, and which contained no PCBs.
+For having this laboratory. Ah. I don't know why. However, when I had to come back here, I did meet the representative Richard Glue of the Environment Protection Agency, and he showed me all these documents, which he actually gave them to me, showing all the procedures and things that went on when I was away about this laboratory. And basically, he said, "Well, this is something I can tell my grandchildren," kind of thing. About and I said, "Okay, but you said you have some of it in storage for me, which he did have, and that was all the test equipment with the PCBs. Anything related to Tesla was gone, and anything related to Tesla was gone, totally gone, and which contained no PCBs.
 
 [01:06:36] Art Bell:  
 And so this big whoop-de-do about PCBs they didn't give a damn about anyway, obviously, because they were going to give it back to you. Did-
@@ -1274,7 +1274,7 @@ They did give it back to me, and I was so ticked off. And
 So it was all BS in the first place. They wanted access to the parts of the equipment they wanted,
 
 [01:06:52] John Hutchison:  
-And then they got it too. Because I tried through my dad's ideas of trying to contact the different government officials. I got one person who said, " Well, it costs ten, sorry, $20,000 to move it." I said, " Okay, but where is it?" And they just said, "Well, we don't know." We don't know. Yeah. And to this very day, that part of the equipment is gone.
+And then they got it too. Because I tried through my dad's ideas of trying to contact the different government officials. I got one person who said, "Well, it costs ten, sorry, $20,000 to move it." I said, "Okay, but where is it?" And they just said, "Well, we don't know." We don't know. Yeah. And to this very day, that part of the equipment is gone.
 
 To this very day, it's gone. Something surfaced a couple of years ago that the location of the lab was put under what they call the Alex Fraser Bridge. It's a huge suspension bridge in Vancouver.
 

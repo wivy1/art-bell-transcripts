@@ -24,7 +24,7 @@ World oil prices surged on a wave of speculative buying, sparked in part by a Go
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:23:53] Art Bell:  
-Oh, incidentally, I want to thank Whitley Strieber. Thanks, Whitley. I got a lot of emails asking about my welfare because he ran an April first story indicating that I had disappeared into Mel's hole, that I had gone on an investigation and had disappeared into Mel's hole. And no matter how much, it was obviously a joke. There are a number of people who took it extremely seriously. I haven't been anywhere near Mel's hole. I'm just spiffy. No matter. All right, as promised, in the next segment, this segment, this segment. Open lines. Let's rock. First-time caller line. You are on the air. Hello.
+Oh, incidentally, I want to thank Whitley Strieber. Thanks, Whitley. I got a lot of emails asking about my welfare because he ran an April 1st story indicating that I had disappeared into Mel's hole, that I had gone on an investigation and had disappeared into Mel's hole. And no matter how much, it was obviously a joke. There are a number of people who took it extremely seriously. I haven't been anywhere near Mel's hole. I'm just spiffy. No matter. All right, as promised, in the next segment, this segment, this segment. Open lines. Let's rock. First-time caller line. You are on the air. Hello.
 
 [00:24:50] Caller 1:  
 Hello, Mr. Bell. It is an honor to speak with you. I've been listening to you since about 1994 when I was 13 years old. The first show I ever heard you do was with the guy that was, I believe he was a Catholic priest. His name was Martin Malachi.
@@ -224,7 +224,7 @@ And then that story was later recanted.
 Right.
 
 [00:34:30] Caller 4:  
-Do you think it's possible that Pope John Paul II was physically unable to perform his duties as pope, and that the Vatican wanted to move into a new direction, and that he agreed to step down and then picked April Fool's Day as his departure date, and once they discovered that that was a signal date being April Fool's, they changed it to April the second today?
+Do you think it's possible that Pope John Paul II was physically unable to perform his duties as pope, and that the Vatican wanted to move into a new direction, and that he agreed to step down and then picked April Fool's Day as his departure date, and once they discovered that that was a signal date being April Fool's, they changed it to April the 2nd today?
 
 [00:34:56] Art Bell:  
 Well, in a word, no.

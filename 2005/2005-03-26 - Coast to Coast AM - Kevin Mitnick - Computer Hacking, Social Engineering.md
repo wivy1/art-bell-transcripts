@@ -962,7 +962,7 @@ Briefcase. You know, immaculate hairstyle. You know, typical, the trappings of a
 Yes.
 
 [01:21:19] Kevin Mitnick:  
-Hands the receptionist the five dollar bill and says, "Excuse me, miss, I found this. I found this money was on the floor over there, and I just wanted to turn it in." And you know, the receptionist is very surprised and says, "Okay, well, thank you so much." And then about person sits down. 15 or 20 minutes later, the person goes back up to the same receptionist and says, " Listen, I just got an important you know SMS message or phone call. I need to get something off my computer. I need to be able to sit down somewhere. Is it possible I could just use the conference room behind you, just for 10 or 15 minutes? If anybody comes in, I won't bother you. I'd really, really appreciate it because I need to get this taken care of.
+Hands the receptionist the five dollar bill and says, "Excuse me, miss, I found this. I found this money was on the floor over there, and I just wanted to turn it in." And you know, the receptionist is very surprised and says, "Okay, well, thank you so much." And then about person sits down. 15 or 20 minutes later, the person goes back up to the same receptionist and says, "Listen, I just got an important you know SMS message or phone call. I need to get something off my computer. I need to be able to sit down somewhere. Is it possible I could just use the conference room behind you, just for 10 or 15 minutes? If anybody comes in, I won't bother you. I'd really, really appreciate it because I need to get this taken care of.
 
 [01:21:59] Art Bell:  
 Yes.
@@ -1958,7 +1958,7 @@ Okay.
 Mr. Like I was saying, my wife and I drive trucks, and obviously, you know, we use a computer for balancing checkbooks and whatever, and so we're running the broadband card, wireless card. How vulnerable is that? Like when we're out in the middle of nowhere, checking our bank account.
 
 [02:17:29] Kevin Mitnick:  
-I'll tell you a quick little story. I was at a Starbucks in Los Angeles about two months ago, and I ran in there just to grab my email really quick. I mean, I must have been in there five minutes, and I grabbed a latte because I was on the road. And then a month later, I get this call from this guy going, "Are you are you the famous Kevin Mitnick?" I go, "I go, you mean the guy who used to be a hacker?" And he goes, "Yeah." And I go, "Yeah, that's me." He goes, " Were you in a Starbucks in Los Angeles about a month, a month a month and a half ago, and I go, I don't know why. He goes, because I was in a Starbucks and I was, I was capturing everybody's emails, you know, that were going over the wireless network, and I think I got your email password.
+I'll tell you a quick little story. I was at a Starbucks in Los Angeles about two months ago, and I ran in there just to grab my email really quick. I mean, I must have been in there five minutes, and I grabbed a latte because I was on the road. And then a month later, I get this call from this guy going, "Are you are you the famous Kevin Mitnick?" I go, "I go, you mean the guy who used to be a hacker?" And he goes, "Yeah." And I go, "Yeah, that's me." He goes, "Were you in a Starbucks in Los Angeles about a month, a month a month and a half ago, and I go, I don't know why. He goes, because I was in a Starbucks and I was, I was capturing everybody's emails, you know, that were going over the wireless network, and I think I got your email password.
 
 [02:18:11] Art Bell:  
 Oh man!

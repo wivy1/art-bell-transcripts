@@ -406,7 +406,7 @@ Yeah, and so out of character.
 Yeah, I hear you.
 
 [00:27:14] Caller 2 (Ed):  
-So I said, "Well, what's the problem?" She goes, "Well, things are going on around here," and I says I was thinking maybe somebody was trying to break in a house that somebody had happened to do before, and I said, "Is that it?" She goes, "No," and I said, "Well, then just say it." She goes, "You promise you won't laugh?" I go, "Yeah, I'm really curious. Tell me." And she goes, "Well, well, things are going off and on by themselves," and I go, "What do you mean, like a ghost?" And she goes, "Yeah," and I did chuckle. I said, "I says, well, I don't, I don't think so." And just as I said it, I said, "Well, what else?" And she goes, " Well, the television goes off and on by itself as well. The lamps,” and just as I said, the synchronicity just knocked me out instantly. The television, the television just shut completely off.
+So I said, "Well, what's the problem?" She goes, "Well, things are going on around here," and I says I was thinking maybe somebody was trying to break in a house that somebody had happened to do before, and I said, "Is that it?" She goes, "No," and I said, "Well, then just say it." She goes, "You promise you won't laugh?" I go, "Yeah, I'm really curious. Tell me." And she goes, "Well, well, things are going off and on by themselves," and I go, "What do you mean, like a ghost?" And she goes, "Yeah," and I did chuckle. I said, "I says, well, I don't, I don't think so." And just as I said it, I said, "Well, what else?" And she goes, "Well, the television goes off and on by itself as well. The lamps,” and just as I said, the synchronicity just knocked me out instantly. The television, the television just shut completely off.
 
 [00:27:49] Art Bell:  
 It did?
@@ -442,7 +442,7 @@ And and I we thought nothing of this, and later it comes into play. So the type 
 Poltergeist-like stuff.
 
 [00:29:25] Caller 2 (Ed):  
-Yeah, polter—exactly. And my friends would come over and they'd say, " Hey, Ed, what's going on with the ghost?" And I'd say, “Nothing lately,” and then we'd make a laugh about one time my friend Benny had come over and said, "Ed, ask me that," and I said, "No, nothing. Like the old hag hasn't been around. Just joking." Instantly, my daughter had a clear acrylic grand piano music box with no on-off switch on it. Now, sometimes when you dust the shelving, if there's a little, you know, musical item like a music box, there's a little tension left in it. It'll play a, you know, a couple of notes.
+Yeah, polter—exactly. And my friends would come over and they'd say, "Hey, Ed, what's going on with the ghost?" And I'd say, “Nothing lately,” and then we'd make a laugh about one time my friend Benny had come over and said, "Ed, ask me that," and I said, "No, nothing. Like the old hag hasn't been around. Just joking." Instantly, my daughter had a clear acrylic grand piano music box with no on-off switch on it. Now, sometimes when you dust the shelving, if there's a little, you know, musical item like a music box, there's a little tension left in it. It'll play a, you know, a couple of notes.
 
 [00:29:52] Art Bell:  
 Right.

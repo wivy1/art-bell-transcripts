@@ -478,7 +478,7 @@ Yes, I've corresponded with my commander at the time, and also the commander and
 So, what are their reflections about it? I mean, do they feel about the way you do?
 
 [00:27:51] Robert Salas:  
-Well, I think one of them does feel the same way I do about getting this out there in the public and making an appeal to the Air Force to to come clean on this thing. The others, I think, were career Air Force people and may be a little shy about talking about it, but they weren't shy with me and we discussed all of these things. We we and all of what I'm telling you is really is a composite of what we all agreed occurred on that day.
+Well, I think one of them does feel the same way I do about getting this out there in the public and making an appeal to the Air Force to come clean on this thing. The others, I think, were career Air Force people and may be a little shy about talking about it, but they weren't shy with me and we discussed all of these things. We we and all of what I'm telling you is really is a composite of what we all agreed occurred on that day.
 
 [00:28:32] Art Bell:  
 Well, this is something the American people certainly should know about. We still have missiles. They are aimed. I don't know where. Maybe in the water temporarily or something. But the fact of the matter is, we still have them, and so do the Russians. And I think that until they're all destroyed, and that that day may never come, we will always have this hanging over us. Maybe to a lesser degree, but it'll always be hanging over us. And that something like this could happen. And our own. Well, you know what? I understand, frankly, that they would not have told the American people about this. How do you feel about that? At least at the time.
