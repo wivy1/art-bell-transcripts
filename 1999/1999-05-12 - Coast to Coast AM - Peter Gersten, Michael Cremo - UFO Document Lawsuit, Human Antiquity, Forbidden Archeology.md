@@ -55,7 +55,7 @@ It's an Arizona-based public interest organization that believes it's through th
 And you're an attorney who has virtually what? Retired, given up your day job to do this? Is that-
 
 [00:08:09] Peter Gersten:  
-Exactly.
+Exactly, Art. About-
 
 [00:08:11] Art Bell:  
 Why would an attorney do that, Peter?
@@ -76,7 +76,7 @@ Reality infected with a virus. I'm going to keep that and hold that one. I like 
 So basically, I'm looking for my day in court, so that I can present evidence in an open court, so that the public can scrutinize and see what this contact is. I can prove in a court of law and beyond a reasonable doubt that we are in contact with another form of intelligence.
 
 [00:09:27] Art Bell:  
-That's quite a strong statement to make. Now I understand, in this quest, Peter, that the judge just dismissed your lawsuit against the Army. You were suing the Army for what?
+And that's quite a strong statement to make. Now I understand, in this quest, Peter, that the judge just dismissed your lawsuit against the Army. You were suing the Army for what?
 
 [00:09:41] Peter Gersten:  
 For documents that Colonel Philip Corso discussed in his book "Day After Roswell," specifically alien autopsy reports that he stated that he saw in 1961, and alien information about alien bodies that he said he saw in 1947 at Fort Riley, Kansas.
@@ -121,7 +121,19 @@ Oh, oh. The bottom line is Colonel Corso gave me an affidavit before he died, sw
 Gotcha.
 
 [00:11:32] Peter Gersten:  
-So I asked the court to send the Army back and justify what happened to the documents. My argument was that Corso's affidavit establishes that the documents existed in the United States.
+So I asked the court to send the Army back and justify what happened to the documents. My argument was that Corso's affidavit
+
+[00:11:41] Art Bell:  
+Oh, oh, oh, I've got you.
+
+[00:11:43] Peter Gersten:  
+establishes that the
+
+[00:11:44] Art Bell:  
+I've got you.
+
+[00:11:44] Peter Gersten:  
+documents existed at one time.
 
 [00:11:45] Art Bell:  
 I've got you. I've got you. And so, on what grounds then did the judge toss this out?
@@ -145,7 +157,13 @@ And it's funny; it might be a frivolous- Listen to this, Art: it might be a friv
 Yeah, and we need people like you and Stephen Bassett. But I tell Stephen the same things that I'm telling you: that you know, you can pound your head up against a wall in Washington, and all you'll get is a bloody head until they want you to know something.
 
 [00:13:22] Peter Gersten:  
-Well, it's not just finding out anything from the government; it's bringing attention to this contact. It's getting the media. It's being on your show, and you know who has the final say, who has the power? Us, the people, and that's why I'm so grateful for you giving me and CAUS the opportunity to be on your show, because I need evidence. I need evidence because the Department of Defense in the present CAUS lawsuit now for the flying triangles, the V-shaped objects.
+Well, it's not just finding out anything from the government; it's bringing attention to this contact. It's getting the media. It's being on your show, and you know who has the final say, who has the power? Us, the people, and that's why I'm so grateful for you giving me and CAUS the opportunity to be on your show, because I need evidence. I need evidence because the Department of Defense in the present CAUS lawsuit now
+
+[00:13:47] Art Bell:  
+Mm-hmm.
+
+[00:13:47] Peter Gersten:  
+for the flying triangles, the V-shaped objects.
 
 [00:13:50] Art Bell:  
 Yes.
@@ -160,10 +178,16 @@ Yes.
 Joint Chiefs of Staff. You would think they would at least know, and it searched the Defense Advanced Research Projects Agency (DARPA).
 
 [00:14:08] Art Bell:  
-Yes.
+Mm.
 
 [00:14:08] Peter Gersten:  
-You would think they would have the information, and they have come back and they have stated they have no information. So what I-
+You would think they would have the information, and they have come back
+
+[00:14:11] Art Bell:  
+Mm.
+
+[00:14:11] Peter Gersten:  
+and they have stated they have no information. So what I-
 
 [00:14:14] Art Bell:  
 So in other words, we're just about exactly where we were after the Colonel Corso search, right?
@@ -178,7 +202,7 @@ Of course, they know about it. You and I both know they know about it.
 Okay, but I have to get the court to order a hearing on the issue of whatever this- the existence of the object. I need a hearing where I can present evidence where I can bring eyewitnesses.
 
 [00:14:50] Art Bell:  
-But skeptical me says I hear you, but you and I both again know damn well if it's- if they put the national security stamp on it, classified, whatever it is, they're not going to admit they've got any triangles anywhere. Period. And I know damn well they do because I saw one, but they're not going to admit it.
+Okay. But skeptical me says I hear you, but you and I both again know damn well if it's- if they put the national security stamp on it, classified, whatever it is, they're not going to admit they've got any triangles anywhere. Period. And I know damn well they do because I saw one, but they're not going to admit it.
 
 [00:15:11] Peter Gersten:  
 Well, the interesting point in the earlier cases, in the 1977 case with the CIA and the 1980 case with the National Security Agency,
@@ -205,7 +229,13 @@ I'm sure they have seen this object. I need them to contact me. I need videos. I
 Of course.
 
 [00:17:44] Peter Gersten:  
-It's like living- we're living in two different realities. It's like Wizard of Oz. What's behind the curtain? You know, just watch what's going on. Watch the impeachment. What? Watch the war. Watch Y2K. Just don't watch this other reality that's going on. It's flying in our skies and intruding into our homes and invading our bodies. Let me tell you something. If these acts- these are criminal acts, if done by human beings, what these people are reporting, and simply because they're describing a perpetrator that is non-human in appearance, it's totally discounted.
+It's like living- we're living in two different realities. It's like Wizard of Oz. What's behind the curtain? You know, just watch what's going on. Watch the impeachment. Watch the war.
+
+[00:17:54] Art Bell:  
+Mm-hmm.
+
+[00:17:54] Peter Gersten:  
+Watch Y2K. Just don't watch this other reality that's going on that's flying in our skies and intruding into our homes and invading our bodies. Let me tell you something. If these acts- these are criminal acts, if done by human beings, what these people are reporting, and simply because they're describing a perpetrator that is non-human in appearance, it's totally discounted.
 
 [00:18:14] Art Bell:  
 I know.
@@ -220,10 +250,10 @@ But again, skeptical old me. Let's say that you get a judge who believes every w
 Okay.
 
 [00:18:42] Art Bell:  
-They're still going to come back and say, "Huh. I don't know."
+They're still going to come back and say, "Uh-uh. We don't have-"
 
 [00:18:46] Peter Gersten:  
-You know, if the judge does not go along with any dismissal, then I'm entitled to discovery, and that includes subpoena power to take depositions.
+I don't know. You know, if the judge does not go along with any dismissal, then I'm entitled to discovery, and that includes subpoena power to take depositions.
 
 [00:18:54] Art Bell:  
 Oh, now that would be fun.
@@ -232,7 +262,13 @@ Oh, now that would be fun.
 Right, and I'm ready to take the deposition of the Secretary of Defense, of somebody in DARPA, somebody in the Joint Chiefs of Staff. I'm ready to take-
 
 [00:19:04] Art Bell:  
-Would they actually have to respond and come to a deposition, or could there be a ruling again using the old National Defense label, that, "Sorry, Colonel So-and-so isn't going to be there"?
+Would they actually have to respond
+
+[00:19:06] Peter Gersten:  
+Well, somebody would.
+
+[00:19:07] Art Bell:  
+and come to a deposition, or could there be a ruling again using the old National Defense label, that, "Sorry, Colonel So-and-so isn't going to be there"?
 
 [00:19:15] Peter Gersten:  
 The only problem is that they have already stated they don't have any information. So how does a non-information issue affect national security? You know, in other words, according to them, they should be open to take depositions because they don't have any information, and they're going to tell me they don't have any information. So I not only want to take the deposition of the heads of the Department of Defense and DARPA, I want to take the deposition from Luke Air Force Base about what the Phoenix Lights were about that night, because that's a perfect case of that, this object, or the Hudson Valley sightings, or what happened in Belgium, or all over the planet. But there are certain events that are the best evidence, and that's the Hudson Valley, the Phoenix Lights, and the Belgium triangles.
@@ -304,10 +340,16 @@ Okay.
 Okay. So credit cards we take. Either you can email me or call me up and so forth and so on. But I would suggest you support the cause by going to the CAUS website, signing up for the CAUS updates, and then you'll be a member of CAUS automatically. Or if you don't have internet access, if you can't go online, then subscribe to CAUS and Effect, and you'll get the same information.
 
 [00:29:33] Art Bell:  
-Or you're good with names. CAUS and Effect, right?
+Boy, you're good with names. CAUS and Effect.
 
 [00:29:36] Peter Gersten:  
-Great. And one other point. Let me just bring this other point up. In my opinion, this three-dimensional reality that we exist in, that we call life, is nothing more than a futuristic technology. It's a cosmic, sophisticated computer program, and I definitely do see a virus that has infiltrated this cosmic virus.
+Right.
+
+[00:29:36] Art Bell:  
+That's great.
+
+[00:29:36] Peter Gersten:  
+And one other point. Let me just bring this other point up. In my opinion, this three-dimensional reality that we exist in, that we call life, is nothing more than a futuristic technology. It's a cosmic, sophisticated computer program, and I definitely do see a virus that has infiltrated this cosmic virus.
 
 [00:29:57] Art Bell:  
 That's so tempting to run. I'm going to have to run with that, but I'll always have to credit you with it. How did you come up with this concept, anyway?
@@ -337,13 +379,37 @@ Well, I'm not familiar with the Stockholm syndrome.
 Oh, you're not?
 
 [00:32:09] Peter Gersten:  
-No.
+Nope.
 
 [00:32:09] Art Bell:  
-That's where you begin to identify with the cause of your captor.
+That's where you begin to identify with the cause
+
+[00:32:12] Peter Gersten:  
+Oh.
+
+[00:32:12] Art Bell:  
+of your captor.
 
 [00:32:13] Peter Gersten:  
-Yeah, the abductor. Well, I guess those people that have these contact benevolence would disagree because they describe- they don't describe an abduction scenario. They describe you know a beautiful angelic kind of contact or act that gives you certain information. The abductions are unique because of- the fear involved. Now I've been told that, well, that's a misinterpretation of a contact experience, and I say, well, I'm not going to judge somebody else's experience. If that person comes into a police station and says they just been raped, the desk sergeant is not going to look at them and say, "Well, maybe you misinterpreted what your perpetrator intended."
+Yeah, the abductor. Well, I guess those people that have these contact benevolence would disagree because they describe- they don't describe an abduction scenario. They describe you know a beautiful angelic kind of contact
+
+[00:32:26] Art Bell:  
+Yes.
+
+[00:32:26] Peter Gersten:  
+or act that gives you certain information. The abductions are unique because of- the fear involved. Now I've been told that, well, that's a misinterpretation of a contact experience, and I say, well, I'm not going to judge somebody else's experience.
+
+[00:32:44] Art Bell:  
+Mm-hmm.
+
+[00:32:44] Peter Gersten:  
+If that person comes into a police station and says they just been raped,
+
+[00:32:48] Art Bell:  
+Mm-hmm.
+
+[00:32:48] Peter Gersten:  
+the desk sergeant is not going to look at them and say, "Well, maybe you misinterpreted what your perpetrator intended."
 
 [00:32:53] Art Bell:  
 You're exactly right.
@@ -391,7 +457,7 @@ Well, I'm here for this reason. In other words, nothing. That's why I always sai
 Yes.
 
 [00:36:18] Peter Gersten:  
-I even told him today. I said, "Richard, I knew nothing was going to happen to you because you're here for this particular period. You're not going to leave now. It's anticlimactic for you."
+I even told him today. I said, "Richard, I knew nothing was going to happen to you because you're here for this particular period. You're not going to leave now. It'd be anticlimactic for you."
 
 [00:36:27] Art Bell:  
 Yeah, really, you ought to give the audience an update. You did- I talked to Richard the other day. You talked to Richard earlier today. Please give everybody an update.
@@ -439,10 +505,22 @@ I'm not sure. I don't remember. No, he's not completely well, and he has a long 
 Yes, I know.
 
 [00:38:05] Peter Gersten:  
-They cut part of his, I think, heart out, part of one of the arteries of the veins. So he can't even go back home to New Mexico.
+They cut part of his, I think, heart out,
+
+[00:38:07] Art Bell:  
+Yeah.
+
+[00:38:08] Peter Gersten:  
+out of one of the arteries or veins. So he can't even go back home to New Mexico.
 
 [00:38:13] Art Bell:  
-I know, not to that altitude. Altitude too high, right?
+I know, not to that altitude.
+
+[00:38:13] Peter Gersten:  
+The altitude's too high.
+
+[00:38:14] Art Bell:  
+Right.
 
 [00:38:14] Peter Gersten:  
 So he has to stay in Florida and be constantly treated. In other words, his life has changed 100%. You know, he's not the same person he was a couple of months ago.
@@ -466,7 +544,13 @@ All right. So basically, in your cause, you need help. You need help. You need h
 It exists.
 
 [00:39:02] Art Bell:  
-I promise you all, it does exist. It exists. It's either ours or it's theirs. Either way, it's a big damn story.
+I promise you all, it does exist.
+
+[00:39:04] Peter Gersten:  
+It exists.
+
+[00:39:05] Art Bell:  
+It's either ours or it's theirs. Either way, it's a big damn story.
 
 [00:39:10] Peter Gersten:  
 Right. You got to. The people have to help me prove it. They have to help me prove that these abductions are going on, and they have to support me in any way, including financially. It's as simple as that.
@@ -474,7 +558,7 @@ Right. You got to. The people have to help me prove it. They have to help me pro
 [00:39:19] Art Bell:  
 All right. And to that end, they can go to your website. They get a free, everyday, dealy-flopper there in your computer that comes to you and tells you everything that's going on in the UFO community. You get the latest every day, and it's free. You go- simply go to `www.caus.org`. Correct?
 
-[00:39:37] Peter Gersten:  
+[00:39:41] Peter Gersten:  
 Or go to your website and click on the link under my name.
 
 [00:39:45] Art Bell:  
@@ -499,7 +583,7 @@ Yeah, I'm getting buzzed all over the place.
 All right.
 
 [00:40:11] Peter Gersten:  
-Thank you.
+Thank you, Art.
 
 [00:40:12] Art Bell:  
 Good night, Peter. The pleasure has been mine. That's a man with a really serious mission in life, folks. And who knows? He just might do it. But I mean, here's somebody who's an attorney. The guy could be making gazillions of dollars, and he has sort of tossed that all aside to do this. I mean, that's- it's quite something to do when you think about it. Now, I have received endless faxes, not email because I can't even get to my email right now. Endless faxes saying that, "Hey, Art, did you see yourself on Seven Days, the TV science fiction show Seven Days that ran on UPN tonight?" And the answer is no, I didn't. Damn it! They said it depicted a character, a Nevada-based conspiracy theorist and radio personality. So I had no idea they were going to run that, and if somebody caught it out there, I would appreciate you sending me this particular episode, since apparently I was sort of depicted. Now I guess they didn't do that by name, but Nevada is not exactly a real big place, and in terms of conspiracy theorists, though I don't feature myself that, I know that the public looks at it that way. And radio talk show hosts, there aren't that many in that category, so apparently they did something or another that sort of had to do with me. And if somebody would send me a copy of the program, I'd like that very much. We're going to pause. When we come back, we're going to be talking about who we were and what may have been here before us, and what evidence there is for that. This is really something that demands your attention. Think about it. There may have been an entire civilization, or maybe many of them, that have come and gone for whatever reasons. We may not be the first. So that's coming up. Forbidden Archeology. I'm Art Bell, and this is Coast to Coast AM.
@@ -523,7 +607,7 @@ Yeah, I mean, we've got all of this evidence for extreme human antiquity that's 
 What's in your background, Michael, that brought you to this?
 
 [00:49:48] Michael Cremo:  
-Well, you know, it's very strange because there's nothing in my educational background that would have brought me into the field of archaeology. When I was going to the university, George Washington University back in the 1960s, I was in the School of International Affairs. I was preparing for a career in the government. I was studying Russian and German and international politics because I grew up-
+Well, you know, it's very strange because there's nothing in my educational background that would have brought me into the field of archaeology. When I was going to the university, George Washington University back in the 1960s, I was in the School of International Affairs. I was preparing for a career in the government. I was studying Russian and German and international politics because I grew up in-
 
 [00:50:14] Art Bell:  
 Well, something drastic obviously occurred to you.
@@ -541,7 +625,13 @@ Well, yeah, I think I was.
 Isn't that what it really comes down to?
 
 [00:50:59] Michael Cremo:  
-I think so. Well, I think I was disillusioned about, well, the lies about what success means, what the truth is.
+I think so.
+
+[00:51:00] Art Bell:  
+Yeah.
+
+[00:51:00] Michael Cremo:  
+Well, I think I was disillusioned about, well, the lies about what success means, what the truth is.
 
 [00:51:07] Art Bell:  
 Right.
@@ -577,16 +667,34 @@ I think you have to do- There's something else. There's something more involved 
 No, no, it's everywhere, and it doesn't matter what discipline we're talking about these days. Whether it's Gersten's legal attack to try to get to the truth on ufology and these objects that are in our skies, or it's you, Michael, talking about the fact that there may have been a civilization here long before ours, or maybe even several of them. What is your current belief, by the way?
 
 [00:55:19] Michael Cremo:  
-Well, my current belief is- now, civilization is a- it's a difficult question. It's a difficult one to prove from the archaeological record, but I think the presence of human beings like ourselves in our current biological form-that would be the prerequisite for any kind of civilization, whether it's advanced or maybe a little more primitive. But I think the presence of human beings like ourselves is the first prerequisite. And I think there's evidence that human beings like ourselves have existed on this planet for about 2 billion years. Now that was a hypothesis I dragged out of the-
+Well, my current belief is- now, civilization is a- it's a difficult question. It's a difficult one to prove from the archaeological record, but I think the presence of human beings like ourselves in our current biological form-that would be the prerequisite for any kind of civilization, whether it's advanced or maybe a little more primitive. But I think the presence of human beings like ourselves is the first prerequisite. And I think there's evidence that human beings like ourselves have existed on this planet for about 2 billion years. Now that was a hypothesis I
+
+[00:56:05] Art Bell:  
+Mm.
+
+[00:56:06] Michael Cremo:  
+dragged out of the-
 
 [00:56:07] Art Bell:  
-Now let's think about 2 billion years. Now fundamentalist Christians, many believe that we have been here for 6,000 years.
+Now let's think about 2 billion years.
+
+[00:56:09] Michael Cremo:  
+Yeah.
+
+[00:56:09] Art Bell:  
+Now fundamentalist Christians, many believe that we have been here for 6,000 years.
 
 [00:56:16] Michael Cremo:  
 That's a belief many of them have. That's correct.
 
 [00:56:17] Art Bell:  
-Yes, 6,000 years only. Very short time indeed. And now, traditional archaeology would say what?
+Yes, 6,000 years only. Very short time indeed.
+
+[00:56:21] Michael Cremo:  
+And-
+
+[00:56:21] Art Bell:  
+Now, traditional archaeology would say what?
 
 [00:56:25] Michael Cremo:  
 About 100,000 years.
@@ -616,19 +724,31 @@ All right, so it's a follow-up to that, right?
 Well, it's an abridged version of it because-
 
 [00:57:50] Art Bell:  
-Abridged.
+Abridged. All right.
 
 [00:57:51] Michael Cremo:  
 Many, I guess, many people-
 
 [00:57:53] Art Bell:  
-Look at 900. They go look at 900 pages, and they go, "I can't do that."
+Look at 900. They go look at 900 pages,
+
+[00:57:56] Michael Cremo:  
+Yeah.
+
+[00:57:56] Art Bell:  
+and they go, "I can't do that."
 
 [00:57:58] Michael Cremo:  
-Right. So this is a shorter version of it.
+Right. So this is a shorter version of it, that book.
 
 [00:58:02] Art Bell:  
-All right, I've got you. Yeah. What is in that book that you would cite as proof that we've been- now it's harder to prove that we've been here 2 billion years than it is to prove, I would suppose, that we've been here more than 100,000.
+All right, I've got you.
+
+[00:58:02] Michael Cremo:  
+Yeah.
+
+[00:58:03] Art Bell:  
+What is in that book that you would cite as proof that we've been- now it's harder to prove that we've been here 2 billion years than it is to prove, I would suppose, that we've been here more than 100,000.
 
 [00:58:17] Michael Cremo:  
 Yeah. Well, the one- the oldest piece of evidence that Richard Thompson and I encountered in our research was these round metallic spheres that have been found over the past 20 years or so by miners in South Africa at a place called Ottosdal.
@@ -637,13 +757,25 @@ Yeah. Well, the one- the oldest piece of evidence that Richard Thompson and I en
 Round metallic spheres.
 
 [00:58:39] Michael Cremo:  
-Yeah, and they're found in a mineral deposit. Now, it's a very interesting mineral deposit in which they're found. This mine produces a mineral called pyrophyllite, which is used to make the tiles on the heat shield of the space shuttle. Yeah, it's really pretty amazing. It's one of the few places in the world where they've got this mineral. It's a very heat-resistant mineral. But in any case, these round metallic spheres are found solidly embedded in this mineral at this one particular mine at a place called Ottosdal in the Western Transvaal in South Africa, and we showed them on a television show that was broadcast on NBC a couple of years ago. But before they were filmed, the producers gave them to some metallurgists to have them analyzed, and they turned out to be made of a naturally occurring iron ore called hematite. And archaeologists say that hematite is used even today by a lot of tribal peoples in Africa and elsewhere in the world as a semi-precious stone. They use it for decorative purposes. But now these round spheres, which are about one to two inches in diameter, and there were hundreds of them found in these mineral deposits, have this very interesting feature. They have parallel grooves running around the equators. You know, two, three, four. Maybe sometimes some of them just have one of these grooves. But you know, the metallurgists said they couldn't see any way in which these grooves could have been formed, or the objects could have been formed naturally.
+Yeah, and they're found in a mineral deposit. Now, it's a very interesting mineral deposit in which they're found. This mine produces a mineral called pyrophyllite, which is used to make the tiles on the heat shield of the space shuttle.
+
+[00:58:54] Art Bell:  
+Ah.
+
+[00:58:54] Michael Cremo:  
+Yeah, it's really pretty amazing. It's one of the few places in the world where they've got this mineral. It's a very heat-resistant mineral. But in any case, these round metallic spheres are found solidly embedded in this mineral at this one particular mine at a place called Ottosdal in the Western Transvaal in South Africa, and we showed them on a television show that was broadcast on NBC a couple of years ago. But before they were filmed, the producers gave them to some metallurgists to have them analyzed, and they turned out to be made of a naturally occurring iron ore called hematite. And archaeologists say that hematite is used even today by a lot of tribal peoples in Africa and elsewhere in the world as a semi-precious stone. They use it for decorative purposes. But now these round spheres, which are about one to two inches in diameter, and there were hundreds of them found in these mineral deposits, have this very interesting feature. They have parallel grooves running around the equators. You know, two, three, four. Maybe sometimes some of them just have one of these grooves. But you know, the metallurgists said they couldn't see any way in which these grooves could have been formed, or the objects could have been formed-
 
 [01:00:17] Art Bell:  
 Naturally.
 
 [01:00:18] Michael Cremo:  
-In the earth. Last November, I was at a MUFON conference. I spoke at a MUFON conference in New Hampshire, and an engineer, one of the MUFON people there, asked to have one of these, and so I gave him one to analyze. He cut it in half, and he said that the radius of it varies by less than 1/4,000 of an inch all the way around, and he thought that was pretty unusual.
+Naturally in the earth. Last November, I was at a MUFON conference. I spoke at a MUFON conference in New Hampshire, and an engineer, one of the MUFON people there, asked to have one of these, and so I gave him one to analyze. He cut it in half, and he said that the radius of it varies by less than 1/4,000 of an inch all the way around, and he thought that was
+
+[01:00:45] Art Bell:  
+Impossible.
+
+[01:00:45] Michael Cremo:  
+pretty unusual.
 
 [01:00:46] Art Bell:  
 Yeah.
@@ -670,10 +802,10 @@ No, I hear you, but I mean, if it's bluffing, then it's like, God, it's like bei
 Well, and I hope they play better poker than they do, you know, in their truth games, because they're going to lose.
 
 [01:02:14] Art Bell:  
-Well, actually,
+Well-
 
 [01:02:14] Michael Cremo:  
-I think.
+Actually, I think.
 
 [01:02:16] Art Bell:  
 Well, are they? In other words, what can you conclude from these objects? Now, the tolerance, you're right, seems impossible to occur naturally.
@@ -685,13 +817,19 @@ Well, no. Another thing the metallurgists who analyzed them said was that they c
 All right, let's say that we believe that for a second. What do you imagine they might have been?
 
 [01:03:23] Michael Cremo:  
-The only clue I have is the fact that, according to archaeologists, these things are made of a kind of semi-precious stone that is used for decorative purposes. So, I have no firm idea what they could have been used for. Now some people have suggested- I mean, I have heard all kinds of suggestions. You know that they were some- You know that there were some kinds of memory device that had information electronically coded in them. But I don't see any evidence of that. I mean, people have come up with all kinds of explanations.
+The only clue I have is the fact that, according to archaeologists, these things are made of a kind of semi-precious stone that is used for decorative purposes. So, I have no firm idea what they could have been used for. Now some people have suggested- I mean, I have heard all kinds of suggestions. You know that they were some- You know that there were some kind of memory device that had information electronically coded in them. But I don't see any evidence of that. I mean, people have come up with all kinds of explanations.
 
 [01:04:05] Art Bell:  
 And your best guess?
 
 [01:04:07] Michael Cremo:  
-To me, right now, I prefer to think of them as objet d'art or a game piece or some kind of bead or something decorative. But here's an interesting fact. Now I heard reports. I never witnessed this myself, but there were some reports that these objects- There were some that were being kept- There was one that was being kept at the Museum of Natural History in Klerksdorp, South Africa. And it's the one that's actually pictured in the book.
+To me, right now, I prefer to think of them as objet d'art or a game piece or some kind of bead or something decorative. But here's an interesting fact. Now I heard reports. I never witnessed this myself, but there were some reports that these objects- There were some that were being kept- There was one that was being kept at the Museum of Natural History in Klerksdorp, South Africa.
+
+[01:04:37] Art Bell:  
+And?
+
+[01:04:37] Michael Cremo:  
+It's the one that's actually pictured in the book.
 
 [01:04:39] Art Bell:  
 We're almost out of time here.
@@ -739,7 +877,13 @@ I didn't ask him. He just wrote me in a letter that that's who stole it.
 Yeah, I'd be disinclined to continue to ask questions after that myself. All right. Fascinating. How many of these balls are in general circulation?
 
 [01:11:09] Michael Cremo:  
-Well, I've heard there are- that hundreds of them were discovered. I had about five or six of them. I've given a couple of them away to be examined. And how many? I was in Johannesburg recently, and I talked to the mining engineer who originally provided me with the specimens. And the mine is now closed. It's not being actively worked anymore, but there are still- he's sending some people out to go through the tailings, you know, the blocks of the mineral that are scattered around out there to see if they can find any more. Because where these things are found, they're found in round cavities inside this very rare mineral.
+Well, I've heard there are- that hundreds of them were discovered. I had about five or six of them. I've given a couple of them away to be examined. And-
+
+[01:11:26] Art Bell:  
+How many?
+
+[01:11:26] Michael Cremo:  
+I was in Johannesburg recently, and I talked to the mining engineer who originally provided me with the specimens. And the mine is now closed. It's not being actively worked anymore, but there are still- he's sending some people out to go through the tailings, you know, the blocks of the mineral that are scattered around out there to see if they can find any more. Because where these things are found, they're found in round cavities inside this very rare mineral.
 
 [01:12:02] Art Bell:  
 Michael, how recently were you in Johannesburg?
@@ -760,7 +904,13 @@ I hear you. Cape Town, though, was a dream compared to Johannesburg. There was r
 Yeah, I know. I know what you mean, but I don't know. I live in Los Angeles. You could get hurt on the streets of Los Angeles. You know, so-
 
 [01:13:20] Art Bell:  
-That's true. But anyway, so he may get you some more. Is that right?
+That's true.
+
+[01:13:21] Michael Cremo:  
+But-
+
+[01:13:22] Art Bell:  
+Anyway, so he may get you some more. Is that right?
 
 [01:13:24] Michael Cremo:  
 What's that?
@@ -814,10 +964,16 @@ You've got to be- I mean, you're talking about weapons. Let's- so that we unders
 Well, you know, like arrowheads. I mean, I'm talking- I'm not talking about ray guns or anything like that.
 
 [01:17:00] Art Bell:  
-No, no, no, no, no. That's fine. Yeah.
+No, no, no, no, no. That's fine.
+
+[01:17:03] Michael Cremo:  
+Yeah.
+
+[01:17:04] Art Bell:  
+So-
 
 [01:17:04] Michael Cremo:  
-So, arrowheads, spear points, axe heads,
+Arrowheads, spear points, axe heads,
 
 [01:17:08] Art Bell:  
 Steel points. Axe heads.
@@ -907,13 +1063,25 @@ So, maybe they'd be digging. Say, in one report, okay, they're 1,000 feet inside
 Humans, human skeletons?
 
 [01:21:31] Michael Cremo:  
-Yeah, not ape men, but human. Yeah. And these were all reported to the scientific world by a professional scientist. He was the state geologist of California at the time, a Dr. J.D. Whitney.
+Yeah, not ape men, but-
+
+[01:21:32] Art Bell:  
+Human.
+
+[01:21:33] Michael Cremo:  
+Yeah. And-
+
+[01:21:35] Art Bell:  
+Huh.
+
+[01:21:35] Michael Cremo:  
+And these were all reported to the scientific world by a professional scientist who was the state geologist of California at the time, a Dr. J.D. Whitney.
 
 [01:21:44] Art Bell:  
 Yes.
 
 [01:21:44] Michael Cremo:  
-And he wrote a huge book about these discoveries. It's called the Geology of the Sierra Nevada. It was published by Harvard University in 1880. And we don't hear about these today.
+And he wrote a huge book about these discoveries. It's called the Geology of the Sierra Nevadas. It was published by Harvard University in 1880. And we don't hear about these today.
 
 [01:21:57] Art Bell:  
 And they date them when?
@@ -970,7 +1138,13 @@ No, no, no, no, that's not possible.
 Yeah.
 
 [01:25:00] Art Bell:  
-No, no, no, no, not that far down into solid stone. No way.
+No, no, no, no, not that far down into
+
+[01:25:03] Michael Cremo:  
+Right.
+
+[01:25:03] Art Bell:  
+solid stone. No way.
 
 [01:25:04] Michael Cremo:  
 Well, that's what I mean. When you know all the facts, you see it's impossible. So that's-
@@ -997,10 +1171,22 @@ Right. Now those objects are still kept in the Phoebe Hearst Museum of Natural H
 Can they be seen?
 
 [01:26:12] Michael Cremo:  
-Well, we tried to see them when we were filming this NBC television special, "The Mysterious Origins of Man," narrated by Charlton Heston, broadcast a couple of years ago.
+Well, we tried to see them when we were filming this NBC television special, "The Mysterious Origins of Man,"
+
+[01:26:19] Art Bell:  
+Yes.
+
+[01:26:19] Michael Cremo:  
+narrated by Charlton Heston,
+
+[01:26:20] Art Bell:  
+I recall.
+
+[01:26:20] Michael Cremo:  
+broadcast a couple of years ago.
 
 [01:26:21] Art Bell:  
-Of course.
+Yes, of course.
 
 [01:26:22] Michael Cremo:  
 Now, when they were filming that, I told the producers they should go there. And the museum officials said, "Well, maybe we have them, maybe we don't, but we wouldn't have time to look because you're obviously on a very tight deadline." Producers said, "No, we've got six months to make the show. Let's- could you have- please have a look?"
@@ -1012,7 +1198,13 @@ Now, when they were filming that, I told the producers they should go there. And
 Well, I mean, essentially, that's not their exact words.
 
 [01:26:47] Art Bell:  
-All right. Oh, Michael, we're going to have to hold it right there. We'll be right back. Remember, folks, reality infected with a virus. Chew it over.
+All right.
+
+[01:26:48] Michael Cremo:  
+They said-
+
+[01:26:48] Art Bell:  
+Oh, Michael, we're going to have to hold it right there. We'll be right back. Remember, folks, reality infected with a virus. Chew it over.
 
 [01:29:14] Art Bell:  
 Well, my internet connections are out between here and Las Vegas, and boy are they out! I mean, I can't even get a studio cam picture to the website, and I'm just realizing how crippled I feel. Here we are talking about people who were walking around on the Earth 50 million years ago. We're talking about strong evidence of that, and here's Art saying his right leg feels like it's gone because he can't get through to the internet. Are we dependent or what? Not you, you say? I'm realizing how dependent on all of this I am. Absolutely amazing! It's down, and it's like I can't do a thing. But actually I can. I can do the show. Michael Cremo will be right back.
@@ -1029,11 +1221,8 @@ Sure.
 [01:32:46] Michael Cremo:  
 I told them that those 50-million-year-old artifacts from those California gold mines were probably there. So, when they talked to the officials, when they got in contact with the officials, the officials said, "Well, you know, we just don't have time to look for them because you're making a television program. You've probably got a very tight deadline." So the producers told them, "No, we have six months. Could you have a look?" And then they came back with another excuse. They said, "Well, you know, we'd have to pay our staff overtime to do this. We have a very small budget. We can't afford it." Yeah, the producers came back and said, "Well, we'll pay all the expenses."
 
-[01:33:30] Art Bell:  
-Now-
-
 [01:33:32] Michael Cremo:  
-Finally, they just said no.
+Now, finally, they just said no.
 
 [01:33:34] Art Bell:  
 Oh, now, really? They just gave you- any basis for a flat no?
@@ -1099,16 +1288,34 @@ And his proposal was that NBC should be forced to broadcast public prime-time ap
 But now I'm a little bit familiar with the FCC. Under what FCC authority would that kind of material be controlled under any circumstance? I mean, come on.
 
 [01:36:52] Michael Cremo:  
-It was considered. He said it was crass and irresponsible journalism for this television network to broadcast this kind of American information to the American people.
+It was considered. He said it was crass and irresponsible journalism for this television network to broadcast this kind of information to the American people
+
+[01:37:00] Art Bell:  
+Oh, for heaven's sake.
+
+[01:37:02] Michael Cremo:  
+under the name of science.
 
 [01:37:03] Art Bell:  
-The FCC doesn't make those kinds of determinations. What a ludicrous thing to do! They don't determine that. If they determined what was crass, hell, half of what we got on there now wouldn't be on there.
+The FCC doesn't make those kinds of determinations.
+
+[01:37:06] Michael Cremo:  
+Well-
+
+[01:37:07] Art Bell:  
+What a ludicrous thing to do! They don't determine that.
+
+[01:37:10] Michael Cremo:  
+Right.
+
+[01:37:11] Art Bell:  
+If they determined what was crass, hell, half of what we got on there now wouldn't be on there.
 
 [01:37:14] Michael Cremo:  
 Right, that's true. But I think he thought it was particularly offensive that the television program was rebroadcast over the objections of responsible scientists. Now, I agree with you that it's ridiculous. Of course, the FCC didn't do anything, but I think it shows something about the mentality of these people. Now, this wasn't just a private letter to the FCC. This letter was widely distributed all over the internet and all the scientific discussion groups in an attempt to build a, you know, a campaign of intimidation, basically. Now it didn't work. I'm happy to say, of course, the FCC didn't go along with it. But I think the fact, the very fact that such an attempt was made shows us something about the mentality of these people, because normally, the- I mean, the way we're told that science should work is the evidence is there.
 
 [01:38:09] Art Bell:  
-Well, I'll tell you what's on your side, Michael. It's easy to see. Let's think about what does NBC care about? Do they care about the complaint of a bunch of scientists, or do they care about ratings and money?
+Well, I'll tell you what's on your side, Michael. It's easy to see. NBC. Let's think about what does NBC care about? Do they care about the complaint of a bunch of scientists, or do they care about ratings and money?
 
 [01:38:27] Michael Cremo:  
 Yeah, obviously. But if that could be now, I don't know. You know, now there's something that I reflect on that I think. I mean, I really don't know who really runs this country or the world. I mean, I can't say that I know for sure. But I would suspect that, from what I can see, there may be some divisions up there.
@@ -1117,16 +1324,22 @@ Yeah, obviously. But if that could be now, I don't know. You know, now there's s
 By the way, I say that with no malice at all. In other words, NBC should care about ratings and money. They're in business. That's what they're in business for. And so obviously, the money and the ratings are going to talk, and the scientists are going to walk.
 
 [01:39:13] Michael Cremo:  
-Well, I hope that's true, but I think- I suspect that there are some people at NBC who do care a little bit more about the ratings and the money. I think they certainly care about that, but I think somebody put their little reputation on the line putting a show like that out.
+Well, I hope that's true, but I think- I suspect that there are some people at NBC who do care a little bit more about the ratings and the money. I think they certainly care about that, but I think somebody put their little reputation on the line putting a show like that out. And-
 
 [01:39:36] Art Bell:  
-And yeah, it was gutsy.
+Yeah, it was gutsy.
 
 [01:39:39] Michael Cremo:  
 Yeah, it was. You know, you've heard of CSICOP, of course.
 
 [01:39:43] Art Bell:  
-I've heard of CSICOP. I have their award. I am their recipient for this year's award. You know that? The Snuffed Candle.
+I've heard of CSICOP.
+
+[01:39:45] Michael Cremo:  
+Right. Okay.
+
+[01:39:46] Art Bell:  
+I have their award. I am their recipient for this year's award. You know that? The Snuffed Candle.
 
 [01:39:52] Michael Cremo:  
 Oh, really?
@@ -1231,7 +1444,7 @@ Well, I think that happens when, I think when things are in their last stages, t
 Well-
 
 [01:43:54] Michael Cremo:  
-But maybe-
+But maybe, maybe not.
 
 [01:43:55] Art Bell:  
 Remember now: desperate people do desperate things, and in the last stages, we're approaching desperation on their part.
@@ -1249,7 +1462,7 @@ Well, here's what I think would happen. First of all, there'd be a demand for a 
 Okay, that's where I was going next. In other words, what do you imagine, Michael, the most logical explanation might be?
 
 [01:45:33] Michael Cremo:  
-Well, I- the way I look at it is, if we're going to talk about human origins, you know, we got to understand what a human being is. You know, if we think a human being is just composed of ordinary matter, that sort of limits the explanations you can give for origins, but I think there's quite a bit of evidence that we're composed of more than that. I would say we're composed of three things: matter, mind, and spirit. And I don't think we need much proof that there's some matter involved.
+Well, I- the way I look at it is, if we're going to talk about human origins, you know, we got to understand what a human being is. You know, if we think a human being is just composed of ordinary matter, that sort of limits the explanations you can give for origins, but I think there's quite a bit of evidence that we're composed of more than that. I would say we're composed of three things: matter, mind, and spirit. And I don't think we need much proof that there's some matter involved here.
 
 [01:46:02] Art Bell:  
 No. No, no.
@@ -1321,7 +1534,7 @@ Well, I'm going to Texas next week, Dallas, you know, to speak at the Eclectic S
 And I'm aware of certain skulls that are circulating. They're said to be very, very old right now, or possibly not even human. In your look back at what human beings originate from, do you find much evidence of, or any evidence of what would apparently be non-humans?
 
 [01:52:59] Michael Cremo:  
-Non-humans in the sense of ape men, or apes and monkeys, or-
+Non-humans in the sense of ape men, or apes and monkeys, or extraterrestrials?
 
 [01:53:04] Art Bell:  
 Well, I just, for example, I just read you this-
@@ -1345,13 +1558,19 @@ Right. Well, what often happens is this: if something radically contradicts the 
 Like a lot of UFO reports turn out to be aircraft, you know.
 
 [01:54:54] Michael Cremo:  
-Right, but that doesn't mean there's no UFOs, and it doesn't mean there's no giants.
+Right, but that doesn't mean there's no UFOs, and it doesn't mean there's no
 
-[01:55:00] Art Bell:  
+[01:54:59] Art Bell:  
 That's right.
 
+[01:54:59] Michael Cremo:  
+giants.
+
+[01:55:00] Art Bell:  
+Correct.
+
 [01:55:01] Michael Cremo:  
-Correct. Because some of the descriptions, I mean, they're obviously not animals. They talk of tombs being opened, and they have names inscribed on them, and the skeletons have all kinds of artifacts and decorations with them. But when you try to find these things today, if you actually try to see, you know, if you can get a hold of the bones, it's often very, very difficult. So that's one problem.
+Because some of the descriptions, I mean, they're obviously not animals. They talk of tombs being opened, and they have names inscribed on them, and the skeletons have all kinds of artifacts and decorations with them. But when you try to find these things today, if you actually try to see, you know, if you can get a hold of the bones, it's often very, very difficult. So that's one problem.
 
 [01:55:31] Art Bell:  
 Well, I can tell you, Michael, from personal experience, if you deal in things that upset people's cherished little belief systems, you are attacked without mercy, and I mean you are attacked without mercy.
@@ -1369,7 +1588,13 @@ Students, hundreds of students were coming. They were sitting in the aisleways, 
 Mm-hmm.
 
 [01:56:11] Michael Cremo:  
-You know, they were buying this, you know, dozens of copies of this book. Now, I went back again to Hungary this year, and a professor at one of the universities, at one of these universities, said that after I had spoken there, the fundamentalist Darwinist scientists in the university started going through the entire school looking for the person who had authorized the lecture, who had let it happen, and they suspected this one particular professor, and they tried to get him removed from his department, unsuccessfully, I'm happy to say.
+You know, they were buying this, you know, dozens of copies of this book. Now, I went back again to Hungary this year, and a professor at one of the universities, at one of these universities, said that after I had spoken there, the fundamentalist Darwinist scientists in the university started going through the entire school looking for the person who had authorized the lecture, who had let it happen, and they suspected this one particular professor, and they tried to get him removed from his department,
+
+[01:56:40] Art Bell:  
+Yeah.
+
+[01:56:41] Michael Cremo:  
+unsuccessfully, I'm happy to say.
 
 [01:56:43] Art Bell:  
 Witch hunts.
@@ -1381,13 +1606,10 @@ But then he said these- that there had been a gathering in Budapest of some of t
 Now the one thing you're right about though is what you're saying is not true of the people. And a good parallel is my program. The people are here in massive, unbelievable, unaccountable numbers. You know, it amazes people how many people listen to this show. But from the science side, we get ridicule and worse. You know, personal attacks and whatever they think will work. I mean, they're just absolutely mortified that we would broadcast this kind of information, believe me, Michael. But the people, oh, they're here.
 
 [01:57:49] Michael Cremo:  
-Yeah, and I think you know, even some of these orthodox scientists. I'll give you an example. You know, when I was in Hungary a couple of years ago, I was lecturing on my, you know, Forbidden Archeology subject. But some of, you know, I was also talking sometimes about this hidden history of physics that we were going over a little bit earlier. So I was invited to give a talk at the Department of Nuclear Physics at the main science university in Budapest. And I went there and I laid out for them this whole hidden history of physics about the Curies doing paranormal psychical research, other Nobel Prize-winning physicists doing- I went through the whole history with them, and I was wondering, well, what are they going to say? So the audience was all physics professors and graduate students of physics. So afterwards, the head of the physics department of a big university came up to me and he said, "Actually, you know, I'm very glad that you gave this talk because," he says, "by day I'm a plasma physicist. Privately, I'm conducting experiments in telepathy." And he said, "I put my little son in another room, and I'm in another room, and I flip a coin. If it's heads, I project the image heads to him. If it's tails, I project the image tails." He says, "My son is getting 70 to 80% correct."
-
-[01:59:15] Art Bell:  
-Far above-
+Yeah, and I think you know, even some of these orthodox scientists. I'll give you an example. You know, when I was in Hungary a couple of years ago, I was lecturing on my, you know, Forbidden Archeology subject. But some of, you know, I was also talking sometimes about this hidden history of physics that we were going over a little bit earlier. So I was invited to give a talk at the Department of Nuclear Physics at the main science university in Budapest. And I went there and I laid out for them this whole hidden history of physics about the Curies doing paranormal psychical research, other Nobel Prize-winning physicists doing it. I went through the whole history with them, and I was wondering, well, what are they going to say? So the audience was all physics professors and graduate students of physics. So afterwards, the head of the physics department of a big university came up to me and he said, "Actually, you know, I'm very glad that you gave this talk because," he says, "by day I'm a plasma physicist. Privately, I'm conducting experiments in telepathy." And he said, "I put my little son in another room, and I'm in another room, and I flip a coin. If it's heads, I project the image heads to him. If it's tails, I project the image tails." He says, "My son is getting 70 to 80% correct."
 
 [01:59:15] Michael Cremo:  
-What you'd expect by chance. So he asked me- well, he said, "I wouldn't tell this to any of my colleagues because they think I'm completely, totally crazy."
+Far above what you'd expect by chance. So he asked me- well, he said, "I wouldn't tell this to any of my colleagues because they think I'm completely, totally crazy."
 
 [01:59:22] Art Bell:  
 That's right.
@@ -1405,10 +1627,10 @@ But yeah, they do have to. Now, because I'm not part of that establishment, I ca
 For you, modern history.
 
 [02:00:18] Michael Cremo:  
-Yeah, for you, modern history.
+Yeah, for you, modern history. For them.
 
-[02:00:19] Art Bell:  
-For them.
+[02:00:21] Art Bell:  
+Impossible.
 
 [02:00:21] Michael Cremo:  
 Now the older ones were kind of sitting on their hands, but the next day, you know, a young woman came up to me and she said, "You know, I was at your talk, and I agreed with everything you said."
@@ -1426,13 +1648,25 @@ Well, they might be more inclined to privately think other things.
 That's right.
 
 [02:01:17] Art Bell:  
-I think you're right about that. But I'm going to give you the negative side is once they get into the system and they learn that there's only one way to survive within it, 99.9% are going to change.
+But I've got to-
+
+[02:01:18] Michael Cremo:  
+I think you're right about that.
+
+[02:01:19] Art Bell:  
+But I'm going to give you the negative side is once they get into the system and they learn that there's only one way to survive within it, 99.9% are going to change.
 
 [02:01:35] Michael Cremo:  
 Well, I don't know if they'll change, but they just might do what they think they have to do to survive.
 
 [02:01:42] Art Bell:  
-Yeah, yeah, and that's not a-
+Yeah.
+
+[02:01:42] Michael Cremo:  
+Yeah.
+
+[02:01:42] Art Bell:  
+Yeah, and that's- it's not a-
 
 [02:01:45] Michael Cremo:  
 I think that that was also the situation with the Communist Party too. A lot of people went into it because that's just the only way you could get ahead.
@@ -1459,7 +1693,7 @@ Yeah, but I think there's a critical mass when you have enough people that are j
 What other evidence is there to throw in their face? And here on the show, of course, you can do that.
 
 [02:02:26] Michael Cremo:  
-Well, one piece of evidence that I find pretty interesting is the footprints that were found by Mary Leakey at a place called Laetoli in the country of Tanzania, East Africa.
+Well, one piece of evidence that I find pretty interesting is the footprints that were found by Mary Leakey at a place called Laetoli in the country of Tanzania in East Africa.
 
 [02:02:39] Art Bell:  
 Yes.
@@ -1468,7 +1702,13 @@ Yes.
 Now, the very prominent physical anthropologists who have looked at these footprints say they are anatomically modern; they're no different than the footprints you or I would make if we were walking in the field.
 
 [02:02:50] Art Bell:  
-Just like our feet. They found these footprints where?
+Just like our feet. They found these footprints
+
+[02:02:51] Michael Cremo:  
+Yeah.
+
+[02:02:52] Art Bell:  
+where?
 
 [02:02:52] Michael Cremo:  
 And they're 4 million years old. They're found in solidified volcanic ash that's 4 million years old. Now, the normal explanation that they have for this is, well, there must have existed 4 million years ago some kind of ape man that had feet just like ours. But they already have the skeletons of the ape men that existed 4 million years ago in Africa, and they're called Australopithecus. Their foot structure is quite different from ours. So this actually came up for me at the World Archaeological Congress where I was speaking. But also speaking was a scientist named Ron Clarke, who had discovered last year at a place called Sterkfontein in South Africa a fairly complete skeleton of Australopithecus. And this discovery was widely advertised all over the world last fall as being the oldest missing link, the oldest human ancestor that was 4 million years old. But the foot he had constructed it-it was quite ape-like. It had a big toe that was long and moved out to the side like a human thumb. You know, if you look at your thumb, it's long and it can move-you know-widely out to the side.
@@ -1545,11 +1785,11 @@ Yes.
 [02:08:05] Michael Cremo:  
 I, you know, I was in Europe two years ago. I talked on the first talk radio station in Holland. I was amazed. First one ever.
 
-[02:08:15] Art Bell:  
-Amazing.
+[02:08:14] Art Bell:  
+Uh-huh.
 
-[02:08:17] Michael Cremo:  
-But I think it's healthy.
+[02:08:15] Michael Cremo:  
+It's amazing. But I think it's healthy.
 
 [02:08:20] Art Bell:  
 Well, so where do you think you are in this battle now? Honestly, are you actually gaining ground? Can you affirmatively state that, or are you still batting your head up against the wall?
@@ -1702,7 +1942,7 @@ So in the Bible, you're saying there was man created before old Adam and Eve cam
 Two separate creations.
 
 [02:25:51] Art Bell:  
-And of course, one day in God's world could be millions, billions of years.
+And of course, one day in God's world could be millions, billions of years. Who knows, right?
 
 [02:25:57] Caller 1 (Pat):  
 Well, correct. The first week of creation.
@@ -1765,13 +2005,19 @@ But well, there are long- there are Christian creationists who accept the long a
 All right, there are some. Maybe we'll hear from one. Wildcard line, you're on the air with Michael Cremo. Hello, where are you?
 
 [02:28:19] Caller 2 (Bill):  
-Hi, this is Bill. I'm in Fort Smith, Arkansas.
+Hi.
+
+[02:28:19] Art Bell:  
+Hi.
+
+[02:28:19] Caller 2 (Bill):  
+This is Bill. I'm in Fort Smith, Arkansas.
 
 [02:28:22] Art Bell:  
 Yes, sir.
 
 [02:28:22] Caller 2 (Bill):  
-To you on KWHN 1320.
+Listening to you on KWHN 1320.
 
 [02:28:24] Art Bell:  
 That's the one.
@@ -1789,7 +2035,13 @@ Oh, well, they offer both your books.
 Oh, fantastic!
 
 [02:28:56] Caller 2 (Bill):  
-In there, yeah, right. My question is concerning that. First of all, I am a Christian, and I am a young Earth creationist. The fellow just before is what I would term a progressive creationist, and that follows along the lines of the- oh, there's a teacher out there named Hugh Ross that teaches an old Earth. I, on the other hand, I illustrate for Kent Hovind. Have you ever heard of Kent?
+They're in there, yeah.
+
+[02:28:57] Michael Cremo:  
+All right.
+
+[02:28:57] Caller 2 (Bill):  
+My question is concerning that. First of all, I am a Christian, and I am a young Earth creationist. The fellow just before is what I would term a progressive creationist, and that follows along the lines of the- oh, there's a teacher out there named Hugh Ross that teaches an old Earth. I, on the other hand, I illustrate for Kent Hovind. Have you ever heard of Kent?
 
 [02:29:22] Art Bell:  
 I've heard of both of them.
@@ -1801,7 +2053,13 @@ Yes, I think I was on a television show once with him. Is he out of Florida?
 Yes, he is. Pensacola.
 
 [02:29:29] Michael Cremo:  
-Yeah, I was on a television show with him. I was on a Christian creationist television show with him, and-
+Yeah,
+
+[02:29:29] Caller 2 (Bill):  
+He is.
+
+[02:29:29] Michael Cremo:  
+I was on a television show with him. I was on a Christian creationist television show with him, and-
 
 [02:29:35] Art Bell:  
 Oh, I bet they loved you.
@@ -1812,8 +2070,11 @@ Oh, actually, this host for this particular show, he said it was very interestin
 [02:30:06] Art Bell:  
 Right.
 
+[02:30:07] Caller 2 (Bill):  
+Mm-hmm.
+
 [02:30:07] Michael Cremo:  
-Mm-hmm. So we had a good time.
+So we had a good time.
 
 [02:30:08] Art Bell:  
 Well, I can see how up to a certain point you would be glad-handing each other because you'd be serving each other's purpose. But by the time you get past 6,000 years or whatever figure,
@@ -1831,7 +2092,13 @@ Art, you've done an excellent job tonight interviewing Michael. My question befo
 Ah, yes.
 
 [02:30:47] Michael Cremo:  
-Well, if you look in the book, you'll find that there is evidence for. Well, for example, we've got a report from a scientific journal called The Geologist, published in 1862, which tells of you know an anatomically modern human skeleton found in layers of rock 300 million years old, which would be before the time of the dinosaurs. And then there are numerous discoveries of human artifacts and bones during the time of the dinosaurs. Now there is one famous case from the Paluxy River region of Texas, near Glen Rose, Texas, where you have reportedly some human footprints in the exact same layers as dinosaur footprints. Now, I didn't put those in Forbidden Archeology for the following reason. I think they were originally reported by a Christian creationist scientist, Henry Morris, and later on he withdrew his claims in a letter to Nature, a major scientific publication.
+Well, if you look in the book, you'll find that there is evidence for. Well, for example, we've got a report from a scientific journal called The Geologist, published in 1862, which tells of you know an anatomically modern human skeleton found in layers of rock 300 million years old, which would be before the time of the dinosaurs. And then there are numerous discoveries of human artifacts and bones during the time of the dinosaurs. Now there is one famous case from the Paluxy River region of Texas, near Glen Rose, Texas, where you have reportedly some human footprints in the exact same layers as dinosaur footprints. Now, I didn't put those in Forbidden Archeology for the following reason. I think they were originally reported by a Christian creationist scientist, Henry Morris, and later on he withdrew his claims in a letter to Nature, a major scientific
+
+[02:31:53] Art Bell:  
+Oh, yes.
+
+[02:31:53] Michael Cremo:  
+publication.
 
 [02:31:53] Art Bell:  
 Sure.
@@ -1840,13 +2107,25 @@ Sure.
 And he said, you know, on closer examination, he felt he had been mistaken, and he felt that those human footprints were really dinosaur footprints that had been eroded to look like-
 
 [02:32:08] Art Bell:  
-Human footprints.
+Human footprints. Fascinating.
 
 [02:32:09] Michael Cremo:  
-Now there are still researchers who are very much in favor of those being human footprints, and I've got an open mind about it because I have no theoretical objection to human beings.
+Now there are still researchers who are very much in favor of those being human footprints, and I've got an open mind about it because I have no
+
+[02:32:17] Art Bell:  
+Okay.
+
+[02:32:18] Michael Cremo:  
+theoretical objection to human beings-
 
 [02:32:19] Art Bell:  
-Michael, I've got to stop you because we're at the bottom of the hour. The one thing that would convince me is if the supposed human footprints were running. Now, if you had dinosaur footprints and human footprints together, and the human had been running, I might be a believer. Let's break here.
+Michael, I've got to stop you
+
+[02:32:21] Michael Cremo:  
+Yeah.
+
+[02:32:21] Art Bell:  
+because we're at the bottom of the hour. The one thing that would convince me is if the supposed human footprints were running. Now, if you had dinosaur footprints and human footprints together, and the human had been running, I might be a believer. Let's break here.
 
 [02:35:10] Art Bell:  
 Peter Gersten, reality infected with a virus. Or how about this? "Do not adjust your mind. Reality is malfunctioning." Robert Anton Wilson. Ha ha ha ha ha ha! Ah, isn't this fun to talk about? Where did we come from? Did somebody intervene? What got us here? Is there a big guy? You know all the big questions. Michael Cremo is here. He'll be right back.
@@ -1861,16 +2140,16 @@ Oh, is it coming to the end now?
 Well, we're in the last like 20 minutes or something.
 
 [02:37:23] Michael Cremo:  
-Okay.
+Oh, okay.
 
 [02:37:25] Art Bell:  
 Time flies when you're challenged intellectually, doesn't it?
 
 [02:37:30] Michael Cremo:  
-Yeah.
+Yeah. Stimulating.
 
 [02:37:31] Art Bell:  
-Stimulating. First-time caller line. You're on the air with Michael Cremo. Hello.
+First-time caller line. You're on the air with Michael Cremo. Hello.
 
 [02:37:35] Caller 3:  
 Is this me?
@@ -1883,6 +2162,9 @@ Okay. Yeah, I don't know if he's ever heard of the theory. Well, first of all, d
 
 [02:38:00] Michael Cremo:  
 No. Is that what happened to him?
+
+[02:38:02] Caller 3:  
+Yes, it is.
 
 [02:38:02] Art Bell:  
 Sounds like Bigfoot.
@@ -1897,10 +2179,10 @@ Ape men?
 Yeah, they were cursed like Nebuchadnezzar for you know some disobedience that they had done. Have you ever heard that?
 
 [02:38:30] Michael Cremo:  
-Not exactly in that way. No, that's very interesting. Do you know some of the names of the preachers who preach like that?
+Not exactly in that way. No, that's very interesting. Do you know some of the names of the preachers who preach like that? Maybe-
 
 [02:38:37] Caller 3:  
-Maybe no, I don't. This is like maybe 10 years ago.
+No, I don't. This is like maybe 10 years ago.
 
 [02:38:40] Michael Cremo:  
 Okay.
@@ -1930,10 +2212,10 @@ Right. And what about the sons of God in Genesis 6? What's your take on that? Do
 Well, you know, I, you know, I was reading a little bit recently about the whole question of giants, and you know, apparently there's some evidence that some of the early creations there by God, the sons of Seth and the Nephilim, were considered to be giants of some kind.
 
 [02:41:42] Caller 3:  
-Yeah, they were.
+Yeah, they were, yeah.
 
 [02:41:42] Michael Cremo:  
-Yeah, yeah. So I don't have any objection to that. I think there's, I mean, there's reports, as we were mentioning earlier in the show, of humanoid skeletons of large size being found at different times in different places. It's difficult to get your hands on those bones now, but the reports are there. So, I think you know the basic elements of what you say, I think, are reasonable. You know, I mean, proving it all to some skeptic, you know, is another question. You know, that's another question. But for various reasons, I'm kind of inclined to accept the basic ideas that you've laid out there.
+Yeah. So I don't have any objection to that. I think there's, I mean, there's reports, as we were mentioning earlier in the show, of humanoid skeletons of large size being found at different times in different places. It's difficult to get your hands on those bones now, but the reports are there. So, I think you know the basic elements of what you say, I think, are reasonable. You know, I mean, proving it all to some skeptic, you know, is another question. You know, that's another question. But for various reasons, I'm kind of inclined to accept the basic ideas that you've laid out there.
 
 [02:42:29] Caller 3:  
 Right. Well, it's more logical than you know than what we've been taught in the school systems.
@@ -1951,13 +2233,13 @@ Yeah.
 And literally imposing that, or even another stronger term might be brainwashing.
 
 [02:43:02] Michael Cremo:  
-Yeah, I mean that's what I object to. I think I have said no objection if somebody wants to be a Darwinist. I don't think they should insist on having- I mean, just like we have separation of church and state, we might have separation of science and state as well. You know, so you don't have one particular group's-
+Yeah, I mean that's what I object to. I think I have said no objection if somebody wants to be a Darwinist. But I don't think they should insist on having- I mean, just like we have separation of church and state, we might have separation of science and state as well. You know, so you don't have one particular group's-
 
 [02:43:24] Art Bell:  
 Well, we're- we supposedly-
 
-[02:43:26] Michael Cremo:  
-On everybody else.
+[02:43:25] Michael Cremo:  
+orthodoxy being imposed on everybody else.
 
 [02:43:27] Art Bell:  
 Mike, we supposedly have separation of church and state, but we really don't.
@@ -1969,13 +2251,19 @@ Well, I was just saying that.
 And we don't have separation of science and state either. In fact, they're about equally connected, frankly, and they support each other in mainstream. Wildcard line. You're on the air with Michael and Art. Hello.
 
 [02:43:47] Caller 4 (Lynn):  
-Hi, Michael. Hi, Art. This is Lynn from Homer, Alaska.
+Hi, Michael. Hi, Art. This is Lynn from Homer,
+
+[02:43:50] Art Bell:  
+Yes.
+
+[02:43:50] Caller 4 (Lynn):  
+Alaska.
 
 [02:43:51] Art Bell:  
 Yes.
 
 [02:43:52] Caller 4 (Lynn):  
-Yes. Yeah. It was interesting. You just mentioned the Nephilim. I- in the Sumerian records, they talk about them mining gold in you know the southern tip of Africa.
+Yeah. It was interesting. You just mentioned the Nephilim. I- in the Sumerian records, they talk about them mining gold in you know the southern tip of Africa.
 
 [02:44:06] Art Bell:  
 Yes.
@@ -1996,7 +2284,13 @@ Well, I think there are some examples of, for example, there's a case of a woman
 Wow.
 
 [02:45:27] Michael Cremo:  
-And there are other reports of gold objects being found. So, I think there are some reports, but go ahead. Go ahead with your point.
+And there are other reports of gold objects being found. So, I think there are some reports, but
+
+[02:45:34] Caller 4 (Lynn):  
+Mm-hmm.
+
+[02:45:34] Michael Cremo:  
+go ahead. Go ahead with your point.
 
 [02:45:36] Caller 4 (Lynn):  
 Well, I guess you know, from some of the research and reading that I've read, that there- the Nephilim were a large race of people, large giants, you know, giant people.
@@ -2076,7 +2370,13 @@ Right, I've seen that film.
 Okay, and you know I can't see how he could go back on his word, you know, but I, you know, to me, from what I saw in the film it looked, you know, fully, you know, the way he first explained it. And then our teacher also would organize a trip into the Grand Canyon, and in the layers of the rock of the Grand Canyon, and I can't tell you because I didn't get to go on the trip, but he took a group of students every year, every summer, and they'd hike down into the Grand Canyon and back up the other side. He- there was a layer of rock that had pollen in it from a tree that wasn't, you know, that the rock, the layer had been dated, you know, I don't remember, but it was much earlier.
 
 [02:52:02] Michael Cremo:  
-Yeah, I- that's- I understand the point that you're making there. In other words, there's a similar case from the Salt Range Mountains in Pakistan where you had some scientists with the Indian Geological Survey find pollen from flowering plants in layers of rock that date to the geological period called the Cambrian, the early part of it, over 500 million years old. According to standard accounts, the flowering plants didn't come into existence until about 100 million years ago. So to find them, you know, back in those times is extraordinary. And I have heard also that similar things have been found in the Grand Canyon. So I think there are lots of anomalies. Of course, there are millions of species, you know, on this planet. And I chose to look at the human species because I can't investigate all the millions of species myself. But the reason I chose the human species to look into is because scientists say it's their best case, you know, for evolution. So I thought, well, I'll look at your best case.
+Yeah, I- that's- I understand the point that you're making there. In other words, there's a similar case from the Salt Range Mountains in Pakistan where you had some scientists with the Indian Geological Survey find pollen from flowering plants in layers of rock that date to the geological period called the Cambrian, the early part of it, over 500 million years old. According to standard accounts, the flowering plants didn't come into existence until about 100 million years ago. So to find them, you know, back in those times is extraordinary. And I have heard also that similar things have been found in the Grand Canyon. So I think there are lots of anomalies. Of course, there are millions of species, you know, on this planet. And I chose to look at the human species because I can't investigate all the millions of species myself. But the reason I chose the human species to look into is because scientists say it's their best case, you know,
+
+[02:53:05] Caller 5:  
+Mm-hmm.
+
+[02:53:05] Michael Cremo:  
+for evolution. So I thought, well, I'll look at your best case.
 
 [02:53:08] Caller 5:  
 Yeah.
