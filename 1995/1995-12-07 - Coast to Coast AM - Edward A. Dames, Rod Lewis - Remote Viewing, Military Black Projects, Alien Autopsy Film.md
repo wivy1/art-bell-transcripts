@@ -624,7 +624,7 @@ If that kid was prepared to come with me and start from square one in a training
 Of the two possibilities, would you rather train the untrained and you know the those who have a sort of latent ability that you can bring out, or would you rather have somebody already with a great power in this area come to you?
 
 [01:08:56] Edward A. Dames:  
-I've been training training since 1983, and I think it's split down down the middle, fifty-fifty. About half of the people I have trained who have become all-stars rather than just mere professionals, were said they had no psychic ability to speak of, and it turns out that they did and didn't know it, and they were superb. The other half were people who had natural psychic ability and knew it, but were willing to toe the line and submit to the training protocols, which are rigorous.
+I've been training training since 1983, and I think it's split down the middle, fifty-fifty. About half of the people I have trained who have become all-stars rather than just mere professionals, were said they had no psychic ability to speak of, and it turns out that they did and didn't know it, and they were superb. The other half were people who had natural psychic ability and knew it, but were willing to toe the line and submit to the training protocols, which are rigorous.
 
 [01:09:30] Art Bell:  
 Is there a physical, psychological price somebody pays for doing this work?

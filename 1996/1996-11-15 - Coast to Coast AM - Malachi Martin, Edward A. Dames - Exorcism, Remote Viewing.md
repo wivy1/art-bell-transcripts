@@ -236,7 +236,7 @@ But one of the most disturbing things is to be persuaded that there's an alien b
 I would do it.
 
 [00:25:03] Malachi Martin:  
-It's very disturbing because that arouses up the good old territorial imperative, as as as Robert Ardrey used to call it. But it also arouses up this fear of the alien. We don't like what is alien. We must know it.
+It's very disturbing because that arouses up the good old territorial imperative, as Robert Ardrey used to call it. But it also arouses up this fear of the alien. We don't like what is alien. We must know it.
 
 [00:25:18] Art Bell:  
 Could what is coming, Doctor, be spiritual? In other words, something that will affect all of us?

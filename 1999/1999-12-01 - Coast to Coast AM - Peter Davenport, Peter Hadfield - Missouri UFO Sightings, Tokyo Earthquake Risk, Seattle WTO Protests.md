@@ -389,7 +389,7 @@ Yes.
 Well, then you would think that quite a number of people would have seen it, right?
 
 [00:33:43] David Palmer:  
-Yes. Well, I mean, I remember when we went out after it was over. You know, I was... I got a little loud after it was gone, and I got to looking around, you know, to see if the neighbors was out, and nobody there was nobody out. And I mean, we're in a rather you know decent neighborhood. I mean, you can see the neighbors in our backyard. They're right across from us. I mean, it was just a thing where I remember when she was looking out the window, and I turned and looked out the window. It was like it was sitting there, just sitting there, looking in the window. And when we went out and looked out the window, it was still there. You know, it looked like like football field lights, you know, like car headlights.
+Yes. Well, I mean, I remember when we went out after it was over. You know, I was... I got a little loud after it was gone, and I got to looking around, you know, to see if the neighbors was out, and nobody there was nobody out. And I mean, we're in a rather you know decent neighborhood. I mean, you can see the neighbors in our backyard. They're right across from us. I mean, it was just a thing where I remember when she was looking out the window, and I turned and looked out the window. It was like it was sitting there, just sitting there, looking in the window. And when we went out and looked out the window, it was still there. You know, it looked like football field lights, you know, like car headlights.
 
 [00:34:22] Art Bell:  
 Yes.

@@ -44,7 +44,7 @@ Then they turned the lights on again. My brother stuck in the car didn't come ou
 The only thing again that was different is when we arrive at the discotheque. When we usually arrive at the discotheque, we have a few groupies here. You know, we have the staff there cleaning, the barman, you know, getting everything organized about to start. They were full light. The discotheque was full. Discotheque was packed. And my brother had a long face. It's incredible.
 
 [00:03:36] Art Bell:  
-Well, what had he said to you after after the incident? I'm sure that even in the car, he had been looking out at least. So-
+Well, what had he said to you after the incident? I'm sure that even in the car, he had been looking out at least. So-
 
 [00:03:42] Louis Turi:  
 Wrong, wrong, wrong. You know what he says?

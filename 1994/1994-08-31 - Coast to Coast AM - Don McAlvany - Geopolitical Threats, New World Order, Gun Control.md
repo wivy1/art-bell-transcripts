@@ -144,7 +144,7 @@ But with respect to Iran, Iran is run by radical socialist Islamic government, a
 
 The whole chessboard includes now they're neutralizing Western Europe through this whole glasnost-perestroika gambit, through moving U.S. out of NATO. Germany is becoming neutral; she's the anchor of NATO. The Western flank is being neutralized. Russia is neutralizing her eastern flank with the nonaggression pact, long since negotiated with Red China. Russia is now in alliance with Red China. Everyone said way back in the Kissinger days, "We'll play the China card." You know, our enemy's enemy is our friend, and therefore we'll get in bed with China and get between China and Russia. It didn't work out quite that way, and indeed, Russia and China are in bed, and Russia is selling massive amount of arms to China right now, who will also be a major communist threat to us over the next few years, but in essence or in summary, they have neutralized their eastern and western flanks, and that will leave them.
 
-They understand America will be largely disarmed. We are being disarmed. The Clintonistas are rapidly dismantling our military, but didn't start in the Clintonistas. It started under under under George Bush and maybe even in the latter part of the Reagan administration. So project that trend, and it's, it's no secret how-
+They understand America will be largely disarmed. We are being disarmed. The Clintonistas are rapidly dismantling our military, but didn't start in the Clintonistas. It started under George Bush and maybe even in the latter part of the Reagan administration. So project that trend, and it's, it's no secret how-
 
 [00:19:12] Art Bell:  
 Much, how much is the process accelerating with Clinton?

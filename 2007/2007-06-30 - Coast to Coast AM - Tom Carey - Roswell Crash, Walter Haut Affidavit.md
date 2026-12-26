@@ -1307,7 +1307,7 @@ He just told me he saw pieces of it looked like metal beams and it had strange w
 Yeah, I hear you. So when you heard this affidavit of Walter Haut, it rang true to you?
 
 [02:06:24] Caller 8 (John):  
-Oh, absolutely, absolutely. He was a stand-up guy. I mean, none of those men, not like I said, none of those men were even talking. They never talked about this. Nobody ever said a word about this until until I guess Stanton Friedman and those fellows, Mister Brown, Mister Smith, went out and they all started looking into it, and the dam broke, and then everybody else started coming out with their stories.
+Oh, absolutely, absolutely. He was a stand-up guy. I mean, none of those men, not like I said, none of those men were even talking. They never talked about this. Nobody ever said a word about this until I guess Stanton Friedman and those fellows, Mister Brown, Mister Smith, went out and they all started looking into it, and the dam broke, and then everybody else started coming out with their stories.
 
 [02:06:49] Art Bell:  
 And is there anything your dad told you you haven't made public?

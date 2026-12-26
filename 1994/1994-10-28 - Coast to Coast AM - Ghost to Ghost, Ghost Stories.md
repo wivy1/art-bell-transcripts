@@ -1329,7 +1329,7 @@ The next night, when I was asleep, for some reason, I bolted straight awake. And
 What was it?
 
 [01:28:19] Caller 19 (Agile Independent):  
-It was- if you can imagine something that's four-dimensional. It's a pitch-black room, and this thing is so dark I can clearly see it. I mean, it's like it was kind of like black light, and along the edges of it was kind of- it- you could see its edges because it's like the very air around it was repelled by it, like- like it found it obscene, and it's like the very matter around it just was repelling from it.
+It was- if you can imagine something that's four-dimensional. It's a pitch-black room, and this thing is so dark I can clearly see it. I mean, it's like it was kind of like black light, and along the edges of it was kind of- it- you could see its edges because it's like the very air around it was repelled by it, like it found it obscene, and it's like the very matter around it just was repelling from it.
 
 [01:28:50] Art Bell:  
 That'd do it for me.

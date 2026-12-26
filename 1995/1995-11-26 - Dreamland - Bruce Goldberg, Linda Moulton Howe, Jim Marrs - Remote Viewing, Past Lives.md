@@ -1082,7 +1082,7 @@ Yeah.
 Okay, that term was really means that if you have a chair in parallel universe number one, and of course it would have an equivalent chair in parallel universe number two. If those two ever touched each other, you'd have kaboom, you'd have an explosion. So you obviously can't touch physically each other because you would explode it, you'd cause a demolition of it. But you can get images, or you can have like think of it like a television signal, like this monitor, like what Art was describing with Scallion's three monitors in front of him, that kind of thing. If you're getting, you can get information, you can get alpha waves or electromagnetic radiation, which is what our soul is and what a television signal and radio signal is. You can get that without that's not going to cause an explosion. So you can get information from parallel universes. What you can't do is take a souvenir back.
 
 [01:27:43] Caller 7:  
-Right. Well, my question, I guess, is the parallel universe theory. The way I understand it, says that there is an infinite number of of realities. In other words, an infinite infinite number of universes. Therefore, how could a person in quote this reality possibly know or communicate with the infinite?
+Right. Well, my question, I guess, is the parallel universe theory. The way I understand it, says that there is an infinite number of realities. In other words, an infinite infinite number of universes. Therefore, how could a person in quote this reality possibly know or communicate with the infinite?
 
 [01:28:03] Bruce Goldberg:  
 Well, he doesn't have to.

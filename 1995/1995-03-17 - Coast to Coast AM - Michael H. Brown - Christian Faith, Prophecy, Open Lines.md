@@ -117,7 +117,7 @@ And so I kind of wrote the story, and I, you know, I always was in consultation 
 I thought for a moment when you said, "With the right consultation," perhaps, you know, you went to the equivalent of the Godfather and got his blessing to do the book.
 
 [00:12:13] Michael H. Brown:  
-No, I, I - what I did is I took the other approach. I took the approach that the Godfather was a lot of hot air, and that these people really are basically just scum of the earth. And I got on shows like, like Kathie Lee and Regis show back when it was just a local New York show, and said as much.
+No, I, I - what I did is I took the other approach. I took the approach that the Godfather was a lot of hot air, and that these people really are basically just scum of the earth. And I got on shows like Kathie Lee and Regis show back when it was just a local New York show, and said as much.
 
 [00:12:32] Art Bell:  
 Mm-hmm. And, and lived.

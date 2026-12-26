@@ -1084,7 +1084,7 @@ Well, certainly, if we have teleportation technology, we don't need the kinds of
 Right on.
 
 [01:06:21] H. Paul Shuch:  
-Maybe we'll discover them through physical evidence. Maybe we'll discover them through radio evidence. Maybe through through telepathy. I don't know. I'm not expert in these matters, but I can tell you that whatever we look for, what we discover will exceed our wildest expectations. And the only way not to find it is not to look.
+Maybe we'll discover them through physical evidence. Maybe we'll discover them through radio evidence. Maybe through telepathy. I don't know. I'm not expert in these matters, but I can tell you that whatever we look for, what we discover will exceed our wildest expectations. And the only way not to find it is not to look.
 
 [01:06:40] Stanton Friedman:  
 That's right. And I'm saying, let's look here. It's a lot closer, and we have evidence to begin with, rather than starting off with the hope that we will find evidence of a signal of any kind.

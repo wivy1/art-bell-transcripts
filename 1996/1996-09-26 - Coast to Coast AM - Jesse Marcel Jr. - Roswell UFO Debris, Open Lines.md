@@ -755,7 +755,7 @@ Yep I just am fascinated that you have a Jesse on the show tonight Junior it's b
 All right, that's good. Did anybody get ill, or any any anything at all unusual that you would attribute to the handling of that material?
 
 [00:40:44] Jesse Marcel Jr.:  
-Yeah, people asked about about this, but no, there was no no unusual events there. Yeah, they asked me, "Did it have any strange odors?" No, I don't recall anything like that, and certainly no sickness that I could attribute to that. No strange viruses, I guess.
+Yeah, people asked about this, but no, there was no no unusual events there. Yeah, they asked me, "Did it have any strange odors?" No, I don't recall anything like that, and certainly no sickness that I could attribute to that. No strange viruses, I guess.
 
 [00:41:00] Art Bell:  
 The again going back to that material, the anomalous material that seemed to snap back into shape. If you didn't do that and you didn't note that, the movie I'm trying to recall had some young lady, I think, who did that, and the details are kind of foggy right now. But did you hear anything at all about that? Yeah,

@@ -2432,7 +2432,7 @@ I used to live, by the way, in Moss Landing, so you know.
 Oh! Oh, cool.
 
 [03:25:59] Art Bell:  
-I used to eat strawberries in the strawberry field under the high tension lines coming up out out of the plant.
+I used to eat strawberries in the strawberry field under the high tension lines coming up out of the plant.
 
 [03:26:07] Caller 25:  
 Oh,

@@ -805,7 +805,7 @@ He did not know who or where his biological mother is, and and where she is.
 Yes.
 
 [00:56:06] Edward A. Dames:  
-And he's adopted. So what we did for Japanese TV is locate on on camera this man's biological determined that she was alive and where in the world she was, which happened to be Tokyo.
+And he's adopted. So what we did for Japanese TV is locate on camera this man's biological determined that she was alive and where in the world she was, which happened to be Tokyo.
 
 Think of a needle in a haystack. Remote viewing techniques can locate the person in a major metropolitan city, and we did that on camera. We're doing it now for a missing child as well as a criminal.
 

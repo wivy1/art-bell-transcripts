@@ -1244,7 +1244,7 @@ Well, I mean, after the second lie detector test, even his own guy took off and 
 Well, I don't really care. You know, he spoke about me and dragged my name through the mud for years and years and years and years, and all I've come out and to do is is to speak the correct version of things and just let the chips fall where they may. I don't have any intention of even you know caring what he has to say.
 
 [01:22:27] Art Bell:  
-All right, Travis. This is probably a tough one, but I'm going to try it anyway. You know, as as you told us the whole story, and then we talked about the hypnotic regression. I noticed that as we got to that part of the missing time, even now, even here, even in this conversation, your voice began to lilt. You began to not be particularly responsive. In other words, there's still something there. And Mike, I'll just ask you, Mike. Do you think Travis knows some stuff about that time, consciously or even subconsciously, that he's just not going to tell us about?
+All right, Travis. This is probably a tough one, but I'm going to try it anyway. You know, as you told us the whole story, and then we talked about the hypnotic regression. I noticed that as we got to that part of the missing time, even now, even here, even in this conversation, your voice began to lilt. You began to not be particularly responsive. In other words, there's still something there. And Mike, I'll just ask you, Mike. Do you think Travis knows some stuff about that time, consciously or even subconsciously, that he's just not going to tell us about?
 
 [01:23:13] Mike Rogers:  
 Oh, he won't tell me, but I feel there is.

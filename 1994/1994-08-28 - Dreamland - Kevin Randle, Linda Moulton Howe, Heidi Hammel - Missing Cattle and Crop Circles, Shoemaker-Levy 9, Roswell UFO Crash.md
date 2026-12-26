@@ -851,7 +851,7 @@ When you were off the air, you were talking about he was talking about the crash
 All right, fine, Kevin. You want to roll back over that one more time?
 
 [01:05:36] Kevin Randle:  
-Best evidence we have, again, eyewitness testimony. There's an impact site close to Roswell, 30 miles away from the front gate, just off off Highway 285 north out of Roswell. The debris field is much closer to the Corona area, the area that Mac Brazel found. The debris field is approximately three-quarters of a mile long and maybe 200 to 300 feet wide, filled with metallic debris. 
+Best evidence we have, again, eyewitness testimony. There's an impact site close to Roswell, 30 miles away from the front gate, just off Highway 285 north out of Roswell. The debris field is much closer to the Corona area, the area that Mac Brazel found. The debris field is approximately three-quarters of a mile long and maybe 200 to 300 feet wide, filled with metallic debris. 
 
 Now, on the debris field, we don't have the range of debris you'd expect if a craft had come apart, if an airplane had come apart. You'd have a wide range of debris, but there only seems to be three or four different items that were found there.
 
@@ -1132,7 +1132,7 @@ And these were launched in June. Some of them were launched in June and July of 
 
 But what they've really done is reinvent the balloon explanation. They have ignored a large body of testimony to get to that point. Accepted some testimony from three specific witnesses: Bessie Brazel Schreiber, the Jason Kellahin, and a fellow identified only as Reluctant, but without good evidence to support it.
 
-But more importantly, the documentation available shows that they believe it was balloon launch number nine, but they cannot prove there was any balloon launch number nine. And there's some documentation that came out of Project Sign in the Cambridge Research Station, run by the Air Materiel Command, dated April of 1949, that also fails to mention any balloon launch number nine. So we've built a foundation for this, this Project Mogul balloon on, on the will- will-o’-the-wisp, if you will. There's just- there's no solid evidence that there was a balloon launch number nine that would account for the Brazel Ranch. Yet there are people who accept balloon launch number nine as the explanation for at least the debris field that was found by Roswell, found out by Brazel.
+But more importantly, the documentation available shows that they believe it was balloon launch number nine, but they cannot prove there was any balloon launch number nine. And there's some documentation that came out of Project Sign in the Cambridge Research Station, run by the Air Materiel Command, dated April of 1949, that also fails to mention any balloon launch number nine. So we've built a foundation for this, this Project Mogul balloon on the will- will-o’-the-wisp, if you will. There's just- there's no solid evidence that there was a balloon launch number nine that would account for the Brazel Ranch. Yet there are people who accept balloon launch number nine as the explanation for at least the debris field that was found by Roswell, found out by Brazel.
 
 [01:24:05] Art Bell:  
 All right, back to the phones on the toll-free line. You're on the air with Kevin Randle. Good evening.
@@ -1650,7 +1650,7 @@ I found another witness named Leo Spear, who was an MP at Roswell in July of 194
 Wow.
 
 [01:56:09] Kevin Randle:  
-What he did was he was not involved in guarding the site, but he remembered his friends who were, and they'd come back in the barracks talking about this flying saucer that they had guarded, and he thought it was just a bunch of BS until he read about it in the newspaper. What Leo Spear has done is show the military involvement prior to July 8 through through his testimony. So that that is a find that we find significant as well.
+What he did was he was not involved in guarding the site, but he remembered his friends who were, and they'd come back in the barracks talking about this flying saucer that they had guarded, and he thought it was just a bunch of BS until he read about it in the newspaper. What Leo Spear has done is show the military involvement prior to July 8 through his testimony. So that that is a find that we find significant as well.
 
 [01:56:35] Art Bell:  
 How's that, caller?

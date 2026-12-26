@@ -1408,7 +1408,7 @@ You cannot escape reverse speech. Reverse speech is completely unconscious. No m
 They're going to get you.
 
 [01:14:31] David John Oates:  
-Well, in my 13 years of work, I've never ever found that someone can trick or deceive reverse speech. I've tried myself many times. You know, I've tried to lie as congruently as I can, and I put myself into into into hypnotic trance and completely program my mind to believe what I'm saying. You cannot deceive reverse speech.
+Well, in my 13 years of work, I've never ever found that someone can trick or deceive reverse speech. I've tried myself many times. You know, I've tried to lie as congruently as I can, and I put myself into hypnotic trance and completely program my mind to believe what I'm saying. You cannot deceive reverse speech.
 
 [01:14:54] Art Bell:  
 But if you at the time you're saying it believe it yourself, and again, I use the example of somebody who can beat a lie detector. If you believe it yourself, isn't it going to come out affirming what you've said, or are you telling me no matter what?

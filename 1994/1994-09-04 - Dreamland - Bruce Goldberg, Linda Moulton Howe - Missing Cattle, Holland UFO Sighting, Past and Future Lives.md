@@ -1393,7 +1393,7 @@ It's simply an issue that has been based upon society's mentality. Religion has 
 It might be interesting, though, to ask: Is abortion then, Doctor, just sort of another karmic trail, I guess. It's a good question.
 
 [01:57:47] Bruce Goldberg:  
-It's actually a karmic choice. If you- let's say that you're about to reincarnate, you've already chosen a body, but now, of course, you would know this in the higher planes. Which is why it's a little bit of a moot argument. But let's say that, for example, that you chose a body and your mother decided to have an abortion three or four months into into into term.
+It's actually a karmic choice. If you- let's say that you're about to reincarnate, you've already chosen a body, but now, of course, you would know this in the higher planes. Which is why it's a little bit of a moot argument. But let's say that, for example, that you chose a body and your mother decided to have an abortion three or four months into term.
 
 [01:58:06] Art Bell:  
 It's kind of a karmic crap out, really.

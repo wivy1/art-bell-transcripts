@@ -1141,7 +1141,7 @@ Yeah, now supposing that I'm wrong by a factor of you know 50% or so, you're sti
 Do you think our military is aware of this ongoing process?
 
 [02:00:52] David Jacobs:  
-Well, you know, I as as as we talked about some time ago, I hope they are. I really hope they are, and I hope the government is aware of it, and I hope that they're all working on it.
+Well, you know, I as we talked about some time ago, I hope they are. I really hope they are, and I hope the government is aware of it, and I hope that they're all working on it.
 
 [02:01:02] Art Bell:  
 Because if our entire way of life and thinking and living is threatened, you know everything we know and love, if all of that is threatened, then that would be a very serious threat against us. Hence, the military would be certainly looking into it.
