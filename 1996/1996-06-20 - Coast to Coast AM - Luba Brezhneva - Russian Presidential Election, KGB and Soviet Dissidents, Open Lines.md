@@ -949,10 +949,10 @@ There are many, many, many environmental problems in Russia because they don't h
 Yeah, yeah. It's ecological problems. It's really it's terrible. The people are dying just because of this ecology. It's situation with ecology is terrible.
 
 [01:19:04] Art Bell:  
-Russia is now a very sad country, isn't
+Russia is now a very sad country, isn't it?
 
 [01:19:07] Luba Brezhneva:  
-It? Yes, sad, upset. I don't know, unhappy, miserable, poor, and I don't know. I don't see any future. I have no no illusions about Russia, unfortunately. And believe me, it hurts me deeply.
+Yeah, sad, upset. I don't know, unhappy, miserable, poor, and I don't know. I don't see any future. I have no no illusions about Russia, unfortunately. And believe me, it hurts me deeply.
 
 [01:19:24] Art Bell:  
 Do you want to go back to visit?

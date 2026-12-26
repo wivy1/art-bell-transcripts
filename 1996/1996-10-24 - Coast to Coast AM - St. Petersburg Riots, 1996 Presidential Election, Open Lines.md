@@ -394,10 +394,10 @@ Right.
 You know.
 
 [00:32:50] Art Bell:  
-That's
+That's evolution.
 
 [00:32:50] Caller 6:  
-Evolution. But according to the Bible, he says that God created man in His own image and in His own likeness, and like a monkey, for instance, it doesn't seem to be the image of God, and if we did evolve from monkeys, then how come monkeys are still walking around? And that-that's all I wanted to comment on evolution. Thank you.
+But according to the Bible, he says that God created man in His own image and in His own likeness, and like a monkey, for instance, it doesn't seem to be the image of God, and if we did evolve from monkeys, then how come monkeys are still walking around? And that-that's all I wanted to comment on evolution. Thank you.
 
 [00:33:10] Art Bell:  
 No, you're welcome. Maybe, maybe when we get-what if we get up to the Pearlys and there sits a great big Persian cat? Judgment Day. How did you treat cats while you were on Earth? First question. West of the Rockies, you're on the air. Hello.
@@ -637,16 +637,28 @@ Sort of a Mad Maxine thing.
 Yep. That's exactly what I'd be like too.
 
 [00:41:15] Art Bell:  
-I know it is. I know. I. That's right. Your hair all ratty. I can almost. I can. It's like I can close my eyes and I can see you. Dirt. Dirt smudges on your face. Uh huh. Probably a motorcycle.
+I know it is. I know. I. That's right. Your hair all ratty. I can almost. I can. It's like I can close my eyes and I can see you. Dirt...
+
+[00:41:25] Caller 9:  
+Great.
+
+[00:41:25] Art Bell:  
+Dirt smudges on your face.
+
+[00:41:27] Caller 9:  
+Uh huh.
+
+[00:41:28] Art Bell:  
+Probably a motorcycle.
 
 [00:41:30] Caller 9:  
 Oh yeah.
 
 [00:41:32] Art Bell:  
-A
+Um...
 
 [00:41:32] Caller 9:  
-Little bit of whatever scraps of leather I can pick up.
+A little bit of whatever scraps of leather I can pick up.
 
 [00:41:35] Art Bell:  
 A lot of leather.
@@ -889,28 +901,22 @@ That's kind of like a I don't know offer suggestion in relation to the frogs. I 
 Well, I'm not saying that couldn't happen, but you're talking about you're certainly you'd be talking about a slow process. In other words, a very intense pollution, for example, of the Mississippi River. Try and imagine how long it would take for that to affect frogs in Japan.
 
 [00:54:46] Caller 14:  
-Well, I mean, all of
+Well, I mean, all over the Earth.
 
 [00:54:47] Art Bell:  
-The. And yet, and yet, sir, the frogs began to show up, or the mutations began to show up virtually simultaneously. See, see what I'm saying?
+And yet, and yet, sir, the frogs began to show up, or the mutations began to show up virtually simultaneously. See, see what I'm saying?
 
 [00:54:57] Caller 14:  
-Maybe like a leading edge, and maybe cows will be made of Pam or something.
-
-[00:55:03] Art Bell:  
-You
-
-[00:55:03] Caller 14:  
-Know, maybe other things will start to show mutations.
+Maybe like a leading edge, and maybe cows will be made of Pam or something. You know, maybe other things will start to show mutations.
 
 [00:55:06] Art Bell:  
 Well, I certainly hope not.
 
 [00:55:08] Caller 14:  
-I don't know. It seems possible to
+Well, I don't know. It just seems possible to me.
 
 [00:55:09] Art Bell:  
-Me. But this is like the canary you take down in the mine. That's what they say about frogs because of their very permeable skin.
+But this is like the canary you take down in the mine. That's what they say about frogs because of their very permeable skin.
 
 [00:55:16] Caller 14:  
 Yeah, maybe since they're water and air, it's kind of a hint. I don't know. But yeah, 250 years or however many of industrialization. I don't know. Thought it's
@@ -946,13 +952,7 @@ Pretty politically incorrect, Curtis.
 Yeah, I'm wondering if our secondhand smoke-they're going to say-caused the frogs to do what they're doing now.
 
 [00:56:41] Art Bell:  
-No, you've hit it. They'll blame it on the smokers.
-
-[00:56:45] Caller 15 (Curtis):  
-The
-
-[00:56:46] Art Bell:  
-Poor, poor frogs.
+No, you've hit it. They'll blame it on the smokers. The poor, poor frogs.
 
 [00:56:47] Caller 15 (Curtis):  
 I tell you, I was going to ask you about the pyramid, so they're not going to open the Sphinx now, right?
@@ -2749,10 +2749,22 @@ Going to
 Do what my conscience dictates, as I'm sure you are.
 
 [02:22:06] Caller 41 (Jack):  
-Well, I'll tell you what. I don't believe that white collar criminals should get off the hook and should be without jail. And I oh me either. Okay, and I don't believe in everything that the Libertarian Party dictates. But get over your hang up on drugs. Get over your hang up on immigrants.
+Well, I'll tell you what. I don't believe that white collar criminals should get off the hook and should be without jail. And I don't...
+
+[02:22:14] Art Bell:  
+Oh, me either.
+
+[02:22:15] Caller 41 (Jack):  
+Okay, and I don't believe in everything that the Libertarian Party dictates. But get over your hang up on drugs. Get over your hang up on immigrants.
 
 [02:22:26] Art Bell:  
-Ah, sir. it's gonna. Don't tell me what to do.
+Ah, sir.
+
+[02:22:27] Caller 41 (Jack):  
+It's gonna...
+
+[02:22:28] Art Bell:  
+Don't tell me what to do.
 
 [02:22:30] Caller 41 (Jack):  
 I'm not trying to.
@@ -2761,25 +2773,25 @@ I'm not trying to.
 Well, yes, you are.
 
 [02:22:32] Caller 41 (Jack):  
-All right.
-
-[02:22:33] Art Bell:  
-The
-
-[02:22:34] Caller 41 (Jack):  
-Libertarian Party stands for freedom. It stands for liberty.
+All right. The Libertarian Party stands for freedom. It stands for liberty.
 
 [02:22:38] Art Bell:  
 Okay.
 
 [02:22:39] Caller 41 (Jack):  
-Well, in
+We're...
 
 [02:22:40] Art Bell:  
-That case, you can be proud and happy when you go and vote
+Well, in that case, you can be proud and happy when you go and vote
 
 [02:22:43] Caller 41 (Jack):  
-For it. Oh, Walter Brown for president, dude!
+Yeah, you...
+
+[02:22:43] Art Bell:  
+for it.
+
+[02:22:45] Caller 41 (Jack):  
+Uh-huh. Vote for Browne for president, dude!
 
 [02:22:50] Art Bell:  
 Thanks for the call.
@@ -3031,19 +3043,34 @@ Okay.
 First off, I live here in St. Paul, Minneapolis, and I have not heard a word about mutated frogs.
 
 [02:29:48] Art Bell:  
-No.
+No?
+
+[02:29:49] Caller 45 (Rob):  
+And with...
 
 [02:29:49] Art Bell:  
-And they're all around you, sir.
+They're all around you, sir.
 
 [02:29:51] Caller 45 (Rob):  
 Well, with all the liberals and earth lovers up here, I'd expect people to be pounding doors down and hear nothing about it. I hear everything about every other thing Environmental, but there hasn't been a word about mutated frogs.
 
 [02:30:02] Art Bell:  
-Well, how about if you go outside and just listen? Do you hear frogs mutated or
+Well, how about if you go outside and just listen? Do you hear frogs mutated or otherwise?
 
 [02:30:06] Caller 45 (Rob):  
-Otherwise? Yeah, I live right near the Mississippi, and when I walk my dog at night, I hear plenty of frogs. Rigged. Yeah.
+Yeah, I mean, I live right near the Mississippi, and when I walk my dog at night,
+
+[02:30:10] Art Bell:  
+Right.
+
+[02:30:11] Caller 45 (Rob):  
+I hear plenty of frogs.
+
+[02:30:12] Art Bell:  
+Rigged.
+
+[02:30:13] Caller 45 (Rob):  
+Yeah.
 
 [02:30:13] Art Bell:  
 I wonder what a mutated frog sounds like.
@@ -3052,10 +3079,10 @@ I wonder what a mutated frog sounds like.
 Probably pretty sick.
 
 [02:30:17] Art Bell:  
-Probably
+Probably pretty sick. Yeah.
 
-[02:30:17] Caller 45 (Rob):  
-Pretty sick. Yeah. Well, anyway.
+[02:30:19] Caller 45 (Rob):  
+Well, anyway.
 
 [02:30:20] Art Bell:  
 No, they are there. I'm sorry to say it is true.
@@ -3064,19 +3091,19 @@ No, they are there. I'm sorry to say it is true.
 I would believe you. You wouldn't doubt me. This place is so weird. Now, with the deal in Florida, I understand that a cop took somebody's life, and that's not good. But I wonder why people don't get this upset when they shoot each other, and they don't have the authority to protect themselves with a gun when they're on a job. I mean, the cop had had the job where he's out there protecting us every day, eight hours a day, to provide food for his family.
 
 [02:30:51] Art Bell:  
-Well, that doesn't give anybody the right to assassination,
+Well, that doesn't give anybody the right to assassination.
 
 [02:30:54] Caller 45 (Rob):  
-And I'm not saying that it was.
+Oh, oh no, it doesn't. It doesn't, but...
 
-[02:30:56] Art Bell:  
-And I'm not saying that it was, but it may have very well may have looked that way.
+[02:30:55] Art Bell:  
+And I'm not saying that it was, and I'm not saying that it was, but it may have very well may have looked that way.
 
 [02:31:00] Caller 45 (Rob):  
-No, but what what I'm saying is that if everybody would get this upset about shooting each other, I'm saying if it would have been another black guy on the street, and I don't want to make this a black-white thing. If it was just another guy on the street shot, there wouldn't have been a riot. Somebody probably would have gotten arrested, or somebody would have gotten away with a crime for a while, or whatever it would have been. And the second thing I'd like to ask you about is oh, God, it just slipped out of the top of my head. Oh, it's about Ross Perot. I have not been able to hear anything on the news. I just lost my cable; my TV blew up. But what is the deal with Bob Dole asking Ross Perot to drop out of the race? Was that the thing he was? That
+No, but what what I'm saying is that if everybody would get this upset about shooting each other, I'm saying if it would have been another black guy on the street, and I don't want to make this a black-white thing. If it was just another guy on the street shot, there wouldn't have been a riot. Somebody probably would have gotten arrested, or somebody would have gotten away with a crime for a while, or whatever it would have been. And the second thing I'd like to ask you about is oh, God, it just slipped out of the top of my head. Oh, it's about Ross Perot. I have not been able to hear anything on the news. I just lost my cable; my TV blew up. But what is the deal with Bob Dole asking Ross Perot to drop out of the race? Was that the thing he was...
 
 [02:31:43] Art Bell:  
-Was the deal. He sent his campaign manager down there. He is probably at this point desperate, or even if he isn't, it makes it look that way. And wanted Ross Perot to drop out, endorse him, and Ross Perot basically said, "Nuts, no."
+That was the deal. He sent his campaign manager down there. He is probably at this point desperate, or even if he isn't, it makes it look that way. And wanted Ross Perot to drop out, endorse him, and Ross Perot basically said, "Nuts, no."
 
 [02:31:59] Caller 45 (Rob):  
 That's good.

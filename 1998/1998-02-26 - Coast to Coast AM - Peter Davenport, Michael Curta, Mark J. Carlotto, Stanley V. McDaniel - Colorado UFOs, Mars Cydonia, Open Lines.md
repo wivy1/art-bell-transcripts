@@ -1505,16 +1505,10 @@ In Pahrump.
 P-H-R-U-M-P.
 
 [02:13:01] Art Bell:  
-Close. A-H.
+Close. P-A-H.
 
 [02:13:03] Caller 10:  
-Oh, P
-
-[02:13:04] Art Bell:  
-A
-
-[02:13:04] Caller 10:  
-H.
+Oh, P-A-H.
 
 [02:13:04] Art Bell:  
 R-U-M-P. Someday somebody's going to spell it right. Pahrump, Nevada. Zip code 89041.
@@ -3050,10 +3044,22 @@ In the millions.
 Yeah, but it was.
 
 [03:15:20] Art Bell:  
-Would you? Would you? I'm sorry. I'm sorry. Would you get
+Would you? Would you?
+
+[03:15:21] Caller 22 (Chris):  
+I'm sorry. I'm sorry.
+
+[03:15:22] Art Bell:  
+Would you get...
 
 [03:15:22] Caller 22 (Chris):  
-over the whole stretch? It was in the billions, but that was over like 20 or 30 years. That's including the colony that would eventually come up.
+Over the whole stretch, it was in the billions, but that was over like 20 or 30 years. That's including
+
+[03:15:26] Art Bell:  
+Okay.
+
+[03:15:27] Caller 22 (Chris):  
+the colony that would eventually come up.
 
 [03:15:29] Art Bell:  
 All right, all right. Well, I appreciate the call, and I'll check into it. Can you imagine, though, getting on a suppose you had a million dollar Mars trip? Would you get on a million dollar Mars rocket? Remember, 18 months, food, water, oxygen, exercise. Faster, better, cheaper. Is one thing, but that's really pushing it. Wildcard line, you're on the air.

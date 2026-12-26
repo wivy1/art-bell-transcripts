@@ -2561,10 +2561,10 @@ Well, I appreciate what you do, and I love listening to you every night. It's gr
 Oh, that's very kind of you.
 
 [02:37:46] Caller 24 (Russ):  
-Keep it up. I have an interesting story for you. I heard the guy who was talking about sending images through the air the other night. It's
+Keep it up. I have an interesting story for you. I heard the guy who was talking about sending images through the air the other night.
 
 [02:37:55] Art Bell:  
-called television. Oh, you mean you mean from PEAR Inc.
+It's called television. Oh, you mean you mean from PEAR Inc.
 
 [02:37:59] Caller 24 (Russ):  
 What what what did he call it?
@@ -2648,10 +2648,10 @@ It's an Alan Funt experience,
 And I just got to believe that there's something else connecting us. You know.
 
 [02:40:21] Art Bell:  
-Well, telepathy is what it's conventionally called, but in your case, maybe smelepathy. Report back to us, all right? I
+Well, telepathy is what it's conventionally called, but in your case, maybe smelepathy. Report back to us, all right?
 
 [02:40:30] Caller 24 (Russ):  
-appreciate it.
+I appreciate it.
 
 [02:40:30] Art Bell:  
 Take care. East of the Rockies, you're on the air. Good morning. Wow, that's a mess. Nothing there. That was some sort of portable phone or cellular. Gone. West of the Rockies, you're on the air.

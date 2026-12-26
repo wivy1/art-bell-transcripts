@@ -215,16 +215,22 @@ Let's say that we went the electrical route here in this country.
 Right.
 
 [00:31:23] Gordon-Michael Scallion:  
-If we had gone, let's say, one of the technologies that Nikola Tesla had had our technology would have went in a different direction. We would have achieved very similar things. Just as just as is, we can use oil, or we can use coal, or nuclear. There are different ways of producing electricity. So, in this particular case, they went a different route technologically. The let me just read. I'll read you one paragraph from my book, which I think will answer that question. Sure. This is from page 260 and notes from the cosmos. The question that I had asked my dream guide was, " Who built the Great Pyramid?" The response was, " Atlanteans, in conjunction with Egyptians and Dariens. Adarians were a group of people that occupied portions of Russia and China, and they had moved into that land somewhere around twelve thousand six hundred years ago. Egyptians were already there as as a culture, and the Atlanteans began coming into that land because their own lands were were being destroyed slowly by earth changes, and so they had already been some some migrations into Egypt. And one of their prime spiritual leaders actually left Atlantis or Poseidia, specifically, which was one of the the islands, and he came and he to Egypt and acted as the the engineer for the site, and his name was Hermes. And Ra was one of the Dariens, and then there were the Egyptians, and so the combination of labor and engineering and technology came together to create this monument. The monument took a little less than a hundred years to to construct. And then my next question was, how does this machine work? The machine's purpose, as constructed, was multiple in design, bending time was its focus.
+If we had gone, let's say, one of the technologies that Nikola Tesla had had our technology would have went in a different direction. We would have achieved very similar things. Just as just as is, we can use oil, or we can use coal, or nuclear. There are different ways of producing electricity. So, in this particular case, they went a different route technologically. The let me just read. I'll read you one paragraph from my book, which I think will answer that question.
+
+[00:31:57] Art Bell:  
+Sure.
+
+[00:31:58] Gordon-Michael Scallion:  
+This is from page 260 in Notes from the Cosmos. The question that I had asked my dream guide was, " Who built the Great Pyramid?" The response was, " Atlanteans, in conjunction with Egyptians and Dariens. Adarians were a group of people that occupied portions of Russia and China, and they had moved into that land somewhere around twelve thousand six hundred years ago. Egyptians were already there as as a culture, and the Atlanteans began coming into that land because their own lands were were being destroyed slowly by earth changes, and so they had already been some some migrations into Egypt. And one of their prime spiritual leaders actually left Atlantis or Poseidia, specifically, which was one of the the islands, and he came and he to Egypt and acted as the the engineer for the site, and his name was Hermes. And Ra was one of the Dariens, and then there were the Egyptians, and so the combination of labor and engineering and technology came together to create this monument. The monument took a little less than a hundred years to to construct. And then my next question was, how does this machine work? The machine's purpose, as constructed, was multiple in design, bending time was its focus.
 
 [00:33:47] Art Bell:  
 Bending time,
 
 [00:33:48] Gordon-Michael Scallion:  
-So as to provide a process for initiation. However, the manner in which this was accomplished provided other benefits for its people. These varied from increased crop yield, weather control, form of electrical power, and a learning institute for the study of the heavens, astronomy, astrology, and cosmic forces, mathematics, chemistry, inner world dimensions, and the seven levels of initiation. All of these were part of its design. So, it would be kind of like Polymar, in one sense. And in doing that, these people were, if we were to look at them with our today, they would they would almost seem to be blinking off and on. In my visions, when I've looked back at that time period, they're not as dense physically in matter. They're somewhat lighter. They're, you know, the Atlanteans that I see on that site look very similar to Native American Indians. The only way I can describe them: a little taller, perhaps, and lighter colored hair, kind of a blue gray eyes, and a little taller, but but very similar feature wise to Native Americans. What
+So as to provide a process for initiation. However, the manner in which this was accomplished provided other benefits for its people. These varied from increased crop yield, weather control, form of electrical power, and a learning institute for the study of the heavens, astronomy, astrology, and cosmic forces, mathematics, chemistry, inner world dimensions, and the seven levels of initiation. All of these were part of its design. So, it would be kind of like Polymar, in one sense. And in doing that, these people were, if we were to look at them with our today, they would they would almost seem to be blinking off and on. In my visions, when I've looked back at that time period, they're not as dense physically in matter. They're somewhat lighter. They're, you know, the Atlanteans that I see on that site look very similar to Native American Indians. The only way I can describe them: a little taller, perhaps, and lighter colored hair, kind of a blue gray eyes, and a little taller, but but very similar feature wise to Native Americans.
 
 [00:35:09] Art Bell:  
-Destroyed Atlantis? All right, you said Earth changes. I mean, did it virtually sink beneath the sea? What happened?
+What destroyed Atlantis? All right, you said Earth changes. I mean, did it virtually sink beneath the sea? What happened?
 
 [00:35:17] Gordon-Michael Scallion:  
 They went through several levels of changes. The time period that of the of its sinking is from my dream voyages and my inner work closely resembles what Plato says in his book The Critias, where he talks about the sinking of Atlantis in a day. What I did, I did a lot of work in trying to figure out exactly where it was. Originally, it was a very large landmass that kind of straddled the Americas on the west, Africa on the east, extending you know Easter Island not Easter Island but the Canaries, and then moving all the way up into where the Med would be.
@@ -610,16 +616,13 @@ A special marathon New Year's Eve edition. We're about 25 minutes now from the a
 Well,
 
 [01:22:05] Art Bell:  
-I guess what I should be asking here is, we can all see the signs with regard to the weather. There's hardly any argument left among the average person about the weather changes we're now undergoing, and we know what's coming pretty much with the sun, although not to the scale described by Gordon. But if this occurs, and if there is a shift anywhere from ninety to one hundred and eighty degrees. Most people want to know what that really is going to mean for us. I
-
-[01:22:36] Art Bell:  
-Think
+I guess what I should be asking here is, we can all see the signs with regard to the weather. There's hardly any argument left among the average person about the weather changes we're now undergoing, and we know what's coming pretty much with the sun, although not to the scale described by Gordon. But if this occurs, and if there is a shift anywhere from ninety to one hundred and eighty degrees. Most people want to know what that really is going to mean for us, I think.
 
 [01:22:37] Gordon-Michael Scallion:  
-It may be it may be much less than that. It may be a matter of a series of. Of, I've seen a series of seven to eight degree shift. Oh, I
+It may be it may be much less than that. It may be a matter of a series of. Of, I've seen a series of seven to eight degree shifts.
 
 [01:22:47] Art Bell:  
-So have I.
+Oh, I... So have I.
 
 [01:22:50] Gordon-Michael Scallion:  
 And, so you know, but it wouldn't matter even if you had a couple of degrees.
@@ -5582,10 +5585,16 @@ Because inevitably, what you don't expect is going to happen.
 Exactly.
 
 [05:44:33] Art Bell:  
-So, so don't be bummed out. No,
+So...
+
+[05:44:33] Caller 48 (Sandra):  
+So...
+
+[05:44:34] Art Bell:  
+So don't be bummed out, and...
 
 [05:44:35] Caller 48 (Sandra):  
-I'm not really bummed out.
+No, I'm not really bummed out.
 
 [05:44:37] Art Bell:  
 Actually, we should all be rather joyful that there wasn't trouble right at the new year because it would have been real trouble.
@@ -5594,16 +5603,22 @@ Actually, we should all be rather joyful that there wasn't trouble right at the 
 Well, of course, because I also have a daughter expecting a baby in another time zone, and so I was kind of getting a little hyper here.
 
 [05:44:53] Art Bell:  
-I'm
+I understand.
 
 [05:44:54] Caller 48 (Sandra):  
-Sick. But other than that...
+But other than that...
 
 [05:44:56] Art Bell:  
 You want to make a prediction?
 
 [05:44:58] Caller 48 (Sandra):  
-Yes, actually, I would.
+Yes.
+
+[05:44:58] Art Bell:  
+All right.
+
+[05:44:58] Caller 48 (Sandra):  
+Actually, I would.
 
 [05:44:59] Art Bell:  
 Number 70.

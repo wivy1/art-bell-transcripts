@@ -2274,13 +2274,13 @@ First-time caller line, you're on the air. Hi.
 Hi. I'm surprised to get through.
 
 [02:06:55] Art Bell:  
-Well,
+Well, good!
 
 [02:06:56] Caller 31 (Don):  
-Good. I don't want to wake up my wife here; she's sleeping next to me. Ah, what the
+I don't want to wake up my wife here; she's sleeping next to me.
 
 [02:07:02] Art Bell:  
-Hell? Wake her up?
+Ah, what the hell? Wake her up!
 
 [02:07:03] Caller 31 (Don):  
 This is Don in Washington.
@@ -3219,19 +3219,19 @@ Wow! I mean, KEX ought to come in on two fillings in Portland.
 Is the mighty eleven ninety?
 
 [02:38:28] Art Bell:  
-Yeah, I mean, it's so strong. I
+Yeah, I mean, it's so strong.
 
 [02:38:30] Caller 41 (Kendra):  
-Know, but but for some, I guess maybe it's my apartment or something. I don't know. It just
+I know, but but for some, I guess maybe it's my apartment or something. I don't know. It just kind of fades in and out.
 
 [02:38:35] Art Bell:  
-Can't be there now.
+Well, see, you, you need...
 
 [02:38:36] Caller 41 (Kendra):  
-But for some reason tonight, KOMO’s just coming in. Clear as a bell.
+But for some reason tonight, KOMO’s just coming in clear as a bell.
 
 [02:38:40] Art Bell:  
-Well, you clear as a bell, cute. You need one of these good radios.
+Okay, well, you... Clear as a bell, cute. You need one of these good radios.
 
 [02:38:44] Caller 41 (Kendra):  
 You're absolutely right. You're abs. I'm a single parent. I work and live paycheck to paycheck, and you know that's just like not in my budget.
@@ -3365,10 +3365,10 @@ All right.
 There's a fact that some of us and that we're in the military knew, and that is that there's a commercial way of getting shoulder-launched weapons here in the United States that are intended not to fire, but they can be made to fire if you have the knowledge to do so.
 
 [02:43:00] Art Bell:  
-How do you get
+How do you get them?
 
 [02:43:02] Caller 42 (Brent):  
-Them? You can get them through just about any surplus there is.
+You can get them through just about any surplus there is.
 
 [02:43:07] Art Bell:  
 I find that very difficult to believe.

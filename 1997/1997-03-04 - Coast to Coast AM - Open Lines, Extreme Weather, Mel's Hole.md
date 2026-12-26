@@ -3080,19 +3080,19 @@ That's right.
 For only $100,000 plus shipping to the hospital of your choice.
 
 [02:19:57] Art Bell:  
-Next day.
+Next day. Part of the price.
 
 [02:19:59] Caller 45:  
-Part of
-
-[02:19:59] Art Bell:  
-The
-
-[02:19:59] Caller 45:  
-Day. Yes, Federal Express.
+Next day. Yes, Federal Express.
 
 [02:20:01] Art Bell:  
-All right. Have a good day. Livers on the road. Yeah. Back now to open line. Anything goes, and it really does. Talk radio. International line, you're on the air. Good morning.
+All right.
+
+[02:20:02] Caller 45:  
+Have a good day.
+
+[02:20:03] Art Bell:  
+Livers on the road. Yeah. Back now to open line. Anything goes, and it really does. Talk radio. International line, you're on the air. Good morning.
 
 [02:20:13] Caller 46 (Tim):  
 Hey Art, this is Tim from Calgary, Alberta.
@@ -4034,16 +4034,22 @@ What is a remote encoder?
 Ah, that's the person that works at the post office and puts the barcodes on your mail.
 
 [02:51:00] Art Bell:  
-Oh, an assistant foodie beast. Anyway,
+Oh, an assistant for the beast.
 
 [02:51:08] Caller 60 (Catherine):  
-The
+Anyway...
 
 [02:51:09] Art Bell:  
-Barcode person.
+The barcode person.
 
 [02:51:10] Caller 60 (Catherine):  
-Yeah, I really enjoy your show. Thank you. Really helps me get through with the night. And that's all I want to say.
+Yes, I really enjoy your show.
+
+[02:51:12] Art Bell:  
+Thank you.
+
+[02:51:13] Caller 60 (Catherine):  
+Really helps me get through with the night. And that's all I want to say.
 
 [02:51:17] Art Bell:  
 Well, I appreciate your calling. Thank you.
@@ -4229,22 +4235,16 @@ Who's farther out than Howard Stern?
 Well, maybe you come in as close second, but
 
 [02:55:39] Art Bell:  
-Not even close. Come on, give me a break. No one's ever disrobed in my studio. Oh,
+Not even close. Come on, give me a break. No one's ever disrobed in my studio.
 
 [02:55:48] Caller 62:  
-Are you a real, really a member of the Trilateral Commission?
+Oh, are you a real, really a member of the Trilateral Commission?
 
 [02:55:51] Art Bell:  
-What do you think? Ms. Bixby says I am.
-
-[02:55:58] Caller 62:  
-You
-
-[02:55:59] Art Bell:  
-Think I
+What do you think? Ms. Bixman says I am. You think I am?
 
 [02:55:59] Caller 62:  
-Am? I don't know. You might.
+I don't know. You might be.
 
 [02:56:03] Art Bell:  
 I might be. I really might be. What do you think that would mean if I was?
@@ -5114,10 +5114,10 @@ Thank you.
 So go ahead.
 
 [03:18:38] Caller 72 (Ron):  
-Yeah, all right. I had a question. I'm actually it took me a long time to get through to you, but my question is that earlier you referred to the or you implied that you had some information on possible depopulationist movement. You know, I think that there's probably a lot of people who'd be interested in something like that, and I understand the danger of exposing a truth like that to an individual. But being that you have such a wide audience, you know, it seems like something that that you might be able to come out with to a mass of people. Were
+Yeah, all right. I had a question. I'm actually it took me a long time to get through to you, but my question is that earlier you referred to the or you implied that you had some information on possible depopulationist movement. You know, I think that there's probably a lot of people who'd be interested in something like that, and I understand the danger of exposing a truth like that to an individual. But being that you have such a wide audience, you know, it seems like something that that you might be able to come out with to a mass of people.
 
 [03:19:10] Art Bell:  
-You not able to discern by the tone of my voice that I was kidding?
+Were you not able to discern by the tone of my voice that I was kidding?
 
 [03:19:16] Caller 72 (Ron):  
 Well, you know, sometimes it's hard to tell. Sometimes the sometimes a lot of people when they're telling the truth have a have a you know somewhat sarcastic tone to their voice as just a means of.
@@ -5126,13 +5126,13 @@ Well, you know, sometimes it's hard to tell. Sometimes the sometimes a lot of pe
 Yeah, but mine was dripping. I mean, come on! I told the guy I know about, but if I were to tell you, I'd have to kill you. Now, what does that tell you?
 
 [03:19:35] Caller 72 (Ron):  
-I
+Uh...
 
 [03:19:35] Art Bell:  
-Mean, you didn't really. I was
+I mean, you didn't really...
 
 [03:19:36] Caller 72 (Ron):  
-Telling the truth. That that doesn't sound like that illogical of a statement. I mean, depending on the circumstances, because someone who actually did have information of that sort might actually, you know, use something like that to dissuade a person from actually wanting to obtain that.
+No, to tell you the truth, that that doesn't sound like that illogical of a statement. I mean, depending on the circumstances, because someone who actually did have information of that sort might actually, you know, use something like that to dissuade a person from actually wanting to obtain that.
 
 [03:19:54] Art Bell:  
 All right, all right, then. Look, you're bound and determined to believe it. There's nothing I can do to dissuade you. So, yes, I know all about the depopulation movement. Yes, I'm in the Trilateral Commission. No, I'm not allowed to talk about any of it. Okay.

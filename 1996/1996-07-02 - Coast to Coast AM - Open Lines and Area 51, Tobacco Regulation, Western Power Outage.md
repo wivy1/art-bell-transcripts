@@ -188,10 +188,16 @@ High on joy,
 Yeah. Really high on humanity, huh, Charlie?
 
 [00:26:51] Caller 3 (Charlie Liberal):  
-Well, you know, stuff like that really puts, you know, it really turns on a light as far as what humanity is all about. As far as anybody who's not like us, well, they obviously have to be evil, and they have to be out to get us because we're good. Isn't
+Well, you know, stuff like that really puts, you know, it really turns on a light as far as what humanity is all about. As far as anybody who's not like us, well, they obviously have to be evil, and they have to be out to get us because we're good.
 
 [00:27:05] Art Bell:  
-That? Isn't is that not how you think of Republicans, Charles?
+Isn't that... Isn't...
+
+[00:27:05] Caller 3 (Charlie Liberal):  
+I think there's something wrong with that.
+
+[00:27:06] Art Bell:  
+Is that not how you think of Republicans, Charles?
 
 [00:27:09] Caller 3 (Charlie Liberal):  
 Well, Republicans have that record. Let me tell you about why is you know something. Here's what here's what Bob Dole is bucking against. No president this century, and I heard this on a TV show today. I won't mention the name, but it mentioned that no president this century has ever been booted out of office who had a reasonably good, reasonably good economy,
@@ -1744,10 +1750,10 @@ I think Clinton has definitely got this one locked up. Unless he totally does so
 I agree.
 
 [01:52:54] Caller 32 (James):  
-But I think Dole is just the wrong guy at the wrong time. I
+But I think Dole is just the wrong guy at the wrong time.
 
 [01:52:57] Art Bell:  
-Agree.
+I agree.
 
 [01:52:58] Caller 32 (James):  
 Okay, thanks a lot.
