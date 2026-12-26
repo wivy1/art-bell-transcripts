@@ -658,10 +658,28 @@ Yeah, effectively. But I guess that the real issue is, are you waiting for the j
 Yeah, that some people would ask that question. Sure.
 
 [00:48:39] John A. Nolan:  
-Yeah, exactly. And you know, I read something just the other day. It was a quote of some of a German professor was visiting in the United States, and he was giving a speech in New York, and he talked about the the black cloud of fascism is descending upon the United States. And I think it was somebody like Moynihan pointed out that, yeah, while Europeans very often see the black cloud of fascism floating over the United States, it always seems to come to roost in Europe. However, and
+Yeah, exactly. And you know, I read something just the other day. It was a quote of some of a German professor was visiting in the United States, and he was giving a speech in New York, and he talked about the black cloud of fascism is descending upon the United States.
+
+[00:49:02] Art Bell:  
+Yeah.
+
+[00:49:02] John A. Nolan:  
+And I think it was somebody like Moynihan pointed out that, yeah, while Europeans very often see the black cloud of fascism floating over the United States, it always seems to come to roost in Europe, however. And I would-
 
 [00:49:17] Art Bell:  
-Well, Europe is a lot. The English are a lot different with regard to their internal security than we are. Really, a whole lot different. You, you, you and I couldn't be having this conversation legally
+Well, Europe is a lot differ- the English are a lot different with regard to their internal security than we are.
+
+[00:49:24] John A. Nolan:  
+Right.
+
+[00:49:24] Art Bell:  
+Really, a whole lot different.
+
+[00:49:26] John A. Nolan:  
+Oh, yeah.
+
+[00:49:26] Art Bell:  
+You, you, you and I couldn't be having this conversation legally-
 
 [00:49:30] John A. Nolan:  
 You're absolutely right.
@@ -679,16 +697,13 @@ No way in hell.
 The Official Secrets Act would have had both our hearts cut out.
 
 [00:49:36] Art Bell:  
-They have us both
+They'd have us both in jail.
 
 [00:49:38] John A. Nolan:  
-In jail. Yep, absolutely.
-
-[00:49:39] Art Bell:  
-Under
+Yep, absolutely.
 
 [00:49:39] John A. Nolan:  
-The jail.
+Under the jail.
 
 [00:49:40] Art Bell:  
 Yeah, under the jail.
@@ -774,25 +789,37 @@ Actually, well, you know, if you look at the East Bloc, people who live in Easte
 Oh yes.
 
 [00:52:18] John A. Nolan:  
-You know, they saw a great deal of comfort in knowing that the state was protecting them, and they make a very legitimate case now for saying that communism practiced socialism, going toward communism in the Soviet model was actually very effective for stemming hooliganism and hoodlums and murderers and dope dealers and look at what capitalism
+You know, they saw a great deal of comfort in knowing that the state was protecting them, and they make a very legitimate case now for saying that communism practiced- well, socialism going toward communism in the Soviet model was actually very effective for stemming hooliganism and hoodlums and murderers and dope dealers. And look at what capitalism has brought us.
 
 [00:52:43] Art Bell:  
-Just like just like echelon is yeah same sense right
+Just like, just like Echelon is,
+
+[00:52:45] John A. Nolan:  
+Yeah.
+
+[00:52:45] Art Bell:  
+In the same sense, right?
 
 [00:52:46] John A. Nolan:  
-Yeah and so it provides you a certain degree of stability in an unstable situation
+Yeah. And so it provides you a certain degree of stability in an unstable situation.
 
 [00:52:50] Art Bell:  
-But other people would say hey yeah but that's like communism
+But other people would say, "Hey, yeah, but that's like communism here."
 
 [00:52:56] John A. Nolan:  
-Here yeah well that's that to a certain extent government intrudes in all of our lives to a certain perhaps even inexorable degree and I personally am not necessarily in favor of it please understand that too
+Yeah. Well, that's- that, to a certain extent, government intrudes in all of our lives to a certain-
+
+[00:53:05] Art Bell:  
+Hmm.
+
+[00:53:05] John A. Nolan:  
+Perhaps even inexorable degree. And I personally am not necessarily in favor of it. Please understand that, too. But the people-
 
 [00:53:15] Art Bell:  
-Personally, you're not in favor of it.
+You mean personally you're not in favor of it?
 
 [00:53:17] John A. Nolan:  
-Personally,
+Personally, I abhor it.
 
 [00:53:17] Art Bell:  
 Sort of. But but you are. Yeah, but you're arguing the case for it, though.
@@ -1110,25 +1137,64 @@ Sure. You know, I'll give you all this that all of this is happening and that it
 And the important part is that maybe half of the time, you're only given part of the story as to how they uncovered it.
 
 [01:10:41] Art Bell:  
-Oh, I firmly believe that. And most successes of Echelon or programs like it are the ones that you never ever know about. You're never going to hear about the. And that's
+Oh, I firmly believe that.
+
+[01:10:43] John A. Nolan:  
+Right.
+
+[01:10:43] Art Bell:  
+And most successes of Echelon or programs like it are the ones that you never ever know about.
+
+[01:10:49] John A. Nolan:  
+Yeah.
+
+[01:10:49] Art Bell:  
+You're never going to hear about the-
 
 [01:10:50] John A. Nolan:  
-Absolutely true.
+And that's absolutely true.
 
 [01:10:51] Art Bell:  
-The good things they did. And
+The good things they did.
 
 [01:10:52] John A. Nolan:  
-That's absolutely true. You know, there's another element, and it's who is going to use what it is that they've gotten from you. Now, we've so far talked about Echelon and American. Well, it's all UKUSA thing. That is the UK, the United States, Australia, New Zealand, and Canada. Those are the five countries involved in the Echelon project, right? that share
+And that's absolutely true. You know, there's another element, and it's who is going to use what it is that they've gotten from you. Now, we've so far talked about Echelon and American- well, it's all UKUSA thing. That is the UK, the United States, Australia,
+
+[01:11:09] Art Bell:  
+Yeah.
+
+[01:11:09] John A. Nolan:  
+New Zealand, and Canada. Those are the five countries involved in the Echelon project, right?
+
+[01:11:15] Art Bell:  
+That share.
 
 [01:11:16] John A. Nolan:  
-Yeah you must also understand that there is a Frenchelon as well that is a joint venture between the Germans and the French
+Yeah. You must also understand that there is a Frenchelon as well. That is a joint venture between the Germans and the French.
 
 [01:11:24] Art Bell:  
-Well now there is a surprise usually the French don't want a damn thing to do with anybody else they do it themselves
+Well, now there's a surprise. Usually the French don't want a damn thing to do with anybody else. They do it themselves.
 
 [01:11:30] John A. Nolan:  
-Well that well you know back in the days of the back in the days of the the Cold War the East Germans had a terribly difficult time with their signals intercept sites being able to pick up American military American German and British military and aerospace defense industry information from Bavaria and southern southern Germany and Bavaria and so and so what they did was because they couldn't get enough coverage there. They relied upon their ability to penetrate the French, who were monitoring the Brits, the Americans, and the Germans. And then when the French were downloading their stuff and sending it back to Paris from BCT and Montvallon, their primary listening stations. That's when East Germans put the grabs on the information that the French had already collected against the Americans, the Brits, and the Germans.
+Well, that's- well, you know, back in the days of the Cold War, the East Germans had a terribly difficult time with their signals intercept sites being able to pick up American military- American, German and British military and aerospace defense industry
+
+[01:11:51] Art Bell:  
+Oh.
+
+[01:11:51] John A. Nolan:  
+Information from Bavaria.
+
+[01:11:54] Art Bell:  
+Ah.
+
+[01:11:54] John A. Nolan:  
+And southern, southern Germany and Bavaria, right?
+
+[01:11:56] Art Bell:  
+And so?
+
+[01:11:57] John A. Nolan:  
+And so what they did was, because they couldn't get enough coverage there, they relied upon their ability to penetrate the French, who were monitoring the Brits, the Americans, and the Germans. And then when the French were downloading their stuff and sending it back to Paris from BCT and Montvallon, their primary listening stations. That's when East Germans put the grabs on the information that the French had already collected against the Americans, the Brits, and the Germans.
 
 [01:12:30] Art Bell:  
 Oh yeah, see, I imagine all that, and I imagine very high deals made and swaps of information made. And my imagination just virtually runs away with me, John. And I don't think I'm wrong.
@@ -1407,22 +1473,22 @@ Well, they wouldn't do that. You see, what they would do is they would put that 
 Yeah,
 
 [01:27:38] John A. Nolan:  
-And then you put them all together and you see what the draft of the application looks like, and then you just fill it out in your own hand, and then that way, when the signature goes in for the credit card people, then and with the phony address to which you're having the
+And then you put them all together and you see what the draft of the application looks like, and then you just fill it out in your own hand, and then that way, when the signature goes in for the credit card people, then- and with the phony address to which you're having the-
 
 [01:27:51] Art Bell:  
 Then it's your signature.
 
 [01:27:52] John A. Nolan:  
-Then it's your signature. Oh
+Then it's your signature.
 
 [01:27:54] Art Bell:  
-God!
+Oh, God!
 
 [01:27:56] John A. Nolan:  
-I mean, that's the whole nature of that beast. I'm not trying to tell people how to be crooks because the crooks already
+I mean, that's the whole nature of that beast. I'm not trying to tell people how to be crooks because the crooks already know how to-
 
 [01:28:01] Art Bell:  
-Know. It's interesting you brought up the word beast.
+It's interesting you brought up the word beast.
 
 [01:28:04] John A. Nolan:  
 Well, yeah, six six six on your forehead.
@@ -1602,13 +1668,13 @@ And they took my word processor and my disks and kept them and denied me entry t
 That's really, really, really interesting because we were talking about the difference between Britain and the U.S. And John, let's address Canada for a second. Is how does Canada stack up in the scale between, say, Britain and the U.S.? Is Canada closer to Britain in terms of what it can do and will do for national security?
 
 [01:38:10] John A. Nolan:  
-Well, certainly, and you got to understand that virtually all of the Canadian laws derive from their relationship as a as a British as part of the Great Britain as part of Great Britain. The whole nature of their economic structure and the whole nature of their political structure and their legal structure are mirrors of the ways that the Brits operate things, even to the to the level of taxation to the much to the great dismay of many of my Canadian friends
+Well, certainly, and you got to understand that virtually all of the Canadian laws derive from their relationship as a- as a British- as part of the Great Brit- as part of Great Britain. The whole nature of their economic structure and the whole nature of their political structure and their legal structure are mirrors of the ways that the Brits operate things, even to the level of taxation, to the- much to the great dismay of many of my Canadian friends,
 
 [01:38:46] Art Bell:  
 Yeah.
 
 [01:38:46] John A. Nolan:  
-Who hate the
+Who hate-
 
 [01:38:48] Art Bell:  
 Yeah. But in terms of, for example, control over press in England,
@@ -2290,16 +2356,22 @@ And then up north of us at Fort Campbell, Kentucky, is the 101st Air Mobile, whe
 Ask you a question. Hovering pattern. Would it be possible for a hovering helicopter laser that would hit your window and allow them to hear everything being said in your room. Just hypothetically, would that be possible?
 
 [02:03:57] John A. Nolan:  
-Yeah, because it's already established as a technology. Whether they use them out of helicopters, there's a lot of shimmy and shake in a helicopter that might make it a little bit problematic.
+Yeah, because it's already established as a technology. Whether they use them out of helicopters, there's a lot of shimmy and shake in a helicopter that might make it a little bit problematic. But-
 
 [02:04:11] Art Bell:  
-But they've probably got that figured out. But
+But they've probably got that figured out, though.
 
 [02:04:13] John A. Nolan:  
-The technology is there to do that if if somebody needed
+But the technology is there to do that
+
+[02:04:15] Art Bell:  
+Mm-hmm.
+
+[02:04:15] John A. Nolan:  
+If somebody needed to do it.
 
 [02:04:17] Art Bell:  
-To do it. Uh huh. Only if somebody needed to do it, of course. Yes. I will be right back. This is Coast to Coast AM.
+Uh huh. Only if somebody needed to do it, of course. Yes. I will be right back. This is Coast to Coast AM.
 
 [02:07:17] Art Bell:  
 Just bear in mind as you're listening to what many perceive as terrible horrors that we're talking about right now. That in Britain, for doing this program right now. Well, I wouldn't have. I would never have gotten this far. I would have been arrested. Well, I don't know, two and a half hours ago. And my guest, John Nolan, would have been arrested two and a half hours ago. You cannot talk about something like this there. So, there is a difference. Maybe after all is said and done, not, not a really gigantic difference. When you get you know down to the minutia of capability, there's not a lot of difference really, but that is a difference that remains. For the moment, welcome back, John.
@@ -2740,13 +2812,19 @@ All right, we're going to talk about the psychology of methodology, suggesting p
 Oh, I don't know what you're talking about.
 
 [02:23:36] Caller 16:  
-You don't? No. Well, you better start checking up on it because it's in your school system and and your
+You don't?
+
+[02:23:37] Art Bell:  
+No.
+
+[02:23:38] Caller 16:  
+Well, you better start checking up on it because it's in your school system and and your children and-
 
 [02:23:42] Art Bell:  
-Children and. Well, and what exactly are you talking about?
+Well, and what exactly are you talking about?
 
 [02:23:45] Caller 16:  
-Well, it's the same type of psychology that Adolf Hitler used in his rise to power. The more and more you check it out, the more you'll find out about it, and it's a psychological warfare type of thing. And I do think that the CIA is partly behind and it's being used on children in schools, and that's another method that Hitler used to brainwash the children. And you have to remember that it was the Nazis that was brought over here by the CIA and helped them set up their organization. And it's in other words, you've got
+Well, it's the same type of psychology that Adolf Hitler used in his rise to power. The more and more you check it out, the more you'll find out about it, and it's a psychological warfare type of thing. And I do think that the CIA is partly behind it. And it's being used on children in schools, and that's another method that Hitler used to brainwash the children. And you have to remember that it was the Nazis that was brought over here by the CIA and helped them set up their organization. And it's- in other words, you've got-
 
 [02:24:17] Art Bell:  
 Yeah, but we didn't we we didn't bring the Third Reich over here. We brought scientists over here to help with our space program. Scientists,

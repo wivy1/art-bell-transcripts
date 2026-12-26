@@ -583,13 +583,25 @@ That's it. Because they won't do anything about it, and because we actually know
 Okay,
 
 [00:37:59] James Collier:  
-It gets worse. Wait, the indictment of the media gets heavier and documented. Anyway, they're punching the holes, and the Herald had sent a reporter named Bob Lowe, Pulitzer Prize winner, there because we said, "Hey, we're going to go up," and they're threatening us with arrest and so they sent him there to to see if we got him and he was there and we get him on the video anyway they're punching the holes he writes the next day in the Herald that thousands of of holes are being punched and there was a blizzard of chad was his quote and chad is the little hole that you punch out of the thing little white piece
+It gets worse. Wait, the indictment of the media gets heavier and documented. Anyway, they're punching the holes, and the Herald had sent a reporter named Bob Lowe, Pulitzer Prize winner, there because we said, "Hey, we're going to go up," and they're threatening us with arrest. And so they sent him there to see if we got in. And he was there, and we get him on the video. Anyway, they're punching the holes. He writes the next day in the Herald that thousands of holes are being punched, and "there was a blizzard of chad" was his quote. And chad is the little hole that you
+
+[00:38:35] Art Bell:  
+Yes.
+
+[00:38:35] James Collier:  
+Punch out of the thing, little white piece.
 
 [00:38:37] Art Bell:  
-He wrote
+He wrote that?
 
 [00:38:37] James Collier:  
-On the floor and on the feet beneath the table so anyway we go into the room where the where they're counted after that and this contingency of women and men being paid at that time I think $50 per head per hour to the national coffers out of taxpayers' dollars to be in there tampering with the vote and they're still getting it across America. Anyway, we go into the room where these BMX machines are ballot multiplexers, which is just like a console, like an old radio used to be, stand up.
+On the floor and on the feet beneath the table. So anyway, we go into the room where they're counted after that. And this contingency of women and men being paid at that time, I think, $50 per head per hour to the national coffers out of taxpayers' dollars to be in there tampering with the vote, and they're still getting it across America.
+
+[00:39:01] Art Bell:  
+Hmm.
+
+[00:39:01] James Collier:  
+Anyway, we go into the room where these BMX machines are ballot multiplexers, which is just like a console, like an old radio used to be, stand up.
 
 [00:39:12] Art Bell:  
 Sure.
@@ -1390,28 +1402,31 @@ And do you record it in the precinct on canvass sheets?
 Right. On a t- well, we call tally book.
 
 [01:16:12] James Collier:  
-Right well you're talking an honest election sir and it's the only way it is
+Right. Well, you're talking an honest election, sir, and it's the only way it is.
 
 [01:16:15] Caller 8:  
 My election is honest and the rest of these are ill not honest
 
 [01:16:19] James Collier:  
-Correct you you are what we want to go back to
+Correct. You, you are what we want to go back to.
 
 [01:16:24] Caller 8:  
-Sir all the elections are honest
+Sir, all the elections are honest.
 
 [01:16:27] James Collier:  
-Well
+Oh, well-
 
-[01:16:27] Caller 8:  
-I don't know about that making money off of it, and elections are honest. The people are honest. There's too many people in the line of chain counting these ballots for one honest person to say, "Whoa, wait a minute! There's something wrong here."
+[01:16:27] Art Bell:  
+Well, I don't know about that.
+
+[01:16:28] Caller 8:  
+You're making money off of it, and elections are honest. The people are honest. There's too many people in the line of chain counting these ballots for one honest person to say, "Whoa, wait a minute! There's something wrong here."
 
 [01:16:43] James Collier:  
-I appreciate what you're saying, but you are India, Israel, and and Great Britain all are democracies that use paper ballots only, just like you do. But the rest of this country uses computers. So to say all people are honest, I appreciate your godliness there, but they're not. Well,
+I appreciate what you're saying, but you are India, Israel, and and Great Britain all are democracies that use paper ballots only, just like you do. But the rest of this country uses computers. So to say all people are honest, I appreciate your godliness, sir, but they're not.
 
 [01:17:00] Art Bell:  
-I'm not. I'm really not going for either broad brush statement. I don't think they're all rigged. I don't think they're all honest.
+Well, I'm not. I'm really not going for either broad brush statement. I don't think they're all rigged. I don't think they're all honest.
 
 [01:17:07] James Collier:  
 No, correct. They're not all rigged. There are places where election supervisors, and they've told me, North Carolina, I think, is one of them. They will not use anything but paper ballots because they know what's going on in the rest of the country. Just like that lady said, she got into the room and they didn't know it, and they knew the computer was going to break down in a half hour. When you get inside the computer part of it, and that's 70% of the country.
@@ -1516,10 +1531,22 @@ That I intend to do.
 Okay.
 
 [01:19:24] Caller 9:  
-That I when when November comes, I'm gonna I'm gonna follow
+That I-
+
+[01:19:25] Art Bell:  
+Okay.
+
+[01:19:25] Caller 9:  
+When November comes, I'm gonna follow-
 
 [01:19:27] James Collier:  
-Videotape votes somewhere. Videotape the whole election from 7 o'clock at night on when the polls close and follow your ballot if it's a computer ballot there in Houston. I think
+Videotape-
+
+[01:19:28] Caller 9:  
+Votes somewhere.
+
+[01:19:29] James Collier:  
+Videotape the whole election from 7 o'clock at night on when the polls close and follow your ballot if it's a computer ballot there in Houston, I think.
 
 [01:19:37] Art Bell:  
 That's a fair challenge.
@@ -2742,44 +2769,46 @@ The- well, eastern, you know, Space Coast, Florida area there, the-
 Florida.
 
 [02:19:32] Caller 27:  
-Yeah make stuff go up and go stuff, yeah you've heard about the new vehicle, the X-33 there
+Yeah, make stuff go up and go stuff. Yeah, you've heard about the new vehicle, the X-33 there?
 
 [02:19:40] Art Bell:  
-X-33,
+X-33?
 
 [02:19:42] Caller 27:  
-Yeah yeah
+Yeah. Yeah.
 
 [02:19:43] Art Bell:  
-What about it
+What about it?
 
 [02:19:44] Caller 27:  
-Well it's you know okay well it's been all over the news there I mean, you know we quite could have seen the that sort of thing many years ago is that have you heard any other reports about that that supposed fish they caught in Malaysia there, you know we talked about that a while back
+Well, it's, you know, okay. Well, it's been all over the news there. I mean, you know, we quite could have seen the- that sort of thing many years ago. Is it- have you heard any other reports about that, that supposed fish they caught in Malaysia there? You know, we talked about that a while back, yes?
 
 [02:20:06] Art Bell:  
-Yeah the dinosaur you mean the dinosaur it was like a dinosaur fish
+The dinosaur, you mean? The dinosaur-
+
+[02:20:08] Caller 27:  
+Well-
+
+[02:20:08] Art Bell:  
+It was like a dinosaur fish.
 
 [02:20:10] Caller 27:  
-Sort of a plesiosaur there
+Sort of a plesiosaur there.
 
 [02:20:12] Art Bell:  
-Yeah that's right
+Yeah, that's right. Mm-hmm.
 
 [02:20:13] Caller 27:  
-Yeah
-
-Yeah
+Yeah.
 
 [02:20:14] Art Bell:  
-They've got it.
+Yeah, they've got it.
 
 [02:20:15] Caller 27:  
-Okay, now and besides that, yes, Stanton Friedman he went to Brazil to investigate that possible.
-
-Yes,
+Okay, now and besides that, yes, Stanton Friedman he went to Brazil to investigate that possible-
 
 [02:20:22] Art Bell:  
-He did.
+Yes, he did.
 
 [02:20:23] Caller 27:  
 Yeah, and then anything further there?
@@ -3289,7 +3318,7 @@ How do people of your stature, of your reputation, get a hold of copies of scrip
 They have secret friends in Hollywood.
 
 [02:43:02] Caller 34:  
-Okay, and how do people of my stature, who has no secret friends, get to see these movies? Like these people who get
+Okay, and how do people of my stature, who has no secret friends, get to see these movies? Like these people who get-
 
 [02:43:09] Art Bell:  
 They pay anywhere from $5 to $10 and go into the theater and see them. That
@@ -4136,25 +4165,37 @@ Okay, now PCP is very, you know, PCP, crack, heroin. I don't like them. I don't 
 Don't you think, sir, that people on PCP are more likely to rape or rob than those who are not?
 
 [03:11:04] Caller 44:  
-Right, but when you look at the large portion of drug users, most of it is marijuana, other things
+Right, but when you look at the large portion of drug users, most of it is marijuana, other things that-
 
 [03:11:12] Art Bell:  
-That you can't sell. Yeah, but you can't sell the case for legalization of all drugs by talking marijuana.
+You can't sell- Yeah, but you can't sell the case for legalization of all drugs by talking marijuana.
 
 [03:11:17] Caller 44:  
-Okay, but okay, all drugs. Then, if someone does something else while they're on PCP, they're going to be put in jail. And if you let all the non-violent drug offenders who haven't done anything other than
+Okay, but okay, all drugs. Then, if someone does something else while they're on PCP, they're going to be put in jail. And if you let all the non-violent drug offenders who haven't done anything other than-
 
 [03:11:28] Art Bell:  
-Look,
+Look, the-
 
 [03:11:29] Caller 44:  
-What's what's their own right? You're going to be able to put that person, that violent person, in jail and leave them there. But the argument of letting them out after two months because you've got all these dope smokers
+What's their own right, you're going to be able to put that person, that violent person, in jail and leave them there.
+
+[03:11:34] Art Bell:  
+But the argument-
+
+[03:11:34] Caller 44:  
+Instead of letting them out after-
+
+[03:11:35] Art Bell:  
+Yes, but, sir-
+
+[03:11:36] Caller 44:  
+Two months because you've got all these dope smokers-
 
 [03:11:39] Art Bell:  
-And
+Mm.
 
 [03:11:39] Caller 44:  
-Who haven't done anything but exercise their own.
+And who haven't done anything but exercise their own-
 
 [03:11:42] Art Bell:  
 All right, see, it always comes down to that. See, all dope smokers. He's talking about dope smokers. Well, look, marijuana is one thing. There's a good argument to be made for decriminalizing it. Fine, that doesn't make the argument for legalizing all the other hard drugs. It just doesn't make it. And I wish we could separate marijuana from all of the other hard drugs, so people would quit screeching that argument. Then they would have to legitimately argue, yeah, let's legalize heroin and crack and PCP and all the other crap that's out there on the streets. In the meantime, they are reduced to making the argument about marijuana. Wildcard line, you're on the air. Hi.
