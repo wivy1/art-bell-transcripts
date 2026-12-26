@@ -205,19 +205,37 @@ That can be done. I was the operations and the training officer for that militar
 Ed, can you tell us anything about the manner of the murder?
 
 [00:23:25] Edward A. Dames:  
-Philip Taylor Kramer was murdered in his own vehicle. He was shot. There were two or three other individuals in the van at the time, and it appears that he was shot within the environs of Los Angeles. And his body was transported to Montana in his own van. Well, so it was the people that he knew. He knew the people. They were not strangers. I have other information, but we shouldn't discuss them on the radio because it. Now that this appears to be the basis for a criminal investigation, we should be starting out with the Ventura County Sheriff Department and work our way up to Montana. So we have some details, and they're very specific, and they're very important details that can help solve what is now a murder murder case.
+Philip Taylor Kramer was murdered in his own vehicle. He was shot. There were two or three other individuals in the van at the time, and it appears that he was shot within the environs of Los Angeles. And his body was transported to Montana in his own van. Well, so it was the people that he knew. He knew the people. They were not strangers. I have other information, but we shouldn't discuss them on the radio because it. Now that this appears to be the basis for a criminal investigation, we should be starting out with the Ventura County Sheriff Department and work our way up to Montana. So we have some details, and they're very specific, and they're very important details that can help solve what is now a murder case.
 
 [00:24:17] Art Bell:  
-When you say details, without giving us the details, details of what aspects? It
+When you say details, without giving us the details, details of what aspects, Ed?
 
 [00:24:22] Edward A. Dames:  
-Details of the relationship of the individuals to Mr. Kramer and why the relationship and and why he might have allowed them in his auto. There was a prior relationship. And
+Details of the relationship of the individuals to Mr. Kramer
+
+[00:24:27] Art Bell:  
+Oh.
+
+[00:24:28] Edward A. Dames:  
+And why the relationship, and why he might have- why he might have allowed them in his auto.
+
+[00:24:36] Art Bell:  
+Uh-huh.
+
+[00:24:36] Edward A. Dames:  
+There was a prior relationship.
 
 [00:24:39] Kathy Kramer:  
-And Did you anything? Do you think it was from the technology or
+And did you- anything- do you think it was from the technology or-
 
 [00:24:44] Edward A. Dames:  
-No, no, no. It was not. It does not appear to do have anything to do with technology. As I say, I don't want to get into too many details because well, we may blow the investigation. We're still going to find your brother's body, but we don't. What we want to bring, we want law enforcement authorities to bring the murderers to justice. And I don't. I will jeopardize the case if we talk about specifics.
+No.
+
+[00:24:45] Kathy Kramer:  
+No?
+
+[00:24:45] Edward A. Dames:  
+No, it was not. It does not appear to do- have anything to do with technology. As I say, I don't want to get into too many details because well, we may blow the investigation. We're still going to find your brother's body, but we don't. What we want to bring, we want law enforcement authorities to bring the murderers to justice. And I don't. I will jeopardize the case if we talk about specifics.
 
 [00:25:09] Art Bell:  
 Yeah, if we talk about motivation, that that would begin to identify. Certainly,
@@ -1030,31 +1048,43 @@ So wherever you are, you'll be on the web.
 I'll be I'll be on the web and on this phone, probably talking to you. All right. AM waves propagate.
 
 [01:50:57] Art Bell:  
-All right. This may be too political, but it is an obvious question: if the world is going to face the kind of food shortages that you're talking about, and soon, then there are considerations with regard to Red China, what used to be the Soviet Union, all the remaining nuclear weapons. One good reason to have a big war, Ed, has always been, other than religion, food. And what will happen geopolitically? Do you think once this catastrophe begins to unfold?
+All right. This may be too political, but it is an obvious question: if the world is going to face the kind of food shortages that you're talking about, and soon, then there are considerations with regard to Red China, what used to be the Soviet Union, all the remaining nuclear weapons. One good reason to have a big war, Ed, has always been, other than religion, food. And what will happen geopolitically, do you think, once this catastrophe begins to unfold?
 
 [01:51:36] Edward A. Dames:  
-Keep your head down. I think that this is not based upon remote viewing, but based upon my work and the intelligence field, I think you're going to see a terrorist situation with certain portions of rocket forces in certain foreign countries who command the keys and the locks for nuclear weapons and have the weapons themselves. Why shouldn't I? If I were a Ukrainian commander and my family was hungry and my troops were hungry and I had access to nuclear weapons, I think what I would do is I would point one of the weapons at the People's Republic of China
+Keep your head down. I think- this is not based upon remote viewing, but based upon my work in the intelligence field. I think you're going to see a terrorist situation with certain portions of rocket forces in certain foreign countries who command the keys and the locks for nuclear weapons and have the weapons themselves. Why shouldn't I? If I were a Ukrainian commander and my family was hungry and my troops were hungry,
+
+[01:52:09] Art Bell:  
+Mm-hmm.
+
+[01:52:10] Edward A. Dames:  
+And I had access to nuclear weapons,
+
+[01:52:13] Art Bell:  
+Mm-hmm.
+
+[01:52:13] Edward A. Dames:  
+I think what I would do is I would point one of the weapons at the People's Republic of China,
 
 [01:52:20] Art Bell:  
-And
+Mm-hmm.
 
 [01:52:21] Edward A. Dames:  
-I would demand that the United States deliver up a certain quantity of gold and food to me, or I would launch the weapons at China. Yep, I think that's what I'd do if I were pressed to the wall.
+And I would demand that the United States deliver up a certain quantity of gold and food to me, or I would launch the weapons at China. Yep, I think that's what I'd do if I were pressed to the wall.
 
 [01:52:32] Art Bell:  
-I can't say that I would disagree with that. So
+I can't say that I would disagree with that.
 
 [01:52:37] Edward A. Dames:  
-Watch for watch for things that grave in the future that will eclipse a lot of our local problems very rapidly.
+So watch for- watch for things that grave in the future that will eclipse a lot of our local problems very rapidly.
 
 [01:52:45] Art Bell:  
-Ah, so things are going to get bad, and they're going to get bad quickly
+Ah, so things are going to get bad, and they're going to get bad quickly.
 
 [01:52:50] Edward A. Dames:  
 Geopolitically as well as ecologically.
 
 [01:52:54] Art Bell:  
-Are there any? You talked about Los Angeles. Are there any geophysical events that you would care to attach or can attach a specific timeline to?
+Mm-hmm. Are there any- You talked about Los Angeles. Are there any geophysical events that you would care to attach or can attach a specific timeline to?
 
 [01:53:05] Edward A. Dames:  
 Not specific. I'll say, well, we're going to have another quake here in around 14 or 18 months, and if you really are interested in those kinds of things, then we'll pin it down to day and hour. But it's so what. Buildings are going to shake, the earth is going to quake, and we may lose a few people here and there. But it won't be as big as the last one. And but I know that timelines are important to some people, and that would be a good proof for principle. I think to pin down the next quake, and I think we'll do that.
@@ -1066,16 +1096,16 @@ All right. A little bit of background. The cylindrical object that had been atta
 Yes.
 
 [01:53:57] Art Bell:  
-Why? Hale-Bopp, and who is behind it? What do you know about that?
+Why Hale-Bopp, and who is behind it? What do you know about that?
 
 [01:54:04] Edward A. Dames:  
-The agencies that are behind that particular special delivery package are are not don't appear to be necessarily human or humanoid. That's all I want to say about that because it just gets it gets too
+The agencies that are behind that particular special delivery package are not- don't appear to be necessarily human or humanoid. That's all I want to say about that because it just gets- it gets too-
 
 [01:54:19] Art Bell:  
-Strange,
+Strange?
 
 [01:54:19] Edward A. Dames:  
-Far far beyond strange. And I think that it's I'm not sure about the rest of the agenda. Comets are harbingers, historically harbingers of things to come and change.
+Far, far beyond strange. And I think that it's I'm not sure about the rest of the agenda. Comets are harbingers, historically harbingers of things to come and change.
 
 [01:54:33] Art Bell:  
 Yes.
@@ -1677,13 +1707,13 @@ And in concentration, and when prepared and dried and and and prepared a certain
 No, you can't eat gold.
 
 [02:35:04] Edward A. Dames:  
-And another another interesting thing about this particular species of algae, it's extremely effective at repairing DNA damage, so even if the ozone problem not only persists and gets much worse, this thing can still seems to repair itself, and it has a very large central nucleus, very large, and that means that genetic engineering can go in there and very easily manipulate that central nucleus
+And another interesting thing about this particular species of algae, it's extremely effective at repairing DNA damage. So even if the ozone problem not only persists and gets much worse, this thing can- still seems to repair itself. And it has a very large central nucleus, very large. And that means that genetic engineering can go in there and very easily manipulate that central nucleus
 
 [02:35:38] Art Bell:  
-And
+Uh-huh.
 
 [02:35:39] Edward A. Dames:  
-Change it, perhaps make it taste better or increase the protein percentage. Right now, it has naturally occurring chlorella has about 2 to 3% protein, which means you have to eat a lot of it to eat 10 grams a day, which is generally an average to sustain a human being, and that's a lot of algae. If you genetically engineer it to produce more protein, maybe we can get away with eating less of it.
+And change it, perhaps make it taste better or increase the protein percentage. Right now, it has naturally occurring chlorella has about 2 to 3% protein, which means you have to eat a lot of it to eat 10 grams a day, which is generally an average to sustain a human being, and that's a lot of algae. If you genetically engineer it to produce more protein, maybe we can get away with eating less of it.
 
 [02:36:07] Art Bell:  
 Would we be healthier people if that's all we were eating? In other words, it would sustain us with enough nutrition. Would it actually make us healthier?
@@ -1941,10 +1971,10 @@ Well, I just was sort of interested in the part that he was talking of the disco
 The dis discontinuity, he said. Yes, huh?
 
 [02:51:36] Caller 15 (Charlotte):  
-And I personally believe that it could probably have a lot to do with us coming out of our cave of the material realm and opening up to the awareness of a mathematical concepts of the whole universe of knowledge and becoming more of a spiritually
+And I personally believe that it could probably have a lot to do with us coming out of our cave of the material realm and opening up to the awareness of a mathematical concepts of the whole universe of knowledge and becoming more of a spiritually-
 
 [02:51:59] Art Bell:  
-aware.
+Aware.
 
 [02:52:00] Caller 15 (Charlotte):  
 Right, awareness. I don't know. I don't know how to explain it.

@@ -701,25 +701,25 @@ Right. Okay,
 And just palliative care, gerontologists, at least old line, old school gerontologists say there's no such thing as anti-aging medicine. We can't do anything to reverse human aging or extend the human lifespan. Well, they're just plain wrong. They're just plain wrong. The fact is, we can do a whole lot, but we're not gerontologists. We're anti-gerontologists. We don't want there to be any old people anymore. You see, we look at aging as a disease process, and until you do, you can't do anything about old age. But if you do recognize aging for what it is-a degenerative process-and if you're successful with anti-aging, we're going to put old people out of business.
 
 [01:14:04] Art Bell:  
-And you're also telling me, Doctor, aren't you, that there's a chance, or even today, we have the technology available to not just perhaps arrest the process or slow it down, but to actually reverse to
+And you're also telling me, Doctor, aren't you, that there's a chance, or even today, we have the technology available to not just perhaps arrest the process or slow it down, but to actually reverse the process?
 
 [01:14:17] Ronald Klatz:  
-Reverse certain forms of it today, but in the future, I believe we're going to be able to reverse perhaps the whole thing, or at least put it on hold. My view of anti-aging will be that within the next 30 years or so, we'll have the technology to stop aging at about age fifty-five or sixty, and you'll be able to go on like that, so that you won't be able to really tell much difference between a healthy and athletic hundred and five-year-old versus a you know couch potato 55-year-old.
+To reverse certain forms of it today, but in the future, I believe we're going to be able to reverse perhaps the whole thing, or at least put it on hold. My view of anti-aging will be that within the next 30 years or so, we'll have the technology to stop aging at about age fifty-five or sixty, and you'll be able to go on like that, so that you won't be able to really tell much difference between a healthy and athletic hundred and five-year-old versus a you know couch potato 55-year-old.
 
 [01:14:51] Art Bell:  
-You know, this is probably a stupid question, but there have been stories and fiction throughout you know all of mankind's ability to write about such things of magic elixirs of things that people may have once discovered of people who may have lived much longer than they let on that sort of thing that there might be a secret thing that people in Hollywood who can afford it consume I don't know you know a million rumors out there
+You know, this is probably a stupid question, but there have been stories and fiction throughout, you know, all of mankind's ability to write about such things, of magic elixirs, of things that people may have once discovered, of people who may have lived much longer than they let on, that sort of thing, that there might be a secret thing that people in Hollywood who can afford it consume. I don't know, you know, a million rumors out there.
 
 [01:15:19] Ronald Klatz:  
 Well I think they're talking I think the movie that talked about that was Death Becomes Her and they were talking about a magic elixir and that had an awful lot of parallels with research in human growth hormone
 
 [01:15:33] Art Bell:  
-Oh did it really
+Oh, did it really?
 
 [01:15:34] Ronald Klatz:  
-Yes quite a bit and there are a lot of people in Hollywood using human growth hormone and the other hormones as well and anti aging medicine is quite popular in Hollywood
+Yes, quite a bit. And there are a lot of people in Hollywood using human growth hormone and the other hormones as well. And anti-aging medicine is quite popular in Hollywood, let me tell you.
 
 [01:15:43] Art Bell:  
-Let me tell you So then there is some truth to all this. Sort of.
+So then there is some truth to all this. Sort of.
 
 [01:15:46] Ronald Klatz:  
 Well, there's a whole lot of truth to all this. Anti-aging is a really valid, hardcore medical science. The American Academy of Anti-Aging Medicine has been around for 10 years now, and in 10 years, we've grown from a society of twelve physicians in 1993 when we incorporated to twelve thousand five hundred doctors now in 70 countries around the world.
@@ -2109,16 +2109,28 @@ Hello. Hello. Hi. I have a question about if people can live so long. What about
 Well, you see that that that's one I asked already, too. Yeah, let's tackle that for a second, Doctor. Yeah. I mean, he's right. If you achieve your goals, even say out to 300 years. Oh my God! At 300 years.
 
 [02:37:27] Ronald Klatz:  
-Well, the planet will, you know, the carrying capacity of the planet we don't know what it is you know some of the better thinkers have said ten twelve fifteen billion people
+Well, the planet will- you know, the carrying capacity of the planet, we don't know what it is. You know, some of the better thinkers have said 10, 12, 15 billion people.
 
 [02:37:36] Art Bell:  
-Yeah
+Yeah.
 
 [02:37:38] Ronald Klatz:  
-The current projections are at current rates of growth of population the planet is going to peak out and we'll start heading south after about 10 billion people because as the third world develops longer lifespans it becomes economically disadvantageous advantageous to have more and more children and so the longer you live the less children the families tend to have so anti aging tends to be a positive factor towards negative population growth rather than the other way around so even though you're living longer. People have less children, and so
+The current projections are, at current rates of growth of population, the planet is going to peak out, and we'll start heading south after about 10 billion people. Because as the third world develops longer lifespans,
+
+[02:37:53] Art Bell:  
+Right.
+
+[02:37:53] Ronald Klatz:  
+It becomes economically disadvantageous to have more and more children. And so the longer you live, the less children the families tend to have. So anti-aging tends to be a- tends to be a positive factor towards negative population growth rather than the other way around. So-
+
+[02:38:14] Art Bell:  
+Yes, but-
+
+[02:38:15] Ronald Klatz:  
+Even though you're living longer, people have less children, and so-
 
 [02:38:18] Art Bell:  
-Maybe so the situation though would still be extreme, and I can't help but shove the obvious in your face, and that that would be that. I don't know. Society would have to change.
+Maybe so. The situation, though, would still be extreme, and I can't help but shove the obvious in your face, and that that would be that. I don't know. Society would have to change.
 
 [02:38:29] Ronald Klatz:  
 Society will change. I mean, imagine that you had to plan your life like I did when I was 15. When I was 15, I had to decide where I was going to graduate school, where I was going to college, where I was going to medical school, where I was going to do, who I was going to marry.

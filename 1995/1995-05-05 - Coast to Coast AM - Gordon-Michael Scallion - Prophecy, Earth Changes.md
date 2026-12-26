@@ -305,7 +305,13 @@ I still do not know. My, my current theory is that it was something that I creat
 Maybe to throw some kind of switch.
 
 [00:25:44] Gordon-Michael Scallion:  
-Yeah, but I don't know. You know, I I thought, is this a, this kind of spirit that came to guide me? Is this somebody who came to warn me about something? But the things that she was saying really scared me. I mean, the things she was showing me and telling me really, really disturbed me. And
+Yeah.
+
+[00:25:44] Art Bell:  
+Yeah.
+
+[00:25:44] Gordon-Michael Scallion:  
+But I don't know. You know, I've thought, "Is this a discarnate spirit that came to guide me? Is this somebody who came to warn me about something?" But the things that she was saying really scared me. I mean, the things she was showing me and telling me really, really disturbed me. And-
 
 [00:26:03] Art Bell:  
 Well, are these things that you likely would have conjured up yourself under any other circumstance, Michael?
@@ -320,7 +326,7 @@ Terrifying
 For me. But at this stage, my total interest was in sailing and in business. It had nothing- I had no interest in anything else. I mean that wasn't part of my mindset.
 
 [00:26:46] Art Bell:  
-All right. Well, I guess the next thing is you were shown these things, so you would be sitting there asking yourself, like the guy in the movie Oh, God!, "Why me? Why me?" What conclusions have you come to there? In other words. Burns, I think it was, kept asking, "Why me? Why would God pick me to bring a message?" Why would anybody, an entity, or even something that's been activated in you? Why you, Gordon?
+All right. Well, I guess the next thing is you were shown these things, so you would be sitting there asking yourself, like the guy in the movie Oh, God!, "Why me? Why me?" What conclusions have you come to there? In other words, George Burns, I think it was, kept asking, "Why me? Why would God pick me to bring a message?" Why would anybody, an entity, or even something that's been activated in you? Why you, Gordon?
 
 [00:27:14] Gordon-Michael Scallion:  
 At that time, and for several years after that time, a couple of years after that, that was never part of my thought process. My thought process at that time and thereafter had more to do with what was wrong in my life. You know what? What I was not seeing this as prophetic visions. Everything I saw scared me because the next day, when they came to wake me up in the morning and have my test, my voice came back to normal. It was back to normal.
@@ -331,10 +337,10 @@ And then it started. You know, well, you need to see this doctor. You know, and 
 You hate your father?
 
 [00:27:56] Gordon-Michael Scallion:  
-Yeah, and all that. So, so the whole thing was that I was really back in, and I also remember because my childhood until probably age of 14 or 15, like many people, was very strong Catholicism. You know, Mass was a daily experience for me, and releases instructions Monday through Friday was a normal thing for me. And so the only thing I could imagine was that this was this was something
+Yeah, and all that. So the whole thing was that I was really back in- and I also remember because my childhood until probably age of 14 or 15, like many people, was very strong Catholicism. You know, Mass was a daily experience for me, and religious instructions Monday through Friday was a normal thing for me. And so the only thing I could imagine was that this was something-
 
 [00:28:23] Art Bell:  
-Religious,
+Religious.
 
 [00:28:23] Gordon-Michael Scallion:  
 Religious. This was the devil, or this was a possession of some type.
@@ -474,16 +480,19 @@ It was a kaleidoscope,
 Almost like a satellite imagery.
 
 [00:42:40] Gordon-Michael Scallion:  
-Yes, very actually actually excellent example of that. It's like infrared, but but full full body color, and interestingly, the colors were very similar in different places. Whenever I saw oceans, the colors around oceans reminded me so much of when I would see the blood in people's bodies. Sometimes
+Yes, very- actually, excellent example of that. It's like infrared, but full body color, and interestingly, the colors were very similar in different places. Whenever I saw oceans, the colors around oceans reminded me so much of when I would see the blood in people's bodies.
+
+[00:43:00] Art Bell:  
+Hmm.
 
 [00:43:01] Gordon-Michael Scallion:  
-The, the imagery was so similar. And when I would see certain areas of landmass, whenever I would see blockages, for example, in people's arteries and things, I would see the same kind of things, same same kind of colors. So it was almost as if the the Earth became human, in which which I my personal belief is that the Earth is a sentient being, and as my experiences and my correlations with it are were too exact and
+I mean, sometimes the imagery was so similar. And when I would see certain areas of landmass, whenever I would see blockages, for example, in people's arteries and things, I would see the same kind of things, same kind of colors. So it was almost as if the Earth became human, in which I- my personal belief is that the Earth is a sentient being. And as my experiences and my correlations with it are- were too exact, and-
 
 [00:43:30] Art Bell:  
-Do you think
+Do you think-
 
 [00:43:31] Gordon-Michael Scallion:  
-Have to be very exact
+Have to be very exact.
 
 [00:43:32] Art Bell:  
 Without reference to what has given you this power? Do you think that the time that you could diagnose people by reading in effect auras and having some visions was training so that you could be in effect switched over and begin to look at the earth as you looked at people, a sort of a way to bring you into it so you could understand it?
@@ -682,13 +691,19 @@ So these are the driving forces, and we're going to just see a lot more of this.
 This is very serious stuff. I mean, I I like everybody else. I watch the weather, and I've listened to weather reports. And we have never, in my experience, in my life, had these kinds of reports. 33-pound hail. That's biblical.
 
 [01:02:57] Gordon-Michael Scallion:  
-Yeah. Yeah. This is a this is this this is phenomena that which made it really difficult not only for me but for many people who were seeing visions like this and not having a reference point of seeing this kind of such dramatic changes and it's hard you know if it was a storm you know we've had hurricanes before
+Yeah. Yeah. This is phenomena that- which made it really difficult, not only for me but for many people who were seeing visions like this and not having a reference point of seeing this kind of- such dramatic changes. And it's hard, you know, if it was a storm, you know, and we've had hurricanes before.
 
 [01:03:19] Art Bell:  
 Sure.
 
 [01:03:19] Gordon-Michael Scallion:  
-You know, you can understand that. But when you're seeing large large sections of landmass actually breaking off and and seeing glaciers on the move and we're seeing that the hailstorms that you're speaking of these things are are just way out of the normal. And what's happening of course is that what's out of the normal continues to become normal now yes moving more towards that
+You know, you can understand that. But when you're seeing large, large sections of landmass actually breaking off and seeing glaciers on the move, and we're seeing the hailstorms that you're speaking of, these things are just way out of the normal. And what's happening, of course, is that what's out of the normal continues to become normal now.
+
+[01:03:39] Art Bell:  
+Yes, yes.
+
+[01:03:39] Gordon-Michael Scallion:  
+We're moving more towards that.
 
 [01:03:40] Art Bell:  
 Yes. And this is going to turn to the social aspect for a second. But I've been using a term, Gordon. I watch the news very carefully. I talk about it every night here on the air, and we'll get to some contemporary news here shortly. But I feel, Gordon, a quickening, a quickening of everything, of our social deterioration, of the events like the weather stuff we were just talking about. Almost in every aspect of human life, there's a kind of a quickening going on, and things are beginning to occur at a faster pace.
@@ -1403,7 +1418,7 @@ Physically there, and I could hear the people, and I could hear the chanting tha
 Wow!
 
 [02:11:24] Gordon-Michael Scallion:  
-It last three. In fact, it was such a dynamic thing that the last three issues of the Earth Changes Report, I share that whole experience so that that I felt that other people might recall it through their subconscious mind.
+It- last three- In fact, it was such a dynamic thing that the last three issues of the Earth Changes Report, I share that whole experience so that I felt that other people might recall it through their subconscious mind.
 
 But it was a structure that was built, and it was built over over 12,000 years ago, and it was built as a form of a time machine. It was a large machine. Now that's much different than the other pyramids that were built as tombs. This one wasn't. Has
 
@@ -1411,10 +1426,16 @@ But it was a structure that was built, and it was built over over 12,000 years a
 A time
 
 [02:11:58] Gordon-Michael Scallion:  
-And then, and and the cataclysm occurred, a major cataclysm similar to what we're going through right now occurred. And part of the reason of building that structure was to foretell things that were going to happen around the year 2000.
+And then, and and the cataclysm occurred, a major cataclysm similar to what we're going through right now occurred. And part of the reason of building that structure was to foretell things that were going to happen
+
+[02:12:12] Art Bell:  
+Uh-huh.
+
+[02:12:12] Gordon-Michael Scallion:  
+Around the year 2000.
 
 [02:12:14] Art Bell:  
-Huh. And so then there is power in pyramids.
+Uh-huh. And so then there is power in pyramids.
 
 [02:12:20] Gordon-Michael Scallion:  
 There is power in specific pyramids. I, my experience, just my auric vision of looking at a pyramid hat and things of this nature, I have not seen the emanations of energy that I see when I look at a physical pyramid. That the physical pyramid shapes definitely emit all forms of energy inside and out.
