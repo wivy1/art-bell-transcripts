@@ -938,61 +938,85 @@ Yeah.
 And so I should weigh a spool and sort of deduct the cost of the spool itself and see what that would add up to in terms of how much much that weighs?
 
 [00:30:46] Art Bell:  
-So, so in other words, it could be, it could have hit bottom some time ago, and simply the pure weight of the line, right?
+So, so in other words, it could be, it could have hit bottom some time ago, and simply the pure weight of the line-
+
+[00:30:53] Caller 8 (Terry):  
+Right.
 
 [00:30:55] Mel Waters:  
 It doesn't feel like it is is reach bottom there. There's no slack in the line.
 
 [00:31:00] Art Bell:  
-But even so, well, there might not be with that much weight. But you know, even if that's true, caller, think about it. He's still got the deepest hole ever heard of in the world. Yeah, he does.
+But even so, well, there might not be with that much weight. But you know, even if that's true, caller-
 
-[00:31:12] Caller 8 (Terry):  
-But the weight of the line would keep pulling the line down.
+[00:31:05] Caller 8 (Terry):  
+Yep.
+
+[00:31:05] Art Bell:  
+Think about it. He's still got the deepest hole ever heard of in the world.
+
+[00:31:10] Caller 8 (Terry):  
+Yeah, he does. But the weight of the line would keep pulling the line down.
 
 [00:31:17] Art Bell:  
-Yeah, yeah, yeah. But there
+Yeah, yeah, yeah. But there-
 
 [00:31:18] Caller 8 (Terry):  
-There would be so much line down there by then.
+And-
 
-[00:31:20] Art Bell:  
-But
+[00:31:18] Art Bell:  
+There would be so much line down there by then, but-
 
 [00:31:20] Caller 8 (Terry):  
 What pound test line is it?
 
 [00:31:23] Mel Waters:  
-I'm using 20 pound.
+I'm using 20 pound. I-
 
 [00:31:24] Caller 8 (Terry):  
-20 pounds. Do you think you have 20 pounds of line on it already?
+20 pounds.
+
+[00:31:24] Mel Waters:  
+I couldn't afford to go much higher.
+
+[00:31:25] Caller 8 (Terry):  
+Do you think you have 20 pounds of line on it already?
 
 [00:31:28] Mel Waters:  
-Pardon me.
+Pardon me?
 
 [00:31:28] Caller 8 (Terry):  
 Do you think you have 20 pounds of line in the hole already?
 
 [00:31:31] Mel Waters:  
-Oh, I'm sure there's more line than that. It would break by then. You know, we're talking how many?
+Oh, I'm sure there's more line, more line than that.
+
+[00:31:35] Caller 8 (Terry):  
+It would break by then.
+
+[00:31:36] Mel Waters:  
+You know, we're talking how many, how many-
 
 [00:31:39] Art Bell:  
-There must be a lot of tension. About
+There must be a lot of tension-
 
 [00:31:40] Mel Waters:  
-Twenty spools of line.
+Have about 20 spools of line.
 
-[00:31:42] Art Bell:  
+[00:31:42] Caller 8 (Terry):  
 A lot of tension on that.
 
+[00:31:43] Art Bell:  
+Yeah.
+
 [00:31:43] Mel Waters:  
-Yeah. Twenty spools of line on there.
+20 spools of line on there.
 
 [00:31:45] Caller 8 (Terry):  
 Wow.
 
 [00:31:46] Mel Waters:  
-And it's still hanging on there. You know, I'm you know that that that weight continues to go down. I don't know if there's a way of weighing that thing. You know, as it is.
+And it's still hanging on there. You know, I'm- you know, that weight continues to go down. I don't know if there's a way of weighing that thing, you know, as it is.
 
 [00:31:56] Caller 8 (Terry):  
 Yeah, I was just interested in how much the line would weigh itself.

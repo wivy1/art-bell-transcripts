@@ -1147,13 +1147,19 @@ No, no, there's no number that's one point eight six.
 The other thing I might suggest is put that one of those pieces through the cyclotron down there at Columbia University, where they bombard it with nuclear and go through the material.
 
 [01:47:12] Linda Moulton Howe:  
-Yes, the non-invasive neutron. Well, this has come up also, and these are all. I think that if we made a list of all the tests that people would be done, it would be about 25 or 50 lines long. And what we're up against is how do we do priorities and get the most out of each of the tests that we are able to do? And right now, I don't know exactly how we're going to do that.
+Yes, the non-invasive neutron- well, this has come up also, and these are all- I think that if we made a list of all the tests that people would be done, it would be about-
+
+[01:47:26] Art Bell:  
+10 miles long.
+
+[01:47:26] Linda Moulton Howe:  
+25 or 50 lines long. And what we're up against is how do we do priorities and get the most out of each of the tests that we are able to do? And right now, I don't know exactly how we're going to do that.
 
 [01:47:39] Art Bell:  
-All right, wildcard line. You're on the air with Linda Moulton Howe.
+All right, wildcard line. You're on the air with Linda Moulton Howe. Hello.
 
 [01:47:43] Caller 12 (Sheldon):  
-Hello. Hi, Ms. Howe. This is Sheldon from Wisconsin.
+Hi, Ms. Howe. This is Sheldon from Wisconsin.
 
 [01:47:46] Linda Moulton Howe:  
 Mm-hmm.

@@ -799,7 +799,13 @@ And several thousand years to a different civilization might mean something like
 Total science fiction.
 
 [01:19:43] Andrew Karam:  
-Yeah, but then another question to ask is: Is that million year standard something that's reasonable? And that's an answer I can't really give you an answer to that one either. I know that a million years or even something safe for a million years is going to give us a higher degree of safety than designing something to keep us safe for 100,000 years. But I honestly can't tell you how much the radioactive decay or how much radioactivity will be left in 100,000 years versus 1 million years.
+Yeah, but then another-
+
+[01:19:44] Art Bell:  
+Million years.
+
+[01:19:45] Andrew Karam:  
+But then another question to ask is: Is that million-year standard something that's reasonable? And that's an answer- I can't really give you an answer to that one either. I know that 1 million years, or keeping something safe for 1 million years, is going to give us a higher degree of safety than designing something to keep us safe for 100,000 years. But I honestly can't tell you how much the radioactive decay or how much radioactivity will be left in 100,000 years versus 1 million years.
 
 [01:20:12] Art Bell:  
 Sure.
