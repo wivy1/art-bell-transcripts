@@ -1767,7 +1767,13 @@ We've had nibbles since our university presentation.
 [01:52:40] Art Bell:  
 Well, that's the beginning. All right, we're going to break here at the bottom of the hour. Richard C. Hoagland is here. If you have a question, we're going to lay into the phones as we have this half hour very heavily. I'm Art Bell, and of course this is Coast to Coast AM.
 
-Well, okay, back we go now to Richard C. Hoagland in the beautiful mountains of New Mexico. Richard, yes sir. Here they come, first time caller line. Your turn with Richard C. Hoagland. You're on the air.
+Well, okay, back we go now to Richard C. Hoagland in the beautiful mountains of New Mexico. Richard?
+
+[01:53:13] Richard C. Hoagland:  
+Yes, sir.
+
+[01:53:14] Art Bell:  
+Here they come. First time caller line. Your turn with Richard C. Hoagland. You're on the air.
 
 [01:53:19] Caller 5:  
 Good morning.

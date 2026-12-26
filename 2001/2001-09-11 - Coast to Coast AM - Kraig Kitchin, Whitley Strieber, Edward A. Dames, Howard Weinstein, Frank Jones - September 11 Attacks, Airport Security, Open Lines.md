@@ -402,7 +402,13 @@ Good evening, Art.
 Hi.
 
 [00:34:01] Caller 5 (Jay):  
-This is Jay, and I share your shock. I thank your caller from Australia for her sympathies. Also, I'm calling from Southern Oregon, yes sir, in the beautiful Illinois Valley. I did grow up within eyesight of the New York City skyline, right on Route 3, major channel into the Lincoln Tunnel, and I feel like I've been up for days. After I leaped out of bed this morning, too.
+This is Jay, and I share your shock. I thank your caller from Australia for her sympathies. Also, I'm calling from Southern Oregon.
+
+[00:34:15] Art Bell:  
+Yes, sir.
+
+[00:34:16] Caller 5 (Jay):  
+In the beautiful Illinois Valley. I did grow up within eyesight of the New York City skyline, right on Route 3, major channel into the Lincoln Tunnel, and I feel like I've been up for days. After I leaped out of bed this morning, too.
 
 [00:34:33] Art Bell:  
 Yeah, that is the feeling. I mean, at this hour, I sort of realized, self-diagnosed, and I realized I'm in shock. I've been in shock all day, just sitting, my eyes glazed, looking at report after report, each one seeming more impossible. Just impossible.

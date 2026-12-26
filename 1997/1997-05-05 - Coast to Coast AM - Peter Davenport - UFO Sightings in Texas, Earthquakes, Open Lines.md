@@ -1500,7 +1500,7 @@ Are in North Carolina yes sir.
 Good lord what a signal all right
 
 [01:35:19] Caller 30:  
-Very clear all right HAARP, HAARP okay well what I've gathered from looking on the internet and reading and also listening to the comments of your listeners everyone seems to be of the opinion that this is something relatively new but while HAARP itself is new these type of devices have been used
+Very clear all right HAARP, HAARP okay well what I've gathered from looking on the internet and reading and also listening to the comments of your listeners, everyone seems to be of the opinion that this is something relatively new, but it- while HAARP itself is new, these type of devices have been used-
 
 [01:35:40] Art Bell:  
 That is correct there are located there are some in Europe Scandinavia
@@ -1524,10 +1524,28 @@ Well, one of these, one of the things that's been done for many years in communi
 Correct, and that's probably one of the goals of HAARP, I would imagine.
 
 [01:36:26] Caller 30:  
-Well, this has been done with microwave energy. It was done by the Soviet Union for a great many years, and they've they have focused very high, multi millions of watts of energy at the ionosphere at different frequencies in order to. They were called ionospheric heaters. They're still in use. They heat the ionosphere locally, right? And this raises the MUF on that one little spot.
+Well, this has been done with microwave energy. It was done by the Soviet Union for a great many years, and they've they have focused very high, multi millions of watts of energy at the ionosphere at different frequencies in order to- They were called ionospheric heaters. They're still in use.
+
+[01:36:45] Art Bell:  
+Mm-hmm.
+
+[01:36:46] Caller 30:  
+They heat the ionosphere locally.
+
+[01:36:48] Art Bell:  
+Right.
+
+[01:36:48] Caller 30:  
+And this raises the MUF on that one little spot.
 
 [01:36:51] Art Bell:  
-What what MUF? Maximum Usable Frequency. In other words, the maximum frequency at which the ionosphere will reflect a signal to Earth. That's what this man is talking about.
+What, what, MUF? Maximum Usable Frequency.
+
+[01:36:54] Caller 30:  
+Right.
+
+[01:36:54] Art Bell:  
+In other words, the maximum frequency at which the ionosphere will reflect a signal to Earth. That's what this man is talking about.
 
 [01:37:01] Caller 30:  
 That's correct, Art. And one of the things that that people in the secure communications business that that I used to work in have tried to do is try to limit who can hear your signal. And one of the things that that anyone who knows about VHF communications knows that those are typically line of sight.
