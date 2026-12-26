@@ -3389,10 +3389,22 @@ Well, he was saying that what seemed to be 15 or 20 seconds.
 Oh, I see.
 
 [02:23:12] Caller 43:  
-I see. What the of the craft was very unusual because it was there that it was seemed to be half a mile away and in a in a not not he wasn't blinking his eyes and he's used to obviously being a pilot he was used to movements of craft it wasn't like it was a it went from point A to point B it was at point A and suddenly it was at point B and the other thing that was unusual about the story at the end of all this he was he there was another gentleman about thirty forty feet away standing by another car and he kind of chiefly sees it did you see that and the the person sincerely did not see it
+I see.
+
+[02:23:13] Art Bell:  
+All right.
+
+[02:23:13] Caller 43:  
+What the- but the movement of the craft was very unusual because it was there, then it was- seemed to be half a mile away. And in a- in a- not, not- he wasn't blinking his eyes, and he's used to- obviously, being a pilot, he was used to movements of craft. It wasn't like it was a- it went from point A to point B. It was at point A and suddenly it was at point B.
+
+[02:23:39] Art Bell:  
+Mm-hmm.
+
+[02:23:39] Caller 43:  
+And the other thing that was unusual about the story, at the end of all this, he was- he- there was another gentleman about thirty, forty feet away standing by another car. And he kind of sheepishly said, "Did you see that?" And the person sincerely did not see it.
 
 [02:23:58] Art Bell:  
-Probably said something like no, and you didn't see it either.
+Probably said something like, "No, and you didn't see it either."
 
 [02:24:01] Caller 43:  
 No, it was well. Basically, just the guy seemed like he didn't see it. Which, well, anyway, and this is I guess the second person that he's told the story to, and I've known the fellow many years, and he tells the story now and quite sincerely, and still doesn't know what to make of it. So, well,
@@ -3809,22 +3821,16 @@ Your ex-wife's husband?
 Yeah. We get along great. I mean, you know, it's still family. My son lives with them. He's about the same age as yours. But main reason I tried I'm at work. Main reason I tried to get a hold of you is you're quickening. Have you ever noticed the on the beginning of *Highlander*? It has you know like a screen with writing, and it mentions the quickening.
 
 [02:42:04] Art Bell:  
-I never did watch *Highlander*.
+I never did watch the *Highlander*.
 
 [02:42:07] Caller 49 (John):  
-You you know
+You ought to check the beginning of it-
 
 [02:42:07] Art Bell:  
-Everybody's I mean everybody's told me about it so
+But I- you know, everybody's- I mean, everybody's told me about it, so-
 
 [02:42:10] Caller 49 (John):  
-Yeah
-
-[02:42:11] Art Bell:  
-Because
-
-[02:42:11] Caller 49 (John):  
-Right in the beginning it talks about you know the battlesnet and the quickening.
+Yeah, because right in the beginning it talks about, you know, the battles and that, and the quickening.
 
 [02:42:16] Art Bell:  
 Yep. Yeah, I knew that. I mean, a lot of people have told me that.

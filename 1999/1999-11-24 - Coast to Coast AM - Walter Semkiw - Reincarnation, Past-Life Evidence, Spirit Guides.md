@@ -1415,25 +1415,31 @@ Yes. What about what about ghosts? What about spirits? What about people who tal
 Well, I mean that stuff is real, and if you ever doubt that there's life after death, go see James Van Praagh in action. I mean, he's very amazing.
 
 [02:05:01] Art Bell:  
-Oh, he's been on the show three or four times now. Yeah, he is amazing. Yes,
+Oh, he's been on the show three or four times now.
+
+[02:05:03] Walter Semkiw:  
+Yeah, and you know-
+
+[02:05:03] Art Bell:  
+He is amazing. Yes.
 
 [02:05:04] Walter Semkiw:  
-I mean he basically can communicate messages from deceased relatives to living relatives, and it's obvious the messages have such impact on the living relatives that you know what he's you know communicating
+I mean, he basically can communicate messages from deceased relatives to living relatives, and it's obvious the messages have such impact on the living relatives that you know what he's, you know, communicating is real.
 
 [02:05:20] Art Bell:  
-Has to be true yeah
+Has to be true, yeah.
 
 [02:05:21] Walter Semkiw:  
-Yeah so I mean it basically you know I think it's very strong supporting evidence that there's life after death you know so I I think that's I really love his work and I like his books and you know I admire his work
+Yeah. So, I mean, it basically- you know, I think it's very strong supporting evidence that there's life after death, you know. So I- I think that's- I really love his work and I like his books and, you know, I admire his work.
 
 [02:05:34] Art Bell:  
-Well I've seen a lot of research scientists and physicians I might add doctor who say boulderdash all of this NDE stuff boulderdash what happens to your brain when you die is that the brain starved for oxygen immediately begins dying from the outside in which accounts for the center of light that you see, and this is all physiological and has nothing to do with spirit or anything else. And I've seen any number of scientists and doctors state exactly that. Well, they're
+Well, I've seen a lot of research scientists, and physicians, I might add, Doctor, who say, "Balderdash! All of this NDE stuff, balderdash! What happens to your brain when you die is that the brain, starved for oxygen, immediately begins dying from the outside in, which accounts for the center of light that you see, and this is all physiological and has nothing to do with spirit or anything else." And I've seen any number of scientists and doctors state exactly that. What do you-
 
 [02:06:14] Walter Semkiw:  
-Wrong. They're
+Well, they're wrong.
 
-[02:06:14] Art Bell:  
-Wrong.
+[02:06:16] Art Bell:  
+They're wrong.
 
 [02:06:17] Walter Semkiw:  
 They're dead wrong.

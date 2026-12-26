@@ -473,16 +473,22 @@ Only I can imagine that after an extremely spicy dinner. Otherwise,
 But I am telling. I mean, it was pretty horrific. I'm. I wonder how that actually affected me today. But the idea that you're just locked in this you know the cell 23 out of 24 hours a day for a year is like it was just an incredible amount of like how you know to my I asked myself today how did I get through such an ordeal and I just did you just adapt
 
 [00:37:53] Art Bell:  
-Right well what did you do I mean did you sit in your cell and just sort of think did you think about computers did you think about women did you think what did you think about
+Right. Well, what did you do? I mean, did you sit in your cell and just sort of think? Did you think about computers? Did you think about women? Did you think- what did you think about?
 
 [00:38:02] Kevin Mitnick:  
-Thought about escaping really know the truth
+Thought about escaping.
+
+[00:38:04] Art Bell:  
+Really?
+
+[00:38:04] Kevin Mitnick:  
+If you want to know the truth.
 
 [00:38:05] Art Bell:  
-Really
+Really?
 
 [00:38:06] Kevin Mitnick:  
-I get the hell out of there right so that's kind of like what I thought about but I had yeah they allowed me because I wasn't there for being you know disciplinary reason. They allowed me to get a Walkman radio, which passed a lot of time and reading books and you know sleeping. You know, so a lot of sleeping. But it was a pretty.
+I get the hell out of there, right? So that's kind of like what I thought about. But I had- yeah, they allowed me, because I wasn't there for being, you know, disciplinary reason. They allowed me to get a Walkman radio, which passed a lot of time, and reading books and, you know, sleeping. You know, so a lot of sleeping. But it was a pretty-
 
 [00:38:24] Art Bell:  
 Weren't they afraid you'd rearrange the radio and set off a hydrogen bomb?
@@ -638,13 +644,19 @@ Sure. You know, I was kind of explaining it before we went to break. So what had
 Right.
 
 [00:47:14] Kevin Mitnick:  
-And then I started like heavily getting back into this because it was just was kind of attractive to me at the time irresistible. What oh is irresistible?
+And then I started like heavily getting back into this because it was just was kind of attractive to me at the time.
+
+[00:47:23] Art Bell:  
+Irresistible.
+
+[00:47:23] Kevin Mitnick:  
+And- what? Oh, it was irresistible.
 
 [00:47:26] Art Bell:  
-Yes
+Yes.
 
 [00:47:26] Kevin Mitnick:  
-And I remember that that the government at the time had sent this guy a guy named Justin Peterson. His name was also known as his fake name was Eric Hines. They sent this guy who had been involved in credit card fraud and other activity to see what I was up to because they told them it would be a real feather in your cap if you can get some evidence that you know Kevin Mitnick is doing something wrong. So they
+And I remember that- that the government at the time had sent this guy, a guy named Justin Peterson. His name was- also known as- his fake name was Eric Hines. They sent this guy who had been involved in credit card fraud and other activity to see what I was up to because they told him, "It would be a real feather in your cap if you can get some evidence that, you know, Kevin Mitnick is doing something wrong." So they- so they sent this guy-
 
 [00:47:58] Art Bell:  
 So actually they were still after you, Kevin. I mean,
@@ -1292,13 +1304,19 @@ Yeah. I mean, yeah. I don't know. In fact, just the opposite. I mean, some docum
 By the way, how did you like the way Snowden addressed the NSA by saying, "Can you hear me now?" On Twitter?
 
 [01:30:36] Kevin Mitnick:  
-I thought it was great, and I think it's fantastic. It's like the only person he follows on Twitter is the NSA, so that's kind of like an in your face type of
+I thought it was great.
+
+[01:30:37] Art Bell:  
+Yeah.
+
+[01:30:37] Kevin Mitnick:  
+And I think it's fantastic. It's like the only person he follows on Twitter is the NSA. So that's kind of like an in-your-face type of-
 
 [01:30:45] Art Bell:  
-Yeah
+Yeah.
 
 [01:30:46] Kevin Mitnick:  
-Yeah behavior there, but yeah, I kind of chuckled. I'm actually yeah, I'm curious of what security precautions he's taking to access Twitter.
+Yeah, behavior there. But yeah, I kind of chuckled. I'm actually- yeah, I'm curious of what security precautions he's taking to access Twitter. So-
 
 [01:30:56] Art Bell:  
 Who knows? I mean, they know he's in Russia. I'm sure they probably know where he is anyway. So, if you were to give Ed Snowden any advice, what would you advise him in his current position?
@@ -1541,19 +1559,43 @@ Well, you know what we actually look for is when you know people are in you know
 Either all of that, caller, or if you want to impress Kevin, spend a year in your bathroom without coming out.
 
 [01:49:28] Caller 1:  
-All right. Well, fair enough. One other quick question, if I may, do you happen to have any of this sort of information, these recommendations, listed anywhere online, or would it be all right if I went through your company and sent an email asking for such recommendations? That'd be really appreciated.
+All right. Well, fair enough. One other quick question, if I may, do you happen to have any of this sort of information, these recommendations, listed anywhere online, or would it be all right if I went through your company and sent an email asking for-
+
+[01:49:43] Kevin Mitnick:  
+Sure.
+
+[01:49:43] Caller 1:  
+For such recommendations? That'd be really appreciated.
 
 [01:49:46] Kevin Mitnick:  
-Yeah, just do an email. There's also some courses you can take. You know, there's offensive security. I think their URL is you know `offensive-security.com`. They have some. You know, I haven't taken the courses personally, but I have some friends that are security experts that have and say that they're very well done. So you might want to look at you know taking some of these online courses that help you know get familiar with you know how to you know for example doing an external. A perimeter test against a network, you know, trying to learn more about you know how to exploit wireless networks or applications. So there's definitely a lot of resources out there. There's a there's even a website that has a lot of videos. So
+Yeah, just do an email. There's also some courses you can take. You know, there's Offensive Security. I think their URL is, you know, `offensive-security.com`. They have some- you know, I haven't taken the courses personally, but I have some friends that are security experts that have and say that they're very well done. So you might want to look at you know taking some of these online courses that help you know get familiar with you know how to you know for example doing an external. A perimeter test against a network, you know, trying to learn more about you know how to exploit wireless networks or applications. So there's definitely a lot of resources out there. There's a- there's even a website that has a lot of videos.
 
 [01:50:29] Art Bell:  
-Anyway, he can send you an email. So so that's easy. And when you're done with this, Kevin, you might want to run a jitter test on that line you're on because I'm telling you, you're dropping packets.
+All right. So anyway, he-
+
+[01:50:29] Kevin Mitnick:  
+So I think they're called SecurityTube. Yeah.
+
+[01:50:30] Art Bell:  
+Yeah, he can send you an email.
+
+[01:50:32] Kevin Mitnick:  
+Sure.
+
+[01:50:32] Art Bell:  
+So- so that's easy. And when you're done with this, Kevin, you might want to run a jitter test on that line you're on because I'm telling you, you're dropping packets.
 
 [01:50:48] Kevin Mitnick:  
-Well, it's a hotel, so
+Well, it's a hotel, so unfortunately-
 
 [01:50:49] Art Bell:  
-Unfortunately, I know. I know. I'm just saying. On the phone, you're on the air with Kevin Mitnick. Hello.
+I know, I know, I know.
+
+[01:50:50] Kevin Mitnick:  
+Yeah. Yeah.
+
+[01:50:51] Art Bell:  
+I know. I'm just saying. On the phone, you're on the air with Kevin Mitnick. Hello.
 
 [01:50:57] Caller 2:  
 Hi. Hi. Hi. First of all, Art. Listen, you've been in the background soundtrack for many years of late night hacking sprees. So thank you for coming back. We used to hang out in the same circles. I have a question for you regarding the novel attack against a Tsutomu Shimomura. Correct. Did you come up with that approach, or did someone else provide that exploit for you?

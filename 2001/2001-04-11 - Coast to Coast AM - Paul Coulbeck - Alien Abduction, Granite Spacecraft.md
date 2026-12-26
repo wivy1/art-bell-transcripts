@@ -3254,19 +3254,25 @@ I believe in God, and yes, I would say I'm a religious person.
 Do you make biblical connections with what Daniel H is doing? And—
 
 [03:06:18] Paul Coulbeck:  
-Well, I found it interesting. He brought up a couple of ideas, like wheels within wheels. I hadn't even thought of anything like that. was interesting, but there are other effects that they have told us that are going to be coming because of these shifts in magnetic fields and and and electrical fields and things that they said there there would begin to be insanities on the earth, and that about that you know around this time that there would begin to be insanities
+Well, I found it interesting. He brought up a couple of ideas, like wheels within wheels. I hadn't even thought of anything like that. That was interesting, but there are other effects that they have told us that are going to be coming because of these shifts in magnetic fields and electrical fields and things that they said there would begin to be insanities on the earth, and that about that, you know-
+
+[03:06:48] Art Bell:  
+Insanities?
+
+[03:06:48] Paul Coulbeck:  
+Around this time that there would begin to be insanities.
 
 [03:06:51] Art Bell:  
-insanities on earth
+Insanities on Earth?
 
 [03:06:52] Paul Coulbeck:  
-yeah and people would start doing insane things it would just
+Yeah, and people would start doing insane things. It would just-
 
 [03:06:57] Art Bell:  
-Gee I'm glad that hasn't begun yet
+Gee, I'm glad that hasn't begun yet.
 
 [03:06:59] Paul Coulbeck:  
-and that at the same time that this was happening that they would try to do something that was going to put off some kind of a pulse or something that would raise the intelligence level of the people on Earth.
+And that at the same time that this was happening that they would try to do something that was going to put off some kind of a pulse or something that would raise the intelligence level of the people on Earth.
 
 [03:07:13] Art Bell:  
 That'd be a welcome beaming,

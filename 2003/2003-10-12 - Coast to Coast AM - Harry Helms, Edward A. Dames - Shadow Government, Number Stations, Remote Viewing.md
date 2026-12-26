@@ -906,13 +906,13 @@ With the kind of thing that you say on this program, or sort of things you say o
 The the generals did generals predominantly and some did but for a reason it might be surprising to you the reason was that when you when you present based upon your intelligence work these conclusions that a threat country has now developed something that you have to when you're confronted with the information there's a responsibility now that you have to defend against or help prevent that type of threat from killing your own force
 
 [01:03:33] Art Bell:  
-And so their anger then was from
+And so their anger then was from?
 
 [01:03:37] Edward A. Dames:  
-Another problem
+Another problem.
 
 [01:03:39] Art Bell:  
-All right hold tight there my guest is Major Ed Dames otherwise affectionately known as Doctor Doom, and he has worked on some pretty exotic things lately. You're going to be hearing about them all night long tonight. So, in the middle of the night, like a freight train, moving through it. This is Coast.
+All right. Hold tight there. My guest is Major Ed Dames, otherwise affectionately known as Doctor Doom, and he has worked on some pretty exotic things lately. You're going to be hearing about them all night long tonight. So, in the middle of the night, like a freight train, moving through it. This is Coast.
 
 [01:04:01] Ross Mitchell (recording):  
 Subscribe to After Dark. Call toll free 1-888-727-5505.

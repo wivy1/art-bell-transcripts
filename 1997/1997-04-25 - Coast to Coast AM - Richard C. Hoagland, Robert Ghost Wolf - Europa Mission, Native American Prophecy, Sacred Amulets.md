@@ -482,22 +482,37 @@ Well, I've got my website will take them to many places, including your website 
 No, I think it has more to do with other things falling out of the closet. I think it has to do with Cydonia with what the moon is in other words once you give credence that there's life in the solar system once you have moved from science fiction to science once you have made it a science once exobiology is really another discipline then people will view people like us this investigation in a radically different perspective than they have up till now and because of the politics of this and we're not dealing with science art we are dealing with politics driving the system only politics which makes some pretty stupid decisions you know just turn on CNN can be driving a decision to say that Europa is boring
 
 [00:49:26] Art Bell:  
-Boring
+Boring.
 
 [00:49:26] Richard C. Hoagland:  
-Only a politician could be thinking that way and thinking he can get away with it
+Only a politician could be thinking that way and thinking-
+
+[00:49:28] Art Bell:  
+Boring.
+
+[00:49:29] Richard C. Hoagland:  
+He can get away with it.
 
 [00:49:30] Art Bell:  
+Mm, boring.
+
+[00:49:30] Richard C. Hoagland:  
 Not a true scientist.
 
 [00:49:32] Richard C. Hoagland:  
-This was not a decision by any rational scientist. This is a political decision, and it may, in fact, even be coming from beyond NASA. In fact, it is most likely coming from beyond NASA. Is
+This was not a decision by any rational scientist. This is a political decision, and it may, in fact, even be coming from beyond NASA. In fact, it is most likely coming from beyond NASA.
 
 [00:49:42] Art Bell:  
-Richard? Is there any way that we can, for example, get the minutes of the committee meeting that looked at these proposals?
+Is- Richard, is there any way that we can, for example, get the minutes of the committee meeting that looked at these proposals? And-
 
 [00:49:49] Richard C. Hoagland:  
-That's Ted Koppel. I can get him. You and I can't.
+Fax Ted Koppel.
+
+[00:49:50] Art Bell:  
+Fax-
+
+[00:49:50] Richard C. Hoagland:  
+Ted can get 'em. You and I can't.
 
 [00:49:52] Art Bell:  
 Really? Okay.
@@ -2270,10 +2285,10 @@ Absolutely,
 West of the Rockies. You're on the air with Robert Ghost Wolf. Not a lot of time here.
 
 [04:22:59] Caller 20:  
-Oh yeah. Good morning, yes, gentlemen. Yes, I've seen a V-shaped object like you two, and also it wavered, did it waver from side to side when you guys saw it? And also, I've had a remote viewing of a town in the San Joaquin Valley being covered in white sand is this a premonition on my part or
+Oh yeah. Good morning, yes, gentlemen. Yes, I've seen a V-shaped object like you two, and also it wavered. Did it waver from side to side when you guys saw it? And also, I've had a remote viewing of a town in the San Joaquin Valley being covered in white sand. Is this a premonition on my part, or-
 
 [04:23:21] Art Bell:  
-We will discuss when we come back premonitions that's a good question visions premonitions that sort of thing when we come back from the high desert you're listening to the American CBC Radio Network. I
+We will discuss, when we come back, premonitions. That's a good question. Visions, premonitions, that sort of thing, when we come back. From the high desert, you're listening to the American CBC Radio Network.
 
 [04:29:17] Ross Mitchell (recording):  
 Call Art Bell toll free, west of the Rockies at 1-800-618-8255, 1-800-618-8255. East of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.

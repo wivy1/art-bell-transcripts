@@ -1334,13 +1334,19 @@ Oh yes, oh yes. It's a specialized thing. In the solar world, we have two distin
 Right.
 
 [01:23:55] Richard Perez:  
-And the solar thermal people not only handle hot water, but they'll also heat your home. These same collectors can be used to hydronically heat floors or radiators, so that a home can back off on whatever the fossil fuel or electric heat source that it's using, and use more sun. And then you can go one step further and have a passive solar home, which is generally super insulated with properly placed windows and whatnot. Our home on Agate Flat, we normally get wintertime temperatures many, many nights below zero, sometimes as low as minus 10 Fahrenheit
+And the solar thermal people not only handle hot water, but they'll also heat your home. These same collectors can be used to hydronically heat floors or radiators, so that a home can back off on whatever the fossil fuel or electric heat source that it's using, and use more sun. And then you can go one step further and have a passive solar home, which is generally super insulated with properly placed windows and whatnot.
+
+[01:24:27] Art Bell:  
+Mm-hmm.
+
+[01:24:28] Richard Perez:  
+Our home on Agate Flat, we normally get wintertime temperatures many, many nights below zero, sometimes as low as minus 10-
 
 [01:24:36] Art Bell:  
-Right
+Right.
 
 [01:24:37] Richard Perez:  
-Fahrenheit, and we only have a wood stove for backup, and we only burn it during the winter, every two or three days for about four to six hours.
+Fahrenheit. And we only have a wood stove for backup, and we only burn it during the winter, every two or three days for about four to six hours.
 
 [01:24:46] Art Bell:  
 Wow!
@@ -2318,19 +2324,25 @@ Yes, I understand. Very energy-efficient mobile home. I lived in Indian Springs.
 And we've got a 5-ton air conditioner that's outside the house, and I wanted to put alongside that a similar unit and use the present ducting system that I have and see if that would work. And I'm going to get back to it. The fellow didn't seem to think he could do it.
 
 [02:30:56] Caller 16 (Nancy):  
-Well, I had to have new ducts put in, and that was the major part of the cost for putting in my the big evaporative cooler I have now. It's the duct system have to be able to take that heavy blast of air because you've got that the fan that spins in there they call it the hamster wheel
+Well, I had to have new ducts put in, and that was the major part of the cost for putting in my- the big evaporative cooler I have now. It's- the duct system have to be able to take that heavy blast of air because you've got that- the fan that spins in there. They call it the hamster wheel.
 
 [02:31:19] Art Bell:  
-Right
+Right.
 
 [02:31:20] Caller 16 (Nancy):  
 That blows a lot of air. I cannot use the same duct system that I had set up for the air conditioning system that came in this house.
 
 [02:31:28] Art Bell:  
-It would blow it up
+It would blow it up or something?
 
 [02:31:29] Caller 16 (Nancy):  
-Or oh it would just tear it all up. Uh-huh. So we ran the new ducting and had completely different ducts put in. So I have two sets of ducts and I have I even have I work on my I restore old Chevy trucks in my garage and I had a down system put in my garage and I can literally go in my garage and work on a vehicle, on the hottest day.
+Oh, it would just tear it all up.
+
+[02:31:31] Art Bell:  
+Uh-huh.
+
+[02:31:32] Caller 16 (Nancy):  
+So we ran the new ducting and had completely different ducts put in. So I have two sets of ducts. And I have- I even have- I work on my- I restore old Chevy trucks in my garage, and I had a down system put in my garage, and I can literally go in my garage and work on a vehicle on the hottest day.
 
 [02:31:53] Art Bell:  
 Wow!
@@ -3446,10 +3458,16 @@ And my parents a few years ago moved out to Kansas.
 Uh huh.
 
 [03:23:36] Caller 37:  
-And so when I first went out there to visit them, I had never now I've I'd never dealt with like older houses or anything like that like you know homes that have been built you know before like 1970 or anything like that so I had no experience with like resonance energy or anything like that
+And so when I first went out there to visit them, I had never- now I've- I'd never dealt with, like, older houses or anything like that, like, you know, homes that have been built, you know, before like 1970 or anything like that. So I had no experience with, like, resonance energy-
+
+[03:23:52] Art Bell:  
+Yeah.
+
+[03:23:52] Caller 37:  
+Or anything like that.
 
 [03:23:53] Art Bell:  
-Yeah
+Yes.
 
 [03:23:54] Caller 37:  
 and but at the same time I'm very open to that I completely believe in like using Reiki energy to help heal people or to redirect negative energy flow and everything
@@ -3461,16 +3479,16 @@ They probably don't go for that in Kansas.
 Pardon me?
 
 [03:24:05] Art Bell:  
-They probably don't go for that a lot.
+They probably don't go for that a lot in Kansas.
 
 [03:24:06] Caller 37:  
 Oh no. God, no. I mean, I didn't even—couldn't even bring that up. I mean, I was dealing with culture shock alone.
 
 [03:24:12] Art Bell:  
-Yes
+Yes.
 
 [03:24:12] Caller 37:  
-Yeah so so anyways my parents, they bought this house that was built in, like, 1920. And when I first started—when I went to go visit them and I was staying there, the room that I was staying in was like right off of where the basement was, and this is going to sound really weird, and nobody believes me. They think it's all like mental conditioning or something. But I went to sleep that night. It was I don't know. I'd been there for like a week or something, and there was. I woke up and I felt like I was levitating, and it wasn't me. It wasn't like a hot feeling or anything. I just felt like I had like I was weightless, and I could actually feel energy. Like not. It was almost like elect electricity.
+Yeah. So- so anyways, my parents, they bought this house that was built in, like, 1920. And when I first started—when I went to go visit them and I was staying there, the room that I was staying in was like right off of where the basement was, and this is going to sound really weird, and nobody believes me. They think it's all like mental conditioning or something. But I went to sleep that night. It was I don't know. I'd been there for like a week or something, and there was. I woke up and I felt like I was levitating, and it wasn't me. It wasn't like a hot feeling or anything. I just felt like I had like I was weightless, and I could actually feel energy. Like not. It was almost like elect electricity.
 
 [03:24:56] Art Bell:  
 You're sure—you're sure this is—was not a hot flash?
