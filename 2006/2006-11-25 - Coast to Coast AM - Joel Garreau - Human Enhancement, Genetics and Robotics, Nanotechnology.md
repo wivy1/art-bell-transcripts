@@ -1046,7 +1046,7 @@ Well, that would be the easy way. I mean, the reason that people have hopes like
 Right.
 
 [02:35:26] Joel Garreau:  
-The, you know, I, you know, I have the, you know, if you, if suddenly the Martians arrive, well, you know, all bets are off. The I'm my proposition is the suppose they don't, you know, suppose it's up to us. This is a rather remarkable situation that we're in here, where you know we humans are increasingly taking control of matter and energy and life itself. Well, you know, if you are, you know, you're basically, you know, assuming the powers that seem godlike. Fifty years ago, a hundred years ago, a thousand years ago, you know the founder of the Whole Earth Catalog once said, "We are as gods. We might as well get good at it." I think that that's what this is about.
+The, you know, I, you know, I have the, you know, if you, if suddenly the Martians arrive, well, you know, all bets are off. The I'm my proposition is the suppose they don't, you know, suppose it's up to us. This is a rather remarkable situation that we're in here, where you know we humans are increasingly taking control of matter and energy and life itself. Well, you know, if you are, you know, you're basically, you know, assuming the powers that seem godlike. 50 years ago, 100 years ago, 1,000 years ago, you know the founder of the Whole Earth Catalog once said, "We are as gods. We might as well get good at it." I think that that's what this is about.
 
 [02:36:16] Art Bell:  
 Well, it may be Joel that for evolution to continue, perhaps we've been brought this far, and then it's been put in our hands, and our own evolution is in fact in our hands. You apparently believe that.

@@ -1326,7 +1326,7 @@ Lubbock, Texas. All right.
 Yes, sir, on KFYO. Yes, sir. I'm trying to conceptualize this gamma wave, cataclysmic wave. Yeah. I'm trying to conceptualize. Is this something that is like orbiting around our galaxy, or is this something that our solar system is orbiting through? I mean, have you gotten to orbit?
 
 [02:25:32] Paul LaViolette:  
-Don't mix this up with the photon belt. That's misinformation that's being put out there by people that are channeling. Okay. What this involves is an outburst of cosmic rays from the center of our galaxy. It's traveling radially outward. An intense volley of radiation, cosmic rays, X-rays, gamma rays, and so it forms in a way a shell. Imagine it lasts for somewhere between several hundred and a thousand years. So it's going to be that thick, you know, in terms of light years.
+Don't mix this up with the photon belt. That's misinformation that's being put out there by people that are channeling. Okay. What this involves is an outburst of cosmic rays from the center of our galaxy. It's traveling radially outward. An intense volley of radiation, cosmic rays, X-rays, gamma rays, and so it forms in a way a shell. Imagine it lasts for somewhere between several hundred and 1,000 years. So it's going to be that thick, you know, in terms of light years.
 
 [02:26:05] Caller 3 (Bob):  
 Okay.

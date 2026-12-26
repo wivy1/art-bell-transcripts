@@ -1845,7 +1845,7 @@ But we don't have enough data, good data, because our lifespan, the lifespan of 
 I saw that.
 
 [01:57:45] Richard C. Hoagland:  
-Yeah, no, I saw it. This is incredible. This is astonishing. This is impossible. This is hyperdimensional physics, which means that every single measurement of Earth climate going back twenty years, fifty years, a thousand years, ten thousand, fifty thousand, two hundred thousand, based on radioactive measurements or isotopes, or even things like dating, like carbon-14 dating of archaeological stuff, has to be totally rethought because radioactivity is not a constant in this physics.
+Yeah, no, I saw it. This is incredible. This is astonishing. This is impossible. This is hyperdimensional physics, which means that every single measurement of Earth climate going back 20 years, 50 years, 1,000 years, 10,000, 50,000, 200,000, based on radioactive measurements or isotopes, or even things like dating, like carbon-14 dating of archaeological stuff, has to be totally rethought because radioactivity is not a constant in this physics.
 
 [01:58:19] Caller 5:  
 That could throw everything off.

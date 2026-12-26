@@ -1310,7 +1310,7 @@ Well, here's what the forecasts have been from people like Eric Drexler and Ray 
 Yes.
 
 [01:48:12] Douglas Mulhall:  
-Basically, definitely within 30 years, we're going to see a major, major change, and a lot of people have said anywhere starting from 10 years to 30 years. So there's that argument, but it's not a hundred years.
+Basically, definitely within 30 years, we're going to see a major, major change, and a lot of people have said anywhere starting from 10 years to 30 years. So there's that argument, but it's not 100 years.
 
 [01:48:27] Art Bell:  
 Well, but then there’s the announcement about next year too. Next year -

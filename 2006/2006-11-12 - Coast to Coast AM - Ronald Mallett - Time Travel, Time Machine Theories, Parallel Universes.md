@@ -1050,7 +1050,7 @@ You have double, but not in the same universe. You see what I'm getting at? In o
 In theory, could you go back to the age of dinosaurs, or is it all? You know, how far back in time could you go?
 
 [02:30:53] Ronald Mallett:  
-You can only go back to the time that you turned the machine. That the machine was turned on. In other words, if it's turned on today, and you leave it on for a hundred years, you could come back fifty years, twenty-five, all the way back up to this point. But you could not go earlier than that.
+You can only go back to the time that you turned the machine. That the machine was turned on. In other words, if it's turned on today, and you leave it on for 100 years, you could come back 50 years, 25, all the way back up to this point. But you could not go earlier than that.
 
 [02:31:10] Art Bell:  
 Which also, Vic, answers why there are no time travelers here now, and there will not be until it is invented.

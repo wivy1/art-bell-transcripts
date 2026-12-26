@@ -3396,7 +3396,7 @@ You never know where they're going to hit next.
 You don't know what's going to happen next. But we know that Tempel-Tuttle is not going to hit the Earth in 2097. I think that's a sure bet.
 
 [04:24:03] Linda Moulton Howe:  
-When Dr. Tagliaferri mentioned 2097, he was referring to the November 13th story reported by The Nation newspaper about a Thailand astronomer who predicted that a hundred years from now, in 2097, the Tempel-Tuttle comet would hit the Earth.
+When Dr. Tagliaferri mentioned 2097, he was referring to the November 13th story reported by The Nation newspaper about a Thailand astronomer who predicted that 100 years from now, in 2097, the Tempel-Tuttle comet would hit the Earth.
 
 [04:24:19] Art Bell:  
 Right.
