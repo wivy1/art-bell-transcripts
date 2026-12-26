@@ -594,8 +594,20 @@ But you're okay.
 [01:04:18] Caller 2 (David):  
 Okay.
 
-[01:04:18] Art Bell:  
-You may also get a football team too. You're okay. Oh yeah. That's okay. Yeah, in Nashville, I think it is. Yeah. West of the Rockies, you're on the air with Doctor Bruce Goldberg. Hi.
+[01:04:18] Bruce Goldberg:  
+You may also get a football team too. You're okay.
+
+[01:04:20] Caller 2 (David):  
+Oh yeah. Okay, well, uh-
+
+[01:04:22] Art Bell:  
+Yeah, in Nashville, I think it is, isn't it?
+
+[01:04:24] Bruce Goldberg:  
+Yeah.
+
+[01:04:24] Art Bell:  
+West of the Rockies, you're on the air with Doctor Bruce Goldberg. Hi.
 
 [01:04:28] Caller 3 (Fritz):  
 Hello. This is Fritz from Phoenix.
@@ -604,7 +616,19 @@ Hello. This is Fritz from Phoenix.
 Hi, Fritz.
 
 [01:04:30] Caller 3 (Fritz):  
-I'm a firm believer in regression. There's a lot of evidence. There's no no question about it. But the phenomena of hypnotic regression, which breaking through so strongly the last 10 years, Dr. Goldberg, come up with a headliner for the next six months. Oh, that's good. Come up with a headliner. Let me
+I'm a firm believer in regression. There's a lot of evidence. There's no question about it.
+
+[01:04:34] Bruce Goldberg:  
+Mm-hmm.
+
+[01:04:34] Caller 3 (Fritz):  
+But the phenomena of hypnotic progression, which breaking through so strongly the last 10 years, Dr. Goldberg, come up with a headliner for the next six months.
+
+[01:04:44] Art Bell:  
+Oh, that's good.
+
+[01:04:45] Caller 3 (Fritz):  
+Come up with a headliner.
 
 [01:04:46] Bruce Goldberg:  
 Let me give you something that I reported in Past Lives, Future Lives. There's a newscaster who is now at actually ABC New York, who was in WBAL in Baltimore years ago in the 80s, and he read out news items that would go on. He did a noon talk show, which is the first half of it was a news show, and he read off news items a week before they occurred, and he read off nine of them, and these were items that were not major national items. These were like a small plane crash, a fire in the city, a car accident at a certain part of the beltway, as they call it, in the Baltimore area, and six of those nine came true. He even got the name of the person who was killed in the fire.
