@@ -1632,7 +1632,7 @@ Well, I honestly believe that's why I'm able to even speak to you, and I'm alive
 So was I.
 
 [01:57:28] Caller 1:  
-Oh, how were you able to research your lineage as far as the craft was concerned? Because I can't even I can't even mention this to anybody.
+Oh, how were you able to research your lineage as far as the craft was concerned? Because I can't even mention this to anybody.
 
 [01:57:43] Evelyn Paglini:  
 I didn't have to research it. Unfortunately, for people like yourself, you don't have the family that is the tradition and has been using it for generations. And I was initiated at four years old, so

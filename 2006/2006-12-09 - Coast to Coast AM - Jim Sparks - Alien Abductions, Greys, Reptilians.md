@@ -993,7 +993,7 @@ And then I kept looking, I kept looking, and boom, I blacked out. So that's some
 A big no-no.
 
 [02:15:23] Jim Sparks:  
-Yeah. When I came, when I came to again, I was sat in front of a monitor, and so was everybody else. And the whole thing was just filled with people sitting in front of these things. The screens lit up, and they all lit up at the same time, just like if you go to a showroom and they have the glass outside of where their where their new televisions and there's 20 TVs all with the same channel kind of thing.
+Yeah. When I came to again, I was sat in front of a monitor, and so was everybody else. And the whole thing was just filled with people sitting in front of these things. The screens lit up, and they all lit up at the same time, just like if you go to a showroom and they have the glass outside of where their where their new televisions and there's 20 TVs all with the same channel kind of thing.
 
 [02:15:55] Art Bell:  
 Sure, sure.

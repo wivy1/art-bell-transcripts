@@ -1727,7 +1727,7 @@ Oh, yeah, no. So gravitational fields are anchored from the particular mass you'
 Professor, would there theoretically be a way to generate and/or amplify gravity?
 
 [02:22:30] Anthony Rizzi:  
-Amplify gravity, yeah, actually there is sort of an amplification in the gravity- in the gravity waves and in light due to gravity, and that's sort of this gravitational lensing phenomenon. It's very interesting, whereby if you have a massive object, say a black hole, or say a clusters of a bunch of stars, what happens is the objects behind them that are generating gravity waves get bent around it and can be focused to a point, just like you might you know as every boy does takes a when he takes a magnifying glasses and starts the paper on fire.
+Amplify gravity, yeah, actually there is sort of an amplification in the gravity waves and in light due to gravity, and that's sort of this gravitational lensing phenomenon. It's very interesting, whereby if you have a massive object, say a black hole, or say a clusters of a bunch of stars, what happens is the objects behind them that are generating gravity waves get bent around it and can be focused to a point, just like you might you know as every boy does takes a when he takes a magnifying glasses and starts the paper on fire.
 
 [02:23:09] Art Bell:  
 Exactly.

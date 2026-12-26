@@ -914,7 +914,7 @@ Okay. So it produces a wave that's four or five hundred feet high.
 Right.
 
 [01:09:52] Charles Cagle:  
-Okay. By the time it moves northward and crosses the shallow shelf outside the Brahmaputra and the Ganges floodplains, then the wave begins to increase in height. And by the time it comes ashore, it'd probably be about a mile. It'll go inland. It'll probably kill everybody in Calcutta. When I say everybody, you know, almost everybody. And virtually, you know, that's the most heavily populated area in the world. And you know, it's a very real scenario that this will happen, that you'll get a that you'll get a wave in that area and it'll destroy probably everybody in Bangladesh. It'll probably kill 130, 40 million people in a single day.
+Okay. By the time it moves northward and crosses the shallow shelf outside the Brahmaputra and the Ganges floodplains, then the wave begins to increase in height. And by the time it comes ashore, it'd probably be about a mile. It'll go inland. It'll probably kill everybody in Calcutta. When I say everybody, you know, almost everybody. And virtually, you know, that's the most heavily populated area in the world. And you know, it's a very real scenario that this will happen, that you'll get a wave in that area and it'll destroy probably everybody in Bangladesh. It'll probably kill 130, 40 million people in a single day.
 
 [01:10:33] Art Bell:  
 You are you're watching solar cycle 23 very carefully, of course.

@@ -1375,7 +1375,7 @@ Okay. Now, so I have a problem with you know taking a hard position. I'm married
 So Emanuel,
 
 [01:40:17] Emmanuel McLittle:  
-I don't, you know, I don't have any, I don't have any comment on this man's choice of marriage. I'm glad to hear that he is a light thinker and that he is not only not on Mack Avenue no more, and he and I know what Mack Avenue is like. They had good corned beef down on Mack Avenue, but a lot of other things there too. I appreciate your call.
+I don't, you know, I don't have any comment on this man's choice of marriage. I'm glad to hear that he is a light thinker and that he is not only not on Mack Avenue no more, and he and I know what Mack Avenue is like. They had good corned beef down on Mack Avenue, but a lot of other things there too. I appreciate your call.
 
 [01:40:43] Caller 5:  
 One question I would have for you, Emanuel, and that is: How has objectivism and maybe ideas from people like Ayn Rand-

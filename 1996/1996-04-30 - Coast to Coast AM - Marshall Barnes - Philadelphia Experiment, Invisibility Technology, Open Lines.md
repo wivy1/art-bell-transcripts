@@ -2380,7 +2380,7 @@ Which struck me is very similar to a famous tape, I believe, taped in the '40s o
 Bigfoot. So you think it smacked of a little Yeti vanity?
 
 [02:24:19] Caller 33:  
-A bit, in the sense, in the sense that when they froze the frame on this particular program, with the left hip facing the camera and the head turned towards the camera and the arms swinging astride, it seemed very reminiscent. I mean, again, I'm not in my league at all, but I mean,
+A bit, in the sense that when they froze the frame on this particular program, with the left hip facing the camera and the head turned towards the camera and the arms swinging astride, it seemed very reminiscent. I mean, again, I'm not in my league at all, but I mean,
 
 [02:24:42] Art Bell:  
 Imagine how ugly we must seem to a yeti.
@@ -3751,7 +3751,7 @@ Okay, that's in Nashville.
 Yeah. Yeah. Anyways, I had a daylight sighting of a UFO when I was younger, and you know I'm kind of hooked.
 
 [03:12:31] Art Bell:  
-What do you What do you do in Nova Scotia?
+What do you do in Nova Scotia?
 
 [03:12:33] Caller 52 (Bob):  
 I'm electronics technician, computer repair, stuff like that.

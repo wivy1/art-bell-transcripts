@@ -1333,7 +1333,7 @@ No.
 It's just like you're eavesdropping in another dimension.
 
 [02:36:12] Art Bell:  
-That's right. It's kind of a it's kind of a tip off that. From what I heard, I mean, going on for months like this, and this man knew electronics, and he investigated all of the.
+That's right. It's kind of a tip off that. From what I heard, I mean, going on for months like this, and this man knew electronics, and he investigated all of the.
 
 [02:36:22] Brad Steiger:  
 Oh sure.

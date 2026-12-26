@@ -1587,7 +1587,7 @@ And the Codex is important because it establishes what are safe levels of variou
 What? Yes, meaning meaning they would be meaning you'd have to go to the doctor to get a prescription for apples.
 
 [02:18:23] Ronald Klatz:  
-Well, if you wanted the active ingredient in apples, yes, indeed. If you wanted to buy high potency vitamin C, you would need a prescription for it. You do now, by the way, in several European countries because of the existing codex rules. And this is being pushed forward by the pharmaceutical industry, brother, and by the total control power people who want to essentially control everyone's health destiny, and it flies in the face of DSHEA, which has given, which has given us tremendous freedoms with regard to nutritional and personal health issues in the United States. And the FDA has come along and stated publicly that they intend to harmonize their rules in accordance with Codex. So, if Codex passes for all of Europe, it would essentially ban any high dose nutrient, 5,000 nutrients that are available in health food stores all over the United States would be considered illegal in Europe.
+Well, if you wanted the active ingredient in apples, yes, indeed. If you wanted to buy high potency vitamin C, you would need a prescription for it. You do now, by the way, in several European countries because of the existing codex rules. And this is being pushed forward by the pharmaceutical industry, brother, and by the total control power people who want to essentially control everyone's health destiny, and it flies in the face of DSHEA, which has given us tremendous freedoms with regard to nutritional and personal health issues in the United States. And the FDA has come along and stated publicly that they intend to harmonize their rules in accordance with Codex. So, if Codex passes for all of Europe, it would essentially ban any high dose nutrient, 5,000 nutrients that are available in health food stores all over the United States would be considered illegal in Europe.
 
 [02:19:34] Art Bell:  
 Well, doctor, doctor,
@@ -1933,7 +1933,7 @@ All right. I was. I mean, as far as natural thinning out, right now we've overpo
 Are you suggesting that the thinning out or the culling, if you will, of the world's population might not be such a bad idea? Is that where you're going?
 
 [02:40:52] Caller 5:  
-In the long run, for the actual longevity of mankind, before something I mean, if you look, if you look at all other animals, any animal that overpopulated as much as we have would have been extinct a long time ago.
+In the long run, for the actual longevity of mankind, before something I mean, if you look at all other animals, any animal that overpopulated as much as we have would have been extinct a long time ago.
 
 [02:41:03] Art Bell:  
 Uh huh. All righty, there you have it, straight out, Doctor Klatz. Perhaps the world's population needs to be culled.

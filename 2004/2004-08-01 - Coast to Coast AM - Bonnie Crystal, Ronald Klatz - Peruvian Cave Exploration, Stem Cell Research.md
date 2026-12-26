@@ -1483,7 +1483,7 @@ Entire industries, you can cast aspersions on them if you want to, I guess. If t
 I think that there are decisions that are made at the very highest levels of government and industry that are not made for humanitarian reasons. They're made simply on the basis of the bottom line, money, and are simply made on the basis of maintaining the status quo of power and authority. And I,
 
 [02:01:39] Art Bell:  
-You know, but those very same people are going to be the ones who, once they get into a pickle with their heart, they're going to want they're going to want that heart fixed, right?
+You know, but those very same people are going to be the ones who, once they get into a pickle with their heart, they're going to want that heart fixed, right?
 
 [02:01:53] Ronald Klatz:  
 Art, let's put it this way. Oh my God, no, no, you can't take me there, Art. That's not fair. I'm not going to get on the soapbox and start railing against the gerontologists who are you know are dying of old age just like the rest of us for trying to thwart the progress in anti-aging research. You're not going to get me there, Art, as much as I like you.

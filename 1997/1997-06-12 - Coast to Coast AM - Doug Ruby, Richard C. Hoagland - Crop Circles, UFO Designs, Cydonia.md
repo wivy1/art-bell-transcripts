@@ -2271,7 +2271,7 @@ Yes,
 if you would spin one of those or spin a DNA strand and see what happens.
 
 [03:15:08] Art Bell:  
-Oh, you're right. Of course, I can't even I can't even guess, but you bet I'll ask them.
+Oh, you're right. Of course, I can't even guess, but you bet I'll ask them.
 
 [03:15:19] Caller 22 (Scotty):  
 I think it'd be very interesting.

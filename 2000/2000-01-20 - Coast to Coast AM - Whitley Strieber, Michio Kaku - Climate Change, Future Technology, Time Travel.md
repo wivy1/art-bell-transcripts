@@ -695,7 +695,7 @@ Yes,
 This would be just like one little pea, just one little. No,
 
 [00:52:48] Art Bell:  
-What you described as planets being tossed hither and yon, and the Earth doing this and that, basically, it would if it got close enough, it would simply, it would simply extinguish all life, wouldn't it?
+What you described as planets being tossed hither and yon, and the Earth doing this and that, basically, it would if it got close enough, it would simply extinguish all life, wouldn't it?
 
 [00:53:01] Michio Kaku:  
 That's right. The Earth would be incompatible with life because of the fact that it would put stresses on the crust of the Earth. The oceans would some of the water would literally fly into the air.

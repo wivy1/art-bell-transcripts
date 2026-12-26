@@ -332,7 +332,7 @@ Yeah, exactly. Which is more than we normally have, and the voice just simply sa
 But when it's contextual like that, and it has to do with what you're dealing with, and you know what's happening, that's
 
 [00:39:40] Jimmy Chunga:  
-Art, Brendan was very, as you know, you've had Brendan on, Brendan and Barbara for years. Brendan is very skeptical. When I was learning, when I was learning how to do this, I trained primarily under Barbara.
+Art, Brendan was very, as you know, you've had Brendan on, Brendan and Barbara for years. Brendan is very skeptical. When I was learning how to do this, I trained primarily under Barbara.
 
 [00:39:52] Art Bell:  
 I'm a little skeptical too.

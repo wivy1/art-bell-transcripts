@@ -482,7 +482,7 @@ Out of curiosity, if she did and wanted to contact you, how would she do that?
 At the Museum of the Unexplained, in Reeds Spring, Missouri, and my phone number is two seven two-
 
 [00:18:39] Art Bell:  
-No, no, no. Okay, don't do that, Bob. You have no idea the mistake you were getting ready to make. You don't want to do that. All right. As long as we've, as long as we've got the location here, the Museum of the Unexplained in Reeds Spring, Missouri.
+No, no, no. Okay, don't do that, Bob. You have no idea the mistake you were getting ready to make. You don't want to do that. All right. As long as we've got the location here, the Museum of the Unexplained in Reeds Spring, Missouri.
 
 [00:18:56] Bob White:  
 Right.

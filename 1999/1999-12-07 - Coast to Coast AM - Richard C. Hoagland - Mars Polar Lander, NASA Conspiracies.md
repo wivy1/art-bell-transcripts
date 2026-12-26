@@ -1226,7 +1226,7 @@ Vessel of the gods.
 Vessel of the gods. Yes, I read that.
 
 [01:44:36] Richard C. Hoagland:  
-Give me a break, Art. They're all in on it. When I say they, I mean the ones that are actually controlling the flow. This is a this is a religious cult. It is global. It all stems from the German efforts after the war. I mean, all that technology. They actually admit in this piece that they got their hardware from the Russians.
+Give me a break, Art. They're all in on it. When I say they, I mean the ones that are actually controlling the flow. This is a religious cult. It is global. It all stems from the German efforts after the war. I mean, all that technology. They actually admit in this piece that they got their hardware from the Russians.
 
 [01:44:58] Art Bell:  
 Yeah, you must have missed it at the beginning of the last hour, Richard, I read that.

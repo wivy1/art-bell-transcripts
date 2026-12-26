@@ -1697,7 +1697,7 @@ That's correct. That's correct. Matter of fact, a lot of people. We started a pr
 And how were you able to assure yourself? Because it must have been a really big question. Somebody standing there looking at this one. Oh my God! Look at that! And then the next thing would have been you would want it immediately to know is the object still physically there. Your answer is yes. How did you find that out?
 
 [01:27:23] David Anderson:  
-Well, well, I think we know it's physically there. The answer is yes. We're virtually certain. Okay, 99% certain that the object is still physically there. One of the most interesting examples we do we use a mechanical clock that involves a series of rolling and dropping metallic balls, and when we create that slowed time rate in the field just before the object becomes not visible, you can see the clock mechanical clock functioning at a lower speed. You can see objects falling; these metal balls falling in the clock, actually slower, and noticeably slower than they would if you were holding them outside of the field. And again, it's due to the time rate, to the time rate divergence. And that's a real powerful. That's probably from a from an experimental standpoint, it's the most worthless experiment. But from an emotional impact, when people see that experiment, they freak out, amazed.
+Well, well, I think we know it's physically there. The answer is yes. We're virtually certain. Okay, 99% certain that the object is still physically there. One of the most interesting examples we do we use a mechanical clock that involves a series of rolling and dropping metallic balls, and when we create that slowed time rate in the field just before the object becomes not visible, you can see the clock mechanical clock functioning at a lower speed. You can see objects falling; these metal balls falling in the clock, actually slower, and noticeably slower than they would if you were holding them outside of the field. And again, it's due to the time rate divergence. And that's a real powerful. That's probably from a from an experimental standpoint, it's the most worthless experiment. But from an emotional impact, when people see that experiment, they freak out, amazed.
 
 [01:28:18] Art Bell:  
 Yeah, freak out, yeah, freak out. I would. God, I'd love to see that. And then then it virtually to the eye disappears. Would it disappear to a camera as well?
@@ -2036,7 +2036,7 @@ Okay.
 And could I conceivably take a field with me? And I guess what I'm asking is, is there any way you can conceive in the future that a human being could move from whatever year they're in now to several years or many years in the future and keep a stable field with them, keeping them there?
 
 [01:51:39] David Anderson:  
-Oh well, the answer is once you're there, you're there. Okay. In the case of the case of the field, once once once you if you were inside, if you were inside theoretically, if you're inside our time warp field, and we slowed the time rate so that only two days would pass while three years passed outside.
+Oh well, the answer is once you're there, you're there. Okay. In the case of the field, once once once you if you were inside, if you were inside theoretically, if you're inside our time warp field, and we slowed the time rate so that only two days would pass while three years passed outside.
 
 [01:51:57] Art Bell:  
 Yes.

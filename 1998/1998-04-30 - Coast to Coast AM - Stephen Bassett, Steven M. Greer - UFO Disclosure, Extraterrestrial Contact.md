@@ -2015,7 +2015,7 @@ Hey, this is Curtis in San Diego.
 Hello.
 
 [03:15:25] Caller 9 (Curtis):  
-Hey. Quickly, I just wanted to say, Art, that I think that there. I wanted to ask, I wanted to ask him if he believes that, that these people that know about UFOs and that are above the president, so to speak, do you believe that they may cause tragedies amongst the people, like locally, nationally, internationally, to make the world be in mourning constantly, or in corruptness, or in evilness, just so that people won't find the truth?
+Hey. Quickly, I just wanted to say, Art, that I think that there. I wanted to ask him if he believes that, that these people that know about UFOs and that are above the president, so to speak, do you believe that they may cause tragedies amongst the people, like locally, nationally, internationally, to make the world be in mourning constantly, or in corruptness, or in evilness, just so that people won't find the truth?
 
 [03:16:05] Art Bell:  
 What are you referring to tragedies? What do you mean?

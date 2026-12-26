@@ -887,7 +887,7 @@ Though maybe the Esquire magazine article did come out at that point.
 Still, there was not full awareness yet.
 
 [00:50:43] John Draper:  
-Right. It took a while for the impact for the impact of the Esquire article to hit home.
+Right. It took a while for the impact of the Esquire article to hit home.
 
 [00:50:49] Art Bell:  
 Mm-hmm.

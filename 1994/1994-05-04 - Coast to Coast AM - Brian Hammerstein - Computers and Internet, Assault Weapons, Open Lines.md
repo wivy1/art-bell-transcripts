@@ -355,7 +355,7 @@ Oh, you just scared-
 People who like to do that.
 
 [00:32:30] Art Bell:  
-Yeah, you scared me a little bit because when I joined when I joined this this America Online, they did request my credit card number. I presume it was all right to give it to the service itself online, or would you even recommend against that?
+Yeah, you scared me a little bit because when I joined this this America Online, they did request my credit card number. I presume it was all right to give it to the service itself online, or would you even recommend against that?
 
 [00:32:44] Brian Hammerstein:  
 No, no, that's a special situation, Art. The commercial services are secure when you are dealing directly with the commercial service. That's secure. I'm talking about sending email from point to point. For example, in America Online, you might have seen these addresses that have the at sign in them.

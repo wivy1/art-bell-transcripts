@@ -2041,7 +2041,7 @@ This is Rittmeister Gerhard in the Bolshevism, Bolshevism by the Bay, otherwise 
 Well, what kind of trouble are you going to get into tonight?
 
 [03:06:30] Caller 23 (Rittmeister Gerhard):  
-Oh, hopefully, I'm going to try to stay out of it all. I was quite, I was quite pleased to hear Christopher Ruddy again. That was.
+Oh, hopefully, I'm going to try to stay out of it all. I was quite pleased to hear Christopher Ruddy again. That was.
 
 [03:06:41] Art Bell:  
 I know. I know this is right down your alley. I'm sure you heard me a little while ago, didn't you? When I said,

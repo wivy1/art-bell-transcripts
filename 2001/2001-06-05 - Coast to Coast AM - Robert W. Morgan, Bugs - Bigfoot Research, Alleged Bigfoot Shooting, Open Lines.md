@@ -1909,7 +1909,7 @@ Yeah. Well, I, you know, I can't blame him with that. But, I, you know, his reac
 And I believe he's exactly who he sounds like he is. Yeah. I. Simple as that. Simple as that. I've thought it all these years, and I think it even more so now.
 
 [01:58:51] Robert W. Morgan:  
-But God, you know, if we could get, if we could get out there and get these bones before they're totally dissolved and the rodentia gets to them and everything like that.
+But God, you know, if we could get out there and get these bones before they're totally dissolved and the rodentia gets to them and everything like that.
 
 [01:59:01] Art Bell:  
 Well, if you had a map, deep maybe.

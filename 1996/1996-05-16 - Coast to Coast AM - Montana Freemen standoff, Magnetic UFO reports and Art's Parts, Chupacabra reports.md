@@ -2653,7 +2653,7 @@ But we never get enough of it. So what my idea is, why don't you make a compilat
 Well, the problem with that is that each one of those songs is in itself copyrighted, obviously, and it would be a nightmare trying to get releases on all the copyrights. It's not impossible, but it would be quite a you know a job.
 
 [03:08:58] Caller 44 (Joe):  
-Yeah, I can see that. Well, it's too bad. I think it'd be it'd be really nice. Some of them some of them are easily accessible. I know, but like the one, I think it's a marching band playing Tusk from Fleetwood Mac.
+Yeah, I can see that. Well, it's too bad. I think it'd be it'd be really nice. Some of them are easily accessible. I know, but like the one, I think it's a marching band playing Tusk from Fleetwood Mac.
 
 [03:09:12] Art Bell:  
 That's right.

@@ -767,7 +767,7 @@ Okay, well,
 Very dangerous.
 
 [01:14:37] Brian Walker:  
-And then when you put it on that little launch rod, if you give it if you give it a controlled distance to accelerate, that makes all the difference. It's kind of like the difference between shooting a small pistol with a short barrel and a long rifle. The greater distance you have to.
+And then when you put it on that little launch rod, if you give it a controlled distance to accelerate, that makes all the difference. It's kind of like the difference between shooting a small pistol with a short barrel and a long rifle. The greater distance you have to.
 
 [01:14:52] Art Bell:  
 That's true. This way, you have every possibility of destroying a house several blocks away.

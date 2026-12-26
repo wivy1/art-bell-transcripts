@@ -986,7 +986,7 @@ So other laboratories are now trying to reproduce their results. So far, negativ
 So, have we got another Pons and Fleischmann-type deal here?
 
 [01:51:51] Michio Kaku:  
-It could be. I keep an open mind about these things. However, it would be quite, it would be quite earthshaking if such a development were to actually happen, because it would violate the known laws of Maxwell and Einstein, Maxwell's equations for light and Einstein's equations for gravity. I keep an open mind about these things. However, no other laboratory has duplicated the Finland experiment at the present time. Other laboratories are trying to do this, by the way, but so far, no other laboratory has announced. And of course, there is enormous pressure to announce because there's a Nobel Prize waiting there.
+It could be. I keep an open mind about these things. However, it would be quite earthshaking if such a development were to actually happen, because it would violate the known laws of Maxwell and Einstein, Maxwell's equations for light and Einstein's equations for gravity. I keep an open mind about these things. However, no other laboratory has duplicated the Finland experiment at the present time. Other laboratories are trying to do this, by the way, but so far, no other laboratory has announced. And of course, there is enormous pressure to announce because there's a Nobel Prize waiting there.
 
 [01:52:24] Art Bell:  
 Oh yes.

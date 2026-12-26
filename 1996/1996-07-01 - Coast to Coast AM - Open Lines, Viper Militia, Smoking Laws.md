@@ -768,7 +768,7 @@ My name's Paul.
 Yes, Paul.
 
 [01:06:34] Caller 13 (Paul):  
-And I was thinking about. I'm a second-time caller. I already called you once before on the new on the new caller line.
+And I was thinking about. I'm a second-time caller. I already called you once before on the new caller line.
 
 [01:06:39] Art Bell:  
 Ah, once we have you three times, Paul, you're a gone goose.

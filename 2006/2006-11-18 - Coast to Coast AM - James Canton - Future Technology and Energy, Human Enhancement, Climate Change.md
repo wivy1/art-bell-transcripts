@@ -217,7 +217,7 @@ Yeah.
 Okay.
 
 [00:28:46] Caller 4 (Jacob):  
-Now, in that in the universe that you're in at that moment, he, you, and your father never existed. So, but in your universe, nothing happened because you're in the other, you're in the other guy's universe. So in your universe—
+Now, in that in the universe that you're in at that moment, he, you, and your father never existed. So, but in your universe, nothing happened because you're in the other guy's universe. So in your universe—
 
 [00:29:03] Art Bell:  
 Well, that's exactly what the guest said.

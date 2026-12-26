@@ -3075,7 +3075,7 @@ Yep. I think he's flat guilty, and I think they're gonna- I don't think they'll-
 Okay, well, if there was no- if there is no great passionate motive established, and in fact, if he is convicted of premeditated double murder, I kind of think you're wrong. I think he's going to get sentenced to the death penalty.
 
 [02:45:17] Caller 42 (E.G.):  
-Well, you know, I was agreeing with what you said earlier. You know, I don't think they're- I don't think they're going to give him the death penalty because-
+Well, you know, I was agreeing with what you said earlier. You know, I don't think they're going to give him the death penalty because-
 
 [02:45:25] Art Bell:  
 That's another question. I think he might get the sentence, but I don't think that America could pull the switch.

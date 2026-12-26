@@ -140,7 +140,7 @@ Dolores, Colorado. I'd love to see that.
 In 1897.
 
 [00:15:00] Art Bell:  
-But again, you're going to have to send it in the mail, right? And I really don't have a mail address you can send to other than Premiere. Now, if you send it, if you send it to Premiere now, it'll be safe because they'll be able to get it to me. So, I guess that's the way you're going to have to do it.
+But again, you're going to have to send it in the mail, right? And I really don't have a mail address you can send to other than Premiere. Now, if you send it to Premiere now, it'll be safe because they'll be able to get it to me. So, I guess that's the way you're going to have to do it.
 
 [00:15:19] Caller 1 (Larry):  
 Well, maybe you ought to have a contest to see who can find the oldest reference in the world of UFOs.

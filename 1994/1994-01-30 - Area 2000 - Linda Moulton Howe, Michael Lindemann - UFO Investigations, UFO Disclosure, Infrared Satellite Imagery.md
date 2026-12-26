@@ -786,7 +786,7 @@ Well, I'm not sure if that would actually work because clearly, if they came to 
 Well, you would have though a lot of hard information, and how could you continue doing what you're doing, without telling that story?
 
 [01:07:37] Michael Lindemann:  
-Oh, I would probably tell that story, yes, but not with any great hopes of toppling the government or making a huge, making a huge splash. I could make up that story right now.
+Oh, I would probably tell that story, yes, but not with any great hopes of toppling the government or making a huge splash. I could make up that story right now.
 
 [01:07:47] Art Bell:  
 Suppose I said, fine, you go public with this, and a, nobody is going to believe you, and b, we're going to ruin you.

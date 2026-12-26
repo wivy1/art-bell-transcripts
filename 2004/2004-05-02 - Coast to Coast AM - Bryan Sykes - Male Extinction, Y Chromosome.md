@@ -768,7 +768,7 @@ Well, it's efficient by killing off or not letting survive anything that doesn't
 Well, I don't know if I can accept that. We're slowly turning into an appendix.
 
 [01:23:49] Bryan Sykes:  
-Sort of, yes, sort of, but it does have this. It does have a does have an extremely high mutation rate, and it's not just going to affect us. Of course, it'll affect other mammals. It's just in the long term, the very long term, a really, really bad way of trying to determine whether embryos turn out into males or females, and it might well see the end of mammals altogether. But that's you know hundreds of millions of years into the future. There's a design flaw in the way we in the way we and other mammals decide sex.
+Sort of, yes, sort of, but it does have this. It does have a does have an extremely high mutation rate, and it's not just going to affect us. Of course, it'll affect other mammals. It's just in the long term, the very long term, a really, really bad way of trying to determine whether embryos turn out into males or females, and it might well see the end of mammals altogether. But that's you know hundreds of millions of years into the future. There's a design flaw in the way we and other mammals decide sex.
 
 [01:24:28] Art Bell:  
 Well, perhaps only we see it as a flaw, and evolution sees it just as the way it happens.
@@ -928,7 +928,7 @@ It's very insidious, and it's one way that, as a geneticist, that I look at this
 Well, I think, Professor, what I was trying to ask is, is it a static standoff, or is the victory increasingly going to the women?
 
 [01:46:32] Bryan Sykes:  
-Well, in the case of homosexuality, as I said, I don't know the I don't know the statistics about whether or not the male homosexuality is increasing, and I don't know the figures about that. And what I'm just suggesting, which is really sticking my neck out, but it's just basically food for thought.
+Well, in the case of homosexuality, as I said, I don't know the statistics about whether or not the male homosexuality is increasing, and I don't know the figures about that. And what I'm just suggesting, which is really sticking my neck out, but it's just basically food for thought.
 
 [01:46:53] Art Bell:  
 I certainly caught what you're suggesting, Professor. Hold on a moment. We'll get right back to you. Within the women's body, there's a war going on. It's a war against males, actually, and the war is being won by the females. And the result of that, in one particular case, might be homosexuality. I'm Art Bell.

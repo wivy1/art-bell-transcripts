@@ -828,7 +828,7 @@ Oh my god!
 Her AAA card to get my car back down to Portland, and she had to see what had happened about an hour earlier.
 
 [01:44:37] Art Bell:  
-I think I, I think I would have kept on driving. I don't know what I would have done
+I think I would have kept on driving. I don't know what I would have done
 
 [01:44:44] Caller 17 (Sean):  
 If I could have, I would have pushed the car the five the five hours back south to Boston. That was,

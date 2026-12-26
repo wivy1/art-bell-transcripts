@@ -3304,7 +3304,7 @@ This has been a man, not only without a country, but a man without a past and fu
 Ah, but what words?
 
 [02:56:28] Richard C. Hoagland:  
-Well, the last time, which was last year, which was literally a month after we'd unveiled our thing at Ohio State, he started his address by the most remarkable comparison, and it took me, it took me almost a year to figure this out, Art. So I want to share it with you and with your audience. You got to see this tape. It's a stunning tape. He says, and I can now quote this from memory, having looked at the tape over and over and over again. He says, "Most people say the only bird that can talk is the parrot, and he doesn't fly very well. Well, I'll be brief," and everybody laughs.
+Well, the last time, which was last year, which was literally a month after we'd unveiled our thing at Ohio State, he started his address by the most remarkable comparison, and it took me almost a year to figure this out, Art. So I want to share it with you and with your audience. You got to see this tape. It's a stunning tape. He says, and I can now quote this from memory, having looked at the tape over and over and over again. He says, "Most people say the only bird that can talk is the parrot, and he doesn't fly very well. Well, I'll be brief," and everybody laughs.
 
 Translation: Neil Armstrong, the first American to land on the moon, is comparing himself to a parrot. And what do parrots do, Art?
 

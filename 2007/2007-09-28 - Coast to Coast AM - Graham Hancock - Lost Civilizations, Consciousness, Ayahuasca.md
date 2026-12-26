@@ -673,7 +673,7 @@ Yeah, that's right. That's right. There is a real struggle here, and it's time f
 Perhaps like the tea, we should be dumping DNA into the water.
 
 [01:51:27] Graham Hancock:  
-Well, yes, this is we you started with the question on DNA, and this is one this is one aspect of the problem that I do explore at some length in Supernatural.
+Well, yes, this is we you started with the question on DNA, and this is one aspect of the problem that I do explore at some length in Supernatural.
 
 [01:51:37] Art Bell:  
 I actually meant DMT, but I do want to talk about DNA. Yeah, is it somehow? That

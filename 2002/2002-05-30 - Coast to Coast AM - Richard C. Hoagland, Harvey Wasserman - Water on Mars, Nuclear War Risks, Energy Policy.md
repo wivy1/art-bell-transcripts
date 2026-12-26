@@ -2585,7 +2585,7 @@ Eighty nine and ninety two, we said shut six reactors in this
 Country. Well, you keep holding your breath, and you hope that those rogue elements out there don't come after us, because they will. People just better get ready for it. That's all I can say.
 
 [02:35:08] Harvey Wasserman:  
-All right. My way of getting my way of getting ready for it is to shut the nuclear power plants. That's what I work for. That's what I'm arguing for, and that is clearly the sane and rational thing to do. And it's a good start.
+All right. My way of getting ready for it is to shut the nuclear power plants. That's what I work for. That's what I'm arguing for, and that is clearly the sane and rational thing to do. And it's a good start.
 
 [02:35:21] Art Bell:  
 But it could also be true, Harvey, that the sane, rational response to a mass attack on this country would be a mass attack on whoever attacks us.

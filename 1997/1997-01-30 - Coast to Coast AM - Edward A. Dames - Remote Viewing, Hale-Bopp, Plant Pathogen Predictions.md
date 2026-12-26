@@ -251,7 +251,7 @@ Well, in the case of training behind closed doors, training, we have celebrities
 You could look into them. You could enter a mind
 
 [00:32:39] Ed Dames:  
-Quite easily, and we have what we term a deep mind probe for our advanced students. In a deep mind probe, we're going into a person's psyche to look for trauma, because in some cases we do a lot of medical work. Also, in some cases, a problem, a medical problem, might be psychosomatic, and if we look, if we look at the source of trauma. The trauma may be affecting behavior in an individual to the point where it may be detrimental to an individual's life or well-being or happiness. So we do a lot of work in there too. We can go far deeper, far more quickly than hypnosis can go.
+Quite easily, and we have what we term a deep mind probe for our advanced students. In a deep mind probe, we're going into a person's psyche to look for trauma, because in some cases we do a lot of medical work. Also, in some cases, a problem, a medical problem, might be psychosomatic, and if we look at the source of trauma. The trauma may be affecting behavior in an individual to the point where it may be detrimental to an individual's life or well-being or happiness. So we do a lot of work in there too. We can go far deeper, far more quickly than hypnosis can go.
 
 [00:33:17] Art Bell:  
 All right. Well, something you might want to look at. You heard the bulletin at the bottom of the hour about the FBI office in San Diego. A bomb exploded also Thursday outside a courthouse near San Francisco, blew out windows. It was the third such incident in less than a week. There are bombs beginning to go off all over the place.

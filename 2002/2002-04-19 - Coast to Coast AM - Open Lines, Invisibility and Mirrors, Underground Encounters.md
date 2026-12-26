@@ -3231,7 +3231,7 @@ Right. The one lieutenant commander and I are still very much in communication.
 And what does he think? What are his what conclusions? I mean, what is when you're sitting around having a beer or something, and you're talking? What does he think you brought up?
 
 [03:20:23] Caller 31 (Mark):  
-He believes that it was something extraterrestrial. He very much firmly believes that it was. And there was one there was one other individual on the original dive. It was a weapons officer. He immediately was of that belief. He's the one that kind of started that conversation with him. Can
+He believes that it was something extraterrestrial. He very much firmly believes that it was. And there was one other individual on the original dive. It was a weapons officer. He immediately was of that belief. He's the one that kind of started that conversation with him. Can
 
 [03:20:44] Art Bell:  
 You can you put me in touch with either one of those people?

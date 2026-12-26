@@ -1210,7 +1210,7 @@ Mean, clearly there are good reasons for national secrecy when working with high
 Well, you really are in stark disagreement with Seth Shostak, who said, "Look, if we get a signal, there is no way in the world any kind of signal. He doesn't even differentiate any kind of signal. There's no way in the world that the government could keep it secret." You disagree with Seth?
 
 [01:19:07] H. Paul Shuch:  
-Well, I believe that governments will probably try. I think long term, they will probably fail, because especially when you have an international effort at the level of the level of cooperation going on within the SETI community, it would be very hard for any one government to pull the plug on a discovery.
+Well, I believe that governments will probably try. I think long term, they will probably fail, because especially when you have an international effort at the level of cooperation going on within the SETI community, it would be very hard for any one government to pull the plug on a discovery.
 
 [01:19:25] Art Bell:  
 Okay, then if that's true, then Stan, this cover up you talk about couldn't be, because, according to what the good doctor just said, the government isn't capable of that kind of long-term cover-up. Well, hell, it's been going on since '47, right?

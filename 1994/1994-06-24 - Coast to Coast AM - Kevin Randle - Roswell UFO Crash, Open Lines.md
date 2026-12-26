@@ -1563,7 +1563,7 @@ I've been listening to it just out of the fact that it's on every channel.
 You couldn't miss it. That's right.
 
 [01:56:31] Caller 21 (James):  
-And it strikes me as being very strange. It almost sounds like it could be, it could be a staged phone call. And I say that in just the fact that in the length of time she's on the phone talking to the dispatcher, she doesn't seem really too upset, and, and he's in the back.
+And it strikes me as being very strange. It almost sounds like it could be a staged phone call. And I say that in just the fact that in the length of time she's on the phone talking to the dispatcher, she doesn't seem really too upset, and, and he's in the back.
 
 [01:56:51] Art Bell:  
 Oh, I don't know where you get that. I mean, she was saying, "Look, he's, he's about to come beat the S out of me." You know?

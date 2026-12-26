@@ -2119,7 +2119,7 @@ KNWZ.
 Yes, sir.
 
 [01:50:31] Caller 25 (Don):  
-Hey, you know it's amazing. I just heard Doc, and it's like you know O.J. is convicted in the media on largely something we don't even we don't even know what the evidence really is. Okay, but he's already got O.J. convicted.
+Hey, you know it's amazing. I just heard Doc, and it's like you know O.J. is convicted in the media on largely something we don't even know what the evidence really is. Okay, but he's already got O.J. convicted.
 
 [01:50:47] Art Bell:  
 Well, we have only heard the leaks. Right,
@@ -2426,7 +2426,7 @@ I think the real problem that people aren't asking is not whether the press is t
 O.J. Simpson, in the matter of the allegations or suspicion of a double murder, is big news, sir.
 
 [02:04:46] Caller 28 (John):  
-Yes, it is big news, but he hasn't even been arrested yet, and I've already seen, I've already seen it on Crossfire, Rivera and CMU.
+Yes, it is big news, but he hasn't even been arrested yet, and I've already seen it on Crossfire, Rivera and CMU.
 
 [02:04:53] Art Bell:  
 Everywhere.

@@ -1126,7 +1126,7 @@ Well, you know, you know, now almost any high high speed aircraft flying at a hi
 Yes.
 
 [01:10:36] Albert Taylor:  
-You know, the ones that are the really mysterious ones are, and you can tell you can tell the difference between a military aircraft and a regular passenger liner or even a smaller aircraft is because of the altitude difference. The vehicles that are really fascinating are the ones that are at a hundred thousand plus.
+You know, the ones that are the really mysterious ones are, and you can tell the difference between a military aircraft and a regular passenger liner or even a smaller aircraft is because of the altitude difference. The vehicles that are really fascinating are the ones that are at a hundred thousand plus.
 
 [01:10:55] Art Bell:  
 Yep.

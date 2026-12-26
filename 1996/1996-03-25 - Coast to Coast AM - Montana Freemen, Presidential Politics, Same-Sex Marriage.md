@@ -2020,7 +2020,7 @@ Right, it's a risky behavior, though, and
 That isn't what we're discussing. Though we're discussing whether or not there should be marriage. Well,
 
 [02:07:19] Caller 23 (Mitch):  
-That's one of the. That's one of the. See, when you start when you start giving legal imprimatur to a marriage between two people, you are putting your social compact behind it as well. I mean, it affects the whole fabric of society. Jay Sekulow, I don't know if you're familiar with him. He's a lawyer.
+That's one of the. That's one of the. See, when you start giving legal imprimatur to a marriage between two people, you are putting your social compact behind it as well. I mean, it affects the whole fabric of society. Jay Sekulow, I don't know if you're familiar with him. He's a lawyer.
 
 [02:07:36] Art Bell:  
 Well, an insurance company presently has a right to assess a higher premium rate to somebody who smokes.

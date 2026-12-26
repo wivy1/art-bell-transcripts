@@ -1285,7 +1285,7 @@ It's a crapshoot. We're going to have to. We're taking. We're taking chances, an
 So there there is going to be some negative result to it, but on balance, it's better to let this out to the world than not.
 
 [02:10:54] Edward A. Dames:  
-I think so. In fact, I think it would be it would be less Than altruistic not to. I would have given anything to learn this at the time I learned it. I was lucky enough to learn it, and I don't think I would want to deny that this kind of technology should not lie in the hand of a government or a group or a corporation, and when you look at the cost of the tapes and what people are getting, the kind of skill that's not a lot of money.
+I think so. In fact, I think it would be less Than altruistic not to. I would have given anything to learn this at the time I learned it. I was lucky enough to learn it, and I don't think I would want to deny that this kind of technology should not lie in the hand of a government or a group or a corporation, and when you look at the cost of the tapes and what people are getting, the kind of skill that's not a lot of money.
 
 [02:11:25] Art Bell:  
 I know. As a matter of fact, just from the financial end of it, for a second, what kind of reaction has there been among the other remote viewers who give training courses for thousands of dollars, which has been the standard previous to your release of these tapes? What kind of reaction has there been? Probably not very good.

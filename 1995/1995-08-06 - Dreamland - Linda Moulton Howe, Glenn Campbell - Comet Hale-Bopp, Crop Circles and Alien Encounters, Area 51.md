@@ -1381,7 +1381,7 @@ Vermont.
 Vermont. All right.
 
 [01:35:52] Caller 12:  
-Yes. I have a question. See, back in the early '70s, I used to be a paperboy, and I'd always read the paper, and there was, and there was a lot of things in the paper about the UFOs, and then all of a sudden it died. I was wondering if Mr. Campbell knows anything about that.
+Yes. I have a question. See, back in the early '70s, I used to be a paperboy, and I'd always read the paper, and there was a lot of things in the paper about the UFOs, and then all of a sudden it died. I was wondering if Mr. Campbell knows anything about that.
 
 [01:36:17] Art Bell:  
 All right, I'll broaden the question a little bit, Glenn. It seems to go in great cycles, doesn't it?

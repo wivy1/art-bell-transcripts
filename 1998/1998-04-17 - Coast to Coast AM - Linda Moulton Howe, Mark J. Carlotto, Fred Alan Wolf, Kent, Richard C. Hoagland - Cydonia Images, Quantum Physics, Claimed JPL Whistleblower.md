@@ -892,7 +892,7 @@ Okay, the last one. I'm a big Star Trek fan because
 Yeah, so am I.
 
 [01:33:48] Fred Alan Wolf:  
-Okay, so the last one. You remember what happens where this guy finally figures out how to build a warp drive, and as soon as they as soon as they make a warp signature, the ETs finally make contact with them.
+Okay, so the last one. You remember what happens where this guy finally figures out how to build a warp drive, and as soon as they make a warp signature, the ETs finally make contact with them.
 
 [01:34:02] Art Bell:  
 You bet.

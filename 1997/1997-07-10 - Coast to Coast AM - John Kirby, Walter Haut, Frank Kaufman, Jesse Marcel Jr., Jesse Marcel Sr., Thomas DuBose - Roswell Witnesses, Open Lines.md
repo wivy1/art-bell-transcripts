@@ -1451,7 +1451,7 @@ Weird stuff.
 The other thing I had a question about, and I've never heard it answered, and I've always wondered: Neil Armstrong was supposed to be the first man to step on the moon, right? But yet, in this footage they show of him coming off the ladder, the camera is at least 15 feet away, filming the spacecraft as he's walking off of it and taking his giant leap. Right. Who was filming?
 
 [01:58:13] Art Bell:  
-I believe that they had some sort of robotic something that did land to be able to take that photograph. I'm not really sure. It's a very good question, actually. But I think they had there was a camera I know that was left on the moon, and I think I believe that it was that camera, and I believe they did it so they could get that historic footage. It's not like somebody, it's not like somebody ran out and set up a camera and then they came down.
+I believe that they had some sort of robotic something that did land to be able to take that photograph. I'm not really sure. It's a very good question, actually. But I think they had there was a camera I know that was left on the moon, and I think I believe that it was that camera, and I believe they did it so they could get that historic footage. It's not like somebody ran out and set up a camera and then they came down.
 
 [01:58:39] Caller 6 (Gary):  
 Well, it's always bothered me. I always wondered because they always said he was the first to step on the moon. Yet I always thought that someone had to be operating it, and never thought about a robot robotic before.

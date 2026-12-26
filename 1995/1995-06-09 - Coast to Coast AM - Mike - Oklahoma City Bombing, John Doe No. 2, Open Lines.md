@@ -2696,7 +2696,7 @@ I've never seen him in an actual debate.
 I have.
 
 [02:58:32] Caller 32 (Charlie Liberal):  
-So I don't know about that. But I'll tell you, I'll tell you this much: he has a- he has no problems saying what he thinks, which I think puts him in a- puts him in a lot of trouble politically. For example, when he said a few weeks ago that he had- he would have no problem cutting Medicare by one-third.
+So I don't know about that. But I'll tell you, I'll tell you this much: he has a- he has no problems saying what he thinks, which I think puts him in a lot of trouble politically. For example, when he said a few weeks ago that he had- he would have no problem cutting Medicare by one-third.
 
 [02:58:47] Art Bell:  
 Yeah, you know, I think that's one of the things that I admire about him is that he does say what he thinks.

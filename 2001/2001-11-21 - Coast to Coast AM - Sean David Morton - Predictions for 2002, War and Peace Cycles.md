@@ -1427,7 +1427,7 @@ Well, it at the same time in the market, you've got the sun. I think the solar c
 I know, I know.
 
 [01:42:37] Sean David Morton:  
-So if we see the sun going quiet again, in one way or another, the markets are going to start are going to start to recover. What I what I'd said about the crash in, and I told everybody to sell everything after Labor Day, which was just about right.
+So if we see the sun going quiet again, in one way or another, the markets are going to start to recover. What I what I'd said about the crash in, and I told everybody to sell everything after Labor Day, which was just about right.
 
 [01:42:49] Art Bell:  
 I recall,

@@ -1616,7 +1616,7 @@ Not true. Did you know that?
 No, I didn't.
 
 [02:37:19] Candice DeLong:  
-Oh yes. A couple of months ago, they backed out on that story, and no one's even able to say how it came to pass that it got that it got out there. There never was a document Documented meeting of an Iraqi intelligence officer and Mohamed Atta didn't happen. Didn't happen.
+Oh yes. A couple of months ago, they backed out on that story, and no one's even able to say how it came to pass that it got out there. There never was a document Documented meeting of an Iraqi intelligence officer and Mohamed Atta didn't happen. Didn't happen.
 
 [02:37:37] Art Bell:  
 Well, you know we're going to suffer, aren't we? An awful lot of disinformation about all of this. There's, you know, what any war, you know, first casualty is information, and that's certainly true here, isn't it?

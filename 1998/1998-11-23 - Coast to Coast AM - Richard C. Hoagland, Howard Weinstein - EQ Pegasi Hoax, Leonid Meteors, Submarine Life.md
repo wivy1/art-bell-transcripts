@@ -3338,7 +3338,7 @@ Yeah. A few years ago, I talked to you several times.
 Well then, welcome back.
 
 [02:58:49] Caller 26 (David):  
-Well, thank you. Glad to be here, and I'd like to ask a rather personal question, there for Howard. Would you spell - Would you spell your last name, please?
+Well, thank you. Glad to be here, and I'd like to ask a rather personal question, there for Howard. Would you spell your last name, please?
 
 [02:58:59] Howard Weinstein:  
 It's Weinstein, the German spelling, as not I-E but E-I.

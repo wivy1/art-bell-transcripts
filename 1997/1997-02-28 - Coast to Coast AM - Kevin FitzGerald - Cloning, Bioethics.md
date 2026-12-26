@@ -1188,7 +1188,7 @@ Oh, I see. And my question is, is I know we're talking about how the clone is ba
 Yeah, download it.
 
 [02:09:02] Caller 10 (Greg):  
-I hear that they're doing amazing things with a brain damage. With a, they're doing things where like micro circuitry can reconnect, or this is all this is all theoretical, but micro circuitry can start to reconnect past the damage areas, making the connections once again, and the process of these two, the RNA, would you be able to download the consciousness and kind of like a from like a map?
+I hear that they're doing amazing things with a brain damage. With a, they're doing things where like micro circuitry can reconnect, or this is all theoretical, but micro circuitry can start to reconnect past the damage areas, making the connections once again, and the process of these two, the RNA, would you be able to download the consciousness and kind of like a from like a map?
 
 [02:09:27] Art Bell:  
 Oh boy!

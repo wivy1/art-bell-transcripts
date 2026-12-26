@@ -1877,7 +1877,7 @@ Okay.
 Or what it means.
 
 [02:09:26] Stan Deyo:  
-All right. Well, about oh, I don't know, 90 days ago, the U.S. Navy declassified some image files that they get that they get off of satellites twice a day.
+All right. Well, about oh, I don't know, 90 days ago, the U.S. Navy declassified some image files that they get off of satellites twice a day.
 
 [02:09:37] Art Bell:  
 Sure.

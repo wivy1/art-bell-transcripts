@@ -281,7 +281,7 @@ Well, I kind of think the same thing. That there would be too much trouble for, 
 Exactly. Exactly. He's probably one of the most honest people we have out there. I'm just so tired of all these cookie cutter politician types. You know, it's the same thing over and over again, and then you finally get somebody, and I can't believe they will never even mention his name.
 
 [00:24:16] Art Bell:  
-And it's listen, it's thank you very much. It's very rare that you would see that you would see politics over ratings. Now, what do I mean by that? Well, you see, having Ron Paul as part of the debate would be really an incredibly interesting thing, and that that would equal ratings. So we have a very rare situation. Normally, ratings rule, right? No matter what, ratings equal money, and that rules. What could trump that? Well, I guess politics. That'd be my guess, anyway. Wildcard line three, you're on the air.
+And it's listen, it's thank you very much. It's very rare that you would see politics over ratings. Now, what do I mean by that? Well, you see, having Ron Paul as part of the debate would be really an incredibly interesting thing, and that that would equal ratings. So we have a very rare situation. Normally, ratings rule, right? No matter what, ratings equal money, and that rules. What could trump that? Well, I guess politics. That'd be my guess, anyway. Wildcard line three, you're on the air.
 
 [00:25:02] Caller 8 (Steve):  
 Yes, Arthur, how are you?
