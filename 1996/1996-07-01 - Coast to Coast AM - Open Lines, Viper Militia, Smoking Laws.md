@@ -1681,7 +1681,25 @@ Well, it depends on how you view the process of pollination.
 That's what I said.
 
 [01:56:38] Art Bell:  
-I would say it's fairly important. Yes. huh. There is apparently some sort of disease. It's a mite. Yeah, mite that is affecting them. huh. But it's mighty worrisome, in my opinion.
+I would say it's fairly important. Yes.
+
+[01:56:40] Caller 27:  
+Uh-huh.
+
+[01:56:40] Art Bell:  
+There is apparently some sort of disease.
+
+[01:56:43] Caller 27:  
+It's a mite.
+
+[01:56:44] Art Bell:  
+Yeah, a mite that is affecting them.
+
+[01:56:46] Caller 27:  
+Uh-huh.
+
+[01:56:47] Art Bell:  
+But it's mighty worrisome, in my opinion.
 
 [01:56:50] Caller 27:  
 They said they all died. Like 90% of them died already.

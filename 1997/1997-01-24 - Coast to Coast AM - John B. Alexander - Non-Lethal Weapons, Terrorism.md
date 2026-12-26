@@ -1320,10 +1320,22 @@ It tends, I think, to point more to incompetence.
 Incompetence. All right. I've got a confidential source who would like me to ask you about something called Halon or Halon, H A L O N. Does that mean anything to you?
 
 [02:33:14] John B. Alexander:  
-Talking about fire retardant. Halon's a gas. It's used for putting out fires.
+Talking about fire retardant?
+
+[02:33:17] Art Bell:  
+Um-
+
+[02:33:18] John B. Alexander:  
+Halon's a gas.
+
+[02:33:19] Art Bell:  
+Yes.
+
+[02:33:19] John B. Alexander:  
+It's used for putting out fires.
 
 [02:33:22] Art Bell:  
-Yes. huh. And engines shutting aircraft engines down.
+Yes. Uh-huh. And engines- shutting aircraft engines down.
 
 [02:33:28] John B. Alexander:  
 Right.
@@ -2184,7 +2196,19 @@ Are you aware of this man's disappearance?
 No, no. I just heard you tonight talking about it, and I had read the English book Alternative Three, and then when I went to England, I was looking for it because you can't find it here in the United States, and I didn't find it. It was out of print, and so then when I was in Spain, I picked up a Spanish copy, and I've been trying to. I was thinking I would just translate it, you know, because it's really interesting, and it talks about the people who disappear, especially scientists. It's talking about the whole reason that it was written is because this show in England was doing a documentary on the what they call the escape of the mind.
 
 [03:17:35] Art Bell:  
-There are a lot of scientists that have disappeared, and this is under very unusual conditions. huh. Have you? How old are you?
+There are a lot of scientists that have disappeared.
+
+[03:17:37] Caller 23 (Sandy):  
+Yeah.
+
+[03:17:37] Art Bell:  
+And this is under very unusual conditions.
+
+[03:17:40] Caller 23 (Sandy):  
+Uh-huh.
+
+[03:17:41] Art Bell:  
+Have you- how old are you?
 
 [03:17:43] Caller 23 (Sandy):  
 I'm 38.

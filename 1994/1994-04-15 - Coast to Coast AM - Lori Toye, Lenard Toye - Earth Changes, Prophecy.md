@@ -2156,10 +2156,10 @@ Yes.
 I have my entire life had this experience, and it is to the point that not only do I see this light, but occasionally I will see the beings that deliver the messages.
 
 [02:07:37] Art Bell:  
-Oh. huh.
+Oh.
 
-[02:07:40] Lenard Toye:  
-So I was not surprised in any way, shape, or form by anything Lori would ever share with me.
+[02:07:38] Lenard Toye:  
+Uh-huh. So I was not surprised in any way, shape, or form by anything Lori would ever share with me.
 
 And so there are even times when it's difficult for me to drive the car. I have to stop.
 

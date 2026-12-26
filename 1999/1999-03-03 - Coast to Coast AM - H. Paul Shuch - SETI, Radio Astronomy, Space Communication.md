@@ -2110,13 +2110,31 @@ Sure.
 Would the satellites be affected by the Y2K, as well?
 
 [02:48:32] Art Bell:  
-This is also unrelated to my guest, but the answer is, maybe. Doctor, just for grins, Y2K. Have you been looking at this? What's your view? Oh, gee,
+This is also unrelated to my guest, but the answer is, maybe. Doctor, just for grins, Y2K. Have you been looking at this? What's your view?
 
 [02:48:45] H. Paul Shuch:  
-Art, I've replaced a couple of computers because of this. huh. My view is that there's going to be an impact. I don't think it's going to be the catastrophic impact that some of the pundits are forecasting. And fortunately, we were given lots of lead time. I mean, we've known about this since 1800, right? I keep talking about Arthur Clarke. I have to come back to him again because one of the jokes that was circulating on the internet was a list of all the problems we're going to have with Y2K. You probably got that email. One of them was that said that video stores would sell out of 1901, A Space Odyssey. So I emailed that one to Arthur.
+Oh, gee, Art, I've replaced a couple of computers because of this.
+
+[02:48:49] Art Bell:  
+Uh-huh.
+
+[02:48:49] H. Paul Shuch:  
+My view is that there's going to be an impact. I don't think it's going to be the catastrophic impact that some of the pundits are forecasting. And fortunately, we were given lots of lead time. I mean, we've known about this since 1800, right?
+
+[02:49:07] Art Bell:  
+Well-
+
+[02:49:07] H. Paul Shuch:  
+I keep talking about Arthur Clarke. I have to come back to him again because one of the jokes that was circulating on the internet was a list of all the problems we're going to have with Y2K.
+
+[02:49:14] Art Bell:  
+Right.
+
+[02:49:14] H. Paul Shuch:  
+You probably got that email. One of them was it said that video stores would sell out of 1901, A Space Odyssey. So I emailed that one to Arthur.
 
 [02:49:22] Art Bell:  
-You must have liked that.
+He must have liked that.
 
 [02:49:23] H. Paul Shuch:  
 And he emailed back and he said wonderful timing. He said today is Stanley Kubrick's birthday. I just sent that to him as a birthday present. So the wonderful, the upside of the Y2K problem is it's giving us some really good internet jokes.

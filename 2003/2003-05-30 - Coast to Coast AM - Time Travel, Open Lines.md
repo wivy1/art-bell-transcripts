@@ -2285,16 +2285,40 @@ Well, a thump. Like like I like I fell out of bed. A type of like I boom. I've l
 Right.
 
 [02:14:53] Caller 22:  
-Now, I look, and I'm in the middle of some forest. I don't know where I am. have no idea. I can't tell you where I am. I have no idea. And I get out, and I'm like, oh my god, where am I?
+Now, I look, and I'm in the middle of some forest. I don't know where I am. I have no idea.
+
+[02:15:01] Art Bell:  
+Uh-huh.
+
+[02:15:01] Caller 22:  
+I can't tell you where I am. I have no idea. And I get out, and I'm like, oh my god, where am I?
 
 [02:15:11] Caller 22:  
-I you know I I don't know where I am. huh. And now I'm in fear because I don't know what to think. I don't have any inclination. The only thing I can tell you is that it might be at dusk or dawn.
+I, you know, I don't know where I am.
+
+[02:15:13] Art Bell:  
+Uh-huh.
+
+[02:15:14] Caller 22:  
+And now I'm in fear because I don't know what to think. I don't have any inclination. The only thing I can tell you is that it might be at dusk or dawn.
 
 [02:15:27] Art Bell:  
 You could have been in the jungles of Brazil or something, for all you know.
 
 [02:15:31] Caller 22:  
-I don't know. I can't even tell you. I don't know where I was. All I know is I was in some kind of forest.
+I don't know.
+
+[02:15:32] Art Bell:  
+Yeah.
+
+[02:15:32] Caller 22:  
+I can't even tell you. I don't know where I was.
+
+[02:15:34] Art Bell:  
+So-
+
+[02:15:34] Caller 22:  
+All I know is I was in some kind of forest.
 
 [02:15:36] Art Bell:  
 Can you remember what you did? Did you walk? Were you able to function in this world, or were you just there and gone, or what?

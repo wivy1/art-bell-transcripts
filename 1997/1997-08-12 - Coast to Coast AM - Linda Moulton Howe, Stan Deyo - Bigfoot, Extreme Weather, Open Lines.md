@@ -2843,13 +2843,25 @@ I've been listening to you for a couple of weeks now, Art.
 Just two weeks?
 
 [02:45:00] Caller 26:  
-Yeah, a couple of weeks. A guy at work recommended me to you.
+Yeah, a couple of weeks.
+
+[02:45:01] Art Bell:  
+It's not very long.
+
+[02:45:01] Caller 26:  
+A guy at work recommended me to you.
 
 [02:45:04] Art Bell:  
 You must think I'm a true madman, then.
 
 [02:45:06] Caller 26:  
-Oh yeah, absolutely. huh. But your views are exactly what mainstream America truly are.
+Oh yeah, absolutely.
+
+[02:45:08] Art Bell:  
+Uh-huh.
+
+[02:45:08] Caller 26:  
+But your views are exactly what mainstream America truly are.
 
 [02:45:12] Art Bell:  
 Which tells you how truly crazy the entire nation has gone. Turn your radio off, please.

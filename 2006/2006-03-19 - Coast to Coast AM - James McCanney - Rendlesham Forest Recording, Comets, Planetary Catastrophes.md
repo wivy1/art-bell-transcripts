@@ -401,16 +401,13 @@ Okay, can you give me an estimation?
 We're on the .5 scale ... go farther. Okay, we'll go out toward the. Now it's picking up. This is out toward the number one indentation where we first got the strongest reading. It's similar to what we got last time. Cut it
 
 [00:24:23] Rendlesham patrol recording:  
-Apart. This right now looks like an area here. Possibly it
+Apart. This right now looks like an area here. Possibly it could be a blast. The thinner sound. Here, you got to take it. My fingers, buddy. You too. Up to what? Seven. What? Just jumped up to- It jumped up to seven tenths here. Seven tenths, right here in the center? Uh-huh. We found a small blast. What looks like a blasted or scruffed up area here. We're getting very positive reads. See, is that here in the center? Yes, it is. This is what we would assume would be the dead center.
 
-[00:24:29] Rendlesham patrol recording:  
-Could be a blast. The thinner sound. Here, you got to take it. My fingers, buddy. You too. Up to what? Seven. What? Just jumped up to seven tenths. Seven tenths, Seven tenths, right here in the center. huh. We found a small blast. What looks like a blasted or scruffed up area here. We're getting very positive reads. See, is that here in the center? Yes, it is. This is what we would assume would be the dead center. Just making up more as we go
-
-[00:25:03] Monroe Nevels (recording):  
-Along the whole area
+[00:25:00] Monroe Nevels (recording):  
+Just picking up more as you go along the whole area here now.
 
 [00:25:06] Rendlesham patrol recording:  
-Now. Seven tenths, or seven, seven units. It's called on the .5 scale. Okay, why don't we do this? Why don't we make a sweep? Here, I got the gloves on now. Let's make a sweep out around the whole area, about ten foot out. Make a perimeter run around it, starting right back here at the corner, back at the first corner where we came in. It's go right back here. Don't let depend on you counting the clicks. Right. Okay, let's. I'm positive it's getting out of. Then I put the light on it and sweep around it. It was
+Up to seven tenths, or seven, seven units. It's called on the .5 scale. Okay, why don't we do this? Why don't we make a sweep? Here, I got the gloves on now. Let's make a sweep out around the whole area, about ten foot out. Make a perimeter run around it, starting right back here at the corner, back at the first corner where we came in. It's go right back here. Don't let depend on you counting the clicks. Right. Okay, let's. I'm positive it's getting out of. Then I put the light on it and sweep around it. It was
 
 [00:25:44] Rendlesham patrol recording:  
 Flying. Put it on the ground every once in a while. This looks like an abrasion on it.

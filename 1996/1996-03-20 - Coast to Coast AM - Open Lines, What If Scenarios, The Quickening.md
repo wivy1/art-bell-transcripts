@@ -204,13 +204,13 @@ On Earth.
 Yes.
 
 [00:33:57] Art Bell:  
-And so your theory is that the Earth is therefore actually growing in mass. That's
+And so your theory is that the Earth is therefore actually growing in mass, and-
 
 [00:34:03] Caller 3 (Ken):  
-Correct. As the sun shrinks.
+That's correct. As the sun shrinks.
 
 [00:34:05] Art Bell:  
-Yes. huh.
+Yes. Uh-huh.
 
 [00:34:06] Caller 3 (Ken):  
 And just a little perspective: if, for instance, it were growing at the rate of one foot in a thousand years, which is reasonable, I would think, then that means, since its inception 5 billion years ago, the Earth's diameter has gone from six to eight thousand miles.
@@ -690,10 +690,10 @@ Oh, great. Well, anyway, happy spring.
 Ah, thank you. It is here, isn't it? Equinox has come and gone, and was a beautiful day here in the desert. Spring has sprung, and I'd like to say everything's hunky dory, but it is not.
 
 [01:16:27] Caller 11:  
-Well, I came across an unusual straw poll on the presidential president the candidate.
+Well, I came across an unusual straw poll on the presidential- president- the candidate.
 
 [01:16:37] Art Bell:  
-Yes. huh.
+Yes. Uh-huh.
 
 [01:16:37] Caller 11:  
 In my journal of April of '95, would you like to hear what 32 people had to say on a local call-in show that morning?
