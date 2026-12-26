@@ -343,7 +343,7 @@ I know. Isn't that amazing? I'm right next to Ybor City in the port, so it's Mac
 Uh-huh.
 
 [00:28:02] Caller 3 (Dean):  
-Yes, sir. Anyways, I was watching this glacier kind of do its work. There, only one fourth of an inch a year, and one summer it disappeared 3 miles, sir. And for a 2,000 year watch of this movement, and only watching it doing one fourth of an inch, something tells me that we are some either us or something's happening outside of our Earth that is actually heating us up and melting the caps. And ironically, and I'll make this short, Mars to me could be like you've mentioned before, actually what we used to be on, and this could be our ark. Mother Earth could be our ark, ironically, and we must take care of it before we learn.
+Yes, sir. Anyways, I was watching this glacier kind of do its work. There, only one fourth of an inch a year, and one summer it disappeared 3 miles, sir. And for a 2,000-year watch of this movement, and only watching it doing one fourth of an inch, something tells me that we are some either us or something's happening outside of our Earth that is actually heating us up and melting the caps. And ironically, and I'll make this short, Mars to me could be like you've mentioned before, actually what we used to be on, and this could be our ark. Mother Earth could be our ark, ironically, and we must take care of it before we learn.
 
 [00:28:32] Art Bell:  
 Maybe there's a cycle that moves with the sun, where the sun changes so much that Earth virtually becomes uninhabitable. Mars becomes habitable during another portion of the cycle. Mars becomes uninhabitable. Earth becomes inhabitable. I mean, that's really something to think about.

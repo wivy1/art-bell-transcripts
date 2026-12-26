@@ -101,7 +101,7 @@ I wouldn't have thought so unless you live where I live, and then of course ther
 Well, something like that. But you remember he said-
 
 [00:19:28] Art Bell:  
-Short of that, yeah, I'll ask him for you, okay? All right, thank you. And good morning. Half hour point. Yes, Ed Dames about 30 minutes from now. It's gonna be grim.
+Short of that, yeah, I'll ask him for you, okay? All right, thank you. And good morning. Half-hour point. Yes, Ed Dames about 30 minutes from now. It's gonna be grim.
 
 [00:22:08] Art Bell:  
 Good morning. It's great to be here. This night, Major Ed Dames will be here about 25 minutes or so, and it really is going to be a wild one. Get the kiddies away. I'm giving you fair warning right now. Yes, I too can become a legally ordained minister, as this fellow is, and I wonder then if I can make other ministers. Can ministers make ministers? Here it seems to indicate so. I thought it took at least a bishop. Anyway, apparently I can. For $29.95, I can do all kinds of religious stuff. Sounds like a real bargain, huh? They didn't mean to write this. I know as a joke, but when you read it, the way they wrote it, it kind of comes out that way. Weddings, marry your brother, sister, and your best friend. Don't settle for being the best man's bride or bridesmaid, best man or bridesmaid. Huh? Don't settle for this. Don't settle for that. Do it yourself. They may have a point. By the way, the winds are blowing here in the desert fiendishly, 30 to 40 miles an hour. We're really getting it. First-time caller line. You're on the air. Hello.

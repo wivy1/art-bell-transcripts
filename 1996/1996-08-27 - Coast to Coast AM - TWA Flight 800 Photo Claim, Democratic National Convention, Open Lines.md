@@ -2141,7 +2141,7 @@ Ah, Charlie, liberal in California. Let me let me say one thing to the conservat
 We are family, right?
 
 [02:34:59] Caller 39 (Charlie):  
-Well, I think it's true. You guys talk. You guys talk about family values. Family values has to do with helping a family out. That's work leave. That's guarantee guaranteeing people the six month thing of as far as medical coverage when they leave their if they get terminated from their job or whatever.
+Well, I think it's true. You guys talk. You guys talk about family values. Family values has to do with helping a family out. That's work leave. That's guarantee guaranteeing people the six-month thing of as far as medical coverage when they leave their if they get terminated from their job or whatever.
 
 [02:35:19] Art Bell:  
 That’s government, right, Char—? That’s government.

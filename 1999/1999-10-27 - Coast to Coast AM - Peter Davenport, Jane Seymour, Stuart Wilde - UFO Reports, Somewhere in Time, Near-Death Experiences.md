@@ -110,7 +110,7 @@ Shall I play this?
 Yeah, go ahead. Go ahead.
 
 [00:14:43] Peter Davenport:  
-This is a very good one, and I would like to play this. This guy, he has had a UFO report in the past, but he elected not to report it. He's sort of a humble guy, despite his credentials. Let me just go to this. Oh, it's about a two minute report of what was seen over the state of Mississippi last night. I'll let this guy speak for himself. Here we go. So you had a whole bunch of landing lights on it.
+This is a very good one, and I would like to play this. This guy, he has had a UFO report in the past, but he elected not to report it. He's sort of a humble guy, despite his credentials. Let me just go to this. Oh, it's about a two-minute report of what was seen over the state of Mississippi last night. I'll let this guy speak for himself. Here we go. So you had a whole bunch of landing lights on it.
 
 [00:15:05] Unknown Speaker 3 (recording):  
 So I just stood there and watched, and it looked to be about fifteen hundred feet northbound, and it stopped and hovered momentarily. This thing was huge, and I mean huge. Look looked to be about the size of a probably a DC ten. What was so strange about it? It didn't make any noise whatsoever. Me and my boys went out. We were outside. We're kind of out in the country, and it just everything's real quiet. Start to a good oh, I'd say a good three minutes. But at the angle that I was looking at it, I know for a fact that it stopped hovering.

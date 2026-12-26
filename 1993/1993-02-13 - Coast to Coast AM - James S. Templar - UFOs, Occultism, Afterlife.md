@@ -541,7 +541,7 @@ Oh, who does he think the creator is?
 Good question. What about it, Mr. Templar?
 
 [00:29:59] James S. Templar:  
-Well, it isn't a 2,000 year old belief system. I mean, some of these belief systems go back to Atlantis and fifty, you know, fifty thousand years. I mean, it's a little new religion that is only a really small part of the population.
+Well, it isn't a 2,000-year-old belief system. I mean, some of these belief systems go back to Atlantis and fifty, you know, fifty thousand years. I mean, it's a little new religion that is only a really small part of the population.
 
 [00:30:14] Art Bell:  
 I'm waiting too. Who is the creator, Mr. Templar?

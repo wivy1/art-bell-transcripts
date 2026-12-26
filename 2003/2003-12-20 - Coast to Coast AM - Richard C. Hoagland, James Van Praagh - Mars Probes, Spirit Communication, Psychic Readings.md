@@ -1430,7 +1430,7 @@ Oh yeah, I think they need some guidance and some help, and I think we've not be
 Okay, good. And again, your other book.
 
 [01:30:05] James Van Praagh:  
-My other book is Meditations. It's just called Meditations by James Van Praagh, and it's about 200 meditations and all different experiences one goes through in life, and it's a wonderful book. Someone can just open up to any page and read what's there, and I have some one minute meditations to five minute meditations, and it's a really really great book. I mean, you can put your you know pants pocket, it fits in. It's a great great little book.
+My other book is Meditations. It's just called Meditations by James Van Praagh, and it's about 200 meditations and all different experiences one goes through in life, and it's a wonderful book. Someone can just open up to any page and read what's there, and I have some one-minute meditations to five-minute meditations, and it's a really really great book. I mean, you can put your you know pants pocket, it fits in. It's a great great little book.
 
 [01:30:27] Art Bell:  
 All right. Well, here is Leah in Vancouver, BC, who says, "Look, there's nothing wrong with making money selling psychic services, as long as one's real and doesn't charge outrageous prices. Everyone needs to make a living. These services are in demand. There's only so much one can do for charity." And you know that's true. I mean, if you are being a psychic full time, you've got to make a living like everybody else in the world. And so I guess selling books and then what, James? I mean, do you have a schedule of personal readings that you do charge for, or how do you, you know, scratch out a living beyond your books, which sometimes are not that great a living?

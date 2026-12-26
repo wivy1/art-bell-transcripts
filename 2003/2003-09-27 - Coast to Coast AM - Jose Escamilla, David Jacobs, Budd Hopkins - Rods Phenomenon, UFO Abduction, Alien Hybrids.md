@@ -533,7 +533,7 @@ I tell you what, right? We're right at a break. You two, hold on, hold on a sec.
 Reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network,
 
 [01:06:02] Art Bell:  
-It is here tonight on Abductions. Two of the real greats, Doctor David Jacobs, and of course Budd Hopkins, who's got a brand new book out. We'll be back to both of them in just a moment. Stay right where you are. Once again, Doctor David Jacobs and Budd Hopkins, two of the greats, with us. And we were talking about pregnancy, and I was trying to imagine how anybody could get pregnant. I mean, there's usually a nine month period in there, but you sort of answered that, saying that perhaps these babies were raised, Budd, in some sort of chamber.
+It is here tonight on Abductions. Two of the real greats, Doctor David Jacobs, and of course Budd Hopkins, who's got a brand new book out. We'll be back to both of them in just a moment. Stay right where you are. Once again, Doctor David Jacobs and Budd Hopkins, two of the greats, with us. And we were talking about pregnancy, and I was trying to imagine how anybody could get pregnant. I mean, there's usually a nine-month period in there, but you sort of answered that, saying that perhaps these babies were raised, Budd, in some sort of chamber.
 
 [01:06:41] Budd Hopkins:  
 Yes.

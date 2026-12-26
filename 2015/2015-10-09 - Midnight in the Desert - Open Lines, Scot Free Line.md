@@ -713,7 +713,7 @@ And I began the bee activity, and when I went up to the to closer to the house, 
 Well, normally a bee won't bother you unless you bother it.
 
 [00:50:01] Caller 9:  
-Well, here's the point I want to make to you. I'll just try to wrap this up because it was a two week engagement, but you have to understand that I've never felt that I'd been assimilated by a creature who could hover in front of me and feel that, and then they set me up. And when I ran to my van, there was one waiting for me, and I was staggered by the degree of being felt as if I'd been assimilated by these bees. And I'd have to tell you each story, but for example, I was in a small hut, and I noticed one hovering in the doorway.
+Well, here's the point I want to make to you. I'll just try to wrap this up because it was a two-week engagement, but you have to understand that I've never felt that I'd been assimilated by a creature who could hover in front of me and feel that, and then they set me up. And when I ran to my van, there was one waiting for me, and I was staggered by the degree of being felt as if I'd been assimilated by these bees. And I'd have to tell you each story, but for example, I was in a small hut, and I noticed one hovering in the doorway.
 
 [00:50:30] Art Bell:  
 Well, maybe you were. Maybe you were assimilated. Have you thought about that?

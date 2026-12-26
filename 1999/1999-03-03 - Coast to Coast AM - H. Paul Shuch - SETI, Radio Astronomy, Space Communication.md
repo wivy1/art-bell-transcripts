@@ -2110,7 +2110,7 @@ All right, doctor. Listen, I've got one more hour and a million people who want 
 Great, I look forward to answering them.
 
 [02:50:15] Art Bell:  
-All right. You're on, then. Stay right there. It's obviously going to be a four hour program. A lot of good technical information, and for the dreamers, lots of stuff here for you too. Imagine, folks. Imagine a wow that repeats. I'm Art Bell. This is Coast to Coast AM live streaming video of our Oriental vacation up on the web right now.
+All right. You're on, then. Stay right there. It's obviously going to be a four-hour program. A lot of good technical information, and for the dreamers, lots of stuff here for you too. Imagine, folks. Imagine a wow that repeats. I'm Art Bell. This is Coast to Coast AM live streaming video of our Oriental vacation up on the web right now.
 
 [02:51:59] Art Bell:  
 You want to help look, folks? You want to help, perhaps even be the one to find the next Wow signal? Dr. Paul Shuch is my guest. He heads the SETI League. He's their executive director, and he'll be here for the remainder of the hour. If you have questions about the SETI League, getting involved yourself, helping out in any way at all, or just general questions about what might happen if we did find a signal, he's your guy, and he'll be right back.

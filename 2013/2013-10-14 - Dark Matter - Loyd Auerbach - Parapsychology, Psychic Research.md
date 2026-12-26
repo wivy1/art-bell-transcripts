@@ -1843,7 +1843,7 @@ Is it possible that when you're born, this caller said you're born with all this
 Oh, it's certainly possible. And in fact, what's interesting is that in the majority of these cases of kids who remember past lives, not all of them, majority of them, by about age six, they start forgetting the past life, and it's like as if the current personality firmly reasserts itself and firmly comes in. And as they go further in life, they some of them don't even remember even talking to their parents about having had a past life.
 
 [02:45:38] Art Bell:  
-Yes, and I have a six year old, and at about six, you start replacing those with memories that will be with you when you grow up.
+Yes, and I have a six-year-old, and at about six, you start replacing those with memories that will be with you when you grow up.
 
 [02:45:50] Loyd Auerbach:  
 Right, right. That's correct.

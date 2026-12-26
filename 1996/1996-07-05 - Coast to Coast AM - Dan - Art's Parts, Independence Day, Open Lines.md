@@ -544,7 +544,7 @@ Yeah, a good example would be back in the '70s, a MiG was flown into the China a
 All right.
 
 [00:46:48] Dan:  
-It was flown across the border, and we gave we the military gave the aircraft back within seven days. But over that seven day period, I virtually worked 24 hours a day because all of a sudden things started showing up in my lab, asking me to try to determine what they were and verify them.
+It was flown across the border, and we gave we the military gave the aircraft back within seven days. But over that seven-day period, I virtually worked 24 hours a day because all of a sudden things started showing up in my lab, asking me to try to determine what they were and verify them.
 
 [00:47:05] Art Bell:  
 Right.

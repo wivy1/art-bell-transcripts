@@ -506,7 +506,7 @@ Well, see, people think that somehow you need some great big massive machine to 
 No, I haven't seen it.
 
 [01:09:45] Fred Alan Wolf:  
-Well, if you saw Twelve, the Twelve Monkeys, oh yes, that was a blown up two hour version of a 20-minute movie, which is a masterpiece. I highly recommend anybody to find the videotape of La Jetée and watch it. It's well. The premise,
+Well, if you saw Twelve, the Twelve Monkeys, oh yes, that was a blown up two-hour version of a 20-minute movie, which is a masterpiece. I highly recommend anybody to find the videotape of La Jetée and watch it. It's well. The premise,
 
 [01:10:04] Art Bell:  
 The premise, I take it was the same

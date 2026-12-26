@@ -1406,7 +1406,7 @@ Well, yeah, but you know, I respect your point of view. Just sitting there in th
 I'll just be sitting on my porch like I am now, watching the police pull over the drunks.
 
 [01:30:01] Art Bell:  
-Well, I doubt you'd be seeing that. The well, there's a hobby sitting on my porch watching the cops pull over the drunks. They wouldn't be doing that. I think most cops, as you got inside the three month period, many would be dedicated and stay on their job or try to. I guess, but many would not. And you couldn't blame them. They have families too. They're not really any basically different than anybody else. There, the cops are generally more cynical, but otherwise they're human. East of the Rockies, you're on the air. Hello.
+Well, I doubt you'd be seeing that. The well, there's a hobby sitting on my porch watching the cops pull over the drunks. They wouldn't be doing that. I think most cops, as you got inside the three-month period, many would be dedicated and stay on their job or try to. I guess, but many would not. And you couldn't blame them. They have families too. They're not really any basically different than anybody else. There, the cops are generally more cynical, but otherwise they're human. East of the Rockies, you're on the air. Hello.
 
 [01:30:32] Caller 21:  
 Hello, Art. Just wanted to first say that I really enjoy your show. It's great to hear some really exciting stuff on your show.

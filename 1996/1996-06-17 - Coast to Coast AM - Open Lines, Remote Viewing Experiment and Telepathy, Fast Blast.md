@@ -3659,7 +3659,7 @@ This is Randy from Nebraska.
 Yes, Randy.
 
 [02:35:49] Caller 117 (Randy):  
-You know when you had Major Dames on that first half hour segment?
+You know when you had Major Dames on that first half-hour segment?
 
 [02:35:54] Art Bell:  
 Yes. You

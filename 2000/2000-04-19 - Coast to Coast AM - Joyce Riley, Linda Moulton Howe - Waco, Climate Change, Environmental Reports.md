@@ -261,7 +261,7 @@ I should have done this earlier, when an honest answer could have affected me pe
 And this is USA Radio News.
 
 [00:49:56] Jason Walker:  
-Canadian authorities charging a 15 year old known as Mafia Boy with two counts of mischief, that for his part in cyber attacks against major websites earlier this year. Royal Canadian Mounted Police spokesman Jean-Pierre Roy says more arrests are possible in the hacker investigation.
+Canadian authorities charging a 15-year-old known as Mafia Boy with two counts of mischief, that for his part in cyber attacks against major websites earlier this year. Royal Canadian Mounted Police spokesman Jean-Pierre Roy says more arrests are possible in the hacker investigation.
 
 [00:50:13] Jean-Pierre Roy (recording):  
 We had to do something to prevent further actions from Mafia boy. That's why we arrested him last weekend. However, the investigation is still ongoing, and there is literally tons of information to scrutinize to look at.

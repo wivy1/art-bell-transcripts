@@ -2327,7 +2327,7 @@ I was wondering if there's anyone at all trying to do the same thing that you're
 Huh.
 
 [02:36:25] Brian Walker:  
-There is right now. There's a thing called the X Prize, which is a competition that has been formed by a St. Louis-based organization. Actually, is kind of the same roots that put together the prize for the Charles Lindbergh one. And the parameters for this is to have a three-man rocket that can carry a pilot with two passengers to an altitude of 62 miles, and then return to space in a within a two week period. So it has to be able to complete two flights within two weeks. And there's a $10 million prize, and there's a lot of teams right now. And in fact, they have a website, `xprize.com`, is their website.
+There is right now. There's a thing called the X Prize, which is a competition that has been formed by a St. Louis-based organization. Actually, is kind of the same roots that put together the prize for the Charles Lindbergh one. And the parameters for this is to have a three-man rocket that can carry a pilot with two passengers to an altitude of 62 miles, and then return to space in a within a two-week period. So it has to be able to complete two flights within two weeks. And there's a $10 million prize, and there's a lot of teams right now. And in fact, they have a website, `xprize.com`, is their website.
 
 [02:37:03] Art Bell:  
 And there, and so there's a lot of teams working on.

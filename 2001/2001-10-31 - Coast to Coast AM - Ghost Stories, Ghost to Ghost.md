@@ -1858,7 +1858,7 @@ How did you stand that?
 Well, I wasn't scared of it. At six years old, you pretty much got an open mind in certain things.
 
 [01:32:33] Art Bell:  
-Yeah, but six year olds can feel evil too.
+Yeah, but six-year-olds can feel evil too.
 
 [01:32:36] Caller 19 (Robert):  
 Yeah, well, I knew it was evil. I knew it was bad, but I knew I was safe as long as I was in my room, and I knew that this thing would not enter the house unless it seemed like it had been invited into the house.

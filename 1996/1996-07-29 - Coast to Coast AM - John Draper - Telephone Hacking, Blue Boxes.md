@@ -425,7 +425,7 @@ Well, I have voicemail because I don't have a place to live.
 Has the oh I I see. Has the phone company banned you forever?
 
 [00:35:56] John Draper:  
-No, I pay my bill just like everybody else. If you have voicemail, and I have a, I have an inexpensive long distance service that provides me with exceptionally good rates and six second billing. It's a no surcharge for an eight hundred access number.
+No, I pay my bill just like everybody else. If you have voicemail, and I have a, I have an inexpensive long distance service that provides me with exceptionally good rates and six-second billing. It's a no surcharge for an eight hundred access number.
 
 [00:36:12] Art Bell:  
 Wow.
@@ -4792,7 +4792,7 @@ Absolutely totally.
 Yeah.
 
 [02:51:54] Caller 33:  
-Yeah. Well, I'm curious as well. The device I have with a flashlight. All right, come on, or go ahead. Well, you know, if the power grid shuts down and nobody can operate their computer equipment or whatever, are they going to look like my 12 year old when I take his Nintendo away for a week, kind of dazed and
+Yeah. Well, I'm curious as well. The device I have with a flashlight. All right, come on, or go ahead. Well, you know, if the power grid shuts down and nobody can operate their computer equipment or whatever, are they going to look like my 12-year-old when I take his Nintendo away for a week, kind of dazed and
 
 [02:52:13] Art Bell:  
 Feeling

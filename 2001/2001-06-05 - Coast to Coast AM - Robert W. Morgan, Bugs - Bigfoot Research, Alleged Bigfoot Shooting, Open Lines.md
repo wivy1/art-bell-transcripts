@@ -799,7 +799,7 @@ Really?
 I mean, there was one night, my biggest night ever. We killed three bobcats, seven coyotes, and 18 coons, and we had $2,400 the next day.
 
 [01:07:32] Art Bell:  
-I've got you. So again, I'm not judging you here. I somebody else would like to know. They've got a five year old listening, and they want to know really what this these creatures look like. Now you said not exactly human, not exactly total animal, like something in between. Is there any way you can describe the facial features of these creatures? It should be imprinted on your memory.
+I've got you. So again, I'm not judging you here. I somebody else would like to know. They've got a five-year-old listening, and they want to know really what this these creatures look like. Now you said not exactly human, not exactly total animal, like something in between. Is there any way you can describe the facial features of these creatures? It should be imprinted on your memory.
 
 [01:07:58] Bugs:  
 Yeah, Art. No, because I've never seen nothing on this earth that looks like them. They, their heads-they have a nose similar to a human.

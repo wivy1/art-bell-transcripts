@@ -976,7 +976,7 @@ My father is, well, you are probably aware that McDonnell Douglas was bought by 
 Propulsion
 
 [01:18:07] Caller 9:  
-They buried, well, they shelved a project that they had been working on out there. That project was it was about a five year project, and they shelved that project due to the fact that they couldn't get it to work. And Boeing decided that McDonnell Douglas had been spending too much money on it.
+They buried, well, they shelved a project that they had been working on out there. That project was it was about a five-year project, and they shelved that project due to the fact that they couldn't get it to work. And Boeing decided that McDonnell Douglas had been spending too much money on it.
 
 [01:18:28] Art Bell:  
 What was the project?

@@ -1857,7 +1857,7 @@ The people involved are couples, one of whom has cancer, and is in treatment for
 Yes.
 
 [02:05:43] Dean Radin:  
-So they go through a three month training program to train them in how to provide compassionate intention. Because one of the problems with cancer is not only that it's a disease we don't know how to fix, but that the partner of the person with cancer oftentimes feels that they can't do anything, and they want to do something, but what can they do? So they feel helpless, which is bad for the relationship. So by training them with a compassionate intention means, we give them something to do. But after the three month training, we go to the lab, and we check to see whether the partner's compassionate intention in fact can be detected in the patient's body.
+So they go through a three-month training program to train them in how to provide compassionate intention. Because one of the problems with cancer is not only that it's a disease we don't know how to fix, but that the partner of the person with cancer oftentimes feels that they can't do anything, and they want to do something, but what can they do? So they feel helpless, which is bad for the relationship. So by training them with a compassionate intention means, we give them something to do. But after the three-month training, we go to the lab, and we check to see whether the partner's compassionate intention in fact can be detected in the patient's body.
 
 [02:06:25] Art Bell:  
 Okay, so are you giving them a sugar pill or not?

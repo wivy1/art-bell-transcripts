@@ -532,7 +532,7 @@ It's like being blasted out of a nuclear cannon. That's the way people describe 
 Wow.
 
 [00:59:48] Rick Strassman:  
-Yeah. Well, and you know it, and everybody in the study was you know kind of normal at you know at the half hour point.
+Yeah. Well, and you know it, and everybody in the study was you know kind of normal at you know at the half-hour point.
 
 [01:00:00] Art Bell:  
 Okay, all right, Rick. I'm going to chat with you for a moment during the break. So stay right where you are. My guest is Rick Strassman, who's having a little bit of a difficult time this night. Obviously has a cold or something or another. From Manila in the Philippines, Southeast Asia. I'm Art Bell. Indeed, here I am. How you all doing? Rick Strassman is going to be leaving us now. He's obviously under the weather, and we'll reschedule his visit for a time from when he's feeling a little bit better. And it's really too bad. I watch my Fast Blasts very carefully, and people say all kinds of unkind things, like he's a victim of DMT himself, and he just finished saying why he hasn't taken that. So it's obviously something else. He's a pretty serious cold and not feeling very well. So we'll reschedule, Rick. However, I do want to say this: I think that drugs, DMT perhaps, and some other psychedelic drugs are a legitimate area of exploration into experiences that otherwise we don't have explanation for. I, however, unlike Rick, I don't think that they represent the entirety of those experiences. I think too many people have obviously reported them without the assistance of DMT or LSD or any other psychedelic, for that matter. So I think it's a worthwhile topic, and we will have Rick back at a future date.

@@ -275,7 +275,7 @@ Ah, thanks for having me, Art.
 You bet, Doctor. Would you? I'm turning things around on you because I know you wanted to do or had planned the moon hoax thing first, but Spiricom captured me in a way that nothing else in this field has ever, ever done. And since the time that we got that first audio from Spiricom, what year was it? Do you recall?
 
 [00:45:19] Stephen Rorke:  
-I believe it was played 2004, and you had a great deal to do with popularizing it, playing a I think an almost 45 minute uninterrupted segment of the Spiricom promotional tape.
+I believe it was played 2004, and you had a great deal to do with popularizing it, playing a I think an almost 45-minute uninterrupted segment of the Spiricom promotional tape.
 
 [00:45:33] Art Bell:  
 That's right. That's right. Would you please? A lot of the audience now will not have heard that; they don't know what Spiricom was. So, can you give us the history, please, of Spiricom?

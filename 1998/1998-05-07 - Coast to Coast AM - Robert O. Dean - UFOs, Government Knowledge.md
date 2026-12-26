@@ -2738,7 +2738,7 @@ Art, I have a couple of numbers I'd like to give if you don't mind.
 No, go right ahead.
 
 [03:03:40] Robert O. Dean:  
-1-800-636-6398, and that's a twenty-four hour toll-free line, and the other one is the business line during business hours.
+1-800-636-6398, and that's a twenty-four-hour toll-free line, and the other one is the business line during business hours.
 
 [03:03:52] Art Bell:  
 Right,

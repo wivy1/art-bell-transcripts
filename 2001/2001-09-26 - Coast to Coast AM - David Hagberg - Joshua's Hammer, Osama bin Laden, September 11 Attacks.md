@@ -376,7 +376,7 @@ Or the people in Flight 93, the people who I just I could never I'm not over it.
 Oh yeah.
 
 [00:36:57] Art Bell:  
-They took a vote on the aircraft. You know this fellow had a two month old baby on the plane with him. They took a vote on that aircraft, and they went up front and crashed that airplane.
+They took a vote on the aircraft. You know this fellow had a two-month-old baby on the plane with him. They took a vote on that aircraft, and they went up front and crashed that airplane.
 
 [00:37:06] Caller 4 (Denny):  
 He is going to be in history. When people remember the heroes of what happened that Tuesday, they're going to remember him, and they're going to remember the people on that plane because they did something. They stood up and said, "No, you are not going to take any more lives. You are not going to ruin our country." There's people in this country that will take a stand, and they did it.

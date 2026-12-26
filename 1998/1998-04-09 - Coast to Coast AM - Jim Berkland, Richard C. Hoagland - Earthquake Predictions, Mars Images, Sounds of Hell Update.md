@@ -245,7 +245,7 @@ And kind of
 Kind of like what happened on Mars. I mean, here they were getting these wonderful strips of resolution, and then all of a sudden they get Cydonia.
 
 [00:24:58] Jim Berkland:  
-Yep. Eighteen minute gaps. What happened to all the Roswell records from the 1947 to 1960? Oh, we've trashed them.
+Yep. Eighteen-minute gaps. What happened to all the Roswell records from the 1947 to 1960? Oh, we've trashed them.
 
 [00:25:08] Art Bell:  
 Yeah. Oh, yeah. Absolutely missing. You know. What happened to all of the?

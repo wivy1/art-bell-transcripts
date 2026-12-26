@@ -2261,7 +2261,7 @@ Gordon Michael Scallion certainly caught my attention in 1992 when he predicted 
 Right.
 
 [02:26:42] Jim Berkland:  
-And he had it within a three week window. He absolutely got the 7.5. Now, independently, a psychic lady named Z, Vasiliki Zois, had told me two years earlier that there was going to be a 7.5 in the Los Angeles area. In fact, she was moving to Las Vegas. And then my wife and I were in China in June of 1992. We were standing outside the Forbidden City when a tourist came in and said, "I just saw on CNN there was a big earthquake in Los Angeles." And I said, "How big? A six and a half? No, seven and a half." I said, "Oh my God!" She was right. And I came home and I found a telephone message that she had left with the time and date, six days before the quake. She said, "Jim, that quake I was telling you about is now imminent."
+And he had it within a three-week window. He absolutely got the 7.5. Now, independently, a psychic lady named Z, Vasiliki Zois, had told me two years earlier that there was going to be a 7.5 in the Los Angeles area. In fact, she was moving to Las Vegas. And then my wife and I were in China in June of 1992. We were standing outside the Forbidden City when a tourist came in and said, "I just saw on CNN there was a big earthquake in Los Angeles." And I said, "How big? A six and a half? No, seven and a half." I said, "Oh my God!" She was right. And I came home and I found a telephone message that she had left with the time and date, six days before the quake. She said, "Jim, that quake I was telling you about is now imminent."
 
 [02:27:28] Art Bell:  
 So,

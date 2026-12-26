@@ -868,7 +868,7 @@ All right, Sergeant. Hold on. Relax. You've got about a 10-minute break. We'll d
 Go ahead with this lady, the one that you were telling us about. As much as I can understand it, I really would like to know exactly, really, what does go on at an exorcism.
 
 [01:10:12] Ralph Sarchie:  
-Well, with this particular case, like I said, she was went undergone many exorcisms, and she had contacted my partner Joe and asked if Bishop McKenna would work with her again. So we decided to set up a three day exorcism for her.
+Well, with this particular case, like I said, she was went undergone many exorcisms, and she had contacted my partner Joe and asked if Bishop McKenna would work with her again. So we decided to set up a three-day exorcism for her.
 
 [01:10:31] Art Bell:  
 Three day.

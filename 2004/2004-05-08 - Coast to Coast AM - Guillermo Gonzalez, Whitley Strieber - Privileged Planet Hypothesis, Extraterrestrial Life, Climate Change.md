@@ -104,7 +104,7 @@ Oh, what you're getting yourself into!
 Well, it's available on the website in an autographed form, and I sign every single one of them. Believe you me.
 
 [00:10:43] Art Bell:  
-All right. Well, one of the things that the critics are saying, Whitley, about the movie, or another thing they're saying about it, is that it's taking perhaps a decades of time and compressing it into a two hour movie, suggesting all of this could occur within days, and scoffing at it.
+All right. Well, one of the things that the critics are saying, Whitley, about the movie, or another thing they're saying about it, is that it's taking perhaps a decades of time and compressing it into a two-hour movie, suggesting all of this could occur within days, and scoffing at it.
 
 [00:11:02] Whitley Strieber:  
 And that is a problem. I think that you know, in our book,

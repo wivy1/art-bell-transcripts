@@ -1844,7 +1844,7 @@ How can a five-year-old give anybody any justification? How can a small child gi
 I know where you're going here. I know where you're going here, and I'm going to tell the entire world right now. I do not. I repeat, I do not harm children. I believe firmly that my son, if he had given justification to my ex, I didn't say he did. If he could have, if he would have, so be it.
 
 [02:49:32] Art Bell:  
-Her question was how could a five year old give such a justification?
+Her question was how could a five-year-old give such a justification?
 
 [02:49:36] Harlot the Witch:  
 Well, I put it to you simple. I had a 5-year-old child one time. Take a knife and cut me. And if it had not been for the simple fact,
@@ -1856,13 +1856,13 @@ What did you do to that child?
 Nothing. They were playing around. The child ran by me, ma'am, and we began just goofing around, just like adults do with children sometimes, just having a little fun. And all of a sudden, I felt a cut on my back.
 
 [02:50:02] Caller 15 (Naomi):  
-Well, maybe that's the parent's fault, not that child. A five year old. You were right there. You shouldn't have allowed that five year old to have a knife in its hand.
+Well, maybe that's the parent's fault, not that child. A five-year-old. You were right there. You shouldn't have allowed that five-year-old to have a knife in its hand.
 
 [02:50:10] Harlot the Witch:  
 Ma'am, I did.
 
 [02:50:11] Caller 15 (Naomi):  
-If I saw a five year old, if my five year old was running around, I would snatch the knife away and paddle her honey, or put her in the corner, and she wouldn't have a knife. Any five-year-old with a knife that shouldn't be alive.
+If I saw a five-year-old, if my five year old was running around, I would snatch the knife away and paddle her honey, or put her in the corner, and she wouldn't have a knife. Any five-year-old with a knife that shouldn't be alive.
 
 [02:50:22] Harlot the Witch:  
 Well, that's not my problem. That was the parents' problem, and you know that's not my problem how people raise their children. Well, I

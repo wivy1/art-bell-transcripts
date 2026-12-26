@@ -1410,7 +1410,7 @@ Two three times a week, and I tried to explain it to a few people. And the only 
 And you explained that you told him about that.
 
 [01:48:20] Caller 12 (Gilbert):  
-Well, and I did. And he said, "Did you have migraines after this?" And I said, "Always, always within a day or so." And he said, "That was some type of premonition that you're having a migraine." I don't know to understand that doesn't make any sense to me. But I would always have migraines sometime within a 24 hour period after that. And I tell you, I'm shaking right now talking about this. But it stopped when I was. It stopped when I was about 12 or 13 years old. Thank God and thank Jesus, you know, for whatever stopped it, because I probably would have lost it in today's world as fast things are moving today. You know, you know, it was a rather slow world in the '60s and '70s. Yeah, it's already like compared to today.
+Well, and I did. And he said, "Did you have migraines after this?" And I said, "Always, always within a day or so." And he said, "That was some type of premonition that you're having a migraine." I don't know to understand that doesn't make any sense to me. But I would always have migraines sometime within a 24-hour period after that. And I tell you, I'm shaking right now talking about this. But it stopped when I was. It stopped when I was about 12 or 13 years old. Thank God and thank Jesus, you know, for whatever stopped it, because I probably would have lost it in today's world as fast things are moving today. You know, you know, it was a rather slow world in the '60s and '70s. Yeah, it's already like compared to today.
 
 [01:49:03] Art Bell:  
 That's right. It's like fast forward today.

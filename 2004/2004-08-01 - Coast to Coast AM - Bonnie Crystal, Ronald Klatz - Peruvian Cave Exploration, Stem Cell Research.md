@@ -973,10 +973,10 @@ So then, if you were going after something that would cure or alleviate Alzheime
 Exactly.
 
 [01:21:27] Art Bell:  
-Uh-huh. And that becomes apparent after this five day period, or by the five day.
+Uh-huh. And that becomes apparent after this five-day period, or by the five day.
 
 [01:21:33] Ronald Klatz:  
-No, after the five day period.
+No, after the five-day period.
 
 [01:21:34] Art Bell:  
 How much after?

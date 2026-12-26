@@ -396,7 +396,7 @@ Well, actually, we never got past the third month of training in our 3-year proj
 Oh yes,
 
 [00:33:35] Joseph McMoneagle:  
-They took over the embassy, and the problem they had is that the embassy was taken over on a Sunday, so they had no idea who was a hostage and who wasn't. And unless you can identify the hostages, they can disappear somebody, and you would you wouldn't be able to know if they had or they hadn't. And so they had no way of identifying the hostages other than to come to us and try us out, and it turned out that we did a better than respectable job of identifying the hostages. So our project went straight from a three month introduction to a full blown collection project.
+They took over the embassy, and the problem they had is that the embassy was taken over on a Sunday, so they had no idea who was a hostage and who wasn't. And unless you can identify the hostages, they can disappear somebody, and you would you wouldn't be able to know if they had or they hadn't. And so they had no way of identifying the hostages other than to come to us and try us out, and it turned out that we did a better than respectable job of identifying the hostages. So our project went straight from a three-month introduction to a full blown collection project.
 
 [00:34:21] Art Bell:  
 So you were trying to identify. When you say identify the hostages, do you mean not individually, but where they were or what?

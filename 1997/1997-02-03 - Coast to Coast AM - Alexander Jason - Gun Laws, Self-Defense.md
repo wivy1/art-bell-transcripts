@@ -641,7 +641,7 @@ Right.
 Seven six two. Seven two. three, three.
 
 [01:02:16] Art Bell:  
-Is that a 24 hour number?
+Is that a 24-hour number?
 
 [01:02:17] Alexander Jason:  
 Yeah, that's 800-762-7233. And these are used by police departments around the world.
@@ -1883,7 +1883,7 @@ I wanted to know if he could give me a little more information about both the BB
 All right, well we just covered that one.
 
 [02:31:38] Alexander Jason:  
-Well, I got to say one thing about guard dogs. I know there was a case where somebody, I think they murdered. Well, was convicted of murdering his wife by ordering his dog to attack the wife and it killed her pit bull, I think, and he was convicted of murder. So any instrument you use, you know, if you tell a two year old, if you could train a two year old, a three year old, go over there and stick this in into mommy or whatever. I mean, you can commit murder, not the child. It wouldn't be considered murder, but you would. So by any instrument, by any any method, that's illegal. Now if someone's attacking you and you want a dog to attack them, yeah, that's okay. A dog, dog is not generally considered deadly force, but I don't think it's really been defined. I know I had a case once where we had to use some dogs, and I got this guy I knew at the San Francisco Police Department, his dog expert. I said, "Now, you know, if I take the dog out of somebody, is that my is the same as shooting somebody, or what is it?" We had a big discussion about it.
+Well, I got to say one thing about guard dogs. I know there was a case where somebody, I think they murdered. Well, was convicted of murdering his wife by ordering his dog to attack the wife and it killed her pit bull, I think, and he was convicted of murder. So any instrument you use, you know, if you tell a two-year-old, if you could train a two-year-old, a three year old, go over there and stick this in into mommy or whatever. I mean, you can commit murder, not the child. It wouldn't be considered murder, but you would. So by any instrument, by any any method, that's illegal. Now if someone's attacking you and you want a dog to attack them, yeah, that's okay. A dog, dog is not generally considered deadly force, but I don't think it's really been defined. I know I had a case once where we had to use some dogs, and I got this guy I knew at the San Francisco Police Department, his dog expert. I said, "Now, you know, if I take the dog out of somebody, is that my is the same as shooting somebody, or what is it?" We had a big discussion about it.
 
 [02:32:33] Art Bell:  
 All right, here's a question I'd like to ask you, which you're free not to answer, Alex. But somebody with your depth of knowledge of crime scenes, ballistics, all the rest of it, if you wanted to commit a murder and not be caught, could you?

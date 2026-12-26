@@ -227,7 +227,7 @@ I thought so. Can you tell me that? Oh yes, absolutely. Because I interviewed Ma
 Did you really?
 
 [00:27:33] Art Bell:  
-Oh yeah, I did a like a four hour interview with him.
+Oh yeah, I did a like a four-hour interview with him.
 
 [00:27:36] Caller 4 (Matt):  
 Wow.

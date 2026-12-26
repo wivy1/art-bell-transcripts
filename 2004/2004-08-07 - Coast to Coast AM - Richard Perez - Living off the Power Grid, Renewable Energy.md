@@ -981,7 +981,7 @@ And the slab will store three to four days of heat for the house. Once we get it
 Gee, that's more for aesthetics than real heat.
 
 [01:00:18] Richard Perez:  
-Yeah, well, there are times when we'll get two week and three week cloudy periods here in Oregon. It doesn't happen very often. Last winter was a good example. In November and December, we had one, so we'll light the stove up and burn it for a few hours. And because the house is so well insulated, it traps that heat, and we can cruise for a couple, three days before we have to do it again if the sun doesn't come back.
+Yeah, well, there are times when we'll get two-week and three-week cloudy periods here in Oregon. It doesn't happen very often. Last winter was a good example. In November and December, we had one, so we'll light the stove up and burn it for a few hours. And because the house is so well insulated, it traps that heat, and we can cruise for a couple, three days before we have to do it again if the sun doesn't come back.
 
 [01:00:44] Art Bell:  
 All right. Well, you're a pretty good example because I live, for example, in a solar paradise where clouds are the rare exception. We have almost all sunny, windy days, so it's ideal for this kind of thing. But you're a better example because you live in Oregon, where, well, frankly, there's a lot of rain and a lot of cloudy days, and yet you're doing it anyway. So people can't really say, Ah, you know, I live in Oregon. I can't do it. Wrong.

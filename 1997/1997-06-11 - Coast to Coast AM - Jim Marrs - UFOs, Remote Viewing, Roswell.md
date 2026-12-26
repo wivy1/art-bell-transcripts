@@ -536,7 +536,7 @@ I think NASA has. Yes, I think they have. I think they have sequestered photogra
 Yeah, you're referring, I believe, to STS-48. STS-48,
 
 [01:05:34] Jim Marrs:  
-Absolutely. And of course, NASA comes back and says, "Oh well, these are just ice crystals from a water dump, you know, and they're floating beside the shuttle." But the problem is, if you watch the entire four minute section of the tape, the camera pans downward to the shuttle, and then the camera comes into focus into the shuttle bay, which means it's focusing close up, which means when it was showing these objects, it was focused at infinity, and you're not going to see ice crystals floating near the shuttle when a camera is focused at infinity. So here again, we have NASA officials that are dissembling right before our eyes.
+Absolutely. And of course, NASA comes back and says, "Oh well, these are just ice crystals from a water dump, you know, and they're floating beside the shuttle." But the problem is, if you watch the entire four-minute section of the tape, the camera pans downward to the shuttle, and then the camera comes into focus into the shuttle bay, which means it's focusing close up, which means when it was showing these objects, it was focused at infinity, and you're not going to see ice crystals floating near the shuttle when a camera is focused at infinity. So here again, we have NASA officials that are dissembling right before our eyes.
 
 [01:06:17] Art Bell:  
 Let me tell you something, Jim. I'm good friends with, I'm sure you know, Richard C. Hoagland.

@@ -1061,7 +1061,7 @@ Very very quickly.
 Very quickly, have you ever been to a place where it was totally dark?
 
 [01:23:08] Art Bell:  
-All right, and on hold that answer, Mr. Monroe, and we'll be right back with you. This is Dreamland on the CBC Radio Network, half hour mark. My guest is Robert Monroe. There's more.
+All right, and on hold that answer, Mr. Monroe, and we'll be right back with you. This is Dreamland on the CBC Radio Network, half-hour mark. My guest is Robert Monroe. There's more.
 
 [01:23:27] Robert Monroe:  
 Back in the '70s, that was the equivalent of that type of reading, and with a, and it was electromagnetic. But we do not, we do not perceive the aura as such. But you can perceive. Believe me, you can perceive other energies of people. But it doesn't come out as an aura. Comes out as the radiation, and you can't see it. You feel it.

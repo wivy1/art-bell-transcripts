@@ -941,7 +941,7 @@ No, it's not. As a matter of fact, it's still. It's just starting, I believe. An
 Well, until just recently, I was reading today that if you are coming across the Canadian border, for example, you can presently expect about a 12-hour wait.
 
 [01:07:56] Caller 19 (Mark):  
-Wow! I go into Canada myself and deliver loads and come back out again. I've never well actually, my paperwork worker is ready. Sometimes I'd be more than 24 hours, but lately my company does a real good job of getting all the paperwork and import ready to go, and all that have to do. It's like a 15 minute transition for me.
+Wow! I go into Canada myself and deliver loads and come back out again. I've never well actually, my paperwork worker is ready. Sometimes I'd be more than 24 hours, but lately my company does a real good job of getting all the paperwork and import ready to go, and all that have to do. It's like a 15-minute transition for me.
 
 [01:08:17] Art Bell:  
 Well, you know, in a passenger vehicle, why we all may refer to them as the good old days when you would come to the American border, and you know they would stop and ask you what you're bringing in or something, perhaps, or they'd just wave you through, or say, hey, where are you from? And you'd tell them where you're from. They wave you through, and that'd be all there is to it. Now you might expect 12 hours and lots of questions.

@@ -584,7 +584,7 @@ Oh brother!
 And and bars on the little slit that that exists in the room and that's it. I walk in, sit down, pull out my note paper and my pen, and for the next six hours they paraded terrorists through the room.
 
 [01:03:20] Art Bell:  
-All right, hold it right there. Well, how many of us would have the guts to do that? Nine year olds with automatic weapons pointing at you. Welcome, glad to have you here. I'm Art Bell. We'll be right back.
+All right, hold it right there. Well, how many of us would have the guts to do that? Nine-year-olds with automatic weapons pointing at you. Welcome, glad to have you here. I'm Art Bell. We'll be right back.
 
 [01:05:20] Ross Mitchell (recording):  
 Premiere Radio Networks presents Coast to Coast AM with George Noory, and now filling in for George here's special guest host Art Bell.

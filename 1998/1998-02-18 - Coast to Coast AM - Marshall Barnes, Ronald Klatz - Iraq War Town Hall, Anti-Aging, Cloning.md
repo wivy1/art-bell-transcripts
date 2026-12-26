@@ -455,7 +455,7 @@ Well, you're 52 now. Let's say it takes another 20 years for these technologies 
 Right.
 
 [00:49:55] Ronald Klatz:  
-But certainly be able to slow the aging process dramatically, and probably almost certainly be able to turn back the clock, being able to take you from a 72 year old right on back to a healthy and vital and athletic 50 year old, or a 45 year old.
+But certainly be able to slow the aging process dramatically, and probably almost certainly be able to turn back the clock, being able to take you from a 72-year-old right on back to a healthy and vital and athletic 50-year-old, or a 45-year-old.
 
 [00:50:13] Art Bell:  
 Wow. Really?
@@ -1019,7 +1019,7 @@ Okay, Social Security is bankrupt. No, that's no joke. The people in Washington 
 Yes, true.
 
 [01:39:46] Ronald Klatz:  
-As a matter of fact, Greenspan is saying that the cure for Social Security is to, in fact, push back the years by which you can obtain Social Security. Instead of contending it at 65, you'll have to wait till 67 or even 70 if you're born today. And in order for that to occur, what has to happen? We have to change the paradigm of aging so that people are no longer old at 70 where they need Social Security, so that they're still young, healthy, productive, and vibrant. So that at 70 they feel as good as any 45 year old does today, and they don't want to retire because why would they?
+As a matter of fact, Greenspan is saying that the cure for Social Security is to, in fact, push back the years by which you can obtain Social Security. Instead of contending it at 65, you'll have to wait till 67 or even 70 if you're born today. And in order for that to occur, what has to happen? We have to change the paradigm of aging so that people are no longer old at 70 where they need Social Security, so that they're still young, healthy, productive, and vibrant. So that at 70 they feel as good as any 45-year-old does today, and they don't want to retire because why would they?
 
 [01:40:24] Art Bell:  
 All right, then the best argument of all, and that is our environment. Look at our air. Look at the air above our cities. Look at the pollution of our rivers and streams. The ozone depletion that's letting all this radiation in from the sun. That's giving us skin cancers and killing frogs and God knows what all. You're talking about having a lot more people on the earth for a lot longer time, Doctor.
@@ -1943,7 +1943,7 @@ All right, doctor. I have one more hour. If you want to go to bed, I can now rel
 It's up to you, Art. If you want to keep going, I'm enjoying the heck out of this.
 
 [02:49:44] Art Bell:  
-Let's rock. All right, folks. That number is in Chicago is 773-528-4333. For those of you who want a copy of this program, it is a four hour program, and you can get it now, beginning now, by calling 1-800-917-4278. That's 1-800-917-4278.
+Let's rock. All right, folks. That number is in Chicago is 773-528-4333. For those of you who want a copy of this program, it is a four-hour program, and you can get it now, beginning now, by calling 1-800-917-4278. That's 1-800-917-4278.
 
 [02:50:28] Ross Mitchell (recording):  
 You're listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is 800-825-5033. If you've never called Art before, you may use the first time caller line at area code 702-727-1222, and the wildcard line is area code 702-727-1295. When you get through, let it ring and Art will answer your call in order on the air. This is the CBC Radio Network.

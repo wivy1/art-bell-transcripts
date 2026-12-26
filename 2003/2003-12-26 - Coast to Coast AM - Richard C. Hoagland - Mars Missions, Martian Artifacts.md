@@ -1589,7 +1589,7 @@ Because and this is all on videotape. You know, what I had planned to do is to f
 How'd it go with Hugh Ross?
 
 [01:31:50] Richard C. Hoagland:  
-It was well. He actually softened as the day went on. He started out very dogmatic and very rigid, and in the three hour panel discussion, you will see that he actually began softening at the edges as he saw evidence and he saw a logic train that did not contravene his fundamental religious perspectives. Mike Heiser and David Flynn were eloquent in demonstrating with literal chapter and verse from the Bible.
+It was well. He actually softened as the day went on. He started out very dogmatic and very rigid, and in the three-hour panel discussion, you will see that he actually began softening at the edges as he saw evidence and he saw a logic train that did not contravene his fundamental religious perspectives. Mike Heiser and David Flynn were eloquent in demonstrating with literal chapter and verse from the Bible.
 
 [01:32:26] Art Bell:  
 I wish I had Hugh here.

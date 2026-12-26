@@ -1088,7 +1088,7 @@ Well, ironically, the network itself started in August of 1998, and the very fir
 Yeah, I'll say.
 
 [01:11:02] Dean Radin:  
-So the other analyses, many of the other analyses, including the ones that I've posted there, are purely exploratory, and they follow after the formal test, and the reason why we followed it up. The reason why I in particular followed it up is because this is such a striking event in so many dimensions that I felt that it would be useful to take a very close look at the data from the one second resolution all the way up to looking how September 11th appears compared to the surrounding months.
+So the other analyses, many of the other analyses, including the ones that I've posted there, are purely exploratory, and they follow after the formal test, and the reason why we followed it up. The reason why I in particular followed it up is because this is such a striking event in so many dimensions that I felt that it would be useful to take a very close look at the data from the one-second resolution all the way up to looking how September 11th appears compared to the surrounding months.
 
 [01:11:39] Art Bell:  
 Might I ask this with regard to the action prior to the event itself? It has been suggested to me that particularly if it would only take one mind, or perhaps even eight or nine or ten minds, the terrorists themselves could have made the. It's been suggested the action that went on prior to the event, their anticipation of a major event like dying would certainly register somewhere. One might imagine. Can you rule that out?

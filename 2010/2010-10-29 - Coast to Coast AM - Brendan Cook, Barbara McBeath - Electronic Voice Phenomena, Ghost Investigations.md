@@ -1860,7 +1860,7 @@ Okay, well that certainly makes sense. But no matter what you have used, from th
 Right.
 
 [02:17:27] Art Bell:  
-Which doesn't make any sense because these are not audible voices. But as long as that mic is plugged in, and I'm going to have to think about that. Maybe somebody's got an answer to that one. Why would the mic have to be plugged in? Because otherwise, the recording circuit is doing its thing. All right. Half hour break time. GIS would be our guest. I'm Art Bell. This is Ghost. Well, not yet. Soon.
+Which doesn't make any sense because these are not audible voices. But as long as that mic is plugged in, and I'm going to have to think about that. Maybe somebody's got an answer to that one. Why would the mic have to be plugged in? Because otherwise, the recording circuit is doing its thing. All right. Half-hour break time. GIS would be our guest. I'm Art Bell. This is Ghost. Well, not yet. Soon.
 
 [02:17:53] Art Bell:  
 Here I am, and we've got the GIS with us. And if ever there's been a creepy show. This is the one. I mean, I'd like to hear from you. What do you think? Is it all a big fake? What else? What other explanation could be possible? They're being faked? No, I don't think so. I've never thought so. There's something to it. I just don't know what. We've got a couple of interesting comments from listeners. Has anyone used two identical recorders, same circuitry, side by side, to see if both pick up the same EVP? You say -

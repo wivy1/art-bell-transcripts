@@ -50,7 +50,7 @@ We're very close friends.
 See, so you're always thinking numbers, anyway.
 
 [00:03:21] Scott Flansburg:  
-Yeah, he puts up with me. He calls himself the anti math guy, and I'm the math guy. So, and he just asked me the right question at the right time, and I explained to him why any number times nine, the answer will add up to nine. And he could care less, and that was that. But as I was driving home from the round, this pattern revealed itself to me. I'm working on a new calendar that's a 13 month calendar, and I was thinking about the number thirteen, and I just added the digits of the number together, and then I subtracted that total from the number. So I said, "Okay, thirteen. One plus three is four. Thirteen minus four is nine." And I just started laughing because it was 9/9/99. I just thought it was like a coincidence. And then I walked in the house and I saw the number eleven, and I said, "One and one is two. Eleven minus two is nine." And it just sort of unraveled itself. And I sat down and I just started writing down numbers as big as I could, and it worked for every single number. And well,
+Yeah, he puts up with me. He calls himself the anti math guy, and I'm the math guy. So, and he just asked me the right question at the right time, and I explained to him why any number times nine, the answer will add up to nine. And he could care less, and that was that. But as I was driving home from the round, this pattern revealed itself to me. I'm working on a new calendar that's a 13-month calendar, and I was thinking about the number thirteen, and I just added the digits of the number together, and then I subtracted that total from the number. So I said, "Okay, thirteen. One plus three is four. Thirteen minus four is nine." And I just started laughing because it was 9/9/99. I just thought it was like a coincidence. And then I walked in the house and I saw the number eleven, and I said, "One and one is two. Eleven minus two is nine." And it just sort of unraveled itself. And I sat down and I just started writing down numbers as big as I could, and it worked for every single number. And well,
 
 [00:04:22] Art Bell:  
 I'm glad all this works for you.
@@ -308,13 +308,13 @@ Yes, that's right. Thank you. And it happens, you know, the calendar's pretty me
 Do you have any thoughts on the Mayan calendar, which seems to abruptly end in 2012?
 
 [00:21:45] Scott Flansburg:  
-Yes, my calendar that I've invented, Art, is called the Human Calendar, and it's in synchronicity with the Mayan calendar. It's a, I have the Human Calendar. I invented it in 99. The same time I discovered the nine pattern, and the Human Calendar is a 13 month calendar with 28 days, just like the Mayans. And the only difference is that I count zero. I use zero as a day and a month, and just by including that extra that zero, it lines up the year perfectly. But the Mayans didn't know about zero. They called it the day out of time.
+Yes, my calendar that I've invented, Art, is called the Human Calendar, and it's in synchronicity with the Mayan calendar. It's a, I have the Human Calendar. I invented it in 99. The same time I discovered the nine pattern, and the Human Calendar is a 13-month calendar with 28 days, just like the Mayans. And the only difference is that I count zero. I use zero as a day and a month, and just by including that extra that zero, it lines up the year perfectly. But the Mayans didn't know about zero. They called it the day out of time.
 
 [00:22:20] Art Bell:  
 The day out of time.
 
 [00:22:21] Scott Flansburg:  
-Yeah, and so it was the same idea. And so all I have is a 13 month calendar, and it uses zero as a month and zero as a day, and it makes every month line up perfectly, Art, so that every date falls on the same day of the week every month.
+Yeah, and so it was the same idea. And so all I have is a 13-month calendar, and it uses zero as a month and zero as a day, and it makes every month line up perfectly, Art, so that every date falls on the same day of the week every month.
 
 [00:22:35] Art Bell:  
 I don't suppose there's any numerical clues in why the Mayans threw up their hands and said 2012 is. You know, did they get sick of making calendars, or?
@@ -701,7 +701,7 @@ My story begins when I was five years old, and I would wake up in the middle of 
 That's terrifying.
 
 [00:47:13] Albert Taylor:  
-It is. For a five year old, it's very terrifying, and because my family is very superstitious, when I would finally, when I was able to move and jump out of my bed, I would go running into my grandmother's room, who stayed with us at the time, and I would say, Grandma, Grandma, I was paralyzed and I couldn't move, and there was somebody calling my name, and my grandmother, God bless her soul, she would say, Well, that's because a witch was coming to steal your soul, and because you were bad, now go back to bed.
+It is. For a five-year-old, it's very terrifying, and because my family is very superstitious, when I would finally, when I was able to move and jump out of my bed, I would go running into my grandmother's room, who stayed with us at the time, and I would say, Grandma, Grandma, I was paralyzed and I couldn't move, and there was somebody calling my name, and my grandmother, God bless her soul, she would say, Well, that's because a witch was coming to steal your soul, and because you were bad, now go back to bed.
 
 [00:47:39] Art Bell:  
 You're a devil's child. Leave my presence. Yes.
@@ -988,7 +988,7 @@ Yeah, I because if you in that state, you're capable of getting information that
 All right. Are all of OBEs in the here and now? In other words, every time you do an OBE, are you traveling to a place in the here and now, or have you found that you have traveled into the past and or into the future in some OBEs?
 
 [01:08:16] Albert Taylor:  
-First of all, there is no time in that in the out-of-body experience. You could feel like you had a three hour experience and come back and look at the clock and find that you've only been gone for fifteen twenty minutes. There's no time. It's irrelevant. But yes, access to the past and the future is something definitely possible. I've experimented so many ways, trying new things. That's one of the things I did do. But I've also that's probably one of the only and few warnings that I give to people is I warn them against traveling in the future because it is a very real experience. And any data that you gain from the future,
+First of all, there is no time in that in the out-of-body experience. You could feel like you had a three-hour experience and come back and look at the clock and find that you've only been gone for fifteen twenty minutes. There's no time. It's irrelevant. But yes, access to the past and the future is something definitely possible. I've experimented so many ways, trying new things. That's one of the things I did do. But I've also that's probably one of the only and few warnings that I give to people is I warn them against traveling in the future because it is a very real experience. And any data that you gain from the future,
 
 [01:08:54] Art Bell:  
 Yes.

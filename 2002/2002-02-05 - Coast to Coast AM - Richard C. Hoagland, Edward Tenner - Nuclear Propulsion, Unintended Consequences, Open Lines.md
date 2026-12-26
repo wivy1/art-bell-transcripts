@@ -886,7 +886,7 @@ Then how do football helmets promote injuries?
 They promote injuries. They promote injuries for really for two reasons. The first is that in a game where the players have a lot of protection, you have a different style of play from one where there's minimal protection. For instance, rugby players don't wear helmets, obviously, and rugby is a terribly rough game, but it has a lower rate of injury.
 
 [01:00:52] Art Bell:  
-All right, Doctor, hold on just a moment. We're going to have to try and do something about this telephone connection. So we'll try and do that here at the half hour mark. I'm Art Bell. My guest is Doctor Edward Tenner. We'll be right back.
+All right, Doctor, hold on just a moment. We're going to have to try and do something about this telephone connection. So we'll try and do that here at the half-hour mark. I'm Art Bell. My guest is Doctor Edward Tenner. We'll be right back.
 
 Everybody, we're going to open lines. Doctor Tenner has become a victim of his own theory, the law of unintended consequences. His phone line was fading to virtually zero, and so that's exactly the kind of thing that I mean. And I mean exactly the kind of thing that I think we were would have talked about had we had the chance. If the unintended consequences had not splashed us, it's inevitable. It's constant. And I too hesitate to suggest that there's any intelligence behind specifically when and how things fail. But if I didn't know better, I'd swear there was. Anyway, I've got a number of things here for you, and we'll get to them in just a moment. Stay right where you are. Right, let's take a look at a couple of items here.
 

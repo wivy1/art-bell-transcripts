@@ -1282,7 +1282,7 @@ Yeah, I would like to talk to you about two things tonight. I was wondering, is 
 Of course. But we wait until there's specific reason. In other words, until something has changed. There's not much point in having him back to say essentially what he did before. If something new happens, you bet.
 
 [01:34:56] Caller 16 (Tom):  
-Okay. And the second thing, I don't know if you remember, but there was a 15 year old that called about a month ago, and I'd like to comment on what he was saying that that younger people like to listen to your show a lot. Everyone I've talked to, I'm 19, and I and everyone I've talked to loves your show.
+Okay. And the second thing, I don't know if you remember, but there was a 15-year-old that called about a month ago, and I'd like to comment on what he was saying that that younger people like to listen to your show a lot. Everyone I've talked to, I'm 19, and I and everyone I've talked to loves your show.
 
 [01:35:16] Art Bell:  
 Well, thank you.

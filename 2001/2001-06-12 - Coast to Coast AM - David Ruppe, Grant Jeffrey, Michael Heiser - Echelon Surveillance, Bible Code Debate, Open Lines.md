@@ -1505,7 +1505,7 @@ Federal prosecutors are expected to file charges in a terror bombing 5 years ago
 Already, finger pointing is going on. Accusations are being made here that there's been a that the Iranians are getting a free ride. You put all that against the background of the United States desperately wanting to improve its relations with this very very powerful and oil rich country, and law enforcement agents would have you believe that in this case justice has come up a little short.
 
 [02:55:00] Jim Chenevey:  
-President Bush due to arrive in Brussels within the hour, the second stop on his six day European tour. He's to meet with NATO leaders today. Correspondent Mark Knoller.
+President Bush due to arrive in Brussels within the hour, the second stop on his six-day European tour. He's to meet with NATO leaders today. Correspondent Mark Knoller.
 
 [02:55:08] Mark Knoller:  
 In arguing for the idea of a missile defense shield, Mr. Bush intends to tell the other leaders of NATO that the alliance must abandon what he describes as a Cold War mentality. He says a missile shield is needed not to defend against Russia, but against the 21st century threat posed by nuclear missiles in the hands of rogue nations and terrorist groups.

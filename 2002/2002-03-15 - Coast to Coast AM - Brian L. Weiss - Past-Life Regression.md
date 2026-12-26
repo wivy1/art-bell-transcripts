@@ -110,7 +110,7 @@ Okay. Well, the launch was 9:11, and unfortunately they don't specify the time h
 Yeah, that's what I'm saying. 9:11. What California time, or
 
 [00:30:00] Art Bell:  
-Well, I don't know. They've got 9/11 in here. They say 9:11 p.m. was the launch. Now they don't say what you know. A lot of times they write these stories and they do it East Coast time. So I'm not sure. You would think they'd do it California time, 9:11. That would make it a one hour difference to you, which would is not right because we're talking two hours here. Right. So thank you very much. I think you know this is going to be hard. It's going to be hard because the times don't jive. On the one hand, they just don't jive. They're close in the minutes, but off in the hours. I don't know. Wildcard line, you're on the air. Hello.
+Well, I don't know. They've got 9/11 in here. They say 9:11 p.m. was the launch. Now they don't say what you know. A lot of times they write these stories and they do it East Coast time. So I'm not sure. You would think they'd do it California time, 9:11. That would make it a one-hour difference to you, which would is not right because we're talking two hours here. Right. So thank you very much. I think you know this is going to be hard. It's going to be hard because the times don't jive. On the one hand, they just don't jive. They're close in the minutes, but off in the hours. I don't know. Wildcard line, you're on the air. Hello.
 
 [00:30:46] Caller 3 (Alan):  
 Hello.

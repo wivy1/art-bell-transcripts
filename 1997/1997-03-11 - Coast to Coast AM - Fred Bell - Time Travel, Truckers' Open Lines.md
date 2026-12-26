@@ -1029,7 +1029,7 @@ Are you sure?
 No.
 
 [01:00:30] Fred Bell:  
-No. My family tree. Check this out. My family tree. It's a box they gave me. My grandfather Bell gave me this family tree. This 100 year old box with James, English writing box with secret drawers and stuff in it. It's a big square box. It's about 2 feet long by about 8 inches high and about a foot thick.
+No. My family tree. Check this out. My family tree. It's a box they gave me. My grandfather Bell gave me this family tree. This 100-year-old box with James, English writing box with secret drawers and stuff in it. It's a big square box. It's about 2 feet long by about 8 inches high and about a foot thick.
 
 [01:00:49] Art Bell:  
 Yes,
@@ -1182,7 +1182,7 @@ And there's a lot of consciousness, I think, that's being awakening, and I was j
 All right, I call it, Doctor, the quickening, a speeding up of events.
 
 [01:06:11] Fred Bell:  
-Well, it's fairly simple. You just have to understand that how a Swiss watch works, meaning that our Earth and Sun and Solar System rotates around a central Sun, Albion, in the Pleiades every twenty seven thousand two hundred twenty seven point five years. And this during this time, we go through a couple of things. One is we go through these things they call ages. We're coming from the Piscean Age. We're going into the Aquarian Age. Now, what that means is these are 2,100 year windows, where the cell could handle a certain amount of consciousness, and that's why you see progression in our society, supposedly. 2,000 years ago, up until now, was the Piscean age, and the belief system. The Pisceans were a believing, a believer kind of consciousness, but they started a lot of religions in the last 2,000 years, and they built a lot of churches and all of that. That was in the last 2,000 years. Now we're coming into what's called the Aquarian age, where as we move around this Pleiades a little bit further, the vibratory frequency of the a cell, the molecule in the cell, is raised higher, so a higher frequency soul is starting to incarnate. Now, what that means is when you you know I always ask people I say now let's talk about consciousness for a second where let's go back 300 years ago where were all the people we didn't have 8 billion people on this planet 300 years ago where were they did they just suddenly we just created the five billion souls in the last 300 years no they were they were somewhere else they were in another space they were in the astral energies now they're coming to the physical plane
+Well, it's fairly simple. You just have to understand that how a Swiss watch works, meaning that our Earth and Sun and Solar System rotates around a central Sun, Albion, in the Pleiades every twenty seven thousand two hundred twenty seven point five years. And this during this time, we go through a couple of things. One is we go through these things they call ages. We're coming from the Piscean Age. We're going into the Aquarian Age. Now, what that means is these are 2,100-year windows, where the cell could handle a certain amount of consciousness, and that's why you see progression in our society, supposedly. 2,000 years ago, up until now, was the Piscean age, and the belief system. The Pisceans were a believing, a believer kind of consciousness, but they started a lot of religions in the last 2,000 years, and they built a lot of churches and all of that. That was in the last 2,000 years. Now we're coming into what's called the Aquarian age, where as we move around this Pleiades a little bit further, the vibratory frequency of the a cell, the molecule in the cell, is raised higher, so a higher frequency soul is starting to incarnate. Now, what that means is when you you know I always ask people I say now let's talk about consciousness for a second where let's go back 300 years ago where were all the people we didn't have 8 billion people on this planet 300 years ago where were they did they just suddenly we just created the five billion souls in the last 300 years no they were they were somewhere else they were in another space they were in the astral energies now they're coming to the physical plane
 
 [01:07:54] Art Bell:  
 So they did not suddenly simply exist in the split instant of creation right
@@ -4476,7 +4476,7 @@ Hey, great. Yeah, you know, not only you're talking to a trucker, but ex radio D
 All right.
 
 [03:25:03] Caller 62:  
-If you want to know what results that is, I really haven't had any effect with that necklace. Well, yes, I have. I guess for a 34 year old, I everybody says I look like I'm in my mid twenties. So maybe it is rejuvenating my DNA.
+If you want to know what results that is, I really haven't had any effect with that necklace. Well, yes, I have. I guess for a 34-year-old, I everybody says I look like I'm in my mid twenties. So maybe it is rejuvenating my DNA.
 
 [03:25:16] Art Bell:  
 The necklace of youth. All right, listen. My program is over, so you're getting the honors. You know what they are?

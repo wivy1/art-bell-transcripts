@@ -122,7 +122,7 @@ Okay, so I'm shooting the state capitol. The flags are flying at half mast
 Or half staff. Yes.
 
 [00:16:48] Caller 2:  
-Yes. And I took, I guess, about ten or twelve photos during a half hour span.
+Yes. And I took, I guess, about ten or twelve photos during a half-hour span.
 
 [00:16:58] Art Bell:  
 Yes.

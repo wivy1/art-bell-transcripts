@@ -1415,7 +1415,7 @@ Exactly, and drive it for you know on average 25 miles. So the thing is, is we'v
 All right,
 
 [01:53:15] Matt Savinar:  
-We're a lot like a- if you gave a teenage boy, eighteen year old boy, guy, a million dollars, and then you know he'd probably blow himself up with it. He'd do all sorts of bad things.
+We're a lot like a- if you gave a teenage boy, eighteen-year-old boy, guy, a million dollars, and then you know he'd probably blow himself up with it. He'd do all sorts of bad things.
 
 [01:53:24] Art Bell:  
 Yeah.
@@ -1967,7 +1967,7 @@ But see that's the whole problem. It's not that we're running out of oil. It's t
 So the only thing that's keeping the caps on those wells basically is the price of oil.
 
 [02:31:00] Matt Savinar:  
-Right now, if the price gets high enough, those wells will open up. But that doesn't solve the crisis. The crisis is high oil prices. Right. And ANWR, even if we drilled it, there's only a six month supply. And according to the Department of Energy, and this is under a you know of oil controlled administration, it will only come down 50%.
+Right now, if the price gets high enough, those wells will open up. But that doesn't solve the crisis. The crisis is high oil prices. Right. And ANWR, even if we drilled it, there's only a six-month supply. And according to the Department of Energy, and this is under a you know of oil controlled administration, it will only come down 50%.
 
 [02:31:18] Art Bell:  
 All right, hold it right there.

@@ -2325,7 +2325,7 @@ Yeah, I had information, but I, I, I just didn't want my life torn apart that wa
 I wonder if that was actually a government sponsored announcement.
 
 [02:24:39] Caller 36 (Sandra):  
-You know, I don't know, and they didn't say. It was a quickie. It was about a 15 second one.
+You know, I don't know, and they didn't say. It was a quickie. It was about a 15-second one.
 
 [02:24:44] Art Bell:  
 Well, I'd sure love to know. So, if you can do a follow up, and of course, WTAM probably would answer that for us. What a fascinating thing! I wonder.

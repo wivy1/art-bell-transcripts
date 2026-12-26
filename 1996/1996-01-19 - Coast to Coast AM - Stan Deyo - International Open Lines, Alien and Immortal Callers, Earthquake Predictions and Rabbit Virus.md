@@ -3704,7 +3704,7 @@ Kind of a-I don't know-sort of a mystical name.
 Yeah, it is. It's-I like my name, but I was. Well, I-I was I was going to say I was planning on flying into Portland from where I am to see you, but I don't know if I'll do that. And now I just broadcasted over you.
 
 [03:04:52] Art Bell:  
-Now I'm going to be watching. I'm going to be watching for a 22 year old now.
+Now I'm going to be watching. I'm going to be watching for a 22-year-old now.
 
 [03:04:56] Caller 32 (Gabriella):  
 Well, I'm sure you'll have plenty of 22-year-olds.

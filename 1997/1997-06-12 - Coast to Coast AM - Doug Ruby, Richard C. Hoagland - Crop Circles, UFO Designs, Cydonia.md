@@ -957,7 +957,7 @@ All right, let me repeat the number first. It's 1-800-624-0401.
 Okay, and another just a telephone number is 407-799-2583.
 
 [01:55:10] Art Bell:  
-583\. Now, are these twenty four hour numbers?
+583\. Now, are these twenty-four-hour numbers?
 
 [01:55:13] Doug Ruby:  
 No, they're there during the day. If you want to fax it in, it's 799-1942. Fax is on 24 hours.
@@ -1713,7 +1713,7 @@ I sent it first class. When you view that tape, I got some extra goodies on ther
 All right.
 
 [02:54:19] Caller 13 (Charlie):  
-It's got two hours on Area 51. It's got another two hour piece on it on just flying saucers in general. It came off the Discovery Channel.
+It's got two hours on Area 51. It's got another two-hour piece on it on just flying saucers in general. It came off the Discovery Channel.
 
 [02:54:27] Art Bell:  
 Did you hear Doug Ruby?

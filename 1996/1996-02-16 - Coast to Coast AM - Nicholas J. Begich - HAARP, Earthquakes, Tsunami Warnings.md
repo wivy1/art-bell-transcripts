@@ -483,7 +483,7 @@ Okay, there's two ways. You can get it by mail. The book is with with freight wi
 Give the number if you would one more time slowly. People, you know, race for pencils and stuff, and
 
 [01:47:10] Nicholas J. Begich:  
-Sure, the the ordering number and that number also has the mailing address on it when you call in, and that's a twenty four hour number. It's area code 907-249-9111.
+Sure, the the ordering number and that number also has the mailing address on it when you call in, and that's a twenty-four-hour number. It's area code 907-249-9111.
 
 [01:47:26] Art Bell:  
 Okay, I remember the last time we were on. Somehow, there were so many thousands of people calling that number, as there are going to be right now, that we people got even though we gave the number correctly, they got the number transposed in some horrid little way, that put phone calls massively into the 911 emergency system up there in Anchorage.
@@ -929,7 +929,7 @@ All right, boy. Does that ever bring up a question? And we'll get to it right af
 On the Wild Card Line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [02:30:47] Art Bell:  
-Here again, I am. This will be a five hour program. Obviously, Dr. Nick Begich is my guest. Very patient, a well informed man. If you would like a copy of this program or to order our newsletter, which is going to have nearly an entire issue devoted to the HAARP project, along with photographs and the whole ball of wax. The number is 1-800-917-4278. That's 1-800-917-4278. Now back to Doctor Begich. Doctor, are you still with us? You betcha. All right. I want to briefly ask you, and then we'll go back to the phones. I had Wayne Green, who's a never say die kind of guy, a ham radio operator, runs 73 Magazine. You may or may not have ever heard of him.
+Here again, I am. This will be a five-hour program. Obviously, Dr. Nick Begich is my guest. Very patient, a well informed man. If you would like a copy of this program or to order our newsletter, which is going to have nearly an entire issue devoted to the HAARP project, along with photographs and the whole ball of wax. The number is 1-800-917-4278. That's 1-800-917-4278. Now back to Doctor Begich. Doctor, are you still with us? You betcha. All right. I want to briefly ask you, and then we'll go back to the phones. I had Wayne Green, who's a never say die kind of guy, a ham radio operator, runs 73 Magazine. You may or may not have ever heard of him.
 
 [02:31:37] Nicholas J. Begich:  
 Actually, I think I met him at a conference recently.

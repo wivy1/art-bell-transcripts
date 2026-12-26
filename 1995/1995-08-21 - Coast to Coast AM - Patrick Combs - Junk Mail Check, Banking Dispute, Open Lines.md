@@ -588,7 +588,7 @@ Yeah, exactly.
 And have a little fun in life too.
 
 [00:59:30] Patrick Combs:  
-Yeah, it's Bill Gates, you know, saying that it's Bill Gates being a 19 year old at Harvard and then saying, telling the first guy to make up the personal computer that he had made software when he hadn't.
+Yeah, it's Bill Gates, you know, saying that it's Bill Gates being a 19-year-old at Harvard and then saying, telling the first guy to make up the personal computer that he had made software when he hadn't.
 
 [00:59:42] Art Bell:  
 Are you rich?
@@ -1297,7 +1297,7 @@ Well, and and maybe he has a point to make, but this is that is not this is not 
 Well, that could be. And
 
 [01:37:24] Caller 11 (Troy):  
-Intelligent, intellectual individuals like yourself have given him two or three ideas and causes to fight for, and so now a very insecure guy who thought he was going to get his butt thrown in jail has had a few guys say nice things, and now he's like, yeah, yeah, yeah, yeah, that's it. Now he's trying to plug his book. Now he wants people to call him on his internet site. Well, this is a 29 year old who's never had anything in his life, and now has got his 15 minutes of fame, and he's playing it for all it's worth, and it's repulsive. And let me add one more thing.
+Intelligent, intellectual individuals like yourself have given him two or three ideas and causes to fight for, and so now a very insecure guy who thought he was going to get his butt thrown in jail has had a few guys say nice things, and now he's like, yeah, yeah, yeah, yeah, that's it. Now he's trying to plug his book. Now he wants people to call him on his internet site. Well, this is a 29-year-old who's never had anything in his life, and now has got his 15 minutes of fame, and he's playing it for all it's worth, and it's repulsive. And let me add one more thing.
 
 [01:37:53] Art Bell:  
 All right.

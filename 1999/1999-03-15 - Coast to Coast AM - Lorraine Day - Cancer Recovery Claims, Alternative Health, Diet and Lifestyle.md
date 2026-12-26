@@ -1414,10 +1414,10 @@ It's exactly what it is. I'm Art Bell. Doctor Lorraine Day is here, and we're go
 Yes. Since I was on the last one, I have the two cancer tapes. Cancer Doesn't Scare Me Anymore, and You Can't Improve on God, which is the exact plan I use to get well. Then I have another one called Diseases Don't Just Happen, where I go into virtually all different kinds of diseases and show from the medical literature why these diseases happen and how you can get well without drugs. And then, as far as particularly anger, I have a video called Turn On the Light: Overcoming Anxiety and Depression, and that also includes anger and other kinds of psychological problems without drugs. And those are available by calling 1-800-574-2437. That's 1-800-574-2437, and let me just give out an address.
 
 [02:01:35] Art Bell:  
-All right, is that a 24 hour number?
+All right, is that a 24-hour number?
 
 [02:01:36] Lorraine Day:  
-Yes, it's a 24 hour number. But the last time I was on your show, the whole company that provided our phone answering service imploded, and so let me give out an address.
+Yes, it's a 24-hour number. But the last time I was on your show, the whole company that provided our phone answering service imploded, and so let me give out an address.
 
 [02:01:46] Art Bell:  
 All right.

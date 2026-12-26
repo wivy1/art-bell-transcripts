@@ -176,7 +176,7 @@ We have WON! The Miami Circle is safe and you did it. Thank you all. What a plea
 Richard C. Hoagland and once again Harvey Ghostwolf. Robert Ghostwolf really.
 
 [00:15:52] Richard C. Hoagland:  
-Well you know it's really funny because when I got to Miami, three weeks ago - four weeks ago and learned that this thing had a one week life-span before the bulldozers were going to roll and I talked to a few people in Miami, what I learned very quickly is development here is King. And this afternoon after the vote we went back to the site and a lot of Robert's friend's indigenous peoples from all over the country and even, you know Central America, were gathering. You know all kinds of people. It was like we all had to go back there because it was like we had to close the circle. It was where it started; it's where it is now.
+Well you know it's really funny because when I got to Miami, three weeks ago - four weeks ago and learned that this thing had a one-week life-span before the bulldozers were going to roll and I talked to a few people in Miami, what I learned very quickly is development here is King. And this afternoon after the vote we went back to the site and a lot of Robert's friend's indigenous peoples from all over the country and even, you know Central America, were gathering. You know all kinds of people. It was like we all had to go back there because it was like we had to close the circle. It was where it started; it's where it is now.
 
 [00:16:41] Art Bell:  
 Sure.

@@ -1163,10 +1163,10 @@ You know, that's a good question.
 In other words, the whole ancient, uh, astronauts thing, uh, Randolph:
 
 [01:33:27] Randolph Winters:  
-Yeah. Actually, you know, there is a mention in "Chariots of the Gods" which always fascinated me, uh, in that material, it talks about - if you go down to Tiwanaku in South America, the old ancient city up on the hills there, up in the mountains, that there is a big, large, um, kind of arc-way there with the picture of the Sun God. And, on one side of the Sun God there is a calendar, a 265 day calendar, and on the other side of the Sun God photo or drawing there, is a 356 day calendar. And it talks about that the beings who built the society and came to Earth are from the system of the 265 day calendar, and they will be back! And it says that they will return: and I believe the date was 2011, December 14.
+Yeah. Actually, you know, there is a mention in "Chariots of the Gods" which always fascinated me, uh, in that material, it talks about - if you go down to Tiwanaku in South America, the old ancient city up on the hills there, up in the mountains, that there is a big, large, um, kind of arc-way there with the picture of the Sun God. And, on one side of the Sun God there is a calendar, a 265-day calendar, and on the other side of the Sun God photo or drawing there, is a 356-day calendar. And it talks about that the beings who built the society and came to Earth are from the system of the 265-day calendar, and they will be back! And it says that they will return: and I believe the date was 2011, December 14.
 
 [01:34:24] Randolph Winters:  
-And, it's interesting that the 265 day calendar there, that's what the Pleiadian calendar is, is 265 days. So in the back of mind, I've kind of, uh, held on to that date and time there. If I'm around, I think I'll go'na run down to Tiwanaku and see if anybody shows up in 2011.
+And, it's interesting that the 265-day calendar there, that's what the Pleiadian calendar is, is 265 days. So in the back of mind, I've kind of, uh, held on to that date and time there. If I'm around, I think I'll go'na run down to Tiwanaku and see if anybody shows up in 2011.
 
 [01:34:46] Art Bell:  
 Very good.

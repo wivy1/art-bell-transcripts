@@ -1213,7 +1213,7 @@ I noticed that all a lot of the other people on the train were like really fidge
 Okay, got to cut to the chase here.
 
 [01:00:05] Caller 22 (Nate):  
-Well, when I got off the train, I noticed. Well, well, they said that the train has is very slow. It will be taken out of service at the next stop, which ended up taking 15 minutes for a usual five minute ride. Okay, and I just then when they got everybody off the train, the police officers helped the old lady off, got her on a bench. The MBTA police stayed with her. The plainclothes cops got back on the train, and then it sped off. And I mean, sped off.
+Well, when I got off the train, I noticed. Well, well, they said that the train has is very slow. It will be taken out of service at the next stop, which ended up taking 15 minutes for a usual five-minute ride. Okay, and I just then when they got everybody off the train, the police officers helped the old lady off, got her on a bench. The MBTA police stayed with her. The plainclothes cops got back on the train, and then it sped off. And I mean, sped off.
 
 [01:00:37] Art Bell:  
 Yes.

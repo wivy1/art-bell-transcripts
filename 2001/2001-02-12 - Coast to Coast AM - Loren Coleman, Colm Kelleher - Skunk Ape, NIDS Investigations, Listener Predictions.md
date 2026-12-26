@@ -1064,7 +1064,7 @@ Right. I would completely agree, and we really saw that on a really minute scale
 Really?
 
 [02:26:50] Colm Kelleher:  
-At Loring Air Force Base in Maine, Wurtsmith Air Force Base in Michigan, and then even one of the Canadian Air Force bases, Falconbridge in Ontario. We know over those two month periods that there was multiple incursions right across the Northern Tier. Now, we can't really put all of that down to activity by the intelligence agencies. Well, there seems like a massive undertaking.
+At Loring Air Force Base in Maine, Wurtsmith Air Force Base in Michigan, and then even one of the Canadian Air Force bases, Falconbridge in Ontario. We know over those two-month periods that there was multiple incursions right across the Northern Tier. Now, we can't really put all of that down to activity by the intelligence agencies. Well, there seems like a massive undertaking.
 
 [02:27:16] Art Bell:  
 There were some old stories too, Colm. I wonder if NIDS ever looked into these. I think 20/20 did a piece on some craft that hovered above some missile facilities, I think in the Dakotas, if I remember correctly, and actually shut down a number of our ICBMs. Actually, shut them down.
@@ -1214,7 +1214,7 @@ Yeah, and one of the main views of Bigelow Aerospace is to look at the commercia
 Bob is also interested though in getting a launch vehicle that would allow citizens to actually go to space.
 
 [02:45:24] Colm Kelleher:  
-That's right, and the platforms for commercial exploitation would be phase one, and then phase two, with exactly what you've just said is the cruisers that would go from the near Earth orbit to the moon and back on a five day trip. Because you know one of the things that Robert Bigelow has been floating, you know, as a think piece for the future, you know, for 2001 is the to examine the possibility that one of the reasons for extremely high performance of UFOs is that the UFOs themselves are manufactured at zero g. In other words, we as a race on planet Earth are now reaching the ability to manufacture off world. You know, there's a lot of data or some data at least to suggest that at least some of the properties of items that are manufactured in zero g are very different from those manufactured terrestrially.
+That's right, and the platforms for commercial exploitation would be phase one, and then phase two, with exactly what you've just said is the cruisers that would go from the near Earth orbit to the moon and back on a five-day trip. Because you know one of the things that Robert Bigelow has been floating, you know, as a think piece for the future, you know, for 2001 is the to examine the possibility that one of the reasons for extremely high performance of UFOs is that the UFOs themselves are manufactured at zero g. In other words, we as a race on planet Earth are now reaching the ability to manufacture off world. You know, there's a lot of data or some data at least to suggest that at least some of the properties of items that are manufactured in zero g are very different from those manufactured terrestrially.
 
 [02:46:33] Art Bell:  
 Maybe you can pass on something to Bob for me.

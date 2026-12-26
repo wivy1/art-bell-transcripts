@@ -250,7 +250,7 @@ And finally, on the fourth or fifth day, I'm looking down the highway. Get up th
 Is there a? But there is a. There is a collective destiny, isn't there?
 
 [00:31:32] Gordon-Michael Scallion:  
-I believe there is an overall age, a theater. The Earth has a destiny. The destiny is governed by cycles, and we can make book on these cycles, just like the moon in its orbits and the tides. Now, there is that destiny. Now, as part of that destiny, the dynamic energies, the thing we call astrology, for example, it sets up a stage. It's such a it sets up a pattern of energies that says these energies are going to be in existence for an age, ages Pisces, Aquarius, but for a couple thousand years, we have certain dynamic energies that are set in a stage for us. How we lay out that stage is still individual, but we do have a destiny within that framework. And over millennium of time, this changes. And then there's a grand cycle of what we're about. We have just entered into this grand cycle, the 26,000 year cycle, and we have just entered. We just were completing a cycle, and we're about to begin a new one. And that particular cycle will now create a whole new stage, new set designs, if you will, and it'll have a new general destiny.
+I believe there is an overall age, a theater. The Earth has a destiny. The destiny is governed by cycles, and we can make book on these cycles, just like the moon in its orbits and the tides. Now, there is that destiny. Now, as part of that destiny, the dynamic energies, the thing we call astrology, for example, it sets up a stage. It's such a it sets up a pattern of energies that says these energies are going to be in existence for an age, ages Pisces, Aquarius, but for a couple thousand years, we have certain dynamic energies that are set in a stage for us. How we lay out that stage is still individual, but we do have a destiny within that framework. And over millennium of time, this changes. And then there's a grand cycle of what we're about. We have just entered into this grand cycle, the 26,000-year cycle, and we have just entered. We just were completing a cycle, and we're about to begin a new one. And that particular cycle will now create a whole new stage, new set designs, if you will, and it'll have a new general destiny.
 
 [00:32:53] Art Bell:  
 I recall from our previous interviews one thing that has always stuck with me. You said when you saw what was to be, you would see in effect three TV screens, like three TV screens, and one would be brighter and more vivid than the other two, or there would be some combination thereof, and that would indicate the current likelihood of whatever scenario you were seeing. Is that roughly accurate?
@@ -1050,7 +1050,7 @@ Gordon, I'm not exactly sure what happened to you. Gordon, are you there?
 Yes, I am.
 
 [02:15:31] Art Bell:  
-Okay, we're up on the break. We're at the half hour mark here. So is this where you want to stop it?
+Okay, we're up on the break. We're at the half-hour mark here. So is this where you want to stop it?
 
 [02:15:37] Gordon-Michael Scallion:  
 Yeah, this is. I said I would do another half an hour, and so we have done it. I've got to feel it.

@@ -1158,7 +1158,7 @@ Wow!
 But they're more in-depth stories. There, we're getting a lot of people contributing stories to us off the internet, you know, sending the stories to the email.
 
 [01:25:30] Art Bell:  
-Right, well, we'll get your email address on the air. We're at the half hour mark. This is Dreamland.
+Right, well, we'll get your email address on the air. We're at the half-hour mark. This is Dreamland.
 
 All right, back now to Dave and Sharon. Are you there?
 

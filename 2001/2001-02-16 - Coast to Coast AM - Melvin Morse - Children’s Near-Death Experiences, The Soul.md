@@ -1781,7 +1781,7 @@ Well, I certainly have documented many, many such cases. In fact, we did a study
 That's precognition, right?
 
 [02:03:31] Melvin Morse:  
-Oh, correct. Yeah, a very nice study in the medical literature and the nursing journals in which they actually had a control group. You know, they looked at patients who didn't die, looked at their dreams and their visions, you know, over a two week period, and then they looked at you know the dreams and the visions of people who did die, and sure enough, they showed that people you know had these kinds of dreams, and they usually had this kind of a flavor, you know, a dead relative coming to them, you know, such as that.
+Oh, correct. Yeah, a very nice study in the medical literature and the nursing journals in which they actually had a control group. You know, they looked at patients who didn't die, looked at their dreams and their visions, you know, over a two-week period, and then they looked at you know the dreams and the visions of people who did die, and sure enough, they showed that people you know had these kinds of dreams, and they usually had this kind of a flavor, you know, a dead relative coming to them, you know, such as that.
 
 [02:04:00] Caller 3 (Shane):  
 I would have discounted it as kind of coincidence, but he did say specifically that his grandfather brought him into the wall.

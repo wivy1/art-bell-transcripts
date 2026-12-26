@@ -2633,7 +2633,7 @@ Yes, indeed.
 Just a quick comment and then a question. I'm pretty glad you kicked that guy off the air because I was fairly suspect from him from the beginning because he said he was working on the SR-71 in 1958. I didn't think that program began until came out of Skunk Works until the early '60s.
 
 [02:34:43] Art Bell:  
-Well, I don't know, but I sort of made a one hour assessment of what I was hearing and it just frankly didn't add up.
+Well, I don't know, but I sort of made a one-hour assessment of what I was hearing and it just frankly didn't add up.
 
 [02:34:51] Caller 32 (Joe):  
 Well, I wanted to ask you about your choices in reading science fiction. I used to own a science fiction specialty store, actually, and most people are pretty selective in the type they read. Do you like the hard science fiction? Do you like the?

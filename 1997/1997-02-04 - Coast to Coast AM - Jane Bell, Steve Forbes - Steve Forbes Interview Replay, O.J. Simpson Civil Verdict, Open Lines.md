@@ -167,13 +167,13 @@ Hi. My comment is about the president of our United States.
 Yes, sir.
 
 [00:19:06] Caller 4 (Mike):  
-And in his address, I can't believe he said it, but he wants all the eight year olds to be on the internet.
+And in his address, I can't believe he said it, but he wants all the eight-year-olds to be on the internet.
 
 [00:19:14] Art Bell:  
 Oh yes.
 
 [00:19:15] Caller 4 (Mike):  
-If this guy is going to have eight year olds on the internet, he better get his business together and get some of the stuff that's on there off.
+If this guy is going to have eight-year-olds on the internet, he better get his business together and get some of the stuff that's on there off.
 
 [00:19:23] Art Bell:  
 Well...

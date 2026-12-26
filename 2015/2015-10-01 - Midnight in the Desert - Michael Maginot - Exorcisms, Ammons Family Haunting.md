@@ -409,7 +409,7 @@ Sure,
 And so it would be the next morning. The family would come back-the grandmother, mother, and also the girl would also come back. And in the morning, again, he the one boy was kind of always talking about this boy, his friend. Now he would see this boy in the closet at their home that would talk to him about what it's like to die, what it's like to be killed, and so, and then all of a sudden he'll start growling, and then again you know you go uncontrollable, and then it take again like five guys to try to hold them down, and then they'll try to strap them into the bed, and you know into the gurney and all that, and you know and sedate them. Then it jumped. Then why? Then it kind of jumped to the other boy in the other observation room.
 
 [00:55:57] Art Bell:  
-The nine-year old.
+The nine-year-old.
 
 [00:55:58] Michael Maginot:  
 So the yeah the seven-year-old was with the mother, and then it jumped into the other boy in the other room. This is the nine-year-old, and he was with his grandmother, and now he started acting strange. Now this is so that you had staff in these two rooms, okay?

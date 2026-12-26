@@ -194,7 +194,7 @@ Yeah.
 Yeah. He's probably in a cave somewhere. All right.
 
 [00:28:07] Caller 3:  
-Yeah, and I'm really good a feeling about the 28th. I stand by that. But as I say, you know, I give the two week time frame. Last week of August.
+Yeah, and I'm really good a feeling about the 28th. I stand by that. But as I say, you know, I give the two-week time frame. Last week of August.
 
 [00:28:17] Art Bell:  
 Well, maybe you're not prepared to answer this, but I might as well ask. If we get Osama,
@@ -428,7 +428,7 @@ Well, there will be a time when there actually will be no prime minister, but fo
 Now, how does that happen, though? I mean, Israel has a constitution and so forth. So, how does this come to pass?
 
 [00:39:15] Caller 6 (Daniel):  
-Right. What happens is the government of Israel, as we know it today, the state of Israel, which is ruled by let's call it a non religious government, which historically has never occurred in Israel throughout its long 3,000 year history, will end.
+Right. What happens is the government of Israel, as we know it today, the state of Israel, which is ruled by let's call it a non religious government, which historically has never occurred in Israel throughout its long 3,000-year history, will end.
 
 [00:39:36] Art Bell:  
 Yeah, I've heard that already. I mean, I'm asking you the mechanism. How does it end? I mean, they just say we don't want any more government, and what?

@@ -112,7 +112,7 @@ We have - Yes, we do. We have 13 cameras on this one, on Genesis I. Seven of tho
 What kind of quality are you getting, Bob? And I ask this because you know NASA of course has made most of the STS video available, but there have been any number of things during a number of the STS missions that are more than mildly interesting that they caught on camera. So I wonder if you have yet caught anything on camera that made you go, "What the hell is that?"
 
 [00:14:18] Robert Bigelow:  
-Not as yet. We have a long time in which to make these observations. We for the first three weeks or so, the spacecraft was in a slow six minute roll tumble, and it was causing us to lose or to have signals that were interrupted on the north and south airlocks from those antennas. And now we've stabilized the spacecraft, and we're the last week, so we expect to, which is the orientation that we wanted to do to have a constant signal feed, and with the other antennas coming up on board in Hawaii and Fairbanks, as you know, it's all about the quantity of throughput that you have through the transmission.
+Not as yet. We have a long time in which to make these observations. We for the first three weeks or so, the spacecraft was in a slow six-minute roll tumble, and it was causing us to lose or to have signals that were interrupted on the north and south airlocks from those antennas. And now we've stabilized the spacecraft, and we're the last week, so we expect to, which is the orientation that we wanted to do to have a constant signal feed, and with the other antennas coming up on board in Hawaii and Fairbanks, as you know, it's all about the quantity of throughput that you have through the transmission.
 
 [00:15:05] Art Bell:  
 Of course.

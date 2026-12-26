@@ -1261,7 +1261,7 @@ The authentication of evidence is always a tough question. Whether it's today, w
 Well, maybe, but as you point out, with a quantum computer, there would be no code that you can you could possibly construct that couldn't be deconstructed quite quickly.
 
 [02:15:46] Bart Kosko:  
-No, no code. I think we could set up now. But Arthur, it might cut the other way that when you have the technology to break it, you've also got a comparable technology to put something further out, and it may just be an ongoing computer race of speeds. In other words, you may have privacy on a you know on a 30 day basis or something as whatever the window would be. But I don't think it'd be. I think it has to be again the other side the mitigation here of the demand to protect that. It'd be all kind of other schemes. I hope.
+No, no code. I think we could set up now. But Arthur, it might cut the other way that when you have the technology to break it, you've also got a comparable technology to put something further out, and it may just be an ongoing computer race of speeds. In other words, you may have privacy on a you know on a 30-day basis or something as whatever the window would be. But I don't think it'd be. I think it has to be again the other side the mitigation here of the demand to protect that. It'd be all kind of other schemes. I hope.
 
 [02:16:15] Art Bell:  
 Okay, Bob in Fresno, California. Your turn with Bart Kosko,

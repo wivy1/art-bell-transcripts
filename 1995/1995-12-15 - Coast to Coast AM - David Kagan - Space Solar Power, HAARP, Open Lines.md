@@ -74,7 +74,7 @@ Exactly. The reason, of course, as you well know, since you make use of communic
 We're making use of several right now. Several.
 
 [00:07:50] David Kagan:  
-Okay, you well understand, and for your listeners, I'll just elaborate a little bit more. Is that as you have mentioned over the air, the satellite in geosynchronous orbit will be exposed to basically perpetual sunlight on a 24 hour basis.
+Okay, you well understand, and for your listeners, I'll just elaborate a little bit more. Is that as you have mentioned over the air, the satellite in geosynchronous orbit will be exposed to basically perpetual sunlight on a 24-hour basis.
 
 [00:08:05] Art Bell:  
 And by the way, we ought to start by adding that another great science fiction writer, Arthur C. Clarke, prophesized the existence of what is now known as the Clarke Belt, which is a certain distance from Earth, and when you get out at a certain distance, the satellite with respect to Earth is traveling at exactly the same relative speed, so it stays over one spot on Earth.
@@ -104,7 +104,7 @@ Yes, yes, it's exactly the way it is.
 Okay.
 
 [00:09:24] David Kagan:  
-And we'll add incidentally at this time that the solar power satellite, once it is deployed in orbit, will also have to be maintained within its own box, with the thrusters being fired from time to time, all under computer control, to keep it in a fixed orbit on a 24 hour basis, 365 days a year, and up there, the solar cells will be converting this sunlight, which is falling constantly on the gigantic array, directly into DC electricity. Now, these are conventional solar cells that we're talking about that the Energy Department, NASA, and the Defense Department will be installing on the solar cell array for the solar power satellite. The reason the is because they've been tested for many years. They're silicon cells. They're cheap, efficient, reliable, and they will be converting sunlight up there directly to direct current electricity. Now, here's where it gets very interesting. The DC current will then be funneled into the satellite's microwave transmitter. Now, this is a structure that will be approximately the area of a football field, and inside it will be approximately 157,000 klystron tubes. Yes, that's right, klystrons-the same type of tubes that are used in conventional radar-and they will be converting directly this DC electricity into microwave energy.
+And we'll add incidentally at this time that the solar power satellite, once it is deployed in orbit, will also have to be maintained within its own box, with the thrusters being fired from time to time, all under computer control, to keep it in a fixed orbit on a 24-hour basis, 365 days a year, and up there, the solar cells will be converting this sunlight, which is falling constantly on the gigantic array, directly into DC electricity. Now, these are conventional solar cells that we're talking about that the Energy Department, NASA, and the Defense Department will be installing on the solar cell array for the solar power satellite. The reason the is because they've been tested for many years. They're silicon cells. They're cheap, efficient, reliable, and they will be converting sunlight up there directly to direct current electricity. Now, here's where it gets very interesting. The DC current will then be funneled into the satellite's microwave transmitter. Now, this is a structure that will be approximately the area of a football field, and inside it will be approximately 157,000 klystron tubes. Yes, that's right, klystrons-the same type of tubes that are used in conventional radar-and they will be converting directly this DC electricity into microwave energy.
 
 [00:11:05] Art Bell:  
 May I ask a question at this point?
@@ -248,7 +248,7 @@ Yes, and the way to get around that, according to their proposal, is a system of
 What?
 
 [00:18:04] David Kagan:  
-In that, that radius to broadcast. The rest of the time, which will be most of the 24 hour period, no broadcast will be possible. Now this is pretty severe. Oh, they
+In that, that radius to broadcast. The rest of the time, which will be most of the 24-hour period, no broadcast will be possible. Now this is pretty severe. Oh, they
 
 [00:18:15] Art Bell:  
 Can't do that.

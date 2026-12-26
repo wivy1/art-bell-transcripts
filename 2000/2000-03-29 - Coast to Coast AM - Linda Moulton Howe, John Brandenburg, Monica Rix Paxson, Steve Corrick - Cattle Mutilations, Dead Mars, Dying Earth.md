@@ -95,7 +95,7 @@ Okay, she's a veterinarian, and did she take these animals back to her clinic, o
 We conducted the necropsies in the field at the site and removed some tissue samples and removed those. You know, in hindsight, it's difficult to say one way or the other which would have been the preferred method. But given the size of these animals, it's not you know as easy to just pick them up and take them in as it would be smaller specimens. So we elected We had discussed that between us and thought that the taking of tissue samples would be sufficient for analysis at that point.
 
 [00:09:52] Linda Moulton Howe (recording):  
-And we're talking about two week old calves.
+And we're talking about two-week-old calves.
 
 [00:09:56] Kimball Lewis (recording):  
 Yeah, they appeared to be about approximately two weeks old, and along those lines, one of the first questions that we asked ourselves was: Was it possible that these were calves that died during the birthing process? Because this is calving season. This is the time of year when calves are born, and so one of the things that we wanted to determine through the necropsy, and necropsy obviously being the animal version of an autopsy, we wanted to determine if these animals were stillborn or if they had been alive and thriving, and when we opened the cavity into the internal organs of the animals, we were able to determine that there was foodstuffs or milk, if you will, in the digestive process, and that we were able to determine that these calves had been nursing, and so we know that they weren't stillborn; they were alive.

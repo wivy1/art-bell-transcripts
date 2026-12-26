@@ -536,7 +536,7 @@ Almost a gunmetal chrome color.
 Got it. I had a sighting exactly like that.
 
 [00:35:59] Caller 9 (Pete):  
-The thing that, you know, I was taking it all in, but the thing that actually I was amazed by was right when I was screaming. I was doing some work for my mom in her garden. I said, "Mom, Mom, you got to get out here and look." Well, the thing just went off quicker than anything I ever possibly think of any technology, and if we have it, well, I ended up calling up Peter Davenport, talking to him, and the U.S. Air Force base at STRATCOM, and the Colonel there or the administrator there or whoever I talked to was very, very interested. About five minute conversation with him, very candid, and it was just amazing.
+The thing that, you know, I was taking it all in, but the thing that actually I was amazed by was right when I was screaming. I was doing some work for my mom in her garden. I said, "Mom, Mom, you got to get out here and look." Well, the thing just went off quicker than anything I ever possibly think of any technology, and if we have it, well, I ended up calling up Peter Davenport, talking to him, and the U.S. Air Force base at STRATCOM, and the Colonel there or the administrator there or whoever I talked to was very, very interested. About five-minute conversation with him, very candid, and it was just amazing.
 
 [00:36:40] Art Bell:  
 Well, you know, you people in Nebraska, I'll tell you. I wonder if you have ever had nightmares of like waking up one sunny morning, going outside, and seeing nothing but about a million ICBMs streaking toward space.

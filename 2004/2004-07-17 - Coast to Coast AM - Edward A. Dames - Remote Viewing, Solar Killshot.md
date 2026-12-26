@@ -1070,7 +1070,7 @@ It's a reassessment. It just took oh, probably eight years to finesse the detail
 So does reassessment mean mistake? In other words, did you originally make a mistake on what they are?
 
 [01:33:23] Edward A. Dames:  
-I think that yeah, I think that that had to be called a mistake. Those were military team members that did that in a day when, and the beginning of a former company that I had in a day when that the protocols were not really tight, the bugs hadn't been worked out of the technology, but they have now. We have a tight shot group in terms of our information, in terms of our data now. In fact, I just got off of a field mission yesterday, a one week mission where we were able to narrow a reference point down to within 150 feet and looking for a child's remains. And that took us two months to do that, but it only took us 10 minutes on the ground.
+I think that yeah, I think that that had to be called a mistake. Those were military team members that did that in a day when, and the beginning of a former company that I had in a day when that the protocols were not really tight, the bugs hadn't been worked out of the technology, but they have now. We have a tight shot group in terms of our information, in terms of our data now. In fact, I just got off of a field mission yesterday, a one-week mission where we were able to narrow a reference point down to within 150 feet and looking for a child's remains. And that took us two months to do that, but it only took us 10 minutes on the ground.
 
 [01:34:14] Art Bell:  
 Yeah, I think I'm getting some email about that particular case. So yes, we're dealing with a lot of headlines lately. That well, our weather too. Now, is our current really, really weird weather connected to the activity on the sun?
@@ -1253,7 +1253,7 @@ Yeah.
 I'm guessing. Well, my surmise.
 
 [01:46:31] Art Bell:  
-Okay, hold that thought, Ed. We'll be right back. We're at the half hour point. My guest is Doctor Doom, Major Ed Dames from the High Desert. I'm Art Bell.
+Okay, hold that thought, Ed. We'll be right back. We're at the half-hour point. My guest is Doctor Doom, Major Ed Dames from the High Desert. I'm Art Bell.
 
 [01:47:58] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 1-800-825-5033. From west of the Rockies, call Art at 1-800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.

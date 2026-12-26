@@ -1659,7 +1659,7 @@ Okay, and just one thing: when you had the two candidates from the other parties
 Yes.
 
 [01:14:36] Caller 24:  
-Thing that I'm scared about that, this guy gets in here. If he, if they have their way, you can imagine, the the sweatshops, 13-year-old girls working 12 hour shifts. A lot of safety features will go out the window. Let alone legalizing drugs, which I think is crazy.
+Thing that I'm scared about that, this guy gets in here. If he, if they have their way, you can imagine, the the sweatshops, 13-year-old girls working 12-hour shifts. A lot of safety features will go out the window. Let alone legalizing drugs, which I think is crazy.
 
 [01:14:54] Art Bell:  
 I we have

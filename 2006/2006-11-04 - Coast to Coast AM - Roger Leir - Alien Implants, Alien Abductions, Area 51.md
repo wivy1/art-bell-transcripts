@@ -1584,7 +1584,7 @@ California KOGO 600. This is just so incredible. I was just thinking now. You kn
 What a coincidence. Okay, we don't have a lot of time, so
 
 [02:40:26] Caller 19 (Eden):  
-Okay. Question. I was yeah. One quick comment. Could Doctor Leir give a little more information on that San Diego conference coming up? And in all of his researches, I mean, I've probably had enough things happen to me in the 50 years of my life that would fill a four one of your old four hour shows. I don't have any kind of like alien abduction experiences that I remember, but I've had like from you know all the full range of things that you guys talk about, from you know seeing UFOs and.
+Okay. Question. I was yeah. One quick comment. Could Doctor Leir give a little more information on that San Diego conference coming up? And in all of his researches, I mean, I've probably had enough things happen to me in the 50 years of my life that would fill a four one of your old four-hour shows. I don't have any kind of like alien abduction experiences that I remember, but I've had like from you know all the full range of things that you guys talk about, from you know seeing UFOs and.
 
 [02:41:02] Art Bell:  
 All right, sir. We're going to have to hold it. We're going to have to hold it right there. We're out of time on the San Diego conference. Nobody's finding it on any of the websites, Doctor. Very quickly.

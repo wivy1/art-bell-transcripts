@@ -149,7 +149,7 @@ About six.
 Yeah.
 
 [00:19:05] Art Bell:  
-Such thing never occurs when you're older. You know, when you sort of wish out loud for somebody to assist you in some way or another, never happens. But for a six year old,
+Such thing never occurs when you're older. You know, when you sort of wish out loud for somebody to assist you in some way or another, never happens. But for a six-year-old,
 
 [00:19:18] Caller 2 (Crystal):  
 I guess from the heart of a child, right?

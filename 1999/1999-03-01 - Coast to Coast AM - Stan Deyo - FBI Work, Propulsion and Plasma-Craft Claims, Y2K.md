@@ -490,7 +490,7 @@ Yeah, it goes into what's called a safe mode.
 Yes.
 
 [01:09:49] Stan Deyo:  
-The period of that thing that Strieber and a few other people are looking at would be around 24 to 25 day period, maybe even up to 32 day period. I think they've got some estimates. What really kind of rings alarm bells in my mind is it's something to do with the sun itself because it has the same kind of rotational period between 25 and 36 days. There, the sun. We look at you know I study sunspots going back 250 years and you know in more recent times day by day, and I found something last week that showed that the peak sunspot activity we get has in the last six months, been around a period of 26 days. In other words, the high sunspot peak would be today, and then 26 days later it would be again. Whether it be high or low, it would be 26 days.
+The period of that thing that Strieber and a few other people are looking at would be around 24 to 25 day period, maybe even up to 32-day period. I think they've got some estimates. What really kind of rings alarm bells in my mind is it's something to do with the sun itself because it has the same kind of rotational period between 25 and 36 days. There, the sun. We look at you know I study sunspots going back 250 years and you know in more recent times day by day, and I found something last week that showed that the peak sunspot activity we get has in the last six months, been around a period of 26 days. In other words, the high sunspot peak would be today, and then 26 days later it would be again. Whether it be high or low, it would be 26 days.
 
 [01:10:42] Art Bell:  
 Right.

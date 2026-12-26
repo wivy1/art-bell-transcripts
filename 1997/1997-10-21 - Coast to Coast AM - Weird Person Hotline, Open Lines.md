@@ -523,7 +523,7 @@ And the effectiveness of the product,
 Yes,
 
 [00:47:58] Caller 5:  
-That they're sold on the basis of a 45 day trial period. So if someone
+That they're sold on the basis of a 45-day trial period. So if someone
 
 [00:48:02] Art Bell:  
 Really

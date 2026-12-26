@@ -276,7 +276,7 @@ I think we're probably going to lose 20 billion people. You know, a whole bunch.
 A third?
 
 [00:28:51] Edward A. Dames:  
-Yeah, yeah, over time, a six month period, maybe.
+Yeah, yeah, over time, a six-month period, maybe.
 
 [00:28:58] Art Bell:  
 And again, folks, this is from a series of events from our own sun that begin to hit and hit and hit until finally our protection is gone, and then of course once that's gone, you literally are in a rotisserie, turning and being scorched.

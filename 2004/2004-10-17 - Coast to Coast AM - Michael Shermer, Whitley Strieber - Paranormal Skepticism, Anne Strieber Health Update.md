@@ -1090,7 +1090,7 @@ Okay. Well, yes, they are. Yes, they are. Although I'm not sure how they're incu
 Because we're used to religion.
 
 [01:22:58] Michael Shermer:  
-Again, religions had a 4,000 year head start. What the secular system in America is trying to do is to say we should raise our kids to be this way and have these values regardless of what religion you are, even if you're not religious at all. These are still good values, and so we've only had you know a little over 200 years to think about this and talk about it culturally. But you know, religion's been doing this for thousands of years, and you know that they do it pretty well. But we can do it better.
+Again, religions had a 4,000-year head start. What the secular system in America is trying to do is to say we should raise our kids to be this way and have these values regardless of what religion you are, even if you're not religious at all. These are still good values, and so we've only had you know a little over 200 years to think about this and talk about it culturally. But you know, religion's been doing this for thousands of years, and you know that they do it pretty well. But we can do it better.
 
 [01:23:26] Art Bell:  
 Really well, but see, in the modern world, a lot of people have let their religion go. They've lost their religion basically, and we see a corresponding rise in the crime rate, and particularly the terribly immoral type crimes. We see a big rise in that, and a lot of people see a connection.

@@ -2092,7 +2092,7 @@ Hello. Yeah, no. Thanks for the program. What, taking my call? I'm listening in 
 Yes, sir.
 
 [02:40:59] Caller 16:  
-And yeah, I have a little personal interest in this right here, where during the Thailand Vietnam War, I have about a six week block of erased memory. There's no memory whatsoever
+And yeah, I have a little personal interest in this right here, where during the Thailand Vietnam War, I have about a six-week block of erased memory. There's no memory whatsoever
 
 [02:41:17] Art Bell:  
 During which war? Was it Vietnam?

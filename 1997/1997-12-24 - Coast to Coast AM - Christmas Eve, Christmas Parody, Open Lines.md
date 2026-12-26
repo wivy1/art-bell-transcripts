@@ -220,7 +220,7 @@ Yeah, I believe he said there was going to be some kind of solar activity in '98
 Was it going to be like in March or something like that?
 
 [00:11:07] Ramona Bell:  
-Well, he said it was supposed to be a five month span between March and August, I believe it was.
+Well, he said it was supposed to be a five-month span between March and August, I believe it was.
 
 [00:11:15] Caller 4 (Kane):  
 Okay. I'm just wondering, is Art gonna have another Area 51 employee line sometime?

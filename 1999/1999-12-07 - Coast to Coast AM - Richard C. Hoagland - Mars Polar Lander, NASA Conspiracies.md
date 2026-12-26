@@ -206,7 +206,7 @@ Precisely. So that was one of the first telltales I had that something about thi
 Yeah.
 
 [00:15:37] Richard C. Hoagland:  
-And he said in the press conference on Friday afternoon, after they had not heard it in their first, I guess, 45 minute window, and they were you know basically regaling us with all the things they were going to do leading up to Tuesday.
+And he said in the press conference on Friday afternoon, after they had not heard it in their first, I guess, 45-minute window, and they were you know basically regaling us with all the things they were going to do leading up to Tuesday.
 
 [00:15:50] Art Bell:  
 Right.

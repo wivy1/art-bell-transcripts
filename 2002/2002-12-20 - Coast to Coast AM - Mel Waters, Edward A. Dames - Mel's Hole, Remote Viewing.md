@@ -2002,7 +2002,7 @@ Yeah.
 All right.
 
 [02:01:28] Edward A. Dames:  
-The 24 hour order line for the Mindazzle kit, and it comes with a two-hour video, and it's a beautiful kit.
+The 24-hour order line for the Mindazzle kit, and it comes with a two-hour video, and it's a beautiful kit.
 
 [02:01:33] Art Bell:  
 Right,

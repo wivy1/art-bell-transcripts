@@ -473,7 +473,7 @@ Yes, medical tests, and I can name you the doctors, which most people won't, but
 What kind of tests did you have?
 
 [00:52:00] Sylvia Browne:  
-I had a three hour MMPI. I had a light test, probing, prodding, psychological. I had it with Dr. Beal, Dr. Blatner, Dr. Rennick.
+I had a three-hour MMPI. I had a light test, probing, prodding, psychological. I had it with Dr. Beal, Dr. Blatner, Dr. Rennick.
 
 [00:52:17] Art Bell:  
 Wow. And did any of these physicians detect anything abnormal within you?

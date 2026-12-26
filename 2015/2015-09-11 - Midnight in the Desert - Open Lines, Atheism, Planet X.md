@@ -615,7 +615,7 @@ No.
 No. All right, but yourself and your wife off to a place where you think you might survive this thing. That's how are you going to feel if it doesn't happen?
 
 [00:35:54] Caller 5 (Ronald):  
-Actually, I'll feel happy because I have an after plan too, and we'll treat it like a nice two week vacation, and maybe we will get into Telos. But at least I know I will give myself the best chance to survive. I'm not tied down to a job. I can. I'm a writer, a movie maker. I write books about this kind of thing and make movies about it.
+Actually, I'll feel happy because I have an after plan too, and we'll treat it like a nice two-week vacation, and maybe we will get into Telos. But at least I know I will give myself the best chance to survive. I'm not tied down to a job. I can. I'm a writer, a movie maker. I write books about this kind of thing and make movies about it.
 
 [00:36:12] Caller 7 (Michelle):  
 Okay, let me. Ah, there we go.

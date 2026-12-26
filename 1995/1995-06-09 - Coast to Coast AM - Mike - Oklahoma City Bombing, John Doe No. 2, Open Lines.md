@@ -2521,7 +2521,7 @@ Exactly.
 Uh huh. Well, so you answered your own question. I appreciate that. First time caller line, you're on the air.
 
 [02:47:07] Caller 30:  
-Yes, sir. I listened to the three hour conversation tonight. I'm calling from Oklahoma City.
+Yes, sir. I listened to the three-hour conversation tonight. I'm calling from Oklahoma City.
 
 [02:47:12] Art Bell:  
 Yes.

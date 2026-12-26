@@ -508,7 +508,7 @@ I'm calling from KSRO, Santa or Santa Rosa. I actually live in Rohnert Park, Cal
 Yes, ma'am.
 
 [00:45:34] Caller 12:  
-About 50 miles north of the Bay. I'm calling because I've pretty well followed the tragedy of the six year old for some time. And you know, there's one thing that a question that I have never been answered. Maybe somebody knows it. Where were the parents and or the caretakers of these children when this happened? It seems strange that a one month old child would not would be left unattended and no one heard it cry. No one heard it fall. No one heard of the assault on its little body. I find that.
+About 50 miles north of the Bay. I'm calling because I've pretty well followed the tragedy of the six-year-old for some time. And you know, there's one thing that a question that I have never been answered. Maybe somebody knows it. Where were the parents and or the caretakers of these children when this happened? It seems strange that a one-month-old child would not would be left unattended and no one heard it cry. No one heard it fall. No one heard of the assault on its little body. I find that.
 
 [00:46:04] Art Bell:  
 Well, you said you've been. You said you've been following this very closely, so you should have those answers for us.
@@ -2554,7 +2554,7 @@ All right, Doctor, hold on. Doctor Edgar Mitchell, Apollo 14 astronaut, back in 
 On the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [03:24:07] Art Bell:  
-Once again, here I am. Very rare opportunity, three hour opportunity at that to speak to somebody who's been where we haven't-the moon. He's Apollo 14 astronaut Dr. Edgar Mitchell, and he'll be back in just a moment.  Okay, I'm going to plug the doctor's book for him again. If you would, if you'd like an actual, the book is The Way of the Explorer. Good title, huh? If you'd like a signed, dedicated copy, this is your one big shot to get it. It's $35, and the way you get it is supply the name you would like it dedicated to. Send off your $35 check or money money order. I don't recommend cash. You shouldn't really should not ever send cash in the mail. To post office box six seven two eight. That's sixty seven twenty eight Lake Worth, two words L A K E W O R T H Lake Worth, Florida, three three four six one zip code. One more time, post office box six seven two eight Lake Worth, Florida zip code three three four six one. Now back to Doctor Edgar Mitchell, Doctor.
+Once again, here I am. Very rare opportunity, three-hour opportunity at that to speak to somebody who's been where we haven't-the moon. He's Apollo 14 astronaut Dr. Edgar Mitchell, and he'll be back in just a moment.  Okay, I'm going to plug the doctor's book for him again. If you would, if you'd like an actual, the book is The Way of the Explorer. Good title, huh? If you'd like a signed, dedicated copy, this is your one big shot to get it. It's $35, and the way you get it is supply the name you would like it dedicated to. Send off your $35 check or money money order. I don't recommend cash. You shouldn't really should not ever send cash in the mail. To post office box six seven two eight. That's sixty seven twenty eight Lake Worth, two words L A K E W O R T H Lake Worth, Florida, three three four six one zip code. One more time, post office box six seven two eight Lake Worth, Florida zip code three three four six one. Now back to Doctor Edgar Mitchell, Doctor.
 
 [03:29:16] Edgar Mitchell:  
 Hello there.

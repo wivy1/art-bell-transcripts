@@ -703,7 +703,7 @@ Did you see the program?
 No, I didn't. I missed that program, unfortunately.
 
 [00:54:36] Art Bell:  
-Mmm, two hour special. It was really good.
+Mmm, two-hour special. It was really good.
 
 [00:54:38] Caller 8:  
 Yes. One thing I might leave with you about that is just the Bible says to behold the firmament because it shows the handiwork of God.
@@ -1937,7 +1937,7 @@ Did you happen to see the NBC program on angels last night?
 Well, actually, I didn't, and that's why I called, because I had to work. And I did hear you say though that it took you, and I was kind of curious what about it. I mean, could you tell us anything about it?
 
 [01:55:12] Art Bell:  
-Well, it ranged all the way from World War One to present day, and it gave many. It was a two hour special, and it gave example after example of people who have been visited by angels, and without relating each story to you, I just tell you some of them cause the hair on the back of my neck to go straight up.
+Well, it ranged all the way from World War One to present day, and it gave many. It was a two-hour special, and it gave example after example of people who have been visited by angels, and without relating each story to you, I just tell you some of them cause the hair on the back of my neck to go straight up.
 
 [01:55:32] Caller 24:  
 It sounds a lot like about about this book too. Each each individual story. So.

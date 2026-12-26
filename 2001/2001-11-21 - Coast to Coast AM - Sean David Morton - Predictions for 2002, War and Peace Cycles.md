@@ -263,7 +263,7 @@ I am on it.
 Oh, really?
 
 [00:23:14] Art Bell:  
-Oh yeah, we're on XM, sure. Well, as the truck driver mentioned, right now we the show is delayed, so they hear two day old shows or something. But you know that'll get corrected.
+Oh yeah, we're on XM, sure. Well, as the truck driver mentioned, right now we the show is delayed, so they hear two-day-old shows or something. But you know that'll get corrected.
 
 [00:23:24] Caller 4:  
 Well, that's what I want to hear. I'm a trucker too, and

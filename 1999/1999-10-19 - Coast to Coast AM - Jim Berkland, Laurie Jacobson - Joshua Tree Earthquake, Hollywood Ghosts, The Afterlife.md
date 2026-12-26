@@ -534,7 +534,7 @@ Middle of the night. So, and the animals at the zoo in the San Diego also had si
 Yes.
 
 [00:35:22] Jim Berkland:  
-There was a spectacular high number three weeks earlier, which caused me to 17 missing cats, which is the high for the year, and 51 missing dogs, which was the second highest, was three weeks ahead of the big quake, and I pointed out on my website that this might be like the three week warning we had before Northridge and before the Whirlpool earthquake, and that confirmed what the Chinese had pointed out some years ago that you had a longer advance warning before larger earthquakes.
+There was a spectacular high number three weeks earlier, which caused me to 17 missing cats, which is the high for the year, and 51 missing dogs, which was the second highest, was three weeks ahead of the big quake, and I pointed out on my website that this might be like the three-week warning we had before Northridge and before the Whirlpool earthquake, and that confirmed what the Chinese had pointed out some years ago that you had a longer advance warning before larger earthquakes.
 
 [00:35:56] Art Bell:  
 Jim, what do you think that those dolphins or other animals could feel as much as an hour? What are they feeling an hour ahead of the earthquake? Any idea?

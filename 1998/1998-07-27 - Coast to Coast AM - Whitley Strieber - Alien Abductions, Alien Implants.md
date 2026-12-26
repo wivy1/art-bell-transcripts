@@ -922,7 +922,7 @@ As soon as we get it finished, it'll also be scheduled. We're nearly finished.
 All right. What? More importantly, what is it going to be all about?
 
 [00:43:05] Whitley Strieber:  
-Well, it's called Confirmation, and it's based on my book. It's a two hour special, and it's going to cover the whole gamut of the UFO experience.
+Well, it's called Confirmation, and it's based on my book. It's a two-hour special, and it's going to cover the whole gamut of the UFO experience.
 
 [00:43:20] Art Bell:  
 All right. Confirmation is a real change from Communion. Communion was about experiences that you had that that do bear repeating, but Confirmation, if I understand your book correctly, is a collection of evidence that would convince even the most hardened skeptic. Yeah, hard evidence is that correct?

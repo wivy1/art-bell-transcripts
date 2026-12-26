@@ -917,16 +917,16 @@ Well, right now the best way to do it is just order it through an 800 number, an
 Oh, I've got it here. Sure. How much is your book?
 
 [01:50:58] Pat Fregia:  
-The book is $12.95. You Can also get it through most of the bookstores. It's like yours. It's out, but there is a videotape, a two hour videotape that was done for PBS that never aired. That is also an instructional step by step that's available through the eight hundred number.
+The book is $12.95. You Can also get it through most of the bookstores. It's like yours. It's out, but there is a videotape, a two-hour videotape that was done for PBS that never aired. That is also an instructional step by step that's available through the eight hundred number.
 
 [01:51:14] Art Bell:  
 You did it for PBS.
 
 [01:51:16] Pat Fregia:  
-Well, originally it was done for PBS, but it never as many things that never that are done for PBS never made the air. It's a two hour how to video.
+Well, originally it was done for PBS, but it never as many things that never that are done for PBS never made the air. It's a two-hour how to video.
 
 [01:51:26] Art Bell:  
-Oh, that's awesome. And the video is $17.95. The book is $12.95. Both of them can be retrieved with the appropriate amount of money and a call to a free eight hundred number, which is 1-800-247-6553. Now, is that a twenty-four hour number?
+Oh, that's awesome. And the video is $17.95. The book is $12.95. Both of them can be retrieved with the appropriate amount of money and a call to a free eight hundred number, which is 1-800-247-6553. Now, is that a twenty-four-hour number?
 
 [01:51:50] Pat Fregia:  
 Yes.

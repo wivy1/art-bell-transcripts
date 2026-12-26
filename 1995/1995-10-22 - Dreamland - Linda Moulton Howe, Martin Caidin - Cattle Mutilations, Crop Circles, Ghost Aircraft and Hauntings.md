@@ -404,7 +404,7 @@ Did anybody ever go back and interview his mother?
 Yes, and all she says, I knew it. That's all I can tell you. I knew it as well as I knew my son. Now we get another one in the European theater. There are several with B-17s, and I'd like to give you two of them, where the time is so important on this.
 
 [00:41:30] Art Bell:  
-All right. Well, time is important. Unfortunately, we're about at the top of the hour, which means you're going to get about a six minute break. So it's probably a bad time to start. You know, start a new story. Just as a matter of curiosity, very quickly, did you see the movie called The Langoliers on television?
+All right. Well, time is important. Unfortunately, we're about at the top of the hour, which means you're going to get about a six-minute break. So it's probably a bad time to start. You know, start a new story. Just as a matter of curiosity, very quickly, did you see the movie called The Langoliers on television?
 
 [00:41:47] Martin Caidin:  
 No, I did not.

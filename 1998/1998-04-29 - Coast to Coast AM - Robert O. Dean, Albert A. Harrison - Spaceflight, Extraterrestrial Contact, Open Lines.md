@@ -137,7 +137,7 @@ Oh no no no no! Indeed not.
 I didn't have my recorder on, or I would have recorded it for you. In it.
 
 [00:14:50] Art Bell:  
-Well, when you do a five hour night radio program, those things happen.
+Well, when you do a five-hour night radio program, those things happen.
 
 [00:14:54] Caller 1 (Ken):  
 Yeah.

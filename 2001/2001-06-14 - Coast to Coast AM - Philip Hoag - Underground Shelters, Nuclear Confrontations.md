@@ -1202,7 +1202,7 @@ We're talking about good old element 92 and the same old. Well, you know what th
 Actually, I wasn't referring to that, but I think that now that you bring it up, and I've really never had anybody talk about that or discuss it seems logical.
 
 [01:27:47] Art Bell:  
-Well, that's right. They won't talk about it. They won't talk about it. I'll talk about it. It's there. I mean, it would just happen. You would have multiple. You'd have MIRVed reentering warheads that would instantly be on you. There would be no warning. There'd be no boost phase. There'd be no 25 minute flight. It would be kaboom.
+Well, that's right. They won't talk about it. They won't talk about it. I'll talk about it. It's there. I mean, it would just happen. You would have multiple. You'd have MIRVed reentering warheads that would instantly be on you. There would be no warning. There'd be no boost phase. There'd be no 25-minute flight. It would be kaboom.
 
 [01:28:06] Philip Hoag:  
 What I was referring to, and I agree with you, and I think that's really a brilliant observation. But what I was referring to is weapons in space in satellites that would be detonated as a prelude to a nuclear launch, and they would not have any direct effects down to the surface of the Earth. In other words, they wouldn't damage anything on the North American continent, other than the electromagnetic pulse, which you, being a good ham operator,

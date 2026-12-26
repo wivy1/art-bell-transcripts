@@ -152,7 +152,7 @@ Really,
 I've spent an awful lot of time over those three million miles. Now, I don't want to get anybody.
 
 [00:16:23] Art Bell:  
-Do you really like flying that much? Can I explain? I've I'm coming to hate it. I mean, 15 hours to the Orient, for example. 15 hour plane flights really suck.
+Do you really like flying that much? Can I explain? I've I'm coming to hate it. I mean, 15 hours to the Orient, for example. 15-hour plane flights really suck.
 
 [00:16:35] The Amazing Kreskin:  
 I just came back from New Zealand. That was 28 hours.

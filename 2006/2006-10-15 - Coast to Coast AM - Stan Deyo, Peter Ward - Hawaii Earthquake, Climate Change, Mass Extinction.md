@@ -752,7 +752,7 @@ Oh, I know.
 I was- I actually got a script of it. The last time we spoke, I'd been given a script before it came out, and you and I had a wonderful conversation about this. But the speed of it was too fast. In the movie, everything happens so quickly. They would drop such temperatures so quickly. It's not going to be that fast. But the premise of the movie is right on. This is right.
 
 [01:24:08] Art Bell:  
-Well, it had to be fast. It was a you know less than two hour movie. I mean, you can only do so much.
+Well, it had to be fast. It was a you know less than two-hour movie. I mean, you can only do so much.
 
 [01:24:14] Peter Ward:  
 True enough. No, the dead zones are increasing in size. I live at right next to a beautiful body of water called Puget Sound, and we have a big arm of it called Hood Canal, which is very long. It's tens of miles long, and it is absolutely dead now. The last sort of gasp was this summer. This isn't a deep ocean. This is a fjord, and it's happening in Norway. As you know, it's happening in many places. The Gulf of Mexico is especially scary. But when they go from oxygenated to non-oxygenated, it's the microbes that change, and they're packed. The more, or the less oxygen you get, actually, the more microbes you can get, and it's these nasty devils that produce the toxins and the gases that are so poisonous.

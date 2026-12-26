@@ -2374,7 +2374,7 @@ Jeff from Yuba City, Marysville, California.
 Yes.
 
 [02:25:27] Caller 30 (Jeff):  
-And thank you for letting us for remembering Harry Browne, he was. I'm a 25 year old. That's the first man I voted for president for. So thank you for sharing that art. And on to the topic, I wanted to share that I used to be a Christian. I went to church. I was married to a beautiful young woman, and the truth that was revealed to me is that it is okay to be gay. That God loves me, and I, I do believe there is evil, but I flat out reject evil. And I'm sorry that. My conclusion is that it is okay to be gay. That God loves you, and it's the thing I'm concerned about is religiously, it's just going hand in hand with politics anymore, and I'm nervous. So forgive me, but anyway,
+And thank you for letting us for remembering Harry Browne, he was. I'm a 25-year-old. That's the first man I voted for president for. So thank you for sharing that art. And on to the topic, I wanted to share that I used to be a Christian. I went to church. I was married to a beautiful young woman, and the truth that was revealed to me is that it is okay to be gay. That God loves me, and I, I do believe there is evil, but I flat out reject evil. And I'm sorry that. My conclusion is that it is okay to be gay. That God loves you, and it's the thing I'm concerned about is religiously, it's just going hand in hand with politics anymore, and I'm nervous. So forgive me, but anyway,
 
 [02:26:11] Art Bell:  
 Just slow down. Do you have a question, for example, in what you just said? You said that you said it's okay to be gay, and that God loves you.

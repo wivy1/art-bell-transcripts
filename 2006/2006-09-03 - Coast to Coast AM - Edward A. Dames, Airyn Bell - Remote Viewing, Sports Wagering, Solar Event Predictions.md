@@ -719,7 +719,7 @@ The two big ones are disease and solar flares. You have no. The fall migration i
 Yeah, yeah.
 
 [01:43:39] Edward A. Dames:  
-Those two issues alone are enough to keep people busy and to avoid a Mad Max scenario. Because you're going to have to be. Many people are going to be in the position when all of a sudden food's cut off the cities, and there's only about a three day food supply in most cities. To have to defend your home, are you prepared to kill marauders? Are you prepared to kill a marauder? How about you, New Age folks? Are you prepared to put a bullet or a knife in a marauder who's trying to not only take your food but perhaps rape your daughters and hurt your family?
+Those two issues alone are enough to keep people busy and to avoid a Mad Max scenario. Because you're going to have to be. Many people are going to be in the position when all of a sudden food's cut off the cities, and there's only about a three-day food supply in most cities. To have to defend your home, are you prepared to kill marauders? Are you prepared to kill a marauder? How about you, New Age folks? Are you prepared to put a bullet or a knife in a marauder who's trying to not only take your food but perhaps rape your daughters and hurt your family?
 
 [01:44:08] Art Bell:  
 I would say there'd be a yes from even many of the New Age types. Why, Ed, are you moving from ostensibly a safe location in the Hawaiian Islands to Ukraine that you tell us is not safe? I, you know, people want to know.

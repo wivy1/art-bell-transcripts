@@ -1350,7 +1350,7 @@ And we've seen you every time you come out here to the desert because we've been
 Thank you very much.
 
 [01:12:28] Caller 8 (Tony):  
-And my 86 year old mother has picked out two songs that were to play at her funeral that you've done very well.
+And my 86-year-old mother has picked out two songs that were to play at her funeral that you've done very well.
 
 [01:12:36] Art Bell:  
 Wow.
@@ -1536,7 +1536,7 @@ Well, here's what I think. I we agree the change is going on, but I don't know i
 Well, I agree. I would agree with that a hundred percent. But I think what we were doing is a natural reaction. So the world, the earth itself, is taking a natural reaction to us. I think every few million years, the world has to, you know, to get rid of the folks and start all over again because we don't know how to handle it. Yeah. We haven't figured out how to treat the earth as a living entity, and we keep treating it like it was a you know piece of dead meat that you can do whatever you want to do to. And the earth is a big living thing, and all it has to do is belch a couple of times, and yeah, there's 8 million people gone.
 
 [01:18:06] Art Bell:  
-Yeah, and we're gone. That's right. No, that's exactly right. And I'm afraid some of it might come from organized religion, you know, because some people interpret the Bible to mean that we can do whatever we want, that we have dominion over everything, and if we feel like concreting over everything around, no problem. Go ahead and and concrete and do whatever you want to do, and that's our right somehow or another. And I think that's just a sort of a misinterpretation. So I think you're right. I think we've probably been around a few times before and booted away. Look, we're coming to the top of the hour, Willie. I got a five hour show, but it's four o'clock in the morning back there.
+Yeah, and we're gone. That's right. No, that's exactly right. And I'm afraid some of it might come from organized religion, you know, because some people interpret the Bible to mean that we can do whatever we want, that we have dominion over everything, and if we feel like concreting over everything around, no problem. Go ahead and and concrete and do whatever you want to do, and that's our right somehow or another. And I think that's just a sort of a misinterpretation. So I think you're right. I think we've probably been around a few times before and booted away. Look, we're coming to the top of the hour, Willie. I got a five-hour show, but it's four o'clock in the morning back there.
 
 [01:18:46] Willie Nelson:  
 So
@@ -1809,7 +1809,7 @@ Well, I have. I do in my show every night forty to fifty songs, and those are my
 Spirit. What what what inspired that? Why why call it Spirit? I mean,
 
 [01:28:01] Willie Nelson:  
-It's the evolution of the spirit. This album it was written over a seventeen year period, and it starts out with the way I felt seventeen years ago and the way I feel now. It's a concept album that I've really waited a long time to write because I really didn't have it all together, you know. And I wrote maybe six or seven songs in the Spirit album last year.
+It's the evolution of the spirit. This album it was written over a seventeen-year period, and it starts out with the way I felt seventeen years ago and the way I feel now. It's a concept album that I've really waited a long time to write because I really didn't have it all together, you know. And I wrote maybe six or seven songs in the Spirit album last year.
 
 [01:28:28] Art Bell:  
 All right. West of the Rockies, you're on the air with Willie Nelson. Good morning.

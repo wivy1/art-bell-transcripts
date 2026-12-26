@@ -1779,7 +1779,7 @@ A 100 watt FM station gets out pretty well. Now, I have an affiliate in Tampa, W
 Yeah,
 
 [01:24:20] Art Bell:  
-They probably are going to be real concerned about somebody doing pirate broadcasting. Was it like a 24 hour operation?
+They probably are going to be real concerned about somebody doing pirate broadcasting. Was it like a 24-hour operation?
 
 [01:24:28] Pat Murphy:  
 Yes, it was. Yeah, see, most of these guys getting busted are doing 24 hours around the clock, and but they've got a lot of people involved. If they're doing something that the local commercial broadcasters have long ago abandoned, and that is that they get the community involved in the station. They're talking about local people. We've gotten with the consolidation in commercial broadcasting, and with consultants who have mediocratized everything in broadcasting. Everything's at the lowest common denominator. They take chances. They do interesting radio, and the big chains don't do that anymore because they have one national program director who says, "Well, I'll do it this way."
@@ -2656,7 +2656,7 @@ Yeah, the first and the lowest class would be what I call an LPFM-3, this would 
 Sure,
 
 [02:11:25] Rodger Skinner:  
-want to operate for a few days, a little station. It would require that you have an engineering study just to show that you're not causing interference on the channel that you pick. It would be a 10 day temporary permit. The NAB did that. They does that at their conventions in Las Vegas.
+want to operate for a few days, a little station. It would require that you have an engineering study just to show that you're not causing interference on the channel that you pick. It would be a 10-day temporary permit. The NAB did that. They does that at their conventions in Las Vegas.
 
 [02:11:42] Art Bell:  
 Now, how do you suppose they get authorized for that?

@@ -646,7 +646,7 @@ And they can order those books in a special deal on this show only by calling 1-
 And when can they call? Can they call now?
 
 [01:09:04] Frank Joseph:  
-They can call any time. It's a toll free, 24 hour number.
+They can call any time. It's a toll free, 24-hour number.
 
 [01:09:08] Art Bell:  
 1-800-777-3454. Is that right?

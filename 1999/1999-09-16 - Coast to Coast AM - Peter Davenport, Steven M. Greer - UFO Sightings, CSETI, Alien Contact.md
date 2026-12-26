@@ -1436,7 +1436,7 @@ Oh no no no! I do have a question to ask you though, because here I am, and call
 Have you seen the advertisements on TV for the psychic psychic conjurer?
 
 [03:20:58] Caller 4 (Marcy):  
-It's so sad because it. And I do. I did run into companies that wanted to follow a script, and then they test you, and it was you know 30 second test, and basically, but the company I always landed with. I was. It was real lucky.
+It's so sad because it. And I do. I did run into companies that wanted to follow a script, and then they test you, and it was you know 30-second test, and basically, but the company I always landed with. I was. It was real lucky.
 
 [03:21:13] Art Bell:  
 Well, I can see why you passed. You're keeping me on the line.

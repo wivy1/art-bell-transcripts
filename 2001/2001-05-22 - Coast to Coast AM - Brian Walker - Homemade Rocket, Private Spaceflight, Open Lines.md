@@ -2303,7 +2303,7 @@ Because I want to be able to, you know, right now when I go back and watch the v
 If you are successful on your first try, will you try again?
 
 [02:20:37] Brian Walker:  
-Well, I'll tell you, I have a very strong desire to be part of the private space movement. A lot of people ask me, "Where you going? Are you going for the X Prize?" And it's like, well, no, I would not attempt to go for an X Prize, doing it the way I'm doing it, having to take two passengers, having to go 62 miles, and be able to return to space in a two week period of time. That's a little bit more of an undertaking than I would attempt to do what I'm doing. But I've been to, in fact, I was at the conference on space tourism back in D.C. in '99, and actually met Robert Bigelow there.
+Well, I'll tell you, I have a very strong desire to be part of the private space movement. A lot of people ask me, "Where you going? Are you going for the X Prize?" And it's like, well, no, I would not attempt to go for an X Prize, doing it the way I'm doing it, having to take two passengers, having to go 62 miles, and be able to return to space in a two-week period of time. That's a little bit more of an undertaking than I would attempt to do what I'm doing. But I've been to, in fact, I was at the conference on space tourism back in D.C. in '99, and actually met Robert Bigelow there.
 
 [02:21:14] Art Bell:  
 Oh yes,

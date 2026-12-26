@@ -1335,7 +1335,7 @@ Some of us will go left. Some of us will go right.
 And I must go straight up at the moment. Y2K. This is Coast to Coast AM.
 
 [01:42:39] Art Bell:  
-My guest is William Henry, and we're talking really about our origins, I guess, and probably causing a lot of trouble. We'll get back to it. We just before the half hour mark bumped square into Y2K. How synchronistic, huh?
+My guest is William Henry, and we're talking really about our origins, I guess, and probably causing a lot of trouble. We'll get back to it. We just before the half-hour mark bumped square into Y2K. How synchronistic, huh?
 
 [01:43:28] Art Bell:  
 Back we go now to William Henry, William, there are many who have referred to America as being New Jerusalem. Am I right?

@@ -386,7 +386,7 @@ Yes,
 The problem is getting there.
 
 [00:44:42] Art Bell:  
-Richard, question: This 11 day mission, had it gone okay?
+Richard, question: This 11-day mission, had it gone okay?
 
 [00:44:47] Richard C. Hoagland:  
 And it still might. We don't know all the answers. The engineers, I'm sure, are working overtime tonight. Sure. There is backup coolant. They may be able to close valves in the inhabited part of the shuttle. You know, the mid deck or the cabin, and you know the break may not be out by the radiators. It may be somewhere where they can get access to it and switch from one feed to another. And I mean, we I do not know the engineering that well, so we'll just have to wait and see. The fact that they're going to have meetings all night indicates to me that they think they've got a possible fix.

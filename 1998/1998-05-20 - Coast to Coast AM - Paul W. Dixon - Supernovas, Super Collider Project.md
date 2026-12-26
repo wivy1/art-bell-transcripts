@@ -1469,7 +1469,7 @@ Well, there might be. Who knows?
 Yeah, but anyway, just thought you might be interested in. It's a new hypothesis, and but you know, one would have to read the article to get all of the pertinent information out of it. But I thought you know, you or your listeners may be interested in what's in there.
 
 [02:16:23] Art Bell:  
-I'll take a look. Thank you very very much. And again, folks, we are monitoring 6890 megahertz, six point eight nine zero megahertz, for any transmission. You never know. You just never know. And we're going to do this over a 48 hour period. No transmitting, just listening. Okay. West of the Rockies, you're on the air. Hello. Going once, going twice, gone. Wildcard line, you're on the air.
+I'll take a look. Thank you very very much. And again, folks, we are monitoring 6890 megahertz, six point eight nine zero megahertz, for any transmission. You never know. You just never know. And we're going to do this over a 48-hour period. No transmitting, just listening. Okay. West of the Rockies, you're on the air. Hello. Going once, going twice, gone. Wildcard line, you're on the air.
 
 [02:16:56] Caller 18 (Carol):  
 Oh hi, Art.

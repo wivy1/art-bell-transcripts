@@ -77,7 +77,7 @@ Then I'm going to ask you to hold on
 Yeah.
 
 [00:05:16] Art Bell:  
-for just just a moment, if you would, and we'll be right back to you. We are at the half hour mark, folks. Linda, are you there?
+for just just a moment, if you would, and we'll be right back to you. We are at the half-hour mark, folks. Linda, are you there?
 
 [00:05:25] Art Bell:  
 Yes, I hear you.

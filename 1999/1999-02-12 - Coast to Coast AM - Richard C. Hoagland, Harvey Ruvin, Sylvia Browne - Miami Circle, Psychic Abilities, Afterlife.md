@@ -948,7 +948,7 @@ What happens to people when they commit suicide?
 Well, it's an interesting thing because you know, I don't know. I'm sure you know so many people, but Dr. Melvin Morse and I, who's done, he's done a lot of research with children that have died, and it's an interesting thing. So have I. And what happened was, people kept talking about I went through the right door instead of the left door, and then people who had come back from suicide would say they went into the left door, and the left door they said led them into this very, very dark, miserable people shuffling around and waiting to go back in again to fulfill their contract. And I don't mean I think they built it up a little bit What Dreams May Come, but this is certainly not to ever put into the same pot, the person who commits suicide that has an illness such as manic depression or schizophrenia, these people are not responsible for that. But-
 
 [01:33:54] Art Bell:  
-As a little child, a little baby, could not be responsible for anything. I mean, there are eight month-old children thrown from car seats through windows that die.
+As a little child, a little baby, could not be responsible for anything. I mean, there are eight-month-old children thrown from car seats through windows that die.
 
 [01:34:05] Sylvia Browne:  
 Exactly. Or that's like saying a person that dies of cancer can't get to heaven. You know, I mean, I think we have to really be definitive here and say a person with an illness that commits suicide is quite different than somebody that does it out of just spite or hatefulness.
@@ -1566,7 +1566,7 @@ Hold the thought.
 Two great emotions can't occupy the mind at the same time. If you have fear, you can't have love.
 
 [02:20:49] Art Bell:  
-All right, good. Hold it right there. We'll be right back. We are at the half hour point. Sylvia Browne is my guest. If you wanted to know about Sylvia Browne tonight, you're finding out. I'm Art Bell. This is Coast to Coast AM.
+All right, good. Hold it right there. We'll be right back. We are at the half-hour point. Sylvia Browne is my guest. If you wanted to know about Sylvia Browne tonight, you're finding out. I'm Art Bell. This is Coast to Coast AM.
 
 [02:21:11] Unknown Speaker 1 (recording):  
 KOMO News Talk 1000.

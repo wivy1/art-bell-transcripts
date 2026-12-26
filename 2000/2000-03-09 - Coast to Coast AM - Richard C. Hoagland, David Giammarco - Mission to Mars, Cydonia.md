@@ -361,7 +361,7 @@ Well, it's now like modern art, where if you don't understand it, you're with th
 David, this other trailer in mind, do you think two endings have been written for this movie?
 
 [00:20:46] David Giammarco:  
-It's possible. I'm not saying it's for sure, but it's possible. I mean, it has happened before where we've seen a film two, three weeks before it's due for release, and based on the critical response to a screening, they will change the ending, or they will change certain certain portions of the film, or they will shorten it, or you know that sort of thing. So it has happened where, in that three week window before release, they can change a movie.
+It's possible. I'm not saying it's for sure, but it's possible. I mean, it has happened before where we've seen a film two, three weeks before it's due for release, and based on the critical response to a screening, they will change the ending, or they will change certain certain portions of the film, or they will shorten it, or you know that sort of thing. So it has happened where, in that three-week window before release, they can change a movie.
 
 [00:21:10] Art Bell:  
 Could it be, with that said, that that they were so concerned with the reaction to the screenings that they have changed the ending? And we won't find out till tomorrow.

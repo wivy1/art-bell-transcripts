@@ -1621,7 +1621,7 @@ Hello, it's Michael from Toronto, Canada.
 Okay. I'm sorry. It says Thornhill.
 
 [02:22:05] Caller 17 (Michael):  
-That's right. I'm right on the border. 10 minute walk away.
+That's right. I'm right on the border. 10-minute walk away.
 
 [02:22:08] Art Bell:  
 Okay.

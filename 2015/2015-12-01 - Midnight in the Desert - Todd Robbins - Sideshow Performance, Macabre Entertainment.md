@@ -439,7 +439,7 @@ Really?
 Let me tell you a little quick story. I was doing a show about the sideshow off Broadway in New York about a decade ago. It was called Carnival Knowledge, and it was about my experience working out in Coney Island and the love of the sideshow and the history of it. And a writer for the New Yorker decided he was going to do a little profile on me, and he was going to bust me. He was going to prove it was a trick. So he brought along one of the heads of gastroenterology at New York University Hospital, okay, and Dr. Cohen, and to see the show and interview me afterwards because he was going to bust me. This guy, if anyone would know that it's a trick, it would be this guy. And so we sat down and I talked to the doctor and I revealed everything. I went in much more detail than I'm going into now.
 
 [00:46:24] Art Bell:  
-All right, well hold tight. We're at a break. It's a short two minute break, Todd. We'll come back and find out how that turned out for you. One of the things he does is eat light bulbs. He has, in fact, eaten more light bulbs than any human on the planet. Thousands, thousands of light bulbs, real light bulbs. It's not a trick. I guess, in the strictest sense, it's not magic. To me, it's magic. Anybody, if anybody had told me you could eat an entire light bulb and survive, I would have said it was either magic or it was a trick. But no, no, no, no. I'm going to mention this because you know my producer said, "Oh, hey Todd, can you keep a light bulb on hand?" And I haven't made up my mind about that. We'll see what the audience says. But you know what? There's a video on my website, which is `artbell.com`. If you click on Todd, you have the opportunity to see him without question, without tomfoolery, without any doubt. He eats a 60-watt GE light bulb, and you cannot watch. You just can't watch without cringing. And I think Todd said in the video one of the things he enjoys most when he eats light bulbs is watching the expression on people's faces. And I get it. So totally get it because you should have seen mine. I just I didn't believe it, Todd. But you really do that, huh?
+All right, well hold tight. We're at a break. It's a short two-minute break, Todd. We'll come back and find out how that turned out for you. One of the things he does is eat light bulbs. He has, in fact, eaten more light bulbs than any human on the planet. Thousands, thousands of light bulbs, real light bulbs. It's not a trick. I guess, in the strictest sense, it's not magic. To me, it's magic. Anybody, if anybody had told me you could eat an entire light bulb and survive, I would have said it was either magic or it was a trick. But no, no, no, no. I'm going to mention this because you know my producer said, "Oh, hey Todd, can you keep a light bulb on hand?" And I haven't made up my mind about that. We'll see what the audience says. But you know what? There's a video on my website, which is `artbell.com`. If you click on Todd, you have the opportunity to see him without question, without tomfoolery, without any doubt. He eats a 60-watt GE light bulb, and you cannot watch. You just can't watch without cringing. And I think Todd said in the video one of the things he enjoys most when he eats light bulbs is watching the expression on people's faces. And I get it. So totally get it because you should have seen mine. I just I didn't believe it, Todd. But you really do that, huh?
 
 [00:47:59] Todd Robbins:  
 Yeah, yeah. It's actually. I think it's a wonderful thing because it shows empathy. It's as if I'm making you eat the glass because you are. We're sort of one at we. So there's a strange bond there when people experience this. They don't just watch me do this. They experience it.
@@ -1250,7 +1250,7 @@ Yeah, yeah. There's a card guy in Sweden named Lennart Green who worked as a nig
 That sounds like somebody in distress. Is that?
 
 [01:46:42] Todd Robbins:  
-Yeah. Well, my seven year old just woke up.
+Yeah. Well, my seven-year-old just woke up.
 
 [01:46:46] Art Bell:  
 Ah,
@@ -1505,7 +1505,7 @@ An appetizer. I'm still cringing, but thank you for the experience. Thanks, Art.
 Yeah, you're very welcome.
 
 [02:00:12] Todd Robbins:  
-My- old friend Melvin Burkhart, that 94 year old, he used to, as he was hammering a nail into his nose, says, you know, it beats working for a living.
+My- old friend Melvin Burkhart, that 94-year-old, he used to, as he was hammering a nail into his nose, says, you know, it beats working for a living.
 
 [02:00:22] Art Bell:  
 Well, does it really? I mean, hammering a nail into your nose.

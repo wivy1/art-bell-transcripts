@@ -417,7 +417,7 @@ No way, and he had no way. And what I find really interesting is he never asked.
 Well, that's a very good point. Very good point. All right, you spoke with Mr. Rosenthal one time after the initial story broke.
 
 [00:53:24] Richard C. Hoagland:  
-Well, after the BBC called me, I of course picked up the phone and I called Rosenthal, and I was rather surprised that he answered the phone. We had about a half hour conversation. Harry seems to talk in half hour chunks of time. He claimed he had to rush off to his wedding that night, so I, you know, obviously didn't want to press the point. And he didn't want to talk to Tom. He didn't want to talk about the science. He said, "I'm not competent to talk about the science." So my question, parenthetically, is, then why is he writing this at all?
+Well, after the BBC called me, I of course picked up the phone and I called Rosenthal, and I was rather surprised that he answered the phone. We had about a half-hour conversation. Harry seems to talk in half-hour chunks of time. He claimed he had to rush off to his wedding that night, so I, you know, obviously didn't want to press the point. And he didn't want to talk to Tom. He didn't want to talk about the science. He said, "I'm not competent to talk about the science." So my question, parenthetically, is, then why is he writing this at all?
 
 [00:53:50] Art Bell:  
 Indeed.
@@ -639,7 +639,7 @@ It apparently the conversation, Lindsey, between you and Rosenthal turned to his
 Yes, sir.
 
 [01:06:39] Richard C. Hoagland:  
-With our eight experts that we had in addition to myself, and if I am hearing you correctly, is extremely negative impression of me, his name calling, Hoagland's a charlatan, etc., stemmed from his not being able to see the data we laid out in that two hour press conference with our eight other experts. Is that correct?
+With our eight experts that we had in addition to myself, and if I am hearing you correctly, is extremely negative impression of me, his name calling, Hoagland's a charlatan, etc., stemmed from his not being able to see the data we laid out in that two-hour press conference with our eight other experts. Is that correct?
 
 [01:07:04] Lindsey Tackett:  
 Not even wanting to see it. I mean, the man, you know, maybe you, maybe I'm just, maybe I'm just special or something, or maybe I don't know what it is, but but he was just so down upon all of your work and all sorts of things. He doesn't believe that there's anything wrong with NASA. There's no conspiracy. There's no UFOs. There's no this. There's no that. And yet when I was throwing evidence to him, or even-

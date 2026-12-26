@@ -491,7 +491,7 @@ But I mean, we're talking not about Art in the sandbox. We're talking about accr
 All right. Well, let's talk about the three very important ones that said it didn't work, and this recently played a role in the Supreme Court.
 
 [01:02:34] Art Bell:  
-I tell you what. I'll tell you what, Doctor. So three that said it didn't work. We'll do that when we get back. Okay. Great. We're at the half hour point here. Richard C. Hoagland, Doctor Eugene Mallove are my guests. We're talking about cold fusion and lots more stuff. I'm Art Bell. This is Coast to Coast AM.
+I tell you what. I'll tell you what, Doctor. So three that said it didn't work. We'll do that when we get back. Okay. Great. We're at the half-hour point here. Richard C. Hoagland, Doctor Eugene Mallove are my guests. We're talking about cold fusion and lots more stuff. I'm Art Bell. This is Coast to Coast AM.
 
 [01:03:41] Ross Mitchell (recording):  
 Reach Art Bell in the Kingdom of Nye. From west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.

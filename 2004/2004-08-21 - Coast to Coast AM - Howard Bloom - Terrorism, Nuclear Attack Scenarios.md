@@ -554,7 +554,7 @@ And our press doesn't report accurately what's going on. Our press does not. Whe
 Yes,
 
 [01:10:32] Howard Bloom:  
-And Paul Bremer, yes. Well, Osama does not make one paragraph soundbite speeches. Osama makes two hour long speeches,
+And Paul Bremer, yes. Well, Osama does not make one paragraph soundbite speeches. Osama makes two-hour-long speeches,
 
 [01:10:40] Art Bell:  
 Right?

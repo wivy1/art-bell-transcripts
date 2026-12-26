@@ -248,7 +248,7 @@ No, I was leaning against Viola's knees in her living room, and all the original
 Oh my goodness!
 
 [00:24:43] David Adair:  
-Yeah, so it's kind of a little different memory for me, I guess. I guess most people are used to. But yeah, so when I grew up, I really didn't go into propulsion. I can't really didn't do any more that work till I was through with the Navy, and I did the transfer now. And people are I never finished really telling them what I transferred. When the astronauts went to the moon in the Apollo program, they were eating solid food, and this about three days out, three days back, two days on the moon, so you're looking about normally an eight day mission. Well, after about three days eating solid food, something's got to give, Art, you know. So and plus it's weightless up there. Well,
+Yeah, so it's kind of a little different memory for me, I guess. I guess most people are used to. But yeah, so when I grew up, I really didn't go into propulsion. I can't really didn't do any more that work till I was through with the Navy, and I did the transfer now. And people are I never finished really telling them what I transferred. When the astronauts went to the moon in the Apollo program, they were eating solid food, and this about three days out, three days back, two days on the moon, so you're looking about normally an eight-day mission. Well, after about three days eating solid food, something's got to give, Art, you know. So and plus it's weightless up there. Well,
 
 [00:25:24] Art Bell:  
 I thought that was all arranged for.

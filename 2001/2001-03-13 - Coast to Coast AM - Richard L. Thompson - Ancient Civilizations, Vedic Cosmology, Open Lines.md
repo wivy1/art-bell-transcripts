@@ -278,7 +278,7 @@ Well, you don't, but you find a thing that's equally interesting. What you find 
 Okay. Well, that's good enough. As closely lined up as they ever get.
 
 [00:29:53] Richard L. Thompson:  
-Yeah. Well, you see, the interesting thing is the planets. At least, if you run back the positions of the planets for thousands of years, like I did it for the span of time from 4000 B.C. up to 2000 A.D., 6,000 year period, using a modern computer program for calculating the positions of the planets.
+Yeah. Well, you see, the interesting thing is the planets. At least, if you run back the positions of the planets for thousands of years, like I did it for the span of time from 4000 B.C. up to 2000 A.D., 6,000-year period, using a modern computer program for calculating the positions of the planets.
 
 [00:30:15] Art Bell:  
 Gotcha.

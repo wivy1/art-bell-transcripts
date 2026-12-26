@@ -929,7 +929,7 @@ Significant. Yes. But that's a lot. More of a blanketing effect, more than an in
 So sometimes these things are on at night for some reason.
 
 [02:00:23] Caller 5:  
-Yeah, they cycle and a cleaning cycle, and they we run 24 hour production.
+Yeah, they cycle and a cleaning cycle, and they we run 24-hour production.
 
 [02:00:30] Art Bell:  
 Wow.

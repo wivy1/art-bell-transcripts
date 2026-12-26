@@ -1997,7 +1997,7 @@ Oh, you made it in.
 I did. Yeah, you know this time change on your show. It kind of feels like daylight savings time or something.
 
 [02:47:14] Art Bell:  
-Well, you can look at it that way if you want to. One hour change.
+Well, you can look at it that way if you want to. One-hour change.
 
 [02:47:17] Caller 21:  
 I know. Well, I'm going.

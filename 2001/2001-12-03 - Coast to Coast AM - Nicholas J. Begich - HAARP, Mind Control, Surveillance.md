@@ -511,7 +511,7 @@ I interviewed his boss, all of whom you know participated in that whole thing, a
 Uh huh. Was anything that partook the that the movie portrayed. Was anything in the movie a little bit more elaborate than what actually had occurred? From
 
 [00:39:06] Art Bell:  
-You know, I really should dig that. I did like a five hour interview with Travis and company, and there was so much we talked about. Yes, the movie jazzed you know some things out the way a movie does, but the basic story that you saw was pretty basically yes what did occur. Okay, absolutely incredible. Maybe we'll try and get that repeated so you can hear it.
+You know, I really should dig that. I did like a five-hour interview with Travis and company, and there was so much we talked about. Yes, the movie jazzed you know some things out the way a movie does, but the basic story that you saw was pretty basically yes what did occur. Okay, absolutely incredible. Maybe we'll try and get that repeated so you can hear it.
 
 [00:39:33] Caller 11:  
 That'd be wonderful.

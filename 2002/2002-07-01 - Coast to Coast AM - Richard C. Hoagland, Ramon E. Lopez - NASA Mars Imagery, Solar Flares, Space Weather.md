@@ -239,7 +239,7 @@ Well, this impacts directly, as Garvin was at great pains to go through today in
 That excruciating detail, by the way, for you, Richard, in that phone call. That's karma.
 
 [00:18:48] Richard C. Hoagland:  
-Thank you. Well, I was kind of lapping it up, and poor Peter, I could hear his eyes glazing over, you know, from Arizona. But it was important that Garvin and I established a kind of a rapport at a technical level, among other many levels, as we'll get to as the you know next few minutes progress. So he spent about a half of the two hour long phone call, about an hour, going through all the reasons why we did not have pictures yet that we had requested from our surveyor. The bottom line being that they're in the extended extended mission, they have fewer and fewer people, they have a limited list of targets that they can turn the spacecraft and point to.
+Thank you. Well, I was kind of lapping it up, and poor Peter, I could hear his eyes glazing over, you know, from Arizona. But it was important that Garvin and I established a kind of a rapport at a technical level, among other many levels, as we'll get to as the you know next few minutes progress. So he spent about a half of the two-hour-long phone call, about an hour, going through all the reasons why we did not have pictures yet that we had requested from our surveyor. The bottom line being that they're in the extended extended mission, they have fewer and fewer people, they have a limited list of targets that they can turn the spacecraft and point to.
 
 [00:19:32] Art Bell:  
 All right, I think I get the picture there. Hold on, Richard. We're at the bottom of the hour. Richard C. Hoagland is here, and he's been talking to NASA.

@@ -305,7 +305,7 @@ Yeah.
 So that's just a silly rumor. So you are confident then that? Tell me a little bit about the procedure. When this is received, it will then be bounced by microwave and satellite and other directions to get it to Dr. Malin. First, is that what's going to occur?
 
 [00:32:58] Stanley V. McDaniel:  
-It goes into Malin Space Science Systems, and he has to process it. The data management plan for NASA requires that images of public interest should be processed within one week, as compared with the six month allowance for other types of data. However, that's it's amazing. NASA is going to try to get it out within 24 hours.
+It goes into Malin Space Science Systems, and he has to process it. The data management plan for NASA requires that images of public interest should be processed within one week, as compared with the six-month allowance for other types of data. However, that's it's amazing. NASA is going to try to get it out within 24 hours.
 
 [00:33:26] Art Bell:  
 It is amazing.
@@ -929,7 +929,7 @@ And so Cayce was right on target when he said that in 10,000 BC you had a large 
 Yeah, I see them falling off every day lately.
 
 [01:59:15] Douglas G. Richards:  
-Right? If you're looking for evidence of civilization, that a pretty good place to look would be either at the top of the cliff or perhaps at the bottom of the cliff. If you're in California, and we're essentially doing the same thing in the Bimini area, that rather than look near shore, it's well known that the actual island of Bimini now is primarily composed of sediments that are about 15 feet thick. Before you get back to the 10,000 year old layer, so if you found something lying on the surface right there, you're probably looking at fairly recent debris. Something new, shipwreck debris.
+Right? If you're looking for evidence of civilization, that a pretty good place to look would be either at the top of the cliff or perhaps at the bottom of the cliff. If you're in California, and we're essentially doing the same thing in the Bimini area, that rather than look near shore, it's well known that the actual island of Bimini now is primarily composed of sediments that are about 15 feet thick. Before you get back to the 10,000-year-old layer, so if you found something lying on the surface right there, you're probably looking at fairly recent debris. Something new, shipwreck debris.
 
 [01:59:47] Art Bell:  
 Sure. Have you yet found anything exciting?
@@ -959,7 +959,7 @@ Well, as I said in the last hour, there may have been more than one. I'm sure th
 Right.
 
 [02:05:25] Douglas G. Richards:  
-In last week's Chronicle of Higher Education, which is the very staid, serious educational magazine, one of the lead articles talked about now the acceptance of a 40,000 year old date as being pretty much mainstream.
+In last week's Chronicle of Higher Education, which is the very staid, serious educational magazine, one of the lead articles talked about now the acceptance of a 40,000-year-old date as being pretty much mainstream.
 
 [02:05:39] Art Bell:  
 Mm-hmm.

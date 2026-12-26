@@ -912,7 +912,7 @@ You answer that?
 Well, somebody will answer it. I may answer it if somebody everybody else is busy. But I may answer it. Yes.
 
 [01:05:31] Art Bell:  
-Is that a 24 hour number?
+Is that a 24-hour number?
 
 [01:05:32] Don Zaidle:  
 Well, it is tonight. Let's put it that way.
@@ -1622,7 +1622,7 @@ I'm calling from KOMO country, up in Seattle.
 All right.
 
 [01:58:08] Caller 8:  
-I'd just like to relate a quick story that I experienced down in San Francisco. I was in Golden Gate Park one day at the Arboretum, which is a nice place of flowers and everything, nice springtime. And there was a lady with about a you know three year old by the pond. Okay, couple geese there, and granted they are you know their wings were clipped and everything, but she says to her little son, "We'll go up and pet the nice bird." Well, this bird just lowered its head and charged at this person, at this little kid. Luckily, you know, it didn't bite the kid in the face. You know, bit him in the rear end. Now it's just basically, you know, that Bambi factor where, you know, the people think that you know they see this thing on TV or whatever, and they're wild. Granted, you know, it was in an urban area, but people just do not realize that, you know, animals are animals.
+I'd just like to relate a quick story that I experienced down in San Francisco. I was in Golden Gate Park one day at the Arboretum, which is a nice place of flowers and everything, nice springtime. And there was a lady with about a you know three-year-old by the pond. Okay, couple geese there, and granted they are you know their wings were clipped and everything, but she says to her little son, "We'll go up and pet the nice bird." Well, this bird just lowered its head and charged at this person, at this little kid. Luckily, you know, it didn't bite the kid in the face. You know, bit him in the rear end. Now it's just basically, you know, that Bambi factor where, you know, the people think that you know they see this thing on TV or whatever, and they're wild. Granted, you know, it was in an urban area, but people just do not realize that, you know, animals are animals.
 
 [01:59:01] Don Zaidle:  
 Exactly. That is my basic point. Animals are animals.

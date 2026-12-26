@@ -479,7 +479,7 @@ Actually, I find in your book chart after chart after chart dealing with every m
 Yes, but it was enjoyable and rewarding research, and a lot of it was for our own family here. And then we put a lot of it up on the web for free for people. And then looking at Y2K and so forth, I've always liked having a hard copy. If you have computer problems and you can't get to stuff in cyberspace. You have a hard copy.
 
 [00:48:04] Art Bell:  
-Well, here's an interesting question for the two of you. Y2K is coming, and we'll ask you more about it. But you are able to hear me down there in Australia on the internet. How good do you think the odds are that as we progress through the first 31st to the first day of the new 1,000 year cycle, you're going to be hearing me?
+Well, here's an interesting question for the two of you. Y2K is coming, and we'll ask you more about it. But you are able to hear me down there in Australia on the internet. How good do you think the odds are that as we progress through the first 31st to the first day of the new 1,000-year cycle, you're going to be hearing me?
 
 [00:48:28] Stan Deyo:  
 Ah, good question, Art. I do think that there will be some sort of interruptions along the way. How long is another question? I mean, Holly and I have been checking this week with our local telephone company. Well the National Telephone Company and the power company here.

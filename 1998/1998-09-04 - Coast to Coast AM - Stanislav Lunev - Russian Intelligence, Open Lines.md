@@ -110,7 +110,7 @@ September nineteenth.
 September 19th. Yep. Okay. Well, I'm glad you got the book, and I'd like to see you do a show on that.
 
 [00:17:59] Art Bell:  
-All right. Thank you. It's pretty much. Conspiratorial central, Alternative 3. The various alternatives have been published. Conspiratorial stuff. I'm going to check at the half hour mark, but I think Keith might have this third secret Fatima version up. Came from a 16-year-old boy. Interestingly, very interested in your opinion. It is very graphic and specific. East of the Rockies, you're on the air. Hi. Going once, going twice, gone. Wildcard line, you're on the air. Good morning.
+All right. Thank you. It's pretty much. Conspiratorial central, Alternative 3. The various alternatives have been published. Conspiratorial stuff. I'm going to check at the half-hour mark, but I think Keith might have this third secret Fatima version up. Came from a 16-year-old boy. Interestingly, very interested in your opinion. It is very graphic and specific. East of the Rockies, you're on the air. Hi. Going once, going twice, gone. Wildcard line, you're on the air. Good morning.
 
 [00:18:38] Caller 3 (Ralph):  
 Hi, Art. Yeah, thank you for taking my call.

@@ -2034,7 +2034,7 @@ Well, I know, Art, but you're about my age, and I wouldn't wear one. Well, I do 
 Well, no, it's all right for you.
 
 [02:19:57] Caller 31:  
-But my son, my son is a very straight 22 year old, and behind my back, when he was 16, he had one ear pierced and tried to hide it for a long time. Then he forgot and wore it one day.
+But my son, my son is a very straight 22-year-old, and behind my back, when he was 16, he had one ear pierced and tried to hide it for a long time. Then he forgot and wore it one day.
 
 [02:20:10] Art Bell:  
 How did you react?

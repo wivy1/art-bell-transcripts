@@ -2964,7 +2964,7 @@ All right.
 Thanks.
 
 [03:00:48] Art Bell:  
-Take care. I don't know about Alaska. What we're going to do on New Year's Eve is devote thirty minutes, or thirty minute segments, three hours of thirty minute segments, to different aspects of what's coming in the new millennium. Gordon Michael Scallion is one of our nation's premier intuitives, and he's really quite a guy. We have a lot in common. We're both ham operators, and we just have a lot in common and a lot not in common because I am certainly not a prophet. West of the Rockies, you're on the air. Good morning.
+Take care. I don't know about Alaska. What we're going to do on New Year's Eve is devote thirty minutes, or thirty-minute segments, three hours of thirty-minute segments, to different aspects of what's coming in the new millennium. Gordon Michael Scallion is one of our nation's premier intuitives, and he's really quite a guy. We have a lot in common. We're both ham operators, and we just have a lot in common and a lot not in common because I am certainly not a prophet. West of the Rockies, you're on the air. Good morning.
 
 [03:01:29] Caller 40 (Cherry):  
 Good morning. It's good to talk to you, Art. This is Cherry in Phoenix.

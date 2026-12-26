@@ -320,7 +320,7 @@ It's the other station, a big one.
 Yes.
 
 [00:21:33] Art Bell:  
-And they're going to carry the full five hour program.
+And they're going to carry the full five-hour program.
 
 [00:21:36] Caller 4 (Mary):  
 Yes. Oh, hallelujah. Oh, I'll be so glad to hear you. Most interesting, but I did have to call you and say wonderful.

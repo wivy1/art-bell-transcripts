@@ -671,7 +671,7 @@ Empathy?
 An emotional sense, at least.
 
 [01:30:40] Art Bell:  
-All right. I want to make an appeal right now, and that is, most of you heard or will hear on repeat the letter I read from the nurse about this lady whose fetus disappeared. Ten week fetus just flat disappeared. Now I understand that there are privacy issues. I understand, as I mentioned to you, we're talking to her. We're trying to get permission from the patient, but it's not an easy thing to do. People don't want to talk about this. It's the last thing in the world they want to talk about. But I'm I am making an appeal. If you're a healthcare worker who has experienced this, Much as the doctor talked about earlier, remember. Shh, remember that. That might not be all that common, or it might be. I don't know. But if you've lost a fetus in that area, and you said it was between around ten weeks, but between what and what, doctor?
+All right. I want to make an appeal right now, and that is, most of you heard or will hear on repeat the letter I read from the nurse about this lady whose fetus disappeared. Ten-week fetus just flat disappeared. Now I understand that there are privacy issues. I understand, as I mentioned to you, we're talking to her. We're trying to get permission from the patient, but it's not an easy thing to do. People don't want to talk about this. It's the last thing in the world they want to talk about. But I'm I am making an appeal. If you're a healthcare worker who has experienced this, Much as the doctor talked about earlier, remember. Shh, remember that. That might not be all that common, or it might be. I don't know. But if you've lost a fetus in that area, and you said it was between around ten weeks, but between what and what, doctor?
 
 [01:31:38] David Jacobs:  
 I'm going to say between nine and twelve, just to give a span.
@@ -1306,7 +1306,7 @@ Sounds like it, though.
 Seemed out of this planet, you know. I had no other way of explaining it, but you know, your hubrid theory kind of fit in very nicely, you know.
 
 [02:19:24] Art Bell:  
-Yeah, it indeed does. All right, look again. I'm going to say this again. If there's any women out there who don't mind talking, and or healthcare workers who have seen these embryos disappear around the 10 week mark, plus or minus a little bit. I sure would appreciate an email, `artbell@knye.com`. That's `artbell@knye.com`. Mark, you're on the air.
+Yeah, it indeed does. All right, look again. I'm going to say this again. If there's any women out there who don't mind talking, and or healthcare workers who have seen these embryos disappear around the 10-week mark, plus or minus a little bit. I sure would appreciate an email, `artbell@knye.com`. That's `artbell@knye.com`. Mark, you're on the air.
 
 [02:19:52] Caller 12 (Mark):  
 Howdy. One of my earliest memories I have as a young young child is a nightmare about gray aliens and whatnot, a face floating above my head. I think in a crib,

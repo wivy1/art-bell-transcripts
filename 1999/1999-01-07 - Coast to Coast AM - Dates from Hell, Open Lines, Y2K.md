@@ -673,7 +673,7 @@ I were cute.
 You were cute.
 
 [00:44:46] Caller 8 (Philip):  
-Back in my 20s, when I were cute, oh, I dated like these. I went out with these really attractive and spoiled women, like you know pretty much equally separated within a six week period, and they wanted to go out with me because I was cute. So we went out and.
+Back in my 20s, when I were cute, oh, I dated like these. I went out with these really attractive and spoiled women, like you know pretty much equally separated within a six-week period, and they wanted to go out with me because I was cute. So we went out and.
 
 [00:45:02] Art Bell:  
 Did you feel like a piece of meat?
@@ -4063,7 +4063,7 @@ Everybody was like, "Yeah, big deal." The Russians.
 Yeah.
 
 [03:06:19] Caller 42 (Dave):  
-Well, when I read these articles, it was real quick. Was Russia and Belarus got together? Then the EU got real cozy with the Chinese and then the Chinese, Russian, and India want to get together and have a strategic, what they call a strategic triangle, and then Russia deployed those nuke missiles and they're all combat ready. And this is within a four week span. And I haven't even heard this on the news. I just caught this at different wire services on the net. And when you look at all of this stuff, and Russia's going to export 20% more weapons down to the areas because they're exploiting you know their obvious hatred of us now. When you look at it and put all these stories together, it's almost like in one month of December the whole world literally shifted and we've been like totally isolated. I don't know if you've been following that or.
+Well, when I read these articles, it was real quick. Was Russia and Belarus got together? Then the EU got real cozy with the Chinese and then the Chinese, Russian, and India want to get together and have a strategic, what they call a strategic triangle, and then Russia deployed those nuke missiles and they're all combat ready. And this is within a four-week span. And I haven't even heard this on the news. I just caught this at different wire services on the net. And when you look at all of this stuff, and Russia's going to export 20% more weapons down to the areas because they're exploiting you know their obvious hatred of us now. When you look at it and put all these stories together, it's almost like in one month of December the whole world literally shifted and we've been like totally isolated. I don't know if you've been following that or.
 
 [03:07:17] Art Bell:  
 Yeah, I'm following.

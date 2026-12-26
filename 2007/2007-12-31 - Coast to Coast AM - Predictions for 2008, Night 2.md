@@ -2244,7 +2244,7 @@ It is you, Art. It's Rick in Concord, California. First of all, congratulations 
 Well, I don't know if I can declare it kicked yet, but you know, at three weeks, I'm feeling really good. I never got past a few hours, much less three weeks. So I'm feeling pretty good. And here I've been on the air for a couple of days and haven't touched one. And
 
 [01:56:31] Caller 46 (Rick):  
-I did it five years ago, and after three weeks I was clear. Then I took it up again. Stupid me. Secondly, I'm in the same boat you are. At 53, I'm a father of a two month old and the father of a 20 month old.
+I did it five years ago, and after three weeks I was clear. Then I took it up again. Stupid me. Secondly, I'm in the same boat you are. At 53, I'm a father of a two-month-old and the father of a 20-month-old.
 
 [01:56:47] Art Bell:  
 So congratulations.

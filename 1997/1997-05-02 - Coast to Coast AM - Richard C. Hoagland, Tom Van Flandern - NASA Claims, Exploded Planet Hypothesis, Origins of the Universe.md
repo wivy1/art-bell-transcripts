@@ -383,7 +383,7 @@ Well, I've never seen anything.
 The more, well, I'm talking about the nitty gritty details. The more I'm scouring the web and finding the reports of this professional and that professional and that institute and this institute, every single posting, every single says that Hale is one in a million. It's bigger and brighter and has got more stuff going on. In other words, I've almost used the term comet. It's like if you wanted to see all the pieces of Tom's model assembled in one humongous, gorgeous object designed to be observed and to be learned from, you couldn't do better than Hale-Bopp. And
 
 [00:37:25] Art Bell:  
-So, in your estimation, whatever the risk was, you thought it was fairly minimal compared to the possible rewards of taking a five minute look in Earth's shadow of helping at the risk, in your opinion. And here now we have an agency refusing to take those kind of risks. A good assessment? 
+So, in your estimation, whatever the risk was, you thought it was fairly minimal compared to the possible rewards of taking a five-minute look in Earth's shadow of helping at the risk, in your opinion. And here now we have an agency refusing to take those kind of risks. A good assessment? 
 
 [00:37:44] Richard C. Hoagland:  
 That's right.
@@ -798,7 +798,7 @@ Yes.
 All right. That's the degree of bureaucratization, of fossilization. The way you keep secrets is you create a bureaucracy where people don't talk to each other, and it has to go up the chain of command, and committees have to make huge decisions.
 
 [01:14:08] Art Bell:  
-How can you prove that there is an up to one minute delay? How can you prove that? Can you?
+How can you prove that there is an up to one-minute delay? How can you prove that? Can you?
 
 [01:14:13] Richard C. Hoagland:  
 Yeah. Of course.
@@ -810,7 +810,7 @@ How?
 Because I call certain people in Houston and I have them provide you the absolute evidence that in fact there's almost a minute delay.
 
 [01:14:24] Art Bell:  
-Is that an intentional digital one minute delay? Kind of like the delay I have here, so I can save my career if somebody says it allows them.
+Is that an intentional digital one-minute delay? Kind of like the delay I have here, so I can save my career if somebody says it allows them.
 
 [01:14:33] Richard C. Hoagland:  
 It and it it can be overridden. And what's interesting is apparently the night in December last year when the STS 80 footage came down, somebody made a conscious decision to show that outside sequence live.

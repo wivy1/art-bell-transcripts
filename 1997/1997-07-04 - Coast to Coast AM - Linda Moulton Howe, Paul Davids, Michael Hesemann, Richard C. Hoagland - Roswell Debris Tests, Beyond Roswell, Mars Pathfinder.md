@@ -1970,7 +1970,7 @@ Gotcha. All right, east of the Rockies, you're on the air with Richard C. Hoagla
 Yeah, I just wanted to know why didn't NASA just come out on the 20th or say that they were going to land on the 20th, instead of saying, okay, it's going to be on July 4th, and you know, do all this.
 
 [02:48:06] Art Bell:  
-Well, the answer to that is a long drawn out one that we have covered extensively in five hour programs. The answer is, and I can give it, saving a lot of trouble here, that there are things that they want to look at in the Cydonia region that they don't want us to look at. Put simply, things that would indicate that we are not alone, or that at one time we were not alone. However, you want to look at it. First time caller line, you're on the air with Richard C. Hoagland.
+Well, the answer to that is a long drawn out one that we have covered extensively in five-hour programs. The answer is, and I can give it, saving a lot of trouble here, that there are things that they want to look at in the Cydonia region that they don't want us to look at. Put simply, things that would indicate that we are not alone, or that at one time we were not alone. However, you want to look at it. First time caller line, you're on the air with Richard C. Hoagland.
 
 [02:48:35] Caller 11 (Chad):  
 Hi, Art. This is Chad of Dallas, Texas.

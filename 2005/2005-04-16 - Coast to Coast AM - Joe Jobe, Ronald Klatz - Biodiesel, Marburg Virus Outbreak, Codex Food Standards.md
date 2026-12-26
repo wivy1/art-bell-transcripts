@@ -1476,7 +1476,7 @@ Our press
 Is usually anybody with anybody with a discerning mind should be asking the same questions you are, and I am, and and the problem is, I think the biggest problem is there's nowhere to go for these answers. You ask them, but they don't-they don't get answered.
 
 [02:07:36] Art Bell:  
-Yeah, we just have-you know-I-I just have the internet, which is going to give you a little more information. Frankly, in fact, maybe sometimes too much information. So much you can't discern what's true and what's BS. So at least it's a source outside the regular American five minute newscast or thirty minute newscast, whatever you can fit in 22 minutes or whatever it is, minus commercials. So there's a little bit overload of some information out there, but how does one pick through the wheat and the chaff and get to the kinds of answers to these questions that we need? I don't know, and I guess you don't either, and that really scares me because that's your biz.
+Yeah, we just have-you know-I-I just have the internet, which is going to give you a little more information. Frankly, in fact, maybe sometimes too much information. So much you can't discern what's true and what's BS. So at least it's a source outside the regular American five-minute newscast or thirty-minute newscast, whatever you can fit in 22 minutes or whatever it is, minus commercials. So there's a little bit overload of some information out there, but how does one pick through the wheat and the chaff and get to the kinds of answers to these questions that we need? I don't know, and I guess you don't either, and that really scares me because that's your biz.
 
 [02:08:19] Ronald Klatz:  
 Well, well, maybe one of your listeners knows, Art?

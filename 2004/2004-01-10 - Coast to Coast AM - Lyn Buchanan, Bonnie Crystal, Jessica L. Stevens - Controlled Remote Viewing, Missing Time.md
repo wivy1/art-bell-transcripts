@@ -1841,7 +1841,7 @@ I stress it sometimes to the point where people say, "Oh, well, he's just trying
 Yes.
 
 [02:13:53] Lyn Buchanan:  
-That need is there. It's part of the training, and it has to be. I see people who go for a one day course and workshop in remote viewing, and they come away and they immediately go out and try to save the world by finding missing children and all that, and they, in the process, they tend to destroy themselves as well as everyone else.
+That need is there. It's part of the training, and it has to be. I see people who go for a one-day course and workshop in remote viewing, and they come away and they immediately go out and try to save the world by finding missing children and all that, and they, in the process, they tend to destroy themselves as well as everyone else.
 
 [02:14:16] Art Bell:  
 There would be no way to meet with the mind of Christ and have that experience and not have it profoundly affect your entire spiritual belief system and life and I guess everything, huh?

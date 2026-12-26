@@ -323,7 +323,7 @@ I would prefer that they have at least that individuals' prospective candidates 
 Are there advanced or specialized courses that can or should be taken after the basic course? A kind of postgraduate work.
 
 [00:30:27] Edward A. Dames:  
-This is a professional development course. We only teach a professional development course. It is 10 days with a one day break. It's very intensive. It is very intensive indeed. There's a lot to be learned, and there are no postgraduate courses. However, we want. we want graduates for the next year to fax us copies of their work to make sure that they are not going off course and to make sure that the rigorous protocols, the controls that are installed to make this work correctly, are not are not being violated. And we do that by having the home office monitor the work of the chosen work that our graduates do.
+This is a professional development course. We only teach a professional development course. It is 10 days with a one-day break. It's very intensive. It is very intensive indeed. There's a lot to be learned, and there are no postgraduate courses. However, we want. we want graduates for the next year to fax us copies of their work to make sure that they are not going off course and to make sure that the rigorous protocols, the controls that are installed to make this work correctly, are not are not being violated. And we do that by having the home office monitor the work of the chosen work that our graduates do.
 
 [00:31:16] Art Bell:  
 What what criterion do you use for choosing those who then go on to become, in effect, residents or employees of PSI TECH?

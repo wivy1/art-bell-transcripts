@@ -699,7 +699,7 @@ I would think by the time a clinician comes to you, for example, he would be sor
 Well, I often do see clinicians who begin to suspect that they can't explain their cases, but until recently, it was more likely to be that the person themselves would leave a psychologist that was trying to put them into a particular category. I, very often, the, because there is this sexual, reproductive aspect to the encounter, a lot of times, the mental health professional will be looking for a history of sexual abuse, which can be doubly harmful because it not only is barking up the wrong tree sometimes, but it also will tend to sow distrust between family members unnecessarily. So that that can be a particular problem.
 
 [01:08:13] Art Bell:  
-All right, all right. Doctor Mack, hold on. We'll be back to you. We're at the half hour mark. You're listening to Dreamland. My guest is Harvard Professor John Mack. Remember, to get a copy of this program or any other Dreamland program, call area code 503-664-7966, 24 hours a day.
+All right, all right. Doctor Mack, hold on. We'll be back to you. We're at the half-hour mark. You're listening to Dreamland. My guest is Harvard Professor John Mack. Remember, to get a copy of this program or any other Dreamland program, call area code 503-664-7966, 24 hours a day.
 
 [01:08:40] Art Bell:  
 Free line, you're on the air with Doctor Mack. Where are you calling from, please?

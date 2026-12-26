@@ -1270,7 +1270,7 @@ Yes.
 He had said-I found out on the news late tonight that they had said that they're gonna. They're demanding about just letting them out. They said that they're either gonna go ahead and castrate him, or they're gonna send him off to a halfway house far away from Houston.
 
 [01:21:46] Art Bell:  
-Well, it's a problem, no matter how you look at it. I, I don't know what they're going to do. Keep a-somebody just said your governor said he's going to put a 24 hour guard on the guy. Is that right?
+Well, it's a problem, no matter how you look at it. I, I don't know what they're going to do. Keep a-somebody just said your governor said he's going to put a 24-hour guard on the guy. Is that right?
 
 [01:21:59] Caller 16 (Scott):  
 I haven't heard too much about that. I do know he was saying something about the indeterminate sentencing and all that about how long it takes them to keep it in.

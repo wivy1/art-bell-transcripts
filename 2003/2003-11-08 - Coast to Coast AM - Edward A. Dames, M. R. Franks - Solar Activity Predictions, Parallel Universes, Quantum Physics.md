@@ -80,7 +80,7 @@ We did what we had to do. What I just said. We had to go and since we had alread
 Ed, there are many people who think they can account for what's going on in the sun right now. They think comets are impacting the sun, and sure enough, comets passing by close or impacting do seem to have an effect on the sun. Do you have any idea what's behind the activity that you are seeing with our sun? Any idea what the causative agent is? Why is our in other words, why is our sun beginning to go nuts? What's going on?
 
 [00:19:46] Edward A. Dames:  
-Well, I honestly have not looked, nor have I even thought about looking. I think it's a good question. My surmise is that based upon my not remote viewing, but my own research, is that the sun has an 11,500 year cycle, and every 11,500 years or thereabouts, the sun goes ballistic and fries the Earth, and that's why you that's why records of man don't go back more than 9,000 years. It takes about twenty five hundred years to rebuild society and then get rolling again.
+Well, I honestly have not looked, nor have I even thought about looking. I think it's a good question. My surmise is that based upon my not remote viewing, but my own research, is that the sun has an 11,500-year cycle, and every 11,500 years or thereabouts, the sun goes ballistic and fries the Earth, and that's why you that's why records of man don't go back more than 9,000 years. It takes about twenty five hundred years to rebuild society and then get rolling again.
 
 [00:20:17] Art Bell:  
 Because it's like some giant reset switch.
@@ -173,7 +173,7 @@ Well, I was about to ask if you were a scientist who studied the sun and you wer
 Almost always, almost always, because I'm a trained generalist. I'm a trained observer. I'm a very very good observer. I'd have to take my data and my sketches to a solar physicist and say what is this and he or she may not have enough information in my data. They may need more. They may have to ask me. Ask me. I do this with doctors too. Well, I need to know more about this aspect in your sketch. Exactly. I go back, get more detail until a threshold value is reached, to where the scientist knows what they're dealing with and can say what that is. And I might not have ever heard that word before.
 
 [00:31:53] Art Bell:  
-This cycle that you refer to, this 11,000 year cycle, were you able to look back and virtually see that at one other point in our history, everything was virtually sterilized? It was
+This cycle that you refer to, this 11,000-year cycle, were you able to look back and virtually see that at one other point in our history, everything was virtually sterilized? It was
 
 [00:32:07] Edward A. Dames:  
 Fried. It looked like a supernova, but it wasn't. It looked like the sun went into a supernova. It was so hysterical in its output of gas, protons and mass, and the Earth was a virtual rotisserie.

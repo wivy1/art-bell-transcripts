@@ -791,7 +791,7 @@ A lot of the 70s
 Is all good.
 
 [00:59:04] Art Bell:  
-A lot of the 70 year olds may not be watching, but in that group that you really need, you've got them.
+A lot of the 70-year-olds may not be watching, but in that group that you really need, you've got them.
 
 [00:59:09] Bryce Zabel:  
 Well, so far, you know, it seems to be that way. And I also you know think that. Dark Skies is very friendly to multiple generations. I have, you know, young kids who enjoy watching the show because of the effects and the creatures and just the kind of the fun of the thing. But there, but a lot of my contemporaries enjoy the show because of the '60s angle. And then my father, for example, who is watching the show, is a history teacher who I'm sure is watching the show and probably finds certain things to be fairly problematic and other things to be very interesting. But it's fun to watch.
@@ -1073,7 +1073,7 @@ But
 Yes, sir.
 
 [01:15:11] Art Bell:  
-No, no, you're not. It's not on. It's got a two week hiatus. Thank you very much, baseball.
+No, no, you're not. It's not on. It's got a two-week hiatus. Thank you very much, baseball.
 
 [01:15:16] Caller 8 (Scott):  
 Okay, well.
@@ -1106,7 +1106,7 @@ Oh yes, he is convinced and has convinced many. There are artifacts on the moon 
 It's so tempting I can't stay away from it. We will be doing, in fact, we have the very next episode is called Mercury Rising, and it deals with sort of a black ops program within the NASA program, and it does have to do with a secret moon base, and I think you'll be very intrigued by it.
 
 [01:16:55] Art Bell:  
-I knew it. I suppose you guys are having fits at the two week hiatus after just two episodes. How unfair, huh?
+I knew it. I suppose you guys are having fits at the two-week hiatus after just two episodes. How unfair, huh?
 
 [01:17:01] Bryce Zabel:  
 Well, it's nuts, and but on the other hand, I don't necessarily blame NBC because they they wanted to put us on the air and get their new Saturday night lineup launched, so they did the right thing there, and and it's I guess it's not their fault that they have to go up against baseball, and I, you know, I guess to their credit, they're not sacrificing us against. Well, I mean, they've got baseball; they have to put it on. So, I think that the one thing that I can say is I don't think NBC will be holding us responsible for having great numbers when we return, and maybe we'll surprise everybody.
@@ -3137,7 +3137,7 @@ Just fine. I got two questions for you.
 All right.
 
 [02:48:07] Caller 37 (Jamie):  
-One is I've been a listener to for you about three months now, and here recently it stopped going, staying for the five hours. It just started going off at the four hour mark.
+One is I've been a listener to for you about three months now, and here recently it stopped going, staying for the five hours. It just started going off at the four-hour mark.
 
 [02:48:18] Art Bell:  
 Well, maybe they have started a morning show there in Montgomery. I mean, what comes on?
@@ -4070,10 +4070,10 @@ Hello, this is Nisa, awake in Las Vegas.
 Well, how are you doing?
 
 [03:16:47] Caller 52 (Nisa):  
-I'm doing fine. I got a green light story for you, but it's a twenty year old one.
+I'm doing fine. I got a green light story for you, but it's a twenty-year-old one.
 
 [03:16:52] Art Bell:  
-Twenty year old one?
+Twenty-year-old one?
 
 [03:16:53] Caller 52 (Nisa):  
 Mm-hmm. When I've given you those stories about the Integratron, and I just faxed you, that area is called Landers.

@@ -1115,7 +1115,7 @@ Yeah. So there probably are at the outer edges of galactic areas of the universe
 Stretched,
 
 [01:35:26] Carl Edward Baugh:  
-Stretched, and time dilated. But all of that within a 6,000 year framework.
+Stretched, and time dilated. But all of that within a 6,000-year framework.
 
 [01:35:32] Art Bell:  
 Wow.

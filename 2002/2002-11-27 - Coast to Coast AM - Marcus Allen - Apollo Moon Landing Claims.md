@@ -1975,7 +1975,7 @@ So there were certainly lunar sets built. There are photographs which are quite 
 Okay. So what are you suggesting occurred?
 
 [02:04:32] Marcus Allen:  
-Right, what I'm suggesting occurred is that when they were doing the simulations, they were being done in real time. If it was an eight day mission, the simulation lasted eight days in order to get the control center technicians, the guys behind the TV screens,
+Right, what I'm suggesting occurred is that when they were doing the simulations, they were being done in real time. If it was an eight-day mission, the simulation lasted eight days in order to get the control center technicians, the guys behind the TV screens,
 
 [02:04:51] Art Bell:  
 Right,

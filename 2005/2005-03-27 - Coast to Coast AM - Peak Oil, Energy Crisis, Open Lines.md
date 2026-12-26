@@ -318,7 +318,7 @@ Do you think that Americans and Canadians, I'll add Canadians, can accept the ki
 I absolutely do believe in that myself. I'm only 20. I'm ready for reality. I think this whole world needs a reality wake up call and maybe take a step back. I do believe the government is always hiding information. We can take that even from John F. Kennedy. They won't allow his files to open up for 75 years.
 
 [00:40:08] Caller 5:  
-Why do they have to hide things from us? Why are Why is it not only the Canadian government but the American government putting these ideas in our head that we're all five year olds and that we don't know how to look after ourselves? With them keep shielding us.
+Why do they have to hide things from us? Why are Why is it not only the Canadian government but the American government putting these ideas in our head that we're all five-year-olds and that we don't know how to look after ourselves? With them keep shielding us.
 
 [00:40:24] Art Bell:  
 Maybe because they don't know the solution themselves and what's the point in panicking us if they don't know what to do. I don't know. That's only one possibility.

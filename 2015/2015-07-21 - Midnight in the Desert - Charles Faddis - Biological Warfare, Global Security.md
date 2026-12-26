@@ -587,7 +587,7 @@ Oh yes.
 I mean, if somebody was operating drones over Kansas from another nation, making decisions about people to hit, we would probably react pretty strongly to it. Now, again, I'm not saying whether that. I mean, it may be in fact that in some situations we don't have any choice; that we don't have a cooperating government. There's a threat on the ground, and this is the mechanism we have. All I'm saying is, when you choose that mechanism, you have to accept the fact that you're going to, even people that are not on the side of the bad guys, are going to have good reasons why they may not really like the fact that you are taking making drone strikes in their territory without their permission. That's just that goes with the territory. You can't you cannot expect otherwise.
 
 [01:05:06] Art Bell:  
-Sure. And if a 12 year old sees his dad get killed, then we probably got somebody who's going to be thinking about buttons they can push when the time is right to get revenge.
+Sure. And if a 12-year-old sees his dad get killed, then we probably got somebody who's going to be thinking about buttons they can push when the time is right to get revenge.
 
 [01:05:20] Charles Faddis:  
 Yeah, well, and you're also going to have you're also going to face the fact again this is a reality goes with the territory. The enemy is going to do everything they can to make propaganda value out of every strike.

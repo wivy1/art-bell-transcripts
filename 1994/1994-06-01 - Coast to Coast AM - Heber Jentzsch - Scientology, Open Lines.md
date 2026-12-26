@@ -987,7 +987,7 @@ Hi, Art. I think Olaf Tinkowski at the last minute, before he can keep that plea
 That might be right. Yes.
 
 [01:41:00] Caller 14:  
-And I think he'll probably at the last minute switch over. I'm pretty sure he would take a six month sentence versus a maybe a hundred and some years in jail. Well,
+And I think he'll probably at the last minute switch over. I'm pretty sure he would take a six-month sentence versus a maybe a hundred and some years in jail. Well,
 
 [01:41:11] Art Bell:  
 I'm not sure, sir. I'm not sure that the offer remains open after they actually go to court. I think he could probably take the agreement up until they walk into court.
@@ -1025,7 +1025,7 @@ Good evening, Art. This is Steve from KNUS in Denver.
 Hi, Steve.
 
 [01:43:52] Caller 15 (Steve):  
-Hey. I hear you talk about how much the government's wasting and Congress spending a buck fifty for every buck. Let me tell you about another way I think we're wasting money. I just got off a four month assignment of working for FEMA.
+Hey. I hear you talk about how much the government's wasting and Congress spending a buck fifty for every buck. Let me tell you about another way I think we're wasting money. I just got off a four-month assignment of working for FEMA.
 
 [01:44:05] Art Bell:  
 Oh.

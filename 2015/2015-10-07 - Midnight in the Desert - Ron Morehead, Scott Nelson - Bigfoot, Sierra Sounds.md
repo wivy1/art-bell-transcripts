@@ -1147,7 +1147,7 @@ Right. Right.
 So these are the some of the better quality ones we had, and but yeah, this went on for. That's what makes it so interesting because it went on for not just one or two times. It went on for years.
 
 [01:31:59] Art Bell:  
-All right. Now the next thing, you know, we could go on and on about this, but even with the three hour show, we're pressed a little because I want to allow callers and stuff like that. So the next one says Vocal Exchange Two. So, is this kind of like the first one we heard, only different?
+All right. Now the next thing, you know, we could go on and on about this, but even with the three-hour show, we're pressed a little because I want to allow callers and stuff like that. So the next one says Vocal Exchange Two. So, is this kind of like the first one we heard, only different?
 
 [01:32:19] Ron Morehead:  
 No, this is between me and one of the creatures.

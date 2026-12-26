@@ -183,7 +183,7 @@ All right, take care, Linda.
 Take care, Art.
 
 [00:13:57] Art Bell:  
-That's Linda Moulton Howe, literally at the airport, and sometimes that's the way things work out. I thought she had perhaps spaced out on the time change that, of course, we all went through the one hour time change.
+That's Linda Moulton Howe, literally at the airport, and sometimes that's the way things work out. I thought she had perhaps spaced out on the time change that, of course, we all went through the one-hour time change.
 
 Well, on a summer afternoon in 1964, Budd Hopkins and two others watched a small, round metallic craft maneuver in the sky over Cape Cod. This daylight sighting marked the beginning of his interest in UFO phenomena. But his first nationally known investigation did not take place until 1975. Well, I understand that you need a while to think about an experience. Then a UFO apparently landed less than a mile from Manhattan, was observed from various vantage points by a number of witnesses. Budd Hopkins' carefully researched account of this incident appeared in the Village Voice, Cosmopolitan magazine, and elsewhere, and was covered extensively by television and radio, Budd is an accomplished author, probably the nation's premier UFO investigator. And he has appeared just about on everybody's important television show, and I'm sure that you know him, so he doesn't really need a great introduction beyond all of that. Let's go to Budd Hopkins. Budd, good evening.
 

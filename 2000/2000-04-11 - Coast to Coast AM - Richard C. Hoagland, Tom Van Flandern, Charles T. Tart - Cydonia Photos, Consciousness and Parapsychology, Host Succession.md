@@ -1682,7 +1682,7 @@ We'll end on an exciting note for the break.
 Yeah, that's right. All right, good. Proof, scientific proof. We'll talk about that when we get back. Don't touch that dial.
 
 [02:35:10] Dorothy McIntyre:  
-ABC News. I'm Dorothy McIntyre. A meeting had been planned for today in Washington between Elian Gonzalez and his father. Now the boy's great uncle says the meeting is not going to take place. ABC's Dean Staley says it appears the boy's Miami relatives are starting to realize there's an inevitable conclusion to the nearly five month old saga.
+ABC News. I'm Dorothy McIntyre. A meeting had been planned for today in Washington between Elian Gonzalez and his father. Now the boy's great uncle says the meeting is not going to take place. ABC's Dean Staley says it appears the boy's Miami relatives are starting to realize there's an inevitable conclusion to the nearly five-month-old saga.
 
 [02:35:28] Dean Staley:  
 I think there is a feeling of desperation among the family members here, doing everything and anything they can to try to make some sort of arrangement so that Elian can stay here in the U.S. And I think they're just running out of options to try to make that happen.

@@ -488,7 +488,7 @@ Well, I'm hoping so.
 I mean, it could have been anything, any kind of apparition. Maybe a ghost, sure. Maybe, maybe anything, huh? But anyway, welcome to the club. I mean, you've seen something that wasn't real.
 
 [00:36:57] Caller 9 (Steve):  
-I've had four different people here in my house who have all seen things, and I also have a 21 month old granddaughter who lives with me.
+I've had four different people here in my house who have all seen things, and I also have a 21-month-old granddaughter who lives with me.
 
 [00:37:07] Art Bell:  
 Well, we know that

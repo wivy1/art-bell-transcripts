@@ -1291,7 +1291,7 @@ No, no. The opposition was a writer, a very clever writer, who also seemed to be
 Congratulations, you won.
 
 [02:05:17] Stanton Friedman:  
-Yeah, you know what surprised me? I did 40 interviews during that two week period. Radio, television, newspapers, whatever. There was a publicist going crazy, arranging all these things all over England, and I found that 98% of the English journalists knew nothing about the subject. Many of my audiences, none of them had read any of the five large-scale scientific studies that I discussed. So, even though there are some fine English ufologists, this was by and large a country which hasn't heard about the science side of things. So to get 60% under those circumstances of, I mean, a pretty good audience at Oxford University, was very pleasing to my partner and I.
+Yeah, you know what surprised me? I did 40 interviews during that two-week period. Radio, television, newspapers, whatever. There was a publicist going crazy, arranging all these things all over England, and I found that 98% of the English journalists knew nothing about the subject. Many of my audiences, none of them had read any of the five large-scale scientific studies that I discussed. So, even though there are some fine English ufologists, this was by and large a country which hasn't heard about the science side of things. So to get 60% under those circumstances of, I mean, a pretty good audience at Oxford University, was very pleasing to my partner and I.
 
 [02:06:02] Art Bell:  
 Why do you think they're so generally uninformed on the subject there?

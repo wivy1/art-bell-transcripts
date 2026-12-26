@@ -1434,7 +1434,7 @@ All right. In that case, people have a lot to look forward to, Peter. Again, my 
 Thank you.
 
 [01:56:57] Art Bell:  
-All right. Good night. That is Peter Novak, and his book is The Division of Consciousness. And that is indeed something to consider, isn't it? All right. What we are going to do with the remainder of the evening, another couple hours, is nothing but open lines, unscreened, unpredictable. The complete unknown. If you want to, Brenda was a particularly interesting call, wasn't she? If you would like to respond to what Brenda had to say, if you have an answer for that that would make some sense, I'd like to hear it. Because I just can't imagine any reasonable answer to what a three year old would say about, and just an immediate response with an absolute story about how she died. That really is eerie, isn't it? All right. We're going to break here at the top of the hour, and when we come back, two hours of the absolute unknown. So, if you've got something you'd like to slip in, here we are from the High Desert. I'm Art Bell. The news on Richard C. Hoagland. Good. Richard has come through the operation intact and is in recovery, and we're going to have to watch him very closely for the next oh, 48 hours, let's say, and get him out of the woods. So if you've been thinking good thoughts, don't stop. This is Coast to Coast AM.
+All right. Good night. That is Peter Novak, and his book is The Division of Consciousness. And that is indeed something to consider, isn't it? All right. What we are going to do with the remainder of the evening, another couple hours, is nothing but open lines, unscreened, unpredictable. The complete unknown. If you want to, Brenda was a particularly interesting call, wasn't she? If you would like to respond to what Brenda had to say, if you have an answer for that that would make some sense, I'd like to hear it. Because I just can't imagine any reasonable answer to what a three-year-old would say about, and just an immediate response with an absolute story about how she died. That really is eerie, isn't it? All right. We're going to break here at the top of the hour, and when we come back, two hours of the absolute unknown. So, if you've got something you'd like to slip in, here we are from the High Desert. I'm Art Bell. The news on Richard C. Hoagland. Good. Richard has come through the operation intact and is in recovery, and we're going to have to watch him very closely for the next oh, 48 hours, let's say, and get him out of the woods. So if you've been thinking good thoughts, don't stop. This is Coast to Coast AM.
 
 [01:59:48] Art Bell:  
 Good morning, everybody. Recognize this. Got a little story for you here. It's called the Blonde Boater. Yes, one more blonde joke. I'm sorry, I can't help myself. This one's too good. Plus, it is a true story. Last summer, down on Lake Isabella, located in the high desert, an hour east of Bakersfield, a blonde, new to boating, was having a problem. No matter how hard our blonde tried, she just couldn't get her brand new 22-foot Bayliner to perform. It simply wouldn't get on a plane at all. It was very sluggish. In almost every single maneuver she tried, no matter how much power she applied, after about an hour of trying to make it go, she pulled over to a nearby marina. Perhaps they could tell her what was wrong. A thorough topside check revealed everything was in perfect working order. The engine, fine. The outdrive went up and down. The prop, the correct size and pitch. All of that. So, one of the marina guys jumped in the water, obviously to check, and he came up choking. He was laughing so hard. You see, under the boat, still strapped securely in place, was the trailer. All right. If you're ready, here comes unscreened, unpredictable. Who knows what's going to happen? Open lines. Ready? First-time caller line. You're on the air. Good morning.
@@ -2706,16 +2706,16 @@ You're kidding.
 No, and I looked at her and I said, "Really?"
 
 [02:57:59] Art Bell:  
-Wait a minute. This was a three year old.
+Wait a minute. This was a three-year-old.
 
 [02:58:01] Caller 28 (Jenny):  
 At three,
 
 [02:58:02] Art Bell:  
-A three year old,
+A three-year-old,
 
 [02:58:03] Caller 28 (Jenny):  
-Three year old, right? So I looked at her, and I've always been a very curious person, and I said, really? And you like to drink beer? And she said, yes. And she said, and my husband didn't care for it very much because sometimes I would get up on the tables and dance. And I said, you get up on the tables and dance?
+Three-year-old, right? So I looked at her, and I've always been a very curious person, and I said, really? And you like to drink beer? And she said, yes. And she said, and my husband didn't care for it very much because sometimes I would get up on the tables and dance. And I said, you get up on the tables and dance?
 
 [02:58:27] Art Bell:  
 You gotta be kidding!

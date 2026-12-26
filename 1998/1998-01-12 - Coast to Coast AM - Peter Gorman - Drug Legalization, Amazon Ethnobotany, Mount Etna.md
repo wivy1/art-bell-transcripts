@@ -263,7 +263,7 @@ And welcome to the club.
 And crack. And all messed up. There are women who will give their sell their babies for crack. I mean, it is a really serious drug. What do you feel about that? I mean, once you separate marijuana from the rest,
 
 [00:33:31] Peter Gorman:  
-That's the thing. I mean, in my heart of hearts, I'm a parent, and I'm a parent of a 12 year old, a nine year old, a baby.
+That's the thing. I mean, in my heart of hearts, I'm a parent, and I'm a parent of a 12-year-old, a nine-year-old, a baby.
 
 [00:33:38] Art Bell:  
 Yep.
@@ -854,7 +854,7 @@ I've never done a year, but two months last two months, three months last three.
 Does it really?
 
 [01:31:32] Peter Gorman:  
-Yeah. Oh, we'll see. It went up past the two month line. It really, it's a real change. So, I'm excited. I'm going to be renting my sister-in-law's riverboat, one of the biggest riverboats in all of Peruvian Amazonia, about 120 feet long and 30 feet wide with three decks, and you know, I'm going to do some plant collecting out there and some fossil collecting and some artifact collecting and play with my kids and you know.
+Yeah. Oh, we'll see. It went up past the two-month line. It really, it's a real change. So, I'm excited. I'm going to be renting my sister-in-law's riverboat, one of the biggest riverboats in all of Peruvian Amazonia, about 120 feet long and 30 feet wide with three decks, and you know, I'm going to do some plant collecting out there and some fossil collecting and some artifact collecting and play with my kids and you know.
 
 [01:32:05] Art Bell:  
 Yeah, I know. I think, have a good time. I know. I wish I could go. All right, here we go. I promised them phone action this hour, so it's here. West of the Rockies, you're on the air with Peter Gorman. Where are you, please?
@@ -1730,7 +1730,7 @@ I know, Vince. I don't disagree with you. I just don't know that I am prepared t
 Welcome to the program, those of you who joined at this hour. Anything is possible tonight, anything at all. Who knows? But then again, that's kind of the way I like it.
 
 [02:35:42] Art Bell:  
-All right, Art. The hostage situation in Japan is now resolved. A 41 year old in custody, nobody hurt. He was a disgruntled leftist who claimed other countries were stealing Japan's money. That's Dale in Port Washington. Thank you, Dale. Really, other countries stealing Japan's money? Well, if that sort of thing was a reason for taking hostages, the New York Stock Exchange would have been out of. Boy, think how many years people have been disgruntled in this country about Japan's lopsided trading practices with the U.S. There'd be no trading here if we'd done as they, as he did there. East of the Rockies, you're on the air. Good morning.
+All right, Art. The hostage situation in Japan is now resolved. A 41-year-old in custody, nobody hurt. He was a disgruntled leftist who claimed other countries were stealing Japan's money. That's Dale in Port Washington. Thank you, Dale. Really, other countries stealing Japan's money? Well, if that sort of thing was a reason for taking hostages, the New York Stock Exchange would have been out of. Boy, think how many years people have been disgruntled in this country about Japan's lopsided trading practices with the U.S. There'd be no trading here if we'd done as they, as he did there. East of the Rockies, you're on the air. Good morning.
 
 [02:36:39] Caller 24:  
 Good morning.

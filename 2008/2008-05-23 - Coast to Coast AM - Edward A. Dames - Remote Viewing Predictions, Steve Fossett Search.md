@@ -827,7 +827,7 @@ I understand. I understand. But in the solar, in this last solar minimum, so cal
 [01:37:02] Art Bell:  
 I do. There was one solar flare, thank God, not directed toward Earth, that went directly off any scale they have to measure by. I'm Art Bell.
 
-Morning all. Filling in for George Noory, who's taking a vacation day off, gives you a three day weekend, and as I mentioned earlier, certainly needed when you do a nightly program like this. It takes it out of you, believe me. Ed Dames, Major Ed Dames, remote viewer, is my guest, and in a moment we'll sort of review some of what we've touched on tonight, and that's a very great deal. Top of the hour, we'll go to open lines and questions for Ed Dames. Stay right there, Ed.
+Morning all. Filling in for George Noory, who's taking a vacation day off, gives you a three-day weekend, and as I mentioned earlier, certainly needed when you do a nightly program like this. It takes it out of you, believe me. Ed Dames, Major Ed Dames, remote viewer, is my guest, and in a moment we'll sort of review some of what we've touched on tonight, and that's a very great deal. Top of the hour, we'll go to open lines and questions for Ed Dames. Stay right there, Ed.
 
 I normally wouldn't bring this up, but I've got quite a number of fast blasts like this. I'll pick one. William from Boise, Idaho, says, "Art, I've noticed that the sunshine on my lawn has changed." Actually, he means not that. I think he says my sun-loving grass is pale and stunted in the open areas and grows thick and green in the shade. Something is up, and I have a number like that. Any comments?
 

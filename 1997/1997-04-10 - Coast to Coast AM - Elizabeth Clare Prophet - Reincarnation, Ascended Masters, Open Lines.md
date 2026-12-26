@@ -302,7 +302,7 @@ Yes, we're in that transition right now.
 How long will that last?
 
 [00:33:23] Elizabeth Clare Prophet:  
-Well, the age of Aquarius will be that 2,150 year period, just as Pisces had that same figure. And so we are entering Aquarius. Much of what is happening right now is Aquarian in nature, such as technology, such as computers, such as all kinds of advancements in medicine. Everywhere you look, fantastic leaps are taking place, and and and people are moving on to a tremendous ability in technology, which goes along with the age of Aquarius.
+Well, the age of Aquarius will be that 2,150-year period, just as Pisces had that same figure. And so we are entering Aquarius. Much of what is happening right now is Aquarian in nature, such as technology, such as computers, such as all kinds of advancements in medicine. Everywhere you look, fantastic leaps are taking place, and and and people are moving on to a tremendous ability in technology, which goes along with the age of Aquarius.
 
 [00:33:59] Art Bell:  
 Well, we certainly are moving rapidly.
@@ -635,7 +635,7 @@ I think it happens. You know, I believe love on in love at first sight. I think 
 Exactly, I do too. I experience that. Could you explain to the audience just who Saint Germain is? Who is he? What is his role? That sort of thing.
 
 [01:05:42] Elizabeth Clare Prophet:  
-Each one of the ages, the two thousand year periods that we're talking about, is ages. There is a ruling hierarch of that age, who carries a specific flame, and the hierarch of the age of Aquarius is Saint Germain, and there are angels and legions of light, all of whom serve him, on that seventh ray of Aquarius. So it is his time to rule the world for that 2,000 year period. Saint Germain was embodied as Francis Bacon. He was embodied as the prophet Samuel. He had tremendous skills and ability in the French courts. He could change metals into gold. He was known as the wonder man of Europe. He made his ascension several hundred years ago, and he is the one who will guide us through this 2,000 year period. And he is greatly beloved by his students throughout the world.
+Each one of the ages, the two thousand year periods that we're talking about, is ages. There is a ruling hierarch of that age, who carries a specific flame, and the hierarch of the age of Aquarius is Saint Germain, and there are angels and legions of light, all of whom serve him, on that seventh ray of Aquarius. So it is his time to rule the world for that 2,000-year period. Saint Germain was embodied as Francis Bacon. He was embodied as the prophet Samuel. He had tremendous skills and ability in the French courts. He could change metals into gold. He was known as the wonder man of Europe. He made his ascension several hundred years ago, and he is the one who will guide us through this 2,000-year period. And he is greatly beloved by his students throughout the world.
 
 [01:06:41] Art Bell:  
 And has Saint Germain told you of, and I mean you, not your late husband only, but yourself as well. What is just ahead for our world? This transition.

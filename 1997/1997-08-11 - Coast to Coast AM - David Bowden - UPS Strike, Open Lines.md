@@ -1208,7 +1208,7 @@ I'm sure it is. I'm sure there's a lot of differences depending on how big your 
 What do you mean when you say the union is playing dirty? What do you mean?
 
 [01:13:37] Caller 12:  
-Well, okay, I'll give you an example. You know, I get a phone call the other day telling me that if I don't go picket, that I'm going to be fined. Okay, well, I did not sign that strike authorization. All right. Now I don't feel like if I didn't sign it, I shouldn't have to go down there and picket. And then if and if I don't, they're going to find me. All right. Now I feel like when it comes right down to it, you know, my wife doesn't work, and I've got a brand new six month old baby. Okay, I'm very limited as far as how long I can go without this without working. All right. So I feel like my loyalty first comes to my family. All right. And at this point, the way things are going with the union, I'm losing my loyalty to the union. All right, and my family's coming first. And if it comes right down to it, I'm gonna go to work. All right, now
+Well, okay, I'll give you an example. You know, I get a phone call the other day telling me that if I don't go picket, that I'm going to be fined. Okay, well, I did not sign that strike authorization. All right. Now I don't feel like if I didn't sign it, I shouldn't have to go down there and picket. And then if and if I don't, they're going to find me. All right. Now I feel like when it comes right down to it, you know, my wife doesn't work, and I've got a brand new six-month-old baby. Okay, I'm very limited as far as how long I can go without this without working. All right. So I feel like my loyalty first comes to my family. All right. And at this point, the way things are going with the union, I'm losing my loyalty to the union. All right, and my family's coming first. And if it comes right down to it, I'm gonna go to work. All right, now
 
 [01:14:23] Art Bell:  
 For UPS.
@@ -1937,7 +1937,7 @@ You're getting $10.50 an hour when you're doing a $20 an hour job, and that's wh
 Wants to weaken the union.
 
 [02:16:49] Caller 20 (Sean):  
-They want to weaken the union, and that is union busting, and we cannot have that. Unions are so important to the country. What that unions brought about child labor laws. They brought about the 40 hour work week, time and a half over forty hours.
+They want to weaken the union, and that is union busting, and we cannot have that. Unions are so important to the country. What that unions brought about child labor laws. They brought about the 40-hour work week, time and a half over forty hours.
 
 [02:17:05] Art Bell:  
 Are you comfortable that the Teamsters are handling your pension properly?

@@ -701,7 +701,7 @@ Yes, I believe it's 8 o'clock. It's in prime time Sunday Showcase on Animal Plan
 How long is it? Is it one hour? Two hours?
 
 [01:38:58] Peter von Puttkamer:  
-No, it's a two hour special.
+No, it's a two-hour special.
 
 [01:39:00] Art Bell:  
 Good, good, good, good.

@@ -2199,7 +2199,7 @@ In these rituals, in these spells, some of these things that you might need just
 That is correct. Okay. And so therefore you can get them through us. Right. But the reason why I put it together is really for people to know it and understand it and be able to go anywhere and buy it.
 
 [02:34:02] Art Bell:  
-Gotcha. All right. The gentleman who was on prior to the half hour break, you're back on, sir. But we don't have a lot of time trying to get us into.
+Gotcha. All right. The gentleman who was on prior to the half-hour break, you're back on, sir. But we don't have a lot of time trying to get us into.
 
 [02:34:08] Caller 14:  
 Okay. I just thought I'd mention something else that I tried to find earlier in The People's Almanac under nine rules of superstitious etiquette.

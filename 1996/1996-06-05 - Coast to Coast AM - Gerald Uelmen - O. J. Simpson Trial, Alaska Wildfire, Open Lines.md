@@ -1566,7 +1566,7 @@ Well, you know what I meant.
 But I know what you mean. But anyways, to me, to me, all this stuff that's going on, and I'm considered some kind of a nut because I this this nation is under a curse. All the curses because they don't know where Israel is. They think Israel is in Palestine, and Israel is in Christ.
 
 [02:07:54] Art Bell:  
-All right, sir. And so the end times, and there, there with your fire. Well, this nation is in trouble. The soul of this country is wounded. What did I read an article an hour ago about a 16 year old raping a one year old, which is now in the hospital. And I can pick those stories day by day by day. Actually, I can't even ignore them anymore. I used to just put them aside. I just was, and there are so many of them now, and collectively it adds up to me, to a nation that is in very serious trouble. Very serious trouble. What I call the quickening. It's real. First time caller line. You're on the air.
+All right, sir. And so the end times, and there, there with your fire. Well, this nation is in trouble. The soul of this country is wounded. What did I read an article an hour ago about a 16-year-old raping a one-year-old, which is now in the hospital. And I can pick those stories day by day by day. Actually, I can't even ignore them anymore. I used to just put them aside. I just was, and there are so many of them now, and collectively it adds up to me, to a nation that is in very serious trouble. Very serious trouble. What I call the quickening. It's real. First time caller line. You're on the air.
 
 [02:08:43] Caller 23:  
 Hi. Art.

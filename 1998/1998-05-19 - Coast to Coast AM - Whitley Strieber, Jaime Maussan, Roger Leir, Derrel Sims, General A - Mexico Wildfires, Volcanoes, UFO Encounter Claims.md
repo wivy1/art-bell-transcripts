@@ -264,7 +264,7 @@ That's right. I think that is the that is correct, and we, you know, we have to 
 That's one possibility. Another, of course, is the activity on the sun. Listen, we're rapidly running out of time. I know you're on a book tour. Where are you going to be next?
 
 [00:37:51] Whitley Strieber:  
-Okay, today Phoenix, tomorrow Las Vegas. Incidentally, I want to say before we go, and I'm going to be very quick about this, I have a special on NBC in the fall, two hour special called Confirmation. If anyone has any video they would like us to look at, any pictures, send them to PO Box 7770 Burbank, California 91510. The mainstream television is getting into this at last, Art. And anyone who wants to fax us anything, 213-874-5964.
+Okay, today Phoenix, tomorrow Las Vegas. Incidentally, I want to say before we go, and I'm going to be very quick about this, I have a special on NBC in the fall, two-hour special called Confirmation. If anyone has any video they would like us to look at, any pictures, send them to PO Box 7770 Burbank, California 91510. The mainstream television is getting into this at last, Art. And anyone who wants to fax us anything, 213-874-5964.
 
 [00:38:31] Art Bell:  
 All right. All right. Where are you going to be in Phoenix?

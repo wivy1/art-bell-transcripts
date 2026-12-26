@@ -437,7 +437,7 @@ You know, it would take some time to sort through all that material.
 Right, but you've had the advantage of talking to some people on the inside, and you would think they would have tried to have taken it further.
 
 [00:40:45] Charles Shults III:  
-You would think so, yes. Now we've got a two month lead time at any rate, and that in itself says a lot. And I've covered my trail very carefully. I've notarized and documented everything, so there can't be any question about the finding the dates what we've discovered and everything. So and the technical work everything is heavily referenced. Everything has backups, and if you check the site itself, there are links to everything. So everything has an authority or a reference behind it.
+You would think so, yes. Now we've got a two-month lead time at any rate, and that in itself says a lot. And I've covered my trail very carefully. I've notarized and documented everything, so there can't be any question about the finding the dates what we've discovered and everything. So and the technical work everything is heavily referenced. Everything has backups, and if you check the site itself, there are links to everything. So everything has an authority or a reference behind it.
 
 [00:41:15] Art Bell:  
 All right, that's the most important thing. Listen, you're a really obviously interesting guy. How about sticking around for a while? Radio.

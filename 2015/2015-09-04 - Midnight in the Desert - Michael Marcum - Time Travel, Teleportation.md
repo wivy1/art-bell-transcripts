@@ -236,7 +236,7 @@ Was that's right. But not rich.
 No, not by a long shot. Not
 
 [00:19:56] Art Bell:  
-By. Okay. So at some point, your twenty one year old brain said, "Transformer, Transformer, Where can I get a transformer or two?" And that's that's. I guess when you came up with the idea of looking around for a spare power company transformer.
+By. Okay. So at some point, your twenty-one-year-old brain said, "Transformer, Transformer, Where can I get a transformer or two?" And that's that's. I guess when you came up with the idea of looking around for a spare power company transformer.
 
 [00:20:18] Michael Marcum:  
 Yeah, I mean basically it's like, well, I need more kVA. It's like, oh, a pole, a pole transformer. Those, those are powerful enough.
@@ -1166,7 +1166,7 @@ Well, that's the thing. I figured if I'd think about too long, I'm going to chic
 So.
 
 [01:08:51] Michael Marcum:  
-I mean, a lot of 20 year olds are like that. So.
+I mean, a lot of 20-year-olds are like that. So.
 
 [01:08:53] Art Bell:  
 They are. And and a lot of them never make thirty.
@@ -1475,7 +1475,7 @@ So those two years, it's like they just don't exist for you, which means that yo
 Yeah, I mean, it's it's. I mean, long story short I mean as far as the time travel aspect of it is it basically works the same way as general basically relativity.
 
 [01:30:54] Art Bell:  
-All your long stories are I'm noticing short. So we've got a good long show not that long so you can make long stories medium that'd be all right. All right hold tight Mike Madman Marcum is my guest. 18 to 20 years hey that's a two year difference between our interviews. Two years the man was gone. I'm Art Bell.
+All your long stories are I'm noticing short. So we've got a good long show not that long so you can make long stories medium that'd be all right. All right hold tight Mike Madman Marcum is my guest. 18 to 20 years hey that's a two-year difference between our interviews. Two years the man was gone. I'm Art Bell.
 
 [01:31:49] Leo Ashcraft (recording):  
 Dark Matter News. I'm Leo Ashcraft.

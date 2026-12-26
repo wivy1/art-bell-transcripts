@@ -1330,7 +1330,7 @@ I'm going to be there. I don't normally go to demonstrations. I'm going to go to
 Okay.
 
 [01:31:27] Richard C. Hoagland:  
-Now the second event is going to be that evening at the DoubleTree Hotel in the nice part of Pasadena, about a mile away from JPL, we're putting on a five hour intensive that evening, starting at about 7 o'clock. And Ron Nicks, who is our geologist on the project, one of them, and Ken Johnston, who's been on your program many times, former NASA expert, test pilot, currently at Boeing, will join me, and we may have a couple of surprise guests. And our discussion for the evening is going to be pretty groundbreaking because we have been since our last program several weeks ago looking intensively at the Pathfinder imagery. We have had some major breakthroughs in this 15-year quest to find out what the heck NASA is really up to.
+Now the second event is going to be that evening at the DoubleTree Hotel in the nice part of Pasadena, about a mile away from JPL, we're putting on a five-hour intensive that evening, starting at about 7 o'clock. And Ron Nicks, who is our geologist on the project, one of them, and Ken Johnston, who's been on your program many times, former NASA expert, test pilot, currently at Boeing, will join me, and we may have a couple of surprise guests. And our discussion for the evening is going to be pretty groundbreaking because we have been since our last program several weeks ago looking intensively at the Pathfinder imagery. We have had some major breakthroughs in this 15-year quest to find out what the heck NASA is really up to.
 
 [01:32:14] Art Bell:  
 And that'll be all presented.
@@ -1534,10 +1534,10 @@ Well, you can't. You don't have 30 seconds. You will when we come back. We're at
 Art Bell is taking calls on the Wildcard Line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [01:43:56] Art Bell:  
-Did we or did we not go to the moon? James Collier in New York. Richard C. Hoagland near Albuquerque. We'll get back to them in a moment. All right, back now to James Collier and Richard C. Hoagland. James, you wanted to do a 30 second recap. Let's hear that.
+Did we or did we not go to the moon? James Collier in New York. Richard C. Hoagland near Albuquerque. We'll get back to them in a moment. All right, back now to James Collier and Richard C. Hoagland. James, you wanted to do a 30-second recap. Let's hear that.
 
 [01:44:13] James Collier:  
-All right, for my friends in L.A. Basically, it's a debate between Richard and I, and I have a 90 minute videotape out called "Was It Only a Paper Moon," and I'm claiming that we did not go to the moon based on what I've discovered and put on this 90 minute tape, which we'll give you how to get in the next hour. And what we've established so far is that I claim that one of the reasons, if you'd have gone to the moon and taken a video camera and put it on an astronaut and tilted it up and said, "There's the Earth," I would have believed we went, but they never did it. Richard debated that. All right, let me
+All right, for my friends in L.A. Basically, it's a debate between Richard and I, and I have a 90-minute videotape out called "Was It Only a Paper Moon," and I'm claiming that we did not go to the moon based on what I've discovered and put on this 90-minute tape, which we'll give you how to get in the next hour. And what we've established so far is that I claim that one of the reasons, if you'd have gone to the moon and taken a video camera and put it on an astronaut and tilted it up and said, "There's the Earth," I would have believed we went, but they never did it. Richard debated that. All right, let me
 
 [01:44:44] Art Bell:  
 Stop it. Hold it, James. Let me stop you right there. Right here's the facts. It says here is the photo that James Collier claims can't be found. In five minutes, I found it at `http://www.nix.nasa.gov`. Can't Mister Collier perform a single web search? The picture reference is image number AS17-134-2038. It shows Harrison Schmitt, the lunar horizon, the Earth, and Old Glory all in one shot.
@@ -2282,7 +2282,7 @@ At a time.
 I know. I'm going to tell you. I when you get my video.
 
 [02:37:27] Richard C. Hoagland:  
-Remember the amount of money spent by Ron Howard on Apollo thirteen to film in tiny 30 second segments that footage in the so called Vomit Comet. We have literally hundreds of hours of zero gravity.
+Remember the amount of money spent by Ron Howard on Apollo thirteen to film in tiny 30-second segments that footage in the so called Vomit Comet. We have literally hundreds of hours of zero gravity.
 
 [02:37:42] James Collier:  
 I know. Well, get me right.
@@ -2400,7 +2400,7 @@ Of course.
 It's bad footage.
 
 [02:45:35] Art Bell:  
-All right, hold it there. We're at the top of the hour, and we'll be back. To get a copy of this program, you can call 1-800-917-4278. Obviously, it's going to be a five hour show. That's 1-800-917-4278. Operators are you know standing around and waiting. We'll be right back.
+All right, hold it there. We're at the top of the hour, and we'll be back. To get a copy of this program, you can call 1-800-917-4278. Obviously, it's going to be a five-hour show. That's 1-800-917-4278. Operators are you know standing around and waiting. We'll be right back.
 
 [02:46:53] Ross Mitchell (recording):  
 West of the Rockies at 1-800-618-8255. 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the CBC Radio Network.

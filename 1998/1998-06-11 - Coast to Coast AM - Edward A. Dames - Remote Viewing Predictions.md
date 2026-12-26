@@ -551,7 +551,7 @@ Yes. Very deep canyons in glaciated areas. For instance, Alaska, Canada, the Can
 A lava tube. Well, with your luck, though, the Sun will begin the magma movement and you'll be in a lava tube.
 
 [02:21:00] Edward A. Dames:  
-No, this is about a 50,000 year old lava tube.
+No, this is about a 50,000-year-old lava tube.
 
 [02:21:07] Art Bell:  
 Okay.

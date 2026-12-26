@@ -757,7 +757,7 @@ And also, I'd like to say, year after year, sound has been referenced in differe
 All right. Well, let's see. Let's field a couple of questions. East of the Rockies, you're on the air with Ed and Kris Sherwood.
 
 [01:44:30] Caller 9 (Frost):  
-Yes, Art. This is Frost from Louisville, Kentucky. 12 year listener, fourth time caller. Hello. I was curious if your guests had ever seen. I seen years ago a video of two, like you talked about that plasma lighter, or you know, if they two of them floated around a field, a wheat field, and floated around a zigzag back and forth, and all at once they stopped, come together, and then the whole entire crop circle lay down in one quick pass.
+Yes, Art. This is Frost from Louisville, Kentucky. 12-year listener, fourth time caller. Hello. I was curious if your guests had ever seen. I seen years ago a video of two, like you talked about that plasma lighter, or you know, if they two of them floated around a field, a wheat field, and floated around a zigzag back and forth, and all at once they stopped, come together, and then the whole entire crop circle lay down in one quick pass.
 
 [01:44:57] Ed Sherwood:  
 We know the video. Unfortunately, in our view, that was a hoax. It was a well exposed hoax. The person who

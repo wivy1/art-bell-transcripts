@@ -1232,7 +1232,7 @@ So if it could happen here, it could happen on another planet with similar volca
 That's right. Like the oceans of Europa, which is one of our ideas.
 
 [00:58:21] Art Bell:  
-All right, Richard, we're at the half hour mark. Gather yourself, take a good deep breath, and we'll be right back.
+All right, Richard, we're at the half-hour mark. Gather yourself, take a good deep breath, and we'll be right back.
 
 [00:58:26] Richard C. Hoagland:  
 All right.

@@ -590,7 +590,7 @@ I would. I have missed for quite a number of nights, except for last night. I ca
 That's right, and I know that you, of course, disagree with that and have reached other conclusions. We'll get to that, Ed. But listen, we've got a lot of new listeners out there, and they have no idea what remote viewing is. And so, just the short version, if you would. You spent years in the military doing it. Now, years as a civilian, and so tell people what remote viewing really is.
 
 [00:50:08] Edward A. Dames:  
-It is a way that one train. We are trained psychics. That's what we were in the military in a top secret unit. We were we are trained to gather as much general information, data and sketches, information and sketches about a target, a person, place, thing or an event, in a 45 minute period. As much data as possible. We are alert and attentive when we do this. It's not an altered state. And generally speaking, what we do is what we take advantage of, avail ourselves of a discovery. Discovery was discovered in a laboratory in 1983, and the discovery is in essence the way that the unconscious mind communicates information to conscious that it's sort of the syntax and the grammar for the way it does that, in a way that precludes imagination from entering into the process or interfering with that data stream.
+It is a way that one train. We are trained psychics. That's what we were in the military in a top secret unit. We were we are trained to gather as much general information, data and sketches, information and sketches about a target, a person, place, thing or an event, in a 45-minute period. As much data as possible. We are alert and attentive when we do this. It's not an altered state. And generally speaking, what we do is what we take advantage of, avail ourselves of a discovery. Discovery was discovered in a laboratory in 1983, and the discovery is in essence the way that the unconscious mind communicates information to conscious that it's sort of the syntax and the grammar for the way it does that, in a way that precludes imagination from entering into the process or interfering with that data stream.
 
 [00:51:12] Art Bell:  
 Well, one thing I know you did was to locate some gas canisters in Iraq.
@@ -1478,10 +1478,10 @@ Right. You want those?
 Yeah, of course. For the continental U.S. and Hawaii, it's 1-800-556-0391
 
 [02:25:12] Art Bell:  
-Is that a 24 hour number?
+Is that a 24-hour number?
 
 [02:25:14] Edward A. Dames:  
-Yeah, it's a 24 hour number, and the other 24 hour number for Canada and Alaska is 1-888-878-0333.
+Yeah, it's a 24-hour number, and the other 24-hour number for Canada and Alaska is 1-888-878-0333.
 
 [02:25:30] Art Bell:  
 For Canada and Alaska.
@@ -1817,7 +1817,7 @@ Hi, my name is Michelle. I'm calling from Portland, Oregon. I'm Michelle. Hi. Ba
 Talk about the beginnings of it in the military, of course. Do you want to elaborate on that? And the interesting question there for me was. That didn't work out?
 
 [02:52:33] Edward A. Dames:  
-It began as a discovery by Ingo Swann, one of the West's greatest natural psychics, and that that breakthrough discovery was the coordinate remote viewing (CRV) structure in 1983. '82, '83. It took him many years to develop it, but that was the breakthrough. That, in fact, I took that from him, took it into the deep dark world of intelligence, began to work out the bugs so it could be militarily useful. In 1989, 2 years prior to retirement, I founded PSI TECH and began to develop the techniques, civilianize the techniques, and improve them until now they can be taught on videotape. Very powerful techniques, and they're self-correcting, there have been individuals that could not be trained. There were two females that went into the CIA Stargate program. They failed my remote viewing course in the military, and we have had two commercial students out of a 10 day commercial course that we just finished teaching fail. One because he was mentally imbalanced, and the other because she refused to stop smoking marijuana, and she couldn't focus. She would go into a stream of consciousness type of thing.
+It began as a discovery by Ingo Swann, one of the West's greatest natural psychics, and that that breakthrough discovery was the coordinate remote viewing (CRV) structure in 1983. '82, '83. It took him many years to develop it, but that was the breakthrough. That, in fact, I took that from him, took it into the deep dark world of intelligence, began to work out the bugs so it could be militarily useful. In 1989, 2 years prior to retirement, I founded PSI TECH and began to develop the techniques, civilianize the techniques, and improve them until now they can be taught on videotape. Very powerful techniques, and they're self-correcting, there have been individuals that could not be trained. There were two females that went into the CIA Stargate program. They failed my remote viewing course in the military, and we have had two commercial students out of a 10-day commercial course that we just finished teaching fail. One because he was mentally imbalanced, and the other because she refused to stop smoking marijuana, and she couldn't focus. She would go into a stream of consciousness type of thing.
 
 [02:53:46] Art Bell:  
 Very interesting. All right, Wildcard Line, you're on the air with Major Ed Dames. Hi. Hi.

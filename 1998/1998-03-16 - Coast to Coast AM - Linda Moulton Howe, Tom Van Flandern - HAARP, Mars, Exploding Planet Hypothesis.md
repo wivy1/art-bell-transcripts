@@ -1139,7 +1139,7 @@ All right. Well, give us the question first, very quickly.
 Question is, I didn't catch the very beginning of the show, but the parent planet theory to Mars. Do we know how big it would have been?
 
 [02:22:10] Art Bell:  
-Ah, all right. And on that note, we will break here at the half hour point. Caller, hold on. It is a good question. If Mars was the moon of much larger planet, how big was that planet? How much gravity would there have been, and what type of beings would have evolved? I'm Art Bell. This is Coast to Coast AM.
+Ah, all right. And on that note, we will break here at the half-hour point. Caller, hold on. It is a good question. If Mars was the moon of much larger planet, how big was that planet? How much gravity would there have been, and what type of beings would have evolved? I'm Art Bell. This is Coast to Coast AM.
 
 [02:22:36] Unknown Speaker 1 (recording):  
 The talk station, AM 1500 KSTP.

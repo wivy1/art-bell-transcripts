@@ -2581,7 +2581,7 @@ And I was wondering the fact that if he does go in time, that let's say in a let
 Yeah.
 
 [01:34:19] Caller 15 (Rick):  
-Well, in that one year time, in real reality, he has died. What happens? Is he dead then, or is he? Where is he then? Can't come back. See.
+Well, in that one-year time, in real reality, he has died. What happens? Is he dead then, or is he? Where is he then? Can't come back. See.
 
 [01:34:32] Mike Marcum:  
 Well, that goes back to that. It's called the multiverse. There is what it is. Like a okay, like in Timecop, that guy ran into himself and basically disaster happened.

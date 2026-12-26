@@ -626,7 +626,7 @@ That I want to get through. That I want to get through.
 That's clear.
 
 [00:32:06] David John Oates:  
-That much is clear. So we agree on that. Now I do not document the word alien in reverse because it's exactly the same forwards as well as backwards, you're speaking to a machine and say alien, and it comes out as alien in reverse. So I avoid documenting that one. Plus there's some other phrases that what I call constant reversals. They will always reverse to say the same thing. There's about fifty of them that we teach in class, and unless it's in a very concise, coherent sentence with direct complementarity, I avoid documenting them. And I deliberately didn't document alien in that particular one because it was only a two minute tape, and you know I want to hear a lot more than that. All right, Ken. Put my reputation online.
+That much is clear. So we agree on that. Now I do not document the word alien in reverse because it's exactly the same forwards as well as backwards, you're speaking to a machine and say alien, and it comes out as alien in reverse. So I avoid documenting that one. Plus there's some other phrases that what I call constant reversals. They will always reverse to say the same thing. There's about fifty of them that we teach in class, and unless it's in a very concise, coherent sentence with direct complementarity, I avoid documenting them. And I deliberately didn't document alien in that particular one because it was only a two-minute tape, and you know I want to hear a lot more than that. All right, Ken. Put my reputation online.
 
 [00:32:48] Art Bell:  
 Ken, your reversals finally did come through clear. I don't know what you did to fix it, but they were finally loud enough to hear. I want to thank you for being here. And

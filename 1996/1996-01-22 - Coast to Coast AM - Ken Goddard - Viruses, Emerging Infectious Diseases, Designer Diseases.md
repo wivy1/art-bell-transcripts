@@ -585,7 +585,7 @@ Maybe not. But there's lots of other things. I mean, just somebody who doesn't l
 Well, or then there's always this: these airplanes. I mean, how long does it take to fly from, say, Auckland to San Francisco?
 
 [00:25:54] Ken Goddard:  
-I went to Australia, and I think it was like a 16 hour flight.
+I went to Australia, and I think it was like a 16-hour flight.
 
 [00:25:58] Art Bell:  
 16 hours.

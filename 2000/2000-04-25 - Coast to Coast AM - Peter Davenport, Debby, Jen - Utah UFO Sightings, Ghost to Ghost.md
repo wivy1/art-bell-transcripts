@@ -1241,7 +1241,7 @@ Actually, I do, sir. It happened in Anchorage, Alaska. A friend of mine was work
 You bet.
 
 [01:07:04] Caller 7 (Dean):  
-So finally, after much, how do you say, finagling, because it was kind of a military base, he finally let me go one weekend when everybody was kind of like in transition between different, I guess they, because you had to literally live in this mountain when you got shipped in here, so it was kind of weird. It was like once you got into the you know through the about 20 minute railroad trip, it was you're pretty much locked in.
+So finally, after much, how do you say, finagling, because it was kind of a military base, he finally let me go one weekend when everybody was kind of like in transition between different, I guess they, because you had to literally live in this mountain when you got shipped in here, so it was kind of weird. It was like once you got into the you know through the about 20-minute railroad trip, it was you're pretty much locked in.
 
 [01:07:24] Art Bell:  
 Wow.
@@ -1259,7 +1259,7 @@ It was, and it was something I'd never heard of. And when you looked at it from 
 Inside a mountain.
 
 [01:08:04] Caller 7 (Dean):  
-Inside a mountain, and well, the train trip alone was amazing. Just going through a you know twenty, it was like a twenty minute trip to go actually inside of it, and then once you got out, you got off the train. There was a military hospital, what looked like kind of an airbase building, kind of like one of those old military buildings.
+Inside a mountain, and well, the train trip alone was amazing. Just going through a you know twenty, it was like a twenty-minute trip to go actually inside of it, and then once you got out, you got off the train. There was a military hospital, what looked like kind of an airbase building, kind of like one of those old military buildings.
 
 [01:08:21] Art Bell:  
 Sure.

@@ -176,7 +176,7 @@ Oh yes.
 You know I've served with some people who set a great example, who are certainly in keeping with what I think a member of the clergy should be is for truth and veracity. So,
 
 [00:23:17] Art Bell:  
-Senator, I know that we're right up against a half hour break here. Are you able to stay for the next segment?
+Senator, I know that we're right up against a half-hour break here. Are you able to stay for the next segment?
 
 [00:23:24] Harry Reid:  
 I'll be happy to.

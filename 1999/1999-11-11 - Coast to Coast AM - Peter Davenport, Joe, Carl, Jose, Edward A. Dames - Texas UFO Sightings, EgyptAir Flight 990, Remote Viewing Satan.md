@@ -424,7 +424,7 @@ What I'd like to do, Art, is go back to this incident that occurred over Missour
 Right.
 
 [00:29:50] Peter Davenport:  
-This incident to sort of fill in the gaps. The first tape I played was just the original report that we received. That was followed by several hours of conversations and investigation and all sorts of things. Let me, if I may, play about an 81 second cut. This is an edited conversation I had with a supervisor who was on duty in the Kansas City Center this morning, and this is what he had to report to us after he'd been briefed on what had been reported by the actual aircraft to Kansas City Center. This is the conversation I had with a supervisor. Here we go.
+This incident to sort of fill in the gaps. The first tape I played was just the original report that we received. That was followed by several hours of conversations and investigation and all sorts of things. Let me, if I may, play about an 81-second cut. This is an edited conversation I had with a supervisor who was on duty in the Kansas City Center this morning, and this is what he had to report to us after he'd been briefed on what had been reported by the actual aircraft to Kansas City Center. This is the conversation I had with a supervisor. Here we go.
 
 [00:30:35] Art Bell:  
 Good.
@@ -1055,10 +1055,10 @@ Yeah. Yeah. What a report that was. And if you listen carefully to Captain Carl,
 Yeah. And I think properly so, because we do not know what that object was. We don't know what those three lights were. Anomalous? Yes, they were anomalous, but that doesn't mean that they necessarily came from somewhere other than this planet. I suspect there are a lot of things that our military and our intelligence agencies are working on that I guess conceivably could explain that. But it comes back to the points that both those gentlemen made, and that is why would they do it over Dallas? Why would they be flying in commercial air lanes and not be talking to the air traffic control system? Why would they not show up on radar? Why did they not have a transponder? Right. Why are their lights anomalous? Why did they not have standard lighting systems to alert other aircraft. I mean, if because of any one of those anomalies, if they bump into somebody up there and cause a disaster, then the people who put it there are on the hook for liability.
 
 [01:14:29] Art Bell:  
-Well, the aircrew member just said it'd be such a terrible waste of space. Peter, we're out of time. You're the National UFO Reporting Center. You are supported by donations. The address, if you would like to make some, and we would love that, is P. O. Box 45623, University Station, Seattle, Washington, a zip code of 98145. I'll give that again. The National UFO Reporting Center, P. O. Box Four Five Six Two Three University Station, Seattle, Washington Zip Code Nine Eight One Four Five, and there is an emergency twenty four hour hotline. If something is happening right now, you can call area code 206-722-3000. That's 206-722-3000 twenty four hours a day. One hell of a report, Peter. Thank you.
+Well, the aircrew member just said it'd be such a terrible waste of space. Peter, we're out of time. You're the National UFO Reporting Center. You are supported by donations. The address, if you would like to make some, and we would love that, is P. O. Box 45623, University Station, Seattle, Washington, a zip code of 98145. I'll give that again. The National UFO Reporting Center, P. O. Box Four Five Six Two Three University Station, Seattle, Washington Zip Code Nine Eight One Four Five, and there is an emergency twenty-four-hour hotline. If something is happening right now, you can call area code 206-722-3000. That's 206-722-3000 twenty four hours a day. One hell of a report, Peter. Thank you.
 
 [01:15:27] Peter Davenport:  
-Yeah, thank you, Art. I'd like to say on those hours, prefer 8 a.m. to midnight. And this has been a 17 hour day for me. So if it's non emergency tonight, I'd ask that people delay their calls until a later day if they could.
+Yeah, thank you, Art. I'd like to say on those hours, prefer 8 a.m. to midnight. And this has been a 17-hour day for me. So if it's non emergency tonight, I'd ask that people delay their calls until a later day if they could.
 
 [01:15:41] Art Bell:  
 In other words, unless you've got a saucer 20 feet away, Peter wants to get some sleep tonight.
@@ -2105,7 +2105,7 @@ Yes.
 I'm getting a number of faxes, Ed. Somebody wanted me to ask you if Flight 998, when you remote viewed this thing, did you happen to note there were early reports that it landed at Edwards Air Force Base, then later denied? Do you happen to know offhand, or were you not viewing that aspect?
 
 [02:44:53] Edward A. Dames:  
-No, in technical remote viewing, it's extremely specific. When you qualify the search term, you think about library or internet search, you get exactly what you ask for. You don't want to become too general because you only you're only hanging in there for a 45 minute remote viewing session. You want to be able to make your search as elegant as possible so you can get the most unequivocal data in the shortest period of time. So this was pretty much cut and dried. Just I just wanted the cause of the crash. Period.
+No, in technical remote viewing, it's extremely specific. When you qualify the search term, you think about library or internet search, you get exactly what you ask for. You don't want to become too general because you only you're only hanging in there for a 45-minute remote viewing session. You want to be able to make your search as elegant as possible so you can get the most unequivocal data in the shortest period of time. So this was pretty much cut and dried. Just I just wanted the cause of the crash. Period.
 
 [02:45:23] Art Bell:  
 Okay. Ed, you've moved to the Hawaiian Islands. You've done this for a reason. Obviously, all hell is about to break loose, metaphorically, literally, I guess, as you have described it. So obviously, there are places where it's going to be safer to be and live than others, and. is that is that the case? Have you picked a place where survival is probable?

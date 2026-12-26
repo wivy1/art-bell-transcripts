@@ -2215,7 +2215,7 @@ Well, budding scientists have to eat.
 Yes.
 
 [02:17:15] Art Bell:  
-You sell you sell the tapes for four hour tapes. How much are they?
+You sell you sell the tapes for four-hour tapes. How much are they?
 
 [02:17:19] John Hutchison:  
 Well, they're reduced down to a hundred each.

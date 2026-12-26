@@ -627,7 +627,7 @@ I got two questions. I guess they're probably one is in the ethical medical ethi
 All right.
 
 [01:22:21] Caller 2 (Steve):  
-The first one is like the clone. Like if you have a clone, there's a 30 year difference between the parent and the clone. And you were to do some exchange of blood, like transfusion, you know, from one host to the other.
+The first one is like the clone. Like if you have a clone, there's a 30-year difference between the parent and the clone. And you were to do some exchange of blood, like transfusion, you know, from one host to the other.
 
 [01:22:39] Art Bell:  
 Yes.
@@ -1686,7 +1686,7 @@ But I mean, here I am.
 Well, I'm glad to hear that, and I'm glad you're feeling better.
 
 [02:54:16] Art Bell:  
-Well, you can tell when I do 30 minute monologues and stuff. You know, I'm feeling better. When I come on the air and go, all right, well the lines are open. How about some calls? You know, I've got a problem.
+Well, you can tell when I do 30-minute monologues and stuff. You know, I'm feeling better. When I come on the air and go, all right, well the lines are open. How about some calls? You know, I've got a problem.
 
 [02:54:31] Caller 19:  
 Yep. Okay. Well, that's about all I wanted to say.

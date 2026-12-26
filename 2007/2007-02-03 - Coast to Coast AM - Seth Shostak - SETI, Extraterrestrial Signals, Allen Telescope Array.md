@@ -803,7 +803,7 @@ Yeah, well, as I say, that's certainly a possibility, and it was more of a possi
 Okay, all right, hold it right there. Other than the terrestrial broadcasting we do of radio and television, I think there was only one instance of our world transmitting a signal into outer space, and that lasted for all of about 15 seconds or so. So I wonder why we imagine that other civilizations would do it for any extended period of time. I'm Art Bell.
 
 [01:18:38] Art Bell:  
-What I mentioned just prior to the break was I think it was about a fifteen second. I don't think it was 15 minutes. I think it was about a 15 second signal that we once transmitted. Now, Arecibo is a receiving apparatus, basically, but at one point we apparently turned it into a transmitting apparatus, and I think transmitted a signal, a very strong signal, into space for about 15 seconds. When Seth gets back, we'll ask about that. Well, all right, Seth, is that true? Was it a 15 second burst transmission we made from Arecibo?
+What I mentioned just prior to the break was I think it was about a fifteen second. I don't think it was 15 minutes. I think it was about a 15-second signal that we once transmitted. Now, Arecibo is a receiving apparatus, basically, but at one point we apparently turned it into a transmitting apparatus, and I think transmitted a signal, a very strong signal, into space for about 15 seconds. When Seth gets back, we'll ask about that. Well, all right, Seth, is that true? Was it a 15-second burst transmission we made from Arecibo?
 
 [01:19:10] Seth Shostak:  
 Well, it was a little bit longer. Actually, it was three minutes, Art.
@@ -1088,7 +1088,7 @@ Right.
 Okay, hold it right there, Seth. We're at a break point. From the high desert, I'm Art Bell with Seth Shostak. 50 to 60 light years out. That means our signals could be that far out. In other words, 60 years of traveling at the speed of light. And I think the first broadcast, probably as noted in the movie Contact, was Hitler. I really do think it was the first. Anyway, we'll be right back.
 
 [01:38:14] Art Bell:  
-50 to 60 light years out, our stuff. Seth, that three minute transmission you talked about, the one made from Arecibo, it really wasn't repeated, and there's a reason why it wasn't repeated. If I'm if I remember correctly, there were a group of scientists who got together and said, you know, this might not be such a really spiffy idea because if we send out a specific signal intended to be received by ETs, they might receive it and they might come and investigate. And actually, that is the reason that we didn't continue doing it, isn't it?
+50 to 60 light years out, our stuff. Seth, that three-minute transmission you talked about, the one made from Arecibo, it really wasn't repeated, and there's a reason why it wasn't repeated. If I'm if I remember correctly, there were a group of scientists who got together and said, you know, this might not be such a really spiffy idea because if we send out a specific signal intended to be received by ETs, they might receive it and they might come and investigate. And actually, that is the reason that we didn't continue doing it, isn't it?
 
 [01:38:51] Seth Shostak:  
 Well, I don't think that that's quite true. It's

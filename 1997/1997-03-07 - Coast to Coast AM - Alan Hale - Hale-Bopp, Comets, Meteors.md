@@ -1648,7 +1648,7 @@ If I may, in my book, I've got some examples of some comet photographs I've take
 Okay.
 
 [01:52:15] Alan Hale:  
-And in fact, I have a lovely picture of Comet Hyakutake that I managed to take the night it came by the North Pole a year ago. When I was able to get away with a five minute exposure without trailing, but that's kind of unusual.
+And in fact, I have a lovely picture of Comet Hyakutake that I managed to take the night it came by the North Pole a year ago. When I was able to get away with a five-minute exposure without trailing, but that's kind of unusual.
 
 [01:52:27] Art Bell:  
 Wow. Depends, I guess, on the state of the atmosphere,

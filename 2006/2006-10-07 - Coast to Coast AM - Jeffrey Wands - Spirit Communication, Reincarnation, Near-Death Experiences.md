@@ -1291,7 +1291,7 @@ Well, not knowing your history or anything from that standpoint, but usually whe
 Oh yes. Have you ever had a psychic blank period?
 
 [02:08:05] Jeffrey Wands:  
-Only one time when I was going through something physically, I had gotten to a point where I was having like an issue with my heart, and what ended up happening was I actually had picked up, I guess, just a lot of negative energy and a lot of, you know, nonsense that had gone on, and I just went through maybe like a three week period, but it was more because I needed to rest and I needed to kind of recharge my batteries, but not like where it was years or anything like that.
+Only one time when I was going through something physically, I had gotten to a point where I was having like an issue with my heart, and what ended up happening was I actually had picked up, I guess, just a lot of negative energy and a lot of, you know, nonsense that had gone on, and I just went through maybe like a three-week period, but it was more because I needed to rest and I needed to kind of recharge my batteries, but not like where it was years or anything like that.
 
 [02:08:28] Art Bell:  
 Got it. All right, let's go west of the Rockies. You're on the air with Jeffrey Wands. Hi.

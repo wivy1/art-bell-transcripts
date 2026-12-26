@@ -665,7 +665,7 @@ It's a good question. I had a number of emails just now. One from Tangen Wan and
 A listener from Kent, Washington, says the following: Amazing show, Art, one of your best in a while. I think everyone can feel everything that John is talking about. The mood in America is dark and not good. I wonder how much more Americans can take war, gas, our economy, maybe even a draft. How much more?
 
 [02:09:33] John Hogue:  
-Well, the good side about, in an astrological sense, the good side about this energy is that it's a time for being up in arms. It really is a time for people to kind of look up, look around, and and do like the '60s song said, "Hey, what's that sound? Everybody, look what's going down." And and we're in that again. Forty year cycles repeating that what that song was describing, and sure
+Well, the good side about, in an astrological sense, the good side about this energy is that it's a time for being up in arms. It really is a time for people to kind of look up, look around, and and do like the '60s song said, "Hey, what's that sound? Everybody, look what's going down." And and we're in that again. Forty-year cycles repeating that what that song was describing, and sure
 
 [02:09:59] Art Bell:  
 Does feel that way.

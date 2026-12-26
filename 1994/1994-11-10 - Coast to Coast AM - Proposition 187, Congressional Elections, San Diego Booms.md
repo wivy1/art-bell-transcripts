@@ -1552,7 +1552,7 @@ Yes.
 Okay. When the new Congress comes, when the new Congress comes in, can they change that?
 
 [01:39:24] Art Bell:  
-Well, I guess they could, but I don't think they would. And so I think the only way that we can approach this is to flood Bob Dole and others in Congress with a request that they not do it in the lame duck session, that they stop that, and absolutely wait until the new Congress gets in, and everybody has a chance to read it and understand it, and then vote on it. We've got to stop the vote coming up this stupid one day session.
+Well, I guess they could, but I don't think they would. And so I think the only way that we can approach this is to flood Bob Dole and others in Congress with a request that they not do it in the lame duck session, that they stop that, and absolutely wait until the new Congress gets in, and everybody has a chance to read it and understand it, and then vote on it. We've got to stop the vote coming up this stupid one-day session.
 
 [01:39:55] Caller 27 (Mark):  
 Yeah. Exactly, and I think that you know, honestly, that's what they're going to do, and I can't imagine. It's like, like I said, Ralph Nader said, it's a, it's a NAFTA on steroids. I was reading that Macrovina report.

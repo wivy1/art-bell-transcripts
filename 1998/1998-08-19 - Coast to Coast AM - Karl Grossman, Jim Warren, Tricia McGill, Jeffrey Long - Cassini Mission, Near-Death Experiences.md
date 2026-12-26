@@ -2117,7 +2117,7 @@ Yeah, I really want you to.
 Okay.
 
 [02:36:22] Art Bell:  
-All right. All right. Then both of you stand by. There are going to be many people out there who are going to want copies of this program. To get a copy of this program, I'm getting so many inquiries. Please call 1-800-917-4278. It's going to be a four hour program. Again, it's 1-800-917-4278. And when I say ride, you know, hey, want If you want to take a ride, I mean a real ride, I had a real sharp one, but boy, it was a real ride, believe me.
+All right. All right. Then both of you stand by. There are going to be many people out there who are going to want copies of this program. To get a copy of this program, I'm getting so many inquiries. Please call 1-800-917-4278. It's going to be a four-hour program. Again, it's 1-800-917-4278. And when I say ride, you know, hey, want If you want to take a ride, I mean a real ride, I had a real sharp one, but boy, it was a real ride, believe me.
 
 [02:37:28] Ross Mitchell (recording):  
 To talk with Art Bell in the Kingdom of Nye, from east of the Rockies, dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. First time callers may reach Art at area code 702-727-1222, and you may call Art on the Wildcard line at area code 702-727-1295. To reach Art from outside the U.S., first dial your access number to the U.S.A. Then 800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.

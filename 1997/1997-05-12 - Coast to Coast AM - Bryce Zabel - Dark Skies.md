@@ -101,7 +101,7 @@ It's not the end of the line when you have international success because we are 
 Well, if you're pulling 20 shares in Britain where they're running it consecutively as it should be run, I would say there's definite hope.
 
 [00:10:34] Bryce Zabel:  
-There, you know, I know a lot. I've had some friends today call and say, "Gee, I'm really sorry to hear what happened." And the point is, the fans and myself, we've all been expecting this. We knew this was coming weeks ago. I mean, let's face it. When someone puts you in a nine week preemption, that's pretty much you know you don't need to end of the line.
+There, you know, I know a lot. I've had some friends today call and say, "Gee, I'm really sorry to hear what happened." And the point is, the fans and myself, we've all been expecting this. We knew this was coming weeks ago. I mean, let's face it. When someone puts you in a nine-week preemption, that's pretty much you know you don't need to end of the line.
 
 [00:10:52] Bryce Zabel:  
 Yeah, I don't think you need a newspaper headline to tell you what's happening. So we've been planning all along how to take the show on the road. And I have to tell you, I am quite heartened by what's going on. And I owe it all to the internet. Not only has the network situation changed, but the internet has allowed fans of television series to get together.

@@ -3646,7 +3646,7 @@ I will not give that information out.
 Why not?
 
 [02:38:06] Caller 27:  
-It's on the western half of the United States. I and others from the facility here, we travel in six month intervals right now.
+It's on the western half of the United States. I and others from the facility here, we travel in six-month intervals right now.
 
 [02:38:15] Art Bell:  
 Let me ask you this, just as a little hint: Is it going to be a good year for the Dodgers?
@@ -3664,7 +3664,7 @@ Well, six months back, I'm not six months forward.
 Oh, oh, I see.
 
 [02:38:31] Caller 27:  
-So they have us travel in six month intervals. They can confirm what happens rather quickly, so to speak.
+So they have us travel in six-month intervals. They can confirm what happens rather quickly, so to speak.
 
 [02:38:36] Art Bell:  
 But isn't that cheating in sports?

@@ -403,7 +403,7 @@ Yeah.
 Well, it sounds like probably one a very intriguing show.
 
 [00:39:31] Art Bell:  
-Oh, it is. I've got the first two hour episode. Ha ha ha! They sent it to me.
+Oh, it is. I've got the first two-hour episode. Ha ha ha! They sent it to me.
 
 [00:39:35] Caller 6 (Larry):  
 Oh, you've seen it.

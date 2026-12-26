@@ -3346,7 +3346,7 @@ Okay, I can sort of see where you're going with that, but that sort of goes towa
 Well, if you don't believe it now, I think you will believe it when in the warning because God's going to make it abundantly clear, and again in the miracle as to who is who and why and why, and so that there will be no doubts. In fact, there will be many, many healings that will occur with the miracle, so that people that have been sick all their lives do not make a choice for God or the Antichrist because they're encumbered with an illness. For instance, it's all going to become very apparent.
 
 [03:06:17] Caller 19:  
-Well, my personally, having been all my life told as a Christian of I can't remember which denomination I was taught in when I went to private school when I was younger, taught that you know we were put here to praise God. Maybe it's just my 20 year old defiant side, but if I was created to praise something, I'm not going to go with either of them. I'm not going to go with the Antichrist or Satan, and I'm not going to go with God. The question of is it better to serve in heaven or reign in hell doesn't apply to me because I don't agree with either.
+Well, my personally, having been all my life told as a Christian of I can't remember which denomination I was taught in when I went to private school when I was younger, taught that you know we were put here to praise God. Maybe it's just my 20-year-old defiant side, but if I was created to praise something, I'm not going to go with either of them. I'm not going to go with the Antichrist or Satan, and I'm not going to go with God. The question of is it better to serve in heaven or reign in hell doesn't apply to me because I don't agree with either.
 
 [03:06:51] Art Bell:  
 Kathleen,

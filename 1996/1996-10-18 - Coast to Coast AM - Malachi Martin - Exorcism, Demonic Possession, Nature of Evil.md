@@ -1660,7 +1660,7 @@ You know, you give something which is of your very soul, and we willingly do it 
 So then, when it happens to a priest or somebody of great faith or service to God, it is it is harder, it is deeper. It's...
 
 [02:50:37] Malachi Martin:  
-It is, and you know that if you were to get close to the present Pope, that's what strikes you about him at certain moments, the complete draining of his spirit. I remember I had to convey a message to him once he came home from a 10 day tour of the Far East, and...
+It is, and you know that if you were to get close to the present Pope, that's what strikes you about him at certain moments, the complete draining of his spirit. I remember I had to convey a message to him once he came home from a 10-day tour of the Far East, and...
 
 [02:50:58] Art Bell:  
 Doctor, Doctor, we're at the top of the hour. Are you constitutionally capable of another hour?
@@ -1906,7 +1906,7 @@ Well, not from the start of my marriage to my husband. He told me he said she's 
 Has she always been retarded?
 
 [03:15:21] Caller 7 (Rita):  
-As far as yes, as far as he knows, she was born that way, and she's got like the mentality of a five year old.
+As far as yes, as far as he knows, she was born that way, and she's got like the mentality of a five-year-old.
 
 [03:15:31] Caller 7 (Rita):  
 That's what the doctors have said. Now I've seen her as normal as you and I. I mean, I don't know how you are, but I mean,

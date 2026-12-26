@@ -1583,7 +1583,7 @@ And I thought, well, you know, I thought Raymond Moody did such great work with 
 In all of this, doctor, is there any work you've done that would indicate the reality of a concept like soul, spirit? You know, the soul. Do you think that there's any reality to that? That that is in fact what you're communicating with the soul. The
 
 [01:59:19] Allan L. Botkin:  
-Well, it starts. You know, any theory on that starts with, I believe, people who have had the experience, and like I say, the technique works even better with skeptics. And when you can change a skeptic's mind completely in, you know, a half hour session,
+Well, it starts. You know, any theory on that starts with, I believe, people who have had the experience, and like I say, the technique works even better with skeptics. And when you can change a skeptic's mind completely in, you know, a half-hour session,
 
 [01:59:39] Art Bell:  
 Sure,

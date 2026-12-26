@@ -1373,7 +1373,7 @@ Doctor Zecharia Sitchin was a guest on Chuck Carter show.
 Okay,
 
 [01:38:18] Caller 1 (Jamie):  
-And he sold a video, one hour video of this, and it was very fascinating. And at the end of that video, he went to the United States Naval Observatory and talked to some high official guy. Anyways, he told Doctor Zecharia Sitchin that you're exactly right in what you're talking about, and pointing out we think the planet is in this section, just about the same area where you feel it's in this area, and that really blew me away. One question: this planet, from what I understood through the video, through Doctor Zecharia Sitchin, it struck Earth once before, which created our asteroid belt.
+And he sold a video, one-hour video of this, and it was very fascinating. And at the end of that video, he went to the United States Naval Observatory and talked to some high official guy. Anyways, he told Doctor Zecharia Sitchin that you're exactly right in what you're talking about, and pointing out we think the planet is in this section, just about the same area where you feel it's in this area, and that really blew me away. One question: this planet, from what I understood through the video, through Doctor Zecharia Sitchin, it struck Earth once before, which created our asteroid belt.
 
 [01:39:10] Art Bell:  
 Is that something you believe, Mark, that there was actually at some point a physical collision?

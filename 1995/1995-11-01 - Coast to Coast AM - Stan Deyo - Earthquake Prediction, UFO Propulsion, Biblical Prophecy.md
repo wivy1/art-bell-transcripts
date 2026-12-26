@@ -1851,7 +1851,7 @@ All right, I gotta go.
 Thanks a lot.
 
 [01:41:24] Art Bell:  
-Thank you. Coming up on the half hour mark from the high desert to the nation, this is CBC.
+Thank you. Coming up on the half-hour mark from the high desert to the nation, this is CBC.
 
 [01:42:23] Art Bell:  
 Bell. Once again, I do seem to be here. Break to break to break. All right. Here's the deal, folks. For the next 25 minutes, we're holding our east of the Rockies line open for only WHAM people. Eleven eighty radio from Rochester, New York. I sort of included them in yesterday, and Detroit came in here like freight train, so I want to hear from the people listening to WHAM 1180, our new affiliate in Rochester, New York. That's where we're going right now to Rochester, New York, and a young lady who says she's listening to WHAM. How's everything in Rochester?
@@ -2124,13 +2124,13 @@ Well, you will hear a lot of alternative kind of information on here.
 And to the fellow who was trying to get into radio, read everything on every subject because it helps finding you know listening to even a talk show where the host is knowledgeable.
 
 [01:53:42] Art Bell:  
-Well, I find and this really is quite true that for a five hour program I do five hours you get three of it there in Rochester.
+Well, I find and this really is quite true that for a five-hour program I do five hours you get three of it there in Rochester.
 
 [01:53:52] Caller 24:  
 Unfortunately.
 
 [01:53:53] Art Bell:  
-But well, thank you. But to do a five hour show, I spend almost that same amount of time doing research every day. Most of it goes for naught, and I never end up using it. But somehow it gets filed away.
+But well, thank you. But to do a five-hour show, I spend almost that same amount of time doing research every day. Most of it goes for naught, and I never end up using it. But somehow it gets filed away.
 
 [01:54:08] Caller 24:  
 You have it in your head.

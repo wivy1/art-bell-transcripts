@@ -1946,7 +1946,7 @@ Okay.
 First off, how long do you stay there? Do you automatically return?
 
 [01:57:01] Steven Gibbs:  
-Well, yeah. There's a. I would say at the maximum, there's a nine hour time limit that you stay in the other time period. Then you just automatically fade back to the present.
+Well, yeah. There's a. I would say at the maximum, there's a nine-hour time limit that you stay in the other time period. Then you just automatically fade back to the present.
 
 [01:57:13] Caller 6 (Matt):  
 Okay. Okay. So just sort of automatically brings you back.

@@ -934,7 +934,7 @@ So
 We're coming around finally. The pharmaceutical industry, the medical industry, is coming around to an understanding that medicine isn't just about broken bones or bleeding to death. It's about quality of life issues. It's about degenerative diseases, degenerative diseases commonly known as aging.
 
 [01:29:43] Art Bell:  
-Doctor, you feel that eventually, not today, but someday, a 5,000 year human lifespan could be possible?
+Doctor, you feel that eventually, not today, but someday, a 5,000-year human lifespan could be possible?
 
 [01:29:51] Ronald Klatz:  
 Boy, that's a tough one. You know, bristlecone pines live maybe 5,000 years.
@@ -979,7 +979,7 @@ Okay.
 Today, living to be a hundred is no big deal. There's 80,000 Americans age one hundred and above in the United States. There's one point nine million Americans over the age of 65, and the fastest growing segment of our population is eighty-five. So talking about 100 years of ages doesn't raise any eyebrows anymore. So now I have to talk about people living to be one hundred and twenty to one hundred and fifty.
 
 [01:31:05] Art Bell:  
-Well, if you could, if you could live, I mean, it is one of the points that you sent me. You mentioned the 5,000 year mark. If you could live to be 5,000 years old, doctor, then you could potentially, it seems, be immortal. Yes, immortal. I mean, five thousand, five million. Once you've lived that far beyond what we can live now, what's the diff?
+Well, if you could, if you could live, I mean, it is one of the points that you sent me. You mentioned the 5,000-year mark. If you could live to be 5,000 years old, doctor, then you could potentially, it seems, be immortal. Yes, immortal. I mean, five thousand, five million. Once you've lived that far beyond what we can live now, what's the diff?
 
 [01:31:26] Ronald Klatz:  
 There is probably once you get past a couple hundred years, there's no reason there's no reason why you have to die. Frankly, there are very plausible methods by which you could achieve practical immortality today. I'll tell you about a couple of them if you're interested.
@@ -2124,7 +2124,7 @@ Maybe so the situation though would still be extreme, and I can't help but shove
 Society will change. I mean, imagine that you had to plan your life like I did when I was 15. When I was 15, I had to decide where I was going to graduate school, where I was going to college, where I was going to medical school, where I was going to do, who I was going to marry.
 
 [02:38:43] Art Bell:  
-Doctor, trust me, you're unusual. Most 15 year olds, you ask, hey, what do you want to be when you grow up? I don't know.
+Doctor, trust me, you're unusual. Most 15-year-olds, you ask, hey, what do you want to be when you grow up? I don't know.
 
 [02:38:50] Ronald Klatz:  
 Well, okay, I'm unusual, but you know, let's face it. You know, we lived in an age. All of us have lived in an age where life was more or less linear. You know, you were born, you go to school, you go to work.
@@ -2289,7 +2289,7 @@ All right, this caller makes a very good point, and that is about a 30, a 300 ye
 Yeah.
 
 [02:45:10] Ronald Klatz:  
-Or how about a 100 year old Hewlett Packard? I mean, you know, Hewlett and Packard created an incredible amount of technology that has changed the world in very positive ways.
+Or how about a 100-year-old Hewlett Packard? I mean, you know, Hewlett and Packard created an incredible amount of technology that has changed the world in very positive ways.
 
 [02:45:21] Art Bell:  
 That's for sure.

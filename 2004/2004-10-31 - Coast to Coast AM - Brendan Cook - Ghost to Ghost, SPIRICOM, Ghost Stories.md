@@ -320,7 +320,7 @@ Four years old.
 You're right.
 
 [01:03:07] Art Bell:  
-A four year old would not know what should not be.
+A four-year-old would not know what should not be.
 
 [01:03:11] Caller 1 (Gene):  
 Well, we, as a family, years later, the final straw was my dad got locked in the basement. We had a trap door in the back of the house, and all of us were gone. I don't know if we're grocery shopping or whatever, but he was down that basement, and the cold spot freezer, big Sears cold spot freezer, chest freezer, wind up over the top of the trap door, and it's got a half of beef in it, and it must weigh four or five hundred pounds. And we get home, my mom has to get the neighbors to come over and pull this thing off. And I swear it was probably about two weeks later. My mom wakes those kids up one morning and says, "We're moving today."

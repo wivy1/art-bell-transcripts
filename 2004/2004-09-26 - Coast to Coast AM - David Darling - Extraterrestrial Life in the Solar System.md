@@ -154,7 +154,7 @@ You could imagine the kind of trouble I'd be in, and my trip would be over like 
 Total bummer. So, are you basically on a kind of a I don't know a time slum?
 
 [00:20:54] Caller 3:  
-Time slum. Yeah, it's more like a seven day cruise.
+Time slum. Yeah, it's more like a seven-day cruise.
 
 [00:20:56] Art Bell:  
 A seven day like. Hey, you know what? You hold on for a minute, all right?

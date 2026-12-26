@@ -99,7 +99,7 @@ Oh, I had the flu. Full blown. Oh, yeah. I had a temperature for days and days. 
 Wow.
 
 [00:30:45] Art Bell:  
-So it you know it different things. We're all physiologically different people, and different things work for different people. And if that worked for you, God bless you. I I'm down to, for example, yesterday during the program I only smoked four cigarettes. Normally during the course of a four hour program I would consume a pack of cigarettes. So I'm doing very well, and actually that accounted for over half of the totality of the cigarettes I even smoked yesterday. So I smoked about six cigarettes yesterday, and normally smoke about four. So I'm way I'm doing very well. I am I'm on the edge of running out of nicotine gum, and I don't know what will happen when I run out of gum, but I'm doing very well.
+So it you know it different things. We're all physiologically different people, and different things work for different people. And if that worked for you, God bless you. I I'm down to, for example, yesterday during the program I only smoked four cigarettes. Normally during the course of a four-hour program I would consume a pack of cigarettes. So I'm doing very well, and actually that accounted for over half of the totality of the cigarettes I even smoked yesterday. So I smoked about six cigarettes yesterday, and normally smoke about four. So I'm way I'm doing very well. I am I'm on the edge of running out of nicotine gum, and I don't know what will happen when I run out of gum, but I'm doing very well.
 
 [00:31:34] Caller 2 (Russ):  
 Well, that's good. I'm glad to hear. I was hoping that this would help you out.
