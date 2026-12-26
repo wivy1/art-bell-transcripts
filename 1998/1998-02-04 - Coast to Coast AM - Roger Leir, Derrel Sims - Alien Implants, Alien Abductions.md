@@ -936,7 +936,7 @@ Well, I think I can no doubt help you out. This is remarkable stuff. Again, movi
 Oh yes, we sort of got away from the question.
 
 [01:14:29] Art Bell:  
-Yeah,
+Yeah.
 
 [01:14:29] Roger Leir:  
 Question got away from us. The more popular theories are: one, it could be a transponder locator device, which I really don't give much credence to. The other is that we know that abductees, through numerous books and collections of studies on these individuals, seem to have some sort of a unusual spontaneous behaviors, compulsive behaviors, if I call them, let's say a lady will get up in the middle of the night, put her family in the car, and decide to drive down a lonely road somewhere where she may or may not have some kind of an experience. So perhaps they have something to do with behavior controls. On the other hand, there is a theory that I sounds a little more plausible to me. I think there may be devices for looking at the detection of certain chemicals in the body, either as pollutants or perhaps hormone levels or even some genetic changes, and very similar to what we do with astronauts. Anyway, as you probably I don't have to tell you when they go up, they are not only wearing their harness, but they're implanted because mission control will, the medical officer will look and see what the pH, the content of oxygen, carbon dioxide of the blood is. So you can't get this with external sensors. You have to get it internally. So if these are devices that function by using nervous energy to either transmit or receive, they may be transmitting data on how we react with our environment. Or

@@ -2411,7 +2411,7 @@ Beating a dead dog with a stick?
 Yes, sir. About 9 feet tall. Wasn't human. Could tell that right away. Right across the street is Jefferson County Nature Center, and there's a big stone gate.
 
 [02:51:02] Art Bell:  
-Yeah,
+Yeah.
 
 [02:51:03] Caller 24:  
 And we - it's about 100 yards away, and there's about a 60-mile-an-hour Chinook wind blowing. We get behind the gate, and we're watching this, and it's got this dog by the tail, and it's beating this dog on the head with the - had the dog in the left hand, stick in the right, holding it out, you know, and my friend's name was Jody, and I turned to him, and I whispered - I forget what I whispered. I think I said, you know, 'Can you believe this?' or, you know, whatever. This thing turned its head towards us,

@@ -4973,7 +4973,7 @@ What was it?
 From the day that Genesis lists Adam is being created to the day that the ark was closed and the flood began.
 
 [04:38:00] Art Bell:  
-Yes,
+Yes.
 
 [04:38:00] Caller 46 (Jack):  
 It's exactly 604,800 seconds.

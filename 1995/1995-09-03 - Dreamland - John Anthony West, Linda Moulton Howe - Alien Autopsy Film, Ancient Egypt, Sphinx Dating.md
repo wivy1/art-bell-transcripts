@@ -275,7 +275,7 @@ But in fact, with or without the Library of Atlantis in that chamber, we're in f
 I follow Gordon Michael Scallion.
 
 [00:35:53] John Anthony West:  
-Right,
+Right.
 
 [00:35:54] Art Bell:  
 And very closely. He's been on the program many times, and he receives many of the same sorts of criticisms. However, his predictions are eerily correct. And well,

@@ -40,7 +40,7 @@ Now, I guess Nevada is a likely candidate for this sort of thing. Don't know why
 Thank you, sir. This story revolves around a historical building in the town of Provincetown, Massachusetts, which is a town that's out on the very tip of Cape Cod. A number of years ago, this is going back about 20 years ago. My uncle was a former California contractor, a builder, who took a job as a caretaker in this building called the Provincetown Inn.
 
 [00:15:53] Art Bell:  
-Oh yes,
+Oh yes.
 
 [00:15:54] Caller 1:  
 And he was there basically living rent free to do some restoration, renovation on this old building. And this is a guy who watched, you know, the hockey games. It didn't care about ghost stories. Didn't believe in that sort of thing. But as he and his wife were living there for a while, they began to see more and more evidence of what I guess you would call poltergeist activity. And this was in the

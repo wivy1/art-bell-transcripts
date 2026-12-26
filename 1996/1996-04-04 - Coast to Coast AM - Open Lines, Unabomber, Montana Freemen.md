@@ -299,7 +299,7 @@ Yes, sir.
 And this is completely unrelated. You had a caller yesterday who said that we should have moved in a long time ago and could move in now with tear gas.
 
 [00:37:17] Art Bell:  
-Yes,
+Yes.
 
 [00:37:18] Caller 5 (Mike):  
 And I kind of agree with his thinking on what will happen. I'm not sure I care, you know, how they do this, but I kind of think the longer you wait, the more they are playing the string, you know. Yeah, I've been I've

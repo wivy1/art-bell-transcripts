@@ -255,7 +255,7 @@ Well, this whole the whole source, perhaps, of most of this area of fifty one in
 He says he worked with discs, and he can explain in great detail how these discs operate. Although he does not know where they came from, he feels certain that these are extraterrestrial discs that the government has somehow acquired. This was the spark that set off the interest in Area 51 and sent everybody up to Rachel to look for flying saucers themselves.
 
 [00:26:08] Art Bell:  
-Right,
+Right.
 
 [00:26:09] Glenn Campbell:  
 And the odd thing is they saw them. It seems that everyone who goes up there to see UFOs, expecting to see UFOs, does indeed see them. But what I have seen in my time there are a lot of exotic lights, the lights that I've eventually learned to explain as military aircraft, military activity. Now,

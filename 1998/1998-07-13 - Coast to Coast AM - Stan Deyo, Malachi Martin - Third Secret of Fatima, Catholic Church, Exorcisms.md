@@ -1887,7 +1887,7 @@ Certain things. Yes,
 Yeah, certain things. Then, but he his attitude is we can't stop the New World Order.
 
 [02:37:54] Caller 16:  
-Right,
+Right.
 
 [02:37:54] Malachi Martin:  
 And it's here anyway.

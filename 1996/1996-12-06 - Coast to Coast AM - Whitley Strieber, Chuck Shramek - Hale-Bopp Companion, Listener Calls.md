@@ -577,7 +577,7 @@ An older author who wrote some extraordinary books.
 Yeah, well, the last best one was 1950 Worlds in Collision.
 
 [00:32:52] Whitley Strieber:  
-Yes,
+Yes.
 
 [00:32:53] Caller 4 (Mark):  
 And he discusses he researched this time frame of 1500 BC where there was worldwide catastrophes. That's when Moses led the Hebrews out of Egypt. And an unknown story. I mean, a thing that's really been kept quiet is like eight out of ten Hebrews died, and the rabbis sort of kept that quiet. You know, they didn't want the sword of God destroyed. Eight out of. Well-

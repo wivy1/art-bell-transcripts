@@ -83,7 +83,7 @@ Are we going to use up every last drop, more or less, before we-
 We're using oil like drunken sailors.
 
 [00:12:53] Art Bell:  
-Yeah,
+Yeah.
 
 [00:12:55] Brian O'Leary:  
 We're drilling the living daylights out of the North Slope, the one remaining Caribou Sanctuary, for just another half a year of oil for the United States. So we have to change our ways, no question about it. Well, it's a $2 trillion infrastructure, and we're also dealing with global warming, which

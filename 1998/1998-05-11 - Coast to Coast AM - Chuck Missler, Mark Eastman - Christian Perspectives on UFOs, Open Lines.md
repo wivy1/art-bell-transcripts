@@ -1150,7 +1150,7 @@ Yes, sir.
 But the problem is that you and me and all of the life forms on planet Earth, our amino acids are exclusively of the left-handed type. And so, if you're going to imagine, say, you're going to dip in by chance with a blindfold, and you're going to try to produce a protein, which is a string of amino acids. Every time you reach in to pull out an amino acid, you have a 50% chance of grabbing a left or a right-handed amino acid.
 
 [01:30:01] Art Bell:  
-Okay,
+Okay.
 
 [01:30:02] Mark Eastman:  
 And so it becomes a mathematical absurdity to assume that you could produce by chance a mixture of from a mixture of 50% left and right-handed molecules, amino acids, that you could produce a structure that is pure left-handed proteins.
@@ -1402,7 +1402,7 @@ Yes,
 Or fallen ones. It comes from a it's a plural noun from the verb naphal, meaning the fallen ones.
 
 [01:57:42] Art Bell:  
-Yes,
+Yes.
 
 [01:57:42] Chuck Missler:  
 It's translated giants in our English Bible for some strange reasons, and they happen to be giants, but that's not the point. The point is that they were a hybrid, and these hybrids apparently were a plot to contaminate the human genome, and that was part of God's plan was to keep that pure because He had a destiny that the Bible is really all about. That's the real climax of the whole biblical narrative. But the point is, when you read about Noah in verse 9 of Genesis 6, it makes one of the distinctives about Noah was that his genealogy was not contaminated, and so the whole flood. Know you stop and think about it. It's a pretty weird, extreme move to wipe out all but nine people.

@@ -1260,7 +1260,7 @@ Well, when I went to the doctor, I didn't have any signs of pneumonia. Neverthel
 Yeah, that's the prophylactic use of antibiotics, which is one of the things they've talked about that has caused a lot of the drug-resistant organisms.
 
 [02:15:25] Art Bell:  
-That's right,
+That's right.
 
 [02:15:26] Caller 9 (Jerry):  
 But we've never had any antibiotics that work against any flu virus.

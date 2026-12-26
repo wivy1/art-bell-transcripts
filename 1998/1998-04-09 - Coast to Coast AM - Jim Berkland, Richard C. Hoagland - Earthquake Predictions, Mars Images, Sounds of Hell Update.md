@@ -584,7 +584,7 @@ Yes,
 And he found an image on orbit thirty eight zero zero three dot jpg, right? Which had the same streaks, and he then spent. He must have spent like a day matching meticulously the geometry of the scan of this earlier picture with the geometry of the scan of the Cydonia shot.
 
 [00:46:14] Art Bell:  
-Right,
+Right.
 
 [00:46:15] Richard C. Hoagland:  
 And he made an astonishing discovery, and I want to give Fred full credit. What he discovered is that the if you go to Malin's own site where he lists the specs of his camera,

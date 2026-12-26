@@ -1076,7 +1076,7 @@ Phil.
 You can use the old Greek word telos. The doctor may be familiar with that. In Greek, it meant goal, and when you use it suggests that our life is unfolding with a purpose. It's not just random. See, that's the fear of a lot of people in modern life that our lives don't mean anything the way that they're unfolding.
 
 [01:48:16] Art Bell:  
-Yes,
+Yes.
 
 [01:48:17] Phil Cousineau:  
 And so synchronicity gives a hint that the way your life is unfolding, the way you've just bumped into that person you were thinking about, the way that your dream unfolded truly is because it's being pulled, as it were, by the future. So one way to talk about this, yes, is cosmic consciousness that you either are awake and alert to, or you've shut yourself off to. I agree completely. Once you have the antenna up, you put the lenses on, you begin to believe that these things are possible. You do have a say in the way that your life is unfolding. As a matter of fact, the Greeks they had a god of synchronicity, and he was standing on a razor's edge. This is an old image that suggests life is so tenuous; it can go either way. It's very painful. But the other aspect of this is that the god is reaching up, and his fingers are on the scale of fate. It's really an amazing image, and to me, it's suggesting that the Greeks they said when the god of synchronicity is coming by, grab him, grab him swiftly, grab him. In other words, think about that dream that happened. Think about that imagine that uncanny encounter. It could have something to do with your destiny, and if it does, then you actually are tipping the scale of your own fate, which is another way of saying your own direction, creating your own world, you're creating your own reality.

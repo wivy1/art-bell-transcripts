@@ -72,7 +72,7 @@ All right, Ray. What is the best evidence for the so far that you've seen, and y
 Well, so far right now, I suppose everybody's seen the Roger Patterson film from October 1967 of the Bigfoot running across the creek bed.
 
 [00:11:06] Art Bell:  
-That's right,
+That's right.
 
 [00:11:07] Ray Crowe:  
 And we all think that's a good photo, and that's real good evidence that Bigfoot actually exists. And then we go on from there, and there's footprints found all over, hair, dropping samples. I've had a lot of hair samples come in though, and I keep having them checked all the time. And you know, they're bear or horse or dog or something like that. Nothing that really stands out as being Bigfoot. Same thing with fecal droppings that come in. You know, there's just no way of checking them. What we need is for somebody that sees a Bigfoot to just run up and grab a handful of hair out of him. Then

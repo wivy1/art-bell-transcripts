@@ -2136,7 +2136,7 @@ I have no knowledge of that. Although I wouldn't be surprised.
 Well, I can't prove that. However, I have some documents that Dr. Leir and I received while we were down in Brazil that are secret documents from the Brazilian government. It goes into it's in Portuguese, and I have an English translation of it. And soon I'll put these up on our website. But basically, what we have here is Daniel Goldin's signature? In case people don't know who that is, that's the administrator of NASA.
 
 [02:06:32] Art Bell:  
-Indeed,
+Indeed.
 
 [02:06:33] Derrel Sims:  
 And Wayne Christopher, a Warren Christopher, of the United States. And what they're doing is going into these are documents I've not been able to show Ron yet, but I will, and I assure you, based on his experience, he will see far better than what I have seen here, which shows to me that their primary interest in these documents is controlling airspace in reference to UFOs. And I find that rather interesting, especially after these agreements were signed after the so-called Varginha incident. Well, that, and in that particular case, one investigator down there in Brazil, Claudio Kovo, and myself have come to an opinion that the possibility exists based on other testimony. That UFO might in fact have been shot. It had a huge hole in the side of it. Was flying around for apparently several hours before it actually landed, and that, hence, in my opinion, possibly let off a number of the occupants in different locations, and that's the reason they were found in different locations.

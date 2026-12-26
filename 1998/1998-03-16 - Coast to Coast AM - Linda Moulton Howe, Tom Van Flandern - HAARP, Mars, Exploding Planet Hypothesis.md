@@ -1998,7 +1998,7 @@ Hello, Sandy.
 Hi. I talked to you some time ago about the rockets that NASA is launching.
 
 [03:07:14] Art Bell:  
-Yes,
+Yes.
 
 [03:07:15] Caller 13 (Sandy):  
 I've got the paperwork. My contacts in Puerto Rico sent me some paper clippings today, and also quite an extensive letter. And apparently, they've already sent up two of the eleven rockets. Also, in conjunction with this, and in the same town from which the rockets were fired, there was another chupacabra attack. On

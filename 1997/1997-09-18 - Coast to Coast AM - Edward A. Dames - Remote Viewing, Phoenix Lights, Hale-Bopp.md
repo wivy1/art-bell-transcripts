@@ -1994,7 +1994,7 @@ Where are you?
 I'm in Mobile, Alabama.
 
 [02:51:08] Art Bell:  
-All right,
+All right.
 
 [02:51:08] Caller 19:  
 And I have two questions, if I may. The first question is for both of you, okay? Because if you have heard of this man, or even if you haven't, I'd like if perhaps you could get him on as a guest, maybe in sometime in the near future. Have either of you heard of Dr. Carl Baugh? B-A-U-G-H. He is the director of Creation Evidences Museum in Glen Rose, Texas. And

@@ -2424,7 +2424,7 @@ They had some doubts about it. They didn't say trash. No,
 They didn't. They said that some of the things he said just couldn't be true. The other thing is that I want Bugs to know that based on what he's already said, he's not going to be that hard to track. And if he has in fact done what he said he's done, based on his age, he was in his thirties when he did this.
 
 [02:18:01] Art Bell:  
-Yeah,
+Yeah.
 
 [02:18:01] Caller 36 (Lone Eagle):  
 He should have known better. Not only is he a blight to hunters, but he's also a blight to Vietnam veterans. He casts the image: the Vietnam veterans are killers, and that's what he did. Oh, for heaven's

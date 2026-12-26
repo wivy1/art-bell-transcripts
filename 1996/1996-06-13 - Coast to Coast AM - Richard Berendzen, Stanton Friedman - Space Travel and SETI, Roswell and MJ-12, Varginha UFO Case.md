@@ -2156,7 +2156,7 @@ Not that's interesting. All right, Stan, what do you know about what's going on 
 Well, you know that area has received so much attention this past couple of years, partly because of Bob Lazar and all the other noise that's been made. That I've heard rumors. What else can I say? That much of the fancy activity has been moved from there to other locations. There are now much more remote places up in Utah, Nevada, for example, and up in Idaho. And people need to remember that was a perfectly legitimate reason for being that using building that secret area that was to test advanced propulsion systems.
 
 [03:13:56] Art Bell:  
-Sure,
+Sure.
 
 [03:13:57] Stanton Friedman:  
 There was a Cold War on. We didn't want spies copying our goodies, and so you know, stealth and the U two and the SR seventy one and maybe Aurora and all these things, and especially interesting the remotely piloted vehicles and I love this name uninhabited aerial

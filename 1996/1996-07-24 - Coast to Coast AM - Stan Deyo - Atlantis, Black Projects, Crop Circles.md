@@ -1902,7 +1902,7 @@ Yes, you do.
 I had tried to call earlier before the caller from Anchorage called a few minutes ago. I had seen on our Weather Channel earlier today that there had been the two earthquakes in Alaska today.
 
 [01:57:42] Art Bell:  
-Yes,
+Yes.
 
 [01:57:42] Caller 27:  
 And is that part of his pattern that he's talking about?

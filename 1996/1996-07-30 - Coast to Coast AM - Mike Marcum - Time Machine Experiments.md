@@ -3252,7 +3252,7 @@ All right.
 You were talking about how and figure out ways to make sure it worked.
 
 [01:56:59] Art Bell:  
-Yes,
+Yes.
 
 [01:57:00] Caller 24:  
 And I'm thinking get a cat, a radio transmitter, and

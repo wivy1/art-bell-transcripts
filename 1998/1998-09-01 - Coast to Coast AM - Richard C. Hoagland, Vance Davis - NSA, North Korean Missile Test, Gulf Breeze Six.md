@@ -887,7 +887,7 @@ Somebody's in
 Dames said somebody would be in jail. Let me tell you why that's not happening.
 
 [00:51:41] Art Bell:  
-Okay,
+Okay.
 
 [00:51:41] Richard C. Hoagland:  
 And it has to do with what happened to Flight 800, TWA 800. Around 800, as you know, I got pulled into this by people calling me. Very similar to what's happened the last few days, giving me information, stories from military sources, from FAA sources, from pilot sources, from Boeing engineer sources, and my conclusion, even before you found Commander Donaldson, was that that aircraft was shot down with a missile. But why then would everyone go along with a cover up from the FBI to the White House to the Navy to the you know an NTSB et cetera et cetera? Because if there is an internal war, Art, between factions of this government and everybody's enemy is the public. You know they may have enemies among themselves, but the greater enemy is the public because the public, if they get awakened, can bring a stop to it. Then it's in everyone's interest not to tip the scales too far to reveal the presence of the war. If you start arresting people and putting them in Leavenworth and having trials for leakages of information, you basically tip your hand that there is an internal civil war going on.
@@ -974,7 +974,7 @@ In what way?
 They made it, and I have it on my release documents and the documents from the military and from INSCOM.
 
 [00:58:28] Art Bell:  
-Yes,
+Yes.
 
 [00:58:28] Vance Davis:  
 That if you are in intelligence field, and you go AWOL, it can be considered a death sentence.

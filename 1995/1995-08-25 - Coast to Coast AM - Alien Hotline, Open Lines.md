@@ -2770,7 +2770,7 @@ Well, I think that you know the old expression about absolute power corrupting a
 Yeah, the thing that turned me off the most was the political correctness thought police type of stuff.
 
 [02:00:24] Art Bell:  
-Yeah,
+Yeah.
 
 [02:00:25] Caller 30 (Tom):  
 But if, if conservatives and I'm watching this Congress closely, if the conservatives really move towards a small government, a small government is more able, or is less able rather, to impose its will on the people. So if that happens, then I will say yes, they are genuinely less fascist. But there are plenty of examples in the Congress and elsewhere of people who

@@ -2276,7 +2276,7 @@ Well,
 All right. The average small town. Sure. Particularly, for example, in the Midwest, you get something with a hundred watts at a hundred feet. I guarantee you, out in the flatlands, Wichita, no problem.
 
 [01:51:30] Pat Murphy:  
-Sure,
+Sure.
 
 [01:51:30] Art Bell:  
 It's going to cover Wichita.

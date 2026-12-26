@@ -1001,7 +1001,7 @@ Uh huh.
 I have. Real frank, if you want to explore that, you just very briefly. There is a matter of disseminating information about an event that has occurred, and there's a matter about speculating on what might have or might be occurring. And in our government, we hold people liable. And in other governments, in other places, you go to a national park, you know, you wander around, you go break your leg. That's your business. Here, we pay rangers to keep you from breaking your leg.
 
 [01:11:57] Art Bell:  
-Right,
+Right.
 
 [01:11:57] Dorian Weisel:  
 And thus we bind and gag all of all officials in all capacities, public and private, in our society via our court structure, our laws. And these people have to behave in accordance with that. They're all employed by somebody,

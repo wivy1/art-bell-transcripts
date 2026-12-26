@@ -809,7 +809,7 @@ And that is, we are faced with a double miracle. We're faced with new types of n
 All right, doctor, may I ask you about one other thing that I've been very curious about? There are a lot of people talking about something called zero point energy.
 
 [01:33:23] Eugene Mallove:  
-Yes,
+Yes.
 
 [01:33:24] Art Bell:  
 An energy that is apparently all around us, in space, around us as we speak,

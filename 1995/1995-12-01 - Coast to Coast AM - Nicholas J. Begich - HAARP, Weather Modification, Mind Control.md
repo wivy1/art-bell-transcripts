@@ -648,7 +648,7 @@ Doctor, I'm also tracking a number of other anomalies that might be related. One
 Right, and that'll split that ice shield in half, and when that half slides into the ocean, they're speculating ocean height rises of up to 300 feet.
 
 [01:26:55] Art Bell:  
-That's right,
+That's right.
 
 [01:26:55] Nicholas J. Begich:  
 And we're familiar with that research. And when you think about the energy, once it hits these magnetic lines of force up here in the subarctic and Arctic regions,

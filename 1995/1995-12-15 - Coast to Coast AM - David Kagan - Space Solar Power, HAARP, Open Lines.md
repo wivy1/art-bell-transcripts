@@ -1400,7 +1400,7 @@ All right. Well, let's so let's leave that one alone. We'll have to agree to dis
 Yes, one of the stated purposes of HAARP, the project in Alaska, another black project the government has underway.
 
 [01:52:25] Art Bell:  
-Yes,
+Yes.
 
 [01:52:25] Caller 5:  
 Is the actual altering of the ionosphere. They even admit that that is the purpose of the-

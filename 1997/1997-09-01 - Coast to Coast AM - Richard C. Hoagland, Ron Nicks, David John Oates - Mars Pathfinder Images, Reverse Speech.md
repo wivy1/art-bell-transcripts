@@ -2178,7 +2178,7 @@ I agree.
 At one level, this is planetary security. Remember, we now have an addition to the photographic data. We have a completely separate, and I've been over backwards to make sure that David Oates was not contaminated by our perspectives on anything. So we haven't shown him until he looked at the web tonight. A frame he has been getting from the first time that you had him sit down and listen to the tapes from Savage and Villard.
 
 [03:01:07] Art Bell:  
-Sure,
+Sure.
 
 [03:01:08] Richard C. Hoagland:  
 He has been getting a consistent refrain of hiding, of duplicity, of lying, of dual agendas, of black projects, of secret weapons, of strange missions, of not being forthcoming. Now that's not coming from Ron or me or the Enterprise mission. That's a completely separate take on what people saying in the Jungian subconscious compared to the objective data, which are the photographs

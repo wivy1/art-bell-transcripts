@@ -2741,7 +2741,7 @@ Yeah, you know, it wouldn't surprise me if we see something in the next few hour
 You also have to scientifically verify it. So in other words, if this occurs, if this seemingly works, then we've got to try it again, in a different area under different circumstances.
 
 [03:06:05] Neil Slade:  
-Yeah,
+Yeah.
 
 [03:06:06] Art Bell:  
 And we've got to kind of build the case slowly. But it's fascinating. All right, first-time caller line, you're on the air with Neil Slade. Hi.

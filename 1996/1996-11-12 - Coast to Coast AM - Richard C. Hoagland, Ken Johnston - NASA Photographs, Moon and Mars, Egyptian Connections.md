@@ -655,13 +655,13 @@ True, but
 Ruins represent extinction.
 
 [01:15:33] Art Bell:  
-Yes,
+Yes.
 
 [01:15:33] Richard C. Hoagland:  
 They represent someone who is no longer home.
 
 [01:15:35] Art Bell:  
-Yes,
+Yes.
 
 [01:15:36] Richard C. Hoagland:  
 They're very, very, very safe. A ruin never attacked anybody. It's the knowledge that we are not alone that people seem to be threatened by, mostly people in positions of authority and power and influence, not the rank and file. The rank and file gets on trains and goes 10,000 miles to find out. That's why I want to see the next talkies. Some

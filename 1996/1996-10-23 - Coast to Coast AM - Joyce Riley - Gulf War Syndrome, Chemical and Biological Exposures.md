@@ -989,7 +989,7 @@ It was a nerve agent to put everybody on the ground. I mean, you'd be choking an
 That's a that's that's a direct violation of the Geneva Convention.
 
 [01:26:55] Caller 5 (Fred):  
-Oh yeah,
+Oh yeah.
 
 [01:26:56] Art Bell:  
 You're aware of this, Joyce?

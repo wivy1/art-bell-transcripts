@@ -182,7 +182,7 @@ Oh, you mean like if dad had an affair?
 Right, like if dad did?
 
 [00:25:28] Art Bell:  
-Yeah,
+Yeah.
 
 [00:25:28] Caller 2 (Galana):  
 And your whole life, you always thought they were perfect, and

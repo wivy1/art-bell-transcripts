@@ -2480,7 +2480,7 @@ I mean, I just finished explaining very carefully that in the process of radio, 
 Can happen. No, I realize that.
 
 [02:54:21] Art Bell:  
-Yeah,
+Yeah.
 
 [02:54:22] Caller 30 (Charlie):  
 I realize that. But I just think that it's rather odd, you know, that that should happen. Perhaps maybe the people at the local radio station here just. Well,

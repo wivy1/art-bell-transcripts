@@ -365,7 +365,7 @@ I'm sure.
 Had any bailiwick, but I can qualify this by saying that there was one target that NORAD sent to us. NORAD's deep space platforms, the ones that are in geosynchronous orbit, that monitor and watch in this country's I&W, indications and warnings network, it watches for launches of missiles worldwide.
 
 [00:49:06] Art Bell:  
-Yes,
+Yes.
 
 [00:49:07] Ed Dames:  
 They were picking up what was termed fast walkers, something that was coming in from deep space, passing by the deep space platforms, the monitoring satellites, and go entering the Earth's atmosphere and disappearing. And they some of them appeared to be under intelligent control, doing like

@@ -2680,7 +2680,7 @@ Right,
 And send me that photograph.
 
 [02:29:57] Rodney:  
-Okay,
+Okay.
 
 [02:29:57] Art Bell:  
 Can you do that?

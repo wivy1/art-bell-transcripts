@@ -1997,7 +1997,7 @@ Oh yes, of course, and we will have him on again soon. By the way,
 That is good because I just went to Barnes and Noble today. I found it, and I can't remember his name, but I read through the whole book in one sitting, and I can only say that you know if I didn't believe in God before, I'm starting to think about it, you know, because that is when you put your brain to it, like the odds that he puts, you know, all the predictions, all this and that, it's unbelievable. And I've also read books on the pyramid, the Great Pyramid of you know Giza.
 
 [02:38:48] Art Bell:  
-Yes,
+Yes.
 
 [02:38:48] Caller 6 (Daniel):  
 And the codes, you know, although some of it could be considered hype, you know, the combination between the Bible and the Great Pyramid, I think is like almost astounding. Like I'm just

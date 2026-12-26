@@ -2683,7 +2683,7 @@ But I'm close.
 It's part of the package, though. It's the same thing as what we're arguing or talking, discussing here. Is that you know my view generally is that the two purposes for our government are to protect the individual from society, and also society from the individual.
 
 [03:13:28] Art Bell:  
-Yeah,
+Yeah.
 
 [03:13:28] Caller 38 (George):  
 And you know, we somehow managed to get wrapped around the axle with these things, with marriage and stuff. My personal view on this whole thrust is that basically you've got people who want to get married to a large extent due to our social programs. And it's essentially a similar argument to

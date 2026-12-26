@@ -295,7 +295,7 @@ Yes,
 Suddenly simultaneously on all available outlets, there was this dawning awareness, culminating with a very dramatic dramatization of a news station broadcasting a live interrupt from the Pentagon of a couple of asteroids hitting somewhere over Scotland and England.
 
 [00:23:00] Art Bell:  
-Yes,
+Yes.
 
 [00:23:01] Richard C. Hoagland:  
 Air bursts, and then the call letters of the station, by the way, were WENN, when, and this went through, and ultimately you had a gal named Shannon something or other standing in front of New York City,

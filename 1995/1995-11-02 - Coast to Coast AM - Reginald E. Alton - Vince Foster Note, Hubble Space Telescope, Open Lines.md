@@ -409,7 +409,7 @@ Turn turn off your radio, please.
 Oh, I oh I thought I did. I'm sorry. Oh, hit the wrong switch. And then my comment last night, my girlfriend and I were listening to your show, and she got really irate, you know, about President Clinton's wants to send out the troops to the Bosnia region.
 
 [00:39:50] Art Bell:  
-Yes,
+Yes.
 
 [00:39:50] Caller 5 (Chris):  
 And you're asking what would it be his his logic behind it? And

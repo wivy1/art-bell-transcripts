@@ -1588,7 +1588,7 @@ Yes, I.
 I mean, it was an extraordinarily heady experience for me. I learned so much about how the world works and how media shapes and controls every facet of our lives, defines our reality. The people who nameless what people producers choose to put on television, who tell you what happened after an election, who tell you what the president said, who tell you what the candidates really meant to say? Who tell you who's going to win? Who tells you who's going to lose? Who tells you who's up, who's down? They are defining your reality day in and day out, and you never get to see these people who pick the people who appear on television.
 
 [01:59:27] Art Bell:  
-Sure,
+Sure.
 
 [01:59:28] Richard C. Hoagland:  
 And they pick from a tiny handful of people. They don't pick from a vast spectrum of all the possibilities of life. They pick from a tiny handful of people that they feel comfortable with. That through their own prejudices, you know, their own life experience, they just feel that those folks have an inside track to reality. Which means that the bottom line is we get to see the reality on television that the people behind the scenes think is reality. We don't get to see the real reality at all. We live in a virtual reality cyberspace inside between the ears of producers. And at 23, a rather impressionable age,
