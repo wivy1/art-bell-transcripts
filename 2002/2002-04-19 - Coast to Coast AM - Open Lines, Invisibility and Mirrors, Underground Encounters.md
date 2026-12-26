@@ -109,21 +109,37 @@ Yeah.
 But what would you be willing to do for that?
 
 [00:24:35] Caller 2 (recording):  
-Do laundry, do the dishes, clean the living room, clean brothers and sisters' bedrooms.
+Do laundry, do the dishes,
+
+[00:24:37] Art Bell (recording):  
+Uh-huh.
+
+[00:24:37] Caller 2 (recording):  
+clean the living room, my brothers and sisters' bedroom.
 
 [00:24:41] Art Bell (recording):  
-That's pretty heavy. Tell your parents, Art said Okay. All right.
+That's pretty heavy.
+
+[00:24:42] Caller 2 (recording):  
+Yeah.
+
+[00:24:43] Art Bell (recording):  
+Tell your parents Art said ten times.
+
+[00:24:46] Caller 2 (recording):  
+Okay.
+
+[00:24:47] Art Bell (recording):  
+All right?
 
 [00:24:47] Caller 2 (recording):  
-Thank you.
+Thank you. Bye.
 
 [00:24:48] Art Bell (recording):  
-Bye. See you later. I would look for lightning to strike before you get it, but you can ask.
+See you later. I would look for lightning to strike before you get it, but you can ask.
 
 [00:24:59] Art Bell (recording):  
-I see lightning again.
-
-A west to the Rockies. You are on the air. Are you going to speak?
+West of the Rockies, you're on the air. Are you going to speak?
 
 [00:25:01] Caller 3 (Deborah) (recording):  
 Art.
@@ -168,10 +184,10 @@ Well, of course it's for real. Why would I want to lie about something like this
 Because you're satanic.
 
 [00:25:46] Caller 3 (Deborah) (recording):  
-That's right.
+That's right. Hello!
 
-[00:25:47] Art Bell (recording):  
-Hello. The satanic feminist. You know, there's a lot of people say it. Well, they're all satanic.
+[00:25:51] Art Bell (recording):  
+The satanic feminist. You know, there's a lot of people say it. Well, they're all satanic.
 
 [00:25:59] Art Bell (recording):  
 Coast to coast AM with Art Bell. Anyone for a dentist? East of the Rockies, you're on the air.
@@ -192,13 +208,13 @@ Are you are you serious?
 Yeah, I I weave little A's and B's into the anatomy.
 
 [00:26:25] Art Bell (recording):  
-So there are people walking around with my initials in their in their anatomy in their crown of bridge.
+So there are people walking around with my initials in their-
 
-[00:26:31] Caller 4 (recording):  
-Yeah.
+[00:26:29] Caller 4 (recording):  
+In their anatomy in their crown and bridge, yeah.
 
 [00:26:31] Art Bell (recording):  
-How many How many of these things do you?
+How many, how many of these things do you-
 
 [00:26:34] Caller 4 (recording):  
 Oh, I've done thousands.
@@ -718,7 +734,13 @@ Are you Are you serious?
 Yeah. I weave little A's and B's into the anatomy.
 
 [00:53:13] Art Bell (recording):  
-So there are people walking around with my initials in their in their anatomy and their crown of bridge. Yeah. How many how many of these things do you?
+So there are people walking around with my initials in their-
+
+[00:53:17] Caller 4 (recording):  
+In their anatomy and their crown and bridge, yeah.
+
+[00:53:19] Art Bell (recording):  
+How many, how many of these things do you-
 
 [00:53:22] Caller 4 (recording):  
 Oh, I've done thousands.
@@ -2289,10 +2311,10 @@ How are you?
 I'm all right. How old are you?
 
 [02:24:04] Caller 2 (recording):  
-I'm thirteen.
+Um, thirteen.
 
 [02:24:04] Art Bell (recording):  
-Thirteen. Since you've got through, you can make a prediction for 2002. Something you think might happen or will happen, or I will even accept you would like to happen.
+Thirteen. Since you've gotten through, you can make a prediction for 2002. Something you think might happen or will happen, or I will even accept you would like to happen.
 
 [02:24:14] Caller 2 (recording):  
 I'll get a really high allowance.
@@ -2325,22 +2347,37 @@ Yeah.
 But what would you be willing to do for that?
 
 [02:24:35] Caller 2 (recording):  
-Do laundry, do the dishes, clean the living room, my brothers and sisters' bedroom.
+Do laundry, do the dishes,
+
+[02:24:37] Art Bell (recording):  
+Uh-huh.
+
+[02:24:37] Caller 2 (recording):  
+clean the living room, my brothers and sisters' bedroom.
 
 [02:24:41] Art Bell (recording):  
-That's pretty heavy. Tell your parents, Art said All right.
+That's pretty heavy.
+
+[02:24:42] Caller 2 (recording):  
+Yeah.
+
+[02:24:43] Art Bell (recording):  
+Tell your parents Art said ten times.
+
+[02:24:46] Caller 2 (recording):  
+Okay.
+
+[02:24:47] Art Bell (recording):  
+All right?
 
 [02:24:47] Caller 2 (recording):  
-Thank you.
-
-[02:24:48] Unknown Speaker 9 (recording):  
-Nice.
+Thank you. Bye.
 
 [02:24:48] Art Bell (recording):  
 See you later. I would look for lightning to strike before you get it, but you can ask.
 
 [02:24:59] Art Bell (recording):  
-I was to the Rockies. You're on the air. Are you going to speak?
+West of the Rockies, you're on the air. Are you going to speak?
 
 [02:25:01] Caller 3 (Deborah) (recording):  
 Art.
@@ -2385,12 +2422,10 @@ Well, of course it's for real. Why would I want to lie about something like this
 Because you're satanic.
 
 [02:25:46] Caller 3 (Deborah) (recording):  
-That's
+That's right. Hello!
 
-Right.
-
-[02:25:47] Art Bell (recording):  
-Hello. The satanic feminist. You know, there's a lot of people say, "Well, they're all satanic."
+[02:25:51] Art Bell (recording):  
+The satanic feminist. You know, there's a lot of people say, "Well, they're all satanic."
 
 [02:25:59] Art Bell (recording):  
 Coast to coast AM with Art Bell. Anyone for a dentist? East of the Rockies, you're on the air.
@@ -2411,9 +2446,15 @@ Are you Are you serious?
 Yeah, I I weave little A's and B's into the anatomy.
 
 [02:26:25] Art Bell (recording):  
-So there are people walking around with my initials in their in their anatomy and their crown of bridge. Yeah. How many How many of these things you?
+So there are people walking around with my initials in their-
 
-[02:26:38] Caller 4 (recording):  
+[02:26:29] Caller 4 (recording):  
+In their anatomy and their crown and bridge, yeah.
+
+[02:26:31] Art Bell (recording):  
+How many, how many of these things do you-
+
+[02:26:34] Caller 4 (recording):  
 Oh, I've done thousands.
 
 [02:26:38] Art Bell (recording):  
@@ -2610,7 +2651,7 @@ Sure. You said it was at like the. I never heard about it. So it was at the Clin
 [02:40:33] Art Bell:  
 You know, yes, they did. They did a whole big deal on this. As a matter of fact, they had this man on Crossfire and programs like Crossfire.
 
-[02:40:45] Unknown Speaker 10:  
+[02:40:45] Caller 29 (Jenny):  
 Wow.
 
 [02:40:46] Art Bell:  
@@ -2910,19 +2951,19 @@ Well, it was obvious that it was her.
 Could have said that the snake gave him the fruit of the tree of knowledge. He didn't have to immediately rat Eve out.
 
 [02:53:28] Art Bell (recording):  
-You're saying it's for real, huh? Well,
+You're saying it's for real, huh?
 
 [02:53:30] Caller 3 (Deborah) (recording):  
-Of course it's for real. Why would I want to lie about something like this?
+Well, of course it's for real. Why would I want to lie about something like this?
 
 [02:53:33] Art Bell (recording):  
 Because you're satanic.
 
 [02:53:34] Caller 3 (Deborah) (recording):  
-That's right.
+That's right. Hello!
 
-[02:53:38] Art Bell (recording):  
-Hello. The satanic feminist. You know, there's a lot of people say, well, they're all satanic.
+[02:53:39] Art Bell (recording):  
+The satanic feminist. You know, there's a lot of people say, well, they're all satanic.
 
 [02:54:00] Pete Combs:  
 News. I'm Pete Combs.
@@ -3304,13 +3345,13 @@ Sure.
 [03:22:39] Art Bell:  
 Okay, Mark, hold tight. All right, and that's exactly what we're going to do. Well, down to 10,000 feet below the surface, but at about a mile and a half, Mark and two others found what to me sounds very much like an alien craft. And so I think the next logical step, having heard what we all just did, is to get a number and get hold of one or both of the other parties and proceed. What do you think? Coast to coast, am with Art Bell, where the minds of millions meet.
 
-[03:24:02] Unknown Speaker 11 (recording):  
+[03:24:02] Unknown Speaker 9 (recording):  
 Do you ever consider taking one of your own spoons and putting it up in front of the webcam?
 
 [03:24:07] Art Bell (recording):  
 Yes.
 
-[03:24:07] Unknown Speaker 11 (recording):  
+[03:24:07] Unknown Speaker 9 (recording):  
 And then you, at a certain time, having everybody watching that moment, concentrate and try to bend it.
 
 [03:24:11] Art Bell (recording):  
@@ -3523,25 +3564,28 @@ Well, he was looking for her mainly, yeah, and he was like peeping in their back
 It may have had to do with intent.
 
 [03:34:42] Caller 33:  
-Ah, maybe so. He was so focused.
+Ah, maybe so. He was so focused-
 
 [03:34:44] Art Bell:  
-Your intent. Oh,
+Your intent.
 
-[03:34:47] Caller 33:  
-Either that or he was so focused on on on you know on her that he couldn't see you. Well, yeah, but boy, how can you miss somebody 4 feet away? You know, call you by name and look eye to eye.
+[03:34:46] Caller 33:  
+Oh, either that or he was so focused on on on, you know-
+
+[03:34:50] Art Bell:  
+On her that he couldn't see you?
+
+[03:34:52] Caller 33:  
+Well, yeah, but boy, how can you miss somebody 4 feet away? You know, call you by name and look eye to eye. You know.
 
 [03:34:57] Art Bell:  
 It's a good story.
 
 [03:34:58] Caller 33:  
-So you know, another thing with the cops too is the fact that I seem that lady brings up a good point about that. That I've you know.
+So you know, another thing with the cops too is the fact that I seem to- that lady brings up a good point about that, that I've, you know, knock on wood.
 
-[03:35:05] Unknown Speaker 12:  
-Oh,
-
-[03:35:06] Art Bell:  
-You too?
+[03:35:05] Art Bell:  
+Oh, you too?
 
 [03:35:07] Caller 33:  
 Yeah, yeah. I can't tell you how many times I've been zooming down the highway, 70, 80 miles an hour, past a cop before I realize it, and look in my rearview mirror, and they never move, you know. And now either they're sleeping, didn't notice, weren't clocking. Maybe I'm just lucky.
