@@ -763,7 +763,7 @@ Right.
 Bring me to the science.
 
 [00:55:21] Larry Wilson:  
-Well, scientists are aware, very painfully aware, I guess, is the best way to say it, that we are in a shooting gallery. that the Earth, in its annual orbit around the sun, is traveling through a cosmic junkyard.
+Well, scientists are aware, very painfully aware, I guess, is the best way to say it, that we are in a shooting gallery, that the Earth, in its annual orbit around the sun, is traveling through a cosmic junkyard.
 
 [00:55:46] Art Bell:  
 Okay, right, it is. But we've been traveling through this cosmic junkyard until now, since the dinosaurs, without a species-ending event.

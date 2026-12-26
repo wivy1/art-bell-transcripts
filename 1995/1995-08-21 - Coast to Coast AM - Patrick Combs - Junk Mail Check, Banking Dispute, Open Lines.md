@@ -2026,7 +2026,7 @@ So that the ground radar could be slid along the smooth snow without vibration.
 Ah ha!
 
 [02:21:34] Caller 23 (Herr Wilhelm):  
-And to get better imaging of what's below. Now they found out that each of the chambers within the ark were of the same. total area capacity, regardless of the shape of the ark, each of the chambers were of the same capacity.
+And to get better imaging of what's below. Now they found out that each of the chambers within the ark were of the same total area capacity, regardless of the shape of the ark, each of the chambers were of the same capacity.
 
 [02:21:54] Art Bell:  
 Wow! So there's a symmetry to it.

@@ -1588,7 +1588,7 @@ Call toll free 1-800-618-8255.
 And he's making a Disney movie.
 
 [02:03:37] Art Bell:  
-Oh, well, I'm sure then that organization being very sensitive to that sort of thing. there will be repercussions, but I. That's very interesting. But I-
+Oh, well, I'm sure then that organization being very sensitive to that sort of thing, there will be repercussions, but I. That's very interesting. But I-
 
 [02:03:51] Caller 16 (Diane):  
 Their stance was-
@@ -1606,7 +1606,7 @@ All right.
 Yes, it's a very interesting story because Disney's stance was-
 
 [02:04:00] Art Bell:  
-Well, I can I I well know what their stance would be, ma'am. Thank you. Let me please investigate that story before I air it. Because that is a very very very serious charge, and I'm not doubting your word. But should you be wrong about something like that, there would be very serious legal repercussions. So let me find out about that. But even if true, it is. It is certainly an isolated incident, not significant compared to what Chris Ruddy seems to have come up with here. You know, Charlie's reaction, of course. I guess you know. I guess it's going to be typical of the liberals, and I guess there is going to be no way, no escape from the accusation that I am and Chris Ruddy is simply going after this president. And maybe it is that the midget liberal mind, the myopic mind of the average liberal like Charlie, cannot react in any other way. even to serious, not mid-level, but high-level forensic expertise that absolutely demands an explanation, demands an explanation, and they can talk it away by saying that it's conservative nutball rhetoric. It isn't even close, Charles, and it really reveals a great deal about you as a person that you would approach it that way. I am quite surprised. Quite surprised. First-time caller line, you're on the air. Hello.
+Well, I can I I well know what their stance would be, ma'am. Thank you. Let me please investigate that story before I air it. Because that is a very very very serious charge, and I'm not doubting your word. But should you be wrong about something like that, there would be very serious legal repercussions. So let me find out about that. But even if true, it is. It is certainly an isolated incident, not significant compared to what Chris Ruddy seems to have come up with here. You know, Charlie's reaction, of course. I guess you know. I guess it's going to be typical of the liberals, and I guess there is going to be no way, no escape from the accusation that I am and Chris Ruddy is simply going after this president. And maybe it is that the midget liberal mind, the myopic mind of the average liberal like Charlie, cannot react in any other way, even to serious, not mid-level, but high-level forensic expertise that absolutely demands an explanation, demands an explanation, and they can talk it away by saying that it's conservative nutball rhetoric. It isn't even close, Charles, and it really reveals a great deal about you as a person that you would approach it that way. I am quite surprised. Quite surprised. First-time caller line, you're on the air. Hello.
 
 [02:05:56] Caller 17:  
 Hello.

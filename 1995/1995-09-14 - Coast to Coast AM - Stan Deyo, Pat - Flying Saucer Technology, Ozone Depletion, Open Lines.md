@@ -883,7 +883,7 @@ And the problem has been measurably larger. Absolutely, in that period of time. 
 Absolutely, because you can imagine just one carbon atom can can. They don't know how long it stays up there before it's destroyed itself. There could be carbon atoms at work that were put up there in the 1950s, still to this day.
 
 [01:29:41] Art Bell:  
-All right. Let us, for the sake of discussion, say that CFCs are the culprit. What do we have to look forward to? Are we still venting at a rate that will produce destruction, or have we changed enough? For example, in your business, air conditioning, so that the whole thing is going to get bad. maybe a little worse, and then get better.
+All right. Let us, for the sake of discussion, say that CFCs are the culprit. What do we have to look forward to? Are we still venting at a rate that will produce destruction, or have we changed enough? For example, in your business, air conditioning, so that the whole thing is going to get bad, maybe a little worse, and then get better.
 
 [01:30:03] Pat:  
 Well, what we have to worry about are the third world countries and second world countries who aren't bounded by any restrictions the UN may bring about, and strictly, definitely the US has the strictest. I don't do it any longer. There are people in the business who do. It still goes on, but we have to worry about all these countries coming up that are industrializing, that are still allowed to make the stuff and produce it, and it will be high demand because the UN restrictions on it, and everybody else is going to do it anyway.

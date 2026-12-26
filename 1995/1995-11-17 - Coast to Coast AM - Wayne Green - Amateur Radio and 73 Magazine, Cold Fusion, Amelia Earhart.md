@@ -542,7 +542,7 @@ Secondly, I would take us to where we had one class of license, and then I would
 Right.
 
 [00:33:30] Wayne Green:  
-And point out, hey, look, amateur radio teletype is a blast, but here's what you need to learn to do it. And packet radio is so much fun, where you're able to type on your computer and send messages anywhere in the world. like the internet, and
+And point out, hey, look, amateur radio teletype is a blast, but here's what you need to learn to do it. And packet radio is so much fun, where you're able to type on your computer and send messages anywhere in the world, like the internet, and
 
 [00:33:48] Art Bell:  
 You were also, weren't you, Wayne? Early, early on with computers, back in the days when it was almost sacrilegious for a ham magazine to enter into the world of computers at all. You were doing it, and people were raking you over the coals.
@@ -1441,13 +1441,13 @@ Good morning, Art and Wayne. This is Eric in Fresno on KMJ 580.
 Yes, sir.
 
 [01:28:20] Caller 4 (Eric):  
-And I was just gonna to chime in there and say when other hams and we get this satellite. system hooked up over here, so we were playing around on it and stuff. And we got some other people, non-hams, over here, and they were just absolutely fascinated that we can send a signal up on a satellite and talk on it. And these people were just tripping out, and they thought it was so great, and they got interested in it and stuff.
+And I was just gonna to chime in there and say when other hams and we get this satellite system hooked up over here, so we were playing around on it and stuff. And we got some other people, non-hams, over here, and they were just absolutely fascinated that we can send a signal up on a satellite and talk on it. And these people were just tripping out, and they thought it was so great, and they got interested in it and stuff.
 
 [01:28:50] Wayne Green:  
 Oh, heck, we've got over two dozen satellites up there just for ham radio.
 
 [01:28:55] Art Bell:  
-We do, but Wayne, that brings up a really important question. It seems to me, now I don't want to get too technical for people, but a typical television satellite, you know, that brings HBO and all the rest of it, we got a lot of them up there now, have an incredible amount of spectrum. available, unbelievable amounts of spectrum, and ham radio could literally leave the shortwave bands altogether if we had one or a series of geosynchronous satellites, and we don't. And why don't we?
+We do, but Wayne, that brings up a really important question. It seems to me, now I don't want to get too technical for people, but a typical television satellite, you know, that brings HBO and all the rest of it, we got a lot of them up there now, have an incredible amount of spectrum available, unbelievable amounts of spectrum, and ham radio could literally leave the shortwave bands altogether if we had one or a series of geosynchronous satellites, and we don't. And why don't we?
 
 [01:29:32] Wayne Green:  
 Well, because nobody has done it. I talked with the owners of several of the commercial satellites when I was a member of the FCC's long-range planning committee, and the heads of all of the major communications companies were part of that committee. And I talked with them about that, and they said yes, they'd love to make some of their unused channels available for amateur radio communication.
