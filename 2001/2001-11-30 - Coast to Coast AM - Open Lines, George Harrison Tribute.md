@@ -1738,7 +1738,7 @@ Yes. Good morning, Art. My name is Bridget, and I'm calling from Niagara Falls, 
 Oh, the honeymoon capital.
 
 [01:51:09] Caller 25 (Bridget):  
-Yes. Happy December first, and healthy December first, and all of that to you and all of your listeners.
+Yes. Happy December 1st, and healthy December 1st, and all of that to you and all of your listeners.
 
 [01:51:16] Art Bell:  
 Thank you.

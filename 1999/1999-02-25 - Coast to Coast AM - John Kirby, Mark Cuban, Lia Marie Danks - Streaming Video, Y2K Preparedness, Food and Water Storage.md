@@ -691,7 +691,7 @@ I'd have to look that up in the book. I don't have it in my head.
 All right. That's right. Here's another one for you. Somebody writes. Guess what? Yesterday, the three major networks, all three of them, at dinner time, did a story on Y2K. And I've asked everybody I've talked to about this, Lia. I was on this, and I've been on it for a long time. All of a sudden, after the new year, it's like somebody, boom, threw a switch, and all of a sudden the mainstream media began to get involved all at once.
 
 [00:46:08] Lia Marie Danks:  
-Yeah, CNN started January first with a feature which I have taped up here on the Y2K. I thought it was very well reasoned, 30-minute feature. But yeah, they started about then. And I just, when you get on the net and you surf around and you see what's there, there are people who are very serious and very experienced who are very responsible, and they're concerned. And then you see, you know, every other thing from the fringes on out. But then you wonder why the media is not really approaching this more seriously, because a lot of the things are done very tongue in cheek, and they're making anyone who is prudent enough to prepare a little bit, they make them look like radical, wild-eyed survivalists.
+Yeah, CNN started January 1st with a feature which I have taped up here on the Y2K. I thought it was very well reasoned, 30-minute feature. But yeah, they started about then. And I just, when you get on the net and you surf around and you see what's there, there are people who are very serious and very experienced who are very responsible, and they're concerned. And then you see, you know, every other thing from the fringes on out. But then you wonder why the media is not really approaching this more seriously, because a lot of the things are done very tongue in cheek, and they're making anyone who is prudent enough to prepare a little bit, they make them look like radical, wild-eyed survivalists.
 
 [00:46:55] Art Bell:  
 I know it. I know it.
@@ -2352,7 +2352,7 @@ Thank you. There's already shortages.
 Do you have any thoughts on when that probably?
 
 [02:02:26] Lia Marie Danks:  
-Well, yeah. If I were to guess, if it doesn't happen the first of April, as we mentioned earlier, the rest of the states, 46 of the 50 states, computers roll over to their fiscal years in July, and then in August, of course, we have the global positioning satellite problem. So I think by the end of summer, we're going to have some serious public awareness.
+Well, yeah. If I were to guess, if it doesn't happen the 1st of April, as we mentioned earlier, the rest of the states, 46 of the 50 states, computers roll over to their fiscal years in July, and then in August, of course, we have the global positioning satellite problem. So I think by the end of summer, we're going to have some serious public awareness.
 
 [02:02:52] Art Bell:  
 All right. Wildcard line, you're on the air with Lia and Art. Hi.

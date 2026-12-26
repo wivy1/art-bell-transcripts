@@ -86,7 +86,7 @@ What we do have in radio, which is why is my favorite medium, is we have a littl
 Theater of the mind, Richard.
 
 [00:07:04] Richard C. Hoagland:  
-Exactly, and with all the data that we have presented over the years, we're going to draw upon all of that this evening, in the wee hours of this morning, as the Terminator sweeps westward, and we are going to limn out the most extraordinary puzzle, connecting the dots, as my friend Zoh Hieronimus said in Washington this morning, and by the end of this program, I hope that people will be intrigued. They will want to pursue the evidence we're going to lay out on the worldwide web at Enterprise on our website. They are going to want to join us at Cape Canaveral on the third of November when Doctor Doctor, yes yes Ken I have just promoted you when Engineer Ken Johnston Jr. Formerly at NASA currently at Boeing, is going to join me for a three hour briefing of the public and press at Brevard County Community College on the evening of Sunday night, November third, three days before NASA launches the next unmanned mission back to Mars, and we are going to lay out many many pieces of this puzzle with illustrations, graphs, documents, and all the things you can't see on radio.
+Exactly, and with all the data that we have presented over the years, we're going to draw upon all of that this evening, in the wee hours of this morning, as the Terminator sweeps westward, and we are going to limn out the most extraordinary puzzle, connecting the dots, as my friend Zoh Hieronimus said in Washington this morning, and by the end of this program, I hope that people will be intrigued. They will want to pursue the evidence we're going to lay out on the worldwide web at Enterprise on our website. They are going to want to join us at Cape Canaveral on the 3rd of November when Doctor Doctor, yes yes Ken I have just promoted you when Engineer Ken Johnston Jr. Formerly at NASA currently at Boeing, is going to join me for a three hour briefing of the public and press at Brevard County Community College on the evening of Sunday night, November 3rd, three days before NASA launches the next unmanned mission back to Mars, and we are going to lay out many many pieces of this puzzle with illustrations, graphs, documents, and all the things you can't see on radio.
 
 [00:08:11] Art Bell:  
 All right, we are launching again to Mars. What are we launching?
@@ -116,7 +116,7 @@ Imaging, global climatology, weather, environment sensing. I think magnetic fiel
 Long way. Well, it's not like I don't know anything. I know that it is part of the mission to go back and image Cydonia. I've got that in front of me. Haha.
 
 [00:09:45] Richard C. Hoagland:  
-Yes and no, it depends on who you talk to. It also depends on what time of day you talk to them, whether there's an eclipse when you talk to them, whether they've gotten out of the left side of the bed or the right side of the bed. There are very confusing, contradictory signals coming from NASA regarding the re-imaging of Cydonia, and they began with the question asked at the Mars rock press conference on August seventh. Remember the major press conference on the microfossil?
+Yes and no, it depends on who you talk to. It also depends on what time of day you talk to them, whether there's an eclipse when you talk to them, whether they've gotten out of the left side of the bed or the right side of the bed. There are very confusing, contradictory signals coming from NASA regarding the re-imaging of Cydonia, and they began with the question asked at the Mars rock press conference on August 7th. Remember the major press conference on the microfossil?
 
 [00:10:14] Art Bell:  
 Of course.
@@ -191,7 +191,7 @@ All right, listen, Richard. This is going to take a moment to develop, so stay r
 That's correct, Wednesday.
 
 [00:14:28] Art Bell:  
-Do you think it has a better chance or a lesser chance than Bob Dole of being elected on November fifth? That is of getting to Mars. We'll let that one hang in the air, and come back in just a moment. Richard C. Hoagland is my guest. You're listening to the American CBC Radio Network. Hi.
+Do you think it has a better chance or a lesser chance than Bob Dole of being elected on November 5th? That is of getting to Mars. We'll let that one hang in the air, and come back in just a moment. Richard C. Hoagland is my guest. You're listening to the American CBC Radio Network. Hi.
 
 [00:14:50] Richard C. Hoagland:  
 Good morning.
@@ -344,7 +344,7 @@ In the summer of 1984, within days of our presenting this paper that Rautenberg 
 Okay.
 
 [00:28:14] Richard C. Hoagland:  
-And that's the rule of thumb we've been using. Now Carl kind of forgot what he wrote, and for 14 years, 15 years, has been telling everybody that we're crazy, that we don't know what we're talking about, that there's nothing there, that it's tricks of light and shadow, et cetera, et cetera, et cetera, up until December of last year, when in his latest book called "The Demon-Haunted World, Science as a Candle in the Dark," what a title! He says in chapter three, but I might be wrong. And then he proceeds to lay out specifically why the Cydonia problem, the Face on Mars problem, the pyramid problem at Cydonia is different from UFOs. Is in fact science. Is in fact testable. And then he demands, implores that the next mission's going back, i.e., Surveyor, Pathfinder, the Russian 96 missions. They take the photographs to once and for all resolve this issue, which would be fine if we could trust the agency taking the pictures, but we cannot, because it turns out that our interest in Egypt and our linkage at the UN between the Cydonia site and the Giza site is not the first that someone has been interested in Mars and in Earth and in possible connection. And we have now found in NASA's own data set evidence, compelling evidence, to indicate that NASA knew before the Viking missions ever went to Mars that Cydonia was there, and they timed the taking of their first picture from that Viking orbiter on the afternoon of July 25, 1976, precisely at the optimum time to record its presence in a context that is meaningful in connection with a lot of other data we've now uncovered, and that's the data that needs the photographs and the imagery to lay out.
+And that's the rule of thumb we've been using. Now Carl kind of forgot what he wrote, and for 14 years, 15 years, has been telling everybody that we're crazy, that we don't know what we're talking about, that there's nothing there, that it's tricks of light and shadow, et cetera, et cetera, et cetera, up until December of last year, when in his latest book called "The Demon-Haunted World, Science as a Candle in the Dark," what a title! He says in chapter 3, but I might be wrong. And then he proceeds to lay out specifically why the Cydonia problem, the Face on Mars problem, the pyramid problem at Cydonia is different from UFOs. Is in fact science. Is in fact testable. And then he demands, implores that the next mission's going back, i.e., Surveyor, Pathfinder, the Russian 96 missions. They take the photographs to once and for all resolve this issue, which would be fine if we could trust the agency taking the pictures, but we cannot, because it turns out that our interest in Egypt and our linkage at the UN between the Cydonia site and the Giza site is not the first that someone has been interested in Mars and in Earth and in possible connection. And we have now found in NASA's own data set evidence, compelling evidence, to indicate that NASA knew before the Viking missions ever went to Mars that Cydonia was there, and they timed the taking of their first picture from that Viking orbiter on the afternoon of July 25, 1976, precisely at the optimum time to record its presence in a context that is meaningful in connection with a lot of other data we've now uncovered, and that's the data that needs the photographs and the imagery to lay out.
 
 [00:30:17] Art Bell:  
 All right, how did they know it was there before?
@@ -857,7 +857,7 @@ Well, why do we? We don't know, do we?
 Nope, not yet. But we will.
 
 [01:05:46] Art Bell:  
-All right. I clearly see where you're going, Richard. I want to read you something. You believe that we're not going to get the real thing when this this launch culminates in imagery. This launch on the sixth of November culminates in imagery. You don't think we're going to get the real thing, do you?
+All right. I clearly see where you're going, Richard. I want to read you something. You believe that we're not going to get the real thing when this this launch culminates in imagery. This launch on the 6th of November culminates in imagery. You don't think we're going to get the real thing, do you?
 
 [01:06:07] Richard C. Hoagland:  
 No, that's not quite true. I am basically taking out insurance against all possibilities. That's what good science has to do.
@@ -974,7 +974,7 @@ Not tonight. We'll do that in a week.
 Ah, Richard.
 
 [01:15:29] Richard C. Hoagland:  
-But I will lay this out. All right. That July twentieth date turns out to be important, critically important, because you see that date is connected to Osiris and Orion, the central Egyptian religious cosmology centers on this figure of Osiris. Osiris is the-he's the big guy, all right. He is the god of reincarnation, of resurrection, of coming back again and again and again, of return, all right. He is the central figure around which the entire Egyptian pantheon of gods and goddesses, everything from Isis to Bastet to Set to Nephthys to Nut to Geb, all these other personages, orbit around Osiris. July twentieth, he and his twin sister Isis, which is Sirius, the brightest star in the sky,
+But I will lay this out. All right. That July 20th date turns out to be important, critically important, because you see that date is connected to Osiris and Orion, the central Egyptian religious cosmology centers on this figure of Osiris. Osiris is the-he's the big guy, all right. He is the god of reincarnation, of resurrection, of coming back again and again and again, of return, all right. He is the central figure around which the entire Egyptian pantheon of gods and goddesses, everything from Isis to Bastet to Set to Nephthys to Nut to Geb, all these other personages, orbit around Osiris. July 20th, he and his twin sister Isis, which is Sirius, the brightest star in the sky,
 
 [01:16:23] Art Bell:  
 Yes,
@@ -989,7 +989,7 @@ It marked the flood of the Nile, roughly 3200 BC. That moment of rising in the d
 Yes.
 
 [01:16:53] Richard C. Hoagland:  
-That date, July twentieth, Art was the date of Isis' heliacal return. They landed on the moon on the one date on the moon that commemorated Osiris over the pyramids at Giza.
+That date, July 20th, Art was the date of Isis' heliacal return. They landed on the moon on the one date on the moon that commemorated Osiris over the pyramids at Giza.
 
 [01:17:12] Art Bell:  
 Good Lord.

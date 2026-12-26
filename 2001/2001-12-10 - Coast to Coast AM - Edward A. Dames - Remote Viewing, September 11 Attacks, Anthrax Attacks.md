@@ -629,7 +629,7 @@ So that added time on target gives you more detail, just like painting an oil pa
 Oh, by the way, I'd like to call to everybody's attention the fact that early on, you said the attack against the World Trade Center was orchestrated and carried out from a command center near Kandahar, Afghanistan, long before anybody could even spell Afghanistan or even thought about Afghanistan, or when we were just beginning to think about it after the attack itself. You nailed where you thought Osama bin Laden had done the command work, and in a bunker near Kandahar, and that sure does make sense now?
 
 [01:19:30] Edward A. Dames:  
-Actually, we pinpointed it on the twelfth of September.
+Actually, we pinpointed it on the 12th of September.
 
 [01:19:33] Art Bell:  
 Yeah, you gave us a map.

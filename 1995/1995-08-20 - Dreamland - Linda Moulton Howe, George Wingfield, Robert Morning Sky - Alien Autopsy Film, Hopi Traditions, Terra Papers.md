@@ -31,12 +31,12 @@ All right. Well, I want to say to our new Missouri listeners that the fourth ann
 Yes, it is, Linda. Where are you in England, actually?
 
 [00:03:07] Linda Moulton Howe:  
-In Peterborough, north of London, about an hour. Drove here to meet George Wingfield. About halfway, coming back from the Sheffield English Conference, which was held this weekend by the British UFO Research Association, known as BUFORA. And one of the main subjects was the controversial alleged autopsy of a non-human being, first introduced to the public by Ray Santilli in London on May fifth.
+In Peterborough, north of London, about an hour. Drove here to meet George Wingfield. About halfway, coming back from the Sheffield English Conference, which was held this weekend by the British UFO Research Association, known as BUFORA. And one of the main subjects was the controversial alleged autopsy of a non-human being, first introduced to the public by Ray Santilli in London on May 5th.
 
 And with me is George Wingfield, an English researcher who spoke with us on Dreamland at the Seattle MUFON Conference and who has now been talking with Ray Santilli about new developments in this story, and he, George, attended this conference where Santilli screened a little more than 30 minutes of the black-and-white footage of both an autopsy and pieces of debris from what is now described as a crash site near Socorro, New Mexico, not Roswell. George, can you describe for us what you did see this weekend on film?
 
 [00:04:18] George Wingfield:  
-Well, on film, I saw the autopsy sequence, which I'd already seen on May the fifth in London, and in addition to that, I also saw some of the debris, some of which bore hieroglyphics, and also a very strange looking, what appeared to be a control panel or some kind of setting which had the imprints of alien hands. If we accept these are six-fingered alien hands in the control panel, very strange.
+Well, on film, I saw the autopsy sequence, which I'd already seen on May the 5th in London, and in addition to that, I also saw some of the debris, some of which bore hieroglyphics, and also a very strange looking, what appeared to be a control panel or some kind of setting which had the imprints of alien hands. If we accept these are six-fingered alien hands in the control panel, very strange.
 
 [00:04:51] Linda Moulton Howe:  
 Meaning that there were depressions for six finger pads, two and two, so there were twelve finger pads altogether that you could see on the film.
@@ -856,7 +856,7 @@ Ah, no, not exactly. What I said was that in the Hopi way, the creator of Earth 
 Does that help you, caller?
 
 [01:55:15] Caller 9:  
-No. Well, my point was going to be made this, but if you're again familiar with Jeremiah chapter forty-four, verse fifteen to twenty-seven.
+No. Well, my point was going to be made this, but if you're again familiar with Jeremiah chapter 44, verse 15 to 27.
 
 [01:55:26] Robert Morning Sky:  
 No.

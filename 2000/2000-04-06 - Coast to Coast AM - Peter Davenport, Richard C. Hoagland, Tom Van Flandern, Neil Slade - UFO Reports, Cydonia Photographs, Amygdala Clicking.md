@@ -470,7 +470,7 @@ Yes, that's correct.
 The average Joe. All right. What happened to you, Joe?
 
 [00:17:57] Caller 8 (Joe):  
-Well, as I'd mentioned to you earlier in the week. It was Saturday, April first, and I'm staying. We were staying at a friend's place up on Possum Kingdom Lake, and we decided to drive into town to eat dinner. The nearest town was Graham, Texas, about 40 miles away from where we were staying.
+Well, as I'd mentioned to you earlier in the week. It was Saturday, April 1st, and I'm staying. We were staying at a friend's place up on Possum Kingdom Lake, and we decided to drive into town to eat dinner. The nearest town was Graham, Texas, about 40 miles away from where we were staying.
 
 [00:18:17] Art Bell:  
 Right.
@@ -605,7 +605,7 @@ You bet.
 And good night. Okay, that's Joe, and now somebody named Bosco. He's actually from Sierra Leone, so he'll have a little bit of an accent. But Mr. This Bosco, I'm sorry, I almost gave his name. Is a high school teacher. Is that correct, Peter?
 
 [00:25:01] Peter Davenport:  
-That's correct, and he's got a good science background. And he, like our guest Joe, just today apparently saw his first UFO. And I would like our listeners to hear this gentleman describe in his own words what he saw this afternoon, the sixth of April, apparently on the outskirts of Dallas, Texas.
+That's correct, and he's got a good science background. And he, like our guest Joe, just today apparently saw his first UFO. And I would like our listeners to hear this gentleman describe in his own words what he saw this afternoon, the 6th of April, apparently on the outskirts of Dallas, Texas.
 
 [00:25:22] Art Bell:  
 Dallas again, Bosco. Welcome to the program.
@@ -757,13 +757,13 @@ I'm still with you, Art.
 Oh, good.
 
 [00:29:40] Peter Davenport:  
-Before we go to our next guest, just very briefly, one more comment about Texas. What we don't have time for tonight is to describe the incident that occurred the next night on the second of April, Sunday night, trucker just south of Amarillo on Interstate 27 saw a very, very bizarre orange round fireball come out of the night sky about 10:33 p.m. hit the ground allegedly and bounce back up in the sky.
+Before we go to our next guest, just very briefly, one more comment about Texas. What we don't have time for tonight is to describe the incident that occurred the next night on the 2nd of April, Sunday night, trucker just south of Amarillo on Interstate 27 saw a very, very bizarre orange round fireball come out of the night sky about 10:33 p.m. hit the ground allegedly and bounce back up in the sky.
 
 [00:30:09] Art Bell:  
 What? Explode? What? What? What? Bounce back up in the sky?
 
 [00:30:13] Peter Davenport:  
-Bounce back up into the sky. He's probably listening tonight. He reported that about four, maybe six minutes later, he saw emergency vehicles headed, I believe, north. He was southbound on Interstate 27. If there's anybody out there who is driving in North Texas, south of Amarillo, last Sunday night, the second of April, who saw that event or was witness to it, we'd sure like to hear from them.
+Bounce back up into the sky. He's probably listening tonight. He reported that about four, maybe six minutes later, he saw emergency vehicles headed, I believe, north. He was southbound on Interstate 27. If there's anybody out there who is driving in North Texas, south of Amarillo, last Sunday night, the 2nd of April, who saw that event or was witness to it, we'd sure like to hear from them.
 
 [00:30:39] Art Bell:  
 Sounds like a war on Texas to me.

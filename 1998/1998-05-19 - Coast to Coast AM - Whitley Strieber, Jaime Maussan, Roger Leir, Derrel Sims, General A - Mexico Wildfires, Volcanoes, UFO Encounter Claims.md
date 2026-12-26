@@ -195,7 +195,7 @@ And there is another very important thing, Carl. If you allow me to tell this, i
 All right, Whitley. Let's ask him whether there is currently UFO activity going on associated with the volcanism. Are you still getting UFO reports in Mexico, Jaime?
 
 [00:32:05] Jaime Maussan:  
-Yes, we are still having the last videos we have are very important. We have again we have more than ten videos with fleets. That's a fleet where, when we have twenty, thirty, fifty, or a hundred objects hovering in the sky or standing still, we have 10 videos to prove that. And the last video was taken, was shot on March eighteenth. We don't have more videos now because we cannot see anything. This is completely covered with smoke. We don't know if the UFOs are there or not any longer.
+Yes, we are still having the last videos we have are very important. We have again we have more than ten videos with fleets. That's a fleet where, when we have twenty, thirty, fifty, or a hundred objects hovering in the sky or standing still, we have 10 videos to prove that. And the last video was taken, was shot on March 18th. We don't have more videos now because we cannot see anything. This is completely covered with smoke. We don't know if the UFOs are there or not any longer.
 
 [00:32:38] Art Bell:  
 Oh my God, Whitley!

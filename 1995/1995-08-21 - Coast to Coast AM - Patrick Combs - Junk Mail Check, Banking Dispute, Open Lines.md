@@ -486,10 +486,10 @@ And and then punched in that many digits. I hadn't either. But when you do it fo
 All right, let's talk timeline. From the time that you made this deposit, how long was it till you suddenly got some kind of statement saying, guess what? There's really all this money in your account?
 
 [00:55:31] Patrick Combs:  
-You asked the right question, Art, because that was the burning question on the lawyer's mind too. This is where the bank legally lost the money. Okay, I put it in on May the twenty-first.
+You asked the right question, Art, because that was the burning question on the lawyer's mind too. This is where the bank legally lost the money. Okay, I put it in on May the 21st.
 
 [00:55:41] Art Bell:  
-May twenty-first.
+May 21st.
 
 [00:55:42] Patrick Combs:  
 Okay.
@@ -498,13 +498,13 @@ Okay.
 Yeah.
 
 [00:55:43] Patrick Combs:  
-Then on May the twenty-second, it turned on May the twenty-second, the check got rejected by the third bank to handle it, which was the Fed, the Federal Reserve Bank in Ohio. The Federal Reserve Bank stopped that check one day after I put it in and said, "This is not for real."
+Then on May the 22nd, it turned on May the 22nd, the check got rejected by the third bank to handle it, which was the Fed, the Federal Reserve Bank in Ohio. The Federal Reserve Bank stopped that check one day after I put it in and said, "This is not for real."
 
 [00:56:03] Art Bell:  
 At least somebody's doing their work.
 
 [00:56:04] Patrick Combs:  
-Right. Now, my it went back through two banks that had acted as clearinghouses, and then on June the fifth, that's the key date. My bank was notified by memo from another bank in Chicago that the check had been dishonored. Every law book, you know, every law book in the in the every law book published about checks will tell you that a bank has got a midnight deadline for bad checks. If a check is dishonored, they have by midnight of the next day to let you know. If they don't let you know by that date, courts almost always rule that they lost the legal right to the money.
+Right. Now, my it went back through two banks that had acted as clearinghouses, and then on June the 5th, that's the key date. My bank was notified by memo from another bank in Chicago that the check had been dishonored. Every law book, you know, every law book in the in the every law book published about checks will tell you that a bank has got a midnight deadline for bad checks. If a check is dishonored, they have by midnight of the next day to let you know. If they don't let you know by that date, courts almost always rule that they lost the legal right to the money.
 
 [00:56:44] Art Bell:  
 Well,
@@ -981,7 +981,7 @@ Thank you very much. It's not, you know, I really appreciate that because it's n
 When when was the last time they contacted you?
 
 [01:21:45] Patrick Combs:  
-July the sixth.
+July the 6th.
 
 [01:21:47] Caller 10:  
 It's been that long?
@@ -1011,7 +1011,7 @@ That's pretty easy for ninety five thousand.
 That's right. So what did they say? They said okay.
 
 [01:22:36] Patrick Combs:  
-He said that he would get me a letter, and he said that he would try to get me ATM cards. And granted, that wasn't in his control; that was another department's control. I've never heard from them again. I did. I got a letter from you know that was July the sixth, and then on July the twenty fifth, I got a letter from my bank, and I opened it. Yeah. You know, anxious, nervous, wondering if it was going to be the one that put me in court. It said, " Dear Patrick, we appreciate you being a longtime customer in the bank. You know, we we respect your business. We're glad. We hope you're happy. We're happy with having you, and we want to offer you as a thank you $1,000 worth of accidental dismemberment and death insurance.
+He said that he would get me a letter, and he said that he would try to get me ATM cards. And granted, that wasn't in his control; that was another department's control. I've never heard from them again. I did. I got a letter from you know that was July the 6th, and then on July the 25th, I got a letter from my bank, and I opened it. Yeah. You know, anxious, nervous, wondering if it was going to be the one that put me in court. It said, " Dear Patrick, we appreciate you being a longtime customer in the bank. You know, we we respect your business. We're glad. We hope you're happy. We're happy with having you, and we want to offer you as a thank you $1,000 worth of accidental dismemberment and death insurance.
 
 [01:23:14] Art Bell:  
 I

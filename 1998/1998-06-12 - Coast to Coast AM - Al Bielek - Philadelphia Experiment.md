@@ -2195,7 +2195,7 @@ Yep. And that object was then reported from Vancouver, Washington, by a couple w
 Yo, wow!
 
 [02:27:43] Peter Davenport:  
-And overtake his aircraft. He, I talked to him. He was quick to admit that neither he nor his first officer saw anything-not a thing. All of this was from radar. All of this was a radar sighting. This is one of two radar sighting cases that were reported to the UFO reporting center during the month of April. We got another case. This was on the seventh of April, I believe.
+And overtake his aircraft. He, I talked to him. He was quick to admit that neither he nor his first officer saw anything-not a thing. All of this was from radar. All of this was a radar sighting. This is one of two radar sighting cases that were reported to the UFO reporting center during the month of April. We got another case. This was on the 7th of April, I believe.
 
 [02:28:11] Art Bell:  
 It's very hard, isn't it, to get these guys to talk on publicly? The radar people.
@@ -2243,7 +2243,7 @@ Until you get to become a short-timer.
 That's right. And then you can do all sorts of things that you couldn't do. Anyway, I stopped you. You were headed into another case. Go right ahead.
 
 [02:30:26] Peter Davenport:  
-Yeah. Well, that was one case we got. The other one was on the seventh of April. I think it was a Tuesday night. A commercial airliner was flying from Chicago O'Hare down to Dallas. They were at 31,000 feet, reportedly over Oswego, Kansas.
+Yeah. Well, that was one case we got. The other one was on the 7th of April. I think it was a Tuesday night. A commercial airliner was flying from Chicago O'Hare down to Dallas. They were at 31,000 feet, reportedly over Oswego, Kansas.
 
 [02:30:45] Art Bell:  
 Right?
@@ -2261,7 +2261,7 @@ Exactly.
 Huh. Wow.
 
 [02:31:20] Peter Davenport:  
-There, we are in the process of assembling all of our data from the month of April. We're going to post it soon. Also, we're going to have our monthly meeting up here in the state of Washington this coming Saturday, the ninth of May, and I'm going to be presenting a lot of these data and a lot more than we can cover in an hour on this program. That will give people a better understanding of what was going on all across the country during last month. It was truly dramatic.
+There, we are in the process of assembling all of our data from the month of April. We're going to post it soon. Also, we're going to have our monthly meeting up here in the state of Washington this coming Saturday, the 9th of May, and I'm going to be presenting a lot of these data and a lot more than we can cover in an hour on this program. That will give people a better understanding of what was going on all across the country during last month. It was truly dramatic.
 
 [02:31:53] Art Bell:  
 Yeah, I knew April was going to be a big month and it did not disappoint.

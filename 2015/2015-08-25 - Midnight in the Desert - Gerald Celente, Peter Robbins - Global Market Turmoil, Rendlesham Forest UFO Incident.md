@@ -1065,7 +1065,7 @@ Last month, the former deputy base commander of RAF Bentwaters, a now retired Un
 Right,
 
 [01:34:45] Peter Robbins:  
-And he had been invited back to speak about his experiences, and tickets were sold, and I was coming back the day that he spoke, which was on the eleventh of July. I had just flown back to New York City from Roswell, where I had been for a week, and I had business there, so I didn't get to really look at the video of his presentation until about the fourteenth of the month, and to say it distressed me would be an understatement.
+And he had been invited back to speak about his experiences, and tickets were sold, and I was coming back the day that he spoke, which was on the 11th of July. I had just flown back to New York City from Roswell, where I had been for a week, and I had business there, so I didn't get to really look at the video of his presentation until about the fourteenth of the month, and to say it distressed me would be an understatement.
 
 [01:35:21] Art Bell:  
 It distressed you, why?

@@ -1285,7 +1285,7 @@ Art, it's a great day. See you back on the air.
 Thank you.
 
 [02:16:23] Caller 14 (Richard):  
-I have a question on the number sevens in the Bible. I noticed that there are forty-two generations in Matthew chapter one, verse seventeen, and that has a lot to do. It makes connections with the last generation, the 1967 war between the Israelis and the- I was wondering what Scott thought about that.
+I have a question on the number sevens in the Bible. I noticed that there are forty-two generations in Matthew chapter 1, verse 17, and that has a lot to do. It makes connections with the last generation, the 1967 war between the Israelis and the- I was wondering what Scott thought about that.
 
 [02:17:00] Scott Flansburg:  
 Well, I studied that for a little while because the number seven is obviously a very special number in the Bible. Seven days the earth was created. All these things, but then just to test myself, I chose any other random number and said, "Okay, now just dig in and go in and find every nuance about that number and search for it." And you know, like Art said earlier, I mean, it's just - it's a choice. I mean, I could get obsessed with one of those and find it in anything. And so, I found with my mathematical skills that that did happen. That you know, I said, "Okay, let's go to six." You know, what happens when you go to six? And all of a sudden, there's all these sixes and there are nines and fives. It's everywhere.

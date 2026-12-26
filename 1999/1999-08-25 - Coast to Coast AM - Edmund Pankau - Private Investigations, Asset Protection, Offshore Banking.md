@@ -2581,7 +2581,7 @@ Oh yeah.
 I don't know how you prevent that.
 
 [02:58:36] Edmund Pankau:  
-Well, no one knows and no one knows what's really going to happen. It's one of those things we're going to watch and see. What I've heard a lot of and I agree with is that you know things are going to wind down and people are going to get more and more conservative and more cautious. But if January second comes along and nothing's happened, there'll be a tremendous upsurge again in stocks and this and that and everything else.
+Well, no one knows and no one knows what's really going to happen. It's one of those things we're going to watch and see. What I've heard a lot of and I agree with is that you know things are going to wind down and people are going to get more and more conservative and more cautious. But if January 2nd comes along and nothing's happened, there'll be a tremendous upsurge again in stocks and this and that and everything else.
 
 [02:59:02] Art Bell:  
 Yeah, that would make sense, of course.

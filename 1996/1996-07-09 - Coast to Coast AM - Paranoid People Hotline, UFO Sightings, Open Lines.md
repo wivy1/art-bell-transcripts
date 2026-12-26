@@ -2318,7 +2318,7 @@ Well, that's the only things that he's doing, sir. They're looking with radio te
 Yeah, yeah, right. And number two, they're not from deep space, which they usually look. They're they always look into deep space.
 
 [01:47:31] Art Bell:  
-You know what? September first, I'm going to have Dr. Steven Greer, founder and director of the Center for the Study of Extraterrestrial Intelligence (CSETI).
+You know what? September 1st, I'm going to have Dr. Steven Greer, founder and director of the Center for the Study of Extraterrestrial Intelligence (CSETI).
 
 [01:47:38] Caller 30 (Steve):  
 Oh, really?

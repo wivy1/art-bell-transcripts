@@ -363,7 +363,7 @@ Yes, and you have to figure out some way that the wise men, the Magi, could have
 That is certainly true.
 
 [00:30:12] James W. Deardorff:  
-And that got the wise men as far as Jerusalem, and there they asked around of Herod if he knew where this child was, and Herod didn't know, so he convened the chief priests and scribes, and they figured out that according to the Book of Micah, chapter five or something like that, this child should have been- should be born in Bethlehem. So they directed him towards Bethlehem, and about that time the object reappeared after the wise men got started towards Bethlehem, and led them the rest of the way directly to the very birthplace, which, of course, again, no star can do.
+And that got the wise men as far as Jerusalem, and there they asked around of Herod if he knew where this child was, and Herod didn't know, so he convened the chief priests and scribes, and they figured out that according to the Book of Micah, chapter 5 or something like that, this child should have been- should be born in Bethlehem. So they directed him towards Bethlehem, and about that time the object reappeared after the wise men got started towards Bethlehem, and led them the rest of the way directly to the very birthplace, which, of course, again, no star can do.
 
 So it was just a minor alteration that the compiler of Matthew's Gospel did. He changed an unknown object in the sky that had strange powers that nobody could understand then into a more normal object and try to make it look acceptable enough so that he could retain part of the story anyhow, as much as he could.
 
@@ -1266,7 +1266,7 @@ All right.
 [01:30:55] James W. Deardorff:  
 Well, I would. I sort of went over the first part of your question. Yes. Earlier, that mankind was about ready to get the two teachings, so they were tossed out to us through one of our own who was educated himself and went to India to learn those parts of the truth there that he could, and got the rest of it from the Pleiadians as a contactee before starting his ministry. 
 
-And as to the Second Coming, I don't know anything more about that than basically what the Gospel of Matthew says in chapter twenty-four, although that has some editorial alterations in it from the Talmud of Jmmanuel that there will be the Second Coming, but what will happen then is quite unclear.
+And as to the Second Coming, I don't know anything more about that than basically what the Gospel of Matthew says in chapter 24, although that has some editorial alterations in it from the Talmud of Jmmanuel that there will be the Second Coming, but what will happen then is quite unclear.
 
 [01:31:38] Art Bell:  
 All right, on the toll-free line, you are on the air with Professor Deardorff. Hello.

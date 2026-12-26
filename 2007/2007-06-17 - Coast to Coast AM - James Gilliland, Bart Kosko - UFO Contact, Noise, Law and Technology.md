@@ -383,7 +383,7 @@ Oh, thank you, thank you, indeed.
 Happy Father's Day.
 
 [00:42:04] Art Bell:  
-And Father's Day. Yes, yes. Every few years, Father's Day rolls around on June seventeenth, Sunday, as the day I was born, and this is one of those. Anyway, it's great to have you back. And a very interesting topic: noise. I lived, as you know, for eight months in the Philippines, and in the Philippines, Bart, noise is part of the culture, and I mean very seriously. So every little store has speakers out blasting at ear-splitting levels. I mean, it's just part of the culture. And when I brought Airyn to America, the first thing that hit her, as the noise hit me when I got there, was the amazing by contrast silence. It was bothersome, actually.
+And Father's Day. Yes, yes. Every few years, Father's Day rolls around on June 17th, Sunday, as the day I was born, and this is one of those. Anyway, it's great to have you back. And a very interesting topic: noise. I lived, as you know, for eight months in the Philippines, and in the Philippines, Bart, noise is part of the culture, and I mean very seriously. So every little store has speakers out blasting at ear-splitting levels. I mean, it's just part of the culture. And when I brought Airyn to America, the first thing that hit her, as the noise hit me when I got there, was the amazing by contrast silence. It was bothersome, actually.
 
 [00:42:54] Bart Kosko:  
 Well, enjoy it while it lasts, Art, because I think you've got a taste of things to come. Those stereo systems are becoming more frequent, more powerful, and it's not going to go in the other direction.
@@ -419,7 +419,7 @@ Yes, they are.
 That cancel noise, whether it's aircraft noise or I don't know, a lot of background talking and yelling in bands or whatever. How well do they work?
 
 [00:47:05] Bart Kosko:  
-They work well if the background noise doesn't change too fast. I have a class where we teach this. It's called adaptive signal processing, and I discuss this in chapter five of the book. It's based on something called LMS or the least mean square algorithm, and as long as you can take a measurement and get a reference measurement of what the noise is, then you can build a model to add in the negative. So it's in effect,
+They work well if the background noise doesn't change too fast. I have a class where we teach this. It's called adaptive signal processing, and I discuss this in chapter 5 of the book. It's based on something called LMS or the least mean square algorithm, and as long as you can take a measurement and get a reference measurement of what the noise is, then you can build a model to add in the negative. So it's in effect,
 
 [00:47:28] Art Bell:  
 In other words, cancel it,

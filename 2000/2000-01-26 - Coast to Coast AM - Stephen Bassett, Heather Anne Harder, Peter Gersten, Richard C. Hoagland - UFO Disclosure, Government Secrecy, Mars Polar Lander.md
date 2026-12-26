@@ -1044,7 +1044,7 @@ All right. I'm going to lay a bombshell about missing missions after the top of 
 All right. All right. Stephen, then hold on. Peter, thank you very much and good night.
 
 [01:48:17] Peter Gersten:  
-Okay, I'll keep you informed about February seventh.
+Okay, I'll keep you informed about February 7th.
 
 [01:48:19] Art Bell:  
 Please do.
@@ -1129,7 +1129,7 @@ Mars Polar Lander. What happened? As you know,
 Oh really? All I've got is this story that they had a couple of signals that were so weak that they had to detect them. I guess after the fact in the data and that week.
 
 [01:56:38] Richard C. Hoagland:  
-Well, it's related to that, but it's much more interesting. And obviously, the kind of depth that you get, you know, on this program with people, you know, like ourselves, you're not going to get on CNN or Reuters or MSNBC. We have a link right now to the Denver Post story on MSNBC on our website and on your website. It's you know Mars Polar Lander back from the dead question mark Because a couple days ago, the Denver Post, which is close to the ground, a source is apparently Lockheed Martin. Yes. Got a leak that in fact on December eighteenth and on January fourth, if I can go back to my notes here, right? Ah, they in fact detected what may be a signal from Mars Polar Lander, and I understand what this means and why this could be a real bombshell in the next few hours.
+Well, it's related to that, but it's much more interesting. And obviously, the kind of depth that you get, you know, on this program with people, you know, like ourselves, you're not going to get on CNN or Reuters or MSNBC. We have a link right now to the Denver Post story on MSNBC on our website and on your website. It's you know Mars Polar Lander back from the dead question mark Because a couple days ago, the Denver Post, which is close to the ground, a source is apparently Lockheed Martin. Yes. Got a leak that in fact on December 18th and on January fourth, if I can go back to my notes here, right? Ah, they in fact detected what may be a signal from Mars Polar Lander, and I understand what this means and why this could be a real bombshell in the next few hours.
 
 You have to understand that this spacecraft, like the one before it, the Mars Orbiter, and like the Mars Surveyor, which is currently orbiting the planet successfully, carries two types of radio transmitters. It carries the official pipeline, the the big pipe, the big bandwidth pipe,
 
@@ -1181,7 +1181,7 @@ Well, it turns out that this facility has been part of the Mars Orbiter Mars Pol
 Okay. Well, the UHF signal would be far less directional. Yep. By design, and it also be far weaker. Yep. Because of the physics involved. You got it. So it would be a very weak signal, indeed. Is that the signal?
 
 [02:00:10] Richard C. Hoagland:  
-That's the signal that they think they had picked up on December eighteenth and January fourth. Now what they had to do, and apparently the project itself didn't commission this. This was done by the enthusiasts at Stanford, because the radio telescope is actually run by my old friends at SRI International.
+That's the signal that they think they had picked up on December 18th and January fourth. Now what they had to do, and apparently the project itself didn't commission this. This was done by the enthusiasts at Stanford, because the radio telescope is actually run by my old friends at SRI International.
 
 [02:00:28] Art Bell:  
 Well, NASA officially gave up.
@@ -1346,7 +1346,7 @@ To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-61
 [02:07:54] Art Bell:  
 All right, we're going to finish up what Richard is dropping on us about the Polar Lander, the lost Polar Lander, or is it the found Polar Lander? We don't know yet, I guess.
 
-And then he has graciously consented to stick around and take phone calls if you want to ask Richard C. Hoagland a question. We're going to get to that shortly. So stay right where you are. Richard C. Hoagland. Richard, Okay, so we've got the Mars, the Mars Lander spacecraft that was was declared lost officially by NASA on January seventeenth.
+And then he has graciously consented to stick around and take phone calls if you want to ask Richard C. Hoagland a question. We're going to get to that shortly. So stay right where you are. Richard C. Hoagland. Richard, Okay, so we've got the Mars, the Mars Lander spacecraft that was was declared lost officially by NASA on January 17th.
 
 [02:08:35] Art Bell:  
 Now, now we have a private company that thinks it's received signals.
@@ -2100,7 +2100,7 @@ Sure, I can listen to that with high gain. Okay. All right. Listen, Richard. Her
 All right. One, if Mars Polar Lander was appropriated by some sort of covert group and made to land at Cydonia, wouldn't they be using X band communications? Why would there be any UHF transmission at all from the Mars Polar Lander? Unless Richard is suggesting, let me finish that the covert group lost control at some point and the spacecraft is executing pre-programmed communications re-establishment protocols.
 
 [02:48:28] Richard C. Hoagland:  
-I agree. Now let me tell you what we think they did, and here's where my source tonight. I mean, this is a guy. We have not leaked any of this to anybody. What I'm about to tell you, I was going to put together, and I still will put together in the official thing we're going to put on the website, which will be extensively documented. But I told nobody this. Our suspicion was that when this thing got lost on December third,
+I agree. Now let me tell you what we think they did, and here's where my source tonight. I mean, this is a guy. We have not leaked any of this to anybody. What I'm about to tell you, I was going to put together, and I still will put together in the official thing we're going to put on the website, which will be extensively documented. But I told nobody this. Our suspicion was that when this thing got lost on December 3rd,
 
 [02:48:51] Art Bell:  
 Yes,

@@ -257,7 +257,7 @@ Not only that, Art, it's being invited. The Clinton administration is inviting a
 How so?
 
 [00:26:05] Joel Skousen:  
-Well, last December they changed the American nuclear doctrine. It was announced by James Bell, NSC adviser, that President Clinton signed an order on December seventh. Interestingly enough, changing America's nuclear response doctrine. That no longer would we launch on warning. That we would in fact absorb a first strike in the interest of peace.
+Well, last December they changed the American nuclear doctrine. It was announced by James Bell, NSC adviser, that President Clinton signed an order on December 7th. Interestingly enough, changing America's nuclear response doctrine. That no longer would we launch on warning. That we would in fact absorb a first strike in the interest of peace.
 
 [00:26:26] Art Bell:  
 What?

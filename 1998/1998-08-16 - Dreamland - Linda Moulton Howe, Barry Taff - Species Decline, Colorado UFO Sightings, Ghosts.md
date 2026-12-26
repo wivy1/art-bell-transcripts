@@ -698,7 +698,7 @@ That it's the product of a living human psyche. That, but we occasionally get th
 Okay, let's take those 90% and throw them away, and talk about the 10%. In your opinion, if you document those 10%, how conclusive is the evidence?
 
 [01:19:12] Barry Taff:  
-Well, I'll give you an example. One of the most, in my 30 years of work, the most spectacular case, bar none, what I call the Mount Everest of my cases, took place in 1976 in the Hollywood Hills. We call it the Hollymont case, and this is in chapter one in my book. And what makes this case unique is that no one was living in the house while I was investigated initially. That no pubescent adolescent children, no emotionally troubled or disturbed adults, and that we found a body buried under the house. 1922.
+Well, I'll give you an example. One of the most, in my 30 years of work, the most spectacular case, bar none, what I call the Mount Everest of my cases, took place in 1976 in the Hollywood Hills. We call it the Hollymont case, and this is in chapter 1 in my book. And what makes this case unique is that no one was living in the house while I was investigated initially. That no pubescent adolescent children, no emotionally troubled or disturbed adults, and that we found a body buried under the house. 1922.
 
 [01:19:44] Art Bell:  
 You're kind of leaping ahead here in the story. There were no adolescents living in the house. Was there anybody living in the house? Well, what happened?
@@ -752,7 +752,7 @@ Right, exactly.
 Was this? My God, I can barely imagine that. Was this your first official investigation of this kind?
 
 [01:21:27] Barry Taff:  
-Oh no, my first case actually was even more extraordinary. One of my first cases took place in 19. Well, the first case took place in '58, but we had a case in '70 where another clear indication, which is again in Chapter One, of a haunting of a house in the Hyde Park district near Inglewood, and the Forum here in Los Angeles. Yes, and the people in the house were killed in a car accident. The neighbors didn't know that they were dead, but they kept seeing them taking out the garbage, doing the lawn.
+Oh no, my first case actually was even more extraordinary. One of my first cases took place in 19. Well, the first case took place in '58, but we had a case in '70 where another clear indication, which is again in Chapter 1, of a haunting of a house in the Hyde Park district near Inglewood, and the Forum here in Los Angeles. Yes, and the people in the house were killed in a car accident. The neighbors didn't know that they were dead, but they kept seeing them taking out the garbage, doing the lawn.
 
 [01:21:56] Art Bell:  
 Right.
@@ -1118,7 +1118,7 @@ Right. It's the same thing as sort of like people long ago would say if man was 
 All right. Well, look. Let me go back. I've got a fax here from Kevin who asks about the pennies. I'm curious too. We didn't really finish that. I mean, you said you were ankle deep in pennies that fell from the ceiling. He asks, what did they look like? Were they new? Were they dated? Did they all have the same date? Were they in circulation? Old, dirty? What?
 
 [02:06:21] Barry Taff:  
-Pretty much a potpourri. Old, new, dirty, clean. They weren't out of circulation. They were pennies. We never could determine a source, but it didn't end with that. We had fire spontaneously break out in the house. We had a news crew from KTTV, which was is now Fox. They were chased out of the house. This is the Hollymont case in chapter one of my book. They were chased out of the house by flying objects.
+Pretty much a potpourri. Old, new, dirty, clean. They weren't out of circulation. They were pennies. We never could determine a source, but it didn't end with that. We had fire spontaneously break out in the house. We had a news crew from KTTV, which was is now Fox. They were chased out of the house. This is the Hollymont case in chapter 1 of my book. They were chased out of the house by flying objects.
 
 [02:06:46] Art Bell:  
 Chased out of the house.
@@ -1436,7 +1436,7 @@ Or and this goes back to the comments earlier. I think our religious institution
 No, no, it sure wouldn't.
 
 [02:41:48] Barry Taff:  
-And I get into this in the book and do you in depth in the chapter in chapter ten I go into this. It's called UFOs: The Bottom Line. I get into this in depth about what's going on. And basically, if you knew that the information you were going to disseminate to the people would devastate them and leave them self-negated and
+And I get into this in the book and do you in depth in the chapter in chapter 10 I go into this. It's called UFOs: The Bottom Line. I get into this in depth about what's going on. And basically, if you knew that the information you were going to disseminate to the people would devastate them and leave them self-negated and
 
 [02:42:11] Art Bell:  
 Right,

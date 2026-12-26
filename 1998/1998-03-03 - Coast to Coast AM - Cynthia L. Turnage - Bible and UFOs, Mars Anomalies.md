@@ -506,7 +506,7 @@ Yeah, he probably will. Let me tell you about heaven, though. You wanted to know
 Right.
 
 [00:24:57] Cynthia L. Turnage:  
-It actually says the kingdom of the heavens, like Matthew chapter three verse two, where John says, "Repent, for the kingdom of heaven is at hand." Yes. If you look at what the literal text says, it says, "Repent, for the kingdom of the heavens has come near." Now, if it's come near, it was someplace else before, and that sounds to me like an orbit.
+It actually says the kingdom of the heavens, like Matthew chapter 3 verse 2, where John says, "Repent, for the kingdom of heaven is at hand." Yes. If you look at what the literal text says, it says, "Repent, for the kingdom of the heavens has come near." Now, if it's come near, it was someplace else before, and that sounds to me like an orbit.
 
 [00:25:18] Art Bell:  
 It does, doesn't it? It has come near.
@@ -2675,7 +2675,7 @@ All right. Looking at the family name, we got Yahweh. Actually, is how I guess c
 Yeah, I know that name you're talking about. Y H W H is how they wrote it in the text.
 
 [02:13:17] Caller 29:  
-Exactly. Well, it's shown as that deity picking, I guess, a holy or holy, a right seed in you know, the various people throughout the Old Testament, you know, taking care to follow their destiny and their lineage, gets you into the hybrid or bastardization of Genesis six. I guess there's a quote out of Jude verse six there in talking about the angels being reserved into judgment. Comes, I guess, then out of a quote from the book of Enoch shows that actually a descent again of about 200 angels. I'm sure you're familiar with that particular information.
+Exactly. Well, it's shown as that deity picking, I guess, a holy or holy, a right seed in you know, the various people throughout the Old Testament, you know, taking care to follow their destiny and their lineage, gets you into the hybrid or bastardization of Genesis six. I guess there's a quote out of Jude verse 6 there in talking about the angels being reserved into judgment. Comes, I guess, then out of a quote from the book of Enoch shows that actually a descent again of about 200 angels. I'm sure you're familiar with that particular information.
 
 [02:13:47] Cynthia L. Turnage:  
 Uh-huh.

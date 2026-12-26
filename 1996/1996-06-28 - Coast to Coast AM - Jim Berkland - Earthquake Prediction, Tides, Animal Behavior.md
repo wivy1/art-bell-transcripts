@@ -416,7 +416,7 @@ Midnight.
 At midnight tonight, huh?
 
 [00:26:41] Jim Berkland:  
-Our time here. My window runs from midnight tonight to midnight on the sixth of July, an eight-day window. It always is. It usually opens the day before the newer full moon, but it can open up to three days before, depending on what the tides show me. So, if anyone gets hold of the latest nineteen ninety six dot tide book that goes free at sporting goods stores,
+Our time here. My window runs from midnight tonight to midnight on the 6th of July, an eight-day window. It always is. It usually opens the day before the newer full moon, but it can open up to three days before, depending on what the tides show me. So, if anyone gets hold of the latest nineteen ninety six dot tide book that goes free at sporting goods stores,
 
 [00:27:03] Art Bell:  
 Yes,
@@ -434,7 +434,7 @@ Yeah, it's quite surprising to look in there and see oh, seismic windows, and th
 Right.
 
 [00:27:31] Jim Berkland:  
-But then in June, on June second, we had an eight point three foot range, and it gradually declined from that. And on that day, we had a seven point zero magnitude quake in the Mid-Atlantic Ridge. We hadn't had a major quake-a seven or better-since April. All of May, we didn't get a seven, and then we got that one on the second, and on the ninth, a seven point seven in Adak, and the tenth, seven point two in Adak, eleventh, seven point two in the Philippine Samar Island, and on the seventeenth, a seven point five or eight by one reading in the Flores Sea. Well, that was five major quakes in one month.
+But then in June, on June 2nd, we had an eight point three foot range, and it gradually declined from that. And on that day, we had a seven point zero magnitude quake in the Mid-Atlantic Ridge. We hadn't had a major quake-a seven or better-since April. All of May, we didn't get a seven, and then we got that one on the second, and on the ninth, a seven point seven in Adak, and the tenth, seven point two in Adak, eleventh, seven point two in the Philippine Samar Island, and on the seventeenth, a seven point five or eight by one reading in the Flores Sea. Well, that was five major quakes in one month.
 
 [00:28:04] Art Bell:  
 Yeah, I've been watching these. And it averages
@@ -1570,7 +1570,7 @@ In the window, as it were, my guest is retired geologist Jim Berkland in Califor
 Back now, to Jim Berkland and Jim. Very briefly, before we dive back in here, and I've got a ton of stuff for you. Phone lines are boiling. Let's do it one more time. A lot of people joined us at 1 a.m. Pacific time. We're in a window. We went into a window at midnight that extends now through July 6th, and you have a very specific set of predictions for what's going to occur between now and then. 85% probability. What is that?
 
 [01:46:29] Jim Berkland:  
-Yes, four main predictions, specific ones for time, place, and magnitude. That within 70 miles of San Jose, California, in the south end of San Francisco Bay, I expect a 3.5 to 6 magnitude quake to occur during that time, and within 140 miles of Los Angeles, the same range and magnitude during the same period, and within 70 miles of Seattle, the same thing. Now the Seattle one, people say, well, they just had the strongest quake in 31 years, so it's easy to hit the aftershocks. Well, my last window was opened on the first of June, and there hadn't been a quake stronger than three since the fifth of June, and on June first, just 20 minutes into my window, they had a 3.2, and that hasn't been exceeded since in June. Then worldwide, most of the major quakes of seven magnitude or greater. About 80% of the major quakes around the world do occur around this Pacific Ring of Fire, that world encircling band of trenches and volcanoes and larger earthquakes. And normally we get 14 major events per year, so about one a month. So with my eight-day window, I have about a one-in-four chance of hitting it just randomly. But I've been hitting three out of four for about 20 years. 22. Yeah, that's
+Yes, four main predictions, specific ones for time, place, and magnitude. That within 70 miles of San Jose, California, in the south end of San Francisco Bay, I expect a 3.5 to 6 magnitude quake to occur during that time, and within 140 miles of Los Angeles, the same range and magnitude during the same period, and within 70 miles of Seattle, the same thing. Now the Seattle one, people say, well, they just had the strongest quake in 31 years, so it's easy to hit the aftershocks. Well, my last window was opened on the 1st of June, and there hadn't been a quake stronger than three since the 5th of June, and on June 1st, just 20 minutes into my window, they had a 3.2, and that hasn't been exceeded since in June. Then worldwide, most of the major quakes of seven magnitude or greater. About 80% of the major quakes around the world do occur around this Pacific Ring of Fire, that world encircling band of trenches and volcanoes and larger earthquakes. And normally we get 14 major events per year, so about one a month. So with my eight-day window, I have about a one-in-four chance of hitting it just randomly. But I've been hitting three out of four for about 20 years. 22. Yeah, that's
 
 [01:47:55] Art Bell:  
 Quite a record, yeah.
@@ -1803,7 +1803,7 @@ Well, something we know that subsea volcanoes cause thermal currents, and someti
 That's right,
 
 [02:00:48] Jim Berkland:  
-And miles deep. That it would be hard to see what's happening with the crust below over broad areas, not just over volcanic vents, and I would like to know what resulted last month. Well, no, earlier this month here, the Mid-Atlantic Ridge, the seven magnitude quake on the second of June, was the largest ever measured in that area, just north of Brazil and the Guianas.
+And miles deep. That it would be hard to see what's happening with the crust below over broad areas, not just over volcanic vents, and I would like to know what resulted last month. Well, no, earlier this month here, the Mid-Atlantic Ridge, the seven magnitude quake on the 2nd of June, was the largest ever measured in that area, just north of Brazil and the Guianas.
 
 [02:01:12] Art Bell:  
 Yes.
@@ -2836,10 +2836,10 @@ S
 C
 
 [02:51:12] Jim Berkland:  
-H Oh. While you're at it, let me talk to the author Thurston Clarke. Thurston Clarke C L A R K E, who got a Guggenheim And got a National Geographic award for previous books. He's recently come out with a book called California Fault, and he starts at the north end of the San Andreas and works his way clear down to about the Mexican border, talking to people such as myself. I've got a large part of the chapter in there, and he interviews predictors and cultists and historians. It's really an excellent sociological study. And if you want to get to the right to the trace, it's chapter twenty-eight: Lost Cats and Smashed Pigeons.
+H Oh. While you're at it, let me talk to the author Thurston Clarke. Thurston Clarke C L A R K E, who got a Guggenheim And got a National Geographic award for previous books. He's recently come out with a book called California Fault, and he starts at the north end of the San Andreas and works his way clear down to about the Mexican border, talking to people such as myself. I've got a large part of the chapter in there, and he interviews predictors and cultists and historians. It's really an excellent sociological study. And if you want to get to the right to the trace, it's chapter 28: Lost Cats and Smashed Pigeons.
 
 [02:51:58] Caller 19:  
-Chapter twenty-eight.
+Chapter 28.
 
 [02:52:00] Jim Berkland:  
 Yeah.
@@ -3430,7 +3430,7 @@ So.
 And this is early in the window is the preferred time, and I'm really expecting to hear about a number of events.
 
 [03:19:20] Art Bell:  
-A number of events. All right. So, so that we're clear, we're at the end of the program. The window is between now and the sixth of July, during that time, you said you expect, with an 85% reliability factor, there will be three earthquakes. Give it to us again, real quick.
+A number of events. All right. So, so that we're clear, we're at the end of the program. The window is between now and the 6th of July, during that time, you said you expect, with an 85% reliability factor, there will be three earthquakes. Give it to us again, real quick.
 
 [03:19:35] Jim Berkland:  
 Three and a half to six magnitude quake in the San Jose, Los Angeles, and Seattle areas, and a major quake, a seven, around the Ring of Fire,

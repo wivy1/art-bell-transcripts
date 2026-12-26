@@ -535,7 +535,7 @@ I already called up. I found out it's him. I called Florida.
 What?
 
 [00:28:19] Caller 3:  
-And my son died 24 years ago in July the eighth.
+And my son died 24 years ago in July the 8th.
 
 [00:28:23] Art Bell:  
 Oh wait, wait, wait, slow down. Let me first ask you: 21 years ago, you say your son died.
@@ -1371,7 +1371,7 @@ There's a difference between saying we had things that the public can't imagine 
 A very big difference. And of course, the cover up. You know, Roswell has gone to be a big name in ufology, if you will, and I'll take credit for that to some extent. They just became an all-American city, would you believe?
 
 [01:29:17] Stanton Friedman:  
-But only ten were named, and they're one of them. And I'll be there on the weekend, the anniversary weekend, and with thousands of other people, I guess, speaking on Saturday, the sixth of July, at the Roswell Museum.
+But only ten were named, and they're one of them. And I'll be there on the weekend, the anniversary weekend, and with thousands of other people, I guess, speaking on Saturday, the 6th of July, at the Roswell Museum.
 
 [01:29:36] Art Bell:  
 Doctor, doctor, are you going to be going down to celebrate with Stan?

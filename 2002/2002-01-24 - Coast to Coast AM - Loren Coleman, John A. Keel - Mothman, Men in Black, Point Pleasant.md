@@ -326,7 +326,7 @@ I definitely think that John's concept of window areas is something we have to n
 Well, that's what he believes. You see, I don't know anything about any of this, so he does believe that there are kind of windows. Then.
 
 [00:42:15] Loren Coleman:  
-Oh yeah, yeah. He invented the whole concept of window areas, and you know I think that's something that we have to look at. There's almost as if sometimes the window opens very widely, and a lot of different phenomena comes through, and sometimes it's very narrow, and you just have UFO flaps. But I mean, my whole chapter nine in my book is called Windows in honor of John's whole concept there.
+Oh yeah, yeah. He invented the whole concept of window areas, and you know I think that's something that we have to look at. There's almost as if sometimes the window opens very widely, and a lot of different phenomena comes through, and sometimes it's very narrow, and you just have UFO flaps. But I mean, my whole chapter 9 in my book is called Windows in honor of John's whole concept there.
 
 [00:42:42] Art Bell:  
 Have you are you two friends?

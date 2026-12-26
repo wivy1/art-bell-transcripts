@@ -1358,7 +1358,7 @@ I'm calling from Atoka, Oklahoma. Okay.
 That's close to us.
 
 [01:40:26] Caller 7 (John):  
-Yes, it is. First, I would like to ask you, Art, to check with Linda Moulton Howe. I mailed her a package of 137 pages on December the first.
+Yes, it is. First, I would like to ask you, Art, to check with Linda Moulton Howe. I mailed her a package of 137 pages on December the 1st.
 
 [01:40:37] Art Bell:  
 All right. Well,

@@ -2968,7 +2968,7 @@ And somebody's going to get hit with a dirty bomb.
 Right.
 
 [02:05:00] Art Bell:  
-Gotcha. Well, that's sort of two predictions snuck into one, but I will allow it. So anyway, December eighteenth, Bin. That's very specific, and that's always good. Can you imagine if December eighteenth, Bin Laden actually would be killed? How incredible that prediction would be! First-time caller line, you're on the air. Hello.
+Gotcha. Well, that's sort of two predictions snuck into one, but I will allow it. So anyway, December 18th, Bin. That's very specific, and that's always good. Can you imagine if December 18th, Bin Laden actually would be killed? How incredible that prediction would be! First-time caller line, you're on the air. Hello.
 
 [02:05:21] Caller 56 (Michael):  
 Yeah, is Art Bell line?

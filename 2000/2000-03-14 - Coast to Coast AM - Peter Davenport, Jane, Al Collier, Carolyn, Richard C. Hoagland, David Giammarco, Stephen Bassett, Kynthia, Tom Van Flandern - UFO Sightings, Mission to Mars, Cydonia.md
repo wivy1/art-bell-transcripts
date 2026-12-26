@@ -218,7 +218,7 @@ Brian De Palma will still is still refusing to be interviewed on the film. He is
 Ah, you've got that
 
 [00:15:06] Art Bell:  
-On Sunday, March twelfth. NASA's Dan Goldin said human beings will be setting foot on Mars in no less than ten years and no more than twenty. Now that doesn't quite follow faster, better, cheaper, unmanned, and all the rest of it. Ten years and no more than twenty, and women. Wait a minute. Yes,
+On Sunday, March 12th. NASA's Dan Goldin said human beings will be setting foot on Mars in no less than ten years and no more than twenty. Now that doesn't quite follow faster, better, cheaper, unmanned, and all the rest of it. Ten years and no more than twenty, and women. Wait a minute. Yes,
 
 [00:15:27] Richard C. Hoagland:  
 Goldin's timetable. Yes,
@@ -545,7 +545,7 @@ When I called Richard Corliss today to find out, you know, where he got his info
 Sure.
 
 [00:43:51] David Giammarco:  
-And I got his voicemail, and it said that he was out of the country until March the twentieth. So maybe he's out of the country with Brian De Palma. Those two took off together.
+And I got his voicemail, and it said that he was out of the country until March the 20th. So maybe he's out of the country with Brian De Palma. Those two took off together.
 
 [00:44:01] Richard C. Hoagland:  
 They're both hitchhiking across Czechoslovakia.

@@ -2559,7 +2559,7 @@ On the question of was the Earth inhabited before the people we call mankind?
 Right.
 
 [02:33:49] Caller 40:  
-Chapter one in the Bible, verse twenty-eight. Be fruitful, multiply, and replenish the earth and subdue it.
+Chapter 1 in the Bible, verse 28. Be fruitful, multiply, and replenish the earth and subdue it.
 
 [02:34:01] Art Bell:  
 Yep.

@@ -2650,7 +2650,7 @@ Now, if you follow along with Revelation and Daniel, the plagues, the falling pl
 Now, I can understand that these prophecies that these other people are talking about might be significant, you know, for things that are going to happen here on Earth. But I really don't think that they have any biblical connection.
 
 [01:49:02] Art Bell:  
-All right, thank you very much. Maybe it's just sort of this mass feeling that something's going to happen, and I don't know if it's June ninth, which is today, or somewhere before the sixteenth, which is a few days, or years, or forever.
+All right, thank you very much. Maybe it's just sort of this mass feeling that something's going to happen, and I don't know if it's June 9th, which is today, or somewhere before the sixteenth, which is a few days, or years, or forever.
 
 I the only thing I've told you is, and you take it for what it's worth. I've had this feeling for some time now that something's a coming. Just feel it. It's not an easily explained feeling. Nor is because it is not specific enough to put into words for you. I don't have those kind of predictions.
 
@@ -3465,7 +3465,7 @@ Oh well, it is weird.
 Oh, like I always say, that's how it seems to me.
 
 [02:23:17] Art Bell:  
-All right, Nathan. Bye bye. And add to that the earthquake, Korea threatening Japan with war, flesh-eating bacteria, and any number of other things that we could document. Pending invasion in Haiti, June the ninth. Gabriel's horn. Put it all together, and what have you got? I'll be darned if I know. On the toll-free line, you're on the air. Hello.
+All right, Nathan. Bye bye. And add to that the earthquake, Korea threatening Japan with war, flesh-eating bacteria, and any number of other things that we could document. Pending invasion in Haiti, June the 9th. Gabriel's horn. Put it all together, and what have you got? I'll be darned if I know. On the toll-free line, you're on the air. Hello.
 
 [02:23:48] Caller 29:  
 Hi.
@@ -3667,7 +3667,7 @@ Phoenix, Arizona.
 KFYI.
 
 [02:32:03] Caller 30:  
-How would you like to hear two of the June ninth prophecies?
+How would you like to hear two of the June 9th prophecies?
 
 [02:32:06] Art Bell:  
 Oh, sure.
@@ -3873,7 +3873,7 @@ This call from Tacoma, Washington.
 Tacoma. KVI. Yes, sir.
 
 [02:42:12] Caller 33:  
-I just wanted to give you just a real brief rundown of where the June the ninth thing started.
+I just wanted to give you just a real brief rundown of where the June the 9th thing started.
 
 [02:42:17] Art Bell:  
 Where?
@@ -3982,7 +3982,7 @@ I'll be looking forward to the first two hours though about that Ouija board sho
 [02:46:15] Art Bell:  
 It'll be coming up next. And that was a big national story. You'll find that fascinating. So enjoy that now in Hawaii, I guess.
 
-I want to thank you all. I hope I see you on June ninth, last hour. We'll have one hour to worry through, and then it'll be June tenth. But even then, will we be clear? Because it might occur, whatever it is, right up until the sixteenth.
+I want to thank you all. I hope I see you on June 9th, last hour. We'll have one hour to worry through, and then it'll be June 10th. But even then, will we be clear? Because it might occur, whatever it is, right up until the sixteenth.
 
 Either way, I know that this may seem out of place this morning, but I'll say it anyway. Everybody out there, have a nice day.
 

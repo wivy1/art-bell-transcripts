@@ -59,7 +59,7 @@ Yeah, on. Phone a little bit helps. I want to.
 Will you quit? Quit doing that. What are you? What are you doing?
 
 [00:25:11] Caller 1:  
-The phone. Hello, did you hear about May fifth?
+The phone. Hello, did you hear about May 5th?
 
 [00:25:14] Art Bell:  
 You need a phone. You mean May fifth, two thousand one? The planets are going to align, right?
@@ -341,7 +341,7 @@ Well, I'm not sure that that makes any difference. It's only going to make a dif
 Well, the way it used to be is there were various classes of ham radio license, and they've changed that over the years: novices, and technicians, and generals and advanced class and extra and so forth and so on. Now they had various code speed requirements. You know Morse code. You had to learn the Morse code, and the lowest speed was five words per minute for a novice, you know, a beginner license, and then it would range up to thirteen words a minute for general, and then up to twenty words a minute for the extra class license, and that's the way it's always been forever and ever. But now, no more. What's changed, Wayne?
 
 [00:49:11] Wayne Green:  
-Well, of course, what they've done is said that as of April fifteenth, the maximum code speed that will be required is five words per minute
+Well, of course, what they've done is said that as of April 15th, the maximum code speed that will be required is five words per minute
 
 [00:49:21] Art Bell:  
 For all classes.

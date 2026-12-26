@@ -53,7 +53,7 @@ Will give up freely?
 Yes.
 
 [00:25:27] Art Bell:  
-I don't have the slightest slightest idea, my friend. Thank you. Do I know how it's going to resolve itself? No. You know what I think I would do if I were the Freemen, and I wanted to register a protest. I'd probably tell the FBI we will walk out April nineteenth. How about that? But more specifically, how many of you are concerned about April nineteenth? I thought I'd be the first one to ask. Do you expect something more this year? April nineteenth. It's been a rough day since Waco. East of the Rockies, you're on the air. Hi.
+I don't have the slightest slightest idea, my friend. Thank you. Do I know how it's going to resolve itself? No. You know what I think I would do if I were the Freemen, and I wanted to register a protest. I'd probably tell the FBI we will walk out April nineteenth. How about that? But more specifically, how many of you are concerned about April 19th? I thought I'd be the first one to ask. Do you expect something more this year? April 19th. It's been a rough day since Waco. East of the Rockies, you're on the air. Hi.
 
 [00:26:21] Caller 2:  
 Hi, Art. How you doing?

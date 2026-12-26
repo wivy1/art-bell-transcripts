@@ -2590,7 +2590,7 @@ This is pretty cool talking with you guys. First-time caller.
 Nice talking to you!
 
 [04:45:46] Caller 16:  
-But what my concern is I'm going to be going to Japan probably at the first of November.
+But what my concern is I'm going to be going to Japan probably at the 1st of November.
 
 [04:45:53] Sean David Morton:  
 Yes.

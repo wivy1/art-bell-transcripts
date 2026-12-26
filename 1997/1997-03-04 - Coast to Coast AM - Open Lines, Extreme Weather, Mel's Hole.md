@@ -2364,7 +2364,7 @@ Oh boy. What time? I mean, what date?
 April first.
 
 [01:56:01] Caller 35 (Barbara):  
-April first. Two days from my girl's birthday.
+April 1st. Two days from my girl's birthday.
 
 [01:56:05] Art Bell:  
 No, dear. It's not going to hit Earth. Its closest approach will be 123 million miles away.

@@ -128,7 +128,7 @@ Right. The Cooperative Engagement Capability program, which was a $1 trillion pr
 So, what kind of assets, if that's the right word, would we have had in this area?
 
 [00:18:03] Jim Sanders:  
-We had destroyers and cruisers that were called Aegis destroyers and cruisers that were connected. That that CEC was part of that. All of these radars, they you know, they could be massive interference. They could steam in. This was supposed to be the final sign off, so that CEC could go into combat, and it had to be signed off by September first per Congress. Otherwise, they were going to defund it. So they had that every ship that the Navy had that had the Aegis on it was out in those waters that night,
+We had destroyers and cruisers that were called Aegis destroyers and cruisers that were connected. That that CEC was part of that. All of these radars, they you know, they could be massive interference. They could steam in. This was supposed to be the final sign off, so that CEC could go into combat, and it had to be signed off by September 1st per Congress. Otherwise, they were going to defund it. So they had that every ship that the Navy had that had the Aegis on it was out in those waters that night,
 
 [00:18:45] William Birnes:  
 And then you had a submarine, and you had the Seawolf, and the Sea Wolf was doing inshore exercises on anti-aircraft exercises, and it was literal, which meant that's what the Navy thought it would be fighting inshore types of engagements, supporting Marines, supporting the establishment of airfields, and the Sea Wolf, which was not yet commissioned, so when the Navy said we had no sub there that night, they were right; it was not yet commissioned. But the Sea Wolf is there undergoing testing in the CEC program,

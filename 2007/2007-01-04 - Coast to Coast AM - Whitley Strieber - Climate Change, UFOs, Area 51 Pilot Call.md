@@ -677,7 +677,7 @@ I don't know the answer to that. We can talk about that in a couple of minutes. 
 Oh yes.
 
 [01:23:25] Whitley Strieber:  
-I might add that New York broke a 59-year record when last February, when 26 inches, nearly 27 inches of snow hit the city. Now this year, this year so far, no snow whatsoever in the tri-state area, which is also a record. So you have these unbelievable extremes going on. Phoenix, 143 days without rain before they had a downpour on March eleventh, and this is incidentally something that is going to happen somewhere in the world, there is going to be someone is going to go over the brink on drought at some point. Another thing that's happening is drowning islands. We have on unknown country. I think there's a story up, and if you don't see it, click on the look on the left and click on stories of the week, and you will see an island off of South Carolina, which you know is full of expensive condos, and the beach is gone. I mean, it's just it's just sandbags, and they're going under.
+I might add that New York broke a 59-year record when last February, when 26 inches, nearly 27 inches of snow hit the city. Now this year, this year so far, no snow whatsoever in the tri-state area, which is also a record. So you have these unbelievable extremes going on. Phoenix, 143 days without rain before they had a downpour on March 11th, and this is incidentally something that is going to happen somewhere in the world, there is going to be someone is going to go over the brink on drought at some point. Another thing that's happening is drowning islands. We have on unknown country. I think there's a story up, and if you don't see it, click on the look on the left and click on stories of the week, and you will see an island off of South Carolina, which you know is full of expensive condos, and the beach is gone. I mean, it's just it's just sandbags, and they're going under.
 
 [01:24:30] Art Bell:  
 Ah yes, and well, of course, an island near Tonga that had until recently been the residence of about 10,000 people is now gone.
@@ -1040,7 +1040,7 @@ Yeah, yeah, and the great Los Angeles UFO event where they opened fire on a UFO 
 Yes.
 
 [02:16:45] Whitley Strieber:  
-They've been researching on my website to see if to see if there's anything if if there's anything that that anything more. And we did find something interesting that on December the fourth, the FAA issued an info an information for operators saying that TAs or Phantom returns on collision avoidance equipment in airplanes had been occurring, and they attributed it to returns from U.S. Navy craft from a certain type of transponder on U.S. Navy craft. But they do comment in it that that these
+They've been researching on my website to see if to see if there's anything if if there's anything that that anything more. And we did find something interesting that on December the 4th, the FAA issued an info an information for operators saying that TAs or Phantom returns on collision avoidance equipment in airplanes had been occurring, and they attributed it to returns from U.S. Navy craft from a certain type of transponder on U.S. Navy craft. But they do comment in it that that these
 
 [02:17:37] Art Bell:  
 Whitley, hold the thought. I'm sorry, I've got to got to do it right here. I'm Art Bell. Indeed, here I am, a country where they turn back time. They are out there, and I suggest that most Americans, when you get the opportunity, go and visit one. The Year of the Cat. That song just has a great deal of meaning to me. Good morning, everybody. I'm Art Bell. Whitley Strieber is my guest. We're what is it we're doing? We're doing a special weather report, and we'll be right back. When I had to rudely interrupt you because of the clock, Whitley, you were talking about a notice to air traffic types about what was going to be appearing, almost as though they knew.
@@ -1070,7 +1070,7 @@ You speak very differently back in the Kingdom of Nye, as opposed to the Philipp
 You think so?
 
 [02:19:40] Caller 11 (Shane):  
-Most definitely. It's a two-part question. How does how do you feel about Robert Felix's take on it, where he feels that we're entering global warming to be followed by an ice age? And I accept that climate change is real. What possible solutions? I mean, you've either got Shelley Yates, who's doing a fire up the grid on the seventeenth of July, eleven eleven, with a mass consciousness experiment, or else you've got Richard C. Hoagland's hyperdimensional physics solution.
+Most definitely. It's a two-part question. How does how do you feel about Robert Felix's take on it, where he feels that we're entering global warming to be followed by an ice age? And I accept that climate change is real. What possible solutions? I mean, you've either got Shelley Yates, who's doing a fire up the grid on the 17th of July, eleven eleven, with a mass consciousness experiment, or else you've got Richard C. Hoagland's hyperdimensional physics solution.
 
 [02:20:17] Art Bell:  
 Okay, Ma, I'll tell you. You'll get both points of view. My point of view is that it is changing, and that there's not a damn thing we can do about it. Whitley has a slightly more optimistic point of view. Whitley.

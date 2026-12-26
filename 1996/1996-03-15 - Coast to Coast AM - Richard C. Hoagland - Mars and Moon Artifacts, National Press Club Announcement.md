@@ -1122,7 +1122,7 @@ Okay, thank you very much.
 Take thank you both, and take care. They take care of the web page, and they are now processing too many of you all at once or trying to the information Richard C. Hoagland has for those of you joining us at this hour, there's going to be a big, big press conference in Washington D.C. March 31st, and if there's a headline from it, it would be experts to testify on 30 years of cover-up about what, and what does Richard have? He's got photographs, former NASA scientists and engineers to announce in Washington, analysis of 30-year-old suppressed evidence by revealing ancient artificials, artificial structures on the moon, photographs showing astronauts walking amid apparent lunar ruins on leaked NASA and Soviet space photographs. Researchers to challenge White House to open NASA files. Suggest deliberate, 30-year-old superpower cover-up based on official government reports, which warned that civilizations would collapse. The Brookings Institution report that generated an article in the New York Times, and yes, you can get that article right now on my web page. Also, evidence throws new light on nagging question: What really happened to Apollo 13? And just one last time, my website address is Art Bell. Excuse me, `www.artbell.com`. That information is up there now, along with photographs of the tethered satellite as seen from Hawaii, along with well, let Richard tell us what is on the website. What can they go get?
 
 [01:26:31] Richard C. Hoagland:  
-Okay, one correction. It's March twenty-first.
+Okay, one correction. It's March 21st.
 
 [01:26:33] Art Bell:  
 First, I'm. What did I say?
@@ -1239,7 +1239,7 @@ Yeah.
 They'll suddenly see it in a venue they can understand, and a lot more attention we focused on this than I'm sure some people would like tonight. So we basically have them between the rock and the proverbial hard place.
 
 [01:34:28] Art Bell:  
-All right. Look, I've got this article in front of me from the New York Times, Thursday, December fifteenth. It's on the internet. They can get it, Richard. I've got to bring you back to this again. I want an answer to this. You said-
+All right. Look, I've got this article in front of me from the New York Times, Thursday, December 15th. It's on the internet. They can get it, Richard. I've got to bring you back to this again. I want an answer to this. You said-
 
 [01:34:44] Richard C. Hoagland:  
 Well, let me finish the story then.
@@ -2243,4 +2243,4 @@ Take care.
 Thank you,
 
 [02:34:10] Art Bell:  
-Richard C. Hoagland from the Mars mission. Coming up, March twenty-first. You don't want to miss it. You want to help everybody else not to miss it. You can do it by faxing or calling C-SPAN and asking them to cover it. Listen, everybody, we're going to spend one hour doing whatever you want to do this next and final hour before I get on an airplane, and head to Portland, Oregon for the only book signing I'm ever going to do. So that'll come next. In the meantime, a lot of the information that you heard this morning can be gleaned from my web page, which is `www.artbell.com`. If you would like a copy of this last incredible four hours, you can get it by calling 1-800-917-4278. Beginning right now, it was a four-hour program with Richard C. Hoagland, the number to call, 1-800-917-4278. Beginning right now, 1-800-917-4278. We'll be right back.
+Richard C. Hoagland from the Mars mission. Coming up, March 21st. You don't want to miss it. You want to help everybody else not to miss it. You can do it by faxing or calling C-SPAN and asking them to cover it. Listen, everybody, we're going to spend one hour doing whatever you want to do this next and final hour before I get on an airplane, and head to Portland, Oregon for the only book signing I'm ever going to do. So that'll come next. In the meantime, a lot of the information that you heard this morning can be gleaned from my web page, which is `www.artbell.com`. If you would like a copy of this last incredible four hours, you can get it by calling 1-800-917-4278. Beginning right now, it was a four-hour program with Richard C. Hoagland, the number to call, 1-800-917-4278. Beginning right now, 1-800-917-4278. We'll be right back.

@@ -1319,7 +1319,7 @@ Nothing that we worry about.
 Right.
 
 [01:09:05] Stuart H. Rodman:  
-But what we would worry is if we were having, for instance, I talked about an act of God and a weather emergency. And you know, we're talking about midwinter in the North American continent when we're talking about January first.
+But what we would worry is if we were having, for instance, I talked about an act of God and a weather emergency. And you know, we're talking about midwinter in the North American continent when we're talking about January 1st.
 
 [01:09:18] Art Bell:  
 Yes.

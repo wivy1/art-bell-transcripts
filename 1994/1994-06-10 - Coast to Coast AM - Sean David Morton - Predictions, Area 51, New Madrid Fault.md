@@ -504,7 +504,7 @@ In certain points, it did. Yes, as a matter of fact, because the landmass began 
 Wow.
 
 [00:50:05] Sean David Morton:  
-What you're seeing now, and specifically with the last lunar eclipse that we had, with that lunar eclipse basically eclipsing the United States and then centering over the whole midwestern part of the United States, as you've seen, as of the tenth of May, not only an activation in the fault lines in California, but also a major activation in the New Madrid fault, and the that quake in Bolivia was actually felt as far up as Canada. Why? Because it rocked that platelet on the eastern seaboard, running up through the Midwest. It went all the way up through the New Madrid fault. So that tells you that the New Madrid fault is basically ready for a major release of energy. And I think that that that release of energy is going to possibly come at some point this summer, possibly within the next ninety to one hundred and twenty days.
+What you're seeing now, and specifically with the last lunar eclipse that we had, with that lunar eclipse basically eclipsing the United States and then centering over the whole midwestern part of the United States, as you've seen, as of the 10th of May, not only an activation in the fault lines in California, but also a major activation in the New Madrid fault, and the that quake in Bolivia was actually felt as far up as Canada. Why? Because it rocked that platelet on the eastern seaboard, running up through the Midwest. It went all the way up through the New Madrid fault. So that tells you that the New Madrid fault is basically ready for a major release of energy. And I think that that that release of energy is going to possibly come at some point this summer, possibly within the next ninety to one hundred and twenty days.
 
 [00:50:52] Art Bell:  
 Brother, remember you've got a lot of people in St. Louis listening to you right now, and all across that fault line.
@@ -1008,7 +1008,7 @@ And I want to state now and for the record that I wish the man no harm. I don't 
 When?
 
 [01:37:41] Sean David Morton:  
-I believe that the assassination may in fact occur before the twenty fifth of July, and that's what we put in the registered letters. And when we went and spoke to the Secret Service, and at first they said, "Well, you know, we get crazy things like this all the time." I said, "You're more than welcome to check my LAPD record and check my Unit Nine credentials, and that I've worked with police departments before doing what it is I do."
+I believe that the assassination may in fact occur before the 25th of July, and that's what we put in the registered letters. And when we went and spoke to the Secret Service, and at first they said, "Well, you know, we get crazy things like this all the time." I said, "You're more than welcome to check my LAPD record and check my Unit Nine credentials, and that I've worked with police departments before doing what it is I do."
 
 [01:38:01] Art Bell:  
 How did they react?
@@ -1587,7 +1587,7 @@ Whatever happened with that?
 [02:05:11] Sean David Morton:  
 He swore in front of a national audience that he would go with me to Area 51. He said, " Sean, it's my 500th episode of the Montel Williams Show. I swear that I will go out to Area 51 with you. This is my bodyguard, Big Joe. We're going to go with you."
 
-We tried to put the trip together three times. He canceled all three times. The last time was the fifth of May. I put off a talk I was doing in Las Vegas. I was walking out the door with my airplane ticket in my hand, and his producer called and said, " Look, this has never happened before, but Montel has called. He's canceled. I didn't even get the call from him. This is what the producer was saying. It came from his assistant, and I said, ' I don't know, Alex. It sounds to me like he's being got to.' And he says, ' All I can tell you is just I've never seen this happen before.'
+We tried to put the trip together three times. He canceled all three times. The last time was the 5th of May. I put off a talk I was doing in Las Vegas. I was walking out the door with my airplane ticket in my hand, and his producer called and said, " Look, this has never happened before, but Montel has called. He's canceled. I didn't even get the call from him. This is what the producer was saying. It came from his assistant, and I said, ' I don't know, Alex. It sounds to me like he's being got to.' And he says, ' All I can tell you is just I've never seen this happen before.'
 
 [02:05:56] Art Bell:  
 Was it was it was it Montel? Was it Montel that was going to go storming into Area 51 was threatening to do that?
@@ -1859,7 +1859,7 @@ You're seeing a substantial quake on the New Madrid Fault, which will begin to o
 Other, other than those changes, the future looks bright, though.
 
 [02:25:03] Sean David Morton:  
-Well, it's you know the pyramid points to once again by the year 2025 that there will be small groups of people, 15 to maybe 20 percent or so, that will begin to evolve, that will come together in these spiritual communities, that will begin to truly live in tune with themselves and with the land. And
+Well, it's you know the pyramid points to once again by the year 2025 that there will be small groups of people, 15 to maybe 20% or so, that will begin to evolve, that will come together in these spiritual communities, that will begin to truly live in tune with themselves and with the land. And
 
 [02:25:20] Art Bell:  
 While you're on that topic,
@@ -2708,10 +2708,10 @@ And then the most important thing was every forty-ninth and fiftieth year, you g
 If you want to know what's going on in the world today, one percent of the people are owning and controlling everything. And once that happens, the revolution that occurs from everybody that doesn't have anything will be will be massive, and it will be bloody. And this country is basically at the end of its political cycle because we have not obeyed those laws. Is that clear?
 
 [03:18:27] Art Bell:  
-I think it is. Yes, Sean. I want to tell everybody that we they will hear you again here. We have scheduled you for Dreamland. I believe the date might be August eighth. Is that correct?
+I think it is. Yes, Sean. I want to tell everybody that we they will hear you again here. We have scheduled you for Dreamland. I believe the date might be August 8th. Is that correct?
 
 [03:18:39] Sean David Morton:  
-Actually, I think it was the seventh. Your lovely wife told me it was August seventh.
+Actually, I think it was the seventh. Your lovely wife told me it was August 7th.
 
 [03:18:41] Art Bell:  
 August seventh.

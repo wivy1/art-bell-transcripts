@@ -38,7 +38,7 @@ Now it's too bad it's not two days from now.
 Why?
 
 [00:04:53] Peter Gersten:  
-Because that would be April first, April Fool's Day.
+Because that would be April 1st, April Fool's Day.
 
 [00:04:56] Art Bell:  
 I see.

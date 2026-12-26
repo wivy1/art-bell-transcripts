@@ -1127,7 +1127,7 @@ Because maybe the press is coming around a little bit. Let me give you an exampl
 I understand.
 
 [01:24:52] Stanton T. Friedman:  
-Of course, now it's covered with snow. We won't talk about that. Anyway, back on January the twelfth, a couple, a man and his girlfriend, a young man, were driving along in northeastern New Brunswick in the Acadian Peninsula. You know, the Acadians were the ones that went down to Cajun country in Louisiana, right? They're French-speaking part of the province. We're the only officially bilingual province in Canada. Quebec is not officially bilingual; they're French.
+Of course, now it's covered with snow. We won't talk about that. Anyway, back on January the 12th, a couple, a man and his girlfriend, a young man, were driving along in northeastern New Brunswick in the Acadian Peninsula. You know, the Acadians were the ones that went down to Cajun country in Louisiana, right? They're French-speaking part of the province. We're the only officially bilingual province in Canada. Quebec is not officially bilingual; they're French.
 
 [01:25:24] Art Bell:  
 Right. Yeah, that's right.
@@ -1499,7 +1499,7 @@ The there's a book, Enemies Within: The Culture of Conspiracy in Modern America,
 Yep, they all picked it up.
 
 [01:56:26] Stanton T. Friedman:  
-Well, and it got bigger all day long, but they were evening papers on July eighth. If you looked at any morning paper in the United States, it was too late when the release came out for the paper to carry it.
+Well, and it got bigger all day long, but they were evening papers on July 8th. If you looked at any morning paper in the United States, it was too late when the release came out for the paper to carry it.
 
 [01:56:37] Art Bell:  
 That's right.

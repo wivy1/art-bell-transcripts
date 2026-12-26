@@ -381,7 +381,7 @@ Just have to look at the stories. We have one that just came in recently, and we
 What it out
 
 [00:38:26] Ray Crowe:  
-Landslides closed the roads east of Estacada, and this is where a couple had gone into an old mining tunnel, and they were just poking around, and here was one of these things inside the front entrance of it. This is just east of the town of Estacada in Oregon, and that was let me glance at my note here. That was January the second. We want to go up there and check that one out real close. They reported also that there was a or a bed inside, made of sticks and moss and ferns. We'd like to check that out.
+Landslides closed the roads east of Estacada, and this is where a couple had gone into an old mining tunnel, and they were just poking around, and here was one of these things inside the front entrance of it. This is just east of the town of Estacada in Oregon, and that was let me glance at my note here. That was January the 2nd. We want to go up there and check that one out real close. They reported also that there was a or a bed inside, made of sticks and moss and ferns. We'd like to check that out.
 
 [00:39:06] Art Bell:  
 What do we know about the habitat of Bigfoot? Is it a nesting kind of thing? Do you believe, or lives in caves, or generally in the open, or what's the best guess?
@@ -444,7 +444,7 @@ True. Ray, listen, we're out of time, and I want to tell the audience all we've 
 Okay, can I give a plug?
 
 [00:42:54] Art Bell:  
-We're going to have you on April fourteenth on Dreamland. Okay,
+We're going to have you on April 14th on Dreamland. Okay,
 
 [00:42:58] Ray Crowe:  
 Bye,
@@ -453,7 +453,7 @@ Bye,
 Bye. Take care. Thank you very much. That's Ray Crowe. We'll be right back.
 
 [00:45:03] Art Bell:  
-Top of the morning, everybody. Good to be here, dear Art. Love the show. We just this is a fact about the last hour we did. If you're just joining us, we did one hour with Ray Crowe up in Portland, who heads the Western Bigfoot Society, and it was a good hour. He'll be here April fourteenth on Dreamland to do a show on Bigfoot. But Tom from Alhambra, California, said that tape you play-that's not a Bigfoot. That's a novice trying to install Windows 95. Yeah, I can imagine that might be the sound. 
+Top of the morning, everybody. Good to be here, dear Art. Love the show. We just this is a fact about the last hour we did. If you're just joining us, we did one hour with Ray Crowe up in Portland, who heads the Western Bigfoot Society, and it was a good hour. He'll be here April 14th on Dreamland to do a show on Bigfoot. But Tom from Alhambra, California, said that tape you play-that's not a Bigfoot. That's a novice trying to install Windows 95. Yeah, I can imagine that might be the sound. 
 
 Good evening, everybody. I'm Art Bell, and this is Coast to Coast AM. We've got a lot to do, and I've got some announcements. I spent about 30 minutes talking with the program manager of the HAARP Project. That's right, the big guy. And I'm not going to go into great detail about the nature of that conversation. He was in Boston, but I did invite him on the program. His bosses wouldn't let him go on the program, and I told him he'd get a fair and honest interview. That I am not somebody who generally pins my guests up to the wall and sweats them. I don't do that. But without going into detail, he's not going to come on, won't come on, and despite my best urgings, and I mentioned to him, and he's well aware, has heard the show with Dr. Nick Begich in Alaska on HAARP. Despite all that and the bad PR that HAARP has had, and I said, "Look, I'm going to give you, I'll give you a genuine opportunity to come on here and tell your side of the story." I did ask him a number of technical questions, and to sum it up, I was not at all pleased with the answers I got, and that made me a little angry. And I called Dr. Begich up in Alaska, and Dr. Begich is scheduled to be here tomorrow night, okay, 11 o'clock tomorrow night, and we'll go into some more detail about what the director of HAARP said and what Dr. Begich says. But the director of HAARP has absolutely, the program manager has absolutely been given an opportunity to come on this program, and I said, "Repair whatever damage you think has been done to the reputation, a public relations reputation of the HAARP project." Dr. Nick Begich is articulate, very bright guy with a lot of good hard scientific data on what HAARP is and what it can do. Not said that'll be tomorrow night, tomorrow night. 
 

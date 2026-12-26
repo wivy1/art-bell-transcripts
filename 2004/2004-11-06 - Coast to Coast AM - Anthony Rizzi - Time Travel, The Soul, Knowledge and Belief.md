@@ -1277,7 +1277,7 @@ Yes, definitely. That's another thing you can prove.
 Oh, by all means, let's prove it.
 
 [01:43:42] Anthony Rizzi:  
-Okay. Again, I want to sort of put a caution out there. These are deep ideas, and they take a while. I don't talk about God until chapter eight in my book.
+Okay. Again, I want to sort of put a caution out there. These are deep ideas, and they take a while. I don't talk about God until chapter 8 in my book.
 
 [01:43:50] Art Bell:  
 Well.
@@ -1304,7 +1304,7 @@ So, because of what we are able to know, we are- there has to be a God.
 Yes, because of what we know is here, we have to say there must be a God, or otherwise, what we have here isn't here, and it is.
 
 [01:45:31] Art Bell:  
-Absolutely fascinating. This is going to provoke a little thought on my part. No question about it. All right, Doctor, hold on, we'll be right back. Doctor Anthony Rizzi is my guest. He's a very conservative theoretical physicist, in some ways, but in others, I don't see how you could not call it a leap of faith. Well, maybe if you'd made it, you know, past chapter eight, you could put substance to it as above the leap of faith. But for me, I'm still on one of those early chapters. We'll be right back.
+Absolutely fascinating. This is going to provoke a little thought on my part. No question about it. All right, Doctor, hold on, we'll be right back. Doctor Anthony Rizzi is my guest. He's a very conservative theoretical physicist, in some ways, but in others, I don't see how you could not call it a leap of faith. Well, maybe if you'd made it, you know, past chapter 8, you could put substance to it as above the leap of faith. But for me, I'm still on one of those early chapters. We'll be right back.
 
 [01:46:07] Ross Mitchell (recording):  
 To find out more about tonight's guest. Log on to `coasttocoastam.com`.

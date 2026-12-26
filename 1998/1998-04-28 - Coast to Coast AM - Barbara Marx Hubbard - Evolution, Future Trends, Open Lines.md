@@ -1379,7 +1379,7 @@ Thank you.
 Do you want to update the audience on the situation with the Wave Rider and what you suspect?
 
 [01:49:11] Caller 11 (Joe):  
-Well, really, what I suspect right now, I'm not certain. He's disappeared. He has always contacted me weekly for the period of the last at least a year, and we've always had an agreement that if he didn't contact me for two to three weeks, then I need to just assume that he was lost, and I was to move on. In the past year, I've spent a lot of time talking with him about his life and actually watching him as he literally travels in time before my eyes has been amazing. And he is now gone for I don't know three weeks or so. It was the sixth of April. The last I spoke with him.
+Well, really, what I suspect right now, I'm not certain. He's disappeared. He has always contacted me weekly for the period of the last at least a year, and we've always had an agreement that if he didn't contact me for two to three weeks, then I need to just assume that he was lost, and I was to move on. In the past year, I've spent a lot of time talking with him about his life and actually watching him as he literally travels in time before my eyes has been amazing. And he is now gone for I don't know three weeks or so. It was the 6th of April. The last I spoke with him.
 
 [01:49:58] Art Bell:  
 Too long. Too long. Do you consider that what was at the top of his fax in the blacked out area and what I just read? Do you think that could be a coincidence? Is there any possibility that this could be a coincidence?

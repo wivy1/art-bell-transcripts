@@ -773,7 +773,7 @@ The satellite communications consultant named John.
 Ah, John Locker. Yes.
 
 [01:07:50] Richard C. Hoagland:  
-February eighteenth, six thirty-nine.
+February 18th, six thirty-nine.
 
 [01:07:52] Art Bell:  
 Technology triumphs. Yes. All right.
@@ -1520,7 +1520,7 @@ All right,
 And in the process of the change, several weeks got lost, and people in Europe, particularly in France, got very upset and incensed. They thought that the church had taken from them, all right. Not realizing that your biological time is irrespective of the damn calendar. All right.
 
 [01:57:53] Richard C. Hoagland:  
-And they got so upset that they started, you know, riots and demonstrations, and people got killed over this. And so the April first period was the time when the weeks disappeared literally into limbo. And so people who were operating on the old calendar and who didn't know that it was really the new calendar would be caught by other people and be made to appear to be the April Fool.
+And they got so upset that they started, you know, riots and demonstrations, and people got killed over this. And so the April 1st period was the time when the weeks disappeared literally into limbo. And so people who were operating on the old calendar and who didn't know that it was really the new calendar would be caught by other people and be made to appear to be the April Fool.
 
 [01:58:20] Art Bell:  
 Okay.
@@ -1547,7 +1547,7 @@ Oh yes.
 Well, that's implicit in this quote message, and again, it's just a model. So with that in the back of my mind, I'm looking at this prediction for the perihelion passage, the closest approach around the sun by the comet, by Hale and Bopp themselves in their book, which they published about a year ago, right?
 
 [01:59:22] Richard C. Hoagland:  
-And they said at that time, based on the computer models and the observations, which were necessarily tentative, all right, that perihelion, the closest flyby of the sun of the comet at right angles to the Earth's orbit, 90 degrees, would occur at about three thirty Greenwich time on the first of April.
+And they said at that time, based on the computer models and the observations, which were necessarily tentative, all right, that perihelion, the closest flyby of the sun of the comet at right angles to the Earth's orbit, 90 degrees, would occur at about three thirty Greenwich time on the 1st of April.
 
 [01:59:40] Art Bell:  
 Right. So,

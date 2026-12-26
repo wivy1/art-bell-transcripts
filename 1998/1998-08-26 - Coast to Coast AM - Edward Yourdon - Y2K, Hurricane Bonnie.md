@@ -104,10 +104,10 @@ Well, the level of public awareness has been going up steadily. If you just look
 Yeah.
 
 [00:20:20] Edward Yourdon:  
-On April first, April Fool's Day next year, is the beginning of the financial year for Japan and Canada and New York State. That's only 217 days away now, and at that point, all of their financial computer systems, their pension systems, tax systems, anything that involves a fiscal year, is either going to work or not work.
+On April 1st, April Fool's Day next year, is the beginning of the financial year for Japan and Canada and New York State. That's only 217 days away now, and at that point, all of their financial computer systems, their pension systems, tax systems, anything that involves a fiscal year, is either going to work or not work.
 
 [00:20:40] Art Bell:  
-April. I mean, April first, they're going to get a full test of the kind. Only, it's not a test.
+April. I mean, April 1st, they're going to get a full test of the kind. Only, it's not a test.
 
 [00:20:48] Edward Yourdon:  
 It's a dress rehearsal in a sense, and so far, the information that's been coming out of New York State is that they'll be lucky to get half of their mission critical systems finished. The legislature has not allocated enough money. The state has had trouble hiring enough programmers. All the usual problems. We have less information available about Canada and Japan, but I suspect they won't make it either.
@@ -305,7 +305,7 @@ Yep. Yep.
 So I mean, it's something we've already had experience with. And again, if you have that kind of instability in the power grid of regional There's bound to be some aftereffects as things start coming back online again.
 
 [00:42:06] Art Bell:  
-It's going to be a big celebration, you know, that night going into January first, and big celebration. And it sounds to me like people are going to wake up with more than one headache.
+It's going to be a big celebration, you know, that night going into January 1st, and big celebration. And it sounds to me like people are going to wake up with more than one headache.
 
 [00:42:18] Edward Yourdon:  
 I think there's a good chance. I really do. You may find some of these celebrations getting cancelled as we get closer in and people begin to realize just how bad it can be. But again, if you look at the hurricane in North Carolina, there are people having parties even as we speak, while I think the more prudent people are boarding up their windows and trying to get out of town.
@@ -431,7 +431,7 @@ Well, I guess that's my point. That we could be saying almost anything and makin
 Yep.
 
 [00:53:34] Edward Yourdon:  
-And particularly next year, when we hit not only the April first date that I mentioned, but a few others like July first, when 46 more states begin their fiscal year, that's when we move from subjective speculative opinion about what might or might not be going on with the banks
+And particularly next year, when we hit not only the April 1st date that I mentioned, but a few others like July 1st, when 46 more states begin their fiscal year, that's when we move from subjective speculative opinion about what might or might not be going on with the banks
 
 [00:53:50] Art Bell:  
 To reality.
@@ -668,7 +668,7 @@ And that could happen.
 I think so. Unfortunately.
 
 [01:14:46] Art Bell:  
-All right. Well, for example, the program that you and I are doing right now. Let me see. One, two, three. There are three satellites involved in a chain, in getting our voices to radios across America and beyond, the three satellites and some landline connections. So give it to me straight here, as a broadcaster. How much chance is there that on January first, I'm going to be on the air?
+All right. Well, for example, the program that you and I are doing right now. Let me see. One, two, three. There are three satellites involved in a chain, in getting our voices to radios across America and beyond, the three satellites and some landline connections. So give it to me straight here, as a broadcaster. How much chance is there that on January 1st, I'm going to be on the air?
 
 [01:15:20] Edward Yourdon:  
 I plan on taking a month's vacation. Seriously.
@@ -737,10 +737,10 @@ Well, I'll give you the direct answer to that as best I know, but that really is
 All right. Well, then hold on because I love just hanging people up while I'm still broadcasting here. So we're at the top of the hour. We'll address that one when we get back. Ed Yourdon is my guest. It should be obvious to you what we're discussing. And after a couple of more questions, the cars, you know, I want to ask about cars. And then I want to ask about the fourth major category: power, banking, phones. But there is another. Can you imagine what that might be? Well, I'll be asking about it when we get back. And then we're going to get on the phone lines and let you ask Ed questions. Tell me, are you beginning to be a believer?
 
 [01:20:40] Art Bell:  
-This is Coast to Coast AM from the Kingdom of Nye. I'm going to change the order of things. Sure, but that's real selfish on my part. Ed, I asked you a question about cars before the break, and I guess I asked the wrong question. I said, "Will our cars start?" And so I'll ask it again and be wrong again. Will our cars start on January first?
+This is Coast to Coast AM from the Kingdom of Nye. I'm going to change the order of things. Sure, but that's real selfish on my part. Ed, I asked you a question about cars before the break, and I guess I asked the wrong question. I said, "Will our cars start?" And so I'll ask it again and be wrong again. Will our cars start on January 1st?
 
 [01:21:12] Edward Yourdon:  
-Well, the simple answer is probably yes. But I want you to think about several other things because you face the same issue with cars as you do with any other appliance or device or product or service. The first question you need to think about is who should such a question be aimed at? Not me. I'm not going to be around on January first if the answer I give you turns out to be wrong. And if you think about it, there are let's say ten or twenty different automobile companies, each of whom has ten or twenty models, which they've been producing for 10 or 20 years.
+Well, the simple answer is probably yes. But I want you to think about several other things because you face the same issue with cars as you do with any other appliance or device or product or service. The first question you need to think about is who should such a question be aimed at? Not me. I'm not going to be around on January 1st if the answer I give you turns out to be wrong. And if you think about it, there are let's say ten or twenty different automobile companies, each of whom has ten or twenty models, which they've been producing for 10 or 20 years.
 
 [01:21:49] Art Bell:  
 Right.

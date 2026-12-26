@@ -743,7 +743,7 @@ That should be ringing some bells. No pun intended,
 Please.
 
 [00:52:13] Caller 1 (Steve):  
-Thank you. Thank you. This is September the eleventh. Huh. Okay. Anyway, the point is is that do you recall any certain caller who might have called you on the Saturday morning, August ninth, during the night where you had the so-called MIB line.
+Thank you. Thank you. This is September the 11th. Huh. Okay. Anyway, the point is is that do you recall any certain caller who might have called you on the Saturday morning, August 9th, during the night where you had the so-called MIB line.
 
 [00:52:38] Art Bell:  
 Yes, I remember the MIB line certainly, and as a matter of fact, during the course of this very conversation we're having right now, I'm wondering why the men in black aren't moving in on you.

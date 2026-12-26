@@ -1591,7 +1591,7 @@ Some people they just seem to seem evil, and others they just seem to have a bet
 Yeah, and I can feel it. Like two seconds being in a person's presence, I know. Well, anyway,
 
 [01:59:25] Caller 14:  
-I read Deuteronomy chapter twenty-eight, and if you look around and see what's happening in this country, I think that has something to do with what is happening in this country and what could happen as far as when it's going to happen. I'm not sure.
+I read Deuteronomy chapter 28, and if you look around and see what's happening in this country, I think that has something to do with what is happening in this country and what could happen as far as when it's going to happen. I'm not sure.
 
 [01:59:42] Art Bell:  
 End end days, sir.

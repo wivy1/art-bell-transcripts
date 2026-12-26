@@ -107,7 +107,7 @@ Great, great. Well, I'll try to get up to Denver and see you here in about two w
 September nineteenth.
 
 [00:17:54] Caller 2 (John):  
-September nineteenth. Yep. Okay. Well, I'm glad you got the book, and I'd like to see you do a show on that.
+September 19th. Yep. Okay. Well, I'm glad you got the book, and I'd like to see you do a show on that.
 
 [00:17:59] Art Bell:  
 All right. Thank you. It's pretty much. Conspiratorial central, Alternative 3. The various alternatives have been published. Conspiratorial stuff. I'm going to check at the half hour mark, but I think Keith might have this third secret Fatima version up. Came from a 16-year-old boy. Interestingly, very interested in your opinion. It is very graphic and specific. East of the Rockies, you're on the air. Hi. Going once, going twice, gone. Wildcard line, you're on the air. Good morning.
@@ -554,7 +554,7 @@ Ah, I wish I had seen that or heard that. Bit nervous here.
 They wrote about me in their book.
 
 [00:37:55] Caller 7:  
-Yes, in fact, there's a chapter eight, called "The Quickening."
+Yes, in fact, there's a chapter 8, called "The Quickening."
 
 [00:38:01] Art Bell:  
 You're kidding.
@@ -1838,7 +1838,7 @@ That worked great.
 What is your question?
 
 [02:58:30] Caller 14 (Kevin):  
-Well, my question is, well, I've updated the time. Just tonight, I did this. I put the time to December thirty first, eleven eleven, you know, PM eleven fifty nine PM.
+Well, my question is, well, I've updated the time. Just tonight, I did this. I put the time to December 31st, eleven eleven, you know, PM eleven fifty nine PM.
 
 [02:58:45] Art Bell:  
 Right.
@@ -2489,7 +2489,7 @@ I'll see what I can do.
 Great. Thank you, sir.
 
 [03:25:54] Art Bell:  
-Right. Thank you. I'm coming to Denver, actually, Glendale. They tell me now is indistinguishable from South Denver, and September nineteenth. What I would advise is arriving early. I've done a grand total of two book signings. This will be number three, and then New York City, Manhattan, will be number four. I'll be telling you about that. But that's all I'm going to be doing. I'm not saying ever, but for a long time. I don't do many of them because I do a lot of air work. So September nineteenth, I will be at Barnes and Noble, nine sixty South Colorado Boulevard in Glendale, beginning at 10 o'clock in the morning. And I will be signing personalized copies of The Quickening and The Art of Talk. The Art of Talk is just out, the revised edition. It's a beautiful book, and by the way, both are in stock at that store now. So that morning I will be there. And from past experience, my advice would be get there early. Let's see, it's going to be October. It's going to be rather September 19th in Denver. The weather probably is going to be pretty good, but I would still get there early if you can. West of the Rockies, you're on the air. Hi.
+Right. Thank you. I'm coming to Denver, actually, Glendale. They tell me now is indistinguishable from South Denver, and September 19th. What I would advise is arriving early. I've done a grand total of two book signings. This will be number three, and then New York City, Manhattan, will be number four. I'll be telling you about that. But that's all I'm going to be doing. I'm not saying ever, but for a long time. I don't do many of them because I do a lot of air work. So September 19th, I will be at Barnes and Noble, nine sixty South Colorado Boulevard in Glendale, beginning at 10 o'clock in the morning. And I will be signing personalized copies of The Quickening and The Art of Talk. The Art of Talk is just out, the revised edition. It's a beautiful book, and by the way, both are in stock at that store now. So that morning I will be there. And from past experience, my advice would be get there early. Let's see, it's going to be October. It's going to be rather September 19th in Denver. The weather probably is going to be pretty good, but I would still get there early if you can. West of the Rockies, you're on the air. Hi.
 
 [03:27:31] Caller 25:  
 Hi, Art. How are you?

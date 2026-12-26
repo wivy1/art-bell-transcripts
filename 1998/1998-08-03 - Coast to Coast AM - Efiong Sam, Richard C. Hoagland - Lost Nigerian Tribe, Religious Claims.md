@@ -2819,7 +2819,7 @@ And today I went, I've been looking for your books all over.
 Yes.
 
 [03:02:43] Caller 26 (Felicia):  
-And today I got one of your books. I got the Quickening. I'm into chapter four of it, and I love it. It's a great book.
+And today I got one of your books. I got the Quickening. I'm into chapter 4 of it, and I love it. It's a great book.
 
 [03:02:50] Art Bell:  
 Thank you.

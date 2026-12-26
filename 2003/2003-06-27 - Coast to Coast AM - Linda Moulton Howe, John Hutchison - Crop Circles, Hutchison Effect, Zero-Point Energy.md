@@ -1822,7 +1822,7 @@ Let's see, headline: John Hutchison raided at gunpoint by Canadian police. I hav
 Two thousand. Okay, about that. I then had some antique weapons here.
 
 [01:57:35] Art Bell:  
-Saturday, March eighteenth.
+Saturday, March 18th.
 
 [01:57:37] John Hutchison:  
 That's right.

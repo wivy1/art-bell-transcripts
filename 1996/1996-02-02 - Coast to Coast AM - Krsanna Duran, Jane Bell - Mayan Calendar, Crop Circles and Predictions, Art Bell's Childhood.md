@@ -1086,7 +1086,7 @@ I'm from Merced, California.
 All right.
 
 [01:12:30] Caller 2:  
-And it's about Ezekiel in chapter one and chapter two. He talks about these four living creatures that came from the heavens that resemble man, and they came out of flying wheels.
+And it's about Ezekiel in chapter 1 and chapter 2. He talks about these four living creatures that came from the heavens that resemble man, and they came out of flying wheels.
 
 [01:12:43] Krsanna Duran:  
 Right, the wheels within wheels.

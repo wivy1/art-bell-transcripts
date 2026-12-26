@@ -506,7 +506,7 @@ From Maris Media Multimedia.
 Yes, sir.
 
 [00:25:00] Richard C. Hoagland:  
-I've got the sun enlarged, filling my computer screen, for 8:22 GMT on the sixth of April a few days ago.
+I've got the sun enlarged, filling my computer screen, for 8:22 GMT on the 6th of April a few days ago.
 
 [00:25:10] Art Bell:  
 All right. Yes.

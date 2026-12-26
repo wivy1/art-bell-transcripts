@@ -598,7 +598,7 @@ Our military team determined that two individuals were responsible for placing a
 When did you first make public the results of the TWA investigation?
 
 [01:09:10] Edward A. Dames:  
-I think about October fifteenth sticks in my name. I have to go to sticks in my mind. I have to go to the website to check.
+I think about October 15th sticks in my name. I have to go to sticks in my mind. I have to go to the website to check.
 
 [01:09:20] Art Bell:  
 Okay.

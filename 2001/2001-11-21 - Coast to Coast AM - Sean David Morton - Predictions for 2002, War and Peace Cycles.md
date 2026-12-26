@@ -1046,7 +1046,7 @@ They call it an aluminum cloud because it's so huge.
 That's right.
 
 [01:04:04] Sean David Morton:  
-But here, the reason I posted it on the site is because the realization for me was that here it was the fifteenth of October. The Yankees had just come back from zero to two in the semifinal series against the Oakland A's, and later on that night, actually beat the Oakland A's. I believe it was actually in Oakland, which was why I think which was why it was late in New York. And I'm standing in the hotel lobby at the New Yorker Hotel at the New Life Expo, and then I see that the Arizona Diamondbacks, and I had completely forgotten. I'm sorry to the people in Phoenix, but I'd totally forgotten that Arizona even had a baseball team. And I'm looking at the Arizona Diamondbacks who just beat the Atlanta Braves, and suddenly it clicked in my mind that these were the snakes in the stadium that people were seeing.
+But here, the reason I posted it on the site is because the realization for me was that here it was the 15th of October. The Yankees had just come back from zero to two in the semifinal series against the Oakland A's, and later on that night, actually beat the Oakland A's. I believe it was actually in Oakland, which was why I think which was why it was late in New York. And I'm standing in the hotel lobby at the New Yorker Hotel at the New Life Expo, and then I see that the Arizona Diamondbacks, and I had completely forgotten. I'm sorry to the people in Phoenix, but I'd totally forgotten that Arizona even had a baseball team. And I'm looking at the Arizona Diamondbacks who just beat the Atlanta Braves, and suddenly it clicked in my mind that these were the snakes in the stadium that people were seeing.
 
 [01:04:49] Art Bell:  
 Right.

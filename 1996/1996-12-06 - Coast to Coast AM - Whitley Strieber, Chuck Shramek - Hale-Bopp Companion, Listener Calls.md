@@ -754,7 +754,7 @@ Well, we'll begin to be able to see the comet with the naked eye rather easily i
 But sadly, we've got this period of blackout when it's going to be very frustrating.
 
 [00:49:18] Whitley Strieber:  
-Yeah, yeah, right. Until from it's until about January the fifth from Winard. Do you know when it goes?
+Yeah, yeah, right. Until from it's until about January the 5th from Winard. Do you know when it goes?
 
 [00:49:26] Art Bell:  
 No, I don't know the precise dates. I know it's about to go away now.
@@ -907,7 +907,7 @@ We, we are going to just to reply very briefly. It oddly enough, this relates to
 Yeah, please do. Go ahead.
 
 [01:03:35] Whitley Strieber:  
-I have a book coming out on January the seventh called The Secret School, which is about recapturing the innocence of childhood and returning to it, armed with the wisdom that we've gained as adults. And it's called Preparation for Contact. It's a whole, a whole new way of looking at this experience. And all of those of us who have had childhood experiences, it's a chance to integrate those experiences into our whole, the whole structure of our lives. I mean, childhood encounter experience. With regard to the what what's going to happen, actually happen in nature, I think that the important thing is that we're going to have to face that the human population has already grown so substantially that we are going to have an incredibly profound effect on nature over the next few years. Nature is going to either have to become a managed system, or it's going to go out of control. That is flat. Period.
+I have a book coming out on January the 7th called The Secret School, which is about recapturing the innocence of childhood and returning to it, armed with the wisdom that we've gained as adults. And it's called Preparation for Contact. It's a whole, a whole new way of looking at this experience. And all of those of us who have had childhood experiences, it's a chance to integrate those experiences into our whole, the whole structure of our lives. I mean, childhood encounter experience. With regard to the what what's going to happen, actually happen in nature, I think that the important thing is that we're going to have to face that the human population has already grown so substantially that we are going to have an incredibly profound effect on nature over the next few years. Nature is going to either have to become a managed system, or it's going to go out of control. That is flat. Period.
 
 [01:04:49] Art Bell:  
 There are many things that are threatened by such a statement, as you well know.
@@ -1063,7 +1063,7 @@ That'll get attention. East of the Rockies. You're on the air with Whitley Strie
 Hi Art. Hi Whitley. How's it going? Yeah, I'm calling from Canada. Yes, sir. I just like to touch on a point. The astronomer you guys are talking about that is releasing this information. If something were to happen that his career be discredited, or you know what, you know, you understand what I'm saying? Yeah, sure. Don't you think? Come April, when this thing is passing, that it's going to be so huge, everyone's just going to look up the night sky and there it is? Well, I'm sure you'd be able to see it with the naked eye. It's
 
 [01:15:53] Whitley Strieber:  
-Not clear that the Hale-Bopp comet is going to be that big. Remember, it's going to be very far away. We'll know by about January the fifteenth if you can see the comet with a tail with the naked eye on the eastern horizon, about 12 degrees above the eastern horizon, about an hour before dawn by January the fifteenth, then you will be able to see it with the naked eye through April.
+Not clear that the Hale-Bopp comet is going to be that big. Remember, it's going to be very far away. We'll know by about January the 15th if you can see the comet with a tail with the naked eye on the eastern horizon, about 12 degrees above the eastern horizon, about an hour before dawn by January the 15th, then you will be able to see it with the naked eye through April.
 
 [01:16:17] Caller 16:  
 Yeah, because we're not sure how far behind or away this.

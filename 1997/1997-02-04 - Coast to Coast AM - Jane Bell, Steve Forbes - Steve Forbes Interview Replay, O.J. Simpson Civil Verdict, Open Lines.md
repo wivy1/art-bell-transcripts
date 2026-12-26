@@ -4614,7 +4614,7 @@ Have you heard or had a chance to see that yet?
 No, I haven't because that applies to people that work at radio stations, and I don't work at one. So what was the substance?
 
 [03:03:03] Caller 72 (Chuck):  
-Maybe one of your board ops or something will send you one. Be kind enough to send you one. The wording that he read directly from it on the new one that took effect January the first said that part of it, and I'm paraphrasing because I can't remember exactly. But it said that situations in which the emergency broadcast system might be activated included, but were not limited to imminent nuclear attack, asteroid strike, or widespread terrorism.
+Maybe one of your board ops or something will send you one. Be kind enough to send you one. The wording that he read directly from it on the new one that took effect January the 1st said that part of it, and I'm paraphrasing because I can't remember exactly. But it said that situations in which the emergency broadcast system might be activated included, but were not limited to imminent nuclear attack, asteroid strike, or widespread terrorism.
 
 [03:03:37] Art Bell:  
 Well, all of that would make sense.

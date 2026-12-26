@@ -1369,7 +1369,7 @@ Right. What we did was shift phase around the coil, as I called it, of time to a
 Were the biological effects less with that shift?
 
 [01:43:35] Al Bielek:  
-No, as we found out. On the twelfth of August, we were about to proceed with the rest of the tests, and what Captain Harrison insisted upon was to have hydrostatic tests of the hull stress by means of special sensors installed on the hull, inside and outside. The submarine was assigned to go under the ship and see what was going on, and a secondary crew was put on board that ship for these tests.
+No, as we found out. On the 12th of August, we were about to proceed with the rest of the tests, and what Captain Harrison insisted upon was to have hydrostatic tests of the hull stress by means of special sensors installed on the hull, inside and outside. The submarine was assigned to go under the ship and see what was going on, and a secondary crew was put on board that ship for these tests.
 
 At the last minute, something went wrong. They decided to cancel the special hydrostatic tests. The secondary crew was pulled off, put on the sub, and the sub pulled out, and we were left there alone. When Duncan and I, standing by the rail, were very perturbed, wondering what blazes is going on, we knew something was wrong, but we had no idea what. Then the orders came to proceed with the test in the normal manner, so we did.
 

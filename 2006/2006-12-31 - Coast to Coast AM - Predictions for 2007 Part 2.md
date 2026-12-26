@@ -1278,7 +1278,7 @@ Yes, sir.
 Okay, who was that?
 
 [01:32:47] Caller 32 (Keith):  
-On October the twenty-eighth, I seen on the CNN ticker tape at the bottom of the screen. It said actress Adrienne Shelly was found stabbed to death at her home by a construction worker.
+On October the 28th, I seen on the CNN ticker tape at the bottom of the screen. It said actress Adrienne Shelly was found stabbed to death at her home by a construction worker.
 
 [01:32:58] Art Bell:  
 Really,

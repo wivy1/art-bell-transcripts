@@ -2857,7 +2857,7 @@ And that is an updated title too. The last couple of weeks.
 You just threw that in to totally plaster somebody. Oh my! Well, all right. It has been a pleasure having you both on, and one final time. It's going to be when, where, and phone number. Quick, Mike.
 
 [02:48:48] Michael Heiser:  
-It will be in Kenosha, Wisconsin, which is just south of Milwaukee, and the number again is two six two five nine five two two zero zero. October twenty fifth, eight in the morning till nine at night. Twenty five dollars for two meals and the whole show.
+It will be in Kenosha, Wisconsin, which is just south of Milwaukee, and the number again is two six two five nine five two two zero zero. October 25th, eight in the morning till nine at night. Twenty five dollars for two meals and the whole show.
 
 [02:49:05] Art Bell:  
 That's a good deal. All right.

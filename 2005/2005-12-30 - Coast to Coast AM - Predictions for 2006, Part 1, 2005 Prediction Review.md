@@ -868,7 +868,7 @@ Okay, sorry about that. There's going to be several crafts that are going to cra
 Yes.
 
 [00:48:18] Caller 17 (Bob):  
-These crafts are going to crash, and I feel this date is going to be June sixth.
+These crafts are going to crash, and I feel this date is going to be June 6th.
 
 [00:48:24] Art Bell:  
 Okay.
@@ -2572,7 +2572,7 @@ And say that here is the enemy, and this only an enemy from beyond another world
 Basically, yeah.
 
 [01:52:06] Art Bell:  
-Yeah, I had a feeling. Well, that certainly would do it. I'm afraid I've got to give that a bonk. It is still not in the big way taken seriously. A number forty-six. I don't understand big sucking sounds. Now, I'm sorry, I wrote that down, but I have no idea what that means, unless it refers to the low pressure in the center of hurricanes, I'll bonk that. Number forty-seven, cold fusion rediscovered. Well, certainly there's work going on, but I don't think a major rediscovery has been declared. Number forty-eight, a draft. Thank God, a bonk. Number forty-nine, large life found on Mars. Large life. Well, bonk. Number fifty, fourth quarter collapse of a large corporation. We'll have to ding that one. Certainly, they've been going down like dominoes. Now we get into a very interesting area. Number fifty-one, the Pope will pass away in May or June. Not exactly right, but close enough for me to ding it. He passed away April 2nd of 2005. April 2nd. Number fifty-two, a celebrity has some sort of tree accident. Now, I'm not sure. I don't think any trees have fallen on celebrities that I'm aware of during the year. Fifty-three, Lisa Marie Presley has a hit. That might be a ding. I'm not. I'll tentatively bonk that, but that might be a ding. I sort of have a vague memory of something. Fifty-four, terrorist attack at one of our ports. We'll give that a bonk. Number fifty-five, Iraq, Iran, and Iraq. If I can read this, and Korea go into oh I see China goes into Taiwan, definitely a bonk, but always a possibility. And number fifty-six, and we'll stop there. Pope dies on the fifteenth of March, and now technically that's bonk, but it was April second. So a couple of these were remarkably close with dates with respect to the Pope's passing. So those are almost dings. First time caller line, you're on the air. Hi. Hello.
+Yeah, I had a feeling. Well, that certainly would do it. I'm afraid I've got to give that a bonk. It is still not in the big way taken seriously. A number forty-six. I don't understand big sucking sounds. Now, I'm sorry, I wrote that down, but I have no idea what that means, unless it refers to the low pressure in the center of hurricanes, I'll bonk that. Number forty-seven, cold fusion rediscovered. Well, certainly there's work going on, but I don't think a major rediscovery has been declared. Number forty-eight, a draft. Thank God, a bonk. Number forty-nine, large life found on Mars. Large life. Well, bonk. Number fifty, fourth quarter collapse of a large corporation. We'll have to ding that one. Certainly, they've been going down like dominoes. Now we get into a very interesting area. Number fifty-one, the Pope will pass away in May or June. Not exactly right, but close enough for me to ding it. He passed away April 2nd of 2005. April 2nd. Number fifty-two, a celebrity has some sort of tree accident. Now, I'm not sure. I don't think any trees have fallen on celebrities that I'm aware of during the year. Fifty-three, Lisa Marie Presley has a hit. That might be a ding. I'm not. I'll tentatively bonk that, but that might be a ding. I sort of have a vague memory of something. Fifty-four, terrorist attack at one of our ports. We'll give that a bonk. Number fifty-five, Iraq, Iran, and Iraq. If I can read this, and Korea go into oh I see China goes into Taiwan, definitely a bonk, but always a possibility. And number fifty-six, and we'll stop there. Pope dies on the fifteenth of March, and now technically that's bonk, but it was April 2nd. So a couple of these were remarkably close with dates with respect to the Pope's passing. So those are almost dings. First time caller line, you're on the air. Hi. Hello.
 
 [01:54:34] Caller 49 (Bob):  
 Yes, hello.
@@ -3103,7 +3103,7 @@ So something awful befalls the world on June 6th.
 Well, and definitely the Mideast is going to be part of the powder keg. But I think we're going to have weather and pandemic things all coming together, sort of as Murphy's law, the perfect storm scenario.
 
 [02:14:37] Art Bell:  
-Yeah, I've got it. All right, a perfect storm in essence forming June sixth, and of course the significant part of that is all the sixes involved on that date. So I understand, but he feels something awful is coming. Wildcard line, you're on the air. Hi,
+Yeah, I've got it. All right, a perfect storm in essence forming June 6th, and of course the significant part of that is all the sixes involved on that date. So I understand, but he feels something awful is coming. Wildcard line, you're on the air. Hi,
 
 [02:14:53] Caller 59 (Bruce):  
 Hi, Art. Bruce in North Hollywood, California, KFI.

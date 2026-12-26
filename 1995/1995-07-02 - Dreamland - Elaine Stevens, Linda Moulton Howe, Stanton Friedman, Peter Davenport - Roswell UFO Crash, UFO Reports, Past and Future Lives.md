@@ -200,7 +200,7 @@ So the phenomenon is very bizarre. It's very difficult to describe. Four months 
 All right. You had a couple of reports. Do you want to go ahead and try and air one of those?
 
 [00:24:20] Peter Davenport:  
-Let me play just a brief report we took on the fifteenth of March this year. This comes from a retired senior airline pilot who saw something very close to the nation's capital, and it's very interesting. Here we go. About 40 seconds worth of report.
+Let me play just a brief report we took on the 15th of March this year. This comes from a retired senior airline pilot who saw something very close to the nation's capital, and it's very interesting. Here we go. About 40 seconds worth of report.
 
 [00:24:36] Art Bell:  
 All right. Now from Peter Davenport.
@@ -227,7 +227,7 @@ Within seconds, perhaps minutes, it was over Jefferson City, Missouri, then it t
 Now, see, this is where suddenly it becomes not a reentering object, not not the space shuttle, not a space station Mir or a satellite. Those things don't turn around and go anywhere.
 
 [00:25:49] Peter Davenport:  
-That is correct. It went over St. Louis, St. Louis, Missouri. It gave rise to hundreds, perhaps thousands, of calls to the 911 service there. It stopped over Collinsville, Illinois, for about 40 seconds. It then streaked down to Jackson, Tennessee. At least this is our presumed, the presumed track of the object. It was seen to hover over Jackson, Tennessee, for about 30 seconds. At that point, it spewed out a huge cloud of red sparks, and the last thing the witness saw of it, it was streaking southwest from Tennessee. That was the fifteenth of March this year, and we've taken many, many calls very similar to the one you just heard.
+That is correct. It went over St. Louis, St. Louis, Missouri. It gave rise to hundreds, perhaps thousands, of calls to the 911 service there. It stopped over Collinsville, Illinois, for about 40 seconds. It then streaked down to Jackson, Tennessee. At least this is our presumed, the presumed track of the object. It was seen to hover over Jackson, Tennessee, for about 30 seconds. At that point, it spewed out a huge cloud of red sparks, and the last thing the witness saw of it, it was streaking southwest from Tennessee. That was the 15th of March this year, and we've taken many, many calls very similar to the one you just heard.
 
 [00:26:31] Art Bell:  
 Well, we're sure in the middle of something.

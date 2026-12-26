@@ -785,7 +785,7 @@ Oh my goodness. Oh my goodness. Oh.
 Okay, go ahead.
 
 [01:52:02] Caller 2 (Kurt):  
-Have you ever read Ezekiel chapter one?
+Have you ever read Ezekiel chapter 1?
 
 [01:52:06] Art Bell:  
 The Bible.

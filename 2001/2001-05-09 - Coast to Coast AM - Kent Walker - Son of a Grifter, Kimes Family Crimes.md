@@ -2921,7 +2921,7 @@ And so if that's what awaits, well, it's the worst scenario, but it's not that b
 But Martha told Jesus, you know, “I know He's going to rise in the last day, Lord.” So, see, that's another thing we've got. We've got a hope of a resurrection, meaning literally to restand, resurrect. So these individuals will be.
 
 [03:18:19] Art Bell:  
-Yeah, I mean, the dead are going to come back. That's what they say. I know, but even worst case scenario, if thank you, if if it's the worms crawl in and the worms crawl out, oh well. I hope that's not true, but I don't rule it out as one possibility, and that's why somebody like Matthew Alper is coming back. Look at Newsweek. May seventh issue of Newsweek. It's exactly-it puts a stamp on everything Alper's ever said, and you cannot dismiss it as one possibility-an eerie, uncomfortable possibility, I'll give you-but a possibility. West of the Rockies, you're on the air. Hello.
+Yeah, I mean, the dead are going to come back. That's what they say. I know, but even worst case scenario, if thank you, if if it's the worms crawl in and the worms crawl out, oh well. I hope that's not true, but I don't rule it out as one possibility, and that's why somebody like Matthew Alper is coming back. Look at Newsweek. May 7th issue of Newsweek. It's exactly-it puts a stamp on everything Alper's ever said, and you cannot dismiss it as one possibility-an eerie, uncomfortable possibility, I'll give you-but a possibility. West of the Rockies, you're on the air. Hello.
 
 [03:19:00] Caller 23 (John):  
 Hi, Art. John from KBSL, high country in Arizona. How you doing?

@@ -1287,7 +1287,7 @@ Yes. A biblical explanation.
 Let's hear it.
 
 [01:54:01] Carl Edward Baugh:  
-At the time of the flood, according to the seventeenth chapter of Psalms, there was a tremendous noise that went out into space. In addition to that, according to Genesis chapter six,
+At the time of the flood, according to the seventeenth chapter of Psalms, there was a tremendous noise that went out into space. In addition to that, according to Genesis chapter 6,
 
 [01:54:17] Art Bell:  
 Probably all the people drowning.

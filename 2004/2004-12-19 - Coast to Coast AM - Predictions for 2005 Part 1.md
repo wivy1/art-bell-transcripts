@@ -749,7 +749,7 @@ I'm an American, though I'm from Los Angeles.
 Okay.
 
 [00:39:49] Caller 14 (Sulaiman):  
-And I had a chance on November the first to talk with George Noory when he was doing some predictions, and I was 100% accurate at that particular time.
+And I had a chance on November the 1st to talk with George Noory when he was doing some predictions, and I was 100% accurate at that particular time.
 
 [00:39:58] Art Bell:  
 You were?

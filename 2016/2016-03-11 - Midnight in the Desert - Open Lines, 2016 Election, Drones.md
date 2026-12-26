@@ -2127,7 +2127,7 @@ The protesters that broke into the Trump thing and had them take their coats and
 Yeah, I know, I know, I know. But
 
 [02:20:08] Caller 30:  
-Anyhow, now as for what would I do if I were fearless? No, I still remember. I believe it was an April first show of yours where a guy supposedly flew and landed in Area 51.
+Anyhow, now as for what would I do if I were fearless? No, I still remember. I believe it was an April 1st show of yours where a guy supposedly flew and landed in Area 51.
 
 [02:20:20] Art Bell:  
 Well, I don't know about landing. He flew in. We don't know.

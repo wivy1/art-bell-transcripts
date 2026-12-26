@@ -2956,7 +2956,7 @@ I love you. I don't mean it in a bad way, but
 Thank you.
 
 [02:16:05] Caller 46 (Gretchen):  
-Anyways, I'll call about the predictions because I was thinking really hard, and I was thinking something about Big Ben and time, right? So it came to me like on the fifth of May, something is kind of happened to Big Ben on the face of the clock. I don't know what it is, but all I could get it was about time, and it was a face, and it had to do with time.
+Anyways, I'll call about the predictions because I was thinking really hard, and I was thinking something about Big Ben and time, right? So it came to me like on the 5th of May, something is kind of happened to Big Ben on the face of the clock. I don't know what it is, but all I could get it was about time, and it was a face, and it had to do with time.
 
 [02:16:29] Art Bell:  
 Really?

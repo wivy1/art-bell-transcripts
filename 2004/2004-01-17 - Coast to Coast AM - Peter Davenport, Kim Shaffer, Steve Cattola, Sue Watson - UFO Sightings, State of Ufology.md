@@ -96,7 +96,7 @@ All right.
 Well, go ahead and tell us about it: where, when, all the rest of that sort of thing.
 
 [00:08:13] Kim Shaffer:  
-My son and myself were actually working on a an automobile on August the second, and we generally look at the sky. And I turned around and I saw this little thing in the sky. It was going in and out of a cloud bank, and I thought it was a balloon. And I told my son to keep an eye on it, and I went in the house and got my binoculars, and I came back outside, and I was dumbfounded when I put my binoculars on it because it was a very reflective, copper-colored disc, and it was the most perfect symmetry that one could see.
+My son and myself were actually working on a an automobile on August the 2nd, and we generally look at the sky. And I turned around and I saw this little thing in the sky. It was going in and out of a cloud bank, and I thought it was a balloon. And I told my son to keep an eye on it, and I went in the house and got my binoculars, and I came back outside, and I was dumbfounded when I put my binoculars on it because it was a very reflective, copper-colored disc, and it was the most perfect symmetry that one could see.
 
 [00:08:57] Art Bell:  
 All right, now let me stop you right here. Everybody's going to be watching the video, and in the video, it is barely possible to discern that indeed it is a disc. I mean, you can see that in the video. I assume you had a good pair of binoculars. So, how much more were you seeing with your eyes than we see in the video?
@@ -141,7 +141,7 @@ Yeah, it's startling. So you saw five times more than we're seeing now. That's a
 You know, I really cannot remember my first thoughts, except for the fact that I've got to go report this on Peter Davenport's site, and that was the very first thing that I did.
 
 [00:11:54] Art Bell:  
-Yeah, and I guess you had to fight a little to get his attention on this, huh? Well, Peter, as you know, gets a landslide of reports, and not too many of them are accompanied by video, as you have provided here. I mean, that's really, really excellent. But even now, all this time since it's been how long? Since August second, right?
+Yeah, and I guess you had to fight a little to get his attention on this, huh? Well, Peter, as you know, gets a landslide of reports, and not too many of them are accompanied by video, as you have provided here. I mean, that's really, really excellent. But even now, all this time since it's been how long? Since August 2nd, right?
 
 [00:12:16] Kim Shaffer:  
 Yes, sir.
@@ -321,13 +321,13 @@ Yeah.
 No question about it.
 
 [00:26:24] Peter Davenport:  
-"I cannot do it," he said. Okay. But we've never had a higher, more qualified observer than this gentleman in Fort Myers, Florida. On the fourth of January, he saw a disc, Art. If our listeners would like to see it, our trusty webmaster just got images that the witness provided to us up on our homepage.
+"I cannot do it," he said. Okay. But we've never had a higher, more qualified observer than this gentleman in Fort Myers, Florida. On the 4th of January, he saw a disc, Art. If our listeners would like to see it, our trusty webmaster just got images that the witness provided to us up on our homepage.
 
 [00:26:46] Art Bell:  
 Oh, oh, really? You want to rattle off your homepage? I'm sure we've got a link, but
 
 [00:26:50] Peter Davenport:  
-Yeah, simply `ufocenter.com`, UFO C-E-N-T-E-R dot com. There is a beautiful graphic of what this gentleman allegedly saw on the fourth of January, I think that was Sunday, daylight sighting, no clouds, perfectly blue sky over Fort Myers, and this guy stood there absolutely aghast, looking at this object maneuvering in the daytime sky. I this whole first part of this program with these witnesses who have witnessed discs was predicated on my early assumption that we were going to be able to get this gentleman. We were going to twist his arm and get him on this program.
+Yeah, simply `ufocenter.com`, UFO C-E-N-T-E-R dot com. There is a beautiful graphic of what this gentleman allegedly saw on the 4th of January, I think that was Sunday, daylight sighting, no clouds, perfectly blue sky over Fort Myers, and this guy stood there absolutely aghast, looking at this object maneuvering in the daytime sky. I this whole first part of this program with these witnesses who have witnessed discs was predicated on my early assumption that we were going to be able to get this gentleman. We were going to twist his arm and get him on this program.
 
 [00:27:28] Art Bell:  
 All right, I'm on your site. There, where is it now?

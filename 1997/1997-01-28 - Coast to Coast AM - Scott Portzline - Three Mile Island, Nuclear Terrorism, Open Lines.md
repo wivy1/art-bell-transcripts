@@ -221,7 +221,7 @@ This paper has read a letter written by a named lady to her sister who lives in 
 Yes. Well, that should have been enough for the FBI to grab that and run. Why didn't they?
 
 [00:28:55] Scott Portzline:  
-I'm not sure why they didn't. They were tipped off to it. People called and complained and said that this was in the Paxton Herald. They knew about it. But in their report, they claim the NRC, I should say, claims that these rumors are unfounded. In fact, on the first of April, the FBI reported to newspaper reporters, the Patriot News, that the rumors of sabotage have been discounted by the FBI, and that they said it was a product of misunderstanding of information. The very next day, according to the Rogovin Commission, the FBI opened a sabotage investigation, and the day before they said the investigation closed. So somebody was lying, or another mistake was made.
+I'm not sure why they didn't. They were tipped off to it. People called and complained and said that this was in the Paxton Herald. They knew about it. But in their report, they claim the NRC, I should say, claims that these rumors are unfounded. In fact, on the 1st of April, the FBI reported to newspaper reporters, the Patriot News, that the rumors of sabotage have been discounted by the FBI, and that they said it was a product of misunderstanding of information. The very next day, according to the Rogovin Commission, the FBI opened a sabotage investigation, and the day before they said the investigation closed. So somebody was lying, or another mistake was made.
 
 [00:29:44] Art Bell:  
 Ah, and which do you think it is?

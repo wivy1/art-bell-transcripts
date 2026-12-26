@@ -521,7 +521,7 @@ Yeah.
 All right. Remember now, stay good and close to the phone for me. It's very important. Look, I am getting from several sources who wish to remain anonymous right now that Ray Santilli is getting ready to release more film that he has in his possession. More film. What do you know?
 
 [01:08:02] Michael Hesemann:  
-I know he definitely has more film in his possession. He has the first autopsy, which is about seven or eight minutes long, and this film was taken on the first of July. The autopsy we all know and love was taken on the third of July, and this film, it belongs the original film. The rights belong to a business partner of him, and he managed to convince his business partner to release a part of it, and we will, you know, we will see it in the next few months.
+I know he definitely has more film in his possession. He has the first autopsy, which is about seven or eight minutes long, and this film was taken on the 1st of July. The autopsy we all know and love was taken on the 3rd of July, and this film, it belongs the original film. The rights belong to a business partner of him, and he managed to convince his business partner to release a part of it, and we will, you know, we will see it in the next few months.
 
 [01:08:37] Art Bell:  
 We will see it.

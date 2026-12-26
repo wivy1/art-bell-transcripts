@@ -38,7 +38,7 @@ Well, they've got to basically segregate the people. Listen, Ebola is a level fo
 Well, if he didn't have it before, he's sure as hell got it now. If they've got that much Ebola between Pakistan and Afghanistan, then they've got all the samples they could need, don't they?
 
 [00:05:06] Stephen Quayle:  
-Yes, and what's really fascinating, quickly, one of the foremost Russian scientists who was uniquely murdered about the same time as some of the other world scientists around the fifteenth of October. Excuse me, fifteenth of November this year was a gentleman who pretty much figured out how to aerosolize, in other words, Ebola, and allow it to be spread by air. Normally, Ebola is spread by contact with mucosa or body fluids. Now they figured out how to do it by air.
+Yes, and what's really fascinating, quickly, one of the foremost Russian scientists who was uniquely murdered about the same time as some of the other world scientists around the 15th of October. Excuse me, 15th of November this year was a gentleman who pretty much figured out how to aerosolize, in other words, Ebola, and allow it to be spread by air. Normally, Ebola is spread by contact with mucosa or body fluids. Now they figured out how to do it by air.
 
 [00:05:38] Art Bell:  
 Now, are you sure of that?

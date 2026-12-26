@@ -206,7 +206,7 @@ Yes, I am a Discordian Pope. There are about 10 million Discordian Popes now. We
 Well, thank you. There's also a fellow out there somewhere who has just dubbed himself Master of the Universe, and I believe that he's selling plots on Mars and cleaning up quite well. So,
 
 [00:22:37] Robert Anton Wilson:  
-Well, you know the face on Mars is actually a Discordian saint. It's Moe Howard. He's one of the great Discordian saints. His birthday was centennial was just last month, June nineteenth.
+Well, you know the face on Mars is actually a Discordian saint. It's Moe Howard. He's one of the great Discordian saints. His birthday was centennial was just last month, June 19th.
 
 [00:22:50] Art Bell:  
 June nineteenth.

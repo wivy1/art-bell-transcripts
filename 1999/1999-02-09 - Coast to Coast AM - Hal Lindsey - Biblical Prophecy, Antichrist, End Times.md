@@ -1673,7 +1673,7 @@ But not having a human father, so
 The genetic mix could not be there, would not be there.
 
 [01:54:54] Hal Lindsey:  
-This is why there's such great emphasis put on Isaiah, some 150 BC. He predicted that the Messiah would be born of a virgin, Isaiah chapter seven verse 14. And so, the reason for that is because he would have to have a human mother to be truly human. But if he had a human father, he would have the same culpability for sin that all the others did, and thus he couldn't qualify to die for others because he'd have to die for his own sins.
+This is why there's such great emphasis put on Isaiah, some 150 BC. He predicted that the Messiah would be born of a virgin, Isaiah chapter 7 verse 14. And so, the reason for that is because he would have to have a human mother to be truly human. But if he had a human father, he would have the same culpability for sin that all the others did, and thus he couldn't qualify to die for others because he'd have to die for his own sins.
 
 [01:55:29] Art Bell:  
 So there can be no question about it. The genetic structure would have to be
@@ -3110,13 +3110,13 @@ Okay, let's tackle both of them.
 All right,
 
 [03:07:23] Hal Lindsey:  
-All right. Okay, first, the passage you quoted rather loosely is from John chapter ten, and in this passage, Jesus is appealing To the nation of Israel, and he said he has been sent to them. And then he warns that he has other sheep that are not of that flock. What he is saying is that he's warning them actually that if they do not receive him, he's going to turn to the other sheep, which are Gentiles. So it's not talking about something other than what's on this planet.
+All right. Okay, first, the passage you quoted rather loosely is from John chapter 10, and in this passage, Jesus is appealing To the nation of Israel, and he said he has been sent to them. And then he warns that he has other sheep that are not of that flock. What he is saying is that he's warning them actually that if they do not receive him, he's going to turn to the other sheep, which are Gentiles. So it's not talking about something other than what's on this planet.
 
 [03:08:07] Art Bell:  
 Right. And communism.
 
 [03:08:09] Hal Lindsey:  
-And communism, the second horse of the four horsemen of the apocalypse in Revelation chapter six, it is labeled very clearly that it is War, and it says that. Read it here. When he opened the second seal, this is Revelation 6, verse 3. I heard the second living creature saying, "Charge!" And another horse, fiery red, went out, and it was granted to the one who sat on it to take peace from the earth, that people should kill one another, and there was given to him a great sword. The word, by the way, that says it was given that people should kill one another, the Greek word means to slaughter. It means an utter slaughter. So this is when peace is taken from the earth. There's a pseudo peace that the Antichrist will bring on the earth for three and a half years, and then war breaks out when Russia leads a Muslim confederacy against Israel. So that is, I believe, the Red Horse, and Russia is involved. But it specifically is talking about it's war and the power of war. The great sword is that there would be weapons of great destruction.
+And communism, the second horse of the four horsemen of the apocalypse in Revelation chapter 6, it is labeled very clearly that it is War, and it says that. Read it here. When he opened the second seal, this is Revelation 6, verse 3. I heard the second living creature saying, "Charge!" And another horse, fiery red, went out, and it was granted to the one who sat on it to take peace from the earth, that people should kill one another, and there was given to him a great sword. The word, by the way, that says it was given that people should kill one another, the Greek word means to slaughter. It means an utter slaughter. So this is when peace is taken from the earth. There's a pseudo peace that the Antichrist will bring on the earth for three and a half years, and then war breaks out when Russia leads a Muslim confederacy against Israel. So that is, I believe, the Red Horse, and Russia is involved. But it specifically is talking about it's war and the power of war. The great sword is that there would be weapons of great destruction.
 
 [03:09:39] Art Bell:  
 Oh no, they sure have that. Yes. All right, East of the Rockies, you're on the air with Hal Lindsey. Good morning.

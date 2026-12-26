@@ -1110,7 +1110,7 @@ Exactly. That's right. And that's quite interesting, in fact, and particularly i
 Any time. By the way, on the your current, how long have you been down at Arecibo this time?
 
 [01:39:52] Seth Shostak:  
-We've been here since about what about the eighth of March, something like that.
+We've been here since about what about the 8th of March, something like that.
 
 [01:39:57] Art Bell:  
 Oh, really?

@@ -439,7 +439,7 @@ June twenty-first.
 Twenty-first.
 
 [00:57:19] Arvol Looking Horse:  
-Yeah, on June twenty-first, we're asking people all over the world to pray on that day because we can create that energy shift. Because when you pray and you create that energy, and that's what a lot of people don't understand is that we have that power.
+Yeah, on June 21st, we're asking people all over the world to pray on that day because we can create that energy shift. Because when you pray and you create that energy, and that's what a lot of people don't understand is that we have that power.
 
 [00:57:42] Art Bell:  
 I oh, I believe we have that power, Chief. I talk on my radio program many times about things that most people don't understand and wonder about the powers that we might have as spiritual beings. And we tried some experiments because I have many millions of people listening to me in New York City, and Los Angeles, and San Francisco, and Chicago, and all the big cities across America. And I asked people to try to bring rain, rain, to an area, an area that had no rain. And we did this, Chief, four times, and four times, four times, rain came to these areas. And I will tell you the truth when I tell you, it scared me, and I stopped doing it, and I said I have to stop doing this for a while and think about what it means.
@@ -1429,7 +1429,7 @@ And I found out that, in the Bible, in Deuteronomy.
 Yes,
 
 [02:09:01] Caller 16:  
-In chapter thirty-two, line twenty-six, it says, "I will scatter them."
+In chapter 32, line 26, it says, "I will scatter them."
 
 [02:09:06] Art Bell:  
 We generally don't allow direct quoting of the Bible here.

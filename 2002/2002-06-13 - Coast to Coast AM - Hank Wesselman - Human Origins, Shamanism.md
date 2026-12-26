@@ -609,13 +609,13 @@ Good evening, Art.
 We did do another program. How long ago was that?
 
 [00:43:14] Hank Wesselman:  
-Well, it was on January the fifteenth, as I recall.
+Well, it was on January the 15th, as I recall.
 
 [00:43:18] Art Bell:  
-January fifteenth.
+January 15th.
 
 [00:43:19] Hank Wesselman:  
-Yeah, and I did one with Barbara. I think back on November the first.
+Yeah, and I did one with Barbara. I think back on November the 1st.
 
 [00:43:22] Art Bell:  
 Oh, good. All right,

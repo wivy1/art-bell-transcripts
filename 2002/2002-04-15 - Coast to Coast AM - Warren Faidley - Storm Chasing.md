@@ -2216,7 +2216,7 @@ In the nation's capital, thousands have rallied in support of Israel. Former Isr
 Arafat pursues a goal of policide, the destruction of a state, by employing the means of suicide, suicide and mass terror. Arafat does not want a Palestinian state next to Israel. He wants a Palestinian state instead of Israel.
 
 [02:55:10] Jason Walker:  
-Nine Chinese sailors surrendering in Honolulu. They disappeared April third from a Waikiki hotel after they were rescued from a damaged refueling tanker. An INS spokesman won't say if those sailors are now seeking asylum. This is USA Radio News. The calendar says April, but in parts of the Midwest, Monday it felt more like June or July. Readings in the upper eighties to low nineties were common, but it is temporary.
+Nine Chinese sailors surrendering in Honolulu. They disappeared April 3rd from a Waikiki hotel after they were rescued from a damaged refueling tanker. An INS spokesman won't say if those sailors are now seeking asylum. This is USA Radio News. The calendar says April, but in parts of the Midwest, Monday it felt more like June or July. Readings in the upper eighties to low nineties were common, but it is temporary.
 
 [02:56:39] Joe Venuti:  
 We still at least got probably about another 24 to 36 hours across the Upper Midwest as we have a front and a cold front moving through parts of the Northern Rockies, and that's going to tone things down a bit by the middle to the end of the week.

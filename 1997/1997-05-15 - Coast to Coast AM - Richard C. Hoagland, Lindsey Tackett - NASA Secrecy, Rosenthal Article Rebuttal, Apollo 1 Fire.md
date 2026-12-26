@@ -151,7 +151,7 @@ You want the exact date?
 The day, please.
 
 [00:26:31] Richard C. Hoagland:  
-April twenty fifth.
+April 25th.
 
 [00:26:31] Caller 1 (Robert):  
 We'd like to remember you on your birthday, sir. My final question, if I may ask. Because of the past, I've listened to all of the programs in which you spoke on. Do you feel that the cover up is because of embarrassments and people concerned about their futures, or do you think it's because of secrecy and what lies ahead?
@@ -1448,7 +1448,7 @@ Apollo one does.
 Wildcard line, you're on the air with Richard C. Hoagland.
 
 [02:10:43] Caller 6:  
-Hello. Yes, another fascinating program, Art and Richard. The March nineteenth appearance you made on a program, Richard, that was an absolutely fascinating program. Anybody who hasn't heard it should listen to that again. I'm really kind of intrigued by the March twentieth Helsinki summit meeting, the mystical planetary alignments and the Hale-Bopp thing and the Egyptian mythology. Yeah. I don't quite understand, Richard, where you were going with that. But in my mind, I was thinking the Antichrist.
+Hello. Yes, another fascinating program, Art and Richard. The March 19th appearance you made on a program, Richard, that was an absolutely fascinating program. Anybody who hasn't heard it should listen to that again. I'm really kind of intrigued by the March 20th Helsinki summit meeting, the mystical planetary alignments and the Hale-Bopp thing and the Egyptian mythology. Yeah. I don't quite understand, Richard, where you were going with that. But in my mind, I was thinking the Antichrist.
 
 [02:11:15] Richard C. Hoagland:  
 No, no, no, no. See, I don't put labels on all this. I am looking at a pattern. Other people want to come to value judgments and want to identify players. I just had a call during the during the news break from someone off the air who wants to indict the Masons, and I said, "Wait a minute! Don't you dare do that!" Because what we're looking at is a pattern. I highly doubt that we can recognize any of the players from those people that are in front of us on the board. What we're seeing here, if in fact it is being orchestrated for an objective for a purpose, is being done at such a deep level that you wouldn't know who the players are. They would not go by familiar names or or you know nomenclature. Sure, sure. So let's not indict groups or take standard dogma off the shelf and dust it off and say these are the bad guys. I'm not saying that. I'm looking at patterns. Science begins in tracing a pattern.

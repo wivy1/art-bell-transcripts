@@ -92,7 +92,7 @@ And I'm very familiar with wildlife.
 Yeah.
 
 [00:14:10] Caller 2:  
-I've been a hunter - this September the first, when deer season opens, I will have been a deer hunter for 50 years.
+I've been a hunter - this September the 1st, when deer season opens, I will have been a deer hunter for 50 years.
 
 [00:14:18] Art Bell:  
 All right, and your problem?

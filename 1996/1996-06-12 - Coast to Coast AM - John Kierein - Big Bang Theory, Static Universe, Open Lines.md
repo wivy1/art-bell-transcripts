@@ -2916,7 +2916,7 @@ Well, glad to have you back.
 Well, in fact, it's been so long. Welcome back from China.
 
 [03:19:47] Art Bell:  
-That is a long time. I'll be headed to Europe and Moscow here around the first of August.
+That is a long time. I'll be headed to Europe and Moscow here around the 1st of August.
 
 [03:19:53] Caller 46 (Dan):  
 And when you get there, let us know if the Red Square is really red and it's really a square.

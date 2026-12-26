@@ -44,7 +44,7 @@ Yes, and he talked at length about the bet of the, if you could eat 30 quail a d
 Yeah, quail a day. I've never quite understood what it is about quail that you could not continue to consume, but apparently it's-
 
 [00:26:24] Caller 1 (Nick):  
-I have a little background. I just happened to remember it in the back of my head that there was someone else who made that challenge, and it was God Himself in the Book of Numbers, chapter eleven.
+I have a little background. I just happened to remember it in the back of my head that there was someone else who made that challenge, and it was God Himself in the Book of Numbers, chapter 11.
 
 [00:26:35] Art Bell:  
 Well, I know, but he wasn't betting money. I mean, God. No, he wasn't betting money, but
@@ -770,7 +770,7 @@ And they found two dead bodies on the ground, and they looked for the third. The
 Do you favor one theory over the other? By the way,
 
 [01:09:22] Michio Kaku:  
-Well, it was New Year's. It was January second at nine o'clock at night, and it was possible he was still suffering a hangover from New Year's, and so it's certainly possible that he could have slipped and set the whole thing into motion. But you know, we have to realize that you know nuclear power plants can become unstable. They don't simply melt like Three Mile Island. They can explode like Chernobyl. They can explode like the SL-1, and they can go supercritical. And that supercriticality accidents are more common than you realize.
+Well, it was New Year's. It was January 2nd at nine o'clock at night, and it was possible he was still suffering a hangover from New Year's, and so it's certainly possible that he could have slipped and set the whole thing into motion. But you know, we have to realize that you know nuclear power plants can become unstable. They don't simply melt like Three Mile Island. They can explode like Chernobyl. They can explode like the SL-1, and they can go supercritical. And that supercriticality accidents are more common than you realize.
 
 [01:09:54] Art Bell:  
 Well, all right. Here's one from Ray C., who is able to fast blast me in a little computer message while I'm doing the show from Wasilla, Alaska. Who says, "Hey, Art, ask Dr. Kaku about the day we almost lost Detroit when the only commercial fast breeder reactor, Fermi 1, built in the U.S. partially melted. Is that true?"

@@ -677,7 +677,7 @@ Yeah, I'll give out our phone number. I'll also give out our website address.
 All right.
 
 [01:06:53] Peter Davenport:  
-The UFO reporting hotline number in Seattle is area code 206-722-3000, and our website address is one word, `ufocenter.com`. And if people I would be grateful if they saw this object on the twenty second of April and would like to submit a report, we're now aware of it, it would be helpful if they could submit reports over our website. We have a standardized form there, or they can send me an email, which is simply `director@ufocenter.com`.
+The UFO reporting hotline number in Seattle is area code 206-722-3000, and our website address is one word, `ufocenter.com`. And if people I would be grateful if they saw this object on the 22nd of April and would like to submit a report, we're now aware of it, it would be helpful if they could submit reports over our website. We have a standardized form there, or they can send me an email, which is simply `director@ufocenter.com`.
 
 [01:07:31] Art Bell:  
 As always, wonderful work, good reporting, careful investigation. Thank you, Peter.
@@ -1106,7 +1106,7 @@ Yeah. I regret that I didn't have, wasn't able to get through. And if it's okay,
 Okay. Okay.
 
 [01:29:18] Caller 8:  
-You know how they were talking a lot about the about Genesis chapter six with the offspring of immortal beings or supernatural beings.
+You know how they were talking a lot about the about Genesis chapter 6 with the offspring of immortal beings or supernatural beings.
 
 [01:29:29] Art Bell:  
 Yes.
@@ -1247,10 +1247,10 @@ On what date, Doctor?
 Twenty second.
 
 [01:35:20] Art Bell:  
-April twenty second.
+April 22nd.
 
 [01:35:21] Caller 11 (Dr. Singh):  
-April twenty second, 9:27.
+April 22nd, 9:27.
 
 [01:35:23] Art Bell:  
 Oh, doctor, you should be calling Peter Davenport.

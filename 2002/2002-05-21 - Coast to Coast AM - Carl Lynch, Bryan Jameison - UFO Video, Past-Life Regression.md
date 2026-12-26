@@ -26,7 +26,7 @@ I'm in Chesterfield, Virginia. It's just south of Richmond.
 Okay. All right. All right, Carl. When did you take this video?
 
 [00:21:51] Carl Lynch:  
-We took this video the night of January eighth.
+We took this video the night of January 8th.
 
 [00:21:54] Art Bell:  
 January eighth.

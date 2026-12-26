@@ -425,7 +425,7 @@ I haven't spoken with you for about a year now, but oh, by the way, I live with 
 I wouldn't have done this, sir, except I don't know. I'm just a soft touch.
 
 [00:31:10] Caller 8 (Jeff):  
-Oh, I know, Art. The reason why I wanted to call tonight, I wanted to share with you a rather extraordinary, mysterious murder that took place either two weeks ago tonight or tomorrow morning in Mexico, in the Yucatan Peninsula. There was a couple who had gone down to a resort from a small town north of Toronto for to celebrate their daughter's upcoming wedding, which was going to be taking place on the twenty second of February, and on the Monday morning they were everybody had congregated for breakfast. The parents weren't there. The staff went up and found the two people had had their throats slit. Wow. Yes. Why are you? Well, it has now turned into a rather international incident.
+Oh, I know, Art. The reason why I wanted to call tonight, I wanted to share with you a rather extraordinary, mysterious murder that took place either two weeks ago tonight or tomorrow morning in Mexico, in the Yucatan Peninsula. There was a couple who had gone down to a resort from a small town north of Toronto for to celebrate their daughter's upcoming wedding, which was going to be taking place on the 22nd of February, and on the Monday morning they were everybody had congregated for breakfast. The parents weren't there. The staff went up and found the two people had had their throats slit. Wow. Yes. Why are you? Well, it has now turned into a rather international incident.
 
 [00:32:06] Art Bell:  
 I would imagine.
@@ -692,7 +692,7 @@ Well, I think it's inconsistent with what Malachi did say.
 It certainly is.
 
 [00:45:34] Rama P. Coomaraswamy:  
-And I also think it's inconsistent with the area in the Apocalypse which Malachi referred to. Do you chapter seven to thirteen? He said, "Would had much of the information that was in the letter, and it's inconsistent with that too."
+And I also think it's inconsistent with the area in the Apocalypse which Malachi referred to. Do you chapter 7 to 13? He said, "Would had much of the information that was in the letter, and it's inconsistent with that too."
 
 [00:45:52] Art Bell:  
 Chapters 7 through 13?

@@ -494,7 +494,7 @@ Well, let me just take a minute. I think NASA is sending us a message that you h
 But I mean, words have meaning here. If they said that they imaged as a result of your letter, then that has meaning. If it's a lie, if it's a lie, then that has meaning too.
 
 [00:31:45] Richard C. Hoagland:  
-And if they say they posted it on April nineteenth, and here it is a month later, right? And there's no evidence of it.
+And if they say they posted it on April 19th, and here it is a month later, right? And there's no evidence of it.
 
 [00:31:51] Art Bell:  
 Look, they're not dummies. They know how controversial this photograph is. They know damn well how controversial it is. So, I wonder, maybe they're just screwing with you. Maybe

@@ -2110,13 +2110,13 @@ I just wonder, with all of these animal mutilations, all this secrecy, is it pos
 Anything is possible. Yeah.
 
 [02:48:58] Caller 25 (Robert):  
-Okay. There's one other thing that I did want to mention to you. When Richard Hoagland mentioned about July the twentieth,
+Okay. There's one other thing that I did want to mention to you. When Richard Hoagland mentioned about July the 20th,
 
 [02:49:03] Art Bell:  
 Yes,
 
 [02:49:04] Caller 25 (Robert):  
-I heard a report that on July the twentieth in Arizona, in a secret area that is completely being guarded, that some sort of a craft is to land, and 12 individuals from different parts of the world, bringing whatever, is to meet with whomever is to emerge from the craft. Have you heard anything about that?
+I heard a report that on July the 20th in Arizona, in a secret area that is completely being guarded, that some sort of a craft is to land, and 12 individuals from different parts of the world, bringing whatever, is to meet with whomever is to emerge from the craft. Have you heard anything about that?
 
 [02:49:26] Art Bell:  
 No.

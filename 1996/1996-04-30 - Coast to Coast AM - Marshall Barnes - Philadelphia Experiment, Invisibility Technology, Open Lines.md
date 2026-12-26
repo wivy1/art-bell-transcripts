@@ -223,7 +223,7 @@ Yeah, and the thing about it is, see, I just got that out of a college textbook 
 Indeed, Marshall, hold on. We're at the bottom of the hour. We'll be right back to you. My guest is Marshall Barnes. He spent three years investigating the Philadelphia experiment, the validity of that experiment that ONR denies can even exist except in the realm of science fiction. We'll be right back.
 
 [00:20:59] Art Bell:  
-Top of the morning, everybody. Ever really want to know what happened with the Philadelphia Experiment? A man who thinks he knows-he's been investigating it for three years. Marshall Barnes. Back in a moment. He'll be giving a presentation May second at Columbus State Community College, all about the Philadelphia Experiment. We'll get back to him in just a moment.
+Top of the morning, everybody. Ever really want to know what happened with the Philadelphia Experiment? A man who thinks he knows-he's been investigating it for three years. Marshall Barnes. Back in a moment. He'll be giving a presentation May 2nd at Columbus State Community College, all about the Philadelphia Experiment. We'll get back to him in just a moment.
 
 [00:21:40] Art Bell:  
 Back now to Marshall Barnes in Ohio. Marshall, I'm going to tell you a little story about a fellow named Mad Man Marcum, and you tell me whether you think he's so mad because this relates. As a young fellow in or near Kansas City, Missouri, that I interviewed, I don't know, a couple of years ago now, and this young fellow had built a Jacob's ladder, a small scale model of a Jacob's ladder, you know, voltage running up, and he took a little screw, just a little metal screw, and he threw it through the center of this Jacob's ladder, and he claimed the little screw disappeared for a second, and then reappeared, actually going invisible for a second, and so the madman part of Marcum said, "Aha!" And he went out and appropriated, stole giant transformers from the power company. And he was in the middle of hooking these transformers up to the main line voltage coming in off the. He actually hooked it up and dimmed out the whole city. Well, they caught him for stealing the transformers, and he went to the pokey. And that's where the madman part of this comes from. But could such a thing occur?
@@ -685,7 +685,7 @@ Oh, okay. No, I didn't hear him. No, I can't get the show where I'm at, so I did
 Well, he was on Art Show, and it was a magnificent show.
 
 [01:00:45] Art Bell:  
-Well, I'm glad you enjoyed it, sir. But there's no reference for him since he didn't happen to hear it. Marshall, hold on. We'll do another 30 minutes of of calls and explanation. Marshall Barnes has been looking into the Philadelphia experiment for three solid years. He would like to repeat it. He believes it occurred, and is in the business of separating the myth of it from what he considers to be the reality. He will, as a matter of fact, give an address on this to Columbus State Community College on the second of May. He will say the U.S. Office of Naval Naval Research has been covering all this up for many many years. We'll be right back.
+Well, I'm glad you enjoyed it, sir. But there's no reference for him since he didn't happen to hear it. Marshall, hold on. We'll do another 30 minutes of of calls and explanation. Marshall Barnes has been looking into the Philadelphia experiment for three solid years. He would like to repeat it. He believes it occurred, and is in the business of separating the myth of it from what he considers to be the reality. He will, as a matter of fact, give an address on this to Columbus State Community College on the 2nd of May. He will say the U.S. Office of Naval Naval Research has been covering all this up for many many years. We'll be right back.
 
 [01:02:03] Art Bell:  
 My guest is Marshall Barnes, subject of the Philadelphia Experiment. Hello, Art. Please ask Marshall the following question. There was a supposedly prominent investigator into the Philadelphia experiment, maybe five or ten years after the experiment, who arranged an appointment with a reporter to release evidence regarding it? When the reporter arrived, he found the investigator dead for no apparent reason. No evidence around. Did Marshall ever come across this incident or hear about it?
@@ -1615,7 +1615,7 @@ All right.
 Could you please tell me when is Hale-Bopp supposed to be coming in?
 
 [01:53:03] Art Bell:  
-Ah, yeah. I it'll be I think about March of '97. It'll be at its peak viewing. I've got a schedule, and I think I left it in the other room. But by then, the tail of Hail Bob should be covering about 20 percent of the sky.
+Ah, yeah. I it'll be I think about March of '97. It'll be at its peak viewing. I've got a schedule, and I think I left it in the other room. But by then, the tail of Hail Bob should be covering about 20% of the sky.
 
 [01:53:20] Caller 22:  
 Okay, and I had another question as well. You know the material that the gentleman turned over you that you're getting examined.

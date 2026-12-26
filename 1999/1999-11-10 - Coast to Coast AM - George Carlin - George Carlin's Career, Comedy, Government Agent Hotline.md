@@ -541,10 +541,10 @@ Hi. Can I say hi to someone on the internet?
 No, you're not supposed to. But if you do, it leaks out, and I can't do anything about it.
 
 [00:53:48] Caller 5 (Quincy):  
-Okay, well, anyway, I was just calling about the November seventh date. What what happened, or what was supposed to happen?
+Okay, well, anyway, I was just calling about the November 7th date. What what happened, or what was supposed to happen?
 
 [00:53:57] Art Bell:  
-We we died, Quincy. What happened is, some giant things impacted Earth, and we all died. Now, some extraterrestrial beings, knowing this was going to occur, have created something called the Matrix. Yes. And so, while we're all dead, we think we're alive, walking around just like we were before November seventh, when in fact we're all dead.
+We we died, Quincy. What happened is, some giant things impacted Earth, and we all died. Now, some extraterrestrial beings, knowing this was going to occur, have created something called the Matrix. Yes. And so, while we're all dead, we think we're alive, walking around just like we were before November 7th, when in fact we're all dead.
 
 [00:54:22] Caller 5 (Quincy):  
 Well, I feel pretty healthy for a dead guy, but I'll tell you.
@@ -763,7 +763,7 @@ No, I'm believing it now. What about earlier today? I realize this may be above 
 You know, I have no true knowledge. I just have my own opinion.
 
 [01:08:13] Art Bell:  
-Okay, but then, but then, you know, we're talking about the media. The president's own council on Y2K said that 50 percent of the 911 systems are not going to be ready. Now, if that doesn't fall into the safety category, where would you put it?
+Okay, but then, but then, you know, we're talking about the media. The president's own council on Y2K said that 50% of the 911 systems are not going to be ready. Now, if that doesn't fall into the safety category, where would you put it?
 
 [01:08:30] Caller 7:  
 Well, it may fall in the safety category, but will it be a complete failure of 911? Probably not. It may have something to do with the automatic number identification system.

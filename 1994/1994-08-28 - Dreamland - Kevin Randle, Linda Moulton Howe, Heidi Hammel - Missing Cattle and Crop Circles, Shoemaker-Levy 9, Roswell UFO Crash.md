@@ -406,7 +406,7 @@ What we believe happened, based again on eyewitness testimony, on the evening of
 
 On Sunday, July 6th, now we run back into the conventional ways. Mac Brazel finds the field of metallic debris on the morning of the fifth. On the morning of the sixth, he takes it into Roswell, takes some of the debris into Roswell, shows it to the Chaves County Sheriff George Wilcox, who in turn called the 509th Bomb Group and Jesse Marcel and apparently Sheridan W. Cavitt, who was the commander of the counterintelligence office, was sent out to the debris field. They spent the day of the seventh out there, collected some of the debris, came back late at night. Marcel showed it to his wife and son, and then went on out to the base.
 
-On July eighth, the army announces, “We captured a flying saucer on a ranch in the Roswell region.” By four or five o'clock that afternoon, General Ramey at Eighth Air Force headquarters said, “No, no, they made a mistake. It was merely a weather balloon.”
+On July 8th, the army announces, “We captured a flying saucer on a ranch in the Roswell region.” By four or five o'clock that afternoon, General Ramey at Eighth Air Force headquarters said, “No, no, they made a mistake. It was merely a weather balloon.”
 
 [00:35:43] Art Bell:  
 Who made that announcement? How high did that go?

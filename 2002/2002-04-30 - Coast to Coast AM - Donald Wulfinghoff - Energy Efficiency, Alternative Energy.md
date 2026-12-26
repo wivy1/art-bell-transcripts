@@ -152,7 +152,7 @@ Good morning. I have a biblical question. I don't know if you can help me.
 Oh, I'm no biblical expert, so I probably can't.
 
 [00:32:19] Caller 4:  
-Well, you know what? I was wondering if perhaps you'd heard this before. Maybe you could help me. It has to do with Genesis chapter six. It talks about the sons of God coming down and taking the daughters of man as wives. What is that about?
+Well, you know what? I was wondering if perhaps you'd heard this before. Maybe you could help me. It has to do with Genesis chapter 6. It talks about the sons of God coming down and taking the daughters of man as wives. What is that about?
 
 [00:32:33] Art Bell:  
 That's all about the Nephilim.

@@ -818,7 +818,7 @@ And I, from what I remember, I think 52 days from yesterday, there's supposed to
 And yet here we are, still.
 
 [01:14:19] Caller 12 (David):  
-Yes, but so I think it's May twenty fifth is 52 days from the lunar eclipse that happened yesterday.
+Yes, but so I think it's May 25th is 52 days from the lunar eclipse that happened yesterday.
 
 [01:14:29] Art Bell:  
 Mm-hmm.

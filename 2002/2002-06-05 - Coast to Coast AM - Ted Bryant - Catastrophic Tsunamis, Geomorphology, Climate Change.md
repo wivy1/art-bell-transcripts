@@ -886,7 +886,7 @@ Yes, but you have to remember this is dust, and if the dust doesn't get up into 
 Is that it's within a couple of weeks?
 
 [01:49:16] Ted Bryant:  
-It should have started. The Indian monsoon is very regular when it occurs, and it should have started in the southern tip of India April thirtieth. You can almost time it to the day. So we're a month down the track, and you can see the Indian monsoon progressing. Indian monsoon is simply intense summer rainfall.
+It should have started. The Indian monsoon is very regular when it occurs, and it should have started in the southern tip of India April 30th. You can almost time it to the day. So we're a month down the track, and you can see the Indian monsoon progressing. Indian monsoon is simply intense summer rainfall.
 
 [01:49:37] Art Bell:  
 Is it on schedule?

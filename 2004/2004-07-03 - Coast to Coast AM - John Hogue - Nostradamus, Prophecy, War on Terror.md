@@ -254,7 +254,7 @@ I'm calling. I'm listening on 650 KSTE, Sacramento.
 All right.
 
 [00:31:44] Caller 4:  
-Okay. My prediction is. Oh. September the fifteenth. There's going to be two nuclear detonations.
+Okay. My prediction is. Oh. September the 15th. There's going to be two nuclear detonations.
 
 [00:31:50] Art Bell:  
 Oh, that's a big one. All right.

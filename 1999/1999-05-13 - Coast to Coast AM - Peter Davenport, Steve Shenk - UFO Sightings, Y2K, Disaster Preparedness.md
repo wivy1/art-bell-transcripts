@@ -323,7 +323,7 @@ You know, we have talked about fireballs on many, many occasions. I know many of
 Oh yes.
 
 [00:34:14] Peter Davenport:  
-Let me play just a short report. I think it's about 50 seconds long. A report that came in from a young woman. She was on the Likelike Highway out near Honolulu. I have no idea where that highway is. I've never been to Hawaii. But let me play for our listeners, Art, just a short audio cut of a report we got a week ago. Here we go from Hawaii on the fifth of May.
+Let me play just a short report. I think it's about 50 seconds long. A report that came in from a young woman. She was on the Likelike Highway out near Honolulu. I have no idea where that highway is. I've never been to Hawaii. But let me play for our listeners, Art, just a short audio cut of a report we got a week ago. Here we go from Hawaii on the 5th of May.
 
 [00:34:38] Art Bell:  
 All right.

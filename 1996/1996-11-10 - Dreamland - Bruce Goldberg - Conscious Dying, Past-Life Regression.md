@@ -261,7 +261,7 @@ I want you to know that I have nothing to do with Dr. Kavorkian in this techniqu
 By
 
 [00:21:00] Bruce Goldberg:  
-The way, for the benefit of your listeners, they may have seen the first televised example of an actual age regression to a near death experience if they saw the Richard Bey Show on September twelfth.
+The way, for the benefit of your listeners, they may have seen the first televised example of an actual age regression to a near death experience if they saw the Richard Bey Show on September 12th.
 
 [00:21:10] Art Bell:  
 All right.

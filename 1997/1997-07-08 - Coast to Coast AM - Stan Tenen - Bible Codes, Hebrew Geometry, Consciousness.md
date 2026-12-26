@@ -1703,16 +1703,16 @@ Got three quick questions for you, if I may.
 Fire. Fire away.
 
 [03:00:54] Caller 14:  
-First of all, I haven't been able to get through since April. Whatever happened on April first, on April Fool's Day, with the guy supposedly flying into Area 51 airspace, was that a hoax?
+First of all, I haven't been able to get through since April. Whatever happened on April 1st, on April Fool's Day, with the guy supposedly flying into Area 51 airspace, was that a hoax?
 
 [03:01:06] Art Bell:  
-Well, first of all, it was April second.
+Well, first of all, it was April 2nd.
 
 [03:01:08] Caller 14:  
 I well, you know.
 
 [03:01:10] Art Bell:  
-No, I don't know. There's a difference. Well, it was April second.
+No, I don't know. There's a difference. Well, it was April 2nd.
 
 [03:01:14] Caller 14:  
 Okay was it Was it a hoax or not?

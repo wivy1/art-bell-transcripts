@@ -1523,7 +1523,7 @@ David will be at our event.
 All right, and your event is
 
 [02:08:19] Richard C. Hoagland:  
-Thursday, September eleventh, a week and a half from now.
+Thursday, September 11th, a week and a half from now.
 
 [02:08:24] Art Bell:  
 Thursday, September eleventh
@@ -1634,7 +1634,7 @@ Now, this is why when you had David do the first NASA interviews with Don Savage
 Right?
 
 [02:16:37] Richard C. Hoagland:  
-I was far less skeptical of what we were hearing than a lot of people, and for instance, involved in the Enterprise conversations, because I knew there was a an operational history that went back at least 10 years, where people in the know in Washington simply assume that this is true and it can be used in a very valid context. What I did not expect was that David would get as intrigued himself in what we were looking at, and that he would willingly embrace the idea of searching further. And it was when you did the second show with the what the July thirty first press conference?
+I was far less skeptical of what we were hearing than a lot of people, and for instance, involved in the Enterprise conversations, because I knew there was a an operational history that went back at least 10 years, where people in the know in Washington simply assume that this is true and it can be used in a very valid context. What I did not expect was that David would get as intrigued himself in what we were looking at, and that he would willingly embrace the idea of searching further. And it was when you did the second show with the what the July 31st press conference?
 
 [02:17:16] Art Bell:  
 Yes,
@@ -1691,7 +1691,7 @@ And this one says that's human scams. It shields them. That's human scams. It sh
 Oh, that serial quality.
 
 [02:21:30] David John Oates:  
-Yeah, and they all the genuine reversal sound exactly like. All right, now again, human scams. Shields them. I'm sorry. Come. That's human scams. It shields them. It shields what? It's hiding something. Something is being shielded or hidden from view, and that's a very consistent theme, certainly throughout the press conference I analyzed on July thirty first, and also on the conferences I did this afternoon as
+Yeah, and they all the genuine reversal sound exactly like. All right, now again, human scams. Shields them. I'm sorry. Come. That's human scams. It shields them. It shields what? It's hiding something. Something is being shielded or hidden from view, and that's a very consistent theme, certainly throughout the press conference I analyzed on July 31st, and also on the conferences I did this afternoon as
 
 [02:21:57] Richard C. Hoagland:  
 Well. Now, what's interesting is by July thirty one, everybody had kind of settled down. Right. You had about a month go by. Nobody had blown the whistle. Nobody had come in and said you are scamming us. You are, you know, faking the images. You are hiding stuff. Right. So that everybody, when they were doing these press conferences, should have been on pretty even keel. What I gave David were the first tapes out of the box of the first press conference, right? The pre press conference, even before the landing, because and in as this all was fresh and brand new, an awful lot of body language and forward conversation appears very curious and strange and not consistent. And that's what I gave him this afternoon, not knowing that we would get anything, but knowing what's in the pictures. And David did not disappoint.

@@ -1040,7 +1040,7 @@ Oh, Art, it was a stainless steel, non-magnetic stainless steel bar, approximate
 Right.
 
 [00:56:37] John Hutchison:  
-And during one of the tests, that was actually quite a long kind of destruction or jelly turned to jelly. That's quite long in its duration, and is able to also capture that right on video with the masters. Like the masters really show this stuff better than perhaps what video I sent down to you there, but. gold is some kind of discoloration of the stainless steel. Undetermined. That one was not analyzed. I have maybe oh, 80 percent unanalyzed samples.
+And during one of the tests, that was actually quite a long kind of destruction or jelly turned to jelly. That's quite long in its duration, and is able to also capture that right on video with the masters. Like the masters really show this stuff better than perhaps what video I sent down to you there, but. gold is some kind of discoloration of the stainless steel. Undetermined. That one was not analyzed. I have maybe oh, 80% unanalyzed samples.
 
 [00:57:15] Art Bell:  
 Ah,

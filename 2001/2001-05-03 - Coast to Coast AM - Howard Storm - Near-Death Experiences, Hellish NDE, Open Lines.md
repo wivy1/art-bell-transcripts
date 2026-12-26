@@ -89,7 +89,7 @@ That's all wrong.
 I know. It should be cooler.
 
 [00:29:42] Art Bell:  
-That's all wrong. What is this, May third? Yes, that's way wrong.
+That's all wrong. What is this, May 3rd? Yes, that's way wrong.
 
 [00:29:47] Caller 2 (Boston):  
 I know.

@@ -1340,7 +1340,7 @@ Now, Professor Dixon, very interesting. I'm oh yes. Looking forward to his Pengu
 I'm aware.
 
 [02:11:30] Caller 16:  
-Ah, and we're fighting it terribly. I don't understand why we have to fight so hard for something that is so wrong. But anyhow, on May third.
+Ah, and we're fighting it terribly. I don't understand why we have to fight so hard for something that is so wrong. But anyhow, on May 3rd.
 
 [02:11:39] Art Bell:  
 Well, because you're fighting economic interests.
@@ -1352,7 +1352,7 @@ True, but we're also fighting for survival.
 I understand.
 
 [02:11:46] Caller 16:  
-To me is a little more important. Anyhow, on May third, which was a Sunday, I was listening to a repeat that you had on. It faded in and out, and I could not get the name of the woman that is so involved in what we're fighting for, is there some way I can? She spoke about being to a testimony, a memorial, an award in Washington to some woman that is fighting for the same reason to clean up our rivers and our estuaries and so on. Is there some way I can get that information so we can get this packet to her of all the things that we know is happening there?
+To me is a little more important. Anyhow, on May 3rd, which was a Sunday, I was listening to a repeat that you had on. It faded in and out, and I could not get the name of the woman that is so involved in what we're fighting for, is there some way I can? She spoke about being to a testimony, a memorial, an award in Washington to some woman that is fighting for the same reason to clean up our rivers and our estuaries and so on. Is there some way I can get that information so we can get this packet to her of all the things that we know is happening there?
 
 [02:12:28] Art Bell:  
 Are you referring to possibly Linda Moulton Howe?

@@ -1522,7 +1522,7 @@ What who I am?
 I know. What about your parents?
 
 [01:55:03] Caller 25:  
-That as far as I know, they never have any. Nobody's. He always told me to not tell anybody, so I don't. I've never heard anybody else say anything about it, so I don't know. I just know that he talks to me every April tenth on my birthday.
+That as far as I know, they never have any. Nobody's. He always told me to not tell anybody, so I don't. I've never heard anybody else say anything about it, so I don't know. I just know that he talks to me every April 10th on my birthday.
 
 [01:55:20] Art Bell:  
 That's incredible. I'll tell you. I sure I'm honored that you decided to tell us.

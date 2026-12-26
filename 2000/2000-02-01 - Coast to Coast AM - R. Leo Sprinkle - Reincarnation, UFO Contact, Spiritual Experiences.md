@@ -1446,7 +1446,7 @@ It sounds like, you know, we could make a good song, Venus at Treetop Level.
 Yeah, exactly. Where they also had one of the officers on.
 
 [02:10:51] Caller 11:  
-Yeah. And then on the second thing, they had him on there too to imply that that's what he saw. Like I said, I called the station and I let them have it. But anyhow, this was on January nineteenth in the newspaper. I'm pretty sure they have a website that you can go to and get the
+Yeah. And then on the second thing, they had him on there too to imply that that's what he saw. Like I said, I called the station and I let them have it. But anyhow, this was on January 19th in the newspaper. I'm pretty sure they have a website that you can go to and get the
 
 [02:11:11] Art Bell:  
 Chicago, Chicago Sun-Times, huh?

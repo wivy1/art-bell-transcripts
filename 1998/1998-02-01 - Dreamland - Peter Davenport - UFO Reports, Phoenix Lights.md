@@ -176,7 +176,7 @@ I have. I've seen it on the internet, Art.
 There you are. There you are. So that would be another one that I would like to have confirmed. If anybody has any information about that at all, I would have them contact you, and we will give that number out here shortly. So, the Cheyenne Mountain went to a higher DEFCON status. Is the story? What a coincidence, Peter.
 
 [00:15:32] Peter Davenport:  
-Well, those are the first three of four coincidences. The fourth one is what I consider to be the bone crusher. If in fact it's true, and again I say I am. This is surmise on my part, but the same night that the incident occurred over Arizona, thirteenth of March, we're talking about again, was the very night that President Clinton injured his knee to the degree that he required extensive surgery the next morning.
+Well, those are the first three of four coincidences. The fourth one is what I consider to be the bone crusher. If in fact it's true, and again I say I am. This is surmise on my part, but the same night that the incident occurred over Arizona, 13th of March, we're talking about again, was the very night that President Clinton injured his knee to the degree that he required extensive surgery the next morning.
 
 [00:15:59] Art Bell:  
 My goodness, I recall.
@@ -1136,7 +1136,7 @@ They may have gone to other people.
 All right. If you have any other tapes you'd like to share with the audience, let us do that now. At the bottom of the hour, coming out of that, we'll take some phone calls.
 
 [01:21:12] Peter Davenport:  
-Why don't I play a short one? A lot of people think that these UFOs do not appear in settled areas. Let's say, let me play a short tape. I think it's only about a minute or a minute and a half. A report we got from a young woman just a mile north of downtown Seattle, that in which she reports what she saw on the second of January, Friday night. Here we go.
+Why don't I play a short one? A lot of people think that these UFOs do not appear in settled areas. Let's say, let me play a short tape. I think it's only about a minute or a minute and a half. A report we got from a young woman just a mile north of downtown Seattle, that in which she reports what she saw on the 2nd of January, Friday night. Here we go.
 
 [01:21:42] Art Bell:  
 All right.

@@ -1226,7 +1226,7 @@ I got it over the last four days. Our last conversation ended in the last eight 
 That kind of detail.
 
 [01:38:44] William McDonald:  
-That kind of detail, and Kevin Randle got some of it too, and put it in Chapter Ten of the book that's been mentioned several times tonight. The Truth About the UFO Crash at Roswell.
+That kind of detail, and Kevin Randle got some of it too, and put it in Chapter 10 of the book that's been mentioned several times tonight. The Truth About the UFO Crash at Roswell.
 
 [01:38:54] Art Bell:  
 Only you, only you, can be a judge of the man's demeanor. I mean, you were talking to him. You were listening to his voice on the other end.

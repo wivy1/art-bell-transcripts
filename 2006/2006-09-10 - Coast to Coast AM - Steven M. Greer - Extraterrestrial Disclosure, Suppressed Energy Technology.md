@@ -74,7 +74,7 @@ Well -
 However, on the eleventh, when you got your call saying they were going to put you on, I want to know why they then did not put you on.
 
 [00:26:08] Caller 1 (Suleiman):  
-David Bakar called me back and told me that the president at NBC and the president of the news department were fearful over the fact that they did not allow me to come on the day before, on September the tenth, and felt that heads would roll. That's why they did not allow me to come on.
+David Bakar called me back and told me that the president at NBC and the president of the news department were fearful over the fact that they did not allow me to come on the day before, on September the 10th, and felt that heads would roll. That's why they did not allow me to come on.
 
 [00:26:27] Art Bell:  
 Well, see, that's a little hard to believe because, as I just said, we get a ton of these. All the media gets a ton of these all the time. We get probably more than our share because of the kind of show we do here.

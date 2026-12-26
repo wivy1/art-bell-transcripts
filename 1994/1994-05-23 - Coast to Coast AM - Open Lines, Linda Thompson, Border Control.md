@@ -755,7 +755,7 @@ Well, I think it is a good idea too.
 Well, if they could give some more ideas on the air, I'd sure like to hear it.
 
 [00:39:22] Art Bell:  
-All right, Marie, we'll solicit that. People are looking for something to do. That's for sure, and that is one option coming up July second. A good peaceful demonstration. Why is everybody so ready to give up on the power of the people? I kind of wonder about that. You're so ready to take such an extreme step, so many of you, giving up on the greatest country on the face of the earth with the greatest constitution, bent and bruised as it may be at the moment, it remains the very best. And why would you so easily, so soon, risk losing it all? I don't compute that. On our toll-free line, you're on the air. Hello.
+All right, Marie, we'll solicit that. People are looking for something to do. That's for sure, and that is one option coming up July 2nd. A good peaceful demonstration. Why is everybody so ready to give up on the power of the people? I kind of wonder about that. You're so ready to take such an extreme step, so many of you, giving up on the greatest country on the face of the earth with the greatest constitution, bent and bruised as it may be at the moment, it remains the very best. And why would you so easily, so soon, risk losing it all? I don't compute that. On our toll-free line, you're on the air. Hello.
 
 [00:40:08] Caller 12:  
 Good morning, Art.

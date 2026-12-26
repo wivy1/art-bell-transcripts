@@ -3798,7 +3798,7 @@ Thank you, my friend. Okay. Take care.
 That was it.
 
 [03:16:14] Art Bell:  
-It's HAARP now. I believe, and I don't have the schedule in front of me, but I think tonight there's going to be. Is it tonight? There'll be another HAARP test. It's either tonight or tomorrow. Let's see. Got it here. I what I don't have is very much time left in the program. Ah, let me see. Blah blah blah blah blah blah blah, and I can't find it. What a bummer! The CW is coming at ten words per minute. Ah, let's see. March eighth. Okay, March eighth. So according to this, March eighth. That'll be today. So there should be another one today. We'll see. Okay, we'll see. Well, just look what's happened to my time. Darn it! East of the Rockies, you're on the air. Hello.
+It's HAARP now. I believe, and I don't have the schedule in front of me, but I think tonight there's going to be. Is it tonight? There'll be another HAARP test. It's either tonight or tomorrow. Let's see. Got it here. I what I don't have is very much time left in the program. Ah, let me see. Blah blah blah blah blah blah blah, and I can't find it. What a bummer! The CW is coming at ten words per minute. Ah, let's see. March 8th. Okay, March eighth. So according to this, March 8th. That'll be today. So there should be another one today. We'll see. Okay, we'll see. Well, just look what's happened to my time. Darn it! East of the Rockies, you're on the air. Hello.
 
 [03:17:15] Caller 39:  
 Hello, Art.

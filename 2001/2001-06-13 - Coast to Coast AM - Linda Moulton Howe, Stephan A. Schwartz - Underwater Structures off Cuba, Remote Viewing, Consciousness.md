@@ -334,7 +334,7 @@ And I'm going to at least run it by some of the villagers and see what their rea
 Yeah, they're going to just love that. And hopefully, it's not some kind of mating call.
 
 [00:41:09] Linda Moulton Howe:  
-Oh boy! Well, and then my hope is that after I get back, I'll do a Coast with you from Hong Kong, and then on July seventh, I'll be doing a long Dreamland with Whitley about the whole adventure. My hope is is that somewhere around mid July, that maybe Paulina Zelitsky and her husband will know by then.
+Oh boy! Well, and then my hope is that after I get back, I'll do a Coast with you from Hong Kong, and then on July 7th, I'll be doing a long Dreamland with Whitley about the whole adventure. My hope is is that somewhere around mid July, that maybe Paulina Zelitsky and her husband will know by then.
 
 [00:41:36] Art Bell:  
 Linda, you know, you can hear the mouths snapping shut. I mean, from National Geographic to Ms. Zelitsky's husband. I mean, talk about a guarded interview. Holy moly, Linda, you could just hear it clamping shut. And so somebody's onto something really big there. This is fascinating.
@@ -358,7 +358,7 @@ Yeah.
 Linda, that's got to be it for tonight. We're out of time, but there's one avenue to follow, and we will talk. Well, no, we won't talk. My God, we might not talk before you get back.
 
 [00:42:58] Linda Moulton Howe:  
-Well, from Hong Kong. We'll talk on your show If all works out. July, you're July second, my July third in Hong Kong.
+Well, from Hong Kong. We'll talk on your show If all works out. July, you're July 2nd, my July 3rd in Hong Kong.
 
 [00:43:07] Art Bell:  
 Stay on the path, Linda.
@@ -1225,7 +1225,7 @@ James, James Wilkie, before I forget, said to say hello to you.
 Oh, and who would that be?
 
 [02:15:13] Caller 2 (John):  
-James Wilkie and Howard were the ones that first time I listened to your show was on, I believe, June third, on, um, Draconians?
+James Wilkie and Howard were the ones that first time I listened to your show was on, I believe, June 3rd, on, um, Draconians?
 
 [02:15:22] Art Bell:  
 Yes.

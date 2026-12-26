@@ -1199,7 +1199,7 @@ Well, that actually happened a couple of times.
 Really? I mean, what do you do?
 
 [01:11:28] Candice DeLong:  
-All right, it's in chapter fifteen.
+All right, it's in chapter 15.
 
 [01:11:30] Art Bell:  
 Okay.
@@ -2357,7 +2357,7 @@ Mm-hmm.
 We don't hear about the ones that got away, and there have got to be the ones that get away. What was the biggest case, without mentioning names, if it's important not to, that you ever worked on that you just knew damn well you had the perpetrator or the killer or whatever, and you couldn't get him or her.
 
 [02:20:05] Candice DeLong:  
-Chapter five in my book, Over the Counter: The Tylenol Murderer.
+Chapter 5 in my book, Over the Counter: The Tylenol Murderer.
 
 [02:20:10] Art Bell:  
 Oh, the Tylenol Murderer. Yes.

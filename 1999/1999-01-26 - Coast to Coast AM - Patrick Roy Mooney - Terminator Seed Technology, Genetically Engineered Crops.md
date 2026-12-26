@@ -267,7 +267,7 @@ They can take over every aspect of anybody's life in the United States.
 Yes. They can declare martial law. They can do what has to be done.
 
 [00:34:27] Caller 4 (Bill):  
-Right, and I think what they're planning on doing with all the National Guards that they are training right now is they're planning on, when things start crashing January first, is they want to install martial law. They're going to start with the big cities and spread out from the big cities in the United States.
+Right, and I think what they're planning on doing with all the National Guards that they are training right now is they're planning on, when things start crashing January 1st, is they want to install martial law. They're going to start with the big cities and spread out from the big cities in the United States.
 
 [00:34:47] Art Bell:  
 You might be right.

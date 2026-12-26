@@ -62,7 +62,7 @@ No, the hummingbirds,
 Just hummingbirds. I am sorry, until you just mentioned. I've got bees on the mind here. Yeah, we also have hummingbirds. We also have hummingbirds here in Nevada. I've seen them every year, but now that you mention it, I haven't seen one yet this year. That's interesting.
 
 [00:25:28] Caller 2 (Stephen):  
-We were kind of worried with the cold fronts. Now we had a tornado here, an F3 tornado on March the first. Right. A lot of folks said they'd seen one or two prior to that, but I don't think they had much to do with it. But look here, I've got one of the sick cats, but my cat's going to make it.
+We were kind of worried with the cold fronts. Now we had a tornado here, an F3 tornado on March the 1st. Right. A lot of folks said they'd seen one or two prior to that, but I don't think they had much to do with it. But look here, I've got one of the sick cats, but my cat's going to make it.
 
 [00:25:46] Art Bell:  
 I'm so sorry.

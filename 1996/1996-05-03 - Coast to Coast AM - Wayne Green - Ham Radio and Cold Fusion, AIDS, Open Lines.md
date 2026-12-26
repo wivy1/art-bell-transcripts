@@ -4501,7 +4501,7 @@ About the cold fusion thing?
 Yes, sir.
 
 [03:19:47] Caller 39 (Don):  
-Yeah, you must have missed the videotape I sent you. It's a copy of ABC News's Nightline, February seventh.
+Yeah, you must have missed the videotape I sent you. It's a copy of ABC News's Nightline, February 7th.
 
 [03:19:53] Art Bell:  
 No, I

@@ -1120,7 +1120,7 @@ Yes, I have a question about specific anything coming up for the New Madrid Faul
 Okay, now he's not doing that, sir. Everybody needs to listen very carefully. He is not predicting specific fault troubles. He's simply giving us dates, which indicate a great deal of negative energy is present. And whether it's the New Madrid fault or the California faults or faults anywhere, these will be days, correct, Doctor, that something could happen. Doesn't that even have to be an earthquake?
 
 [01:06:21] Louis Turi:  
-That's correct. Now we are beginning to understand here that we are talking about energy that may manifest itself in anything drastic. For example, on the Earth Tribulation Report that goes out to about five thousand people or so, I gave the date of March the twentieth, and I said on that specific day that there will be some negative energy.
+That's correct. Now we are beginning to understand here that we are talking about energy that may manifest itself in anything drastic. For example, on the Earth Tribulation Report that goes out to about five thousand people or so, I gave the date of March the 20th, and I said on that specific day that there will be some negative energy.
 
 So what we had, we have the Japanese gas attack, we had the flood in California, the building collapse in New York, the Tokyo earthquake on that specific day. That is a maximum type of energy which is transforming into a disaster. Now, if you're living on a fault, obviously you're going to jump. That's just common sense.
 

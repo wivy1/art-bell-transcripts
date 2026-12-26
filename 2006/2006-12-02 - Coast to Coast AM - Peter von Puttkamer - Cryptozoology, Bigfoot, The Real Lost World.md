@@ -530,10 +530,10 @@ Really,
 And you will see us do all of these amazing things. And
 
 [01:22:36] Art Bell:  
-Let's hit that again. That's it's. You said December tenth.
+Let's hit that again. That's it's. You said December 10th.
 
 [01:22:39] Peter von Puttkamer:  
-Yes, and December tenth on Animal Planet, and December seventeenth. It's a repeat, and also December fourteenth on Discovery HD Theater, high def theater.
+Yes, and December 10th on Animal Planet, and December 17th. It's a repeat, and also December 14th on Discovery HD Theater, high def theater.
 
 [01:22:51] Art Bell:  
 That's great. Now again, I don't want you to give things away here.
@@ -731,7 +731,7 @@ We have to be clever as filmmakers, and we get some money from the broadcasters 
 Right?
 
 [01:39:49] Peter von Puttkamer:  
-And we got some funding from Canada Outdoor Life Network. Where, by the way, for the Canadian listeners, on October the seventeenth, it's going to air on Outdoor Life Network.
+And we got some funding from Canada Outdoor Life Network. Where, by the way, for the Canadian listeners, on October the 17th, it's going to air on Outdoor Life Network.
 
 [01:40:01] Art Bell:  
 There you go. All right, Peter, stay right where you are, and when we come back, we'll talk about whatever it is that Peter found that might indicate extraterrestrial life, and that might be just a place that you'd find something like that. From Manila, the Philippines, I'm Art Bell. A two-hour high-definition trip to a lost world at the top of a plateau, nine thousand plus feet in Venezuela. Not something I'd do, but something I certainly am going to want to see. It's coming up on Animal Animal Planet at about eight p.m. Peter von Puttkamer is my guest, and he tells us while he was there, he found something of such interest that there's going to be a return expedition funded at least in part by NASA. That's coming right up.

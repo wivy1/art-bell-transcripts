@@ -2483,13 +2483,13 @@ To talk with Art Bell in the Kingdom of Nye from outside the U.S., first dial yo
 Whenever you want a little bit of extra drama, there is nothing in the world like this. My guest is Alex Heard from Wired Magazine. He's worked for not only Wired but the New York Times Magazine and Outside Magazine. This gentleman's been around, indeed, and he's got a book. It's called Apocalypse Pretty Soon, and you might want to read it. And we'll ask him in just a moment exactly where you can get it. All right, back now to Alex Heard, who writes for Wired magazine. A lot of you, I think, probably subscribe to Wired magazine. Alex, your book, Apocalypse Pretty Soon, where can people find it?
 
 [02:04:18] Alex Heard:  
-Well, you can get it at Amazon. It should be in bookstores. I know it's in some bookstores. It'll be in most of them no later than February eighth, but you should be able to find it.
+Well, you can get it at Amazon. It should be in bookstores. I know it's in some bookstores. It'll be in most of them no later than February 8th, but you should be able to find it.
 
 [02:04:28] Art Bell:  
 So it's still a new book.
 
 [02:04:30] Alex Heard:  
-Yeah, its official publication date is February eighth, so it's not really out yet.
+Yeah, its official publication date is February 8th, so it's not really out yet.
 
 [02:04:35] Art Bell:  
 Wow.

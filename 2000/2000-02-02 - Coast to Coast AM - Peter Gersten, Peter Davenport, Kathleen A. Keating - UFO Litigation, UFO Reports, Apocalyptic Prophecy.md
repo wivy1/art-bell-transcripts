@@ -455,7 +455,7 @@ Right.
 [00:30:43] Peter Davenport:  
 And people reported something truly bizarre. I have no reason to believe at this time that it was UFO related in the least, but I report it because we would like to know more from anyone in the Seattle area who might have seen this. Two cigar-shaped objects. Some people said they had wings. Other people said clearly no wings that went very, very low to the ground. 
 
-Let me just play, if I may, a short one-minute cut of what was reported to us tonight, the second of February, from northeastern Seattle. Here we go.
+Let me just play, if I may, a short one-minute cut of what was reported to us tonight, the 2nd of February, from northeastern Seattle. Here we go.
 
 [00:31:18] Unknown Speaker 2 (recording):  
 Point Way and 65th Street in Seattle. In Seattle, and I was in my living room and heard such a huge roaring noise, not a thumping, but a very huge roaring noise, so loud that I stepped out onto my deck. At which point I saw two craft flying south-south east. My deck also faces south-south east. These two craft were flying so low and so close together, and they were both identical-looking, cigar-shaped, with white flashing lights at the tip of the cigar shape, both tips, both ends of the cigar shape, and four or five lights in the center, also white but not flashing. And above the center of each craft, their red flashing lights above the center of each craft.

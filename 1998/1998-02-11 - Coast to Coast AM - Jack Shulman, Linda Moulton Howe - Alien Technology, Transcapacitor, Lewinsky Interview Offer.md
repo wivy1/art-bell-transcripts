@@ -1448,7 +1448,7 @@ It wouldn't make any sense not to because even if we manufactured it and could y
 Well, has the Air Force or Lucent Technologies directly stated to you that transcapacitor is ours and you can't develop it?
 
 [02:32:40] Jack Shulman:  
-I can't really answer that for reasons pertaining to legal confidentiality. But I can tell you that our discourse between American Computer Company and Lucent has been to such a degree negative that one of the letters that went between us and them we feel had some bearing on the dismissal of the chairman of Lucent Technologies on the twentieth of January,
+I can't really answer that for reasons pertaining to legal confidentiality. But I can tell you that our discourse between American Computer Company and Lucent has been to such a degree negative that one of the letters that went between us and them we feel had some bearing on the dismissal of the chairman of Lucent Technologies on the 20th of January,
 
 [02:33:04] Linda Moulton Howe:  
 And what was the nature of your dispute with him at that point?

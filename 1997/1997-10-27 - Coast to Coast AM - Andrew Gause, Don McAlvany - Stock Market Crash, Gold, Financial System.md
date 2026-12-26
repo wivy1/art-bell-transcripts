@@ -716,7 +716,7 @@ Hi, Art. This is Jerry in Minneapolis.
 Hello, Jerry.
 
 [01:09:48] Caller 6 (Jerry):  
-Hi, I'm a professional in the market, and I'm a tape watcher. I'd like to ask a couple questions. First, I noticed a strong change in the tenor of the tape back when the capital gains reduction in rates was passed through on August first. After that point, it seemed we got a lot more volume hitting on the S side, and it appeared to me that a lot of insiders were beginning to get out of the market and short the market since they basically locked out individual investors from taking that taking advantage of that lower capital gains rate until next year, squeezing them out of the market. Did you tend to concur with that?
+Hi, I'm a professional in the market, and I'm a tape watcher. I'd like to ask a couple questions. First, I noticed a strong change in the tenor of the tape back when the capital gains reduction in rates was passed through on August 1st. After that point, it seemed we got a lot more volume hitting on the S side, and it appeared to me that a lot of insiders were beginning to get out of the market and short the market since they basically locked out individual investors from taking that taking advantage of that lower capital gains rate until next year, squeezing them out of the market. Did you tend to concur with that?
 
 [01:10:25] Andrew Gause:  
 Absolutely. You know, it's amazing the timing of that thing, and I'm glad that you brought it up.

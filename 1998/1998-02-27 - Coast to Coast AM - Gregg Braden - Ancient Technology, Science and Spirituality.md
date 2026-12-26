@@ -1627,7 +1627,7 @@ They've got extra operators and rollover lines.
 Yeah, they're going to need them. All right. Anyway, the free newsletter is 1-800-637-5222, 1-800-637-5222. Now there are two books that I know of. They would be Awakening to Zero Point and Walking Between the Worlds. And there are videotapes as well. I don't know about those. Tell me.
 
 [01:59:10] Gregg Braden:  
-The most recent Walking Between the Worlds was actually just released January first, it's a four-hour two-video cassette set. It's portions of it are airing on PBS stations throughout the country and local stations as well, and very, very well done.
+The most recent Walking Between the Worlds was actually just released January 1st, it's a four-hour two-video cassette set. It's portions of it are airing on PBS stations throughout the country and local stations as well, and very, very well done.
 
 [01:59:29] Art Bell:  
 So, in other words, if I understand correctly, these are both books, but the second is also videotape as well.

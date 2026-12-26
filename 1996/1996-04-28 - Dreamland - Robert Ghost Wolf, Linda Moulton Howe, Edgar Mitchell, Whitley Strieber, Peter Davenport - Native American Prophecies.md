@@ -185,7 +185,7 @@ We will. Peter Davenport from the National UFO Reporting Center in Seattle. I'm 
 Back now momentarily to Peter Davenport, who's got a tape for us. Peter, would you say that things are beginning to heat up out there?
 
 [00:19:26] Peter Davenport:  
-From our vantage point, they certainly seem to be coming more and more bizarre all the time. Whether the volume of calls is any greater or not, I can't say, Art. But since the twelfth of April, we have taken some calls from all across the country that surprise even me, a seasoned UFO investigator. Friday night, the twelfth of April, just to give you a brief overview and give our viewer, our listeners, a brief overview. Friday night, the twelfth of April, we took a call from New York Air Traffic Control Center, the FAA. A shift supervisor called us to report that they had tracked an object on radar that was at forty or forty-one thousand feet, tracking another airliner headed from Albany, New York, down to Nashville, Tennessee, and the object, the unidentified object, was hopping from the left side of the aircraft to the right side of the aircraft.
+From our vantage point, they certainly seem to be coming more and more bizarre all the time. Whether the volume of calls is any greater or not, I can't say, Art. But since the 12th of April, we have taken some calls from all across the country that surprise even me, a seasoned UFO investigator. Friday night, the 12th of April, just to give you a brief overview and give our viewer, our listeners, a brief overview. Friday night, the 12th of April, we took a call from New York Air Traffic Control Center, the FAA. A shift supervisor called us to report that they had tracked an object on radar that was at forty or forty-one thousand feet, tracking another airliner headed from Albany, New York, down to Nashville, Tennessee, and the object, the unidentified object, was hopping from the left side of the aircraft to the right side of the aircraft.
 
 [00:20:20] Art Bell:  
 Oh boy!
@@ -200,7 +200,7 @@ All right, Peter, we don't have a lot of time, so
 Let me let me play a about a one minute one and a quarter minute yes one and a quarter minute tape of a report we took last Wednesday of an apparent interaction up in northern New Hampshire.
 
 [00:20:53] Art Bell:  
-All right, eight days ago, the twentieth of April.
+All right, eight days ago, the 20th of April.
 
 [00:20:56] Peter Davenport:  
 Here we go.

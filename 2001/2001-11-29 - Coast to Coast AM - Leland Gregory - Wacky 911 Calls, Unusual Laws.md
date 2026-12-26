@@ -1811,7 +1811,7 @@ All right. I have not intentionally, folks. I have not listened to these. I've h
 September twelfth.
 
 [01:28:37] Art Bell:  
-That's right. That's exactly right. Since September twelfth. All right, here we go.
+That's right. That's exactly right. Since September 12th. All right, here we go.
 
 [01:28:40] 911 Call (recording):  
 Yes, I have a problem. Are you on, man? What are you reporting and where are you? Oh, my is too small. Hello. Tell me your name and when. My penis, my penis, and arse stuck to my penis. What are you really talking? Tell me your name and when. Are you guys having a really desperate problem or what? Yes. Do you want to suck my? No, but you can have your friends there do that for you. Okay, you need to stop using the 911. Oh God.

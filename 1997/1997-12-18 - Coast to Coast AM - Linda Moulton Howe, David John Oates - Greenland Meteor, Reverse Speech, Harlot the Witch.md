@@ -2072,7 +2072,7 @@ Yes, my phone number is 1-800-669-5789. If you can't get through on that, try 76
 All right, my friend, just it's not quite it. I have one more thing to say to you. Be careful.
 
 [02:24:59] David John Oates:  
-Yes, I'm getting that message loud and clear, and we are taking extra precautions now. Like I said, I sent my son back to Australia. Was getting a little bit too hot. I'm, you know, I'm going to be on the Geraldo Rivera show on December the twenty-sixth. Watch out for that. Who knows what will happen as a result of that.
+Yes, I'm getting that message loud and clear, and we are taking extra precautions now. Like I said, I sent my son back to Australia. Was getting a little bit too hot. I'm, you know, I'm going to be on the Geraldo Rivera show on December the 26th. Watch out for that. Who knows what will happen as a result of that.
 
 [02:25:19] Art Bell:  
 Well, if it was not already taped, I'd tell you, I'd give you the same advice there. Be careful.

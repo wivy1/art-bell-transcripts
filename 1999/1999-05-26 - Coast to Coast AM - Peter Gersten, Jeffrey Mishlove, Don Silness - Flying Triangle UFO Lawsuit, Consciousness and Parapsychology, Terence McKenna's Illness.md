@@ -1644,7 +1644,7 @@ Art, what does the station- if I could tell some of my friends here in the Ohio 
 We have a number of radio stations that probably could be heard. You're in Springfield, Ohio. Is that right?
 
 [02:11:17] Don Silness:  
-Right, a couple of people in the Columbus, Ohio area said they had picked up on your interview with Terence on April the first, I think it was. But they didn't mention what station it was, and I wanted to pass that on to a couple people around here. I wasn't sure what station they would have heard that.
+Right, a couple of people in the Columbus, Ohio area said they had picked up on your interview with Terence on April the 1st, I think it was. But they didn't mention what station it was, and I wanted to pass that on to a couple people around here. I wasn't sure what station they would have heard that.
 
 [02:11:32] Art Bell:  
 Well, I'll tell you what. We're on. You tell me what's close. Well, Springfield. That close enough for you?

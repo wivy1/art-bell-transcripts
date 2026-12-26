@@ -214,7 +214,7 @@ It's amazing the number of people who come to visit.
 Listen, I want to pass along a quick message that comes to you from everybody in the Grassy Knoll. That's a chat room on AOL. It says on behalf of everybody in the Grassy Knoll, Richard C. Hoagland is under a sentence of death, life, or whatever we can give him for every answer that goes any longer than two minutes.
 
 [00:11:24] Richard C. Hoagland:  
-The Grassy Knoll chat room. Okay. Anyway, John stopped by and we were discussing Mars. Right. This is why it's a segue. And he pointed out something very intriguing and very disturbing, which gets back to why the Japanese may not trust us. Remember during one of the early shows when we were talking about the April fifth photos and we were matching the fingerprints on the raw data.
+The Grassy Knoll chat room. Okay. Anyway, John stopped by and we were discussing Mars. Right. This is why it's a segue. And he pointed out something very intriguing and very disturbing, which gets back to why the Japanese may not trust us. Remember during one of the early shows when we were talking about the April 5th photos and we were matching the fingerprints on the raw data.
 
 [00:11:52] Art Bell:  
 That's right.
@@ -304,7 +304,7 @@ Air bursts, and then the call letters of the station, by the way, were WENN, whe
 Yes,
 
 [00:23:16] Richard C. Hoagland:  
-Describing the impacts coming across the Atlantic, and the solemn voice of the head of Space Guard, which was supposed to be one of these astro asteroid warning centers, intoning on air that it wasn't random asteroids as the Pentagon was saying, it was pieces of the tail of Hale-Bopp, and that we were passing through the tail, which in fact does occur now every January third, and that it was those pieces that were raining down and were going to cause untold havoc and destruction. And just as they cut to the reporter standing in front of New York City, there's a huge airburst and she in New York disappear in a fireball of flame and the whole thing goes dead. So I'm looking at all this and then of course we have the announcement of Spielberg's movie Deep Impact, and then we have Bruce Willis doing Armageddon.
+Describing the impacts coming across the Atlantic, and the solemn voice of the head of Space Guard, which was supposed to be one of these astro asteroid warning centers, intoning on air that it wasn't random asteroids as the Pentagon was saying, it was pieces of the tail of Hale-Bopp, and that we were passing through the tail, which in fact does occur now every January 3rd, and that it was those pieces that were raining down and were going to cause untold havoc and destruction. And just as they cut to the reporter standing in front of New York City, there's a huge airburst and she in New York disappear in a fireball of flame and the whole thing goes dead. So I'm looking at all this and then of course we have the announcement of Spielberg's movie Deep Impact, and then we have Bruce Willis doing Armageddon.
 
 [00:24:03] Art Bell:  
 Yeah.

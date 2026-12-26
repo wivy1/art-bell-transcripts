@@ -2539,7 +2539,7 @@ Hey, I wanted to talk about Dr. Day's speaking about anger.
 Yes,
 
 [03:03:02] Caller 27:  
-And she talks about well, actually she uses biblical reference, and sometimes it's good to vent your anger. I mean, for instance, in Ezekiel in chapter three, it says that in verse fourteen, the spirit also lifted him and took him up, and he went away in bitterness in the indignation of his spirit, for the hand of the Lord was upon him, strengthening him. So I guess sometimes you know.
+And she talks about well, actually she uses biblical reference, and sometimes it's good to vent your anger. I mean, for instance, in Ezekiel in chapter 3, it says that in verse 14, the spirit also lifted him and took him up, and he went away in bitterness in the indignation of his spirit, for the hand of the Lord was upon him, strengthening him. So I guess sometimes you know.
 
 [03:03:28] Art Bell:  
 I just let you break a rule. I generally don't allow scripture quoting on the show.

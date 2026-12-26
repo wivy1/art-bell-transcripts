@@ -1934,7 +1934,7 @@ I'm in Miamisburg, Ohio.
 Miamisburg, Ohio. All right.
 
 [01:51:13] Caller 11:  
-I received a dog about three years ago. I adopted him, and he and I, you know, he and I've been together for three. It'll just it'll be June the second. He'll be in his fourth year with us. And he is so awesome. I have trained him to be a guide dog. I'm visually impaired.
+I received a dog about three years ago. I adopted him, and he and I, you know, he and I've been together for three. It'll just it'll be June the 2nd. He'll be in his fourth year with us. And he is so awesome. I have trained him to be a guide dog. I'm visually impaired.
 
 [01:51:40] Art Bell:  
 Okay.

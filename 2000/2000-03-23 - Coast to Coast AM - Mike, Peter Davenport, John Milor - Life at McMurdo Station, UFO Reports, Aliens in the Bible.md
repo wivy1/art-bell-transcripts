@@ -581,7 +581,7 @@ Then we started talking about the events over Arkansas, and pieces are slowly bu
 White, a white powdery substance.
 
 [00:48:29] Peter Davenport:  
-Yep, and there was also some kind of. They called it magenta powder. I don't know much about colors. I presume magenta is close to purple. What the nature of that was, I don't know, but as a consequence of the program we did last week with that delightful young gal whose name was Jane on the radio, and Al Collier. We have gotten a gob of reports from people from Oklahoma, from Kansas, from Missouri, from Southwest Arkansas, and just today we got a report from a gentleman who is in Memphis. In fact, if we have time before the bottom of the hour, I'd like to play his the cut I got with this guy. He got a good look at the object at 8:45 or 8:46 that Thursday night. This is just two weeks ago, the ninth of March again, and he asserts, and he had a very good look at this object, that the object he saw slowed down and then momentarily dimmed, and then it brightened up considerably, to brighter than it had been when he first saw it, and it accelerated to the north. And we now have evidence that there were at least four, and I'm beginning to think now perhaps five aerial events between 8 p.m. that Thursday night and 11:45. 8:26 seen from Derby. I may have erred on the time when I reported that last week. It was 8:26, not 8:46, I believe. Then 8:46, 20 minutes later, 10 o'clock, and 11:45. To the best of my, and also we just got a fascinating written report from a couple. They live just 4 miles south of the Missouri border, who were standing outside looking at the night sky, at about seven minutes past ten, and the whole area lit up, much the way Jane described it last week. It turned silver, not green. The trees weren't green, they were silver. Wow. That is bright light.
+Yep, and there was also some kind of. They called it magenta powder. I don't know much about colors. I presume magenta is close to purple. What the nature of that was, I don't know, but as a consequence of the program we did last week with that delightful young gal whose name was Jane on the radio, and Al Collier. We have gotten a gob of reports from people from Oklahoma, from Kansas, from Missouri, from Southwest Arkansas, and just today we got a report from a gentleman who is in Memphis. In fact, if we have time before the bottom of the hour, I'd like to play his the cut I got with this guy. He got a good look at the object at 8:45 or 8:46 that Thursday night. This is just two weeks ago, the 9th of March again, and he asserts, and he had a very good look at this object, that the object he saw slowed down and then momentarily dimmed, and then it brightened up considerably, to brighter than it had been when he first saw it, and it accelerated to the north. And we now have evidence that there were at least four, and I'm beginning to think now perhaps five aerial events between 8 p.m. that Thursday night and 11:45. 8:26 seen from Derby. I may have erred on the time when I reported that last week. It was 8:26, not 8:46, I believe. Then 8:46, 20 minutes later, 10 o'clock, and 11:45. To the best of my, and also we just got a fascinating written report from a couple. They live just 4 miles south of the Missouri border, who were standing outside looking at the night sky, at about seven minutes past ten, and the whole area lit up, much the way Jane described it last week. It turned silver, not green. The trees weren't green, they were silver. Wow. That is bright light.
 
 [00:50:37] Art Bell:  
 Yes, it is.
@@ -599,7 +599,7 @@ Let me play a short cut. Cut. This is the gentleman from Memphis, Tennessee, who
 All right.
 
 [00:52:18] Peter Davenport:  
-On the evening of the ninth of March, and this is what he had to report to me just this morning.
+On the evening of the 9th of March, and this is what he had to report to me just this morning.
 
 [00:52:24] Unknown Speaker 1 (recording):  
 5 p.m. I was going to work.
@@ -1022,7 +1022,7 @@ Well, Scripture is clear when it says God created man and breathed life into him
 Yes.
 
 [01:26:19] John Milor:  
-Now there has obviously been beings coming here and fiddling with people, but the ones that are mentioned in Scripture are the not good ones. Genesis chapter six, for instance, talks about fallen angels that came to Earth and mated with humans, and they really screwed up the planet.
+Now there has obviously been beings coming here and fiddling with people, but the ones that are mentioned in Scripture are the not good ones. Genesis chapter 6, for instance, talks about fallen angels that came to Earth and mated with humans, and they really screwed up the planet.
 
 [01:26:37] Art Bell:  
 The Nephilim, right?
@@ -2729,7 +2729,7 @@ Absolutely. Well, you want to hear the riddle?
 Sure.
 
 [03:03:39] Caller 13:  
-Okay, it's Revelation chapter nine, verses one through eleven. John sees a star fall from the sky. Now the word "star" is capitalized because it's personified. The star hits the earth.
+Okay, it's Revelation chapter 9, verses 1 through 11. John sees a star fall from the sky. Now the word "star" is capitalized because it's personified. The star hits the earth.
 
 [03:03:53] Art Bell:  
 Yes.

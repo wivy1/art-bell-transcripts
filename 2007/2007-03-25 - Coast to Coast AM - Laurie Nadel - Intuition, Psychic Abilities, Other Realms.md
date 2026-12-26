@@ -737,7 +737,7 @@ There is a recent survey of chief executive officers by Burson-Marsteller, which
 I believe it. I really do believe it. And it's interesting. They really have done this study. It would sure be interesting to go to some of the most successful people in the world and actually test their PSI ability. Have there been any studies that have done this other than asking whether they trust intuition? I mean, actually sitting them down and testing them versus perhaps people who have not had such luck.
 
 [01:35:20] Laurie Nadel:  
-There have been, you know, periodically studies of leaders. But on Chapter Six of my book, we look at the work of Ned Herrmann, who was a vice president of General Electric and who developed a 120-question instrument, which is a kind of inventory that looks at the four different sections of the brain, and one of them being what they call the intuitive quadrant of the brain. And he's actually done extensive research over the years with CEOs and corporate leaders, and has quite a lot of statistical evidence. You can go to their website, which is `hbdi.com`, and there's also one of the bonus gifts is a chapter from his book, explaining how these different quadrants of the brain work and how they correspond to leadership and other different types of professional choices.
+There have been, you know, periodically studies of leaders. But on Chapter 6 of my book, we look at the work of Ned Herrmann, who was a vice president of General Electric and who developed a 120-question instrument, which is a kind of inventory that looks at the four different sections of the brain, and one of them being what they call the intuitive quadrant of the brain. And he's actually done extensive research over the years with CEOs and corporate leaders, and has quite a lot of statistical evidence. You can go to their website, which is `hbdi.com`, and there's also one of the bonus gifts is a chapter from his book, explaining how these different quadrants of the brain work and how they correspond to leadership and other different types of professional choices.
 
 [01:36:18] Art Bell:  
 So you can actually sit down, quiet the mind, and attempt to explore these generally unexplored areas of your brain. How do you know when you're in the right part of the room, so to speak? Is there a way?
@@ -1123,7 +1123,7 @@ Huh?
 What happened?
 
 [02:25:49] Caller 20 (Jan):  
-Well, I wasn't sick, but my little girl came down with leukemia, and she died within that same year. She was diagnosed April first, and she died Christmas morning.
+Well, I wasn't sick, but my little girl came down with leukemia, and she died within that same year. She was diagnosed April 1st, and she died Christmas morning.
 
 [02:26:00] Art Bell:  
 Right, but I mean, did it relate in some way to this woman?

@@ -1819,7 +1819,7 @@ Listen, if you want to know more about the Starman project, I think you have it 
 Yes.
 
 [02:30:38] Caller 7 (Mike):  
-I think you should go to chapter thirty-three.
+I think you should go to chapter 33.
 
 [02:30:40] Art Bell:  
 I probably should have asked him about.

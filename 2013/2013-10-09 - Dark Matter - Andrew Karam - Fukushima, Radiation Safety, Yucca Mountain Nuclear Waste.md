@@ -2019,7 +2019,7 @@ No,
 No, I am not.
 
 [02:41:23] Caller 23 (Dale):  
-Chapter ten is entitled Fukushima, Texas, and in it he- Are you Andy? Are you familiar with the Long Island Lighting Company and the Shoreham Nuclear Plant?
+Chapter 10 is entitled Fukushima, Texas, and in it he- Are you Andy? Are you familiar with the Long Island Lighting Company and the Shoreham Nuclear Plant?
 
 [02:41:36] Andrew Karam:  
 A little bit. What I know about it is that it was built. It went critical once, and then they shut it down, and it has not operated since.

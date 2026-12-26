@@ -1476,7 +1476,7 @@ Okay.
 That's it.
 
 [02:02:05] Caller 12:  
-No, on October seventh.
+No, on October 7th.
 
 [02:02:06] Art Bell:  
 Okay, turn turn. First of all, turn your radio off. That's always number one. Okay. Turning your radio.
@@ -2961,7 +2961,7 @@ Yes.
 Uh-huh.
 
 [03:08:21] Art Bell:  
-You're now not going to get delivery until April fifteenth, and if you-
+You're now not going to get delivery until April 15th, and if you-
 
 [03:08:23] Caller 30 (Kiki):  
 That's okay.

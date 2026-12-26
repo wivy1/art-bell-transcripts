@@ -593,7 +593,7 @@ Well, right here in San Diego, we have a channel 29 with a NASA program. You kno
 Oh, yes, Linda. There were a number of reports that the SETI program has yielded some number. I don't know about a confirmed intelligence, but that they have apparently some signals that they consider not at all to be random. Had you heard anything about that?
 
 [01:04:28] Linda Moulton Howe:  
-Yes. In my book, Glimpses of Other Realities, at the beginning of chapter four, which I was going to right now, it's TIME magazine, June 21, 1993, about a little over a year ago, page 19.
+Yes. In my book, Glimpses of Other Realities, at the beginning of chapter 4, which I was going to right now, it's TIME magazine, June 21, 1993, about a little over a year ago, page 19.
 
 Quote: "After a year of the most intensive search ever mounted to detect radio signals from extraterrestrial civilizations, astronomers from the University of California, Berkeley, have picked up 164 signals out of 30 trillion recorded that, quote, “bear further investigation.” Unquote. This does not mean that ETs have been found, only that these anomalies have not yet been otherwise explained." Unquote.
 

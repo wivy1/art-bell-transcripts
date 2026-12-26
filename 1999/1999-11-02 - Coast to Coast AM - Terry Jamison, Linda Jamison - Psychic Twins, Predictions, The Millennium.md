@@ -185,7 +185,7 @@ Okay.
 Yes.
 
 [00:31:10] Caller 3 (Bobby):  
-On let's see, October nineteenth, Tuesday night, three weeks ago.
+On let's see, October 19th, Tuesday night, three weeks ago.
 
 [00:31:17] Art Bell:  
 Yes.
@@ -2283,16 +2283,16 @@ It's a very chaotic time, Marty.
 Huh.
 
 [02:07:09] Unknown Speaker 58:  
-May third is a powerful day, astrologically, I understand, and that is going to create tumult on this planet.
+May 3rd is a powerful day, astrologically, I understand, and that is going to create tumult on this planet.
 
 [02:07:17] Art Bell:  
-Well, I thought it was May fifth actually. I think it's May fifth of two thousand when all the planets align.
+Well, I thought it was May 5th actually. I think it's May fifth of two thousand when all the planets align.
 
 [02:07:24] Unknown Speaker 57:  
 Marty. Oh well.
 
 [02:07:26] Art Bell:  
-No, I think it's May fifth.
+No, I think it's May 5th.
 
 [02:07:30] Art Bell:  
 Pretty sure that's the date of alignment. Wow. May fifth of two thousand. West of the Rockies, you're on the air with the Jamison twins. Hello.

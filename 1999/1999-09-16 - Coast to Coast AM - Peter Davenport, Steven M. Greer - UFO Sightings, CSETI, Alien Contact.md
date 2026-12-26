@@ -17,7 +17,7 @@ As always, thank you, Art. It's nice to be here tonight.
 Great to have you.
 
 [00:06:08] Peter Davenport:  
-I think that assessment is a fair one. I've never seen quite this volume of UFO material in the five years that I've been doing this. And as I mentioned in my fax to you tonight, I've been handling actually three major cases for the last roughly one month. The flash over New Mexico. I have a little bit of new information about that. Okay. The event that occurred over Oregon and California, Nevada, and Utah, perhaps other states as well, on the first of September, and I've got a great deal of new information about that. Oh. And the incident that, of course, occurred over Florida last week. May some way in some way be related to what happened over the Pacific Northwest, but that is only surmise. I've never seen anything like this, and that ignores all the fireballs and the various other the triangles that have been reported to us in the last two weeks. I have a few audio cuts about those if we have time towards the end of the program. But the incident that I would like to focus on tonight is the one that occurred on the first of September. I have learned now since my last appearance on Coast, I have learned a great deal more about that incident over Oregon on the first of September.
+I think that assessment is a fair one. I've never seen quite this volume of UFO material in the five years that I've been doing this. And as I mentioned in my fax to you tonight, I've been handling actually three major cases for the last roughly one month. The flash over New Mexico. I have a little bit of new information about that. Okay. The event that occurred over Oregon and California, Nevada, and Utah, perhaps other states as well, on the 1st of September, and I've got a great deal of new information about that. Oh. And the incident that, of course, occurred over Florida last week. May some way in some way be related to what happened over the Pacific Northwest, but that is only surmise. I've never seen anything like this, and that ignores all the fireballs and the various other the triangles that have been reported to us in the last two weeks. I have a few audio cuts about those if we have time towards the end of the program. But the incident that I would like to focus on tonight is the one that occurred on the 1st of September. I have learned now since my last appearance on Coast, I have learned a great deal more about that incident over Oregon on the 1st of September.
 
 [00:07:24] Art Bell:  
 You missed my little humor, Peter. I said da da da. That's Russian.
@@ -41,7 +41,7 @@ I'd love to speak Russian with you.
 Not a chance.
 
 [00:07:40] Peter Davenport:  
-Let me give just a little prelude of what we've learned in the last week. First of all, when all of this started, I had no idea what the quality of the Oregon Air National Guard fighter interceptor group is. Apparently, it's the most outstanding group in the nation. And some of the initial reports that were fed to us suggested that this incident that occurred on the first of September was part of a training exercise. Well, two things about that. I think that exercise was called Sentry Eagle, and my understanding is they had some German aircraft in Portland to fly with the Oregon Air National Guard. The Oregon group is so good that when foreign groups of fighter pilots come to this country, they are shunted to the Oregon Air National Guard for their training purposes.
+Let me give just a little prelude of what we've learned in the last week. First of all, when all of this started, I had no idea what the quality of the Oregon Air National Guard fighter interceptor group is. Apparently, it's the most outstanding group in the nation. And some of the initial reports that were fed to us suggested that this incident that occurred on the 1st of September was part of a training exercise. Well, two things about that. I think that exercise was called Sentry Eagle, and my understanding is they had some German aircraft in Portland to fly with the Oregon Air National Guard. The Oregon group is so good that when foreign groups of fighter pilots come to this country, they are shunted to the Oregon Air National Guard for their training purposes.
 
 [00:08:30] Art Bell:  
 Okay.
@@ -53,7 +53,7 @@ And they apparently had at least two groups of fighter pilots in town. One was a
 End of August?
 
 [00:08:59] Peter Davenport:  
-End of August. And this incident that occurred on the first of September, I believe, probably had nothing to do with what happened or during. Had nothing to do with that training episode. Let's call it
+End of August. And this incident that occurred on the 1st of September, I believe, probably had nothing to do with what happened or during. Had nothing to do with that training episode. Let's call it
 
 [00:09:12] Art Bell:  
 Either that or they were training to break windows.
@@ -134,7 +134,7 @@ Yeah. But what I'd like to do looks like we have a few more minutes here. I woul
 All right.
 
 [00:15:45] Peter Davenport:  
-15 minutes later, this first sighting occurred at 21:30 hours, 9:30 on Wednesday, the first of September. But about 15 minutes later, as he and his girlfriend are going to the south, continuing south on I-5, they spot something hovering off to the west side of I-5 that just absolutely flabbergasted them. So they had not one but two sightings of two separate, completely different objects. And here is his description of what they saw at 9:45 p.m.
+15 minutes later, this first sighting occurred at 21:30 hours, 9:30 on Wednesday, the 1st of September. But about 15 minutes later, as he and his girlfriend are going to the south, continuing south on I-5, they spot something hovering off to the west side of I-5 that just absolutely flabbergasted them. So they had not one but two sightings of two separate, completely different objects. And here is his description of what they saw at 9:45 p.m.
 
 [00:16:17] Art Bell:  
 All right.

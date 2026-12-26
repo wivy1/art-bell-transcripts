@@ -71,10 +71,10 @@ I suffered a cracked thumb, two cracked ribs, and a torn ligament in my right le
 And you tore ligament. So so you've been for some time. How long ago was this, Robert?
 
 [00:09:11] Robert Morning Sky:  
-You know, the most interesting thing it happened on June the sixth.
+You know, the most interesting thing it happened on June the 6th.
 
 [00:09:15] Art Bell:  
-June sixth.
+June 6th.
 
 [00:09:16] Robert Morning Sky:  
 And the reason it was interesting to me is because I have a young man in Los Angeles who called me that very same evening, and we were talking about, do you realize what a momentous day it is? And I said, well, you know, I'm not exactly sure what you're referring to, but he was looking at the calendar and he came up with six six six.

@@ -602,7 +602,7 @@ Protocol out of the way. Great show last night.
 Oh yes.
 
 [00:40:09] Caller 12 (John):  
-Incredible. And I have a question, or just a curiosity, with your insight. How do you think that these interplanetary alignments that are coming up on March twenty eighth have any association with the more frequent activity that's being noted all over the planet in regard to the extraterrestrials and SETI's efforts. Do you have a feel on that?
+Incredible. And I have a question, or just a curiosity, with your insight. How do you think that these interplanetary alignments that are coming up on March 28th have any association with the more frequent activity that's being noted all over the planet in regard to the extraterrestrials and SETI's efforts. Do you have a feel on that?
 
 [00:40:38] Art Bell:  
 Huh. Not at all. I don't know why one would relate to the other necessarily.
@@ -740,7 +740,7 @@ He was one of the actors.
 He was one of the actors. Oh yeah. Well, you must have been too. I mean, well, how did you get involved with this? What happened? I called you up, of course. You said no. I haven't even seen the show yet.
 
 [00:52:53] Stanton Friedman:  
-Well, yeah. Okay, I got a call on December thirty first about being interviewed for a show about UFO abductions. Right in California. Right. Okay, and they call me back the next day with all the arrangements, and on January second, I caught a plane from Fredericton to Toronto. Another one to Los Angeles. Spent overnight. Was interviewed for a little over an hour the next day. Saw my daughter for three hours in L.A. Got a plane back. Now I was asked questions by somebody who obviously was very knowledgeable about UFO abductions. She did ask me to include the question in the answer. That's a standard technique on television, of course, where the interviewer doesn't appear on camera. You know, so you have an entity, a total comment. I did not see the video, the infamous video. I was not asked about the infamous video. I was asked general questions.
+Well, yeah. Okay, I got a call on December 31st about being interviewed for a show about UFO abductions. Right in California. Right. Okay, and they call me back the next day with all the arrangements, and on January 2nd, I caught a plane from Fredericton to Toronto. Another one to Los Angeles. Spent overnight. Was interviewed for a little over an hour the next day. Saw my daughter for three hours in L.A. Got a plane back. Now I was asked questions by somebody who obviously was very knowledgeable about UFO abductions. She did ask me to include the question in the answer. That's a standard technique on television, of course, where the interviewer doesn't appear on camera. You know, so you have an entity, a total comment. I did not see the video, the infamous video. I was not asked about the infamous video. I was asked general questions.
 
 [00:53:55] Art Bell:  
 What did they tell you? You were being interviewed for.

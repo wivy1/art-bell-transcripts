@@ -605,7 +605,7 @@ Now finish the spiderweb story. These spiderwebs, you could stretch them for mil
 Flight jackets,
 
 [01:35:29] Philip J. Corso:  
-We drove well. But the problem was we couldn't get enough spider. So we gave a contract out the first of November, and this, by the way, appeared in the Discovery Magazine story not too long ago, which I cut out. We financed the University of Wyoming. We wanted them to try to clone the spider. But
+We drove well. But the problem was we couldn't get enough spider. So we gave a contract out the 1st of November, and this, by the way, appeared in the Discovery Magazine story not too long ago, which I cut out. We financed the University of Wyoming. We wanted them to try to clone the spider. But
 
 [01:35:50] Art Bell:  
 I'm sorry, I missed that, Colonel. You wanted them to what?

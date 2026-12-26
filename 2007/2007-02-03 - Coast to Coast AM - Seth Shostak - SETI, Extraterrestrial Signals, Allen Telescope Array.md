@@ -692,7 +692,7 @@ It you know the evidence seems to be favoring that now. It's still a supposition
 Okay, well, I know you have a pretty big attitude about UFOs, and you know, those who claim that we are being visited now, and there's quite a bit of evidence. For example, there was the recent sightings at O'Hare. I guess you're familiar with those.
 
 [01:08:35] Seth Shostak:  
-Well, I certainly you know looked at some of the articles. I like I go to O'Hare frequently. I wasn't there in November. What was it, November seventh? I think at four thirty in the afternoon or something.
+Well, I certainly you know looked at some of the articles. I like I go to O'Hare frequently. I wasn't there in November. What was it, November 7th? I think at four thirty in the afternoon or something.
 
 [01:08:45] Art Bell:  
 Too bad.

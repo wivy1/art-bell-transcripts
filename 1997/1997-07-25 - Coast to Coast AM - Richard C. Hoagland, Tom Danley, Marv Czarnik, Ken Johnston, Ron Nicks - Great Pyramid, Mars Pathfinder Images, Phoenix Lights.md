@@ -341,7 +341,7 @@ And Art, I predicted that there were certain times when one would try to go into
 Yes.
 
 [00:33:52] Richard C. Hoagland:  
-And we got confirmation from Larry's trip that a guard had seen certain people entering and putting equipment into that shaft in the Queen's chamber way down below in October. Then in November, first you know another member of the Schor Expedition, and now Tom report firsthand witness testimony that there is a tunneling project going on just a few days or maybe a week or two after that ceremonial entry on October twentieth. Okay,
+And we got confirmation from Larry's trip that a guard had seen certain people entering and putting equipment into that shaft in the Queen's chamber way down below in October. Then in November, first you know another member of the Schor Expedition, and now Tom report firsthand witness testimony that there is a tunneling project going on just a few days or maybe a week or two after that ceremonial entry on October 20th. Okay,
 
 [00:34:24] Art Bell:  
 This is very interesting. Now, again, I want to pose my question: What do either one or both of you think they are looking for.
@@ -1202,7 +1202,7 @@ To say the least. Holy moly!
 If any of our people are listening, obviously they should take a portable radio and get a video camera and get some shots of this stuff.
 
 [01:46:52] Art Bell:  
-It never fails, Richard. It just never fails. And I really want to thank John for coming forward with that report. All right, now we have a geologist coming on in the middle of this breaking news. It is Ron Nicks, former Parsons Engineering geologist, EPA consultant and nuclear regulatory agency veteran, tasked with locating safe siting, geological siting and accumulating nuclear wastes. I wonder if he wants to put it out here near me. We'll ask him about that. Anyway, for tonight, he's going to provide an independent assessment of geological context of Pathfinder July twentieth imagery relating to the high resolution views, and those can be seen by going to my website `www.artbell.com` and then just going down to the guest section, click on the on Richard C. Hoagland's name. It'll take you over. Go to the bottom of the page. You'll see the high resolution photographs we are to talk about. So let me now bring on Ron Nicks. Ron?
+It never fails, Richard. It just never fails. And I really want to thank John for coming forward with that report. All right, now we have a geologist coming on in the middle of this breaking news. It is Ron Nicks, former Parsons Engineering geologist, EPA consultant and nuclear regulatory agency veteran, tasked with locating safe siting, geological siting and accumulating nuclear wastes. I wonder if he wants to put it out here near me. We'll ask him about that. Anyway, for tonight, he's going to provide an independent assessment of geological context of Pathfinder July 20th imagery relating to the high resolution views, and those can be seen by going to my website `www.artbell.com` and then just going down to the guest section, click on the on Richard C. Hoagland's name. It'll take you over. Go to the bottom of the page. You'll see the high resolution photographs we are to talk about. So let me now bring on Ron Nicks. Ron?
 
 [01:48:03] Ron Nicks:  
 Yes.

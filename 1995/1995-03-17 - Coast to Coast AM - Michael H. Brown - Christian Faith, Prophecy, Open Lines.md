@@ -505,7 +505,7 @@ It's true.
 [00:50:32] Michael H. Brown:  
 And they come through. They can go through the wall. They haunt you the rest of your lives. It's not like a craft landing from some other planetary system and visiting you once, taking a sample, and then heading back for home. But rather, it's an ongoing spiritual phenomenon.
 
-And therefore, I think that it's part of this supernatural episode. I think that we are seeing our actual manifestation and materialization of forces of good and evil in direct combat, and we're on that battleground. We're in the middle of that crossfire right now, and that's why there are - that's why there's a tremendous interest right now among the American people in this phenomena because they're seeing it. 79 percent of the American people believe in miracles, according to the Gallup survey last December.
+And therefore, I think that it's part of this supernatural episode. I think that we are seeing our actual manifestation and materialization of forces of good and evil in direct combat, and we're on that battleground. We're in the middle of that crossfire right now, and that's why there are - that's why there's a tremendous interest right now among the American people in this phenomena because they're seeing it. 79% of the American people believe in miracles, according to the Gallup survey last December.
 
 [00:51:23] Art Bell:  
 Yes, sir.

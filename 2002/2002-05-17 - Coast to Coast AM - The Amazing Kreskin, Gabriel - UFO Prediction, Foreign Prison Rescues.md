@@ -197,7 +197,7 @@ You know, I never was into the. Everybody knows me as a thought reader, as a men
 Well, I don't see the weather guys on a local channel laying $50,000 on their predictions.
 
 [00:19:47] The Amazing Kreskin:  
-All right, I've had better success than they have. So what I have to tell you, so three years ago, I went on. Boy, did the press in New York scare me. I said, and you got to realize at the moment I said this on this January first, it wasn't even a rumor. I said Hillary Clinton is going to run for office in the United States Senate, New York, and she's going to win. Well, at that moment, it wasn't a rumor. Then she thought she'd run, and they said no. And then she ran, and they thought it was going to be a joke, and she won. The second thing I said that day, and these are all recorded.
+All right, I've had better success than they have. So what I have to tell you, so three years ago, I went on. Boy, did the press in New York scare me. I said, and you got to realize at the moment I said this on this January 1st, it wasn't even a rumor. I said Hillary Clinton is going to run for office in the United States Senate, New York, and she's going to win. Well, at that moment, it wasn't a rumor. Then she thought she'd run, and they said no. And then she ran, and they thought it was going to be a joke, and she won. The second thing I said that day, and these are all recorded.
 
 [00:20:16] Art Bell:  
 Oh yes,

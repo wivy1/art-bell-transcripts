@@ -158,7 +158,7 @@ Hi.
 All right. Let's do this again. I mean, the day that Mexico City literally stopped. We're not talking about one or ten or a hundred or a thousand, but I guess what? Tens of thousands of people?
 
 [00:15:29] Brit Elders:  
-Easily, tens of thousands of people in the street, including police, military, everyone, literally standing there pointing at UFOs in the city that were over the city for a number of hours. It was absolutely remarkable. I think I don't think there's anything like this that has happened. I'd say in the last century, that has just sort of inspired people to be more curious about the subject than what happened January first.
+Easily, tens of thousands of people in the street, including police, military, everyone, literally standing there pointing at UFOs in the city that were over the city for a number of hours. It was absolutely remarkable. I think I don't think there's anything like this that has happened. I'd say in the last century, that has just sort of inspired people to be more curious about the subject than what happened January 1st.
 
 [00:15:58] Art Bell:  
 All right. Well, I'm more curious. I would say more than curious about the subject. It's getting to the point of frustration for me that I want proof, and we're get. It seems like we're getting closer and closer. Dr. Greer, who's going to be on tomorrow night, is pushing for congressional hearings, and he's getting close. We'll have all that tomorrow night. But I'm curious. How do you two feel about that prospect? A full set of congressional hearings on what's going on?

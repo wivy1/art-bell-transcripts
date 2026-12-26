@@ -1232,7 +1232,7 @@ And also, I had a messy desk. Yes, I had a messy desk.
 A messy desk.
 
 [01:30:39] Jim Berkland:  
-Yeah, and I was behind in my work. Well, I'd taken a month, and I came back after a month. Naturally, I was a little behind in my work. By the by, October seventeenth, when the quake hit, I was three days behind. I was catching up rapidly. So, the hearings went on for about a year and a half, and a total waste of time when I should have been doing, you know, significant things. And then I was told by my boss, "I don't want the word earthquake to even be mentioned in this office anymore."
+Yeah, and I was behind in my work. Well, I'd taken a month, and I came back after a month. Naturally, I was a little behind in my work. By the by, October 17th, when the quake hit, I was three days behind. I was catching up rapidly. So, the hearings went on for about a year and a half, and a total waste of time when I should have been doing, you know, significant things. And then I was told by my boss, "I don't want the word earthquake to even be mentioned in this office anymore."
 
 [01:31:05] Art Bell:  
 Oh, really?

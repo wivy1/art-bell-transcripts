@@ -239,7 +239,7 @@ Well, I know. I think it's really important that a lot of this stuff gets, you k
 Persecution is a fair word.
 
 [00:32:48] Caller 2:  
-It's a fair word. So I'm just, I'm happy that you have so many listeners and that you've brought your program forward. Well, I want to say thank you, and I have will be joining the cruise on May the fifth.
+It's a fair word. So I'm just, I'm happy that you have so many listeners and that you've brought your program forward. Well, I want to say thank you, and I have will be joining the cruise on May the 5th.
 
 [00:33:02] Art Bell:  
 Oh, it's going to be an interesting one. Yes,
@@ -284,7 +284,7 @@ Well, I'm in the military, and sometimes we go away for quite a bit on the on ca
 That's really nice of you.
 
 [00:34:14] Caller 3:  
-Well, thank you very much. I'm in chapter seven, and boy, I tell you, it's incredible. And that kind of brings me to another point. There's a fellow in Utah. I'm calling you from San Diego, and we went to one of his seminars. His name is Jim Phillips. I don't know if you ever heard of him.
+Well, thank you very much. I'm in chapter 7, and boy, I tell you, it's incredible. And that kind of brings me to another point. There's a fellow in Utah. I'm calling you from San Diego, and we went to one of his seminars. His name is Jim Phillips. I don't know if you ever heard of him.
 
 [00:34:30] Art Bell:  
 No.

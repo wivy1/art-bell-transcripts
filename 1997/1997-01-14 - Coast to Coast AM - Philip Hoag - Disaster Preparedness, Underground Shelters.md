@@ -101,7 +101,7 @@ I think it's a matter of days.
 Days.
 
 [00:12:40] Philip Hoag:  
-In fact, let's see. I'll have to turn to chapter four here. Right. Chemical and biological warfare. Let's see, chapter forty-four. So you obviously found my book there, right?
+In fact, let's see. I'll have to turn to chapter 4 here. Right. Chemical and biological warfare. Let's see, chapter 44. So you obviously found my book there, right?
 
 [00:12:52] Art Bell:  
 Oh yes. Okay, I've got it.

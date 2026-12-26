@@ -1283,7 +1283,7 @@ Well, there are two possibilities here. I don't want to speculate, although I, y
 Boy, it sure is.
 
 [01:38:46] Ted Robinson:  
-The if you look at the skull from the top, and I don't know if you can do that, but the skull is very broad across from one side to the other. There is what I would call an enormous temporal bossing, which would suggest to me that this was a highly intelligent creature. I don't know if you noticed the article, but there's a Canadian pathologist that still has the brain of Einstein, and there was a report recently. I guess it's still being studied because what they found is that the temporal region is missing a fissure. The fissure is filled in with brain tissue, and the cerebral cortex of Einstein was 15 percent larger than the average human. And they well,
+The if you look at the skull from the top, and I don't know if you can do that, but the skull is very broad across from one side to the other. There is what I would call an enormous temporal bossing, which would suggest to me that this was a highly intelligent creature. I don't know if you noticed the article, but there's a Canadian pathologist that still has the brain of Einstein, and there was a report recently. I guess it's still being studied because what they found is that the temporal region is missing a fissure. The fissure is filled in with brain tissue, and the cerebral cortex of Einstein was 15% larger than the average human. And they well,
 
 [01:39:33] Art Bell:  
 I didn't know that.

@@ -71,7 +71,7 @@ Yeah, who further deteriorated, and let me just tell you, she made a statement, 
 Unbelievable.
 
 [00:08:48] Joyce Riley:  
-He eventually died. He was taken out of the VA, in which she said, "Look, this is not a mental illness. I can tell it's not." He had been three months in the VA. She took him to the University at Salt Lake at the medical school there. They did an MRI of his brain and found out that he had what is called the brain shrinking disease. He died February first of this year, and Greg was an incredible soldier of whom we can all be proud of. But this young man died a tragic death.
+He eventually died. He was taken out of the VA, in which she said, "Look, this is not a mental illness. I can tell it's not." He had been three months in the VA. She took him to the University at Salt Lake at the medical school there. They did an MRI of his brain and found out that he had what is called the brain shrinking disease. He died February 1st of this year, and Greg was an incredible soldier of whom we can all be proud of. But this young man died a tragic death.
 
 [00:09:17] Art Bell:  
 What is the brain shrinking disease?
@@ -221,7 +221,7 @@ Those logs, called the NBC logs, nuclear, biological, and chemical logs, yes, ar
 Oh my, both then.
 
 [00:33:33] Joyce Riley:  
-Yes. Now, interestingly enough, we have had some of these documents, and I am looking at the NBC logs as we speak. The NBC logs of Centcom. Now, here we needed to spend some time on this because this is where we bring in now the credibility of General Schwarzkopf. He was the commander in chief of Central Command. Central Command had the responsibility of keeping the nuclear, biological, and chemical logs. I have talked to those who worked on those logs. I know what some of the content is of those logs, and I can tell you categorically that there is evidence of biological and chemical usage on the battlefield. There is absolute evidence of chemicals and biologicals that were utilized on our troops. Now, General Schwarzkopf came out in the New York Times, December sixth, in a very well done article by Philip Shenon that said he did not believe that Iraqi chemical weapons had anything to do with the mysterious health problems reported by thousands of veterans of the war. Now, General Schwarzkopf, may I remind you that they still say no chemical weapons were used, and you just said that there were chemical weapons. He also made the statement that he knows some of the guys that have the Gulf War illness. Sir, may I remind you that the Pentagon has still said there officially is no Gulf War illness; it is really a result of stress. Now, General Schwarzkopf's credibility, I'm afraid, is really under question right now.
+Yes. Now, interestingly enough, we have had some of these documents, and I am looking at the NBC logs as we speak. The NBC logs of Centcom. Now, here we needed to spend some time on this because this is where we bring in now the credibility of General Schwarzkopf. He was the commander in chief of Central Command. Central Command had the responsibility of keeping the nuclear, biological, and chemical logs. I have talked to those who worked on those logs. I know what some of the content is of those logs, and I can tell you categorically that there is evidence of biological and chemical usage on the battlefield. There is absolute evidence of chemicals and biologicals that were utilized on our troops. Now, General Schwarzkopf came out in the New York Times, December 6th, in a very well done article by Philip Shenon that said he did not believe that Iraqi chemical weapons had anything to do with the mysterious health problems reported by thousands of veterans of the war. Now, General Schwarzkopf, may I remind you that they still say no chemical weapons were used, and you just said that there were chemical weapons. He also made the statement that he knows some of the guys that have the Gulf War illness. Sir, may I remind you that the Pentagon has still said there officially is no Gulf War illness; it is really a result of stress. Now, General Schwarzkopf's credibility, I'm afraid, is really under question right now.
 
 [00:35:01] Art Bell:  
 Do you think he's lying?
@@ -2648,7 +2648,7 @@ No, I don't.
 Okay, good.
 
 [03:31:17] Caller 50:  
-Tell him to read Ezekiel chapter three, verse thirteen.
+Tell him to read Ezekiel chapter 3, verse 13.
 
 [03:31:23] Art Bell:  
 All right, sir. Read that. East of the Rockies, you're on the air.

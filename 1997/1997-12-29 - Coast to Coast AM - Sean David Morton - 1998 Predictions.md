@@ -662,7 +662,7 @@ Right now, as far as the United States is concerned, it's kind of a an odd dicho
 Oh yes.
 
 [00:46:01] Sean David Morton:  
-So it's very interesting how this 7-year cycle of the economic upswing is going to end on the new moon, which is right around it's right around October first of this next year, because both political cycles and economic, specifically stock cycles, follow the Jewish calendar because the Jewish calendar is actually based on lunar cycles, and you can actually track and predict various financial cycles and of course Earth cycles by the lunar cycles, which is what they used to plant with. They initially used these cycles of seven, and they had to do with the jubilees, and there was a whole code.
+So it's very interesting how this 7-year cycle of the economic upswing is going to end on the new moon, which is right around it's right around October 1st of this next year, because both political cycles and economic, specifically stock cycles, follow the Jewish calendar because the Jewish calendar is actually based on lunar cycles, and you can actually track and predict various financial cycles and of course Earth cycles by the lunar cycles, which is what they used to plant with. They initially used these cycles of seven, and they had to do with the jubilees, and there was a whole code.
 
 [00:46:40] Art Bell:  
 Which you know, Sean, is that what the farmers' almanac used to talk about planting and so forth?

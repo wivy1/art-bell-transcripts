@@ -94,7 +94,7 @@ But the Coast Guard helicopter pilot described themselves as sort of the redhead
 Another, another reentering booster.
 
 [00:17:16] Peter Davenport:  
-Yeah, this is the fourth booster. I'd like to go to a short cut. It's about 70 seconds. This is the same pilot who heard the F-15s last Wednesday night, and he was looking at the news tonight. This is the six o'clock news tonight, Tuesday night, the seventh of September, in Portland, Oregon. I think it's KGW-TV.
+Yeah, this is the fourth booster. I'd like to go to a short cut. It's about 70 seconds. This is the same pilot who heard the F-15s last Wednesday night, and he was looking at the news tonight. This is the six o'clock news tonight, Tuesday night, the 7th of September, in Portland, Oregon. I think it's KGW-TV.
 
 [00:17:36] Art Bell:  
 Right.
@@ -136,7 +136,7 @@ Yeah.
 Always. And excuse me, but where is their proof?
 
 [00:19:35] Peter Davenport:  
-Yeah. And I did talk to a public affairs, an individual in the public affairs office at Cheyenne Mountain last week. He was very cordial, very helpful. He gave me plenty of his time. He actually called back and was kind enough to give me the actual coordinates of and the predicted early entry point, the projected entry point, and a late entry point for that event last Wednesday night, the first of September. But interestingly, the early entry was supposed to have been over the southern tip of Japan, extending over to San Diego, as a far cry from Northern California. Although their projected entry point was in the Puget Sound area, so I have no idea what's going on. I wish to emphasize that.
+Yeah. And I did talk to a public affairs, an individual in the public affairs office at Cheyenne Mountain last week. He was very cordial, very helpful. He gave me plenty of his time. He actually called back and was kind enough to give me the actual coordinates of and the predicted early entry point, the projected entry point, and a late entry point for that event last Wednesday night, the 1st of September. But interestingly, the early entry was supposed to have been over the southern tip of Japan, extending over to San Diego, as a far cry from Northern California. Although their projected entry point was in the Puget Sound area, so I have no idea what's going on. I wish to emphasize that.
 
 [00:20:21] Art Bell:  
 Well, and I also want to mention that the Russian space station has been abandoned. There's no more Russians up there, and it's going to reenter at some point. Now, they've said over the Pacific Ocean, but their call lately, even their estimates lately of where something is going to come down, if that's what it is, are woefully inaccurate.
@@ -181,7 +181,7 @@ Yes, Sandia National Labs.
 Sandia. As some of whom apparently would like to put all this on the shelf.
 
 [00:28:11] Peter Davenport:  
-That appears to be the case, Art. Not all of them, but and I don't want to get too personal here, but I find it terribly disappointing. This was an immense event, and those sky camera images that you had on your website about a week or a week and a half ago really exemplify what happened there. Just so people can calculate on their own, you know, we had that one guest on the first night. I think it was nineteenth of August. We had a couple guests on. One of whom saw it from the Shiprock vicinity, roughly Four Corners. He said, you may recall that he could see mountains that were between 30 and 50 miles away, lighted up at 11:18 p.m.
+That appears to be the case, Art. Not all of them, but and I don't want to get too personal here, but I find it terribly disappointing. This was an immense event, and those sky camera images that you had on your website about a week or a week and a half ago really exemplify what happened there. Just so people can calculate on their own, you know, we had that one guest on the first night. I think it was 19th of August. We had a couple guests on. One of whom saw it from the Shiprock vicinity, roughly Four Corners. He said, you may recall that he could see mountains that were between 30 and 50 miles away, lighted up at 11:18 p.m.
 
 [00:28:54] Art Bell:  
 Yeah, that's like the sun coming out last night.
@@ -235,7 +235,7 @@ Yeah, and these events can't be attributed to conventional aircraft by any stret
 No.
 
 [00:35:37] Peter Davenport:  
-I have a short cut here that came in from Memphis, Tennessee this morning. This occurred this morning, the seventh of September. We got only one report, and I don't understand that because the caller asserts that it was a fairly dramatic event. But the interesting thing about this one over Memphis was that it was occurring precisely, so far as I can tell, at the same time that there was a major sighting over Florida, Orlando, a number of areas in Florida, and it made the news there. In fact, we got a number of calls from TV stations asking us if we knew what was going on. I assured them we did not, never do. But let me just play the short cut from Memphis, Tennessee. That's just from this morning. Here we go.
+I have a short cut here that came in from Memphis, Tennessee this morning. This occurred this morning, the 7th of September. We got only one report, and I don't understand that because the caller asserts that it was a fairly dramatic event. But the interesting thing about this one over Memphis was that it was occurring precisely, so far as I can tell, at the same time that there was a major sighting over Florida, Orlando, a number of areas in Florida, and it made the news there. In fact, we got a number of calls from TV stations asking us if we knew what was going on. I assured them we did not, never do. But let me just play the short cut from Memphis, Tennessee. That's just from this morning. Here we go.
 
 [00:36:21] Unknown Speaker 4 (recording):  
 When I first saw it, it was a large, amber glow. And actually, I heard it first. I just thought it was a regular jet. And I looked up at it, and as it got closer, it just kept being an amber ball of flame. Then as it crossed my path, and it was going northwest to southeast towards Mississippi.
@@ -343,7 +343,7 @@ Yes.
 Anything in our skies that will hover over a silo and cause it to turn off or turn on or begin to launch or do whatever-that's big time national security. So they say nothing.
 
 [00:42:55] Peter Davenport:  
-Yeah. And by the way, on the subject of national security, we now have, I think, oh, somewhere between six and eight reports, unconfirmed reports, of power failures or brownouts that occurred concomitant to that dramatic sighting over the northwest last Wednesday night, the first of September. One as far- and let me emphasize that I do not know the causes of these blackouts or brownouts. After all, they can occur at any time and often do, I'm sure. But there was a cluster of them in Utah, the one you had in Nevada. We even have an unconfirmed report that a major part of New Orleans experienced a blackout at first and then a brownout later on. We got a report from a newsman down there who called us to report it, and I've gotten a follow-up written report, so I suspect it's true. If anybody experienced that or if anybody knows the cause of it, we'd certainly like a written report. So,
+Yeah. And by the way, on the subject of national security, we now have, I think, oh, somewhere between six and eight reports, unconfirmed reports, of power failures or brownouts that occurred concomitant to that dramatic sighting over the northwest last Wednesday night, the 1st of September. One as far- and let me emphasize that I do not know the causes of these blackouts or brownouts. After all, they can occur at any time and often do, I'm sure. But there was a cluster of them in Utah, the one you had in Nevada. We even have an unconfirmed report that a major part of New Orleans experienced a blackout at first and then a brownout later on. We got a report from a newsman down there who called us to report it, and I've gotten a follow-up written report, so I suspect it's true. If anybody experienced that or if anybody knows the cause of it, we'd certainly like a written report. So,
 
 [00:43:52] Art Bell:  
 All right, the National UFO Reporting Center exists on donations, the kindness of the people out there, and if you could send a few bucks, it would be highly appreciated. We're about to give you an address. We also will give you a telephone number, so if you want to grab a piece of paper and pencil, we would both appreciate that. First, let us give you the address. It is- I've got it right here, Peter. Don't draw the breath. I'll do it.
@@ -2020,7 +2020,7 @@ Hello. This is Mike calling from Sacramento.
 Hi, Mike.
 
 [03:25:07] Caller 10 (Mike):  
-Hi. I have a question for Russell. Whenever- when he's been talking about these spiritual principles and precepts, I was just wondering, Russell, have you ever read Chapter Five in the Big Book of Alcoholics Anonymous?
+Hi. I have a question for Russell. Whenever- when he's been talking about these spiritual principles and precepts, I was just wondering, Russell, have you ever read Chapter 5 in the Big Book of Alcoholics Anonymous?
 
 [03:25:22] Russell Targ:  
 I have not. I'm familiar with the book, of course, but I have not read the AA book. But I'm aware that a lot of these teachings are similar.

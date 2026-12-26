@@ -467,7 +467,7 @@ Basically, yes. But guy, running it through the power amplifier, and then you ta
 Now, what do we know about the present activation level of HAARP? In other words, has the HAARP begun to play yet?
 
 [01:05:39] Nicholas J. Begich:  
-Yes, it has, and they have run intermittently a series of tests. They started December fifteenth last year, which tends which has been mentioned to us, correlated with an eight state power outage on the same day.
+Yes, it has, and they have run intermittently a series of tests. They started December 15th last year, which tends which has been mentioned to us, correlated with an eight state power outage on the same day.
 
 [01:05:56] Art Bell:  
 Oh, do I remember that power outage?
@@ -1836,7 +1836,7 @@ I'm not really concerned who it is, but I know how he's going to come on the sce
 Did you hear the fax? Excuse me, email from Stan?
 
 [02:52:21] Caller 24:  
-Yes, I did, and I look forward to you having him on his show. But there is somebody that's already echoed the sentiments of what somebody in the Bible said concerning the Antichrist. Somebody just about word for word has already echoed the sentiments of the guy called the Willful King in Daniel of chapter eleven, and that and I can't. I'm not going to tell you who he is, but he is a king of his people. He is a leader. Maybe I'll fax you because I don't want to get nothing started.
+Yes, I did, and I look forward to you having him on his show. But there is somebody that's already echoed the sentiments of what somebody in the Bible said concerning the Antichrist. Somebody just about word for word has already echoed the sentiments of the guy called the Willful King in Daniel of chapter 11, and that and I can't. I'm not going to tell you who he is, but he is a king of his people. He is a leader. Maybe I'll fax you because I don't want to get nothing started.
 
 [02:52:45] Art Bell:  
 All right, fax me. Three-page—

@@ -4002,10 +4002,10 @@ Right?
 When should they expect your book to hit the shelves?
 
 [03:12:34] Edmund Pankau:  
-February seventeenth. It should hit the bookstores all over, and I'll just-you know-not just to plug my own book, but I've got several thousand back orders. I'm told that it's not going to be in the bookstores long. And if I were if somebody wanted in a bookstore, I'd go to them now and say I want it now to be sure they get one when it comes in. Because even my other book, Check It Out. They every time they hit the bookstore, they're gone.
+February 17th. It should hit the bookstores all over, and I'll just-you know-not just to plug my own book, but I've got several thousand back orders. I'm told that it's not going to be in the bookstores long. And if I were if somebody wanted in a bookstore, I'd go to them now and say I want it now to be sure they get one when it comes in. Because even my other book, Check It Out. They every time they hit the bookstore, they're gone.
 
 [03:13:04] Art Bell:  
-I know that really does happen, and the publishers inevitably are not prepared for it, and so then there's a long dry period. It's a tough thing to beat. So anyway, February seventeenth, and you would go in and request it at a store now for everybody else with a computer do it that way. And again, to contact you either through your website or your email address one more time slowly is
+I know that really does happen, and the publishers inevitably are not prepared for it, and so then there's a long dry period. It's a tough thing to beat. So anyway, February 17th, and you would go in and request it at a store now for everybody else with a computer do it that way. And again, to contact you either through your website or your email address one more time slowly is
 
 [03:13:29] Edmund Pankau:  
 Yeah it's E-J-P-A-N-K-A-U at AOL dot com.

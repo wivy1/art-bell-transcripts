@@ -1513,7 +1513,7 @@ And you know, he gave me because he heard me on the radio talk about this and sa
 Yes,
 
 [02:07:07] Sean David Morton:  
-Because George Tenet wanted them alive, and Donald Rumsfeld said the presidential directive is dead or alive, and we don't want them escaping the same way that bin Laden did. And their intelligence then told them that from the wounds that were inflicted on the fifth of February, that bin Laden had then died in late April, early part of May.
+Because George Tenet wanted them alive, and Donald Rumsfeld said the presidential directive is dead or alive, and we don't want them escaping the same way that bin Laden did. And their intelligence then told them that from the wounds that were inflicted on the 5th of February, that bin Laden had then died in late April, early part of May.
 
 [02:07:22] Art Bell:  
 Why wouldn't we be broadcasting that?
@@ -1832,7 +1832,7 @@ Thank you, sir. Thank you. And actually, let me just answer one thing about remo
 Yes.
 
 [02:34:43] Sean David Morton:  
-Specifically, remote viewing was involved in the strike on Osama bin Laden on February fifth. Remote viewing, I believe, was and I didn't have anything to do with this one, but was directly involved, I think, with finding Saddam Hussein in that spider hole. Remote viewing was involved.
+Specifically, remote viewing was involved in the strike on Osama bin Laden on February 5th. Remote viewing, I believe, was and I didn't have anything to do with this one, but was directly involved, I think, with finding Saddam Hussein in that spider hole. Remote viewing was involved.
 
 [02:34:56] Art Bell:  
 Oh, now wait a minute. Where did you get that one?
@@ -1960,7 +1960,7 @@ Right,
 Sean, anything on that?
 
 [02:46:24] Sean David Morton:  
-Absolutely, and a couple things too. If you're in Michigan, I'm actually going to be in Farmington, Michigan, for the Farmington Funny Film Festival up there, my movie that I wrote and directed, my comedy Joe Killionaire, is going to be showing there, and also in Erie, Pennsylvania, on October eighth, and then Farmington, the Farmington Film Festival on the ninth.
+Absolutely, and a couple things too. If you're in Michigan, I'm actually going to be in Farmington, Michigan, for the Farmington Funny Film Festival up there, my movie that I wrote and directed, my comedy Joe Killionaire, is going to be showing there, and also in Erie, Pennsylvania, on October 8th, and then Farmington, the Farmington Film Festival on the ninth.
 
 [02:46:43] Art Bell:  
 Okay.

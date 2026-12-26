@@ -25,7 +25,7 @@ I'm doing great, and we are going to have our first for real meeting. We had kin
 Well, good. Now you get to talk to everybody around San Antonio. So, what do you want to tell them? What's going to happen tomorrow?
 
 [00:02:21] Caller 1 (Floyd):  
-I'm saying tomorrow. We're talking about Saturday, May third, right? At twelve noon at the Unlimited Thought Bookstore in San Antonio. The address is 5525 Blanco Road. It's right at the intersection of Blanco and Oblate Street.
+I'm saying tomorrow. We're talking about Saturday, May 3rd, right? At twelve noon at the Unlimited Thought Bookstore in San Antonio. The address is 5525 Blanco Road. It's right at the intersection of Blanco and Oblate Street.
 
 [00:02:37] Art Bell:  
 I like the name, the Unlimited Thought Bookstore.
@@ -43,7 +43,7 @@ Right, we're going to start at twelve noon tomorrow. We'll be there till three, 
 You can draw a lot of people. All right. Well, that's tomorrow in San Antonio. Then one more time, tell them where it is.
 
 [00:03:24] Caller 1 (Floyd):  
-Yeah, we're saying tomorrow, but it's actually it's Saturday. Yeah, today. Saturday, May third. Right. From twelve noon to three p.m. Unlimited Thought Bookstore, intersection of Blanco Road and Oblate.
+Yeah, we're saying tomorrow, but it's actually it's Saturday. Yeah, today. Saturday, May 3rd. Right. From twelve noon to three p.m. Unlimited Thought Bookstore, intersection of Blanco Road and Oblate.
 
 [00:03:35] Art Bell:  
 All right, my friend. Let us know how it turns out.
@@ -2206,7 +2206,7 @@ All right, now you're located where?
 Mitchell, South Dakota.
 
 [02:43:18] Richard C. Hoagland:  
-Mitchell, South. All right, you're pretty far north. You're north of us. It will be low in the southwestern sky, and it's getting lower every night because it's on the opposite side of the sun now, and we're kind of looking catty corner across our orbit, and on the fifth of May, which is what Monday,
+Mitchell, South. All right, you're pretty far north. You're north of us. It will be low in the southwestern sky, and it's getting lower every night because it's on the opposite side of the sun now, and we're kind of looking catty corner across our orbit, and on the 5th of May, which is what Monday,
 
 [02:43:36] Art Bell:  
 All right,
@@ -2482,7 +2482,7 @@ This is Ken out in Ventura County.
 All right. Question.
 
 [03:05:01] Caller 11 (Ken):  
-And I have a comment for you, Art, and a question. What what date May was the sliver of the moon and the? Let me see me see here. Is it May eighth or May? I believe it was the eighth.
+And I have a comment for you, Art, and a question. What what date May was the sliver of the moon and the? Let me see me see here. Is it May 8th or May? I believe it was the eighth.
 
 [03:05:18] Art Bell:  
 Okay.
@@ -2491,7 +2491,7 @@ Okay.
 I looked at the star chart tonight, and the eighth rings a bell.
 
 [03:05:22] Art Bell:  
-I think. Yeah, here it is. May eighth. May eighth is correct, sir. Do you have a question?
+I think. Yeah, here it is. May 8th. May eighth is correct, sir. Do you have a question?
 
 [03:05:28] Caller 11 (Ken):  
 No, I have a comment for you, though, Art.

@@ -172,10 +172,10 @@ Oh, a couple of high points during this bad depression of stock markets in the b
 Yes.
 
 [00:28:26] Caller 1 (Steve):  
-I made 121 percent interest on my money.
+I made 121% interest on my money.
 
 [00:28:31] Art Bell:  
-One hundred and twenty-one percent in today's environment.
+121% in today's environment.
 
 [00:28:34] Caller 1 (Steve):  
 Yes,

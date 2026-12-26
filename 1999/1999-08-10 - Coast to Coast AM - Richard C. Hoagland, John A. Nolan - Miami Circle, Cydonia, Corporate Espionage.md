@@ -1979,7 +1979,7 @@ I would hope it was the reason it was written.
 All right, how long has your book been out, John?
 
 [02:43:44] John A. Nolan:  
-What's today? It's been out since the first of August.
+What's today? It's been out since the 1st of August.
 
 [02:43:49] Art Bell:  
 So it's all of 12 days. Make that 11 days old.

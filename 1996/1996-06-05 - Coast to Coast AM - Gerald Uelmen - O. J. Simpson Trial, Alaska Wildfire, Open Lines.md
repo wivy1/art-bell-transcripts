@@ -137,7 +137,7 @@ Not really. I am still convinced that this was the right verdict, and that OJ tr
 How close did the defense team come to putting O.J. Simpson on the stand?
 
 [00:19:23] Gerald Uelmen:  
-Well, if you listened carefully to Johnnie Cochran's opening statement, you would have bet money that O.J. was going to testify. That's right, and that was certainly our intention at the time. As the case developed, we realized we were succeeding in focusing the jury's attention on June eleventh or June twelfth, and and away from all of the 17-year prior relationship. And that's where the prosecution wanted to focus the jury's attention. I mean, they started out and they never let up on the attempt to kind of demonize Simpson as a wife batterer and and to kind of keep the case in that posture.
+Well, if you listened carefully to Johnnie Cochran's opening statement, you would have bet money that O.J. was going to testify. That's right, and that was certainly our intention at the time. As the case developed, we realized we were succeeding in focusing the jury's attention on June 11th or June 12th, and and away from all of the 17-year prior relationship. And that's where the prosecution wanted to focus the jury's attention. I mean, they started out and they never let up on the attempt to kind of demonize Simpson as a wife batterer and and to kind of keep the case in that posture.
 
 [00:20:12] Art Bell:  
 Mistake and strategy, I take
@@ -1821,7 +1821,7 @@ Well, ID four just Independence Day. Independence Day four. Right.
 When is supposed to be released?
 
 [02:20:10] Art Bell:  
-July third.
+July 3rd.
 
 [02:20:11] Caller 27 (Bob):  
 Oh, ah, that's a coincidence.
@@ -1875,7 +1875,7 @@ They said the sun was orange.
 Yeah. Yes. Sometimes you can't even see it. I mean, in the Yellowstone fires.
 
 [02:21:29] Art Bell:  
-It must be really weird up there because in Alaska at this time of year, this is what June sixth. Right. We're approaching the longest day of the year, where the sun will virtually stay in the sky until midnight.
+It must be really weird up there because in Alaska at this time of year, this is what June 6th. Right. We're approaching the longest day of the year, where the sun will virtually stay in the sky until midnight.
 
 [02:21:43] Caller 28:  
 Yeah, it's got to be very strange. What are they saying now? Somewhere around forty-five thousand acres, or yeah,
@@ -3177,7 +3177,7 @@ Well, X rays and such can certainly penetrate clothing, but it's my understandin
 Well, well, anyhow, that wasn't my what what he was predicting is the ozone is going to get so bad, it's to the point where we're going to be working at night and sleeping during the daytime because of exposure to the sun and the degradation of the atmosphere.
 
 [03:17:52] Art Bell:  
-Well, I that could turn out to be the case. Let me tell you a theory I have, and you can think this is right or wrong. I've had a lot of people tell me that I look very young for my age. June seventeenth is my birthday. I will be 51 years of age. I have worked for the better part of my adult life at night and slept during the day, so I don't get a lot of sunlight. Now, I think that aside from fortunate genetics, which I may have, that one of the reasons that I have continued to look young is because I haven't spent a lot of time in the sunlight. Does that seem crazy to you? I don't think so. I think that sunlight. I've always thought this all my life. And I had a couple of sunburns when I was a kid. I went My parents used to take me to Florida, and you know we'd promptly get terribly sunburned, and they say that can come back to haunt you. But by and large, for my adult life, I have stayed out of the sun, and I think a little bit of sun we must have, vitamin intake from the sun, but I'm always I've always been very suspicious of the sun's effect on skin and you know generally on our bodies, and that's just my own cockeyed theory, and it may be totally wrong, but I think it it has something to do with a slower aging process, but that is just.
+Well, I that could turn out to be the case. Let me tell you a theory I have, and you can think this is right or wrong. I've had a lot of people tell me that I look very young for my age. June 17th is my birthday. I will be 51 years of age. I have worked for the better part of my adult life at night and slept during the day, so I don't get a lot of sunlight. Now, I think that aside from fortunate genetics, which I may have, that one of the reasons that I have continued to look young is because I haven't spent a lot of time in the sunlight. Does that seem crazy to you? I don't think so. I think that sunlight. I've always thought this all my life. And I had a couple of sunburns when I was a kid. I went My parents used to take me to Florida, and you know we'd promptly get terribly sunburned, and they say that can come back to haunt you. But by and large, for my adult life, I have stayed out of the sun, and I think a little bit of sun we must have, vitamin intake from the sun, but I'm always I've always been very suspicious of the sun's effect on skin and you know generally on our bodies, and that's just my own cockeyed theory, and it may be totally wrong, but I think it it has something to do with a slower aging process, but that is just.
 
 [03:19:37] Art Bell:  
 First time caller line, you're on the air. Hello. Goodbye. Wild card line, you're on the air. Good morning.

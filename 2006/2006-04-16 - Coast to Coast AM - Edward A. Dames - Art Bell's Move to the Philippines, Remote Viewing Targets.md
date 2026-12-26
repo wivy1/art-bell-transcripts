@@ -851,7 +851,7 @@ Actually, well, that's it's a it's a where thing, right?
 Yes, it is, and that's what we have now. We have the tool to do that, so it's eminently doable. Art.
 
 [01:08:29] Art Bell:  
-Well, I think June first marks the hurricane beginning of the hurricane season again, and people are going to be very very nervous this year. So, if two or three days out from landfall, you could call the exact point of landfall, Ed.
+Well, I think June 1st marks the hurricane beginning of the hurricane season again, and people are going to be very very nervous this year. So, if two or three days out from landfall, you could call the exact point of landfall, Ed.
 
 [01:08:42] Edward A. Dames:  
 We'll do it. We'll do it. That's a great project. I didn't think of anything like that, but it's a great way to demonstrate what we've got now.

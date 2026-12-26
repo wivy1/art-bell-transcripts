@@ -719,7 +719,7 @@ Yes.
 But then I heard today that actually what was going on over there was an Ebola-like virus that started in the summer. Have you heard about that?
 
 [00:33:23] Art Bell:  
-Well, no. The story was, of course, I think dated October fourth.
+Well, no. The story was, of course, I think dated October 4th.
 
 [00:33:28] Caller 11 (Kathy):  
 Okay.

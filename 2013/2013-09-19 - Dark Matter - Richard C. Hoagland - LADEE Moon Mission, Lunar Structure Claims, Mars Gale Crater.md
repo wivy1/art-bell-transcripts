@@ -1407,7 +1407,7 @@ Their minds have been altered. They have been subjected to a sophisticated techn
 Thank you. You saved me from having to say it. Now here's a follow-up question to that. You're right about Ed Mitchell because I was there. I asked him. Now, what about the other astronauts, Richard? And I think again, this comes down on your side because they've all been sort of disturbed.
 
 [01:28:23] Richard C. Hoagland:  
-In chapter two of *Dark Mission*, which Mike and I spent a lot of time researching heavily, I was so intrigued with the Mitchell anomaly because look, it's got to be the high point of your entire existence to be one of the first frigging people to walk on another planet, right?
+In chapter 2 of *Dark Mission*, which Mike and I spent a lot of time researching heavily, I was so intrigued with the Mitchell anomaly because look, it's got to be the high point of your entire existence to be one of the first frigging people to walk on another planet, right?
 
 [01:28:39] Art Bell:  
 Totally, absolutely, yes.

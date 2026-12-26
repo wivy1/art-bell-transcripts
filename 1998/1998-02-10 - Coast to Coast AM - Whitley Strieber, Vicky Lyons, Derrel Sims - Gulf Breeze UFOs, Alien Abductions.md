@@ -119,7 +119,7 @@ Yeah, no, no, no. What we've got up there, folks, is a daylight shot. A daylight
 This is this video. That that sighting started a whole wave of sightings. The next night, we were out on the beach again.
 
 [00:12:19] Art Bell:  
-Now this is February seventh, folks.
+Now this is February 7th, folks.
 
 [00:12:22] Whitley Strieber:  
 Right, right. It just happened.

@@ -1525,7 +1525,7 @@ I see. It's inevitable. Where are you calling from?
 Houston.
 
 [02:05:56] Art Bell:  
-Houston. Well, there will be, according to the Pope's diary, beings that will come down to Earth on June fifth.
+Houston. Well, there will be, according to the Pope's diary, beings that will come down to Earth on June 5th.
 
 [02:06:04] Caller 28:  
 Oh, okay. That's what you're talking about.
@@ -3291,7 +3291,7 @@ Hi, Carol.
 Okay. Well, you're on the air.
 
 [03:17:56] Caller 55 (Carol):  
-Thank you. I have a comment to make about Pope Paul John II and his June the fifth prediction.
+Thank you. I have a comment to make about Pope Paul John II and his June the 5th prediction.
 
 [03:18:02] Art Bell:  
 Yes. Uh huh.

@@ -1514,7 +1514,7 @@ Yeah, I think somebody to do that movie. Somebody crawled out and talked and got
 It should be known. You've been telling this story long before Independence Day. The movie. I just couldn't resist the barrelhead.
 
 [01:38:23] David Adair:  
-It's obvious. Yeah, so that was well that was a factor in deciding whether I would testify to Congress or not about this, which I did April ninth this year under oath.
+It's obvious. Yeah, so that was well that was a factor in deciding whether I would testify to Congress or not about this, which I did April 9th this year under oath.
 
 [01:38:35] Art Bell:  
 You did under oath to Congress. You told this story.

@@ -1332,7 +1332,7 @@ Steve in La Jolla.
 Hey, Steve.
 
 [01:23:38] Caller 27 (Steve):  
-Local 600 AM I'm enjoying my last week of cigarettes. I'm going on Chantix January seventh.
+Local 600 AM I'm enjoying my last week of cigarettes. I'm going on Chantix January 7th.
 
 [01:23:44] Art Bell:  
 In other words, you have already started the beginning. You know the half pills.

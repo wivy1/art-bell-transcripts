@@ -3179,7 +3179,7 @@ Call Art Bell in the Kingdom of Nye, toll free at 1-800-618-8255. 1-800-618-TALK
 He's the granddaddy of ufology. I wonder if he minds that. John, do you mind that description? Your granddaddy of ufology.
 
 [03:08:37] John Lear:  
-No, I just became a grandfather to a beautiful little girl, Alexandra Lear Simunati Tasso, my older daughter. That was May fourth, and she's about four months old.
+No, I just became a grandfather to a beautiful little girl, Alexandra Lear Simunati Tasso, my older daughter. That was May 4th, and she's about four months old.
 
 [03:08:52] Art Bell:  
 Congratulations, John. Stay put. We'll be right back to you. The granddaddy of ufology, and he doesn't mind. That's John Lear, and he'll be back in just a moment. Once again, here's John Lear. Hi, John.

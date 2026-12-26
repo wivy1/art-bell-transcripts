@@ -1558,7 +1558,7 @@ I sense that you do.
 I do because I, you know, if an object is in two places at one time and doing the same thing, no, you're right. I'm not satisfied.
 
 [02:03:10] Brian Greene:  
-Good. So there are many physicists, but I should say there's a minority group of physicists who are not satisfied with this explanation, and think that there is still some mystery here to sort out. And to tell you the truth, I don't know if you looked at chapter four in my new book, but I seek to be very balanced in this book.
+Good. So there are many physicists, but I should say there's a minority group of physicists who are not satisfied with this explanation, and think that there is still some mystery here to sort out. And to tell you the truth, I don't know if you looked at chapter 4 in my new book, but I seek to be very balanced in this book.
 
 [02:03:28] Art Bell:  
 It's a big book, Doctor. I got it.
@@ -1570,7 +1570,7 @@ That's okay.
 No, no, I got it yesterday.
 
 [02:03:32] Brian Greene:  
-That's fine. But the only point I want to make is that I give both of these points of view air time in chapter four and in chapter seven. The traditional one, which is the one that I just spoke of, that no information is given faster than the speed of light from place to place, and the minority viewpoint would suggest that there's still something to figure out here: how it is that these two objects somehow remain in lockstep, even though they are far apart from one another. My own view is that there is still some part of this that needs to be worked out, but I strongly believe that when the dust settles, there'll be no conflict with Einstein's relativity.
+That's fine. But the only point I want to make is that I give both of these points of view air time in chapter 4 and in chapter 7. The traditional one, which is the one that I just spoke of, that no information is given faster than the speed of light from place to place, and the minority viewpoint would suggest that there's still something to figure out here: how it is that these two objects somehow remain in lockstep, even though they are far apart from one another. My own view is that there is still some part of this that needs to be worked out, but I strongly believe that when the dust settles, there'll be no conflict with Einstein's relativity.
 
 [02:04:10] Art Bell:  
 Would it be your view that that all mediums, all psychics, all people who claim to be able to remote view,

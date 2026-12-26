@@ -812,7 +812,7 @@ That's the story we have been told. What is not known is that these people that 
 Well, you know what? All of this argument works rather well if you're talking about Europe or North America, but when you begin to talk about the Chinese getting into space and or the Japanese, then you know you've got to make a different argument because I don't think they would have the same religious cultural restrictions about saying, "Hey, look, an ancient civilization. Maybe, maybe we did come from Mars. Maybe we were Martian."
 
 [01:19:27] Richard C. Hoagland:  
-Let me stop you there. Today, well, actually, yesterday, but today, kind of, is an anniversary. It's December seventh.
+Let me stop you there. Today, well, actually, yesterday, but today, kind of, is an anniversary. It's December 7th.
 
 [01:19:35] Art Bell:  
 Yes,
@@ -824,7 +824,7 @@ Right.
 Yesterday,
 
 [01:19:36] Richard C. Hoagland:  
-What happened on December seventh?
+What happened on December 7th?
 
 [01:19:38] Art Bell:  
 Pearl Harbor.
@@ -1304,7 +1304,7 @@ We are dealing with people that are pretty nasty.
 Oh yeah,
 
 [01:52:21] Richard C. Hoagland:  
-You know, this is. Let me let me let me let me phrase this correctly. Mars Polar Lander was supposed to land on Friday, December third, right? That happened to be, and I don't think it's happenstance, and we'll get into this in another program. But it happened to be precisely 33 days after the sacrifice of EgyptAir Flight 990.
+You know, this is. Let me let me let me let me phrase this correctly. Mars Polar Lander was supposed to land on Friday, December 3rd, right? That happened to be, and I don't think it's happenstance, and we'll get into this in another program. But it happened to be precisely 33 days after the sacrifice of EgyptAir Flight 990.
 
 [01:52:44] Caller 2 (Dave):  
 Brilliant, brilliant, Richard. It is connecting dots.

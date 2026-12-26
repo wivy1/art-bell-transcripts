@@ -910,7 +910,7 @@ Okay, the second target. You get off work tonight. Drag that six-inch out. Chase
 Oh.
 
 [00:59:36] Caller 14:  
-And it should be, according to the maps. They're claiming on the first of September, which I'm hoping that'll be. Usually they set those for the morning, the night of the day before, in the morning of. Right below Jupiter. Now the moon's not quite full; won't be full till Sunday night, but it's still, it's blocking. And this is a real dim thing. Real small, and it should be directly below Jupiter.
+And it should be, according to the maps. They're claiming on the 1st of September, which I'm hoping that'll be. Usually they set those for the morning, the night of the day before, in the morning of. Right below Jupiter. Now the moon's not quite full; won't be full till Sunday night, but it's still, it's blocking. And this is a real dim thing. Real small, and it should be directly below Jupiter.
 
 [00:59:57] Art Bell:  
 Yeah, there's a lot of moonlight out there, right?

@@ -327,7 +327,7 @@ Good heavens! 5 miles of birds dropping?
 Yes, ma'am. Yes, ma'am. At 5 miles, Mrs. Hudson said it's really pitiful. They're coming onto our yard and dying. It takes them a while to die. It's obviously a slow, painful death. They called the State Department of Wildlife. Nobody seems to know why they're dying. But Linda, it's by the thousands.
 
 [00:36:55] Linda Moulton Howe:  
-Gosh, if you'll fax that to me, yes, I'll try to have an update for Monday night, which is February first on Coast to Coast AM again, and I'll also have an update with astronomers about the age of the universe, the Great Wall and strings of galaxies, gamma bursts, black and white holes, and why Pluto might be both a comet and a planet.
+Gosh, if you'll fax that to me, yes, I'll try to have an update for Monday night, which is February 1st on Coast to Coast AM again, and I'll also have an update with astronomers about the age of the universe, the Great Wall and strings of galaxies, gamma bursts, black and white holes, and why Pluto might be both a comet and a planet.
 
 [00:37:23] Art Bell:  
 I understand they're actually trying to strip Pluto of its planetary status.
@@ -475,7 +475,7 @@ Oh yes, I got stacks and stacks of this stuff. I got articles on the alternate s
 When did you first realize that you might be indeed the antichrist?
 
 [01:01:21] Caller 2:  
-Well, I had a I kind of grew a suspicion maybe 20 years ago because of my activities, or maybe twenty five years before. But then when I because my I was born June sixth, and I send my mother a letter just out of curiosity.
+Well, I had a I kind of grew a suspicion maybe 20 years ago because of my activities, or maybe twenty five years before. But then when I because my I was born June 6th, and I send my mother a letter just out of curiosity.
 
 [01:01:38] Art Bell:  
 How old are you now?

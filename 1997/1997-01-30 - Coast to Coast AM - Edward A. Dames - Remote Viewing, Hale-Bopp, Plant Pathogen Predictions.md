@@ -1759,7 +1759,7 @@ Well, it talks about how there is a law to life, like there's a law to everythin
 Well, I think that's about what Ed is saying, is
 
 [02:26:38] Caller 10:  
-Right, and that Christianity is, in a way, teaching destruction by saying in First John chapter two, verse fifteen, about the lovers of the world deny the love of the Father, and that maybe this new spirituality that's coming about might be the religion of animism, that we are not better than any other creature.
+Right, and that Christianity is, in a way, teaching destruction by saying in First John chapter 2, verse 15, about the lovers of the world deny the love of the Father, and that maybe this new spirituality that's coming about might be the religion of animism, that we are not better than any other creature.
 
 [02:26:58] Art Bell:  
 Ed?

@@ -808,7 +808,7 @@ Yeah, we're up pretty late.
 Very much closer. All right, thank you very much for the call from Australia, and take care. You know, to me, as I listen to all of this. I'm more intrigued, I think, by the radiation question than the photographs. I understand there are very many good questions about the photographs, but the radiation seems like simple hard science to me.
 
 [01:55:46] Stephen Rorke:  
-Well, there's a problem, though the complexity of the radiation argument is one that's difficult to grasp because the rad it's a calculation. You've got rads which vary by belt, by distance traveled. Then there's the issue of time traveled through the given areas. So ultimately, it takes a very complex analysis, which was done in chapter. It's in chapter ten of Rene's book, but it is really it's a kind of nerdy analysis, and it wouldn't play well on radio. I'm afraid we'd have people careening off the road, snoring.
+Well, there's a problem, though the complexity of the radiation argument is one that's difficult to grasp because the rad it's a calculation. You've got rads which vary by belt, by distance traveled. Then there's the issue of time traveled through the given areas. So ultimately, it takes a very complex analysis, which was done in chapter. It's in chapter 10 of Rene's book, but it is really it's a kind of nerdy analysis, and it wouldn't play well on radio. I'm afraid we'd have people careening off the road, snoring.
 
 [01:56:23] Art Bell:  
 Right.

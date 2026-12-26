@@ -628,7 +628,7 @@ Rather personal, you know, and and and without getting pornographic, rather pers
 All right. Well, look. From what I read, this letter that I read from the internet, it seemed quite clear that the seduction was occurring to to obtain that person's soul, and that that that that was the trade off.
 
 [01:03:48] Caller 11 (Wade):  
-Ah, I don't have a soul. I had a soul up to March sixth.
+Ah, I don't have a soul. I had a soul up to March 6th.
 
 [01:03:55] Art Bell:  
 Oh, you so you're saying

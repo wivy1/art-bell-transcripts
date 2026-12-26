@@ -329,13 +329,13 @@ All right.
 What I saw today is a beginning of a dialogue that I think will have several more great encounters. But I can trust Zahi Hawass, and I can, and I know this, but I can also trust what Robert Bauval, what these other people are seeing. I mean, I'm very comfortable with being able to sit and talk to all these people involved in this, and to bring it down to a place where either I can look or see to it that you can look, so that there is a very even course set in the spiritual awakening that comes to all of us as they discover these ancient artifacts from here to China. I wonder what happens if you dig into one in the China?
 
 [01:08:00] Art Bell:  
-I don't know, Dannion. One thing comes to mind though: if you go over there and look, or I go over there and look, even if we are given what we believe to be a free hand by Zahi, and by the way, I'm going to be there October fourth.
+I don't know, Dannion. One thing comes to mind though: if you go over there and look, or I go over there and look, even if we are given what we believe to be a free hand by Zahi, and by the way, I'm going to be there October 4th.
 
 [01:08:14] Dannion Brinkley:  
 Okay,
 
 [01:08:14] Art Bell:  
-October fourth. But even if the both of us are given a free hand, Dannion, we might not know where to look.
+October 4th. But even if the both of us are given a free hand, Dannion, we might not know where to look.
 
 [01:08:22] Dannion Brinkley:  
 Oh, true. But I mean, within the existing framework of what people are saying, I mean, I'm with you on this, Art. I'm young at this, but I'm willing because of just the things that I talked about that I will stay in the middle of it and I will listen to all sides and I will work continuously in every manner that I can because you only got me interested in this. But I've met the people, I've talked to them, I've set a dialogue. So when something comes up that it comes from a listener or people that you work with or people that you talk to, I will be there and I will give an honest, the best way that I can look at it. And usually, if from a hands-on or personal rapport with the person, and I just wanted to be able to give that because I came here to do that. Now, let me tell you some really cool stuff about my life.

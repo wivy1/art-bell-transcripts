@@ -291,7 +291,7 @@ Good morning, Art. This is Marcia in Fort Smith, Arkansas, listening on KWHN 132
 That's the way to do it, Marcia.
 
 [00:28:58] Caller 4 (Marcia):  
-Thank you. I've got three different things to tell you, so I'll hurry. Number one, right across the river in Van Buren, we have a store that opened up October first that advertises itself as a Y2K preparedness center.
+Thank you. I've got three different things to tell you, so I'll hurry. Number one, right across the river in Van Buren, we have a store that opened up October 1st that advertises itself as a Y2K preparedness center.
 
 [00:29:12] Art Bell:  
 Really?

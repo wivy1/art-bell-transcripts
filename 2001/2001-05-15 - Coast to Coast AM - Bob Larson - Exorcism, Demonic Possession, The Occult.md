@@ -179,7 +179,7 @@ Oh yeah.
 And you think these are now? What specifically is a demon?
 
 [00:16:45] Bob Larson:  
-Well, a demon specifically is a fallen angel, part of according to Revelation chapter twelve, the one third of heaven's angels who were in the insurrection originally with Lucifer, and they were cast out of the heavens, and they are now these disembodied spirits who are looking for a way to destroy the goodness and the purposes of God, and because the devil is a spirit, he must bring about his ultimate evil through his presence in human bodies, because there's only so much he can do in the ethereal world of the metaphysical. Just like God, by God's presence in our lives, we are His hands, His feet, and when we love our neighbor and help our fellow man, we are expressing the will and purpose of God.
+Well, a demon specifically is a fallen angel, part of according to Revelation chapter 12, the one third of heaven's angels who were in the insurrection originally with Lucifer, and they were cast out of the heavens, and they are now these disembodied spirits who are looking for a way to destroy the goodness and the purposes of God, and because the devil is a spirit, he must bring about his ultimate evil through his presence in human bodies, because there's only so much he can do in the ethereal world of the metaphysical. Just like God, by God's presence in our lives, we are His hands, His feet, and when we love our neighbor and help our fellow man, we are expressing the will and purpose of God.
 
 [00:17:34] Art Bell:  
 But God never seems to manifest Himself even through others in the way that demons do, or is it simply not as dramatic?

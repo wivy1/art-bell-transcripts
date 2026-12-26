@@ -97,7 +97,7 @@ That's correct.
 All right. How did you get involved with Richard C. Hoagland, and why? And what is it that you believe?
 
 [00:09:07] Ken Johnston:  
-Well, that's rather interesting story in itself. About almost a year ago, as a matter of fact, May the second, it will be a year when Mr. Hoagland was out in the Seattle, Washington area doing a conference seminar on the Mars Moon connection. As a matter of fact, as one of the gentlemen who listens to your program regularly had told me about Mr. Hoagland and his research on the Mars, face on Mars, something that I had been interested in way back when I was more involved in the space program. So I'd read his book, and I thought, well, what a great opportunity to go and hear the man speak in person, and particularly if he's going to be talking about a connection between Mars and the program I was very intimately involved in the moon.
+Well, that's rather interesting story in itself. About almost a year ago, as a matter of fact, May the 2nd, it will be a year when Mr. Hoagland was out in the Seattle, Washington area doing a conference seminar on the Mars Moon connection. As a matter of fact, as one of the gentlemen who listens to your program regularly had told me about Mr. Hoagland and his research on the Mars, face on Mars, something that I had been interested in way back when I was more involved in the space program. So I'd read his book, and I thought, well, what a great opportunity to go and hear the man speak in person, and particularly if he's going to be talking about a connection between Mars and the program I was very intimately involved in the moon.
 
 [00:09:48] Art Bell:  
 Sure.
@@ -1601,13 +1601,13 @@ and it rebounded. That's right. There's a biblical argument there about the, you
 Yes.
 
 [02:21:27] Caller 11 (Steve):  
-I am just fascinated. I ordered the show that you had on March seventh.
+I am just fascinated. I ordered the show that you had on March 7th.
 
 [02:21:31] Art Bell:  
 Good. It was a good one.
 
 [02:21:33] Caller 11 (Steve):  
-And I ordered the one that you had on the you know fourteenth of March.
+And I ordered the one that you had on the you know 14th of March.
 
 [02:21:37] Art Bell:  
 Yes.

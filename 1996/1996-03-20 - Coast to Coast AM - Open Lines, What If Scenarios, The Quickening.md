@@ -3094,7 +3094,7 @@ Early yesterday morning. Oh.
 Okay.
 
 [03:05:14] Caller 44 (Dave):  
-Man by the name of Barry Young on 910 KFYI, and he was mentioning that the government was spending a couple of million dollars in preparation for this year's April nineteenth.
+Man by the name of Barry Young on 910 KFYI, and he was mentioning that the government was spending a couple of million dollars in preparation for this year's April 19th.
 
 [03:05:25] Art Bell:  
 I wouldn't be surprised. I was just wondering if you would you turn your radio off for us, please?

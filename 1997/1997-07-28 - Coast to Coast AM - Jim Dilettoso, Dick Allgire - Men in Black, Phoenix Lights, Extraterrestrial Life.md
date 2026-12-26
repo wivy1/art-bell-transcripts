@@ -149,7 +149,7 @@ Okay, how's that?
 Much better.
 
 [00:30:33] Caller 3 (Richard):  
-All right. Richard Hoagland, and July the twentieth to July the twenty sixth.
+All right. Richard Hoagland, and July the 20th to July the 26th.
 
 [00:30:39] Art Bell:  
 Yes.
@@ -161,7 +161,7 @@ Something interesting going to happen.
 Yes.
 
 [00:30:42] Caller 3 (Richard):  
-Father Malachi Martin's birthday was July the twenty third. Malachi Martin, Father Malachi.
+Father Malachi Martin's birthday was July the 23rd. Malachi Martin, Father Malachi.
 
 [00:30:47] Art Bell:  
 That that was predictable. I think he meant something else. Yes. Yes, coincidence.

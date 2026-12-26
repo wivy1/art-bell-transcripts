@@ -154,10 +154,10 @@ Yes, Jack.
 I had a question. Some time ago, I heard about something like a million man march in Area 51. Well,
 
 [00:19:40] Art Bell:  
-I don't think they're going to muster 1 million people, but there is going to be a protest June sixth at Area 51.
+I don't think they're going to muster 1 million people, but there is going to be a protest June 6th at Area 51.
 
 [00:19:50] Caller 2 (Jack):  
-June sixth.
+June 6th.
 
 [00:19:51] Art Bell:  
 Yep. Wow. Okay. Now I don't know what they're protesting, and I don't know what they expect to accomplish. Frankly, because that's a secret installation,
@@ -379,7 +379,7 @@ And nice talking to you. Hope this finds you and your family in fairly good heal
 It does.
 
 [00:26:18] Caller 5 (Mark):  
-You know the thing with the seals and the little pigs and stuff. Back April eighteenth, I think I saw a little item on AP. AP about somebody picking up a pig from a farmer, like in Des Moines somewhere, and putting it in a Santa Ana's ranch for pigs. The pig had three eyes and two snouts, and apparently they're going to perform major surgery on it.
+You know the thing with the seals and the little pigs and stuff. Back April 18th, I think I saw a little item on AP. AP about somebody picking up a pig from a farmer, like in Des Moines somewhere, and putting it in a Santa Ana's ranch for pigs. The pig had three eyes and two snouts, and apparently they're going to perform major surgery on it.
 
 [00:26:42] Art Bell:  
 They're going to reconstruct the pig.

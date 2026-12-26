@@ -441,7 +441,7 @@ This is it. Well,
 What sign are you then?
 
 [00:35:45] Art Bell:  
-What sign am I? Now let's think about that real hard. This June seventeenth. No, I'm not a cancer.
+What sign am I? Now let's think about that real hard. This June 17th. No, I'm not a cancer.
 
 [00:35:50] Caller 6 (Gale):  
 So what's before cancer then?

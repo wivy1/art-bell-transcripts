@@ -2261,7 +2261,7 @@ Yes, I do have a question. Okay. Now, I've come to cut. I'm kind of what you mig
 That's okay. You don't have to qualify it. Just hit it.
 
 [02:16:29] Caller 2:  
-Okay. Okay. The question is, have you ever heard any of the parallels between the Nephilim of Genesis chapter six, which is after the fall of man, but that the sons of God, or otherwise the creatures from the heavens, who came to the earth and created, they created Nephilim.
+Okay. Okay. The question is, have you ever heard any of the parallels between the Nephilim of Genesis chapter 6, which is after the fall of man, but that the sons of God, or otherwise the creatures from the heavens, who came to the earth and created, they created Nephilim.
 
 [02:16:53] Art Bell:  
 What about the Nephilim?

@@ -345,7 +345,7 @@ Okay, we had another one.
 Oh.
 
 [00:49:40] Caller 6 (Denise):  
-Not reported at all. This happened on the fifth of December, and it was the most incredibly gorgeous. Those nice colors, just like that, completely round rainbow, with a very shiny concave silver dish in the middle of it, and Nice military jets flying around the outside.
+Not reported at all. This happened on the 5th of December, and it was the most incredibly gorgeous. Those nice colors, just like that, completely round rainbow, with a very shiny concave silver dish in the middle of it, and Nice military jets flying around the outside.
 
 [00:49:57] Art Bell:  
 Really.

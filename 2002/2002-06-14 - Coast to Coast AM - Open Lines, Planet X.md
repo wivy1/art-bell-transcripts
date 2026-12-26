@@ -1502,7 +1502,7 @@ Well, it's already doing that under peace time. So, what makes you think it woul
 I have no good argument. I have no good argument for that.
 
 [01:33:32] Caller 22 (Steve):  
-Yeah, I have a suggestion for a show on another open lines. Oh, yeah. We can revisit Y two K, and everybody can look at their local news and their international CNN news and find out what really happened. Because when I read CNN on January second, I find that they're reporting that there were a dozen nuclear power plants that had to shut down worldwide on Y2K night. Yeah, well, there was an emergency. Oh, yeah,
+Yeah, I have a suggestion for a show on another open lines. Oh, yeah. We can revisit Y two K, and everybody can look at their local news and their international CNN news and find out what really happened. Because when I read CNN on January 2nd, I find that they're reporting that there were a dozen nuclear power plants that had to shut down worldwide on Y2K night. Yeah, well, there was an emergency. Oh, yeah,
 
 [01:33:56] Caller 22 (Steve):  
 That never got reported.

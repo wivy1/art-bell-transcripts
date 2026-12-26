@@ -2129,7 +2129,7 @@ Yes, and do you know when it's going to be going out?
 Well, I don't know when you ordered it. Well,
 
 [02:35:43] Caller 15:  
-I ordered it around the first of June.
+I ordered it around the 1st of June.
 
 [02:35:46] Art Bell:  
 June. Okay. This is now July. I'll get the date for you. Get it on the air tomorrow night. I'm sure you... It should be any day now.

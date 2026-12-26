@@ -339,7 +339,7 @@ All right, thank you. I - look, at one level, it doesn't matter. In other words,
 [00:43:41] Art Bell:  
 Good morning, everybody, and welcome again to WELI in New Haven, Connecticut. 960 on the dial, 5,000 nondirectional big ones. I suspect they cover a lot of that that country. And also KGFW AM in Kearney, Nebraska, 1340 on the dial. Good to have you with us.
 
-How about that, Jim Berkland? Huh? How about that, Jim Berkland? A an earthquake on the San Andreas Fault, three point five, in the window, now through July sixth. Did you jump a little bit when you heard about that one? I did. All right, back to the lines east of the Rockies. You're on the air.
+How about that, Jim Berkland? Huh? How about that, Jim Berkland? A an earthquake on the San Andreas Fault, three point five, in the window, now through July 6th. Did you jump a little bit when you heard about that one? I did. All right, back to the lines east of the Rockies. You're on the air.
 
 [00:44:29] Caller 6:  
 How in the world are you, Art?
@@ -824,7 +824,7 @@ It was probably a sting operation.
 [01:11:13] Caller 14 (Chris):  
 Well, he had bomb making classes. Actually, it's my understanding, but he did not have any materials with him. He only covered information.
 
-And Jimmy McCranie is another one who I know less about. The Macon Telegraph doesn't cover much about. And also, I just felt I should call in also about bills that are introduced, and one that is a very overthread is one that was introduced on April twenty fourth, Senate Bill seventeen hundred. It outlaws the use of body armor in the commission of a federal crime. And this is from Section nine. It says it shall be unlawful.
+And Jimmy McCranie is another one who I know less about. The Macon Telegraph doesn't cover much about. And also, I just felt I should call in also about bills that are introduced, and one that is a very overthread is one that was introduced on April 24th, Senate Bill seventeen hundred. It outlaws the use of body armor in the commission of a federal crime. And this is from Section nine. It says it shall be unlawful.
 
 [01:11:51] Art Bell:  
 Wait a minute now! It outlaws the use of body armor in commission of a federal crime. Is that what I heard you say?
@@ -896,7 +896,7 @@ Oh yes.
 Hey, when you have Whitley back on?
 
 [01:14:36] Art Bell:  
-We've already got them scheduled. Let me see. When is Whitley back on? September eighth.
+We've already got them scheduled. Let me see. When is Whitley back on? September 8th.
 
 [01:14:42] Caller 15 (Lily):  
 Oh wow, he's cool. And one other thing, I want to ask. I remember a long time ago when you had your Mother's Day program.
@@ -938,7 +938,7 @@ All right. Thank you, dear.
 Great talk, it's.
 
 [01:15:17] Art Bell:  
-See you later, July seventh. Curt Sutherly, author of Strange Encounters: UFOs, Aliens and Monsters Among Us, is going to be our guest. That's the next upcoming Dreamland. July 14th, Stanton Friedman. Really looking forward to Stanton being on the program.
+See you later, July 7th. Curt Sutherly, author of Strange Encounters: UFOs, Aliens and Monsters Among Us, is going to be our guest. That's the next upcoming Dreamland. July 14th, Stanton Friedman. Really looking forward to Stanton being on the program.
 
 July 21st, Konstantinos, author of Vampires: The Occult Truth. Ooh. Now that should be interesting. Vampires. I've wanted to talk about vampires for a long time. Konstantinos, you don't suppose he's a vampire, now? He's writing about vampires. I would like to interview a vampire. Maybe Konstantinos can get us one. July 28th, tentatively, Dr. Michael Newton, author of Journey of Souls. August 4th, 11th, and 18th. You'd be surprised because I'm going to be in Europe, Russia. August 25th, Dan Wright, project manager of the Abduction Transcription Project for MUFON. September 1st, Dr. Steven Greer, founder and director of the Center for the Study of Extraterrestrial Intelligence, or CSETI, founder and director of CSETI, September 8th, Whitley Strieber, author of Communion, September 15th, Doctor Richard Boylan, author of Extraterrestrial Contacts and Human Responses. That is what's coming on Dreamland, East of the Rockies. You're on the air.
 
@@ -2588,7 +2588,7 @@ Can you name a famous landmark in Mesa?
 Mesa Community College, which I currently attend.
 
 [02:26:19] Art Bell:  
-Good enough. All right. You should know what is the current law in Mesa as of July first.
+Good enough. All right. You should know what is the current law in Mesa as of July 1st.
 
 [02:26:25] Caller 45:  
 It is that you cannot smoke on the streets at all. Either you can only smoke in your car and in your house.

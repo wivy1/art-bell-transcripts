@@ -2313,13 +2313,13 @@ Right. Very fascinating. And one last quick thing, your guest tonight described 
 Yes.
 
 [03:19:47] Caller 20 (Kathy):  
-Well, I've been studying the Bible for the last two years the same way Richard C. Hoagland studies government conspiracies. I'm one of those non-denominational Christians that studies the Bible all the time. Yes. And there is a little piece in Jeremiah, chapter four, verses 23 through 26, that describes just that. And a lot of Christians don't realize this because you a lot of the Bible is prophetic and a lot of it is figurative, and you have to really look at it. But I don't suppose you'd let me read it.
+Well, I've been studying the Bible for the last two years the same way Richard C. Hoagland studies government conspiracies. I'm one of those non-denominational Christians that studies the Bible all the time. Yes. And there is a little piece in Jeremiah, chapter 4, verses 23 through 26, that describes just that. And a lot of Christians don't realize this because you a lot of the Bible is prophetic and a lot of it is figurative, and you have to really look at it. But I don't suppose you'd let me read it.
 
 [03:20:16] Art Bell:  
 I would not.
 
 [03:20:18] Caller 20 (Kathy):  
-Okay, but if you could read that Jeremiah chapter four, it talks about.
+Okay, but if you could read that Jeremiah chapter 4, it talks about.
 
 [03:20:21] Art Bell:  
 I would be happy to. And now that you have said it, many will rush to their Bibles and read. So your mission is accomplished.
@@ -2535,7 +2535,7 @@ Absolutely. Also, I wanted to touch base regarding a possible future guest for y
 Sure.
 
 [03:27:55] Caller 23 (Jerry):  
-Around the thirty-first of May, somebody called in and mentioned the name Gershon Solomon of the Temple Mount faithful. Do you remember?
+Around the 31st of May, somebody called in and mentioned the name Gershon Solomon of the Temple Mount faithful. Do you remember?
 
 [03:28:03] Art Bell:  
 Vaguely, yes. That is a familiar name, yes.

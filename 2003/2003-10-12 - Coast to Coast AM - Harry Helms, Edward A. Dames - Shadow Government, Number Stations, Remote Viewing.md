@@ -1746,7 +1746,7 @@ It's a high or a low point, I guess, depending on how you look at it.
 Milestone, but it's World War Three is a long, slow burn, has ups and downs.
 
 [02:12:12] Art Bell:  
-Okay, I wanted. I do want to give you a chance again to this November eighth thing in Las Vegas, the remote viewing colloquium.
+Okay, I wanted. I do want to give you a chance again to this November 8th thing in Las Vegas, the remote viewing colloquium.
 
 [02:12:22] Edward A. Dames:  
 The colloquium, the remote viewing colloquium, is it's ongoing. It's every quarter. What I'll do is present to the public our detailed findings. In this first one, I'm going to present what the military team, totally unprecedented data, what both the military team and a U.S. scientific team that I led found about UFOs, our work against the UFO enigma, those kind of things.
@@ -1755,7 +1755,7 @@ The colloquium, the remote viewing colloquium, is it's ongoing. It's every quart
 Pretty interesting stuff. All right, it's going to be where, please?
 
 [02:12:54] Edward A. Dames:  
-It's going to be in Las Vegas on Saturday, November eighth, right up the road from you at the Imperial Palace Hotel.
+It's going to be in Las Vegas on Saturday, November 8th, right up the road from you at the Imperial Palace Hotel.
 
 [02:13:02] Art Bell:  
 Okay.

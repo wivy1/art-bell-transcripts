@@ -714,7 +714,7 @@ Uh-huh.
 But and there's only maybe about I think about 1,700 supporters. So, you know, it's a pretty small kind of thing. I mean, that's it's pretty hard to believe. I find it hard to believe that such major changes can occur.
 
 [01:14:20] Art Bell:  
-But, well, again, my question: If May fifth comes and goes, and these things don't occur, or there are not signs of them occurring, how will that affect what you believe?
+But, well, again, my question: If May 5th comes and goes, and these things don't occur, or there are not signs of them occurring, how will that affect what you believe?
 
 [01:14:33] Richard Kieninger:  
 Then we didn't need the life raft.
@@ -1655,7 +1655,7 @@ Well, what I was thinking was either because the sun got cooler, or the planet M
 Or the planet Mars lost its atmosphere through a catastrophic event, and that's what most scientists believe.
 
 [02:27:36] Caller 8 (Bob):  
-Well, let me just say what my theory is: is that I believe that what may be happening here is the birth of a new planet. On the fifth of May, looking at this pull, that that you know, where do these planets come from? They may come from the sun, and they may occasionally be extruded from the sun. And when one is tossed out, the others move a little bit further away. Thus, life would migrate from the orbit of approximately where the Earth is inward.
+Well, let me just say what my theory is: is that I believe that what may be happening here is the birth of a new planet. On the 5th of May, looking at this pull, that that you know, where do these planets come from? They may come from the sun, and they may occasionally be extruded from the sun. And when one is tossed out, the others move a little bit further away. Thus, life would migrate from the orbit of approximately where the Earth is inward.
 
 [02:28:11] Art Bell:  
 Well, it's you know anything's possible. Why would you conclude there would be a new planet born? What leads you down that trail?
@@ -1720,7 +1720,7 @@ Is this Art?
 Yes.
 
 [02:36:58] Caller 9:  
-Oh my God. Okay, September first and September second. I was trying to. A couple days ago, you had Dr. Steven Greer on.
+Oh my God. Okay, September 1st and September 2nd. I was trying to. A couple days ago, you had Dr. Steven Greer on.
 
 [02:37:07] Art Bell:  
 Yes.
@@ -1738,7 +1738,7 @@ As a signal beacon.
 Correct.
 
 [02:37:17] Caller 9:  
-Okay. On October, no, excuse me, September first, I did an experiment. I turned on my laser, and it's a holographic laser projector, and I will confirm to you that there were some military jets dispatched low altitude, through groups of two.
+Okay. On October, no, excuse me, September 1st, I did an experiment. I turned on my laser, and it's a holographic laser projector, and I will confirm to you that there were some military jets dispatched low altitude, through groups of two.
 
 [02:37:43] Art Bell:  
 What were you projecting? What image were you projecting?

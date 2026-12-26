@@ -2245,7 +2245,7 @@ And then all of that goes away. The breathing problems, the paralysis, the weigh
 I was overdosed on morphine in a hospital, and I literally couldn't move or breathe, and I coded, died. I had no experience, no memory of that whatsoever. But since then, I haven't had the paralysis dream. Could that have?
 
 [02:05:49] Albert Taylor:  
-Well, you can induce it, and in my book, in chapter ten, it teaches you there's five or six different techniques that actually teach you how to induce the paralysis. And if Art gives me a chance, I'll share one of the techniques with you on the air that everybody can try.
+Well, you can induce it, and in my book, in chapter 10, it teaches you there's five or six different techniques that actually teach you how to induce the paralysis. And if Art gives me a chance, I'll share one of the techniques with you on the air that everybody can try.
 
 [02:06:03] Art Bell:  
 Let's rock! Do it right now. Go ahead.

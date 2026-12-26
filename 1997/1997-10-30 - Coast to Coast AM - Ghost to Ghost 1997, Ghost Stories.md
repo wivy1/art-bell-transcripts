@@ -2180,7 +2180,7 @@ Uh huh.
 Yes. Okay.
 
 [04:18:20] Caller 27:  
-So everybody always thought, oh, you have both stories from there. Nothing. Nothing. Nothing. Well, the story began with the two people that was next door to my parents. When I was a little girl, I used to go over there and gather them. And the old lady used to talk to her son. He was dead, and she would never accept it. And the husband was ready to put her away, you know. And then when I had moved back by that house, two doors away, she died. The year I moved there, and she left me his little chair. So I had the chair in the corner in the parlor. And this one night it was August second at ten after eleven. This is Eastern time. I was watching the news, and I smelled. It smelled like mold. Okay.
+So everybody always thought, oh, you have both stories from there. Nothing. Nothing. Nothing. Well, the story began with the two people that was next door to my parents. When I was a little girl, I used to go over there and gather them. And the old lady used to talk to her son. He was dead, and she would never accept it. And the husband was ready to put her away, you know. And then when I had moved back by that house, two doors away, she died. The year I moved there, and she left me his little chair. So I had the chair in the corner in the parlor. And this one night it was August 2nd at ten after eleven. This is Eastern time. I was watching the news, and I smelled. It smelled like mold. Okay.
 
 [04:19:04] Art Bell:  
 Like mold.

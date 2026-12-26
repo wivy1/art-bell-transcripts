@@ -544,7 +544,7 @@ Hi, Art. This is Frank calling from Pine Bush, New York.
 Hi, Frank. How are you?
 
 [01:11:26] Caller 9 (Frank):  
-Good. Just curious, what your thoughts on how exactly it's going to be after January first are?
+Good. Just curious, what your thoughts on how exactly it's going to be after January 1st are?
 
 [01:11:37] Art Bell:  
 You know that's an honest question, and I'm really going to give you an honest answer. I think that we need to worry about two things near term, and they are the power, and that's anybody's guess because they really haven't done anything about those embedded chips, so the grid may go down, or it may not. And the other is water, with about 40% of the plants being not compliant, so you might have to worry about water. That's right away. Otherwise, I don't think the effects of Y2K are going to be noticed until the first business day back.
@@ -922,7 +922,7 @@ Right, absolutely. But it does not. The heat that we feel does not drive the wea
 All right. All right. Here's one for you then. Sure. Answer this. If what you say is true, then why, in previous solar maximums have we not had the same obvious climate change we're having now?
 
 [01:25:52] Caller 12:  
-The angle of the burst are critical. Now we're going through an alignment on May fifth. This is going to be the critical time on this planet. This is when you're going to get when the Earth is going to get clocked. And quite frankly, you mentioned something I didn't catch last night about the solar winds stopping.
+The angle of the burst are critical. Now we're going through an alignment on May 5th. This is going to be the critical time on this planet. This is when you're going to get when the Earth is going to get clocked. And quite frankly, you mentioned something I didn't catch last night about the solar winds stopping.
 
 [01:26:11] Art Bell:  
 Oh oh, that's right.

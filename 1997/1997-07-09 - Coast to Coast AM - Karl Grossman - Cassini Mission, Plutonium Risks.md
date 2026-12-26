@@ -20,7 +20,7 @@ Yes.
 Uh huh. So why not go to Saturn? Look at all the wonderful world of information we know about Mars now. A great flood, Barnacle Bill, a rock. Let's see, what else do we know? There's quartz, a lot of quartz on Mars, and it's very Earth-like. So we are learning things about Mars, and when is Cassini due to launch?
 
 [00:06:23] Karl Grossman:  
-October sixth of this year.
+October 6th of this year.
 
 [00:06:26] Art Bell:  
 Okay. What are your concerns?
@@ -137,7 +137,7 @@ It wouldn't withstand much. It wouldn't withstand a serious flyby accident where
 Oh, they do admit that.
 
 [00:24:25] Karl Grossman:  
-Oh yeah, yeah. It says you know for all reentry cases studied, says the environmental impact statement, 32 to 34% of the fuel is expected to be released at high altitude, and it goes on that a substantial amount of that could end up as vapor or respirable particles. Also, if this stuff hits a rock, I mean, if it falls down on the cement of the Cape Canaveral Air Station where the launch is supposed to occur on October sixth, in an accident, the cement will bust open. This stuff. If it falls down, in fact, the routing of Cassini is: the first, the launch from Florida, then what they do is fly it over Africa. I mean, first the ocean, of course, then Africa.
+Oh yeah, yeah. It says you know for all reentry cases studied, says the environmental impact statement, 32 to 34% of the fuel is expected to be released at high altitude, and it goes on that a substantial amount of that could end up as vapor or respirable particles. Also, if this stuff hits a rock, I mean, if it falls down on the cement of the Cape Canaveral Air Station where the launch is supposed to occur on October 6th, in an accident, the cement will bust open. This stuff. If it falls down, in fact, the routing of Cassini is: the first, the launch from Florida, then what they do is fly it over Africa. I mean, first the ocean, of course, then Africa.
 
 [00:25:08] Art Bell:  
 Right.
@@ -422,7 +422,7 @@ Well, it's you're playing with like a game of billiard with the planet Earth whe
 I remember.
 
 [00:57:44] Karl Grossman:  
-This is November seventeenth, and warning him. Turns out that Clinton was going to go to Australia the next day on a state visit. So Clinton had a Christmas. But warning him that his Russian Mars space probe with a half a pound of plutonium. And this doesn't sound like much, you know, a half a pound. But this plutonium 238 is, as I say, 280 times more radioactive than 239. I mean, that's why they use it. It has a shorter half life. Instead of 24,500 years, which is what 239 has, this stuff is 87.8. And because it has a shorter half life, its decay rate. That means that the decay rate is is much more rapid. It's hot. And what they do is they couple the heat in these radioisotope thermoelectric generators, and produce electricity in that way. So when you're talking about a half a pound, you're talking about the equivalent of well, the arithmetic is pretty stark. You're talking about the equivalent of hundreds of 140 pounds of plutonium 239. Though I should note too that in the plutonium oxide mix is a little bit of plutonium 239. About 10% is plutonium 239 too. In any case, there was this thing coming down, and the U.S. Space Command, which is very involved in tracking space objects, advised Clinton that it looked like the thing was coming down in Australia.
+This is November 17th, and warning him. Turns out that Clinton was going to go to Australia the next day on a state visit. So Clinton had a Christmas. But warning him that his Russian Mars space probe with a half a pound of plutonium. And this doesn't sound like much, you know, a half a pound. But this plutonium 238 is, as I say, 280 times more radioactive than 239. I mean, that's why they use it. It has a shorter half life. Instead of 24,500 years, which is what 239 has, this stuff is 87.8. And because it has a shorter half life, its decay rate. That means that the decay rate is is much more rapid. It's hot. And what they do is they couple the heat in these radioisotope thermoelectric generators, and produce electricity in that way. So when you're talking about a half a pound, you're talking about the equivalent of well, the arithmetic is pretty stark. You're talking about the equivalent of hundreds of 140 pounds of plutonium 239. Though I should note too that in the plutonium oxide mix is a little bit of plutonium 239. About 10% is plutonium 239 too. In any case, there was this thing coming down, and the U.S. Space Command, which is very involved in tracking space objects, advised Clinton that it looked like the thing was coming down in Australia.
 
 [00:59:13] Art Bell:  
 I remember that very specifically in Western Australia. Karl, hold on, we'll be right back to you. My guest is Karl Grossman. I'm Art Bell.

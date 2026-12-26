@@ -996,7 +996,7 @@ Good morning. Well, in the Book of Revelation, it says that there was war in hea
 All right. So, what is your point from that? What are you trying to suggest?
 
 [00:56:42] Caller 18:  
-Revelation chapter twelve it declares that the planet Earth is being invaded by the devil himself, and the demon spirits. So those are the bad aliens.
+Revelation chapter 12 it declares that the planet Earth is being invaded by the devil himself, and the demon spirits. So those are the bad aliens.
 
 [00:56:55] Art Bell:  
 All right. Thank you. Is that something, Mr. Templar, that you would regard as valid in the Bible?

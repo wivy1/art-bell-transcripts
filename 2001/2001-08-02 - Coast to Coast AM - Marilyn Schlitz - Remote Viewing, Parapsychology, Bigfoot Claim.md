@@ -1694,7 +1694,7 @@ Yeah, a little bit.
 Have you ever put it on your computer and played a bit with it?
 
 [01:17:35] Marilyn Schlitz:  
-No, I haven't. But we were just talking about it yesterday. It's something that we're building a lab at the Institute of Noetic Sciences that we'll have done in about three months, and we also will be debuting a whole series of new experiments that will be online, probably about September first. And these are- it's called the *Field of Dreams*, and it's a beautiful set of experiments that are fairly contemplative. It gives you an opportunity to relax and engage in some beautiful imagery and some beautiful sounds, and at the same time, to see if you can use your consciousness to engage the physical world in ways that we can measure, and we can actually- helps us in collecting data.
+No, I haven't. But we were just talking about it yesterday. It's something that we're building a lab at the Institute of Noetic Sciences that we'll have done in about three months, and we also will be debuting a whole series of new experiments that will be online, probably about September 1st. And these are- it's called the *Field of Dreams*, and it's a beautiful set of experiments that are fairly contemplative. It gives you an opportunity to relax and engage in some beautiful imagery and some beautiful sounds, and at the same time, to see if you can use your consciousness to engage the physical world in ways that we can measure, and we can actually- helps us in collecting data.
 
 [01:18:12] Art Bell:  
 Let's say one goes to your website and scores incredibly well on the tests. How should such a person proceed?

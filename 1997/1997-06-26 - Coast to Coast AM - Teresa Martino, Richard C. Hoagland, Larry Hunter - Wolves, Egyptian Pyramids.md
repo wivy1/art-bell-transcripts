@@ -1700,7 +1700,7 @@ So Larry comes back and he says, " Sorry, Dick, no cigar. Nothing unusual happen
 October twentieth.
 
 [02:15:40] Richard C. Hoagland:  
-It was October twentieth between nine thirty and noon. All right? So I didn't, I had never told Larry that the I had two other dates. The other date, and I again looked at the computer tonight just to refresh my memory. The dates and the times that this guard reported correspond exactly to the stellar cartography for the opening of that chamber or looking into it in October twentieth between nine thirty and noon, Cairo time.
+It was October 20th between nine thirty and noon. All right? So I didn't, I had never told Larry that the I had two other dates. The other date, and I again looked at the computer tonight just to refresh my memory. The dates and the times that this guard reported correspond exactly to the stellar cartography for the opening of that chamber or looking into it in October 20th between nine thirty and noon, Cairo time.
 
 [02:16:12] Larry Hunter:  
 Richard, a piece that intrigues me is that they already know what's on the other side. The activity to me of Mister El Baz seems that he was either activating tonal or doing something in the way that was just not to fulfill Gantenbrink because to me Hawass already knew of the room down in the bottom and how it goes up over 250 feet. Okay, he had already seen on the other side. But this was a game that to me is being played by Hawass to milk the public and all these little things to get the hype up, but let them only see a little bit and then keep going and going into it.
@@ -2078,7 +2078,7 @@ Yep. Now let's fill in some of the interstitial glue here. This is a circumstant
 Of course.
 
 [02:45:36] Richard C. Hoagland:  
-He was able to go and get the guard on tape. Larry from October twentieth. All right. From the time that Farouk was there, Farouk El Baz.
+He was able to go and get the guard on tape. Larry from October 20th. All right. From the time that Farouk was there, Farouk El Baz.
 
 [02:45:49] Art Bell:  
 So in other words, you got the interview this time that you were unable to get last time.

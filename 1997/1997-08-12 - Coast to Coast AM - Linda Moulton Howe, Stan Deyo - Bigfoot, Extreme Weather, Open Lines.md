@@ -1862,7 +1862,7 @@ I believe that might be correct. I'm not exactly certain. My Anchorage date, I t
 Oh.
 
 [02:19:36] Art Bell:  
-I believe August thirtieth. I'll be in Anchorage.
+I believe August 30th. I'll be in Anchorage.
 
 [02:19:40] Caller 19 (Ice Man):  
 All right. Yeah.

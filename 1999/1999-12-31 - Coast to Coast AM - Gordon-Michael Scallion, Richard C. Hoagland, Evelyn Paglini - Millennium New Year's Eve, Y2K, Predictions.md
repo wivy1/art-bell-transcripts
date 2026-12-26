@@ -883,7 +883,7 @@ Yes, it does. We are in the longest sustained economic boom in our nation's hist
 It certainly does seem that way,
 
 [01:56:26] Gordon-Michael Scallion:  
-Doesn't it? I mean, right now, here it is. It's January first in the East Coast. It's a new, a new year, and which means that half of the people who predicted that the market was going to go down were wrong.
+Doesn't it? I mean, right now, here it is. It's January 1st in the East Coast. It's a new, a new year, and which means that half of the people who predicted that the market was going to go down were wrong.
 
 [01:56:41] Art Bell:  
 No, no, the market ended up at a record high. The Nasdaq crested four thousand. I mean, it's just
@@ -3565,7 +3565,7 @@ Are you familiar with the rock group Milli Vanilli?
 Oh, Milli Vanilli, yes.
 
 [04:21:41] Caller 28:  
-Yes. Oh, one of them overdosed or something and he died, and so my prediction will be that aliens will bring him back on the fifth of September next year, and they'll do a reunion tour.
+Yes. Oh, one of them overdosed or something and he died, and so my prediction will be that aliens will bring him back on the 5th of September next year, and they'll do a reunion tour.
 
 [04:21:52] Art Bell:  
 Really?
@@ -3733,7 +3733,7 @@ Oh my! I was hoping to be number sixty-six.
 Ah. Of course you were.
 
 [04:25:22] Caller 30 (Damien):  
-But okay, the prediction is that you, Art, and I are going to meet in person sometime between January first and December thirty first.
+But okay, the prediction is that you, Art, and I are going to meet in person sometime between January 1st and December 31st.
 
 [04:25:33] Art Bell:  
 Somewhere during the year.

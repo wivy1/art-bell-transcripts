@@ -41,7 +41,7 @@ Well, we're still working out on the road, doing different concerts, and been in
 All right, I want an honest response here. When you go out on the road, man, you're really on the road. I mean, you're from spot to spot to spot to spot all over the country. Does that wear one down after a while?
 
 [00:06:30] Crystal Gayle:  
-Definitely, it can wear you down real fast. It just depends, you know. When I was younger, definitely we could go day after day after day, and then you get a little older, and it was like, okay, let's slow this down. But you know once it's in your blood, you love it. You, we enjoy being out there, and as you know, my sister Loretta Lynn, I mean, she loves it. She's still out there singing it, and it's just incredible. And I've got to say, we're going to be at her ranch on September fifth with the Van Lear girls. So
+Definitely, it can wear you down real fast. It just depends, you know. When I was younger, definitely we could go day after day after day, and then you get a little older, and it was like, okay, let's slow this down. But you know once it's in your blood, you love it. You, we enjoy being out there, and as you know, my sister Loretta Lynn, I mean, she loves it. She's still out there singing it, and it's just incredible. And I've got to say, we're going to be at her ranch on September 5th with the Van Lear girls. So
 
 [00:07:04] Art Bell:  
 Really?

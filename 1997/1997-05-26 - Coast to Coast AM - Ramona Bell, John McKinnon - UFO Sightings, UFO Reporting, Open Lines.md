@@ -1710,7 +1710,7 @@ Well, that morning at 5:30, I was watching headline news, and I just had to laug
 Right.
 
 [01:48:20] Caller 25 (Kathy):  
-And I was sickened. It's almost like is he asking for a takeover or what? And then the second one was that the UFO seen over Phoenix on March thirteenth was actually a 400 foot long balloon that was up there.
+And I was sickened. It's almost like is he asking for a takeover or what? And then the second one was that the UFO seen over Phoenix on March 13th was actually a 400 foot long balloon that was up there.
 
 [01:48:34] Art Bell:  
 No, no, no, no, no, no, dear. The balloon was much later. It was a few days ago, and it was released from Albuquerque. They're totally separate incidents.
@@ -2160,7 +2160,7 @@ Yeah. I mean, I don't know my north, south, east, and west of the Rockies. Is wh
 Well, the lines are restricted, so you can only get through where you're supposed to. Anyway, anyway, you were in a laundromat.
 
 [02:01:04] Caller 30:  
-Okay, and anyway, there's a girl from Friendswood. She was abducted April the third, and
+Okay, and anyway, there's a girl from Friendswood. She was abducted April the 3rd, and
 
 [02:01:13] Art Bell:  
 by
@@ -3292,7 +3292,7 @@ Very, very strange.
 [02:53:05] Art Bell:  
 I agree, but not unexpected. Thank you very much for the call. Okay, let me walk you through contents of *The Quickening*. All right, I've never done that. I suppose I ought to.
 
-The introduction, the quickening defined. We, in other words, define the quickening in the beginning. Chapter one deals with technology. America's technology rushes. The internet, fiber optics, virtual reality. We deal in chapter two with our economy, as I told you. America's heavy load. I've talked about it many times. The European Union, the road to global economies. Chapter three is government fragmenting. Governments, American sovereignty in decline, and global government on the rise. Chapter four deals with societal matters: the American social fabric weakening, the militias, terrorism, illegal immigration. Chapter five deals with religion and spirituality: the New Age movement, modern psychology, UFOs, extraterrestrials, the paranormal, one-world religion. Chapter six deals with the environment: environmentalists, American consumerism, our natural resources, global warming, ozone, nuclear radiation. Chapter seven deals with disease and famine: emerging viruses, emerging bacteria and parasites, venereal disease, diseases actually plural, biological warfare and global solutions. Chapter eight deals with earth changes, volcanoes, earthquakes, hurricanes, droughts, astronomical hazards, global preparedness. In the beginning of the book, it serves up a warning, which simply says the following material may not be suitable for those of you not prepared to face the realities of the future. These may seem like isolated snapshots of some far off world. In truth, they are all symptoms of the same cause: the quickening.
+The introduction, the quickening defined. We, in other words, define the quickening in the beginning. Chapter 1 deals with technology. America's technology rushes. The internet, fiber optics, virtual reality. We deal in chapter 2 with our economy, as I told you. America's heavy load. I've talked about it many times. The European Union, the road to global economies. Chapter 3 is government fragmenting. Governments, American sovereignty in decline, and global government on the rise. Chapter 4 deals with societal matters: the American social fabric weakening, the militias, terrorism, illegal immigration. Chapter 5 deals with religion and spirituality: the New Age movement, modern psychology, UFOs, extraterrestrials, the paranormal, one-world religion. Chapter 6 deals with the environment: environmentalists, American consumerism, our natural resources, global warming, ozone, nuclear radiation. Chapter 7 deals with disease and famine: emerging viruses, emerging bacteria and parasites, venereal disease, diseases actually plural, biological warfare and global solutions. Chapter 8 deals with earth changes, volcanoes, earthquakes, hurricanes, droughts, astronomical hazards, global preparedness. In the beginning of the book, it serves up a warning, which simply says the following material may not be suitable for those of you not prepared to face the realities of the future. These may seem like isolated snapshots of some far off world. In truth, they are all symptoms of the same cause: the quickening.
 
 And again, this is not a book that I just set out to write so I could write a book. It's a book that I had to write. You understand the difference? There really is a big difference. Even when I did my first book, it was a book I set out to write. This one came from me. I don't even know how to explain the difference. The first one was difficult. It was autobiographical. It was painful in some ways. You know, dig through your life. Try it sometime. But the second one demanded to be written. It came from inside. Because I know what's going on, I don't precisely know where it's leading, but I know that it's going to get there pretty soon. So that's kind of a leap through a content of some of my books.
 

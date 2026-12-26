@@ -873,7 +873,7 @@ I think so. Yeah.
 Ah, do I put something special on there for special subscribers?
 
 [01:01:26] Art Bell:  
-Well, it's a definite possibility. Oh yeah, look, we're going to do the whole thing. I'm really looking forward to it. I'm very excited about it. And you've got to admit, it's a pretty cool day. You know, the filing date closed, so I can talk about it now. The filing date closure was November second, the seventy-fifth anniversary of broadcasting. Pretty neat, huh?
+Well, it's a definite possibility. Oh yeah, look, we're going to do the whole thing. I'm really looking forward to it. I'm very excited about it. And you've got to admit, it's a pretty cool day. You know, the filing date closed, so I can talk about it now. The filing date closure was November 2nd, the seventy-fifth anniversary of broadcasting. Pretty neat, huh?
 
 [01:01:47] Caller 10:  
 Well, that'll work. One other thing, your friend Charles, your acquaintance Charles.

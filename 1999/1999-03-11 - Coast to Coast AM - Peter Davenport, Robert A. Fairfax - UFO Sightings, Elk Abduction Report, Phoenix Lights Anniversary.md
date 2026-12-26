@@ -574,7 +574,7 @@ Because it is very difficult to believe. If you would permit me, I would like to
 Absolutely.
 
 [00:46:48] Peter Davenport:  
-Of the first report we got, this first came in on the. Actually, this is a brief conversation I had with a gentleman. This came in on the first of March, just about three or four days after the event, after it had been preliminarily investigated by some of the people who were involved.
+Of the first report we got, this first came in on the. Actually, this is a brief conversation I had with a gentleman. This came in on the 1st of March, just about three or four days after the event, after it had been preliminarily investigated by some of the people who were involved.
 
 [00:47:05] Art Bell:  
 But this is what put you onto it.
@@ -856,7 +856,7 @@ One thing I might add, Art, when we were examining this dead female elk, we actu
 Dead ticks.
 
 [01:05:59] Peter Davenport:  
-Dead ticks. Now, my experience with ticks is that when an animal dies and starts getting cool, the ticks generally will leave the animal. These ticks appeared to be still clinging to the animal. The animal was first seen on the first of March, Monday morning,
+Dead ticks. Now, my experience with ticks is that when an animal dies and starts getting cool, the ticks generally will leave the animal. These ticks appeared to be still clinging to the animal. The animal was first seen on the 1st of March, Monday morning,
 
 [01:06:19] Art Bell:  
 And the ticks were dead.
@@ -1033,7 +1033,7 @@ Yeah. It was so silent as this object passed over them. They could hear the crit
 That sounds just like my sighting, just like my sighting, and exactly like it. God, what is going on, Peter?
 
 [01:14:27] Peter Davenport:  
-Yeah, I wish I knew, Art. I'm not able to say any more than the average person on the city streets what all of this means. But I am in a privileged position, of course, to be able to have an oversight of the country and what's going on. And my impression is that these sightings are becoming more overt. These things are showing themselves much more brazenly than has been the case in the past, and it's happening much more frequently. You recall the sighting that Roger Leir and I reported on the second of March that we had had in Laughlin on the twenty seventh of February.
+Yeah, I wish I knew, Art. I'm not able to say any more than the average person on the city streets what all of this means. But I am in a privileged position, of course, to be able to have an oversight of the country and what's going on. And my impression is that these sightings are becoming more overt. These things are showing themselves much more brazenly than has been the case in the past, and it's happening much more frequently. You recall the sighting that Roger Leir and I reported on the 2nd of March that we had had in Laughlin on the 27th of February.
 
 [01:15:11] Art Bell:  
 I've got a little news for you on that one. I got a lot of emails, follow up emails to that. It was seen in Arizona.
@@ -1198,7 +1198,7 @@ Yeah, let's go to Los Angeles, and I hope we have a few listeners down there ton
 No, that's right.
 
 [01:26:02] Peter Davenport:  
-It gets interesting towards the end. Here we go. It's actually in La Mirada, which I think is about 15 miles east of Los Angeles. All right. This is Sunday, the seventh of March, just four days ago. Here we go.
+It gets interesting towards the end. Here we go. It's actually in La Mirada, which I think is about 15 miles east of Los Angeles. All right. This is Sunday, the 7th of March, just four days ago. Here we go.
 
 [01:26:15] Unknown Speaker 5 (recording):  
 On the seventh of March at 5:20 in the morning, in suburban Los Angeles, my husband was leaving. He's a police motor officer to go to work. Under heavy cloud cover, he was standing in the driveway. He called me up to see if we were wondering if it was going to rain. Under the clouds was a large, yellow, round-shaped something. At first we thought it might be a planet. Realized it was under the cloud cover. We then got the binoculars, came out. As I came out, he said, "Look, a smaller portion pulled away or broke off, and at a measured pace took off in a southeasterly direction and disappeared into the clouds." After that disappeared, the larger and by this time I was looking through the binoculars. It was not a solid yellow or light as it would be with a star or a planet. Light and dark, light and dark, light and dark, and it then took off at also a measured pace and went in a northeasterly direction. We thought it might be something going to Edwards Air Force Base. There has been nothing in any of the papers or on TV. Frequently things like that are called into TV stations and they mention it on air.
@@ -1306,7 +1306,7 @@ Oh, there's all sorts of stuff going on, you know. Roger Leir and I were on the 
 Many, many people saw those objects. Peter.
 
 [01:32:22] Peter Davenport:  
-Yes, he was in Chloride, Arizona, which I estimate is about 20 miles, maybe to the northeast, maybe east northeast of Laughlin. And we got the report. I read it with eager delight because it tended to confirm the sighting that fifty of us had had right on the western bank of the Colorado River. And I quickly wrote him back asking him how he had found us, whether he had heard the broadcast on the second of March. He said he no, no, he didn't know about us, hadn't heard the broadcast. The interesting thing about his report, Art, is he was twenty or thirty miles to the east of the observers that Roger and I were standing with in Laughlin, Nevada, and the objects were even to the east of him.
+Yes, he was in Chloride, Arizona, which I estimate is about 20 miles, maybe to the northeast, maybe east northeast of Laughlin. And we got the report. I read it with eager delight because it tended to confirm the sighting that fifty of us had had right on the western bank of the Colorado River. And I quickly wrote him back asking him how he had found us, whether he had heard the broadcast on the 2nd of March. He said he no, no, he didn't know about us, hadn't heard the broadcast. The interesting thing about his report, Art, is he was twenty or thirty miles to the east of the observers that Roger and I were standing with in Laughlin, Nevada, and the objects were even to the east of him.
 
 [01:33:11] Art Bell:  
 Of him. All right. Well, I had a whole raft. I should have talked to you about this. I had a whole raft of emails from people who saw these objects, Peter.
@@ -1336,7 +1336,7 @@ Yeah, this woman who just reported from La Mirada, she pointed out that there we
 I hear you.
 
 [01:34:49] Peter Davenport:  
-And we hear that all the time. In fact, it's reminiscent of a report from the second of February that I think I played on an earlier program, an earlier program of Coast from Sicklerville, New Jersey. It's about fifteen twenty miles southeast of Philadelphia. That's exactly what the woman reported she allegedly had seen on the second of February this year. So there's consistency between these reports.
+And we hear that all the time. In fact, it's reminiscent of a report from the 2nd of February that I think I played on an earlier program, an earlier program of Coast from Sicklerville, New Jersey. It's about fifteen twenty miles southeast of Philadelphia. That's exactly what the woman reported she allegedly had seen on the 2nd of February this year. So there's consistency between these reports.
 
 [01:35:14] Art Bell:  
 But I mean, even our own government, our own air force, we've got stealth fighters, we've got stealth bombers, we've got black helicopters, and if we don't want them seen, at night, they don't get seen.
@@ -1857,7 +1857,7 @@ There's a one upside down on that one, and a backwards B.
 There's a what now?
 
 [02:15:32] Caller 9 (Marty):  
-The date on the November the twelfth.
+The date on the November the 12th.
 
 [02:15:34] Art Bell:  
 Yes.
@@ -3014,7 +3014,7 @@ Hi. This is Greg from Rhode Island.
 Rhode Island. Hi, Greg.
 
 [03:07:06] Caller 24 (Greg):  
-Yeah. Hi. I just wanted to tell you, February seventh, I woke up about one o'clock, and I was listening to your show.
+Yeah. Hi. I just wanted to tell you, February 7th, I woke up about one o'clock, and I was listening to your show.
 
 [03:07:16] Art Bell:  
 Yes.

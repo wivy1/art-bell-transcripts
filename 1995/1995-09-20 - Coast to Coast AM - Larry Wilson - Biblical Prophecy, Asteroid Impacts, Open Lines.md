@@ -104,13 +104,13 @@ In 1988, when I began espousing my views that the Bible predicts two asteroid im
 In your head, huh? Where do you find? And I'm-I don't like Bible scripture quoting, but I suppose it'll be somewhat unavoidable because I've got to ask you where in the Bible you find support for what you're saying.
 
 [00:14:17] Larry Wilson:  
-Okay, in Revelation chapter eight.
+Okay, in Revelation chapter 8.
 
 [00:14:20] Art Bell:  
 Yep.
 
 [00:14:20] Larry Wilson:  
-There's a statement starting in verse eight. It talks, or verse, verse nine actually. No, I said it right, verse eight here. It says the second angel sounded his trumpet, and something like a huge mountain, all ablaze, was thrown into the sea. And then in verse ten, the third angel sounded his trumpet, and a great star, blazing like a torch, fell from the sky.
+There's a statement starting in verse 8. It talks, or verse, verse 9 actually. No, I said it right, verse 8 here. It says the second angel sounded his trumpet, and something like a huge mountain, all ablaze, was thrown into the sea. And then in verse 10, the third angel sounded his trumpet, and a great star, blazing like a torch, fell from the sky.
 
 [00:14:54] Art Bell:  
 Fell from the sky into the earth.
@@ -218,7 +218,7 @@ Now now back to the story.
 All right.
 
 [00:23:41] Larry Wilson:  
-There there are there is a four trumpet sequence. Let me give the let me give it a larger picture and then go through the details. The first trumpet of Revelation sounds in Revelation eight, verse seven, and there is a meteoric firestorm of burning hail, so we have a cosmic catastrophe that that causes global fires all over the world, and the Bible says a third of the trees and all the green grass was burned up. It's sort of like, if I understand it correctly, like our passing through the Leonid asteroid belt every November, December, and January.
+There there are there is a four trumpet sequence. Let me give the let me give it a larger picture and then go through the details. The first trumpet of Revelation sounds in Revelation 8, verse 7, and there is a meteoric firestorm of burning hail, so we have a cosmic catastrophe that that causes global fires all over the world, and the Bible says a third of the trees and all the green grass was burned up. It's sort of like, if I understand it correctly, like our passing through the Leonid asteroid belt every November, December, and January.
 
 [00:24:26] Art Bell:  
 Huh.
@@ -589,7 +589,7 @@ You agree with that?
 Yes.
 
 [00:49:28] Caller 1 (John):  
-Okay, and then it talks about you must be ready for the Son of God. Over in verse forty, you said you must be ready because the Son of Man will come in an hour when you least expect it.
+Okay, and then it talks about you must be ready for the Son of God. Over in verse 40, you said you must be ready because the Son of Man will come in an hour when you least expect it.
 
 [00:49:38] Larry Wilson:  
 Yes.
@@ -883,13 +883,13 @@ Yes.
 Is that what it'll be called?
 
 [01:00:08] Larry Wilson:  
-That's the word. The word wormwood is taken from a reference in Jeremiah chapter nine, where in ancient times, because of Israel's great apostasy, God gave Israel poisonous waters to drink, called wormwood, and as a result of this impact of the blazing star, the water becomes poisonous or bitter.
+That's the word. The word wormwood is taken from a reference in Jeremiah chapter 9, where in ancient times, because of Israel's great apostasy, God gave Israel poisonous waters to drink, called wormwood, and as a result of this impact of the blazing star, the water becomes poisonous or bitter.
 
 [01:00:37] Caller 4 (Woody):  
 Yes,
 
 [01:00:38] Larry Wilson:  
-And many people die from drinking it. And the name is wormwood, in the same respect as it was in Jeremiah nine. I think verse fifteen. I remember. So the asteroid itself is not called Wormwood, as we would label it. Rather, its significance has the same as the poisonous waters as in Jeremiah 9.
+And many people die from drinking it. And the name is wormwood, in the same respect as it was in Jeremiah 9. I think verse 15. I remember. So the asteroid itself is not called Wormwood, as we would label it. Rather, its significance has the same as the poisonous waters as in Jeremiah 9.
 
 [01:01:00] Art Bell:  
 Larry, will we see it coming?
@@ -988,7 +988,7 @@ I just wanted to ask Larry, which cataclysmic event is going to do us in first?
 Good question.
 
 [01:09:00] Larry Wilson:  
-There, here is an interesting thing in Revelation eight verse five, there's a scene in which John writes that he saw an angel in heaven ministering at the altar of incense, and this angel casts down his censer. Now, bear in mind this is before the trumpets began.
+There, here is an interesting thing in Revelation 8 verse 5, there's a scene in which John writes that he saw an angel in heaven ministering at the altar of incense, and this angel casts down his censer. Now, bear in mind this is before the trumpets began.
 
 [01:09:25] Unknown Speaker 3:  
 Okay.

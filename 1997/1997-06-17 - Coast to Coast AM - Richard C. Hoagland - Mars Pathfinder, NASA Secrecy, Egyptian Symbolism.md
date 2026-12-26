@@ -158,7 +158,7 @@ Oh sure, with the naked in the southern hemisphere.
 Ah.
 
 [00:15:51] Richard C. Hoagland:  
-With the naked eye, they're having a more distant view than we had when it came in, because it came in over the northern, you know, hemisphere of the Earth, over the northern ecliptic pole of the solar system, and it's leaving by the southern route, making a kind of a U turn at 90 degrees to our orbit. So the southern hemisphere is being regaled now with some of the views, not as close, obviously. After May fifth, it crossed the ecliptic heading south, and it's receding. I don't know exactly how far out it is tonight, but it with a pair of binoculars or a decent telescope, it's really still quite spectacular.
+With the naked eye, they're having a more distant view than we had when it came in, because it came in over the northern, you know, hemisphere of the Earth, over the northern ecliptic pole of the solar system, and it's leaving by the southern route, making a kind of a U turn at 90 degrees to our orbit. So the southern hemisphere is being regaled now with some of the views, not as close, obviously. After May 5th, it crossed the ecliptic heading south, and it's receding. I don't know exactly how far out it is tonight, but it with a pair of binoculars or a decent telescope, it's really still quite spectacular.
 
 [00:16:28] Art Bell:  
 Okay.
@@ -855,7 +855,7 @@ Okay, let me start with the launch, and then I'm going to do this back and forth
 Sure,
 
 [01:10:44] Richard C. Hoagland:  
-You got to have the right foundation to understand the magnitude of the data that we are presenting. The spacecraft was launched on December fourth. Its original launch date was supposed to be December second.
+You got to have the right foundation to understand the magnitude of the data that we are presenting. The spacecraft was launched on December 4th. Its original launch date was supposed to be December 2nd.
 
 [01:10:55] Art Bell:  
 Right.
@@ -885,7 +885,7 @@ Yep. Well, in those days, I mean, Art Bell was. Who were they to reckon with Art
 That is true,
 
 [01:11:31] Richard C. Hoagland:  
-And it's all due to the smartness of the American people and their ability to let these people know that they care. Anyway, on December fourth, the spacecraft was launched. If it had been launched on the third, which was the night bracketed by the second and the fourth, Mars, if you'd been standing at the Cape like I intended to do and able to speak on live camera like I was, you know, wanting to do, I would have been able to point out across the launch pad to Mars rising over the darkened Atlantic Ocean, with a crescent moon hanging up in the sky just above it, and I would have been able to announce that as that spacecraft lifted off, Mars was at 19.5 degrees above the Cape Canaveral horizon, in the constellation of Leo. Now, why is any of that important? Well, 19.5, of course, is the key number that comes out of this tetrahedral hyperdimensional decoding that we have been conducting on the ruins for so many years now. The Leo part is equally interesting, because as you may or may not know, we have now figured out that back years ago, almost 20 years ago, when Viking landed on Mars and the Viking orbiters were sweeping over and over the Martian terrain.
+And it's all due to the smartness of the American people and their ability to let these people know that they care. Anyway, on December 4th, the spacecraft was launched. If it had been launched on the third, which was the night bracketed by the second and the fourth, Mars, if you'd been standing at the Cape like I intended to do and able to speak on live camera like I was, you know, wanting to do, I would have been able to point out across the launch pad to Mars rising over the darkened Atlantic Ocean, with a crescent moon hanging up in the sky just above it, and I would have been able to announce that as that spacecraft lifted off, Mars was at 19.5 degrees above the Cape Canaveral horizon, in the constellation of Leo. Now, why is any of that important? Well, 19.5, of course, is the key number that comes out of this tetrahedral hyperdimensional decoding that we have been conducting on the ruins for so many years now. The Leo part is equally interesting, because as you may or may not know, we have now figured out that back years ago, almost 20 years ago, when Viking landed on Mars and the Viking orbiters were sweeping over and over the Martian terrain.
 
 [01:12:55] Art Bell:  
 Right.
@@ -1063,7 +1063,7 @@ We had to do that one more time. That was such a production. Thank you all. Peop
 
 Now we are about to enter an area that is very sensitive indeed. We discussed Egypt and how sensitive that is, and the information that we are going to be releasing soon. And we're beginning to talk about something that is going to blow your mind. Richard is going to predict that Mars Pathfinder will be lost. He is going to predict the date it will be lost, and then the date it will be again found, and why. That's what's coming up. Stay right where you are.
 
-All right. Mars Pathfinder was launched December fourth. It is due to arrive in the vicinity of Mars July fourth of this year. July fourth, Independence Day. Interesting day, huh? Richard C. Hoagland is predicting Mars Pathfinder will mysteriously, or not so, disappear and then reappear. He's got his neck out a million miles. He has not yet given us the dates when this will occur. Everybody is always saying of prophets and other people I have on the show, "Damn it, give us something in the short term you think is going to happen." You know, pinning people down. Richard C. Hoagland is not a prophet. He is a scientist, and so he's basing this prediction not on something gleaned by Chen or some voice that came to him in the night, but by good hard science. Richard, when is Mars Pathfinder going to disappear?
+All right. Mars Pathfinder was launched December 4th. It is due to arrive in the vicinity of Mars July fourth of this year. July fourth, Independence Day. Interesting day, huh? Richard C. Hoagland is predicting Mars Pathfinder will mysteriously, or not so, disappear and then reappear. He's got his neck out a million miles. He has not yet given us the dates when this will occur. Everybody is always saying of prophets and other people I have on the show, "Damn it, give us something in the short term you think is going to happen." You know, pinning people down. Richard C. Hoagland is not a prophet. He is a scientist, and so he's basing this prediction not on something gleaned by Chen or some voice that came to him in the night, but by good hard science. Richard, when is Mars Pathfinder going to disappear?
 
 [01:34:22] Richard C. Hoagland:  
 Within the next two or three days.
@@ -1524,7 +1524,7 @@ Called radio. That's called radio. Well, it was worth it. It was worth the wait 
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [02:00:44] Art Bell:  
-What an absolutely incredible resolution to a very frustrating buildup. I know it had to be done that way, and I have some significant questions for Richard. He is making a very profound short-term prediction, and that is that Mars Pathfinder will, within the next two or three days, be lost. Everybody will go crazy, and then suddenly it will be found again. But instead of landing on Mars on December fourth, if everything Richard has been talking about is correct, Pathfinder instead will land on July twentieth, and it will not land where it was going to land. It will land instead at Cydonia. That's where we'll pick it up in a moment.
+What an absolutely incredible resolution to a very frustrating buildup. I know it had to be done that way, and I have some significant questions for Richard. He is making a very profound short-term prediction, and that is that Mars Pathfinder will, within the next two or three days, be lost. Everybody will go crazy, and then suddenly it will be found again. But instead of landing on Mars on December fourth, if everything Richard has been talking about is correct, Pathfinder instead will land on July 20th, and it will not land where it was going to land. It will land instead at Cydonia. That's where we'll pick it up in a moment.
 
 All right, back now to Richard C. Hoagland. Richard, my God, of all places where they would land, Cydonia, which is the one region that you and I both know they have avoided like the plague, like the Martian plague. And you're telling me now they're going to go out of their way to land at Cydonia.
 
@@ -2039,7 +2039,7 @@ And the good guys will most assuredly win. I wanted to share some data points wi
 Okay,
 
 [02:44:42] Caller 9:  
-The Great Pyramid actually was. I don't know what you're going on as the dating points that you're starting from for reference points having to do with the other pyramids in the area. But the Great Pyramid itself actually is totally different from the others, and it was built unbeknownst to most scholars, it was built with the cornerstone being laid on June twenty first, 3434 BC, which puts it considerably earlier than most scholars would.
+The Great Pyramid actually was. I don't know what you're going on as the dating points that you're starting from for reference points having to do with the other pyramids in the area. But the Great Pyramid itself actually is totally different from the others, and it was built unbeknownst to most scholars, it was built with the cornerstone being laid on June 21st, 3434 BC, which puts it considerably earlier than most scholars would.
 
 [02:45:10] Richard C. Hoagland:  
 Now let me stop you there. What is your source reference on this?

@@ -420,7 +420,7 @@ A little bit of it, yeah.
 A little bit. Well. You know, as I mentioned in the first hour, I'm just a talk show host. That's all I am, talking head. But I've spent oh god, Michael, virtually every day for months and months and months now watching the financial channels and trying to make sense of what's going on right now. And I've concluded we're headed for a depression. I think we're headed for a depression, Michael, a real depression. Now it's not going to be. Perhaps it won't look like the one in the Great Depression. There'll be some differences, but a depression nevertheless. What do you think?
 
 [00:42:38] Michael J. Panzner:  
-Well, chapter seven of my 2007 book is depression, and chapter eight is hyperinflation. So I guess you could say we're on the same wavelength here.
+Well, chapter 7 of my 2007 book is depression, and chapter 8 is hyperinflation. So I guess you could say we're on the same wavelength here.
 
 [00:42:50] Art Bell:  
 Yeah, I guess we are. All right, I think for the audience, what we can do or should try to do is to start out by saying how the hell did we get here? Boy, it happened fast, Michael. America was so big, and our economy so giant, our military-well, it still is-but we were just so big for this to happen this quickly astounded me. How did we get to this point?

@@ -266,7 +266,7 @@ I'll be darned. Yeah, the only reason I'm a farmer and I'm out in the weather a 
 Yes, sir.
 
 [00:38:59] Caller 5:  
-And here it is, December sixth, and I haven't hardly needed a jacket.
+And here it is, December 6th, and I haven't hardly needed a jacket.
 
 [00:39:03] Art Bell:  
 Well, it is even strange here. Normally, I live. People think I'm in the arid desert, and I guess I am. But I have right in front of me an 11,900 foot mountains right outside my door, just about. And by September mid, there should be snow up there. There is no snow up there, and this is coming up on mid December.

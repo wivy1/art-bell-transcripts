@@ -364,7 +364,7 @@ Well, they're like everything else, subject to interpretation.
 Yeah, confusing.
 
 [00:31:21] Art Bell:  
-Yes, very confusing. Thank you very much for the call. Now, you can rate the chances of Earth being hit by a comet or asteroid or some other piece of space junk. How would you rate those chances against the occurrence of something violent on April nineteenth, Friday? You don't have to be Nostradamus to look at this coming Friday and know there could be trouble. I'm still. I'm getting these. In fact, I threw one away. I'm not even going to read it to you, from some militia, about just horrible, threatening stuff. And there's just a lot of nasty stuff going on out there right now, so it would not surprise me. I hope nothing happens, but I've got a feeling that is an important date and. It's beginning to feel a little bit like a living in Israel in this country. In Israel, people have to worry constantly about Katyusha rockets. They've got to worry about people who, you know, strap explosives to themselves and set it off-suicide bombers-and we're not far from that here. So, if something else occurs on April 19th, it's going to begin to mark this day as a day for terror in the U.S. East of the Rockies, you're on the air. Hi.
+Yes, very confusing. Thank you very much for the call. Now, you can rate the chances of Earth being hit by a comet or asteroid or some other piece of space junk. How would you rate those chances against the occurrence of something violent on April 19th, Friday? You don't have to be Nostradamus to look at this coming Friday and know there could be trouble. I'm still. I'm getting these. In fact, I threw one away. I'm not even going to read it to you, from some militia, about just horrible, threatening stuff. And there's just a lot of nasty stuff going on out there right now, so it would not surprise me. I hope nothing happens, but I've got a feeling that is an important date and. It's beginning to feel a little bit like a living in Israel in this country. In Israel, people have to worry constantly about Katyusha rockets. They've got to worry about people who, you know, strap explosives to themselves and set it off-suicide bombers-and we're not far from that here. So, if something else occurs on April 19th, it's going to begin to mark this day as a day for terror in the U.S. East of the Rockies, you're on the air. Hi.
 
 [00:32:51] Caller 6:  
 Yes. Hi, Art. I'm calling from Fort Wayne, Indiana.
@@ -3253,7 +3253,7 @@ Do you think that there will?
 I think they were very patient.
 
 [03:12:16] Art Bell:  
-Do you think just your best guess? Do you think there'll be repercussions this April nineteenth, this Friday?
+Do you think just your best guess? Do you think there'll be repercussions this April 19th, this Friday?
 
 [03:12:23] Caller 50 (Charlie Liberal):  
 Yes, and I think some people are going to blame. I don't think you'll have anything as big as as what happened in Oklahoma, but I think you'll have some small incidents, and I think it's terrible how how people blame that on the government. I'll tell you this though: if you have another Oklahoma, you are going to have a semi civil war in this country, and who you know who you have to blame it on? Blame it on the extremists because it's not the government's fault.

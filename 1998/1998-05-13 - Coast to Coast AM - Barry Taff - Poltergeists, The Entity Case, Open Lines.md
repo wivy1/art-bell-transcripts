@@ -824,7 +824,7 @@ Basically, because he was unconscious and he hit the wall with a resounding crac
 Right?
 
 [01:22:38] Barry Taff:  
-And almost everything that we experienced and we documented is in this video, and even more of this story is contained in the chapter in my book, Chapter Four called excuse me Chapter Three called "The Hazardous Haunting." Now this is this case is unique because it's very rare for this phenomena to attack people. It's even rare for this phenomena to attack those people investigating it. So this is unprecedented. And poor Jeff, his life has been turned inside down and you know, I mean upside down inside out. He's basically demonstrated symptoms of post-traumatic stress disorder.
+And almost everything that we experienced and we documented is in this video, and even more of this story is contained in the chapter in my book, Chapter 4 called excuse me Chapter 3 called "The Hazardous Haunting." Now this is this case is unique because it's very rare for this phenomena to attack people. It's even rare for this phenomena to attack those people investigating it. So this is unprecedented. And poor Jeff, his life has been turned inside down and you know, I mean upside down inside out. He's basically demonstrated symptoms of post-traumatic stress disorder.
 
 [01:23:16] Art Bell:  
 Of course.
@@ -998,13 +998,13 @@ And no one likes that uncertainty before them. And you know it. It's like at som
 Well, in your new book, what did you look at when you looked at UFOs? What did you look at?
 
 [01:47:13] Barry Taff:  
-Well, the first thing was Chapter Seven. It's called Anatomy of an EBE, and I made a very clear connection with the fact that a model for the dinosaur, for what it would have evolved into, called the dinosauroid, it was talked about in Omni in 1980.
+Well, the first thing was Chapter 7. It's called Anatomy of an EBE, and I made a very clear connection with the fact that a model for the dinosaur, for what it would have evolved into, called the dinosauroid, it was talked about in Omni in 1980.
 
 [01:47:27] Art Bell:  
 Right.
 
 [01:47:28] Barry Taff:  
-That image is exactly, almost exactly, what people describe when they're abducted. Now, is that coincidence? I don't think so. Are we seeing a species that evolved from reptiles into a humanoid reptile, and is coming here and is playing god with us? Or is maybe trying to maybe, as I said in Chapter Ten, UFOs-the bottom line-maybe these beings know something about our future we don't, and maybe we're being hybridized, as people like Budd Hopkins and Dr. Dave Jacobs say, because maybe they know we won't be here very long, or maybe there'll be a catastrophe, or maybe they're trying to populate a star in another system and recreate what they did here, both a little minor alteration. And we're basically, we're, you know, if we're being used as guinea pigs and genetic source material, that's not something you divulge to your population. I mean, look at Budd Hopkins' last book, Witnessed. It's an exceptional book, and you know, assuming it's all as it appears to be, it's one of the most extraordinary cases on record.
+That image is exactly, almost exactly, what people describe when they're abducted. Now, is that coincidence? I don't think so. Are we seeing a species that evolved from reptiles into a humanoid reptile, and is coming here and is playing god with us? Or is maybe trying to maybe, as I said in Chapter 10, UFOs-the bottom line-maybe these beings know something about our future we don't, and maybe we're being hybridized, as people like Budd Hopkins and Dr. Dave Jacobs say, because maybe they know we won't be here very long, or maybe there'll be a catastrophe, or maybe they're trying to populate a star in another system and recreate what they did here, both a little minor alteration. And we're basically, we're, you know, if we're being used as guinea pigs and genetic source material, that's not something you divulge to your population. I mean, look at Budd Hopkins' last book, Witnessed. It's an exceptional book, and you know, assuming it's all as it appears to be, it's one of the most extraordinary cases on record.
 
 [01:48:34] Art Bell:  
 Undeniable.
@@ -1592,7 +1592,7 @@ The final chapter just really jumps into what we've been talking about tonight. 
 Yes.
 
 [02:39:36] Art Bell:  
-Chapter fourteen. I mean, that's incredible that you would begin to make that connection. And in what way do you feel there is one? What have you seen in the world of psi that seems to be a connection to UFOs?
+Chapter 14. I mean, that's incredible that you would begin to make that connection. And in what way do you feel there is one? What have you seen in the world of psi that seems to be a connection to UFOs?
 
 [02:39:50] Barry Taff:  
 For example, one of our most unusual cases was from almost 20 years ago, out in Sunland, and woman was seeing what she thought were apparitions, objects moving about the house on their own. You know, typical apports as we call them. Right. Things disappearing and reappearing. Right. Strange pounding, banging noises. Right. And I said, when did it begin? She goes, Well, I was walking in the canyon when I take a little stroll, I saw a big glowing dish, like a disc. And from there on it proceeded where these like humanoid apparitions were, you know, harassing her. And the end result was she disappeared. We don't know where she went. Her kids couldn't find her. We couldn't find her. But nothing. There was no evidence of foul play. Nothing was taken.

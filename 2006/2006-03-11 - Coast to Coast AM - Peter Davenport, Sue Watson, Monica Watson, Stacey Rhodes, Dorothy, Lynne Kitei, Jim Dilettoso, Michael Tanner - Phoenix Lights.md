@@ -1235,7 +1235,7 @@ Formation, and in cadence, right in step with each other as they came over. I wo
 Well, what about Peter's famous question? The size of your thumb if you hold it out, or your fist, or
 
 [01:17:00] Dorothy:  
-Right. Also, our formation was quite large. Our major intersections on my end of town are one mile apart, and at first, when we first saw the lights, I thought, "Good Lord, it's the size of a couple of football fields wide." But as it approached our position and went overhead, I would say it went from Cheyenne to Craig Road. It must have been well over a mile wide. A fist doesn't get it, as the previous guest mentioned. A newspaper held up in front of your face would probably be about right. It was huge. It was very wide, very silent. It was a silent night on March twelfth, anyway, and we strained to hear anything. And with our mouths hanging open, it went directly overhead and just proceeded without pausing. That's another difference between us and the Phoenix lights. It did not pause. It did not stop. It just marched silently overhead and continued east-northeast.
+Right. Also, our formation was quite large. Our major intersections on my end of town are one mile apart, and at first, when we first saw the lights, I thought, "Good Lord, it's the size of a couple of football fields wide." But as it approached our position and went overhead, I would say it went from Cheyenne to Craig Road. It must have been well over a mile wide. A fist doesn't get it, as the previous guest mentioned. A newspaper held up in front of your face would probably be about right. It was huge. It was very wide, very silent. It was a silent night on March 12th, anyway, and we strained to hear anything. And with our mouths hanging open, it went directly overhead and just proceeded without pausing. That's another difference between us and the Phoenix lights. It did not pause. It did not stop. It just marched silently overhead and continued east-northeast.
 
 [01:17:56] Art Bell:  
 Peter, did you get many reports from the Las Vegas area that night?
@@ -1262,7 +1262,7 @@ He had been at my home a few hours earlier, having cake and ice cream and taking
 Right?
 
 [01:20:21] Dorothy:  
-And they hadn't seen anything, so I did call you. And then March thirteenth, the Phoenix light sightings, and of course I always listen to Art Bell. I was listening to the program, and I could not believe what I was hearing. It sounded like the same thing, you know, 24 hours after what I've seen, exactly nearly. So March twelfth was his birthday. There's no doubt about it. I know you questioned me over and over, and I was getting a little irritated because I know what I saw, and I well I don't know what I saw, but know I saw something. But I know when I saw it.
+And they hadn't seen anything, so I did call you. And then March 13th, the Phoenix light sightings, and of course I always listen to Art Bell. I was listening to the program, and I could not believe what I was hearing. It sounded like the same thing, you know, 24 hours after what I've seen, exactly nearly. So March 12th was his birthday. There's no doubt about it. I know you questioned me over and over, and I was getting a little irritated because I know what I saw, and I well I don't know what I saw, but know I saw something. But I know when I saw it.
 
 [01:20:52] Peter Davenport:  
 Yes, and you got a good look at it, and the object you saw on that huge formation, Dorothy, were they self luminous, or is there any possibility that they might have been, for example, migratory birds in a wedge-shaped formation.
@@ -1562,7 +1562,7 @@ Well, it's possible that he had a sincere intention initially, commensurate with
 All right, but again, your findings rule out flares and don't rule really anything in. Is that a question?
 
 [01:50:39] Jim Dilettoso:  
-Well, let's consider one other interesting event. Scientific American magazine, July of that year, reported in a ten-page story that the La Silla telescope and Hubble telescope had imaged very unusual gamma bursts of radiation in a distant galaxy, and then apparently in our solar system. How could this be? On the night of March thirteenth. Now that's an interesting set of circumstances.
+Well, let's consider one other interesting event. Scientific American magazine, July of that year, reported in a ten-page story that the La Silla telescope and Hubble telescope had imaged very unusual gamma bursts of radiation in a distant galaxy, and then apparently in our solar system. How could this be? On the night of March 13th. Now that's an interesting set of circumstances.
 
 [01:51:11] Art Bell:  
 It is, and one I haven't heard related before.

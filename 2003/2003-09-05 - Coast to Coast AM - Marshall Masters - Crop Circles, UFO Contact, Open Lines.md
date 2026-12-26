@@ -8,7 +8,7 @@
 From the high desert and the great American Southwest, I bid you all good evening, good morning, good afternoon, wherever you may be in all the world's time zones. From this great now drying, finally drying high desert, I'm Art Bell. Great to be in for George Noory. Thank you, George, and Premiere Radio Networks, and everybody involved. Great to be here. Our first hour tonight, we're going to examine a pretty close-in, perhaps, phenomenon. There are people who think that a 1995 crop circle may have predicted something for September 6, so we won't have long to wait. Whatever that is. Coming up, Marshall Masters in a moment. Next hour, after reading all of the possibilities, I've decided we are simply going to throw open the unscreened dimensional portals and see what hops through. In other words, we'll just have fun. But coming up in a moment, Marshall Masters is a former CNN science features news producer, freelance technical writer, television analyst, and publisher of the website `yowusa.com`. YOWUSA, I guess he spent three years researching the material for his book *Godschild Covenant: Return of Nibiru*, has written extensively on Nibiru flyby-related topics, to include catastrophic Earth changes, crop circles, impact events, and future technologies. So, coming up in a moment, we'll find out what all this is about about the sixth. I mean, it's just right around the corner, after all. Stay right there.
 
 [00:02:12] Art Bell:  
-A crop circle that may look at the date September sixth as something of some event, some catastrophic event. I don't know an alignment of the planets. A crop circle covered up by a government. All of that is what we're about to talk to. Welcome to the program, Marshall.
+A crop circle that may look at the date September 6th as something of some event, some catastrophic event. I don't know an alignment of the planets. A crop circle covered up by a government. All of that is what we're about to talk to. Welcome to the program, Marshall.
 
 [00:02:35] Marshall Masters:  
 Welcome.
@@ -221,7 +221,7 @@ Well, it's something where this particular message. What was curious about it is
 I mean, you say here in the final final analysis, I believe that we've been denied another important crop circle message, as the early season trends in England were showing a buildup to something significant. So here you think it's going to be significant, not benign, or I guess it could be benign and significant, huh?
 
 [00:16:26] Marshall Masters:  
-Well, it was, and I think that the August ninth article that I did with the crop circle key was probably a triggering event in this whole sequence, and the reason why was that I just put it up on the site a day and a half ago, and we are declaring it a contact event. That reoccurring glyph that I had told you about earlier, it caught the attention of a fellow by the name of Matt Rock, who is a Canadian crop circle researcher, and he started analyzing it, and he found that that recurring glyph that appeared four times and on the fourth time was the header of a large message, was actually a formation of stars in the constellation Pisces, and we have published that on the site. So the August ninth interpretation that I put up, while I didn't know it at the time, basically I had found that part of the header message that said this is where the signal is going to be coming from, or where the formation, whatever's whoever the sender of the message is.
+Well, it was, and I think that the August 9th article that I did with the crop circle key was probably a triggering event in this whole sequence, and the reason why was that I just put it up on the site a day and a half ago, and we are declaring it a contact event. That reoccurring glyph that I had told you about earlier, it caught the attention of a fellow by the name of Matt Rock, who is a Canadian crop circle researcher, and he started analyzing it, and he found that that recurring glyph that appeared four times and on the fourth time was the header of a large message, was actually a formation of stars in the constellation Pisces, and we have published that on the site. So the August 9th interpretation that I put up, while I didn't know it at the time, basically I had found that part of the header message that said this is where the signal is going to be coming from, or where the formation, whatever's whoever the sender of the message is.
 
 [00:17:31] Art Bell:  
 So then you think the message is coming from
@@ -2851,10 +2851,10 @@ Well, I can't get into that right now, but I am involved with that.
 Ah, you're involved.
 
 [02:42:30] Caller 34 (Michael):  
-Oh yes, yes, and that's why I wanted you to talk to Tom Danheiser, who has my number, because by October the seventh, you're going to see a dramatic breakthrough in the world.
+Oh yes, yes, and that's why I wanted you to talk to Tom Danheiser, who has my number, because by October the 7th, you're going to see a dramatic breakthrough in the world.
 
 [02:42:46] Art Bell:  
-All right, we're marking that one down on the calendar, October seventh. Dramatic breakthrough in the Middle East, west of the Rockies. You're on the air. Hello.
+All right, we're marking that one down on the calendar, October 7th. Dramatic breakthrough in the Middle East, west of the Rockies. You're on the air. Hello.
 
 [02:42:53] Caller 35:  
 Hello, Art. Good to hear your voice.

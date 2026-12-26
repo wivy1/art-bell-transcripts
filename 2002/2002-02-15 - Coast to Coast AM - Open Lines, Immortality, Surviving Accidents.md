@@ -2719,7 +2719,7 @@ And they took all the blood out of her and stuff. Everything.
 Yes, true.
 
 [02:39:00] Caller 35:  
-And she died. Well, it was really comforting to me because I had a friend die December first, and all the stuff that people have been saying at church, and I was like, "Oh, yeah, okay, you know, it's fine." I read in the Bible, but when she actually said it gave me lots and lots of comfort.
+And she died. Well, it was really comforting to me because I had a friend die December 1st, and all the stuff that people have been saying at church, and I was like, "Oh, yeah, okay, you know, it's fine." I read in the Bible, but when she actually said it gave me lots and lots of comfort.
 
 [02:39:14] Art Bell:  
 Believe me, I understand. I feel the same way. Thank you very much.

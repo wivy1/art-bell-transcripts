@@ -649,7 +649,7 @@ I'll be there in June. In
 June.
 
 [00:41:46] Joy Gilbert:  
-June eleventh. I'll be June eleventh. I'll be speaking at East West Bookstore. So tell her to call East West Bookstore, and I'll be happy to chat with her about those perceptions.
+June 11th. I'll be June eleventh. I'll be speaking at East West Bookstore. So tell her to call East West Bookstore, and I'll be happy to chat with her about those perceptions.
 
 [00:41:57] Art Bell:  
 All right, are you up for some calls?

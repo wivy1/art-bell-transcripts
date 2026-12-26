@@ -3766,7 +3766,7 @@ No, but today is a holiday.
 Ah.
 
 [03:31:30] Caller 36 (Nancy):  
-It's all everything shuts down today, being November first. It's I can't remember what they call it. It's kind of like our Saint All Saints Day, and it's you know it's a very Catholic area, and nothing is open. Usually they have flea markets on the first Saturday of the month. Nothing, nothing happens.
+It's all everything shuts down today, being November 1st. It's I can't remember what they call it. It's kind of like our Saint All Saints Day, and it's you know it's a very Catholic area, and nothing is open. Usually they have flea markets on the first Saturday of the month. Nothing, nothing happens.
 
 [03:31:51] Art Bell:  
 Well, I guess when you're in Bavaria, every day is Halloween. Anyway, listen, bless your heart for calling. Wonderful story. Thank you.

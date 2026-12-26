@@ -12,7 +12,7 @@ Now, tomorrow night we are going to have a guest. Tomorrow night is going to be 
 
 All right, this is, since we do have a guest tomorrow night. This is going to be kind of more like a Friday night, Saturday, and there are a lot of people off, as a matter of fact, on Friday anyway, aren't there? So, so maybe it is more, even more than I think, very much like Friday night, Saturday morning. Anyway, good to have you.
 
-We're getting new affiliates. We've got a new affiliate coming Monday in Liberal, Kansas. As a matter of fact, if I can find it, I really ought to talk to you about that right now. What happened is my little clipboard fell down before the program, and I had to pick it up. Here it is: KSCB in Liberal, Kansas, and we're going to be welcoming them aboard on the fourteenth of October, October fourteenth, and I think that's. Let's see if today is the tenth. Yeah, that'll be just early next week. Also, another one, WJTN AM in Jamestown, New York, will be joining us, and we've got yet another New York affiliate on the way. I think I'll have the call letters in the next day or so, and so the network continues to build at a rapid, very rapid clip.
+We're getting new affiliates. We've got a new affiliate coming Monday in Liberal, Kansas. As a matter of fact, if I can find it, I really ought to talk to you about that right now. What happened is my little clipboard fell down before the program, and I had to pick it up. Here it is: KSCB in Liberal, Kansas, and we're going to be welcoming them aboard on the 14th of October, October 14th, and I think that's. Let's see if today is the tenth. Yeah, that'll be just early next week. Also, another one, WJTN AM in Jamestown, New York, will be joining us, and we've got yet another New York affiliate on the way. I think I'll have the call letters in the next day or so, and so the network continues to build at a rapid, very rapid clip.
 
 All right, the news of the day, such as it is, 187. As you all know, it passed overwhelmingly. California is in a big argument with itself over 187 right now, which of course greatly restricts or even eliminates services to illegal immigrants. It's also tied up in court right now, and in protest as well. There was an emergency session of the L.A. County Supervisors yesterday, and one of them, Mike Antonovich, said, quote, "California is not to be a sanctuary for those who deliberately break the law. Uncle Sam is not Uncle Sugar." End quote. A Hispanic supervisor, Gloria Molina, said, quote, "We have not only a public health crisis, but we have a duty and a responsibility for the overall well-being of L.A., Los Angeles County residents." End quote. Now let's think about that statement. Very carefully chosen words, designed to apparently include all residents, including illegal residents. Again, she said, quote, "We have not only a public health crisis, but we have a duty and a responsibility for the overall well-being of Los Angeles County residents." If indeed, as I would read it, those are carefully chosen words to say we have a duty and responsibility to take care of illegal immigrants, I say, baloney. I actually say a lot more than that, but I can't say it to you on the radio. Sure, you get the idea.
 
@@ -525,7 +525,7 @@ I'm calling from Santa Barbara, California.
 Okay, QSB country.
 
 [00:48:52] Caller 8:  
-Yes. Yeah, Santa Barbara. We call it. Anyway, I declare November eighth the new Mexican Independence Day here in Santa Barbara.
+Yes. Yeah, Santa Barbara. We call it. Anyway, I declare November 8th the new Mexican Independence Day here in Santa Barbara.
 
 [00:49:02] Art Bell:  
 Really?
@@ -1641,7 +1641,7 @@ Yeah, but we need to be careful here. We need to really protect this president f
 That's the best point.
 
 [01:42:50] Caller 28 (Mark):  
-And secondly, until January third, I think it is, Tom Foley is next in line for the presidency, he is the speaker of the house until January.
+And secondly, until January 3rd, I think it is, Tom Foley is next in line for the presidency, he is the speaker of the house until January.
 
 [01:43:01] Art Bell:  
 Yes.
@@ -1987,7 +1987,7 @@ Doing fine. Look, I got an idea.
 All right.
 
 [02:02:31] Caller 34 (Steve):  
-All right. Now I don't know. I don't know how other people are going to feel like that. Maybe somebody can get an idea. We can get rid. We can get rid of this entire administration on January fourth, and we can have Newt Gingrich as president of the United States.
+All right. Now I don't know. I don't know how other people are going to feel like that. Maybe somebody can get an idea. We can get rid. We can get rid of this entire administration on January 4th, and we can have Newt Gingrich as president of the United States.
 
 [02:02:45] Art Bell:  
 What do we do?

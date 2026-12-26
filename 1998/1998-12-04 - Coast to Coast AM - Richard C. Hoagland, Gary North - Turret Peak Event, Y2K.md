@@ -192,7 +192,7 @@ Really?
 Yep. And Frances deserves, you know, great credit in this because she's been keeping on it, keeping people alerted, you know, keeping the network going. And Peter Gersten spent quite a bit of money renting airtime on airplanes to fly over various sites for their reports.
 
 [00:12:50] Art Bell:  
-Yeah, I know Peter Gersten, who is usually a very reserved reporter of things of this sort, but even skeptical at times, has been all over this December seventh.
+Yeah, I know Peter Gersten, who is usually a very reserved reporter of things of this sort, but even skeptical at times, has been all over this December 7th.
 
 [00:13:05] Richard C. Hoagland:  
 Peter can see a pattern. Lawyers see patterns sometimes before the rest of us. And Peter, you know, his sixth sense is saying there's something going on here. Remember how you said even when it turned out to be quote a hoax, you know the Dore part. You said there's something here. Well, there is something.

@@ -3053,10 +3053,10 @@ One of the things about tonight's landing, there were six landings tonight.
 Six.
 
 [02:47:00] Caller 36 (Sasha):  
-Six. Yes. The one in the west was seen. The one in the Pacific was seen because of the setting of the sun, the timetable of your moons and sun. And one of the things we'd like you to be aware of is that we will be gathering on October ninth at High Ground at eight o'clock? Those who have already known that they know things are to come to High Ground nearest their home, the highest possible ground.
+Six. Yes. The one in the west was seen. The one in the Pacific was seen because of the setting of the sun, the timetable of your moons and sun. And one of the things we'd like you to be aware of is that we will be gathering on October 9th at High Ground at eight o'clock? Those who have already known that they know things are to come to High Ground nearest their home, the highest possible ground.
 
 [02:47:28] Art Bell:  
-On October ninth. All right. Well, thank you very much. Now, see, I think that that alien picked up on something said on yesterday's program. I can't be sure about that. Remember, remember the lady who called yesterday and said that there was going to be water. There would be water problems along the west coast on October ninth, and now we get this from this alien on High Ground, October ninth. Just a little bit suspicious. East of the Rockies, you're on the air. Hello.
+On October 9th. All right. Well, thank you very much. Now, see, I think that that alien picked up on something said on yesterday's program. I can't be sure about that. Remember, remember the lady who called yesterday and said that there was going to be water. There would be water problems along the west coast on October 9th, and now we get this from this alien on High Ground, October 9th. Just a little bit suspicious. East of the Rockies, you're on the air. Hello.
 
 [02:48:02] Caller 37 (Jamie):  
 Yeah, this is Jamie from Montgomery, Alabama.

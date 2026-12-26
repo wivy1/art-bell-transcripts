@@ -1069,13 +1069,13 @@ Oh, it's it. I've got to tell you candidly, the book is very controversial. Our 
 Yeah,
 
 [01:19:17] Chuck Missler:  
-Is controversial not because of the UFO background, we especially Mark has done such a thorough job at just trying to recap for the average listener the whole background. But candidly, that's pretty straightforward, solid stuff. The thing that's made the book very, very bitterly controversial is not the UFO stuff; it's the Bible stuff. Because in chapter ten, we deal very aggressively, very assertively, with the whole issue of Genesis chapter six, and it turns out that even though we take the classic position and defend it, I think thoroughly, pastors and many many people within the Christian community are really upset with us because they can't handle the whole idea of angels coming down and all that business. We present rather carefully and rather thoroughly the what's called what you might call the angel view of Genesis six that there were somehow some pretty strange beings that entered mankind's history to create a set of hybrids. That's in the Bible, and in fact, you really won't understand most of the Old Testament unless you recognize what's going on behind the scenes.
+Is controversial not because of the UFO background, we especially Mark has done such a thorough job at just trying to recap for the average listener the whole background. But candidly, that's pretty straightforward, solid stuff. The thing that's made the book very, very bitterly controversial is not the UFO stuff; it's the Bible stuff. Because in chapter 10, we deal very aggressively, very assertively, with the whole issue of Genesis chapter 6, and it turns out that even though we take the classic position and defend it, I think thoroughly, pastors and many many people within the Christian community are really upset with us because they can't handle the whole idea of angels coming down and all that business. We present rather carefully and rather thoroughly the what's called what you might call the angel view of Genesis six that there were somehow some pretty strange beings that entered mankind's history to create a set of hybrids. That's in the Bible, and in fact, you really won't understand most of the Old Testament unless you recognize what's going on behind the scenes.
 
 [01:20:28] Art Bell:  
 Well, we were talking again before you arrived, Chuck, with Dr. Eastman about genetics, and he said that our genetic code is in effect deteriorating, and that that would occur to any race that even with error correction, genetic code would slowly sort of deteriorate, and as we know from a lot of people who have claimed to have been abducted, the experimentation seems to be related to reproductive systems and to genetics.
 
 [01:21:00] Mark Eastman:  
-And by the way, Art, we cover that in detail in the book, in chapter five. That's something we can get into tonight as we go on.
+And by the way, Art, we cover that in detail in the book, in chapter 5. That's something we can get into tonight as we go on.
 
 [01:21:07] Art Bell:  
 All right. So. All right, gentlemen. Very good. Hold it right where you are. We're going to break, and you've got a good long oh, I don't know, ten minute or so break here. My guests are Chuck Missler and Doctor Mark Eastman, and we're talking. We're talking about the really the unthinkable for Christians. Many Christians, anyway, and that is the presence of others. Here once again is Loreena McKennitt. If I'm lucky, and I manage to get across town in Vancouver fast enough, this next coming Sunday, I'm going to be seeing her on stage. From the High Desert, I'm Art Bell, and this is Coast to Coast AM.
@@ -1297,7 +1297,7 @@ Yeah, I am not 100% convinced either way. I've had an awful lot of people that h
 But doesn't the whole concept, your concept of DNA deterioration, work pretty well with the concept of abduction?
 
 [01:48:58] Mark Eastman:  
-Well, we yes, in fact, we talk about that extensively, and Chuck has made some startling discoveries in the Book of Genesis, chapter six, that give gave us some disturbing, very disturbing insights on what may be going on. We may be seeing the return of the days of Noah, where interdimensional beings in the days of Noah tweaked with the DNA of modern of mankind and produced hybrid beings.
+Well, we yes, in fact, we talk about that extensively, and Chuck has made some startling discoveries in the Book of Genesis, chapter 6, that give gave us some disturbing, very disturbing insights on what may be going on. We may be seeing the return of the days of Noah, where interdimensional beings in the days of Noah tweaked with the DNA of modern of mankind and produced hybrid beings.
 
 [01:49:27] Art Bell:  
 Then yes, but at that time, is it not written that it was done in the physical? In other words,
@@ -1363,7 +1363,7 @@ I'm following the logical construction.
 Yes. Yes.
 
 [01:55:59] Mark Eastman:  
-I think the one of the pillars upon which our book is built is an area of expertise that Chuck Missler has deals with the book of Genesis chapter six, and I'd like to hear Chuck, for the benefit of your audience that has not had anybody really develop Genesis six from a Christian perspective, sort of give the overview of that and why it's relevant to UFOs and abductions.
+I think the one of the pillars upon which our book is built is an area of expertise that Chuck Missler has deals with the book of Genesis chapter 6, and I'd like to hear Chuck, for the benefit of your audience that has not had anybody really develop Genesis six from a Christian perspective, sort of give the overview of that and why it's relevant to UFOs and abductions.
 
 [01:56:21] Art Bell:  
 Indeed, go ahead, Chuck.
@@ -1387,7 +1387,7 @@ Or fallen ones. It comes from a it's a plural noun from the verb naphal, meaning
 Yes,
 
 [01:57:42] Chuck Missler:  
-It's translated giants in our English Bible for some strange reasons, and they happen to be giants, but that's not the point. The point is that they were a hybrid, and these hybrids apparently were a plot to contaminate the human genome, and that was part of God's plan was to keep that pure because He had a destiny that the Bible is really all about. That's the real climax of the whole biblical narrative. But the point is, when you read about Noah in verse nine of Genesis six, it makes one of the distinctives about Noah was that his genealogy was not contaminated, and so the whole flood. Know you stop and think about it. It's a pretty weird, extreme move to wipe out all but nine people.
+It's translated giants in our English Bible for some strange reasons, and they happen to be giants, but that's not the point. The point is that they were a hybrid, and these hybrids apparently were a plot to contaminate the human genome, and that was part of God's plan was to keep that pure because He had a destiny that the Bible is really all about. That's the real climax of the whole biblical narrative. But the point is, when you read about Noah in verse 9 of Genesis 6, it makes one of the distinctives about Noah was that his genealogy was not contaminated, and so the whole flood. Know you stop and think about it. It's a pretty weird, extreme move to wipe out all but nine people.
 
 [01:58:32] Art Bell:  
 Well, not necessarily on a cosmic scale. In other words, if you do something in a petri dish that turns out all wrong, what do you do?
@@ -1519,7 +1519,7 @@ We talk about you in there.
 I see. Yeah,
 
 [02:09:46] Chuck Missler:  
-it's chapter eight. Chapter. It was. It's very. Mark's being very candid. It was in honor of you because we're very impressed with you.
+it's chapter 8. Chapter. It was. It's very. Mark's being very candid. It was in honor of you because we're very impressed with you.
 
 [02:09:54] Art Bell:  
 Thank you. Thank you. Where Alien Encounters? I understand it's very popular right now. Where can people get it?
@@ -1630,7 +1630,7 @@ No, I didn't.
 It. He wrote a book called "The God Part of the Brain," and basically he contends that the human being, in fear of our own mortality, and through the process of that which you don't believe in evolution, the human brain had to concoct a portion which dictates worship, and and the belief in something beyond this mortal life, and it did so as a kind of a defense mechanism that if we thought this was it, and there was nothing but eternal zero after we die, that we simply couldn't handle it, and a good percentage of us would go utterly mad. And so the brain, in time, concocted. And indeed, if you look around the planet, even to tribes that have been isolated, never been exposed to any sort of religious anything, they all worship something.
 
 [02:16:19] Mark Eastman:  
-Well, the Bible, the Apostle Paul in Romans chapter one actually talked about that. He said that when you look at the creation, it testifies that there is a God. So I would look at it the other way that you know when you look at a wristwatch or you look at a computer, you would never assume that such a thing arose by chance. And yet, when you look at the complexity of pond scum, an amoeba, it is far more complex, according to scientists. One single cell is more complex than a Cray supercomputer or the space shuttle, and yet we would never say that such a thing arose.
+Well, the Bible, the Apostle Paul in Romans chapter 1 actually talked about that. He said that when you look at the creation, it testifies that there is a God. So I would look at it the other way that you know when you look at a wristwatch or you look at a computer, you would never assume that such a thing arose by chance. And yet, when you look at the complexity of pond scum, an amoeba, it is far more complex, according to scientists. One single cell is more complex than a Cray supercomputer or the space shuttle, and yet we would never say that such a thing arose.
 
 [02:16:52] Chuck Missler:  
 Back in the evolution thing, but you know the other side of this part of Matthew Alper's conjecture here simply indicates that you know our concept of God arose from a need, and there was a guy by the name of Feuerbach many years ago.
@@ -1669,7 +1669,7 @@ is that it did not show up in the national press for three months. Then,
 How well I know.
 
 [02:19:34] Chuck Missler:  
-On June sixteenth, for no good reason, it's on the front page of USA Today. It's on all the major networks.
+On June 16th, for no good reason, it's on the front page of USA Today. It's on all the major networks.
 
 [02:19:41] Art Bell:  
 I know.
@@ -1864,7 +1864,7 @@ And I think many people believe that it's very likely. And I think also, if we u
 Art, one of the things about working with Chuck on this book is that he is really an expert in the area of the Nephilim and the Genesis six area from a biblical perspective, and Bible seems to indicate in the book of Daniel and all that Chuck, run with it that that the first of all in the ancient times the Nephilim were very prominent, and they are going to become prominent again. Chuck, tell them about Samaria and Daniel 2.
 
 [02:33:51] Chuck Missler:  
-Well, it's interesting that in Daniel two. Well, I don't want to get to lose our audience by getting too technical on the prophecies, but if if we understand Daniel two, makes it quite clear that these mixtures with the seed of men are going to be a major part of the political constituency in the final world empire. It's a very bizarre passage in Daniel two, verse forty three, for those that are familiar with Daniel. But the point is, what startled me as we got into this is this angel view of Genesis six is not just a view; it turns out to be an essential prerequisite to really understand most of the Old Testament prophecies, and has a huge impact on our perception perspective of the New Testament.
+Well, it's interesting that in Daniel two. Well, I don't want to get to lose our audience by getting too technical on the prophecies, but if if we understand Daniel two, makes it quite clear that these mixtures with the seed of men are going to be a major part of the political constituency in the final world empire. It's a very bizarre passage in Daniel 2, verse 43, for those that are familiar with Daniel. But the point is, what startled me as we got into this is this angel view of Genesis six is not just a view; it turns out to be an essential prerequisite to really understand most of the Old Testament prophecies, and has a huge impact on our perception perspective of the New Testament.
 
 [02:34:34] Art Bell:  
 Well, again, again, though, gentlemen, what I see or what I come away from this with is that there was an ancient attempt to mix genetically with man that produced a nephilim that was somehow a mistake, and somebody wiped it out. And today, with the encounters that we have, abductions-
@@ -2332,7 +2332,7 @@ Right. You know, it says in the beginning, God created the heaven and the earth.
 Let us ask about the dinosaurs. That's a really good question. Did God create the dinosaurs, Chuck? Mark?
 
 [03:07:46] Chuck Missler:  
-Of course. I think so. I think that what Martin is talking about is what some people call the gap theory, the gap between verse one and verse two of Genesis, and that may or may not be there. But in any case, even if it is, I don't attribute that to the dinosaurs. The dinosaurs,
+Of course. I think so. I think that what Martin is talking about is what some people call the gap theory, the gap between verse 1 and verse 2 of Genesis, and that may or may not be there. But in any case, even if it is, I don't attribute that to the dinosaurs. The dinosaurs,
 
 [03:08:03] Caller 16 (Martin):  
 You know, I also believe that it was a an archetypical description of creation, and that the creation process, which the Elohim began, which are the ethic beings, which are spoken of before the word Jehovah is used in the Word of God. These individuals began the recreation of the earth from the grip of the ice age.

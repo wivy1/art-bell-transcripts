@@ -2860,7 +2860,7 @@ Ah, hips, back, arms. Some people have heart problems from it. Some people get n
 We could almost call her the Queen of Pain.
 
 [01:59:33] Caller 21 (Casey):  
-Well, that's what it is. It's pain. We have pain. Period. There's no getting around it. I had pain April the first and April the second, so damn bad. I had two elbows down, my shoulder blades were down. I had one kidney out. I screamed 1,200 miles across this damn country.
+Well, that's what it is. It's pain. We have pain. Period. There's no getting around it. I had pain April the 1st and April the 2nd, so damn bad. I had two elbows down, my shoulder blades were down. I had one kidney out. I screamed 1,200 miles across this damn country.
 
 [01:59:51] Art Bell:  
 Wow!

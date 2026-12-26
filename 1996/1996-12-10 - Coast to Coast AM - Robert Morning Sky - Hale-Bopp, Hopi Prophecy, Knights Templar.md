@@ -482,7 +482,7 @@ All right. There's a lot going on with Egypt.
 Yeah.
 
 [01:12:10] Art Bell:  
-As a matter of fact, we're all kind of being held in suspense right now about what may have occurred, or perhaps did not occur, at Giza around the fifth of December. There was supposed to be some kind of an opening, and there's a deafening silence coming from Egypt right now, and all my sources are dry. Nobody can tell me a thing. But where are the parallels between Hopi prophecy and what we have learned over the years from Egypt?
+As a matter of fact, we're all kind of being held in suspense right now about what may have occurred, or perhaps did not occur, at Giza around the 5th of December. There was supposed to be some kind of an opening, and there's a deafening silence coming from Egypt right now, and all my sources are dry. Nobody can tell me a thing. But where are the parallels between Hopi prophecy and what we have learned over the years from Egypt?
 
 [01:12:40] Robert Morning Sky:  
 Okay. I have been. I'm glad that you said that you couldn't get anything either, because we have been desperately trying to get some sort of information. Nothing is happening. Nothing is coming out, and I find that again very curious. However, Egyptian prophecies and essentially the description of the cycles of time, because they too, as other native peoples, they speak about cycles. They speak about repetitions or patterns.
