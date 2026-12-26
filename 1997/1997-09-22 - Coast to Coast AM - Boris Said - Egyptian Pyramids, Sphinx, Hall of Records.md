@@ -593,10 +593,10 @@ We are down in the we're down in the well chamber with the radar.
 These, I mean, it almost well to me, it looks like a gigantic cavern.
 
 [01:06:44] Boris Said:  
-Yes, except that it's got some right angles. It's got when you're down there are some clearly some walls. There are some steps cut out of one wall. There are some right angles and some what looked to be collapsed columns.
+Yes, except that it's got some right angles. It's got when you're down there are some clearly some walls. There are some steps cut out of one wall. There are some right angles and some what look to be collapsed columns.
 
 [01:06:59] Art Bell:  
-Indeed,
+Indeed.
 
 [01:07:00] Boris Said:  
 It is not a natural. It is not a natural cavern.

@@ -3418,13 +3418,19 @@ The JATO unit was attached to a car. It's a myth, and it's not true.
 It was in the Darwin Awards.
 
 [02:08:53] Caller 48 (Uther):  
-Yes,
+Yes, I know.
 
 [02:08:54] Art Bell:  
-I know. The Darwin Awards never lie.
+The Darwin Awards never lie.
 
 [02:08:56] Caller 48 (Uther):  
-Yeah, well, this particular one. That's why you know I wanted to use it so much because everyone thinks it's true, but it's not. Arizona Department of Public Safety even has a web page.
+Yeah, well, this particular one. That's why you know I wanted to use it so much
+
+[02:09:00] Art Bell:  
+I see.
+
+[02:09:00] Caller 48 (Uther):  
+Because everyone thinks it's true, but it's not. Arizona Department of Public Safety even has a web page.
 
 [02:09:06] Art Bell:  
 I'm sorry I spoiled it for you, but we've spread the information that it is in fact a fallacy. I'm sad about that.

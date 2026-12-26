@@ -1073,20 +1073,24 @@ Several.
 Yes, there's. Yeah, there's several that look like monsters, and then there's a couple that look like demons, and a human-looking guy that's looking over. Looks like a tombstone.
 
 [00:58:06] Art Bell:  
-A tombstone. In order to get me these photographs, you don't have a scanner on your own. I don't. Here
+A tombstone. In order to get me these photographs, you don't have a scanner on your computer?
 
 [00:58:12] Ken:  
-At home, no. I have to go to a.
+I don't here at home, no. I have to go to a.
 
 [00:58:13] Art Bell:  
 So you could go to a friend's and get these scanned and send them to me.
 
 [00:58:16] Ken:  
-Yes,
+Yes, I could.
 
 [00:58:17] Art Bell:  
-I could. You're the hell out of that house now.
+You're the hell out of that house now.
 
+[00:58:20] Ken:  
+Um.
+
+[00:58:21] Art Bell:  
 Although you may not be done with this thing, or it with you, I guess.
 
 [00:58:24] Ken:  

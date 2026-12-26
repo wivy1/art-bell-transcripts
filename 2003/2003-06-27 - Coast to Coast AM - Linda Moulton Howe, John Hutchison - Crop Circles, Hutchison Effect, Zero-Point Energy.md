@@ -1195,10 +1195,13 @@ And
 It's coming. It's you know, we should talk a little about the possible source. Do you have any ideas on actually where?
 
 [01:31:04] John Hutchison:  
-Well, it could be. I was thinking of maybe it was some type of telluric earth currents from the- that run at twenty cycles per second from the geomagnetic field. That's no,
+Well, it could be. I was thinking of maybe it was some type of telluric earth currents from the- that run at twenty cycles per second from the geomagnetic field, but no.
 
 [01:31:12] Art Bell:  
-No.
+That's poss- No?
+
+[01:31:13] John Hutchison:  
+I was thinking-
 
 [01:31:13] Art Bell:  
 I was about to say that's possible.

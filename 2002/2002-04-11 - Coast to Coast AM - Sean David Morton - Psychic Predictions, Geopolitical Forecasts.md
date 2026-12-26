@@ -971,10 +971,16 @@ Yes.
 I remember, and I've said this on numerous other shows since, there was, I saw a vision, and this was a vision that was actually witnessed by Julia, this lady I was dating, of this of Shiva, in essence, of this blue man, who had what appeared to be these multiple arms holding arrows and needles and a sword, that said the dogs of war have been unchained, the needles of Shiva have been unleashed. Now is the beginning of the end. And the next day was when Clinton made, and not only I think in the same time frame, Clinton not only made his announcement but also bombed. Remember the pharmaceutical factory that he claimed was making chemical weapons?
 
 [01:29:50] Art Bell:  
-Certainly,
+I certainly recall.
 
 [01:29:51] Sean David Morton:  
-That was Khost, and Khost, that area right there was where Osama bin Laden's relatives were killed because 148 people were killed in that blast. That was when the Pakistanis got a hold of one of our cruise missiles because the second missile went off course, landed in Pakistan, and the Pakis were going crazy because they had this thing on a truck on the news saying that this was a gift from Allah. Because now they had some of our most advanced guided missile technology.
+That was Khost, and Khost,
+
+[01:29:54] Art Bell:  
+That was Khost.
+
+[01:29:54] Sean David Morton:  
+That area right there was where Osama bin Laden's relatives were killed because 148 people were killed in that blast. That was when the Pakistanis got a hold of one of our cruise missiles because the second missile went off course, landed in Pakistan, and the Pakis were going crazy because they had this thing on a truck on the news saying that this was a gift from Allah. Because now they had some of our most advanced guided missile technology.
 
 [01:30:18] Art Bell:  
 I recall that.

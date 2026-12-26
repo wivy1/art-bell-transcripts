@@ -1319,7 +1319,7 @@ That's right.
 For sale in Japan, and that technology could then also be applied to my backpack.
 
 [01:06:02] Art Bell:  
-Sure,
+Sure it could.
 
 [01:06:03] James Cox:  
 Electric motor and a fuel cell, and I would be completely quiet.

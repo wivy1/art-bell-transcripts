@@ -3589,10 +3589,10 @@ Things. Wait, wait, what kind of things?
 Well, I had mentioned where, like, I had been cleaning the mirror with a cloth, and I have to. The thing is, is I had to move the mirrors because I had two of them. Remember, I had mentioned where I had two on opposing walls.
 
 [03:37:00] Art Bell:  
-Yes,
+Yes, I do.
 
 [03:37:01] Caller 34:  
-I do. Okay, so and last week I decided I had enough, so I just basically moved one mirror so it wasn't facing the other.
+Okay, so and last week I decided I had enough, so I just basically moved one mirror so it wasn't facing the other.
 
 [03:37:07] Art Bell:  
 Right.

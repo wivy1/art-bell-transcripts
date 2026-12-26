@@ -190,10 +190,16 @@ An entire car electrical system. And a cell phone.
 The 3-watt Motorola bag cell phone was directly wired into the system in my amateurish fashion.
 
 [00:34:35] Art Bell:  
-Yes,
+Yes, and?
 
 [00:34:36] Caller 3 (Tom):  
-And you know you punch enough numbers, like especially phoning home and letting one or two rings go home and letting them know you arrived at your destination safe and sound. Yes, plus the high energy of a car electrical system that found a.
+And you know you punch enough numbers, like especially phoning home and letting one or two rings go home and letting them know you arrived at your destination safe and sound.
+
+[00:34:49] Art Bell:  
+Yes.
+
+[00:34:50] Caller 3 (Tom):  
+Plus the high energy of a car electrical system that found a.
 
 [00:34:55] Art Bell:  
 You believe what that you well now 3 watts is pretty powerful for a cell phone, no question about that, and you probably irradiated your brain.
