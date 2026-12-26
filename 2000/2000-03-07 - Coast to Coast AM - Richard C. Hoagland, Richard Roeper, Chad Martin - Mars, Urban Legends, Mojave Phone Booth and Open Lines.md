@@ -545,7 +545,7 @@ Well, you can do several things. You can log on to Enterprise Mission, and you j
 Oh, they do.
 
 [00:33:03] Richard C. Hoagland:  
-Titles, and we're somewhere on the first ten thousand now.
+Titles, and we're somewhere on the first 10,000 now.
 
 [00:33:08] Art Bell:  
 Oh, really?

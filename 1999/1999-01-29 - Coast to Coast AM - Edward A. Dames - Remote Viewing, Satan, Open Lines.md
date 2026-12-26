@@ -2237,7 +2237,7 @@ Versus-
 Goodbye, goodbye, goodbye, goodbye. Too bad I couldn't get him to get to the meat of what should have been said. Ed, do you have any idea why there should be a debate?
 
 [04:06:54] Edward A. Dames:  
-I don't know who Peter Gersten is. I've seen his name on your website before. Alex Constantine is a conspiracy theorist par excellence. He's got about two thousand names. Oh God, he's got about three thousand names of people in the government and the military who are part of any number of conspiracies, mind control, etc.
+I don't know who Peter Gersten is. I've seen his name on your website before. Alex Constantine is a conspiracy theorist par excellence. He's got about 2,000 names. Oh God, he's got about 3,000 names of people in the government and the military who are part of any number of conspiracies, mind control, etc.
 
 [04:07:16] Art Bell:  
 All right. Well, I guess the guy just couldn't answer the question, so he just kept coming back to the same thing. That's too bad. Well, listen, Ed, it has been a real whiz bangar as usual. And I don't know when the next show will be. You and I guess, will know when it should be, huh?

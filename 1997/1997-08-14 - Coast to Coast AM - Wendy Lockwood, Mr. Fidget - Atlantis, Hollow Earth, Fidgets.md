@@ -3951,7 +3951,7 @@ I'm gonna say that I'll start. Oh golly, Art! I wish I knew for sure. I've got s
 Two to four weeks.
 
 [03:11:21] Mr. Fidget:  
-And some of the first ones will be sooner. But if it piles up on me, if I get like you know, God help me, ten thousand orders or something like that, because you've got 10 million listeners, you know, I've got to create some protocols that I don't currently have in order to deal with that. You know, as far as shipping and stuff, UPS is on
+And some of the first ones will be sooner. But if it piles up on me, if I get like you know, God help me, 10,000 orders or something like that, because you've got 10 million listeners, you know, I've got to create some protocols that I don't currently have in order to deal with that. You know, as far as shipping and stuff, UPS is on
 
 [03:11:40] Art Bell:  
 On strike, but you're all right. Oh, that's right. How do you normally ship?

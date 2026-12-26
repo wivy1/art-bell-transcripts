@@ -818,7 +818,7 @@ Well, I hesitate to disclose a lot of this because I am concerned that certain p
 Then you probably are able to see because of the fact that nobody will admit this, they really haven't begun to put together a database that an average medical doctor can get his hands on, have they?
 
 [01:17:29] Joyce Riley:  
-No, they haven't. The Pentagon has, but they will not release it. The Pentagon has approximately now. Every time I call them, they give me a different figure, but cumulatively, about one hundred and sixty thousand Gulf War veterans have petitioned the VA or the Persian Gulf Registry to tell them that they are ill. One hundred and sixty thousand. By the way, as I mentioned before, none of them have been treated by the VA. They are simply being examined and evaluated, which is exactly what Dr. Stephen Joseph said on TV tonight. we examine the troops.
+No, they haven't. The Pentagon has, but they will not release it. The Pentagon has approximately now. Every time I call them, they give me a different figure, but cumulatively, about 160,000 Gulf War veterans have petitioned the VA or the Persian Gulf Registry to tell them that they are ill. 160,000. By the way, as I mentioned before, none of them have been treated by the VA. They are simply being examined and evaluated, which is exactly what Dr. Stephen Joseph said on TV tonight. we examine the troops.
 
 [01:18:02] Art Bell:  
 All right, Joyce, look. I'm going to ask you to stay one more hour and answer calls. Can you do that?

@@ -1244,7 +1244,7 @@ Over the weekend, it was interesting. The BBC Science in Action mentioned them.
 Yes, sir.
 
 [01:35:09] Caller 16:  
-So did Deutsche Welle. They both tried to twist it around without actually saying they were untrue, but gave strong implications by going to outside experts, alleged experts. One fellow was a - had to do with human physiology, who claimed that one out of two thousand Europeans has six fingers and has.
+So did Deutsche Welle. They both tried to twist it around without actually saying they were untrue, but gave strong implications by going to outside experts, alleged experts. One fellow was a - had to do with human physiology, who claimed that one out of 2,000 Europeans has six fingers and has.
 
 [01:35:32] Art Bell:  
 Oh, they do not.
