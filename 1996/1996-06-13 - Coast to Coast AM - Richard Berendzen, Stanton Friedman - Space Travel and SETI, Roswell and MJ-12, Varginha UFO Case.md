@@ -121,7 +121,7 @@ Yes, absolutely. The problem with optical light is that you cannot transmit it o
 [00:20:10] Art Bell:  
 Yes, Doctor, I've got a question with regard to possible radio reception. When we get back in just a moment. This is CBC.
 
-[00:20:49] Announcer (recording):  
+[00:20:49] Ross Mitchell (recording):  
 Art Bell is taking calls on the Wild Card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222, 702-727-1222. Now, here again, Art Bell.
 
 [00:21:13] Art Bell:  
@@ -319,7 +319,7 @@ A deal,
 [00:40:23] Art Bell:  
 Doctor Richard Berendzen. I presume by now you're getting the idea. There will be more. You're listening to the American CBC Radio Network. I'm Art Bell. Don't move.
 
-[00:41:07] Announcer (recording):  
+[00:41:07] Ross Mitchell (recording):  
 Call Art Bell toll-free west of the Rockies at 1-800-618-8255, 1-800-618-8255. East of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
 
 [00:41:28] Art Bell:  
@@ -501,7 +501,7 @@ Whether it'll prove fruitful, I just don't know.
 [00:58:31] Art Bell:  
 Absolutely fascinating. This whole thing is absolutely fascinating. What I would like to do in a moment is get the phone lines open. I know I'm prevailing on you, but you are a fascinating person, and so I continue to prevail. Stay where you are, and we'll be right back to you. Dr. Richard Berendzen is my guest, and we're talking about, I guess, the manner of all things, and in a way our creation or creation itself. I'm Art Bell, and you're listening to the American CBC Radio Network. Good morning. Stay right where you are.
 
-[00:59:39] Announcer (recording):  
+[00:59:39] Ross Mitchell (recording):  
 Art Bell is taking calls on the Wild Card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222, 702-727-1222. Now, here again, Art Bell.
 
 [01:00:05] Art Bell:  
@@ -808,7 +808,7 @@ All right.
 [01:19:06] Art Bell:  
 All right, done. Dr. Richard Berendzen is my guest. We're really prevailing on him. One more hour it is, coming up next. You're listening to the American CBC Radio Network.
 
-[01:19:54] Announcer (recording):  
+[01:19:54] Ross Mitchell (recording):  
 Call Art Bell toll-free west of the Rockies at 1-800-618-8255, 1-800-618-8255. East of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
 
 [01:20:16] Art Bell:  
@@ -991,7 +991,7 @@ I don't want to turn us into a third world nation, but I do think we have to be 
 [01:37:48] Art Bell:  
 All right, man's invention time says I've got a pause. Stay right there, Dr. Richard Berendzen, my guest. We'll be right back.
 
-[01:38:26] Announcer (recording):  
+[01:38:26] Ross Mitchell (recording):  
 Art Bell is taking calls on the Wild Card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222, 702-727-1222. Now, here again, Art Bell.
 
 [01:38:52] Art Bell:  
@@ -1188,7 +1188,7 @@ All right, take care. Good night,
 [01:55:09] Art Bell:  
 Doctor Richard Berendzen and I just know you've enjoyed that. What a wonderful, wonderful three hours! Don't touch that dial, because we have another physicist, an atomic physicist, coming on next. He's Stanton Friedman, and he has some shocking news for you from Brazil. He's just back. That's coming up right after the top of the hour. All right, again reminding you, a full scientific report on what are affectionately being called Art's Parts, along with electron scanning microscope photographs and the spectrography charts, all up on my website right now. Be sure to take a look and comment for us. is `www.artbell.com` on the World Wide Web. `www.artbell.com`. We'll pause here at the top of the hour and a big piece of important information upcoming. Stay right there.
 
-[01:56:44] Announcer (recording):  
+[01:56:44] Ross Mitchell (recording):  
 Call Art Bell toll-free west of the Rockies at 1-800-618-8255, 1-800-618-8255. East of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
 
 [01:57:03] Art Bell:  
@@ -1419,7 +1419,7 @@ It's about 1,000 pages. It's the Roswell report: Truth versus fiction in the New
 [02:15:44] Art Bell:  
 All right. On that note, hold tight for a minute, Stan. We'll be right back to you, and I have Roswell-related questions, as you might well imagine, coming up next.
 
-[02:16:26] Announcer (recording):  
+[02:16:26] Ross Mitchell (recording):  
 Art Bell is taking calls on the Wild Card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222, 702-727-1222. Now, here again, Art Bell.
 
 [02:16:51] Art Bell:  
@@ -1641,7 +1641,7 @@ Right.
 [02:36:26] Art Bell:  
 All right, Stan, stay where you are. We'll be right back to you. My guest is Stanton Friedman, a nuclear physicist in New Brunswick. And by the way, if you want to see the report on those materials, my web page is `www.artbell.com`. Take a look, it's fascinating. We'll be right back.
 
-[02:37:18] Announcer (recording):  
+[02:37:18] Ross Mitchell (recording):  
 Call Art Bell toll-free west of the Rockies at 1-800-618-8255, 1-800-618-8255. East of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
 
 [02:37:42] Art Bell:  
@@ -1880,7 +1880,7 @@ That's right, and I've written a twenty-page paper on the physics of flying sauc
 [02:56:07] Art Bell:  
 All right, well that's good because it certainly is not widely known. All right, Stan, hold on. We'll be right back to you and we will go to the phones. And I'll do it one more time. It's Stan Friedman, 958, Houlton, Maine. That's H-O-U-L-T-O-N, Maine, M-E, and the ZIP code is 04730-0958. It's hard to beat free, huh? Self-addressed stamped envelope, please. All right, you're listening to the American CBC Radio Network. We'll be right back.
 
-[02:57:16] Announcer (recording):  
+[02:57:16] Ross Mitchell (recording):  
 Art Bell is taking calls on the Wild Card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222, 702-727-1222. Now, here again, Art Bell.
 
 [02:57:39] Art Bell:  

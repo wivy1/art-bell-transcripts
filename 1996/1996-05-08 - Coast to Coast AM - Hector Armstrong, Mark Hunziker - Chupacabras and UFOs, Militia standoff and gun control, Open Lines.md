@@ -199,7 +199,7 @@ I would guess.
 [00:19:12] Art Bell:  
 To put it mildly. All right. What I would like you to do is hold on. We're going to take a break here at the bottom of the hour. You're listening to Tito Armstrong, who runs the Chupacabra homepage on the internet and is at Princeton University in New Jersey, and we'll get back to him and soon your calls and questions about this brand new creature, something new on our earth. From where? That one's open to speculation, and we'll be right back.
 
-[00:20:13] Announcer (recording):  
+[00:20:13] Ross Mitchell (recording):  
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell on the CBC Radio Network. Now once again, here’s Art.
 
 [00:20:22] Art Bell:  
@@ -514,7 +514,7 @@ Exactly. And basically the same philosophy that people have been saying that the
 [00:40:49] Art Bell:  
 All right, Tito, hold on. We're going to take a break here at the top of the hour. My guest is Tito Armstrong, the subject, an unusual one, La Chupacabra, which now is making its debut appearance here in the U.S. So it's worth listening to. Anybody want to make a blood donation? A lot of calls when we come back. You're listening to the American CBC Radio Network. I'm Art Bell.
 
-[00:41:46] Announcer (recording):  
+[00:41:46] Ross Mitchell (recording):  
 Art Bell is taking calls on the Wild Card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now, here again, Art Bell.
 
 [00:42:10] Art Bell:  
@@ -766,7 +766,7 @@ Mm-hmm.
 [01:01:07] Art Bell:  
 But the mass press is beginning to catch on. All right, Tito, hold on. We'll do 30 more minutes. The subject, la chupacabra, goat sucker, blood sucker, vampire, whatever.
 
-[01:01:51] Announcer (recording):  
+[01:01:51] Ross Mitchell (recording):  
 Call Art Bell toll free. West of the Rockies at 1-800-618-8255. 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the CBC Radio Network.
 
 [01:02:14] Art Bell:  
@@ -1219,7 +1219,7 @@ Okay.
 [01:22:10] Art Bell:  
 That's Tito Armstrong from Princeton. I'm Art Bell, and this is the American CBC Radio Network.
 
-[01:22:48] Announcer (recording):  
+[01:22:48] Ross Mitchell (recording):  
 Art Bell is taking calls on the Wild Card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now, here again, Art Bell.
 
 [01:23:13] Art Bell:  
@@ -1450,7 +1450,7 @@ Stay where you are. We'll bring you back after the break. It's our nickel. You'r
 [01:40:59] Art Bell:  
 These are the Statler Brothers.
 
-[01:42:10] Announcer (recording):  
+[01:42:10] Ross Mitchell (recording):  
 Call Art Bell toll free. West of the Rockies at 1-800-618-8255. 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the CBC Radio Network.
 
 [01:42:33] Art Bell:  
@@ -1942,7 +1942,7 @@ Sure, yeah.
 [02:01:42] Art Bell:  
 All right, we'll hold you through the news and come right back to you. Chupacabra, animals coming across, bloodsuckers, strange times, cursed to live in strange times, folks. Oh, la, la, la, la, la, la, la, la, la.
 
-[02:02:50] Announcer (recording):  
+[02:02:50] Ross Mitchell (recording):  
 Art Bell is taking calls on the Wild Card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now, here again, Art Bell.
 
 [02:03:15] Art Bell:  
@@ -2251,7 +2251,7 @@ Sir, may I speak to you off the air?
 [02:21:47] Art Bell:  
 Yeah, hold on.
 
-[02:22:17] Announcer (recording):  
+[02:22:17] Ross Mitchell (recording):  
 Call Art Bell toll free. West of the Rockies at 1-800-618-8255. 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the CBC Radio Network.
 
 [02:22:39] Art Bell:  
@@ -2935,7 +2935,7 @@ You just said that you'll do whatever your commander tells you to do. Now that's
 [02:40:42] Art Bell:  
 All right, you two. All right, you two. We're going to hold it right there, and I wanted to give everybody an idea of what's going on out there, and I think they've got that idea. All right, well that about does it for this half hour, and I'm not sure where you'd go after all that anyway. So we'll be back in most markets in a moment, and you can react to what you've just heard if you wish. Cursed to live in interesting times, right? Good morning, everybody, from the high desert. This is the American CBC Radio Network.
 
-[02:41:48] Announcer (recording):  
+[02:41:48] Ross Mitchell (recording):  
 Art Bell is taking calls on the Wild Card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now, here again, Art Bell.
 
 [02:42:13] Art Bell:  
@@ -3076,7 +3076,7 @@ We can...
 [02:58:34] Art Bell:  
 I don't think that the government is trying to bring this on. Well, I'm not saying that there aren't agents that are part of sting operations that seem to be encouraging it all, because I'm sure that is going on. But as far as really trying to bring this whole thing to a head, so they can have a state of emergency, so that they can have martial law, no, I don't think they want that. It would cripple the economy of this country. And you know what people say? I'm going to hold you over for the break. People, just stay right there. People think the government wants to bring this on. I don't think so. Follow the money trail. If we start having a revolution in this country, our economy is going to hell. Nobody benefits from that.
 
-[02:59:50] Announcer (recording):  
+[02:59:50] Ross Mitchell (recording):  
 Call Art Bell toll free. West of the Rockies at 1-800-618-8255. 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the CBC Radio Network.
 
 [03:00:13] Art Bell:  
