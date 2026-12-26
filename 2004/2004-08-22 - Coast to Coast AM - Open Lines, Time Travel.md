@@ -318,7 +318,7 @@ We built parts for SDI trigger assemblies and stuff.
 Yes, sir.
 
 [00:54:19] Caller 5 (Bob):  
-And we I deal with Air Force a lot, and they came in, and one time I was asking about you know what their latest toys are, and they said this is about like 15 years ago, and they said that they had a new satellite and how it picks up enemy spy satellites in the mess, and they said it operates on a static field, and he had some photographs in his briefcase. Photographs. Yeah, photographs of what it does. Instead of a high resolution image, it puts like a line, basically a line around the object it captures.
+And we I deal with Air Force a lot, and they came in, and one time I was asking about you know what their latest toys are, and they said this is about like 15 years ago, and they said that they had a new satellite and how it picks up enemy spy satellites in the mess, and they said it operates on a static field, and he had some photographs in his briefcase. Photographs. Yeah, photographs of what it does. Instead of a high-resolution image, it puts like a line, basically a line around the object it captures.
 
 [00:54:50] Art Bell:  
 Now, can you imagine that for many of us out here, it's a little difficult to believe that a contractor for the Air Force would have a sit down with somebody with classified photographs of stuff they don't even admit is there. But okay, go ahead.

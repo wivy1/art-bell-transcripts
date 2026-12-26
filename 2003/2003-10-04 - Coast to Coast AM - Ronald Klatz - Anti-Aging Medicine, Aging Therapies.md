@@ -692,7 +692,7 @@ So we like to take a lot of vitamins, vitamin A, C, E, selenium, things like tha
 Well, Tamara in Los Angeles rightly asks, "What where are we going to put all these extra very old people? Where will they live? How will we feed them if we begin to extend the lifespan of people to 120? Oh my God, so much is going to change. We're going to have so many old people. So it's not just can you make it to that age, but can you make it to that age with a decent, healthy lifestyle?
 
 [01:13:14] Ronald Klatz:  
-Well, that's what anti aging medicine is all about, Art. I'm glad you brought that up. And the point of anti aging medicine is the reason why we don't call it gerontology. Gerontology is all about keeping old people comfortable in their last few years.
+Well, that's what anti-aging medicine is all about, Art. I'm glad you brought that up. And the point of anti-aging medicine is the reason why we don't call it gerontology. Gerontology is all about keeping old people comfortable in their last few years.
 
 [01:13:27] Art Bell:  
 Right. Okay,
@@ -812,7 +812,7 @@ You're right, but a lot of people don't. A lot of people are more concerned with
 So at least at the present time, that would be part of the whole McGilla.
 
 [01:20:06] Ronald Klatz:  
-Well, we have a lot of plastic surgeons involved in anti-aging, and the reason for it is is that once people start looking better on the outside, then they suddenly become concerned about how they look on the inside. That's probably the the you know a bass ackwards way of looking at it. Yeah. But that's just human nature, and that's okay with me. I don't care how people get to anti aging as long as they get to it, because it's really a new paradigm of healthcare for this new millennium. This has the anti aging medicine truly has the potential to solve the healthcare crisis that this country is in, the entire Western world is in, because we look at disease from you know I believe the correct perspective, which is the prevention of disease and the amelioration of disease before it presents itself clinically and it's incurable.
+Well, we have a lot of plastic surgeons involved in anti-aging, and the reason for it is is that once people start looking better on the outside, then they suddenly become concerned about how they look on the inside. That's probably the the you know a bass ackwards way of looking at it. Yeah. But that's just human nature, and that's okay with me. I don't care how people get to anti-aging as long as they get to it, because it's really a new paradigm of healthcare for this new millennium. This has the anti-aging medicine truly has the potential to solve the healthcare crisis that this country is in, the entire Western world is in, because we look at disease from you know I believe the correct perspective, which is the prevention of disease and the amelioration of disease before it presents itself clinically and it's incurable.
 
 [01:20:52] Art Bell:  
 In my hot little paw, I have the new anti aging revolution, the book, and is it hyperbole or does it really? say? It says stopping the clock right here.
@@ -925,7 +925,7 @@ Well, I've used it myself, Art, and all I can say is, well, it's like being a te
 Just tell me what you believe. Tell me what believe. It does. It really does work.
 
 [01:28:47] Ronald Klatz:  
-Yeah, it's really an example of an anti aging drug, and a whole new category of drugs are coming out. Really, in this arena, you have Botox. It essentially eliminates wrinkles almost instantly. You've got minoxidil. It's somewhat effective for male pattern baldness. These are all anti aging drugs, and there'll be many more of them. We have a whole array of anti Alzheimer's drugs now, and drugs for memory that we never had before. You know, Alzheimer's used to be a death sentence,
+Yeah, it's really an example of an anti-aging drug, and a whole new category of drugs are coming out. Really, in this arena, you have Botox. It essentially eliminates wrinkles almost instantly. You've got minoxidil. It's somewhat effective for male pattern baldness. These are all anti-aging drugs, and there'll be many more of them. We have a whole array of anti Alzheimer's drugs now, and drugs for memory that we never had before. You know, Alzheimer's used to be a death sentence,
 
 [01:29:16] Art Bell:  
 And they they really work,
@@ -1136,7 +1136,7 @@ Well, they're stubborn. They have unlimited power, and they have a closed, you k
 Well, considering what healthcare costs every year to disrupt an industry of that size. I mean, if you think the guy who had the carburetor that'll go 100 miles on water or whatever the silly thing was that they rumored, you know, he was killed and buried in the desert as a lump. Imagine what would happen to somebody who came out with something that would actually prevent all of these diseases. Oh my.
 
 [01:39:19] Ronald Klatz:  
-Oh my, is right. Well, there's already, you know, if you want to have some fun, go on the net and go to World Health Net or our website, the official website of the American Academy of Anti Aging Medicine, `www.worldhealth.net`, and look up intellectual dishonesty and look up the story behind injectable human growth hormone for use as an anti aging drug. It's been actively suppressed. It's been a whole, you know, you know, millions of dollars of government funds have been used, I believe, illegally and unjustly to create this whole controversy around a wonderful drug that could save the lives or improve the lives of millions and millions of people. But it's been actively suppressed because this is a wonder drug of anti-aging medicine par excellence that has fantastic science behind it. But the gerontologic establishment, the very few people at the top of the gerontologic establishment, didn't want there to be a drug of high note and high visibility that would prove that anti-aging medicine really worked, and so for a decade they actively suppressed the research around this drug and created a controversy where none really existed, and really made up bogus science to support their claims. And nothing has been done about it, and the media won't even report on it.
+Oh my, is right. Well, there's already, you know, if you want to have some fun, go on the net and go to World Health Net or our website, the official website of the American Academy of Anti Aging Medicine, `www.worldhealth.net`, and look up intellectual dishonesty and look up the story behind injectable human growth hormone for use as an anti-aging drug. It's been actively suppressed. It's been a whole, you know, you know, millions of dollars of government funds have been used, I believe, illegally and unjustly to create this whole controversy around a wonderful drug that could save the lives or improve the lives of millions and millions of people. But it's been actively suppressed because this is a wonder drug of anti-aging medicine par excellence that has fantastic science behind it. But the gerontologic establishment, the very few people at the top of the gerontologic establishment, didn't want there to be a drug of high note and high visibility that would prove that anti-aging medicine really worked, and so for a decade they actively suppressed the research around this drug and created a controversy where none really existed, and really made up bogus science to support their claims. And nothing has been done about it, and the media won't even report on it.
 
 [01:40:48] Art Bell:  
 It figures. Let me wait back way up for a question. A lot of people wonder about this, and I'm one of them. Presumably, the good life, the good diet, exercise, all the right things will really get you there. I mean, that's what we're told all our lives by our moms onward. Well, a lot of us wonder about these people who eat nuts and fruit and vegans, and you know, a lot of them just up and drop dead.
@@ -1783,7 +1783,7 @@ We are kind of like the stigma associated with plastic surgery of 20 years ago.
 Huh.
 
 [02:20:04] Ronald Klatz:  
-You know, everybody in Hollywood had plastic surgery, or not everybody, but certainly most people. But nobody wanted to admit it. Now it's a cool thing to admit you've had plastic surgery. Well, anti aging is kind of like right there.
+You know, everybody in Hollywood had plastic surgery, or not everybody, but certainly most people. But nobody wanted to admit it. Now it's a cool thing to admit you've had plastic surgery. Well, anti-aging is kind of like right there.
 
 [02:20:14] Art Bell:  
 Wow.

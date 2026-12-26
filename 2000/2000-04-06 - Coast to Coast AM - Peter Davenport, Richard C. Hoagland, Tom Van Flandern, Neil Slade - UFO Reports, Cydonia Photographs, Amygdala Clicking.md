@@ -1111,7 +1111,7 @@ Tom, Professor, welcome to the program.
 Yes, thanks, Art.
 
 [00:55:42] Art Bell:  
-Professor, you had a real lead time on us here in looking at these. I don't know how you got it, but you got it, and you've been up 24 hours looking at them. They are good high resolution photographs.
+Professor, you had a real lead time on us here in looking at these. I don't know how you got it, but you got it, and you've been up 24 hours looking at them. They are good high-resolution photographs.
 
 [00:55:53] Tom Van Flandern:  
 That's right. There's such a wealth of detail in there. I'd like to just comment on perhaps the star of the new pictures, which is the object that has been known as the Fortress.
@@ -1120,7 +1120,7 @@ That's right. There's such a wealth of detail in there. I'd like to just comment
 The Fortress, yes.
 
 [00:56:07] Tom Van Flandern:  
-They have two high resolution pictures of that object from slightly different viewing angles, and we're seeing some amazing detail in that object.
+They have two high-resolution pictures of that object from slightly different viewing angles, and we're seeing some amazing detail in that object.
 
 [00:56:17] Richard C. Hoagland:  
 There's some incredible geometric structures, things that look like pipes.
@@ -1264,7 +1264,7 @@ I can see stunning rectilinear, geometric, very weird, artificial-looking things
 Richard, do you think the photographs of the face are still in another drawer?
 
 [01:03:47] Richard C. Hoagland:  
-You know, I don't know. There was supposed to be a very high resolution sequence right down the western side of that bench, that platform that it sits on-
+You know, I don't know. There was supposed to be a very high-resolution sequence right down the western side of that bench, that platform that it sits on-
 
 [01:03:56] Art Bell:  
 Yes.

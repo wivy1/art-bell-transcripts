@@ -173,7 +173,7 @@ Okay. And I can find, if there any good resolution, I could send you the picture
 By all means.
 
 [00:11:01] Gene DeVito:  
-But let's do this. Let's let me look at them. The pictures will be ready at 3 o'clock tomorrow afternoon. Okay. So I'll take them, scan them. I got a really high resolution scanner. Good scanner. And then I'll see what they are.
+But let's do this. Let's let me look at them. The pictures will be ready at 3 o'clock tomorrow afternoon. Okay. So I'll take them, scan them. I got a really high-resolution scanner. Good scanner. And then I'll see what they are.
 
 [00:11:14] Art Bell:  
 In the meantime, let's invite the audience to go take a look, particularly the Southern California audience, and see who else saw what we have on film. All right.

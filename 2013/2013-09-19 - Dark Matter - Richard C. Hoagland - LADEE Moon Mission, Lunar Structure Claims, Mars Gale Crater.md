@@ -1104,7 +1104,7 @@ That's right.
 Right. Well, this was a step up above because it had what was called a floating point stage or film gate, which means you could look at film and not put scratches on it. So you could run it back and forth, and you could edit it and chop it into pieces and splice it together, but you wouldn't put scratches, which is the bane of all film editors.
 
 [01:03:31] Art Bell:  
-Okay, but, That was then. This is now. Now, we've got high resolution digital photography.
+Okay, but, That was then. This is now. Now, we've got high-resolution digital photography.
 
 [01:03:38] Richard C. Hoagland:  
 Yeah, and also got electronic guys at the NSA who are snooping on everybody doing everything, and if you don't think everybody who has access to data like this has server numbers to where anybody logging on for access is logged, anybody sticking a thumb drive in-I mean, we're not just talking now about millions of pages of text. We're talking about a relatively small number of images that are in electronic trackable form. So anybody trying to do a Snowden on us would get caught.
@@ -1293,7 +1293,7 @@ Can I interrupt? Science is not a popularity contest. That's why I'm so upset wh
 Yeah, I know. I'm not. I'm not turning it into that. I'm just saying, Richard, there are people that have looked at these images, you know, back from the Face on Mars to the present, and they are seeing what you see. And Cydonia is a absolutely fascinating place. And I can imagine that you know NASA thought, yeah, well, maybe, and so they went back and took more photographs.
 
 [01:19:17] Richard C. Hoagland:  
-Well, you can go to the archive. I mean, this is just engineering data, and you can look at the missions and the amount of time they've spent taking pictures, high resolution pictures at trigonometry, different sun angles, even in color, of this one little region. And remember, Mars is a geologically interesting place. It has as much land area as all of Earth's continents combined. Even though Mars is half the size of Earth, because there are no current oceans.
+Well, you can go to the archive. I mean, this is just engineering data, and you can look at the missions and the amount of time they've spent taking pictures, high-resolution pictures at trigonometry, different sun angles, even in color, of this one little region. And remember, Mars is a geologically interesting place. It has as much land area as all of Earth's continents combined. Even though Mars is half the size of Earth, because there are no current oceans.
 
 [01:19:47] Art Bell:  
 I'm giving you this, Richard. I'm saying.

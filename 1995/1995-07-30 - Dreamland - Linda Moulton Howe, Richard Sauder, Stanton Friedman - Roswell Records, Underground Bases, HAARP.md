@@ -1118,7 +1118,7 @@ Would they run to the phone and call the Art Bell show, or would they simply pul
 [01:45:55] Richard Sauder:  
 I'd go for option B. I'm, I'm, I'm not at all inspired by the various cover-ups, not only with respect to Roswell, but other things that we've seen in the post-World War II period. I just don't believe that we'd be likely to hear much about it. My guess is that there could easily be other tunnel systems out there, perhaps of very ancient origin, and it's just dismaying.
 
-I hope that you'll have Richard C. Hoagland on soon to talk about his latest findings on the Moon. He's been passed a very high resolution infrared photograph from the Clementine mission, which has now had a very high degree of secrecy clamped on it. But it appears that the Moon is probably riddled with huge artificial structures.
+I hope that you'll have Richard C. Hoagland on soon to talk about his latest findings on the Moon. He's been passed a very high-resolution infrared photograph from the Clementine mission, which has now had a very high degree of secrecy clamped on it. But it appears that the Moon is probably riddled with huge artificial structures.
 
 [01:46:55] Art Bell:  
 Not only that,

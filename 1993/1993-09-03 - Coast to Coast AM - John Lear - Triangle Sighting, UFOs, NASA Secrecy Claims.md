@@ -232,7 +232,7 @@ It either blew up, or it transistor went belly up, or whatever their latest stor
 [00:31:45] John Lear:  
 Well, it was the same thing as the Hubble telescope failure. Neither event ever occurred. The Hubble telescope was looking at things which were, in effect, none of the public's business. So they just said that it failed, and that way they could look at things they need to do without the public saying, "Hey, you know, how about showing us? We paid for this thing. Let's see it." And NASA doesn't want to show us, so they say, "Oh, you know, it failed. Oh, we're sending up some astronauts in a few years to fix it, and then we'll be able to, you know, to show you."
 
-Same thing with the Mars Observer. They had some problems with the Mars Observer in that it was going to show some very high resolution pictures of Mars, which we wanted to see, particularly the Cydonia region in which the so-called face on Mars exists, which NASA says is just a trick of light and shadows, but in fact it is a huge face over a kilometer long, for some reason carved in the surface of Mars, and according to Richard C. Hoagland, located quite near a city. It's my understanding from several good sources that yes, in fact that city does exist. It's not occupied now, but there was obviously an intelligent race on Mars, far in advance to us, at one time.
+Same thing with the Mars Observer. They had some problems with the Mars Observer in that it was going to show some very high-resolution pictures of Mars, which we wanted to see, particularly the Cydonia region in which the so-called face on Mars exists, which NASA says is just a trick of light and shadows, but in fact it is a huge face over a kilometer long, for some reason carved in the surface of Mars, and according to Richard C. Hoagland, located quite near a city. It's my understanding from several good sources that yes, in fact that city does exist. It's not occupied now, but there was obviously an intelligent race on Mars, far in advance to us, at one time.
 
 But anyway, the bottom line was this Mars Observer was going to give us some very good pictures, and Michael Malin was in charge of the private kind of companies selected by NASA to oversee these pictures and to categorize them and all that. Michael Malin said in the first six months that he was going to not going to release any pictures. That after that he would release a selected dozen pictures, and that after that all the pictures would go into computer and would not be available for the public and no to the public and no hard copies would be made.
 
@@ -248,7 +248,7 @@ Yeah.
 [00:34:11] John Lear:  
 And they picked a point where they were going to pressurize the fuel tanks for the insertion around Mars, and had everything go dead after that. So when people would say, "Oh yes, they pressurized the fuel tanks," well, it wouldn't take a rocket scientist to figure out that they pressurized the fuel tanks and something happened and that blew up, and so basically everybody's forgot about it.
 
-Pictures are coming down, great, beautiful, high resolution pictures of Mars, and the public is none the wiser. They buy it, they believe in NASA, they believe in their government. They don't believe their government would be above this kind of subterfuge.
+Pictures are coming down, great, beautiful, high-resolution pictures of Mars, and the public is none the wiser. They buy it, they believe in NASA, they believe in their government. They don't believe their government would be above this kind of subterfuge.
 
 [00:34:53] Art Bell:  
 John, there was a day when I was one of those people, and it wasn't very long ago, and I have been disappointed again and again with the FBI, with a BATF, and so my cynical quotient, as I like to call it, has risen and risen and risen to the point where I just I almost John, I almost don't believe anything they say anymore.
@@ -273,7 +273,7 @@ Well, yeah, space is not a precise science, and accidents will happen. Covers a 
 And the way that they do it is most of that information or all that information is downlinked to an area near Fresno, and it goes through four or five different stations before it ever gets to JPL or Houston.
 
 [00:37:46] Art Bell:  
-So your claim is they're receiving nice high resolution pictures of Mars right this minute?
+So your claim is they're receiving nice high-resolution pictures of Mars right this minute?
 
 [00:37:52] John Lear:  
 No question about it. But the people at JPL and Houston honestly believe that they're not getting information because they are not part of the subterfuge, and they cannot be part of the subterfuge so that they can give completely honest information as far as they know. The guys that you see on TV they don't know what's going on, and the reason is is because they have to give totally believable stories to the public.

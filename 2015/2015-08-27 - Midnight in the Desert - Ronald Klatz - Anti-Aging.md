@@ -344,7 +344,7 @@ Ninety nine.
 Okay.
 
 [00:29:46] Ronald Klatz:  
-Yeah. And life expectancy in the United States at that time was about pushing eighty years of age. Now it's excuse me, it was like 78 years of age. Now it's like just over 80 years of age, and in Monaco, which has the highest per capita number of anti aging physicians in the world, it also has the highest per capita number of millionaires, interestingly enough. So I guess you have to have some money for anti aging, unfortunately. But life expectancy is now pushing 91 years of age. But Monaco, interestingly, doesn't have the highest life expectancy. The place that has the highest life expectancy on the planet right now is you ready, Art?
+Yeah. And life expectancy in the United States at that time was about pushing eighty years of age. Now it's excuse me, it was like 78 years of age. Now it's like just over 80 years of age, and in Monaco, which has the highest per capita number of anti-aging physicians in the world, it also has the highest per capita number of millionaires, interestingly enough. So I guess you have to have some money for anti-aging, unfortunately. But life expectancy is now pushing 91 years of age. But Monaco, interestingly, doesn't have the highest life expectancy. The place that has the highest life expectancy on the planet right now is you ready, Art?
 
 [00:30:37] Art Bell:  
 Okinawa.
@@ -437,7 +437,7 @@ Are we on course?
 Yes, we are. We're on course, and we're on course at a much faster trajectory than anyone thought was possible.
 
 [00:34:44] Art Bell:  
-All right, I'll buy it all. I will ask this: to get in on anti aging medicines and therapy, it's expensive, right? Let's not kid anybody; it's expensive.
+All right, I'll buy it all. I will ask this: to get in on anti-aging medicines and therapy, it's expensive, right? Let's not kid anybody; it's expensive.
 
 [00:34:59] Ronald Klatz:  
 Well, it's expensive if you're going to do it with the best doctors, the best institutions,
@@ -482,13 +482,13 @@ I can talk in generalities.
 Okay, do that.
 
 [00:35:59] Ronald Klatz:  
-And the generalities are, you know, this is what these people are doing in Monaco are doing in Bergen County. This is what most people are doing who are on an anti aging medicine program.
+And the generalities are, you know, this is what these people are doing in Monaco are doing in Bergen County. This is what most people are doing who are on an anti-aging medicine program.
 
 [00:36:09] Art Bell:  
 Okay.
 
 [00:36:09] Ronald Klatz:  
-And so the anti aging dividend, as it exists today, if you want to choose between being an American Indian in North Dakota with free government health care versus the state of the art anti aging medicine, that dividend is about 25 years of age. So let's say you're not getting all the hormones and all the tests that you might have otherwise, you're still going to get 15, 20. You're still going to get 15 years.
+And so the anti-aging dividend, as it exists today, if you want to choose between being an American Indian in North Dakota with free government health care versus the state of the art anti-aging medicine, that dividend is about 25 years of age. So let's say you're not getting all the hormones and all the tests that you might have otherwise, you're still going to get 15, 20. You're still going to get 15 years.
 
 [00:36:36] Art Bell:  
 15, 20 years. That's a long time to extend life.
@@ -632,7 +632,7 @@ What I'm saying is, is I wasn't going to keep him around as an experiment, becau
 That's fair. That's fair. And I've got a counterpoint, maybe.
 
 [00:41:43] Ronald Klatz:  
-But he was the reason, and he was what showed me and convinced me that radical anti aging was in fact possible, because he had recovered so dramatically in such a short period of time.
+But he was the reason, and he was what showed me and convinced me that radical anti-aging was in fact possible, because he had recovered so dramatically in such a short period of time.
 
 [00:41:59] Art Bell:  
 All right, I had a cat. I lost my cat about like a couple of months ago. Now it was very hard, very, very hard. My cat's name was Yeti. I had Yeti when you and I interviewed. Yeti died at 23 years of age.
@@ -1082,7 +1082,7 @@ It's you know, we used to call it as something on toast, and it really is.
 Bottom line here, folks, seems to be if you can afford about four grand a month, beginning when you're how old, doctor?
 
 [01:08:50] Ronald Klatz:  
-I would have no hesitation recommending starting an anti aging program as soon as someone sees the first signs of aging, which is usually in one's 30s, but in the future, we may start doing anti-aging interventions in utero. As a matter of fact, we're doing them now. We're doing them now. When we find children who are born or who are in utero with heart problems, we go in and we do open heart surgery inside the uterus. You know, genetics. We're discovering ways to treat genetic diseases in the uterus. So, I mean, in the years to come, we're going to play with people's genetics and their metabolism earlier and earlier and earlier. But for right now, given the state of the art, I would say once someone starts to feel or notice some aging-related disorder, or discovers that they have a predisposition because of their genetics cancer or heart disease or diabetes, that they should start taking care of it right then and there. And if that's in their twenties, that's great.
+I would have no hesitation recommending starting an anti-aging program as soon as someone sees the first signs of aging, which is usually in one's 30s, but in the future, we may start doing anti-aging interventions in utero. As a matter of fact, we're doing them now. We're doing them now. When we find children who are born or who are in utero with heart problems, we go in and we do open heart surgery inside the uterus. You know, genetics. We're discovering ways to treat genetic diseases in the uterus. So, I mean, in the years to come, we're going to play with people's genetics and their metabolism earlier and earlier and earlier. But for right now, given the state of the art, I would say once someone starts to feel or notice some aging-related disorder, or discovers that they have a predisposition because of their genetics cancer or heart disease or diabetes, that they should start taking care of it right then and there. And if that's in their twenties, that's great.
 
 [01:09:52] Art Bell:  
 A child born right now could expect to live how long?
@@ -1119,7 +1119,7 @@ You know, the back in early 2000, the National Institute of Health, which is a v
 Right.
 
 [01:16:41] Ronald Klatz:  
-So, you know, we're talking about things that people may not have heard of, but it's not outside of the realm of possibility at all. And frankly, you know, I'm predicting life expectancies of 150 years of age and beyond. We're really on the cusp of a break of incredible breakthroughs across the board, not just in new drug therapies. There's 467 new drugs under development that any one of which could be a breakthrough in anti aging. But there's new breakthroughs in energy medicine and in light medicine and in you know natural you know more natural energies that the that can be harnessed to help rejuvenate the body and to rejuvenate the cells. And our doctors are working on that and it's exciting stuff. And you mentioned about healthcare being so expensive. This stuff is cheap. This stuff is almost free, but it's that there's not enough competition that we have a an FDA and a government that hinders competition and prevents these technologies from seeing the light of day.
+So, you know, we're talking about things that people may not have heard of, but it's not outside of the realm of possibility at all. And frankly, you know, I'm predicting life expectancies of 150 years of age and beyond. We're really on the cusp of a break of incredible breakthroughs across the board, not just in new drug therapies. There's 467 new drugs under development that any one of which could be a breakthrough in anti-aging. But there's new breakthroughs in energy medicine and in light medicine and in you know natural you know more natural energies that the that can be harnessed to help rejuvenate the body and to rejuvenate the cells. And our doctors are working on that and it's exciting stuff. And you mentioned about healthcare being so expensive. This stuff is cheap. This stuff is almost free, but it's that there's not enough competition that we have a an FDA and a government that hinders competition and prevents these technologies from seeing the light of day.
 
 [01:17:50] Art Bell:  
 I've got it. When we're talking about 120 to 150 or more years, are we talking about productive years?

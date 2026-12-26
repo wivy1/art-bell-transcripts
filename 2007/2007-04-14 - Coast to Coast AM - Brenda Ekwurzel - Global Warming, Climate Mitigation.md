@@ -442,7 +442,7 @@ Weather is something that really is a short-term phenomenon that happens over a 
 When you talk about climate, doctor, how long a period of time are you looking at?
 
 [00:43:15] Brenda Ekwurzel:  
-We really focus on the changes that are happening over the past several decades and compare that with the entire century, and then we go even further back in time with our most high resolution data that ice cores go back all the way down to 800,000 years ago, and in fact, we've been studying climate since as far back as millions and millions of years to look at what type of big changes happened on our planet to try to get a sense of what, how sensitive is our Earth to different changes that influence the climate?
+We really focus on the changes that are happening over the past several decades and compare that with the entire century, and then we go even further back in time with our most high-resolution data that ice cores go back all the way down to 800,000 years ago, and in fact, we've been studying climate since as far back as millions and millions of years to look at what type of big changes happened on our planet to try to get a sense of what, how sensitive is our Earth to different changes that influence the climate?
 
 [00:43:50] Art Bell:  
 Well, in recent years, there's been plenty of debate: is it a natural change that we're going through, or is it man's hand adding it to it, or is it just man? Is the, in fact, a debate over whether it's even happening? Now, I think the debate is over. I'm not sure, but I think the debate is pretty much over. It's happening. Is that a fair statement?

@@ -371,7 +371,7 @@ And it rather freaked me out listening to that about a demon between the two can
 Yep.
 
 [00:28:54] Caller 3 (Mike):  
-Which was a little bit distorted because I don't have a real high resolution computer.
+Which was a little bit distorted because I don't have a real high-resolution computer.
 
 [00:28:58] Art Bell:  
 Oh.

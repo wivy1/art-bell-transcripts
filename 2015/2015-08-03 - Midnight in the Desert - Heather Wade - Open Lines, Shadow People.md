@@ -1120,7 +1120,7 @@ Absolutely.
 I'm not sure you might have heard of her. Name is Dr. Judy Wood, and she is a PhD, and she's a brilliant woman. She has a, I don't think theory is quite the right word. She's come to believe through her own examination, through her own expertise, that the World Trade Center was destroyed by a high-energy weapon, a free energy weapon.
 
 [01:18:33] Art Bell:  
-The World Trade Centers, really. But we have all these high resolution photographs of the airplanes crashing into them.
+The World Trade Centers, really. But we have all these high-resolution photographs of the airplanes crashing into them.
 
 [01:18:44] Caller 12 (Matt):  
 Well, she doesn't really speak so much about the airplanes. I know with 9/11, there's a lot of theories. There's a lot of information out there. A lot of differing opinions.

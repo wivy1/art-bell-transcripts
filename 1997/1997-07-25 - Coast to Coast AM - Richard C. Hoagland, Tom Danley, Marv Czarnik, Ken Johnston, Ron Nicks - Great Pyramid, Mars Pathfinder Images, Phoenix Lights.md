@@ -1091,7 +1091,7 @@ All right, we're going to have to move on, and then Ken Johnston and Marv Czarni
 It's my pleasure. Glad to do it.
 
 [01:41:42] Art Bell:  
-Gentlemen, take care. Richard C. Hoagland, back in a moment, and we're going to try to get Ron Nicks on the line. And if you will look at the high resolution photograph, I must admit it is rather suspicious. What is that up there? I'm Art Bell, and this is CBC.
+Gentlemen, take care. Richard C. Hoagland, back in a moment, and we're going to try to get Ron Nicks on the line. And if you will look at the high-resolution photograph, I must admit it is rather suspicious. What is that up there? I'm Art Bell, and this is CBC.
 
 [01:41:59] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now, here again, Art Bell.
@@ -1217,7 +1217,7 @@ To say the least. Holy moly!
 If any of our people are listening, obviously they should take a portable radio and get a video camera and get some shots of this stuff.
 
 [01:46:52] Art Bell:  
-It never fails, Richard. It just never fails. And I really want to thank John for coming forward with that report. All right, now we have a geologist coming on in the middle of this breaking news. It is Ron Nicks, former Parsons Engineering geologist, EPA consultant and nuclear regulatory agency veteran, tasked with locating safe siting, geological siting and accumulating nuclear wastes. I wonder if he wants to put it out here near me. We'll ask him about that. Anyway, for tonight, he's going to provide an independent assessment of geological context of Pathfinder July 20th imagery relating to the high resolution views, and those can be seen by going to my website `www.artbell.com` and then just going down to the guest section, click on the on Richard C. Hoagland's name. It'll take you over. Go to the bottom of the page. You'll see the high resolution photographs we are to talk about. So let me now bring on Ron Nicks. Ron?
+It never fails, Richard. It just never fails. And I really want to thank John for coming forward with that report. All right, now we have a geologist coming on in the middle of this breaking news. It is Ron Nicks, former Parsons Engineering geologist, EPA consultant and nuclear regulatory agency veteran, tasked with locating safe siting, geological siting and accumulating nuclear wastes. I wonder if he wants to put it out here near me. We'll ask him about that. Anyway, for tonight, he's going to provide an independent assessment of geological context of Pathfinder July 20th imagery relating to the high resolution views, and those can be seen by going to my website `www.artbell.com` and then just going down to the guest section, click on the on Richard C. Hoagland's name. It'll take you over. Go to the bottom of the page. You'll see the high-resolution photographs we are to talk about. So let me now bring on Ron Nicks. Ron?
 
 [01:48:03] Ron Nicks:  
 Yes.
@@ -1289,7 +1289,7 @@ I heard you say that, but you personally pulled it from that site?
 Downlinked it, downloaded it to hard drive and to floppy, and its number is 81977, underline, full, F-U-L-L, dot J-P-G. Okay. That was its official catalog number, and we've listed it over and over again on our website at Enterprise, so people have no question this is an official NASA image.
 
 [01:53:22] Art Bell:  
-All right, there is no other high resolution photograph or any other photograph that shows what we see in this photograph. Is that correct?
+All right, there is no other high-resolution photograph or any other photograph that shows what we see in this photograph. Is that correct?
 
 [01:53:31] Richard C. Hoagland:  
 No, there are probably eight times worse resolution in the so-called presidential view.
@@ -1625,19 +1625,19 @@ Richard, stop. We better do this fast because it's going on the air, and if it's
 Okay. `http://www.sun.com/mars/ops/81977_full.jpg`. There it is.
 
 [02:09:32] Art Bell:  
-So we are referring here to the high resolution photograph that we have yet to discuss that was at one point on the main side. Yep. And is no longer there, but is interestingly on this mirror site.
+So we are referring here to the high-resolution photograph that we have yet to discuss that was at one point on the main side. Yep. And is no longer there, but is interestingly on this mirror site.
 
 [02:09:48] Richard C. Hoagland:  
 Now you're looking. You're supposed to go in that website and look for the archived images for Sol 18 to 19, which is the Martian day, are called sols. I have just been handed another fact, dear Richard. Picture number 81977_full.jpg is available still at NASA mirror site run by AT&T.
 
 [02:10:11] Art Bell:  
-Why, Richard, would such a high resolution, interesting photograph be taken off the main site and placed, but still be on mirror sites? Thank God for the web. So why would they take it off the main site, Richard?
+Why, Richard, would such a high-resolution, interesting photograph be taken off the main site and placed, but still be on mirror sites? Thank God for the web. So why would they take it off the main site, Richard?
 
 [02:10:24] Richard C. Hoagland:  
 This is very important. Now follow me carefully. There are three groups. We think now politically inside NASA at war with each other. There is a small group which I call the Enlighteners with a Masonic background. Yes. There is the middle group which is by far the larger group which is basically honest but doesn't know what's going on. Then there is a tiny group on the right hand side which we'll call the Suppressors, who are trying to keep us from figuring out what's going on. These two groups, the Enlighteners and the Suppressors, are at war with each other, and the honest guys are caught in the middle. And some of them I think are just waking up that there is something weird going on with this mission, if not a lot of stuff at NASA.
 
 [02:11:08] Art Bell:  
-All right, look, that means that we have confirmed the validity of the high resolution image.
+All right, look, that means that we have confirmed the validity of the high-resolution image.
 
 [02:11:14] Richard C. Hoagland:  
 Yep. All right. Second site at AT&T. Let me give you that one. `http://nasa.att.net/ops/sol18-19.html`.
@@ -1646,7 +1646,7 @@ Yep. All right. Second site at AT&T. Let me give you that one. `http://nasa.att.
 All right. Let's now turn to Ron. Ron, if we have confirmed the validity of these high resolution photographs, then I think we can now begin talking about them as though they are the real thing, right? And not somebody's fud photos. That's right. It seems to me we've got enough evidence. So, Ron, what do you see in these high res photos?
 
 [02:11:56] Ron Nicks:  
-Well, in a nutshell, what we just finished in the last segment was the fact that, yes, there is clearly evidence of the catastrophic flooding that took place, and in those two, well, in the high resolution photos, I concentrated on the large color photo. To me, the most interesting thing about the high resolution photo was it didn't take a picture of the area that I'd like to look at. What they did was they took the very top of the right-hand peak.
+Well, in a nutshell, what we just finished in the last segment was the fact that, yes, there is clearly evidence of the catastrophic flooding that took place, and in those two, well, in the high-resolution photos, I concentrated on the large color photo. To me, the most interesting thing about the high-resolution photo was it didn't take a picture of the area that I'd like to look at. What they did was they took the very top of the right-hand peak.
 
 [02:12:24] Art Bell:  
 Yes.
@@ -1808,7 +1808,7 @@ Yeah, do you want to hold on, Ron?
 Sure.
 
 [02:24:19] Art Bell:  
-All right, hang tight. It really is a good question. The one great high resolution photograph that we've got up there, you can go take a look, and is on mirror sites, was pulled from the main site. Why in the world would they do that? And if you look carefully at it, it is rather anomalous. I'm Art Bell and this is CBC.
+All right, hang tight. It really is a good question. The one great high-resolution photograph that we've got up there, you can go take a look, and is on mirror sites, was pulled from the main site. Why in the world would they do that? And if you look carefully at it, it is rather anomalous. I'm Art Bell and this is CBC.
 
 [02:25:18] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
@@ -1967,7 +1967,7 @@ Scoured off of the right side of that. You know, it just it would be gone if tha
 All right, and again, all of this is visible in the raw data. That's right. Not the enhanced data where we're beginning to look at pixelization and so forth, but in the raw data.
 
 [02:37:29] Ron Nicks:  
-That's right. Because I find it very difficult to convince people by looking at very high resolution close-ups where you can't see a picture of anything. You got to be able to relate it to something to begin to convince people, and then show them. Okay, we're going to look at this area a little closer up. Are you still with me? And get to that point, and then they can begin to relate clearly from one to the other. But you got to start to me with raw data, the basic. Here's a picture. What do you see? And that's kind of what I've tried to explain to the listeners tonight.
+That's right. Because I find it very difficult to convince people by looking at very high-resolution close-ups where you can't see a picture of anything. You got to be able to relate it to something to begin to convince people, and then show them. Okay, we're going to look at this area a little closer up. Are you still with me? And get to that point, and then they can begin to relate clearly from one to the other. But you got to start to me with raw data, the basic. Here's a picture. What do you see? And that's kind of what I've tried to explain to the listeners tonight.
 
 [02:37:59] Richard C. Hoagland:  
 Ron, let me ask you a question. Yeah. Since you brought up part of your background is photo interpretation.
@@ -2186,7 +2186,7 @@ That's who we are. Top of the morning, everybody.  Richard, are you there?
 I'm here.
 
 [02:46:11] Art Bell:  
-All right. I have got several messages indicating that the photograph, the high resolution photograph that you're talking about, the Twin Peaks, are now back on the Pathfinder website on Sol 18-19. You might want to check and find out for yourself. That's what they're saying on the Pathfinder website. So would you take a look?
+All right. I have got several messages indicating that the photograph, the high-resolution photograph that you're talking about, the Twin Peaks, are now back on the Pathfinder website on Sol 18-19. You might want to check and find out for yourself. That's what they're saying on the Pathfinder website. So would you take a look?
 
 [02:46:34] Richard C. Hoagland:  
 Okay, I'm not in a position right now to do that. Let me do that the next.

@@ -1398,7 +1398,7 @@ It's as easy to do that as it is to know the difference between an African and a
 Well -- well, give me an example, if you know of one, uh or if you're willing to tell of one, of a difference that would be obvious if exposed.
 
 [02:28:08] Courtney Brown:  
-Well uh, when I say this, understand what I said early on in the show. What is the remote viewing image like? It's foggier, it's fuzzier, shiftier, you don't get high resolution images in remote viewing.
+Well uh, when I say this, understand what I said early on in the show. What is the remote viewing image like? It's foggier, it's fuzzier, shiftier, you don't get high-resolution images in remote viewing.
 
 [02:28:21] Art Bell:  
 Right.

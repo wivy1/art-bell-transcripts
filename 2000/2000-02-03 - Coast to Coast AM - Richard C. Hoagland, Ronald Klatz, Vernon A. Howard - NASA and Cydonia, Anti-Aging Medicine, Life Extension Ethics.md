@@ -884,7 +884,7 @@ The more there hands there are to work the fields or to work the streets and to 
 Absolutely.
 
 [01:16:15] Ronald Klatz:  
-So as anti aging medicine, the technology of anti aging medicine filters down from the first world to these third world countries, and the quality of life starts to increase as it is doing in many places. I predict that we're going to see a reduction, a vast reduction in reproduction.
+So as anti-aging medicine, the technology of anti-aging medicine filters down from the first world to these third world countries, and the quality of life starts to increase as it is doing in many places. I predict that we're going to see a reduction, a vast reduction in reproduction.
 
 [01:16:36] Art Bell:  
 Well, maybe so, but Doctor Howard, if Doctor Klatz had the pills right now, would you recommend to him that he evenly distribute those pills everywhere, including India and Bangladesh and you know wherever?
@@ -1156,7 +1156,7 @@ Please.
 Right.
 
 [01:42:58] Ronald Klatz:  
-We'll send them a package of information. It's worth about $25 if they were to buy the material individually and it includes our magazines, it includes newsletters from the academy. We have a yearbook of activities of the academy, lists doctors who are practicing this medicine, clinics that are providing this medicine, and even a physician's desk reference in this package. You know, which lists all the different drugs and the nutrients and the therapies that are available that have anti aging effects. Right now, I only have enough packages for the first probably thousand callers. Okay, five hundred to a thousand. I know there's at least five hundred. I think there may be enough for a thousand callers. So you should give that number a call.
+We'll send them a package of information. It's worth about $25 if they were to buy the material individually and it includes our magazines, it includes newsletters from the academy. We have a yearbook of activities of the academy, lists doctors who are practicing this medicine, clinics that are providing this medicine, and even a physician's desk reference in this package. You know, which lists all the different drugs and the nutrients and the therapies that are available that have anti-aging effects. Right now, I only have enough packages for the first probably thousand callers. Okay, five hundred to a thousand. I know there's at least five hundred. I think there may be enough for a thousand callers. So you should give that number a call.
 
 [01:43:46] Art Bell:  
 You said it's worth twenty-five. What are you charging?
@@ -1959,7 +1959,7 @@ You will see them first. We're seeing them now. We're seeing laboratory mice tha
 Has there been any experimentation on higher mammals? You know, cats, dogs, monkeys.
 
 [02:50:27] Ronald Klatz:  
-Well, my dog was a was an experiment in progress, I suppose. I mean, I didn't experiment with my dog before I first got it worked out with my patients and my my my family members. Of course, after I was my dog, I couldn't take any chances with him. But Lex, Lex the Wonder Dog, I called him. He was a an incredible example of the powers of anti aging medical therapies. At eleven, he was an old dog with gray hair and a gray nose and clouded eyes, and we put him on an anti aging medicine program, and he, in the space of six months, reverted back to the equivalent of an 8-year-old Airedale. He was running and frolicking with a golden retriever down the block,
+Well, my dog was a was an experiment in progress, I suppose. I mean, I didn't experiment with my dog before I first got it worked out with my patients and my my my family members. Of course, after I was my dog, I couldn't take any chances with him. But Lex, Lex the Wonder Dog, I called him. He was a an incredible example of the powers of anti-aging medical therapies. At eleven, he was an old dog with gray hair and a gray nose and clouded eyes, and we put him on an anti-aging medicine program, and he, in the space of six months, reverted back to the equivalent of an 8-year-old Airedale. He was running and frolicking with a golden retriever down the block,
 
 [02:51:12] Art Bell:  
 Really?
@@ -1971,7 +1971,7 @@ Oh yes, and he went strong until age 16.
 Until when finally got him?
 
 [02:51:19] Ronald Klatz:  
-Well, he ended up with a stroke, and I rehabilitated him from the stroke. But the quality of his life had gone down. He wasn't the happy young puppy that he was just six months earlier. And after the stroke, he started having these minor infections. And as soon as the quality of his life was gone, I wasn't although I could have kept him going. I believe for another year at least, maybe two. I wasn't going to put him through that issue because that's not what anti aging medicine is about. It's not about living a long life. It's living a high quality life. That's what it's all about. Is high-quality, productive, youthful life, and so I put him down at age sixteen and a half, and that's the equivalent of about 116 years.
+Well, he ended up with a stroke, and I rehabilitated him from the stroke. But the quality of his life had gone down. He wasn't the happy young puppy that he was just six months earlier. And after the stroke, he started having these minor infections. And as soon as the quality of his life was gone, I wasn't although I could have kept him going. I believe for another year at least, maybe two. I wasn't going to put him through that issue because that's not what anti-aging medicine is about. It's not about living a long life. It's living a high quality life. That's what it's all about. Is high-quality, productive, youthful life, and so I put him down at age sixteen and a half, and that's the equivalent of about 116 years.
 
 [02:52:07] Art Bell:  
 Okay, but doesn't that kind of beg the question that we were discussing earlier about the quality of life in the latter years? We don't put down people, look, not yet anyway.
@@ -2362,7 +2362,7 @@ You know, it's interesting. A lot of callers are interested in these anti-aging 
 Obviously.
 
 [03:15:57] Ronald Klatz:  
-On our website at `www.worldhealthnet` with the American Academy of Anti Aging Medicine, our website has literally thousands of pages, several hundred of them devoted to new anti aging drug therapies and nutrients, and really an in depth look at many of these new therapies that are out there. And our site is completely non commercial. You need to be very careful on the internet because so many of the sites are selling a product. We don't sell anything, and we're a nonprofit medical society, so we try and walk that very very straight and narrow line of being scientific and accurate. But what we do offer on our website at worldhealthnet is information that addresses almost all aspects of anti aging pharmacology treatment, and with Dr. Howard's help and Tufts University, we're even going to start delving into the philosophical and sociological issues of aging that will be on our website as well.
+On our website at `www.worldhealthnet` with the American Academy of Anti Aging Medicine, our website has literally thousands of pages, several hundred of them devoted to new anti-aging drug therapies and nutrients, and really an in depth look at many of these new therapies that are out there. And our site is completely non commercial. You need to be very careful on the internet because so many of the sites are selling a product. We don't sell anything, and we're a nonprofit medical society, so we try and walk that very very straight and narrow line of being scientific and accurate. But what we do offer on our website at worldhealthnet is information that addresses almost all aspects of anti-aging pharmacology treatment, and with Dr. Howard's help and Tufts University, we're even going to start delving into the philosophical and sociological issues of aging that will be on our website as well.
 
 [03:16:55] Art Bell:  
 Oh, it will.
@@ -2416,7 +2416,7 @@ Well, I don't know how to respond other than the belief that as people gain more
 Well, we're actually trained against that. I mean, we are absolutely mind conditioned against that. We are trained to be productivity is everything, but climbing socially and financially, it's everything.
 
 [03:19:06] Ronald Klatz:  
-Yes, but there will come a time in a not too distant future where there will be a large segment of our population, which I believe will be called the leisure class, and these people will be people who have worked their who have worked there 20 years and are looking forward not to another 10 or 15 years of disease and disability and finally death, as the golden years are today, but will be looking forward to another 50 years of youthful productive lifespan, and they won't necessarily have to spend it in the workplace. It won't be necessary. They'll have the opportunity to go back to college or to explore new avenues or self mastery, and that's the I think the bright future and the hope of anti aging medicine. I'm hoping that you're wrong, Art, and that this utopian vision is achievable.
+Yes, but there will come a time in a not too distant future where there will be a large segment of our population, which I believe will be called the leisure class, and these people will be people who have worked their who have worked there 20 years and are looking forward not to another 10 or 15 years of disease and disability and finally death, as the golden years are today, but will be looking forward to another 50 years of youthful productive lifespan, and they won't necessarily have to spend it in the workplace. It won't be necessary. They'll have the opportunity to go back to college or to explore new avenues or self mastery, and that's the I think the bright future and the hope of anti-aging medicine. I'm hoping that you're wrong, Art, and that this utopian vision is achievable.
 
 [03:19:56] Art Bell:  
 All right, west of the Rockies, without a lot of time, you're on the air with Doctor Klatz and Doctor Howard. Hello,

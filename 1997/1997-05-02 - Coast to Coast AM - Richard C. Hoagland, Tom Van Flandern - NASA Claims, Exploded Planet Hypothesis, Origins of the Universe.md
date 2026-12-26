@@ -1443,13 +1443,13 @@ Now, let's see if they converge with respect to Cydonia. Last night, my guests f
 Two new mission. Two new missions. Excuse me. We have an opportunity now. I hope to finally resolve the question of the face on Mars and the artifacts in that area of Cydonia. However, they seemed rather unsure last night of whether or not we would resolve it, whether or not we would get images of the Cydonia region.
 
 [01:57:44] Tom Van Flandern:  
-Well, wouldn't bet the farm on it either. It's pretty much of a long shot. That is, the Mars Global Surveyor will map the whole surface at a medium to low resolution, no better than the resolution of the pictures we already have. But the high resolution camera is estimated to only be able to photograph 1 to 3% of the entire surface of Mars.
+Well, wouldn't bet the farm on it either. It's pretty much of a long shot. That is, the Mars Global Surveyor will map the whole surface at a medium to low resolution, no better than the resolution of the pictures we already have. But the high-resolution camera is estimated to only be able to photograph 1 to 3% of the entire surface of Mars.
 
 [01:58:09] Richard C. Hoagland:  
 Which means you've got to want to take the pictures, otherwise you're not going to get them by accident.
 
 [01:58:14] Art Bell:  
-Can they get the high resolution pictures of Cydonia on purpose?
+Can they get the high-resolution pictures of Cydonia on purpose?
 
 [01:58:21] Tom Van Flandern:  
 There there are ways when that the orbit could conspire against them and never overfly that area because the camera can't be pointed; it always looks down, straight down. So the spacecraft orbit has to take it over Cydonia. But the odds are that that will happen a few times during the two-year mapping mission. So they should be able to get something in the Cydonia
@@ -1690,7 +1690,7 @@ No, but the American people certainly would like to know that he's answerable to
 [02:15:46] Richard C. Hoagland:  
 But you see, this is a false question. It's not about either or. It's not do Cydonia or do nothing. You can do both. We're not being unreasonable. McDaniel, Stan McDaniel, in his list of criteria for prioritizing, you know, Cydonia and the face and the pyramids and all that, has not made unreasonable claims about bumping this up to the most important target. We would just like it to be in like the top five or the top ten. 
 
-And if out of that 1% of high resolution data of the whole planet in the 2-year mission, you prioritize that some orbits are going to be devoted specifically to Cydonia, you clear the memory, you make sure you got the targeting down. You know when it's going to come up. You're going to make a really good NASA-level effort, the kind of effort that got us to the moon before you know who. Then it will happen. NASA is a can-do agency. The folks in the trenches, men and women, when they are given a clear goal, they can make it happen. Over and over again, they have pulled miracles, rabbits out of hats where nobody would have given them any odds they could have pulled it off.
+And if out of that 1% of high-resolution data of the whole planet in the 2-year mission, you prioritize that some orbits are going to be devoted specifically to Cydonia, you clear the memory, you make sure you got the targeting down. You know when it's going to come up. You're going to make a really good NASA-level effort, the kind of effort that got us to the moon before you know who. Then it will happen. NASA is a can-do agency. The folks in the trenches, men and women, when they are given a clear goal, they can make it happen. Over and over again, they have pulled miracles, rabbits out of hats where nobody would have given them any odds they could have pulled it off.
 
 [02:16:57] Art Bell:  
 Well, I think the reason that NASA wrote me the letter is because we are touching nerves. That's why. I mean, they obviously don't want a bad public image, and I don't blame them. They're a public agency. Of course, they don't want a bad public image.

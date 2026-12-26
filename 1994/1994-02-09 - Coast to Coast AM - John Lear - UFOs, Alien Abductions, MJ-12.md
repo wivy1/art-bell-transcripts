@@ -305,7 +305,7 @@ Yeah, sure.
 [00:30:45] Art Bell:  
 Sure. Ah, yeah sure. Means a lot.
 
-John, there have been remarkable rumors, rumblings, and anger about this Mars mission, the one that just apparently, I say apparently, failed. Here we had a craft, a $1 billion just about craft, with no doubt very high resolution equipment on board. I would think at least equivalent to our KH series of satellites, meaning we would have received incredible detailed photographs of Mars.
+John, there have been remarkable rumors, rumblings, and anger about this Mars mission, the one that just apparently, I say apparently, failed. Here we had a craft, a $1 billion just about craft, with no doubt very high-resolution equipment on board. I would think at least equivalent to our KH series of satellites, meaning we would have received incredible detailed photographs of Mars.
 
 And just before the orbit insertion burn, they lost contact. It either blew up, or a transistor went belly up, or whatever their latest story is. I don't know, but I would like your whether you've. I know you've got your ear close to the ground on this kind of thing. What are you hearing?
 
@@ -367,7 +367,7 @@ Well, yeah, space is not a precise science, and accidents will happen. Covers a 
 And the way that they do it is most of that information, or all that information is downlinked to an area near Fresno, and it goes through four or five different stations before it ever gets to JPL or Houston.
 
 [00:37:40] Art Bell:  
-So your claim is they're receiving nice high resolution pictures of Mars right this minute.
+So your claim is they're receiving nice high-resolution pictures of Mars right this minute.
 
 [00:37:45] John Lear:  
 No question about it. But the people at JPL and Houston honestly believe that they're not getting information because they are not part of the subterfuge, and they cannot be part of the subterfuge so that they can give completely honest information as far as they know.
