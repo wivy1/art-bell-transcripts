@@ -69,7 +69,7 @@ I wrote down what she had said, and about 20 minutes later, a nurse came through
 
 The next morning, my, my-the nurse came in, the doctor came in, asked me how I was, and I was able to speak. I responded, and so he ran through some tests and suggested that I might want to see a different kind of a doctor, and that doctor, of course, was a psychiatrist. He thought that maybe I was going through some stress. At which time I was living on a 30-foot sailboat. I didn't think I was.
 
-So after the tests, I, I left the hospital, went outside, and I remember there was an Irish setter dog sitting, waiting for his master, I assume, and I could see all these rainbow colors on this dog. And then I looked at people, and I can also see these various colors and the trees. And so I just shook my head, and I went back inside and I said, "Look at-my voice is okay now, but there's something wrong with my eyes."
+So after the tests, I left the hospital, went outside, and I remember there was an Irish setter dog sitting, waiting for his master, I assume, and I could see all these rainbow colors on this dog. And then I looked at people, and I can also see these various colors and the trees. And so I just shook my head, and I went back inside and I said, "Look at-my voice is okay now, but there's something wrong with my eyes."
 
 [00:07:33] Art Bell:  
 Gordon, just back up for a second. What did the psychiatrist say to you? What was his conclusion?
@@ -113,7 +113,7 @@ Yeah. So the next morning he calls me up bright and early. It was like, like sev
 I can imagine.
 
 [00:09:34] Gordon-Michael Scallion:  
-Yeah. So he, he gave me some encouragement, and we did a lot of talking for the next week or so, but the phenomena got so strong that I just couldn't deal with it.
+Yeah. So he gave me some encouragement, and we did a lot of talking for the next week or so, but the phenomena got so strong that I just couldn't deal with it.
 
 I had a lot of early-life religious background growing up, very strong religious background, and, and I just felt that maybe the problem was that I was having too good a time in life, and, and I-in every guilt feeling in my body started to come out, and I just decided that I just had to leave the area. I just couldn't. I figured if I went-if I moved away, it would-the phenomena would stop, and so I packed up everything and went back to New England, and it did stop for about two months.
 

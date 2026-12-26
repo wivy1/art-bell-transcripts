@@ -1740,7 +1740,7 @@ No, we don't. Well, we don't have a real. You know, I'm not a free marketeer, bu
 Well, that's why I'm more of a pessimist than you are. If they can, if they can control things that strongly in what's supposed to be a market economy, then I don't know, Harv. It doesn't seem like we got a lot, a big chance there.
 
 [01:52:43] Harvey Wasserman:  
-Well, look look at what happened in Sacramento there, where where the public owns the utility.
+Well, look look at what happened in Sacramento there, where the public owns the utility.
 
 [01:52:48] Art Bell:  
 Oh yes. In
@@ -2091,7 +2091,7 @@ The end of the world for some people. Let me tell
 You. For some people, it certainly would. Yes,
 
 [02:12:03] Harvey Wasserman:  
-And let me say one thing. We went through this debate in 1950s and '60s when when the U.S. and USSR were testing weapons in the atmosphere. There was a tremendous movement that came up in the scientific community, actually among the people who designed the atomic bombs, in particular, Linus Pauling in the United States and Andre Sakharov in the Soviet Union, and they led a scientific movement that turned into a popular movement that demanded that nuclear weapons testing be put underground.
+And let me say one thing. We went through this debate in 1950s and '60s when the U.S. and USSR were testing weapons in the atmosphere. There was a tremendous movement that came up in the scientific community, actually among the people who designed the atomic bombs, in particular, Linus Pauling in the United States and Andre Sakharov in the Soviet Union, and they led a scientific movement that turned into a popular movement that demanded that nuclear weapons testing be put underground.
 
 [02:12:34] Art Bell:  
 That's right.

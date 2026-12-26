@@ -159,7 +159,7 @@ Yeah, yeah, I guess it was me. As soon as we got around this, this group of tree
 Okay, in the movie, and again, it's—you know, I'll tell you what the movie did, or I'm sure you know what the movie did. They showed it to be a craft, but then at other times they showed it to be sort of a living light, almost. Did they get that right, or how would you describe what you saw?
 
 [00:07:43] Travis Walton:  
-What what we saw was very distinct as a mechanical object with you know hard angular edges. It didn't have the shape that they gave it in the movie. Now the guys described it as looking to be the color of molten metal coming out of a blast furnace, but you know they're talking about white hot, golden hot, you know.
+What we saw was very distinct as a mechanical object with you know hard angular edges. It didn't have the shape that they gave it in the movie. Now the guys described it as looking to be the color of molten metal coming out of a blast furnace, but you know they're talking about white hot, golden hot, you know.
 
 [00:08:06] Art Bell:  
 Sure.

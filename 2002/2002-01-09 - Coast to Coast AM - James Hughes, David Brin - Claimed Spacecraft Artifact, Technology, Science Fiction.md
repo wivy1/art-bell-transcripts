@@ -313,7 +313,7 @@ Yeah, sure.
 I'm just curious how you arrived at the figure of nine million dollars.
 
 [00:21:47] James Hughes:  
-Oh well, that's funny. People think there's a conspiracy or something, but what actually happened here, you can actually learn what a presumed conspiracy or something, how it happened. The Florida Today, the newspaper, said that they would put they would run your ad forever or until you sold your item, but after two weeks you had to reduce the price by ten percent.
+Oh well, that's funny. People think there's a conspiracy or something, but what actually happened here, you can actually learn what a presumed conspiracy or something, how it happened. The Florida Today, the newspaper, said that they would put they would run your ad forever or until you sold your item, but after two weeks you had to reduce the price by 10%.
 
 [00:22:14] Art Bell:  
 Oh.
@@ -322,7 +322,7 @@ Oh.
 Well, so it was ten million dollars and reduced by ten percent to nine million, which is strange.
 
 [00:22:20] Art Bell:  
-Oh, so you originally asked ten million, but you had to reduce it ten percent.
+Oh, so you originally asked ten million, but you had to reduce it 10%.
 
 [00:22:25] James Hughes:  
 Now listen, I don't, I'm, I don't know how they.
@@ -331,7 +331,7 @@ Now listen, I don't, I'm, I don't know how they.
 Radical.
 
 [00:22:29] James Hughes:  
-You know, don't know how they arrived at the reduction by ten percent.
+You know, don't know how they arrived at the reduction by 10%.
 
 [00:22:34] Art Bell:  
 Now, is that every week they reduce it that much?
@@ -2378,13 +2378,13 @@ Two excellent questions, boy. You have great listeners, Art.
 Oh, I do, sure.
 
 [02:29:30] David Brin:  
-All right. Well, the first one is the moral aspect of the possibility of eating animals or using, misusing animals that might have descendants who might sue us for it. I mean, dolphins and chimpanzees clearly are candidates for uplift, and my novels *Startide Rising* and *The Uplift War* portray this in the future. Pigs are probably on, and parrots and sea lions are probably on the upper, are probably over the line in having this potential, and one could make an oral moral argument of drawing the line on what you can eat, at what might potentially be uplifted someday. I cannot picture cows and chickens piloting starships. For some reason, I can picture pigs. But to your your other your other question has to do whether or not if we meet aliens, could we conceivably understand them? And my problem is that I get the heebie-jeebies over any cliche. Any time somebody tells me I can't do something, I'm tempted to think about a way that I might be able to. And we hear this cliche again and again and again, the alien is going to be incomprehensible to us. And the reason why I don't think this will happen is because, again, I'm a Californian. If you send a spaceship of Californians out into outer space, we met some strange cosmic, weird Cthulhu aliens, cosmic space muffin, weird thing. I believe we'll be able to talk to them because one percent of Californians would try to date them.
+All right. Well, the first one is the moral aspect of the possibility of eating animals or using, misusing animals that might have descendants who might sue us for it. I mean, dolphins and chimpanzees clearly are candidates for uplift, and my novels *Startide Rising* and *The Uplift War* portray this in the future. Pigs are probably on, and parrots and sea lions are probably on the upper, are probably over the line in having this potential, and one could make an oral moral argument of drawing the line on what you can eat, at what might potentially be uplifted someday. I cannot picture cows and chickens piloting starships. For some reason, I can picture pigs. But to your your other your other question has to do whether or not if we meet aliens, could we conceivably understand them? And my problem is that I get the heebie-jeebies over any cliche. Any time somebody tells me I can't do something, I'm tempted to think about a way that I might be able to. And we hear this cliche again and again and again, the alien is going to be incomprehensible to us. And the reason why I don't think this will happen is because, again, I'm a Californian. If you send a spaceship of Californians out into outer space, we met some strange cosmic, weird Cthulhu aliens, cosmic space muffin, weird thing. I believe we'll be able to talk to them because 1% of Californians would try to date them.
 
 [02:31:14] Art Bell:  
 Easily.
 
 [02:31:15] David Brin:  
-Easily, two or three percent.
+Easily, 2 or 3%.
 
 [02:31:17] Art Bell:  
 What What makes you think that if Californians were, in fact, the unintended ambassadors of the entire human race, that we simply would not be sterilized as a planet immediately?

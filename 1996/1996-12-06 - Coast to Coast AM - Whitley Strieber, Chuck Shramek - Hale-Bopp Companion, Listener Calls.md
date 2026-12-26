@@ -604,7 +604,7 @@ Yeah.
 Whitley and I are both in possession of a photograph and knowledge about the university. Are we going to release this now? No. The answer is we've decided not to on the pleadings of an awful lot of people. But eventually, we definitely will, and at least I definitely will. And I assume you, you too, Whitley.
 
 [00:37:15] Whitley Strieber:  
-Oh sure. If it appears that the system has failed the public completely, and that the man has been compelled or has decided that that he must remain forever silent, then of course we will.
+Oh sure. If it appears that the system has failed the public completely, and that the man has been compelled or has decided that he must remain forever silent, then of course we will.
 
 [00:37:31] Art Bell:  
 And I'm not sure when that is. I mean, the tendency is to want to pin a date on it and say, all right, if it isn't done by, you know, next Friday, we're going to release this data.

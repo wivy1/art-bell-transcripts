@@ -1778,7 +1778,7 @@ Oh boy!
 And what's your response to how soon that might come about?
 
 [02:45:07] Lyn Buchanan:  
-Well, I, knowing knowing the real accuracy rate and so forth of remote viewers at this point, I would say that sort of scares me. Viewers are human, and the whole idea of a hundred percent accuracy is a total fallacy.
+Well, I, knowing knowing the real accuracy rate and so forth of remote viewers at this point, I would say that sort of scares me. Viewers are human, and the whole idea of 100% accuracy is a total fallacy.
 
 [02:45:27] Caller 8 (Pat):  
 Even if we had safeguards of a higher echelon to, uh, oversee?
