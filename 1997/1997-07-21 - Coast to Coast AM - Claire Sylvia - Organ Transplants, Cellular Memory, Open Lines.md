@@ -805,10 +805,10 @@ Ah, yes, sir.
 Yes, did you receive a fax from me this evening?
 
 [00:54:52] Art Bell:  
-I don't know.
+I don't know, Mark.
 
 [00:54:53] Caller 16 (Mark):  
-I was about the frogs.
+It was about the frogs.
 
 [00:54:55] Art Bell:  
 Frogs? What about them?
@@ -820,7 +820,13 @@ Well, we here in Oregon, they have found frogs with five and eleven legs.
 Great.
 
 [00:55:03] Caller 16 (Mark):  
-Yeah. Yeah, I sent you the article. It was on. It was in our. Newspaper. Grande Oregon newspaper.
+Yeah. Yeah, I sent you the article. It was on- it was in our
+
+[00:55:12] Art Bell:  
+Newspaper?
+
+[00:55:12] Caller 16 (Mark):  
+Grande, Oregon newspaper.
 
 [00:55:13] Art Bell:  
 Yes.
@@ -844,13 +850,19 @@ Yeah, I think this might be a part of the quickening.
 Well, it's part of our environmental difficulty, there's no question about that. When you begin seeing these kinds of deformities, that's the beginning. When you begin seeing, as they are in the Antarctic now, actual genetic change, why then, then you've got something very serious going on. And we talked a bit about that with Ed Dames the other night. Wildcard line, you're on the air. Hi.
 
 [00:55:59] Caller 17:  
-I'm Art. Hi. Got through finally. I'm calling because of the thing that you mentioned about the brains of prisoners and how they were different from what
+Um, Art, hi. Got through finally. I'm calling because of the thing that you mentioned about the brains of prisoners and how they were different from the normal.
 
 [00:56:11] Art Bell:  
-I was talking about was the brains of murderers.
+What I was talking about was the brains of murderers.
 
 [00:56:15] Caller 17:  
-Right, murderers and serial killers.
+Right, murderers
+
+[00:56:17] Art Bell:  
+Uh-huh.
+
+[00:56:17] Caller 17:  
+And serial killers.
 
 [00:56:18] Art Bell:  
 Yes,
