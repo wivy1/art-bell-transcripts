@@ -716,7 +716,13 @@ Oh, I'm sorry. That was my fault. Can you hear me now?
 Oh, you are there. Okay. Let me use the opportunity to throw a question at you that has come in on the computer as well. Charles says, "How many nuclear weapons are there in outer space?"
 
 [01:30:18] Steven Starr:  
-Well, if there are any, nobody admits to it. Huh. But you know, that's a problem. We're moving towards an arms race in space, and you know, it's. But I think, as far as I know, nobody's got stations out there with you know weapons mounted on them.
+Well, if there are any, nobody admits to it.
+
+[01:30:21] Art Bell:  
+Uh-huh.
+
+[01:30:22] Steven Starr:  
+But you know, that's a- that's a problem. We're moving towards an arms race in space, and you know, it's. But I think, as far as I know, nobody's got stations out there with you know weapons mounted on them.
 
 [01:30:39] Art Bell:  
 Well, there sure would be a good reason to have them up there. I mean, well,
@@ -956,7 +962,13 @@ Everybody in Moscow and prevents them from issuing a launch order. There's a com
 Gee, good thing nothing can go wrong with that.
 
 [01:56:09] Steven Starr:  
-Yeah, well, I never found it very reassuring. You know, from a military standpoint, they said, "Well, this is good because it prevents us from launching on warning on just electronic signals if it's a false warning of attack." But you know, I always wondered what would happen if when something went wrong with one of the rods. Just the fact that that means that there has to be radio signals or frequencies that can be broadcast that can launch nuclear weapons. That I don't find that reassuring.
+Yeah, well, I never found it very reassuring. You know, from a military standpoint, they said, "Well, this is good because it prevents us from launching on warning on just electronic signals if it's a false warning of attack."
+
+[01:56:23] Art Bell:  
+Mm-hmm.
+
+[01:56:24] Steven Starr:  
+But you know, I always wondered what would happen if- when something went wrong with one of the ro- just the fact that that means that there has to be radio signals or frequencies that can be broadcast that can launch nuclear weapons. That I don't find that reassuring.
 
 [01:56:40] Art Bell:  
 Nor do I. On my first-time caller line, you are on the air.

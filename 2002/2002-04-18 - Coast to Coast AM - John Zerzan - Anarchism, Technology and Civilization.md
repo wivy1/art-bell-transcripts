@@ -236,10 +236,10 @@ So, well, I agree with what Steven Greer, in part, had to say last night about t
 Well, how much money would you like to lay on a table right now? I would be willing to bet you, when the time comes, when we really begin running out of oil, and or read that as oil becomes too expensive, and the nation goes into crisis. At about that point, the oil companies will come forth with whatever it is that's going to be next. Want to bet?
 
 [00:41:48] Caller 3 (John):  
-Yeah, but you know they do say that the biggest reserve of oil in the world is in the Gulf. That it's untapped. So I mean, there can be arguments made that we might have a hundred years, two hundred years worth the oil is still in the ground.
+Yeah, but you know they do say that the biggest reserve of oil in the world is in the Gulf. That it's untapped. So I mean, there can be arguments made that we might have 100 year- 200 years' worth of oil still in the ground.
 
 [00:42:01] Art Bell:  
-Even if that's, let's say that's true, and we've got another hundred or even two hundred years, which I don't believe, but let's say we do. That's still in the time frame that means that we've got to begin moving towards something else because the supply is finite, right?
+Even if that's- let's say that's true, and we've got another 100 or even 200 years, which I don't believe, but let's say we do. That's still in the time frame that means that we've got to begin moving towards something else because the supply is finite, right?
 
 [00:42:16] Caller 3 (John):  
 Yeah, the advancement of technology and growth and learning will make eventually in the next 30, 40, 50 years, I believe, you know, oil consumption obsolete to the great degree, whether we use it up first or not. I mean, you know, so we're eventually they cannot keep the advanced technology, you know, for greater long periods of time from the human race.

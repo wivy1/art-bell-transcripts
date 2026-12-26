@@ -1079,7 +1079,19 @@ And it's still hanging on there, you know. I'm- you know, that weight continues 
 Yeah, I was just interested in how much the line would weigh itself.
 
 [00:30:59] Mel Waters:  
-No, I could probably do that. You know, get one of those hanging scales.
+I- you know-
+
+[00:30:59] Art Bell:  
+Yeah, well-
+
+[00:30:59] Mel Waters:  
+I- I could probably do that. You know-
+
+[00:31:01] Art Bell:  
+Yep.
+
+[00:31:01] Mel Waters:  
+Get one of those hanging scales.
 
 [00:31:03] Art Bell:  
 Sure.

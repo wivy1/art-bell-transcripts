@@ -305,13 +305,19 @@ Well, Edward Teller suggested that we should build all nuclear plants undergroun
 Good Lord.
 
 [00:35:00] Scott Portzline:  
-You can see that barrier on my website, which is at http://. There's no www here. That's the odd thing about this. pages.prodigy.com slash nuclear terrorism so that's http pages.prodigy.com slash nuclear terrorism you can see a picture of the gate you could drive the truck bomb within about 75 feet
+You can see that barrier on my website, which is at HTTP colon slash, double slash. There's no www here. That's the odd thing about this. Pages.prodigy.com slash nuclear terrorism.
+
+[00:35:16] Art Bell:  
+Mm-hmm.
+
+[00:35:17] Scott Portzline:  
+So that's HTTP pages.prodigy.com slash nuclear dot terrorism. And you can see a picture of the gate. You could drive the truck bomb within about 75 feet-
 
 [00:35:30] Art Bell:  
-Oh boy
+Oh boy.
 
 [00:35:31] Scott Portzline:  
-Of the use of the spent fuel pool and if you detonated a truck bomb from that site, of sufficient size, you would have a terrible catastrophe.
+Of the used- the spent fuel pool. And if you detonated a truck bomb from that site, of sufficient size, you would have a terrible catastrophe.
 
 [00:35:43] Art Bell:  
 What would you have?
@@ -866,16 +872,34 @@ Yeah, chewed tobacco.
 Right.
 
 [01:18:11] Caller 6 (Lenny):  
-Bib overalls, yeah. And
+Bib overalls, yeah.
+
+[01:18:13] Art Bell:  
+All right.
 
 [01:18:13] Scott Portzline:  
-Stainless steel?
+Okay, and stainless steel? That's-
 
 [01:18:14] Caller 6 (Lenny):  
-Yeah, that's what I said. Stainless steel, it's carbon steel. All right, and and what about the other very important point, and that is the emergency backup valves were shut, turned off. Well, you don't do, and also there's also,
+Yeah, it's not stainless steel. It's carbon steel.
+
+[01:18:16] Art Bell:  
+All right, and- and what about the other very important point, and that is the emergency backup valves were shut, turned off?
+
+[01:18:25] Caller 6 (Lenny):  
+Well, they- you don't do- and also-
+
+[01:18:29] Art Bell:  
+I- I-
+
+[01:18:29] Caller 6 (Lenny):  
+There's also-
+
+[01:18:30] Art Bell:  
+No, no, sir.
 
 [01:18:30] Caller 6 (Lenny):  
-No, no, sir. They have four injection tanks full of borated water that gravity feed. Once it reaches a certain point, it would have flooded, which it did. It's the core temperature, and we're talking on the fuel bundles of each individual rod, they're 13 foot long, and they're like 12 foot by 12 foot. I mean, 12 inches squared, each bundle. Okay, what happened was the core temperature for the uranium pellets, which is ceramic uranium pellets, inside a little bundle about the size of a pencil, and there's like 130 some of these in each bundle. What happened was the cladding, the outside metal that holds these little pellets together, melted.
+They have four injection tanks full of borated water that gravity feed. Once it reaches a certain point, it would have flooded, which it did. It's the core temperature, and we're talking on the fuel bundles of each individual rod, they're 13 foot long, and they're like 12 foot by 12 foot. I mean, 12 inches squared, each bundle. Okay, what happened was the core temperature for the uranium pellets, which is ceramic uranium pellets, inside a little bundle about the size of a pencil, and there's like 130 some of these in each bundle. What happened was the cladding, the outside metal that holds these little pellets together, melted.
 
 [01:19:15] Art Bell:  
 Right.

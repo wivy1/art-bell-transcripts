@@ -559,13 +559,16 @@ No, I- no, I'm, I'm-
 You and I cannot sit here tonight.
 
 [01:08:21] Art Bell:  
-No, I'm not, Richard. Over the years, I have talked to so many people who are so who interpret the Bible so literally that I understand there's a large body of people out there who don't have your ability to accept that.
-
-[01:08:42] Art Bell:  
-No,
+No, I'm not, Richard. Over the years, I have talked to so many people who are so who interpret the Bible so literally that I understand there's a large body of people out there who don't have your ability to accept that wi-
 
 [01:08:42] Richard C. Hoagland:  
-But those people who interpret it that literally are not going to be phased in the slightest by whatever we find in the solar system. It's like their minds are made up. Please don't confuse me with truth.
+No, but those people who interpret it that literally-
+
+[01:08:45] Art Bell:  
+Yes.
+
+[01:08:45] Richard C. Hoagland:  
+Are not going to be fazed in the slightest by whatever we find in the solar system. It's like their minds are made up. Please don't confuse me with truth.
 
 [01:08:52] Art Bell:  
 Well-

@@ -552,13 +552,31 @@ They knew exactly where these biological, chemical facilities were in Iraq.
 Mm-hmm.
 
 [00:22:39] Art Bell:  
-And they came to the- they came to the general and they said, "General, our scientists believe that if we hit them with these weapons that generate high heat and light, we can destroy them effectively without infecting people. We believe it's true, but we're not sure. What are your orders?" And that then we wonder why you ever got promoted to a general. Yeah, sure. Probably asked himself that. Yeah, but in fact, he ordered them destroyed, and I guess unless you want to look at the Gulf War syndrome, it was successful. One hopes it
+And they came to the- they came to the general and they said, "General, our scientists believe that if we hit them with these weapons that generate high heat and light, we can destroy them effectively without infecting people. We believe it's true, but we're not sure. What are your orders?"
+
+[00:22:58] Ken Goddard:  
+And that's wh- then we wonder why you ever got promoted to a general. Yeah, sure.
+
+[00:23:02] Art Bell:  
+Probably asked himself that. Yeah.
+
+[00:23:03] Ken Goddard:  
+I would, yeah.
+
+[00:23:03] Art Bell:  
+But- but in fact, he ordered them destroyed, and I guess unless you want to look at the Gulf War syndrome, it was successful.
 
 [00:23:13] Ken Goddard:  
-Was. Yes, probably knowing some of the lethal types of disease vectors they had, the anthrax and things like
+One hopes it was, yeah.
 
-[00:23:20] Art Bell:  
-That, you certainly want to destroy them. Suppose the virus was loose, and since I got such good ratings news today, we'll pick Phoenix, okay?
+[00:23:14] Art Bell:  
+Probably.
+
+[00:23:15] Ken Goddard:  
+Knowing some of the lethal types of disease vectors they had, the anthrax and things like that, you certainly want to destroy them.
+
+[00:23:24] Art Bell:  
+Suppose the virus was loose, and since I got such good ratings news today, we'll pick Phoenix, okay?
 
 [00:23:30] Ken Goddard:  
 Mm.

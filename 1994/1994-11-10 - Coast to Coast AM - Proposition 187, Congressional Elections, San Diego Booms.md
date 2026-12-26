@@ -3997,7 +3997,13 @@ But
 Well, surprise, surprise, sir.
 
 [03:21:30] Caller 63:  
-Kind of mixed feelings, you know. I mean, I've heard some names called tonight on Tom Foley. You know, he was a hell of a guy. Did a lot for apple growers and Boeing workers and stuff like that. But I guess people forget it just because he gun ban. I don't know. You know, I'm kind of mixed on a lot of it. You know, we knock a guy out like
+Kind of mixed feelings, you know. I mean, I've heard some names called tonight on Tom Foley. You know, he was a hell of a guy. Did a lot for apple growers and Boeing workers and stuff like that. But I guess people forget it just because he gun ban. I don't know. You know, I'm kind of mixed on a lot of it.
+
+[03:21:46] Art Bell:  
+Hmm.
+
+[03:21:46] Caller 63:  
+You know, we knock a guy out like Mike-
 
 [03:21:47] Art Bell:  
 You know. You know what I think killed Foley? I think his suing with regard to term limits ticked off a lot of people. I think it made some people angry that, frankly, weren't even in favor of term limits. They just got angry when he turned around and seemingly said, "Hey, screw you guys! We're going to take this thing to court." Term limits, don't be silly. That made a lot of people angry.

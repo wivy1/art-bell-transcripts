@@ -126,10 +126,10 @@ Can I help you? Okay.
 "Can I help you?" And then it vanished.
 
 [00:19:32] Art Bell:  
-In advance,
+And it van-
 
 [00:19:32] Caller 2 (Andrea):  
-Slowly dissipated.
+It slowly dissipated.
 
 [00:19:34] Art Bell:  
 Maybe it was shocked.
@@ -138,13 +138,16 @@ Maybe it was shocked.
 I mean, maybe what you said at that moment just absolutely astounded it, even in spirit form, and it couldn't handle it.
 
 [00:19:45] Caller 2 (Andrea):  
-But was-
-
-[00:19:46] Unknown Speaker 1:  
-I don't know.
+But it was- I don't know!
 
 [00:19:47] Art Bell:  
-Maybe, maybe, maybe it had been wandering the aisles of large discount stores now for months with nobody ever asking a question like that.
+Maybe, maybe, maybe it had been-
+
+[00:19:48] Caller 2 (Andrea):  
+I don't know. I'd never seen-
+
+[00:19:49] Art Bell:  
+Ma'am- maybe it had been wandering the- the aisles of large discount stores now for months with nobody ever asking a question like that.
 
 [00:19:59] Caller 2 (Andrea):  
 But I- oh my God! I remember calling up my friend, and he just didn't believe me, and oh.
