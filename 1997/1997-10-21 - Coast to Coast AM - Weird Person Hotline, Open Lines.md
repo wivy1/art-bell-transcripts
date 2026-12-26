@@ -136,10 +136,16 @@ Is that related?
 No, no, no, no, no. The Taos Hum is a hum that's coming from the earth itself. It has nothing to do with what you feel prior to an OBE. The Taos Hum is coming from underground, and I have no idea what it is. Do you? Underground machinery, perhaps an underground civilization of some kind. Perhaps the government digging holes from one place, tunnels from one place to another. I have no idea. We have something similar to the Taos Hum in my little valley here. What is it? Nobody knows. On my weird person line, you're on the air. Good morning.
 
 [00:31:28] Caller 2:  
-Good morning, Art. Hi. Hi. You know, it's really, really, really weird.
+Good morning, Art.
+
+[00:31:29] Art Bell:  
+Hi.
+
+[00:31:30] Caller 2:  
+Hi. You know what is really, really, really weird?
 
 [00:31:34] Art Bell:  
-I beg your pardon.
+I beg your pardon?
 
 [00:31:35] Caller 2:  
 What's really weird?
@@ -148,25 +154,25 @@ What's really weird?
 You, I would imagine.
 
 [00:31:38] Caller 2:  
-Yeah,
-
-[00:31:38] Art Bell:  
-Well, that's secondhand.
-
-[00:31:42] Caller 2:  
-Is calling this line, and I've been disconnected so many times for saying that I can't get through. After getting busy signal, busy signal, and then all of a sudden it rings and then you don't answer.
+Yeah, well, that's secondhand. Is calling this line, and I've been disconnected so many times for saying that I can't get through. After getting busy signal, busy signal, and then all of a sudden it rings and then you don't answer. That's weird.
 
 [00:31:57] Art Bell:  
-That's weird. No, it isn't. That's normal. It is. That's the way it works for everybody.
+No, it isn't. That's normal.
+
+[00:31:59] Caller 2:  
+It is?
+
+[00:32:00] Art Bell:  
+That's the way it works for everybody.
 
 [00:32:02] Caller 2:  
-It does.
+It does?
 
 [00:32:03] Art Bell:  
 Yes.
 
 [00:32:05] Caller 2:  
-Well, I find it.
+Well, I find it weird.
 
 [00:32:05] Art Bell:  
 Well, okay. Well, you're through now.
@@ -187,13 +193,19 @@ Yeah, you're on the air. So.
 Okay. Oh, I am. Oh, you know what's wrong with the picture? No cure for the common cold.
 
 [00:32:19] Art Bell:  
-What? Big money. Well, that's what my wife just said.
+What?
+
+[00:32:20] Caller 2:  
+Big money.
+
+[00:32:22] Art Bell:  
+Well, that's what my wife just said.
 
 [00:32:24] Caller 2:  
-Yeah, she did. She's right. They don't care. They got the big money. They want to Want all those cold decongestants and.
+Yeah, she did. She's right. They don't care. They got the big money. They want to- want all those cold decongestants and-
 
 [00:32:36] Art Bell:  
-Oh, look. You go. All right. Thank you. You go to the supermarket. I said it a minute ago, and you look up and down the aisle, and entire aisles are devoted to various things: expectorants to make you hack up whatever's down there, many, many, many cold cures that promise varying degrees of relief from 4 to 12 hours, which sort of work, but in my opinion, probably drag colds out. Aspirin, every manner of just hundreds and hundreds of products that serve you when you get a cold, and then of course there's the suspicious flu season. Have you ever noticed they know exactly when it's coming on TV? They'll say something like the flu season is here, and you'll start to see advertisements for things that will relieve symptoms of the flu. And sure enough, what comes along? The flu. And I've had these dark thoughts over the years of, you know, executives, vice presidents, perhaps of flu company medicine, flu medicine company, large companies, sort of stealing out in the night, no doubt in black suits with little vials that they're dumping in reservoirs. I'm sure that's not really true, but I've thought of it. Well, Jack, here's strain A. Here's Asian strain A, Jack, and it's your job to go put it in the reservoir this year. You're the new guy. And of course, then they coordinate their ads on TV for the flu medicine. And sure enough, everybody gets the flu. Wildcard line, you're on the air. Hi.
+Oh, look. You go- All right. Thank you. You go to the supermarket. I said it a minute ago, and you look up and down the aisle, and entire aisles are devoted to various things: expectorants to make you hack up whatever's down there, many, many, many cold cures that promise varying degrees of relief from 4 to 12 hours, which sort of work, but in my opinion, probably drag colds out. Aspirin, every manner of just hundreds and hundreds of products that serve you when you get a cold, and then of course there's the suspicious flu season. Have you ever noticed they know exactly when it's coming on TV? They'll say something like the flu season is here, and you'll start to see advertisements for things that will relieve symptoms of the flu. And sure enough, what comes along? The flu. And I've had these dark thoughts over the years of, you know, executives, vice presidents, perhaps of flu company medicine, flu medicine company, large companies, sort of stealing out in the night, no doubt in black suits with little vials that they're dumping in reservoirs. I'm sure that's not really true, but I've thought of it. Well, Jack, here's strain A. Here's Asian strain A, Jack, and it's your job to go put it in the reservoir this year. You're the new guy. And of course, then they coordinate their ads on TV for the flu medicine. And sure enough, everybody gets the flu. Wildcard line, you're on the air. Hi.
 
 [00:34:34] Caller 3:  
 Hello, I'm calling from Nashville, Tennessee.
@@ -1927,7 +1939,19 @@ Well, as you can see, I'm doing weird tonight, and I'm definitely not disappoint
 There was a young woman named Bright, who could travel faster than light. She went up one day in a relative way and returned the previous night. On my weird line, you're on the air. Hello.
 
 [01:47:12] Caller 17:  
-Yeah. Hi, Art. Hi. How you doing? Okay. Basically, what I do that's weird is go around all day, walking up to strangers and asking them, "What does it feel like to be alive on this planet?"
+Yeah. Hi, Art.
+
+[01:47:13] Art Bell:  
+Hi.
+
+[01:47:13] Caller 17:  
+How you doing?
+
+[01:47:14] Art Bell:  
+Okay.
+
+[01:47:15] Caller 17:  
+Art, basically, what I do that's weird is go around all day, walking up to strangers and asking them, "What does it feel like to be alive on this planet?"
 
 [01:47:26] Art Bell:  
 Really?
@@ -2011,7 +2035,13 @@ It is impossible.
 He would try to cure you.
 
 [01:51:29] Caller 17:  
-Yeah, that seems to be the psychiatrist's way of things to put people back into a dysfunctional society, so-called functional, which I don't think you can do.
+Yeah, that seems to be the psychiatrist's way of things to put people back into a dysfunctional society,
+
+[01:51:36] Art Bell:  
+Mm-hmm.
+
+[01:51:36] Caller 17:  
+So-called functional, which I don't think you can do.
 
 [01:51:39] Art Bell:  
 No, I follow you.

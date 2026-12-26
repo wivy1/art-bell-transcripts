@@ -1448,13 +1448,49 @@ Oh no, no, no. They're not at all. Don't. I. I thought I made it clear. And let 
 But they're not accessing the whole 90%?
 
 [02:39:45] Lloyd Pye:  
-No, no, just a narrow finger of light shining through the hole. They can go in there and see to that extent, but to us, it's blindingly phenomenal what they can do. Their abilities so much outstrip our normal geniuses, it's not even.
+No, no, just a narrow finger of light shining through the hole. They can go in there and see to that extent, but to us, it's blindingly phenomenal what they can do. Their abilities so much outstrip our normal geniuses.
+
+[02:39:59] Art Bell:  
+Yep.
+
+[02:39:59] Lloyd Pye:  
+It's not even-
 
 [02:40:00] Art Bell:  
-It is a provocative challenge. Wildcard line, you are on the air with Lloyd Pye.
+It is a provocative challenge.
 
-[02:40:04] Caller 13:  
-Hi. Yeah. Good. Good morning, Art, and Mr. Lloyd Pye. I believe it is. Yes. Yeah. You know what? You've got a guest on here, Art, that that I can agree with about 90% of it. I have two questions for your guest, Lloyd. The first one being is the Sumerians, they had communication with the Anaki. I guess it was a race, and was it during their time or was it left in some other form? That's number one question, and number two would be: I've read a lot of metaphysics and so forth, but also a lot of Greek mythology. Now, is there any relationship between the Greek gods? Because there was many, many, many of them. Absolutely. Was any relationships between them and the Anakim, or is this just even off?
+[02:40:02] Lloyd Pye:  
+Right, exactly.
+
+[02:40:03] Art Bell:  
+Wildcard line, you are on the air with Lloyd Pye. Hi.
+
+[02:40:05] Caller 13:  
+Yeah. Good. Good morning, Art, and Mr. Lloyd Pye, I believe it is?
+
+[02:40:10] Lloyd Pye:  
+Yes.
+
+[02:40:11] Caller 13:  
+Yeah. You know what? You've got a guest on here, Art, that that I can agree with about 90% of it. I have two questions for your guest, Lloyd. The first one being is the Sumerians, they had communication with the Anaki. I guess it was a race, and was it during their time or was it left in some other form? That's number one question, and number two would be: I've read a lot of metaphysics and so forth, but also a lot of Greek mythology.
+
+[02:40:43] Lloyd Pye:  
+Right.
+
+[02:40:43] Caller 13:  
+Now, is there any relationship between the Greek gods? Because there was many, many, many of them.
+
+[02:40:48] Lloyd Pye:  
+Absolutely. Absolutely.
+
+[02:40:49] Caller 13:  
+Was any relationships between them and the Anaki, or is this just-
+
+[02:40:52] Lloyd Pye:  
+Absolutely.
+
+[02:40:53] Caller 13:  
+Even off mythology as it stands?
 
 [02:40:54] Lloyd Pye:  
 No, this is a very good question. Not only the mythical characters of the Greeks, but of the Romans and even of the Egyptians, they are all almost carbon copies of the living gods of the Sumerians. In other words, as the Sumerians wrote down what the people they were actually physically dealing with and their traits and their characteristics, and they had personalities just like we do. The different gods, again with a small g, Enki and Enlil and Ninhursag, all the names come down as a pantheon of twelve. Where there were twelve leader gods among the gods of the Sumerians, and as they wrote about them, that pantheon of twelve came down to every one of those later cultures. The names were changed, but a lot of the personality traits. And you have to read Sitchin for all the details of this. I don't go into that kind of detail. Sitchin's work, the Sumerian stuff, is only part 4 of my book. If you're interested in that, though, Zecharia Sitchin does a wonderful job of it in his books. You're certainly welcome to explore that. But yes, those mythological, those mythologies of those later cultures come down directly from the Sumerians, and they were just simply telling it and viewing it the way, through their perspective of much later time, what the Sumerians had written and taught and talked about.
@@ -1946,10 +1982,28 @@ Right. Just a quick physics: the larger the planet, the more it can condense the
 Possible. Like I say, I just don't have any facts to give you there.
 
 [03:13:08] Caller 21:  
-Great. And the second one is regarding our moon, which the Sumerians called Kingu, saying that they basically placed it into its orbit. And if you'll notice, the angular size of the moon is exactly the same size as the sun from our perspective, and that occurs nowhere else in our solar system, and as far as we know, nowhere else in any other known solar system.
+Great. And the second one is regarding our moon, which the Sumerians called Kingu,
+
+[03:13:12] Lloyd Pye:  
+Right.
+
+[03:13:13] Caller 21:  
+Saying that they basically placed it into its orbit. And if you'll notice, the angular size of the moon is exactly the same size as the sun from our perspective,
+
+[03:13:23] Lloyd Pye:  
+Right.
+
+[03:13:23] Caller 21:  
+And that occurs nowhere else in our solar system, and as far as we know, nowhere else in any other known solar system.
 
 [03:13:29] Lloyd Pye:  
-Right. The moon is clearly outsized for the planet Earth. There's no question. But if you go back to the original size of Tiamat, which was double, perhaps triple, the size of the remnant, which is Earth, then you see that the moon in that case would have been more in line with the relationships that other moons have to their planetary bodies.
+Right.
+
+[03:13:30] Caller 21:  
+And-
+
+[03:13:30] Lloyd Pye:  
+The moon is clearly outsized for the planet Earth. There's no question. But if you go back to the original size of Tiamat, which was double, perhaps triple, the size of the remnant, which is Earth, then you see that the moon in that case would have been more in line with the relationships that other moons have to their planetary bodies.
 
 [03:13:53] Art Bell:  
 All right, Lloyd. Hold it right there. We're at the bottom of the hour stretch. Run is coming up. My guest is Lloyd Pye. Have we got you thinking? Well, that's good. I'm Art Bell, and this, of course, is Coast to Coast AM.

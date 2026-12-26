@@ -1141,8 +1141,26 @@ And I think that that day is rapidly coming, Art, and I also believe that the ro
 [02:40:22] Art Bell:  
 Okay. All right. All right. Look, a lot of people want to talk to you, so we've got very little time. First-time caller line, you're on the air with Douglas Mulhall. Hi.
 
+[02:40:29] Caller 2:  
+Hello?
+
+[02:40:30] Art Bell:  
+Hello.
+
 [02:40:30] Caller 2:  
-Oh, hey there, Douglas. Hello, Art. Hi. Hi. I had a couple of questions. My first one is, Douglas, I had a question. Is it true? This is what I heard. Is it true that only humans use 10% of their brain?
+Oh, hey there, Douglas. Hello, Art.
+
+[02:40:32] Art Bell:  
+Hi.
+
+[02:40:32] Douglas Mulhall:  
+Hi.
+
+[02:40:33] Caller 2:  
+I had a couple of questions. My first one is, Douglas, I had a question. Is it true? This is what I heard. Is it true that only humans use 10% of their brain?
+
+[02:40:44] Art Bell:  
+Hmm.
 
 [02:40:45] Caller 2:  
 What do you think about that?
@@ -1154,7 +1172,7 @@ Well, first of all, I'm not a psychologist or a neurologist, but there are a lot
 And your next question?
 
 [02:41:27] Caller 2:  
-Oh, my next question is, Douglas, have you ever heard? Do you know what suggestopedia is?
+Oh, my next question is, Douglas, have you ever heard- Do you know what suggestopedia is?
 
 [02:41:32] Douglas Mulhall:  
 I'm sorry?
@@ -1166,7 +1184,7 @@ It's called a suggestopedia.
 Never heard of it.
 
 [02:41:37] Caller 2:  
-Okay, well, it's this book I'm reading. It's called Super Learning, and this person who wrote it, they're saying suggestopedia. If you do it, you can make like you can increase 50% of your memory. Like you can.
+Okay, well, it's this book I'm reading. It's called Super Learning, and this person who wrote it, they're saying suggestopedia. If you do it, you can make like you can increase 50% of your memory. Like you can get-
 
 [02:41:47] Art Bell:  
 Oh yes, okay. I think I know what he's talking about. There are these various disciplines that will allow you to read 10 or 20 or 30 or 100 times faster, or remember things that you cannot remember otherwise with certain disciplines. In other words, other ways to increase your memory capacity, that sort of thing.

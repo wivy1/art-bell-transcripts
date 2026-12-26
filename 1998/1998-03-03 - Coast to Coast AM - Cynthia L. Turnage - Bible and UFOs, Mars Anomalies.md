@@ -1196,7 +1196,13 @@ I understand. All right, east of the Rockies, you're on the air with Cynthia Tur
 Hi, Art. Good morning. How are you?
 
 [01:03:20] Art Bell:  
-Fine. Where? Turn your radio off for us, number one, and then tell us where you are.
+Fine. Where- Turn your radio off for us, number one,
+
+[01:03:21] Caller 2:  
+That's what I'm doing right now.
+
+[01:03:22] Art Bell:  
+And then tell us where you are.
 
 [01:03:23] Caller 2:  
 I am actually. Let me just say, first of all, I will never complain about Fritz getting on the line all the time. I called last night. I'm a police officer in Shelby, Ohio.
@@ -1205,10 +1211,16 @@ I am actually. Let me just say, first of all, I will never complain about Fritz 
 Yes, sir.
 
 [01:03:35] Caller 2:  
-Listening on actually three stations: WMAN in Mansfield and WTAM in Cleveland, and another one in Columbus because we can't get you in very well. Very good. I don't have a dog moaning tonight because I'm actually on station. I just I'm going to have to agree with the last caller. I can't. Some of your shows are far out, and I have no problem with that. Although most of your callers, wait a minute.
+Listening on actually three stations: WMAN in Mansfield and WTAM in Cleveland, and another one in Columbus because we can't get you in very well.
+
+[01:03:44] Art Bell:  
+Very good.
+
+[01:03:45] Caller 2:  
+I don't have a dog moaning tonight because I'm actually on station. I just I'm going to have to agree with the last caller. I can't. Some of your shows are far out, and I have no problem with that. Although most of your callers, or your-
 
 [01:04:01] Art Bell:  
-Now, as I recall, last night you were wishing for far out.
+Wait a minute. Now, as I recall, last night you were wishing for far out.
 
 [01:04:04] Caller 2:  
 I was, and I got it, Art. I'm absolutely astounded that I got it tonight. All right. Most of your guests, even on the far out side, offer some proffer of proof, and I'm not saying that this one is not. But you know, she said that she has other things other than photographs. Then what are they? I don't have any problem believing something or even considering something, if you can offer something, but a photograph, the dark side of the moon. I mean, we all know that vegetation must have sunlight to grow.
@@ -1760,10 +1772,16 @@ Yes. Hi.
 Where are you, sir?
 
 [01:30:21] Caller 12:  
-I'm in Reno, California. Hi, Art. Hi, Cynthia. Hi. I have a comment and a question in regard to the close encounter of the farmer. I guess it was in Ohio back in '59 that she mentioned earlier.
+I'm in Reno, California. Hi, Art. Hi, Cynthia.
+
+[01:30:23] Cynthia L. Turnage:  
+Hi.
+
+[01:30:24] Caller 12:  
+I have a comment and a question in regard to the close encounter of the farmer. I guess it was in Ohio back in '59 that she mentioned earlier.
 
 [01:30:33] Cynthia L. Turnage:  
-Oh, you talked? No, it was in Brazil.
+Oh, you talk- No, that was in Brazil.
 
 [01:30:35] Caller 12:  
 Oh, was it?
@@ -1772,7 +1790,7 @@ Oh, was it?
 Yeah, it was 1957 in Brazil, Antonio Villas Boas.
 
 [01:30:39] Caller 12:  
-Well, the comment was a little bit off the cuff, but I it's just I think I might have dated that white haired, red pubic alien at one point. No, that's an aside. But my serious question would be: given this kind of information, which I'm sort of new to, but I have heard about it throughout, you know, since the '60s and the '70s in my hippie days, these connections from the Bible to aliens. How would you suggest a person proceed, if you will, in their rectifying themselves with this heritage or with this relationship in regard to you know the planning their own life or where they will be?
+Well, the comment was a little bit off the cuff, but I- it's just I think I might have dated that white-haired, red pubic-haired alien at one point. No, that's an aside. But my serious question would be: given this kind of information, which I'm sort of new to, but I have heard about it throughout, you know, since the '60s and the '70s in my hippie days, these connections from the Bible to aliens. How would you suggest a person proceed, if you will, in their rectifying themselves with this heritage or with this relationship in regard to you know the planning their own life or where they will be?
 
 [01:31:15] Cynthia L. Turnage:  
 And that's why you need to read my books because I'm showing everybody what I've done in my books is I've showed them the origin of the Bible. I've showed them who the God of the Old Testament is. I've showed them that the Bible is a legal contract and how you can be part of that legal contract, and that's through Jesus Christ. It's basically what we've already known, except ministers didn't have the big picture because they didn't look at the text outside the Bible, and you need to do that to really understand the Bible and what it is. And now that this book, The Bible Code, has come out, it justifies what I am talking about as far as the extraterrestrial source of it, because you know, even Drosnin said this appears to be you know from an extraterrestrial source, and we've always known that heaven was not on Earth; it was non-terrestrial.
