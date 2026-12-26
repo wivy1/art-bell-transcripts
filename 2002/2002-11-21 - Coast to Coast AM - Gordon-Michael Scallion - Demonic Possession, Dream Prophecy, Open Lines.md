@@ -554,10 +554,16 @@ No, it wouldn't be. It wouldn't be for me. I think we need safety valves. We nee
 All right. One other question: How fragile is everything? And by that I mean, the Al Qaeda people seem to believe that our economy in America, or even the world's economy, which catches cold when we sneeze is fragile enough that if they initiate one terrible thing, one atomic bomb goes off, one radiation bomb goes off, hundreds of thousands are killed by a biological attack of some sort, or millions even. Whatever it is, they managed to do something really big. It would, whatever else it would do, it would destroy the American economy.
 
 [01:01:54] Gordon-Michael Scallion:  
-We withstood 9/11 and took a hit, a big hit.
+We withstood 9/11
+
+[01:01:57] Art Bell:  
+True.
+
+[01:01:58] Gordon-Michael Scallion:  
+And took a hit, a big hit.
 
 [01:02:00] Art Bell:  
-Yes,
+Yes.
 
 [01:02:01] Gordon-Michael Scallion:  
 We withstood the dot-com meltdown, which was an enormous hit. Another one. I mean, there's a. If we look back, let's say three years, we can see that we've taken major, major hits. You know, I'm more concerned right now about other things that are going on. Our trade deficit is, and it's just out of sight. Unemployment is just really climbing. We don't have true numbers in that because people have been out of work for so long that they're not included in the numbers.

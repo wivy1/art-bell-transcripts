@@ -98,10 +98,16 @@ Well, I suppose compared to you know a visitor or a rover or something like that
 And if you're going to say they do, then I'm going out to Alpha Centauri.
 
 [00:12:30] Seth Shostak:  
-Yes,
+Yes.
 
 [00:12:31] Art Bell:  
-Closest star system, I think, right? Star. Okay. Anyway, telescopes are pretty limited in terms of detecting life, unless it was pretty close, relatively speaking. So you listen for the more likely thing, which would be radio signals. It's been years since we explored together, Seth. I don't know the current state of SETI. What telescopes you have available to you? What kind of computer power you're using? What frequencies you're listening on? That kind of thing.
+Closest star system, I think, right?
+
+[00:12:33] Seth Shostak:  
+Yes.
+
+[00:12:33] Art Bell:  
+Star. Okay. Anyway, telescopes are pretty limited in terms of detecting life, unless it was pretty close, relatively speaking. So you listen for the more likely thing, which would be radio signals. It's been years since we explored together, Seth. I don't know the current state of SETI. What telescopes you have available to you? What kind of computer power you're using? What frequencies you're listening on? That kind of thing.
 
 [00:13:03] Seth Shostak:  
 Well, we are using an array of telescopes. It's called the Allen Telescope Array, and that's because the money to build it was largely given by Paul Allen. And Paul Allen was the co-founder of the Microsoft Corporation. Everybody knows about Bill Gates. Right. Allen was his partner in the early years, and Paul Allen is interested in opportunities that you know new developments in technology make possible things that are interesting to do, but you never could do them before because he you just couldn't build the technology. So he has funded this array of antennas. It's so far up to 42 antennas. That's what we have, 42 antennas. The idea is to build many more, but that takes more money, and it's always difficult to get the money.
@@ -832,16 +838,34 @@ Let's go where to? I don't know. Wilmington, North Carolina. Hi, it's midnight. 
 Hi, Art. Thank you for taking my call. This is Gabrielle, Eastern Paranormal, and I sent you a message through the wormhole. What I would like to ask your guest is Frank Sumption. He was the developer of the first ghost boxes that we had, and now we have the shack hacks and ghost boxes, and people are making them. We're getting voices coming through them, claiming that they're interdimensional beings.
 
 [01:01:39] Art Bell:  
-All right, no, no, no, no, wait, wait, wait, wait, wait, wait. This is a really cool story, but I'm not sure it fits in for Seth.
+All right, no, no, no, no, wait, wait, wait, wait, wait, wait. This is
+
+[01:01:42] Caller 3 (Gabrielle):  
+Uh-huh.
+
+[01:01:42] Art Bell:  
+A really cool story, but
+
+[01:01:45] Caller 3 (Gabrielle):  
+Uh-huh.
+
+[01:01:45] Art Bell:  
+I'm not sure it fits in for Seth.
 
 [01:01:49] Caller 3 (Gabrielle):  
-Yeah, this is the question I was about to finish it.
+Yeah, this is the question. I was about to finish it.
 
-[01:01:52] Art Bell:  
-Okay,
+[01:01:51] Art Bell:  
+All right. Okay.
 
 [01:01:52] Caller 3 (Gabrielle):  
-And we're getting a lot of them saying they're space aliens, which is a type of interdimensional being. And so my question to him is, what does he think about that? Where does he think these voices come through? I posted a video in the DM talk thing here that he can look at if he's on it. But I'll get off and listen to you.
+And we're getting a lot of them saying they're space aliens, which is
+
+[01:01:55] Art Bell:  
+Oh!
+
+[01:01:55] Caller 3 (Gabrielle):  
+A type of interdimensional being. And so my question to him is, what does he think about that? Where does he think these voices come through? I posted a video in the DM talk thing here that he can look at if he's on it. But I'll get off and listen to you.
 
 [01:02:10] Art Bell:  
 No, no, no! Don't go away yet. Actually, I'm glad you have asked this question now, Seth. You're listening with very powerful dishes and computers, looking at millions of frequencies. But how can you rule out the possibility that the communication will come in some way that we simply don't expect? Maybe even one like she's talking about right now.

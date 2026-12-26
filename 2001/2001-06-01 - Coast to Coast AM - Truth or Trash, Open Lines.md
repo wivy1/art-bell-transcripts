@@ -2062,13 +2062,19 @@ Oh. The economic implications. But I can imagine that certain people would be ge
 I have to tell you the government is so afraid of this. I mean, you talk. I've listened to your program for many years. I love your program.
 
 [01:30:46] Art Bell:  
-Yes,
+Yes, thank-
 
 [01:30:47] Caller 38 (Checkmate):  
-You talked about a lot of things, but the implications of extending human life is very scary.
+You talked about a lot of things, but the implications of extending human life
+
+[01:30:54] Art Bell:  
+Oh.
+
+[01:30:54] Caller 38 (Checkmate):  
+Is very scary, and-
 
 [01:30:56] Art Bell:  
-Absolutely.
+Oh, absolutely.
 
 [01:30:57] Caller 38 (Checkmate):  
 And the government has no problem with drug companies like the company I manage with us making your quality of life better, but they certainly don't want you living any longer than the average.
@@ -4513,25 +4519,37 @@ Anyway, I just called in a couple of your stories. I was going to say the Chihua
 Oh God! It figures. You know, I had to, as judge, trash that because it seemed absolutely impossible.
 
 [02:56:03] Caller 37 (Steve):  
-And the gentleman with the broken neck that landed the plane-I'd heard that story also, and what it was is the theory is that the guy, realizing he'd landed behind enemy lines, jumped out of the plane to run to the jungle.
+And the gentleman with the broken neck that landed the plane-I'd heard that story also.
+
+[02:56:07] Art Bell:  
+Wow.
+
+[02:56:07] Caller 37 (Steve):  
+And what it was is the theory is that the guy, realizing he'd landed behind enemy lines, jumped out of the plane to run to the jungle.
 
 [02:56:15] Art Bell:  
-Yeah,
+Yes.
 
 [02:56:15] Caller 37 (Steve):  
-He forgot to open his canopy.
+He forgot to open his canopy. And-
 
 [02:56:18] Art Bell:  
-That's the theory, but they really don't. They really don't know.
+That's the theory, but they really don't know.
 
-[02:56:22] Caller 37 (Steve):  
-Yeah, but that's otherwise broke his neck.
+[02:56:20] Caller 37 (Steve):  
+They really don't know, yeah, but that's the theory-
+
+[02:56:22] Art Bell:  
+Otherwise-
+
+[02:56:23] Caller 37 (Steve):  
+He broke his neck-
 
 [02:56:24] Art Bell:  
-Otherwise, a dead man landed the plane. Right,
+Otherwise, a dead man landed the plane.
 
-[02:56:27] Caller 37 (Steve):  
-And I have a story about my adventures in Alaska. If you'd like to hear it,
+[02:56:26] Caller 37 (Steve):  
+Right. And I have a story about my adventures in Alaska. If you'd like to hear it,
 
 [02:56:31] Art Bell:  
 Is it good?

@@ -1817,10 +1817,10 @@ The other piece of this is that as my experience of doing the work has continued
 Have you ever heard Gordon-Michael Scallion's story?
 
 [02:17:39] Joyce Hawkes:  
-No,
+Mm-mm.
 
 [02:17:40] Art Bell:  
-He's an interesting fellow who was a businessman, very very important businessman, and he got up to speak in front of a bunch of people who were going to invest millions of dollars based on what he was about to say. And something happened, and his he lost his voice. I mean, his voice totally went away. Ambulances came screaming in, took him to the hospital. He had a what I guess you would almost call an NDE. He saw a lot of geometric shapes and colors, and began to get the ability to do what you do to diagnose and heal people. Except Gordon, still to this day has not learned, and Gordon would verify this. I'm sure if he was here right now, he hasn't learned to handle it, and it makes him not well. It gives him horrible headaches. It actually produces times when he will just sort of break away from everybody for six months. He'll go off and be away from everybody somewhere in the woods, you know, a nice cabin, somewhere in the woods, and he'll just isolate himself because he just can't stand that much close contact and knowledge.
+No? He's an interesting fellow who was a businessman, very very important businessman, and he got up to speak in front of a bunch of people who were going to invest millions of dollars based on what he was about to say. And something happened, and his he lost his voice. I mean, his voice totally went away. Ambulances came screaming in, took him to the hospital. He had a what I guess you would almost call an NDE. He saw a lot of geometric shapes and colors, and began to get the ability to do what you do to diagnose and heal people. Except Gordon, still to this day has not learned, and Gordon would verify this. I'm sure if he was here right now, he hasn't learned to handle it, and it makes him not well. It gives him horrible headaches. It actually produces times when he will just sort of break away from everybody for six months. He'll go off and be away from everybody somewhere in the woods, you know, a nice cabin, somewhere in the woods, and he'll just isolate himself because he just can't stand that much close contact and knowledge.
 
 [02:18:54] Joyce Hawkes:  
 Wow.

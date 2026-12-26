@@ -734,10 +734,10 @@ But it was just the suggestion of it. So I said, oh, okay. So it looks like, yea
 Bad guy.
 
 [01:38:00] Michael Maginot:  
-The bad guy, you know, the one who brought the initiator.
+The bad guy, you know, the one who brought-
 
-[01:38:03] Art Bell:  
-Yeah,
+[01:38:02] Art Bell:  
+The initiator. Yeah.
 
 [01:38:04] Michael Maginot:  
 But it also seemed there was something else in the house because later on, I think that Wednesday too.

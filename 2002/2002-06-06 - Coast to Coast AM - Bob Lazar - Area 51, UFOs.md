@@ -1136,7 +1136,7 @@ Oh, hydro. No, the jet. I can imagine that. No, no, the hydrogen car.
 The hydrogen car. It is a piston car, and you know the beauty of the system is you can convert any existing piston car to run on hydrogen.
 
 [00:58:36] Art Bell:  
-Yes,
+Yes, but the-
 
 [00:58:37] Bob Lazar:  
 We just need to retard the timing because hydrogen burns so much faster. The flame front just flashes through the cylinders and it'll cause detonation or knocking. But with a couple minor modifications, any car can run on it, and you do lose a little horsepower because it's you know there's a difference between spraying a flammable gas in there as opposed to having you know a liquid hydrocarbon with all that carbon energy in there.
@@ -2381,13 +2381,13 @@ Oh yes.
 And so that was the bottom level. Underneath that was just the skin of the craft. Now above that, I was not allowed to venture. There was a small area above it, and on this particular craft, the hump on the top, or the dome on the saucer, whatever you want to call it, it's not round. It's kind of flat on the top. There were these black portals. I believe there were four, if I remember correctly, and they weren't windows. They were, from what I surmise, is they were some sort of planar sensor, so the craft could get its orientation in space or wherever it was, where it could, you know, these would detect positions of stars or something like that, so it can get a fix on its orientation and you know where it is, where it's going, and that sort of thing. Now that's my guess. So no idea,
 
 [02:09:40] Art Bell:  
-But you surmise that there probably was an area of some control that you didn't get see.
+But you surmise that there probably was an area of some control that you didn't get see. Or there could have been-
 
 [02:09:47] Bob Lazar:  
 Well, either that or there is a different type of control.
 
 [02:09:52] Art Bell:  
-Yeah,
+Yeah, as in-
 
 [02:09:52] Bob Lazar:  
 That has no obvious you know buttons or knobs or anything.

@@ -1958,10 +1958,16 @@ I had a slight time travel story. If you want to hear it, it's brief.
 You traveled in time.
 
 [02:44:19] Caller 7:  
-Well, I want to say yeah. I was taking a drive from Mobile, Alabama, to Louisville.
+Well, I want to say yeah. I was taking a drive from Mobile, Alabama,
+
+[02:44:25] Art Bell:  
+Yes.
+
+[02:44:26] Caller 7:  
+To Louisville.
 
 [02:44:27] Art Bell:  
-Yes,
+Yes.
 
 [02:44:28] Caller 7:  
 It's roughly about a nine-hour drive.

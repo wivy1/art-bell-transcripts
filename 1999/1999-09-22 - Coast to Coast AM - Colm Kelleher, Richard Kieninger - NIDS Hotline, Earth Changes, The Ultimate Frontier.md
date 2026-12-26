@@ -687,10 +687,16 @@ Guess I know about that.
 But I mean, a cult usually does gather around a specific charismatic individual with predictions of imminent doom and a specific date or time when they believe it will occur. And so, my question to you is: If May 5th, 2000, comes and goes, and it's just a la-di-da another day, with an interesting planetary alignment, and no particular earthquakes or wind or pole shift or anything else at all. What will you then believe?
 
 [01:13:06] Richard Kieninger:  
-Well, you know, how does one come to a belief in the first place? I mean, there has to be thousands of little pieces of evidence that come together.
+Well, you know, how does one come to a belief in the first place? I mean, there has to be thousands of little pieces of evidence that
+
+[01:13:14] Art Bell:  
+That's right.
+
+[01:13:14] Richard Kieninger:  
+Come together.
 
 [01:13:15] Art Bell:  
-Sure,
+Sure.
 
 [01:13:16] Richard Kieninger:  
 And that's about how I've come to understand this.

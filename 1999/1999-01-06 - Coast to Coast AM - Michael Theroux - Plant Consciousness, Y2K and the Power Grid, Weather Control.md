@@ -779,7 +779,7 @@ Yes, they have.
 Oh boy! And so then you measure. In other words, you obviously detect that there is a resistance the plant would put up, and so you measure its consistency, and then measure its variation, and that is considered to be the reaction.
 
 [00:58:36] Michael Theroux:  
-Yeah,
+Yes.
 
 [00:58:37] Art Bell:  
 I've got it.

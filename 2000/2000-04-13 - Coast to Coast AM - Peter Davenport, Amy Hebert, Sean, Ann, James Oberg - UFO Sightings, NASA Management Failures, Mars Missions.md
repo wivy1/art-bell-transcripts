@@ -1658,16 +1658,28 @@ I agree,
 And we there are ways to first understand this better from space. It's why I think space exploration and technology will be are critical to human survival. They're not some luxury that we can do with our spare change while funding the arts and things. It's something that without a active space program and knowledge from it, I don't think the civilization is going to last on this planet. And one of the things has to do with climate control. The things one can do with it with climate on Earth, whether you're going to start spreading things in the ocean to absorb extra carbon dioxide, or whether you want to do use these mirrors. The Russians were experimenting with small mirrors.
 
 [02:26:56] Art Bell:  
-Oh, I wanted to ask you about that. They were going to turn day into or night into day.
+Oh, I wanted to ask you about that.
+
+[02:26:58] James Oberg:  
+Yeah.
+
+[02:26:58] Art Bell:  
+They were going to turn day into- or night into day.
 
 [02:27:01] James Oberg:  
-Yeah,
+Yeah. Yeah, and night in-
 
 [02:27:02] Art Bell:  
 Was that a good idea?
 
 [02:27:03] James Oberg:  
-Good idea. I think we're going to have to. It's one of the technologies that's very attractive. It's certainly going to confuse the mating turtles, but there are other concerns. It can also be used if you have mirrors that are hundreds of miles on the side that are the thickness of aluminum foil, even thinner. They might they'd weigh it. They'd be not as heavy as you might think because they're in space and they're floating in space.
+And vice versa.
+
+[02:27:04] Art Bell:  
+Good idea?
+
+[02:27:05] James Oberg:  
+I think we're going to have to- It's one of the technologies that's very attractive. It's certainly going to confuse the mating turtles, but there are other concerns. It can also be used if you have mirrors that are hundreds of miles on the side that are the thickness of aluminum foil, even thinner. They might they'd weigh it. They'd be not as heavy as you might think because they're in space and they're floating in space.
 
 [02:27:26] Art Bell:  
 Sure.

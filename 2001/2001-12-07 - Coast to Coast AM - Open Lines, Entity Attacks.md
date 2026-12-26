@@ -1501,10 +1501,16 @@ Well, I was observing some lights about 100 miles away, coming from the south, g
 Right?
 
 [01:21:17] Caller 15:  
-And I did my last year and a half in the Navy at Top Gun. There's so many aircraft flying around down there; it's sure hard to keep track of them.
+And I did my last year and a half in the Navy at Top Gun. There's so many aircraft flying around down there; it's
+
+[01:21:23] Art Bell:  
+Sure.
+
+[01:21:23] Caller 15:  
+Hard to keep track of them.
 
 [01:21:24] Art Bell:  
-Sure,
+Sure.
 
 [01:21:25] Caller 15:  
 This one got my attention, and I couldn't tell you exactly why. But and this sounds bizarre, but I've never told anyone this story.

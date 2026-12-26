@@ -77,10 +77,16 @@ Yeah, they want to go to more crop glyph images,
 Right?
 
 [00:05:27] Richard C. Hoagland:  
-Because yesterdays are yesterdays, and we'll just leave them up there, and they can, you know. So when you if you go to that page, the first image you're going to see is this extraordinary glyph photographed by Steve Alexander.
+Because yesterdays are yesterdays, and we'll just leave them up there, and they can, you know. So when you if you go to that page, the first image you're going to see is this extraordinary glyph
+
+[00:05:37] Art Bell:  
+Face.
+
+[00:05:37] Richard C. Hoagland:  
+Photographed by Steve Alexander.
 
 [00:05:39] Art Bell:  
-Yes,
+Yes.
 
 [00:05:40] Richard C. Hoagland:  
 We've we finally got the credits up tonight. It was so rushed last night we didn't even have time to credit everybody who had provided images from the Crop Circle Connector and the Circle Makers. You know, we actually lifted one of their images last night, and we didn't give them credit. I want they are listening to us live on the internet. Want to give them credit for the comparison? Remember, we had the three comparisons.
@@ -530,13 +536,19 @@ Richard, how far away from the telescope is that glyph?
 Well, if you look at the scale, the dish is 80 feet across. All right, pointing straight up, so you can just measure it with your fingers. It's a couple hundred feet.
 
 [00:28:30] Art Bell:  
-Yeah,
+Yeah.
 
 [00:28:30] Richard C. Hoagland:  
 Just across the fence.
 
 [00:28:32] Art Bell:  
-Is that a stone throw? Yeah, is that dish manned 24 hours?
+Is that-
+
+[00:28:32] Richard C. Hoagland:  
+A stone's throw.
+
+[00:28:33] Art Bell:  
+Yeah, is- is that dish manned 24 hours?
 
 [00:28:35] Richard C. Hoagland:  
 Yes, yes. And I talked with Michael, and they are trying to call in to find out if anybody saw anything.

@@ -1197,10 +1197,10 @@ The only way you do that is with evidence, scientific evidence.
 All right, I want to go back in time a little bit, Richard. You maintained early, and you and I argued to death about it about the face on Mars, right?
 
 [01:14:07] Richard C. Hoagland:  
-Okay,
+Mm-hmm.
 
 [01:14:08] Art Bell:  
-The face on Mars. What is your position now on the face on Mars?
+Okay, the face on Mars. What is your position now on the face on Mars?
 
 [01:14:16] Richard C. Hoagland:  
 Well, do you want to leave the moon yet? Because I wanted to get to the point.

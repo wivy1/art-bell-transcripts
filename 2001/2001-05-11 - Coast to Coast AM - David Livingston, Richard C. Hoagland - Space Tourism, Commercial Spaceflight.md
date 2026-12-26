@@ -1688,10 +1688,16 @@ That were being loaded on the ship, he couldn't get in at the gate because they 
 Strange.
 
 [02:22:55] Richard C. Hoagland:  
-What the purpose of this is, we don't know. Now the other thing everyone needs to know is if you're computer literate and you go to your websites tonight and do a search on Antarctica satellites, infrared imaging, you know, put that string together, you'll get a whole bunch of links that were supposed to give you live, real time infrared imaging of the South Pole.
+What the purpose of this is, we don't know. Now the other thing everyone needs to know is if you're computer literate and you go to your websites tonight and do a search on Antarctica satellites, infrared imaging, you know, put that string together, you'll get a whole bunch of links that were supposed to give you live, real time infrared imaging
+
+[02:23:15] Art Bell:  
+Right.
+
+[02:23:15] Richard C. Hoagland:  
+Of the South Pole.
 
 [02:23:16] Art Bell:  
-Right,
+Right.
 
 [02:23:17] Richard C. Hoagland:  
 Every one is down.

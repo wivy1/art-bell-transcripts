@@ -1198,13 +1198,19 @@ Yes, and I have seen it not only with that, but also with some of the research t
 You see, I have a hard time grasping the concept that this power, which I do believe is real, can only be used for good, which I know is or gain. Why shouldn't you be able to use it for gain? If it's a power, then it's just a power, like any other, ultimately, and its direction determines whether it's you know whether it's used for good or evil. I mean, it's just a power. Do you buy into that, or do you believe that? Oh, it can only be used for good, and those people who develop that develop it only use never would use it for gain.
 
 [01:19:21] Garland Landrith:  
-I love the way you use those expressions in your voice. Well, they tell a lot.
+I love the way you use those expressions in your voice.
+
+[01:19:23] Art Bell:  
+Well-
+
+[01:19:24] Garland Landrith:  
+They tell a lot.
 
 [01:19:25] Art Bell:  
-Yeah,
+Yeah. Yeah.
 
 [01:19:26] Garland Landrith:  
-Listen, you're making brilliant points.
+So I- listen, you're making brilliant points.
 
 [01:19:28] Art Bell:  
 Well, I don't know if I am. I'm just.

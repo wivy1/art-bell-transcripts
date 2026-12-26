@@ -2114,13 +2114,19 @@ It rose from how
 2 feet high and about 2 feet deep. Metal collar, and it had some notches in it that you could look like, in my estimation, you could make something with it, you know, to lock it in place. It could possibly be like a locking collar.
 
 [01:40:11] Art Bell:  
-You mean something was? It looked, in other words, it looked like something intended to lock to it from above.
+You mean something was? It looked, in other words, it looked like something intended to lock to it from above?
 
 [01:40:17] Mel Waters:  
-Exactly, something would be lowered onto it and locked into place.
+Exactly, something would be lowered onto it and
+
+[01:40:19] Art Bell:  
+Wow!
+
+[01:40:20] Mel Waters:  
+Locked into place.
 
 [01:40:21] Art Bell:  
-Okay,
+Okay.
 
 [01:40:22] Mel Waters:  
 But the Basques tell me that this property or this hole here has been there for all of their experience. That they have been there since the 1800s, just the way it is, with the same hole. On not their land. They don't own this land, Art. This is probably government, U.S. government land.

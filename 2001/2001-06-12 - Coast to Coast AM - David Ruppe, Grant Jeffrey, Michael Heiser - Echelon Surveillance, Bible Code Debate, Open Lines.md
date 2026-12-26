@@ -338,19 +338,43 @@ Uh huh. Right. Do you believe that?
 Well, you know, I haven't seen any evidence to the contrary. The tricky thing is that it's really darn hard to get evidence to the contrary. So you're left, you know, basically trusting them. You know, the one thing that might concern people is that there are, you know, serious people in Congress like Senator who was chair of the Senate Intelligence Committee, you know who was trying to get all of this guidance supposedly that the NSA had put out on you know where to draw the line about collecting intelligence on U.S. citizens and everything, and the NSA said that you know we'll look. You can't ask us for everything because you know I think they claimed executive privilege, but they didn't want to turn it over. So you know that may lead some people to conclude that well maybe they've got something to hide, maybe they've made some controversial calls in the past or you know whatever.
 
 [00:46:20] Art Bell:  
-You may not know anything about this, but one defense the average citizen thinks about is encrypting, for example, email. Right. You know, with say PGP, which is said to be really good, but I my thinking was, gee, if they're really as good as they suggest they are, number one, an encrypted message would absolutely trip some sort of attention-getting signal. Number two, if they're really as good as they say, they probably can decipher PGP if they need to.
+You may not know anything about this, but
+
+[00:46:22] David Ruppe:  
+Right.
+
+[00:46:22] Art Bell:  
+One defense the average citizen thinks about is encrypting, for example, email.
+
+[00:46:29] David Ruppe:  
+Right.
+
+[00:46:29] Art Bell:  
+You know, with say PGP, which is said to be really good,
+
+[00:46:33] David Ruppe:  
+Right.
+
+[00:46:33] Art Bell:  
+But I- my thinking was, gee, if they're really as good as they suggest they are, number one, an encrypted message would absolutely trip some sort of attention-getting signal. Number two, if they're really as good as they say, they probably can decipher PGP if they need to.
 
 [00:46:52] David Ruppe:  
-Well, this agency is enormous. I mean, tens of billions of dollars, and they've got massive computer power, and so you know, I'm sure that they can decrypt things pretty easily. But you know, what would screw them up a little maybe is if everybody was encrypting their email, because then all you know their computers would be working overtime trying to bust everything, and you know, and most of it isn't any good. Most of it's you know me calling grandma or whatever.
+Well, this agency is enormous. I mean, tens of billions of dollars, and they've got massive computer power, and so you know, I'm sure that they can decrypt things pretty easily. But you know, what would screw them up a little maybe is if everybody was encrypting their email, because then all you know their computers would be working overtime trying to
+
+[00:47:14] Art Bell:  
+Yes.
+
+[00:47:14] David Ruppe:  
+Bust everything, and you know, and most of it isn't any good. Most of it's you know me calling grandma or whatever.
 
 [00:47:20] Art Bell:  
-Sure,
+Sure. But-
 
 [00:47:21] David Ruppe:  
-But so you know that.
+So you know that-
 
-[00:47:23] Art Bell:  
-Not only that, but we'd be attacking national security if we did that.
+[00:47:22] Art Bell:  
+And- and not only that, but we'd be attacking national security if we did that.
 
 [00:47:27] David Ruppe:  
 I don't. I don't think they're arguing that. I mean.
