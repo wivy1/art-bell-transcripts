@@ -555,19 +555,49 @@ Well, let's put it in a larger perspective. The carrying capacity-nobody knows f
 Well, part of meeting that demand is going to mean understanding this warming planet and where we do our agriculture because it is changing so quickly that where this agriculture that's going to feed this immense number of people is going to come from is going to have to change, isn't it?
 
 [01:30:40] James Canton:  
-That's correct. But we're going to have time to be able to forecast and see that. There's very good forecasting done in agriculture, very good forecasting, and some of the work that we've done in talking to our clients. And this is on the horizon of a number of governments and again corporations and regional folks that are operating you know within Asia or within Southeast Asia or within South America. So if you spend any time outside the United States, you realize that there are very robust you know regional areas where there's local foodstuffs and agriculture that can serve those populations. So again, it's a I'm not concerned about taxing out the carrying capacity, but I am concerned about things like water. There are certain things you can grow, certain things you can do with technology, but water is one of those issues. Now, again, you got to put this in the bigger context and say, well, gee, well, one of the advantages of warming, global warming, is you're going to have more snowmelt, which means more fresh water. Well, guess what? We're going to need that because the water tables are low and they're getting polluted. So, in a funny kind of way, the people in Greenland, for instance, are happy to have climate change and global warming because they have more green land to actually put out their pasture to for their animals and to plant on.
+That's correct. But we're going to have time to be able to forecast and see that. There's very good forecasting done in agriculture, very good forecasting, and some of the work that we've done in talking to our clients. And this is on the horizon of a number of governments and again corporations and regional folks that are operating you know within Asia or within Southeast Asia or within South America. So if you spend any time outside the United States, you realize that there are very robust you know regional areas where there's local foodstuffs and agriculture that can serve those populations. So again, it's a I'm not concerned about taxing out the carrying capacity, but I am concerned about things like water. There are certain things you can grow, certain things you can do with technology, but water is one of those issues. Now, again, you got to put this in the bigger context and say, well, gee, well, one of the advantages of warming, global warming, is you're going to have more snowmelt, which means more fresh water. Well, guess what? We're going to need that because the water tables are low and they're getting polluted. So, in a funny kind of way, the people in Greenland, for instance, are happy to have climate change and global warming because they have more green land to actually put out their pasture to for their animals
+
+[01:32:01] Art Bell:  
+Mm, sure.
+
+[01:32:01] James Canton:  
+And to plant on.
 
 [01:32:03] Art Bell:  
 Sure.
 
 [01:32:03] James Canton:  
-Will we be extending agriculture to planting in the Arctic regions in our lifetime because of global warming? The answer is yes. Will that lead to? Will global warming lead to feeding more people on the planet? Yes. I know we don't think like that, but that's part of this linearity of thinking. We think, okay, we got to stop climate change. There is a natural evolution of which we are part of that may be part of a design for addressing some of the same problems that problems seem to be creating. But it requires a very different kind of mindset to think about that, and it's not always one that's popular in the short term.
+Will we be
+
+[01:32:03] Art Bell:  
+Sure.
+
+[01:32:04] James Canton:  
+Extending agriculture to planting in the Arctic regions in our lifetime because of global warming? The answer is yes. Will that lead to? Will global warming lead to feeding more people on the planet? Yes.
+
+[01:32:18] Art Bell:  
+Hmm.
+
+[01:32:19] James Canton:  
+I know we don't think like that, but that's part of this linearity of thinking. We think, okay, we got to stop climate change. There is a natural evolution of which we are part of that may be part of a design for addressing some of the same problems that problems seem to be creating. But it requires a very different kind of mindset to think about that, and it's not always one that's popular in the short term.
 
 [01:32:45] Art Bell:  
-Well, I wrote a book called The Quickening, and I want to bring it up now. I mean, here you and I are talking about the end of economically feasible oil, newer technologies, the fact that our climate is changing before our eyes. Now, these are generally things that humans didn't see changing in their lifetimes. In other words, climate change, for example, occurred over many many lifetimes, hundreds of years, not single human short lifetimes. But these are all occurring in our lifetime. So things are speeding up. The change is speeding up.
+Well, I wrote a book called The Quickening, and I want to bring it up now. I mean, here you and I are talking about the end of economically feasible oil, newer technologies, the fact that our climate is changing before our eyes. Now, these are generally things that humans didn't see changing in their lifetimes.
+
+[01:33:10] James Canton:  
+That's right.
+
+[01:33:10] Art Bell:  
+In other words, climate change, for example, occurred over many many lifetimes, hundreds of years, not single human short lifetimes.
+
+[01:33:19] James Canton:  
+That's correct.
+
+[01:33:19] Art Bell:  
+But these are all occurring in our lifetime. So things are speeding up. The change is speeding up, yes?
 
 [01:33:26] James Canton:  
-Yes, absolutely. And I even read your book, and I think it was a good thesis for laying out this accelerated change.
+Absolutely. And I even read your book, and I think it was a good thesis for laying out this accelerated change.
 
 [01:33:35] Art Bell:  
 Are we really prepared to deal with the rate of change?
