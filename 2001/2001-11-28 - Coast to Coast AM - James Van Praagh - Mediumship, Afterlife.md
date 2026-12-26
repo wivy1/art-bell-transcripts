@@ -686,7 +686,7 @@ Oh yeah, but that's okay. I enjoy being weird, and people realize that.
 So you'd be a survivor cave woman.
 
 [00:37:06] Caller 11:  
-Yeah, but the thing of it is, we like to look down on our cave people ancestors, so called cave people, and they really had complicated societies.
+Yeah, but the thing of it is, we like to look down on our cave people ancestors, so-called cave people, and they really had complicated societies.
 
 [00:37:15] Art Bell:  
 Listen, I'm sure they were great people, great people. But oh yeah, they had life a lot different. And there's a lot of people in this country. If I don't have a dishwasher, I'd rather be dead.

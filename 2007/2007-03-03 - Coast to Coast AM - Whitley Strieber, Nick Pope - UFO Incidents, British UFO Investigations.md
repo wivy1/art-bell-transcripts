@@ -1117,7 +1117,7 @@ Well, that's a fascinating story. Absolutely fascinating.
 It is,
 
 [02:35:49] Nick Pope:  
-And of course the I mean the fact that the cell phone died and the car stopped is very interesting, and there'd be a number of so called car stop cases, which is suggestive, perhaps, of the fact that there's an electromagnetic field involved in relation to the UFOs that can do this. Whether by accident or design, we don't know. As to what happened in the period of missing time, well, you know, people, I guess, like Budd Hopkins and Dave Jacobs and such like, would suggest that possibly an abduction experience had taken place.
+And of course the I mean the fact that the cell phone died and the car stopped is very interesting, and there'd be a number of so-called car stop cases, which is suggestive, perhaps, of the fact that there's an electromagnetic field involved in relation to the UFOs that can do this. Whether by accident or design, we don't know. As to what happened in the period of missing time, well, you know, people, I guess, like Budd Hopkins and Dave Jacobs and such like, would suggest that possibly an abduction experience had taken place.
 
 [02:36:25] Art Bell:  
 Possibly some regressive hypnotic therapy. Find out what really did happen. I'd sure want to know.

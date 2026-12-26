@@ -1249,7 +1249,7 @@ Yes.
 Until the phenomenon petered out. For instance, there's a guest that's going to be on Coast to Coast next week, and he was one of the prominent scientists, but I won't mention his name. That four years in Chaco Canyon, New Mexico, which is center of activity for I mean, it's total hot zone. We had all these measurements and great great shots and flybys and all kinds of experiences, but then the phenomenon petered out and it moved to another area. It being a lot of flybys.
 
 [01:58:52] Art Bell:  
-Yeah. Do you have any idea, Ed, why we have these so called hot zones? Why we have areas where things tend to occur for a while with great frequency, and then suddenly, as you point out, shift?
+Yeah. Do you have any idea, Ed, why we have these so-called hot zones? Why we have areas where things tend to occur for a while with great frequency, and then suddenly, as you point out, shift?
 
 [01:59:04] Edward A. Dames:  
 Yes. Yes, we do. In fact, those studies go back to the military team when we were looking at this on behalf of NRO and the and NORAD was interested in these fast walkers. That was the term then, and so was the NRO, CIA's, you know, satellites in the sky.
@@ -1480,7 +1480,7 @@ It doesn't matter.
 Doesn't it? Shouldn't matter.
 
 [02:14:26] Edward A. Dames:  
-I'm an educator. I'm a teacher. And remote viewing is really gaining a foothold in society now. The PlayStation games use remote viewing as one of the so called powers for the players.
+I'm an educator. I'm a teacher. And remote viewing is really gaining a foothold in society now. The PlayStation games use remote viewing as one of the so-called powers for the players.
 
 [02:14:37] Art Bell:  
 Right.

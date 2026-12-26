@@ -179,7 +179,7 @@ Yeah. Okay. Well, that's good. That's good. I'm ready. I hope I'm ready for your
 Well, if we hadn't won the Second World War, we'd all be going “Heil Hitler” right now, and Hitler would be or his successor running the world, and that would be a pretty aggressive world, I guess. Once Hitler had conquered all there was to conquer here on Earth, you know, if he were to meet another species, conquering it would be his first idea.
 
 [00:32:56] David Grinspoon:  
-That's right. That's right. And there are a lot of examples, certainly from human history, that you know of the interaction between different civilizations. World War II, you know, being one of the more recent, but going way back, where you know you can look at what happened when primitive, you know, so called primitive societies encountered so called more advanced societies, and it wasn't always a very happy outcome for the less advanced societies. And people have made that analogy with you know the potential interaction between species in the galaxy, and that's sort of a sobering way to think of it.
+That's right. That's right. And there are a lot of examples, certainly from human history, that you know of the interaction between different civilizations. World War II, you know, being one of the more recent, but going way back, where you know you can look at what happened when primitive, you know, so-called primitive societies encountered so-called more advanced societies, and it wasn't always a very happy outcome for the less advanced societies. And people have made that analogy with you know the potential interaction between species in the galaxy, and that's sort of a sobering way to think of it.
 
 [00:33:38] Art Bell:  
 Okay, that said, are you a fan of SETI?

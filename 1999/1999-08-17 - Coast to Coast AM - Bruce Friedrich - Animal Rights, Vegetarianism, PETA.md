@@ -798,7 +798,7 @@ Okay, what I'm saying is that well, for example, there was a book out called The
 Well, that doesn't rule out an interview on my program.
 
 [00:43:21] Caller 7 (Bert):  
-But what he talks about in that book, and I've heard this from other sources too, is the fact that a lot of so called reality is a holographic manifestation of the mass consciousness. For example, when there are visions of the Virgin Mary on walls of buildings or something.
+But what he talks about in that book, and I've heard this from other sources too, is the fact that a lot of so-called reality is a holographic manifestation of the mass consciousness. For example, when there are visions of the Virgin Mary on walls of buildings or something.
 
 [00:43:40] Art Bell:  
 Right.

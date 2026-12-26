@@ -428,7 +428,7 @@ Pleased to speak with y'all this evening. It seemed like to me that that in a se
 Required an occupation, sir.
 
 [00:48:59] Caller 2:  
-You think it would have been a large scale occupation, or couldn't we have done it by simply accepting a surrender and on those kind of terms, set up set up an indigenous indigenous administration that was not Saddam.
+You think it would have been a large-scale occupation, or couldn't we have done it by simply accepting a surrender and on those kind of terms, set up set up an indigenous indigenous administration that was not Saddam.
 
 [00:49:14] Art Bell:  
 Well, yes. I mean, there was that moment when that could have been done politically in every other way. It could have been done, I guess. I don't know what the back channel communications were from other Arab countries toward the end of the war, maybe you could help with that, Mr. Ambassador. Were the other Arab countries saying, "You've got to stop now. That's it. Stop there," or was that our decision?

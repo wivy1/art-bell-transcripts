@@ -35,7 +35,7 @@ CX gas. Yeah, that's what I was reading about. Yeah.
 Right, and they go ahead and they name it. Was also used in Canada, Great Britain, Florida, Alaska, Hawaii, and Maryland. And it says that some of them were benign substances to mimic what would happen.
 
 [00:25:10] Art Bell:  
-Yeah, well, some of these so called benign substances thought to be at the time now are known not to be at all. They made people sick. Oh God. Exactly. You know, it's so hard to listen to this and to believe that our own government could do this to us. It blows me away.
+Yeah, well, some of these so-called benign substances thought to be at the time now are known not to be at all. They made people sick. Oh God. Exactly. You know, it's so hard to listen to this and to believe that our own government could do this to us. It blows me away.
 
 [00:25:24] Caller 1:  
 Well, another thing too that I picked up on the evening news tonight, just before I went to bed, before I came to work tonight, was the fact that one of the agents that they sprayed down here was to mimic an agent that would kill wheat. And since Florida didn't have any wheat, they wanted to try that experiment down here.

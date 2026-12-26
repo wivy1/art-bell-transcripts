@@ -1130,7 +1130,7 @@ Yeah.
 And they were built the same with the same design as the ones in New Orleans.
 
 [02:13:51] Orrin Pilkey:  
-Yeah, I think there's a disaster waiting to happen in Sacramento too. There's been a lot of publicity about that recently because of the New Orleans problem, and there are other levees around the nation that are probably you know in danger from the so called unexpected storm.
+Yeah, I think there's a disaster waiting to happen in Sacramento too. There's been a lot of publicity about that recently because of the New Orleans problem, and there are other levees around the nation that are probably you know in danger from the so-called unexpected storm.
 
 [02:14:08] Caller 14 (Mona):  
 What about dams? Are they responsible for many of the dams all over the country?

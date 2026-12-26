@@ -797,7 +797,7 @@ Memphis, Tennessee.
 Have you heard anything like that, John?
 
 [01:24:18] John Kierein:  
-Well, that's basically the Hoyle theory that he was talking about, the so called steady state theory, where in order to keep the density of the universe constant, he just created the idea that mass would be created from out of nothing and just pop into the universe as the universe was expanding. Now, of course, I don't believe that the universe is expanding, and so I don't need that mechanism to occur. But that is indeed a theory that was widely held and published for many years, and although not always accepted, certainly Fred Hoyle is a is a well respected scientist.
+Well, that's basically the Hoyle theory that he was talking about, the so-called steady state theory, where in order to keep the density of the universe constant, he just created the idea that mass would be created from out of nothing and just pop into the universe as the universe was expanding. Now, of course, I don't believe that the universe is expanding, and so I don't need that mechanism to occur. But that is indeed a theory that was widely held and published for many years, and although not always accepted, certainly Fred Hoyle is a is a well respected scientist.
 
 [01:24:51] Art Bell:  
 All right, west of the Rockies, you're on the air with John Kierein. Hi.

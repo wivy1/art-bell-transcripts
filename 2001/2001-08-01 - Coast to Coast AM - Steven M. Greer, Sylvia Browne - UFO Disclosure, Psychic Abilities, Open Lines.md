@@ -2160,7 +2160,7 @@ Well, I'm. I wish I could. I mean, I could help you long distance.
 Well, I.
 
 [02:46:00] Caller 8:  
-I mean, I've done quite a number of long distance healings successfully.
+I mean, I've done quite a number of long-distance healings successfully.
 
 [02:46:05] Art Bell:  
 Well, anything you think you can do, I would appreciate.

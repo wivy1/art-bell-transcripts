@@ -794,7 +794,7 @@ I think a whole lot has gone on behind the lines, behind the scenes that that th
 I think so.
 
 [01:55:30] Dale Brown:  
-And and I think, I think if there's any move to stop that, I think that would be disastrous for the United States. I think there's been a lot of things going on. There's been a lot of activity, a lot of law enforcement action, a lot of intelligence gathering. We've only seen the tip of the iceberg. I think with the so called illegal wiretapping, that's the tip of the iceberg. We I think with a lot of the the a lot of the activities that get a lot of criticism, we've only seen a fraction of what's actually going on. And I think that's what's keeping America safe.
+And and I think, I think if there's any move to stop that, I think that would be disastrous for the United States. I think there's been a lot of things going on. There's been a lot of activity, a lot of law enforcement action, a lot of intelligence gathering. We've only seen the tip of the iceberg. I think with the so-called illegal wiretapping, that's the tip of the iceberg. We I think with a lot of the the a lot of the activities that get a lot of criticism, we've only seen a fraction of what's actually going on. And I think that's what's keeping America safe.
 
 [01:56:13] Art Bell:  
 I couldn't agree more. And the problem is that all of it is held secret, and so they don't get credit for it, and so it doesn't show up in the approval polls or anything else because it just gets done.

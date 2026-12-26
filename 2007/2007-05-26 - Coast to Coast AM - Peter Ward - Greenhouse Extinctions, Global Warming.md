@@ -1400,7 +1400,7 @@ Hi, Mr. Bell.
 Yes, sir.
 
 [02:04:26] Caller 22 (Jeff):  
-It's an honor and a pleasure to be on your wonderful show. Thank you. Thank you very much. My main contention here is that I think the data we're going on here is just a little bit too skimpy to be making these large scale judgments. I don't think anyone can say that you know we can clearly determine right now that the world is permanently heating up or permanently cooling down with or without the help of man. But you know the evidence does show that we are warming up, but we don't have a good long scale to compare it to, since we've only been here a few thousand years compared to the you know millions the planet's been here before us.
+It's an honor and a pleasure to be on your wonderful show. Thank you. Thank you very much. My main contention here is that I think the data we're going on here is just a little bit too skimpy to be making these large-scale judgments. I don't think anyone can say that you know we can clearly determine right now that the world is permanently heating up or permanently cooling down with or without the help of man. But you know the evidence does show that we are warming up, but we don't have a good long scale to compare it to, since we've only been here a few thousand years compared to the you know millions the planet's been here before us.
 
 [02:05:04] Art Bell:  
 Professor?

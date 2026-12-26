@@ -845,7 +845,7 @@ Yes, that's a good question. There are several ways I could answer that. An easy
 Right.
 
 [00:50:33] Dean Radin:  
-All the stuff that you see in Hollywood movies. Well, over the years scientists have looked at these claims. They've looked at levitation. They've looked at things like spontaneous human combustion and large scale effects that makes everyone excited. And in the laboratory, under controlled conditions, we basically never see these things happen. So after a while you figure well I shouldn't waste any more time trying to see somebody levitate for real because we just can't capture it.
+All the stuff that you see in Hollywood movies. Well, over the years scientists have looked at these claims. They've looked at levitation. They've looked at things like spontaneous human combustion and large-scale effects that makes everyone excited. And in the laboratory, under controlled conditions, we basically never see these things happen. So after a while you figure well I shouldn't waste any more time trying to see somebody levitate for real because we just can't capture it.
 
 [00:51:04] Art Bell:  
 There were some experiments in Russia that purported to show on videotape people bending light. I'm sure you're familiar with those.

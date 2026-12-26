@@ -2219,7 +2219,7 @@ Certainly any evanescent artifacts like wood frame houses and steel skyscrapers.
 Certainly gone.
 
 [02:43:09] Richard C. Hoagland:  
-Yeah. However, man made mountains might survive.
+Yeah. However, man-made mountains might survive.
 
 [02:43:17] Richard C. Hoagland:  
 Might. Man made mountains, i.e. pyramids, massive mega architecture, millions of tons of limestone, sure, carefully stacked in precise geometrical and coded mathematical configurations,

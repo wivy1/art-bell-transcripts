@@ -89,7 +89,7 @@ And they both failed.
 They failed.
 
 [00:11:40] Graham Hancock:  
-The Great Pyramid is more than 450 feet tall and weighs 6 million tons. These two modern attempts attempted to do the job. First of all, using what they thought was the technology that was used in the building of the pyramids, and you have to understand that, according to orthodox theory, the ancient Egyptians had basic, very simple copper tools. They didn't have the wheel or anything like this. So the initially both of these teams. One was from Waseda University in Japan. Another involved Mark Lehner of the Oriental Institute of the University of Chicago. They tried to do the job with simple tools, and they really the Japanese attempt was it was a total disaster. And Mark Lehner and his team managed to build one third of their pitiful little 30-foot-tall pyramid before giving up. And what both of these attempts demonstrated, the Japanese actually had to start had to give up using so called ancient technology and started trying to use cranes. And even this failed. It was a dismal, laughable joke, and it shows that we don't actually even have the technical ability to do that job with that perfection on that scale, but the technical ability to me is much less interesting than the spiritual effect of these monuments.
+The Great Pyramid is more than 450 feet tall and weighs 6 million tons. These two modern attempts attempted to do the job. First of all, using what they thought was the technology that was used in the building of the pyramids, and you have to understand that, according to orthodox theory, the ancient Egyptians had basic, very simple copper tools. They didn't have the wheel or anything like this. So the initially both of these teams. One was from Waseda University in Japan. Another involved Mark Lehner of the Oriental Institute of the University of Chicago. They tried to do the job with simple tools, and they really the Japanese attempt was it was a total disaster. And Mark Lehner and his team managed to build one third of their pitiful little 30-foot-tall pyramid before giving up. And what both of these attempts demonstrated, the Japanese actually had to start had to give up using so-called ancient technology and started trying to use cranes. And even this failed. It was a dismal, laughable joke, and it shows that we don't actually even have the technical ability to do that job with that perfection on that scale, but the technical ability to me is much less interesting than the spiritual effect of these monuments.
 
 [00:12:56] Art Bell:  
 How could they have done it, Graham?
@@ -764,7 +764,7 @@ It does still have a pyramid on it.
 Slavery. I'm still seeing, you know, even in our time.
 
 [01:33:59] Graham Hancock:  
-Don't see those things. There is no evidence of slavery in Egypt. There were one or two apparent pharaohs who may have been involved in a small scale manner in slavery, but the notion that Egypt was a society that enslaved others is totally false. There is absolutely no evidence whatsoever of slavery in the in in Old Kingdom Egypt.
+Don't see those things. There is no evidence of slavery in Egypt. There were one or two apparent pharaohs who may have been involved in a small-scale manner in slavery, but the notion that Egypt was a society that enslaved others is totally false. There is absolutely no evidence whatsoever of slavery in the in in Old Kingdom Egypt.
 
 [01:34:23] Art Bell:  
 Too many movies.

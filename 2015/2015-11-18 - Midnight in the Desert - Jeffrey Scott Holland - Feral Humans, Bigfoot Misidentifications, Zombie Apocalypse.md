@@ -398,7 +398,7 @@ And you should probably get him on your show. He and other bloggers and authors 
 You mean the possibility of a modern day zombie outbreak?
 
 [00:40:40] Jeffrey Scott Holland:  
-Possibility, or some would say it's taking place right now. And I'm struck. I mean, you're familiar, of course, with the Miami face eating so called zombie.
+Possibility, or some would say it's taking place right now. And I'm struck. I mean, you're familiar, of course, with the Miami face eating so-called zombie.
 
 [00:40:51] Art Bell:  
 I am. Yes, I recall that. Do you know the story behind the story for that story?

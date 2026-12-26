@@ -1226,7 +1226,7 @@ You could not use all the emergency communications were tied up.
 I know all this. I mean, 9/11. Look at when the buildings went down. So all the cell phones, phooey.
 
 [01:16:22] Caller 7:  
-And this, you know, and we're talking before 9/11, and we're talking about a rather small scale thing. I mean, ham operators were being used for health and welfare. I went over to the Red Cross essentially and spent several hours down there with my 2-meter radio.
+And this, you know, and we're talking before 9/11, and we're talking about a rather small-scale thing. I mean, ham operators were being used for health and welfare. I went over to the Red Cross essentially and spent several hours down there with my 2-meter radio.
 
 [01:16:37] Art Bell:  
 You're darn right.

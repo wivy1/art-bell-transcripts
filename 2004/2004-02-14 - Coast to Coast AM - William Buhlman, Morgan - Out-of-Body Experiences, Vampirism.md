@@ -3271,7 +3271,7 @@ Well, or it just didn't fit into their belief system, whatever that may be. Whet
 But I would think, actually, getting really right down to it, that administrations ought to rethink that because. want to keep the prison population. What's the right word? Not agitated, right?
 
 [02:44:23] William Buhlman:  
-And yeah, well, plus that this is a life changing experience that could rehabilitate prisoners.
+And yeah, well, plus that this is a life-changing experience that could rehabilitate prisoners.
 
 [02:44:29] Art Bell:  
 That as well, but even that aside for a second, an escape without an actual physical escape would be certainly a psychological release that would keep prisons a lot calmer than they sometimes are.

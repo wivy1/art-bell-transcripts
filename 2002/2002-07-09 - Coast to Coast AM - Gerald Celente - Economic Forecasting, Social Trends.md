@@ -2031,7 +2031,7 @@ Well. We see a new millennium religion forming.
 Really?
 
 [02:36:48] Gerald Celente:  
-Yes, we do, and we think it's going to be of such a magnitude that it will rival the great religions, whether they be Islam, Christianity, or any of the religions. And we're seeing it loosely formed with the so called quest for spirituality.
+Yes, we do, and we think it's going to be of such a magnitude that it will rival the great religions, whether they be Islam, Christianity, or any of the religions. And we're seeing it loosely formed with the so-called quest for spirituality.
 
 [02:37:04] Art Bell:  
 Yes,

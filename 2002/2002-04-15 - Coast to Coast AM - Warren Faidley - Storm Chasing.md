@@ -1688,7 +1688,7 @@ No.
 Now, of course, they don't last because they're not maintained, but they can, for a time, move ahead. I've heard.
 
 [02:09:17] Warren Faidley:  
-Well, during the dissipation stage of a tornado, you can still have a very weak circulation that may not be associated with the main rotation in the storm, but that would be very short lived and probably wouldn't do any damage. Now, you can have things the leading edge. You can have these vortices at the leading edge of a thunderstorm, known as gustnadoes, but they're not generally associated with any kind of large scale rotation as you have with.
+Well, during the dissipation stage of a tornado, you can still have a very weak circulation that may not be associated with the main rotation in the storm, but that would be very short lived and probably wouldn't do any damage. Now, you can have things the leading edge. You can have these vortices at the leading edge of a thunderstorm, known as gustnadoes, but they're not generally associated with any kind of large-scale rotation as you have with.
 
 [02:09:42] Art Bell:  
 Did you say gustnado?

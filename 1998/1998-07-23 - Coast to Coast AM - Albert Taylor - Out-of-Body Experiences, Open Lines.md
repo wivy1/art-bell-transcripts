@@ -914,7 +914,7 @@ Thank you, Art.
 And Sally is exactly right. I just, you know, I know it. It sounds like I just go on and on and on about it, but it was so astounding, so astounding, Al.
 
 [01:19:42] Albert Taylor:  
-Well, Art, it's a big deal. It's a life changing experience.
+Well, Art, it's a big deal. It's a life-changing experience.
 
 [01:19:46] Art Bell:  
 Yes.

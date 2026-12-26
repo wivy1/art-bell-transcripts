@@ -221,7 +221,7 @@ Missing,
 Even the ones they took. Missing. The new reusable cartridge.
 
 [00:16:36] Art Bell:  
-Ah, you're saying in a high profile this, even the new X-rays are missing. In this kind of high profile case, how can that be?
+Ah, you're saying in a high profile this, even the new X-rays are missing. In this kind of high-profile case, how can that be?
 
 [00:16:46] Christopher Ruddy:  
 Well, that's a good question, and then we learn that the original negatives that were used to make copies for Cogswell and I had gotten the copy.

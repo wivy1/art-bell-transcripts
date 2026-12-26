@@ -1097,7 +1097,7 @@ No, I don't know anything about what just happened.
 Yes.
 
 [01:17:48] Dean Radin:  
-And as a result, I suddenly realized something about the fear that is associated with these large scale effects, even though ultimately it might be a microscopic effect.
+And as a result, I suddenly realized something about the fear that is associated with these large-scale effects, even though ultimately it might be a microscopic effect.
 
 [01:17:58] Art Bell:  
 Thank you very much for bolstering what I already felt. You know, you know how I feel about this,
@@ -1773,7 +1773,7 @@ That would be perplexing. Yes, and probably somewhat disturbing.
 Very disturbing. And so back to all the radical Muslims praying for the destruction of the United States, and even though the positives register harder. You've got people out there praying really hard with a very strong belief system, one they're willing and have shown they will die for.
 
 [02:00:10] Dean Radin:  
-Right. Well, what we fortunately what we don't see so far is that wishes literally come true. What we see is that focused attention will create order in physical systems. That's all that we see. And what that means is, in terms of physiological changes, in terms of perhaps large scale erratic systems, or not erratic, but large scale systems that are like on a knife edge, which can include things like the power grid and other things like that.
+Right. Well, what we fortunately what we don't see so far is that wishes literally come true. What we see is that focused attention will create order in physical systems. That's all that we see. And what that means is, in terms of physiological changes, in terms of perhaps large scale erratic systems, or not erratic, but large-scale systems that are like on a knife edge, which can include things like the power grid and other things like that.
 
 [02:00:45] Art Bell:  
 Yes,

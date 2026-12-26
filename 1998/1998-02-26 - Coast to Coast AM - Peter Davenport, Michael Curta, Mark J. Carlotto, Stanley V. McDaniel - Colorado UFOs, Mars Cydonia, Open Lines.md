@@ -2327,7 +2327,7 @@ Well, does not sort of take away from the magic of the moment or something?
 No, not at all. It's a great ambiance sort of thing. So I decided to write a play about that. Kind of embrace that.
 
 [02:45:56] Art Bell:  
-So great. So we go from posts on UFO Mind to a full scale play. You really you're trying to ruin me, huh?
+So great. So we go from posts on UFO Mind to a full-scale play. You really you're trying to ruin me, huh?
 
 [02:46:06] Caller 15 (Michael Hemmingson):  
 I'm not trying to ruin you. I'm, this was an act of admiration.

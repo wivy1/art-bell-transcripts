@@ -871,7 +871,7 @@ And light,
 Right.
 
 [01:02:10] Richard C. Hoagland:  
-By direct analogy, and it's really more than a metaphor. It's actually at the core of the physics. The way you prevent earthquakes is to keep the energy from dissipating and make it coherent once again, so it flows through the earth without losses, so it doesn't dissipate and cause problems. Now that's a very large scale explanation for a very complex subject, but that's in essence what you have to do. And one can start on the laboratory scale. One can scale up to you know a county size scale. Remember a few months ago the Russians were offering services to the Indonesians
+By direct analogy, and it's really more than a metaphor. It's actually at the core of the physics. The way you prevent earthquakes is to keep the energy from dissipating and make it coherent once again, so it flows through the earth without losses, so it doesn't dissipate and cause problems. Now that's a very large-scale explanation for a very complex subject, but that's in essence what you have to do. And one can start on the laboratory scale. One can scale up to you know a county size scale. Remember a few months ago the Russians were offering services to the Indonesians
 
 [01:02:55] Art Bell:  
 To create a cyclone.

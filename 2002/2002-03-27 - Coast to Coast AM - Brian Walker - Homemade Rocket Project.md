@@ -1103,7 +1103,7 @@ It's kind of like packing your own parachute, right?
 Well, yes. I mean, there's a lot of things that I just. This has been my baby and my project forever, and I want to do as much of it as I can. And there may become a point in time where I decide to bring in some more help. You know, as I've already done in certain parts, like the rocket motors and things.
 
 [01:32:37] Art Bell:  
-Now, going back to the full scale model, if you're up 30 miles, essentially there's no air, right?
+Now, going back to the full-scale model, if you're up 30 miles, essentially there's no air, right?
 
 [01:32:46] Brian Walker:  
 There's no air.

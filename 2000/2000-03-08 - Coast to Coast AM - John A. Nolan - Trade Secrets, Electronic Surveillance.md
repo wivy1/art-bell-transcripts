@@ -946,7 +946,7 @@ True.
 So, so what they didn't ask. Well, what I'm saying is they didn't ask us.
 
 [01:02:53] John A. Nolan:  
-They didn't ask you. Well, as a matter of fact, this has all been part of a very mystical and serpentine process by which I'm actually on your show tonight because Bill Casey asked me or assigned me to ask you tonight if you're willing to surrender in the interest of your personal safety. You know, Bill Casey now, of course, the former CIA director who's been dead for eight or nine years. It was a very long distance call, but he asked me to ask you if you're willing tonight. So, are you willing? So, obviously, you're not. But you know, it's you know,
+They didn't ask you. Well, as a matter of fact, this has all been part of a very mystical and serpentine process by which I'm actually on your show tonight because Bill Casey asked me or assigned me to ask you tonight if you're willing to surrender in the interest of your personal safety. You know, Bill Casey now, of course, the former CIA director who's been dead for eight or nine years. It was a very long-distance call, but he asked me to ask you if you're willing tonight. So, are you willing? So, obviously, you're not. But you know, it's you know,
 
 [01:03:36] Art Bell:  
 John,

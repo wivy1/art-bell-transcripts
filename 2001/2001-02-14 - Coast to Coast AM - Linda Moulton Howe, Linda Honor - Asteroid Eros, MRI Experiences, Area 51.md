@@ -1358,7 +1358,7 @@ Yes. Actually, I listen to you over the internet.
 Oh, really?
 
 [02:27:49] Caller 8:  
-Okay. Well, I have been working several years on a business plan for doing a theme restaurant Based on extraterrestrial existence. One of my goals was to create a full scale replica of a UFO, and to make it levitate.
+Okay. Well, I have been working several years on a business plan for doing a theme restaurant Based on extraterrestrial existence. One of my goals was to create a full-scale replica of a UFO, and to make it levitate.
 
 [02:28:10] Art Bell:  
 To make it levitate? You mean this was going to be in the restaurant, or this was going to be the restaurant?

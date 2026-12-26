@@ -1615,7 +1615,7 @@ I guess.
 I guess that's right.
 
 [02:06:14] Alan Vaughan:  
-But I think it's probably because also they haven't paid attention to their ordinary experience. That there are some very extraordinary things going on all the time, and they just you know don't observe them. Just say, oh well, it must be coincidence, or I must be mistaken about that. For instance, well, phenomena like teleportation, which fascinated me, physicists don't like to think that that might exist on a large scale level.
+But I think it's probably because also they haven't paid attention to their ordinary experience. That there are some very extraordinary things going on all the time, and they just you know don't observe them. Just say, oh well, it must be coincidence, or I must be mistaken about that. For instance, well, phenomena like teleportation, which fascinated me, physicists don't like to think that that might exist on a large-scale level.
 
 [02:06:47] Art Bell:  
 Yeah,

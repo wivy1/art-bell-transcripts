@@ -236,7 +236,7 @@ No, no, it's early. This is kind of this is April Fool's Day. That will be on Ap
 Now you're being heard right now all over Canada, coast to coast in Canada, is probably most of the Canadians up or listening. You're saying that their nightmare begins April 1st.
 
 [00:24:27] Gary North:  
-That will be the first big trigger. Japan first, because of course they're on the other side of the date line, and then Canada technically the next day, but both April 1st. That will be the first large scale test of the system, because all of those systems will record then if their mainframes that they've rolled into fiscal 1900, and that's your problem.
+That will be the first big trigger. Japan first, because of course they're on the other side of the date line, and then Canada technically the next day, but both April 1st. That will be the first large-scale test of the system, because all of those systems will record then if their mainframes that they've rolled into fiscal 1900, and that's your problem.
 
 [00:24:50] Art Bell:  
 Okay, then on April 1st of '99, you say it'll be sort of like a first lightning strike. What do you expect to occur on that day?

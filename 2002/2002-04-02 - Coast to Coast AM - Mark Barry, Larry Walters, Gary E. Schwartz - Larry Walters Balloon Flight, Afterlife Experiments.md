@@ -1586,7 +1586,7 @@ Exactly.
 I mean, because the alternative is to be thrust into the belief that what you just tested is real.
 
 [01:40:10] Gary E. Schwartz:  
-Yes, in fact, one of the things that I did after we did all of these sets of experiments before we started, actually, we're doing now long distance experiments over the telephone, so we're eliminating olfactory cues and everything else, and we're doing double blind studies and the like. I convened seven of the world's best-known psychic magicians. These are the fake people, the people who cheat all the time.
+Yes, in fact, one of the things that I did after we did all of these sets of experiments before we started, actually, we're doing now long-distance experiments over the telephone, so we're eliminating olfactory cues and everything else, and we're doing double blind studies and the like. I convened seven of the world's best-known psychic magicians. These are the fake people, the people who cheat all the time.
 
 [01:40:34] Art Bell:  
 Right.
@@ -1729,7 +1729,7 @@ That would do it.
 Right.
 
 [01:50:59] Art Bell:  
-That would do it. All right. So, was the initial reason for this experiment, this long distance experiment, to determine if distance was any factor at all?
+That would do it. All right. So, was the initial reason for this experiment, this long-distance experiment, to determine if distance was any factor at all?
 
 [01:51:12] Gary E. Schwartz:  
 Yes. It was part of the reason.

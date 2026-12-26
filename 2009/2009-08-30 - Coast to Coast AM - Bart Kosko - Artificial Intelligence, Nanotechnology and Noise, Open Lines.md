@@ -638,7 +638,7 @@ I'm suspicious because it was during a highly contested election. That's always 
 Well, of course they allowed Lehman to fall, and I think you know, I mean, they're humans. These guys who set monetary policy and economic policy are human, and what happened after Lehman fell scared the hell out of them.
 
 [01:37:27] Bart Kosko:  
-I'm sure, and I've heard arguments that was a big mistake, and maybe it was, but the earlier one wasn't back in the previous February. And some of the other banks could have been allowed to go and didn't, and we could have opened up the books. My understanding is it takes about a year for lawyers and accountants to go through methodically and estimate these things. We didn't do that, and so we still don't really know how sick the patients were, and we created this so called moral hazard, making it more likely that big institutions will take bigger risks, knowing that they're simply too big to fail and we bail out.
+I'm sure, and I've heard arguments that was a big mistake, and maybe it was, but the earlier one wasn't back in the previous February. And some of the other banks could have been allowed to go and didn't, and we could have opened up the books. My understanding is it takes about a year for lawyers and accountants to go through methodically and estimate these things. We didn't do that, and so we still don't really know how sick the patients were, and we created this so-called moral hazard, making it more likely that big institutions will take bigger risks, knowing that they're simply too big to fail and we bail out.
 
 [01:38:00] Art Bell:  
 Did the stress testing tell us how sick the banks are?

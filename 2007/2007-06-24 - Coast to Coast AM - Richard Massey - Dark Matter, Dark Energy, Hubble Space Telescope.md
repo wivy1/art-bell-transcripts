@@ -1034,7 +1034,7 @@ Oh,
 And I'm playing devil's advocate a little bit here, but I am curious. Other than dark matter, what lies, what might lie ahead for us with Hubble? That, in terms of discoveries, that we have not yet made in all the years when it was functional.
 
 [01:44:07] Richard Massey:  
-Right. Well, so things like extrasolar planets, and there's all sorts of things. One of the things that I'm most interested in is the sort of large scale picture about how what's happening to the universe as a whole and where it's going. And one great thing that Hubble has been able to do has been to look at very distant supernovae, exploding stars that are very, very far away from us. And again, we need the Hubble because they're a very long way away from us, and also just because we need to know the exact colour that they are. It turns out in this case, and that's also distorted by the atmosphere a bit.
+Right. Well, so things like extrasolar planets, and there's all sorts of things. One of the things that I'm most interested in is the sort of large-scale picture about how what's happening to the universe as a whole and where it's going. And one great thing that Hubble has been able to do has been to look at very distant supernovae, exploding stars that are very, very far away from us. And again, we need the Hubble because they're a very long way away from us, and also just because we need to know the exact colour that they are. It turns out in this case, and that's also distorted by the atmosphere a bit.
 
 [01:44:44] Art Bell:  
 Okay, let me ask you a little bit about.

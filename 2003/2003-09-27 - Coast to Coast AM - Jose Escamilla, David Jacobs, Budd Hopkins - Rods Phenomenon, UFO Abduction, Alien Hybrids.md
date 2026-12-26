@@ -1270,7 +1270,7 @@ I would think though that the name would imply that they'd be objectively lookin
 The problem is this: everything boils down to financing. I know that the Center for UFO Studies has had trouble in recent years with money, and the Mutual UFO Organization has, and membership has been falling off. And people, I think, have become saturated, perhaps a little bit, with the subject. And what we need is is really a huge infusion of money and a large people, a large number of people to study this, and the people follow the money. If we could, in some way, get a benefactor or the National Institute of Health or National Science Foundation, whatever it is, to begin to give money in the millions as they do for other public health phenomena, then suddenly you're going to get a lot of interest in the subject by a lot of people in the scientific community, regardless of the...
 
 [02:14:39] Art Bell:  
-What do you think might come of such a large scale investigation? What do you think? What kind of conclusions do you think they might come to?
+What do you think might come of such a large-scale investigation? What do you think? What kind of conclusions do you think they might come to?
 
 [02:14:45] David Jacobs:  
 That is an excellent question. There's no doubt that they can come to the conclusions that I and Budd Hopkins and others have come to. That this is real. It's actually happening.

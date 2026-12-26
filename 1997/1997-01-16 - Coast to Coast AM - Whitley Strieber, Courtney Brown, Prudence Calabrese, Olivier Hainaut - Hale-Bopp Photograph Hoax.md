@@ -1616,7 +1616,7 @@ Well, it's an enormous struggle to get to the truth with things like this always
 That's absolutely correct, but that's liable to be the net effect of this.
 
 [01:42:44] Whitley Strieber:  
-That's what's worrying me. That it will. And after all, the Farsight Institute, as far as I know, is the only really large scale organization teaching this. There are other people teaching it, but they do it on a much smaller scale. And I think it's unfortunate.
+That's what's worrying me. That it will. And after all, the Farsight Institute, as far as I know, is the only really large-scale organization teaching this. There are other people teaching it, but they do it on a much smaller scale. And I think it's unfortunate.
 
 [01:43:00] Art Bell:  
 Yes, it is unfortunate.

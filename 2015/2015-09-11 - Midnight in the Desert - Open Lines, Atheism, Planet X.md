@@ -1873,7 +1873,7 @@ Let's call me His Holiness Junior tonight.
 Oh, His Holiness Junior, really?
 
 [01:29:04] Caller 23 (His Holiness Junior):  
-Yes, because I am just dying to debate this so called atheist.
+Yes, because I am just dying to debate this so-called atheist.
 
 [01:29:08] Art Bell:  
 So called. All right, boy, you're going to get your wish. All right, here comes.

@@ -2141,7 +2141,7 @@ And, uh, what I wanted to get to lastly was, uh, how do you see things currently
 Let's just take the whole leap. The New World Order.
 
 [02:13:45] Frank E. Stranges:  
-Yes. I think that they're making a big mistake in even espousing this, uh, theory that this might work, the New World Order. I believe that, that people have common sense enough to, when they go to the polls, keep in mind what these fellahs are saying. And screen every speech that you hear from these so called politicians. These statesmen.
+Yes. I think that they're making a big mistake in even espousing this, uh, theory that this might work, the New World Order. I believe that, that people have common sense enough to, when they go to the polls, keep in mind what these fellahs are saying. And screen every speech that you hear from these so-called politicians. These statesmen.
 
 [02:14:19] Art Bell:  
 Well, I'll vote for that. Alright. Hold on a moment, Dr, right back to you.

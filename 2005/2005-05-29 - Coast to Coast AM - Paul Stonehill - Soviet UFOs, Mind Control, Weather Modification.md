@@ -543,7 +543,7 @@ I am sure, and like I said, this was not the only time the message has been sent
 Under the water? Now that's the first time I think I've heard about that.
 
 [01:09:51] Paul Stonehill:  
-Quite a lot. We have a huge chapter in that book, UFO USSR, dedicated to the underwater phenomena, because I've been we've been able to collect so much from interesting sources. Bottom line is, through this history of the Soviet Navy, you had objects that approached Soviet submarines, the so called croakers, who would emit strange sounds but never harmed the sub.
+Quite a lot. We have a huge chapter in that book, UFO USSR, dedicated to the underwater phenomena, because I've been we've been able to collect so much from interesting sources. Bottom line is, through this history of the Soviet Navy, you had objects that approached Soviet submarines, the so-called croakers, who would emit strange sounds but never harmed the sub.
 
 [01:10:18] Art Bell:  
 Croakers, you called them croakers?
@@ -963,7 +963,7 @@ Some of them, because of our research, we have found out stories about so-called
 What kind of experiments do you know, Paul?
 
 [01:54:09] Paul Stonehill:  
-They were trying to seed clouds, so called clouds. But as a subterfuge for that, we knew that we know that they were working on the so called plasma weapons, something along the lines of our SDI research, but maybe more profound. They wanted to make sure that they create a system that would interdict missile flights.
+They were trying to seed clouds, so-called clouds. But as a subterfuge for that, we knew that we know that they were working on the so-called plasma weapons, something along the lines of our SDI research, but maybe more profound. They wanted to make sure that they create a system that would interdict missile flights.
 
 [01:54:35] Art Bell:  
 Yes.
@@ -1073,7 +1073,7 @@ I think from the tangible information available, quite a lot, and but I'm sure t
 Yes.
 
 [02:04:31] Paul Stonehill:  
-We know about that. Also, the Menzel book, a few other incidents. I was also interested in the conflict situations. How much the CIA was interested in what was going on in the Soviet Union? Quite a lot. List cases, just those that have been declassified. I can only imagine what the CIA is hiding. I've got to tell you, we have. I mean, we go case after case. CIA was quite interested in the research back in the 1950s. American agents reported back to Langley or whoever you know wherever at the time about UFOs sighted in different parts of the Soviet Union, and they were quite interested in the Iran Soviet border and Chinese Soviet border, UFOs have been reported there for many years, even before you know the Soviet Union existed. But especially in the 1960s, 1970s, in the hot areas, so called hot areas of the world.
+We know about that. Also, the Menzel book, a few other incidents. I was also interested in the conflict situations. How much the CIA was interested in what was going on in the Soviet Union? Quite a lot. List cases, just those that have been declassified. I can only imagine what the CIA is hiding. I've got to tell you, we have. I mean, we go case after case. CIA was quite interested in the research back in the 1950s. American agents reported back to Langley or whoever you know wherever at the time about UFOs sighted in different parts of the Soviet Union, and they were quite interested in the Iran Soviet border and Chinese Soviet border, UFOs have been reported there for many years, even before you know the Soviet Union existed. But especially in the 1960s, 1970s, in the hot areas, so-called hot areas of the world.
 
 [02:05:33] Art Bell:  
 Well, the thing about this is, though, that if you imagine that these unidentified flying objects are man made, as in Earth man made, then that's exactly where they'd be flying over potential areas of conflict, right? Hot areas, as you put it.

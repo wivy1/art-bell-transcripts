@@ -1107,7 +1107,7 @@ Yeah, that's right, and it's very difficult to embrace. See, what happens is if 
 I know.
 
 [01:55:09] Graham Hancock:  
-And therefore it gets forgotten about. It becomes a self fulfilling prophecy until it actually creeps up behind you and bangs you on the head, you know, which is what it's about to do.
+And therefore it gets forgotten about. It becomes a self-fulfilling prophecy until it actually creeps up behind you and bangs you on the head, you know, which is what it's about to do.
 
 [01:55:17] Art Bell:  
 Well, I asked somebody the other night. I do so many good interviews. What it would take for scientists for archaeologists to suddenly accept all of this, and he sat back and thought for a moment, and he said, "Well, they're going to all die off."

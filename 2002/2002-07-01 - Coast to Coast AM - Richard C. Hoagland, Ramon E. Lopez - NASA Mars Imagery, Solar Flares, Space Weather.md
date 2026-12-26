@@ -1361,7 +1361,7 @@ Well, there are some things such as you know, on very hot days, people get very 
 That's right.
 
 [01:53:44] Ramon E. Lopez:  
-More serious violent crimes in big cities and things like that. Also, remember that there are a lot of self fulfilling prophecies in history. People see a comet and they associate that with
+More serious violent crimes in big cities and things like that. Also, remember that there are a lot of self-fulfilling prophecies in history. People see a comet and they associate that with
 
 [01:53:55] Art Bell:  
 An event.
@@ -1385,7 +1385,7 @@ And the heavens were there, and I'm sure that from the very earliest times, peop
 Well, there you go. That goes to behavior, right? Or let's see, maybe behavior is the right word. Ah, predicted effect on behavior.
 
 [01:55:10] Ramon E. Lopez:  
-But here again, where does you know the role of self fulfilling prophecy? If you tell people now is the time that you should launch an attack on the neighboring kingdom because the stars are right, well then the king might actually do it, and then people say, "Aha! You see, the stars were right, and so we had a war."
+But here again, where does you know the role of self-fulfilling prophecy? If you tell people now is the time that you should launch an attack on the neighboring kingdom because the stars are right, well then the king might actually do it, and then people say, "Aha! You see, the stars were right, and so we had a war."
 
 [01:55:29] Art Bell:  
 Well, we don't have kings, but we had Ronald Reagan, and he and his wife used to regularly consult an astrologer. I'm sure you're aware of that.

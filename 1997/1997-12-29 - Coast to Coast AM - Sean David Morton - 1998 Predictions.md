@@ -2453,7 +2453,7 @@ I, to tell you the truth, I didn't get that far. I tell you what, all these peop
 Yes,
 
 [03:12:11] Sean David Morton:  
-And you know continues to be a lot of UFO activity out there. The only long range thing that I've got to say about Wisconsin is that the you've got an area of the Great Lakes that not so much this year, but I think next year it's getting considerably colder in that entire area, and at some point in the very near future, within the next couple of years, the Great Lakes become one large inland sea and they begin to freeze over. I mean, it's about two years ago it rained so much that the Great Lakes became this inland sea and then froze, but you'll literally have a period of time where we'll be able to take like ice catamarans all the way across the Great Lakes and...
+And you know continues to be a lot of UFO activity out there. The only long-range thing that I've got to say about Wisconsin is that the you've got an area of the Great Lakes that not so much this year, but I think next year it's getting considerably colder in that entire area, and at some point in the very near future, within the next couple of years, the Great Lakes become one large inland sea and they begin to freeze over. I mean, it's about two years ago it rained so much that the Great Lakes became this inland sea and then froze, but you'll literally have a period of time where we'll be able to take like ice catamarans all the way across the Great Lakes and...
 
 [03:12:53] Art Bell:  
 Hmm.

@@ -242,7 +242,7 @@ How frequently are ethics an issue in remote viewing? In other words, how many t
 It's an increasingly greater question. It was a non problem in the in when we were a military team. Our our operations were our operations, and whether if we were remote viewing a terrorist or a foreign leader to drop a bomb on them, we would do it if we were remote viewing the location of a hostage to for Delta Force to free them. Then we would do it. We were always politically correct. Now, in the commercial environment, my company was founded in 1989. Ethics have been an increasingly graded concern, and what we found is that we've had to establish boundaries. Our own ethics come to play in this. For instance, we have some celebrities that we use as training targets because of the impact that the trainees receive when they see what the target is. You're trying to
 
 [00:32:11] Art Bell:  
-You're trying to prove this to the public, and that's why you're doing these high profile things.
+You're trying to prove this to the public, and that's why you're doing these high-profile things.
 
 [00:32:14] Ed Dames:  
 Well, in the case of training behind closed doors, training, we have celebrities that we use, but we never enter their mind or go into their mind state. We simply describe them, their physiognomies and countenances, their physical descriptions. If we're dealing with deceased figures, then we'll go. We'll go ahead and look at intent and those kinds of things.

@@ -1557,7 +1557,7 @@ The Sunnis, the Shiites, and the Kurds-a three-country deal-had the these foreig
 If our objective was to get out, maybe your idea would be workable. But I don't think our objective is to get out, hon. I think our objective is to establish military bases and keep them in Iraq. We want a permanent presence in the Middle East, and that's it.
 
 [01:45:48] Caller 18:  
-Well, that could might be worked as a separate deal with their so called government, but they need to have order maintained before they can have any kind of life for their people.
+Well, that could might be worked as a separate deal with their so-called government, but they need to have order maintained before they can have any kind of life for their people.
 
 [01:45:58] Art Bell:  
 That's for sure.

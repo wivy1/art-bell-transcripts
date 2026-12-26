@@ -332,7 +332,7 @@ Thanks. Hey, yeah, I can tell you one thing that's going to happen. It looks pre
 In other words, you think that any border protection that had been planned would be then blocked?
 
 [00:34:03] Caller 7 (Russ):  
-Well, it's a little more complicated than that. The Senate voted for a plan to grant amnesty to somewhere between eleven and twenty odd million illegal aliens in the United States, and also pass a so called guest worker program, which amounts to not having borders. The Heritage Foundation estimated that it would bring in something like 200 million, up to 200 million new people in just the next 20 years.
+Well, it's a little more complicated than that. The Senate voted for a plan to grant amnesty to somewhere between eleven and twenty odd million illegal aliens in the United States, and also pass a so-called guest worker program, which amounts to not having borders. The Heritage Foundation estimated that it would bring in something like 200 million, up to 200 million new people in just the next 20 years.
 
 [00:34:35] Art Bell:  
 That's probably an exaggeration. I mean, we're at what 300 million population now, something like that.

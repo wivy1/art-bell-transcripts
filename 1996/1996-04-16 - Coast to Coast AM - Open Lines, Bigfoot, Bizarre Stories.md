@@ -2331,7 +2331,7 @@ Okay, I need to qualify myself. I'm a police officer. I've also hunted extensive
 Yes, sir.
 
 [02:13:11] Caller 35 (Fred):  
-Okay, I'm also involved in a tactical team, long range shooting, and I've got a lot of experience in ballistics and different calibers. You had a caller that was a former Army sniper a while ago.
+Okay, I'm also involved in a tactical team, long-range shooting, and I've got a lot of experience in ballistics and different calibers. You had a caller that was a former Army sniper a while ago.
 
 [02:13:22] Art Bell:  
 Yep.

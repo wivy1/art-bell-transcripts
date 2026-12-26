@@ -40,7 +40,7 @@ And I don't know the gallery hours offhand, but I'm sure we can update you on th
 Good.
 
 [00:06:42] Richard C. Hoagland:  
-The point is that we are presenting in this gallery premiere the actual negatives blown up as large scale prints from the original NASA material without the intervention of a computer.
+The point is that we are presenting in this gallery premiere the actual negatives blown up as large-scale prints from the original NASA material without the intervention of a computer.
 
 [00:06:57] Art Bell:  
 Oh, that's nice.

@@ -1114,7 +1114,7 @@ Up until 1991.
 So they've had since 1991 refine and modify and make even more horrible whatever it is they were doing that you knew about then, or have you gone back and have you remote viewed, have you looked and checked in any way on what kind of progress in the biological world there's been?
 
 [00:58:00] Edward A. Dames:  
-Let me say this, sir: the natural occurring microbes are far more of far more dangerous these days than any man made factor for two reasons. One, the global warming and for instance, one degree or a six degree temperature rise in an area,
+Let me say this, sir: the natural occurring microbes are far more of far more dangerous these days than any man-made factor for two reasons. One, the global warming and for instance, one degree or a six degree temperature rise in an area,
 
 [00:58:17] Art Bell:  
 Yes,

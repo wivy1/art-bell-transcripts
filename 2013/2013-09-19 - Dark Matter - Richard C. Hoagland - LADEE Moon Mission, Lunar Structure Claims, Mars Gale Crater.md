@@ -444,7 +444,7 @@ And the hole?
 Well, what they don't explain because they can't is all that exquisite geometric stuff rising miles above that horizon. If you do the geometry, if you actually work out the trigonometry, those things are beyond the horizon by many, many miles.
 
 [00:28:10] Art Bell:  
-Well, are we looking at things that really are out there at the horizon, or are we looking at part of the so called dome?
+Well, are we looking at things that really are out there at the horizon, or are we looking at part of the so-called dome?
 
 [00:28:20] Richard C. Hoagland:  
 Well, no. When I say dome, you got to think big.

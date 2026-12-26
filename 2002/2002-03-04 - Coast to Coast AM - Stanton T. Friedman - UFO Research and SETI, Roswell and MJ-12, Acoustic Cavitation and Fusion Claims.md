@@ -719,7 +719,7 @@ But why communicate when you can go? Now, the SETI specialists will say, "Well, 
 I understand.
 
 [01:00:46] Stanton T. Friedman:  
-You know, so a there's no reason to assume that we know what their means of communication is. We've had radio for give it 100 years. You know, 150 years ago, would you say the best means for long distance communication is smoke signals? Obviously. Yeah. You see what I'm getting at. So if they're you know a measly 10,000 years ahead of us, you're going to tell me they're still stuck at the level of radio?
+You know, so a there's no reason to assume that we know what their means of communication is. We've had radio for give it 100 years. You know, 150 years ago, would you say the best means for long-distance communication is smoke signals? Obviously. Yeah. You see what I'm getting at. So if they're you know a measly 10,000 years ahead of us, you're going to tell me they're still stuck at the level of radio?
 
 [01:01:13] Art Bell:  
 No, probably not. But

@@ -1580,7 +1580,7 @@ People are looking at unconscious precognition in the body, and one way of think
 When the needles went off the chart prior to the 9/11 event, was that precognitive?
 
 [01:48:49] Dean Radin:  
-Well, that looks like a large scale premonition. I mean, it's precognitive in the sense that something was happening before an event unfolded.
+Well, that looks like a large-scale premonition. I mean, it's precognitive in the sense that something was happening before an event unfolded.
 
 [01:48:57] Art Bell:  
 Yes, yes.

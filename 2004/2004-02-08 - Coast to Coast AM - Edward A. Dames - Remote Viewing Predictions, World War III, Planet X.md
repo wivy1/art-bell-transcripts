@@ -890,7 +890,7 @@ It looks like that's it. It's coming so close to Earth, it actually just kind of
 I know you have trouble with timelines. How coincident is it?
 
 [01:14:18] Edward A. Dames:  
-I think we're going to start experiencing some massive earthquakes in about 2005. My guess is that between 2005 and 2007, right in there, that's a critical time. I wouldn't. I wouldn't make any. I'm not making any long range plans at all. It's just month to month.
+I think we're going to start experiencing some massive earthquakes in about 2005. My guess is that between 2005 and 2007, right in there, that's a critical time. I wouldn't. I wouldn't make any. I'm not making any long-range plans at all. It's just month to month.
 
 [01:14:42] Art Bell:  
 Yeah, actually, after usually after having a program with you, I settle into day by day. Yeah, I really do. I mean, that's what this kind of talk causes. You settle into a day to day philosophy. Well, you know, tomorrow.
@@ -2165,7 +2165,7 @@ And I've gotten a lot of requests to do workshops in Canada. That's why I starte
 What are the effects of having more and more and more remote viewers? Is there any perceptible change in the work you do as a result of having so many?
 
 [02:33:39] Edward A. Dames:  
-Oh, years ago I noticed the so called hundredth monkey effect happening, where it looked like I was getting stupider, and because it took me so long to learn remote viewing, and my students were learning it faster. In fact, it is that it is indeed that what Rupert Sheldrake has said that when something gets going in terms of the morphogenetic field, it really gets going and picks up speed.
+Oh, years ago I noticed the so-called hundredth monkey effect happening, where it looked like I was getting stupider, and because it took me so long to learn remote viewing, and my students were learning it faster. In fact, it is that it is indeed that what Rupert Sheldrake has said that when something gets going in terms of the morphogenetic field, it really gets going and picks up speed.
 
 [02:34:02] Art Bell:  
 All right, back to the phones we go. First-time caller line, you're on the air with Major Ed Dames. Good morning.
@@ -2465,7 +2465,7 @@ And that appears to be the case.
 It really does. Ouija boards are dangerous, and that's that. They open doors.
 
 [02:43:32] Edward A. Dames:  
-A lot of the so called things that people channel. I have a lot of experience in this area too. A lot of those things attach themselves to living persons via being facilitated by things like Ouija boards. You open sort of a portal. An that idea, things come in and they attach themselves to you, and they don't go away real quickly. A lot of what people, when people channel things, these let's call them entities, are very deceptive. They're extremely deceptive. They'll do anything they can to not break that attachment once they have it. They're like a cancer, and you can't cut it off easily. And- but there's one clue about this one thing. When you go to somebody like JZ Knight or whatever, and they're channeling Ramtha or whatever, ask them this when they're channeling. Ask them a question about something that's present time, and almost you know 99% of the time you'll get you will get an obtuse answer because you're talking to something that's dead. You're talking to a mind pattern that has no access to present time, and they cannot answer the question because all they know is what they knew until that person, the living entity, died.
+A lot of the so-called things that people channel. I have a lot of experience in this area too. A lot of those things attach themselves to living persons via being facilitated by things like Ouija boards. You open sort of a portal. An that idea, things come in and they attach themselves to you, and they don't go away real quickly. A lot of what people, when people channel things, these let's call them entities, are very deceptive. They're extremely deceptive. They'll do anything they can to not break that attachment once they have it. They're like a cancer, and you can't cut it off easily. And- but there's one clue about this one thing. When you go to somebody like JZ Knight or whatever, and they're channeling Ramtha or whatever, ask them this when they're channeling. Ask them a question about something that's present time, and almost you know 99% of the time you'll get you will get an obtuse answer because you're talking to something that's dead. You're talking to a mind pattern that has no access to present time, and they cannot answer the question because all they know is what they knew until that person, the living entity, died.
 
 [02:44:57] Art Bell:  
 All right, wildcard line. You're on the air with Major Ed Dames.

@@ -935,7 +935,7 @@ Okay, one is a Tesla tower type of device, which is small. Like you say, it's no
 That's all right. Scale models are acceptable as long as they work.
 
 [01:18:27] James McCanney:  
-Right, but if you look right at the top of my homepage, if you scroll down just a little bit, I have the full scale picture of Tesla's original tower. And basically, what that tower did was to he used a kind a trigger type of DC device, which created a large spark. This is a standard oscillating circuit. In
+Right, but if you look right at the top of my homepage, if you scroll down just a little bit, I have the full-scale picture of Tesla's original tower. And basically, what that tower did was to he used a kind a trigger type of DC device, which created a large spark. This is a standard oscillating circuit. In
 
 [01:18:53] Art Bell:  
 You know what I really do want to see this, and I'm back on your home page again. I'm not sure how far back I'm going to have to go here.

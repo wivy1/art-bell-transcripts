@@ -1937,7 +1937,7 @@ Hey, Doug.
 And my question for Bonnie is: In your expert opinion, is Oak Ridge are they doing anything that still makes them a viable target?
 
 [02:16:02] Bonnie Ramthun:  
-I don't believe so. Although in a you know in a large scale attack, yes, Oak Ridge would definitely take a hit. But we don't really see those kind of large scale attacks happening anymore. You would see more of the you know the major sites again as in Nevada. You don't knock over the pawns. You just try and take out the major chess pieces.
+I don't believe so. Although in a you know in a large-scale attack, yes, Oak Ridge would definitely take a hit. But we don't really see those kind of large-scale attacks happening anymore. You would see more of the you know the major sites again as in Nevada. You don't knock over the pawns. You just try and take out the major chess pieces.
 
 [02:16:23] Art Bell:  
 Very, very relieving for you and I, sir.

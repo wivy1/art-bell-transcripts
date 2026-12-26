@@ -1085,7 +1085,7 @@ Yeah, and you know, in the white light and the you know a positive, if you will,
 But not unheard of.
 
 [01:34:22] Jeffrey Long:  
-It's not unheard of. Yeah, I would agree with that. You know, getting back directly to your question, you know, I guess what we're saying with our research is, all the people that describe the being of light are talking about a being of love, a being that loves people, that cares, intense compassion. People that have near-death experiences, the great majority of them find that this is a very life changing positive event in their life. They lose to a large degree their fear of death. They're much more interested in issues regarding God and their spiritual side. And you know, I think this if this isn't the goal of the major religions, it ought to be.
+It's not unheard of. Yeah, I would agree with that. You know, getting back directly to your question, you know, I guess what we're saying with our research is, all the people that describe the being of light are talking about a being of love, a being that loves people, that cares, intense compassion. People that have near-death experiences, the great majority of them find that this is a very life-changing positive event in their life. They lose to a large degree their fear of death. They're much more interested in issues regarding God and their spiritual side. And you know, I think this if this isn't the goal of the major religions, it ought to be.
 
 [01:35:00] Art Bell:  
 But don't they mostly seem to come back? I know I seem to be dwelling on this, and where they might have been involved in a specific religion, they come back, and while they are more spiritual, they tend to drift away from religion. Yes.
@@ -2024,7 +2024,7 @@ You know I guess evolution implies that if there's going to be a change that it'
 Uh-huh.
 
 [02:30:10] Jeffrey Long:  
-And aren't when we're talking about you know an evolution potentially leading to the development of some part of the brain which would allow a near-death experience as part of an evolutionary process that's really not consistent. When you face a life threatening event the normal psychological reaction is fight or flight. Yeah. You know there's a very strong nervous reaction, sweating, increased muscle tone, increased alertness. It is totally if you will the opposite of what's occurring with near death experienced dissociation. You know peace harmony. This is not fight or flight.
+And aren't when we're talking about you know an evolution potentially leading to the development of some part of the brain which would allow a near-death experience as part of an evolutionary process that's really not consistent. When you face a life-threatening event the normal psychological reaction is fight or flight. Yeah. You know there's a very strong nervous reaction, sweating, increased muscle tone, increased alertness. It is totally if you will the opposite of what's occurring with near death experienced dissociation. You know peace harmony. This is not fight or flight.
 
 [02:30:44] Art Bell:  
 What you described is exactly right. Right. When I was in the Air Force in Amarillo, I had a lump discovered in my left shoulder blade, and I worked in a hospital. I was a medic, and so I knew the doctors. You know, they were all friends. Air Force doctors are a different breed, believe me.

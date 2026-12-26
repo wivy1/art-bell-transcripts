@@ -767,7 +767,7 @@ Well, what I thought interesting about the timepiece, the piece in Time magazine
 Yes,
 
 [01:23:28] Richard C. Hoagland:  
-It dealt with your show. It dealt with the discussion of the so called companion, and then out of the blue, it dealt with you. It rang us into it.
+It dealt with your show. It dealt with the discussion of the so-called companion, and then out of the blue, it dealt with you. It rang us into it.
 
 [01:23:39] Art Bell:  
 Yeah, I know.

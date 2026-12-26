@@ -134,7 +134,7 @@ Yes, I like to think I have that honor. Yes.
 Just before we get into what you're doing, what is Shirley doing? I it's been a long time since I've heard anything at all about Shirley MacLaine, and maybe you'd be the right guy to update me.
 
 [00:37:48] Kevin Ryerson:  
-Oh, I think I can do it rather succinctly. Shirley continues to have her long range interest in many of the subject materials you explore here on the program. In particular, she continues to have a very refined interest in extraterrestrial intelligence.
+Oh, I think I can do it rather succinctly. Shirley continues to have her long-range interest in many of the subject materials you explore here on the program. In particular, she continues to have a very refined interest in extraterrestrial intelligence.
 
 [00:38:05] Art Bell:  
 Really?
@@ -977,7 +977,7 @@ Which are from I think the original Atlantis. These stones are. Give me an examp
 Where are they located?
 
 [01:53:23] Caller 7:  
-It's somewhere near Texas. That's all I can say now. 750 cc's and they weigh 5 pounds and 6.5 ounces, and they're man made stones.
+It's somewhere near Texas. That's all I can say now. 750 cc's and they weigh 5 pounds and 6.5 ounces, and they're man-made stones.
 
 [01:53:37] Art Bell:  
 Okay.

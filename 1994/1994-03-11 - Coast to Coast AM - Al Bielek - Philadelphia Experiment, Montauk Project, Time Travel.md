@@ -1278,7 +1278,7 @@ Wound up in the hospital in a coma for four months. Eventually recovered and was
 Now in June the ship had sea trials which were very successful because the intent was if all the tests were successful the Eldridge would immediately go to sea, and they had all kinds of backup systems already built. In any case, the test date after a lot of testing in the navy yard of the various systems subsystem testing really, decided to go for the full board test in July of '43 in the harbor, and outside of Philadelphia.
 
 [01:35:20] Art Bell:  
-All right, that's a good place to hold it. Then we're now at the bottom of the hour, and when we come back, we'll pick up with the full scale test. All right, stay right there, Al Bielek, and he is our guest from Atlanta, Georgia. You're listening to the CBC Radio Network from the High Desert and the Great American Southwest. I'm Art Bell. Stay right there.
+All right, that's a good place to hold it. Then we're now at the bottom of the hour, and when we come back, we'll pick up with the full-scale test. All right, stay right there, Al Bielek, and he is our guest from Atlanta, Georgia. You're listening to the CBC Radio Network from the High Desert and the Great American Southwest. I'm Art Bell. Stay right there.
 
 [01:36:09] Ross Mitchell:  
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell on the CBC Radio Network. Good morning. Now once again, here's Art.

@@ -637,7 +637,7 @@ Sure, it's old.
 It's old stories.
 
 [01:15:56] Art Bell:  
-It's very, very old. It's a return to what was, sir. Thank you very much. You're exactly right. This so called new age wisdom, a lot of it, and there's a lot of BS too involved with it, but a great deal of what is called New Age is really something very old. It's a return to what was. Not all of it. A lot of it is new and flashy and bunk. But the return to a quieter contemplation of what is around you, a return to some meditative techniques, a return to thinking of Earth as a living organism-all of that is really very, very old. And so that caller is dead correct. Wildcard line, you're on the air. Hello.
+It's very, very old. It's a return to what was, sir. Thank you very much. You're exactly right. This so-called new age wisdom, a lot of it, and there's a lot of BS too involved with it, but a great deal of what is called New Age is really something very old. It's a return to what was. Not all of it. A lot of it is new and flashy and bunk. But the return to a quieter contemplation of what is around you, a return to some meditative techniques, a return to thinking of Earth as a living organism-all of that is really very, very old. And so that caller is dead correct. Wildcard line, you're on the air. Hello.
 
 [01:16:50] Caller 11:  
 Hi, Art.

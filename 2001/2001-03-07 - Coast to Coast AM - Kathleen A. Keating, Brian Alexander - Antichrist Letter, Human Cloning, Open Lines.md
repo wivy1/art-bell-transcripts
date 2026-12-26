@@ -2432,7 +2432,7 @@ Oh, Mad Man Marcum.
 Yeah, I think that was he had tossed a screw.
 
 [02:05:18] Art Bell:  
-It was more than a year ago. Yeah, he had tossed a screw through the device of the small scale device he made, and it disappeared momentarily, and then reappeared. So he built. He built. He went out and stole a bunch of transformers and built a giant model.
+It was more than a year ago. Yeah, he had tossed a screw through the device of the small-scale device he made, and it disappeared momentarily, and then reappeared. So he built. He built. He went out and stole a bunch of transformers and built a giant model.
 
 [02:05:32] Caller 25 (Jeff):  
 That's right.

@@ -59,7 +59,7 @@ I mean, unless you're really arrogant.
 Well, look. Again, I want to assume that this is a heart attack, but let's play the devil's advocate. Oftentimes, when organized crime, for example, does hit, they typically do hits where there's little signals, and when they do a hit where it's not doesn't look like a hit, they leave their fingerprints so that others in the circle know and have reason to believe that it's murder, and it's done to keep other people quiet.
 
 [00:03:42] Art Bell:  
-Like the IRS auditing high profile folks, that kind of thing.
+Like the IRS auditing high-profile folks, that kind of thing.
 
 [00:03:47] Chris Ruddy:  
 Yeah.

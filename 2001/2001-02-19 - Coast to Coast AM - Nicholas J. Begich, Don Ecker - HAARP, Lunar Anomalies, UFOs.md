@@ -648,7 +648,7 @@ Well, there have been some vibrations that have been detected on the moon. The v
 Okay.
 
 [01:12:25] Don Ecker:  
-Now, this object, this so called rock, I personally don't believe that it is a rock.
+Now, this object, this so-called rock, I personally don't believe that it is a rock.
 
 [01:12:31] Art Bell:  
 By the way, how far? There's no way for us to judge from satellite views how far that would have rolled, where the crater is versus where the rock is. Is there any way to gauge the approximate distance?

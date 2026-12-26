@@ -2243,4 +2243,4 @@ Saint Paul, Minnesota. Well, you're going to get the honors tonight, dear.
 Thank you, Art. Good night to my dear lover in Anchorage, Alaska, and to the entire world.
 
 [02:39:00] Art Bell:  
-All right, very good. To her lover in Anchorage, Alaska. A long distance love, it is indeed. Well, okay, that's it, folks. That's all there is. We're out of time. We'll be back tomorrow night, and a number of the things that I did not get to do tonight, I probably will get to do tomorrow night. So, I've got a lot saved up for you. I'm Art Bell from the High Desert, Naito.
+All right, very good. To her lover in Anchorage, Alaska. A long-distance love, it is indeed. Well, okay, that's it, folks. That's all there is. We're out of time. We'll be back tomorrow night, and a number of the things that I did not get to do tonight, I probably will get to do tomorrow night. So, I've got a lot saved up for you. I'm Art Bell from the High Desert, Naito.

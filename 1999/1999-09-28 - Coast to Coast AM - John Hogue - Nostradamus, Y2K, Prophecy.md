@@ -991,7 +991,7 @@ Well, well, and what happens is that when mice overpopulate or like lemmings, th
 Did you actually see that happen?
 
 [01:25:22] John Hogue:  
-Oh yeah, large populations. And the only way to stop it as a pest controller was control their numbers, so that they didn't overbreed and stress their super systems, if you will, of food and water and shelter, and then kind of endanger themselves with large scale plagues and.
+Oh yeah, large populations. And the only way to stop it as a pest controller was control their numbers, so that they didn't overbreed and stress their super systems, if you will, of food and water and shelter, and then kind of endanger themselves with large-scale plagues and.
 
 [01:25:43] Art Bell:  
 Got you.

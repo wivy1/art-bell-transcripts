@@ -613,7 +613,7 @@ And the orderly turned right around and brought him back up to ICU. You know, it
 I wonder if it ever happens to a coroner. You know, scalpel in hand, ready to begin the autopsy, and the eyes blink, and oh my God, that could kill a coroner.
 
 [00:57:56] Tess Gerritsen:  
-It did, and you know this. It did once in the 1980s in New York. There was a man who was about to be autopsied, and the doctor had the scalpel in hand and was about to make the cut, and the so called dead man woke up and grabbed the doctor, and it was the pathologist who keeled over dead of a heart attack. I understand that the man who was supposed to be autopsied survived that, so it does happen. Especially, I mean, I think it probably happened quite a bit that people were buried alive in the days prior to embalming.
+It did, and you know this. It did once in the 1980s in New York. There was a man who was about to be autopsied, and the doctor had the scalpel in hand and was about to make the cut, and the so-called dead man woke up and grabbed the doctor, and it was the pathologist who keeled over dead of a heart attack. I understand that the man who was supposed to be autopsied survived that, so it does happen. Especially, I mean, I think it probably happened quite a bit that people were buried alive in the days prior to embalming.
 
 [00:58:29] Art Bell:  
 Yeah, we've talked about that, of course, on past shows. But I mean, how can we get it so wrong? The there's a criterion, right, for declaring somebody dead. They check this and that. Hopefully, I mean, pulses and respiration and you know everything. So how do we get it wrong?

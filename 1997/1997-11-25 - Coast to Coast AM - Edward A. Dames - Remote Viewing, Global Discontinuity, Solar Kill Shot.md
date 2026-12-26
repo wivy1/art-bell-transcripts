@@ -887,7 +887,7 @@ Oh, listen, I was in Israel while Netanyahu was going through public relations h
 What we did was identify the actual agent, the actual. Agent, the actual item that he was attacked with, what the Israelis used in that attack, and we remote viewed that, and we're going to post a very good session.
 
 [01:15:56] Art Bell:  
-Can you tell us a little bit of what I remember is that the victim claimed that somebody walked by him or up to him and sprayed him with something, and then the symptoms began. Found himself in a hospital, life threatening situation, but apparently they didn't get the spray, you know, in the right place or enough of it or whatever.
+Can you tell us a little bit of what I remember is that the victim claimed that somebody walked by him or up to him and sprayed him with something, and then the symptoms began. Found himself in a hospital, life-threatening situation, but apparently they didn't get the spray, you know, in the right place or enough of it or whatever.
 
 [01:16:16] Edward A. Dames:  
 Or the Israelis gave them the antidote. Usually, when you develop a biological weapon, except the Russians, there were exceptions in Russia. When one develops a new weapon, a biological weapon, you always want the antidote. You better darn well have an antidote, right? If it's a straight that disease vector, you better have a vaccine.

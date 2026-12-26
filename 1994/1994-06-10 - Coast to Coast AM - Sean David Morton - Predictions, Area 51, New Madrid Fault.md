@@ -1688,7 +1688,7 @@ Not this summer, but I think you will see. It is my prediction that you will see
 
 You're going to see sweeps for guns throughout most of the cities. You're going to see gangs actually working in concert with as shock troops, I guess you might say, working with. Well, I can't even call them federal authorities because I think that a lot of them will actually be like like Hessians, like foreign mercenaries. But it's just going to be in the major cities, and a lot of this is going is going to have to do with my with the breakup of the federal union.
 
-And my long range prediction for this is that by the year 2005, I see no longer the United States of America. I see something called the NAU, which is the North American Union, which consists of what is left of Mexico and Canada, and then 11 other nation states or independent republics that are comprised of a number of city states within the United States.
+And my long-range prediction for this is that by the year 2005, I see no longer the United States of America. I see something called the NAU, which is the North American Union, which consists of what is left of Mexico and Canada, and then 11 other nation states or independent republics that are comprised of a number of city states within the United States.
 
 We're no longer using the stars and stripes as a symbol of federal authority, but in fact we have a what's called the Gadsden flag, which is a large yellow flag with a snake coiled serpent on it, which says "Don't tread on me" on the bottom, and it is my belief that this flag will be adopted officially at that time, and that the capital by 2005 of the United States and eventually of much of the world will be Omaha, Nebraska, specifically a place that will be called New Omaha, with a new economic system that will be based more on food commodities and hard metals rather than stocks and bonds.
 
@@ -2352,7 +2352,7 @@ I think you know he's certainly heading that way. I think that there are certain
 I think Clinton was primarily put in specifically to get NAFTA and GATT passed. They have a lot of wars planned. I think the one problem that they may have with Clinton is the fact that you might want to say a lot of bad things about him. However, he does seem to be a pacifist. He is not primarily pro military and never has been. And there's a question of whether or not the military would actually follow him if he got us into a number of campaigns.
 
 [02:59:45] Art Bell:  
-Unfortunately, a lot of so called pacifists get us into wars. Anything else, ma'am?
+Unfortunately, a lot of so-called pacifists get us into wars. Anything else, ma'am?
 
 [02:59:50] Caller 22 (Debbie):  
 Yes, sir. Was Vince Foster was that a suicide or a murder?

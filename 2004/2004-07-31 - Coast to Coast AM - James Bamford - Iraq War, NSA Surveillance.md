@@ -1688,7 +1688,7 @@ Oh yes, but the fact that a threat is made on their lives, or even a plan is mad
 Not only that, after that plan was revealed, that's when President Clinton launched a number of cruise missiles attacking Baghdad for a number of days. So there was a retaliation for that.
 
 [02:44:45] Art Bell:  
-Yeah, but not full scale war.
+Yeah, but not full-scale war.
 
 [02:44:47] James Bamford:  
 No, right, exactly. What shouldn't have been.

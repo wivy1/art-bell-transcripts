@@ -609,7 +609,7 @@ Yeah, it could feed on itself. It's possible. But as I said, whether the minds o
 Or conversely, whether we could cause it to cool down.
 
 [01:24:52] Dean Radin:  
-Yeah, I think we collectively we can tweak it. We can do we can push it in various ways, but for very large scale effects like pushing an asteroid out of orbit or something of that sort, that I'm not so sure about.
+Yeah, I think we collectively we can tweak it. We can do we can push it in various ways, but for very large-scale effects like pushing an asteroid out of orbit or something of that sort, that I'm not so sure about.
 
 [01:25:07] Art Bell:  
 Well, I don't think we've given that one a try yet, and I hope we don't have to. But there may come a time, either with the global warming, which is beginning to get rather serious. I mean, look at what's going on in North America right now. West coast of the U.S. are having power brownouts, and everybody's worried about the power and the temperatures and all the rest of it. It's beginning to get rather serious, and if too many more years go by and it keeps increasing at the present rate. It's going to get very serious.

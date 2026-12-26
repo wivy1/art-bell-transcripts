@@ -379,7 +379,7 @@ I think yes. It's really a question back to the mice and men syndrome. It's like
 Well, again, I really think the forest analogy is the best one. You keep putting out little fires, you keep putting them out, putting putting them out, and it's not a matter of when there's going to be a big tragic fire. Whether there's going to be one, it's a matter of when. There's going to be one. We see it year after year after year after year in the forest areas of the West and the Northwest.
 
 [00:49:54] John Hogue:  
-And to use your metaphor, there have been Forest Service people who have seen this problem and are now beginning to do control burns where they do burn a lot of the undergrowth in large scale burnings. It is true. I'm a bush fireman myself, and it and you see that happening now. It is true,
+And to use your metaphor, there have been Forest Service people who have seen this problem and are now beginning to do control burns where they do burn a lot of the undergrowth in large-scale burnings. It is true. I'm a bush fireman myself, and it and you see that happening now. It is true,
 
 [00:50:13] Art Bell:  
 But they're still the minority.

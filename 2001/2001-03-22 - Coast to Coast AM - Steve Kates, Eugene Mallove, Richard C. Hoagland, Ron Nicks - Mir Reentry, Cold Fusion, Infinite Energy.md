@@ -1115,7 +1115,7 @@ I love greed.
 Okay, now what greed is going to do? Greed is good, isn't that what they said?
 
 [01:57:39] Richard C. Hoagland:  
-Yeah, you know what? Greed has got us in the box we're in. Because then to be a short term pragmatism and a long term stupidity,
+Yeah, you know what? Greed has got us in the box we're in. Because then to be a short-term pragmatism and a long-term stupidity,
 
 [01:57:45] Eugene Mallove:  
 Greed is good because I'll tell you how greed is going to work. Government has no greed. Government has power. Okay, and that's what's wrong. By the way, they have so much power and money that they can afford to do stupid things like ignore cold fusion. All right, but when capitalists and entrepreneurs see enough, they haven't seen enough yet, apparently, and I don't blame them. Okay, out of cold fusion and free energy. When they see enough, when they have the Altair demonstration of the personal computer equivalent in 1975, a raging free energy revolution will take off because money and entrepreneurship will do the deed. Government research programs, Manhattan style and so forth, are going nowhere. It's going nowhere in NASA. It's going nowhere in the tokamak hot fusion program. It's going to go a lot of places when entrepreneurs and capitalists and venture capitalists put their money in devices that they can feel and touch.

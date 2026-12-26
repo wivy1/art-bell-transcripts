@@ -1862,10 +1862,10 @@ We were wondering if there's a way of testing antibodies in the blood to know if
 Yes, this pseudomonas, I think, is a fairly simple blood test. In fact, the mycoplasma is more involved, but it can be tested for.
 
 [02:39:29] Caller 14:  
-We're just wondering about long range effects. It just.
+We're just wondering about long-range effects. It just.
 
 [02:39:34] William Thomas:  
-Oh, the short range effects are worrying enough.
+Oh, the short-range effects are worrying enough.
 
 [02:39:37] Caller 14:  
 Yeah, yeah.

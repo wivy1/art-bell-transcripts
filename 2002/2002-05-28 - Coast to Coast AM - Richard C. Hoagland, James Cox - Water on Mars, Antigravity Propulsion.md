@@ -1043,7 +1043,7 @@ Almost half. That's right. That's really, really, really serious. That means you
 Well, right now being retired on a pension, I don't have the funds to get the engine I need. They're about $1,600. These engines are used in the ultralight aircraft. They run. They're typically around 15 horsepower. There's one company called the Hirth engine. It weighs 28 pounds and puts out 15 horsepower. That would be a perfect.
 
 [00:51:07] Art Bell:  
-And that's what you need, and that's all that's holding you up from going to a full scale model.
+And that's what you need, and that's all that's holding you up from going to a full-scale model.
 
 [00:51:13] James Cox:  
 Well, the other problem is I live in an apartment where there's some senior citizens, and I'm already having a problem with them complaining about my noises. When I run my device, it kind of shakes the whole building.

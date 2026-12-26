@@ -1457,7 +1457,7 @@ Well, yes, that that probably would be the case, except for one thing: is that, 
 Let me ask you this: How close are they to actually beginning to put put hardware together to do this, David?
 
 [01:53:54] David Kagan:  
-At this point in time, we're still talking about tests, both small scale leading up to large scale. Now, the large scale test, as I mentioned about earlier in the program, will involve basically a solar power microwave satellite that can generate up to 10,000 kilowatts of power to a point on the Earth, which is equivalent to you know a thousand homes.
+At this point in time, we're still talking about tests, both small scale leading up to large scale. Now, the large-scale test, as I mentioned about earlier in the program, will involve basically a solar power microwave satellite that can generate up to 10,000 kilowatts of power to a point on the Earth, which is equivalent to you know a thousand homes.
 
 [01:54:22] Art Bell:  
 If I were a betting man, I would bet that HAARP would be a project to determine exactly what effects the heating of the ionosphere would have.

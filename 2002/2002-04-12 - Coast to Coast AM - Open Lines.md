@@ -1130,7 +1130,7 @@ But what does that mean? They're basically mechanical devices.
 I'm not certain what it means. I just know it's true, and I think time is measured that way against either distance or movement of objects.
 
 [01:00:35] Caller 10:  
-And I agree with that, except that it's just a man made idea to measure something we call time. But because
+And I agree with that, except that it's just a man-made idea to measure something we call time. But because
 
 [01:00:45] Art Bell:  
 Well, that's entirely possible. Sure, we've concocted all this based on our physical universe and what we can see and observe. What choice do we have?

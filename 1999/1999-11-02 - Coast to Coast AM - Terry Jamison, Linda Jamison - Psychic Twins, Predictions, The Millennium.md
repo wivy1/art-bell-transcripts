@@ -2496,7 +2496,7 @@ Earthquakes in San Francisco. I predicted a few earthquakes myself. Northridge, 
 Mm-hmm.
 
 [02:17:10] Caller 29:  
-But all I can do is just a few days before. I can't make no long distance predictions at all, but I'm interested in this writing because I never was much of an artist, and I just started drawing about five years ago, and I found out I had some talent.
+But all I can do is just a few days before. I can't make no long-distance predictions at all, but I'm interested in this writing because I never was much of an artist, and I just started drawing about five years ago, and I found out I had some talent.
 
 [02:17:34] Art Bell:  
 Well, congratulations! What they were referring to mostly was automatic writing.

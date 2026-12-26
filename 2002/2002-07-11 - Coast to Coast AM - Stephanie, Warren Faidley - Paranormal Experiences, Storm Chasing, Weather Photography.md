@@ -1796,7 +1796,7 @@ Making it worse. And there was a few years ago there was a situation where a com
 So that probably discourages those kinds of efforts.
 
 [01:37:08] Warren Faidley:  
-Absolutely, because people are going to be suspect anytime you try to change a storm. But you have to remember, storms, you know, it's a very large scale system. It's very difficult. I mean, how are you going to pick which storm? It's not uncommon on the big severe weather days to have lines of storms or squall lines that can stretch almost across the whole country. So, I think at this point it would be very difficult. But someday, who knows? And of course, that'll put me out of business. But that'll be fine. I'll go retire.
+Absolutely, because people are going to be suspect anytime you try to change a storm. But you have to remember, storms, you know, it's a very large-scale system. It's very difficult. I mean, how are you going to pick which storm? It's not uncommon on the big severe weather days to have lines of storms or squall lines that can stretch almost across the whole country. So, I think at this point it would be very difficult. But someday, who knows? And of course, that'll put me out of business. But that'll be fine. I'll go retire.
 
 [01:37:33] Art Bell:  
 Warren, that leads us into even a touchier couple of areas here. One is there are a lot of people who believe that there are ongoing attempts at weather control. That our government would not talk to us about it for the very reasons that you just spoke about-that they'd probably get blame-but that they are secretly experimenting with modifying our weather. I'm sure you've dealt with the question.

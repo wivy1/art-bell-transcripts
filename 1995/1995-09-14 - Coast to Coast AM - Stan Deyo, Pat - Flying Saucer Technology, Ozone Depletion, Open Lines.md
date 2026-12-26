@@ -787,7 +787,7 @@ Certainly, I would advise you to enjoy your life and your families. But on the o
 In other words, that that's that's the best thing to look forward to because the cataclysm that's coming is coming.
 
 [01:21:02] Stan Deyo:  
-There are things we haven't even begun to discuss about new money systems and things that I know are in place and about to be put down on us across the planet that are again biblical prophecy and that is not a natural disaster. That's a man made catastrophe. There's just so many things that make it unbearable if you don't have a life after this. There's not a lot to look forward to.
+There are things we haven't even begun to discuss about new money systems and things that I know are in place and about to be put down on us across the planet that are again biblical prophecy and that is not a natural disaster. That's a man-made catastrophe. There's just so many things that make it unbearable if you don't have a life after this. There's not a lot to look forward to.
 
 [01:21:28] Art Bell:  
 Okay, we're about out of time, Stan. Internet addresses are very difficult. Give it one more time.

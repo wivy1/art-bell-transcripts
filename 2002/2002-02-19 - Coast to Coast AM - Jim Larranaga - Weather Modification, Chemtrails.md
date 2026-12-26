@@ -428,7 +428,7 @@ Well, I think these kinds of documents that they come up with are meant to be to
 What do you think they can do, Jim? What do you think they can do? What are they capable?
 
 [00:57:20] Jim Larranaga:  
-I think they're fully capable of doing short range things over cities. You've had lots of callers in past shows talk about chemtrails.
+I think they're fully capable of doing short-range things over cities. You've had lots of callers in past shows talk about chemtrails.
 
 [00:57:30] Art Bell:  
 Oh yes.
@@ -596,7 +596,7 @@ We all know, for example, when it's extremely hot in the summertime, crime goes 
 That's a really, really good point. Behavior modification. So, so then the chemtrails could be one method. What is aerospace delivery? What's that all about? Aerospace delivery. What does that mean?
 
 [01:09:59] Jim Larranaga:  
-I think what they're referring to is is there a number of ways. I still think the chemical approach is the way they're going to. They've been able to alter short range weather, but they can use UAVs, unmanned aerospace vehicles, kind of the drones they're using over Afghanistan.
+I think what they're referring to is is there a number of ways. I still think the chemical approach is the way they're going to. They've been able to alter short-range weather, but they can use UAVs, unmanned aerospace vehicles, kind of the drones they're using over Afghanistan.
 
 [01:10:17] Art Bell:  
 Yes.

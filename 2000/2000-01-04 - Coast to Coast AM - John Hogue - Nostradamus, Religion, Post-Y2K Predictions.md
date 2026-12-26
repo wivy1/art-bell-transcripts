@@ -1635,7 +1635,7 @@ Yeah, I understand. I wouldn't even know the place right now. This is Dave calli
 Yes, sir.
 
 [02:35:26] Caller 8 (Dave):  
-And about your last rock thrower, I think in 2,000 years there'll probably be twenty thousand bits and fragments of manuscripts that theologians will argue over that might have names like David Koresh and Heaven's Gate on them. So they might. There've been people handing out tracts since you know since thumped Gug on the head. I was raised a Baptist, and I like to tell people I used to be a Christian, but then I got and I had a life changing event happen right out there in Pahrump on what we used to call the Highway of Death, 160 between Pahrump and Las Vegas.
+And about your last rock thrower, I think in 2,000 years there'll probably be twenty thousand bits and fragments of manuscripts that theologians will argue over that might have names like David Koresh and Heaven's Gate on them. So they might. There've been people handing out tracts since you know since thumped Gug on the head. I was raised a Baptist, and I like to tell people I used to be a Christian, but then I got and I had a life-changing event happen right out there in Pahrump on what we used to call the Highway of Death, 160 between Pahrump and Las Vegas.
 
 [02:36:12] Art Bell:  
 Four lanes now.

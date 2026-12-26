@@ -845,7 +845,7 @@ The answer to that is no,
 No, because there was nothing.
 
 [01:57:27] Tom Van Flandern:  
-Right, and the reason why dark matter is a popular theory in astronomy today is because there seems to be a failure of the law of gravitation for large scale structures in the universe.
+Right, and the reason why dark matter is a popular theory in astronomy today is because there seems to be a failure of the law of gravitation for large-scale structures in the universe.
 
 [01:57:38] Art Bell:  
 I know.

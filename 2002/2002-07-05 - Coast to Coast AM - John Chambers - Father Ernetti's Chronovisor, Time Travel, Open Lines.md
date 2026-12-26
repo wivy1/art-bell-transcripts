@@ -279,7 +279,7 @@ Well, I just got a quick call from Richard C. Hoagland at the top of the hour. H
 So if that's true, then it might not be so wild that if he if von Braun got information that there was something like this in the works, he might well have joined in. It may not be so wild.
 
 [00:44:02] John Chambers:  
-No, you know we of course we researched this a lot, and as I said, we made a lot of changes, or rather, we added a lot of new materials. So our book is you know significantly different from Peter's, which is which was a wonderful book anyway, but it seemed to us that Wernher von Braun just couldn't have been around at the time, or anywhere nearby at the time. Ernetti was building the machine, but one doesn't know, of course, how much has changed and suppressed. Ernetti says that somebody else who helped him was Enrico Fermi, and he did know Enrico Fermi. We know that for sure. So it's quite it's a vast, mind boggling mystery. Finally,
+No, you know we of course we researched this a lot, and as I said, we made a lot of changes, or rather, we added a lot of new materials. So our book is you know significantly different from Peter's, which is which was a wonderful book anyway, but it seemed to us that Wernher von Braun just couldn't have been around at the time, or anywhere nearby at the time. Ernetti was building the machine, but one doesn't know, of course, how much has changed and suppressed. Ernetti says that somebody else who helped him was Enrico Fermi, and he did know Enrico Fermi. We know that for sure. So it's quite it's a vast, mind-boggling mystery. Finally,
 
 [00:44:39] Art Bell:  
 And you believe that the Vatican would imagine this to fall into the wrong hands?

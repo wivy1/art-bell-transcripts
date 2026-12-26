@@ -1807,7 +1807,7 @@ Yes, there is, and it's because there are so many new so many viewers of in the 
 Now, Ed, would I be assuming the correct thing if I said the magnitude of it too? Something else that's kind of kind of hard to come in on the magnitude of the passage.
 
 [02:06:31] Edward A. Dames:  
-It's not only the magnitude, but the places that will be most affected. It's such a large scale event. We just we we get lost in it. So it's just big, very big event.
+It's not only the magnitude, but the places that will be most affected. It's such a large-scale event. We just we we get lost in it. So it's just big, very big event.
 
 [02:06:44] Caller 9 (Don):  
 You know, I the very protocols of what remote viewing is probably is kinesiology a form of it. Certainly, I think believe in itself. And you were speaking of dreams just a few minutes ago, Ed. You know, I've had a I'm in Huntington Beach where we sit over 3,000 feet of a water aquifer that's underneath of us.
