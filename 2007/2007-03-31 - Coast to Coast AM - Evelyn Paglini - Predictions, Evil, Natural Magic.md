@@ -1827,7 +1827,7 @@ I can't answer the question.
 Yeah, I know. Jerry in New Mexico. You're on with Evelyn Paglini.
 
 [02:28:40] Caller 27 (Jerry):  
-Good morning, Art. First-time caller, long time listener.
+Good morning, Art. First-time caller, long-time listener.
 
 [02:28:43] Art Bell:  
 Yes, sir.

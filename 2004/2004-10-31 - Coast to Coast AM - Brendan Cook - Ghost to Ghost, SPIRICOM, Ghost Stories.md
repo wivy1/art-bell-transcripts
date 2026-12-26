@@ -857,7 +857,7 @@ Hello. Hello, Art. This is Dean. I'm listening in Providence, Rhode Island on WP
 Welcome.
 
 [01:37:50] Caller 9 (Dean):  
-Glad to speak with you. First-time caller, long time listener.
+Glad to speak with you. First-time caller, long-time listener.
 
 [01:37:54] Art Bell:  
 Yes, sir.

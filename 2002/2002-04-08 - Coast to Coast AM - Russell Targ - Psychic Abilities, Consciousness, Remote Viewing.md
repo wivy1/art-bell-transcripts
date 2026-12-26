@@ -1226,7 +1226,7 @@ Okay.
 Stand by, Doctor Russell Targ.
 
 [02:06:07] Ross Mitchell (recording):  
-Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. And the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. And the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [02:06:43] Art Bell:  
 In your wildest dreams, maybe, maybe not. Maybe it's all absolutely real. Maybe the dream world and the world of reality are set to collide, and the clock is ticking. I'm Art Bell. Good morning, everybody. We have a question for my guest, Dr. Russell Targ, the original remote viewers of the CIA program. We're about to open the lines. In fact, they're open now. So let's rock! All right. Once again, here is Dr. Russell Targ. Again, his book is "The Heart of the Mind: How to Know God Without Belief." Also, "Miracles of the Mind: Exploring Nonlocal Consciousness and Spiritual Healing," and so, doctor, if you're ready, we've got lots of people who would like to speak with you.

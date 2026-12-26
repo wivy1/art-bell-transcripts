@@ -56,7 +56,7 @@ How's it going?
 Okay.
 
 [00:29:29] Caller 1 (Earl):  
-Yeah, great. Hey, first-time caller, a long time listener. Really, really enjoy your show.
+Yeah, great. Hey, first-time caller, a long-time listener. Really, really enjoy your show.
 
 [00:29:35] Art Bell:  
 Thank you.

@@ -855,7 +855,7 @@ I would think so. Of course, Jose had the additional advantage of being able to 
 All right, gentlemen, if you would hold on for a moment, we're at the bottom of the hour. We'll take a brief break and come back and finish with you. I don't think you've ever heard this on the radio before. I'm Art Bell. This is Coast to Coast AM, and we're talking about something that happened in the skies over Texas on 26 October '99. It just happened. We'll be right back. Don't touch that dial.
 
 [00:58:47] Ross Mitchell (recording):  
-To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
+To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [00:59:22] Art Bell:  
 Good morning. We're talking about something that happened over Texas on the 26th of October at about zero two thirty eight hours, two thirty eight in the morning, I presume local time. About 38,000 feet or so. We've got two crew members from separate major airline crews. We're not going to identify the airlines. One was a Boeing seven thirty seven eight hundred, brand new, and the other an Airbus A three twenty. And once again, along with Peter Davenport, gentlemen, you're back on the air again. So, Captain Carl, you said that it was very much like a refueling operation, but I guess without a transponder operating, without the air traffic controller being aware of it occurring in the area, it seems unlikely that's what it was. Or if it was, then it was irresponsible. Is that fair?
@@ -1283,7 +1283,7 @@ We said with Eclipse Y2K, literally and figuratively.
 Hold it right there. We'll be right back. I'm Art Bell.
 
 [01:37:28] Ross Mitchell (recording):  
-Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255, east of the Rockies 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wild card line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255, east of the Rockies 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wild card line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:38:03] Art Bell:  
 Did you know this song was recently voted the greatest song of all time?
@@ -2257,7 +2257,7 @@ FBI, the FBI, the Department of Energy, the White House, the Defense Intelligenc
 Right, hold on, Ed. We'll be right back, and we'll try and get to the phones in this final segment coming up. I'm Art Bell.
 
 [03:00:14] Ross Mitchell (recording):  
-Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [03:00:50] Art Bell:  
 My guest is Major Ed Dames, PsiTech's Major Ed Dames, and I'm pleased to have him here tonight. A lot of what Major says, people don't want to hear, and that results in anger. That's a fairly typical response, frankly. Another way to approach it might be education, and getting at least at at the very least the first technical remote viewing tape. I think would be a good way to begin to get educated. Then you'll understand. There's one thing about it: if you think he's full of it, you can always begin the process yourself and find out for yourself if you are so inclined. And I understand that some out there are not.

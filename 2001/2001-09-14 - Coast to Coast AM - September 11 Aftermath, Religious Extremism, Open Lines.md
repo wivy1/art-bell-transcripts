@@ -4,7 +4,7 @@
 **Topics:** September 11 Aftermath, Religious Extremism, Open Lines  
 
 [00:01:02] Ross Mitchell:  
-Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903.
+Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903.
 
 [00:01:32] Art Bell:  
 I thought this would be an appropriate song to open with. Good morning, everybody. Pure open lines. This hour, I'm Art Bell. After a very, very, this is the end of innocence, and this week it's been a rough one. Wonder how it's gone for you. As if I don't know. Really have been. It's been one of the roughest weeks of my life because I've until last night when I just fell into bed and went away for about 10 hours. I had had about six hours sleep, maybe, since Tuesday morning at eight thirty, when I awoke to all this. And I imagine it was much the same for many of you out there.
@@ -2243,7 +2243,7 @@ Okay, the other thing he was saying is that this is going to be a war that's goi
 Well, I think they do because it's already begun, hasn't it? Big time. It's already happened. It's a done deal. What's coming is a done deal. Although we don't quite know what lies directly ahead, something does.
 
 [02:28:26] Ross Mitchell (recording):  
-Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903.
+Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903.
 
 [02:28:56] Art Bell:  
 Remember, folks, that's toll free internationally. I sure wish I understood the fascination I have for this record. It's just, it's got me so hooked. It's always had, unlike anything else he's ever done. This, of course, is Elvis Presley. There was just something about this song. Can't put my finger on it. Well, all right. Let's continue. Here is a stewardess, and I guess she's been a stewardess a long, long time- a flight attendant, actually. 29 years- that's a long time.

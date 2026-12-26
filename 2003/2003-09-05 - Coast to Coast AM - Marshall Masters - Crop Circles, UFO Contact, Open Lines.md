@@ -2361,7 +2361,7 @@ A ringer. This is why we need SETI. We're calling out for help. We need some hel
 Well, I don't know. I as I said, a lot of people wish and hope and pray for this that somebody will come zooming in in their chrome saucers and save our butts. But I'm not so sure. And I think hoping and praying for that is fine. But you better help yourself.
 
 [02:22:19] Caller 27 (Mark):  
-Amen to that, Art. Hey, first-time caller, long time listener. Love you to death, Art.
+Amen to that, Art. Hey, first-time caller, long-time listener. Love you to death, Art.
 
 [02:22:25] Art Bell:  
 Thank you for the call. Take care. East of the Rockies. Guess what? You're on the air.

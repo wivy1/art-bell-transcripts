@@ -1024,7 +1024,7 @@ Can you hear me now?
 I do.
 
 [00:53:06] Caller 8:  
-Okay. Like I said, I'm 33. I've been listening to you since I was 12, Art. So, long time listener, first-time caller.
+Okay. Like I said, I'm 33. I've been listening to you since I was 12, Art. So, long-time listener, first-time caller.
 
 [00:53:14] Art Bell:  
 Yes, sir.

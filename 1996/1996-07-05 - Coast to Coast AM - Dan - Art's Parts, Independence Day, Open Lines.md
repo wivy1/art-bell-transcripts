@@ -2600,7 +2600,7 @@ Well, not not a lot, but I would be interested in talking to him, in interviewin
 Oh, wonderful! And a great show, and I applaud your courage, man. You take care, okay?
 
 [02:33:54] Art Bell:  
-Take care. Sure, you know me. I'm nuts. I'll interview anybody. If you haven't figured that out yet, I'll do any topic. Who cares? Getting too old to care. I just, you know, if it comes along, it's interesting. I will do it, as I'm sure you have learned by now. I am the crazy man of late night radio. First-time caller line, you're on the air. Hi.
+Take care. Sure, you know me. I'm nuts. I'll interview anybody. If you haven't figured that out yet, I'll do any topic. Who cares? Getting too old to care. I just, you know, if it comes along, it's interesting. I will do it, as I'm sure you have learned by now. I am the crazy man of late-night radio. First-time caller line, you're on the air. Hi.
 
 [02:34:19] Caller 34 (Lynn):  
 Yes, this is Art Bell?

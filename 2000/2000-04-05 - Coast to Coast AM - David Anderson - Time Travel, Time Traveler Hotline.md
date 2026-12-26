@@ -326,7 +326,7 @@ All right. All right, give me 10 minutes. I'll be happy with that. Right, stand 
 That's kind of time travel, right? "The Year of the Cat."
 
 [00:18:18] Ross Mitchell (recording):  
-Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. But wildcard line is open at 1-775-727-1295. And to call Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. But wildcard line is open at 1-775-727-1295. And to call Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:18:56] Art Bell:  
 You know, at the top of the hour, we have a PhD type professor coming on to talk about time travel, real time travel. It's such a romantic notion for me. How about you? Can you imagine another time? Maybe another dimension, another world, another way things worked out in time. Really, really interesting stuff. Anyway, we're going to get back to our dimensional traveler in a moment. All right, I am only accepting calls from time or dimensional travelers, and I'm not sure there is a really big difference. And by the way, thank you for waiting, caller. Is there a big difference? I mean, isn't dimensional travel a type of time travel?
@@ -998,7 +998,7 @@ I've got a scoop. We are going to talk about time tonight, as we already have be
 Romantic notion, a secret place in time.
 
 [00:37:35] Ross Mitchell (recording):  
-Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the Wildcard line at 775-727-1295. To talk with Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
+Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the Wildcard line at 775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [00:38:21] Art Bell:  
 During the first hour, we spoke with travelers in time, actually in dimensions. This hour, we're going to talk seriously about time travel. Actually, we were last hour too, or maybe not. You decide. But coming up shortly is David Anderson, who is a former United States Air Force officer, flight test engineer, and scientist. He developed a passion for spacetime study while conducting research at the prestigious Air Force Flight Test Center. For the last 20 years, two decades, he's been formulating and developing his breakthrough concepts in spacetime physics and the study of time. His work led to the promise for the development of the application of practical time control technology. Oh, doesn't that sound interesting? In 1995, Dr. Anderson founded the Time Travel Research Center. Today, the most advanced research laboratory dedicated exclusively to the study and development of time control technology and its application. His company also sponsors an organization entitled the Time Travel Research Association, which networks time travel information and interests from more than 80 countries all around the world. That's who's directly ahead, Dr. Anderson. All right, here comes Doctor David Anderson. Doctor, welcome to the program.
@@ -2495,7 +2495,7 @@ I will make it. Make it happen.
 All right, let's make it happen then. Shall we? Maybe with this technology, we won't have quite the same wait. That occur to anybody out there? I'm Art Bell. I've got to tell you, I've-
 
 [02:37:45] Ross Mitchell (recording):  
-Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the Wild Card line at 775-727-1295. To talk with Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
+Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the Wild Card line at 775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [02:38:19] Art Bell:  
 We're having a very interesting talk with Doctor Anderson about time travel and what has already been achieved, which is an amazing bulletin. Hello there, time control. He's already done that. Think about that. He's already done it. Just one more year. We'll be right back. All right, I've got one of those difficult breaks that I've got to get done here, so we'll just kind of take it as it comes, and here it comes. All right, Doctor Anderson, welcome back.

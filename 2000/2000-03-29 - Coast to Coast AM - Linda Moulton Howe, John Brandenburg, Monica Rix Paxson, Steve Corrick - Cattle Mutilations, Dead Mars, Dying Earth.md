@@ -293,7 +293,7 @@ Thanks, Art.
 If you don't think about that, if you don't have something to think about there, then you're just you're not listening.
 
 [00:41:26] Ross Mitchell:  
-Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:42:01] Art Bell:  
 Well, good morning, everybody. I am Art Bell, and this week will be a little different. I am here Wednesday, Thursday, and Friday, going into Saturday. So bear that in mind. It'll be a very important show coming up Saturday morning. Coming up in a moment, we have a professor John E. Brandenburg, who is brace yourself now, a plasma physicist, a rocket scientist, a Mars expert, and longtime member of the NASA Technical Advisory Committee of Technology and Commercialization. What there has been, and Monica Rix Paxson, who is a writer and scientific editor, who has appeared, of course, on numerous television and radio programs around the country, to include CNN and CBS. And it says at the top of the little promo, "Mission to Mars is right. Life on Earth probably came from Mars." And their book is entitled, if you're ready for this, "Dead Mars, Dying Earth." I repeat, "Dead Mars, Dying Earth." We've got a lot to talk about coming up next. You consider the name of the title of the book, Dead Mars, Dying Earth. Dead Mars, Dying Earth. I would like to welcome Professor Brandenburg, John E. Brandenburg, and Monica Rix Paxson to the show, respectively. Professor, are you there?
@@ -1325,7 +1325,7 @@ Oh, that's nonsense. That that's gonna not gonna affect the price well at all.
 Well, it may not. Doctor, hold on. Monica, hold on. It's the bottom of the hour. I'm Art Bell, and this is Coast to Coast AM.
 
 [01:42:52] Ross Mitchell (recording):  
-Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:43:32] Art Bell:  
 Good morning, everybody. We're talking about Dead Mars, Dying Earth. Kind of a morbid topic, but I don't know. I guess it depends on whether you're the type with your head in the sand or above the sand. I don't know whether that would be the red sands of Mars or the red clay of Georgia. Anyway, we'll get right back to our guests. All right. Once again, back to our guests, Dr. John Brandenburg and Monica Rix Paxson. You two, welcome back.
@@ -2213,7 +2213,7 @@ Well, I think that there would be all kinds of reactions, and they would run the
 Yes, indeed. [unclear: Doug], listen, you too. I'm sorry, we're out of time. Hold on, we'll be back and go to the phones after the break. I'm Art Bell. This is Coast to Coast AM. Stay right where you are. We're not done yet.
 
 [02:42:01] Ross Mitchell (recording):  
-Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [02:42:37] Art Bell:  
 Indeed, and we've got two guests right now: Monica Rix Paxson and her counterpart, the other bookend, Steve Corrick, and of course the book is Dead Mars, Dying Earth. So, if you have any questions, and by now you certainly ought to have, I would imagine, we are going to open the line. So, get ready, cause here it comes. We're in a way open lines. My guests are Monica Rix Paxson and her other half, Steve Corrick, and they are here talking about the book, Dead Mars, Dying Earth. Are you two there?

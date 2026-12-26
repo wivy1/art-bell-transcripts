@@ -452,7 +452,7 @@ Well, I was there from yeah, I haven't tallied it up there, but I was basically 
 Okay, all right. No, no, hold on. We're at the bottom of the hour. I'm Art Bell. Mel Waters is my guest. Much more ahead.
 
 [00:19:26] Ross Mitchell:  
-Call Art Bell in the Kingdom of Nye from West of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wild card line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Call Art Bell in the Kingdom of Nye from West of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wild card line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:20:36] Art Bell:  
 My guest is Mel Waters of Mel's Hole fame, and he'll be right back. Now the keepers of the network vault of time information informed me that Mel Waters was originally on the program February 21st of 1997. Then again, February 24th, three days later. Then he wasn't on until April of 2000, that would have been what I guess when he came back to the U.S. So that's the timeline we've got. That sounds about right, Mel. So, you know, they paid you, Mel, a lot of money. I mean, there were several payments of $250,000, right?
@@ -2510,7 +2510,7 @@ No fear.
 Hold it, hold it right there, Mel. Here is this thing on the ground now. Not moving around much, but carefully studying each and every one of them, who by now retreated to a safe distance. That's where we'll pick up when we get back. I'm Art Bell.
 
 [01:40:25] Ross Mitchell:  
-Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wild card line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wild card line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:41:00] Art Bell:  
 Well, I knew that Mel had found another hole, but I didn't know anything about all of this. This is incredible. Pretty freaky stuff. A number of questions from Mel. We'll try and get the phones in this last half hour. Everybody, stay right where you are. I'm Art Bell. This is Coast to Coast AM. Once again, Mel Waters. So here is this thing staring at each and every one of you, examining you. Obviously intelligent in some way, and it looks like a seal, not like a sheep at all. Something like a sheep. Yeah. So that came out of this godforsaken tumor that was in this thing. What did you? What happened?

@@ -1638,7 +1638,7 @@ Hello.
 Hello.
 
 [02:42:22] Caller 6:  
-Hey, I've been waiting so long to say this. First-time caller, long time listener, calling out of Rochester, Minnesota. Yes, sir. AM 1340 KROC. Uh huh. I just had a quick bit of information for you, Art, and then a quick question for your great guest, Sean.
+Hey, I've been waiting so long to say this. First-time caller, long-time listener, calling out of Rochester, Minnesota. Yes, sir. AM 1340 KROC. Uh huh. I just had a quick bit of information for you, Art, and then a quick question for your great guest, Sean.
 
 [02:42:37] Sean David Morton:  
 Thank you.

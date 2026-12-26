@@ -182,7 +182,7 @@ Oh.
 That's a good, very good question. Is big business national security? All right, hold on, David. David Ruppe from `ABCNews.com` is my guest. He's written on the subject of Echelon. I assume you can go to `abcnews.com`, search under the name David Ruppe. R-U-P-B, I believe it is. See if that's right. R-U-P-B-E? That's R-U-P-P-E. We're talking about Echelon. And believe me, Echelon's listening to you and me. All of us.
 
 [00:28:41] Ross Mitchell (recording):  
-Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The Wildcard line is open at 1-775-727-1295. And to call Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The Wildcard line is open at 1-775-727-1295. And to call Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:29:18] Art Bell:  
 You know, if you go outside at night, like now, but all within an hour of sunset, about an hour before sunrise, you will see all of these little tiny dots, these lesser magnitude stars, crisscrossing the sky. You can't miss them. They're everywhere. You just stare up there long enough, and you'll see them. Little teeny weeny dots of light. They're all satellites, and 120 of those satellites are listening to everything we do. 120 satellites. Do you know how much one satellite costs? One really good spy satellite. They cost a lot of money. In the B for billions, sometimes hundreds of millions, if not billions, and there's 120 of them up there, and they're listening, they're digesting, and they're spewing forth. It's called Echelon, or maybe by now, as David points out, something else. But it doesn't matter what it's called, does it?
@@ -1251,7 +1251,7 @@ Well, we did look for some of them. We didn't find those. We you know we did do 
 All right, gentlemen, listen. We're at the bottom of the hour here. We'll pick up when we get back. Mike Heiser and Grant Jeffrey are my guests, and we're talking about the Bible Code.
 
 [02:28:23] Ross Mitchell (recording):  
-Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the Wildcard line at 775-727-1295. To talk with Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903.
+Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the Wildcard line at 775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903.
 
 [02:28:55] Art Bell:  
 I'd say it's pretty non-trivial debate, wouldn't you? Grant Jeffrey, one of the world's leading authorities on the Bible Code, and Mike Heiser, author of The Bible Code Myth, are on tap right now. We'll go to open lines at the top of the hour. It was a two-hour set debate, so that's coming up. Stay right where you are.
@@ -1702,7 +1702,7 @@ Yeah.
 All right, we're at the bottom of the hour, so hold it right there.
 
 [03:28:28] Ross Mitchell (recording):  
-Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The Wildcard line is open at 1-775-727-1295. And to call Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The Wildcard line is open at 1-775-727-1295. And to call Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [03:29:42] Art Bell:  
 Ah, falling love with songs all over again. Just falling love all over again. Do it all the time. This is one that I'm in love with again. So nice. Good morning, everybody. So that I don't keep him waiting, here once again is my caller from Fort Walton Beach, right caller?

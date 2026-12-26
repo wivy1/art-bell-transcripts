@@ -2840,7 +2840,7 @@ Hey, Art, Bob, San Diego.
 Yes, sir.
 
 [02:59:42] Caller 41 (Bob):  
-Long time listener, first-time caller.
+Long-time listener, first-time caller.
 
 [02:59:44] Art Bell:  
 Glad to have you.

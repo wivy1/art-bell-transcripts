@@ -2180,7 +2180,7 @@ Thank you very much.
 All right. See you later. All right. Let's jump to Tom in Phoenix, Arizona, on a wild card line. You're on the air, Tom.
 
 [02:35:16] Caller 27 (Tom):  
-Hi, Art. A long time listener, first-time caller. I've waited 10 years to talk to you.
+Hi, Art. A long-time listener, first-time caller. I've waited 10 years to talk to you.
 
 [02:35:23] Art Bell:  
 Welcome.

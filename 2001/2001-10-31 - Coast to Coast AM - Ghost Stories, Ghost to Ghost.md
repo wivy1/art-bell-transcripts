@@ -2359,7 +2359,7 @@ Yeah. Well, I had never done that before.
 Yeah. That's your version of I see dead people. There's a lot of stories, you know, about truck drivers and the road, and maybe that's because a lot of people die on the road. This is Ghost to Ghost AM. I'm Art Bell.
 
 [01:59:29] Ross Mitchell (recording):  
-Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903.
+Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903.
 
 [02:00:00] Art Bell:  
 That's Gordon Lightfoot. I got to interview Gordon, and he's a haunting kind of guy. In real life, he really is. His music is absolutely incredible and reflective of the kind of person that he is. When you hear an interview with Gordon Lightfoot, it's kind of listening to this song. Anyway, we'll be right back. More Ghost to Ghost right around the corner. Once again, into a Halloween night, 2001. Hi there. What is your first name and where are you, please?
@@ -2791,7 +2791,7 @@ Sure.
 All right. Most go to the basement immediately. That's where the dismemberment usually takes place.
 
 [02:17:32] Ross Mitchell (recording):  
-To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
+To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [02:18:28] Art Bell:  
 There's been some stories this morning. It's of course on mornings just like this that these kinds of stories get generated, isn't it? Halloween. Some might say once in a blue moon. Ghost to Ghost on a very early Thursday morning, and Arlene is back on the air. Arlene, go ahead.

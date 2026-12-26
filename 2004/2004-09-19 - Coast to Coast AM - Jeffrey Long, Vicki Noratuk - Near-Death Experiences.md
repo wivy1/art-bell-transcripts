@@ -80,7 +80,7 @@ Hey, Art.
 Hey yes.
 
 [00:17:56] Caller 2 (Dan):  
-Dan, truck driver, first-time caller, long time listener. I'm in Spudak, New York.
+Dan, truck driver, first-time caller, long-time listener. I'm in Spudak, New York.
 
 [00:18:01] Art Bell:  
 Hey, buddy, welcome.

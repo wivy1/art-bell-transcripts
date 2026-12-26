@@ -449,7 +449,7 @@ You take care, and we'll be back with Stephen Bassett and Richard C. Hoagland an
 You're listening to the Twin Cities Talk Station, AM 1500 KSTP.
 
 [00:53:02] Ross Mitchell (recording):  
-Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wild card line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903.
+Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wild card line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903.
 
 [00:53:41] Art Bell:  
 When the wind blows, and the wind did blow today here in the desert. Good morning, everybody. I'm Art Bell, and coming up in a moment, we will continue with Stephen Bassett, who is our nation's only ufologist lobbyist. Maybe that sounds better. Ufology lobbyist. How's that? We, in a moment, will be joined by the esteemed Richard C. Hoagland, founder of the Enterprise Mission, author of the Monuments of Mars. Oh, we've got some news about that too, and numerous videos addressing a range of space and science-related topics. He of course received the Angstrom Medal for his excellence in science in 1993, and he is beloved. All the halls of NASA, as you well know, and I always add somehow.

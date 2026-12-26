@@ -1084,7 +1084,7 @@ So now you're on the year 3000 and six months, and you it's four light years bac
 Professor, professor, hold on, we'll be right back. This is Coast to Coast AM, top of the hour, coming up.
 
 [01:18:27] Ross Mitchell (recording):  
-Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wild card line is open at 1-775-727-1295. And to call Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wild card line is open at 1-775-727-1295. And to call Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:19:19] Art Bell:  
 Professor J. Richard Gott is my guest from Princeton. He is a physics professor here talking about time travel, and he says it's possible. We're going to discuss all kinds of things that relate to time travel, one way or the other. He'll be right back. Stay right where you are. All right, back now to Professor Gott. So, Professor, even with all you have told me, I'm still not totally clear. You're saying that under no circumstances would time travel to a time earlier than the time machine was invented be possible. Is that an absolute or?
@@ -1588,7 +1588,7 @@ Sure.
 Stay right where you are. We will be right back. Coast to Coast AM in the nighttime.
 
 [01:59:40] Ross Mitchell (recording):  
-Wanna take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903.
+Wanna take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903.
 
 [02:00:17] Art Bell:  
 Those are the numbers, according to the professor, Professor Gott. Yesterday's gone, all right. You can't go back. You might be able to go to tomorrow, but that would have to be from the day after tomorrow. Yesterday's gone, and it's not coming back. But the professor is in a moment.
@@ -1867,7 +1867,7 @@ Yeah, that's not my field, but you know, I would say that you know, scientists, 
 Well, so in other words, professor, a lot of physicists and hard scientists have to be literally hit in the head with a meteor before they buy it. Professor, hold on, we'll be right back. I'm Art Bell. This is Coast to Coast AM, and we're talking about time and time travel, and really the nature of everything.
 
 [02:18:42] Ross Mitchell (recording):  
-Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wild card line is open at 1-775-727-1295. And to call Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wild card line is open at 1-775-727-1295. And to call Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [02:19:19] Art Bell:  
 It certainly is. Good morning, Professor Gott. J. Richard Gott is my guest. His book is Time Travel in Einstein's Universe. We're in Einstein's universe, and if you'd like to get a hold of that book, and I can imagine you wouldn't do a lot more reading, it's available by going to my website tonight's guest info, and it'll take you right over to `amazon.com` where you can snatch up a copy for yourself. Professor, we'll be right back.

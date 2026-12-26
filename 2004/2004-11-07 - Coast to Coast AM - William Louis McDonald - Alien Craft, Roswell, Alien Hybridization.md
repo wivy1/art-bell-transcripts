@@ -289,7 +289,7 @@ But Art, we need power. I mean, give me a break. I mean, it isn't like you know,
 Well, some sort of negative effect doesn't do justice to what we face with nuclear waste, sir. It just doesn't do it justice. We have to be custodians of this for 100,000 years or better. And what have we ever done for 100,000 years, or even a small portion thereof? Answer is nothing. Nothing. So, look, I am not really anti-nuclear myself, necessarily. I think that the French, for example, may have come up with ways to reprocess nuclear fuel rods, and we should be looking at that carefully. The prospect of storing immense amounts of nuclear high-level waste here in Nevada for 100,000 years or whatever-that's not very appealing to me because I don't think we can do it. And so I take this message, the one I read you, in a lot of ways very seriously. No matter who really authored it or how it got to us, I do take it seriously. And I also note that we stopped building new nuclear power plants. Some people might say, well, it was because of the protesters. I don't think so. It's because of the science. It's because of the science of the whole thing, and the fact that we haven't quite got it figured out yet. The French may have a usable idea. We don't know if they could handle the kind of amounts of waste we have or not. I certainly think it's worth looking into. But in the meantime, we have a problem for which we have no solution. On the international line, you're on the air. Good morning.
 
 [00:34:11] Caller 6:  
-Hey, Art, long time listener, first-time caller.
+Hey, Art, long-time listener, first-time caller.
 
 [00:34:14] Art Bell:  
 Yes, sir. Where are you?

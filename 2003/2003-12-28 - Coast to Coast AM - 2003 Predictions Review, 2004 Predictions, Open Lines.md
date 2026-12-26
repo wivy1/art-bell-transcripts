@@ -445,7 +445,7 @@ AJ.
 AJ. All right, AJ. What's up?
 
 [00:25:07] Caller 6 (AJ):  
-Right. I'm a long time listener, first-time caller.
+Right. I'm a long-time listener, first-time caller.
 
 [00:25:10] Art Bell:  
 Glad to have you.

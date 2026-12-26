@@ -11,7 +11,7 @@ From the high desert and the great American Southwest, I bid you good evening, g
 Know it
 
 [00:22:11] Ross Mitchell (recording):  
-Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the Wild Card line at 775-727-1295. To talk with Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
+Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the Wild Card line at 775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [00:22:46] Art Bell:  
 I'll tell you this song. If you listen to the words, there's a lot of wisdom in this song. Lots of wisdom.
@@ -1154,7 +1154,7 @@ The other product. There is a
 Hold on, hold on a sec, hold on a sec, Douglas. We're at a break point. You see, the open code part is okay, and it sounds really cool and one worldish. But you know, somebody worked their butt off to create that code that might save mankind's butt, and he's going to figure he ought to be able to make a penny or two on it, or even a whole lot of money, right? So we'll tackle that aspect.
 
 [01:47:14] Ross Mitchell (recording):  
-Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the Wildcard line at 775-727-1295. To talk with Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
+Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the Wildcard line at 775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [01:47:55] Art Bell:  
 And so the people who write the software that will manipulate all of these little things are going to be the new kings. They are going to be those who will inherit the earth if we let them. That's really something to think about. In other words, our entire future, folks, is going to be controlled by the people who write the software. Now, that's something to think about. The new kings. First, let's make sure we're not overstating this. Douglas, would it be true then that, just to be sure we're talking about the right thing here, that once nanotechnology becomes starts to become mature, that those who write the software, the code that will control, control and literally do all of this, provide all the orders for all of this to happen. That'll affect every aspect of our lives. Those who write that software, well, unless something changes, they will be the new kings, will they not?

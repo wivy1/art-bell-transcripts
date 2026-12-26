@@ -1190,7 +1190,7 @@ Okay, and so in an instance like that, you would have to say, now where in the w
 All right, hold it right there, Mike. We'll be right back. We're at the top of the hour. Phones are next.
 
 [02:07:45] Ross Mitchell (recording):  
-Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the Wild Card line at 775-727-1295. To talk with Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
+Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the Wild Card line at 775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [02:08:20] Art Bell:  
 Certainly is. Mike Heiser is here. He's the author of The Facade and now a brand new book called The Bible Code Myth. Do you have questions? Well, I know you do. So we're going to open up the phone lines and we're going to pepper Mike with all kinds of questions, sort of a rapid fire fashion. I think over the next hour, that's what's coming. Don't go away.
@@ -2198,7 +2198,7 @@ And it gets interesting at times, because the other cats get to fooling around a
 Oh, listen! You should see how interesting it's getting in our house right now. Listen, hold on for a moment. I'll get back to you after the break. Interesting is putting it mildly. When you have three cats who have all accepted each other, and there's a sort of hierarchy that's been built up in the home, and then you bring in a fourth cat. The dynamics of it are totally bizarre. I'm Art Bell. We'll be right back.
 
 [03:09:56] Ross Mitchell (recording):  
-Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the Wildcard line at 775-727-1295. To talk with Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
+Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the Wildcard line at 775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [03:10:31] Art Bell:  
 Certainly is. Good morning, everybody. We're in open lines right now, and anything you want to talk about is fair game. So, get to your telephone and let's rock. Here's a little light for you from the man himself. All right. Well, yeah, we were talking about cats, and now that I have four, we didn't want to have four. They, you know, they just come to you. Anyway, the three are standing their ground, and generally you'll find them in the back bedroom, all clumped together, sort of waiting for this little intruder to come forward and do something nasty, so they can all jump on him and shred him. I think that's what's going on right now.

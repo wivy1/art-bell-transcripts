@@ -1847,7 +1847,7 @@ Hi, Art. This is excuse me. This is Greg in San Francisco.
 Yes, hi, Greg.
 
 [02:48:13] Caller 33 (Greg):  
-Long time listener, first-time caller.
+Long-time listener, first-time caller.
 
 [02:48:15] Art Bell:  
 Yes, sir.

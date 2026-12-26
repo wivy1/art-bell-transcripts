@@ -139,7 +139,7 @@ Thanks.
 All right. Yeah, you can hear it in her voice, munching on ribs with Harrison, huh? I'm Art Bell from the High Desert. It goes your way tonight. Open lines Friday night, Saturday morning. Anything you want to talk about? It's fair game. It is a strange world, isn't it? Full of all kinds of different people who want different things.
 
 [00:20:59] Ross Mitchell (recording):  
-Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:21:50] Art Bell:  
 Hey, listen. Do you remember last night when people were talking about David Blaine? David Blaine is a magician. Only the fellow who called me said he's not a magician. He really does it. Well, I got a million emails about all that today, and I've got a picture. Somebody sent me a picture of David Blaine levitating on a sidewalk with his feet up off the sidewalk, and I'll be damned if that isn't what it looks like. So it's up on the website right now. I just got it up there. Or Keith did, more accurately. I sent it to Keith and got it up there right away. You should see this photo. Man, oh man, this guy is levitating up off the sidewalk. Either that. Well, I don't see what else it could be. This guy is hovering above a sidewalk. Ay, ay, ay! Want to take a look? It's at `artbell.com`, and also the new ghost photo. You got to see that. Everybody's saying that's a real knockdown photo. It's called Ghost in Indonesia. Both of these items are available right now at `artbell.com` under What's New. Take a look, see. I'd like your opinion, actually, on both. And when you call tonight, if you can get to a computer before you call, get a look at these photos: the Blaine photo and the ghost photo. I sure would like your opinion. Open lines. What's going on right now is my first-time caller line. You're on the air. Hi there.
@@ -526,7 +526,7 @@ This is me.
 Yes, sir.
 
 [00:46:01] Caller 11:  
-Hi, Art. How you doing? First-time caller, long time listener.
+Hi, Art. How you doing? First-time caller, long-time listener.
 
 [00:46:03] Art Bell:  
 Oh, great to have you.
@@ -856,7 +856,7 @@ Yeah, I've seen pictures of it. I guess where they look through the clouds and t
 Listen, listen, listen. I've got a break coming up, so let me hold you over. All right, stay right there.
 
 [01:02:55] Ross Mitchell (recording):  
-Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:04:12] Art Bell:  
 Yeah, you know I really would like to talk to David Blaine. This is a very interesting picture. Now, if he really can levitate, I should have a talk with him, shouldn't I? If, on the other hand, it's just a simple magic trick, it's just that here's this photograph. Take a look at it. It's on my website, along with the new ghost photograph from Indonesia. That's a real knockdown ghost photograph. One of the best I've ever seen. We got that one up last night. So I'd love your opinion. In the meantime, open lines continue all night long. Stay right where you are. Once again, into the night we go. First-time caller line, you're on the air. Hi.
@@ -2044,7 +2044,7 @@ Yeah, I mean sometimes you know we get a little comfy in our idea of what is rea
 Yeah, I always thought there was something to that. I mean that we were bred to dig gold. The Anunnaki bred us to dig gold. Now, what's the foundation for that? Nothing solid. But consider the human reaction to gold. You know what they call gold fever. It'll happen to you. Try it sometimes. Hold some solid gold in your hand. I don't care whether it's a solid gold coin or it's a solid gold nugget. Hold it in your hand, and a weird feeling will come over you-a little bit of that gold fever. It'll come over you in a wave. Humans have got something about gold.
 
 [02:07:41] Ross Mitchell (recording):  
-Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [02:08:14] Art Bell:  
 My website has rotating front pages. You know, you get a new picture almost every time you click, and I just happened to click on it this time, and it shows a simulation of human DNA, the human DNA strand. It says Art Bell at the top. Then at the bottom, over the DNA strand, it says, "Wanna take a ride?" Oh my God! Think about that. That's going to be a ride, all right. It's going to be a ride for the whole human race. Strange times ahead, folks. No thunder before its time.

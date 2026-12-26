@@ -1010,7 +1010,7 @@ Indeed, they are.
 They are. Indeed, they are. All right, hold on, Sean. We're at the top of the hour.
 
 [01:33:08] Ross Mitchell (recording):  
-To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
+To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [01:33:46] Art Bell:  
 Brother. This is certainly a wild one so far, isn't it? Sean David Morton is here, and we're talking about what he sees coming. Or in this particular case, information-firsthand information-he's giving us about what he heard directly from a representative of the government. Very interesting times to be alive, and we'll be right back, probably. Back now to Sean David Morton. Sean, you're back on the air again.
@@ -1496,7 +1496,7 @@ Yes, through the floor actually goes through the roof and then goes through the 
 Hold it right there. We'll pick up on it after the break. I'm Art Bell. Good morning. This is Coast.
 
 [02:14:57] Ross Mitchell (recording):  
-To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
+To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [02:15:31] Art Bell:  
 Boy, there's a lot of breaking news out there. There has apparently been a military coup. The military has taken over in Venezuela. The president is out, and whatever form of government is out, it's now in the military's hands. That's one. Now I'm getting word that there's been, and I would like to authenticate this, another earthquake in Afghanistan, Kabul, Afghanistan. Can anybody confirm that for me, please? And if so, does anybody know what magnitude? Just lots of breaking news, all of it relevant. Seems like, anyway, with what we're discussing, I've got a really good question for Sean in a moment. Okay, once again, here is Sean David Morton. Okay, Sean, a lot of interesting breaking news right now. I have not yet confirmed this earthquake in Kabul. Wait a minute. Yes, I am confirming it with enough. 5.6 to 5.8 just occurred in Afghan. Oman,
