@@ -47,7 +47,7 @@ Yeah.
 I love ham radio.
 
 [00:07:46] David John Oates:  
-Oh yeah. Well, I've been quiet now for several for several years. You know, I've been Reverse Speech has taken my whole time up. I still have my rig sitting here on my desk, and one of these days I'll get my antenna back up again and and get back on the air. You know.
+Oh yeah. Well, I've been quiet now for several years. You know, I've been Reverse Speech has taken my whole time up. I still have my rig sitting here on my desk, and one of these days I'll get my antenna back up again and and get back on the air. You know.
 
 [00:08:02] Art Bell:  
 Well, one of the days the sun cycle is going to improve, and it's going to be worth doing that.
@@ -746,7 +746,7 @@ Yeah, okay, no, that's fine. It's a radio interview way back then. So, okay, wel
 All right.
 
 [00:40:43] David John Oates:  
-And when I first wrote my theory of reverse speech, I wrote it in April of 1987. That essentially states language is twofold. And in July of '87, my wife at the time gave birth to twin to twin girls, and I was not too sure what I was more excited about, the girls or a brand new research project. So from the moment they came home from hospital, I began to tape them. From as early as four months of age, I was finding simple single word backwards.
+And when I first wrote my theory of reverse speech, I wrote it in April of 1987. That essentially states language is twofold. And in July of '87, my wife at the time gave birth to twin girls, and I was not too sure what I was more excited about, the girls or a brand new research project. So from the moment they came home from hospital, I began to tape them. From as early as four months of age, I was finding simple single word backwards.
 
 [00:41:18] Art Bell:  
 Had they had little microphones stuck in their little faces?

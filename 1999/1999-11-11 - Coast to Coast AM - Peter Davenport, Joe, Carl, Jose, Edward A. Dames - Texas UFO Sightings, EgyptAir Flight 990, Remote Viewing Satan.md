@@ -1313,7 +1313,7 @@ Now this one. So the way we, the way as as technical reporters, the way that we 
 Wow,
 
 [01:43:05] Edward A. Dames:  
-You'll hear that on the on the recorder. That should be retrievable, and as soon as the seas reach lower levels, because it's
+You'll hear that on the recorder. That should be retrievable, and as soon as the seas reach lower levels, because it's
 
 [01:43:15] Art Bell:  
 High season.
@@ -2494,7 +2494,7 @@ I've talked about that on our show before.
 Yeah, but once again, why don't you give him what you got very quickly?
 
 [03:13:53] Edward A. Dames:  
-On the on the JFK assassination.
+On the JFK assassination.
 
 [03:13:55] Art Bell:  
 Sure.

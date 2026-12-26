@@ -1081,7 +1081,7 @@ Well, I thought about that when Mr. Osborn you know when when he said he didn't 
 Yeah, I mean it is after all creation.
 
 [01:16:45] Elton Elliott:  
-It is. It certainly would be considered that. I'll respond to it in two in two ways. Yes, there are theological concerns with this, obviously. However, Arthur C. Clarke one time had a real nice quote. He said, "The technology of any sufficiently advanced civilization is indistinguishable from magic." While I made a corollary, Elliott's corollary: any current generation's technology would seem like magic to previous generations. Take King Nebuchadnezzar from the Bible. Let's bring him up to the present. Let's take him into a dark room and turn on the light and turn on a switch.
+It is. It certainly would be considered that. I'll respond to it in two ways. Yes, there are theological concerns with this, obviously. However, Arthur C. Clarke one time had a real nice quote. He said, "The technology of any sufficiently advanced civilization is indistinguishable from magic." While I made a corollary, Elliott's corollary: any current generation's technology would seem like magic to previous generations. Take King Nebuchadnezzar from the Bible. Let's bring him up to the present. Let's take him into a dark room and turn on the light and turn on a switch.
 
 [01:17:25] Art Bell:  
 Elton, here's the but here's the thing. That's why I use the word quickening. It's all moving at an exponential rate. In other words, if you look at what's happened since we've been alive, say right with regard to our fathers and our grandfathers and so forth, the rate of change is just going nuts.

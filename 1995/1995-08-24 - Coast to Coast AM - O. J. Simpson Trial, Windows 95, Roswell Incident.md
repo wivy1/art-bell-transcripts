@@ -674,7 +674,7 @@ OJ.
 OJ. Okay. Let me
 
 [01:18:48] Caller 9:  
-If that ends up in a hung jury and they go to retry him, if the if the state elects to,
+If that ends up in a hung jury and they go to retry him, if the state elects to,
 
 [01:18:55] Art Bell:  
 Gil Garcetti has said if it's hung and it's even one juror, he'll retry.

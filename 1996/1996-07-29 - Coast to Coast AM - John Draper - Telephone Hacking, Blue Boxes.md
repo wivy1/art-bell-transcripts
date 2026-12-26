@@ -1031,7 +1031,7 @@ Well, in my particular case, I didn't jump on somebody's line without his permis
 Well said, Captain.
 
 [00:55:24] John Draper:  
-I want to talk to my friend Fred on his other line. And says, Fred, I'd like to get back in on the two one one one conference. I just got knocked off. Do I have your permission to put on the line you're already calling on? He said, "Sure, go ahead and just no test up on my line." I says, "Okay, fine." I went to call the operator up and I said, "Operator, please connect me to a no test trunk, please." He said, "Sure, one moment, sir. Quick." And then I pulled his number and I got right up on Fred's line and I fed him up. He says, "Great." And then that way I was still able to participate in the conference because my because my particular incoming line to the two and one one conference had already been knocked down.
+I want to talk to my friend Fred on his other line. And says, Fred, I'd like to get back in on the two one one one conference. I just got knocked off. Do I have your permission to put on the line you're already calling on? He said, "Sure, go ahead and just no test up on my line." I says, "Okay, fine." I went to call the operator up and I said, "Operator, please connect me to a no test trunk, please." He said, "Sure, one moment, sir. Quick." And then I pulled his number and I got right up on Fred's line and I fed him up. He says, "Great." And then that way I was still able to participate in the conference because my particular incoming line to the two and one one conference had already been knocked down.
 
 [00:56:05] Art Bell:  
 So I guess the phone company read the Esquire article. They probably went crackers and said, in a very
@@ -1325,7 +1325,7 @@ No, I. On Title 18, Section 1343, fraud wire.
 Fraud by what? What kind of fraud, then? Yeah,
 
 [01:04:37] John Draper:  
-I see. After I, after I pled guilty to that, I was able to, in the five years, go and have it expunged from my record as part of the deal.
+I see. After I pled guilty to that, I was able to, in the five years, go and have it expunged from my record as part of the deal.
 
 [01:04:51] Art Bell:  
 So it has now been expunged.

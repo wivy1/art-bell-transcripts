@@ -413,7 +413,7 @@ I'm reading a book here on the mutants. This lady spent a year with, or four mon
 What's the name of the book?
 
 [00:36:35] Caller 5:  
-I'll find it here by Marlow. Oh, I'm sorry, I don't have it right in front of me. But she spent a four months with it. Went back in the in the in the desert with them and learned their ways and the four
+I'll find it here by Marlow. Oh, I'm sorry, I don't have it right in front of me. But she spent a four months with it. Went back in the desert with them and learned their ways and the four
 
 [00:36:48] Stan Deyo:  
 Months.

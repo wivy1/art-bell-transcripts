@@ -1832,7 +1832,7 @@ They started trying to guess what it was. It ranged everything from a forest fir
 Sure.
 
 [01:48:42] Mike Rogers:  
-Just a weird light coming through the through the dense brush
+Just a weird light coming through the dense brush
 
 [01:48:45] Art Bell:  
 In a place where there shouldn't have been any light at all.

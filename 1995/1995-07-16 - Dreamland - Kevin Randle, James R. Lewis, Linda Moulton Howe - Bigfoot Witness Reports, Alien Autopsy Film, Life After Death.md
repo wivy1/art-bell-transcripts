@@ -867,7 +867,7 @@ But when an angel does something, the people in the book say God did such and su
 And that is indeed what you believe. Angels are God's agents, not spirits that have once been earthbound.
 
 [01:04:14] James R. Lewis:  
-Well, I think that there's a lot of confusion in contemporary in contemporary angel literature. In tradition, angels were a separate order of creation. Yes, and that that's very clear in our in the Western religious tradition.
+Well, I think that there's a lot of confusion in contemporary angel literature. In tradition, angels were a separate order of creation. Yes, and that that's very clear in our in the Western religious tradition.
 
 In the contemporary angel literature, that that boundary gets not just confused, but it seems like it drops, so that my dead uncle George, who comes and helps me, I start describing him as an angel. And then even in some of the popular movies, we see people dying, and we see them portrayed in heaven as having wings, which was traditionally just described to angels and not departed human beings. But I think the contemporary angel literature really collapses those boundaries, and so that any kind of visitation from the other side is thought of as being angelic.
 

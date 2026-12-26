@@ -1181,7 +1181,7 @@ I hope so. That's where we're headed.
 It sounds interesting.
 
 [01:34:27] Edgar Mitchell:  
-If the if the evidence is there, we're going to dig it out.
+If the evidence is there, we're going to dig it out.
 
 [01:34:30] Art Bell:  
 All right, on the first-time caller line, you're on the air with Dr. Edgar Mitchell. Good evening.

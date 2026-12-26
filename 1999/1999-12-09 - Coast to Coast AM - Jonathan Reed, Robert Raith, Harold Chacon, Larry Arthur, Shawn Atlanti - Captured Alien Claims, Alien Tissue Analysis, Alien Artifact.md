@@ -751,7 +751,7 @@ Yeah, yeah. It was really impressive. They were they dropped from their seats ac
 Doctor, doctor, I'm just a layman, so I'm going to ask a layman like question in behalf of the audience. As you well know, people can tamper with photographs on computers and fake them. Is there any way that you can see that anybody easily could have tampered with something at the molecular chromosome level to have produced this as a hoax?
 
 [01:14:35] Harold Chacon:  
-Okay. In terms of the of the technology that humanity has right now,
+Okay. In terms of the technology that humanity has right now,
 
 [01:14:42] Art Bell:  
 Yes, yes,

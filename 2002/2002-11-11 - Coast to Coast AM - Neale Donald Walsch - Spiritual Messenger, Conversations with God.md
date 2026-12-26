@@ -613,7 +613,7 @@ How they got in the middle of the night? But of course, there was no one there. 
 Sure.
 
 [01:11:44] Neale Donald Walsch:  
-Except that the words of this voice were not very frightening, and the and the sound of the voice was so sweet and so gentle, in an almost-
+Except that the words of this voice were not very frightening, and the sound of the voice was so sweet and so gentle, in an almost-
 
 [01:11:57] George Noory:  
 Calming?
@@ -935,7 +935,7 @@ Well, with the media, the fact that they challenge you or attack you, what do th
 [02:12:35] Neale Donald Walsch:  
 Well, everything. That I even had a conversation with God. That it's possible for anyone to have a conversation with God. To say nothing of the question of whether there's even a God to have a conversation with, does God even exist? And or those who those few who might be begrudgingly willing to suggest that maybe I did have some kind of moment of inspiration, they doubt that I brought it through cleanly. That I was able to separate myself from my own personal agenda.
 
-That I'm not doing this simply to make money because I was down and out at one point in my life and lived on the streets. I was actually a street person living outside in the weather without a roof over my head, and not for a week or two, but for an extended period of my life. And so the standard rap of the of the cynical media is, "Hey, he found a way to make a buck."
+That I'm not doing this simply to make money because I was down and out at one point in my life and lived on the streets. I was actually a street person living outside in the weather without a roof over my head, and not for a week or two, but for an extended period of my life. And so the standard rap of the cynical media is, "Hey, he found a way to make a buck."
 
 [02:13:30] George Noory:  
 Well, on the appearance of national media, they would look at that. But you never got into it with that intention. As a matter of fact, with what I know of you had no idea you were going to sell these kinds of books when you finally got to the point where you were going to get it published.

@@ -276,7 +276,7 @@ Do you think it would be easier, or is it as easy to accept that there is a God 
 [00:27:16] Michael H. Brown:  
 God is more subtle than the devil is. The devil kind of comes crashing around.
 
-I think all we have to do is look around us right now in American society to see to see the footprints of old Slewfoot. I mean, not not to be facetious about this, but there are a lot of manifestations right now. You turn on MTV, and it's like peering into a witch's coven. I mean, there's satanic symbology throughout our musical culture right now, and witchcraft rites, and there's a lot of stuff going on everywhere. Whether it's the crime rate, the criminal justice system, which is turning out to be very interesting right now, isn't it? And-
+I think all we have to do is look around us right now in American society to see the footprints of old Slewfoot. I mean, not not to be facetious about this, but there are a lot of manifestations right now. You turn on MTV, and it's like peering into a witch's coven. I mean, there's satanic symbology throughout our musical culture right now, and witchcraft rites, and there's a lot of stuff going on everywhere. Whether it's the crime rate, the criminal justice system, which is turning out to be very interesting right now, isn't it? And-
 
 [00:27:56] Art Bell:  
 Oh, yes.
@@ -1005,7 +1005,7 @@ But I think you have to draw a distinction between occultic communication with t
 
 Although I got to also tell you that there are cases of people reporting the Virgin Mary that that turn out to be either products of imagination or exaggeration or spiritual deception. So that does happen.
 
-But I do think that we're right now in Revelation 12, and we're starting to begin Revelation chapter 13. And chapter 12 of Revelation talks about a woman clothed with the sun, and appearing in the remote hinterlands like Yugoslavia, and I think that if you look back at that and what and what is said in Genesis about the woman putting her heel to the snake, the serpent's head - I think that there's - I think that we begin to form a precedent for what's going on.
+But I do think that we're right now in Revelation 12, and we're starting to begin Revelation chapter 13. And chapter 12 of Revelation talks about a woman clothed with the sun, and appearing in the remote hinterlands like Yugoslavia, and I think that if you look back at that and what is said in Genesis about the woman putting her heel to the snake, the serpent's head - I think that there's - I think that we begin to form a precedent for what's going on.
 
 [01:36:18] Art Bell:  
 Michael from AP down in San Diego, would you ask your guest his impression of Hal Lindsey's writings and Elizabeth Clare Prophet's teachings?
@@ -1233,7 +1233,7 @@ All right.
 [01:51:55] Caller 11:  
 Yeah. And anyway, what I'm calling about is that I personally I feel that I've had two experiences with angelic presences.
 
-One was when I was 11 years old. It was in December of '69. It only lasted for a short time, but it was after a church service. By the way, I'm my background is Lutheran. That's not to say to say that I'm a particularly good Lutheran, but you know I've always taken it seriously.
+One was when I was 11 years old. It was in December of '69. It only lasted for a short time, but it was after a church service. By the way, I'm my background is Lutheran. That's not to say that I'm a particularly good Lutheran, but you know I've always taken it seriously.
 
 But the second time that it happened was in January of '93. And earlier in that day, I was in my university. I'm a graduate student, and anyhow, I talked. We were talking in class about the possibility of supernatural events being considered in histories, and anyhow, I I did I mentioned about Medjugorje that this was something that you had to take seriously. Not that I was any expert on it, but I knew a little bit about it. You know, particularly the fact that there were predictions of a war, and of course this was in Bosnia, and we all know what happened there.
 
@@ -1243,7 +1243,7 @@ So anyhow, I remember at the point that I started talking about that, there was 
 All right, thank you. Michael, are the incidences of this kind of thing increasing? And I'm sure you're going to say they are. How do we document that fact?
 
 [01:54:16] Michael H. Brown:  
-Well, of course, you know, as you know, with a fax machine and telephones and TV, things can seem more more intense than they than they really are, and and in recorded history, because they didn't have the type of communication system we have, and because they didn't have the recording and reportage we have, we can't really compare.
+Well, of course, you know, as you know, with a fax machine and telephones and TV, things can seem more more intense than they really are, and and in recorded history, because they didn't have the type of communication system we have, and because they didn't have the recording and reportage we have, we can't really compare.
 
 But it certainly seems as if this much I can tell you with Marian apparitions, apparitions of the Virgin Mary. There, I've spoken in the last two and a half years in 108, last count, 108 cities, and everywhere I go, I run into people who are having experiences like your other caller, or even stronger experiences, visually seeing things, or or hearing hearing prophecy. And so we didn't. I know that I didn't hear this three years ago, or four years ago, or ten years ago, so something is definitely going on.
 
@@ -1551,7 +1551,7 @@ Okay, well, listen. I just wanted to, you know, let everyone out there know. You
 Well, is that why you're leaving?
 
 [02:25:47] Caller 14:  
-Yeah, and I got to say this: there's one person I really would like to say a special thanks to out here is Rollye James who got pulled off the air. I got the pleasure to meet the lady of the integrity of you, sir. And there's not too many people like you and Rollye out there, and I just like to say, Art, it's been a real privilege to talk to the one person in this in this country that that is still on the air that has the integrity that you do, and
+Yeah, and I got to say this: there's one person I really would like to say a special thanks to out here is Rollye James who got pulled off the air. I got the pleasure to meet the lady of the integrity of you, sir. And there's not too many people like you and Rollye out there, and I just like to say, Art, it's been a real privilege to talk to the one person in this country that that is still on the air that has the integrity that you do, and
 
 [02:26:22] Art Bell:  
 Very kind of you. All right, listen to me now. When you get to Austin, it is indeed KFON. There, 1490 on the dial.

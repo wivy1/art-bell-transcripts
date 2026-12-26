@@ -2673,7 +2673,7 @@ Because the court screwed up, I don't think that's right. Well, they should get 
 Well, yeah, but see, that's the whole point: the kids, sir. That you know, if they are really, really, and everybody always says it, oh, the child has got to be the number one consideration. If that's the only consideration, then what should happen? The welfare of the child is what I'm talking about now. Not not not the parents that are or want to be the welfare of the child. What's best for that child?
 
 [02:53:06] Caller 45 (Archie):  
-Well, what what would have been best was would be for the court to act in a diligent manner when the when the biological parent came forward and said
+Well, what what would have been best was would be for the court to act in a diligent manner when the biological parent came forward and said
 
 [02:53:17] Art Bell:  
 Yeah, but that's built that's built legal renderings. In other words, you're right, of course, but it makes no difference. Okay,

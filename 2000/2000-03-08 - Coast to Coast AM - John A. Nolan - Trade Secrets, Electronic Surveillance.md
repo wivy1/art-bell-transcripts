@@ -146,7 +146,7 @@ There was one. There was one, sir, that we didn't cover, and I'm so sorry we did
 And dumped into the fire.
 
 [00:26:20] Art Bell:  
-Yeah, from a, from a high altitude.
+Yeah, from a high altitude.
 
 [00:26:23] Caller 2:  
 Huh. I hadn't heard that.
@@ -774,7 +774,7 @@ Actually, well, you know, if you look at the East Bloc, people who live in Easte
 Oh yes.
 
 [00:52:18] John A. Nolan:  
-You know, they saw a great deal of comfort in knowing that the state was protecting them, and they make a very legitimate case now for saying that communism practiced socialism, going toward communism in the in the Soviet model was actually very effective for stemming hooliganism and hoodlums and murderers and dope dealers and look at what capitalism
+You know, they saw a great deal of comfort in knowing that the state was protecting them, and they make a very legitimate case now for saying that communism practiced socialism, going toward communism in the Soviet model was actually very effective for stemming hooliganism and hoodlums and murderers and dope dealers and look at what capitalism
 
 [00:52:43] Art Bell:  
 Just like just like echelon is yeah same sense right

@@ -116,7 +116,7 @@ Claiming that we had a sharper picture but we degraded it.
 Yes, sir. Yeah, no, that's pretty far-fetched, sir. We our astronomers go to great deal, great effort to try and extract as much sharpness. I can't imagine any reason why one would want to go out of the way to do that. These pictures are worked on very hard by Dr. Weaver and other other astronomers, and they represent
 
 [00:15:09] Ray Villard:  
-Hubble at its at its peak performance.
+Hubble at its peak performance.
 
 [00:15:10] Art Bell:  
 All right, Don. Let me address a question to you.
@@ -1492,7 +1492,7 @@ Silencing mechanism.
 I see.
 
 [02:43:21] Art Bell:  
-So that any ambient noise would not be overwhelming, and I and I and I could hear that taking effect every time he would speak and stop.
+So that any ambient noise would not be overwhelming, and I could hear that taking effect every time he would speak and stop.
 
 [02:43:33] Caller 15 (Jess):  
 Mm-hmm. And-

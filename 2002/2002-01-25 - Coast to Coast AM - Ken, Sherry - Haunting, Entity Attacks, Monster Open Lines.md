@@ -2585,7 +2585,7 @@ Yeah, I've been, I've been in the, I've gone right through that countryside actu
 You probably have passed our old house in. It's next to Tsuchiura. And
 
 [02:19:49] Art Bell:  
-Yeah, as you as you move out of Tokyo by train, you do that. You pass right through rice paddies.
+Yeah, as you move out of Tokyo by train, you do that. You pass right through rice paddies.
 
 [02:19:54] Caller 12 (Dave):  
 Yes, yes, and and nobody walks the train tracks because those were those. So so this guy, I've never seen him since. But this guy was a ghost. This guy was a ghost, and he saved my life. To this day, I'm 50 years old. I look back and I think about that experience all the time.

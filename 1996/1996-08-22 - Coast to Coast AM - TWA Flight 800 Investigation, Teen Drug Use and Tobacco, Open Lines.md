@@ -1342,7 +1342,7 @@ Well, pragmatists have been some of our greatest presidents. Let me say lastly o
 Well, I mean, if that's the case, then Bob Dole should make a walloping good president. Well, there's
 
 [01:50:32] Caller 19 (Charlie):  
-A difference between a pragmatist and a and a sissy, and Bob Dole is a sissy
+A difference between a pragmatist and a sissy, and Bob Dole is a sissy
 
 [01:50:37] Art Bell:  
 With no backbone. Oh, good

@@ -2264,7 +2264,7 @@ Thank you.
 Thank you, and we'll be right back.
 
 [03:03:41] Art Bell:  
-Well, here it is Saturday morning again. Or if you're hearing this in a repeat, it's Monday morning. But right now it's Saturday morning. Listen, if you if you get a repeat of this, folks, or you get the first or second hours repeated, which many of you will, Hawaii will get the whole ball of wax, and many other areas as well. You're going to hear a careful, scientific explanation of what's being found out about these now very anomalous pieces that have been sent to me, ostensibly from the Roswell crash of a UFO. I suggest you listen very carefully if you are interested in real scientific evidence. It's coming up east of the Rockies. You're on the air.
+Well, here it is Saturday morning again. Or if you're hearing this in a repeat, it's Monday morning. But right now it's Saturday morning. Listen, if you get a repeat of this, folks, or you get the first or second hours repeated, which many of you will, Hawaii will get the whole ball of wax, and many other areas as well. You're going to hear a careful, scientific explanation of what's being found out about these now very anomalous pieces that have been sent to me, ostensibly from the Roswell crash of a UFO. I suggest you listen very carefully if you are interested in real scientific evidence. It's coming up east of the Rockies. You're on the air.
 
 [03:04:32] Caller 38:  
 Yeah, I was wondering, what do you think about them? Do you hear that on the air?

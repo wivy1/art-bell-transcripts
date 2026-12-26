@@ -238,7 +238,7 @@ And back when, for example, the alleged Aurora spy plane was, became a priority 
 
 Today, we have to say maybe that plane is anachronistic, but I'm not so sure. And we should be, bear in mind, too, that that plane officially does not exist, and yet all of the major aerospace books or magazines in the English language say it does. The U.S. Geological Survey says it does because they can track its movements on their seismographs. Many professional plane spotters say it does. This is a plane which officially doesn't exist. In fact, the Air Force has said vehemently time and again, not only have we not built it, we don't know how. So please, you know, leave it alone.
 
-Only a few weeks ago, CIA Director Woolsey said at a, at a university in Kansas, asked by someone in the audience, "What about the Aurora?" He said, "Not only does no, nothing called the Aurora exist, nothing like that in concept exists."
+Only a few weeks ago, CIA Director Woolsey said at a university in Kansas, asked by someone in the audience, "What about the Aurora?" He said, "Not only does no, nothing called the Aurora exist, nothing like that in concept exists."
 
 [00:21:30] Art Bell:  
 All right. Well, listen, we've got to hold it right there, Michael. Okay. At the bottom of the hour, sit tight for about four minutes. We'll be right back to you. This is Dreamland on the CBC Network.
@@ -546,7 +546,7 @@ It is still - the government is not likely to tell us about something that itsel
 [00:57:45] Michael Lindemann:  
 No, it is not. It is not likely at all. But I do think that if ever there was an opportunity, the Clinton administration represents a major break from the past in a way that the Bush administration certainly did not.
 
-Bush, Bush's political roots go way back to the early '50s when he was involved with the, with the CIA as a - in covert ops, and of course as CIA director in the mid-'70s. Reagan, of course, an old guard guy, and then from there on all the way back through Nixon and those people.
+Bush, Bush's political roots go way back to the early '50s when he was involved with the CIA as a - in covert ops, and of course as CIA director in the mid-'70s. Reagan, of course, an old guard guy, and then from there on all the way back through Nixon and those people.
 
 Really, the last time we had a chance like this was the Jimmy Carter administration, and of course Jimmy Carter said in 1976 that he would tell everything, and so we find out there that was a campaign promise. We find out there that when he got into office, something dissuaded him because he made it very plain in his campaign talks that he would tell. Why? Because he had a sighting and he believes in UFOs. So that changed when he got into office, and we have reason to believe that he, like other presidents, was briefed and told, "I'm sorry, Mr. President, you really don't understand the nature of the situation. It's well under control, but you're not in charge of this one, sir. You'll just have to go with the program." And I really think that that is the way it has been.
 
@@ -628,7 +628,7 @@ It is possible, and it's very timely, too, that there's going to be an absolutel
 That figures.
 
 [01:04:31] Michael Lindemann:  
-But, but I, but I would like to say, not wanting to take one listener away from your show, this is a program - if you're, if you're going to be listening to Art Bell that night, then by golly, have your VCR running and get this thing on tape and watch it, because I have seen it. I have already seen an advance copy of it, and I can tell you, this is one fine movie, and it is, it is, it is a - you might say it's a fictionalized docudrama.
+But, but I, but I would like to say, not wanting to take one listener away from your show, this is a program - if you're going to be listening to Art Bell that night, then by golly, have your VCR running and get this thing on tape and watch it, because I have seen it. I have already seen an advance copy of it, and I can tell you, this is one fine movie, and it is, it is, it is a - you might say it's a fictionalized docudrama.
 
 [01:04:59] Art Bell:  
 What is the name of it?

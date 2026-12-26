@@ -486,7 +486,7 @@ Well, thank you. Where are you?
 I'm up in Canada, actually, Vancouver, British Columbia.
 
 [00:49:41] Art Bell:  
-We're hoping one of these days, actually, be on the on the air in Vancouver.
+We're hoping one of these days, actually, be on the air in Vancouver.
 
 [00:49:45] Caller 9:  
 14 CFUN, right?

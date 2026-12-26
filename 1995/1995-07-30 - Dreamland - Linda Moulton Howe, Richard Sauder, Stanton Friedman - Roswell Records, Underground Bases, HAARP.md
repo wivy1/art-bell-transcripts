@@ -339,7 +339,7 @@ I took a research methods seminar at the University of Florida when I was doing 
 I mean, there simply is no question about it. Going back, it seems as far as 1947. I don't for one second buy this whole Roswell business. I mean, I think it is an insult for them to come out and say, "Well, no, the story essentially sticks- the balloon story- well, because these permanent, not to be destroyed records covering two full-"
 
 [00:44:13] Richard Sauder:  
-Benjamin Franklin, after the after the convention that wrote the United States Constitution adjourned, he came out and there was a woman, if I remember the story correctly, who asked him and some of the other delegates how it went, and he said something to the effect of, "Well, madam, we've just given you a republic, if you can keep it."
+Benjamin Franklin, after the convention that wrote the United States Constitution adjourned, he came out and there was a woman, if I remember the story correctly, who asked him and some of the other delegates how it went, and he said something to the effect of, "Well, madam, we've just given you a republic, if you can keep it."
 
 [00:44:36] Art Bell:  
 Mm. Well, that's right, and, and so that is correct. Governments...
@@ -893,7 +893,7 @@ Doctor Sauder.
 [01:21:55] Richard Sauder:  
 Well, you know, there are an increasing number of these stories filtering out now of people, reportedly being abducted and taken to underground installations. The story seems to have three basic forms in which it appears.
 
-In one, in one type of scenario, a person is abducted by special United States military forces and taken underground. And the only beings that they see appear to be terrestrial humans working for the United States military. States military.
+In one type of scenario, a person is abducted by special United States military forces and taken underground. And the only beings that they see appear to be terrestrial humans working for the United States military. States military.
 
 In another formulation, the only beings that they see from beginning to end are the little greys and/or the reptilians. And in yet a third formulation, a third form, they interact with both seeming terrestrial humans in the employ of or members of the United States military, and they also see a variety of extraterrestrial alien beings, including little greys and/or reptilians and/or extraterrestrial humans.
 

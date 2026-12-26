@@ -1903,7 +1903,7 @@ Can you? Will you do that?
 Tonight. Tonight. Okay. I'll try because it's been probably an hour since I've heard it, but I'll try to get it.
 
 [02:23:07] Art Bell:  
-If you, if you can do it, call me back on the same line.
+If you can do it, call me back on the same line.
 
 [02:23:11] Caller 32 (John):  
 Okay.

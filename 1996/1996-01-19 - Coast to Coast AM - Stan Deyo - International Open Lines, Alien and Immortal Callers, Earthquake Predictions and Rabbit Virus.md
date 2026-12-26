@@ -1181,7 +1181,7 @@ Well, it sends a shock down. Otherwise, they used to use explosives in the old d
 Yes, sir.
 
 [01:20:39] Caller 10 (John):  
-It sends a shock wave down, and that is then reflected from the from the subsurface strata back up to the receivers, and then that signal comes up the wire to the computers,
+It sends a shock wave down, and that is then reflected from the subsurface strata back up to the receivers, and then that signal comes up the wire to the computers,
 
 [01:20:50] Art Bell:  
 And you're able to map it. And they get a picture.

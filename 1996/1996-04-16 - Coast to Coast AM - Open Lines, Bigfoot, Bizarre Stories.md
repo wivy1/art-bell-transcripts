@@ -1789,7 +1789,7 @@ Well, you can load them that way, I suppose.
 No, the heaviest bullet available for the two forty three is a one hundred seven grain Sierra Match King.
 
 [01:45:36] Art Bell:  
-I know, but if you're if you're loading your own,
+I know, but if you're loading your own,
 
 [01:45:38] Caller 27:  
 No, you can't make your own bullets. You have to buy them. You can vary the powder charge. You can't vary the weight of the bullet.

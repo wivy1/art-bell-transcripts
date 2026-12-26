@@ -322,7 +322,7 @@ We're trying to get as many different reports as possible and try to investigate
 Sure.
 
 [00:36:36] Colm Kelleher:  
-But the bigger the database that we have and the more experience that we have from the from the calls that we get,
+But the bigger the database that we have and the more experience that we have from the calls that we get,
 
 [00:36:43] Art Bell:  
 The closer. Better

@@ -2140,7 +2140,7 @@ Yeah, but I bet it's the type of thing that they're going to use that criteria, 
 Look, how much money do you put on what the president says? I mean, have you not learned? Have we all not learned?
 
 [02:24:17] Caller 32:  
-Well, yeah, I take with a with a large grain of salt anything he says.
+Well, yeah, I take with a large grain of salt anything he says.
 
 [02:24:22] Art Bell:  
 Oh man, you ought to take it with a whole salt mine. Thanks very much. Oh come on, I said it the day they announced it. If you believe we're going to be in Bosnia for one year, then I've got a rice paddy in Vietnam for you. I mean, come on. As it came out of the lips, you knew what it was. So did I. So does everybody. I don't even know why he bothers to say it. We'll be right back.
@@ -2389,7 +2389,7 @@ Oh no, I didn't, sir. I just got in and I just came through the door.
 I see. All right. Thank you very much for the call. And it is certainly true. You know, if you can wangle your way up into a cockpit and get to the radio, the moment you're up in the air and leaving Japan, particularly just prior to dawn, you would be able to hear West Coast signals. No doubt about it. Radio is really cool. If you get a good radio, like an eight one eight CS or something like that, and get a good antenna out there, you can hear radio from all over the world. East of the Rockies, you're on the air.
 
 [02:36:50] Caller 38:  
-Yes, I have your answer for the for the quickening there.
+Yes, I have your answer for the quickening there.
 
 [02:36:59] Art Bell:  
 Oh, you do?

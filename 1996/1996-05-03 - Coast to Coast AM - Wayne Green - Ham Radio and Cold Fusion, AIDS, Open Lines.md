@@ -779,7 +779,7 @@ And then another thermometer outside, so you can measure the difference in tempe
 Right?
 
 [00:53:06] Wayne Green:  
-And you'll see that these stay fairly constant for a while, and then all of a sudden, the temperature in the liquid will start going up. And what happens is that the hydrogen in your water that is has the sodium in it will go into the nickel in your in your 5¢ piece,
+And you'll see that these stay fairly constant for a while, and then all of a sudden, the temperature in the liquid will start going up. And what happens is that the hydrogen in your water that is has the sodium in it will go into the nickel in your 5¢ piece,
 
 [00:53:29] Art Bell:  
 Right?

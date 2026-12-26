@@ -816,7 +816,7 @@ Thank you. Is that a backslash or a forward slash?
 I believe it's a backslash. I might be mistaken on that.
 
 [00:57:57] Art Bell:  
-All right. So everybody, be careful there. Try both www. Artquarter. Dot com, and he says backslash. It might be forward slash. I might be wrong. And then Tampa Triangle. Okay. Well, I'm sure with a with a browser, you could probably go to Tampa. You know, just enter Tampa Triangle, and I bet you'd get it.
+All right. So everybody, be careful there. Try both www. Artquarter. Dot com, and he says backslash. It might be forward slash. I might be wrong. And then Tampa Triangle. Okay. Well, I'm sure with a browser, you could probably go to Tampa. You know, just enter Tampa Triangle, and I bet you'd get it.
 
 [00:58:18] Bill Miller:  
 Hopefully.

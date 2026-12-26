@@ -1582,7 +1582,7 @@ What
 He based that on?
 
 [02:26:10] Caller 10:  
-He was an investigator for the for the FAA for a number of years,
+He was an investigator for the FAA for a number of years,
 
 [02:26:14] Art Bell:  
 And he would come on and he would say, "Don't believe a word they would say," wouldn't he?

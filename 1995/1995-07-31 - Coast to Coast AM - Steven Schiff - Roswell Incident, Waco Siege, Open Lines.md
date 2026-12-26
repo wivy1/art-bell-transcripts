@@ -468,7 +468,7 @@ In the the GAO says that people may request this report, and I'm reading now fro
 But if you want one, it's free.
 
 [00:36:20] Steven Schiff:  
-If you want one, I'm going to give it to you right here. So let me just give people a second to get a pencil and paper, if they if they want to.
+If you want one, I'm going to give it to you right here. So let me just give people a second to get a pencil and paper, if they want to.
 
 Now now here is here is where to write, and I'm just reading this out of the report to order by mail. Write to the United States General Accounting Office, P.O. Box 6015, Gaithersburg, Maryland, and here's the zip code. They've got nine digits here, 20884-6015. 
 
@@ -656,7 +656,7 @@ I think the question there will be, what were you told on those subjects by the 
 Well, clearly there was a decision made at some point because the FBI was coming out almost on a daily basis, as you recall, in saying, "We have patience, we can wait till hell freezes over if we have to."
 
 [00:49:35] Steven Schiff:  
-Well, they said that during the hearing. A Mr. Jamar, who was in charge of the of the combined FBI operation, I say combined because they had negotiators and and action people, if you will, on the scene, said at one point, "I would have waited a year if I had something to to hang that on." So that's been their testimony all along that they went forward when they believed that there was no alternative and they felt that they needed to take action for a number of reasons and they felt that this was the the least the the most benign way under the circumstances of approaching it.
+Well, they said that during the hearing. A Mr. Jamar, who was in charge of the combined FBI operation, I say combined because they had negotiators and and action people, if you will, on the scene, said at one point, "I would have waited a year if I had something to to hang that on." So that's been their testimony all along that they went forward when they believed that there was no alternative and they felt that they needed to take action for a number of reasons and they felt that this was the the least the the most benign way under the circumstances of approaching it.
 
 They're going to say they believe that CS gas did not cause any permanent disabilities of any kind, and a gradual insertion would, would in their opinion, just kind of nudge people out. That was their plan. Their plan lasted four minutes, according to testimony.
 

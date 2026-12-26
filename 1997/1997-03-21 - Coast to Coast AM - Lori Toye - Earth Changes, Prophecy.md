@@ -350,7 +350,7 @@ I would tend to agree with you, although I'm sure the spiritual teachers would s
 Well, I would even agree with that. But I think that would then take the form of, well, maybe we can ditch the plane and there'll be survivors. You know, if we do the right things. But it would take that kind of form. In other words, I'm saying one way or the other, we're going on to what is next.
 
 [00:36:45] Lori Toye:  
-But actually, though, just the fact that you and I are even talking about this right now, are and and reaching you know millions of people with this message that may change things. People will start becoming aware at all other levels of just what is going on. I mean, sometimes it's small little baby steps, but maybe all those things will make a difference. You know, so I think that's why we keep on going on, particularly with this type of work. You know, not everyone you know loves to hear you know when you when you work with prophecy. Not everyone loves to hear what's all going to go wrong.
+But actually, though, just the fact that you and I are even talking about this right now, are and and reaching you know millions of people with this message that may change things. People will start becoming aware at all other levels of just what is going on. I mean, sometimes it's small little baby steps, but maybe all those things will make a difference. You know, so I think that's why we keep on going on, particularly with this type of work. You know, not everyone you know loves to hear you know when you work with prophecy. Not everyone loves to hear what's all going to go wrong.
 
 [00:37:20] Art Bell:  
 Oh, I know.

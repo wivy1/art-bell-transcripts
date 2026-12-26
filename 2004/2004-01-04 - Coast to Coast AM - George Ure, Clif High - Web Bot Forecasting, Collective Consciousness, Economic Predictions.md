@@ -1832,7 +1832,7 @@ Okay. Well, here's the road that I think you're going to have to take. You're go
 I don't think we're opposed to that, and we've in fact been doing that ever since what August, George, George, August of 2001, when we first started time stamping with the military.
 
 [01:54:03] George Ure:  
-Right, right. So, so yeah, we've got time stamps on, I think four or five of the of the web bots so far,
+Right, right. So, so yeah, we've got time stamps on, I think four or five of the web bots so far,
 
 [01:54:11] Art Bell:  
 And they all came out positive with respect to your forecast.

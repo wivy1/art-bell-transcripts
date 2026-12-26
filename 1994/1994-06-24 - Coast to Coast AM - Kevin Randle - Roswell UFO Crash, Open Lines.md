@@ -112,7 +112,7 @@ The 509 Bomb Group, interestingly, is the same organization that was created to 
 Okay, and of people in that group, what sort of eyewitness testimony has come forward?
 
 [00:10:54] Kevin Randle:  
-We have eyewitnesses who were there, who were on the site. Said, this is, "I was there, I saw this." We have one man, unfortunately, we have to identify him by a by a pseudonym at his request. So his testimony is weakened because of that.
+We have eyewitnesses who were there, who were on the site. Said, this is, "I was there, I saw this." We have one man, unfortunately, we have to identify him by a pseudonym at his request. So his testimony is weakened because of that.
 
 But we have others, for example, Master Sergeant Louis Rickett, who was the NCOIC of the Counterintelligence Corps, the sergeant in charge, if you will,
 
@@ -1458,7 +1458,7 @@ No, I was, I - when, when that guy did that, I was going to call into the, into 
 And how about that, Rush Limbaugh?
 
 [01:48:18] Caller 20 (Charlie Liberal):  
-Rush, well, Rush Limbaugh, well, the man is politically extreme, and he spends - and he's, and he's got an open air three hours a day.
+Rush, well, Rush Limbaugh, well, the man is politically extreme, and he spends - and he's got an open air three hours a day.
 
 [01:48:28] Art Bell:  
 Ah, yeah.

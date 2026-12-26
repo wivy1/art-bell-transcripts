@@ -410,7 +410,7 @@ That's the second book. The first one was The Art of Deception.
 Yeah, I was reading the back here where it talks about the art. Actually, you talk a lot about the art of deception. We're going to talk about that tonight, right? The art of deception.
 
 [00:48:45] Kevin Mitnick:  
-Sure, sure, absolutely. The reason that I chose the title, "The Art of," is really paying tribute to the to the book, "The Art of War," one of my favorites by Sun Tzu.
+Sure, sure, absolutely. The reason that I chose the title, "The Art of," is really paying tribute to the book, "The Art of War," one of my favorites by Sun Tzu.
 
 [00:48:56] Art Bell:  
 Okay. All right. Listen, I promised a caller that I would ask you something. The caller said that when you were arrested, you made some statement, kind of like, "No, no matter what happens, have it be remembered that I'm a patriot." Did you say that when you were arrested?
@@ -1640,7 +1640,7 @@ ZoneAlarm is the best.
 Although I hear people complaining that ZoneAlarm is a burden on them because it keeps coming up with stuff. So
 
 [02:01:06] Kevin Mitnick:  
-Well, that's a good thing. But what they can do is go into the configuration and minimize those messages. But then if you if you minimize those messages too much,
+Well, that's a good thing. But what they can do is go into the configuration and minimize those messages. But then if you minimize those messages too much,
 
 [02:01:15] Art Bell:  
 You're taking away the whole. You're taking

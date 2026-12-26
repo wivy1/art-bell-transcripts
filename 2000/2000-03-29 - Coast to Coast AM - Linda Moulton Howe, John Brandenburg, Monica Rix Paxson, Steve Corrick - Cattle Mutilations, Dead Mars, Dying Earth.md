@@ -2399,7 +2399,7 @@ Okay. And actually,
 Have you two?
 
 [02:55:34] Caller 2 (Troy):  
-I'm surprised I haven't seen him in your, in your list of previous guests, Art.
+I'm surprised I haven't seen him in your list of previous guests, Art.
 
 [02:55:39] Art Bell:  
 Well, if you, if you-

@@ -1013,7 +1013,7 @@ That's according to the affidavit. There were pieces of that or something passed
 Yes, yes. We've spoken to a number of witnesses who have seen and held that sort of material, and the reason we call it the Holy Grail of Roswell is because you don't. If you have a piece of that, you go on camera and you don't have to send it away to be analyzed for isotopic constituents. You can just visually see that it's something truly alien, extraordinary. That you don't have to send it out, and certainly they had nothing like that in 1947. I don't think they have anything like that today, at least from the descriptions that we've heard. So,
 
 [01:48:16] Art Bell:  
-In your in your investigations, Tom, there obviously have been around the world. There have been many crashes and contact stories. I wonder if you've gone beyond Roswell. I mean, once you believe that this occurred in Roswell, then you have to begin wondering whether it's occurred legitimately elsewhere since.
+In your investigations, Tom, there obviously have been around the world. There have been many crashes and contact stories. I wonder if you've gone beyond Roswell. I mean, once you believe that this occurred in Roswell, then you have to begin wondering whether it's occurred legitimately elsewhere since.
 
 [01:48:46] Tom Carey:  
 Well, you know, Art, until this case is finished, you know, Don has Don works full time, and so do I, and so we have to focus our attention,
@@ -1286,7 +1286,7 @@ Do you remember his exact words when he described what he saw?
 He just told me he saw pieces of it looked like metal beams and it had strange writing on it and none of them knew what it was and it wasn't hieroglyphics and it wasn't anything that any of them had ever seen before. And Glenn Dennis, the man that sent the caskets to the funeral home, I've known him all my life. I was born in Roswell in 1949, and my family. We knew Glenn Dennis. He took care of the funerals for my grandparents and a lot of my relatives. And Walter Haut lived around the corner from my aunt and uncle. And I've known those men all my life, and they were just stand-up guys. And they didn't all get together in a coffee shop one afternoon to say, "Hey, let's make a story."
 
 [02:06:17] Art Bell:  
-Yeah, I hear you. So when you when you heard this affidavit of Walter Haut, it rang true to you?
+Yeah, I hear you. So when you heard this affidavit of Walter Haut, it rang true to you?
 
 [02:06:24] Caller 8 (John):  
 Oh, absolutely, absolutely. He was a stand-up guy. I mean, none of those men, not like I said, none of those men were even talking. They never talked about this. Nobody ever said a word about this until until I guess Stanton Friedman and those fellows, Mister Brown, Mister Smith, went out and they all started looking into it, and the dam broke, and then everybody else started coming out with their stories.
@@ -1313,7 +1313,7 @@ No, he didn't. He didn't ever say he saw the bodies. He just saw the material be
 Okay.
 
 [02:07:29] Caller 8 (John):  
-He but Walter had Walter had talked to my dad and told him about the about the bodies and about the other things and there were a lot of people that you know they didn't they kept it all pretty close to the vest nobody wanted to get in trouble and they were all they were all very strict military men they lived up to their oath of silence they didn't want to mess it up I mean they were stand up guys and anybody that'll do a little homework I know I have some friends that that think I'm just you know they just go okay great you know and I go okay well do a little research they were men of America's greatest generation
+He but Walter had Walter had talked to my dad and told him about the bodies and about the other things and there were a lot of people that you know they didn't they kept it all pretty close to the vest nobody wanted to get in trouble and they were all they were all very strict military men they lived up to their oath of silence they didn't want to mess it up I mean they were stand up guys and anybody that'll do a little homework I know I have some friends that that think I'm just you know they just go okay great you know and I go okay well do a little research they were men of America's greatest generation
 
 [02:08:11] Art Bell:  
 Yeah, I was going to say it's a very different generation we're in now

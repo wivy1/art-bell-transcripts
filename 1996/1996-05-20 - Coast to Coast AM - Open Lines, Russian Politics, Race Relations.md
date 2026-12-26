@@ -1890,7 +1890,7 @@ Well, would you step aside? Would you take the same test that this black man is 
 Well, I would absolutely, I would absolutely let him vote and me not vote if I failed the test.
 
 [01:49:28] Art Bell:  
-All right. Well, in that case, then you misrepresented yourself, sir, when you came on the program. I'm going to do it again, until we get it right here. Is there anybody out there that agrees with the statements in the Turner Diary? That's what we're after. And believe me, when I when I give you these quotes, I am giving you an accurate representation of what was said on that program. Believe me. Hello there. You're on the air.
+All right. Well, in that case, then you misrepresented yourself, sir, when you came on the program. I'm going to do it again, until we get it right here. Is there anybody out there that agrees with the statements in the Turner Diary? That's what we're after. And believe me, when I give you these quotes, I am giving you an accurate representation of what was said on that program. Believe me. Hello there. You're on the air.
 
 [01:49:59] Caller 27:  
 I'm not going to talk about what that man wanted to talk about. I ask you to ask any of your people one question. They keep arguing black. They keep arguing Christian. Where? What group are they going to put the Jewish people in?

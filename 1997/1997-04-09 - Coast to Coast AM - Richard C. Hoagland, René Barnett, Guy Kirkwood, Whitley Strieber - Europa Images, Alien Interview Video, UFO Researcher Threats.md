@@ -784,7 +784,7 @@ Guy Kirkwood. That's correct. In Shari's case, they missed. They went to the wro
 Yeah, by one place.
 
 [00:51:21] Whitley Strieber:  
-Right. In David's case, they had made an attempt to find his address. This means that they don't have access to official sources of information. Obviously, it means they don't even have access to the telephone company. It means that this that these people are what I have always suspected they were: people in possession of extraordinary information, who are outside of the loop, very essentially outside of the loop, and have got much more limited resources to do this kind of thing, I would guess, than they would like us to believe, and would like especially these people to believe, because they realize how vulnerable they actually are when people who have signed security oaths real come to understand that those oaths were obtained illegally and are and are not valid. So I think that in one sense, by bullying people, they are exposing a weakness. I think, however, that whoever's back there behind this is extremely dangerous. Extremely dangerous.
+Right. In David's case, they had made an attempt to find his address. This means that they don't have access to official sources of information. Obviously, it means they don't even have access to the telephone company. It means that this that these people are what I have always suspected they were: people in possession of extraordinary information, who are outside of the loop, very essentially outside of the loop, and have got much more limited resources to do this kind of thing, I would guess, than they would like us to believe, and would like especially these people to believe, because they realize how vulnerable they actually are when people who have signed security oaths real come to understand that those oaths were obtained illegally and are not valid. So I think that in one sense, by bullying people, they are exposing a weakness. I think, however, that whoever's back there behind this is extremely dangerous. Extremely dangerous.
 
 [00:52:33] Art Bell:  
 Well, I think they've just proven that.
@@ -820,7 +820,7 @@ Well, of course, I think I'm sure that was part of it. I really have to agree wi
 Yes.
 
 [00:53:43] Whitley Strieber:  
-Well, I couldn't agree with that gentleman more. I am ashamed of the fact that this has happened to our country. That apparently a bunch of idiots and goons are in possession of what is probably the most precious information that mankind has ever possessed, and are and are hiding it out of arrogance and stupidity from the rest of us.
+Well, I couldn't agree with that gentleman more. I am ashamed of the fact that this has happened to our country. That apparently a bunch of idiots and goons are in possession of what is probably the most precious information that mankind has ever possessed, and are hiding it out of arrogance and stupidity from the rest of us.
 
 [00:54:11] Art Bell:  
 Tell us what happened in New York, Whitley.
@@ -970,7 +970,7 @@ Well, it's very interesting that one of the things about the video that was comp
 Oh,
 
 [01:05:15] Whitley Strieber:  
-And begin to wipe its mouth with a with a little cloth, handling it in a not very sensitive manner. I think they handle it like they might a dangerous animal. They certainly don't handle it as we would handle another human being at all. Oh, God! And one of the things that was so distressing to me was the whole situation seemed so brutal. And I thought to myself, this because of these thugs in this cover up. If this is real, this video is real. This is the face that mankind is turning to this other world, and I was deeply shamed by what I saw, hoping that it was a hoax.
+And begin to wipe its mouth with a little cloth, handling it in a not very sensitive manner. I think they handle it like they might a dangerous animal. They certainly don't handle it as we would handle another human being at all. Oh, God! And one of the things that was so distressing to me was the whole situation seemed so brutal. And I thought to myself, this because of these thugs in this cover up. If this is real, this video is real. This is the face that mankind is turning to this other world, and I was deeply shamed by what I saw, hoping that it was a hoax.
 
 [01:06:07] Art Bell:  
 And you, you, would you think that'll be okay? I know. Then they had you watch it as a group.
@@ -1084,7 +1084,7 @@ It may be that the government itself is is is under some kind of a restraint. I 
 And
 
 [01:13:26] Whitley Strieber:  
-That gets to the to the possibility that the film may be a hoax.
+That gets to the possibility that the film may be a hoax.
 
 [01:13:30] Art Bell:  
 All right, and what what points did you see that would lead you to believe it might be a hoax?

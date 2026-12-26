@@ -188,7 +188,7 @@ It's a because it's a black screen with green writing on it. It reflects everyth
 Right.
 
 [00:27:24] Caller 1:  
-And I'll and I'll see just faces, random faces, and it's not faces. Yeah, they're like echoed faces. They're not real clear, and it's just the weirdest thing because I'm one of the normal guys. I don't believe in the ghosts and this, that, and the other, and I like to hear the stories, but I just never had anything substantial to say. Hey, this is really happening, and it just-it's blowing my mind. That just-I like I said-I put up my notice this morning.
+And I'll see just faces, random faces, and it's not faces. Yeah, they're like echoed faces. They're not real clear, and it's just the weirdest thing because I'm one of the normal guys. I don't believe in the ghosts and this, that, and the other, and I like to hear the stories, but I just never had anything substantial to say. Hey, this is really happening, and it just-it's blowing my mind. That just-I like I said-I put up my notice this morning.
 
 [00:27:49] Art Bell:  
 You're really-you're going to quit your job?
@@ -338,7 +338,7 @@ It would crush me. It would it would it would either send an end mill through me
 Send a what through you?
 
 [00:32:56] Caller 1:  
-An end mill. It's a drill with no with no tip. It's sharpened on the ends of the tip. It's flat. It's called an end mill.
+An end mill. It's a drill with no tip. It's sharpened on the ends of the tip. It's flat. It's called an end mill.
 
 [00:33:02] Art Bell:  
 Uh huh. Or it would crush you.

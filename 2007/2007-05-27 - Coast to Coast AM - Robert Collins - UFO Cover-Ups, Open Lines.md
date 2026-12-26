@@ -534,7 +534,7 @@ And those two stories, and then of course there's what
 Radiation testing?
 
 [00:47:15] Robert Collins:  
-Yeah, radiation to see to see how the body parts respond to radiation.
+Yeah, radiation to see how the body parts respond to radiation.
 
 [00:47:20] Art Bell:  
 All right, so these were live apparent aliens or dead?

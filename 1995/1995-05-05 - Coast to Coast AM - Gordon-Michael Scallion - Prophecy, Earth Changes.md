@@ -317,7 +317,7 @@ I don't think so. Think if I was going to conjure up anything, it might be a you
 Terrifying
 
 [00:26:33] Gordon-Michael Scallion:  
-For me. But at this at this stage, my total interest was in sailing and in business. It had nothing- I had no interest in anything else. I mean that wasn't part of my mindset.
+For me. But at this stage, my total interest was in sailing and in business. It had nothing- I had no interest in anything else. I mean that wasn't part of my mindset.
 
 [00:26:46] Art Bell:  
 All right. Well, I guess the next thing is you were shown these things, so you would be sitting there asking yourself, like the guy in the movie Oh, God!, "Why me? Why me?" What conclusions have you come to there? In other words. Burns, I think it was, kept asking, "Why me? Why would God pick me to bring a message?" Why would anybody, an entity, or even something that's been activated in you? Why you, Gordon?
@@ -682,7 +682,7 @@ So these are the driving forces, and we're going to just see a lot more of this.
 This is very serious stuff. I mean, I I like everybody else. I watch the weather, and I've listened to weather reports. And we have never, in my experience, in my life, had these kinds of reports. 33-pound hail. That's biblical.
 
 [01:02:57] Gordon-Michael Scallion:  
-Yeah. Yeah. This is a this is this this is phenomena that which made it really difficult not only for me but for many people who were seeing visions like this and not and not having a reference point of seeing this kind of such dramatic changes and it's hard you know if it was a storm you know we've had hurricanes before
+Yeah. Yeah. This is a this is this this is phenomena that which made it really difficult not only for me but for many people who were seeing visions like this and not having a reference point of seeing this kind of such dramatic changes and it's hard you know if it was a storm you know we've had hurricanes before
 
 [01:03:19] Art Bell:  
 Sure.
@@ -885,7 +885,7 @@ One of the visions I had showed, and it was a nighttime scene where I saw cars t
 Do you see numbers of dead? Do you know numbers of dead? Do you know what kind of human price is going to be paid if if and when this occurs?
 
 [01:25:06] Gordon-Michael Scallion:  
-I do not know specific numbers, and and I think that there's so many variables. The only thing that keeps me going, doing what I'm doing, was that when I when I when I produced this map in '82 and it was rejected by by friends and peers and others, and then I reemerged it in '91 again because the visions were just so clear, and I knew initially that it would be a hard thing to present that that myself and my family would go through a lot of of negativity as a result of it.
+I do not know specific numbers, and and I think that there's so many variables. The only thing that keeps me going, doing what I'm doing, was that when I produced this map in '82 and it was rejected by by friends and peers and others, and then I reemerged it in '91 again because the visions were just so clear, and I knew initially that it would be a hard thing to present that that myself and my family would go through a lot of of negativity as a result of it.
 
 But I felt that here was a snapshot of at least what one person's visions were, and whether it was entirely accurate or not, I don't think it was as important. That even if a part of it was accurate, even if one, 1% of it was accurate, it could be valid and it could act as an early warning sign. And so I felt that that from that that point of view, it would be a valuable thing to create this this Future Map of the United States, and and to that end, I'm beginning to see those kind of things happening. I'm seeing I'm seeing more people who are willing to look at it and say, "Well, I could see this. This might possibly be."
 
@@ -1183,7 +1183,7 @@ The one saving thing of- for me personally. Living with this every day is diffic
 Yes,
 
 [01:52:52] Gordon-Michael Scallion:  
-It truly is what I see. And I remember from my religious training, you know about the you know the coming and and the next millennium of peace and things of this nature. And I never really understood it, but I actually see it now, and I see it clearly. It's more rural, especially in the in the in the southeast part of country,
+It truly is what I see. And I remember from my religious training, you know about the you know the coming and and the next millennium of peace and things of this nature. And I never really understood it, but I actually see it now, and I see it clearly. It's more rural, especially in the southeast part of country,
 
 [01:53:16] Art Bell:  
 I could imagine a new respect for Mother Earth, a new understand Mother Earth after events of those magnitudes.

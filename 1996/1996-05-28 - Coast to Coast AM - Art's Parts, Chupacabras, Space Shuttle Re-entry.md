@@ -1056,7 +1056,7 @@ I did, and I'm not sorry about it, except now.
 Now I work security work, and you know that's always night work, and yeah, you just get used to it. And anytime you have to, you know, be awake during the day, it just throws you all out of it.
 
 [01:13:07] Art Bell:  
-Does, and there and there are certain things in your life that must be done during the day. For example, if you've got to deal with an agency like oh I don't know, DMV, Department of Motor Vehicles, or the tax people, or whoever it would be, you know, something where you must mandatorily be present, say at noon or 1 o'clock or 2 o'clock, it's a killer.
+Does, and there are certain things in your life that must be done during the day. For example, if you've got to deal with an agency like oh I don't know, DMV, Department of Motor Vehicles, or the tax people, or whoever it would be, you know, something where you must mandatorily be present, say at noon or 1 o'clock or 2 o'clock, it's a killer.
 
 [01:13:33] Caller 18 (Chris):  
 Yeah, court will also tear you up too.

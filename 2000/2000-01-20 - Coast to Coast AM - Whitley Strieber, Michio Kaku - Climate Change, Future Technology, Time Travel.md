@@ -477,7 +477,7 @@ Right.
 Twins age at the same rate. And strings can pull, but strings cannot push. Now, how do you know that? How do you know that mothers are older than their daughters? How do we know that twins age at the same rate, or that water is wet? Because we've seen water, we've seen mothers, we've seen animals. They don't like pain, but robots have not. Robots have to be told all these lines of common sense. Now, how many lines of common sense are there? So far, mathematicians have found over a hundred million lines of common sense that a 10-year-old child understands, but a robot doesn't.
 
 [00:37:32] Art Bell:  
-But when you're talking about the development of molecular, of molecular computers,
+But when you're talking about the development of molecular computers,
 
 [00:37:37] Michio Kaku:  
 That's what it will take.

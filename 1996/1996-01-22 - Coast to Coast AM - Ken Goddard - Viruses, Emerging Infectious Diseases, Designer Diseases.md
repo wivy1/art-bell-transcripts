@@ -1339,7 +1339,7 @@ The owl isn't the issue. The issue is the nature of the habitat. The owl is simp
 So in other words, they use the owl to protect the habitat.
 
 [01:08:30] Ken Goddard:  
-Yeah, the owl's canary in the, in the mine shaft.
+Yeah, the owl's canary in the mine shaft.
 
 [01:08:35] Art Bell:  
 So your answer is sort of yes.

@@ -1925,7 +1925,7 @@ I think even though the president may wield his veto pen, I think there are prob
 Yeah, well,
 
 [01:58:23] Caller 33 (Dennis):  
-That's right. I mean, in some in some districts, that still it'll still sell. You know, some of the urban districts and so forth about well, they're cutting away all our good federal programs and so on. But I think I think it'll put a I think this past election put a real scare a lot of a lot of Democratic congressmen. The Senate has the majority. I mean, they. the Republicans have majorities in both houses, and I think if it takes a an override, I think, I suspect the Republicans may have the frightened votes on the Democratic side to do it.
+That's right. I mean, in some districts, that still it'll still sell. You know, some of the urban districts and so forth about well, they're cutting away all our good federal programs and so on. But I think I think it'll put a I think this past election put a real scare a lot of a lot of Democratic congressmen. The Senate has the majority. I mean, they. the Republicans have majorities in both houses, and I think if it takes a an override, I think, I suspect the Republicans may have the frightened votes on the Democratic side to do it.
 
 [01:58:58] Art Bell:  
 Well, it could be, but you know, traditionally vetoes very hard to override, and he could make it very difficult. Now, the one thing we do have, of course, are the committee ships. We have the head. We're going to head these committees. For example, your Jesse Helms there is going to head foreign relations, and foreign relations. And I very much doubt that Jesse would be in the category of a friend, a person friendly to the UN, the one world order.

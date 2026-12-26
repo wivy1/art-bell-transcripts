@@ -1068,7 +1068,7 @@ That I wrote. They're accused of breaking the law, and to be clear, there are in
 Yeah, I think it's a really sad state that I know that if I was accused of something like that, they would come and arrest me without a thought.
 
 [01:17:36] Art Bell:  
-And if they did and came to your house with a legitimate warrant, and you and you broke a window, stuck a rifle through the window, and said, "Get off my property,"
+And if they did and came to your house with a legitimate warrant, and you broke a window, stuck a rifle through the window, and said, "Get off my property,"
 
 [01:17:48] Caller 12:  
 They would fill me full of holes.
@@ -1343,7 +1343,7 @@ It's interesting that even the men in the Alamo allowed the women and the childr
 Oh yeah yeah yeah. You know I'm going to have him on the air.
 
 [01:37:19] Caller 16:  
-Right, and of course I'm black, and so of course when they hear me, they they say, well of course he feels that way, but I truly look at it as a as a non-color issue, and when he's on, I hope I can get through.
+Right, and of course I'm black, and so of course when they hear me, they they say, well of course he feels that way, but I truly look at it as a non-color issue, and when he's on, I hope I can get through.
 
 [01:37:32] Art Bell:  
 I hope you can too.

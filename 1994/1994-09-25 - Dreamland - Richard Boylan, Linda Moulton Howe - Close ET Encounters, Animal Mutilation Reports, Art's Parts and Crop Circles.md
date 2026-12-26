@@ -44,7 +44,7 @@ All right.
 Wow.
 
 [00:05:08] Larry Gardea:  
-And I went up into the mountain because I was hunting bears. I was walking through the through the canyon, and it's about oh, I'd say half a mile away from the from the house. And when I came upon that cow, when I saw it, it had that hole, and it kind of freaked me out. And it kept on getting closer. I saw another cow, but it didn't have a hole. It didn't have the the mouth, you know, inlaid or anything. And I was just looking at it, and all of a sudden, I heard that noise. And-
+And I went up into the mountain because I was hunting bears. I was walking through the canyon, and it's about oh, I'd say half a mile away from the house. And when I came upon that cow, when I saw it, it had that hole, and it kind of freaked me out. And it kept on getting closer. I saw another cow, but it didn't have a hole. It didn't have the the mouth, you know, inlaid or anything. And I was just looking at it, and all of a sudden, I heard that noise. And-
 
 [00:05:43] Linda Moulton Howe:  
 Can you describe-
@@ -1055,7 +1055,7 @@ If people want to get either that book or Close Extraterrestrial Encounters, Lab
 Is there any particular hour that people should call?
 
 [01:48:47] Richard Boylan:  
-Well, at Pacific time, and you know, if I'm, if I'm tied up, we'll get back to you with the-
+Well, at Pacific time, and you know, if I'm tied up, we'll get back to you with the-
 
 [01:48:55] Art Bell:  
 So this number is coming to you.

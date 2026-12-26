@@ -611,7 +611,7 @@ Stunning,
 Stunning, stunningly good in great detail. How come we can't get Cydonia again with a good photo this time? Why not?
 
 [00:36:15] Richard C. Hoagland:  
-Well, I have a feeling that if enough people go to see this film and then you know tune into us as we discuss the contents and the and the various layerings of the real research embedded by De Palma in this,
+Well, I have a feeling that if enough people go to see this film and then you know tune into us as we discuss the contents and the various layerings of the real research embedded by De Palma in this,
 
 [00:36:27] Art Bell:  
 Yes,

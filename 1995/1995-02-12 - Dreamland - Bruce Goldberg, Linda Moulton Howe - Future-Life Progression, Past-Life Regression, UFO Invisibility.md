@@ -1380,7 +1380,7 @@ Of course, I understand.
 [01:46:07] Bruce Goldberg:  
 What I'm saying is that my point here is that here you've done three hours of a show that's been, if anything, uplifting. And of course, maybe you can't do this on your overnight show every week or every night, every weekday night.
 
-But my point is that I think that if the public, just like if you if you if you market something in a certain way, you can literally change the public's taste by marketing things in a certain way. I think if the media was presented in a little bit different capacity, rather than my cup is half empty or not even a drop in there. I think people would be a lot happier, and I think that it may take a while, just like it takes a while for certain networks to beat their competition in the ratings and become the number one network after a while. But then again, in 19- in the '70s, who ever thought that ABC would be the number one network in the mid-'70s? You know, I mean,
+But my point is that I think that if the public, just like if you market something in a certain way, you can literally change the public's taste by marketing things in a certain way. I think if the media was presented in a little bit different capacity, rather than my cup is half empty or not even a drop in there. I think people would be a lot happier, and I think that it may take a while, just like it takes a while for certain networks to beat their competition in the ratings and become the number one network after a while. But then again, in 19- in the '70s, who ever thought that ABC would be the number one network in the mid-'70s? You know, I mean,
 
 [01:46:48] Art Bell:  
 Good point.

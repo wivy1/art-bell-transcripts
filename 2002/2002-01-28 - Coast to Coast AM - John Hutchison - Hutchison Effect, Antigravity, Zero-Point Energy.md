@@ -909,7 +909,7 @@ Yeah, plant, and nothing seemed to happen, and
 Interesting.
 
 [00:48:01] John Hutchison:  
-Another time when Alex Bazero's wife brought us dinner on a long run, we call them long run or long burns, preparing for the next group of visitors. We put our dinners in the field and we waited a while, and we started getting hungry, of course. And we went and got the dinners out, and well, Alex said it tasted better, and I said, well, I guess so. I don't know, I can't tell, Alex. But nothing happened to the to the food, and
+Another time when Alex Bazero's wife brought us dinner on a long run, we call them long run or long burns, preparing for the next group of visitors. We put our dinners in the field and we waited a while, and we started getting hungry, of course. And we went and got the dinners out, and well, Alex said it tasted better, and I said, well, I guess so. I don't know, I can't tell, Alex. But nothing happened to the food, and
 
 [00:48:28] Art Bell:  
 But none of you dared walk into the field and sit down.

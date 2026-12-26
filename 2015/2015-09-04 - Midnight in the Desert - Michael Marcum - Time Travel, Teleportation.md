@@ -1295,7 +1295,7 @@ Respectively, eighteen to twenty years later, this is Mike Madman Marcum. All ri
 Yeah, that was that was well. That's basically that's another weird thing too. Sometimes you know I'm sure everybody's googled their own name before, but yeah, I guess there's probably there was hundreds of other people looking for me too. So
 
 [01:21:10] Art Bell:  
-Yes, yes. When you when you were picking yourself up off the ground, Dale, I get these computer messages and they're helpful. Wants to know did you need a shave?
+Yes, yes. When you were picking yourself up off the ground, Dale, I get these computer messages and they're helpful. Wants to know did you need a shave?
 
 [01:21:23] Michael Marcum:  
 No, I mean it was from my point of view, and it only took I was only the only I was only gone a couple of seconds. I think I mean I got hit the closest approximation I can think of as far as experiencing myself. I mean it felt like I got hit with a flashbang. That's the closest approximation of it.

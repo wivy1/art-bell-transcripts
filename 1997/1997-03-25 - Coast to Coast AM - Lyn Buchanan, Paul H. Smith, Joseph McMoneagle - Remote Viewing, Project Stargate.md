@@ -122,7 +122,7 @@ Good point.
 And and also when you when people ask for accuracy, they have noted many times that different people have reported different amounts of accuracy for remote view quote remote viewing, which is a it's a general term actually.
 
 [00:20:11] Art Bell:  
-Oh well, if you if you compare your accuracy, let us say we take a white or a black piece of something and put it in an envelope, right? And compare your accuracy doing remote viewing compared to the average Joe's guess. How do you do?
+Oh well, if you compare your accuracy, let us say we take a white or a black piece of something and put it in an envelope, right? And compare your accuracy doing remote viewing compared to the average Joe's guess. How do you do?
 
 [00:20:28] Lyn Buchanan:  
 I'm glad you ask it that way because I've been doing an extended experiment on this here lately with red and black cards.
@@ -452,7 +452,7 @@ That would be a fair assumption. This is true, and that's fine. One of the remar
 Sure.
 
 [00:53:06] Joseph McMoneagle:  
-I could certainly choose or pick targets that are completely unverifiable and make all the claims I want, and that's okay. They'll never be shown or proven one way or the other, but one would hope that if you're going to be making claims about remote viewing and its and its capabilities, that you would be opening yourself to being tested in some way or producing information that can be
+I could certainly choose or pick targets that are completely unverifiable and make all the claims I want, and that's okay. They'll never be shown or proven one way or the other, but one would hope that if you're going to be making claims about remote viewing and its capabilities, that you would be opening yourself to being tested in some way or producing information that can be
 
 [00:53:32] Art Bell:  
 Verified. All right. Well, that opens up another topic, and maybe a little bit in defense of Ed Dames, he's been on this program and said, I'm sure you're all familiar with the Amazing Randi, so-called. Yeah. Ed has been on this program and said, as straight out, he accepts Randi's challenge. There's something like $1 million, or now more, sitting there waiting for somebody to prove psychic ability. Ed Dames has said, I accept. I called the Amazing Randi, so called, and asked him to come on. He sent a fax and said, "Okay, there's numbers in my safe. Tell Ed to come up with these numbers." I said, "That's not fair. You're in control of the of the numbers, and I don't like that." So, how about coming on the program and setting up a structured test with the controls set up here on the program? And the Amazing Randi, so called, did not come on the program. Would not come on the program. Do any of you feel that the Amazing Randi's challenge could be taken and met?
@@ -2263,7 +2263,7 @@ And it's my hope to say these things in order to hopefully get some things chang
 So you're trying to influence future future events.
 
 [03:25:17] Lyn Buchanan:  
-Yes, huh. If you if you see the future and it's not what you want it to be, then I have no qualms in
+Yes, huh. If you see the future and it's not what you want it to be, then I have no qualms in
 
 [03:25:30] Art Bell:  
 Changing it. One obvious question for a remote viewer is: Have you ever thought of, or in fact, have you remote viewed your own time of death?

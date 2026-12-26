@@ -761,7 +761,7 @@ I kind of would just assume not comment on that information. I've seen no docume
 Well, that makes two of us. I thought I would have to ask though. It's flying all over the internet, and you've got to be very careful.
 
 [01:33:28] Joyce Riley:  
-That's right, and that's why I try to stay with the documentation because this stuff gets real dangerous. What I'm saying tonight is like the most critical thing anybody in this country is saying today, and I want to be as specific and as and as accurate as I can.
+That's right, and that's why I try to stay with the documentation because this stuff gets real dangerous. What I'm saying tonight is like the most critical thing anybody in this country is saying today, and I want to be as specific and as accurate as I can.
 
 [01:33:41] Art Bell:  
 All right. So you were aware of this junk floating around too? Yes. All right. All right. East of the Rockies, you're on the air with Joyce Riley. Hi. Hello there. Oh

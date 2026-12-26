@@ -971,7 +971,7 @@ Many of us.
 Yeah. Maybe it's true. Maybe I you got to wonder if it's the same voice in a different language, when it's Allah they're speaking to or praying to, or whether it's only God of the Christian Bible that answers like this out loud, or what do you think?
 
 [01:08:26] Benjamin Baruch:  
-Well, that's a complex subject, but let me just share one one other example with you. I was speaking at a at a local church a year or so ago, and a number of young people had been brought to hear me talk about my book, and I was giving them a summary of the material that's in it, talking about the attack that's coming on the country and the financial collapse.
+Well, that's a complex subject, but let me just share one one other example with you. I was speaking at a local church a year or so ago, and a number of young people had been brought to hear me talk about my book, and I was giving them a summary of the material that's in it, talking about the attack that's coming on the country and the financial collapse.
 
 [01:08:52] Art Bell:  
 Yeah, we're about to get all that,

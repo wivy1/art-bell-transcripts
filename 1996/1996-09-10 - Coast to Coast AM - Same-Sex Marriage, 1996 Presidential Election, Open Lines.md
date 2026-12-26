@@ -2698,7 +2698,7 @@ Mm-hmm.
 Yeah. And so that's the kind of thing we're talking about.
 
 [03:15:37] Caller 38 (George):  
-Yeah. Yeah. And I buy that. No, I guess the only thing I was trying to lay down was the analogy that unfortunately in our system, it strikes me that rather than rather than really try and cure the situation at the at the cause,
+Yeah. Yeah. And I buy that. No, I guess the only thing I was trying to lay down was the analogy that unfortunately in our system, it strikes me that rather than rather than really try and cure the situation at the cause,
 
 [03:15:52] Art Bell:  
 Yeah, you want to do a Harry Browne to it. I hear you.

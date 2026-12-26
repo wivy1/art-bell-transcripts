@@ -2670,7 +2670,7 @@ Is that a
 Secret?
 
 [02:43:24] Art Bell:  
-No, no. I had several people who thought the same thing, and there were similarities in the in the tonal qualities of the voice
+No, no. I had several people who thought the same thing, and there were similarities in the tonal qualities of the voice
 
 [02:43:33] Caller 22:  
 And

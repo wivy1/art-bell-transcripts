@@ -1772,7 +1772,7 @@ And it's following a pattern. Every time someone has become number one locally i
 Yeah.
 
 [01:57:19] Caller 24:  
-This individual is kind of a megalomaniac. I won't mention his name. Thank shifting their time. Starts stepping on their show around the around the news breaks and stuff. It's for the last week. It's been very difficult to get any of your call in numbers because you usually announce them at the top and the bottom of the hour.
+This individual is kind of a megalomaniac. I won't mention his name. Thank shifting their time. Starts stepping on their show around the news breaks and stuff. It's for the last week. It's been very difficult to get any of your call in numbers because you usually announce them at the top and the bottom of the hour.
 
 [01:57:40] Art Bell:  
 I do.

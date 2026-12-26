@@ -113,7 +113,7 @@ I'm trying to figure out what what might be a common denominator and where where
 Well, as long as I'm part of the power structure, it would be all right.
 
 [00:25:03] Caller 2 (Gib):  
-It's always it's always scared me, but the more I think about it, when especially around topics like UFOs, it seems like for the for the planet Earth to take the next evolutionary jump, if you will,
+It's always it's always scared me, but the more I think about it, when especially around topics like UFOs, it seems like for the planet Earth to take the next evolutionary jump, if you will,
 
 [00:25:19] Art Bell:  
 Mm-hmm.
@@ -525,7 +525,7 @@ Well, I'm speculating. I, I, when I say this, and it's my personal opinion, I th
 Well, the military intelligence people seem to be prepared to say, in essence, we're turning it over to the private sector. I assume they meant people like you. But if this was so effective for the military, I can't imagine the intelligence folks casting it off to the private sector.
 
 [01:00:04] Edward A. Dames:  
-Well, I've been involved in a lot of very, very deep dark black projects in my career, and I have to say that I have never dealt or been or been assigned to a unit that has suffered more ostracism, more been looked upon with more fear, more jealousy than that unit that I was assigned to.
+Well, I've been involved in a lot of very, very deep dark black projects in my career, and I have to say that I have never dealt or been assigned to a unit that has suffered more ostracism, more been looked upon with more fear, more jealousy than that unit that I was assigned to.
 
 [01:00:28] Art Bell:  
 I can imagine that.
@@ -922,7 +922,7 @@ End. And if you look at what has happened over recent history, you see an inflec
 Uh-huh.
 
 [01:34:51] Dr. Rod Lewis:  
-You had the collapse of the Berlin Wall. You had a complete change in strategic policy. You've had a shift away from international strategic problems between the United States and the Soviet Union to a more cooperative environment. I think what happened is at that inflection point eighty eight or eighty nine, their models completely changed, and this was partly due to a to a new view, and it has to do with what they call chaos theory,
+You had the collapse of the Berlin Wall. You had a complete change in strategic policy. You've had a shift away from international strategic problems between the United States and the Soviet Union to a more cooperative environment. I think what happened is at that inflection point eighty eight or eighty nine, their models completely changed, and this was partly due to a new view, and it has to do with what they call chaos theory,
 
 [01:35:19] Art Bell:  
 And

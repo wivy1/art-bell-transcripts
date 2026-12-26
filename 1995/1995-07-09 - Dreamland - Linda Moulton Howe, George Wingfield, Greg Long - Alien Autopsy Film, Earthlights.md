@@ -961,7 +961,7 @@ Mean
 Really?
 
 [01:43:28] Greg Long:  
-They are made of matter. That is, they're a form of energy. We can see them. We can record them not only on film but with our observational, our personal observational systems or visual systems. They're there. They've been repeated all over this country and other and other countries independently of each other.
+They are made of matter. That is, they're a form of energy. We can see them. We can record them not only on film but with our observational, our personal observational systems or visual systems. They're there. They've been repeated all over this country and other countries independently of each other.
 
 So indeed, it's real. My conclusion is as far as whether it's a UFO phenomenon or not is that indeed it is a UFO phenomenon and that we don't understand what it is. It remains unidentified and unexplained.
 

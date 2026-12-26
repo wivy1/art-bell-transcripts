@@ -494,7 +494,7 @@ People. Yes.
 They do. They kidnap people and kill them on a somewhat regular basis. So what? I mean, you must have some some few moments of reflection before you did this, about the fact that you might die.
 
 [00:59:15] Craig Winn:  
-Yes. In fact, the last words that the Mossad agent, who I came to really respect a great deal, said to me as I as I turned towards the door of the van that I was in was, "If you lift the latch of that door and walk across that border, you're a dead man. If you're not on God's mission."
+Yes. In fact, the last words that the Mossad agent, who I came to really respect a great deal, said to me as I turned towards the door of the van that I was in was, "If you lift the latch of that door and walk across that border, you're a dead man. If you're not on God's mission."
 
 [00:59:36] Art Bell:  
 Huh. And so you didn't like make a decision to stay in the car. I mean, someone says you're a dead man, and somebody from the Mossad says you're a dead man, and most people would stay in the car and say, "Well, okay, I get your point."
@@ -731,7 +731,7 @@ Well,
 Is that
 
 [01:18:52] Craig Winn:  
-Not necessarily. If they if they knew them and applied them,
+Not necessarily. If they knew them and applied them,
 
 [01:18:55] Art Bell:  
 Yes.
@@ -1037,7 +1037,7 @@ We we do and and unfortunately we are not redirecting the money intelligently no
 It is,
 
 [01:43:20] Craig Winn:  
-And I and I think there are places where it has to be used. But
+And I think there are places where it has to be used. But
 
 [01:43:24] Art Bell:  
 I'm just not properly understanding your proposed course course of action. I mean, you just couldn't go take those oil fields without a fight. So we're talking about war either way.
@@ -2048,7 +2048,7 @@ All right, what I did is I wrote it so that it
 Is an objective. It is. Is it an? Would you declare it an objective presentation?
 
 [02:47:54] Craig Winn:  
-Half of the book is their scriptures, and and I don't just footnote their scriptures. I say this is from al-Tabari. This is from Bukhari. This is the Quran. I give you the page number that it comes from in each of these five books, and then I put their quotation in in a bold text, so you get to read their quotation. And then to make it easier for folks, I do a running commentary, but I do mine in a in a different font, so you can distinguish between them. That tries to walk the reader through this like we were just having a conversation on the radio. That's the role the narrator plays.
+Half of the book is their scriptures, and and I don't just footnote their scriptures. I say this is from al-Tabari. This is from Bukhari. This is the Quran. I give you the page number that it comes from in each of these five books, and then I put their quotation in in a bold text, so you get to read their quotation. And then to make it easier for folks, I do a running commentary, but I do mine in a different font, so you can distinguish between them. That tries to walk the reader through this like we were just having a conversation on the radio. That's the role the narrator plays.
 
 [02:48:28] Art Bell:  
 I got you, Craig. Thank you for being here.

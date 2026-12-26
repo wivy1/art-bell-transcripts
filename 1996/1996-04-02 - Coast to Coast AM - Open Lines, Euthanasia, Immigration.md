@@ -1897,7 +1897,7 @@ You know, I've been listening to you for a long time. I work at night, and so I'
 Okay.
 
 [02:12:11] Caller 24:  
-And I hear you constantly, you know, giving us all your opinions about a lot of things. And most of the time, sir, especially when it when it comes to the laws of this land, you're off the wall and out to lunch. You really are.
+And I hear you constantly, you know, giving us all your opinions about a lot of things. And most of the time, sir, especially when it comes to the laws of this land, you're off the wall and out to lunch. You really are.
 
 [02:12:34] Art Bell:  
 Give me.
@@ -2900,7 +2900,7 @@ Front page.
 Uh huh. Well, I'm going to send for for both Thursday and Sundays. I think those were the days.
 
 [03:08:35] Art Bell:  
-Ah yes. Ah yes. It's a big story, and if anybody wants a photograph of the of the piece of alleged wreckage picked up and turned into the Roswell Museum, we've got that photograph up on my web page. My web page is www.artbell.com. That's www.artbell.com, and there is something of a story up there. I believe they put it up there. A little voice clip that you can download of my explaining all about it. So, if you're able to download that, do it. We don't have the newspaper stories up there or anything, but I think there is a voice clip of me explaining about it.
+Ah yes. Ah yes. It's a big story, and if anybody wants a photograph of the piece of alleged wreckage picked up and turned into the Roswell Museum, we've got that photograph up on my web page. My web page is www.artbell.com. That's www.artbell.com, and there is something of a story up there. I believe they put it up there. A little voice clip that you can download of my explaining all about it. So, if you're able to download that, do it. We don't have the newspaper stories up there or anything, but I think there is a voice clip of me explaining about it.
 
 First-time caller line, you're on the air. Hello.
 

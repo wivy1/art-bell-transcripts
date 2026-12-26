@@ -1426,7 +1426,7 @@ Yes. Hello, Art, Zach in Fort Bragg. That is definitely the truth. I believe eve
 Well, that sounds awfully committed. Why? Why do you believe that so strongly?
 
 [01:36:39] Caller 29 (Zach):  
-It's a feeling I got when I when I listened that she had a conviction
+It's a feeling I got when I listened that she had a conviction
 
 [01:36:43] Art Bell:  
 In her voice,

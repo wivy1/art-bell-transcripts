@@ -1022,7 +1022,7 @@ Yeah. Yes.
 And in light of the things on Mars and on the Moon, did you see any correlations between the statement at the end of Transformation and the ancient language thing?
 
 [01:27:22] Whitley Strieber:  
-Oh, at the end of Transformation, there's a statement in. I believe Betty Luca had uttered some words that she heard the visitors saying, and I discovered that these were Gaelic, in the in the old Gaelic Irish language, and they meant, "Children of the northern peoples, you wander in eternal darkness." And this is a very old, ancient language. I mean, it's a, it's, and and many of the words in it are very prototypical of the. You could be talking about language that's one of the very oldest of human languages. So yeah, there could be some kind of connection.
+Oh, at the end of Transformation, there's a statement in. I believe Betty Luca had uttered some words that she heard the visitors saying, and I discovered that these were Gaelic, in the old Gaelic Irish language, and they meant, "Children of the northern peoples, you wander in eternal darkness." And this is a very old, ancient language. I mean, it's a, it's, and and many of the words in it are very prototypical of the. You could be talking about language that's one of the very oldest of human languages. So yeah, there could be some kind of connection.
 
 [01:28:05] Art Bell:  
 Incredible. Well, Whitley, it sounds like Whitley Strieber is really back in top form, and we're glad to have you back.

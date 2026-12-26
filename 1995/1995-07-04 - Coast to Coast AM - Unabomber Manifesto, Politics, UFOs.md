@@ -181,7 +181,7 @@ I've got 20 cans of salmon, chum salmon.
 You put 20, 20 cans of salmon on the back porch?
 
 [00:39:26] Caller 3 (Jerry):  
-No, they're in the, in the storage room.
+No, they're in the storage room.
 
 [00:39:30] Art Bell:  
 Oh, I see.

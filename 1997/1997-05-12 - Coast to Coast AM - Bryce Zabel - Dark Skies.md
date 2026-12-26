@@ -392,7 +392,7 @@ Yeah, it's amazing. It's amazing, Art, isn't it? I mean, you have to create a li
 And I realized that if they did not play these last two episodes, and I have been able to make that last program, I might have been on the last one on NBC.
 
 [00:29:06] Bryce Zabel:  
-You would have, in fact, Art. I have to tell you that one of the great shames of the series for me is that because of your schedule and so forth, we weren't able to continue in the in the Paley role for you because, in fact, Paley, as a member of the Majestic Twelve board, turned out to, I think, be in four episodes, and he certainly is in the
+You would have, in fact, Art. I have to tell you that one of the great shames of the series for me is that because of your schedule and so forth, we weren't able to continue in the Paley role for you because, in fact, Paley, as a member of the Majestic Twelve board, turned out to, I think, be in four episodes, and he certainly is in the
 
 [00:29:28] Art Bell:  
 Last episode. I will treasure my Majestic ID forever. It hangs in a very honored place here in my home, Bryce. East of the Rockies, you're on the air with Bryce Zabel.

@@ -969,7 +969,7 @@ It was a commercial venture. They wanted that was called Site Six, and it was a 
 Right.
 
 [00:58:27] Fred Bell:  
-And then he bought all the land around it and created a site six became Havasu City, and that was C. V. Wood. And my dad's job was to do all the engineering and the design. And McCawley put the money up for the for the bridge itself, $450,000. And he bought the wrong bridge. He thought he was buying the bridge in the song, but
+And then he bought all the land around it and created a site six became Havasu City, and that was C. V. Wood. And my dad's job was to do all the engineering and the design. And McCawley put the money up for the bridge itself, $450,000. And he bought the wrong bridge. He thought he was buying the bridge in the song, but
 
 [00:58:44] Art Bell:  
 He bought the wrong bridge.

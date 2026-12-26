@@ -2070,7 +2070,7 @@ Well, you know, I'd like to see him with a Congress that at least agrees with hi
 Heading. No, you're absolutely correct. That's exactly what he's done. You call it pragmatic. I might come up with a different word, but it is that. And he has stolen ideas, the best of all the ideas, and you know, really, in a lot of ways, That's okay. I mean, that's what a politician does. And
 
 [02:15:48] Caller 32 (Edward):  
-I think he's very good on the on the crime issue by adding, putting, bringing down to the federal level the three strikes and you get twenty five years to life in prison at the federal level. And other other Republicans have talked about it, but President Clinton got that through at the federal level. And he's also, I like his ban on the nineteen different types of automatic assault weapons.
+I think he's very good on the crime issue by adding, putting, bringing down to the federal level the three strikes and you get twenty five years to life in prison at the federal level. And other other Republicans have talked about it, but President Clinton got that through at the federal level. And he's also, I like his ban on the nineteen different types of automatic assault weapons.
 
 [02:16:08] Art Bell:  
 Well, that's asinine.

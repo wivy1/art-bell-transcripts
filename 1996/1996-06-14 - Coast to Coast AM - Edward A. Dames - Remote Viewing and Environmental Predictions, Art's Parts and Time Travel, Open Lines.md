@@ -1945,7 +1945,7 @@ So. Oh,
 Okay. But what I want to point out is, it seems like we got different groups in the world that seem to be above the rest of the population, and white supremacy is one. And these guys, like the Council on Foreign Relations, that wants this new world order, they seem to be above the regular population. And
 
 [02:34:12] Art Bell:  
-They're only above us if you if you render them so. I mean, it sounds to me like you are suggesting they are above us. The white supremacists are above us. They're not above us, sir. They're hardly even at shoe level. Well, that's the way I feel about it. So not in my mind they're not. Maybe yours, not mine.
+They're only above us if you render them so. I mean, it sounds to me like you are suggesting they are above us. The white supremacists are above us. They're not above us, sir. They're hardly even at shoe level. Well, that's the way I feel about it. So not in my mind they're not. Maybe yours, not mine.
 
 [02:34:31] Caller 9 (Jerry):  
 Well, no. In my mind, they're not above us either.

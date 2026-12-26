@@ -1599,7 +1599,7 @@ I'm calling from Charlotte, North Carolina.
 Yes, sir.
 
 [02:20:05] Caller 14:  
-I just want to make a comment and get your feedback. I feel like the portion of the mind that separates us from the animals is inextricably linked to the soul, and whenever and whenever we pass on, that that this goes with the soul, and whenever people are regenerated after being frozen, that they would be reduced to an animal-like state, that they would
+I just want to make a comment and get your feedback. I feel like the portion of the mind that separates us from the animals is inextricably linked to the soul, and whenever we pass on, that that this goes with the soul, and whenever people are regenerated after being frozen, that they would be reduced to an animal-like state, that they would
 
 [02:20:30] Art Bell:  
 Zombie. They'd be like a zombie.

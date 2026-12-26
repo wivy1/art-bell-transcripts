@@ -367,7 +367,7 @@ Did he have a little briefcase with a contract?
 No, not yet.
 
 [00:20:07] Caller 4 (Jeff):  
-He he started talking to me, but as he as he spoke to me, his lips didn't move, I only remember it was thinking in my head, and I only remember basically that he
+He he started talking to me, but as he spoke to me, his lips didn't move, I only remember it was thinking in my head, and I only remember basically that he
 
 [00:20:24] Art Bell:  
 Did he make you an offer?

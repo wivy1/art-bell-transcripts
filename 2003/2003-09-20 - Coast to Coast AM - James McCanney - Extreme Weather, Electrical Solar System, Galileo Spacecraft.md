@@ -225,7 +225,7 @@ And I remember I was laying in bed, I was drifting off to sleep, and you had a b
 And well, the next morning I was talking to my dad about it, talking about your show and everything. And he told me what the song was. I just couldn't get out of my head. I remember waking up in the middle of the night, you know, just writing down little notes, you know, little lyrics for the song.
 
 [00:36:13] Art Bell:  
-When I when I first heard that song, it was like a haunting had descended on me. I'm not kidding you, like a haunting, almost like a haunting. Music does that to you, of course. It it haunts you, and that's what that song did to me. And so the other day when I heard that Johnny Cash had unexpectedly passed away, I understand he was ill, but man, that really, really hit me hard. The Ritter death, and then I was up very late and then within hours, of course, the death of Johnny Cash and I don't know, I don't know what you know. I'm not exactly what you would call a monstrous country music fan, but for some reason, the death of Johnny Cash almost hit me like Lennon's death.
+When I first heard that song, it was like a haunting had descended on me. I'm not kidding you, like a haunting, almost like a haunting. Music does that to you, of course. It it haunts you, and that's what that song did to me. And so the other day when I heard that Johnny Cash had unexpectedly passed away, I understand he was ill, but man, that really, really hit me hard. The Ritter death, and then I was up very late and then within hours, of course, the death of Johnny Cash and I don't know, I don't know what you know. I'm not exactly what you would call a monstrous country music fan, but for some reason, the death of Johnny Cash almost hit me like Lennon's death.
 
 [00:37:04] Caller 4 (Caleb):  
 Yeah, but I just wanted to see. I've grown up, you know, in the south. I've always been southern, brown country. I've never really liked country myself, but I mean, you played that song that night, turned me on to Johnny Cash and Willie Nelson. But I got I'm one of his huge fans, and I just I just think I just I just wanted to thank you for that. And
@@ -1241,7 +1241,7 @@ Yes. Oh, absolutely. Yeah. And there again, when I realized even as we approache
 Oh, they were seeing lens flares and all kinds of crap. I looked at some of the pictures, and I didn't see anything other than a lens flare. And they were trying to say it was some kind of body, and it was all being hidden. And it was that was baloney. Anyway,
 
 [01:57:15] James McCanney:  
-But the but the bottom line is that, and there was a lot of mixing of information. But basically, there appears to be historic validity to the fact that something comes repeatedly into the solar system.
+But the bottom line is that, and there was a lot of mixing of information. But basically, there appears to be historic validity to the fact that something comes repeatedly into the solar system.
 
 [01:57:29] Art Bell:  
 Well, yes.
@@ -1591,7 +1591,7 @@ Sucking in the material just like another comet. In other words, virtually absor
 Right, and and there again, that's where the forty days of rain come from in the biblical sense because we encountered a large comet,
 
 [02:24:00] Art Bell:  
-But if your if your theory is true, then every now and then we would encounter a large comet, and our oil supplies would be replenished.
+But if your theory is true, then every now and then we would encounter a large comet, and our oil supplies would be replenished.
 
 [02:24:09] James McCanney:  
 Replenished, we'd have plenty to burn again. Now, when the in the in the mid east, when they first started using oil back in the twelve hundreds, they were building tarred roads. This stuff was laying on the ground.
@@ -1606,7 +1606,7 @@ Oh, absolutely,
 You're way out there on the twig,
 
 [02:24:31] James McCanney:  
-Right? But if you if you come back and you break that one little scientific principle, let's say that the solar system is electrically neutral, the cascade of theories, on the other side, the traditional side, all fall down.
+Right? But if you come back and you break that one little scientific principle, let's say that the solar system is electrically neutral, the cascade of theories, on the other side, the traditional side, all fall down.
 
 [02:24:49] Art Bell:  
 Yeah, I can see that,

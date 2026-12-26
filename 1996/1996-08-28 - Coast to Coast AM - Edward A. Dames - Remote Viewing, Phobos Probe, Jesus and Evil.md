@@ -281,7 +281,7 @@ Okay, I'll comment on the rest of that, Art. There are certain missions that my 
 In other words,
 
 [00:27:22] Edward A. Dames:  
-We know where the where the where the key Latin American drug transshipment centers are. We know how they're guarded. We know their operations security. We're aware of all that, but
+We know where the key Latin American drug transshipment centers are. We know how they're guarded. We know their operations security. We're aware of all that, but
 
 [00:27:33] Art Bell:  
 They'll come get you.
@@ -809,7 +809,7 @@ Well, as I mentioned before, the first major earth changes are happening now, an
 If you were giving out advice to people, would you say store food, or is that just a useless short term thing to do in the larger scheme?
 
 [01:12:48] Edward A. Dames:  
-I think in the in the long term, storing food may not be the way to go. Although that certainly has survival value in terms of waiting out the storm until you can procure some more food, but rather finding ways to grow it oneself and in artificial conditions, privatized.
+I think in the long term, storing food may not be the way to go. Although that certainly has survival value in terms of waiting out the storm until you can procure some more food, but rather finding ways to grow it oneself and in artificial conditions, privatized.
 
 [01:13:11] Art Bell:  
 In other words, the old thing versus giving a fellow a fish or teaching him how to fish. If you can grow food, you may make it.

@@ -438,7 +438,7 @@ Might?
 [00:40:22] John Zajac:  
 Might. Yeah. Might not. Because - not because Washington would make the decision, but rather because scientific community and people looking at looking for comets and asteroids, which by the way almost all of them are found by amateurs.
 
-All of the big telescopes have a you know very busy schedule, and they're all busy looking at new at new formations in the sky and distant galaxies and looking for planets around stars and so forth. They're not looking close by, and they don't have time to just sit there looking for something they may not find. They have a real agenda.
+All of the big telescopes have a you know very busy schedule, and they're all busy looking at new formations in the sky and distant galaxies and looking for planets around stars and so forth. They're not looking close by, and they don't have time to just sit there looking for something they may not find. They have a real agenda.
 
 [00:41:00] Art Bell:  
 So if they missed one, joke would be on us.

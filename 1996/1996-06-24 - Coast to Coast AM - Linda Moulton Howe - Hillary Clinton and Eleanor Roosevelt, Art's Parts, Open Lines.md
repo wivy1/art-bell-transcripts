@@ -3493,7 +3493,7 @@ Hi. I just wanted to say thank you for all the informative stuff that I get to l
 So
 
 [02:40:55] Art Bell:  
-Well as we as we get it, Eddie, we'll pass it on to you. Be sure of that. Wildcard line, you're on the air.
+Well as we get it, Eddie, we'll pass it on to you. Be sure of that. Wildcard line, you're on the air.
 
 [02:41:00] Caller 63:  
 Hello, Art.

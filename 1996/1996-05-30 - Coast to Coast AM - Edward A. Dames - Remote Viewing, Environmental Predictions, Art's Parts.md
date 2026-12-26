@@ -516,7 +516,7 @@ Well, we have the company PSI TECH. In addition to our training and our high-lev
 Right.
 
 [01:05:17] Edward A. Dames:  
-We began to download data indicating that human babies would be dying, so many human babies. And so I won't get into all the technical aspects of this. But to make long story short, here it appears that we're dealing with a very immunosuppressed planet. In technological shorthand, babies will begin to die. I think because of because of this, many human babies. We, if you look at the surroundings now in terms of the biosphere, we will probably not have any frogs left on the on the planet, and
+We began to download data indicating that human babies would be dying, so many human babies. And so I won't get into all the technical aspects of this. But to make long story short, here it appears that we're dealing with a very immunosuppressed planet. In technological shorthand, babies will begin to die. I think because of because of this, many human babies. We, if you look at the surroundings now in terms of the biosphere, we will probably not have any frogs left on the planet, and
 
 [01:06:00] Art Bell:  
 I've seen I've seen stories about disappearing frogs.
@@ -588,7 +588,7 @@ The crop shortages and the price of food is going. They're both going to become 
 Major. When did you begin coming to these conclusions? At when did this data begin to harden for you?
 
 [01:16:03] Edward A. Dames:  
-We actually the military remote viewing team. I was the operations officer, and one and one of the remote viewers for that team began to pick up the dying babies about 10 years ago.
+We actually the military remote viewing team. I was the operations officer, and one of the remote viewers for that team began to pick up the dying babies about 10 years ago.
 
 [01:16:15] Art Bell:  
 10 years ago,

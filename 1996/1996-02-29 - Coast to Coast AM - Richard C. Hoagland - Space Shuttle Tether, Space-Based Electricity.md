@@ -326,7 +326,7 @@ Like a taffy, exactly like taffy, like that old English taffy used to get.
 Sure.
 
 [00:18:38] Richard C. Hoagland:  
-Sure. That's what the end of this thing looks like there in the tower in the payload bay on the close-ups that they sent down to the ground. There also was a dark discoloration right around the tether where it was equal with the ring of the of the tower,
+Sure. That's what the end of this thing looks like there in the tower in the payload bay on the close-ups that they sent down to the ground. There also was a dark discoloration right around the tether where it was equal with the ring of the tower,
 
 [00:18:54] Art Bell:  
 Indicating a burn.

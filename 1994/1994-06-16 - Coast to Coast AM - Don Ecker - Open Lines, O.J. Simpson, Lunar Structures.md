@@ -80,7 +80,7 @@ Well, I can hear you fine.
 Oh, what are you listening on?
 
 [00:25:16] Caller 1:  
-Well, if you if you really don't want to talk,
+Well, if you really don't want to talk,
 
 [00:25:18] Art Bell:  
 No, I'm just asking what station you're listening to.

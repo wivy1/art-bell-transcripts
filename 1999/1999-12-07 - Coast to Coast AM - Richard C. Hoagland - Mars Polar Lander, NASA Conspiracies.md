@@ -908,7 +908,7 @@ So this is not a secret. What is astonishing, of course, given that we have foun
 The only one. Even all of this, Richard, going back to the Faxon's original contention with the Europeans, the Chinese, the Japanese, others planning Mars missions, at some point, you know, it's going to fall apart. It's going to fall apart.
 
 [01:27:12] Richard C. Hoagland:  
-But but will that point be when it is too late, when it doesn't matter? In other words, if we're looking at a at a clock ticking,
+But but will that point be when it is too late, when it doesn't matter? In other words, if we're looking at a clock ticking,
 
 [01:27:19] Art Bell:  
 Yeah,

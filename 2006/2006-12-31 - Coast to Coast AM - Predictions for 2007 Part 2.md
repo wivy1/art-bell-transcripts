@@ -222,7 +222,7 @@ Yeah, I'm not sure if it's, you know, what the extent of it will be, but I'm thi
 And and so you're thinking it would actually be a something, not necessarily a person, but just something.
 
 [00:20:04] Caller 5 (Dan):  
-Yeah, just something. I don't know if it'd if it'd necessarily be a living thing or an inanimate object, but something.
+Yeah, just something. I don't know if it'd necessarily be a living thing or an inanimate object, but something.
 
 [00:20:13] Art Bell:  
 Don't you don't you think if if they begin to get it right, the airlines are going to buy it up and put it on the shelf with the carburetor that gets a hundred miles per gallon?

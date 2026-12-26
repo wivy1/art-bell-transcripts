@@ -1035,7 +1035,7 @@ I'd like to just comment that if you look around the military, the only people y
 I'm not sure.
 
 [01:49:23] Caller 13 (Tom):  
-That's the scary thing. It's the same people that they're stepping on are the people that they're going to expect to, you know cover them when the when the shooting starts if it does start I hate to see an armed revolution in this country
+That's the scary thing. It's the same people that they're stepping on are the people that they're going to expect to, you know cover them when the shooting starts if it does start I hate to see an armed revolution in this country
 
 [01:49:35] Art Bell:  
 I would hate to see that myself and I don't rule out that possibility it unfortunately does not take that many revolutions don't take many very very small percentage of the people so it could happen it would be an awful thing truly it would be an awful thing and the militia problems have for a time now been relatively quiet and I hope it stays that way because that is the one thing sure to rip us apart very. very quickly. First time caller line, you're on the air.
@@ -1710,7 +1710,7 @@ Well, if you can spoil a child by giving them too many material things, but I do
 That I agree with. But sometimes love has got to be tempered with inculcating responsibility and those kinds of ideas as well, and that's part of love, isn't it?
 
 [02:17:22] Caller 24:  
-Well, I think if you parents are models for their children, and if they really have unconditional love, and they have trust, and they have respect, this will be modeled for the children, and they will learn this growing up. But now, if they're if they're false, like for instance, somebody calls up and and the child says, "Hey, mom, so and so is on the phone," and she says, "Tell him I'm not here." We teach our children to lie. We teach them not to respect.
+Well, I think if you parents are models for their children, and if they really have unconditional love, and they have trust, and they have respect, this will be modeled for the children, and they will learn this growing up. But now, if they're false, like for instance, somebody calls up and and the child says, "Hey, mom, so and so is on the phone," and she says, "Tell him I'm not here." We teach our children to lie. We teach them not to respect.
 
 [02:17:56] Art Bell:  
 Well, that's true. That really is true. Unfortunately, we do teach our children how to lie. We serve as an example.

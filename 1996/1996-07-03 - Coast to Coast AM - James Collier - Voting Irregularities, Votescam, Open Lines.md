@@ -422,7 +422,7 @@ All right. Now, you say that the same kind of machines that you just talked abou
 Right. There's a woman in Waterloo, Iowa, who read the book, and then she had a public access TV show there, and she was on the school board, and she went to the election supervisor there and said, "I want to look in the back of the machines and see what's on those printomatic that piece of paper in there." And he said, "When hell freezes over." And the Waterloo, Iowa Courier vilified her, and and told everybody in editorials, "Don't read Votescam. It's not true. Don't read it." And I called up the guys over there, the head editorial writer and Eric Wolson, and I had a long talk with him and explained just like I'm explaining to you. And he'd read the book and all that. And I said, "You know, this is wrong what you're doing." And he says, "I know, but I'll never get the other guys on the board to to allow you a rebuttal."
 
 [00:28:11] Art Bell:  
-Well, in every in every case, you've got a candidate, an incumbent, usually, and you've got a challenger at least. Now, when a vote comes out a certain way, you would think if there was vote fraud, and with your material out there, the guy who lost would be inclined to say, "look, look at Collier's material. They did. It was it was stolen from me.
+Well, in every case, you've got a candidate, an incumbent, usually, and you've got a challenger at least. Now, when a vote comes out a certain way, you would think if there was vote fraud, and with your material out there, the guy who lost would be inclined to say, "look, look at Collier's material. They did. It was it was stolen from me.
 
 [00:28:34] James Collier:  
 Right, that's happening.
@@ -3770,7 +3770,7 @@ How you doing?
 Okay.
 
 [03:01:14] Caller 41:  
-Great. I am kind of calling to test to test your knowledge. Recall what happened on July 3rd, 1976. Do you recall what happened?
+Great. I am kind of calling to test your knowledge. Recall what happened on July 3rd, 1976. Do you recall what happened?
 
 [03:01:26] Art Bell:  
 Ah, July 3rd, 1976. Nineteen seventy-six, nineteen seventy. No, I don't.
@@ -4094,7 +4094,7 @@ Of course not. I mean, would you?
 That's always the question that's asked, and because I would come back obviously, obviously, and say no, I wouldn't. That doesn't mean that a lot of people wouldn't.
 
 [03:09:34] Caller 44:  
-Well, the way I look at it, drugs are so available in any city, any town, anywhere you go in America. If you want to do it, you can do it, regardless of whether it's whether it's legal or not.
+Well, the way I look at it, drugs are so available in any city, any town, anywhere you go in America. If you want to do it, you can do it, regardless of whether it's legal or not.
 
 [03:09:45] Art Bell:  
 Not easily, not without risk.

@@ -409,7 +409,7 @@ I arrived here, no job, no green card, and I arrived here, of course, no place t
 
 And then I joined the Universal Life Church in Sacramento, where I graduate and I go to my doctorate, metaphysics. And I actually painted my first apartment, but I did I painted and overloaded with symbols of astrology, UFOs. Every single walls and my door were painted with mystical symbols and UFOs. I could not help myself to do that.
 
-Then this is where I realized that I had something in prediction because I was thinking, okay, this is going to happen and this is going to happen, and it, it happened. So I made the news and on the Los Angeles Times in predicting a bunch of things, also in different newspaper in different cities, and then the city of Council Bluffs in California, the city of Oceanside, San Diego, the city board of director were impressed with my work, and I am the first astrologer that was paid by the by the city to make the horoscope of their city -
+Then this is where I realized that I had something in prediction because I was thinking, okay, this is going to happen and this is going to happen, and it, it happened. So I made the news and on the Los Angeles Times in predicting a bunch of things, also in different newspaper in different cities, and then the city of Council Bluffs in California, the city of Oceanside, San Diego, the city board of director were impressed with my work, and I am the first astrologer that was paid by the city to make the horoscope of their city -
 
 [00:28:49] Art Bell:  
 Of the, of the whole city?

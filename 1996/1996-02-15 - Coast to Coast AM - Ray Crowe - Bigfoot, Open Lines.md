@@ -1910,7 +1910,7 @@ It would be. The main point is I wanted to separate childbearing from living tog
 Well, I do, but that's the left. I do, but see, then that makes my point that the moment we begin moving off the road that we're on now, there is not going to be an end to it, but maybe there'll be an end to us.
 
 [02:39:28] Caller 22 (Mike):  
-Well, what what would be the? If I think it would add responsibility to partners who have to decide whether or not to have a child, you would no longer have the same tax penalties and tax and tax benefits that now put incentives in all the wrong places, and there would be no negative stigma to any two people wanting to live together under a contractual basis and keep the privacy of what goes on in their bedroom
+Well, what what would be the? If I think it would add responsibility to partners who have to decide whether or not to have a child, you would no longer have the same tax penalties and tax benefits that now put incentives in all the wrong places, and there would be no negative stigma to any two people wanting to live together under a contractual basis and keep the privacy of what goes on in their bedroom
 
 [02:39:59] Art Bell:  
 To them. Ah, I guess I'm just arguing that once we begin down that road, it's a long road, and it doesn't stop where you suggest it might stop, and it leads to not a place that I want to go. Well,

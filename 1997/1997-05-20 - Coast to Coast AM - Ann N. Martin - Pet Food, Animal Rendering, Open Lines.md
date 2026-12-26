@@ -2155,7 +2155,7 @@ Yeah, I would think this would be a definite a thing they would want to grab ont
 Well, I can't think of anything else that they've been of any use for. But
 
 [02:20:23] Art Bell:  
-Well, when you when you talk about people for the ethical treatment of animals, I would say this falls straight into the ethics category, wouldn't you?
+Well, when you talk about people for the ethical treatment of animals, I would say this falls straight into the ethics category, wouldn't you?
 
 [02:20:31] Caller 23 (Dave):  
 Yeah, I would. I've got four cats myself, and I love the little monsters dearly.

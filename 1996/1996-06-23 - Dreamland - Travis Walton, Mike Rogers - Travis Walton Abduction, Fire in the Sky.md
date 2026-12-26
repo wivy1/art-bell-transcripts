@@ -68,7 +68,7 @@ They started trying to guess what it was. It ranged everything from a fire, a fo
 Sure.
 
 [00:03:17] Mike Rogers:  
-Just a weird light coming through the through the dense brush
+Just a weird light coming through the dense brush
 
 [00:03:20] Art Bell:  
 In a place where there shouldn't have been any light at all.
@@ -812,7 +812,7 @@ Yeah, he certainly was, and that's the way he approached the makers of the film.
 Ah, so well, this is very interesting. So he decided apparently that he wanted to talk you guys into doing another lie detector test. Is that right?
 
 [00:58:22] Mike Rogers:  
-That's right. He did talk us into it. He talked me into getting Allen Dalis to do it first. Allen Dalis had never actually passed a test, even though I hadn't failed one. And so I got a hold of Allen, and Allen said, "Sure, I'll do that." And so they they got that going, and then he wanted me to take one, and I and I gave in fairly easily. I put up a little bit of fight. My main concern was that wouldn't the new tests sort of say that the old tests weren't valid somehow, you know?
+That's right. He did talk us into it. He talked me into getting Allen Dalis to do it first. Allen Dalis had never actually passed a test, even though I hadn't failed one. And so I got a hold of Allen, and Allen said, "Sure, I'll do that." And so they they got that going, and then he wanted me to take one, and I gave in fairly easily. I put up a little bit of fight. My main concern was that wouldn't the new tests sort of say that the old tests weren't valid somehow, you know?
 
 [00:58:52] Art Bell:  
 And actually, as you put it in the book, you had everything to lose and in effect nothing to gain. Exactly. The movie was about to come out.

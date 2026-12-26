@@ -1784,7 +1784,7 @@ Yes.
 I know the Bible does say, you know, if you add anything or take anything away. So what should you do with these versions?
 
 [01:55:12] Frank E. Stranges:  
-Well, let me be specific. As a, as a Bible scholar and a Bible teacher you're referring to the verses in Revelation that say, "If any man adds to or takes away from the words of this prophecy, let him be accursed."
+Well, let me be specific. As a Bible scholar and a Bible teacher you're referring to the verses in Revelation that say, "If any man adds to or takes away from the words of this prophecy, let him be accursed."
 
 [01:55:39] Caller 13:  
 Right.

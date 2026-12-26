@@ -108,7 +108,7 @@ Does the Hawaiian Supreme Court get their law law from man, or do they get their
 Well, they interpret laws, ma'am, based on the Hawaiian Constitution or the U.S. Constitution. Okay. So they interpret laws anyway. They're not supposed to make laws. Now, sometimes courts do that, but your point was that it is a religious ceremony, marriage,
 
 [00:29:20] Caller 2:  
-Right? And it and it was created by God Himself.
+Right? And it was created by God Himself.
 
 [00:29:25] Art Bell:  
 Uh huh.
@@ -2164,7 +2164,7 @@ I think it should benefit society if it's going to be acknowledged by the state.
 Well, I ask again, in what way greater than or different than a heterosexual union benefits society?
 
 [02:11:42] Caller 26 (Tim):  
-That's what I want to explain. If it's if it's a man and a woman,
+That's what I want to explain. If it's a man and a woman,
 
 [02:11:45] Art Bell:  
 Yes,

@@ -515,7 +515,7 @@ Okay, I'm Little Rock, Arkansas.
 Little Rock, Arkansas. The president's- near the president's home.
 
 [01:00:54] Caller 3:  
-Don't get me started on that. Miss Lau, it's a pleasure to talk to you. And as a longtime resident of Little Rock, Arkansas, I'd like to-I have no questions, but I have some observations. That the word of Bill Clinton is totally unreliable. His administration word is totally unreliable. The people of Hong Kong, I'm sorry to say, will only get lip service. In my in my opinion, when when push comes to shove, you're not going to have anything from Bill Clinton in the recent military exercises with the mainland China on
+Don't get me started on that. Miss Lau, it's a pleasure to talk to you. And as a longtime resident of Little Rock, Arkansas, I'd like to-I have no questions, but I have some observations. That the word of Bill Clinton is totally unreliable. His administration word is totally unreliable. The people of Hong Kong, I'm sorry to say, will only get lip service. In my opinion, when when push comes to shove, you're not going to have anything from Bill Clinton in the recent military exercises with the mainland China on
 
 [01:01:41] Art Bell:  
 Taiwan?

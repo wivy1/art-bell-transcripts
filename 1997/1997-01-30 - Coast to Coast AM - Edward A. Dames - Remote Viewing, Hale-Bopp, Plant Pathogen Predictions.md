@@ -1735,7 +1735,7 @@ I will. I experimented. I
 Mean, not that I know of. Well,
 
 [02:25:55] Caller 10:  
-I've noticed, like when I when I tense my muscles up,
+I've noticed, like when I tense my muscles up,
 
 [02:25:58] Art Bell:  
 That

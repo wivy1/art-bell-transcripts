@@ -766,7 +766,7 @@ What now? What now?
 What about it?
 
 [00:37:41] Caller 8 (Robert):  
-When the when the war stopped in 1991.
+When the war stopped in 1991.
 
 [00:37:44] Art Bell:  
 Okay, why did we go to war back then? It was because of the invasion of Kuwait and probable invasion of Saudi Arabia, right?
@@ -2227,7 +2227,7 @@ Well, I guess the last point that I would make on that is that of course I might
 Well, again, they're doing a good job. First-time caller line, you're on the air with Nick Pope. Good morning.
 
 [02:22:23] Caller 14:  
-Good morning, gentlemen. I'm interested to know what information you can share with us. of Mister Bell's audience about UFOs in regard to either war games or other sites of battle, in you know, say in the Falkland Islands or in the Middle East or wherever, and I'll be glad to take your comments off the off the air.
+Good morning, gentlemen. I'm interested to know what information you can share with us. of Mister Bell's audience about UFOs in regard to either war games or other sites of battle, in you know, say in the Falkland Islands or in the Middle East or wherever, and I'll be glad to take your comments off the air.
 
 [02:22:49] Art Bell:  
 Okay, war gaming. Has there been any interference or any observation made at war games?

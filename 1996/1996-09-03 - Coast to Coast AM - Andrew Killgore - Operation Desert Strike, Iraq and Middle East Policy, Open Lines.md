@@ -1226,7 +1226,7 @@ All right. So the moral, ethical aspect. What would that be?
 Okay. If you take war from a moral or ethical standpoint, which is what the United States has always said it does, and let's assume that the United States usually tells the truth. Saddam attacked defenseless people. Yeah. And when you attack defenseless people, then somebody has to come to their rescue. So whether it's Bill Clinton or George Bush or Bob Dole, I think we all would have. I think all of them would have taken the same.
 
 [01:48:22] Art Bell:  
-All right, but just one little fly in that ointment, and that is that the defenseless people are still being attacked in northern in northern Iraq, and his force is 40,000 men and tanks and armor and artillery and all that stuff. They're all there.
+All right, but just one little fly in that ointment, and that is that the defenseless people are still being attacked in northern Iraq, and his force is 40,000 men and tanks and armor and artillery and all that stuff. They're all there.
 
 [01:48:41] Caller 12:  
 Well,

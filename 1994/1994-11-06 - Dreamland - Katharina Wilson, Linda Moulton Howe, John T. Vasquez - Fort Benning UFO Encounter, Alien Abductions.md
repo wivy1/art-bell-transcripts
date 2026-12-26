@@ -1456,7 +1456,7 @@ All right, that was their purpose. Katharina.
 Okay, the life force. Gee, I can only describe it as the way I would know that a male, a male alien is a male, a female alien is a female. You know, it's an inner knowing what's going on, but also it was like I, I saw- Oh, I don't know. I don't want to say it's a light, but it more of just a energy going from the gray into the little boy, and that's the best way I can describe that.
 
 [01:50:26] Art Bell:  
-You know, I know that you present that in a in a positive way, but again, I find it kind of chilling because it-
+You know, I know that you present that in a positive way, but again, I find it kind of chilling because it-
 
 [01:50:33] Katharina Wilson:  
 Yeah, I don't. I'm not really sure that it's positive. I'm saying I was deeply hurt and depressed the next day. I mean, I was on the phone with my abductee buddy here in Portland, and I was telling her about it.

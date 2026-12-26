@@ -350,7 +350,7 @@ You've probably got better information than I do, and you can jump away from thi
 Well, I don't know that I have any better information than you do. I kind of doubt it, but I would say that my impression is that nothing that comes out in the Waco hearings is going to damage the president. I think what comes out in the Waco hearings ought to seriously damage Janet Reno, but then what has already come out should have resulted in her resignation. I think in terms of Whitewater, there - my guess is that the direct Whitewater things are not going to -
 
 [00:30:54] Art Bell:  
-All right, Ambassador. Before we before we get too much into Whitewater, I recall that after Waco, and you'll of course recall, Janet Reno said, "We're doing this. We're going to do this for the children." And then it was done. The children that did survive were then later interviewed by psychiatrists who said they were not abused. And yet, yesterday in the Waco hearings, here came a now 14-year-old who claimed Koresh had sex with her when she was ten. Now, I presume you saw or heard about that testimony.
+All right, Ambassador. Before we get too much into Whitewater, I recall that after Waco, and you'll of course recall, Janet Reno said, "We're doing this. We're going to do this for the children." And then it was done. The children that did survive were then later interviewed by psychiatrists who said they were not abused. And yet, yesterday in the Waco hearings, here came a now 14-year-old who claimed Koresh had sex with her when she was ten. Now, I presume you saw or heard about that testimony.
 
 [00:31:29] Alan Keyes:  
 I certainly did. I didn't see the testimony. I heard about it. My wife watched it, and I talked to her just earlier this evening, as I was out doing my campaigning thing.
@@ -1936,7 +1936,7 @@ Well, that's true, you know. But you know, if you deal with demand, and supply w
 I know. I read it.
 
 [02:24:52] Caller 18 (Midiana):  
-It was, it was really weird. I'm looking for - if I, if I dialed everything correctly, I signed up for your newsletter. I'm looking forward to the Roswell photos.
+It was, it was really weird. I'm looking for - if I dialed everything correctly, I signed up for your newsletter. I'm looking forward to the Roswell photos.
 
 [02:25:00] Art Bell:  
 Oh, they're unbelievable. Yeah, someone called in the other night and said, you know, there was some flack about why were they all female?

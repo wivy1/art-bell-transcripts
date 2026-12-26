@@ -271,7 +271,7 @@ Oh yeah. Thanks for taking my call. I'm Courtney in Mitchell, South Dakota, list
 Happy to have you. What's up?
 
 [00:36:32] Caller 9 (Courtney):  
-Yeah, I guess I'm just kind of weighing on the on the gun debate, and I don't
+Yeah, I guess I'm just kind of weighing on the gun debate, and I don't
 
 [00:36:37] Art Bell:  
 Even see why it was a debate. What debate?

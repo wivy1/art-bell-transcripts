@@ -1714,7 +1714,7 @@ Yes, they can.
 You have many books. You've been a very prolific writer.
 
 [03:08:51] Malachi Martin:  
-Sixteen, and I have one at the present moment called "Windswept House," which is about the present condition of the of the Church of Rome and of the present pope, and what's going to happen shortly to both, because people may not realize it, because of the flourishing condition of the church. Apparently, we are in deep crisis in the Roman Catholic Church. And I'm a priest. I say mass every morning. I baptize babies. I hear confession, etc. So I'm a traditional priest. But I know we're in deep doo doo, in deep trouble. And this book is about-that's my latest book. But it's only-it's the 16th book I've written.
+Sixteen, and I have one at the present moment called "Windswept House," which is about the present condition of the Church of Rome and of the present pope, and what's going to happen shortly to both, because people may not realize it, because of the flourishing condition of the church. Apparently, we are in deep crisis in the Roman Catholic Church. And I'm a priest. I say mass every morning. I baptize babies. I hear confession, etc. So I'm a traditional priest. But I know we're in deep doo doo, in deep trouble. And this book is about-that's my latest book. But it's only-it's the 16th book I've written.
 
 [03:09:31] Art Bell:  
 It's called Windswept House.

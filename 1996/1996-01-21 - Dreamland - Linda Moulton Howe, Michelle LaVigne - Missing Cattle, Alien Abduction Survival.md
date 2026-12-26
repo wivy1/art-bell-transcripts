@@ -254,7 +254,7 @@ All right. I remember how Peter Pan got out his window. How'd you get out? How d
 Well, generally there's usually a beam of light coming from the craft and I can't say that I remember this every single time I'm picked up, but I do remember it quite often. The craft is usually somewhere around the area. The beam of light that comes into the room attaches to the craft, and when you step into the beam of light, you just sort of float towards it, and you float relatively quickly. You pass through solid objects, and I know that's hard to believe, but you just pass right through walls and windows, and you appear in the craft, standing on a piece of the floor seems to close up underneath you.
 
 [00:22:19] Art Bell:  
-You know, you listen to Linda Moulton Howe, I'm sure, who was on the on the air prior to yourself,
+You know, you listen to Linda Moulton Howe, I'm sure, who was on the air prior to yourself,
 
 [00:22:26] Unknown Speaker 1:  
 Right?
@@ -1396,7 +1396,7 @@ For
 It. What the hell? Really, go for it. What the hell? Is sex with an alien good?
 
 [01:28:22] Michelle LaVigne:  
-Well, it depends on what type. What's going on now? If you are in a position where there is a female alien who straddles your body. stares at you intensely in the eyes, and is basically telling you you have to, you are in a situation where you're being dominated, and you have to submit to this. That doesn't sound very pleasant to me. If you are in a situation where you're where you believe you're having sex with an alien, you wake up to find a tube on your genitals collecting your genetic material. That's not going to be all that much fun either. I'm sure. If you are in a situation where you're having some sort of bonding experience with a with a particular alien who you have a an attachment to, you may find that this is something that is very pleasurable,
+Well, it depends on what type. What's going on now? If you are in a position where there is a female alien who straddles your body. stares at you intensely in the eyes, and is basically telling you you have to, you are in a situation where you're being dominated, and you have to submit to this. That doesn't sound very pleasant to me. If you are in a situation where you're where you believe you're having sex with an alien, you wake up to find a tube on your genitals collecting your genetic material. That's not going to be all that much fun either. I'm sure. If you are in a situation where you're having some sort of bonding experience with a particular alien who you have a an attachment to, you may find that this is something that is very pleasurable,
 
 [01:29:11] Art Bell:  
 Like sex between two humans.

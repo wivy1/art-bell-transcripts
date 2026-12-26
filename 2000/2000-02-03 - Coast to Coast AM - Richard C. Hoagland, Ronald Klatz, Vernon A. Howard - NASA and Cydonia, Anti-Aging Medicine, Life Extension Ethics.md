@@ -104,7 +104,7 @@ You know where that story came from? I mean, just in case people think that's ap
 Sure.
 
 [00:07:50] Richard C. Hoagland:  
-And Webb, you know, beckoned Carl and Friedman to come over and meet with Rutenberg, who was with a very prestigious university, all very academia, very up and up. And as soon as Friedman saw what Tom wanted to show Sagan, he went over and sat in the back of the of the chamber, and Carl kept saying, "Come on over and take a look at these." That was interesting in and of itself, and Friedman refused. He would not look at the pictures. This is the guy whose website now is one of the major links of Mission to Mars, which is the story, the NASA story of Cydonia. The ironies are veritably dripping from this thing.
+And Webb, you know, beckoned Carl and Friedman to come over and meet with Rutenberg, who was with a very prestigious university, all very academia, very up and up. And as soon as Friedman saw what Tom wanted to show Sagan, he went over and sat in the back of the chamber, and Carl kept saying, "Come on over and take a look at these." That was interesting in and of itself, and Friedman refused. He would not look at the pictures. This is the guy whose website now is one of the major links of Mission to Mars, which is the story, the NASA story of Cydonia. The ironies are veritably dripping from this thing.
 
 [00:08:31] Art Bell:  
 Well, they really are. And my understanding is-and I could be wrong-but my understanding is that NASA was the agency consulted for the making of the movie. Yes.
@@ -2152,7 +2152,7 @@ Yes.
 How do you view that with this new technology?
 
 [03:05:40] Vernon A. Howard:  
-Well, it's, it's, I can link this to your other query. The, the, many, many of the, of the stories and myths that we've inherited, especially over the past 100 years, including even stories like the Dracula and Frankenstein tales, the portrait of Dorian Gray, Picture of Dorian Gray, rather, deal with this sort of issue, but the wages of longevity, if you could put it that way, the,
+Well, it's, it's, I can link this to your other query. The, the, many, many of the stories and myths that we've inherited, especially over the past 100 years, including even stories like the Dracula and Frankenstein tales, the portrait of Dorian Gray, Picture of Dorian Gray, rather, deal with this sort of issue, but the wages of longevity, if you could put it that way, the,
 
 [03:06:07] Art Bell:  
 Sure,

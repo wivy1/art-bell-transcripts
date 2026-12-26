@@ -500,7 +500,7 @@ Right.
 [00:34:28] Richard C. Hoagland:  
 And they wouldn't do it. They would not do it. In fact, they lied and said, basically, they were only going to get one chance in two years to pass over the face, ignoring the fact that all around the face are all these other objects.
 
-And if I'm if I'm flying over L.A., all right, to use an use an analogy, in a satellite,
+And if I'm flying over L.A., all right, to use an use an analogy, in a satellite,
 
 [00:34:44] Art Bell:  
 Right.

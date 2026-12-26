@@ -1122,7 +1122,7 @@ Oh, I know.
 [01:28:42] Caller 16 (Randy):  
 And it just, you know, I just wish I would have finished my schooling and became a lawyer. But you know, one person can't fight the whole system, you know.
 
-And and the whole O.J. trial was a complete sham, you know. Depending, I mean, I'm more for the for the defense just for the fact that I've seen on all the I've never missed 20/20 or, like, Dateline or any of the stuff. And there's so many prosecutors, persecutors. I consider them persecutors because they're putting so many people in jail. And my brother was a DA locally and all this in New Orleans, and he said they're all in it for the money. They want to make a name for themselves and get a paycheck. You know.
+And and the whole O.J. trial was a complete sham, you know. Depending, I mean, I'm more for the defense just for the fact that I've seen on all the I've never missed 20/20 or, like, Dateline or any of the stuff. And there's so many prosecutors, persecutors. I consider them persecutors because they're putting so many people in jail. And my brother was a DA locally and all this in New Orleans, and he said they're all in it for the money. They want to make a name for themselves and get a paycheck. You know.
 
 [01:29:16] Art Bell:  
 All right, sir. Thank you. Of course, that's New Orleans, Louisiana, which, by the way, has probably more murders and more crime right now than any other city in the nation per population.

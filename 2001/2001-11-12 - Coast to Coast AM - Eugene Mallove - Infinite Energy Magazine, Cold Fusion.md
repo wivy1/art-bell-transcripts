@@ -1725,7 +1725,7 @@ Well, that's what I want to talk with you more about that next time. By the way,
 [03:00:32] Eugene Mallove:  
 This ether was an invisible. Sure, it was an invisible essence, as it were-the best way of putting it-substance of some kind that didn't appear to have inertial properties. It wasn't massy, so to speak, and it penetrated everything, and it was in everything. That was the idea, and light could go through it. They had various vague ways of describing things. There was an experiment done in 1887, the Michelson-Morley experiment, and they physicists in the 20th century, following Einstein, believed that experiment by Michelson-Morley disproved the ether. Michelson went to his grave in the 1920s, I believe, still believing in the ether.
 
-But the relativity people said there was no ether, and this was a gigantic mistake that led to our not understanding the ether. We're only beginning to understand it now, thanks to the work of people like Wilhelm Reich in the in the 1940s and '50s,
+But the relativity people said there was no ether, and this was a gigantic mistake that led to our not understanding the ether. We're only beginning to understand it now, thanks to the work of people like Wilhelm Reich in the 1940s and '50s,
 
 [03:01:31] George Noory:  
 And you're going to teach me about it, and

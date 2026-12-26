@@ -1211,7 +1211,7 @@ Right.
 And just above a funeral home, and we often wonder whether or not the entities and, and apparitions that come to those people have come from the funeral home or just that's a coincidence.
 
 [01:28:20] Art Bell:  
-Interesting. Is there any difference? This is kind of a wild question, but I'm going to ask it anyway. In the, in the hauntings that occur in cases where bodies are buried somewhere versus cremation,
+Interesting. Is there any difference? This is kind of a wild question, but I'm going to ask it anyway. In the hauntings that occur in cases where bodies are buried somewhere versus cremation,
 
 [01:28:39] Dave Oester:  
 I don't think so. That's just my personal opinion. Because whether you burn a body or whether it decays back to the earth, the energy, the essence that made up that individual, is transformed from - at death into whatever energy fields that exist. So you cannot destroy the energy matter. You only transform it to a different form.

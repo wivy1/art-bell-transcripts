@@ -47,7 +47,7 @@ Yeah, well, you see, the thing, the only thing, I'm a little skeptical with rega
 that yeah. For anybody who wants to know what we're talking about, go to my website, read the, now, the text form. We have a nice text forum up there now. From somebody claiming to be the Antichrist, and then you will understand what we're talking about. You can even begin a dialogue, your own personal dialogue with Antichrist, if you wish. Boy, I wonder what Hal Lindsey is going to think about this.
 
 [00:23:40] Caller 1 (Sean):  
-Well, well, that fax was even in a really freaky font when it was up there yesterday in three in three separate parts. I mean, it was just it seemed a little bit too what people were expecting. I'm not sure. What do you think?
+Well, well, that fax was even in a really freaky font when it was up there yesterday in three separate parts. I mean, it was just it seemed a little bit too what people were expecting. I'm not sure. What do you think?
 
 [00:23:51] Art Bell:  
 Huh.

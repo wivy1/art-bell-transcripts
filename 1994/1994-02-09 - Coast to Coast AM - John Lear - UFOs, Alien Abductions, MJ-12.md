@@ -1818,7 +1818,7 @@ That's right. You get to do what you want. You get to make your life and have fu
 [01:58:29] Caller 25 (Susan):  
 Right. Can you tell me if there's in the other dimensions of what you're talking about in the seventy or so groups, do they show any sign of their own spirituality?
 
-I'm not talking about religion here at all, but of a of a separate spirituality or more intense spirituality or just different or
+I'm not talking about religion here at all, but of a separate spirituality or more intense spirituality or just different or
 
 [01:58:55] John Lear:  
 No, I don't have an answer to that.

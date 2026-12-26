@@ -2142,7 +2142,7 @@ Hello, Cindy KCMO.
 Yeah, I think your idea about having Harry Browne on is wonderful.
 
 [02:08:02] Art Bell:  
-The same night as the as the debates.
+The same night as the debates.
 
 [02:08:05] Caller 27 (Cindy):  
 Right. It's no wonder that they won't let him in the debates. He would show them up for the pathetic excuses they are for presidential candidates.

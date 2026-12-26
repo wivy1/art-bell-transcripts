@@ -948,7 +948,7 @@ And also
 All right, go ahead. I'm sorry.
 
 [01:16:19] Leonard G. Horowitz:  
-And then also for your for your folks on the web, they'll get a 20% discount if they connect from your website to ours, and order to book over the website through email, all
+And then also for your folks on the web, they'll get a 20% discount if they connect from your website to ours, and order to book over the website through email, all
 
 [01:16:30] Art Bell:  
 Right, good. That's `www.artbell.com`. Let me read you a fax from a former research immunologist. It says, "Doctor, the main reason I left laboratory and clinical research is the possibility of contracting a disease, not just AIDS or hepatitis, but an odd autoimmune disease." After 15 years in the lab, it was alarming how many of my associates were contracting autoimmune diseases, diseases that attack their nerves or the lining of their blood vessels, etc. Many researchers contracted, I believe, it's mycoplasmic diseases from cell culture. These diseases were being routinely explained as genetically linked, but it is quite clear to me that they are an occupational hazard. Too many viruses, viral kinds, microplastic infections floating around in the air and environment in a laboratory and in the clinical setting. I walked away and became a medical writer. I don't believe these diseases are genetically linked at all, but rather manufactured. And by the way, I agree. Don't get a flu shot. They're processed too quickly with too many risk factors. Signed, Denise.

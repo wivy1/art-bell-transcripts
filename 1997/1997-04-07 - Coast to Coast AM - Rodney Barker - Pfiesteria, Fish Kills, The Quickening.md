@@ -794,7 +794,7 @@ All right, sir, I appreciate the call.
 Yeah, I was in Charlotte the beginning of last week, and in Charlotte is more inland; it's not on the coast. And he's right in terms of the regional coverage. I did a couple of TV spots and a couple of radio shows there. I mean, I don't know what it takes to sort of blanket the media. I've done a number of national shows. I was on Dateline two weeks ago, as well as Good Morning America and CNN, and there is the New York Times. And I know in Raleigh this has been a big story. And all
 
 [01:12:38] Art Bell:  
-Right, if I if I play the bureaucrat who thinks Rodney Barker is full of it and that this is just some sort of overblown non-story that Rodney Barker is blowing up to sell books. How do you answer it?
+Right, if I play the bureaucrat who thinks Rodney Barker is full of it and that this is just some sort of overblown non-story that Rodney Barker is blowing up to sell books. How do you answer it?
 
 [01:12:54] Rodney Barker:  
 Well, I mean, I say go to the newspapers, go to the down on the coast, talk to the doctors who are seeing the patients, take a trip down through all those coastal towns and cities that I do, see how seriously they take it. Talk to the people who've been given money to do research, see how seriously they take it. The only people who are going to be talking like that are going to be the bureaucrats who I challenge and reveal and expose in the book. And for the most part, I am getting endorsement from both the scientific circles, from the medical circles, and certainly from the population.

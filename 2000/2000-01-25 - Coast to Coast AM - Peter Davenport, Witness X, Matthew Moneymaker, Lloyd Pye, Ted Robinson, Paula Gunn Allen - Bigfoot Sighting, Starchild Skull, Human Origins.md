@@ -440,7 +440,7 @@ What is it that does that? By the way,
 Usually it's bears or people, and but it's usually they're usually in less favorable conditions than the one that he was in when he had his sighting. In other words, usually they're further away, or they happen out of the you know corner of someone's eye, or they see it very briefly.
 
 [00:29:11] Art Bell:  
-No, that seemed a very clear view. If I if I heard him correctly, for the instant it occurred, it was very good, and in the light and close,
+No, that seemed a very clear view. If I heard him correctly, for the instant it occurred, it was very good, and in the light and close,
 
 [00:29:21] Matthew Moneymaker:  
 It did, and that's what leads me to think that it probably wasn't a misidentification, and that it seems unlikely, let's say, that it would be anything other than exactly what he was describing.
@@ -893,7 +893,7 @@ Dot com to anybody who doesn't have it, but www.starchildproject, all one word, 
 All right, you know the website we've got up is `www.lloyd`. Right.
 
 [01:03:02] Lloyd Pye:  
-Well, if you if you then go to my link page, if you click over to links, and the very first link is going to be the starchild link.
+Well, if you then go to my link page, if you click over to links, and the very first link is going to be the starchild link.
 
 [01:03:10] Art Bell:  
 All right.

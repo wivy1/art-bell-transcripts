@@ -1896,7 +1896,7 @@ Right.
 And unfortunately, I think that's exactly the point. According to the framers of the Constitution, that we have weapons that are able to protect us from tyranny, and I think too that we need to look at this not as a gun rights issue, but as a constitutional issue.
 
 [01:48:13] Art Bell:  
-No, it's true, and the and the tyranny is not from dogs, cats, wolves, or even deer. It's from people.
+No, it's true, and the tyranny is not from dogs, cats, wolves, or even deer. It's from people.
 
 [01:48:20] Caller 21 (Denise):  
 Right, but I dare say I could probably take out a deer if my kids were hungry. But still, it's a constitutional right, and I just don't know where we're going to draw the line. We've had some people here in Wichita that have intercepted shortwave transmissions of some type of military exercise that was going on, and the point of the exercise they were sealing off the parameters of the city of Wichita, and

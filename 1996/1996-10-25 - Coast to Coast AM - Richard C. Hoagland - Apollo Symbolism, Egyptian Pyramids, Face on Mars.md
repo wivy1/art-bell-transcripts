@@ -842,7 +842,7 @@ It is real. Now let me decode the patch for a second. Then I'll get to where I s
 Sure. By now there's a lot of people looking right at it. So go ahead.
 
 [01:04:11] Richard C. Hoagland:  
-Okay. The patch depicts on the left in yellow the moon with a face, which we all thought is Apollo. It's not. It's Osiris. It's Orion. On the right you have the Earth. You know, familiar Cape Canaveral with a looping figure eight, the trajectory of the Apollo missions linking Earth and Moon, going from right to left in a curving, lazy S, connecting the two planets, going through the belt stars of Orion, with the Betelgeuse and Rigel and Bellatrix and the other one that I can never remember at the four corners of the of the constellation, and there's a huge A, in the middle of the symbol, with the three belt stars connecting across the A like the crossbar on a real A,
+Okay. The patch depicts on the left in yellow the moon with a face, which we all thought is Apollo. It's not. It's Osiris. It's Orion. On the right you have the Earth. You know, familiar Cape Canaveral with a looping figure eight, the trajectory of the Apollo missions linking Earth and Moon, going from right to left in a curving, lazy S, connecting the two planets, going through the belt stars of Orion, with the Betelgeuse and Rigel and Bellatrix and the other one that I can never remember at the four corners of the constellation, and there's a huge A, in the middle of the symbol, with the three belt stars connecting across the A like the crossbar on a real A,
 
 [01:04:59] Art Bell:  
 Right.

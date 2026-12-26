@@ -176,7 +176,7 @@ Well, John tends to rub people the wrong way. Sometimes he is extremely direct, 
 The traits that we actually like about John. Yeah, we really admire that in John, the openness and the honesty and the fearlessness in defending principle and truth.
 
 [00:27:16] Richard C. Hoagland:  
-Well, but in this case, what John did was not defend principle and truth. He took a very direct personal shot at Zahi Hawass when Doctor Hawass was down, and without going into great detail, Zahi Hawass because of this developed an extraordinary personal animosity. This is at the level of a of a of a food fight at you know some level between John West and Zahi Hawass
+Well, but in this case, what John did was not defend principle and truth. He took a very direct personal shot at Zahi Hawass when Doctor Hawass was down, and without going into great detail, Zahi Hawass because of this developed an extraordinary personal animosity. This is at the level of a food fight at you know some level between John West and Zahi Hawass
 
 [00:27:43] Art Bell:  
 Personalities,

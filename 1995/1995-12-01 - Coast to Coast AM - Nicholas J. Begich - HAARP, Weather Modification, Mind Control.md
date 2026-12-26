@@ -621,7 +621,7 @@ Right, and that'll split that ice shield in half, and when that half slides into
 That's right,
 
 [01:26:55] Nicholas J. Begich:  
-And we're familiar with that research. And when you think about the energy, once it hits these magnetic lines of force up here in the in the subarctic and Arctic regions,
+And we're familiar with that research. And when you think about the energy, once it hits these magnetic lines of force up here in the subarctic and Arctic regions,
 
 [01:27:04] Art Bell:  
 Yes sir,

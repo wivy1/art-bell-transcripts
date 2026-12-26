@@ -1121,7 +1121,7 @@ Right.
 When Chaffee yelled, "We have a fire in the spacecraft," and there were some other choke cries. They were looking in those telemetry plots that were not being radioed, but were coming out with hard wires into the computers on the ground to see if there was any indication from the one instrument in the spacecraft that could give them an indication of something unusual, that something unusual had occurred. Right.
 
 [01:51:47] Richard C. Hoagland:  
-And what they found was right at the moment, just before the astronaut on the on the comlink said, "There's a fire in the spacecraft." There was a motion. There was a jolt. And it was localized down on the floor of the Apollo capsule, next to Grissom's foot. They had it that precise. Now, on that place on the floor, there was supposed to be an instrument called a mass spectrometer, a gas chromatograph mass spectrometer, a gadget designed to measure the air in the cabin.
+And what they found was right at the moment, just before the astronaut on the comlink said, "There's a fire in the spacecraft." There was a motion. There was a jolt. And it was localized down on the floor of the Apollo capsule, next to Grissom's foot. They had it that precise. Now, on that place on the floor, there was supposed to be an instrument called a mass spectrometer, a gas chromatograph mass spectrometer, a gadget designed to measure the air in the cabin.
 
 [01:52:24] Art Bell:  
 Right.

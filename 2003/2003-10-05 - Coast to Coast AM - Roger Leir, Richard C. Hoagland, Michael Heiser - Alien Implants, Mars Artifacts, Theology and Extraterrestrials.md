@@ -638,7 +638,7 @@ What? Huh?
 Right.
 
 [00:50:36] Richard C. Hoagland:  
-How the heck can you take a picture with this camera at night? They have trouble taking pictures when the sun is fairly low above the horizon. How the heck do they take it at night? So I looked a little closer, and in the data block, there's a whole bunch of angles listed. You know, the sub spacecraft point, where the sun is. You know, the angle that the spacecraft is rolled to the to the ground, all that stuff,
+How the heck can you take a picture with this camera at night? They have trouble taking pictures when the sun is fairly low above the horizon. How the heck do they take it at night? So I looked a little closer, and in the data block, there's a whole bunch of angles listed. You know, the sub spacecraft point, where the sun is. You know, the angle that the spacecraft is rolled to the ground, all that stuff,
 
 [00:51:02] Richard C. Hoagland:  
 And there's one little line that says phase angle, which is the angle between the sun, the surface, and the camera, which read ninety point three oh four degrees.

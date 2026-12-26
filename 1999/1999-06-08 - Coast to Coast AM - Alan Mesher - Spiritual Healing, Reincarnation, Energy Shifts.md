@@ -1204,7 +1204,7 @@ No, they won't. I wish it was that simple. But it helps, believe you me, because
 So you're telling me it's a real force, Alan?
 
 [01:47:15] Alan Mesher:  
-Oh, it's absolutely a real force. I've had-I've-and I've done experiments. All right, I'll tell you. When I've worked with clients, and then for like 30 seconds, I'll just stop. I won't—I won't let the energy go. I won't send it out over the over the phone to them, and they'll go, “Alan, I'm not feeling anything. What are you doing?”
+Oh, it's absolutely a real force. I've had-I've-and I've done experiments. All right, I'll tell you. When I've worked with clients, and then for like 30 seconds, I'll just stop. I won't—I won't let the energy go. I won't send it out over the phone to them, and they'll go, “Alan, I'm not feeling anything. What are you doing?”
 
 [01:47:29] Art Bell:  
 All right, all right. Hold, hold that thought, Alan. We'll be right back. From the High Desert, I'm Art Bell, and this is Coast to Coast AM.

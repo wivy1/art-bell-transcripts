@@ -3234,7 +3234,7 @@ They might think twice. And then you know what would happen?
 Well, why? I mean, there wouldn't be anybody in the car, so they'd break in and steal the gun because they'd know there's a gun there.
 
 [02:17:32] Caller 50:  
-Well, it may be just a symbol of a of a permit to carry a weapon, whether it's you know, in the car or
+Well, it may be just a symbol of a permit to carry a weapon, whether it's you know, in the car or
 
 [02:17:41] Art Bell:  
 Not, huh?

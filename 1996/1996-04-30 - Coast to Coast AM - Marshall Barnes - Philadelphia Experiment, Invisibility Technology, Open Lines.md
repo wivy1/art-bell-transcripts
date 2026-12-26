@@ -337,7 +337,7 @@ Basically, the Montauk Project was supposed to be kind of a continuation of the 
 And
 
 [00:33:48] Marshall Barnes:  
-And what happens is that Albie's version of the Philadelphia Experiment is a bit different than the Carl the original version of the story. In fact, they say what ended up happening with the boat was that, in fact, Albie told me flat out he said the boat didn't teleport. But that was about that's one extreme version of the story. Either also is that when the ship vanished at one at one point, it actually left where it was at, just disappeared and reappeared someplace else and went back again.
+And what happens is that Albie's version of the Philadelphia Experiment is a bit different than the Carl the original version of the story. In fact, they say what ended up happening with the boat was that, in fact, Albie told me flat out he said the boat didn't teleport. But that was about that's one extreme version of the story. Either also is that when the ship vanished at one point, it actually left where it was at, just disappeared and reappeared someplace else and went back again.
 
 [00:34:18] Art Bell:  
 That's right.

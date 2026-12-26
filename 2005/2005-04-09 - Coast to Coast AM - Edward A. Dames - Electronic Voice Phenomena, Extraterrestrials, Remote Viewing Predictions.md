@@ -427,7 +427,7 @@ Well, I'm very human as well. I'm a very warm human being too, and I'm going to 
 Warm, really. Warm for Ed means you know only five thousand die.
 
 [00:55:20] Edward A. Dames:  
-So, for instance, with the with the next use of a nuclear weapon that I've been forecasting for years,
+So, for instance, with the next use of a nuclear weapon that I've been forecasting for years,
 
 [00:55:25] Art Bell:  
 There's a nice warm area to begin. Yes,
@@ -664,7 +664,7 @@ It was haunting.
 Yeah, it was haunting for sure.
 
 [01:10:14] Edward A. Dames:  
-Even even for someone like myself who's familiar with EVP and a lot of other phenomenological things, but this one was haunting and it caught me by surprise. And also I'm going to bring up the fact that the sound of water is not is not the voice of the dead, and we're going to talk about some that in a moment too. But I want to hark back, if I if I may, to my own experience with EVP in 1981, it was tangentially part of this classified project. I was listening to a white noise generator, and I was getting pretty bored and starting to fall asleep. And the first time I heard a voice, I almost jumped out of my skin. This is the first time ever. I had almost I mean, just came right out of my skin.
+Even even for someone like myself who's familiar with EVP and a lot of other phenomenological things, but this one was haunting and it caught me by surprise. And also I'm going to bring up the fact that the sound of water is not is not the voice of the dead, and we're going to talk about some that in a moment too. But I want to hark back, if I may, to my own experience with EVP in 1981, it was tangentially part of this classified project. I was listening to a white noise generator, and I was getting pretty bored and starting to fall asleep. And the first time I heard a voice, I almost jumped out of my skin. This is the first time ever. I had almost I mean, just came right out of my skin.
 
 [01:11:03] Art Bell:  
 This was while you were in the military.

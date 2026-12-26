@@ -672,7 +672,7 @@ And about an hour out of Anchorage at 33,000 feet, this night, this thing appear
 Well, for all your flying, John, and the one incident you have had that may have been something like that, you must talk to all kinds of other captains, lots of friends in the industry. Do they talk about this, John?
 
 [01:02:41] John Lear:  
-Not unless of policy, cockpit etiquette, bring this up unless I've been with a crew for a long time and unless it seems appropriate. I- but you find out that maybe a third of the of the pilots have seen something.
+Not unless of policy, cockpit etiquette, bring this up unless I've been with a crew for a long time and unless it seems appropriate. I- but you find out that maybe a third of the pilots have seen something.
 
 [01:02:58] Art Bell:  
 All right, we're at the bottom of the hour. This is where we pause. We've been doing sort of a historical look at UFOs, how John became involved, and we're just about up to modern. This is CBC.

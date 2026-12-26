@@ -225,7 +225,7 @@ Yes. We've also got. I mean, some of the amazing. Let me just give you an idea o
 Boring.
 
 [00:31:35] Sean David Morton:  
-All they did was look at the view screens, and they she said that they were just watching people sleep and that they were doing experiments, and you know and she works as a cashier at the Publix down there in Florida, and so she was saying, no, I have to work most of the time, so I don't have time to go on the ships. And then as Adrain is actually looking through this photo album, she says, oh look, there's me. Show them the picture of me. He turns it around, and you see they've gone on a trip out into out into the Florida Everglades, and in this shot you see a beam ship floating in the background, probably about you know about five six feet off the ground, and in the foreground you see the edge of the same craft, and she's actually climbing up a ladder getting in the
+All they did was look at the view screens, and they she said that they were just watching people sleep and that they were doing experiments, and you know and she works as a cashier at the Publix down there in Florida, and so she was saying, no, I have to work most of the time, so I don't have time to go on the ships. And then as Adrain is actually looking through this photo album, she says, oh look, there's me. Show them the picture of me. He turns it around, and you see they've gone on a trip out into the Florida Everglades, and in this shot you see a beam ship floating in the background, probably about you know about five six feet off the ground, and in the foreground you see the edge of the same craft, and she's actually climbing up a ladder getting in the
 
 [00:32:16] Art Bell:  
 Sean. Sean, let me stop you here before we go on to the next photograph. And let me ask you, because I've got to try to understand why the Pleiadians or any other race from any other place, why do they pick people like Billy Meier, like these folks in Florida, or other individuals to get really chummy with? I mean, come on board, have a ride, take photos of us, all that sort of thing. Why?
@@ -1281,7 +1281,7 @@ Not this one.
 It's certainly important to know that you've been around for a while. I guess
 
 [02:48:10] Sean David Morton:  
-We've had a hiatus of a of a couple of months because I was in Egypt and I was working on a lot of film projects, but we're back online. And as a matter of fact, the next issue of the newsletter is going to be all about the alien interview. This bizarre piece of footage has come out of Area 51. And if people are interested in ordering the back issues of the newsletter, specifically the twenty-two page interview with Adrain, that's going to be we have booklets of the newsletters that all have 12 newsletters apiece in each one, and those are $20 apiece. But all the information will be on the will be on the 310-217-7579 number. All
+We've had a hiatus of a couple of months because I was in Egypt and I was working on a lot of film projects, but we're back online. And as a matter of fact, the next issue of the newsletter is going to be all about the alien interview. This bizarre piece of footage has come out of Area 51. And if people are interested in ordering the back issues of the newsletter, specifically the twenty-two page interview with Adrain, that's going to be we have booklets of the newsletters that all have 12 newsletters apiece in each one, and those are $20 apiece. But all the information will be on the will be on the 310-217-7579 number. All
 
 [02:48:47] Art Bell:  
 Right, I can't let you get away without saying something about flight eight hundred. You know what's going on right now. I'm sure you're up on the news. Well, can you tell us anything at all?
@@ -1536,7 +1536,7 @@ Well, what if I told you that the United States is the new Jerusalem? And what i
 Well, then I'd have to think about that. Well,
 
 [03:01:00] Sean David Morton:  
-Take advantage, because that's because that's what I see. I see two holy lands. I see the old holy land, but there was a second holy land that was actually promised in the wilderness, and the second holy land would be bordered to the south by a great river, to the east and west by shining seas, and its northern border would be the top of the world. Well,
+Take advantage, because that's what I see. I see two holy lands. I see the old holy land, but there was a second holy land that was actually promised in the wilderness, and the second holy land would be bordered to the south by a great river, to the east and west by shining seas, and its northern border would be the top of the world. Well,
 
 [03:01:16] Caller 10 (Magic Christian):  
 Does this have to do also with the fulfillment of the fifteen hundred mile square new new city of Jerusalem?
