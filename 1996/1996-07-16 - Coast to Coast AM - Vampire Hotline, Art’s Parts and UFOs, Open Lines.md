@@ -982,13 +982,13 @@ Oh yeah.
 And what is it that it does?
 
 [01:21:03] Caller 15:  
-What does the blood do? Well, it's
+What does the blood do? Well,
 
 [01:21:04] Art Bell:  
-On
+Yes.
 
 [01:21:04] Caller 15:  
-The astral plane. It's like flying out to the stars.
+It's on the astral plane. It's like flying out to the stars.
 
 [01:21:09] Art Bell:  
 All right, forget the astral plane because I don't know.
@@ -1000,10 +1000,10 @@ That's where it starts, but oh, there eventually it starts to bleed through. I m
 Yes, I understand, and so then you actually seek out people. I mean,
 
 [01:21:26] Caller 15:  
-Yes, and the cowards. Well, I don't call myself a coward, but the more timid amongst us will do it by asking and finding people that want to give their blood. But there are those that enjoy taking it by force. Now, how
+Yes, and the cowards. Well, I don't call myself a coward, but the more timid amongst us will do it by asking and finding people that want to give their blood. But there are those that enjoy taking it by force, and I-
 
 [01:21:40] Art Bell:  
-Many? All right, let me stop you there. there's a lot of jokes about guys who go up to women on the street, you know, and say, "Hey, let's have sex," right? Usually, it it gets them a slap in the face. I would think going up to somebody, or even in a social circumstance, and saying something like, "Hey, how about a little blood?" just wouldn't go over. I mean, how do you get somebody to agree to that?
+Now, how many? All right, let me stop you there. there's a lot of jokes about guys who go up to women on the street, you know, and say, "Hey, let's have sex," right? Usually, it it gets them a slap in the face. I would think going up to somebody, or even in a social circumstance, and saying something like, "Hey, how about a little blood?" just wouldn't go over. I mean, how do you get somebody to agree to that?
 
 [01:22:08] Caller 15:  
 Well, there's like a mutual attraction, or on some level, you can see who's you can sense who's into that.
@@ -1063,22 +1063,22 @@ Now, in movies about vampires, they will show vampires going out and let's say I
 Yeah, I don't blame him.
 
 [01:23:49] Art Bell:  
-I never
+Really?
 
 [01:23:50] Caller 15:  
-Had animal blood.
+I've never had animal blood.
 
 [01:23:53] Art Bell:  
-You you you started off mainlining humans. Yeah,
+You you you started off mainlining humans, huh?
 
 [01:23:56] Caller 15:  
-Human blood.
+Yeah. Human blood.
 
 [01:23:57] Art Bell:  
-And what do you think that you gained from that, and what did you
+And what do you think that you gained from that, and what did you lose?
 
 [01:24:01] Caller 15:  
-Lose? Well, it's like a form of nourishment; it really is, and it came to the point where I felt like the only thing I wanted to live on was blood. I could hardly stand to eat food.
+Well, it's like a form of nourishment; it really is, and it came to the point where I felt like the only thing I wanted to live on was blood. I could hardly stand to eat food.
 
 [01:24:15] Art Bell:  
 Wow! And and for how long in your life did this go on?
@@ -1924,10 +1924,10 @@ You you were a vampire.
 Yes.
 
 [02:01:06] Art Bell:  
-You
+Uh-
 
 [02:01:06] Caller 24:  
-Have to give your soul to the devil to get into it. It's evil.
+You have to give your soul to the devil to get into it. It's evil.
 
 [02:01:10] Art Bell:  
 Well, I don't see how you get out of it. In other words, you. I don't see how there could be an ex-vampire. Once you're a vampire, you are a vampire, and once you've want. Wait a minute. Once you've given given up your soul, I don't think you can take it back.
@@ -3681,25 +3681,25 @@ I was trying to figure out this pyramid thing, and a thought occurred to me of l
 Well, I believe that these are cut and carved stones, sir, not poured.
 
 [03:18:05] Caller 51 (Phil):  
-They're
-
-[03:18:05] Art Bell:  
-They're
-
-[03:18:05] Caller 51 (Phil):  
-Positive about that,
+They're, they're positive about that, right?
 
 [03:18:07] Art Bell:  
-Right?
+Yeah, I think they are, yeah.
 
-[03:18:07] Caller 51 (Phil):  
-I think they are. Yeah. Also, I had a kind of a problem with his head, the bearded head, Mister Morning Sky had on the show. Bearded
+[03:18:08] Caller 51 (Phil):  
+Yeah. Also, I had a kind of a problem with his head, the bearded head, Mister Morning Sky had on the show, or referred to.
 
 [03:18:18] Art Bell:  
-Head. Yes.
+Bearded head. Yes.
 
 [03:18:19] Caller 51 (Phil):  
-If if it's Mary Magdalene, supposed to be her head, represents her head. What he said, yeah. I don't quite follow the beard.
+If if it's Mary Magdalene, supposed to be her head, represents her head?
+
+[03:18:24] Art Bell:  
+That's what he said, yeah.
+
+[03:18:25] Caller 51 (Phil):  
+I don't quite follow the beard.
 
 [03:18:28] Art Bell:  
 Well, it's a good point and one that I am not prepared to discuss at the moment. or don't dare. I look, there's a lot of things he said I wouldn't dare discuss. I wouldn't dare say, and I don't. I dare say I don't believe. All right, but I aired it, as I air many things. This program is designed to be an open forum, and sometimes it's one thing, sometimes it's another, many different things on many different nights. If you've not learned that yet, art, what a show! There are some incredibly creative people out there. I don't envy your job on nights like this. Well, I do. It's when I have fun. One parting line. Sounds like your wife is also a night owl, as you are. I also love the night, but I know I'm not a vampire. That's for sure. Anyway, I envy you and wish my wife loved the night also. Signed, not a vampire, just another old person suffering from a severe lack of melatonin. Well, glad to have you along. Whatever the case is, sir. West of the Rockies, you're on the air.

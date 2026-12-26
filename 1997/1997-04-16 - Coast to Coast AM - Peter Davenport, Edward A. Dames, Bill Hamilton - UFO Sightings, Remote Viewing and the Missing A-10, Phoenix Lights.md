@@ -1097,7 +1097,13 @@ Know. I know you don't. Just not
 Interested.
 
 [01:22:05] Art Bell:  
-Yeah, you don't even need to say it, Peter. We've got to go. Thank you, my friend, and we will talk to you as the occasion arises.
+Yeah, you don't even need to say it.
+
+[01:22:07] Peter Davenport:  
+Yeah.
+
+[01:22:08] Art Bell:  
+Peter, we've got to go. Thank you, my friend, and we will talk to you as the occasion arises.
 
 [01:22:11] Peter Davenport:  
 Been delightful. Thank you.

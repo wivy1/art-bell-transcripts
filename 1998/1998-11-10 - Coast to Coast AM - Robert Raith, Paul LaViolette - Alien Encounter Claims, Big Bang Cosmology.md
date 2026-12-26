@@ -1380,10 +1380,19 @@ Well, that's subjective. Sure.
 Yeah. You only, I guess, become worried if you're attached to the physical reality. If you realize it's your true essence, your soul doesn't die. huh. You shouldn't be worried about anything. But we're not necessarily saying that this is going to be as severe as it was in the past. This next event that might be coming up. In fact, there's an indication that something could happen in the next few hundred years.
 
 [02:29:03] Caller 4 (Quinton):  
-I think we're already beginning to feel kind of advance of Texas. Right. What happened when I
+I think we're already beginning to feel kind of advance effects of this.
 
-[02:29:07] Paul LaViolette:  
-say a few hundred years? I mean that doesn't rule out it might happen in five years from now.
+[02:29:06] Paul LaViolette:  
+Right. Could happen. When I say a few hundred years, I mean that doesn't rule out it might happen-
+
+[02:29:11] Art Bell:  
+In five.
+
+[02:29:12] Paul LaViolette:  
+Years from now.
+
+[02:29:12] Art Bell:  
+Yeah.
 
 [02:29:12] Caller 4 (Quinton):  
 Okay. Well, thank you. That's what I wanted to say.

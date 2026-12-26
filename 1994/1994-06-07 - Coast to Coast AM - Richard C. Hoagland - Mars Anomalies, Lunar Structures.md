@@ -336,10 +336,16 @@ Nothing.
 No. You're right. I see them only. Images. I see them only of Earth, Richard. You know they will show the technology and how it's done on Earth and so on and so on, but never the moon.
 
 [00:27:41] Richard C. Hoagland:  
-Mars. You know you see the volcanoes. We have recreated our own version with Cydonia and Dr. Carlotto and the imaging technologies at TASC, The Analytic Sciences Corporation in Reading when Mark worked there. But think back, we had three extraordinary mapping cameras on Apollos 15, 16, and 17. These were 24-inch aerial reconnaissance cameras used by the military, you know, to photograph the heck out of Cuba and pinpoint the missile silos loaded with the best high-resolution aerial film that American technology could provide. They mapped stunning orbit after orbit after orbit after orbit of the moon. And have you seen one frame that you
+Mars. You know you see the volcanoes. We have recreated our own version with Cydonia and Dr. Carlotto and the imaging technologies at TASC, The Analytic Sciences Corporation in Reading when Mark worked there. But think back, we had three extraordinary mapping cameras on Apollos 15, 16, and 17. These were 24-inch aerial reconnaissance cameras used by the military, you know, to photograph the heck out of Cuba and pinpoint the missile silos loaded with the best high-resolution aerial film that American technology could provide. They mapped stunning orbit after orbit after orbit after orbit of the moon. And have you seen one frame
 
 [00:28:25] Art Bell:  
-Mentioned? Now that you mention it, no. So where is all this stuff?
+That you mention it-
+
+[00:28:26] Richard C. Hoagland:  
+Of those photographs?
+
+[00:28:27] Art Bell:  
+Now that you mention it, no. So where is all this stuff?
 
 [00:28:29] Richard C. Hoagland:  
 Well, they dare not show it to you because it contains evidence, stunning evidence of artificial structures that they, and we'll get to who they might be, have not wanted you to see for 30 years. Brookings has been in full force, and we have been living a lie, Art, and that's what I showed the crowd at Ohio State University, and that's why they gave me a standing ovation because we've finally broken the lie.
@@ -1700,10 +1706,10 @@ How much?
 $300,000 a year.
 
 [01:32:30] Art Bell:  
-Why in the world would they turn it off while it was three
+Why in the world would they turn it off while it was still-
 
 [01:32:33] Richard C. Hoagland:  
-Hundred? I'll tell you why I think, Art. It's because the seismic data is a major clue to artificial structures on the moon. Your listener with his fax is on to it.
+For three hundred- I'll tell you why I think, Art. It's because the seismic data is a major clue to artificial structures on the moon. Your listener with his fax is on to it.
 
 Let me try to explain this because this is important because we have not only looked at the pictures, we've also looked at all of the other correlative data sets, all of the other you know instrument readings and observations, and we've got one hell of a picture, which is converging on. We've got it. We've got it nailed. There are things there that are not natural, and they're large and they're extensive and they affected the seismic instrument readings.
 
