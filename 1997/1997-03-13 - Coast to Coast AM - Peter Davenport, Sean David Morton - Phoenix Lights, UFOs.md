@@ -154,22 +154,52 @@ Malachi. Malachi used to be a professor at the University of Santa Clara, and ye
 That's correct.
 
 [00:24:15] Sean David Morton:  
-And there were just accusations that were made that were glossed over by most of the American and the European press by a black cardinal who was from the churches in South Africa who actually made the accusation that there were satanic rites and rituals actually being performed by very, very high up members of the Holy See, the high church of cardinals. And it was something that was just kind of glossed over. And hopefully something that you'll ask Malachi Malachi when he's on the show very soon because it I don't know I mean this should send shockwaves through the Catholic community that cardinals are performing black masses in St Peter's Basilica of course but
+And there were just accusations that were made that were glossed over by most of the American and the European press by a black cardinal who was from the churches in South Africa who actually made the accusation that there were satanic rites and rituals actually being performed by very, very high up members of the Holy See, the high church of cardinals. And it was something that was just kind of glossed over. And hopefully something that you'll ask Malachi when he's on the show-
+
+[00:24:47] Art Bell:  
+All right.
+
+[00:24:47] Sean David Morton:  
+Very soon, because it- yeah, I don't know. I mean, this should have sent shockwaves through the Catholic community that cardinals are-
+
+[00:24:52] Art Bell:  
+Of course.
+
+[00:24:53] Sean David Morton:  
+Performing black masses-
+
+[00:24:54] Art Bell:  
+Of course.
+
+[00:24:55] Sean David Morton:  
+In St. Peter's Basilica.
+
+[00:24:56] Art Bell:  
+Of course.
+
+[00:24:56] Sean David Morton:  
+But-
 
 [00:24:58] Art Bell:  
-But anyway he apparently wants to say something about our skies this spring so something's in the works so
+But anyway, he apparently wants to say something about our skies this spring. So something's in the works. So-
 
 [00:25:08] Sean David Morton:  
-Wonderful Malachi you could not have picked a better kinder wiser gentler man to be on your show he's a wonderful wonderful guy
+Well, wonderful. Malachi is- you could not have picked a better, kinder, wiser, gentler man to be on your show. He's a wonderful, wonderful guy.
 
 [00:25:15] Art Bell:  
-All right anyway look let us begin you don't have your own website
+All right. Anyway, look, let us begin. You don't have your own website.
 
 [00:25:20] Sean David Morton:  
-No unfortunately
+No, unfortunately.
 
 [00:25:21] Art Bell:  
-And but we've sure got one and you sent me some photographs earlier tonight and along with those photographs the text you sent me about each one is on the website. Having said that, let us most people, you know, don't have computers. So let's begin by telling the audience about each picture. Picture number 1 is of apparently a UFO. It says a taken from another UFO.
+And- but we've sure got one. And you sent me some photographs earlier tonight.
+
+[00:25:26] Sean David Morton:  
+Yes.
+
+[00:25:26] Art Bell:  
+And along with those photographs, the text you sent me about each one is on the website. Having said that, let us- most people, you know, don't have computers. So let's begin by telling the audience about each picture. Picture number 1 is of, apparently, a UFO. It says, taken from another UFO?
 
 [00:25:55] Sean David Morton:  
 Right. The well, one of the greatest UFO contact contacty cases that's just about to hit. We've sort of been standing on it for a couple of months now because we want the case investigated. Right. We don't want the case to sort of collapse and go off in a bunch of different directions, kind of like the Billy Meier case did between '75 and 1981.
@@ -303,28 +333,52 @@ I'm just relating the story as.
 No, no, I understand that. I just sort of, for the record, do you buy into all this?
 
 [00:42:03] Sean David Morton:  
-Well, when you've got a guy who's showing
+Well, when you've got a guy who's showing you-
 
 [00:42:06] Art Bell:  
-You-fair enough. The photographs are very base. I agree, look, very impressive.
+Fair enough. The photographs are very-
+
+[00:42:07] Sean David Morton:  
+Photographs of the base-
+
+[00:42:09] Art Bell:  
+I agree. Look, they're very impressive.
 
 [00:42:11] Sean David Morton:  
-If you've got a guy who's showing you pictures that he's taken of Disneyland on the ground with like seven-foot-tall guys working
+And if you've got a guy who's showing you pictures that he's taken of Disneyland on the ground-
+
+[00:42:16] Art Bell:  
+Really?
+
+[00:42:17] Sean David Morton:  
+With like seven-foot-tall guys working on-
 
 [00:42:19] Art Bell:  
-On. Oh, those I've got to see. Well, I'll
+Oh, those I've got to see.
 
 [00:42:21] Sean David Morton:  
-I'll get them to you. You know, I'm just glad that we're talking again. So we'll you know I'll I'll.
+Well, I'll get them to you. You know, I'm just glad that we're talking again. So we'll- you know, I'll-
 
 [00:42:28] Art Bell:  
-Well, we were never not talking. I mean, we just sort of went out of touch for a while. There was never any bad blood anywhere.
+Well, we were never not talking. I mean, we just sort of went out of touch for a while.
+
+[00:42:31] Sean David Morton:  
+Oh, no, of course not.
+
+[00:42:32] Art Bell:  
+There was never any bad blood anywhere, so-
 
 [00:42:33] Sean David Morton:  
-I didn't mean that. I just meant that that we've both just been so busy.
+I didn't mean that.
+
+[00:42:34] Art Bell:  
+Yeah.
+
+[00:42:34] Sean David Morton:  
+I just meant that we've both just been so busy.
 
 [00:42:39] Art Bell:  
-It's true
+It's true.
 
 [00:42:39] Sean David Morton:  
 That it's just been it's been difficult to just touch base. So I didn't mean to say it that way.
@@ -351,19 +405,28 @@ Right.
 And apparently these plasma crafts are traveling, are flying around so much down there that people are actually taking tours down there to see them.
 
 [00:43:35] Art Bell:  
-Anybody have any idea why Mexico? primarily,
+Anybody have any idea why Mexico?
 
 [00:43:39] Sean David Morton:  
-According to Carlos, because there are a massive number of earth changes that are going to take place in Mexico City. You are going to see, according to him, once again, and actually from what I've seen in my visions of this, a massive earthquake that I think will shatter and probably destroy Mexico City. And I don't really see any hope of that changing as far as this timeline is concerned. He says that these beings, and Carlos is a very nice, very humble man. His wife, Margarita, is an architect. She speaks very good English. Carlos does not speak English. Carlos does not know where these beings are from. I ask them. I say where they're from. He says I don't know. They haven't told me. I said what do you call them? He says I call them my amigos because they're just they're just my friends. He's been having these contacts for about 17 years and they've never taken him off the planet. In other words, he's never gone up to see the moon or other star systems or whatever. He claims that they take him into the Earth and that they take him into these gigantic subterranean caverns that are called the Halls of Remembrance. And in these caverns, there are these gigantic plasmoid sort of eletsoideoplasmic like eggs that he says that when you put your hands or your head inside these eggs, he says that you can hear music like Mozart or Bach and you can see flora and fauna samples of, you know, reindeer and grass and certain types of insects. And he says that all of this is being done because these beings are so afraid that mankind is going to destroy the ecological balance of the surface of the planet that they are taking, like they're actually taking samples to store inside these halls to then repopulate the surface of the earth if something terrible
+Primarily, according to Carlos, because there are a massive number of earth changes that are going to take place in Mexico City. You are going to see, according to him, once again, and actually from what I've seen in my visions of this-
+
+[00:43:53] Art Bell:  
+Mm-hmm.
+
+[00:43:54] Sean David Morton:  
+A massive earthquake that I think will shatter and probably destroy Mexico City. And I don't really see any hope of that changing as far as this timeline is concerned. He says that these beings- and Carlos is a very nice, very humble man. His wife, Margarita, is an architect. She speaks very good English. Carlos does not speak English.
+
+[00:44:14] Art Bell:  
+Huh.
+
+[00:44:14] Sean David Morton:  
+Carlos does not know where these beings are from. I ask them. I say, "Where are they from?" He says, "I don't know. They haven't told me." I said, "What do you call them?" He says, "I call them my amigos because they're just, you know, they're just my friends." He's been having these contacts for about 17 years and they've never taken him off the planet. In other words, he's never gone up to see the moon or other star systems or whatever. He claims that they take him into the Earth and that they take him into these gigantic subterranean caverns that are called the Halls of Remembrance. And in these caverns, there are these gigantic plasmoid sort of eletsoideoplasmic like eggs that he says that when you put your hands or your head inside these eggs, he says that you can hear music like Mozart or Bach and you can see flora and fauna samples of, you know, reindeer and grass and certain types of insects. And he says that all of this is being done because these beings are so afraid that mankind is going to destroy the ecological balance of the surface of the planet that they are taking, like they're actually taking samples to store inside these halls to then repopulate the surface of the earth should something terrible happen.
 
 [00:45:25] Art Bell:  
-Happens. You know how this sounds?
+You know how this sounds?
 
 [00:45:28] Sean David Morton:  
-Of course. But when you once again, I'm relating the stories for you and your listeners of the people who are talking about actually. I mean, how much more fantastic does it sound? Somebody actually taking, you know, film or video or photographs of UFOs that actually appear on command. Let me. Another thing I'll send you to Art is let me send you the video that we have from Carlos, where Carlos sets up a video camera out the window of his kitchen, goes out in front of the camera at night, shines the flashlight on himself, walks into a field about 50 yards away, is shining the flashlight on himself, and the craft literally from out of nowhere physically appears above him and just hangs there for about twenty solid minutes, and then just you know as as as
-
-[00:46:09] Sean David Morton:  
-Just the way it came.
+Oh, of course. But when you- once again, I'm relating the stories for you and your listeners of the people who are talking about actually- I mean, how much more fantastic does it sound, somebody actually taking, you know, film or video or photographs of UFOs that actually appear on command? Let me- another thing I'll send you too, Art, is let me send you the video that we have from Carlos, where Carlos sets up a video camera out the window of his kitchen, goes out in front of the camera at night, shines the flashlight on himself, walks into a field about 50 yards away, is shining the flashlight on himself, and the craft literally from out of nowhere physically appears above him and just hangs there for about twenty solid minutes, and then just, you know, as- just the way it came, it-
 
 [00:46:10] Art Bell:  
 All right. To summarize for everybody, if you go back to the Billy Meier case or what you have been describing, these are basically UFOs that communicate telepathically, that can be almost called on to appear, or in some cases they will announce they are going to appear. I think back in the Billy Meier case, and can be literally called mentally at any time. So the question is begged, Sean. Do you think these really are craft from elsewhere, or could these be creations of the ID? It's an important question,
@@ -684,19 +747,25 @@ He tells me, as do others, by the way, somewhere out in just about the timeline 
 And what year does he see this happening?
 
 [01:16:58] Art Bell:  
-He sees this happening. It seems to me right around just past the turn of the century. I'm trying to recall exactly what he said, but the dates are close. Any thoughts on that?
+He sees this happening. It seems to me right around just past the turn of the century. I'm trying to recall exactly what he said, but the dates are close.
+
+[01:17:07] Sean David Morton:  
+Hmm.
+
+[01:17:08] Art Bell:  
+Any thoughts on that?
 
 [01:17:10] Sean David Morton:  
-No, because I see humanity progressing beyond then. I do see. He
+No, because I see humanity progressing beyond then. I do see-
 
 [01:17:15] Art Bell:  
-Doesn't say they won't. He says there is some massive spiritual event that's going to occur.
+He doesn't say they won't. He says there is some massive spiritual event that's going to occur.
 
 [01:17:22] Sean David Morton:  
-I would agree with that, and I think it has to do with 1999. I think a lot of it. I think you're going to see a major bulk of the earth changes. We're talking about the earthquakes and a lot of the massive stuff that's going to occur is going to occur between February and probably June of 1998. It fits in with a number of cycles as far as the United States goes, a number of planetary cycles, a number of astrological cycles. And I'm not exactly sure what the kingdom of heaven means. Does it mean that it's a spiritual place that people finally learn how to become free and independent individual? Do they stop listening to all the crap and all the malarkey that's being down their throats by, you know, the major media and the governments and people constantly lying to them. Do they just start giving that up, and do they start coming out of the cities? I mean, my theory is they start literally coming out of the cities and starting to legitimately, for the first time, really forming these spiritual communities because I see a 40-year period between 1999 and the year 2039 that I call the second exodus, and it's very much like the Hebrews that are being led out of Egypt that had to forget being slaves and serving the Egyptian gods and learn how to be free again and worship God and understanding that the Lord is their shield and their strength, and then it took the next generation to take the promised land because they knew how to be free and live responsibly. And what do you
+I would agree with that, and I think it has to do with 1999. I think a lot of it. I think you're going to see a major bulk of the earth changes. We're talking about the earthquakes and a lot of the massive stuff that's going to occur is going to occur between February and probably June of 1998. It fits in with a number of cycles as far as the United States goes, a number of planetary cycles, a number of astrological cycles. And I'm not exactly sure what the kingdom of heaven means. Does it mean that it's a spiritual place that people finally learn how to become free and independent individual? Do they stop listening to all the crap and all the malarkey that's being rammed down their throats by, you know, the major media and the governments and people constantly lying to them? Do they just start giving that up, and do they start coming out of the cities? I mean, my theory is they start literally coming out of the cities and starting to legitimately, for the first time, really forming these spiritual communities because I see a 40-year period between 1999 and the year 2039 that I call the second exodus, and it's very much like the Hebrews that are being led out of Egypt that had to forget being slaves and serving the Egyptian gods and learn how to be free again and worship God and understanding that the Lord is their shield and their strength, and then it took the next generation to take the promised land because they knew how to be free and live responsibly. And-
 
 [01:18:42] Art Bell:  
-What do you think is going to drive this? Any idea?
+And what do you think is going to drive this? Any idea?
 
 [01:18:46] Sean David Morton:  
 I think it's going to be the collapse of material civilization. I mean, I literally think that it's going to be sort of an implosion, not only of the material economic system that we have now, the end of I guess you know the petroleum based oil structures, a true information revolution, a true revolution as far as energy goes. That's going to individualize a lot of what's going on.
@@ -1278,13 +1347,13 @@ Of '93. Yes. All right. That's good because a lot of newsletters, Sean, start up
 Not this one.
 
 [02:48:08] Art Bell:  
-It's certainly important to know that you've been around for a while. I guess
+It's fairly important to know that you've been around for a while, and I guess you have.
 
 [02:48:10] Sean David Morton:  
-We've had a hiatus of a couple of months because I was in Egypt and I was working on a lot of film projects, but we're back online. And as a matter of fact, the next issue of the newsletter is going to be all about the alien interview. This bizarre piece of footage has come out of Area 51. And if people are interested in ordering the back issues of the newsletter, specifically the twenty-two-page interview with Adrain, that's going to be we have booklets of the newsletters that all have 12 newsletters apiece in each one, and those are $20 apiece. But all the information will be on the will be on the 310-217-7579 number. All
+Well, we've had a hiatus of a couple of months because I was in Egypt and I was working on a lot of film projects, but we're back online. And as a matter of fact, the next issue of the newsletter is going to be all about the alien interview. This bizarre piece of footage has come out of Area 51. And if people are interested in ordering the back issues of the newsletter, specifically the twenty-two-page interview with Adrain, that's going to be- we have booklets of the newsletters that all have 12 newsletters apiece in each one, and those are $20 apiece. But all the information will be on the 310-217-7579 number.
 
 [02:48:47] Art Bell:  
-Right, I can't let you get away without saying something about flight eight hundred. You know what's going on right now. I'm sure you're up on the news. Well, can you tell us anything at all?
+All right, I can't let you get away without saying something about flight eight hundred. You know what's going on right now. I'm sure you're up on the news. Well, can you tell us anything at all?
 
 [02:48:59] Sean David Morton:  
 The biggest problem leading up to that has been the fact that it used to be that old that the B two bombers used to target things out in the middle of the Nevada desert, and they're not doing that anymore. They're actually targeting U.S. cities. I mean, they're doing war games over major cities where they're calculating dropping bombs at 40,000 feet, and the I mean, it's my personal belief after seeing all the evidence that's been presented that why would the Pentagon want to stonewall this thing unless it was in fact a U.S. naval reconnaissance, it was a war game of some kind that I think got out of hand. I knew somebody that was actually on that the beach out there in New York who actually saw the flash of light going up towards the plane, and there were a number of helicopters in the area that were actually playing war games with submarines, where the submarines would actually shoot surface air missiles up to hit a target that was being dragged behind a series of choppers. And I personally believe that there was also another piece of evidence that was taken from a U.S. spy satellite that captured photographic evidence of a missile following a path from the ocean directly into the 747 airliner, and that's all been stonewalled by the military. So I think it was surface air guided missile. There's also been numerous reports of blue lightning, a Star Wars type laser weapon system that's been operating right off the New Jersey coast. So it's been reported that the FBI probe of the airliner crash is being totally stonewalled by the Pentagon, which is withholding all the vital evidence concerning the crash. So I personally think it was a military maneuver that just got out of hand, exactly like they blew up the 747 in the Persian Gulf War that was coming at the remember the the Iranian airliner that they blew out of the sky.
