@@ -820,7 +820,7 @@ Really?
 Yes, really.
 
 [01:33:21] Caller 15 (Brian):  
-Okay. Well, I wanted to suggest a couple ideas for him if he wanted to approach something in the scientific term, and that might lead him into some some more spiritual terms, and that would be reading some books by the man by the name of Deepak Chopra.
+Okay. Well, I wanted to suggest a couple ideas for him if he wanted to approach something in the scientific term, and that might lead him into some more spiritual terms, and that would be reading some books by the man by the name of Deepak Chopra.
 
 [01:33:37] Art Bell:  
 Yeah. Well, trying to lead Charlie to something spiritual, sir, is like trying to get a horse to eat steel rods. So, you know, I appreciate the suggestion, but I don't think he's going to add that immediately to his reading list.

@@ -266,7 +266,7 @@ I you know I'm having a difficult time remembering exactly what his injury was, 
 Do you know how he got that injury? In other words, as a direct result of this object, or did he bump into something?
 
 [00:11:55] Robert Salas:  
-No, I. It's kind of strange when we were relieved later that morning, and I went up to talk to him, the man that had been injured had already left, and and our helicopter was waiting for us to take us back because they wanted to debrief us right away. So I had the I didn't have very much time to talk to this guard about any details of this injury.
+No, I. It's kind of strange when we were relieved later that morning, and I went up to talk to him, the man that had been injured had already left, and our helicopter was waiting for us to take us back because they wanted to debrief us right away. So I had the I didn't have very much time to talk to this guard about any details of this injury.
 
 [00:12:20] Art Bell:  
 All right. So anyway, somebody was injured. The object was there hovering.

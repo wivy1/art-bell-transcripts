@@ -422,7 +422,7 @@ All right. Just before we do, though, I noted when I talked to you earlier, I sa
 We actually were, and fortunately, it missed us. But later on the show, I think we can talk about why what we're about to talk about is so important for helping everybody on the hurricane coasts deal with hurricanes. And also here in the Bahamas and on the east coast of the U.S., we have another potential big problem that we'll talk about a little later.
 
 [00:47:03] Art Bell:  
-Still, when that thing came by, it was a giant mother, and I-I bet you guys looked at that and said, "Oh, jeez, you know, if that hits us, we're toast."
+Still, when that thing came by, it was a giant mother, and I bet you guys looked at that and said, "Oh, jeez, you know, if that hits us, we're toast."
 
 [00:47:11] Douglas Mulhall:  
 Well, especially seeing as the plane stopped flying out about three days before.

@@ -92,7 +92,7 @@ What is that like? I mean, you said hot ash falling in your face. What is it? Wo
 You know, sometimes you just know something within.
 
 [00:09:05] Lee Elders:  
-Yeah, I mean, we felt very comfortable about it after the initial shock wore off. The ash was there was a strong prevailing wind blowing, and the ash was being taken away from us, so that there wasn't any poisonous fumes or anything like that. We weren't in danger of that, but the ash became it became disturbing after a while because we tried to sleep and would have to pull the sleeping bags up over our faces to keep from being pelted by ash and and these small granule type things that were coming down.
+Yeah, I mean, we felt very comfortable about it after the initial shock wore off. The ash was there was a strong prevailing wind blowing, and the ash was being taken away from us, so that there wasn't any poisonous fumes or anything like that. We weren't in danger of that, but the ash became it became disturbing after a while because we tried to sleep and would have to pull the sleeping bags up over our faces to keep from being pelted by ash and these small granule type things that were coming down.
 
 [00:09:39] Art Bell:  
 All right, now it must have grabbed you that the moment was there. In other words, if UFOs are attracted to volcanoes, they must surely be attracted to erupting volcanoes. So I'm sure that occurred to you.

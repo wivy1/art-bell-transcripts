@@ -587,7 +587,7 @@ All right, you two hold on right there. We'll pick it up right at that point. We
 Back to my guests Travis Walton, Mike Rogers. Before we resume the story in the corridor of the ship or whatever it was, I would like you all to know a couple of things. One, there is a web page up for Travis and and Mike, and the whole Fire in the Sky experience. Now I contacted my Quick Draw web page master, Keith Rowland, and he has put in a link. So guess what, folks? You can go to my web page, and just jump over to the Fire in the Sky web page. I suggest you go take a look. It is incredible. So it's `www.artbell.com`. That's `www.artbell.com`, and you will see a link there to be able to jump right over to the Fire in the Sky web page. In addition, the book, a comprehensive book with a lot of new information, which we are yet to get to, by the way, new information on the whole Fire in the Sky business, is now available nationwide in your favorite bookstore. How do they get it, Mike?
 
 [00:43:14] Mike Rogers:  
-Well, you can order direct. Some some bookstores have it in stock if they've already sold out or if they haven't got it yet. Just ask the bookstores. Fire in the Sky, the Walton Experience. That's how to get it.
+Well, you can order direct. Some bookstores have it in stock if they've already sold out or if they haven't got it yet. Just ask the bookstores. Fire in the Sky, the Walton Experience. That's how to get it.
 
 [00:43:27] Art Bell:  
 All right. You say they could order direct. Is there a telephone number?
@@ -1442,7 +1442,7 @@ Oh, you have reason to believe there may be sort of a magic day when somebody sa
 Well, we've uncovered some leads, and people are uncovering bits, pieces of evidence all the time.
 
 [01:35:27] Mike Rogers:  
-Yeah, as time goes by, it seems like every couple of months go by, somebody uncovers some some new piece of information, something new that shines a whole new light on things and gets closer to some of the answers we've all been looking for for so many years. I personally think it goes far beyond that. I think that that we're being over the years here we've been prepared.
+Yeah, as time goes by, it seems like every couple of months go by, somebody uncovers some new piece of information, something new that shines a whole new light on things and gets closer to some of the answers we've all been looking for for so many years. I personally think it goes far beyond that. I think that that we're being over the years here we've been prepared.
 
 [01:35:47] Travis Walton:  
 We're being prepared.

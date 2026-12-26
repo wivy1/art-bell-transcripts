@@ -252,7 +252,7 @@ From Viking, from the Viking NASA imagery.
 God, that's it. It's impossible, Richard. Now the only now, what can we imagine might have happened here? Did he confirm that the trailer face matched the movie face?
 
 [00:16:26] Richard C. Hoagland:  
-That we have not yet done. However, tonight we have some some new news. One of our correspondents has found an article, and I'm trying to get a hard copy, where De Palma was interviewed many months ago.
+That we have not yet done. However, tonight we have some new news. One of our correspondents has found an article, and I'm trying to get a hard copy, where De Palma was interviewed many months ago.
 
 [00:16:38] Art Bell:  
 Yes,
@@ -1058,7 +1058,7 @@ That's exactly right because hers is the most popular of these sorts of shows. I
 Has anybody ever collected these before that you wrote this book?
 
 [01:11:43] Richard Roeper:  
-There have been some some studies on urban legends. In fact, there's a you know to give credit where it's due. There's a professor named Jan Harold Brunvand who's actually an expert in the field of folklore and mythology, and he's been writing about this for some time. A lot of the urban legends I have in the book are newer ones. That's why I didn't talk too much about some of the urban legends from the '50s because I felt like they've been well documented. But especially the ones that are internet related and have either been spread on the internet or about the internet. Those are fairly new ones.
+There have been some studies on urban legends. In fact, there's a you know to give credit where it's due. There's a professor named Jan Harold Brunvand who's actually an expert in the field of folklore and mythology, and he's been writing about this for some time. A lot of the urban legends I have in the book are newer ones. That's why I didn't talk too much about some of the urban legends from the '50s because I felt like they've been well documented. But especially the ones that are internet related and have either been spread on the internet or about the internet. Those are fairly new ones.
 
 [01:12:15] Art Bell:  
 Oh, there's a lot of them about the internet. Messages saying that legislation has just been passed that you will have to pay by the minute on your telephone, which they probably considered, and various other things that all are meant to scare you to death if you're an internet user.

@@ -2507,7 +2507,7 @@ So you believe it could be?
 I think it could be, but I'll tell you something. If two societies that different ever came into contact with each other, I think it would be very very awful. So I think science, the people in charge, are probably correct.
 
 [03:04:44] Art Bell:  
-We actually agree with each other on one thing. That's good. All right, Charles. Thank you. Next time you call, be sure and point out to us all, please, the difference between any any semi-automatic weapon and those banned. I'll tell you what it is. It's only cosmetic. Kind of like your argument, cosmetic.
+We actually agree with each other on one thing. That's good. All right, Charles. Thank you. Next time you call, be sure and point out to us all, please, the difference between any semi-automatic weapon and those banned. I'll tell you what it is. It's only cosmetic. Kind of like your argument, cosmetic.
 
 [03:06:23] Caller 26:  
 I'm the guy that talked to you about what made the Earth wobble. It's like the wheel. We put the weight on it, and you put a weight on the wheel, and it keeps the tire from shaking and wobbling.

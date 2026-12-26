@@ -587,7 +587,7 @@ Well, I met him a few weeks ago, and he turns out to be really brilliant. Oh man
 That's right.
 
 [00:52:29] Whitley Strieber:  
-That that the methodology by which the pyramid of Giza was built is unknown. That the means by which the sarcophagus in that pyramid was hollowed out, they used a drill press with an 8 ton weight to core that sarcophagus. We've got the cores. The angle of declension on those cores indicates the presence of an 8 ton drill press. There's a big problem with that. This was an early Iron Age thing. They did not know how to make any any kind of metal that could withstand an 8 ton press against granite.
+That that the methodology by which the pyramid of Giza was built is unknown. That the means by which the sarcophagus in that pyramid was hollowed out, they used a drill press with an 8 ton weight to core that sarcophagus. We've got the cores. The angle of declension on those cores indicates the presence of an 8 ton drill press. There's a big problem with that. This was an early Iron Age thing. They did not know how to make any kind of metal that could withstand an 8 ton press against granite.
 
 [00:53:08] Art Bell:  
 So really, a lot of what he says underscores a lot of what you're saying, and vice versa. Oh
@@ -751,7 +751,7 @@ Well, that sounds good, but it's not going to happen.
 [01:07:49] Whitley Strieber:  
 No, it's not. And I'll tell you why it's not. Because the politicians in power, the people in power, they like that black hole to drop a lot of money into into their own into their own districts and so forth. I mean, of course.
 
-And in addition to that, the FBI gets stuff on these guys, and they come under control, and and they come to the point where there's things they can and can't do. I mean, I've seen that happen with federal judges right in my hometown.
+And in addition to that, the FBI gets stuff on these guys, and they come under control, and they come to the point where there's things they can and can't do. I mean, I've seen that happen with federal judges right in my hometown.
 
 [01:08:15] Art Bell:  
 All right, let's go back to the phones. West of the Rockies, you're on the air with Whitley Strieber. Hi.

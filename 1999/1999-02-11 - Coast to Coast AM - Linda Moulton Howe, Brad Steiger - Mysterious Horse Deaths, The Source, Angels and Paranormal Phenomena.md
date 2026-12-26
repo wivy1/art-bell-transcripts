@@ -1473,7 +1473,7 @@ Sherry, of course, is the Bible prophecy buff, as wouldn't surprise you, of cour
 The Steiger household, yes.
 
 [02:15:21] Brad Steiger:  
-And we see things basically the same. I think she may be, you know, she would probably hear a little bit more to what Lindsey is feeling. I feel again that it's an opportunity for all. I guess the only objection I have to some some points of view is that they seem to limit it to a certain group of people.
+And we see things basically the same. I think she may be, you know, she would probably hear a little bit more to what Lindsey is feeling. I feel again that it's an opportunity for all. I guess the only objection I have to some points of view is that they seem to limit it to a certain group of people.
 
 [02:15:50] Art Bell:  
 Well, I really, really enjoyed. He was a wonderful interview. He was. He obviously believes everything that he says.

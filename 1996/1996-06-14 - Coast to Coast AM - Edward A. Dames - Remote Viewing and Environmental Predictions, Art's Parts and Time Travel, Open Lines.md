@@ -17,7 +17,7 @@ Oh, I'm so glad to have you back. You're a lot of fun. Well, fun might not be th
 No, no, it's not. It's not at all.
 
 [00:04:11] Art Bell:  
-Well, you know, this guy, since the fact, seemed to feel that you were hiding your connections from the Defense Intelligence Agency and and the Pentagon and so forth. And in fact, let's hear a little history of when you were in the military.
+Well, you know, this guy, since the fact, seemed to feel that you were hiding your connections from the Defense Intelligence Agency and the Pentagon and so forth. And in fact, let's hear a little history of when you were in the military.
 
 [00:04:30] Edward A. Dames:  
 Well, I enlisted as a paratrooper in 1967. I took a short break to go to Berkeley, University of California at Berkeley, where I was the distinguished military graduate from Berkeley's ROTC program in 1978. And after being commissioned, served some time with the Second Armored Cavalry Regiment in Nuremberg, Germany, as an electronic warfare officer. I was recruited from that assignment to go into the world of black intelligence, and there my odyssey began.
@@ -1482,7 +1482,7 @@ Ah, Charlie, liberal in California.
 Hey, hey, hey.
 
 [02:16:06] Caller 3 (Charlie):  
-Yeah. Well, I must say, all these vicious attacks on Bill Clinton seem to temporarily be giving that elderly gentleman some some hope.
+Yeah. Well, I must say, all these vicious attacks on Bill Clinton seem to temporarily be giving that elderly gentleman some hope.
 
 [02:16:18] Art Bell:  
 Vicious attacks by people like Mr. Freeh of the FBI? Is that you're referring to?

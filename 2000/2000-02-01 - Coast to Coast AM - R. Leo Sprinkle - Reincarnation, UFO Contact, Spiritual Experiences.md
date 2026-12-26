@@ -2064,7 +2064,7 @@ Something like that.
 Well, I've been-I'm kind of a miner myself, and I've been in the caves really. I mean, talking deep in the earth, and there is kind of a that you can feel kind of a remnants from the center of the earth.
 
 [02:35:36] Art Bell:  
-I don't know about the center, but by the way, that reminds me. Thank you. I'm going to have Bonnie Crystal on again. She's a caver, and there is some some proprietary information that she has, and she wants to tell you about it. She's trying to figure a way to do it. Some amazing information, and I guess I can't say more than that. She'll have to figure out how to tell you. So that what she has discovered is remains a secret for a while. It must. A wild card line, you're on the air. Hello.
+I don't know about the center, but by the way, that reminds me. Thank you. I'm going to have Bonnie Crystal on again. She's a caver, and there is some proprietary information that she has, and she wants to tell you about it. She's trying to figure a way to do it. Some amazing information, and I guess I can't say more than that. She'll have to figure out how to tell you. So that what she has discovered is remains a secret for a while. It must. A wild card line, you're on the air. Hello.
 
 [02:36:14] Caller 22 (Lowell):  
 Oh, I'm making radio. Hang a second.

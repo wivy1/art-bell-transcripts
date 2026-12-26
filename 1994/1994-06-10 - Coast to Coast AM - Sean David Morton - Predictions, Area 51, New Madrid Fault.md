@@ -411,7 +411,7 @@ Mm-hmm. They're six seven hundred dollars.
 Yeah, that's right.
 
 [00:41:22] Sean David Morton:  
-But there is some some saucer stuff going on out there, and that would make total sense if it if it's a surveillance and reconnaissance project. When we were out there in ninety ninety one, whoever was flying those things didn't look like they knew how. I mean, they were zipping back and forth, and the one that I saw that was real low was sort of bumping into Joshua trees and what have you.
+But there is some saucer stuff going on out there, and that would make total sense if it if it's a surveillance and reconnaissance project. When we were out there in ninety ninety one, whoever was flying those things didn't look like they knew how. I mean, they were zipping back and forth, and the one that I saw that was real low was sort of bumping into Joshua trees and what have you.
 
 [00:41:38] Art Bell:  
 Really? You think it was on the job training with new technology?
@@ -1613,7 +1613,7 @@ There there you go.
 Excuse as to why though? How?
 
 [02:06:33] Sean David Morton:  
-Well, I can tell you that the Montel Williams show may or may not be on the air next year. Montel has a production company. He's working on a one hour drama series starring himself called The Education of Mister Waters. He really doesn't want to do the talk show thing anymore. He wants to get into acting, and he was supposedly shooting this pilot, or he had some some conflict of interest with our shooting schedule or something. That's how it was told to me.
+Well, I can tell you that the Montel Williams show may or may not be on the air next year. Montel has a production company. He's working on a one hour drama series starring himself called The Education of Mister Waters. He really doesn't want to do the talk show thing anymore. He wants to get into acting, and he was supposedly shooting this pilot, or he had some conflict of interest with our shooting schedule or something. That's how it was told to me.
 
 [02:06:56] Art Bell:  
 All right, well, that's not a very good reason not to do what he promised.

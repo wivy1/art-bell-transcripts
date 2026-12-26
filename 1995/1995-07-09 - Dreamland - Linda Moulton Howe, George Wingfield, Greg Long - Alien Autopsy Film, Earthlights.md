@@ -450,7 +450,7 @@ The problem is with Yakima, he never really showed any direct correspondence in 
 All right, Greg, hold it right there. We'll be right back with you. I know there will be a lot of people who will have reports for you. People who have seen balls of light or even beings of light. Because we have had many, many, many such reports. So it is an interesting area to look into, and we'll do more of it in a moment.
 
 [00:59:18] Greg Long:  
-Get in touch with George Wingfield who was on earlier with Linda Moulton Howe. I know that he has some reports of balls of light that are associated with those. There are some news clippings I have from several years ago in which observers had reported some some orange balls of light. That's fascinating. There may be something going on there. Sort of opens a Pandora's box now.
+Get in touch with George Wingfield who was on earlier with Linda Moulton Howe. I know that he has some reports of balls of light that are associated with those. There are some news clippings I have from several years ago in which observers had reported some orange balls of light. That's fascinating. There may be something going on there. Sort of opens a Pandora's box now.
 
 Not only do we have earthquakes, but we have sometimes the Bigfoot associated with ball of light sightings. We have abductions, and now we have corn crop circles. So
 

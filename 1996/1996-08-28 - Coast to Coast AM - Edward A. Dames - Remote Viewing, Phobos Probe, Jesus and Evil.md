@@ -383,7 +383,7 @@ We what we can do is acquire that as a target, and we can detail out, we can ske
 Not specific speech. In other words, what about senses, taste, smell? All
 
 [00:36:15] Edward A. Dames:  
-Those things are primal. Yes, those are our trainees are taught to do that in day two of our training course. Smells, taste, sounds, temperatures, colors, all all of the senses plus some other senses that we teach. The ability to discern infrasonic and ultrasonic and magnetics are available to our remote viewers, and and those bypass imagination for the most part.
+Those things are primal. Yes, those are our trainees are taught to do that in day two of our training course. Smells, taste, sounds, temperatures, colors, all all of the senses plus some other senses that we teach. The ability to discern infrasonic and ultrasonic and magnetics are available to our remote viewers, and those bypass imagination for the most part.
 
 [00:36:40] Art Bell:  
 All right, Major, hold tight, relax. We'll be right back to you. Major Ed Dames is my guest. This is CBC.
@@ -1028,7 +1028,7 @@ And and that area subsumed under that are studies on the soul. For our company, 
 Major, are there some things that even with remote viewing capability, this may be an example of one of those things that simply will not be known?
 
 [01:28:31] Edward A. Dames:  
-I think that that there probably are. We've run into some some pretty difficult problems. Ideas of afterlife or prelife being one of them. It may not be that it's inscrutable. It may be that we just don't have the proper software, if you will, the proper paradigms in place to these things. May be beyond our ken presently, and they may not be that remote viewing can't discern them properly. We just may not have the ability to convert them into concepts that we presently are understand.
+I think that that there probably are. We've run into some pretty difficult problems. Ideas of afterlife or prelife being one of them. It may not be that it's inscrutable. It may be that we just don't have the proper software, if you will, the proper paradigms in place to these things. May be beyond our ken presently, and they may not be that remote viewing can't discern them properly. We just may not have the ability to convert them into concepts that we presently are understand.
 
 [01:29:10] Art Bell:  
 All right. Do remote viewers have more difficulty, or is there a degree of difficulty greater or lesser in viewing the present, the future, or the past?
@@ -1172,7 +1172,7 @@ I don't know what Nostradamus was doing in terms of Clairvoyant activity in term
 Easily. Is there? We do live in a very different age, and you don't have to couch your results as he did in quatrains. However, are there dangers for you in this modern day and age? If not being burned at the stake physically, you can certainly be burned at the stake in the media.
 
 [01:40:43] Edward A. Dames:  
-Actually, I'm fairly used to that. But because of the replicability, the actual competence, fact that we have in our work and our ability to do things the right way, we can counteract any negative media because we can produce real results. Sure, we can demonstrate it for the camera. In fact, we're doing that with several documentaries. We're demonstrating for the camera that what the actuality and the validity of remote viewing work in the next year, of course, on things like the work that we're doing now will help to support that. Yes, we will continue to be burned. The vultures are hovering. This is an extremely controversial discipline that's ahead of its time in some ways, but but in other ways it's not. It's people who tend to criticize technical remote viewing are being left behind. There's too much support. There's too much truth in what's going on, and people are discerning it.
+Actually, I'm fairly used to that. But because of the replicability, the actual competence, fact that we have in our work and our ability to do things the right way, we can counteract any negative media because we can produce real results. Sure, we can demonstrate it for the camera. In fact, we're doing that with several documentaries. We're demonstrating for the camera that what the actuality and the validity of remote viewing work in the next year, of course, on things like the work that we're doing now will help to support that. Yes, we will continue to be burned. The vultures are hovering. This is an extremely controversial discipline that's ahead of its time in some ways, but in other ways it's not. It's people who tend to criticize technical remote viewing are being left behind. There's too much support. There's too much truth in what's going on, and people are discerning it.
 
 [01:41:47] Art Bell:  
 All right, Wildcard Line, you're on the air with Major Ed Dames.

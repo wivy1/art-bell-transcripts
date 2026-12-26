@@ -348,7 +348,7 @@ Occasionally, what will happen is that I'll if it's something very very importan
 Sure.
 
 [00:32:56] Gordon-Michael Scallion:  
-You know, sometimes I'll actually hear a voice, an inner voice in my head that will, in fact, on the the April 22, '92 L.A. quake and the June 28, a voice told me a range of a week. It gave me a week range, and the same thing on Hurricane Andrew. So I had some some kind of an inner voice said it's going to occur between this date and this date. That doesn't happen very often. It seems to happen, maybe one in a hundred times. Otherwise, I just have to really pay attention, write every detail I down I can about the vision. Wait for it to occur three times and hope I have enough information.
+You know, sometimes I'll actually hear a voice, an inner voice in my head that will, in fact, on the the April 22, '92 L.A. quake and the June 28, a voice told me a range of a week. It gave me a week range, and the same thing on Hurricane Andrew. So I had some kind of an inner voice said it's going to occur between this date and this date. That doesn't happen very often. It seems to happen, maybe one in a hundred times. Otherwise, I just have to really pay attention, write every detail I down I can about the vision. Wait for it to occur three times and hope I have enough information.
 
 [00:33:38] Art Bell:  
 All right, now comes one of those predictions that I warned everybody about. This is a shocker, and with the Richter scale reading of the earthquake in Japan in mind, tell us what you're predicting for the Palm Springs area.

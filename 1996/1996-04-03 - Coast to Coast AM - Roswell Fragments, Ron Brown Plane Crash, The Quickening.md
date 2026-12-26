@@ -1299,7 +1299,7 @@ True.
 So, I take it you're not willing to disclose the precise method.
 
 [01:37:05] Caller 19 (Scott):  
-I can give some some guidelines.
+I can give some guidelines.
 
 [01:37:08] Art Bell:  
 All right.

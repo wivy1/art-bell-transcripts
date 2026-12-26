@@ -1591,7 +1591,7 @@ I had a Kenwood TS-930.
 And it's still got tubes in it, glow in the dark tubes, and I'm not giving it up.
 
 [01:50:33] Caller 17:  
-You know what? I, I wouldn't blame you because I had a TS-930 with automatic antenna tuner and the whole nine yards.
+You know what? I wouldn't blame you because I had a TS-930 with automatic antenna tuner and the whole nine yards.
 
 [01:50:39] Art Bell:  
 Yeah.

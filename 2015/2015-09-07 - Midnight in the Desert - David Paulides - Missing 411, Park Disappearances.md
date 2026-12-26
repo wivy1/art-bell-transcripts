@@ -157,7 +157,7 @@ I didn't write a check. That's for sure.
 Good,
 
 [00:14:38] David Paulides:  
-But so that that outlined us some some important points, and it was pretty obvious from the get go that they didn't want that information getting out.
+But so that that outlined us some important points, and it was pretty obvious from the get go that they didn't want that information getting out.
 
 [00:14:47] Art Bell:  
 Apparently not.

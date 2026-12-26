@@ -2294,7 +2294,7 @@ That that just sort of looks. Now you know the probe itself could be pretty smal
 Because because that's something we would do.
 
 [02:35:55] Seth Shostak:  
-Yeah, possibly would. Yeah, you know you have to probably send out a lot of probes. I mean there you know there's some constraints here, but sending a probe the size of a baseball or something like that, you know, that just sort of hangs around in somebody's solar system and and takes pictures or listens to the radio or does something until somebody wakes up in that solar system. In other words, until some intelligent life form appears and wakes this probe up.
+Yeah, possibly would. Yeah, you know you have to probably send out a lot of probes. I mean there you know there's some constraints here, but sending a probe the size of a baseball or something like that, you know, that just sort of hangs around in somebody's solar system and takes pictures or listens to the radio or does something until somebody wakes up in that solar system. In other words, until some intelligent life form appears and wakes this probe up.
 
 [02:36:18] Art Bell:  
 That's right. And

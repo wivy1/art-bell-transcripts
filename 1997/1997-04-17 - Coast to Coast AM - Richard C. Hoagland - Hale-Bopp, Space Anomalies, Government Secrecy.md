@@ -980,7 +980,7 @@ This is not ice crystals. It's not debris. It's not rockets. It's not meteors. I
 Yeah.
 
 [01:39:03] Richard C. Hoagland:  
-Then decide to move in another direction and rendezvous with each other, and twinkle. And there's one portion where, and this is really amazing. And I didn't notice it until I looked at the tape a couple, three or four times. When you have a chunk of ice in space or or debris, it normally is not just sitting there. It's moving in a certain direction. It continues to move.
+Then decide to move in another direction and rendezvous with each other, and twinkle. And there's one portion where, and this is really amazing. And I didn't notice it until I looked at the tape a couple, three or four times. When you have a chunk of ice in space or debris, it normally is not just sitting there. It's moving in a certain direction. It continues to move.
 
 [01:39:25] Art Bell:  
 Absolutely.

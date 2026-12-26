@@ -57,7 +57,7 @@ Yeah. I mean,
 Where is it falling from?
 
 [00:14:01] Caller 1 (Jim):  
-Well, I got-I got a feeling it's going to be some some particles that are going to be coming off a Hale-Bopp.
+Well, I got-I got a feeling it's going to be some particles that are going to be coming off a Hale-Bopp.
 
 [00:14:08] Art Bell:  
 No.

@@ -758,7 +758,7 @@ Of course, that was the dilemma that was posed very very well, I thought, in tha
 Same idea.
 
 [01:05:40] Michael Lindemann:  
-And as a matter of fact, some some real live UFO investigators have been approached in very much that way. Jacques Vallée is one of them who has actually been approached in more or less that way. It to be perfectly honest, I think I would turn the offer down, Art, and I don't think I'd have a terribly hard time doing it. And I'll tell you why, because I think that at bottom it's an extremely cynical offer. I think our government is absolutely up to it.
+And as a matter of fact, some real live UFO investigators have been approached in very much that way. Jacques Vallée is one of them who has actually been approached in more or less that way. It to be perfectly honest, I think I would turn the offer down, Art, and I don't think I'd have a terribly hard time doing it. And I'll tell you why, because I think that at bottom it's an extremely cynical offer. I think our government is absolutely up to it.
 
 [01:06:07] Art Bell:  
 But here, let me convince you. We do have contact with these aliens. We're proceeding. There will come a time when we can tell, but not right now. It would be dangerous for them, dangerous for us. Many people would die. There might be riots, Mr. Lindemann. We really need your help.

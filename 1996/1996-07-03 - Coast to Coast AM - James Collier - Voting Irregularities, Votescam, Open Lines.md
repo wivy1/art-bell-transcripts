@@ -2059,7 +2059,7 @@ Yeah. You have.
 Yeah. Mike Wallace. Believe me, the story of Mike Wallace is in the book in the lead par. No, no, no. Paragraph in Gaeton Fonzi's story about Brian Ross is in there. He wrote that.
 
 [01:38:34] Art Bell:  
-No, I'm asking whether you have Wallace on videotape or audiotape or any any recorded form saying that.
+No, I'm asking whether you have Wallace on videotape or audiotape or any recorded form saying that.
 
 [01:38:40] James Collier:  
 What might what Mike Wallace said?

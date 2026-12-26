@@ -1576,7 +1576,7 @@ Yes, sir. I'd also like to tell you about an experience I had down in Florida. H
 Well, meteors can do that.
 
 [01:16:07] Caller 18 (Jeff):  
-Okay, well, that that's probably what it was, but I, I got on the CB and I said, "Did anybody else see that?" And sure enough, another another trucker, fellow trucker, said that: “Yeah, I seen that.” And I said, "What did you see?" Of course, he said the same thing. So,
+Okay, well, that that's probably what it was, but I got on the CB and I said, "Did anybody else see that?" And sure enough, another another trucker, fellow trucker, said that: “Yeah, I seen that.” And I said, "What did you see?" Of course, he said the same thing. So,
 
 [01:16:23] Art Bell:  
 when was this?

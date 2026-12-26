@@ -935,7 +935,7 @@ You know, look, I do have a website. People that aren't in Pahrump, we have a ha
 I'll probably find it easy enough to. Anyways, okay, Art, well, we all miss you, and we hope that you come back and visit us very, you know, as often as you can. Thank you.
 
 [01:08:23] Art Bell:  
-You're very welcome. Take care. You know, there are some some websites that I have an interest in, or whatever, but you have to understand that we have killed on this program. I mean, the number of notches in coast to coast, we've killed website, posted are pretty pretty long, and so I have to be very careful about URLs I get out. You're on the air, Coast to Coast AM on the wildcard line. Hello.
+You're very welcome. Take care. You know, there are some websites that I have an interest in, or whatever, but you have to understand that we have killed on this program. I mean, the number of notches in coast to coast, we've killed website, posted are pretty pretty long, and so I have to be very careful about URLs I get out. You're on the air, Coast to Coast AM on the wildcard line. Hello.
 
 [01:08:47] Caller 7:  
 Hello. Hi. I'm from Texas, and it's nice to hear your voice again.

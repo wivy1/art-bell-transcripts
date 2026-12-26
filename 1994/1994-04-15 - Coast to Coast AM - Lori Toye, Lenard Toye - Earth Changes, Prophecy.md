@@ -1170,7 +1170,7 @@ Also, what this caller, this gentleman, was just speaking about, were the series
 
 These prophecies are real catalyzing, and and what they do, what I've noticed is that they make you afraid. There's just no two ways about it.
 
-But what happens in the process of dealing with fear, and and this has happened for me personally, is that I have moved to a place of learning to deal with fear, and also moved to a point where fear is not that big of a part of my life anymore, and and that's been my experience in working with this type of material.
+But what happens in the process of dealing with fear, and this has happened for me personally, is that I have moved to a place of learning to deal with fear, and also moved to a point where fear is not that big of a part of my life anymore, and that's been my experience in working with this type of material.
 
 That's why I want to I laid so much groundwork in the beginning of this interview with the spiritual insights on or changes on what that that potentially holds for us. This map, in terms of a prophetic teaching, which is a prophecy of change and a prophecy of choice, is is that we are dealing with moving from fear and into love.
 

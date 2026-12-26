@@ -125,7 +125,7 @@ I think my head has grown into it.
 Well, look, it's not your fault. I mean, we are in very turbulent times. The millennium is about to change. Y2K looms. The sun is going berserk. A lot of things are happening, and you can't help. It's like the news. The news really can't help reporting what happens if it's sort of negative. Most news is negative. That's what people are interested in, and so it's really the same for you. If you see a negative event in the future, then you got to tell. I mean, you got to tell it like it is, right?
 
 [00:14:43] Edward A. Dames:  
-That's correct. We've been trying to shift our focus, however, onto some some positive events, and we had there is one that I'll talk about tonight.
+That's correct. We've been trying to shift our focus, however, onto some positive events, and we had there is one that I'll talk about tonight.
 
 [00:14:52] Art Bell:  
 All right. Hold, hold...

@@ -909,7 +909,7 @@ Two. And maybe it should have been a bio level three, but it's at least a bio le
 At least a two. All right. With a bio level two virus, if you had a vial of it, what does that mean you take in terms of security precautions?
 
 [01:31:23] Ronald Klatz:  
-Well, you certainly don't want to let it, you know, run around freely. You may not have to keep it in the lab that is a high containment laboratory, but it's a it's a it's a it's a known it's a it's a pathogen. It's a known pathogen of which there is no cure. So you know you're going to take some some safety precautions with that, certainly.
+Well, you certainly don't want to let it, you know, run around freely. You may not have to keep it in the lab that is a high containment laboratory, but it's a it's a it's a it's a known it's a it's a pathogen. It's a known pathogen of which there is no cure. So you know you're going to take some safety precautions with that, certainly.
 
 [01:31:44] Art Bell:  
 All right,

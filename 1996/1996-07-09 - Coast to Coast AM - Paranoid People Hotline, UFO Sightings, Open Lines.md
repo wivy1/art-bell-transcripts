@@ -641,7 +641,7 @@ But I mean that's kind of an angle on it, sir. You know,
 Well it's an angle. I
 
 [00:47:07] Caller 9:  
-I haven't heard. I listen to your show a lot. I've been working night shift for seven years straight, and I listen to you a lot, and I really haven't heard anything as far as how Christians are just so against. I'm a Christian myself, and how they're so against any any other existence besides us.
+I haven't heard. I listen to your show a lot. I've been working night shift for seven years straight, and I listen to you a lot, and I really haven't heard anything as far as how Christians are just so against. I'm a Christian myself, and how they're so against any other existence besides us.
 
 [00:47:27] Art Bell:  
 Not all Christians.

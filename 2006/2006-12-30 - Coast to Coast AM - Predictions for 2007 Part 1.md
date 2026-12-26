@@ -864,7 +864,7 @@ God, I hope you're wrong.
 Me too.
 
 [01:12:23] Art Bell:  
-So some some sort of terrorism at a major sporting event. We'll leave it at that. You don't want to specify the Super Bowl, right?
+So some sort of terrorism at a major sporting event. We'll leave it at that. You don't want to specify the Super Bowl, right?
 
 [01:12:33] Caller 21 (Carlos):  
 Well, it's probably not the World Series, from what I'm saying. So I don't know. Yeah, probably not. That's probably a good idea, Art.

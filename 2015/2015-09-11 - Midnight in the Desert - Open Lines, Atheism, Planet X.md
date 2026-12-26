@@ -228,7 +228,7 @@ Can I ask a question? Just clarify this thing that's going to hit us. How can yo
 That was exactly my question. It was going to come out. Thank you, Mike.
 
 [00:14:59] Caller 5 (Ronald):  
-Well, I've been watching a lot of documentaries and videos on YouTube and reading a lot of different information that say that most of it agrees that the area that it's going to hit is going to be Puerto Rico on the 23rd, and it's supposed to split the United States in half. Some some conspiracy theorists think that it might be a Tesla ray that's going to strike instead as part of a government, you know, whatever the global military industrial complex is doing. But I think it's going to be an asteroid. So does my wife, because one hit Russia in 2014 or 13, last year, and then one, and then one just hit Iran this year.
+Well, I've been watching a lot of documentaries and videos on YouTube and reading a lot of different information that say that most of it agrees that the area that it's going to hit is going to be Puerto Rico on the 23rd, and it's supposed to split the United States in half. Some conspiracy theorists think that it might be a Tesla ray that's going to strike instead as part of a government, you know, whatever the global military industrial complex is doing. But I think it's going to be an asteroid. So does my wife, because one hit Russia in 2014 or 13, last year, and then one, and then one just hit Iran this year.
 
 [00:15:42] Art Bell:  
 Yes.

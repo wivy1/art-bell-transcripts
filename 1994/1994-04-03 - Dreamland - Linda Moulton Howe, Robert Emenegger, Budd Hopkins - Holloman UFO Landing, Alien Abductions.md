@@ -1155,7 +1155,7 @@ Would you recommend somebody like that, Budd, investigate further, contact someb
 [01:22:21] Budd Hopkins:  
 Well, I certainly would. The mother has worked with a psychologist in the area. Who's very very helpful. Has done a very good job, and since I know Tim, there is there are various people in the area, including another pediatrician and others who could be helpful.
 
-We do have quite a group. This is generally in the San Francisco area. We have some very good people out there. So he Tim has got some some support, which is very helpful to him.
+We do have quite a group. This is generally in the San Francisco area. We have some very good people out there. So he Tim has got some support, which is very helpful to him.
 
 [01:22:53] Art Bell:  
 And but is there any geographic area that is visited more frequently, apparently, or is it just simply completely random?
@@ -1197,7 +1197,7 @@ And he told her, when she was, of course, horrified, he said, "That's what the m
 Naturally
 
 [01:26:40] Budd Hopkins:  
-Sexual abuse on the part of her husband, who vehemently denied it. But she went to court and got a court order barring her husband permanently any visiting rights whatsoever with the child. And the husband moves away, and of course, within a couple of months, the child was again talking, and he had some some damage to the tissues, rectal tissues. said. "The men had come in again, and they had big black eyes, and they were. He was frightened, and they had used some instrument there, and plus a whole other range of things. He was describing.
+Sexual abuse on the part of her husband, who vehemently denied it. But she went to court and got a court order barring her husband permanently any visiting rights whatsoever with the child. And the husband moves away, and of course, within a couple of months, the child was again talking, and he had some damage to the tissues, rectal tissues. said. "The men had come in again, and they had big black eyes, and they were. He was frightened, and they had used some instrument there, and plus a whole other range of things. He was describing.
 
 [01:27:11] Art Bell:  
 I wonder how many times Uncle Sid is in jail because of an abduction.

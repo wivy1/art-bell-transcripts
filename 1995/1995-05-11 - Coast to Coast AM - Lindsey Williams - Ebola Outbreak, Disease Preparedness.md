@@ -403,7 +403,7 @@ And
 [00:37:33] Lindsey Williams:  
 I'm going to read the statement right out of the USA Today. "A small amount of virus infected the baby, fought by a maturing immune system."
 
-So now those who are in the listening audience tonight, I know that we have raised some some inbred fears, possibly with by what we've said. But you don't have to be amongst the 90. You can be amongst the 10. And that fear can be dispelled by taking certain precautions now before you come in contact with it. The body's own immune system can overcome contact with any known virus, bacteria, or fungus, and I definitely want people to understand that in the listening audience tonight, you don't have to die of this if it happens to come to America.
+So now those who are in the listening audience tonight, I know that we have raised some inbred fears, possibly with by what we've said. But you don't have to be amongst the 90. You can be amongst the 10. And that fear can be dispelled by taking certain precautions now before you come in contact with it. The body's own immune system can overcome contact with any known virus, bacteria, or fungus, and I definitely want people to understand that in the listening audience tonight, you don't have to die of this if it happens to come to America.
 
 [00:38:25] Art Bell:  
 Well, let us begin with what you think the percentage of fatality would be if it flashed across this country right now.
@@ -563,7 +563,7 @@ Now, that I don't really quite get that. Does that mean that, that of ten people
 That is correct. And not only that, but that's the way it was with the Black Plague.
 
 [00:59:31] Art Bell:  
-But I've never - but I have never seen anybody who had Ebola and recovered. And if there was such a person, they'd be really valuable. In other words, you would think the CDC would have them strapped down somewhere, taking their blood, and saying, "Now, how did this person live through this?" I mean, we're talking about a disease that literally explodes the cells, disintegrates internal organs, and so if you get it, how in the world can you not die from it? I, I wonder about their 90% figure.
+But I've never - but I have never seen anybody who had Ebola and recovered. And if there was such a person, they'd be really valuable. In other words, you would think the CDC would have them strapped down somewhere, taking their blood, and saying, "Now, how did this person live through this?" I mean, we're talking about a disease that literally explodes the cells, disintegrates internal organs, and so if you get it, how in the world can you not die from it? I wonder about their 90% figure.
 
 [01:00:02] Lindsey Williams:  
 In other words, you indicating that you think there is a possibility that even that 10% is non-existent.

@@ -1746,7 +1746,7 @@ It gives a lot of scientific evidence of a civilization before the actual flood,
 Right?
 
 [01:51:23] Caller 29 (Jeff):  
-And about how and it proved the story of the flood by or gave gave evidence about how in over 98% of known civilizations right now that there's some some story of a great flood that wiped out everything, but before that, it's talking about how the entire world, the entire Earth, was completely different. The atmosphere and the environment, and how the atmosphere had like double or triple oxygen content, and the atmospheric pressure was like two times what it is now, and people were actually able, human beings were actually able to live 1,000 years. I mean, there's all kind of scientific evidence showing how they found some kind of metal like deep down in the earth where this time period could have been.
+And about how and it proved the story of the flood by or gave gave evidence about how in over 98% of known civilizations right now that there's some story of a great flood that wiped out everything, but before that, it's talking about how the entire world, the entire Earth, was completely different. The atmosphere and the environment, and how the atmosphere had like double or triple oxygen content, and the atmospheric pressure was like two times what it is now, and people were actually able, human beings were actually able to live 1,000 years. I mean, there's all kind of scientific evidence showing how they found some kind of metal like deep down in the earth where this time period could have been.
 
 [01:52:10] Art Bell:  
 Well, you know, that's not necessarily inconsistent with the Bible.

@@ -687,7 +687,7 @@ It's a mouthful. It's a high frequency active auroral research project. It's the
 Yeah. Okay. And is the last time he was on art show. I I believe I heard that there's another one of these transmitters in Puerto Rico.
 
 [02:05:51] Nicholas J. Begich:  
-Yes, it's configured differently. As we understand it, it may be under some some condition of retrofitting to more closely parallel the capability of HAARP, but it's been there for a good number of years. It's at Arecibo, Puerto Rico. It is referenced in the HAARP documents as a similar transmitter, although in the documents they also reference it as less capable. Although we do know it's going through some retrofitting, and we have heard that it is being retrofitted to have this focusing capacity as well.
+Yes, it's configured differently. As we understand it, it may be under some condition of retrofitting to more closely parallel the capability of HAARP, but it's been there for a good number of years. It's at Arecibo, Puerto Rico. It is referenced in the HAARP documents as a similar transmitter, although in the documents they also reference it as less capable. Although we do know it's going through some retrofitting, and we have heard that it is being retrofitted to have this focusing capacity as well.
 
 [02:06:24] Caller 4:  
 Huh. Okay, and I'll try to limit it just a couple questions here. Do you think, in your opinion, that HAARP was used in Kuwait?

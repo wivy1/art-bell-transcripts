@@ -983,7 +983,7 @@ Hey, Art. Missed your show last night. We had a mix up at our at KTRH. This is K
 Houston, yes, sir.
 
 [01:18:51] Caller 4 (Kevin):  
-But I'm glad you're on tonight. I just had a general comment. I just I'm worried about the ability to trust the government on any any large scale matters such as this or Roswell. I-
+But I'm glad you're on tonight. I just had a general comment. I just I'm worried about the ability to trust the government on any large scale matters such as this or Roswell. I-
 
 [01:19:10] Art Bell:  
 Agree. I think that's a very important topic. With, I guess, beginning back, gee, with the Kennedy assassination or the Nixon problems, one after another of our government institutions have sort of fallen in the eyes of the American people to the degree now where three out of four people don't trust the American government, hopefully hearings like these hearings on Waco would restore some of that. Congressman, do you think it will?

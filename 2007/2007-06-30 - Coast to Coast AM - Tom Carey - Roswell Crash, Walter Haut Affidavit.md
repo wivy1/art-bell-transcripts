@@ -530,7 +530,7 @@ Yes.
 I covered that. I was on the air the night that happened. I took call after call after call after call. Witnesses, people who were frantic, saw the Phoenix Lights, saw the craft, swore to me they had seen a solid craft, and so forth and so on. The whole night. That's all we did was take calls. Phoenix, Phoenix, Phoenix. Then for three months, Tom, it went deader than a doornail, not a word. And then, like somebody threw a switch, ABC, NBC, CBS, CNN, all of them were on the Phoenix Lights like it had happened hours ago. It's like somebody threw a switch.
 
 [01:03:16] Tom Carey:  
-It's like somebody has to take the lead, I presume, and and report it, and then the others will follow. But maybe sometimes no one wants to take that.
+It's like somebody has to take the lead, I presume, and report it, and then the others will follow. But maybe sometimes no one wants to take that.
 
 [01:03:28] Art Bell:  
 But it's right. It's happening again, right before our eyes, right now.

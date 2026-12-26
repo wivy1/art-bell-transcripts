@@ -583,7 +583,7 @@ And I think that someone who was trying to blow the plane up to make some sort o
 I, you know what I think. I'm beginning to think the FBI believes it was a missile. They're all over Long Island right now, checking with people, renting boats, and all the rest of it. Now, why would they be doing that? The only thing you can do to an airplane from a boat is fire a shoulder-fired missile. That's it.
 
 [01:13:19] Caller 1 (Wayne):  
-Well, I see your point. Certainly, I hope that that black box winds up surfacing and can give some some information.
+Well, I see your point. Certainly, I hope that that black box winds up surfacing and can give some information.
 
 [01:13:25] Art Bell:  
 I think a better question is whether it already has surfaced.

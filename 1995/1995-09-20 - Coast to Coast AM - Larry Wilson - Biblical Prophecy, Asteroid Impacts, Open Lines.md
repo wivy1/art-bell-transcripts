@@ -922,7 +922,7 @@ Yes, that's right.
 All right. You don't know what you're in for.
 
 [01:04:12] Larry Wilson:  
-Well, we we the book is absolutely free. There's no obligation or any any hidden strings. We we just make it free as a way of saying thanks for listening.
+Well, we we the book is absolutely free. There's no obligation or any hidden strings. We we just make it free as a way of saying thanks for listening.
 
 [01:04:28] Art Bell:  
 Here's the fax. Dear Art. Personally, I believe the writing of the Bible is a warning. We can't let these doom criers-that's you-make us believe there is no hope. There is always hope. We have been getting warnings for a long time. Let's start doing something about it. Tony in Vancouver, Washington. When one listens to you and people like you speak, Larry, it seems there is an inevitability to what you are saying, and but then you sort of qualify it and say, "But maybe it won't happen."

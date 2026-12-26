@@ -903,7 +903,7 @@ Now, what you have just related about this coming whatever it is that the alien 
 Have you heard any of the same rumors or vibrations?
 
 [01:23:25] Richard Sauder:  
-Oh, sure. I mean, you can even pick this up in Raymond Fowler's books or the one I'm thinking, one in particular called the- The Watchers, where the aliens that this woman Betty Andreasson interacts with intimate that the Earth is fast approaching some some sort of great period of crisis and cataclysm, and it seems that our biological life may not be viable, and so they are in the process collecting representative samples.
+Oh, sure. I mean, you can even pick this up in Raymond Fowler's books or the one I'm thinking, one in particular called the- The Watchers, where the aliens that this woman Betty Andreasson interacts with intimate that the Earth is fast approaching some sort of great period of crisis and cataclysm, and it seems that our biological life may not be viable, and so they are in the process collecting representative samples.
 
 [01:24:02] Art Bell:  
 All right, that will bring us to another subject. But again, I want to lay on the phones heavily.

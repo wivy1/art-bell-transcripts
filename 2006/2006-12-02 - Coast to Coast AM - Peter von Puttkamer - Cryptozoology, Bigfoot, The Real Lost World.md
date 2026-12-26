@@ -257,7 +257,7 @@ I too tend to absolutely believe them. They're trained observers. Yes. However, 
 Sure.
 
 [00:47:19] Art Bell:  
-There, there might be some some hair that somebody's analyzed. There might be this or that. But, you know, we by now it seems to me in the hunt for Bigfoot, we ought to have, we ought to have a dead Bigfoot,
+There, there might be some hair that somebody's analyzed. There might be this or that. But, you know, we by now it seems to me in the hunt for Bigfoot, we ought to have, we ought to have a dead Bigfoot,
 
 [00:47:31] Peter von Puttkamer:  
 Right.

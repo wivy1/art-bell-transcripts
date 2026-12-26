@@ -1691,7 +1691,7 @@ No, I'll tell you why. It's been my experience when I have defended people whose
 I take it in this case that you didn't have to work very hard to achieve empathy with Mr. McVeigh, or certainly that is the way you're coming across. Is that correct?
 
 [01:34:06] Douglas Palaschak:  
-That's correct. I- when I heard that it had something to do with Waco, I have been upset about Waco since I saw the tank going through the wall or poking a hole in it. And I said, this is not right. And so I agree with McVeigh that there was some some tension. I'm upset about that. I don't like that at all. I think that needs to be resolved.
+That's correct. I- when I heard that it had something to do with Waco, I have been upset about Waco since I saw the tank going through the wall or poking a hole in it. And I said, this is not right. And so I agree with McVeigh that there was some tension. I'm upset about that. I don't like that at all. I think that needs to be resolved.
 
 [01:34:25] Art Bell:  
 My God. West of the Rockies, you're on the air with Douglas.

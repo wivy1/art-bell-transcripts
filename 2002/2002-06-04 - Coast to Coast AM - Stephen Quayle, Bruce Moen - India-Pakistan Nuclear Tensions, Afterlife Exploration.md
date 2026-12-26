@@ -1373,7 +1373,7 @@ I haven't found him in my explorations.
 No, huh?
 
 [01:49:07] Bruce Moen:  
-No. Each of the hells I talked about earlier appears to have sort of a corporate climber who aspires to be the biggest and the best, and and that's the one that's the devil or the Satan of that hell.
+No. Each of the hells I talked about earlier appears to have sort of a corporate climber who aspires to be the biggest and the best, and that's the one that's the devil or the Satan of that hell.
 
 [01:49:27] Art Bell:  
 So, in a sense, then, the creator or the God force is the architect of both heaven and hell, as you have described it.

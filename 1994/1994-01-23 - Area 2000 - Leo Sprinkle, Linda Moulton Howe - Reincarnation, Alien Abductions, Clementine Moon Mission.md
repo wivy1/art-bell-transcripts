@@ -307,7 +307,7 @@ Yes, indeed. Well, there seems to be a lot of studies going on, and of course, e
 Is there any documentation that you're aware of people who are able to affect any sort of material object, or actually do something-the old mind over matter business?
 
 [00:31:36] Leo Sprinkle:  
-Yeah, there's some studies. Some some parapsychologists claim that the PK, the psychokinetic effect, is not as strong in the mediums today as it used to be in Home and some of the others who were able to produce ectoplasm or levitation or other things that were noted by many people around them.
+Yeah, there's some studies. Some parapsychologists claim that the PK, the psychokinetic effect, is not as strong in the mediums today as it used to be in Home and some of the others who were able to produce ectoplasm or levitation or other things that were noted by many people around them.
 
 I have seen. I've watched a woman who was working with Charles Honorton when he was still alive, and she was able mentally to move an object along a platform, you know, along along like a desk or a piece of wood. Yes, it took a lot of energy, and she got tired of the. It's just like an athlete, and I have to practice several hours a day.
 

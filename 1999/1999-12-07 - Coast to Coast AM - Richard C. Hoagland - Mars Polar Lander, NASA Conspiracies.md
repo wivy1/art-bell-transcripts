@@ -1400,7 +1400,7 @@ Yep.
 And the U.S. backed off at about a thousand miles an hour and began to agree. Well, let us not prejudge this and blah blah blah blah. So you could see the politics moving Washington from a thousand miles away.
 
 [01:56:40] Richard C. Hoagland:  
-Well, what's happening is that things are becoming so outrageous and these boundaries are being transgressed so openly that the honest part of the system, which cannot imagine that this could have been going on, is in a dither and looking around and and fumbling for explanations and is beginning to figure out that life and reality and politics is not exactly the way we're all taught.
+Well, what's happening is that things are becoming so outrageous and these boundaries are being transgressed so openly that the honest part of the system, which cannot imagine that this could have been going on, is in a dither and looking around and fumbling for explanations and is beginning to figure out that life and reality and politics is not exactly the way we're all taught.
 
 [01:57:03] Art Bell:  
 All right, east of the Rockies, you're on the air with Richard C. Hoagland. Hi,

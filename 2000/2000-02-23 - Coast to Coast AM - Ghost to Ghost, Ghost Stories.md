@@ -52,7 +52,7 @@ Exactly.
 And I'll tell you what, then after that, it was almost it was an amazing thing. I went to kindergarten, and I'm sitting there. I can remember sitting in kindergarten on a swing set. I'm five years old, still haven't gone to the TV route yet. In a private kindergarten, of all the things, but I'm off in a little corner, just swinging away, and I don't hear the bell. Right, I'm kind of off my little world, and I remember suddenly stopping and realizing there is nobody out there, and it's just literally dead silent. It went from like 500 kids to zero, just me. And I can remember the stillness being so just. It was like almost like silence truly has a sound. I remember looking up in the sky, and literally in the same color, in the transparency, I am then given a almost a short movie on on a cloud, and it looks like the back scene of a back alley, or like a 1920s scene, and I remember as a child just being stunned by watching this, and thinking, "What am I watching?" Because it was almost like watching a, almost like a 1920s back alley of what life was like out there, and all of a sudden, bam, it was gone. And I was thinking, "Okay, this was strange."
 
 [00:25:47] Art Bell:  
-Like some some sort of time slip or something.
+Like some sort of time slip or something.
 
 [00:25:49] Caller 1 (Dean):  
 Exactly, it was almost like a. I'm a very old soul, I believe that because my family traces back to Ireland and just literally back to the 453. My family tree, I think somebody in Britain right now is working on it. It's so amazing, and I'm a firm believer in old souls. It's like why kids play piano when they're two or three years old. Why, because we're just carryovers.

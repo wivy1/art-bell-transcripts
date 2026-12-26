@@ -314,7 +314,7 @@ Well, he just automatically turned back to me, and I mean, his face was just ash
 Huh?
 
 [00:37:34] Caller 3 (Tony):  
-And he didn't move, didn't make any any sign that he even knew we were there. And the next thing I done was hit the gas and got out of there as fast as I could. And that was, what, nine years ago, and it's still to this day. I think about it, and it kind of gives me the shivers. And
+And he didn't move, didn't make any sign that he even knew we were there. And the next thing I done was hit the gas and got out of there as fast as I could. And that was, what, nine years ago, and it's still to this day. I think about it, and it kind of gives me the shivers. And
 
 [00:37:54] Art Bell:  
 What is it that you think you saw? Well, what was he?

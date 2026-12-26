@@ -3254,7 +3254,7 @@ No, no. Because initially, when we were in this business, you know, we were basi
 Yes, but you have each other.
 
 [03:21:55] Caller 31 (Mark):  
-We got some some sketches that this individual did. The lieutenant commander did for his own.
+We got some sketches that this individual did. The lieutenant commander did for his own.
 
 [03:22:02] Art Bell:  
 Do you have those?

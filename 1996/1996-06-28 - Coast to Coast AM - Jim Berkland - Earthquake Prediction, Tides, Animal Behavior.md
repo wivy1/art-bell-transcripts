@@ -3230,7 +3230,7 @@ Yes,
 And they said, "Should we move the fleet out into the Pacific?" And he felt this great sense of power that he never experienced before. Since he said, "No, no, in the harbor is the best place to be."
 
 [03:11:41] Art Bell:  
-Huh? I guess it would be. There'd be some some protection there.
+Huh? I guess it would be. There'd be some protection there.
 
 [03:11:45] Jim Berkland:  
 Oh yes, no tsunami. If there were that problem, open sea is the best place to be for a tsunami, where it's only a few feet high.

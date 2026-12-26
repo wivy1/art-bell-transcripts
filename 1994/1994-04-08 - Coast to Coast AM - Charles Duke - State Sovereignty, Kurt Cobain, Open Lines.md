@@ -756,7 +756,7 @@ A couple questions, though, and this is a fear that, and I've been doing some re
 Right.
 
 [01:12:35] Caller 7:  
-And any any small group that doesn't like or can't get legislation passed will go to the courts. Your state just passed the referendum on the no special rights for gays, and was knocked down as I understand it. Our state
+And any small group that doesn't like or can't get legislation passed will go to the courts. Your state just passed the referendum on the no special rights for gays, and was knocked down as I understand it. Our state
 
 [01:12:50] Charles Duke:  
 Well, not by the U.S. Supreme Court yet.

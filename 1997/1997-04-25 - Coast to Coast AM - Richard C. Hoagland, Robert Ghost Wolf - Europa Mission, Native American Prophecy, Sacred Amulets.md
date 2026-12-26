@@ -893,7 +893,7 @@ That's why I'm calling it an amulet.
 Amulet.
 
 [01:36:07] Robert Ghost Wolf:  
-It was a necklace of some some sort. I am not going to say that this was a high priest, although I would assume it. And the energy that comes off them is quite incredible.
+It was a necklace of some sort. I am not going to say that this was a high priest, although I would assume it. And the energy that comes off them is quite incredible.
 
 [01:36:17] Art Bell:  
 That's that was going to be my next question.

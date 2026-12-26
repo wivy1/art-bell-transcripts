@@ -398,7 +398,7 @@ But the way I'm troubled by the my understanding of reincarnation, that souls ar
 Yeah.
 
 [00:25:16] Art Bell:  
-But the reincarnated soul is not exactly, in the descriptions I've read, conscious. In other words, that any any probing for what may have gone on requires reducing the subject in question to almost an unconscious state to get to it. So where is the continuation of consciousness?
+But the reincarnated soul is not exactly, in the descriptions I've read, conscious. In other words, that any probing for what may have gone on requires reducing the subject in question to almost an unconscious state to get to it. So where is the continuation of consciousness?
 
 [00:25:43] James R. Lewis:  
 Well, certainly not in memory. But I mean, I think that if if I were to argue the the reincarnation point of view, I would say-

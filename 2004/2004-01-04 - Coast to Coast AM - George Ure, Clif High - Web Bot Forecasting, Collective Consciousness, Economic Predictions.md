@@ -215,7 +215,7 @@ All right, you're not going to get anywhere fast enough for us.
 No, wait, I will. I will. The matter presses up against the Earth as all the matter in space is pressing against all the planets. That is the gravity. It's the matter pressing on the Earth.
 
 [00:17:46] Art Bell:  
-Yeah, dark matter pressing. That's the same thing actually that Dr. Kaku may have said in a slightly different way, but yeah, that's right. And that may in fact be gravity. Gravity may be a push, not a pull. It's always been traditionally thought, of course, that we were, in essence, pulled to the ground by the mass of Earth, and that's in a way that's right. But it's also it may not be right. It may be a push, and it may be the dark matter that's pushing everything that's causing the expansion, which is his revelation or that which was imparted to him in some some sort of abduction. East of the Rockies, you're on the air. Hi.
+Yeah, dark matter pressing. That's the same thing actually that Dr. Kaku may have said in a slightly different way, but yeah, that's right. And that may in fact be gravity. Gravity may be a push, not a pull. It's always been traditionally thought, of course, that we were, in essence, pulled to the ground by the mass of Earth, and that's in a way that's right. But it's also it may not be right. It may be a push, and it may be the dark matter that's pushing everything that's causing the expansion, which is his revelation or that which was imparted to him in some sort of abduction. East of the Rockies, you're on the air. Hi.
 
 [00:18:28] Caller 3:  
 Yeah, I would like to discuss psychic ability.

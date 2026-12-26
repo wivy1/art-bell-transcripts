@@ -14,7 +14,7 @@ And so what I've done is a pretty good-sized trap, and we just, you know, the tr
 
 It's a beautiful cat. It does not hiss. It does meow when I go in there, and we've got the trap covered with a towel, and it seems very happy about that. It's dark and quiet in there, and that is where it's going to remain for the rest of its life. No, it'll remain there until tomorrow morning at 8 o'clock, when I will call and I will beg a local veterinarian to give it the appropriate tests, shots, and clean up before it gets anywhere near my cat.
 
-So there it is, ladies and gentlemen. We have our cat. Final victory. God, it feels so good. And so that's tomorrow morning at 8 o'clock or first crack of dawn, as soon as they're open, why, this cat - I, I don't know if it's he or she. I have no way of knowing - goes down to the vet and takes the first step in becoming domesticated and clean, and able to interact with my other cat, who now no doubt is going to be really ticked off. Although he's not going nuts about it yet.
+So there it is, ladies and gentlemen. We have our cat. Final victory. God, it feels so good. And so that's tomorrow morning at 8 o'clock or first crack of dawn, as soon as they're open, why, this cat - I don't know if it's he or she. I have no way of knowing - goes down to the vet and takes the first step in becoming domesticated and clean, and able to interact with my other cat, who now no doubt is going to be really ticked off. Although he's not going nuts about it yet.
 
 The problem is, you see, this particular bathroom is adjacent to my studio, so cat's about 10 or 15 feet away from me, really. And if my cat and that cat get going during the night, you may have something to hear. We'll see. I don't know.
 

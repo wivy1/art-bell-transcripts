@@ -627,7 +627,7 @@ Yes,
 [00:57:38] Marc Davenport:  
 What would happen to you? Would you cease to exist? Well, we're not really sure if, according to quantum physics, there are parallel universes, so it could be that you only cease to exist in that one particular universe that you did that action.
 
-But we don't really know what paradoxes could happen, and so if people do develop the ability to travel through time, and some some people claim that we already have done that, then there's going to have to be some sort of control. There'll have to be some sort of call it a cosmic police force, if you will, that will have to go back and fix the things that people mess up.
+But we don't really know what paradoxes could happen, and so if people do develop the ability to travel through time, and some people claim that we already have done that, then there's going to have to be some sort of control. There'll have to be some sort of call it a cosmic police force, if you will, that will have to go back and fix the things that people mess up.
 
 [00:58:14] Art Bell:  
 Well, is there not also the theory that time is somewhat elastic? In other words, if you were to go and do something that would cause a change or a paradox to occur, that even though there would be a temporary disruption, the flow would return anyway. In other words, maybe the couple divorced, and then the marriage between the two people that were supposed to be married to produce you would occur.
@@ -1005,7 +1005,7 @@ Good evening, this is Fritz. Marc, I haven't had a chance to read your book yet,
 All right, Fritz, listen on the radio, please. He loves to ask everybody about the Billy Meier case. Marc, what about it?
 
 [01:35:16] Marc Davenport:  
-Well, I'll tell you. A lot of people who have studied Billy Meier's photographs have been baffled by how he could fake them, and I think possibly the reason for that is is maybe they aren't faked. Some some pretty high-powered photographic experts have failed to show how he could have faked these things, especially since the man only has one arm and he's you know he doesn't have you know.
+Well, I'll tell you. A lot of people who have studied Billy Meier's photographs have been baffled by how he could fake them, and I think possibly the reason for that is is maybe they aren't faked. Some pretty high-powered photographic experts have failed to show how he could have faked these things, especially since the man only has one arm and he's you know he doesn't have you know.
 
 Steven Spielberg's people looked at these photographs and said, "Yes, we can duplicate them. It will cost about $50,000 a piece."
 

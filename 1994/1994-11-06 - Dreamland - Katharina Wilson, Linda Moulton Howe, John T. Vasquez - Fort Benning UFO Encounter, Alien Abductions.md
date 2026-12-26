@@ -248,7 +248,7 @@ And I think for me, what happened was I had so many conscious memories that afte
 Kind of like the Vasquez story that Linda told about. Yes, at some point in your life, even though it's perfectly hidden, it seems to start bubbling up many times with kind of dire consequences psychologically.
 
 [00:23:58] Katharina Wilson:  
-Right. Whether, whether, whether it's a spontaneous memory or it comes through nightmares or recurring dreams, eventually the information comes out. I think with most people, if it happens enough, you only have so much space in your mind, and and you eventually have to release it.
+Right. Whether, whether, whether it's a spontaneous memory or it comes through nightmares or recurring dreams, eventually the information comes out. I think with most people, if it happens enough, you only have so much space in your mind, and you eventually have to release it.
 
 [00:24:18] Art Bell:  
 Well, what finally drove you, I guess, is the right word, to Budd Hopkins and any other researchers that you've seen?
@@ -1483,7 +1483,7 @@ Yeah, he teleported himself, picked up a little ball, threw it through a little 
 And the gray was gone.
 
 [01:51:09] Katharina Wilson:  
-And the gray was an empty shell. Okay. And I, I saw it as kind of a sacrifice, but how do we know? You know, on the other hand, that the gray doesn't have now a better body, and maybe the little boy agreed to share his body. I don't know. I don't look at that as possession. I know some people might, but the little boy was fine. He was strong and healthy and went on to play.
+And the gray was an empty shell. Okay. And I saw it as kind of a sacrifice, but how do we know? You know, on the other hand, that the gray doesn't have now a better body, and maybe the little boy agreed to share his body. I don't know. I don't look at that as possession. I know some people might, but the little boy was fine. He was strong and healthy and went on to play.
 
 [01:51:35] Art Bell:  
 All right, on the toll-free line, you're on the air with Katharina Wilson. Hi.

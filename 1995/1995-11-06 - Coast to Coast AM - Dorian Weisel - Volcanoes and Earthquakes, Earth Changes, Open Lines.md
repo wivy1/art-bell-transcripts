@@ -2097,7 +2097,7 @@ Going back to the idea that this is all one system,
 Yes, yes,
 
 [02:30:08] Dorian Weisel:  
-Absolutely. I mean, again, the other notion is our perception of the situation, and and I really would caution anybody to be too much in belief of their own way of seeing it. So, in other words, we can't encompass it all.
+Absolutely. I mean, again, the other notion is our perception of the situation, and I really would caution anybody to be too much in belief of their own way of seeing it. So, in other words, we can't encompass it all.
 
 [02:30:26] Art Bell:  
 All right, sir. So put another way, it may play in Peoria.

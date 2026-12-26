@@ -4213,7 +4213,7 @@ I ducked down in it. Anyway, I got stuck in it. My legs bent in a certain way, a
 What?
 
 [02:44:51] Caller 86 (Gino):  
-Yeah, finally the guy next door had some some kind of tin snips or something, and he got me. As before, they had the jaws of life or anything, you know.
+Yeah, finally the guy next door had some kind of tin snips or something, and he got me. As before, they had the jaws of life or anything, you know.
 
 [02:45:00] Art Bell:  
 Jaws of life.

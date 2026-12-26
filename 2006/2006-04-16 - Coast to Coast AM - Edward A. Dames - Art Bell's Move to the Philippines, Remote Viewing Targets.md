@@ -1958,7 +1958,7 @@ Yes, sir.
 My question for Ed is: Have you ever tried to remote view the Kennedy assassination?
 
 [02:07:26] Edward A. Dames:  
-Oh yes, yes, absolutely. Years ago, unfortunately. I did not believe at the time. I absolutely did not buy into the idea that there was a conspiracy. And I had Mel Riley, one of the team members, when I hired him after I retired from the military. I hired Mel Riley as one one of my employees. I had him remote view the Kennedy assassination, thinking that it's just going to be you know some some wild card with a high caliber weapon.
+Oh yes, yes, absolutely. Years ago, unfortunately. I did not believe at the time. I absolutely did not buy into the idea that there was a conspiracy. And I had Mel Riley, one of the team members, when I hired him after I retired from the military. I hired Mel Riley as one one of my employees. I had him remote view the Kennedy assassination, thinking that it's just going to be you know some wild card with a high caliber weapon.
 
 [02:07:52] Art Bell:  
 Yes,
