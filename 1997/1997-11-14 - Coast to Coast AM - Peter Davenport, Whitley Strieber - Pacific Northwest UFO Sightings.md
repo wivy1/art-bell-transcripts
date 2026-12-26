@@ -46,13 +46,19 @@ All right.
 Right now it's looking kind of unusual.
 
 [00:06:52] Art Bell:  
-First-time caller line, you're on the air with Whitley Strieber and Art Bell trying to make sense out of all this. Where are you, please?
+Yeah. First-time caller line, you're on the air with Whitley Strieber and Art Bell trying to make sense out of all this. Where are you, please?
 
 [00:06:58] Caller 1:  
 I'm in Redmond, Washington.
 
 [00:07:00] Art Bell:  
-Redmond, Washington. Right. Where is Redmond?
+Redmond, Washington.
+
+[00:07:01] Caller 1:  
+Right.
+
+[00:07:02] Art Bell:  
+Where is Redmond?
 
 [00:07:03] Caller 1:  
 Just about 15 miles from Seattle. And I was driving home at 11:15 tonight, and I was listening to KOMO, and they had brought up at the time that the sighting was at 9:15. It was a cluster.
@@ -67,10 +73,10 @@ Okay.
 And 26 seconds, and that's a camera hack, and it's printed right there at the bottom, so that must be accurate.
 
 [00:07:32] Caller 1:  
-And they said though that it had went over and debris or went down around Coulee City,
+And they said though that it had went over and debris or went down around Coulee City, which-
 
 [00:07:44] Art Bell:  
-Which- debris came down around Coulee City?
+Debris came down around Coulee City?
 
 [00:07:47] Caller 1:  
 Right.
@@ -79,7 +85,13 @@ Right.
 Where is Coulee City, please?
 
 [00:07:49] Caller 1:  
-Coulee City is about halfway between Ellensburg and Spokane, and about 50 miles north of Interstate 90, right above Moses Lake.
+Coulee City is about halfway between Ellensburg and Spokane, and about 50 miles north of Interstate 90.
+
+[00:07:57] Art Bell:  
+All right.
+
+[00:07:57] Caller 1:  
+Right above Moses Lake.
 
 [00:07:57] Art Bell:  
 Now, I'm not great with all this, but Ellensburg is central Washington. 
@@ -91,16 +103,28 @@ Right.
 And you're saying that it came down at some point even further east of that?
 
 [00:08:07] Caller 1:  
-Right. It would be about halfway between Spokane and Ellensburg, which would put- I'm looking at my map, which puts it straight above Moses Lake, about 50 miles above Interstate 90, just kind of runs pretty much straight across the state.
+Right. It would be about halfway between Spokane and Ellensburg, which would put- I'm looking at my map, which puts it straight above Moses Lake, about 50 miles above Interstate 90. 90 just kind of runs pretty much straight across the state.
 
 [00:08:23] Art Bell:  
 Well, one thing is for certain, that's not the Pacific Ocean.
 
 [00:08:27] Caller 1:  
-No, no, your friends at KOMO may be able to tell you because I'd heard that on their report, and then while I was on hold, I heard another report that said that it was like great orange balls of fire. But then he said, but it was almost more jet-like because it was slower.
+No, no, your friends at KOMO may be able to tell you because I'd heard that on their report, and then while I was on hold, I heard another report that said that it was like great orange balls of fire.
+
+[00:08:44] Art Bell:  
+Right.
+
+[00:08:45] Caller 1:  
+But then he said, but it was almost more jet-like because it was slower.
 
 [00:08:49] Art Bell:  
-Oh boy, this is getting weird. All right, I appreciate the report, and again, those of you who would like to see the pictures that exist, and we've got some of the best. They're at my website right now. If you can get in, it's at `www.artbell.com`. `www.artbell.com`. I believe we now have a total of three television station photographs from KOMO and from KING 5, and we've also now got a picture of what is an SL-12 Russian booster. So all of that is on the website. West of the Rockies, you're on the air with Whitley Strieber and Art Bell. Hello.
+Oh boy.
+
+[00:08:50] Caller 1:  
+And-
+
+[00:08:50] Art Bell:  
+This is getting weird. All right, I appreciate the report, and again, those of you who would like to see the pictures that exist, and we've got some of the best. They're at my website right now. If you can get in, it's at `www.artbell.com`. `www.artbell.com`. I believe we now have a total of three television station photographs from KOMO and from KING 5, and we've also now got a picture of what is an SL-12 Russian booster. So all of that is on the website. West of the Rockies, you're on the air with Whitley Strieber and Art Bell. Hello.
 
 [00:09:29] Caller 2:  
 Yes.
@@ -142,13 +166,10 @@ All right. So if NORAD and the Air Force say all of this fell into the Pacific O
 I say not.
 
 [00:10:37] Art Bell:  
-You say not.
+You say not, huh?
 
 [00:10:38] Caller 2:  
 No, it disappeared over what would be the Beacon Hill area of downtown, and it went behind our building, which is roughly a two-story building. So at that point, we could not see it anymore.
-
-[00:10:50] Art Bell:  
-And-
 
 [00:10:52] Caller 2:  
 And where I work, we go outside quite a bit.
@@ -165,17 +186,35 @@ All right. You are about the I don't know how many, probably twenty or thirtieth
 [00:11:24] Whitley Strieber:  
 How big?
 
-[00:11:24] Art Bell:  
-Something like that. Yeah, very good question. Whitley's asking you, how big was this relative to say the moon?
+[00:11:24] Caller 2:  
+Something like that.
+
+[00:11:25] Whitley Strieber:  
+How big were the lights?
+
+[00:11:27] Art Bell:  
+Yeah, very good question. Whitley's asking you, how big was this relative to say the moon?
 
 [00:11:33] Caller 2:  
-I would say the largest of, excuse me, the largest of the objects in relation would be, oh maybe a fourth the diameter of the moon. But it was bright orange. All of these items, I would say up to seven of them, just a huge shower of sparks. We had a MiG jet here at the Fourth of July that did a night show along with the fireworks that showered sparks as it flew. And our first thought was, it's a whole fleet of MiGs, but it just they kept there was no sound to it, and the largest object appeared to pulse. It definitely got brighter and dimmer, brighter and dimmer, and I've never seen anything like it in my life.
+I would say the largest of, excuse me, the largest of the objects in relation would be, oh maybe a fourth the diameter of the moon. But it was bright orange. All of these items, I would say up to seven of them, just a huge shower of sparks. We had a MiG jet here at the Fourth of July that did a night show along with the fireworks that showered sparks as it flew. And our first thought was, it's a whole fleet of MiGs, but it just they kept there was no sound to it, and the largest object appeared to pulse. It definitely got brighter and dimmer, brighter and dimmer.
+
+[00:12:11] Art Bell:  
+Oh.
+
+[00:12:11] Caller 2:  
+And I've never seen anything like it in my life.
 
 [00:12:13] Whitley Strieber:  
 Well, it you know it's that's this is highly unlikely. Again, if your description is accurate and the others are accurate, we're there's a problem in ascribing this phenomenon to falling debris because we've gotten stories of pulsation, slow movement, extreme lowness, large or extremely large size, one of the two, probably extreme lowness because some people have seen this in connection with the horizon and so forth. We have gotten one report that said that the object eventually stopped and then the lead object dropped down, straight down to the ground. I think that there needs to be a really a much more adequate explanation of what this is from the authorities than we've gotten.
 
 [00:13:02] Art Bell:  
-As a matter of fact, Whitley, one of the photographs on the website appears to show that you just said, dropping straight down to the ground. Yeah, it appears to show that occurring. Now I'm not a trained observer, but that's what the photograph appears to show. So,
+As a matter of fact, Whitley, one of the photographs on the website appears to show that you just said, dropping straight down to the ground.
+
+[00:13:09] Whitley Strieber:  
+Yeah.
+
+[00:13:09] Art Bell:  
+It appears to show that occurring. Now I'm not a trained observer, but that's what the photograph appears to show. So,
 
 [00:13:18] Whitley Strieber:  
 See the thing is the body of a launch vehicle that would be reentering is basically a tube, and it has. I believe that it will have some- if it's Russian it will have some tanks and so forth in it and there would be some big round rings on it that where it connected to other parts of the launch system and all this debris can create a impression of something burning and falling apart but when it changes and people keep describing this group of discrete separate objects sometimes pulsating with light you have to wonder what kind of breakup could cause something to look like that and there isn't really any kind of breakup and there's no question about this being any commonly known form of meteor. If it was a meteor, it was a very, very unusual one.
@@ -193,28 +232,40 @@ And again, for the audience, if you would kind of sum up the way you feel about 
 Yes.
 
 [00:14:52] Art Bell:  
-Now there's kind of some update news, not all of which you can give out publicly tonight, and I understand why.
+Now there's kind of some update news, not all of which you can give out publicly tonight,
+
+[00:14:57] Whitley Strieber:  
+No.
+
+[00:14:57] Art Bell:  
+and I understand why.
 
 [00:14:58] Whitley Strieber:  
 Well, all I can say publicly right now is that there was an attempt made to remove this object, and it migrated out from under the surgeon's scalpel, even though it had been fixed in.
 
 [00:15:10] Art Bell:  
-Oh ho ho ho! Stop. Did I hear you correctly? You said the surgeon went and with a scalpel and went after this object,
+Oh ho ho ho! Stop. Did I hear you correctly?
+
+[00:15:14] Whitley Strieber:  
+Yes, you did.
+
+[00:15:14] Art Bell:  
+You said
+
+[00:15:15] Whitley Strieber:  
+It moved out.
+
+[00:15:15] Art Bell:  
+the surgeon went and with a scalpel and went after this object,
 
 [00:15:19] Whitley Strieber:  
 And it moved away.
 
 [00:15:20] Art Bell:  
-And it-
-
-[00:15:21] Whitley Strieber:  
-And-
-
-[00:15:22] Art Bell:  
-It moved away.
+And it- And it moved away?
 
 [00:15:23] Whitley Strieber:  
-Indeed, it moved away. We were able to get a piece of it, and right now that's where the story stops because it's still under study. There's a, I can't. I have nothing to say about it at all at this point, except that that's what happened, and after this occurred because it had been fixed in my ear in the pin of my ear, and surgeon had observed it and palpated it to be fixed, and had drawn a target around it to indicate its position, and then had sutured. I mean, had opened it up and began dissecting around it. When it suddenly moved away from under his instrument.
+Indeed, it moved away. We were able to get a piece of it, and right now that's where the story stops because it's still under study. There's a, I can't. I have nothing to say about it at all at this point, except that that's what happened, and after this occurred because it had been fixed in my ear in the pinna of my ear, and the surgeon had observed it and palpated it to be fixed, and had drawn a target around it to indicate its position, and then had sutured. I mean, had opened it up and began dissecting around it. When it suddenly moved away from under his instrument.
 
 [00:16:04] Art Bell:  
 My God!
@@ -223,7 +274,16 @@ My God!
 And-
 
 [00:16:05] Art Bell:  
-Whitley, what does a- what did he do? What did he say? I mean, he said
+Whitley, what does a-
+
+[00:16:08] Whitley Strieber:  
+What did he do?
+
+[00:16:09] Art Bell:  
+What did he say? I mean-
+
+[00:16:10] Whitley Strieber:  
+He said-
 
 [00:16:12] Whitley Strieber:  
 He said, "It's moving," and then he laughed and said, "It's alive." And I thought to myself, but it's in my ear. And I have to tell you right now, as I talk to you, the object has returned to where it was. The suture is healed, and the object feels precisely like it did before.
@@ -244,7 +304,13 @@ Yeah. Okay. Well, here's the situation with me. Right now, we have The Communion
 I would absolutely love that. We'll do that after the break. These are, okay. This is- is it a book?
 
 [00:18:03] Whitley Strieber:  
-It's a book. It's a book called The Communion Letters, edited by Anne and Whitley Strieber. And Anne is the person who has collected these letters all of these years for 10 years, and we've got 36,000 letters on file out of a quarter of a million that we have gotten. The others are either shorter or repeats or something like that. And we have culled- she primarily did this- culled these hundred letters out as a representative sample of what we've gotten. And as I say, it is the most amazing story ever told in the world. There is nothing like it anywhere. Not in the UFO literature. Not anywhere.
+It's a book.
+
+[00:18:04] Art Bell:  
+It's a book called The Communion Letters.
+
+[00:18:04] Whitley Strieber:  
+It's called The Communion Letters, edited by Anne and Whitley Strieber. And Anne is the person who has collected these letters all of these years for 10 years, and we've got 36,000 letters on file out of a quarter of a million that we have gotten. The others are either shorter or repeats or something like that. And we have culled- she primarily did this- culled these hundred letters out as a representative sample of what we've gotten. And as I say, it is the most amazing story ever told in the world. There is nothing like it anywhere. Not in the UFO literature. Not anywhere.
 
 [00:18:43] Art Bell:  
 Where can people get this, by the way?

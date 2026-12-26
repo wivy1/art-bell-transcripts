@@ -4,7 +4,7 @@
 **Topics:** Christmas Eve, Christmas Parody, Open Lines  
 
 [00:00:00] Ramona Bell:  
-Well, well, well, and here I am. Yes, I am Ramona Bell, coming live on the air to you, and to read you a little Christmas story. This is from Steve in Portland. Thank you very much, Steve. Very cleverly done. This is called the Kingdom of Nye version of "'Twas the Night Before Christmas." 'Twas the night before Christmas, and all through the land there was only repeats on the radio band. The headphones were hung on my head with great care, in hopes that Art Bell soon would be there. My daughters, sixteen and twin twelves, were in bed, while visions of CDs all danced in their head, and I wrapping presents going out of my head. Was hoping that all overnight shows weren't dead. When suddenly a vision to my wondering eyes did appear, a magungus geoh and five tiny reindeer. And I heard someone shout as he munched on some pizza. On Abbey, on Shadow, on Comet, on Giza. In the lead there was Ghost, a cat being of light, shining the way through a dark winter's night. Then there was then as Coast went on the air, there rose such a clatter. The station was fading. That's what was the matter. I'm tired of listening to Coast clear then fade. I should have called C. Crane for the antenna they made. Would this be a recycled repeat from before? A regurgitation from some days of yore. No, Art was on live with his Buddha belly, which shook with his devilish laugh like a bowlful of jelly. To the east and the west, the south and north pole, worldwide on the internet, an absolutely fresh sight to behold. We talked through the night of visions and dreams, ghosts and Bigfoots with their blood-curdling screams, and NDEs, OBEs, conspiracy theories, UFOs, NASA, and Linda Halpery's earthquakes and comets and huge solar flares, reverse speech, the sad state of environmental affairs. For hours and hours, both the good and the sickening, but foremost of all, we talked of the quickening. Then, in a flash, it was suddenly over. Damn! I missed the number for the gold four-leaf clover. And putting on his glasses, a side of his nose, and giving a nod to the webcam, he rose. And I heard him exclaim as he faded from sight, "Merry Christmas to all, and to the whole world. Good night." Thank you very much, Steve. As I said, very cleverly done. And yes, the husband has talked me into taking a few phone calls tonight. You know, I'll answer whatever question you want to ask. But you know, please, please be clean about it. Okay, first-time caller line, you're on the air.
+Well, well, well, and here I am. Yes, I am Ramona Bell, coming live on the air to you, and to read you a little Christmas story. This is from Steve in Portland. Thank you very much, Steve. Very cleverly done. This is called the Kingdom of Nye version of "'Twas the Night Before Christmas." 'Twas the night before Christmas, and all through the land there was only repeats on the radio band. The headphones were hung on my head with great care, in hopes that Art Bell soon would be there. My daughters, sixteen and twin twelves, were in bed, while visions of CDs all danced in their head, and I wrapping presents going out of my head. Was hoping that all overnight shows weren't dead. When suddenly a vision to my wondering eyes did appear, a magungus geoh and five tiny reindeer. And I heard someone shout as he munched on some pizza. On Abbey, on Shadow, on Comet, on Giza. In the lead there was Ghost, a cat being of light, shining the way through a dark winter's night. Then there was then as Coast went on the air, there rose such a clatter. The station was fading. That's what was the matter. I'm tired of listening to Coast clear then fade. I should have called C. Crane for the antenna they made. Would this be a recycled repeat from before? A regurgitation from some days of yore. No, Art was on live with his Buddha belly, which shook with his devilish laugh like a bowlful of jelly. To the east and the west, the south and north pole, worldwide on the internet, an absolutely fresh sight to behold. We talked through the night of visions and dreams, ghosts and Bigfoots with their blood-curdling screams, and NDEs, OBEs, conspiracy theories, UFOs, NASA, and Linda Howe queries, earthquakes and comets and huge solar flares, reverse speech, the sad state of environmental affairs. For hours and hours, both the good and the sickening, but foremost of all, we talked of the quickening. Then, in a flash, it was suddenly over. Damn! I missed the number for the gold four-leaf clover. And putting on his glasses, a side of his nose, and giving a nod to the webcam, he rose. And I heard him exclaim as he faded from sight, "Merry Christmas to all, and to the whole world. Good night." Thank you very much, Steve. As I said, very cleverly done. And yes, the husband has talked me into taking a few phone calls tonight. You know, I'll answer whatever question you want to ask. But you know, please, please be clean about it. Okay, first-time caller line, you're on the air.
 
 [00:03:04] Caller 1 (Paulette):  
 Hello. Yes.
@@ -16,13 +16,19 @@ Turn your radio off, dear.
 Okay. Just a moment.
 
 [00:03:07] Ramona Bell:  
-All right. First-time caller line, you're on the air. Oh.
+All right.
 
-[00:03:13] Caller 1 (Paulette):  
-Okay.
+[00:03:11] Caller 1 (Paulette):  
+Oh. Okay.
 
 [00:03:13] Ramona Bell:  
-There you are. Hi. Hi. What's your name?
+There you are.
+
+[00:03:14] Caller 1 (Paulette):  
+Hi.
+
+[00:03:15] Ramona Bell:  
+Hello. Hi. What's your name?
 
 [00:03:16] Caller 1 (Paulette):  
 Ah well, I'm Paulette, and I'm calling from Missouri.
@@ -43,10 +49,16 @@ Good. And I was trying to get in when your husband was on the line. I'm a first-
 Yes.
 
 [00:03:35] Caller 1 (Paulette):  
-About 50 minutes. That by the time I got through to you, and which I don't mind talking to you at all.
+About 50 minutes. That by the time I got through to you,
+
+[00:03:39] Ramona Bell:  
+Mm-hmm.
+
+[00:03:40] Caller 1 (Paulette):  
+and which I don't mind talking to you at all.
 
 [00:03:42] Ramona Bell:  
-Oh,
+Oh, well-
 
 [00:03:43] Caller 1 (Paulette):  
 But I'm a first-time caller, and I've only listened to this program maybe three times and that's because of a friend of mine that is a he loves talk radio he goes to sleep by Art Bell's show.
@@ -58,7 +70,7 @@ Uh-huh.
 So he was trying to get you and everything and I was listening and I thought you know he was like kind of sharp really quick with people and as long as they said what he liked or he was interested in he listened and when they said something he wasn't you know he would cut them off real quick and I thought that was a little rude especially what made me want to call which I never in my life thought I'd be doing was when someone from Washington called and gave him you know about Clinton they thought that they should give him a break which I agree and she gave him a compliment. So he opens up the lines for to D.C. area for 30 minutes, and I'm waiting, trying to get through, trying to email, trying to fax. And then some lady finally, after 30 minutes, calls from Missouri, someplace I don't know the town. And he was kind of like, she says, "I'm calling from Missouri." He said, "Well, you're so rude. You know, I asked to keep the lines open for D.C." Well, it has already been 30 minutes. So then he says, "Well, wait, will you call back in just 20 minutes?" And so I'm like, "This is so rude." And everybody from D.C. they gave him compliments. He was so nice to them.
 
 [00:05:09] Ramona Bell:  
-Well,
+Well, yeah.
 
 [00:05:09] Caller 1 (Paulette):  
 But I had originally tried to call to talk about the fact that they should have teach black history in the schools year round. I mean, when we have, we're supposed to be happy in February Black History Month. So African American people contributed one month out of 12 months. I mean, it's. I'm not happy in February. I hate when February comes. It's like saying the year of the woman. You know, is that like a woman? We were women for one year. Give us credit and praise, and then forget us after that.
@@ -67,13 +79,25 @@ But I had originally tried to call to talk about the fact that they should have 
 All right. Well, I appreciate that call too. Well, if you want it taught all year round, then I suggest that you talk to your congressperson. Wildcard line, you're on the air.
 
 [00:06:00] Caller 2 (Michael):  
-Hi, Ramona. My name is Michael. Good morning. I've often wondered if you were aware of a song by Bob Dylan called "To Ramona."
+Hi, Ramona. My name is Michael.
+
+[00:06:03] Ramona Bell:  
+Good morning.
+
+[00:06:04] Caller 2 (Michael):  
+I've often wondered if you were aware of a song by Bob Dylan called "To Ramona."
 
 [00:06:09] Ramona Bell:  
 By Bob Dylan.
 
 [00:06:11] Caller 2 (Michael):  
-Mm-hmm. One of his very early, I think maybe his second or third album. It's a beautiful song.
+Mm-hmm.
+
+[00:06:11] Ramona Bell:  
+Mm.
+
+[00:06:11] Caller 2 (Michael):  
+It's on one of his very early, I think maybe his second or third album. It's a beautiful song.
 
 [00:06:16] Ramona Bell:  
 Oh, no. I'm not familiar with it.
@@ -100,13 +124,25 @@ Mm-hmm.
 And I don't think Jesus was supposed to die for our sins. I think he just gave us the opportunity to resurrect ourselves.
 
 [00:07:09] Ramona Bell:  
-All right. Well. Well said.
+All right. Well-
+
+[00:07:10] Caller 2 (Michael):  
+And-
+
+[00:07:11] Ramona Bell:  
+Well said.
 
 [00:07:12] Caller 2 (Michael):  
 Have a good day.
 
 [00:07:13] Ramona Bell:  
-Merry Christmas. Thank you. East of the Rockies, you're on the air.
+Merry Christmas.
+
+[00:07:14] Caller 2 (Michael):  
+Thank you.
+
+[00:07:16] Ramona Bell:  
+East of the Rockies, you're on the air.
 
 [00:07:18] Caller 3 (Ben):  
 Hello.
@@ -124,22 +160,64 @@ Well, welcome.
 Yeah, I have a message for your husband.
 
 [00:07:33] Ramona Bell:  
-Well, he's listening too.
+Well, he's listening
+
+[00:07:34] Caller 3 (Ben):  
+Art.
+
+[00:07:34] Ramona Bell:  
+too.
 
 [00:07:35] Caller 3 (Ben):  
-Okay. I have, let's see, it's hard to describe what I do. I believe that I should be called. Well, I call myself amateur remote viewer. Okay. Are you familiar with that?
+Okay. I have, let's see, it's hard to describe what I do. I believe that I should be called. Well, I call myself amateur remote viewer.
+
+[00:07:49] Ramona Bell:  
+Okay.
+
+[00:07:50] Caller 3 (Ben):  
+Are you familiar with that?
 
 [00:07:51] Ramona Bell:  
-Well, I'm not sure. I am familiar with remote viewing. Yes.
+Well, I'm-
+
+[00:07:51] Caller 3 (Ben):  
+And I have-
+
+[00:07:52] Ramona Bell:  
+I'm familiar with remote viewing. Yes.
 
 [00:07:54] Caller 3 (Ben):  
-Yeah, I have a lot of answers that I have come up with during this time of remote viewing since I've been doing since '86. You know, and that was way back before I even heard of the term. So when I heard about the term, I thought, oh, that's something that I do. Then you know, I try to look into the future, you know, taking astral projections out of my body and things like that. And I believe I can name a lot of answers to a lot of questions, like the true motivation between the Men in Black, who the what I believe the Four Beasts of the Apocalypse are, the true. Yeah, the caller that was supposed to be a Men in Black, and he talked about that he had a lot of information that he can get killed for and stuff like that, or whatever he was talking about, and I believe that if, or were to read my email, I mean, I've sent him some email. I'm being patient. I'm kind of nervous, you know. Never been on his program, and I'm trying for hours, you know. I don't want. I don't like giving unsolicited information, though. So if he wants to know these answers that he seems to be looking for, he can get back to me. My name is Ben. I'm not going to give my last name.
+Yeah, I have a lot of answers that I have come up with during this time of remote viewing since I've been doing since '86. You know, and that was way back before I even heard of the term. So
+
+[00:08:10] Ramona Bell:  
+Mm-hmm.
+
+[00:08:11] Caller 3 (Ben):  
+when I heard about the term, I thought, oh, that's something that I do. Then you know, I try to look into the future, you know, taking astral projections out of my body and things like that. And I believe I can name a lot of answers to a lot of questions, like the true motivation between the Men in Black, who the what I believe the Four Beasts of the Apocalypse are, the true. Yeah, the caller that was supposed to be a Men in Black,
+
+[00:08:51] Ramona Bell:  
+Mm-hmm.
+
+[00:08:51] Caller 3 (Ben):  
+and he talked about that he had a lot of information that he can get killed for and stuff like that, or whatever he was talking about, and I believe that if Art were to read my email, I mean, I've sent him some email. I'm being patient. I'm kind of nervous, you know. Never been on his program, and I'm trying for hours, you know.
+
+[00:09:13] Ramona Bell:  
+Mm-hmm.
+
+[00:09:14] Caller 3 (Ben):  
+I don't want. I don't like giving unsolicited information, though. So if he wants to know these answers that he seems to be looking for, he can get back to me. My name is Ben. I'm not going to give my last name.
 
 [00:09:27] Ramona Bell:  
 Okay. And he can find you through your email address.
 
 [00:09:31] Caller 3 (Ben):  
-Right. Okay. Through the private GM. It's information I want him to know about.
+Right.
+
+[00:09:32] Ramona Bell:  
+Okay.
+
+[00:09:33] Caller 3 (Ben):  
+Through the private GM. It's information I want him to know about.
 
 [00:09:37] Ramona Bell:  
 Okay.
@@ -151,7 +229,13 @@ Information that needs to be discussed.
 Okay.
 
 [00:09:41] Caller 3 (Ben):  
-And known about. Well, that's all I have to say.
+And known about.
+
+[00:09:43] Ramona Bell:  
+Well, I'll tell him to check-
+
+[00:09:43] Caller 3 (Ben):  
+All right, that's all I had to say.
 
 [00:09:44] Ramona Bell:  
 I'll tell him to check his email, and I hope you have a merry Christmas.
@@ -172,10 +256,10 @@ West of the Rockies, you're on the air.
 Hi. I was wondering about you know Steve that he was talking about January about he was going to be some kind of guest.
 
 [00:10:03] Ramona Bell:  
-Which Steve are we talking about? Ah,
+Which Steve are we talking about?
 
 [00:10:04] Caller 4 (Kane):  
-Area 51 caller.
+Ah, Area 51 caller.
 
 [00:10:06] Ramona Bell:  
 Okay.
@@ -211,7 +295,13 @@ Major Ed Dames was talking about.
 Yeah, I remember the show. I stayed up all night to listen to it.
 
 [00:10:37] Caller 4 (Kane):  
-When was his other prediction? The second one of the precursor in '98. What was that? The plant pathogen. When he was talking about the first one being December, right, of '97, and he said the second one was to be during some kind of precursor.
+When was his other prediction? The second one of the precursor in '98?
+
+[00:10:44] Ramona Bell:  
+What was that, the plant pathogen?
+
+[00:10:47] Caller 4 (Kane):  
+When he was talking about the first one being December, right, of '97, and he said the second one was to be during some kind of precursor.
 
 [00:10:57] Ramona Bell:  
 Yeah, I believe he said there was going to be some kind of solar activity in '98.
@@ -220,7 +310,13 @@ Yeah, I believe he said there was going to be some kind of solar activity in '98
 Was it going to be like in March or something like that?
 
 [00:11:07] Ramona Bell:  
-Well, he said it was supposed to be a five-month span between March and August, I believe it was.
+Well, he said it was supposed to be a five-month span between March and-
+
+[00:11:11] Caller 4 (Kane):  
+Oh, I see.
+
+[00:11:12] Ramona Bell:  
+Yeah, March and August, I believe it was.
 
 [00:11:15] Caller 4 (Kane):  
 Okay. I'm just wondering, is Art gonna have another Area 51 employee line sometime?
@@ -229,7 +325,7 @@ Okay. I'm just wondering, is Art gonna have another Area 51 employee line someti
 I'm sure he will. I'm sure.
 
 [00:11:23] Caller 4 (Kane):  
-Because I'm looking forward to when he makes those lines, 'cause they're very interesting.
+Okay, because I'm looking forward to when he makes those lines, 'cause they're very interesting.
 
 [00:11:30] Ramona Bell:  
 Okay.
@@ -238,10 +334,16 @@ Okay.
 Because oh, thank you.
 
 [00:11:32] Ramona Bell:  
-You're welcome. Have a merry Christmas, Kate.
+You're welcome.
+
+[00:11:33] Caller 4 (Kane):  
+Bye.
+
+[00:11:33] Ramona Bell:  
+Have a merry Christmas, Kate.
 
 [00:11:34] Caller 4 (Kane):  
-Merry Christmas.
+Merry Christmas. Bye.
 
 [00:11:35] Ramona Bell:  
 First-time caller line, you're on the air.
@@ -250,16 +352,28 @@ First-time caller line, you're on the air.
 Yes, Mrs. Bell.
 
 [00:11:39] Ramona Bell:  
-Yes.
+Yes. Woo!
 
 [00:11:40] Caller 5 (Dorothy):  
-Merry Christmas. Merry Christmas. You know what? I'm gonna be getting told it. I'm just wondering, should I use my real name or make up a name? What do you suggest? And what would you do? What do you think?
+Merry Christmas.
+
+[00:11:41] Ramona Bell:  
+Merry Christmas.
+
+[00:11:42] Caller 5 (Dorothy):  
+You know what? I'm gonna be getting told it. I'm just wondering, should I use my real name or make up a name? What do you suggest? And what would you do? What do you think?
 
 [00:11:52] Ramona Bell:  
 Well, you can use your first name. How's that?
 
 [00:11:55] Caller 5 (Dorothy):  
-It could be trouble. Okay. Well then, I didn't know. My name's Dorothy, and how do you do?
+It could be trouble.
+
+[00:11:56] Ramona Bell:  
+Okay. Well then-
+
+[00:11:57] Caller 5 (Dorothy):  
+I didn't know. My name's Dorothy, and how do you do?
 
 [00:11:59] Ramona Bell:  
 How do you do?
@@ -274,10 +388,22 @@ Mm-hmm.
 And last, I have one small reading it if you want, and then I have a question. I happen to write a small, non-political, little, just short letter, dear Mr. President. May I do a short reading, or would you prefer not?
 
 [00:12:36] Ramona Bell:  
-Well, I would prefer not because it would be if you can describe it in a very condensed form.
+Well, I would prefer not
+
+[00:12:38] Caller 5 (Dorothy):  
+Okay. Well, that-
+
+[00:12:38] Ramona Bell:  
+because it would be- if you can describe it in a very condensed form.
 
 [00:12:41] Caller 5 (Dorothy):  
 Oh well, I was just saying something like it was a pleasure to be his pen pal, and that I was telling him that I was writing my Reagan memoirs, and I was suggesting that he, if he thought of you know funny stories or memories, that he would jot them down so that when the time comes, you know everybody's ready to do what we need to do. And then that's just a side. That was just something I was doing last night. But my question for you, Mr. Mrs. Bell, is that as a child I was very prolific, and I was you know called a genius. I was always in the 99 percentile, and I ended up in public accounting and computers, and everything was going very well. But then suddenly I was very left-brained, and then suddenly I discovered radio, which I never knew of. And suddenly, all my new friends are in radio and public people. And now, suddenly, I seem to be. People have used the word manic towards my behavior, and really, I'm just doing the exact same thing that I do in public accounting, except that it's a different media. Would you have you are you familiar with that word? I think it's an incorrect word, but how about here? I'll just hang up, and then you can just comment if you will.
 
 [00:14:06] Ramona Bell:  
-Okay, they call you manic. Manic. Okay. Well, let's see. Manic. I would say that they're probably extremely jealous of you because they can't stay up late enough to listen to this program. How's that? No, no, you're not manic, not at all. It's just that I think you're growing up like a lot of us are when we listen to talk radio. Anyway, it's been a blast. I've really enjoyed this half hour with y'all, and we hope to come back on again sometime. There is a reason why we don't come on very often, and I'll let the husband explain that to you. But for the most part, I've had a blast, and it's been an interesting half hour. Once again, Steve in Portland, thank you very much. It was a really well done piece of work, the Nye Kingdom version of "'Twas the Night Before Christmas." I'm Ramona Bell, and you're listening to Coast to Coast AM.
+Okay, they call you manic?
+
+[00:14:08] Caller 5 (Dorothy):  
+Manic.
+
+[00:14:09] Ramona Bell:  
+Hmm. Okay. Well, let's see. Manic. I would say that they're probably extremely jealous of you because they can't stay up late enough to listen to this program. How's that? No, no, you're not manic, not at all. It's just that I think you're growing up like a lot of us are when we listen to talk radio. Anyway, it's been a blast. I've really enjoyed this half hour with y'all, and we hope to come back on again sometime. There is a reason why we don't come on very often, and I'll let the husband explain that to you. But for the most part, I've had a blast, and it's been an interesting half hour. Once again, Steve in Portland, thank you very much. It was a really well done piece of work, the Nye Kingdom version of "'Twas the Night Before Christmas." I'm Ramona Bell, and you're listening to Coast to Coast AM.
