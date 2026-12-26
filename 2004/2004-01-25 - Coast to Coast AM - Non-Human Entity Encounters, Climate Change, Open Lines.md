@@ -1643,7 +1643,7 @@ Well, from what the kids say, it's hairy, long hair, long arms, about 4 feet tal
 I can hear it.
 
 [01:41:20] Caller 21 (Morris):  
-Yeah, it runs along. This thing's incredible. I can call it. You can hear it between three and four in the morning. You can hear it more places where there's more homes, and I'm talking suburbs. It makes a call. If I call it, it comes. Not directly to me. Sometimes it goes to my neighbor's house and scares the wits out of them.
+Yeah, it runs along. This thing's incredible. I can call it. You can hear it between 3 and 4 in the morning. You can hear it more places where there's more homes, and I'm talking suburbs. It makes a call. If I call it, it comes. Not directly to me. Sometimes it goes to my neighbor's house and scares the wits out of them.
 
 [01:41:43] Art Bell:  
 Why would you call such a thing?
@@ -1940,7 +1940,7 @@ Yeah, that's true. Anyway, I've been working out here. I'm a security guard out 
 That must be interesting duty. What do you get to see?
 
 [01:54:16] Caller 25 (John):  
-Oh, I get to see a lot of stuff, and what's interesting about it is there's been a lot of activity going on over there within the past couple weeks, especially a lot of F-117 activity. They've been loading up bombs and whatnot, and actually, just last night they loaded up three squadrons, which are like three of three, three groups of three, and they took off about two o'clock in the morning. And normally, you can watch them unload stuff if they're just doing practice runs and stuff like that. But when they came back, they were empty. They didn't unload anything.
+Oh, I get to see a lot of stuff, and what's interesting about it is there's been a lot of activity going on over there within the past couple weeks, especially a lot of F-117 activity. They've been loading up bombs and whatnot, and actually, just last night they loaded up three squadrons, which are like three of three, three groups of three, and they took off about 2 o'clock in the morning. And normally, you can watch them unload stuff if they're just doing practice runs and stuff like that. But when they came back, they were empty. They didn't unload anything.
 
 [01:54:52] Art Bell:  
 No kidding.

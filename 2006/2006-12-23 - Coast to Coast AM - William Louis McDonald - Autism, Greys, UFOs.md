@@ -832,7 +832,7 @@ And it should have fallen out of the sky. And the entire-
 Well, the big problem about this whole thing, Bill, is that in your case and in my case, it's taken you as an investigator and made you part of it. It's taken me as a broadcaster for this kind of material, and it made me part of it. I had also no choice. I went and I turned in a detailed MUFON report. Peter took a report. You know, I did the whole thing. I agonized over it before I did it, but I had my wife with me, so I had a witness.
 
 [02:11:34] William Louis McDonald:  
-Well, I got multiple witnesses, but the sheriff deputy won't talk to me anymore, and the lady security guard quit her job that night, and she's in church every day now with the little veil on her head. You know, old style Baltimore Catechism. She's gone back to old style Catholic church here and mass at six a.m. every morning. Living with a husband who treats her horribly, and now associates with Catholic nuns. She won't work anymore or anything.
+Well, I got multiple witnesses, but the sheriff deputy won't talk to me anymore, and the lady security guard quit her job that night, and she's in church every day now with the little veil on her head. You know, old style Baltimore Catechism. She's gone back to old style Catholic church here and mass at 6 a.m. every morning. Living with a husband who treats her horribly, and now associates with Catholic nuns. She won't work anymore or anything.
 
 [02:12:05] Art Bell:  
 Well, it produces all kinds of reactions. I listen, Bill. I've got a whole board of people who want to talk to you, so I promised them I would allow it this hour. So I've got to do that.

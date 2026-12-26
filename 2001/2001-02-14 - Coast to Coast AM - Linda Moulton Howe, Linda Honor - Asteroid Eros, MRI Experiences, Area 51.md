@@ -1685,7 +1685,7 @@ And to keep them cool, we also they have internal environmental controls to keep
 In a you must get to talk to MRI technicians all the time.
 
 [02:52:56] Caller 11 (Tom):  
-Yes, I do. And since I've heard you the last couple nights, I'm gonna interview some of the technicians and some of the engineers who work on it. The engineers working on one here in New York tomorrow, and find out if he's there alone at nighttime at two in the morning, and see what he if he has any experiences to tell.
+Yes, I do. And since I've heard you the last couple nights, I'm gonna interview some of the technicians and some of the engineers who work on it. The engineers working on one here in New York tomorrow, and find out if he's there alone at nighttime at 2 in the morning, and see what he if he has any experiences to tell.
 
 [02:53:15] Art Bell:  
 If I were you know, maybe about lunchtime, I'd take one of these guys out and buy him a beer or two and see what you can get from him. I mean, it's not something they're automatically going to offer up. You're kind of going to have to pry it out of them. Right, right.

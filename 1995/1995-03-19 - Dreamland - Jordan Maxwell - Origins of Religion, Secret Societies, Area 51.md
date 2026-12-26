@@ -1168,7 +1168,7 @@ Well, it's true.
 I had an FBI man here in Southern California call me and say, "We've been watching you for some time. And the people who work in the FBI," he said, "the working-class people in the FBI appreciate what you're doing. We appreciate what you're doing. We are wholeheartedly behind you and your efforts to try and wake the people up. However, when you expose government and what you're doing and the way you're doing it, ultimately what you're doing is you're messing with big money, and one day they're going to deal with that."
 
 [01:32:16] Art Bell:  
-Thank you all, and we'll see you again next Sunday at seven Pacific time from the High Desert. Good night, everybody.
+Thank you all, and we'll see you again next Sunday at 7 Pacific time from the High Desert. Good night, everybody.
 
 [01:32:26] Art Bell (recording):  
 This has been Dreamland, a program dedicated to an examination of areas in the human experience not easily nor neatly put in a box. Things seen at the edge of vision, awakening a part of the mind as yet not mapped. Yet things every bit as real as the air we breathe but don't see. Please join us again next week at this time.

@@ -1693,7 +1693,7 @@ Are they really now? What time does that air?
 Okay, seven to ten. Okay, Sam, new your your show here, and I assumed that it was during the same time period.
 
 [01:19:32] Art Bell:  
-No, sir, it is not. It's seven to ten Sunday night Pacific time.
+No, sir, it is not. It's 7 to 10 Sunday night Pacific time.
 
 [01:19:36] Caller 22 (Conrad):  
 Okay, I wondered because they during the regular time slot they reran bits and pieces. They had like three different shows of your earlier program. Anyway, so what was the topic of it?

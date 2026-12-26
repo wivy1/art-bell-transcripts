@@ -827,10 +827,10 @@ Or area code six zero two, four zero four, eight zero nine four.
 Okay. Now, during what times?
 
 [01:49:54] Robert Morning Sky:  
-Usually, there is someone who is in the office, which is really in my home, anywhere from seven or eight in the morning through about midnight. We put in horrendously long hours, and if nobody is here, there is an answering machine on both lines so that people can reach us. We have a fax number if they want to reach us in that regard. But the Morning Sky Prophesies book, again, we just released, and then this new one, which is going to, I think, this really disturb a lot of people, is the world's oldest religion, in which we begin to define this is what it was, and this is where we have been in the past.
+Usually, there is someone who is in the office, which is really in my home, anywhere from 7 or 8 in the morning through about midnight. We put in horrendously long hours, and if nobody is here, there is an answering machine on both lines so that people can reach us. We have a fax number if they want to reach us in that regard. But the Morning Sky Prophesies book, again, we just released, and then this new one, which is going to, I think, this really disturb a lot of people, is the world's oldest religion, in which we begin to define this is what it was, and this is where we have been in the past.
 
 [01:50:32] Art Bell:  
-All right, and again, area code six zero two four zero four eight zero five zero, or area code six zero two four zero four eight zero nine four. Call between eight in the morning and midnight Pacific time.
+All right, and again, area code six zero two four zero four eight zero five zero, or area code six zero two four zero four eight zero nine four. Call between 8 in the morning and midnight Pacific time.
 
 [01:50:52] Robert Morning Sky:  
 I'm Mountain
@@ -1426,7 +1426,7 @@ Morning Sky Prophecies.
 Yes, sir.
 
 [02:35:03] Art Bell:  
-Give me the phone numbers, please, one more time, where people can get those, and the best time to call, folks, is between eight in the morning and midnight.
+Give me the phone numbers, please, one more time, where people can get those, and the best time to call, folks, is between 8 in the morning and midnight.
 
 [02:35:11] Robert Morning Sky:  
 Right. We keep horribly long hours. Thank you. Yes, they can reach us at area code six zero two four zero four eight zero five zero or area code six zero two four zero four eight zero nine four.

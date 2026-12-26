@@ -1958,7 +1958,7 @@ And I'm a little nervous, and it was you know your typical bright light that did
 Uh-huh.
 
 [02:40:14] Caller 13 (Lynn):  
-And then a few months later, I was driving between Chico and the Bay Area. You know, two or three in the morning had the missing time thing.
+And then a few months later, I was driving between Chico and the Bay Area. You know, 2 or 3 in the morning had the missing time thing.
 
 [02:40:22] Art Bell:  
 Oh.

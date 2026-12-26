@@ -288,7 +288,7 @@ You were made to do it. Well, I have to tell you this. I have to tell you. I've 
 You mean a megastructure?
 
 [00:23:20] Caller 4 (Julie):  
-I saw the megastructure in 2007. I was I had to go open a business that I used to run, and it was at three in the morning. Drove to the business that I ran and let an employee in, and then I drove back home.
+I saw the megastructure in 2007. I was I had to go open a business that I used to run, and it was at 3 in the morning. Drove to the business that I ran and let an employee in, and then I drove back home.
 
 [00:23:42] Art Bell:  
 You're not talking about the megastructure that we've been talking about, are you?

@@ -775,7 +775,7 @@ Yeah, it's area code 603.
 603\.
 
 [01:55:10] Gordon-Michael Scallion:  
-256-6759. And it's a nine to five East Coast time.
+256-6759. And it's a 9 to 5 East Coast time.
 
 [01:55:26] Art Bell:  
 Okay, area code 603-256-6759. Is that number also good? You of course have a newsletter, which if

@@ -1795,10 +1795,10 @@ Tonight, I think he said he thought it was like a meteor.
 Really? No, no, no, no.
 
 [02:08:30] Caller 25:  
-Yeah, I heard that. I just heard it in the news at four Eastern.
+Yeah, I heard that. I just heard it in the news at 4 Eastern.
 
 [02:08:35] Art Bell:  
-Four Eastern. Okay, that'd been last hour then.
+4 Eastern. Okay, that'd been last hour then.
 
 [02:08:38] Caller 25:  
 Right.

@@ -1015,7 +1015,7 @@ It is true. And last year when I was on, all the stores, the Barnes and Nobles, 
 Want to give out that number?
 
 [02:09:47] Gordon-Michael Scallion:  
-Sure. This is a Monday through Friday, nine to five Eastern. The office will be closed until Monday, and it's six zero three three six three four one six four. And the royalties from this book goes to charities. My prime one is American Red Cross.
+Sure. This is a Monday through Friday, 9 to 5 Eastern. The office will be closed until Monday, and it's six zero three three six three four one six four. And the royalties from this book goes to charities. My prime one is American Red Cross.
 
 [02:10:09] Art Bell:  
 The American Red Cross. Notes from the Cosmos. Area code six zero three three six three four one six four. Or in bookstores, no doubt across America. All right, to the phones we go. First time caller line, you're on the air with Gordon Michael Scallion. Happy New Year.

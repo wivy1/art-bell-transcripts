@@ -486,7 +486,7 @@ Good morning, Art. I didn't think anybody was up this late or early, but here I 
 Oh, yes, they are, David.
 
 [00:48:47] David Hagberg:  
-Yeah, as I explained, we were talking earlier. I in the early days when I was learning how to write, I did everything from bartending to bricklaying. But I did a stint for a year in a factory building lawnmowers, commercial lawnmowers, and it was like the midnight to eight in the morning shift or whatever it was. And so at eight o'clock we get off work at the factory and get onto the local bar and have a couple of beers. And people would drive by and say, "Look at those drunks out there." We weren't drunks. It was just afternoon, our afternoon.
+Yeah, as I explained, we were talking earlier. I in the early days when I was learning how to write, I did everything from bartending to bricklaying. But I did a stint for a year in a factory building lawnmowers, commercial lawnmowers, and it was like the midnight to 8 in the morning shift or whatever it was. And so at eight o'clock we get off work at the factory and get onto the local bar and have a couple of beers. And people would drive by and say, "Look at those drunks out there." We weren't drunks. It was just afternoon, our afternoon.
 
 [00:49:13] Art Bell:  
 That's right.

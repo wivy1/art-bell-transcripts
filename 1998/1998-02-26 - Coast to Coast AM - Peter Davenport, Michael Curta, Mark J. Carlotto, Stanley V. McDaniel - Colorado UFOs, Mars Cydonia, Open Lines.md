@@ -404,7 +404,7 @@ Good. Well, good morning or good evening. How are you?
 Just fine. And Professor McDaniel.
 
 [00:42:17] Stanley V. McDaniel:  
-Yes, and I have to thank Mark for staying up until two in the morning over in New York or in Boston.
+Yes, and I have to thank Mark for staying up until 2 in the morning over in New York or in Boston.
 
 [00:42:25] Art Bell:  
 All right, gentlemen. I take it that in part, why you're here tonight is in response to the program done with Richard Hoagland, with regard to the Mariner mission, the imaging of the Cydonia area, and that you thought that he had some of it, or think he has some of it wrong. And so how do you want to make your case?

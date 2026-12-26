@@ -1115,7 +1115,7 @@ No, copycatted from extraterrestrial technology.
 Back engineered.
 
 [01:41:11] Richard Boylan:  
-Yes, yes. And the reason I say that is because after I finished going there and did a loop around the Southwest, I came back to northwest of Lancaster, California, up against the Tehachapi Mountain Range, where I had been told Northrop has a secret plant in the side of the mountain and staked out and saw the self same craft rise above a pad there at three in the morning above the Northrop plant and go on a test flight of a very similar character.
+Yes, yes. And the reason I say that is because after I finished going there and did a loop around the Southwest, I came back to northwest of Lancaster, California, up against the Tehachapi Mountain Range, where I had been told Northrop has a secret plant in the side of the mountain and staked out and saw the self same craft rise above a pad there at 3 in the morning above the Northrop plant and go on a test flight of a very similar character.
 
 [01:41:49] Art Bell:  
 I too have seen it. All right, Doctor, hold tight. We'll be right back. We're at the bottom of the hour. That's pretty good stuff. Anytime you can get professional eyewitness testimony like that, well.

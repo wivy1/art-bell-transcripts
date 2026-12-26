@@ -1667,7 +1667,7 @@ At that point, it will be at its fullest point. It goes full at twelve o seven.
 Yes,
 
 [02:00:09] Caller 21 (Jason):  
-And then by twelve ten Eastern, the Earth will totally shadow the Moon.
+And then by 12:10 Eastern, the Earth will totally shadow the Moon.
 
 [02:00:16] Art Bell:  
 Cool.

@@ -2309,7 +2309,7 @@ Do you have time for a quick rod slash worm story?
 Rod slash worm, sure.
 
 [02:02:17] Caller 24 (Noon):  
-Well, in 1986, I was working at a sawmill, and I was working swing shift, and I got off, you know, very late, around two in the morning. And I used to live out in a place called Dry Creek Valley. It takes a two a rural two lane to go from the sawmill to my house. Right now, there's a very very old graveyard there, and the road's called Canyon Road. It's in a town called Geyserville, and there's it's had a long history for really weird things going on out there. We've had like Bigfoot sightings and ghosts and such like that.
+Well, in 1986, I was working at a sawmill, and I was working swing shift, and I got off, you know, very late, around 2 in the morning. And I used to live out in a place called Dry Creek Valley. It takes a two a rural two lane to go from the sawmill to my house. Right now, there's a very very old graveyard there, and the road's called Canyon Road. It's in a town called Geyserville, and there's it's had a long history for really weird things going on out there. We've had like Bigfoot sightings and ghosts and such like that.
 
 [02:02:54] Art Bell:  
 Yeah.

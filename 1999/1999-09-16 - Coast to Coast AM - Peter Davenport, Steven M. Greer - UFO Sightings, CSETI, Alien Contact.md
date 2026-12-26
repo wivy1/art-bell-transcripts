@@ -1325,7 +1325,7 @@ Sorry.
 Right.
 
 [03:12:52] Caller 4 (Marcy):  
-And I sat down and cried at two thirty our time, and she passed away at four thirty her time. It was—there was a two-hour time difference between us, and I just sat down on the floor and cried. I really was hoping she'd make it and they'd said any day. But anyway,
+And I sat down and cried at 2:30 our time, and she passed away at 4:30 her time. It was—there was a two-hour time difference between us, and I just sat down on the floor and cried. I really was hoping she'd make it and they'd said any day. But anyway,
 
 [03:13:08] Art Bell:  
 Well, because you must have really identified with the good doctor's description of what happened with Shari Adamiak.

@@ -2249,7 +2249,7 @@ And she started grilling me about religion as a whole, and then she strangely sa
 In what sense? I mean, were you with her that night?
 
 [01:33:31] Caller 26:  
-No, no, no, sir, not at all. Okay, she just threw that one out there, and the shift ended. And it was one of those nights where my parents were off on vacation. They asked me to house sit for them, so I was in my old home, in my old room, and somewhere between like one in the morning and four in the morning,
+No, no, no, sir, not at all. Okay, she just threw that one out there, and the shift ended. And it was one of those nights where my parents were off on vacation. They asked me to house sit for them, so I was in my old home, in my old room, and somewhere between like 1 in the morning and 4 in the morning,
 
 [01:33:53] Art Bell:  
 Yes.

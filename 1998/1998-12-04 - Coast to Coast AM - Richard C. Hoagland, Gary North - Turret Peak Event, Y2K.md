@@ -1161,13 +1161,13 @@ You would begin to jam the system right then.
 Of course.
 
 [01:09:50] Gary North:  
-Let me give you another example. This is an easy one. Might be kind of fun even to do it. Everybody gets out who's listening tonight. Flips a coin. Okay, this flip a coin. Now heads, you go in tomorrow or sometime this week. If it's heads, between nine o'clock and three o'clock in the afternoon, you go into Sam's Club, and you buy one 50-pound sack of pinto beans and a 50-pound sack of rice.
+Let me give you another example. This is an easy one. Might be kind of fun even to do it. Everybody gets out who's listening tonight. Flips a coin. Okay, this flip a coin. Now heads, you go in tomorrow or sometime this week. If it's heads, between 9 o'clock and 3 o'clock in the afternoon, you go into Sam's Club, and you buy one 50-pound sack of pinto beans and a 50-pound sack of rice.
 
 [01:10:17] Art Bell:  
 Mm-hmm.
 
 [01:10:18] Gary North:  
-Now the other half, the guys who flip tails, they wait. They wait until three o'clock, and they go in between three o'clock and nine in the evening. You know what I bet? I bet the ones who go in after three o'clock are going to find. You know the funny thing. There isn't any rice. And you ask the guy, well, is there any in the back? Do you have any beans in the back? I'll bet your people alone who would participate flipping the coins by noon tomorrow, there'd be no more beans and rice at Sam's. It's the supply lines that's the problem. It's not the fact that there's not wheat in the fields. There is. It's rotting. They got the lowest prices for wheat in decades right now. But the problem is the supply line to get that wheat into the hands of the average citizen. Your listeners alone could jam the system.
+Now the other half, the guys who flip tails, they wait. They wait until 3 o'clock, and they go in between 3 o'clock and 9 in the evening. You know what I bet? I bet the ones who go in after 3 o'clock are going to find. You know the funny thing. There isn't any rice. And you ask the guy, well, is there any in the back? Do you have any beans in the back? I'll bet your people alone who would participate flipping the coins by noon tomorrow, there'd be no more beans and rice at Sam's. It's the supply lines that's the problem. It's not the fact that there's not wheat in the fields. There is. It's rotting. They got the lowest prices for wheat in decades right now. But the problem is the supply line to get that wheat into the hands of the average citizen. Your listeners alone could jam the system.
 
 [01:11:10] Art Bell:  
 Did you know that once, as a joke, I think it was during the gas shortage years in the '70s, Johnny Carson said something about a shortage of toilet paper. He was joking, a joke.

@@ -170,7 +170,7 @@ Thanks.
 Yeah. I mean that's it. Fine. Take after Roswell, you little twit. Come on, NBC. You know better than that. So what if they've got a museum there? So what if they're capitalizing it on it? So what? What's the sin in that? Is that a way of debunking the original story? I think not. It's a cheap, easy shot kind of way to do it, I suppose. But then again, NBC's reporting has always been totally spotless, hasn't it? On our international line, you are upon the air. Good morning. Where are you, please?
 
 [00:24:00] Stan Deyo:  
-Well, it's good day, good afternoon, two thirty eight Thursday afternoon, Australia, Artichoke.
+Well, it's good day, good afternoon, 2:38 Thursday afternoon, Australia, Artichoke.
 
 [00:24:07] Art Bell:  
 Oh, Stan Deyo, Stan, the man. I'm just fine. How are you, Stan?

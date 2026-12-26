@@ -718,10 +718,10 @@ Hi, Art. This is Cindy in Anchorage. Hello. Yeah, we had a pretty good shaker to
 How long ago, Cindy?
 
 [00:55:06] Caller 14 (Cindy):  
-It was about five thirty our time.
+It was about 5:30 our time.
 
 [00:55:08] Art Bell:  
-About five thirty your time.
+About 5:30 your time.
 
 [00:55:10] Caller 14 (Cindy):  
 Five thirty.

@@ -192,7 +192,7 @@ Yep.
 And worse, and worse.
 
 [00:13:21] Daryl Smith:  
-Yes, exactly. When you first get off the highway, the road's not too bad. About for the first 2 to 3 miles, we saw that evening two other vehicles. One was a just a standard car, and then the other was a another four by four, and they were basically coming in the opposite direction. And from for about the first 2 or 3 miles, it's not too bad. But as you start getting deeper and deeper into the forest, it starts getting more severe. Well, at approximately twelve that evening, we arrived at Forest Road 44, and Forest Road 44 is the road that you turn off of Bloody Basin in order to get to Turret Peak.
+Yes, exactly. When you first get off the highway, the road's not too bad. About for the first 2 to 3 miles, we saw that evening two other vehicles. One was a just a standard car, and then the other was a another four by four, and they were basically coming in the opposite direction. And from for about the first 2 or 3 miles, it's not too bad. But as you start getting deeper and deeper into the forest, it starts getting more severe. Well, at approximately 12 that evening, we arrived at Forest Road 44, and Forest Road 44 is the road that you turn off of Bloody Basin in order to get to Turret Peak.
 
 [00:14:02] Art Bell:  
 All right.

@@ -1918,7 +1918,7 @@ Okay. Okay. And so I was kind of wondering about the symbols, you know, like the
 Okay. You have a question for Dr. Paglini?
 
 [02:56:11] Caller 18 (Susan):  
-Yes. Like that gentleman that saw a round ball type of energy force. I had an experience in my kitchen about three in the morning one day, and I was very much awake, but I felt this energy. I didn't see it, but I felt it, and I felt its size. And I was just standing there, and it was like about three feet away from me. And then all of a sudden, it came into me, kind of like exploded, you know. But it wasn't, you know, it wasn't a bad feeling or anything. It was just, in fact, it was like a euphoric type of feeling, like you would experience when you were with your husband or your boyfriend, or you know what I'm saying. And then all of a sudden, it left.
+Yes. Like that gentleman that saw a round ball type of energy force. I had an experience in my kitchen about 3 in the morning one day, and I was very much awake, but I felt this energy. I didn't see it, but I felt it, and I felt its size. And I was just standing there, and it was like about three feet away from me. And then all of a sudden, it came into me, kind of like exploded, you know. But it wasn't, you know, it wasn't a bad feeling or anything. It was just, in fact, it was like a euphoric type of feeling, like you would experience when you were with your husband or your boyfriend, or you know what I'm saying. And then all of a sudden, it left.
 
 [02:57:02] Art Bell:  
 Like a sexual experience.
