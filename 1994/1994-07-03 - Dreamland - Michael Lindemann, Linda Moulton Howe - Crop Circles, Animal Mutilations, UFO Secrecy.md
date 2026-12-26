@@ -976,7 +976,7 @@ New information suggests that Homo sapiens showed up in places like China much e
 That's very exciting.
 
 [01:24:34] Michael Lindemann:  
-Yeah, and what what it says is that we first of all we really don't understand the evolutionary curve that led to our species. It would appear, for example, that Homo sapiens came on the scene rather suddenly, earlier than we thought, and without what we normally would call enough time to get to our very advanced, say, if you want to call us advanced, but we're certainly advanced over Homo erectus. The question is, how did that jump occur?
+Yeah, and what it says is that we first of all we really don't understand the evolutionary curve that led to our species. It would appear, for example, that Homo sapiens came on the scene rather suddenly, earlier than we thought, and without what we normally would call enough time to get to our very advanced, say, if you want to call us advanced, but we're certainly advanced over Homo erectus. The question is, how did that jump occur?
 
 Now, there are people who say it occurred not as a natural consequence of evolution here on this planet, but as a process that was pushed by the intrusion of alien geneticists, if you will, genetic science from off-world.
 

@@ -2650,7 +2650,7 @@ I heard them, and I can't believe that. If you can't go and enjoy this film, the
 Well, that cheers me up.
 
 [02:29:00] Caller 48:  
-Yeah. Oh, it's fantastic. And and he said one of the things he didn't like was Will Smith being in it. He said, "Oh, I hate Will Smith." He came out saying, "You know, Will was pretty good." So.
+Yeah. Oh, it's fantastic. And he said one of the things he didn't like was Will Smith being in it. He said, "Oh, I hate Will Smith." He came out saying, "You know, Will was pretty good." So.
 
 [02:29:13] Art Bell:  
 Well, I'm a big movie buff, and so I'm looking forward to it. Thank you. I'm glad to get that review. I really am looking forward to it. I do love movies. It's my one passion. Television. The FCC Commissioner was correct. It is a vast wasteland. Except for Hill Street Blues on TV Land, the rest of it is worthless. Otherwise, motion pictures. Yes. East of the Rockies, you're on the air.

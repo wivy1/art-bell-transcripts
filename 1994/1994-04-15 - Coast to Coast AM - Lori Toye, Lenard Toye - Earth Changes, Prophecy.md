@@ -102,7 +102,7 @@ The dream was a very profound experience for me. It reoccurred for three months.
 Oh boy!
 
 [00:08:37] Lori Toye:  
-I remember even talking to a friend about it, and and I said, you know, this is so unusual because I keep on having this dream. And she says, well, you know, a lot of the ancient prophecies spoke about a time when the Earth would change, and I've studied them a little bit. And she says, Lori, don't worry about it. This is a good thing that's happening because this is going to be a time not only where the Earth will change, but because of that, people will change, and we'll have what they call a golden age. And I thought, now that's kind of interesting. But you know how everything is sort of a point of departure in life,
+I remember even talking to a friend about it, and I said, you know, this is so unusual because I keep on having this dream. And she says, well, you know, a lot of the ancient prophecies spoke about a time when the Earth would change, and I've studied them a little bit. And she says, Lori, don't worry about it. This is a good thing that's happening because this is going to be a time not only where the Earth will change, but because of that, people will change, and we'll have what they call a golden age. And I thought, now that's kind of interesting. But you know how everything is sort of a point of departure in life,
 
 [00:09:16] Art Bell:  
 Sure.
@@ -146,7 +146,7 @@ Listen, Lori, I'm going to say something here. If my wife came to me and said, "
 [00:11:42] Lori Toye:  
 I can understand. I can really understand. I did not even. I didn't tell my close friends. I did not tell my parents. I can appreciate what you're saying, and I came from a pretty professional background. It wasn't as if This wasn't something that I thought about before I did this because I realized when you put this type of information out, there's a responsibility that goes with it.
 
-But I remember talking to a really good friend before we put the information out, and and she said, you know Lori, you just don't know yet where this is going to lead, but I do feel where it will lead is a good place.
+But I remember talking to a really good friend before we put the information out, and she said, you know Lori, you just don't know yet where this is going to lead, but I do feel where it will lead is a good place.
 
 [00:12:28] Art Bell:  
 You were instructed to give this information out, am I correct?
@@ -995,7 +995,7 @@ And those would be areas that would be under circumstances of this prophecy, saf
 [01:06:02] Lori Toye:  
 That's right. That's right. Because they are sacred places where we're taking in energy. It was interesting when I first started talking about this theory of the planet having chakras. It's really not a new theory at all. It's just maybe the presentation.
 
-But the Native Americans have always talked about all the vortexes on the planet. And I was speaking to a lady who has done quite a bit of research with Earth changes and is close to a lot of the Hopis. And and she says, well, you know, the Hopi elders are all saying that the vortexes of the planet are now all shifting locations to get ready for the new time.
+But the Native Americans have always talked about all the vortexes on the planet. And I was speaking to a lady who has done quite a bit of research with Earth changes and is close to a lot of the Hopis. And she says, well, you know, the Hopi elders are all saying that the vortexes of the planet are now all shifting locations to get ready for the new time.
 
 [01:06:46] Art Bell:  
 All right, Lori, I'm going to ask you to hold on while we do another bottom of the hour thing here. Relax and we'll come right back to you. My guest is Lori Toye. We're talking about Earth changes as represented on a map called I Am America, and believe me, it should be called I Am What's Left of America. But Lori says it doesn't have to be. I'm Art Bell with Lori Toye, and we're talking about prophecy and America's future. We'll be back.

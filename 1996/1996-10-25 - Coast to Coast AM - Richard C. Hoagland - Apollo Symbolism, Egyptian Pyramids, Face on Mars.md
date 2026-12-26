@@ -182,7 +182,7 @@ And put it up on TV.
 Well, what, pray tell, are they going to do with it?
 
 [00:13:38] Richard C. Hoagland:  
-Well, we have reporters now asking them what what it means that they are not quite going to do that, and we're going to find out. Obviously, we have a year or more to find out what exactly they are going to do. But this is one of the reasons why I'm going to Cape Kennedy, actually Cape Canaveral is the Kennedy Space Center on Cape Canaveral, with Ken Johnston on the third because, the way this came about before the press conference and before the statement you just read, NASA's position was as it had been over the last several years that there would be no live television, no prioritization of Cydonia, et cetera. Incidentally.
+Well, we have reporters now asking them what it means that they are not quite going to do that, and we're going to find out. Obviously, we have a year or more to find out what exactly they are going to do. But this is one of the reasons why I'm going to Cape Kennedy, actually Cape Canaveral is the Kennedy Space Center on Cape Canaveral, with Ken Johnston on the third because, the way this came about before the press conference and before the statement you just read, NASA's position was as it had been over the last several years that there would be no live television, no prioritization of Cydonia, et cetera. Incidentally.
 
 [00:14:18] Art Bell:  
 All right, listen, Richard. This is going to take a moment to develop, so stay right there. And we'll come back to you. By the way, it launches November six, isn't that what you said?

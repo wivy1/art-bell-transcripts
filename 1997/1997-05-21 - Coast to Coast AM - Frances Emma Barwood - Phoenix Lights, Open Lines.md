@@ -970,7 +970,7 @@ And I said, I honestly don't know. Well, some people said it was so you know the
 Really.
 
 [01:09:34] Frances Emma Barwood:  
-Yeah, I mean, they called me paranoid, and and the spokesperson for the mayor said that you know I see conspiracies everywhere, and I wonder where the water went when it goes down the drain. And you know, he can be really sarcastic, but you know, it's I really feel that, you know, why don't people ask more questions?
+Yeah, I mean, they called me paranoid, and the spokesperson for the mayor said that you know I see conspiracies everywhere, and I wonder where the water went when it goes down the drain. And you know, he can be really sarcastic, but you know, it's I really feel that, you know, why don't people ask more questions?
 
 [01:09:58] Art Bell:  
 I don't know. We used to.

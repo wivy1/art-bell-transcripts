@@ -973,7 +973,7 @@ Well, out of curiosity, how did you get the dog to cooperate?
 God knows, I just demanded that it show up, you know, and let that that that at least its energy being show up, so I could heal it in an energy level, and then the energy go back and heal it on a physical level.
 
 [01:35:57] Art Bell:  
-See what what you described does certainly appear to be a discrete act on your part, without the dog having cooperated in any way. I mean, maybe in its own dog way, it didn't like the condition it was in. But aside from that, it was energy you directed, not not any cooperation with the dog.
+See what you described does certainly appear to be a discrete act on your part, without the dog having cooperated in any way. I mean, maybe in its own dog way, it didn't like the condition it was in. But aside from that, it was energy you directed, not not any cooperation with the dog.
 
 [01:36:15] Alan Mesher:  
 Right, that's correct. That's correct.

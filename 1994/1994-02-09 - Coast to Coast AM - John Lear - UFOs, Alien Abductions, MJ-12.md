@@ -600,7 +600,7 @@ And as I've interviewed you over the years, an awful lot of what they have had t
 But as I've talked to these big people, John, it's echo after echo after echo of things that you've told me over the years, and it's all beginning to kind of come together, and it's a very discomforting feeling for me because I'm beginning to sort of lean toward the side of oh you know maybe all this is true.
 
 [01:00:20] John Lear:  
-Yeah, very well could be. It it doesn't take a rocket scientist to figure out some of this stuff.
+Yeah, very well could be. It doesn't take a rocket scientist to figure out some of this stuff.
 
 [01:00:24] Art Bell:  
 Well, the evidence does mount up. There's no question about it, and you've been out first with an awful lot of it. So much so that a lot of what I hear on this weekly show now are these are things, John, that you told me literally years ago, and years ago they sounded bizarre, strange, hard to believe, and all of that. Today they're beginning to seem very real to me.
@@ -2064,7 +2064,7 @@ It's $29.95 plus $3 in shipping and handling for the Lazar tape, where he descri
 All right, good. On the toll-free line, you're on the air. Good morning.
 
 [02:06:32] Caller 29:  
-Hi, Vancouver, Canada, calling. Art, great show. Hello, John. I don't really know too much about UFOs, so I might this might be a real basic question, but can you tell me about navigation of these crafts and what what they'd be built of, what kind of compounds are?
+Hi, Vancouver, Canada, calling. Art, great show. Hello, John. I don't really know too much about UFOs, so I might this might be a real basic question, but can you tell me about navigation of these crafts and what they'd be built of, what kind of compounds are?
 
 [02:06:50] John Lear:  
 It's my understanding that the that the material that they're made out of is more or less a grown material. They've been able to compact and compact the atom to such a tight state that it's almost indestructible.

@@ -791,7 +791,7 @@ Those words, extremely simple.
 Give me a few.
 
 [01:20:11] Craig Winn:  
-Okay, let's take a couple of these and get an idea what what Muslims are actually told to believe and think.
+Okay, let's take a couple of these and get an idea what Muslims are actually told to believe and think.
 
 [01:20:22] Art Bell:  
 Go right ahead.
@@ -860,7 +860,7 @@ Did you happen to hear it?
 No, I didn't. Sorry.
 
 [01:28:51] Art Bell:  
-Okay. Good. All right. So after 9/11 occurred, I'm going to assume that our intelligence agencies understand know the things that you have just explained to us. If they're true, they would certainly be aware of them, having interviewed terrorists themselves. They would understand these perhaps basic what you consider to be basic truths. Therefore, what should our president have said after 9/11 when he gave his speech versus what what he did say.
+Okay. Good. All right. So after 9/11 occurred, I'm going to assume that our intelligence agencies understand know the things that you have just explained to us. If they're true, they would certainly be aware of them, having interviewed terrorists themselves. They would understand these perhaps basic what you consider to be basic truths. Therefore, what should our president have said after 9/11 when he gave his speech versus what he did say.
 
 [01:29:19] Craig Winn:  
 Well, had I been in his shoes, what I would have said is that that the prayer request that we discovered in the cars of the men who did this said that they were to scream "Allahu akbar" as they were slitting the stewardesses' throats and forcing their ways into the cabin. "Allahu akbar" means Allah is greatest. So there is obviously a connection here between Allah and the deeds that are being perpetrated. And if I were him, I would have said I do not at this point understand the full consequence of that connection. But obviously, understanding the motivation of those who want to kill us is more important than anything else in my job, and I'm going to find out what it is. And when I find out what it is, even if it's unpopular, I'm going to tell you the truth. And then together, we'll deal with this. That's what he should have said.

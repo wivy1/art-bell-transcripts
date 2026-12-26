@@ -259,7 +259,7 @@ It absolutely is. Good evening, and Dreamland underway. Welcome. "The Hidden His
 Hi, Art.
 
 [00:19:55] Art Bell:  
-Okay, Michael. It seems to me that if the history is not what the creationists say, and if the history is not what what evolutionists say, scientists, then it seems to me there is a whole group of people out there, experts of all kinds, who would like to take you and grind you into little pieces. Am I about right?
+Okay, Michael. It seems to me that if the history is not what the creationists say, and if the history is not what evolutionists say, scientists, then it seems to me there is a whole group of people out there, experts of all kinds, who would like to take you and grind you into little pieces. Am I about right?
 
 [00:20:15] Michael Cremo:  
 Oh, I mean, this book, "The Hidden History of the Human Race," has been causing shockwaves in the scientific community. We have Richard Leakey, for example. Do you know Richard Leakey?

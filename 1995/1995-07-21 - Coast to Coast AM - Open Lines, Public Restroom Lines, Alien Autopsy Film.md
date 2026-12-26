@@ -3100,7 +3100,7 @@ All right, well yeah, well, there you go. So you've got the shield shorting to t
 I tried to separate the two as best I could, but I-
 
 [03:17:47] Art Bell:  
-Yeah, but all it takes is one tiny little strand from the coax braid or whatever. What are you using as a feed line? In other words, what, what kind of cables coming in?
+Yeah, but all it takes is one tiny little strand from the coax braid or whatever. What are you using as a feed line? In other words, what kind of cables coming in?
 
 [03:18:00] Caller 43 (Pat):  
 52-ohm RF cable.

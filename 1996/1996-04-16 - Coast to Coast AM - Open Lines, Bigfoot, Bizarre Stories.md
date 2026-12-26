@@ -385,7 +385,7 @@ Hey, I was going to ask you. I haven't heard you mention this. I heard there was
 Amarillo.
 
 [00:33:06] Caller 6:  
-Yes, and it's like on the news. I heard they said, "Well, it's like around Roswell," and I was wondering, did you hear what what the cause for this was possibly?
+Yes, and it's like on the news. I heard they said, "Well, it's like around Roswell," and I was wondering, did you hear what the cause for this was possibly?
 
 [00:33:17] Art Bell:  
 Yes, there was something involving a large substation.

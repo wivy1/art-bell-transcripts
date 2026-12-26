@@ -1559,7 +1559,7 @@ Oh, this wasn't exactly the way it came over our news here.
 I see. I've not yet heard that Saddam has admitted he did this.
 
 [01:39:25] Caller 19:  
-Well, this is what what our news said. Now, of course, you can get all kinds of news, as we all know. But if that is the case, then these vets that are having all these terrible illnesses will have something to go on from now on, because Lord knows they are claiming to have suffered terrible pain.
+Well, this is what our news said. Now, of course, you can get all kinds of news, as we all know. But if that is the case, then these vets that are having all these terrible illnesses will have something to go on from now on, because Lord knows they are claiming to have suffered terrible pain.
 
 [01:39:42] Art Bell:  
 Yes, I know.

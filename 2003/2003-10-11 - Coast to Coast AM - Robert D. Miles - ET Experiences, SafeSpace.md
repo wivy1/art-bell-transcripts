@@ -1749,7 +1749,7 @@ No.
 And his the minute that he had developed the World Game model in Lincoln, Nebraska, his funding was cut off.
 
 [02:02:29] Art Bell:  
-Now you see, I didn't know about that. I mean, other than Bucky Ball Soup or something, I don't know what what he did that leaves us with evidence that all of this technology to improve everything existed then or now or ever. How do we know that?
+Now you see, I didn't know about that. I mean, other than Bucky Ball Soup or something, I don't know what he did that leaves us with evidence that all of this technology to improve everything existed then or now or ever. How do we know that?
 
 [02:02:48] Robert D. Miles:  
 Well, basically, I would invite you to study a little bit about Bucky Fuller. You know, the geodesic dome was just one of his structures, but he went on to say that the basic cause of the shortages and those kind of things was the transportation and collection centers that were put in. You know, I mean, just look at the what our government does on the whole food supply thing with in regard to paying for not planting and for you know creation of you know how many tons of oranges do they dispose of every year to keep the price levels and all those different things. But really, there's a much greater issue here.

@@ -492,7 +492,7 @@ When they want to be found. When they want to be found. Do you think they enjoy 
 I think sometimes they like attention. They just they're like like, like you and I. That's why you like to have attention given to you.
 
 [00:34:34] Sharon Gill:  
-But I think also, we take an approach to our investigations of respect and reverence toward the entity, also. Because I think if you - if you're going in with the wrong attitude, it makes a difference.
+But I think also, we take an approach to our investigations of respect and reverence toward the entity, also. Because I think if you're going in with the wrong attitude, it makes a difference.
 
 [00:34:54] Art Bell:  
 That's interesting. Brad Steiger did talk about attitude once. You may have heard him on my show. I bet you did.

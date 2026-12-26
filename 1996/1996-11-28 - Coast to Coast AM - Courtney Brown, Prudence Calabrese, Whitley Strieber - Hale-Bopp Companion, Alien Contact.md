@@ -449,7 +449,7 @@ Right.
 But these photographs. Let us discuss what is in the photographs.
 
 [00:52:15] Prudence Calabrese:  
-Right. First of all, I'd like to mention what what in particular that he has seen, and then we'll get to the photographs because this is just one series of different things that he has seen and others working with him, and over the past year or so, they have seen an object with Hale-Bopp on several occasions, and it has been photographed several different times.
+Right. First of all, I'd like to mention what in particular that he has seen, and then we'll get to the photographs because this is just one series of different things that he has seen and others working with him, and over the past year or so, they have seen an object with Hale-Bopp on several occasions, and it has been photographed several different times.
 
 [00:52:41] Art Bell:  
 One of those, by the way, is even on the Hale-Bopp website itself, showing an object next to Hale-Bopp of just about equal, exactly equal brilliance.

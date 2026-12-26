@@ -1458,7 +1458,7 @@ Now, Frank Joyce, yes.
 In the movie, and also, what connection do you feel this has to the not so famous crash site in on the Plains of San Agustin?
 
 [01:45:34] Kevin Randle:  
-I think, first of all, Frank Joyce has said all along that Mac Brazel told him stuff, and he doesn't want to put words in a dead man's mouth and won't tell us what what Brazel may have told him in that first interview, so we just don't know.
+I think, first of all, Frank Joyce has said all along that Mac Brazel told him stuff, and he doesn't want to put words in a dead man's mouth and won't tell us what Brazel may have told him in that first interview, so we just don't know.
 
 [01:45:49] Caller 19:  
 My personal opinion is there was no crash on the Plains of San Agustin.

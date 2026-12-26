@@ -1253,7 +1253,7 @@ They put down in Tokyo. Yeah, because again, they're not so much worried about t
 But they don't tell the public that. They don't say because of activity on the sun.
 
 [01:42:02] Ramon E. Lopez:  
-I have never heard of a case where they announce that that's the issue. I have heard of cases where they put down, say in Tokyo or other places at lower latitudes, saying, "Well, we're having experiencing technical difficulties." And you know how the airlines are when whenever there's a problem. I mean, just the other day, I sat in the plane for an hour, not really knowing what was going on, and then the captain shows up. His other flight was delayed, and so we weren't really told what what the story was. We just knew that we were going to be delayed for a while, and then the flight crew showed up. And
+I have never heard of a case where they announce that that's the issue. I have heard of cases where they put down, say in Tokyo or other places at lower latitudes, saying, "Well, we're having experiencing technical difficulties." And you know how the airlines are when whenever there's a problem. I mean, just the other day, I sat in the plane for an hour, not really knowing what was going on, and then the captain shows up. His other flight was delayed, and so we weren't really told what the story was. We just knew that we were going to be delayed for a while, and then the flight crew showed up. And
 
 [01:42:33] Art Bell:  
 Do you think they don't want the public to understand something of that magnitude? That that I mean, why wouldn't they tell the public the truth? Do they think it would panic the public, or do they think it would scare the public, or it's just something the public doesn't need to know?

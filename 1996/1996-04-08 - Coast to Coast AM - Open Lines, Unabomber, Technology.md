@@ -2457,7 +2457,7 @@ Well, I think we need to see proof that this is all an accident. That's what I t
 Well, people are not going to prove that it was just an accident. The weather was bad. The turn was wrong. I think the burden of proof is on those making an allegation of a crime, namely you.
 
 [02:23:17] Caller 31:  
-Well, that's kind of what what Louis Farrakhan says when he's asked about the burden of proof over the murder of Malcolm X. Now we know what
+Well, that's kind of what Louis Farrakhan says when he's asked about the burden of proof over the murder of Malcolm X. Now we know what
 
 [02:23:28] Art Bell:  
 In that case though. In that case, he's right. If you make an allegation of murder against Farrakhan or anybody else, the burden of proof is on the people making the allegation. For example, when the state makes an allegation, they are required through science, through investigative techniques, to go into court and, with a prosecutor, convince a jury that somebody is guilty. And so, sir, the burden of truth, truth, yeah, truth and proof remains squarely on your shoulders, and you offered up zip. West of the Rockies, you're on the air.

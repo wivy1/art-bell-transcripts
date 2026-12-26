@@ -665,7 +665,7 @@ Hello, Mike.
 I have a question for your guest. What does he think about Sir Frederick Hoyle's steady state theory? And another question: Would the mass of the object being observed affect the light spectrum, the Doppler shift?
 
 [01:13:59] John Kierein:  
-Okay. The first part had to do with Freddie Hoyle's steady state theory, and Fred was on the right track when he introduced that. He really felt what what keyed him on this was what he called the perfect cosmological principle. He felt that the universe ought to be the same at all times and all places. And so, in order to keep the density of the universe constant, he introduced the concept of creating mass from nothing, basically. introduced between space, he believed that the redshift was due to the Doppler effect, so that as the galaxies were separating from each other, as they sort of space stretched, from nowhere, out popped some mass.
+Okay. The first part had to do with Freddie Hoyle's steady state theory, and Fred was on the right track when he introduced that. He really felt what keyed him on this was what he called the perfect cosmological principle. He felt that the universe ought to be the same at all times and all places. And so, in order to keep the density of the universe constant, he introduced the concept of creating mass from nothing, basically. introduced between space, he believed that the redshift was due to the Doppler effect, so that as the galaxies were separating from each other, as they sort of space stretched, from nowhere, out popped some mass.
 
 [01:14:45] Caller 9 (Mike):  
 Like a spontaneous generation of hydrogen.

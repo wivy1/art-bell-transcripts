@@ -1962,7 +1962,7 @@ Yeah, but they they look they they either look through or X-ray and more your ca
 Okay. The other rumor I heard was that there were two men that that rented a boat and they brought it back later after the explosion.
 
 [01:59:34] Art Bell:  
-Yes. The FBI has been looking into that. They've had people swarming over that side of Long Island, interviewing people, trying to get information about that. And and look, they've said themselves they know more than they are telling us.
+Yes. The FBI has been looking into that. They've had people swarming over that side of Long Island, interviewing people, trying to get information about that. And look, they've said themselves they know more than they are telling us.
 
 [01:59:49] Caller 25:  
 Oh, really?

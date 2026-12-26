@@ -3061,7 +3061,7 @@ Okay, the Lazar tape is TriDot Corporation. That's T-R-I-D-O-T Corporation, and 
 All right, good. On the, uh, toll-free line, you're on the air. Good morning.
 
 [03:03:31] Caller 40:  
-Hi, Vancouver, Canada calling. Art, great show. Hello, John. Um, I don't really know too much about UFOs, so I might... this might be a real basic question, but, um, can you tell me about navigation, uh, of these craft and what, what they'd be built of? What kind of, uh, compounds are...
+Hi, Vancouver, Canada calling. Art, great show. Hello, John. Um, I don't really know too much about UFOs, so I might... this might be a real basic question, but, um, can you tell me about navigation, uh, of these craft and what they'd be built of? What kind of, uh, compounds are...
 
 [03:03:49] John Lear:  
 It's my understanding that the material that they're made out of is more or less a grown material. They've been able to compact and compact the atom to such a tight state that it's almost indestructible. We've seen that many times where a saucer will crash into sand and be at a 45-degree angle impact, but there's little or no damage at all.

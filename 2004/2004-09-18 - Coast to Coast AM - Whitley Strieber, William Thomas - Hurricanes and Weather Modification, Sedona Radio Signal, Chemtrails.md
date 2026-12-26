@@ -1666,7 +1666,7 @@ Have they documented the fact that they've moved the jet stream? If so, that's s
 We have documented the Soviets doing that with the seven HAARP-like transmitters I mentioned. That's an affirm, if you like. Now, if the jet stream can shove high and low pressure systems around, which I presume it can, then it's yes on both counts. But yes to the jet stream.
 
 [02:40:54] William Thomas:  
-I asked Bernard Eastlund that question, and and he said yes, we can move the jet stream.
+I asked Bernard Eastlund that question, and he said yes, we can move the jet stream.
 
 That's how we built.
 

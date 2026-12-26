@@ -1561,7 +1561,7 @@ I did have a short incident where I was taking a nap midday, and all of a sudden
 Excellent.
 
 [02:06:57] Caller 5:  
-So, but I think I was starting to take the first few steps. So I do try to do what you say as to the white light and to protect myself and and do all those things.
+So, but I think I was starting to take the first few steps. So I do try to do what you say as to the white light and to protect myself and do all those things.
 
 [02:07:04] Caller 5:  
 And also, my question is, you mentioned sleepwalking earlier. As a child, I sleepwalked so much my folks had to put locks on the outside doors up high where I couldn't reach them because I was just sleepwalking everywhere. What do you think? Is there a relation to that?
@@ -2167,7 +2167,7 @@ I was wondering if you were able to contact the Universal Records or Records or 
 Ah, let's in fact let's extend that question and say, have you had conversations with spirit guides, Albert, about what lies in our future? Anything like that?
 
 [02:36:21] Albert Taylor:  
-Like the quickening? No, well I can tell you this: the Akashic Records usually Edgar Cayce was one of the the sleeping prophet. He was one of the gifted few that could view the Akashic Records of other people. I have viewed my own record, if you want to call it a record, and it's only happened once. And I can tell you, the experience is not like it wasn't like opening a book and looking through the pages. What happened was, is while floating out of body, and this happened back in 1993, I believe. All of a sudden, I felt as if my consciousness had been opened up, and all the information I could possibly want to know about me and a few other things, I knew right away. And not only did I know about Albert Taylor that's talking to you now, but I knew about this particular entity that occupies this body, and what what I was supposed to be doing prior to be get getting here. Some of the lessons that I was supposed to learn, and I also understood that I would definitely consciously survive death after this. Now, when I returned to the body, all of this information quickly slipped away. I mean, I couldn't retain it. It was leaking out rapidly. That's why I tell people-
+Like the quickening? No, well I can tell you this: the Akashic Records usually Edgar Cayce was one of the the sleeping prophet. He was one of the gifted few that could view the Akashic Records of other people. I have viewed my own record, if you want to call it a record, and it's only happened once. And I can tell you, the experience is not like it wasn't like opening a book and looking through the pages. What happened was, is while floating out of body, and this happened back in 1993, I believe. All of a sudden, I felt as if my consciousness had been opened up, and all the information I could possibly want to know about me and a few other things, I knew right away. And not only did I know about Albert Taylor that's talking to you now, but I knew about this particular entity that occupies this body, and what I was supposed to be doing prior to be get getting here. Some of the lessons that I was supposed to learn, and I also understood that I would definitely consciously survive death after this. Now, when I returned to the body, all of this information quickly slipped away. I mean, I couldn't retain it. It was leaking out rapidly. That's why I tell people-
 
 [02:37:28] Art Bell:  
 Kind of like a dream. Now, if you- in the morning, everybody knows,

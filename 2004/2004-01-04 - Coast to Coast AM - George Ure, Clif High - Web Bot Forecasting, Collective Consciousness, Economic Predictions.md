@@ -2405,7 +2405,7 @@ More or less.
 More or less to the right individuals, right? I mean, it's good for the universe. It always comes back, art. You know, I don't worry about that.
 
 [02:41:41] George Ure:  
-Well, we're not even selling anything. I mean, that to us, this is really kind of like Orville and Wilbur did not set off to build a 727. You know, they they go, hey, let's make something fly. Well, we've kind of made this thing fly. We think, and we can we can describe some of the basic aerodynamics of.
+Well, we're not even selling anything. I mean, that to us, this is really kind of like Orville and Wilbur did not set off to build a 727. You know, they go, hey, let's make something fly. Well, we've kind of made this thing fly. We think, and we can we can describe some of the basic aerodynamics of.
 
 [02:42:03] Art Bell:  
 So this is why you've had no real recent bot runs because you kind of came to the conclusion that you've gone as far as you can go with your resources.

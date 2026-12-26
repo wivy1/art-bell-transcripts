@@ -1738,7 +1738,7 @@ So you're trying to get help, and why did you do that? What did you hope to get 
 I wanted to get them to stop abducting me. I I wanted I wanted to get them to stop abducting members of my family.
 
 [02:44:03] Art Bell:  
-So yeah, you said in the beginning, and and certainly it was underscored by Dr. Jacobs and Budd Hopkins that this occurs in families. People need to understand this. You may not be one of them, but it's occurring in generation after generation after generation. So, how did she help you? Did she get them stopped? And if so, through what method?
+So yeah, you said in the beginning, and certainly it was underscored by Dr. Jacobs and Budd Hopkins that this occurs in families. People need to understand this. You may not be one of them, but it's occurring in generation after generation after generation. So, how did she help you? Did she get them stopped? And if so, through what method?
 
 [02:44:27] Caller 2 (Mary):  
 We we she wasn't able to get them stopped. Yeah. And she became fearful. So she quit seeing patients in general and went on sabbaticals.

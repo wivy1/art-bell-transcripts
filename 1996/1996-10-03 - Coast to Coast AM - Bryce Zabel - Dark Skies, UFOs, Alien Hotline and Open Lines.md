@@ -2261,7 +2261,7 @@ Not yet.
 No, I'm not.
 
 [02:12:59] Caller 22 (Terry):  
-Let me ask you this then: You said tonight that you thought that it was either from an extraterrestrial craft, or or it was backward engineering.
+Let me ask you this then: You said tonight that you thought that it was either from an extraterrestrial craft, or it was backward engineering.
 
 [02:13:10] Art Bell:  
 That's right.

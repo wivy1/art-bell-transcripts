@@ -713,7 +713,7 @@ Well, I think it worked the earlier part of our country. I mean, after all, Jeff
 Ah, yeah. But do you mean liberal or do you mean communist? There is a difference.
 
 [00:59:56] Caller 17 (David):  
-Well, what I'm saying is that the communists basically use this word in order to try to twist, to try to sanitize their goals. Actually, if if you, you know, if you look at what what the liberals really stand for today's liberals, they actually stand for the direct opposite of what the word actually means. You know, you look at people like Charlie Clinton. They actually stand against individual freedom. They stand against economic freedom.
+Well, what I'm saying is that the communists basically use this word in order to try to twist, to try to sanitize their goals. Actually, if if you, you know, if you look at what the liberals really stand for today's liberals, they actually stand for the direct opposite of what the word actually means. You know, you look at people like Charlie Clinton. They actually stand against individual freedom. They stand against economic freedom.
 
 [01:00:22] Art Bell:  
 All of that is absolutely true, sir. And yet it's prevailing. How do you account for it?

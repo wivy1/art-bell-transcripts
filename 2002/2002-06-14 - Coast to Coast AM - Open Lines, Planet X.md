@@ -3092,7 +3092,7 @@ Yes.
 I was just wondering, you know, what you thought about that.
 
 [02:44:55] Art Bell:  
-Oh, okay. What I think about that is that underlines. You see, I had, I've had these guests on about Planet X, and and they've said either it's a planet, or it's a red dwarf. And so when I read the ABC article about the possibility of a tenth planet that might be a red dwarf, I said, Wow, big coincidence. And so while that doesn't cause me to jump into the Planet X, or onto the Planet X bandwagon, it does cause me to give it some thought. East of the Rockies, you're on the air.
+Oh, okay. What I think about that is that underlines. You see, I had, I've had these guests on about Planet X, and they've said either it's a planet, or it's a red dwarf. And so when I read the ABC article about the possibility of a tenth planet that might be a red dwarf, I said, Wow, big coincidence. And so while that doesn't cause me to jump into the Planet X, or onto the Planet X bandwagon, it does cause me to give it some thought. East of the Rockies, you're on the air.
 
 [02:45:28] Caller 42:  
 Hi, I'm calling from State College, Pennsylvania.

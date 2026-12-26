@@ -181,7 +181,7 @@ Okay, in the movie, and again, it's, you know, I'll tell you what the movie did,
 Did they get that right, or how would you describe what you saw?
 
 [00:07:14] Travis Walton:  
-What- what we saw was very distinct, as a mechanical object with, you know, hard, angular edges. It didn't have the shape that they gave it in the movie.
+What we saw was very distinct, as a mechanical object with, you know, hard, angular edges. It didn't have the shape that they gave it in the movie.
 
 Now the guys described it as looking to be the color of molten metal coming out of a blast furnace, but, you know, they're talking about white hot, golden hot, you know.
 
