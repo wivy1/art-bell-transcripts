@@ -488,7 +488,7 @@ Well, it's an honor to have you. Higgs boson, the Higgs particle. I saw a specia
 That's right.
 
 [01:13:28] Art Bell:  
-But. How they found it was really weird. In other words, the giant hadron collider or large one, I guess they call it, found it. But they found it not by seeing it, but like seeing where it was. In other words, they made it and it existed for a zillionth of a second and disappeared. So all they did was look at the clutter around it and said, "Ah ha ha ha!" There was Higgs. Is that about right?
+But how they found it was really weird. In other words, the giant hadron collider or large one, I guess they call it, found it. But they found it not by seeing it, but like seeing where it was. In other words, they made it and it existed for a zillionth of a second and disappeared. So all they did was look at the clutter around it and said, "Ah ha ha ha!" There was Higgs. Is that about right?
 
 [01:13:59] Michio Kaku:  
 Yeah, it's like taking a piano and throwing it out of a ten-story building and listening to the crash of the piano, and then from the sound reconstructing what the piano was made of. That's what we physicists have to do. We take protons, smash them like a piano thrown from a ten-story building, look at the debris, and then run the videotape backwards. When you run the videotape backwards, then you try to reassemble the piano as it impacts on the ground to reconstruct what the piano looks like. That's how we found the Higgs boson. We smash protons together at trillions of electron volts. Look at all the garbage coming out. Run the videotape backwards to the instant of the collision, and then we say, "Aha, bingo! We see it. There's the Higgs boson."

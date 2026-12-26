@@ -2279,7 +2279,7 @@ And we have about 18 million people watching us right now. So,
 Well, they may be watching me, but they're listening to you.
 
 [02:52:17] Richard C. Hoagland:  
-The important thing is the important thing here is there appears to be a history, a long history of duplicity regarding the nature of the pyramid and what it contains and. Its uses, and an intense interest on the part of NASA, U.S. Space Agency, in an ancient, dusty mausoleum, for reasons that are not fathomable by current history.
+The important thing is the important thing here is there appears to be a history, a long history of duplicity regarding the nature of the pyramid and what it contains and its uses, and an intense interest on the part of NASA, U.S. Space Agency, in an ancient, dusty mausoleum, for reasons that are not fathomable by current history.
 
 [02:52:45] Art Bell:  
 How do we document $10 million changing hands?

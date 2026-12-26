@@ -443,7 +443,7 @@ All right.
 Fifteen fifty six.
 
 [00:34:27] Peter Gersten:  
-Okay. And. That's 616-344-1556. And my phone number, if you promise to call during the day, Arizona time.
+Okay. And that's 616-344-1556. And my phone number, if you promise to call during the day, Arizona time.
 
 [00:34:38] Art Bell:  
 You're sure you want to do this?

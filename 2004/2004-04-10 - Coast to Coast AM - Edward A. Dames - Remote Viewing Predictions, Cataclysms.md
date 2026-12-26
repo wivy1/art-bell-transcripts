@@ -233,7 +233,7 @@ Well, I woke up this morning with quite a start. Like I don't. I don't want to s
 Oh.
 
 [00:32:47] Caller 4:  
-I woke up. I like I usually fall asleep listening to every night, and I woke up this morning and I heard the strangest thing and. My heart started racing. I sat there. I listened for the for a whole hour for the news to come around again to make sure I hadn't heard something wrong, but I didn't hear it again all day. And I figured it would have been huge news.
+I woke up. I like I usually fall asleep listening to every night, and I woke up this morning and I heard the strangest thing and my heart started racing. I sat there. I listened for the for a whole hour for the news to come around again to make sure I hadn't heard something wrong, but I didn't hear it again all day. And I figured it would have been huge news.
 
 [00:33:05] Art Bell:  
 Well-

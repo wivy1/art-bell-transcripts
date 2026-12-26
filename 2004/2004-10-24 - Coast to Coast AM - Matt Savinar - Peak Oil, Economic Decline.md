@@ -392,7 +392,7 @@ Ah.
 And I have been for 16 years.
 
 [00:39:32] Art Bell:  
-Uh huh. And. Are you commenting on the school that canceled Halloween?
+Uh huh. And are you commenting on the school that canceled Halloween?
 
 [00:39:39] Caller 7 (Sheila):  
 Right.

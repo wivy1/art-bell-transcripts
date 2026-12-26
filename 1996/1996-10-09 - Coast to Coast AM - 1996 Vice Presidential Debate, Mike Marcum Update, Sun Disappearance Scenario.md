@@ -2500,7 +2500,7 @@ That's at least one of my worries right now.
 Uh huh.
 
 [02:37:37] Caller 34 (Terry):  
-But. I got the project put together. What I would like to do is somehow communicate with you after hours, and I think I'd make an excellent guest for your show.
+But I got the project put together. What I would like to do is somehow communicate with you after hours, and I think I'd make an excellent guest for your show.
 
 [02:37:50] Art Bell:  
 Well, I'll tell you what I'll do. I'll sit here for 30 minutes after the program and answer the phone. How's that?

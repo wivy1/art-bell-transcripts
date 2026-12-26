@@ -2863,7 +2863,7 @@ Oh yeah, well he knew about this restaurant. He wanted that we wanted to stop. H
 Sure.
 
 [02:06:47] Caller 33 (Phyllis):  
-And we get out and. We stand in line, and finally the maître d' comes and takes us to our table. Well, the maître d' pulls the chair out, and my date sits down. And the maître d', you know, he looked at him, and then he looked at me. He had this really funny look on his face.
+And we get out and we stand in line, and finally the maître d' comes and takes us to our table. Well, the maître d' pulls the chair out, and my date sits down. And the maître d', you know, he looked at him, and then he looked at me. He had this really funny look on his face.
 
 [02:07:12] Art Bell:  
 Yeah, like where'd you find this one?

@@ -2027,7 +2027,7 @@ Yes.
 I think what bothered me about him is he was using too many generalities about. He was saying we all do this. We all react.
 
 [02:26:01] Art Bell:  
-That's right. Well, that's what made the discussion somewhat difficult was the fact that it was being held in just generalities and. For me to understand it, I need specific situations that we can discuss.
+That's right. Well, that's what made the discussion somewhat difficult was the fact that it was being held in just generalities and for me to understand it, I need specific situations that we can discuss.
 
 [02:26:15] Ross Mitchell (recording):  
 Art Bell is taking your calls on the Wildcard Line at area code 702-727-1295. That's 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.

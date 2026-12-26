@@ -661,7 +661,7 @@ Okay. These are pretty amazing claims for a physician to be making.
 That's true.
 
 [00:52:29] Art Bell:  
-And. I've got a million things I want to ask you, but I think the first thing I want to ask you is, what do your colleagues say about this?
+And I've got a million things I want to ask you, but I think the first thing I want to ask you is, what do your colleagues say about this?
 
 [00:52:40] Walter Semkiw:  
 Well, they don't say a lot since I really don't talk about it to them too much.

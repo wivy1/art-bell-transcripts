@@ -3355,7 +3355,7 @@ I've heard that.
 Yeah. Now, if they were worried that you were going to be opening up something that they were scared enough to put concrete in, they'd either they'd stop you, or if they realized that you weren't on the right track, they'd leave you alone.
 
 [01:59:53] Art Bell:  
-All right. That's true, Madman. Listen, Madman, we're coming to the end. We got to go. But. I want you to give out your address for everybody again, all right? Because there's a lot of people want to contact you.
+All right. That's true, Madman. Listen, Madman, we're coming to the end. We got to go. But I want you to give out your address for everybody again, all right? Because there's a lot of people want to contact you.
 
 [02:00:05] Mike Marcum:  
 Okay.

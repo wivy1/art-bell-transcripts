@@ -923,7 +923,7 @@ It's very different than the hundreds of cases that I've been studying and follo
 I don't know that this is an accurate figure, but I heard on CNN earlier today that a out of the last two hundred and some odd incidents of the type you just described, almost all of them were committed by single, mentally disturbed people, and so that makes this, of course, very, very rare. Is that a fair statement?
 
 [01:30:30] John Liebert:  
-Yes, with the exception of nine one one, and the Boston bombings, right? Those I believe are a category unto themselves. The Fort Hood shootings, Major Hasan, and I would say that Dylann Roof down in South Carolina is a little bit off the meter too. Not sure about him, but the rest of them, for the most part, including this last guy in Colorado Springs, these people are diagnosable and. More likely than not, psychotic.
+Yes, with the exception of nine one one, and the Boston bombings, right? Those I believe are a category unto themselves. The Fort Hood shootings, Major Hasan, and I would say that Dylann Roof down in South Carolina is a little bit off the meter too. Not sure about him, but the rest of them, for the most part, including this last guy in Colorado Springs, these people are diagnosable and more likely than not, psychotic.
 
 [01:31:37] Art Bell:  
 So generally, a single crazy person. This was at least two, possibly three. I'm not up on the latest news, but I know that it's-

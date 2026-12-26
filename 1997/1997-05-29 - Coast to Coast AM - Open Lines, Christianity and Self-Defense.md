@@ -2581,7 +2581,7 @@ Yeah. We have a. We have a. I'm a jazz singer.
 Oh, you are.
 
 [02:20:28] Caller 32:  
-And. I've never wanted to go on cruises before, but when I heard about your cruise, I thought, oh my, wouldn't that be the funnest thing?
+And I've never wanted to go on cruises before, but when I heard about your cruise, I thought, oh my, wouldn't that be the funnest thing?
 
 [02:20:36] Art Bell:  
 Which one?
@@ -3226,7 +3226,7 @@ Yes, this is Ed in Oklahoma City.
 Yes, sir.
 
 [03:00:46] Caller 41 (Ed):  
-And. Do you sound a little bit different on the phone than you do on the radio?
+And do you sound a little bit different on the phone than you do on the radio?
 
 [03:00:54] Art Bell:  
 That's what people say.

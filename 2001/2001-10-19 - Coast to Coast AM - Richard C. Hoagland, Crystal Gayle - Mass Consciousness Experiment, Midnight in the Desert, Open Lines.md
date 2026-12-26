@@ -1819,7 +1819,7 @@ Well, yes, and I agree, and I understand your concerns. But if it can help manki
 Yes, and it probably can.
 
 [02:18:44] Caller 27:  
-And. To not unleash the knowledge in order to help mankind, wouldn't it be a disservice to mankind?
+And to not unleash the knowledge in order to help mankind, wouldn't it be a disservice to mankind?
 
 [02:18:59] Art Bell:  
 Not to pursue it.

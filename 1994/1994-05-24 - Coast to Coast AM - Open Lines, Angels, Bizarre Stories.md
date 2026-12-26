@@ -2956,7 +2956,7 @@ Well, I called about you. You proposed a question at the top of your program. I 
 Yes.
 
 [02:42:29] Caller 34 (Stan):  
-Yes. And. I think this is going to be a question of he's going to do the right thing for wrong reasons.
+Yes. And I think this is going to be a question of he's going to do the right thing for wrong reasons.
 
 [02:42:38] Art Bell:  
 That's probably correct. Yes. Yeah. He's gonna it's going to be a bitter pill though, considering the criticisms he made of George Bush.

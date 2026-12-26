@@ -884,7 +884,7 @@ Yeah, exactly.
 Right, listen, we're short on time, so.
 
 [01:16:00] Caller 15:  
-Oh, I wanted to get the story out. Anyway, so I walked into the kitchen, and which was all the way in the back, and there were windowed windows, multi-windows, and a windowed door, and I opened the door and was going to step out, and I paused, and I looked down, and there were no stairs, and it was about 10 feet straight down. I then proceeded into the living room and. I've got a much more uneasy feeling.
+Oh, I wanted to get the story out. Anyway, so I walked into the kitchen, and which was all the way in the back, and there were windowed windows, multi-windows, and a windowed door, and I opened the door and was going to step out, and I paused, and I looked down, and there were no stairs, and it was about 10 feet straight down. I then proceeded into the living room and I've got a much more uneasy feeling.
 
 [01:16:34] Art Bell:  
 We're about to run out of time.

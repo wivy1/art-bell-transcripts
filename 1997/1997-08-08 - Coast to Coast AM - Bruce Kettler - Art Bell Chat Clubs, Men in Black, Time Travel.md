@@ -558,7 +558,7 @@ There's a reason for that,
 Which is? Is it because we're so good?
 
 [00:38:12] Caller 5:  
-No, not really. Unfortunately, they would have to support you, no matter what you did, and that is because. The men in black are operating for the hierarchy, and the hierarchy are telling them to help to recreate the Roman Empire in the modern era on Earth. And it's been chosen that America shall be that equivalent.
+No, not really. Unfortunately, they would have to support you, no matter what you did, and that is because the men in black are operating for the hierarchy, and the hierarchy are telling them to help to recreate the Roman Empire in the modern era on Earth. And it's been chosen that America shall be that equivalent.
 
 [00:38:36] Art Bell:  
 Well, I'll be doggone! We seem well on the way.

@@ -397,7 +397,7 @@ I don't know.
 Would it be a lingering, lifelong effect? Are we talking class action lawsuit possibility here?
 
 [00:51:24] Caller 4 (Kathy):  
-I would hope. I'm furious. I'm you know I've got babies here and. So, I wanted to let you know that, and I'm so glad I got through. I think that people need to know that they're doing this though.
+I would hope. I'm furious. I'm you know I've got babies here and so, I wanted to let you know that, and I'm so glad I got through. I think that people need to know that they're doing this though.
 
 [00:51:35] Art Bell:  
 Well, it's very important you got through. Oh my God, Kathy. Listen.

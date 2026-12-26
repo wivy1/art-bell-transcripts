@@ -176,7 +176,7 @@ Hi.
 Hi. I would like to deal with a little bit with you with the essence or what really is on what we call the other side. It's humanity's greatest question. Is there any simple answer to it, or is it a complicated answer? When, in other words, when we die, what occurs? Where do we go?
 
 [00:23:09] Elizabeth Clare Prophet:  
-I'm very grateful that you brought this question to the fore because. I wanted to talk about suicide.
+I'm very grateful that you brought this question to the fore because I wanted to talk about suicide.
 
 [00:23:18] Art Bell:  
 Good.

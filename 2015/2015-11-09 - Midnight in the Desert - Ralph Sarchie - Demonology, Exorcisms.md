@@ -83,7 +83,7 @@ Those are the only two levels that I know of.
 Oh.
 
 [00:11:33] Ralph Sarchie:  
-I don't know of any other levels, Art. You know, I'm still on the journey myself, and I'm still learning. And my mentor is gone, so I don't have the a way of cheating anymore and making a phone call and getting my answers. So now it takes me a lot longer because I need to pray on it. And you know, if I specifically look into certain areas, you know, I will pray on it, and I will pray for the answer and. Most of the time, I get some kind of an answer. I'll be led to something, you know, and that's the way I live my life.
+I don't know of any other levels, Art. You know, I'm still on the journey myself, and I'm still learning. And my mentor is gone, so I don't have the a way of cheating anymore and making a phone call and getting my answers. So now it takes me a lot longer because I need to pray on it. And you know, if I specifically look into certain areas, you know, I will pray on it, and I will pray for the answer and most of the time, I get some kind of an answer. I'll be led to something, you know, and that's the way I live my life.
 
 [00:12:09] Art Bell:  
 Is that the way you did your job as a cop?
@@ -200,7 +200,7 @@ Well, yes, I would have to say so. It at least the infestations and the oppressi
 I know,
 
 [00:31:25] Ralph Sarchie:  
-Which is not a smart move. They're opening up these doors and. Some really nasty stuff is coming through.
+Which is not a smart move. They're opening up these doors and some really nasty stuff is coming through.
 
 [00:31:33] Art Bell:  
 All right, as a guy who was a cop, I'm going to ask you a really, really tough question, and that is, if people are in fact possessed by a demon or possessed by the devil, shouldn't that be a legal defense in court?

@@ -887,7 +887,7 @@ How are you this evening?
 Fine.
 
 [01:38:55] Caller 4:  
-Art, I've been listening to you these last couple weeks and. I'm talking as a mother now, or as a parent. You know, when I saw the news, the part of the news conference that I did see. You know what? I'm beginning to feel. I'm beginning to feel like the government is the parent that doesn't want to accept the children have grown up. The citizens have grown up.
+Art, I've been listening to you these last couple weeks and I'm talking as a mother now, or as a parent. You know, when I saw the news, the part of the news conference that I did see. You know what? I'm beginning to feel. I'm beginning to feel like the government is the parent that doesn't want to accept the children have grown up. The citizens have grown up.
 
 [01:39:22] Art Bell:  
 Yes.

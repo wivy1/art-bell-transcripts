@@ -481,7 +481,7 @@ Oh, brother!
 I know that sounds kind of sick.
 
 [00:34:57] Art Bell:  
-No, it well, yeah, it is kind of sick actually, but yeah, I mean, it's a pretty good suggestion, but you know, it really what I get from that night and the night before and all the rest of it is that we definitely survive death with some form of consciousness and. I don't know about you, but the last place I'd want to be is present at my own autopsy. I don't even listen. I don't even listen to my own shows.
+No, it well, yeah, it is kind of sick actually, but yeah, I mean, it's a pretty good suggestion, but you know, it really what I get from that night and the night before and all the rest of it is that we definitely survive death with some form of consciousness and I don't know about you, but the last place I'd want to be is present at my own autopsy. I don't even listen. I don't even listen to my own shows.
 
 [00:35:25] Caller 6:  
 Right,

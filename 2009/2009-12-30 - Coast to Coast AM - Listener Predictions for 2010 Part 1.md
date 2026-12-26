@@ -1083,7 +1083,7 @@ Would be found in the Grand Canyon.
 Really.
 
 [01:14:50] Caller 22 (Steve):  
-Yes. I. It just- it really freaked me out because. I do a lot of studying for the Native American tribes, and one of my theories is the Mayans. The Lakota Sioux is one of the descendants of some of the Mayan civilizations.
+Yes. I. It just- it really freaked me out because I do a lot of studying for the Native American tribes, and one of my theories is the Mayans. The Lakota Sioux is one of the descendants of some of the Mayan civilizations.
 
 [01:15:07] Art Bell:  
 Right.
@@ -2579,7 +2579,7 @@ The revival of the Ghost Dance, which was a messianic spiritual movement in the 
 A revival of the Ghost Dance.
 
 [02:31:21] Caller 57 (Tree Planter):  
-Yes, Wovoka was the prophet of the Ghost Dance. He was a Paiute medicine man prophet and. Just in the last couple years, there was an attempt to revive it up on the Lakota Nation, and there was some very sad things that they felt was a consequence of it. And but it's going to come off reservation. It's going to be among young white people, teenagers, 20-somethings, and this is part of the a bigger prophecy of indigenous people in North America of the return of the ghost children. The buffalo have already been returned. There is a designated White Buffalo Woman that has appeared to the Lakotas, and she has come with the buffalo, and she has carried the sacred pipe during the Sun Dance in the previous summer.
+Yes, Wovoka was the prophet of the Ghost Dance. He was a Paiute medicine man prophet and just in the last couple years, there was an attempt to revive it up on the Lakota Nation, and there was some very sad things that they felt was a consequence of it. And but it's going to come off reservation. It's going to be among young white people, teenagers, 20-somethings, and this is part of the a bigger prophecy of indigenous people in North America of the return of the ghost children. The buffalo have already been returned. There is a designated White Buffalo Woman that has appeared to the Lakotas, and she has come with the buffalo, and she has carried the sacred pipe during the Sun Dance in the previous summer.
 
 [02:32:24] Art Bell:  
 All right, well, I've got it. I, you know, if there's big news about the Ghost Dance, we'll give that a ding. Okay, we are running rapidly out out of time, as Canadians would say. West of the Rockies, you're on the air. Turn your radio off, please. Give us your first name and tell us where you're calling from.

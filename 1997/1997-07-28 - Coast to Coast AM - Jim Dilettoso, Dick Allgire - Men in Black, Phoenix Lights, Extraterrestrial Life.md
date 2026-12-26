@@ -1655,7 +1655,7 @@ Peter Davenport, and move on to the degree that they had collected names and fol
 Okay,
 
 [01:34:29] Jim Dilettoso:  
-And. We decided to proceed in our own way, and investigated the evidence as it was available, as well as following up on claims that were made by MUFON and other investigators and the National Guard and what have you. We came to the conclusion that there was no possible way that these could be flares, flying in the face of MUFON's contention that they were flares. Some misreports at the beginning that the National Guard had said that they were flares. Later, Captain Eileen Bienz released.
+And we decided to proceed in our own way, and investigated the evidence as it was available, as well as following up on claims that were made by MUFON and other investigators and the National Guard and what have you. We came to the conclusion that there was no possible way that these could be flares, flying in the face of MUFON's contention that they were flares. Some misreports at the beginning that the National Guard had said that they were flares. Later, Captain Eileen Bienz released.
 
 [01:35:08] Art Bell:  
 All right, before we get to that, let's get down to how did you conclude that it could not be flares? That's really important because I know what's flashing around Phoenix right now, as do you.
