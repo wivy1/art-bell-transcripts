@@ -1312,8 +1312,35 @@ Mr. President? Will you please, and that all you have to do, Mr. President, is t
 [02:13:28] Art Bell:  
 You're talking about a guy who wouldn't even say he's interested in solar power or wind power or ocean power or thermal power or-
 
-[02:13:33] Eugene Mallove:  
-But Clinton and Gore, Mr. Earth in the Balance Gore, let's put it this way, he was the one who was supposed to know everything about everything. Well, he didn't. In fact, when the cold fusion people approached him, courtesy of a vice president of Apple Computer Corporation, who was briefed on the topic and then went to his buddy Gore and said, "Hey, Vice President, would you please take a briefing from the cold fusion people?" Guess what Al Gore said? He said, "No, it's too complex. It's too controversial. Give it to the science advisor," i.e. Bill Thirteen. So neither political party, frankly, has done anything. When as for wait wait wait, there was one positive man running for president in this last election cycle, two of them who did at least one interesting hearing. Who did? His name was John McCain. Yes, he did. McCain was the first person. I agree. Was the very first person who, upon being asked for whether or not they would accept a briefing on cold fusion, and right here in Bow, New Hampshire, when I asked McCain at one of his meetings, town meetings that he had, and many people heard it, it's on tape. He said, "Yes, I will." Okay, and he sent his top adviser one week later to my office. His rushed kind of thing, but he did get the information. There was subsequent discussion with another adviser, and then it sort of ended. Well, McCain would have been my choice for president, but he didn't win.
+[02:13:31] Eugene Mallove:  
+But Clint- you know, come on. But Clinton and Gore, Mr. Earth in the Balance Gore, let's put it this way, he was the one who was supposed to know everything about everything. Well, he didn't. In fact, when the cold fusion people approached him, courtesy of a vice president of Apple Computer Corporation, who was briefed on the topic and then went to his buddy Gore and said, "Hey, Vice President, would you please take a briefing from the cold fusion people?" Guess what Al Gore said? He said, "No, it's too complex. It's too controversial. Give it to the science advisor," i.e. file 13. So neither political party, frankly, has done anything. When as for-
+
+[02:14:11] Richard C. Hoagland:  
+Wait, wait, wait, wait. There was one positive man running for president in this last election cycle-
+
+[02:14:16] Eugene Mallove:  
+Two of them.
+
+[02:14:17] Richard C. Hoagland:  
+Who did-
+
+[02:14:18] Eugene Mallove:  
+At least one.
+
+[02:14:18] Richard C. Hoagland:  
+An interesting hearing.
+
+[02:14:20] Eugene Mallove:  
+Who did?
+
+[02:14:20] Richard C. Hoagland:  
+His name was John McCain.
+
+[02:14:22] Eugene Mallove:  
+Yes, he did. McCain was the first person. I agree. Was the very first person who, upon being asked for whether or not they would accept a briefing on cold fusion, and right here in Bow, New Hampshire, when I asked McCain at one of his meetings, town meetings that he had, and many people heard it, it's on tape. He said, "Yes, I will." Okay, and he sent his top adviser one week later to my office. His rushed kind of thing, but he did get the information. There was subsequent discussion with another adviser, and then it sort of ended.
+
+[02:14:58] Art Bell:  
+Well, McCain would have been my choice for president, but he didn't win.
 
 [02:15:00] Richard C. Hoagland:  
 Well, I will make the following recommendation. John McCain holds a very pivotal position in Washington. In fact, in some ways, it's probably more interesting than if he were president. He is chairman of the Senate Commerce Committee, which oversees not only energy but also NASA. When we were able to get John McCain to say a few words about what would happen to NASA if they could be proved to have withheld data from the American people last year, suddenly Dr. Malin coughed up 60,000 frames of images that had been sitting in a drawer somewhere for two years. I recommend Gene that you go back to Senator McCain, who is a senator who is now on the hot seat with campaign finance reform and finding of McCain-Feingold.

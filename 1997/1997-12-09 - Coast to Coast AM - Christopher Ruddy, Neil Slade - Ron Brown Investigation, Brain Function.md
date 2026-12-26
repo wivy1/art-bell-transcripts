@@ -2363,7 +2363,13 @@ We'll wait while you do that.
 All right, hang on.
 
 [02:54:02] Art Bell:  
-Hanging. You should have the radio near your phone because it will confuse you horrendously, hearing yourself six seconds later. Okay. Okay. Now you can function normally.
+Hanging. You should have the radio near your phone because it will confuse you horrendously, hearing yourself six seconds later.
+
+[02:54:09] Caller 14:  
+Okay.
+
+[02:54:10] Art Bell:  
+Okay. Now you can function normally.
 
 [02:54:12] Caller 14:  
 Okay.
