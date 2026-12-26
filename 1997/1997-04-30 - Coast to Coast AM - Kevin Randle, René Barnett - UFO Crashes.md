@@ -679,7 +679,7 @@ Pardon.
 I appreciate that.
 
 [01:03:27] Caller 1 (Jean):  
-Okay. And I've read several other books more recently. And I have a sense with all the various books that I've read that obviously our government has known about. We'll something flying in our around our planet, which they probably felt for perhaps their own reasons that us people on the planet didn't need to know about it. But in the various cases where people have actually had contact, there seems they almost all allude to some type of human experimentation of which we are being used. Yes. And the type of experimentation almost always implies that the stories imply that they are using human embryo. for their own benefit.
+Okay. And I've read several other books more recently. And I have a sense with all the various books that I've read that obviously our government has known about. We'll something flying in our around our planet, which they probably felt for perhaps their own reasons that us people on the planet didn't need to know about it. But in the various cases where people have actually had contact, there seems they almost all allude to some type of human experimentation of which we are being used. Yes. And the type of experimentation almost always implies that the stories imply that they are using human embryo for their own benefit.
 
 [01:04:33] Art Bell:  
 It appears to be genetically related. Right,

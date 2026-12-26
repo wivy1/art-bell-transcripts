@@ -680,7 +680,7 @@ And the sounds enter in, and they convey the concepts to me. And we talk, we exc
 Sure.
 
 [00:58:12] Malachi Martin:  
-But at the same time, you and I, being adults, we know that once we really converse, and you and I have conversed and are conversing, there's a there's an upper level conversation between us, brain to brain, soul to soul. Yes. We're communicating something beyond words. of which words are the vehicle, and you know that. There's an upper level conversation going on.
+But at the same time, you and I, being adults, we know that once we really converse, and you and I have conversed and are conversing, there's a there's an upper level conversation between us, brain to brain, soul to soul. Yes. We're communicating something beyond words, of which words are the vehicle, and you know that. There's an upper level conversation going on.
 
 [00:58:38] Art Bell:  
 Of course.

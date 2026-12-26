@@ -569,7 +569,7 @@ Heaven's Gate company. Heaven's not Heaven's Gate. The other one, Higher Source.
 Higher Source.
 
 [01:07:59] Richard C. Hoagland:  
-Which was the web development company side of the operation. In fact, this group, which was very nomadic, and in their 20 years, you know, begged for food and begged for clothes and whatever. suddenly became extremely well financed at the end, and when you actually looked at their balance sheet, you know, at the website design.
+Which was the web development company side of the operation. In fact, this group, which was very nomadic, and in their 20 years, you know, begged for food and begged for clothes and whatever, suddenly became extremely well financed at the end, and when you actually looked at their balance sheet, you know, at the website design.
 
 [01:08:25] Art Bell:  
 Well, they had sold a something they had constructed in Texas or somewhere New Mexico. It was New Mexico.

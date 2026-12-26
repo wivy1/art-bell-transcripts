@@ -124,7 +124,7 @@ Producer and director of research.
 Okay. So, how did you get onto the fact of this film's existence?
 
 [00:11:00] René Barnett:  
-You know, there's been rumors flying around for a few months about this. About this. It's a piece of videotape, actually. that was, as you said, allegedly smuggled out of Area 51 by someone who works there,
+You know, there's been rumors flying around for a few months about this. About this. It's a piece of videotape, actually, that was, as you said, allegedly smuggled out of Area 51 by someone who works there,
 
 [00:11:17] Art Bell:  
 Right?

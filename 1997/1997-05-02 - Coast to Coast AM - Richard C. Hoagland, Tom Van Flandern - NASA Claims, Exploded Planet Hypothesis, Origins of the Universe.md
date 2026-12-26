@@ -829,7 +829,7 @@ All right, hold it right there. I was going to ask about that. If it was delayed
 Art Bell is taking calls on the Wild Card Line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [01:15:30] Art Bell:  
-Well, here we are. My guests are Richard C. Hoagland and Dr. Tom Van Flandern, who is an astronomer, and we will get back to them. We're about to dive into Europa and Cydonia on Mars. So. all of that coming up. It has begun.
+Well, here we are. My guests are Richard C. Hoagland and Dr. Tom Van Flandern, who is an astronomer, and we will get back to them. We're about to dive into Europa and Cydonia on Mars. So, all of that coming up. It has begun.
 
 [01:15:52] Art Bell:  
 Oh, ah, yeah. They're advertising on my program. They're going to run while I'm doing Dreamland. So do as I will do and have a VCR running or a tape running on my show. Your choice. At any rate, back now to Dr. Tom Van Flandern, who is in Washington D.C. and Richard C. Hoagland, no doubt hovering above New York City somewhere. And I think we've got Dr. Van Flandern on another phone line. We tried another phone line, Doctor.

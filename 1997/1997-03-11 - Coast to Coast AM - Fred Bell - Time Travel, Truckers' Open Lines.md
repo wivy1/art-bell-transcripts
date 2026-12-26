@@ -3803,7 +3803,7 @@ Isn't it pretty? Oh
 Yeah, I've been watching it for oh, better than a week now, and I got my telescope set up out on the deck of the house. I can look right out there and watch it.
 
 [02:59:55] Art Bell:  
-Well, I found that a pair of binoculars or a lower magnification. monocular is better than a telescope, actually.
+Well, I found that a pair of binoculars or a lower magnification monocular is better than a telescope, actually.
 
 [03:00:04] Caller 50 (Gary):  
 Well, yeah, I do have a pair of binoculars. They're not too powerful. I, I do they, they give a better view of vision. I agree. Yeah, I'm a trucker. You can tell. I don't listen to a lot of music when I do. It's country music, but I'm, I listen to you probably 95% of the time at night. So.
