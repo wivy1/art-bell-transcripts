@@ -719,10 +719,10 @@ Well, they didn't test that particular rocket. Actually, the fellow that built t
 Now, knowing as much about rockets as you do, you would not have done that. Oh, you might have.
 
 [01:00:31] Ky Michaelson:  
-I would have done it with the propulsion system, but not the vehicle.
+I would have done it with the propulsion system, but not the vehicle. Yes.
 
 [01:00:35] Art Bell:  
-Yes. What what would you have used?
+What would you have used?
 
 [01:00:37] Ky Michaelson:  
 Oh, I would have built. I would have been a. I would have built a vehicle much different than that. You know, the the thing that where they ran the problems that I understand had a deadman switch where they had their he what he was doing he had a lever and he'd hold his arm forward and if he was to pass out of course his arm would come back and deploy the chute well when you get about five G's put on you're more than that there ain't no way you're going to be holding your hand out in front of you and what happened as soon as the rocket motor lit well I should have steam because it was actually steam with the motor his arm came back and the parachute opened up
@@ -1422,13 +1422,13 @@ Well, you want to go 12 miles out? You can gamble if you want to. Yeah,
 They don't allow me. I cannot go to any other country and do it because as American citizen, it's the law. Because from what I understand is that this country wanted to agreement with other countries that they would be responsible for anything that's launched from this country, and so that opens that's just another great big huge can of worms.
 
 [01:45:39] Art Bell:  
-Yeah, I know, but you wouldn't be launching from this country. You'd be launching from 12 miles out or even some other foreign
+Yeah, I know, but you wouldn't be launching from this country. You'd be launching from 12 miles out or even some other foreign nation. So-
 
 [01:45:44] Ky Michaelson:  
-Nation. So they've taken technology, I'm telling you that's what it's about, and it makes no sense at all. You know, says I'm an American, I'm a proud American. You know, this thing that we're doing, this premier space shot 2002. You know, if we don't do it, another country's going to do it. It's you know, it's like back when we got caught with our pants down when Sputnik went out. We could have done that, no, because you know, I mean, goes all the way back to Goddard. You know, I mean, Goddard. You know, the father of liquid motors. I mean, our country, you know, our government wouldn't listen to him at first. He just thought he was some kind of coupe plane out in his backyard. You
+Because I'm taking that technology. I'm telling you, that's what it's about, and it makes no sense at all. You know, says I'm an American, I'm a proud American. You know, this thing that we're doing, this premier space shot 2002. You know, if we don't do it, another country's going to do it. It's you know, it's like back when we got caught with our pants down when Sputnik went out. We could have done that, no, because you know, I mean, goes all the way back to Goddard. You know, I mean, Goddard. You know, the father of liquid motors. I mean, our country, you know, our government wouldn't listen to him at first. He just thought he was some kind of kook playing out in his backyard, you know.
 
 [01:46:18] Art Bell:  
-Know, you know, I'm actually old enough to remember listening to the terrifying beeps that they were playing on the radio, saying this was from an orbiting Russian space satellite.
+You know, I'm actually old enough to remember listening to the terrifying beeps that they were playing on the radio, saying this was from an orbiting Russian space satellite.
 
 [01:46:29] Ky Michaelson:  
 I remember it well.
@@ -2133,19 +2133,31 @@ Yeah, we actually have we have the sheriff's department that blocks off the road
 That. All right, thank you, and take care. And west of the Rockies, you're on the air with Ky Michaelson. Hello.
 
 [02:24:29] Caller 10 (Sven):  
-Hi, I'm Sven from Palm Springs. Yes, sir. I wanted to ask if he has a name for his rocket, like Big Bertha or something.
+Hi, I'm Sven from Palm Springs.
+
+[02:24:31] Art Bell:  
+Yes, sir.
+
+[02:24:32] Caller 10 (Sven):  
+I wanted to ask if he has a name for his rocket, like Big Bertha or something.
 
 [02:24:36] Ky Michaelson:  
 Yeah, no, they call it Premier Space Shot 2002. That's our project.
 
 [02:24:40] Caller 10 (Sven):  
-Oh, excellent. Also, have you considered launching from Indian reservation, to skirt the government problems that you've been
+Oh, excellent. Also, have you considered launching from, like, an Indian reservation to skirt the government problems that you've been having?
 
 [02:24:48] Ky Michaelson:  
-Having. You know, I've had that in the back of my mind. As a matter of fact, it's something I haven't gotten into. But who knows? You know, maybe I don't know. It's a that's a possibility. It's a it's a real good possibility. I you know I've driven by them and I I thought to myself, I wonder if you know. But we've gotten you know we've gotten our license now. And well, I'm just saying, is the difficulty of that for others to follow because that's my whole thing. What I'm all done. What I'm hoping is we're going to open up the doors for other people to follow through. And and and you know that's what it's all about. Then I can sit in my chair and watch somebody else do what what we're doing. But
+You know, I've had that in the back of my mind. As a matter of fact, it's something I haven't gotten into. But who knows? You know, maybe, I don't know. It's a- that's a possibility. It's a real good possibility. I, you know, I've driven by them, and I thought to myself, "I wonder if-" You know, but we've gotten, you know, we've gotten our license now. And, well, I'm just saying, is the difficulty of that for others to follow, because that's my whole thing. When I'm all done, what I'm hoping is we're going to open up the doors for other people to follow through. And, you know, that's what it's all about. Then I can sit in my chair and watch somebody else do what we're doing. But-
 
 [02:25:25] Art Bell:  
-All right, here's a question for you, Ky. You know, other than the man in Oregon, What about the prospect of launching a person, a person, to some great altitude, or even to low Earth orbit, or something of that magnitude? I mean, how far away? We're talking about payloads here, I suppose. But how far away? Once you launch something into low Earth orbit, would you be from launching a person? I mean,
+All right, here's a question for you, Ky.
+
+[02:25:27] Ky Michaelson:  
+Sure.
+
+[02:25:27] Art Bell:  
+You know, other than the man in Oregon, what about the prospect of launching a person, a person, to some great altitude, or even to low Earth orbit, or something of that magnitude? I mean, how far away? We're talking about payloads here, I suppose. But how far away? Once you launch something into low Earth orbit, would you be from launching a person? I mean,
 
 [02:25:54] Ky Michaelson:  
 It's doable. We the government we do it all the time. It's just what it's going to cost is, you know, it's kind of like altitude. It costs money. How high do you want to go? And when you get in there, of course, everything has to get bigger. I mean, you got more fuel, and you got more weight, so you got to have more fuel. It's it goes on and on and on. And I mean, but it's a doable thing. And guess what? Some people will be doing that in the near future, and you know, won't be long. You know, before we have the, I mean, actually, where you can actually take a ride in the space. I mean, the kids out there that are five, six years old, it's going to be a common occurrence by the time they're adults to be able to go in the space, take rides in the space.
@@ -2622,28 +2634,58 @@ Oh yeah, yeah.
 I understand that.
 
 [02:48:06] Ky Michaelson:  
-That's you know to enjoy life. You work hard for it. You go out and do it. My theory on the perfect life is like this: you spend all the money you make. Yep. You walk over the gumball machine, drop your quarter in, pull it, and catch it as you hit the ground. Now you had a perfect life.
+That's you know to enjoy life. You work hard for it. You go out and do it. My theory on the perfect life is like this: you spend all the money you make.
+
+[02:48:14] Art Bell:  
+Yep.
+
+[02:48:14] Ky Michaelson:  
+You walk over the gumball machine, drop your quarter in, pull it, and catch it as you hit the ground. Now you had a perfect life.
 
 [02:48:21] Art Bell:  
-Well, what you've got there is a stunt man's life. Yep. Yeah.
+Well, what you've got there is a stunt man's life.
+
+[02:48:25] Ky Michaelson:  
+Yeah.
+
+[02:48:26] Art Bell:  
+Yeah.
 
 [02:48:26] Ky Michaelson:  
-Well, you never know when you're going to be in this. You just never. But you know, I
+Well, you never know when you're going to be in this, and you just never know when.
 
 [02:48:29] Art Bell:  
-Understand that, and some people devote their entire life to the accumulation as the main object of money. I mean, that's all they want to do is like accumulate
+But, you know, I understand that, and some people devote their entire life to the accumulation, as the main object, of money. I mean, that's all they want to do is, like, accumulate more.
 
 [02:48:38] Ky Michaelson:  
-More. It's no good unless you spend it. I mean, I've got a hundred stories. I agree with that. It's one of the best ways of separating your family and having a family feud by leaving money to your family. I mean, you know, you work hard for it. Enjoy it. Enjoy it. You know, that's the way. You know, my wife's got a very large life insurance policy on me, and when I'm gone, you know, she's got the assets and and the
+It's no good unless you spend it. I mean, I've got a hundred stories, and-
+
+[02:48:41] Art Bell:  
+I agree with that.
+
+[02:48:42] Ky Michaelson:  
+It's one of the best ways of separating your family and having a family feud by leaving money to your family. I mean, you know, you work hard for it. Enjoy it. Enjoy it. You know, that's the way. You know, my wife's got a very large life insurance policy on me, and when I'm gone, you know, she's got the assets and-
+
+[02:48:59] Art Bell:  
+And the Corvette.
+
+[02:48:59] Ky Michaelson:  
+And cash.
 
 [02:49:00] Art Bell:  
-Corvette,
+And the Corvette.
 
-[02:49:00] Ky Michaelson:  
-And the Corvette, yeah, and and the Corvette, and the hot rods, and the all the rest of the junk around, and motorcycles, and
+[02:49:01] Ky Michaelson:  
+Yeah, and the Corvette, and the hot rods, and the- all the rest of the junk around there, motorcycles, and-
 
 [02:49:08] Art Bell:  
-Well, that's why I'm going to be ordering your Big Kahuna.
+Well, that's why-
+
+[02:49:08] Ky Michaelson:  
+Snowmobiles.
+
+[02:49:09] Art Bell:  
+That's why I'm going to be ordering your Big Kahuna.
 
 [02:49:12] Ky Michaelson:  
 Yeah, well, that's good,

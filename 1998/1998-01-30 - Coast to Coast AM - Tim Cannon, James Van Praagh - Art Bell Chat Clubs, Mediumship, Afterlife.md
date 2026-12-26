@@ -203,7 +203,19 @@ Everything. You feel everything that anybody ever felt from you."
 Yes, exactly. And that's you know, I love that explanation he gives because it is true. And again, I base this upon thousands, thousands of readings that I have done, and you know, heard from spirit when they come back, and hundreds of books that I've read also on the subject from all over the world, because I'm a natural researcher. Many, many times, the spirit will come back, and they'll talk about they a review. They have like when they pass over, and again, they're outside of time when they pass over. There's no such thing as time in the spirit world. It's only relative to the physical world. So I can't say they do it in a day or you know it's different. It's an experience you're experiencing everything, and what happens is you see your life in almost like movies or some people have explained it like a huge television set which is broken down into sections, and you will see how your you affected someone. For instance, let's say you were in a very bad mood one day and you went to the bank and you yelled at the teller. You will feel how that teller felt when you yelled at that person, and then you'll see how the teller got so angry and turned to the coworker and yelled the coworker and upset that person and so forth and so on, and you see how each person felt based upon your one initial word or feeling, and then you have to try to forgive yourself, and that's hell.
 
 [00:15:41] Art Bell:  
-That's exactly where I was going. That sounds like hell to a you know I have hurt people in my life I know that and I can sit here right now and go back through it now I can't know for sure what the other person felt but it scares the hell out of me because I know that I have hurt people we all have we're just not perfect.
+That's exactly where I was going.
+
+[00:15:44] James Van Praagh:  
+That's hell.
+
+[00:15:44] Art Bell:  
+That sounds like hell to a- you know, I have hurt people in my life. I know that, and I can sit here right now and go back through it. Now, I can't know for sure what the other person felt, but it scares the hell out of me
+
+[00:15:57] James Van Praagh:  
+Right.
+
+[00:15:58] Art Bell:  
+Because I know that I have hurt people. We all have. We're just not perfect.
 
 [00:16:03] James Van Praagh:  
 Exactly. We're not perfect.
@@ -212,13 +224,13 @@ Exactly. We're not perfect.
 To go through that and to imagine that you would have to face up to what they felt that's really terrifying
 
 [00:16:11] James Van Praagh:  
-But then it forces you to start living your life on this earth in a different way doesn't it
+But then it forces you to start living your life on this earth in a different way, doesn't it?
 
 [00:16:15] Art Bell:  
-Yes
+Yes.
 
 [00:16:15] James Van Praagh:  
-Now you start thinking about your actions your thoughts words and deeds and then you start training yourself you have to you know when you become a spiritual person you take the responsibility of that
+Now you start thinking about your actions, your thoughts, words and deeds. And then you start training yourself. You have to, you know, when you become a spiritual person, you take the responsibility of that.
 
 [00:16:24] Art Bell:  
 How good? NDEs, near-death experiences, are they one of the best proofs, do you think, of an afterlife?

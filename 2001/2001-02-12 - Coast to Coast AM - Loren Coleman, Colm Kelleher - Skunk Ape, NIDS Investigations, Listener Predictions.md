@@ -2129,25 +2129,49 @@ All right. Anyway, no doubt you have come to me with some sort of spiffy predict
 Yes, and you probably had one very similar to it. I predict that there will be a major supernatural occurrence, confirmed on the large news networks type thing, and it will prove the existence of God. However, many people still will not believe.
 
 [03:24:42] Art Bell:  
-Huh. What I don't mean to I'm not laughing at you in any way I'm just curious if that occurred if something came along some big supernatural occurrence that did actually cause a sudden belief in God how would it change society do you think
+Huh. What- I don't mean to- I'm not laughing at you in any way.
+
+[03:24:45] Caller 11:  
+Uh-huh.
+
+[03:24:46] Art Bell:  
+I'm just curious. If, if that occurred,
+
+[03:24:49] Caller 11:  
+Uh-huh.
+
+[03:24:50] Art Bell:  
+If something came along, some big supernatural occurrence that did actually cause a sudden belief in God, how would it change society, do you think?
 
 [03:24:59] Caller 11:  
-Well there would definitely be a split between those who believe and those who don't
+Well, there would definitely be a split between those who believe and those who don't.
 
 [03:25:04] Art Bell:  
-Yeah but presumably a whole lot of people more you know fence hangers would suddenly believe right huh that would change a lot of things
+Yeah, but presumably a whole lot of people, more, you know, fence hangers would suddenly believe, right?
+
+[03:25:11] Caller 11:  
+Uh-huh.
+
+[03:25:13] Art Bell:  
+Uh. That would change a lot of things.
 
 [03:25:15] Caller 11:  
-Oh gosh it sure would
+Oh, gosh, it sure would.
 
 [03:25:18] Art Bell:  
-Maybe would would people suddenly be better than they had been in the past and there wouldn't be so many cops after them
+Maybe- would, would people suddenly be better than they had been in the past, and there wouldn't be so many cops after them?
 
 [03:25:25] Caller 11:  
-Well if for example it were let's say the rapture, which I'm pretty sure you're familiar with.
+Well, if, for example, it were, let's say, the rapture, which I'm pretty sure you're familiar with.
 
 [03:25:30] Art Bell:  
-That's where all the Christians are sucked up, right?
+That's where all the-
+
+[03:25:31] Caller 11:  
+That would certainly-
+
+[03:25:31] Art Bell:  
+The Christians are sucked up, right?
 
 [03:25:32] Caller 11:  
 That would certainly separate us. Yes, and you know, I think then the Antichrist would come along and deceive the other people. And but you know, I don't. I don't know. Of course, this is just a prediction off something I just had been thinking about and things.
@@ -2318,13 +2342,25 @@ Kind of like what Mexico did several years ago when they were just hours away fr
 Oh yes, and we helped them out at the last moment. Do you think we would do the same thing for a Russian republic? Probably not, huh?
 
 [03:30:19] Caller 13 (Jim):  
-Probably not. But out of this economic rubble is where-and I believe this Russian republic-I don't know exactly which one, but it's going to be close to the country of Turkey, one of those down there. And it's out of this economic chaos and tumult that you will see the rise of the person in the blue turban, supposedly
+Probably not. But out of this economic rubble is where- and I believe this Russian republic- I don't know exactly which one, but it's going to be close to the country of Turkey,
+
+[03:30:30] Art Bell:  
+Mm-hmm.
+
+[03:30:30] Caller 13 (Jim):  
+One of those down there.
+
+[03:30:31] Art Bell:  
+Yeah.
+
+[03:30:32] Caller 13 (Jim):  
+And it's out of this economic chaos and tumult that you will see the rise of the person in the blue turban, supposedly.
 
 [03:30:42] Art Bell:  
-the Antichrist.
+The Antichrist.
 
 [03:30:43] Caller 13 (Jim):  
-Exactly, and he will rise because of the economic downturn and the economic misery of the people, and it'll probably take a while to actually ferment. He'll probably spend the first few years anyway, just kind of doing like Saddam Hussein did in his early part when we started paying attention to him, just being a general nuisance more than anything else, and then finally the general nuisance is going to turn into something more
+Exactly, and he will rise because of the economic downturn and the economic misery of the people, and it'll probably take a while to actually ferment. He'll probably spend the first few years anyway, just kind of doing like Saddam Hussein did in his early part when we started paying attention to him, just being a general nuisance more than anything else. And then finally the general nuisance is going to turn into something more.
 
 [03:31:14] Art Bell:  
 As the turban turns.

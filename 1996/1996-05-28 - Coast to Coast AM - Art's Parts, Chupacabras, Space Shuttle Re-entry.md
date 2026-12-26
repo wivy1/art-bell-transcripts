@@ -2184,13 +2184,25 @@ Well, you need to catch this thing, pal. It is the creepiest thing that I've eve
 Sure.
 
 [01:56:58] Caller 35 (Chuck):  
-You know, I don't like you know being called a member of the far right. And by the way, Pat received second to Bill Clinton more Democratic votes than anyone else. And and the bottom line is is that both parties don't like. They even called him a liberal art when he was you know had a chance to win. Because well
+You know, I don't like, you know, being called a member of the far right. And by the way, Pat received, second to Bill Clinton, more Democratic votes than anyone else. And the bottom line is, is that both parties don't like- they even called him a liberal, Art, when he was, you know, had a chance to win.
+
+[01:57:20] Art Bell:  
+Mm-hmm.
+
+[01:57:21] Caller 35 (Chuck):  
+Because of NAFTA.
 
 [01:57:21] Art Bell:  
-Well now he was beginning to cozy up to the unions a little bit, and that's where that came from.
+Well-
+
+[01:57:22] Caller 35 (Chuck):  
+Yeah.
+
+[01:57:22] Art Bell:  
+Well, now he was beginning to cozy up to the unions a little bit, and that's where that came from.
 
 [01:57:28] Caller 35 (Chuck):  
-Right, but you know the you know so basically you've got you know two two you know political forces that rallied around the Buchanan camp. So it's not just the right wing extremists that
+Right, but, you know, the- you know, so basically you've got, you know, two, two, you know, political forces that rallied around the Buchanan camp. So it's not just the right wing extremists that, you know-
 
 [01:57:41] Art Bell:  
 I thought by the way that Buchanan did just the right thing with regard to Washington. I can't believe they would say that to Buchanan. You will do the following. You will, without qualification, endorse Bob Dole. You know, I'd have said the same thing to him.
@@ -3897,13 +3909,19 @@ That's right, and you were replaced by someone who was on the air here in Los An
 Yes.
 
 [03:15:37] Caller 61 (Kevin):  
-And I've wondered that what led you to believe that somehow that we are somehow experiencing somehow I guess what you would refer to somehow as an end of I guess you know really what I think you can only characterize is what we consider to be civilization or you know that which we really can understand and it's so
+And I've wondered that- what led you to believe that somehow, that we are somehow experiencing somehow, I guess, what you would refer to somehow as an end of, I guess, you know, really what I think you could only characterize as what we consider to be civilization, or, you know, that which we really can understand? And if so-
 
 [03:16:02] Art Bell:  
-Well for one thing I'm not sure it's an end I just I I know that events are quickening I don't pretend to know what it's going to lead to I think a change not the end things will go on man will go on but there's going to be a big change there's going to be a big disruption that's what I believe
+Well, for one thing, I'm not sure it's an end.
+
+[03:16:04] Caller 61 (Kevin):  
+Yeah.
+
+[03:16:05] Art Bell:  
+I just- I know that events are quickening. I don't pretend to know what it's going to lead to. I think a change, not the end. Things will go on. Man will go on. But there's going to be a big change. There's going to be a big disruption. That's what I believe.
 
 [03:16:19] Caller 61 (Kevin):  
-Do you think this in any way coincides with what a lot of Christians have thought about the coming of the Lord or the rapture the end the end of the world or if it somehow relates to it it's just a curiosity with me as a Christian. Something that's fascinated me.
+Do you think this in any way coincides with what a lot of Christians have thought about the coming of the Lord or the rapture, the end, the end of the world, or if it somehow relates to it? It's just a curiosity with me as a Christian. Something that's fascinated me.
 
 [03:16:34] Art Bell:  
 It could be that. It could be that. But I, you know, as an article of faith, I don't necessarily believe that. It it could be that could be what it's leading to. I don't know.

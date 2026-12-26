@@ -810,22 +810,22 @@ That's correct.
 Yeah, and the Chandra Observatory, of course, is not on the ground, sitting you know somebody's backyard. It's up in orbit, and the reason for that is that the X-rays really don't make it through our atmosphere. They they get they get stopped by the atmosphere. Fortunately for us, I might say. So it would be tough for us to look for X-rays.
 
 [01:13:19] Art Bell:  
-But Chandra found it very quickly. Now, just humor me. Is it not true? What are they called? You know, this concept that aliens might place the equivalent of an obelisk or something on a moon that would either send out signals or wait to receive a certain thing and then you know sort of relay back to the ETs that hey guess what folks somebody has arrived
+Uh-huh. But Chandra found it very quickly. Now, just humor me. Is it not true? What are they called? You know, this concept that aliens might place the equivalent of an obelisk or something on a moon that would either send out signals or wait to receive a certain thing and then, you know, sort of relay back to the ETs that, "Hey, guess what, folks? Somebody has arrived."
 
 [01:13:48] Seth Shostak:  
-Yeah well there are two ideas there the first the idea of planting an artifact as in you know 2001 for example
+Yeah. Well, there are two ideas there. The first- the idea of planting an artifact, as in, you know, 2001, for example.
 
 [01:13:54] Art Bell:  
-Right
+Right.
 
 [01:13:54] Seth Shostak:  
-I mean that that that's what that's called it's an artifact you're looking for evidence of the extraterrestrials on the basis of some hardware they've left around for you to find
+I mean, that's what that's called. It's an artifact. You're looking for evidence of the extraterrestrials on the basis of some hardware they've left around for you to find.
 
 [01:14:03] Art Bell:  
-Right
+Right.
 
 [01:14:03] Seth Shostak:  
-Right and it might not do anything and it might I mean if they if we were to find you know some sort of obelisk on the moon or anywhere else nearby that would be pretty compelling evidence that there's something out there of course, and to be quite honest, we've done very little looking for that sort of thing. So you know, you can't really rule it out. You you might say, well, we haven't found anything on Earth, but Earth has weather and plate tectonics and all sorts of things that would that could sort of mess things up. Could you know make it very difficult to find something after a long period of time? The Moon might be a better place, and I think that's probably what Arthur C. Clarke had in mind when he wrote about it.
+Right, and it might not do anything, and it might. I mean, if they- if we were to find, you know, some sort of obelisk on the moon or anywhere else nearby, that would be pretty compelling evidence that there's something out there, of course, and to be quite honest, we've done very little looking for that sort of thing. So, you know, you can't really rule it out. You might say, "Well, we haven't found anything on Earth," but Earth has weather and plate tectonics and all sorts of things that would- that could sort of mess things up, could, you know, make it very difficult to find something after a long period of time. The Moon might be a better place, and I think that's probably what Arthur C. Clarke had in mind when he wrote about it.
 
 [01:14:39] Art Bell:  
 That's a good point. In other words, Earth changes over thousands, hundreds of thousands, millions of years could put the thing 500 feet underground or under the water or who knows where, right?

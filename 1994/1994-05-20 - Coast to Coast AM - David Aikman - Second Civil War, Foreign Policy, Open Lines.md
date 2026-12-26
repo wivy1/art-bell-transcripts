@@ -855,16 +855,16 @@ I'm calling to ask you a couple of questions, David. Well, the Waco story is so 
 Yeah,
 
 [01:04:01] Caller 11:  
-That's outrageous. I cannot believe that someone is not. We've got still got innocent people in jail here,
+That's outrageous. I cannot believe that someone is not. We've got- still got innocent people in jail here.
 
 [01:04:09] David Aikman:  
-Right?
+Right.
 
 [01:04:09] Caller 11:  
-And no one is, you know, bringing this to light in the national media. It's like they, there's, in my opinion, there's no doubt there is a huge cover-up going on in this story, and it's outrageous that our attorney general is a criminal, a huge criminal, and I think that you know what's going to happen is if another instance like this happens again in you know art you were telling about Beckman that's a big story
+And no one is, you know, bringing this to light in the national media. It's like they, there's, in my opinion, there's no doubt there is a huge cover-up going on in this story, and it's outrageous that our attorney general is a criminal, a huge criminal, and I think that, you know, what's going to happen is, if another instance like this happens again, in- you know, Art, you were telling about Beckman. That's a big story.
 
 [01:04:36] Art Bell:  
-Yeah I know
+Yeah, I know.
 
 [01:04:37] Caller 11:  
 And you know something like that can explode and we're on you know eggshells so to speak right now and I God I hope to God that this doesn't happen but it's definitely possibility and also I wanted to ask you about Richard Beeman or Beeharts lawsuit or the Terry Reid's lawsuit against Beeharts do you know anything about that
@@ -876,7 +876,13 @@ Right
 Well in the case of the correction of the statement I believe you were saying that he had been incorrectly reported as saying he was God is that correct
 
 [01:05:09] Art Bell:  
-Yes that is what he was saying we're going to have to hold the answer to that through the bottom of the hour here, so stand by, David Aikman. We'll come right back to you. And David Aikman is my guest. He indeed is a senior foreign correspondent for Time Magazine. Has written a book that we're talking about, but we're also talking about everything else. So if you wanted to ask a question of somebody in the major media, here he is, and now is the time. You're listening to Coast to Coast AM from the High Desert. I'm Art Bell. There's more to come. It's good time to connect with somebody in America's mass media. David Aikman. He'll be right back.
+Yes, that is what he was saying. We're going to have to hold the answer to that
+
+[01:05:13] David Aikman:  
+Right.
+
+[01:05:13] Art Bell:  
+Through the bottom of the hour here, so stand by, David Aikman. We'll come right back to you. And David Aikman is my guest. He indeed is a senior foreign correspondent for Time Magazine. Has written a book that we're talking about, but we're also talking about everything else. So if you wanted to ask a question of somebody in the major media, here he is, and now is the time. You're listening to Coast to Coast AM from the High Desert. I'm Art Bell. There's more to come. It's good time to connect with somebody in America's mass media. David Aikman. He'll be right back.
 
 [01:06:16] Ross Mitchell (recording):  
 From the Kingdom of Nye, you're hearing Coast to Coast AM with Art Bell. Much more than just a talk show. To participate in the program, call toll free 1-800-618-8255. That's 1-800-618-8255. This is the CBC Radio Network.

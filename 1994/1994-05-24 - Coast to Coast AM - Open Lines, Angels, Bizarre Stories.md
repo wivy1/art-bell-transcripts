@@ -1200,28 +1200,46 @@ It's a matter of time.
 I know.
 
 [01:19:37] Caller 15:  
-Called you to give you some information. This comes from some guy running named Toss Papalino around the 79th district out here in California. Yes. Said some things about Hillary Clinton's deal on firearms, something called AMMP, the Alternative, what is it? Alternative Manufacturing Program designed for Colt to change them from manufacturing firearms to blue jeans. And also firearms renewal program. That means registration of all firearms per year on a you know paying a certain amount of tax on each weapon to continue to own
+Called you to give you some information. This comes from some guy running named Toss Papalino around the 79th district out here in California.
+
+[01:19:48] Art Bell:  
+Yes.
+
+[01:19:50] Caller 15:  
+Said some things about Hillary Clinton's deal on firearms, something called AMMP, the alternative- what is it? Alternative Manufacturing Program designed for Colt to change them from manufacturing firearms to blue jeans.
+
+[01:20:14] Art Bell:  
+Huh!
+
+[01:20:14] Caller 15:  
+And also firearms renewal program. That means registration of all firearms per year, on a- you know, paying a certain amount of tax on each weapon to continue to own them.
 
 [01:20:27] Art Bell:  
-Figures. Yeah,
+That figures. Yep.
 
 [01:20:28] Caller 15:  
-Also I was going to tell you Art I really do disagree with you about what happened to Beckman I mean that's outrageous that he didn't get his day in court after eighteen years
+Also, I was going to tell you, Art, I really do disagree with you about what happened to Beckman. I mean, that's outrageous that he didn't get his day in court after eighteen years.
 
 [01:20:38] Art Bell:  
-Well he may yet get his day in court
+Well, he may yet get his day in court.
 
 [01:20:40] Caller 15:  
-I know and I'm hoping big time I'm praying for the guy I mean this you know the Seventh Amendment guarantees everyone in this country the right on a civil suit of over $20 the right to a jury trial and he was never given that
+Oh, I know, and I'm hoping big time. I'm praying for the guy. I mean, this- you know, the Seventh Amendment guarantees everyone in this country the right, on a civil suit of over $20, the right to a jury trial. And he was never given that.
 
 [01:20:54] Art Bell:  
-Oh I certainly agree with that aspect
+Oh, I certainly agree with that aspect. But I, you know-
 
 [01:20:56] Caller 15:  
-But he still got title to that property
+And he- he's still got title to that property.
 
 [01:21:00] Art Bell:  
-Well I don't know about that they may have legally taken that or perhaps there will be a trial about exactly that. I'm sure it's going to go to court.
+Well, I don't know about that. They may-
+
+[01:21:01] Caller 15:  
+Legally.
+
+[01:21:01] Art Bell:  
+They may have legally taken that, or perhaps there will be a trial about exactly that. I'm sure it's going to go to court.
 
 [01:21:08] Caller 15:  
 Ah, boy! I tell you, I hope so, and I hope he gets triple damages for what they've done to him.
@@ -1424,16 +1442,16 @@ Right.
 And he used those same calculations on the pictures on the moon. So it's going to be very interesting to see what he actually has.
 
 [01:35:13] Caller 17 (Greg):  
-Oh, I'm looking forward to hearing everything he's got. In fact, listening to your show has put so many of your guests on my must-read list, and I'm actually going through that book he wrote about Mars right now, and it's absolutely fascinating. Another point was it's on the side of the moon that is always facing us because technically there is no dark side because it's like every two weeks that side of the moon will be illuminated but there's basically one side that is always away from us
+Oh, I'm looking forward to hearing everything he's got. In fact, listening to your show has put so many of your guests on my must-read list, and I'm actually going through that book he wrote about Mars right now, and it's absolutely fascinating. Another point was, it's on the side of the moon that is always facing us, because technically there is no dark side. Because it's like every two weeks that side of the moon will be illuminated, but there's basically one side that is always away from us.
 
 [01:35:44] Art Bell:  
-Right
+Right.
 
 [01:35:45] Caller 17 (Greg):  
-And he says this city is is like smack dab in the middle like where you'd want it to be to look straight down on us
+And he says this city is, is like smack dab in the middle, like where you'd want it to be to look straight down on us.
 
 [01:35:51] Art Bell:  
-All right well we'll all know soon thank you very much for the call and we'll be back in flash.
+All right. Well, we'll all know soon. Thank you very much for the call, and we'll be back in a flash.
 
 [01:35:59] Art Bell:  
 On the wild card line, you're on the air.
