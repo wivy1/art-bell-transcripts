@@ -2022,16 +2022,28 @@ Well, it will be immediate politics. It will be immediate democracy. When they c
 The internet is not a way to vote.
 
 [02:07:53] Caller 38 (Tom):  
-Oh no, it isn't. But the thing is that I have a feeling that the politicians are really just human beings, and they want to do a good job. But they're stuck, you know. And if people let them know really what they want, you know, they'll respond. Let
+Oh no, it isn't. But the thing is that I have a feeling that the politicians are really just human beings, and they want to do a good job. But they're stuck, you know. And if people let them know really what they want, you know, they'll respond. And-
 
 [02:08:14] Art Bell:  
-Me ask you a question. What percentage of the time do you think Bob Dole lies?
+Let me ask you a question.
+
+[02:08:16] Caller 38 (Tom):  
+Yeah.
+
+[02:08:16] Art Bell:  
+What percentage of the time do you think Bob Dole lies?
 
 [02:08:20] Caller 38 (Tom):  
 It depends on how you look at it.
 
 [02:08:22] Art Bell:  
-Just give me a rough. Just give me a rough percentage.
+No, just give me a rough-
+
+[02:08:22] Caller 38 (Tom):  
+It depe-
+
+[02:08:23] Art Bell:  
+Just give me a rough percentage.
 
 [02:08:25] Caller 38 (Tom):  
 Oh, rough percentage.
@@ -2052,7 +2064,10 @@ Ah, that's tough. No more than a five-year-old, probably. Maybe five ten percent
 5 to 10%. How about Bill Clinton?
 
 [02:08:43] Caller 38 (Tom):  
-Oh, but the thing is that he's a pathological liar, so he doesn't count. He can't help himself. I mean, he doesn't know that he's lying While he's lying. It's not his fault.
+Oh, but the thing is that he's a pathological liar, so he doesn't count. He can't help himself. I mean, he doesn't know that he's lying while he's lying.
+
+[02:08:51] Art Bell:  
+So- In other words, it's not his fault.
 
 [02:08:53] Art Bell:  
 So we can't really hold the 80 or 90% figure against him.
@@ -2060,8 +2075,12 @@ So we can't really hold the 80 or 90% figure against him.
 [02:08:56] Caller 38 (Tom):  
 Yeah, I mean, eighty ninety percent of the time he's lying.
 
-You know. But he's a pathological liar.
+You know, but he's a pathological liar.
 
+[02:09:02] Art Bell:  
+Yeah, that's right.
+
+[02:09:02] Caller 38 (Tom):  
 I mean, he doesn't know he's lying while he's lying.
 
 [02:09:05] Art Bell:  

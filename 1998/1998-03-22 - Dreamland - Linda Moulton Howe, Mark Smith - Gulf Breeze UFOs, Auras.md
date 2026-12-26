@@ -719,7 +719,25 @@ Art, I do that in every class that I teach.
 You do?
 
 [01:16:05] Mark Smith:  
-Yes, I do. And what are the first-time viewers? You will get 80 to 90, maybe 100% correlation in what people who are first-time viewers see when they see auras. If somebody's got a bright, large aura, maybe it's yellow or gold. People will write that down. Green, they'll see green. Blue, they'll see blue. There are is a tremendous, and I do this. I even the way I start my class is I take a piece of paper and I say I'm going to write down my color and I'm going to give it to this person sitting right in front of me, so you'll know that I'm not kidding you. I looked in the mirror before I came on and this is the color I'm sporting today, folks. So when I show you how to see my aura, those of you who see color, and I do, I start them at the. Anybody see red? Anybody see orange? Anybody see yellow? You get one or two people. Anybody see green? Everybody puts up their hand. You know, and this is first time viewers, and I say, okay, turn over the card. What's it say? And it'll say green slash yellow.
+Yes, I do.
+
+[01:16:06] Art Bell:  
+And, and what are the-
+
+[01:16:07] Mark Smith:  
+First-time viewers, you will get 80 to 90, maybe 100% correlation in what people who are first-time viewers see
+
+[01:16:18] Art Bell:  
+Wow.
+
+[01:16:18] Mark Smith:  
+When they see auras. If somebody's got a bright, large aura,
+
+[01:16:24] Art Bell:  
+Right.
+
+[01:16:24] Mark Smith:  
+Maybe it's yellow or gold. People will write that down. Green, they'll see green. Blue, they'll see blue. There are is a tremendous, and I do this. I even the way I start my class is I take a piece of paper and I say I'm going to write down my color and I'm going to give it to this person sitting right in front of me, so you'll know that I'm not kidding you. I looked in the mirror before I came on and this is the color I'm sporting today, folks. So when I show you how to see my aura, those of you who see color, and I do, I start them at the. Anybody see red? Anybody see orange? Anybody see yellow? You get one or two people. Anybody see green? Everybody puts up their hand. You know, and this is first time viewers, and I say, okay, turn over the card. What's it say? And it'll say green slash yellow.
 
 [01:17:13] Art Bell:  
 Wow.
@@ -728,19 +746,37 @@ Wow.
 And that's just the way it works.
 
 [01:17:17] Art Bell:  
-That's very impressive. I mean, people can try this with their family members at home.
+That's very impressive. I mean, people can try this with their family members
+
+[01:17:22] Mark Smith:  
+Yes.
+
+[01:17:22] Art Bell:  
+At home.
 
 [01:17:23] Mark Smith:  
 Yes, exactly.
 
 [01:17:24] Art Bell:  
-Give it a try yourself and prove it to yourself. Give it a try,
+Give it a try yourself and prove it to yourself.
 
 [01:17:26] Mark Smith:  
-And if anybody out there listening can do it right now and wants to call in and tell us what you see, I'll bet you, you're gonna you. It's the most amazing thing when you first see it. You it's I hate to say it's like you'll remember where you were when Kennedy was shot.
+Give it a try. And if anybody out there listening can do it right now and wants to call in and tell us what you see, I'll bet you, you're gonna you. It's the most amazing thing when you first see it. You it's I hate to say it's like you'll remember where you were when Kennedy was shot.
 
 [01:17:43] Art Bell:  
-No, it's fine. No, I'm all for it. Let's look. Let's do it. This what is radio but one great experiment. My mind anyway. So you have described how it's done. Give us the capsule version again for those who just does went. Uh huh. I'm paying attention now. Describe it one more time before the top of the hour.
+No, it's fine. No, I'm-
+
+[01:17:45] Mark Smith:  
+You'll remember-
+
+[01:17:46] Art Bell:  
+I'm all for it. Let's look. Let's do it. This what is radio but one great experiment. My mind anyway. So-
+
+[01:17:52] Mark Smith:  
+Absolutely.
+
+[01:17:52] Art Bell:  
+You have described how it's done. Give us the capsule version again for those who just does went. Uh huh. I'm paying attention now. Describe it one more time before the top of the hour.
 
 [01:18:03] Mark Smith:  
 Get somebody to stand in front of a plain white wall. Use ambient or offset lighting, not too bright. Get them to breathe deeply and 18 inches in front of that white wall. And you want to stand. The viewer wants to stand eight to 10 feet away. Cut them out like a two-dimensional cardboard figure. Don't look at the person. Look past them. Check out the texture of the paint on the wall, and then say breathe deeply and rock gently from side to side. Be aware that anywhere from a quarter inch to maybe one inch around their head and shoulder area, and that's the area you want to be looking. Look around their head and shoulder area. You'll see a lightish white, silver, or clear. Might see yellow, gold envelope halo, if you will, that surrounds their head and shoulders.

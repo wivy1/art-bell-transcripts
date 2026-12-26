@@ -2380,11 +2380,11 @@ Oh, I do, sure.
 [02:29:30] David Brin:  
 All right. Well, the first one is the moral aspect of the possibility of eating animals or using, misusing animals that might have descendants who might sue us for it. I mean, dolphins and chimpanzees clearly are candidates for uplift, and my novels *Startide Rising* and *The Uplift War* portray this in the future. Pigs are probably on, and parrots and sea lions are probably on the upper, are probably over the line in having this potential, and one could make an oral moral argument of drawing the line on what you can eat, at what might potentially be uplifted someday. I cannot picture cows and chickens piloting starships. For some reason, I can picture pigs. But to your your other your other question has to do whether or not if we meet aliens, could we conceivably understand them? And my problem is that I get the heebie-jeebies over any cliche. Any time somebody tells me I can't do something, I'm tempted to think about a way that I might be able to. And we hear this cliche again and again and again, the alien is going to be incomprehensible to us. And the reason why I don't think this will happen is because, again, I'm a Californian. If you send a spaceship of Californians out into outer space, we met some strange cosmic, weird Cthulhu aliens, cosmic space muffin, weird thing. I believe we'll be able to talk to them because 1% of Californians would try to date them.
 
-[02:31:14] Art Bell:  
-Easily.
+[02:31:13] Art Bell:  
+Well, easily. 1%.
 
 [02:31:15] David Brin:  
-Easily, 2 or 3%.
+Easily, 2, 3%.
 
 [02:31:17] Art Bell:  
 What What makes you think that if Californians were, in fact, the unintended ambassadors of the entire human race, that we simply would not be sterilized as a planet immediately?
@@ -2402,22 +2402,37 @@ I think that we would hunger for the alien. It shows in all of our movies. If we
 Caller, anything else?
 
 [02:31:50] Caller 5 (Steve):  
-Well, yes. If I may ask one more question, it's regarding the I believe the mummy's name was Harvey. Oh, the
+Well, yes. If I may ask one more question, it's regarding the- I believe the mummy's name was Harvey? And-
 
-[02:31:58] Unknown Speaker 5:  
-Herbie.
+[02:31:58] David Brin:  
+Oh, the Herbie!
 
-[02:31:59] David Brin:  
-Herbie, yes. Yes. Well, you know, this is one of the problems with dealing with a guy who does not want to just write one series. Is that you have to wait for me to get around to telling some of the stories? There is an additional uplift story that I've given free on my website that you can download it's `davidbrin.com`. Right next to the stories about UFOs and some of the possibilities there, you can also download one called Temptation, which is an extension, sort of a freebie extension of my Uplift Universe. But my problem as an author is I get bored. Even something as interesting as Uplift and dolphins in space and things like that, I have to alternate. I have to do that far future stuff, then I have to do something very near term and realistic, like The Postman and Earth, and then I go to something intermediate, like like my new novel Kiln People. So you're just going to have to be patient and hope that we all live a real long time.
+[02:31:59] Caller 5 (Steve):  
+Herbie, yes.
+
+[02:32:00] David Brin:  
+Yes. Well, you know, this is one of the problems with dealing with a guy who does not want to just write one series. Is that you have to wait for me to get around to telling some of the stories? There is an additional uplift story that I've given free on my website that you can download it's `davidbrin.com`. Right next to the stories about UFOs and some of the possibilities there, you can also download one called Temptation, which is an extension, sort of a freebie extension of my Uplift Universe. But my problem as an author is I get bored. Even something as interesting as Uplift and dolphins in space and things like that, I have to alternate. I have to do that far future stuff, then I have to do something very near term and realistic, like The Postman and Earth, and then I go to something intermediate, like like my new novel Kiln People. So you're just going to have to be patient and hope that we all live a real long time.
 
 [02:32:57] Caller 5 (Steve):  
 Great, and thank you again. And Postman was also a good book, and the libertarian streak in me always comes out when reading something like that.
 
 [02:33:07] Art Bell:  
-All right, my friend. Thank you very much. Best of luck. Take care. First time caller line, you're on the air with David Brin. Hi.
+All right, my friend. Thank you very much.
+
+[02:33:08] David Brin:  
+Best of luck.
+
+[02:33:09] Art Bell:  
+Take care. First time caller line, you're on the air with David Brin. Hi.
 
 [02:33:14] Caller 6:  
-Hello, Art. Hello. Hey, I'm kind of confused. I listen to you on. I've got that XM satellite radio now.
+Hello, Art.
+
+[02:33:15] Art Bell:  
+Hello.
+
+[02:33:16] Caller 6:  
+Hey, I'm kind of confused. I listen to you on- I've got that XM satellite radio now.
 
 [02:33:22] Art Bell:  
 Yes.
