@@ -743,7 +743,7 @@ What is a biometric jail?
 Well, what it is is it's going to be some way to biologically do like bio keys for officers to get in and out of jails to ten you know guard.
 
 [01:30:53] Art Bell:  
-Oh oh oh! You mean so that for example it would look at your irises in your eye or whatever, and that would be the key.
+Oh, oh, oh! Oh! You mean so that for example it would look at your irises in your eye or whatever, and that would be the key.
 
 [01:31:04] Caller 10 (John):  
 It'll be a keyless jail. Yeah. And then also, you know, this thing about enhanced humans. Well, I believe that they're already here, and there's different formulas for humans and becoming enhanced from spiritual, religious, you know, chemical, of course.

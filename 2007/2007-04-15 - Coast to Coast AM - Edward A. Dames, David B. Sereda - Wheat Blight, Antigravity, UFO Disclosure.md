@@ -352,7 +352,13 @@ And it's remarkable that that is not even being used because it's brilliant. In 
 Wait wait a minute, David. He does he actually verify what Lazar said?
 
 [00:51:33] David B. Sereda:  
-He what he does. There's one point when I asked Boyd Bushman in the interview because he gives me so much information. And one of the reasons he picked me is because he I'm very close myself in my own research into anti-gravity. In fact, I may have part of the problem solved that they don't have solved, and that's efficiency. But nevertheless, I asked him, "Does Lockheed have, you know, just like Ben Rich said, do they have the stuff perfected yet?" And what he says to me is really peculiar. He says, "I've given you the Lazar tapes," because he gave me these Bob Lazar tapes that are ancient. I mean, some of the earliest disclosures he ever made publicly. And he said, "The reason I'm giving you those tapes is because they're from a white world form," and in the negative space of that, what he's saying is there's a non-white world form. And then he says, "I can't tell you any more than that" when I'm probing into Lockheed itself, when I'm actually probing into the company, but when I actually asked him about how does anti-gravity work and do we have it working? That's when he starts doing these little experiments in front of me that are so simple, one step at a time, all on camera. You get to the point that you can amplify them and you can understand how it's happening.
+He what he does. There's one point when I asked Boyd Bushman in the interview because he gives me so much information.
+
+[00:51:39] Art Bell:  
+Mm-hmm.
+
+[00:51:40] David B. Sereda:  
+And one of the reasons he picked me is because he I'm very close myself in my own research into anti-gravity. In fact, I may have part of the problem solved that they don't have solved, and that's efficiency. But nevertheless, I asked him, "Does Lockheed have, you know, just like Ben Rich said, do they have the stuff perfected yet?" And what he says to me is really peculiar. He says, "I've given you the Lazar tapes," because he gave me these Bob Lazar tapes that are ancient. I mean, some of the earliest disclosures he ever made publicly. And he said, "The reason I'm giving you those tapes is because they're from a white world form," and in the negative space of that, what he's saying is there's a non-white world form. And then he says, "I can't tell you any more than that" when I'm probing into Lockheed itself, when I'm actually probing into the company, but when I actually asked him about how does anti-gravity work and do we have it working? That's when he starts doing these little experiments in front of me that are so simple, one step at a time, all on camera. You get to the point that you can amplify them and you can understand how it's happening.
 
 [00:52:45] Art Bell:  
 So the first big revolution rather is anti the reduction of gravity or anti-gravity, if you will, right?

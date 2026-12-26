@@ -2722,8 +2722,8 @@ Well, I mean, have you been listening?
 [03:11:01] Caller 45 (Douglas):  
 Yeah, I mean, you know that the fact is that I'm here in the Seattle area.
 
-[03:11:05] Art Bell:  
-You're in Seattle. Do you have Windows 95?
+[03:11:04] Art Bell:  
+All right. First of all, you're in Seattle. Do you have Windows 95?
 
 [03:11:08] Caller 45 (Douglas):  
 Yes, I have. I've worked worked with it for quite a long time.
@@ -2738,7 +2738,7 @@ Sort of.
 Yeah.
 
 [03:11:16] Caller 45 (Douglas):  
-I'm a little closer to the product than that.
+I'm a little closer to the product than that. Um, I mean, you have to-
 
 [03:11:19] Art Bell:  
 Oh oh oh. So so let's let's just let it out then. You work for Microsoft.

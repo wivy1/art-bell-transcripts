@@ -2813,10 +2813,16 @@ I don't know what you mean by my Abby the Mouse video.
 The video. There's a video of you. It's a cartoon video of you sitting there.
 
 [02:13:27] Art Bell:  
-Oh oh oh oh oh! You're talking about the animation that that guy did.
+Oh, oh, oh, oh, oh, oh! You're talking about the animation that that guy did.
 
 [02:13:32] Caller 35:  
-Yes,
+Yes.
+
+[02:13:33] Art Bell:  
+Um-
+
+[02:13:33] Caller 35:  
+Very funny.
 
 [02:13:34] Art Bell:  
 Yes, it's very funny indeed. So, yes, there you have it. Thank you very much, and go see it if you can. It is done on my website. All right, so Fast Blast is underway. The public number to get involved is 952-225-5278. The other number 575-208-7787, and finally 775-285-5800. You're on the air. Hello.

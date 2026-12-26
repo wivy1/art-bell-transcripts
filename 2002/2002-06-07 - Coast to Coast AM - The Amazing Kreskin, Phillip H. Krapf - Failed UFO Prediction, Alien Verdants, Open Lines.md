@@ -1629,7 +1629,7 @@ Yeah, sure.
 This friend of mine got home at night, and his bedroom was out in the garage. So he's laying in his bed, which is against the wall, and all of a sudden he starts feeling this tapping on his shoulder. And nothing could be behind him, so he kind of ignored it and kept feeling this tapping, and turned around and saw the ghost of his next door neighbor's wife. But it was the next morning. He woke up, and his mother told him that this woman had died that morning.
 
 [01:50:18] Art Bell:  
-Oh yeah yeah, I wonder why she was tapping on his shoulder.
+Ay yi yi. I wonder why she was tapping on his shoulder.
 
 [01:50:22] Caller 13 (Tim):  
 Well, he was kind of wasted, so it's possible that he was tuned into that kind of thing. Possibly,

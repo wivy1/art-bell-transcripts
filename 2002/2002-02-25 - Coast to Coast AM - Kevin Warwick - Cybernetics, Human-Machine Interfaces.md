@@ -496,7 +496,13 @@ Yeah,
 Uh-huh. Your wife's doing a little surfing and gets an email and she opens an attachment that says "I love you," and then where are you? I'm talking about viruses here.
 
 [00:40:11] Kevin Warwick:  
-Oh yeah yeah yeah. Well well let's go a bit more on this because the plan of action, as long as everything is okay with my implant and that we need to get approval for it and everything, so it's a little bit downstream. But as long as everything is okay with my implant, then my wife, her name is Irena. She has agreed that she is happy to have one too.
+Oh, yeah, yeah.
+
+[00:40:13] Art Bell:  
+Yeah, um-
+
+[00:40:14] Kevin Warwick:  
+Well well let's go a bit more on this because the plan of action, as long as everything is okay with my implant and that we need to get approval for it and everything, so it's a little bit downstream. But as long as everything is okay with my implant, then my wife, her name is Irena. She has agreed that she is happy to have one too.
 
 [00:40:36] Art Bell:  
 Oh, really? His and hers?

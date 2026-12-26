@@ -1634,7 +1634,13 @@ You had me stuck on July 20. Yeah, yeah. Don't,
 Don't. You know, that's the anchored date, but it's for the geometry, not for the date. The date is important, but only to establish the pattern. No, it turns out that the exact time to open the secret Sirius chamber is December 5 of 1996. At which point the geometry over Tranquility repeats precisely what it did that afternoon on July 20.
 
 [01:51:34] Art Bell:  
-So you're going to predict that they're going to open this December 5, 1996.
+So you're going to predict that they're going to open this December 5,
+
+[01:51:38] Richard C. Hoagland:  
+Yep.
+
+[01:51:38] Art Bell:  
+1996.
 
 [01:51:39] Art Bell:  
 Public opening?
@@ -1646,7 +1652,7 @@ Huh?
 Public opening?
 
 [01:51:42] Richard C. Hoagland:  
-Oh no no no no no! The public opening is going to be all this nonsense around the Sphinx and the chambers under the Sphinx. It's the bait and switch routine.
+Oh, no, no, no, no, no, no! The public opening is going to be all this nonsense around the Sphinx and the chambers under the Sphinx. It's the bait and switch routine.
 
 [01:51:50] Art Bell:  
 Yep.

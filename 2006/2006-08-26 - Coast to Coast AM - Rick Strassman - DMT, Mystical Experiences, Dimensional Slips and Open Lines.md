@@ -484,10 +484,16 @@ Mm-hmm.
 You actually haven't. I mean, you don't have to be afraid to admit it if you have.
 
 [00:55:57] Rick Strassman:  
-Oh oh no, I haven't actually. No no, haven't.
+Oh oh no, I haven't actually. No, no, but-
+
+[00:55:59] Art Bell:  
+Haven't.
+
+[00:56:00] Rick Strassman:  
+Yeah, but-
 
 [00:56:00] Art Bell:  
-Yeah. Other psychedelic drugs?
+Other psychedelic drugs?
 
 [00:56:02] Rick Strassman:  
 Well, a long time ago, I suppose you know when they were still legal, I kind of dabbled, you know.

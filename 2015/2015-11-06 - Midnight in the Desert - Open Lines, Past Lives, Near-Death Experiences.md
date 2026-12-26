@@ -1492,7 +1492,7 @@ Nearly killed her actually.
 Ay yi yi.
 
 [01:20:32] Caller 21:  
-Yeah yeah yeah.
+Yeah.
 
 [01:20:33] Art Bell:  
 Bet you've carried a lot of guilt.

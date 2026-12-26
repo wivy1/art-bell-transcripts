@@ -2540,16 +2540,28 @@ At mindspring dot com.
 Yes. Would you please email me?
 
 [03:08:31] Caller 11:  
-Yeah. But I took there was I took several shots and then there was two that I took one right after the other one instantly. I'd walked over across the room in the front room and back towards we had three windows and those are the only ones in the room that the blinds were up and we counted at least six faces in the windows. And there's something that is holding this glowing orb that is illuminating the hair on the back of her head.
+Yeah. But I took there was I took several shots and then there was two that I took one right after the other one instantly. I'd walked over across the room in the front room and back towards we had three windows and those are the only ones in the room that the blinds were up and we counted at least six faces in the windows. And there's something that is
+
+[03:08:51] Art Bell:  
+My God.
+
+[03:08:52] Caller 11:  
+Holding this glowing orb that is illuminating the hair on the back of her head.
 
 [03:08:58] Art Bell:  
-Oh yeah yeah. You need to just contact me and I'll have you on the air, sir. All right.
+Ay yi yi. You need to just contact me and I'll have you on the air, sir. All right?
 
 [03:09:02] Caller 11:  
-Okie dokie. All right.
+Okie dokie.
 
 [03:09:03] Art Bell:  
-Thank you very much, John. What a pleasure to have you on. We're running out of program here. Right. That was some story, wasn't it?
+All right. Thank you very much, John. What a pleasure to have you on. We're running out of program here.
+
+[03:09:10] John A. Keel:  
+Right.
+
+[03:09:10] Art Bell:  
+That was some story, wasn't it?
 
 [03:09:12] John A. Keel:  
 Yeah, he needs more help than we can give him in a phone call.

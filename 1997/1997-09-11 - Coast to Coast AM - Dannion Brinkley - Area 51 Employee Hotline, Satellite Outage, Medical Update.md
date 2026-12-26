@@ -1325,7 +1325,13 @@ Yeah. Yeah. I don't know.
 All right. Well, listen. Thank you very much for the call from Las Vegas. Not a lot of time before the top of the hour. East of the Rockies, you're on the air. Hello? No, you're not. That person just missed it. Wildcard line, you're on the air. Hi.
 
 [01:16:40] Caller 5 (CT):  
-Hi, Art. This is CT in San Mateo, California. Yes, sir. And I think it's preposterous for that time traveler to presume that Earthlings would be able to get along with people from other planets.
+Hi, Art. This is CT in San Mateo, California.
+
+[01:16:43] Art Bell:  
+Yes, sir.
+
+[01:16:45] Caller 5 (CT):  
+And I think it's preposterous for that time traveler to presume that Earthlings would be able to get along with people from other planets.
 
 [01:16:57] Art Bell:  
 When they can't even get along with different racial groups and ethnic and religious groups on planet Earth now.
