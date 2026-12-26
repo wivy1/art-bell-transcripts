@@ -290,13 +290,19 @@ Well, that's all right.
 My name is Tim, and I'm calling from Rochester, New York.
 
 [00:27:21] Art Bell:  
-Okay, Tim. What's happening is there's somebody in an apartment or house close to you transmitting on the same phone frequency, and they're interfering.
+Okay, Tim. What's happening is there's somebody in an apartment or house close to you transmitting on the same phone
+
+[00:27:29] Caller 4 (Tim):  
+Okay.
+
+[00:27:29] Art Bell:  
+Frequency, and they're interfering.
 
 [00:27:31] Caller 4 (Tim):  
-This phone has been testy the past couple of days. Can I just ask you a question and then get off really
+This phone has been testy the past couple of days. Can I just ask you a question and then get off really quick?
 
 [00:27:37] Art Bell:  
-Quick? Yeah, sure.
+Yeah, sure.
 
 [00:27:38] Caller 4 (Tim):  
 Well, first off, I was wondering, have you ever been to Rochester, New York?
@@ -2006,10 +2012,16 @@ Two things. I sent you an email a little while ago about Clinton and what he's d
 How many felons?
 
 [02:17:57] Caller 19:  
-Yeah, how many people? I mean, you take a CEO of a everyday company or just a janitor at some place, and how many felons do
+Yeah, how many people? I mean, you take a CEO of a everyday company or just a janitor at some place, and how many felons do they?
 
 [02:18:04] Art Bell:  
-they? Well, I don't know if that's totally fair. I mean, even in the Reagan administration, the Bush administration, there were a lot of people who ended up copping to felonies. Now, when you're talking about government, there's a lot of felons, you know, in any administration. Let's face it. Well, maybe that should be a warning sign. But the truth is, there's a lot of crooks in government.
+Well, I don't know if that's totally fair. I mean, even in the Reagan administration, the Bush administration, there were a lot of people who ended up copping to felonies. Now, when you're talking about government, there's a lot of felons, you know, in any administration. Let's face it.
+
+[02:18:23] Caller 19:  
+Well, maybe that should be a warning sign.
+
+[02:18:24] Art Bell:  
+But the truth is, there's a lot of crooks in government.
 
 [02:18:27] Caller 19:  
 Well, it's true. What was the other thing I wanted to ask you about? yeah, also with Falakai or
@@ -3878,13 +3890,19 @@ Anyway, I thought I haven't listened to you for a long time, unfortunately, but 
 Well, if something is being reported,
 
 [03:19:39] Caller 42 (Curtis):  
-Yes. Well, but I think that our Creator. If we go out there, maybe after the show tonight, possibly, if you want, if you'd allow, just look up in the sky, everybody. Just thank God for our life and ask for help, and I think that He'll hear us. But
+Yes. Well, but I think that our Creator. If we go out there, maybe after the show tonight, possibly, if you want, if you'd allow, just look up in the sky, everybody. Just thank God for our life and ask for help, and I think that He'll hear us. But-
 
 [03:19:57] Art Bell:  
-No, you know what? I don't think you have to go outside to do that because I don't think the roof gets in the way of that kind. It
+No, you know what? I don't think you have to go outside to do that because
+
+[03:20:00] Caller 42 (Curtis):  
+No, that's true.
+
+[03:20:00] Art Bell:  
+I don't think the roof gets in the way of that kind of-
 
 [03:20:02] Caller 42 (Curtis):  
-doesn't at all. You're right, but it just looking at the sky just makes that much more because that's where He is, way up there. You look up there, and it's like amazing to see the stars.
+It doesn't at all. You're right, but it just looking at the sky just makes that much more because that's where He is, way up there. You look up there, and it's like amazing to see the stars.
 
 [03:20:11] Art Bell:  
 Well, I've often wondered about even that. Thank you. In other words, is He up there? Traditionally, we have always thought He is up there, right? And somebody sent me a fax the other day and said, " Well, I met God, and guess what? Big surprise! It's not a He at all. She is black." Really offends a lot of people's sensibilities, but it could as easily be— Wild card line, you're on the air. Hi.

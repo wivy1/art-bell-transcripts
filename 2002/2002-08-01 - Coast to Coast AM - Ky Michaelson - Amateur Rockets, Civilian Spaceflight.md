@@ -357,16 +357,16 @@ No, sir. That's a load. You're dumping a load on us. Give me a break. Absolutely
 Let me speak.
 
 [00:37:16] Art Bell:  
-Well, I'll let you speak when I want to. The U.N. has confirmed beyond any shadow of a doubt. I mean, we have parts and pieces that the U.N. brought back of nuclear. Absolutely not.
+Well, I'll let you speak when I want to. The U.N. has confirmed beyond any shadow of a doubt. I mean, we have parts and pieces that the U.N. brought back of nuclear, the beginnings of a-
 
-[00:37:28] Caller 3:  
-That
+[00:37:27] Caller 3:  
+Absolutely not. That is absolutely-
 
 [00:37:28] Art Bell:  
-Is absolutely. the UN
+Oh, so the U.N., the U.N. has just been-
 
 [00:37:30] Caller 3:  
-Has just been. Rolf Ekéus says recently said that these claims have been false, and these are the most hostile people who seldom get any attention on our media.
+Rolf Ekéus has recently said that these claims have been false, and these are the most hostile people who seldom get any attention on our media.
 
 [00:37:40] Art Bell:  
 Oh, I'm sorry. Goodbye. Total load. It's just not true. There have been recorded very well documented examples of the Iraqi nuclear and biological programs, which were well underway during the last war and have been going ever since, full tilt. I might add, at the expense of the Iraqi people who have not been eating at times when we've allowed them to sell oil. That money has not gone where it was intended. It was gone toward the manufacture of weapons of mass destruction, which are specifically designed to kill us Israelis and and us, as in the U.S. So, you're just flat out wrong about that. And I understand your bias. You hate all the powers that be, the military-industrial complex, which we were warned about by Eisenhower, and the power structure in this country and every other country that is attempting to wage a war on terrorism. And I understand exactly where you're coming from. It's just a load. That's all. Total load. West of the Rockies. You're on the air.
@@ -1428,16 +1428,10 @@ Well, NASA is not the world. As proud as I am of what NASA has done, mostly past
 Yes, you know, the way I look at it, I mean, they, you know, they developed a tremendous amount of technology and all. There's no doubt about it. But I look at it as this: there's a bunch of guys in NASA that they will not let us play with their toys. They got the toys. They won't let us play with the toys. You know, we pay for the toys, but you know, to them, it's not our toys. You know, that's the way that I look at it. And if I, you know, if a bunch of amateurs can build a rocket, put it in the space, recover it for under under $200,000,
 
 [01:48:00] Art Bell:  
-Maybe they don't want
-
-[01:48:01] Ky Michaelson:  
-To
-
-[01:48:01] Art Bell:  
-Be shown up.
+Maybe they don't want to be shown up.
 
 [01:48:02] Ky Michaelson:  
-Oh, we're going to show them up.
+Oh, we know we're going to show them up.
 
 [01:48:04] Art Bell:  
 But I mean, that's what maybe that's what their motive is-that they know it can be done, and they don't want somebody out there, some Tom, Dick, Harry, or Ky.
@@ -1587,22 +1581,28 @@ Well, I didn't develop. We, yeah, the stunt people, yes.
 Well, do you get some sort of continuing residual benefit from?
 
 [01:56:27] Ky Michaelson:  
-That's where I made my mistake. You know, back then there was a lot of things that really should have patented, and we didn't do that. And like our defender that other people have used, I've actually, you know, we developed it, but there was an Academy Award one with that piece of equipment, you know, and we got no credit at all for it.
+That's where I made my mistake. You know, back then there was a lot of things I really should have patented, and we didn't do that. And like our descender that other people have used, I've actually, you know, we developed it, but there was an Academy Award won with that piece of equipment, you know, and we got no credit at all for it.
 
 [01:56:47] Art Bell:  
-So
+Oh.
 
 [01:56:47] Ky Michaelson:  
-Those are the things you know when you're younger and you just don't think about. I
+So those are the things you know when you're younger and you just don't think about those things.
 
 [01:56:52] Art Bell:  
-Know, I know. That's because you just you don't. You're dumber. You don't get
+I know, I know. That's because you just you don't. You're dumber, you know.
 
-[01:56:57] Ky Michaelson:  
-Old. No, yeah, old too soon and smart too late. How's
+[01:56:56] Ky Michaelson:  
+You get old. No, yeah, old too soon and smart too late. How's that one sound?
 
 [01:57:00] Art Bell:  
-That one sound? That's probably right. Yeah. Do you? By the way, what what happened to your? Is Kai still? Not not. He died. Kai Darns. He still alive?
+That's probably right. Yeah. Do you? By the way, what happened to your fr- Is Ky still- Not, not-
+
+[01:57:07] Ky Michaelson:  
+Mean Dar?
+
+[01:57:07] Art Bell:  
+You're Ky. Dar, is he still alive?
 
 [01:57:09] Ky Michaelson:  
 No, he was killed in an accident right after right after doing a stunt in the movie. It was just a weird deal. He was working on the Million Dollar Mystery, and after he'd done some major stunts, they were taking a break and get ready to go home. And the director came over to him and said, "You know, as soon as you're done, we need three motorcycles to drive by a fixed camera, and then take a left." And when he did it, there was three bikes, and he got squeezed off, and he went off the side of a cliff.
@@ -1662,22 +1662,22 @@ Genetics,
 Yeah, John Michaelson, and then also, you know, my father was an inventor, and you know, they made the Michaelson motorcycle and the Minneapolis motorcycle. They worked with the oxygen masks for aircraft. My father worked on lightning arrestors for aircraft.
 
 [02:01:03] Art Bell:  
-Oh well, then maybe it's
+Oh well, then maybe it's genetic.
 
 [02:01:05] Ky Michaelson:  
-Genetic. Yeah, I think there's definitely some genetic there. Yes, yes,
+Yeah, I think there's definitely some genetics in there. Yes. Yes, there is.
 
 [02:01:10] Art Bell:  
-There is. Actually, you probably are either at the high end or the low end of the gene pool. I don't know where I'm at. I'm in there someplace. I'm
+Actually, you probably are either at the high end or the low end of the gene pool. It's-
 
-[02:01:21] Ky Michaelson:  
-Still walking.
+[02:01:17] Ky Michaelson:  
+I don't know where I'm at. I'm in there someplace. I'm still walking.
 
 [02:01:22] Art Bell:  
-So you think you'll just keep on doing this until you can't do it anymore? Of
+So you think you'll just keep on doing this until you can't do it anymore?
 
 [02:01:26] Ky Michaelson:  
-Course. Oh yeah, I mean you know you know, working in the stunt industry. I mean, you know, I've been all over the world. I have met more interesting people than you could shake a stick at.
+Of course. Oh yeah, I mean you know you know, working in the stunt industry. I mean, you know, I've been all over the world. I have met more interesting people than you could shake a stick at.
 
 [02:01:37] Art Bell:  
 I bet you have. Is there?
@@ -1713,16 +1713,22 @@ Wow.
 And you know, they just say, "Well, yeah, we had it on radar. Yeah, we chased it with F-16s, and we came home, and now everything's okay. I mean, that's like the story you get. So there's got to be something out there. Something's going on.
 
 [02:03:08] Ky Michaelson:  
-Well, there's no doubt about it. You know, back in the '60s, I tell you, there was a lot of sightings in the late '60s. I remember them very well. You know, I you know, I don't consider myself as a kook, but I'll tell you what I've seen things up there that are unexplainable to me.
+Well, there's no doubt about it. You know, back in the '60s, I tell you, there was a lot of sightings in the late '60s. I remember them very well. You know, I you know, I don't consider myself as a kook, but I'll tell you what I've seen things up there
+
+[02:03:21] Art Bell:  
+Have you?
+
+[02:03:21] Ky Michaelson:  
+That are unexplainable to me.
 
 [02:03:22] Art Bell:  
 Have you?
 
 [02:03:23] Ky Michaelson:  
-Sure. You know, there's a lot of people have. I'm not the only one. There's thousands and thou tens of thousands. Who knows millions? I
+Sure. You know, there's a lot of people have. I'm not the only one. There's thousands and thou tens of thousands. Who knows? Millions. I mean-
 
 [02:03:29] Art Bell:  
-Mean, no millions. You know why I think most people don't see it? Because they go to you know, if you examine your everyday life, number one, you're inside most of the time. Number two, when you are outside, you're paying attention to the road in front of you, the car in front of you, or whatever else is in front of you, and you're not looking at the sky. So we miss most of these things because simply because we're not looking.
+No, millions. You know why I think most people don't see it? Because they go to you know, if you examine your everyday life, number one, you're inside most of the time. Number two, when you are outside, you're paying attention to the road in front of you, the car in front of you, or whatever else is in front of you, and you're not looking at the sky. So we miss most of these things because simply because we're not looking.
 
 [02:03:49] Ky Michaelson:  
 I'll buy
@@ -1827,10 +1833,10 @@ Again, you still have to go through the space transportation department, and the
 Those areas not all that far from me that you could here in Nevada, where you could, I think, safely launch.
 
 [02:08:35] Ky Michaelson:  
-Well, the thing is, is a note that they have never licensed an amateur to do that. You know, I mean, they just haven't been licensed. I mean, there was a you know there was a project years ago where they used you know I mean government propulsion system and stuff a group of people down in Texas that that that launched a rocket, but you know that's back before the laws came in. In 1984, the Space Transportation Department, I mentioned, was put into place, and that's when the laws came in. Where they, you know, before it was pretty free-you go do what you want to do. You know, it's just like when cars first came out; you didn't need a driver's license. And now they've got it so restricted that it restricts everybody. I mean, it's absolutely ridiculous. You think that the government would, you know, want the private sector to get involved and to do it
+Well, the thing is, is a note that they have never licensed an amateur to do that. You know, I mean, they just haven't been licensed. I mean, there was a you know there was a project years ago where they used you know I mean government propulsion system and stuff a group of people down in Texas that that that launched a rocket, but you know that's back before the laws came in. In 1984, the Space Transportation Department, I mentioned, was put into place, and that's when the laws came in. Where they, you know, before it was pretty free-you go do what you want to do. You know, it's just like when cars first came out; you didn't need a driver's license. And now they've got it so restricted that it restricts everybody. I mean, it's absolutely ridiculous. You think that the government would, you know, want the private sector to get involved and to do it cheaper.
 
 [02:09:21] Art Bell:  
-Cheaper? If you couldn't get enough get through the red tape to launch into space, and yet you were ready to launch into space,
+If you couldn't get enough get through the red tape to launch into space, and yet you were ready to launch into space,
 
 [02:09:29] Ky Michaelson:  
 Well, yeah,
@@ -1857,7 +1863,7 @@ Mind.
 Okay, we're about to do it, everybody. Ky Michaelson is my guest, stuntman, rocket guy. If you've got any questions about rocketry, putting things into space, stunts, what he's done his life, his entire life. Now we're about open phone lines. You can ask questions. So you've got the numbers. You know where they are. Let's rock.
 
 [02:14:39] Art Bell:  
-All right, once again, Ky Michaelson. I'm about to open the phone lines for Ky Michaelson and see what kind of questions you have. I would imagine people. What would people most often ask you? I don't. I don't want to preempt anybody on the lines, but I'm just curious. What? What? You know, when people get to meet you, Kai, what? What do they ask a lot?
+All right, once again, Ky Michaelson. I'm about to open the phone lines for Ky Michaelson and see what kind of questions you have. I would imagine people. What would people most often ask you? I don't. I don't want to preempt anybody on the lines, but I'm just curious. What? What? You know, when people get to meet you, Ky, what? What do they ask a lot?
 
 [02:15:07] Ky Michaelson:  
 I think kind of where do you get your drive? I've heard that a lot of times.
@@ -2100,7 +2106,7 @@ I'm in Illinois.
 All right.
 
 [02:23:42] Caller 9:  
-Hey, Kai. I was just wondering, what are you going to do about safety? Or, I mean, what if something happens? Are you going to have EMTs there, or what's going to happen?
+Hey, Ky. I was just wondering, what are you going to do about safety? Or, I mean, what if something happens? Are you going to have EMTs there, or what's going to happen?
 
 [02:23:48] Ky Michaelson:  
 Yeah, we actually have we have the sheriff's department that blocks off the roads onto the Black Rock Desert. This time, we hired them, and that's another thing we're doing. But the whole area is cleared for actually where it's going to land. It's going be 26 miles downrange. Which I mentioned, you know, at apogee we have an explosive charge. We're going to cut the rocket in half. It's a directional mortar situation, and we're cutting it in half, and it's coming in on ballistic parachutes. We know right where it's going to land. You know, I mean, there's no housing, no nothing there. I mean, there's nothing there. So, I mean, yeah, it's a pretty safe thing what we're doing. Sounds great. I wish you the best of luck. Oh, thank you. That very much appreciate
@@ -2124,37 +2130,37 @@ Having. You know, I've had that in the back of my mind. As a matter of fact, it'
 All right, here's a question for you, Ky. You know, other than the man in Oregon, What about the prospect of launching a person, a person, to some great altitude, or even to low Earth orbit, or something of that magnitude? I mean, how far away? We're talking about payloads here, I suppose. But how far away? Once you launch something into low Earth orbit, would you be from launching a person? I mean,
 
 [02:25:54] Ky Michaelson:  
-It's doable. We the government we do it all the time. It's just what it's going to cost is, you know, it's kind of like altitude. It costs money. How high do you want to go? And when you get in there, of course, everything has to get bigger. I mean, you got more fuel, and you got more weight, so you got to have more fuel. It's it goes on and on and on. And I mean, but it's a doable thing. And guess what? Some people will be doing that in the near future, and you know, won't be long. You know, before we have the, I mean, actually, where you can actually take a ride in the space. I mean, the kids out there that are five, six years old, it's going to be, it's going to be a common occurrence by the time they're adults to be able to go in the space, take rides in the space. That's
+It's doable. We the government we do it all the time. It's just what it's going to cost is, you know, it's kind of like altitude. It costs money. How high do you want to go? And when you get in there, of course, everything has to get bigger. I mean, you got more fuel, and you got more weight, so you got to have more fuel. It's it goes on and on and on. And I mean, but it's a doable thing. And guess what? Some people will be doing that in the near future, and you know, won't be long. You know, before we have the, I mean, actually, where you can actually take a ride in the space. I mean, the kids out there that are five, six years old, it's going to be, it's going to be a common occurrence by the time they're adults to be able to go in the space, take rides in the space.
 
 [02:26:34] Art Bell:  
-Something to
+Boy, that's something to think about.
 
 [02:26:34] Ky Michaelson:  
-See. It's going to be it's going to happen, and believe me, the civilians are going to be the ones that are
+It's going to be- It's going to happen, and believe me, the civilians are going to be the ones that are going to do it.
 
 [02:26:41] Art Bell:  
-Going to do it. If our government lets us, I mean, that's a pretty big if. I consider that a big if. I, you know, there's a reason I told you earlier about you know going to the moon, not going back, stopping the manned space program, except for LEO. So I'm not beyond thinking. that maybe we've been warned that we ought not be traversing large amounts of space. I mean, we want to go around the planet for certain reasons. Fine, but it's almost like we've been warned. I don't know if I certainly believe that, but I kind of halfway believe it. I can't explain why we've quit the way we have.
+If our government lets us, I mean, that's a pretty big if. I consider that a big if. I, you know, there's a reason I told you earlier about you know going to the moon, not going back, stopping the manned space program, except for LEO. So I'm not beyond thinking. that maybe we've been warned that we ought not be traversing large amounts of space. I mean, we want to go around the planet for certain reasons. Fine, but it's almost like we've been warned. I don't know if I certainly believe that, but I kind of halfway believe it. I can't explain why we've quit the way we have.
 
 [02:27:20] Ky Michaelson:  
 I can't either. But you know, from another, you know, I mean, you look at I've gone to you know the space seminars and stuff like that. But the one of the interesting things is, you know, I've seen people they're actually selling tickets for $5,000 to go in space in one year, and I've seen people that are gullible enough to hand that kind of money up, and just it's not. And I'm just going, what are they doing? And you know, I've seen you know women you know that weigh two hundred and fifty pounds. I want to leave this place you know, but you stop and think about it before anybody should ever do it. Sure, going in the space and coming back would be just great. You know, just a heck of a good time. But to live in the space and be in outer space, I think I think you should go to jail for one year and sit in a cell and say, "Is this what I want to do for the rest of my life?" You know, because that's basically what it is. Yeah, I mean, you're not going to be playing no tennis up out there. I mean, you know, who knows? Maybe in a thousand years from now, but when we're someplace else. But you have to you have to look at that. But from a tourist aspect, I mean, it's a very doable thing, and a lot of people who are listening to the show are going to be able to do that in in in the near
 
 [02:28:26] Art Bell:  
-Future. I have some pretty powerful friends who have a whole lot of money, and in fact, they are working on this whole tourist angle right now. I don't really know how much I can say. I know more than I can say, but there are facilities, let us say, that are being constructed by individuals for the purpose of making craft that will take tourists into space. You're aware of that,
+Future. I have some pretty powerful friends who have a whole lot of money, and in fact, they are working on this whole tourist angle right now. I don't really know how much I can say. I know more than I can say, but there are facilities, let us say, that are being constructed by individuals for the purpose of making craft that will take tourists into space. You're aware of that?
 
 [02:28:58] Ky Michaelson:  
-Sure.
+Sure. Our team is very capable of doing that too, but it's called money. I mean,
 
-[02:29:00] Art Bell:  
-Our
+[02:29:04] Art Bell:  
+Yeah.
 
-[02:29:01] Ky Michaelson:  
-Team is very capable of doing that too, but it's called money. I mean, a lot of money, but we could do it.
+[02:29:04] Ky Michaelson:  
+A lot of money, but we could do it.
 
 [02:29:05] Art Bell:  
-Huh. A first-time caller line. You're on the air with Ky Michaelson. Hello.
+Uh-huh. A first-time caller line. You're on the air with Ky Michaelson. Hello.
 
 [02:29:10] Caller 11:  
-Hi, Ky Michaelson. I wanted to ask you plans to recover this craft?
+Hi, Ky Michaelson. I wanted to ask you if you have plans to recover this craft?
 
 [02:29:18] Ky Michaelson:  
 Oh yes.
@@ -2298,7 +2304,7 @@ Is it possible to see this when you finally do launch another?
 Yeah, as a matter of fact, Discovery is doing my life story. They're doing a and the Learning Channel. They're doing a one-hour show on me.
 
 [02:38:04] Art Bell:  
-When will that be on? Oh my God! I just lost all of my phone lines. What happened? I just lost all of my phone lines. Every single last phone line just died. Man, that is weird. Well, obviously I'm going to have to call Kai back right now. I've never seen that happen before.
+When will that be on? Oh my God! I just lost all of my phone lines. What happened? I just lost all of my phone lines. Every single last phone line just died. Man, that is weird. Well, obviously I'm going to have to call Ky back right now. I've never seen that happen before.
 
 [02:38:29] Art Bell:  
 Let's see here. Let's see here. See. I don't know if this is going to work. This is really weird. She. Weird. Weird stuff. Hello. Ky?
@@ -2673,7 +2679,7 @@ All right, west of the Rockies, you're on the air with Ky Michaelson. Hello.
 Yes. Yeah. Hi, hi, Art. Yeah, I just
 
 [02:50:59] Art Bell:  
-Okay. No, no, we're only allowed one call per show, sir. I appreciate it, though. I could tell from your background. First time caller line, you're on the air with Kai Michaelson. Hello.
+Okay. No, no, we're only allowed one call per show, sir. I appreciate it, though. I could tell from your background. First time caller line, you're on the air with Ky Michaelson. Hello.
 
 [02:51:07] Caller 20:  
 Yeah, I just got a question. All fast, kind of falls along the lines of the balloons.
