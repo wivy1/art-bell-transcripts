@@ -306,19 +306,19 @@ Good night. We'll be right back.
 [00:55:45] Jason Walker:  
 USA Radio Network News. I'm Jason Walker. British au pair Louise Woodward has been found guilty of second-degree murder in the death of a nine-month-old baby left in her care earlier this year in a Boston suburb. She faces life in prison and would be eligible for parole after 15 years. Defense attorney Barry Scheck insists his client is innocent.
 
-[00:56:15] Barry Scheck:  
+[00:56:15] Barry Scheck (recording):  
 There was no slamming of Matthew Eappen. There was no shaking of him on February 4th. We put in evidence that just demonstrated that I think just clearly and to a scientific certainty.
 
 [00:56:32] Jason Walker:  
 Prosecutor Gerard Leone.
 
-[00:56:34] Gerard Leone:  
+[00:56:34] Gerard Leone (recording):  
 We are obviously pleased and satisfied with the verdict. I just like to underscore one point, and that is this: that my concern remains the same as it was the first day I took this case over, and that is with Debbie, Sunny, and Brendan Eappen, that they are able to recover from all of this.
 
 [00:56:54] Jason Walker:  
 A jury has been selected for the trial of Oklahoma City bombing suspect Terry Nichols. On that panel, seven women and five men. Opening statements get underway Monday. A gag order in the Paula Jones sexual harassment suits against President Clinton. A judge has ordered attorneys from both sides to stop discussing the case outside the courtroom. This is USA Radio News. Congress being warned that much of America can expect a rather abnormally dangerous weather conditions this winter because of the weather system in the Pacific known as El Nino. Of the National Oceanic and Atmospheric Administration says there's still much to be learned about this weather phenomenon.
 
-[00:58:38] Elbert W. Friday:  
+[00:58:38] Elbert W. Friday (recording):  
 The El Nino situation that exists today is indeed being blamed for everything, and yet we have to be very careful that we don't overattribute meteorological and hydrological events to this particular pattern.
 
 [00:58:51] Jason Walker:  
@@ -1014,19 +1014,19 @@ You take care. We'll be back.
 [01:55:53] Jason Walker:  
 USA Radio Network News. I'm Jason Walker. It is a verdict that's enraged all of Britain and a lot of Americans aren't too thrilled either. A Massachusetts jury has convicted 19-year-old Louise Woodward of second-degree murder in the death of a baby earlier this year. The British nanny was accused of shaking the child violently. Prosecutor Thomas Reilly.
 
-[01:56:16] Thomas Reilly:  
+[01:56:16] Thomas Reilly (recording):  
 This was the correct verdict. Medical evidence was very strong and was very strong in this case, but there is no verdict. Whatever the verdict was tonight, that can bring Matthew Eappen back to his parents and to his brother Brendan.
 
 [01:56:32] Jason Walker:  
 But defense attorney Barry Scheck says this verdict is all wrong
 
-[01:56:36] Barry Scheck:  
+[01:56:36] Barry Scheck (recording):  
 Because we feel that when one looks at this objectively and scientifically, that the verdict is really just against the weight of the evidence, and so we have some concerns also that there was some jury confusion in this case.
 
 [01:56:52] Jason Walker:  
 A New York City man is the latest person to die with the assistance of Dr. Jack Kevorkian. Body was discovered Thursday in Michigan. Well, in France, the investigation now intensifying in the crash that killed Princess Diana and two others a couple of months ago. Authorities in Paris say they're now launching a much wider search for a suspected second car in that crash. This is USA Radio News. Lawmakers on Capitol Hill are not pleased with the deal that President Clinton has made with Chinese President Jiang Zemin. United States will send nuclear technology to Beijing. In exchange, the Chinese have promised not to give nuclear aid to Iran. Arizona Republican Congressman J.D. Hayworth.
 
-[01:58:38] J.D. Hayworth:  
+[01:58:38] J.D. Hayworth (recording):  
 We're not talking neckties or nectarines or notebooks. We're not talking conventional trade here. We're talking nuclear technology, and we are going to give that to communist China. Monty Hall wouldn't even make a deal like that on his old game show.
 
 [01:58:58] Jason Walker:  
@@ -1506,13 +1506,13 @@ I understand. All right, my friend. Thank you. Yeah, oh yes. Human emotions, peo
 [02:55:37] Jason Walker:  
 USA Radio Network News. I'm Jason Walker. One of more emotional trials in recent American history. 19-year-old Louise Woodward has been found guilty of second-degree murder in the death of nine-month-old Matthew Eappen near Boston last February. The British nanny now faces life in prison. She will be sentenced later Friday morning. Defense attorney Barry Scheck.
 
-[02:56:16] Barry Scheck:  
+[02:56:16] Barry Scheck (recording):  
 It was a great disappointment to us, frankly, that the way the system in Massachusetts works is that you get 16 jurors to start off, and you get four alternates that are chosen at the end of the case. And we tried as hard as we could during jury selection to find the best educated jury pool that we possibly could.
 
 [02:56:41] Jason Walker:  
 After five weeks, a jury has finally been selected in the Oklahoma City bombing trial of Terry Nichols in Denver. Defense attorney Michael Tigar.
 
-[02:56:48] Michael Tigar:  
+[02:56:48] Michael Tigar (recording):  
 Mr. Nichols feels very good about this process, and we're all working together to open to this jury on Monday morning. So that's when you'll hear about the case.
 
 [02:56:58] Jason Walker:  
@@ -1524,7 +1524,7 @@ The withheld documents also included typed notes from a high-level White House m
 [02:59:03] Jason Walker:  
 The former Philippine first lady, Imelda Marcos, has been released from a Manila hospital. She was admitted 24 hours earlier, suffering from high blood pressure. Her doctors now say she's doing just fine. This is USA Radio News. A Consumer Product Safety Commission has filed a complaint against Black and Decker because of the SpaceMaker Optima toaster.
 
-[02:59:57] Alan Schoem:  
+[02:59:57] Alan Schoem (recording):  
 When the toast cycle is complete, the glass door on the front of the toaster opens automatically, and the rack containing the food extends out. If food items ignite, the toaster releases the flames when the glass door opens, and the rack containing burning food automatically extends.
 
 [03:00:18] Jason Walker:  
