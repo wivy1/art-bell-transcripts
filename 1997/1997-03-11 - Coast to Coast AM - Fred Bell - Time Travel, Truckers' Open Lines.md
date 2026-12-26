@@ -1773,10 +1773,10 @@ Okay. You know how you always talk about The Exorcist and how scared you were wh
 Oh yes.
 
 [01:36:15] Caller 8:  
-Well, you know what? I saw that movie. I was babysitting, alone. You know, the kids went to bed, and they showed it on Showtime,
+Well, you know what? I saw that movie. I was babysitting, alone. You know, the kids went to bed, and they showed it on Showtime, right?
 
 [01:36:23] Art Bell:  
-Right? Right.
+Right.
 
 [01:36:24] Caller 8:  
 And so of course I was frozen in horror. I could have gotten up at any time and shut the TV off, but I mean I couldn't. I was like, oh my god. I was so scared of that movie, you wouldn't believe it. So 2 o'clock in the morning, these people come home, and they are so drunk they can't drive me home.
@@ -3734,10 +3734,10 @@ Oh yes. Well, I've had Mark on. I think about three times already. So we'll have
 Yeah, Art, Bill in Minnesota. They just wanted to remind you and that guy that called last half hour that you're going to have that tough time getting J. Allen Hynek on because he's been dead about five years.
 
 [02:58:05] Art Bell:  
-Okay. Well, that doesn't absolutely rule it out on this. Well, you might
+Okay. Well, that doesn't absolutely rule it out on this program.
 
 [02:58:08] Caller 48 (Bill):  
-Have one of these psychic guys that can bring him back from the great beyond. Who knows? Okay.
+Well, you might have one of these psychic guys that can bring him back from the great beyond. Who knows? Okay.
 
 [02:58:14] Art Bell:  
 Thank you. West of the Rockies, you're on the air. Hello.

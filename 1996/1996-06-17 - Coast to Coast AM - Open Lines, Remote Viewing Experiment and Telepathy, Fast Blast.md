@@ -1468,22 +1468,28 @@ So I got the chance to call you finally.
 Well, did you have any trouble with our international line?
 
 [01:14:08] Caller 18 (Salim):  
-No, no, no. That's the first ring.
+Not at all. That's the first ring.
 
 [01:14:10] Art Bell:  
-The first
+The first ring? Well, that's-
 
 [01:14:11] Caller 18 (Salim):  
-Ring was. I got off. Yes, I got the AT&T number off your web page and the international number, and that's my first dial when I got you. Are you able
+I got off. Yes, I got the AT&T number off your web page and the international number, and that's my first dial when I got you.
 
-[01:14:22] Art Bell:  
-To get the web
+[01:14:21] Art Bell:  
+Are you able to get the web over there?
 
-[01:14:23] Caller 18 (Salim):  
-Over there? Oh yeah.
+[01:14:25] Caller 18 (Salim):  
+Oh yeah.
 
 [01:14:26] Art Bell:  
-Then I presume that you could hear the show live on the real real audio.
+Then I presume that you could hear the show live on the real-
+
+[01:14:30] Caller 18 (Salim):  
+Uh-
+
+[01:14:31] Art Bell:  
+Real audio.
 
 [01:14:33] Caller 18 (Salim):  
 I've been trying to get that, but see that the connections are not that well here. But the web page is current, and I can get all the information out of it. I'll try again to hook up through my personal account in the university and see if I can get the real audio through that.

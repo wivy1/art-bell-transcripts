@@ -2547,7 +2547,13 @@ You understand?
 Yeah.
 
 [02:04:09] James Van Praagh:  
-Because your mother is telling me that there's been some concern lately with you about the weight, and there's been I don't know something made a comment to you about it, or some talk about going to see a doctor about it, or even that you wanted to do something about that. Does that make sense? Yes.
+Because your mother is telling me that there's been some concern lately with you about the weight, and there's been I don't know something made a comment to you about it, or some talk about going to see a doctor about it, or even that you wanted to do something about that. Does that make sense?
+
+[02:04:22] Caller 9 (Laura):  
+Yes.
+
+[02:04:23] James Van Praagh:  
+Because she's-
 
 [02:04:23] Art Bell:  
 James, James, we're at the top of the hour.

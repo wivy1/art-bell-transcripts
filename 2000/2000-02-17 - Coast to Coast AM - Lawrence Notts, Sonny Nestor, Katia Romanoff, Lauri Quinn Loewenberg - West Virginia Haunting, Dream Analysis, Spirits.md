@@ -3080,10 +3080,10 @@ Oops.
 All right. Okay. So.
 
 [03:08:36] Art Bell:  
-Aren't you beginning to get concerned a little? Yeah.
+Weren't you beginning to get concerned a little?
 
 [03:08:39] Caller 9 (Wolfe):  
-Exactly. I, yeah, I've wanted to tell somebody for some time there. Anyways, so I go along, and I push a little bit further, a little further, and I'm like right over the lights now, eh, of the front of the truck, eh, and you know,
+Yeah. Exactly. I, yeah, I've wanted to tell somebody for some time there. Anyways, so I go along, and I push a little bit further, a little further, and I'm like right over the lights now, eh, of the front of the truck, eh, and you know,
 
 [03:08:56] Art Bell:  
 Any any further than that, and the truck is going to go thumping over you.

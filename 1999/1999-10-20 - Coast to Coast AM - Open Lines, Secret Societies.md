@@ -1295,7 +1295,13 @@ Go ahead.
 Here it is. Jesus Christ was sent off by his family and the tribe that he lived in near Porto, which was a Roman Catholic-controlled area of Italy, and he was sent off to the Orient to learn about other things like Buddhism, Taoism, Hinduism, and on his travels and his learnings, he found out that the Romans had taken and destroyed the Alexandria Library.
 
 [01:12:35] Art Bell:  
-Was this in the early life of Christ before we? Okay.
+Was this in the early life of Christ before we-
+
+[01:12:38] Caller 8:  
+Yeah.
+
+[01:12:38] Art Bell:  
+Okay.
 
 [01:12:39] Caller 8:  
 Now, of course, you know the fire of the Alexandria Library.
@@ -4466,10 +4472,10 @@ You see, my thing with that is, anyone could do that.
 That's true.
 
 [03:08:43] Caller 31:  
-Anyone could draw a picture, and anyone could say this is what it is. And you asked me, have you involved in media? Have you involved any? Right.
+Anyone could draw a picture, and anyone could say this is what it is. And you asked me, have you involved the media? Have you involved any-
 
 [03:08:50] Art Bell:  
-I think you have every right to be skeptical about Mel's hole.
+Right. I think you have every right to be skeptical about Mel's hole.
 
 [03:08:53] Caller 31:  
 I was very very, you know, I was very interested in it. You know, I heard it, and I heard him discussing it on the, you know, air. And if it's true,

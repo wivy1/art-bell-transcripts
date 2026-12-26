@@ -3560,13 +3560,13 @@ Well, even wilder than that, it was 50 channels.
 50 channels on GE-1, including not including our channel, which is the network's Ku channel. Which, as everybody knows, we stayed on the air just fine. You're the one that went down.
 
 [02:39:23] Art Bell:  
-Yeah, I went down. That's right. Well, then how could you? No, wait a minute. Will you use the same GE-1 to get it back to New Jersey? Right.
+Yeah, I went down. That's right. Well, then how could you? No, wait a minute. Will you use the same GE-1 to get it back to New Jersey, right?
 
 [02:39:33] Tony Howell:  
-Exactly.
+Exactly. That's just amazing.
 
 [02:39:33] Art Bell:  
-That's just amazing. If it lost Earth lock, it should have lost, which means the satellite lost orientation momentarily.
+So if it lost Earth lock, it should have lost, which means the satellite lost orientation momentarily.
 
 [02:39:41] Tony Howell:  
 Right.
@@ -3574,14 +3574,14 @@ Right.
 [02:39:42] Art Bell:  
 Then it should have lost it for everything.
 
-[02:39:46] Tony Howell:  
-Enough, many channels did stay on the air, including our channel, except your channel and fifty others.
+[02:39:45] Tony Howell:  
+Well, strangely enough, many channels did stay on the air, including our channel, except your channel and fifty others.
 
 [02:39:52] Art Bell:  
 And fifty.
 
 [02:39:52] Tony Howell:  
-Well, it just depended who you were and where you were.
+So, it just depended who you were and where you were.
 
 [02:39:56] Art Bell:  
 Too weird, Tony.
