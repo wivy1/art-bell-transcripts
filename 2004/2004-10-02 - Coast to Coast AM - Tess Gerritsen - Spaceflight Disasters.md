@@ -531,7 +531,7 @@ So he said, "What goes on in your book? What happens?" And I had to admit that j
 Yes.
 
 [00:53:22] Tess Gerritsen:  
-And I said, Because everything that goes wrong is not NASA's fault. And he said, Well, whose fault is it? And I said, It's the military's. And he said, Come on down.
+And I said, "Because everything that goes wrong is not NASA's fault." And he said, "Well, whose fault is it?" And I said, "It's the military's." And he said, "Come on down."
 
 [00:53:33] Art Bell:  
 Oh, so you... He said, "Come on down"?

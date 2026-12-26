@@ -980,7 +980,7 @@ Art, when you're thinking, and you and I are both thinking in the same way, and 
 No question about.
 
 [01:03:34] George Green:  
-No, there was no question about it. I'll give you a real analysis that may happen to you. I was on KCMO in Kansas City with Chris Baker. Chris Baker says, How does this telepathic, you know, communication work? And I says, Chris, it's just like a cell phone, only without having the cell phone. And he says, Well, you got to have some kind of demonstration.
+No, there was no question about it. I'll give you a real analysis that may happen to you. I was on KCMO in Kansas City with Chris Baker. Chris Baker says, "How does this telepathic, you know, communication work?" And I says, "Chris, it's just like a cell phone, only without having the cell phone." And he says, "Well, you got to have some kind of demonstration."
 
 [01:03:56] Art Bell:  
 It's got to be clearer than most cell phones, George. Hold on a moment. We're at the bottom of the hour. We're going to take a break, and we'll be right back. My guest is George Green. This is Coast to Coast AM.

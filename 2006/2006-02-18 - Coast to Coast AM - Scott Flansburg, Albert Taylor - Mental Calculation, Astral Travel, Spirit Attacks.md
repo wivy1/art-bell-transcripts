@@ -784,7 +784,7 @@ Right, Bill. Well, first of all, Bill is a good friend of mine, and I saw him on
 You know, you're really making a big - this is a gigantic jump.
 
 [00:56:35] Albert Taylor:  
-Oh yeah, completely. So after I returned back to my physical body, I hadn't seen Bill in like three months. So I went to - he lived in Downey, California. I went to his house and I knocked on the door and his wife Marge answered the door and I said, Hey, how you doing? She said, Long time no see. We haven't seen you in a while. I said, Well, I've been kind of busy, but I came to see Bill. And she said, Al, we haven't been able to get a hold of you. We tried to get hold of you three months ago, but Bill died two months ago of cancer.
+Oh yeah, completely. So after I returned back to my physical body, I hadn't seen Bill in like three months. So I went to - he lived in Downey, California. I went to his house and I knocked on the door and his wife Marge answered the door and I said, "Hey, how you doing?" She said, "Long time no see. We haven't seen you in a while." I said, "Well, I've been kind of busy, but I came to see Bill." And she said, "Al, we haven't been able to get a hold of you. We tried to get hold of you three months ago, but Bill died two months ago of cancer."
 
 [00:57:02] Art Bell:  
 My God!

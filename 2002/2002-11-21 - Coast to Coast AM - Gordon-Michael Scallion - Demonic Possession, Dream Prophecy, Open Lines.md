@@ -914,7 +914,7 @@ I was my wife and I were out in Arizona, and we had some friends out there who f
 Right.
 
 [01:57:19] Gordon-Michael Scallion:  
-He says, of course I am. And so I said, do I have your permission to just come over and touch you on the shoulder? And I said, I wouldn't want to do anything without your permission, not even think about it. And he said, why? And I said, because I think that you've kind of picked up something, maybe from this house. And he said, sure. He said, that's nothing wrong with me. So I went over and I touched him on the shoulder, and he literally was thrown back, maybe five or six feet, just like electric shock. He went back. The lights in the house went off. He hit the floor, the exact same spot in the kitchen where the blood was.
+He says, "of course I am." And so I said, "do I have your permission to just come over and touch you on the shoulder?" And I said, "I wouldn't want to do anything without your permission, not even think about it." And he said, "why?" And I said, "because I think that you've kind of picked up something, maybe from this house." And he said, "sure." He said, "that's nothing wrong with me." So I went over and I touched him on the shoulder, and he literally was thrown back, maybe five or six feet, just like electric shock. He went back. The lights in the house went off. He hit the floor, the exact same spot in the kitchen where the blood was.
 
 [01:57:56] Art Bell:  
 Oh wow!
