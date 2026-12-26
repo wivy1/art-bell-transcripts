@@ -363,7 +363,7 @@ I see. That's why it came out a little screwy.
 Yeah, because he was pretty sure that they were going to try to pin the murder on him.
 
 [00:36:58] Art Bell:  
-Well, it looked like they might try pretty hard for a while there. What they never explained, and Allen admitted that there had been Allen Dalis admitted there had been an altercation with you. Now, was he referring to the tree because he had a pretty nasty cut on his hand, and they never explained that.
+Well, it looked like they might try pretty hard for a while there. What they never explained, and Allen admitted that there had been Allen Dalis admitted there had been an altercation with you. Now, was he referring to the tree because he had a pretty nasty cut on his hand, and they never explained that?
 
 [00:37:24] Travis Walton:  
 We get scratched up at work all the time, you know. And after I was returned, the doctor examining me found a puncture on my arm, and you know it was assumed that happened during my abduction, but it could have easily been you know being poked by a thorn in the course of a workday. You know.

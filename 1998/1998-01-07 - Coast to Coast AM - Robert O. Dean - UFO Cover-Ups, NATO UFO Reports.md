@@ -2370,7 +2370,7 @@ And the second question, which is a lot more exciting, is which
 Is really your first question?
 
 [02:16:46] Caller 13 (Chris):  
-Yeah, right. Which is speculation? Could it be that those aliens that are in contact with us, or with some of us, and have made a, I'm talking about the good aliens, hopefully, and have made a secret contract with some people, maybe in the secret government, have finally decided that those people that they've made a contact with are no longer trustworthy, that they're leading the planet to destruction, that they're violating the spiritual laws, and they've decided to switch sides, which is why what's going on now with the two of you and more people is actually going on.
+Yeah, right. Which is speculation? Could it be that those aliens that are in contact with us, or with some of us, and have made a, I'm talking about the good aliens, hopefully, and have made a secret contract with some people, maybe in the secret government, have finally decided that those people that they've made a contact with are no longer trustworthy, that they're leading the planet to destruction, that they're violating the spiritual laws, and they've decided to switch sides, which is why what's going on now with the two of you and more people is actually going on?
 
 [02:17:24] Art Bell:  
 That's really a good one, Bob. Do you think that those who have been in this deal or in communication have given up on the cabal that you we've been talking about all night long. This group.

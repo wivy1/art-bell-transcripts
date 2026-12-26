@@ -2918,7 +2918,7 @@ Yeah, translated into Russian, it's Chernobyl.
 That's correct.
 
 [03:21:08] Caller 15 (Marshall):  
-Yeah, yeah. Is that correct, why you're a little nervous about looking that up.
+Yeah, yeah. Is that correct, why you're a little nervous about looking that up?
 
 [03:21:13] Art Bell:  
 I was a little nervous after I looked it up, and of course, you can read about how it will poison all the water. That's right.
@@ -3074,7 +3074,7 @@ We did all this the other night. Well, you know, all it takes is an open mind an
 I have an absolute open mind. And I,
 
 [03:26:02] Caller 17:  
-Do you see any reason that there should be a change or should be the way it is right now, and more people being turned off by voting, you know, to turned off against voting.
+Do you see any reason that there should be a change or should be the way it is right now, and more people being turned off by voting, you know, to turned off against voting?
 
 [03:26:17] Art Bell:  
 That's a matter of individual responsibility, isn't it?

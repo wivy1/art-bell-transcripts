@@ -1529,7 +1529,7 @@ Well, Father Martin took an oath not to say it, and as far as I know, he was not
 Well, I sure have no argument with that. If I were in your place, I wouldn't tell it. So you're sitting on it.
 
 [01:25:36] Kathleen Keating:  
-Well, Art, can I bring up something about the delusions that people have been having and so forth, and whether it's physical.
+Well, Art, can I bring up something about the delusions that people have been having and so forth, and whether it's physical?
 
 [01:25:42] Art Bell:  
 If they are delusions, yes.

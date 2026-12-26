@@ -997,7 +997,7 @@ Huh.
 Yeah.
 
 [01:01:37] Art Bell:  
-Yeah. War. I'm getting warm. No question about that. I think that was quite clear. Even though the echo was definitely there, that's really weird. The fact that the echo is there is really weird. That does almost nail it down, doesn't it? That it's an actual audible imprint that we're getting. Now they've gone to condenser mics, which are famously more sensitive than other types they have used in the past. So you will hear again. I think they're right. I'm getting warm. Now there is always the question of whether they heard I'm really warm. And you know they just told you essentially what to hear, and so that's what you hear. Your brain, of course, tries to make sense out of something that apparently does not make sense. That's what we do with it. Our brains do that. If I were to show you a picture of some random clouds, if you sat there and looked at it long enough, you would say, "Well, gee, that looks like a rabbit," or " It looks like..." Well, it works the same way with audio. If it is suggested to you that you will hear something, you hear it. Again, see if you hear. I'm getting, or rather, I'm really warm. Listen carefully.
+Yeah. War. I'm getting warm. No question about that. I think that was quite clear. Even though the echo was definitely there, that's really weird. The fact that the echo is there is really weird. That does almost nail it down, doesn't it? That it's an actual audible imprint that we're getting. Now they've gone to condenser mics, which are famously more sensitive than other types they have used in the past. So you will hear again. I think they're right. I'm getting warm. Now there is always the question of whether they heard I'm really warm. And you know they just told you essentially what to hear, and so that's what you hear. Your brain, of course, tries to make sense out of something that apparently does not make sense. That's what we do with it. Our brains do that. If I were to show you a picture of some random clouds, if you sat there and looked at it long enough, you would say, "Well, gee, that looks like a rabbit," or "It looks like..." Well, it works the same way with audio. If it is suggested to you that you will hear something, you hear it. Again, see if you hear. I'm getting, or rather, I'm really warm. Listen carefully.
 
 [01:02:54] Barbara McBeath (recording):  
 Does anyone want to say anything to us or talk to us?
@@ -2218,7 +2218,7 @@ All right. Now this one is me saying, "Is anybody here? Hello." And then afterwa
 Yes.
 
 [02:00:34] Brendan Cook:  
-The only word I can truly make out is " hello." And then afterwards, it sounds like he's saying, "They caught me. Why would you do that?" But it's definitely " hello."
+The only word I can truly make out is "hello." And then afterwards, it sounds like he's saying, "They caught me. Why would you do that?" But it's definitely "hello."
 
 [02:00:45] Art Bell:  
 All right, let's try it.
@@ -2299,7 +2299,7 @@ You know, we're all going to die, and
 That you know that's not the only voice we've had.
 
 [02:05:22] Art Bell:  
-Yeah, Barb. Yeah, I know we're all going to die, but most of us not expecting tomorrow. And the suggestion by this kind of statement, " you're going to die," is hey, soon. Listen again.
+Yeah, Barb. Yeah, I know we're all going to die, but most of us not expecting tomorrow. And the suggestion by this kind of statement, "you're going to die," is hey, soon. Listen again.
 
 [02:05:35] Brendan Cook (recording):  
 Is your thing recording?

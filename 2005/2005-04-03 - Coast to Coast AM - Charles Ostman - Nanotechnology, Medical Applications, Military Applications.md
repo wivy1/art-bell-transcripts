@@ -993,7 +993,7 @@ Wow!
 And that that goes back several years ago. So I mean, a lot of the stuff is kind of hidden away in the military. But as is the case with any other technology paradigm, it usually takes about a decade or so between the first prototypes, usually which are in the military domain, and then they eventually filter into the commercial world. And we're seeing the outcome of that now.
 
 [01:17:54] Art Bell:  
-Could there become something as lightweight as, oh, say, your average Marine Corps uniform that, when it detected a bullet was coming at it, toughened up and became something that would bounce the bullet.
+Could there become something as lightweight as, oh, say, your average Marine Corps uniform that, when it detected a bullet was coming at it, toughened up and became something that would bounce the bullet?
 
 [01:18:10] Charles Ostman:  
 You're 100% on the mark. Surprising that you would make that comment because that's exactly one of the projects I actually saw. It was a sort of a, not exactly a cloth. It was more like a plastic-like membrane. But that's exactly what would happen if a bullet impacted it. It would immediately harden up around the bullet. It was kind of like a new kind of bulletproof vest.
@@ -1476,7 +1476,7 @@ No, there is not that I know of. Look, I'm not a specialist, by the way, in biop
 I know.
 
 [01:47:14] Charles Ostman:  
-I'm not a conspiracy guy, but I say, looking at this from the surface, I go, " this is interesting." And if one were to take this a step further and say, "Well, why would somebody be organizing the murder or disposing of all these specialists?" It would be with this kind of objective in mind, in my opinion.
+I'm not a conspiracy guy, but I say, looking at this from the surface, I go, "this is interesting." And if one were to take this a step further and say, "Well, why would somebody be organizing the murder or disposing of all these specialists?" It would be with this kind of objective in mind, in my opinion.
 
 [01:47:31] Art Bell:  
 In other words, concern about this.
@@ -1970,7 +1970,7 @@ Yeah, you have somebody on the ground connected to a computer, part of a compute
 Well, actually, you've read my mind. Thank you. That's kind of where things are going. So the basic idea is this, and if you saw the film Brainstorm, there were some technical weaknesses, but the concept was kind of there. Imagine nanotechnology now creating a new kind of superconductive material that does not require cryogenic cooling, and that's exactly where this is going.
 
 [02:20:09] Art Bell:  
-Have you seen a new movie, Charles, about about this wonderful chip that's implanted in some people when they're born, and all it does, Charles, is record what they see, virtually records actually their entire life, and then when they die, a sort of a memorial is made of them using the hopefully morally higher moments of their life.
+Have you seen a new movie, Charles, about about this wonderful chip that's implanted in some people when they're born, and all it does, Charles, is record what they see, virtually records actually their entire life, and then when they die, a sort of a memorial is made of them using the hopefully morally higher moments of their life?
 
 [02:20:37] Charles Ostman:  
 I haven't seen the film, but I can appreciate the concept. But let me give you one quick snapshot that's kind of parallel to this. I was actually part of something called the Ubiquitous Computing Forum a couple years ago near the Stanford campus. They have this event every so often, and one of my friends, Jim Hurd, who runs they call the NanoScience Exchange, he was making kind of a joke in a way, but wasn't that much of a joke. He said, "Well, Charles, at some point, we're going to be able to read people's consciousness in real time and tie that to their income stream, so that every thought that you make can be referenced to whoever is owed that effort, if you will, and that'll become the kind of socioeconomic structure of the future." Well, a bunch of people laughed, but some of them weren't laughing because the technology is sort of halfway there. That's just like a little glimpse of that kind of thinking.

@@ -689,7 +689,7 @@ I don't know about another dimension, but possibility of looking through space a
 I mean, we know that we can do it. We can do it, and there are people who believe that the brain essentially is a type of quantum computer. It behaves a lot more like a quantum device than it does like a classical computer. And we know through experiments that I've done and other people have done that it is possible in the lab to show that we can respond about three to five seconds before a future event. That this is response in an unconscious way. It's your body responding before your mind's aware of it. But we can demonstrate that now in the laboratory.
 
 [01:32:02] Art Bell:  
-God, that's incredible. So, would you expect that as it's developed, a quantum computer would actually quite quickly suppress surpass the human brain in its, and perhaps even approach what we consider to be some form of consciousness.
+God, that's incredible. So, would you expect that as it's developed, a quantum computer would actually quite quickly suppress surpass the human brain in its, and perhaps even approach what we consider to be some form of consciousness?
 
 [01:32:26] Dean Radin:  
 I think it very well might. Yes.

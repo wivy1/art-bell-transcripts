@@ -737,7 +737,7 @@ All right, David. The rest of it, when we come back, we're at the bottom of the 
 Call Art Bell toll free. West of the Rockies at 1-800-618-8255. 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the CBC Radio Network.
 
 [01:01:55] Art Bell:  
-Good morning from the High Desert. My guest is David Adair. He's a rocket scientist. He'll be back in a moment. Listen, many many months, maybe a year ago, I began to talk to you about the changing weather. I just got a fax from Keith, who's faxed me for a long time, who writes the following: hey Art, the local ABC Channel 10 here just had the quote, and I'm quoting, " doomsday winter forecast for California." This was not your normal story. It was big, bad, and scary. See ya on the ark, Keith. There is an El Nino building now that is beginning to bring forecasts of winters and rain. For example, in my area of the Southwest, always my area, right? 300% more than normal. If that happens, Keith's right. Time to start the concrete boats again. Oh well, was fun while it lasted, huh, folks? Okay, back now to David Adair. By the way, David, on this photograph of Area 51 that I'm probably going to go to jail for something, there are three main. It looks like hangars, two, and then one kind of offsetter back from the one in the center.
+Good morning from the High Desert. My guest is David Adair. He's a rocket scientist. He'll be back in a moment. Listen, many many months, maybe a year ago, I began to talk to you about the changing weather. I just got a fax from Keith, who's faxed me for a long time, who writes the following: hey Art, the local ABC Channel 10 here just had the quote, and I'm quoting, "doomsday winter forecast for California." This was not your normal story. It was big, bad, and scary. See ya on the ark, Keith. There is an El Nino building now that is beginning to bring forecasts of winters and rain. For example, in my area of the Southwest, always my area, right? 300% more than normal. If that happens, Keith's right. Time to start the concrete boats again. Oh well, was fun while it lasted, huh, folks? Okay, back now to David Adair. By the way, David, on this photograph of Area 51 that I'm probably going to go to jail for something, there are three main. It looks like hangars, two, and then one kind of offsetter back from the one in the center.
 
 [01:03:26] David Adair:  
 Right.
@@ -1106,7 +1106,7 @@ And I'm going holy cow, man! And I was kind of definitely impressed and kind of 
 Yeah.
 
 [01:33:36] David Adair:  
-And it's a silhouette of me. So I back away from it. It dissipates. I get up closer, and it gets very defined. I thought, well, that's interesting. So I reach out and I told the guy, " said I need to crawl up on this thing, take a look at it." Said fine, but be careful. So anyway, I put my hands on this thing, and there's these outer panels, which I guess they're like cooling baffles. Is the configuration of things so different? Let me try to explain it. It's if my engine is the old rear-driven engine car from Detroit.
+And it's a silhouette of me. So I back away from it. It dissipates. I get up closer, and it gets very defined. I thought, well, that's interesting. So I reach out and I told the guy, "said I need to crawl up on this thing, take a look at it." Said fine, but be careful. So anyway, I put my hands on this thing, and there's these outer panels, which I guess they're like cooling baffles. Is the configuration of things so different? Let me try to explain it. It's if my engine is the old rear-driven engine car from Detroit.
 
 [01:34:09] Art Bell:  
 Yes.
@@ -1892,7 +1892,7 @@ And basically, having gone to school there in San Francisco, one chemistry teach
 Oh yeah.
 
 [02:34:27] Caller 6 (Mike):  
-Huh. Was that capable, you think, of creating since it's connected the black holes with your mathematical theory, a gravity field capable of generating gravity waves that, if out of phase, would make would cancel with negative cancellation would cancel gravity as it traveled.
+Huh. Was that capable, you think, of creating since it's connected the black holes with your mathematical theory, a gravity field capable of generating gravity waves that, if out of phase, would make would cancel with negative cancellation would cancel gravity as it traveled?
 
 [02:34:42] David Adair:  
 Oh, what an interesting thought! Boy, that now you've done, I won't sleep tonight.
@@ -2405,7 +2405,7 @@ Where did he ever see, or David, did you ever see, or where is the vehicle that 
 Excellent question. I don't know. I'm assuming that it was in that area, maybe in a different bay or something. And the thing I was curious about, if I could only extrapolate in proportional dimensional size, my engine's the size of a football. It took about a 10 to 12 foot rocket housing for all the propels for that. So if this thing was the size, well, if this thing was the size of a school bus, I couldn't imagine how big the craft could be. It could be the size of a football field, or it could be the size of an aircraft carrier. It would have to be a pretty large craft because this engine would be capable of tremendous power, so it would be a sizable craft. And
 
 [03:08:20] Art Bell:  
-Actually, I appreciate your answer. It's a good answer. Sometimes you need to hear, "I don't know" or " I didn't see it," and I would not have expected you to have seen it. They only brought you in for one reason,
+Actually, I appreciate your answer. It's a good answer. Sometimes you need to hear, "I don't know" or "I didn't see it," and I would not have expected you to have seen it. They only brought you in for one reason,
 
 [03:08:34] David Adair:  
 Right?

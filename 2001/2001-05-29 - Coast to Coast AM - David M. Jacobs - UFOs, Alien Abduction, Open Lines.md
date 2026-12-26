@@ -416,7 +416,7 @@ Right,
 And some of those stars have names, and some of those stars have numbers. Most don't, and therefore it's. I don't know whether they know whether what they're pointing to the star would have a name or a number for us. My guess is it probably would have something, but would they even know that? So it may be not possible, in a sense, for them to tell us where they're from in a way that we could understand. I'm guessing.
 
 [00:53:09] Art Bell:  
-Is it your sense that they want us and what they can reproductively achieve with us for some end, or they want our planet, or both.
+Is it your sense that they want us and what they can reproductively achieve with us for some end, or they want our planet, or both?
 
 [00:53:21] David M. Jacobs:  
 Well, I think that that that the planet is the prize. In other words, one of the things that we notice you can take a look at what the evidence is, but you can also take a look at what people don't say. And one of the things that one would expect them to say, and we should be getting, is is quite a lot of interest in American the political, social, and economic institutions of the society, and what is an election, and what is a you know a hanging chad or any question like that.

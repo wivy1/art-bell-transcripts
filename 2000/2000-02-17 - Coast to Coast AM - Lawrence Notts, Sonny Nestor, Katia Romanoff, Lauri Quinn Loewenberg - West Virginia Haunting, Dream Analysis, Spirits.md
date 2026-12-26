@@ -1187,7 +1187,7 @@ Yes, I heard parts of it.
 Oh, okay. All right. The
 
 [01:08:20] Katia Romanoff:  
-Word " dead spirit" are are almost an oxymoron because spirit is immortal.
+Word "dead spirit" are are almost an oxymoron because spirit is immortal.
 
 [01:08:26] Art Bell:  
 To my guest last night, these things would have been, demons.
@@ -2996,7 +2996,7 @@ Exactly. I do the old Canadian thing. I put the old toque over my head. I concen
 Yes.
 
 [03:06:57] Caller 9 (Wolfe):  
-And the road and everything. And I go, okay, I'm all set. And then he says, "Okay, just push yourself into it." So I pushed. I pushed in. Push forward. It's not working, right? Obviously. So I go, " Okay, well, I'll try pushing back." So next thing you know, what? Pow! I'm out of my body. I'm in the back of the bed of the truck. I go. Okay. All right.
+And the road and everything. And I go, okay, I'm all set. And then he says, "Okay, just push yourself into it." So I pushed. I pushed in. Push forward. It's not working, right? Obviously. So I go, "Okay, well, I'll try pushing back." So next thing you know, what? Pow! I'm out of my body. I'm in the back of the bed of the truck. I go. Okay. All right.
 
 [03:07:25] Art Bell:  
 I wouldn't go. Okay. All right. I'd go. Yeah.

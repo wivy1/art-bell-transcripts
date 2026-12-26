@@ -602,7 +602,7 @@ Through the Eye of the Shaman.
 Through the Eye of the Shaman. I have a copy of it here. By the way, it's beautiful,
 
 [00:35:30] Robert Ghost Wolf:  
-And that's now available. And the new one that's coming, that's going out now, is " Days of Destiny," which " Days of Destiny," which tells about this site and all of these prophecies that have to do with this particular time, and the importance of activating these ancient sites at this time because they were here for a specific purpose, and the purpose was to protect us against what is, may seem like an unbelievable science fiction cataclysmic period that we're headed into.
+And that's now available. And the new one that's coming, that's going out now, is "Days of Destiny," which "Days of Destiny," which tells about this site and all of these prophecies that have to do with this particular time, and the importance of activating these ancient sites at this time because they were here for a specific purpose, and the purpose was to protect us against what is, may seem like an unbelievable science fiction cataclysmic period that we're headed into.
 
 [00:36:07] Art Bell:  
 Mm-hmm.
@@ -1358,7 +1358,7 @@ All right. Listen, I've got a couple of things I want to get in here. One, we're
 I think we can go for another hour.
 
 [01:38:27] Art Bell:  
-Okay, good. Another is, doesn't this make the term " indigenous" kind of relative? A very relative term.
+Okay, good. Another is, doesn't this make the term "indigenous" kind of relative? A very relative term.
 
 [01:38:38] Robert Ghost Wolf:  
 I think, as they say in Missouri, you hit the nail on the head.

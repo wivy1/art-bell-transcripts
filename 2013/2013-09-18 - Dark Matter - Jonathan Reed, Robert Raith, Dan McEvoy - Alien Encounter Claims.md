@@ -1591,7 +1591,7 @@ All right, I'm going to stop you for a second. We finally got Robert on the line
 That's me, Art. How are you doing?
 
 [02:11:37] Art Bell:  
-Hi, Robert. Oh my goodness, we're glad to get you on the air. It was quite a chore to get you on there, but here you are. Can you please tell us, I guess, what you know to be true, what you saw with your own eyes, and whether you can verify what parts of this story you can verify.
+Hi, Robert. Oh my goodness, we're glad to get you on the air. It was quite a chore to get you on there, but here you are. Can you please tell us, I guess, what you know to be true, what you saw with your own eyes, and whether you can verify what parts of this story you can verify?
 
 [02:11:57] Robert Raith:  
 Well, you know, Art, I've been to the site where Jonathan first had his experience, and the site is strange. There's a tree there, and it's actually growing, and all its branches are pointing in one direction. And there have been people up there to do tests. Also, you know, I've seen Freddie, and I've experienced him. He's popped in and popped out, and I've seen him a number of times.

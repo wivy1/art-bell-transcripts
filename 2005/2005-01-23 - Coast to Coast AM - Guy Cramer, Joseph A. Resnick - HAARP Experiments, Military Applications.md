@@ -1123,7 +1123,7 @@ Yeah. Thank you. That gives everybody some little idea of the scale of everythin
 It could create a hole. Yeah,
 
 [01:23:40] Joseph A. Resnick:  
-I don't think " burn" is the right term.
+I don't think "burn" is the right term.
 
 [01:23:42] Art Bell:  
 No,

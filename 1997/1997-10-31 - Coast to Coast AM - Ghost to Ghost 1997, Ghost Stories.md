@@ -667,7 +667,7 @@ Couldn't move.
 Oh yes.
 
 [01:13:00] Caller 7:  
-And it became so commonplace. I didn't think anything of it when she would call out in the middle of the night and say, "Pass me my rosary" or " Pass me the Bible," which she'd keep on her nightstand, but she was paralyzed. She couldn't move. So I'd come and give this to her, and whatever it was, left.
+And it became so commonplace. I didn't think anything of it when she would call out in the middle of the night and say, "Pass me my rosary" or "Pass me the Bible," which she'd keep on her nightstand, but she was paralyzed. She couldn't move. So I'd come and give this to her, and whatever it was, left.
 
 [01:13:16] Art Bell:  
 Uh-huh.
@@ -1993,7 +1993,7 @@ You can see the doorframe through him. You know, it's just like Ghostbusters. Yo
 Yes.
 
 [03:18:22] Caller 23:  
-You can see shades of white, right, to differentiate different things. And we can also see part of a dartboard that his left shoulder was covering through him too. And instantly, I was the first one down the steps. I turned to go up the steps. My brother's looking at me now, and we both yelled " ghost" at the same time, right? And this thing swung around. We surprised it. Oh. We looked back at the ghost. He swings around now, and he's looking right at us with his big wide eyes, like we scared it, right?
+You can see shades of white, right, to differentiate different things. And we can also see part of a dartboard that his left shoulder was covering through him too. And instantly, I was the first one down the steps. I turned to go up the steps. My brother's looking at me now, and we both yelled "ghost" at the same time, right? And this thing swung around. We surprised it. Oh. We looked back at the ghost. He swings around now, and he's looking right at us with his big wide eyes, like we scared it, right?
 
 [03:18:50] Art Bell:  
 Yeah, that's a twist on.

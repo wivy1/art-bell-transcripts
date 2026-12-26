@@ -841,7 +841,7 @@ Why huge? Why would the Bible code phenomena be present? And basically, no one a
 I would say first of all,
 
 [01:44:26] Grant Jeffrey:  
-Couldn't it be that the Dead Sea Scroll is not the most accurate text, but in fact that the Masoretic text does contain the truest textual tradition, which is what was believed by those who did the King James Bible.
+Couldn't it be that the Dead Sea Scroll is not the most accurate text, but in fact that the Masoretic text does contain the truest textual tradition, which is what was believed by those who did the King James Bible?
 
 [01:44:41] Michael Heiser:  
 Again, you're making the mistake here of separating the Dead Sea Scroll text from the Masoretic text. The Dead Sea Scroll text of Isaiah A is a member of the Masoretic family. It is a Masoretic text. Now, if you're going to make that argument that the later text, the one that's medieval, that scribes, you know, worked on. If you're going to make that argument, then what you're doing is you can't claim divine inspiration for a code. You have to claim medieval rabbinic inspiration for a code, and that's a separate act of inspiration. And personally, my theology doesn't allow for that. You know, because if we're taking the translators are taking the text, the Dead Sea Scroll text that is closest to the way it looked when it was originally written, and then we change it in the medieval period, the rabbis get to pull letters out and create the Masoretic text because now they're using little dots for vowels instead of extra consonants. If we get to do that, then we have to give the rabbis credit for this code, and they're not divine.

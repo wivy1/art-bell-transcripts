@@ -1248,7 +1248,7 @@ And he said that you would use a picture, and you would put it in between the tw
 This sounds like a radionics device.
 
 [01:01:28] Caller 6:  
-Maybe like I said, the name of the book is " Mind Machines You Can Build." Right. But with this device, they said at long distances they could, like like a you know, 20-acre cornfield that was infested with bugs or whatever, that they would have a 90% kill rate just by consciously focusing on the picture.
+Maybe like I said, the name of the book is "Mind Machines You Can Build." Right. But with this device, they said at long distances they could, like like a you know, 20-acre cornfield that was infested with bugs or whatever, that they would have a 90% kill rate just by consciously focusing on the picture.
 
 [01:01:47] Preston Nichols:  
 Yeah, this is typical radionics. Yeah.
@@ -2002,7 +2002,7 @@ Korea. This is a really serious problem. I can't tell you how serious. The Clint
 
 The latest news: NBC reporting that international inspectors were in fact not allowed to look at the critical fuel rods that have just been removed from a reactor to determine whether the Koreans have or have not been diverting fuel for the making of bombs. Obviously, they are. Everything's now back up in the air. The administration's conciliatory words about Korea meaningless, and what they're going to do now? Well, the administration is describing it as a very grave situation, and something's going to have to happen. So the whole Korean thing is right back up in the air again. Anybody's guess is as good as anybody else's.
 
-The administration's point man on Haiti said of the rulers in Haiti yesterday, " quote They've broken their word and cannot be trusted." End quote. The U.S. now seems ready to send at least advisers into the Dominican Republic. Vice President Gore was talking about it yesterday to try to help seal the border. It was a very interesting discussion the vice president had. He said, "Well, you know, the military of a sovereign nation have got to be the ones sealing the border." But he said, "Substantial help can be provided." Now, he means American troops. He means UN trucks, helicopters, and communications equipment to be sent down to the Dominican Republic. Seal teams are already on the way. Critics in Congress say the sanctions are a joke, and they want military action soon.
+The administration's point man on Haiti said of the rulers in Haiti yesterday, "quote They've broken their word and cannot be trusted." End quote. The U.S. now seems ready to send at least advisers into the Dominican Republic. Vice President Gore was talking about it yesterday to try to help seal the border. It was a very interesting discussion the vice president had. He said, "Well, you know, the military of a sovereign nation have got to be the ones sealing the border." But he said, "Substantial help can be provided." Now, he means American troops. He means UN trucks, helicopters, and communications equipment to be sent down to the Dominican Republic. Seal teams are already on the way. Critics in Congress say the sanctions are a joke, and they want military action soon.
 
 Chopper. First time callers call area 702-727-1222. Well, let me rephrase that. I don't often, I don't frequently bleep myself, but let me rephrase what I just wanted to tell you.
 
@@ -2767,7 +2767,7 @@ But anyway, you mentioned that you know, economic wise, we needed to go ahead an
 Economically and politically, in other words, I'm saying that China's eventual ascension economically will occur with or without the United States. The best we could do is probably affect the timeline a little bit, but not the final result.
 
 [02:18:26] Caller 31:  
-Okay, so let's let's talk about sort of a hypothetical thing here with some country. I don't know what kind of human violations or what kind of conditions the people who make these goods that we're going to enjoy here in this country. I don't know what they're if they're going through any kinds of torture or not to produce items that we're going to enjoy, but let's talk about Nazi Germany. Is there a limit on what kind of human suffering we will allow a trading partner to inflict upon its people before we can say, " Hey, maybe I can do without this nice little item for 10% cheaper than I have to pay if it came from someplace else"?
+Okay, so let's let's talk about sort of a hypothetical thing here with some country. I don't know what kind of human violations or what kind of conditions the people who make these goods that we're going to enjoy here in this country. I don't know what they're if they're going through any kinds of torture or not to produce items that we're going to enjoy, but let's talk about Nazi Germany. Is there a limit on what kind of human suffering we will allow a trading partner to inflict upon its people before we can say, "Hey, maybe I can do without this nice little item for 10% cheaper than I have to pay if it came from someplace else"?
 
 Is there a limit? Is there some? Is there any point that the people of the United States care about humanity and suffering?
 

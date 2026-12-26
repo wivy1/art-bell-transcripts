@@ -11,7 +11,7 @@ From the high desert and the great American Southwest, I bid you all good evenin
 To talk with Art Bell in the Kingdom of Nye, from east of the Rockies, dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. First time callers may reach Art at area code 702-727-1222, and you may call Art on the Wildcard Line at area code 702-727-1295. To reach Art from outside the U.S., first dial your access number to the U.S.A. Then 800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
 
 [00:19:01] Art Bell:  
-And we're about to get to open lines, so very much to talk to you about because so much has happened, and I'll try and get to as much as I can. All right, you're not going to like this one. It comes from Linda Diebel, the Latin American bureau chief, a Dateline Mexico City. Who or what is killing the doves of Mexico City? Title of the article is " Dove's Swan Song" called a warning sign. For days now, hundreds of birds have been literally dropping stone dead out of the sky in various parts of Mexico City, and no one knows why. Speculation, pollution, pesticides, maybe deliberate poisoning-who knows? But birds, doves specifically, are falling out of the sky like crazy down in Mexico City. In a previous case, it was found that the birds' lungs had literally exploded. Their words exploded from environmental pollution, and you know there is a lot of pollution. I mean, lungs ache and hurt in Mexico City. But can you imagine lungs exploding? Can you imagine a level of pollution that would cause a dove's lungs to explode? East of the Rockies, you're on the air. Good morning.
+And we're about to get to open lines, so very much to talk to you about because so much has happened, and I'll try and get to as much as I can. All right, you're not going to like this one. It comes from Linda Diebel, the Latin American bureau chief, a Dateline Mexico City. Who or what is killing the doves of Mexico City? Title of the article is "Dove's Swan Song" called a warning sign. For days now, hundreds of birds have been literally dropping stone dead out of the sky in various parts of Mexico City, and no one knows why. Speculation, pollution, pesticides, maybe deliberate poisoning-who knows? But birds, doves specifically, are falling out of the sky like crazy down in Mexico City. In a previous case, it was found that the birds' lungs had literally exploded. Their words exploded from environmental pollution, and you know there is a lot of pollution. I mean, lungs ache and hurt in Mexico City. But can you imagine lungs exploding? Can you imagine a level of pollution that would cause a dove's lungs to explode? East of the Rockies, you're on the air. Good morning.
 
 [00:20:38] Caller 1:  
 Ah, hello, Mister Bell. Welcome back.
@@ -689,7 +689,7 @@ In that quest, is government our enemy?
 I think there are forces involved that protect the status quo very, very actively.
 
 [01:07:55] Art Bell:  
-Let us say that government, for one reason or another, got its hands on a document that would be very, very controversial and provocative and cause lots of trouble in religious communities and socially and all the rest of it. Would they release that document, or would they put some kind of stamp on it, buried it, buried deeper than the Kennedy report.
+Let us say that government, for one reason or another, got its hands on a document that would be very, very controversial and provocative and cause lots of trouble in religious communities and socially and all the rest of it. Would they release that document, or would they put some kind of stamp on it, buried it, buried deeper than the Kennedy report?
 
 [01:08:18] James Redfield:  
 I think they would try to hide it.
@@ -1103,7 +1103,7 @@ Well, I think though, for a lot of people, they're stuck in a situation where th
 And yeah, I think you're right, and I think there's a void that people feel, and we all feel it at some time, and I think that's a very important sensation. It's a very important perception. What we do with it, unfortunately, too many times is you know we try to find a buy a new toy, or we, you know, find a new hobby that just distracts us for a little while, or whatever it might be. But it's a distraction, something to make the void go away. It's the you know it's the source of all addictions, everything from, you know, from sort of a sexual addiction to drugs to materialism to all the rest. It's all a cover up for you know try to rid ourselves of this spiritual void that we should be listening to, because that's the source from which the synchronicity consciousness we're talking about leads.
 
 [01:56:10] Art Bell:  
-Do you think that there is one part of the world or parts of the world that are leading the way more than we are here in America right now in the Americas.
+Do you think that there is one part of the world or parts of the world that are leading the way more than we are here in America right now in the Americas?
 
 [01:56:20] James Redfield:  
 You know, I don't know. You know, I think that part of our free flowing creativity, you know, negative and positive, in America really sets the stage so that we can practice this sort of creative flow that is the spiritual consciousness we're talking about. So I think that we do it very well here. I think there are certainly other cultures that also do it well. I think it's you know there's a real spiritual renaissance happening across Europe and in South America. Some cultures have a harder time breaking away from the more institutionalized religious approaches, and I'm not advocating that. I'm just saying that the more creatively free we are, the easier it is, I think, to find our own individual path.
@@ -1322,7 +1322,7 @@ And I believe that it's possible that my husband and I heard you a few days afte
 Oh hell yes, they have been getting booms in L.A. down to San Diego and south for several years now. Big unaccountable booms. A lot of people think it may be the Aurora headed back toward Area 51. A lot of people, but they just don't know.
 
 [02:16:18] Caller 11 (Dory):  
-I don't believe that. It's something about that kind of makes me a little bit skeptical. Is it possible if there was some you know testing going on possibly.
+I don't believe that. It's something about that kind of makes me a little bit skeptical. Is it possible if there was some you know testing going on possibly?
 
 [02:16:31] Art Bell:  
 Of course, it's possible.

@@ -6235,7 +6235,7 @@ And apparently on their new album, CD, whatever, they have a song called "Dreadm
 Do indeed. I've got a copy of it here. Okay, and they and they use Ross Mitchell, my announcer, East of the Rockies, West Western Rockies, Wild Card Line. Okay, Walt says that the name of the song is based
 
 [06:07:00] Caller 54:  
-On the reggae expression " dread," which means the beard or cool. So a dread man is sort of a dude in the know. That part of the title was inspired by Art Powell, who is the host of a late night AM radio show. We tune in after working in the studio.
+On the reggae expression "dread," which means the beard or cool. So a dread man is sort of a dude in the know. That part of the title was inspired by Art Powell, who is the host of a late night AM radio show. We tune in after working in the studio.
 
 [06:07:15] Art Bell:  
 I know. I was so honored by that. I mean, ZZ Top. That's a sort of a way of being immortalized.

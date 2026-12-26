@@ -413,7 +413,7 @@ George, it's a pleasure talking to you.
 Well, thank you. It's a pleasure having you on the program.
 
 [00:39:03] Caller 11 (Marcia):  
-Thank you very much. I'm calling along the same order as your wild card caller that was talking about the terrorism. I'm not looking for a conspiracy theory, but I don't know if you heard the CEO of American Airlines when he made his statement to the media this morning. He was going over the maintenance history of the plane. The first thing he said was, " This plane had level A maintenance November 11th." He said no year. He just said November 11th.
+Thank you very much. I'm calling along the same order as your wild card caller that was talking about the terrorism. I'm not looking for a conspiracy theory, but I don't know if you heard the CEO of American Airlines when he made his statement to the media this morning. He was going over the maintenance history of the plane. The first thing he said was, "This plane had level A maintenance November 11th." He said no year. He just said November 11th.
 
 [00:39:36] George Noory:  
 Well, what some people had had had assumed that meant yesterday.
@@ -497,7 +497,7 @@ Talk Radio 710 KCMO.
 Premiere Radio Networks, this is Coast to Coast AM with George Noory.
 
 [00:48:25] George Noory:  
-Oh, welcome to Coast to Coast AM. I'm George Noory. You know, I was filling up my car a couple days ago, and after I got it filled up, I forgot my wallet. Now, I was at a gas station where they didn't know who I was. I had no identification on me. I didn't have any money on me. You talk about embarrassing. I kept saying to myself, " Gosh, if this stuff was only free." Well, when the executives from Coast to Coast called me and said, "Hey, Art's back is still sore. Can you do some shows?" I said, "Sure." What's what's our first topic? What are we going to get into? And they said, "Infinite energy, free energy." And I said, "Yes." So that's what we're talking about this hour, right here on Coast to Coast AM.
+Oh, welcome to Coast to Coast AM. I'm George Noory. You know, I was filling up my car a couple days ago, and after I got it filled up, I forgot my wallet. Now, I was at a gas station where they didn't know who I was. I had no identification on me. I didn't have any money on me. You talk about embarrassing. I kept saying to myself, "Gosh, if this stuff was only free." Well, when the executives from Coast to Coast called me and said, "Hey, Art's back is still sore. Can you do some shows?" I said, "Sure." What's what's our first topic? What are we going to get into? And they said, "Infinite energy, free energy." And I said, "Yes." So that's what we're talking about this hour, right here on Coast to Coast AM.
 
 [00:49:19] Unknown Speaker 1 (recording):  
 KCMO. KCMO.

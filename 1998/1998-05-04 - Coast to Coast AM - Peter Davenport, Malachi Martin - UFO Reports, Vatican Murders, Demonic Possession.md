@@ -1010,7 +1010,7 @@ Yes,
 They marry the same type of woman. Yes, they're bald in the same way. Yes, their pubic hair is the same, and their height and girth and their inclinations, but they have distinct personalities. They're very distinct personas, and the wife of one twin couldn't be attached to the- couldn't be attached to his twin.
 
 [01:28:12] Art Bell:  
-But is it not possible to imagine that with the miracles that Christ performed, they if they get intact DNA, they will discover a difference in the DNA of Christ.
+But is it not possible to imagine that with the miracles that Christ performed, they if they get intact DNA, they will discover a difference in the DNA of Christ?
 
 [01:28:28] Malachi Martin:  
 I'm sure they will find a distinction, a difference. I'm sure they will because-

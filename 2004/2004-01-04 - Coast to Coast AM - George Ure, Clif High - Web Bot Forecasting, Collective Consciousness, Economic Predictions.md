@@ -944,7 +944,7 @@ I think of it more as a worm, Clif.
 Okay, our program is the is is rather instead of being a database where it stores the information. Once it's found the pages it's looking for, it merely takes, if you will, a sample, a small biopsy of that page. Biopsy. Discards the rest of the page and throws back that information to us.
 
 [00:50:28] Art Bell:  
-Well, all right. Specifically, when you've got your little worm in there doing its thing, I guess " worm" is an unfair term to use, but it seems like it's kind of like a worm, sort of. And for you, it's spiders, and for George, bot. but I want to know what it's really looking for when it goes out there.
+Well, all right. Specifically, when you've got your little worm in there doing its thing, I guess "worm" is an unfair term to use, but it seems like it's kind of like a worm, sort of. And for you, it's spiders, and for George, bot. but I want to know what it's really looking for when it goes out there.
 
 [00:50:50] Clif High:  
 Well, it's actually it's very complex, and and I don't really need to get into the details and throw everybody off into the programming. But basically, what happens is we have a series of set URLs to go to,
@@ -1079,7 +1079,7 @@ Correct.
 How did you begin to discern that that it meant, or what it meant, or what it might mean, or even beginning to decipher?
 
 [00:59:29] Clif High:  
-That started really in '97 when I started thinking about this sort of thing in general. Eventually, got to the point where I wrote the software, and then I had one of those " my isn't that odd" moments when I started getting back data and stuff that I hadn't really anticipated. And then, just being curious, I started digging into it. It was only after reading some of the stuff that George had up about a subject called the Debtberg that I realized that what my
+That started really in '97 when I started thinking about this sort of thing in general. Eventually, got to the point where I wrote the software, and then I had one of those "my isn't that odd" moments when I started getting back data and stuff that I hadn't really anticipated. And then, just being curious, I started digging into it. It was only after reading some of the stuff that George had up about a subject called the Debtberg that I realized that what my
 
 [00:59:56] Art Bell:  
 The Debtberg
@@ -2207,7 +2207,7 @@ Well, you could actually use the technology in a little different way. You could
 You know, if I were to run that with my current email, people would they would think that I'm under deprived in my manhood because there'd be so many of those that would come through. You know, the patches and the lotions and the potions and all the rest of that. So how do you? I wonder how your bots do they get affected by this horrible onslaught of crap that's on the internet?
 
 [02:31:43] Clif High:  
-We run into that. We used to run into that when we were using a different kind of intelligent agent because we were would occasionally end up sweeping through batched email queues that were on specific servers. But since I've dropped that approach, with there was a sort of a sea change in the internet commercially around the year 2000, and some of the old conventions that had been in existence since the ARPANET days kind of fell by the wayside, along with the robots.txt, which is a file that a guy who runs a server could put up there that would say, in essence, "Robots stay away," or " Robots can go and look at this area," etc. And that kind of convention went away. And since then, I have stopped using spiders that skip from server to server to server in in them in the main. To be honest, because I was picking up so much pollution, and in fact, we had indeed polluted our own event stream at one point.
+We run into that. We used to run into that when we were using a different kind of intelligent agent because we were would occasionally end up sweeping through batched email queues that were on specific servers. But since I've dropped that approach, with there was a sort of a sea change in the internet commercially around the year 2000, and some of the old conventions that had been in existence since the ARPANET days kind of fell by the wayside, along with the robots.txt, which is a file that a guy who runs a server could put up there that would say, in essence, "Robots stay away," or "Robots can go and look at this area," etc. And that kind of convention went away. And since then, I have stopped using spiders that skip from server to server to server in in them in the main. To be honest, because I was picking up so much pollution, and in fact, we had indeed polluted our own event stream at one point.
 
 [02:32:38] Art Bell:  
 My,
@@ -2261,7 +2261,7 @@ Correct.
 Yep.
 
 [02:34:50] Art Bell:  
-But is it refined enough? And that's probably why the CIA only put you in the " Let's keep watching these guys" kind of this is interesting scenario, but we don't know yet type place.
+But is it refined enough? And that's probably why the CIA only put you in the "Let's keep watching these guys" kind of this is interesting scenario, but we don't know yet type place.
 
 [02:35:04] George Ure:  
 Yeah, I think we're at the point where we've had a lot of intellectual gain from the project. We've had. like playing with radios is fun, playing with webbots is is fun, but we don't know if we can really push the technology any further until somebody with very deep pockets steps up. The reason for it is that you know I'm just wrapped up one job assignment in South Florida, and I'm moving to my ranch in Texas on Tuesday, and and Clif is you know what do what do you do after you invent super speed reading and webbots and you're the Prince of SQL.

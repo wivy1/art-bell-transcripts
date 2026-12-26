@@ -1365,7 +1365,7 @@ So then, why?
 Well, I just because it made me feel peaceful, and I recall that's the way that I greeted these people on the ship or wherever.
 
 [01:26:56] Art Bell:  
-Oh, I see. All right. Well, maybe that was it. Sort of like Spock's " Live long and prosper," signal, right? Abductee. Many people claim they have been abducted. I would not get on the table though. It's like going to the dentist when the dentist says, "This may pinch a little bit." That means this is going to hurt like hell. Prepare yourself, nurse. Hold him down. When they tell you wound hurt at all, it's going to be moderate pain. East of the Rockies, you're on the air. Hello.
+Oh, I see. All right. Well, maybe that was it. Sort of like Spock's "Live long and prosper," signal, right? Abductee. Many people claim they have been abducted. I would not get on the table though. It's like going to the dentist when the dentist says, "This may pinch a little bit." That means this is going to hurt like hell. Prepare yourself, nurse. Hold him down. When they tell you wound hurt at all, it's going to be moderate pain. East of the Rockies, you're on the air. Hello.
 
 [01:27:32] Caller 19:  
 Good morning, Art. I've been trying to reach you for a long, long time.
@@ -2372,7 +2372,7 @@ And won't tell us.
 And only the people that can figure it out, perhaps, are the ones that ought to know.
 
 [02:02:20] Art Bell:  
-Maybe the last one, the one at Stonehenge, has already been decoded to mean " Look out, Kokomo."
+Maybe the last one, the one at Stonehenge, has already been decoded to mean "Look out, Kokomo."
 
 [02:02:29] Caller 31 (John):  
 Yeah, I can't wait to get on the internet and see it, but I don't have a modem right now.
@@ -3243,7 +3243,7 @@ I gotta see him. I think they're coming back to Caesars Palace and they're gonna
 Oh.
 
 [02:38:58] Art Bell:  
-Ah well. I just I love it. What can I tell you? Gets me going. Here's somebody who writes, dear Art. Could you please tell tell us why you like the song " Flowers on the Wall"? I don't know. He goes on. Somehow, I can visualize you laying awake in a motel along I-40 in Amarillo, counting flowers on the wall and agonizing about the lost love of a beautiful Texas girl. If it makes you feel any better, I've been there and done that. Motel Six, Amarillo. Her name was Cheryl. I figured there were about 40 flowers per square foot on the wall. That's Greg in Oklahoma City. Greg, I don't. I don't. Yes, I do have an answer for you, Greg. I like it. No, I don't have an answer. I really don't. It just sort of expresses my feeling of life, somehow. And by the way, I have been there and done that. And they were they were twins. Their names were Linda and Glenda. In Amarillo, Linda and Glenda. There's another secret from my past.
+Ah well. I just I love it. What can I tell you? Gets me going. Here's somebody who writes, dear Art. Could you please tell tell us why you like the song "Flowers on the Wall"? I don't know. He goes on. Somehow, I can visualize you laying awake in a motel along I-40 in Amarillo, counting flowers on the wall and agonizing about the lost love of a beautiful Texas girl. If it makes you feel any better, I've been there and done that. Motel Six, Amarillo. Her name was Cheryl. I figured there were about 40 flowers per square foot on the wall. That's Greg in Oklahoma City. Greg, I don't. I don't. Yes, I do have an answer for you, Greg. I like it. No, I don't have an answer. I really don't. It just sort of expresses my feeling of life, somehow. And by the way, I have been there and done that. And they were they were twins. Their names were Linda and Glenda. In Amarillo, Linda and Glenda. There's another secret from my past.
 
 [02:40:21] Art Bell:  
 I have no idea why I like that. West of the Rockies, you're on the air. Hello.
@@ -3336,7 +3336,7 @@ Well, Hoagland Friday night, Saturday morning.
 Great, great. Brad Steiger wrote a book that was called "In My Soul I Am Free," and it dealt with soul travel, which appears very remarkable to this remote viewing. I guess they're just similar terms.
 
 [02:43:14] Art Bell:  
-They are, and it tracks to Robert Monroe, who I also got to interview. And coming up this week on Dreamland, this next Sunday is going to be Dr. Michael Newton, author of " Journey of Souls."
+They are, and it tracks to Robert Monroe, who I also got to interview. And coming up this week on Dreamland, this next Sunday is going to be Dr. Michael Newton, author of "Journey of Souls."
 
 [02:43:28] Caller 46:  
 Yes.

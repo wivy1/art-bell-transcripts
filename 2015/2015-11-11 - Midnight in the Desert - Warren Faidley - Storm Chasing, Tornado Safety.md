@@ -959,7 +959,7 @@ Oh, okay. Can I sneak one more question in?
 Yes, you may.
 
 [01:48:34] Caller 8 (Mario):  
-Can you go in on your infamous phone call.
+Can you go in on your infamous phone call?
 
 [01:48:36] Art Bell:  
 Beg pardon?

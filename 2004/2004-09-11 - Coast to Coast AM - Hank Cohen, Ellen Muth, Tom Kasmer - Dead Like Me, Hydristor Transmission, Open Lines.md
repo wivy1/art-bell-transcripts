@@ -266,7 +266,7 @@ Right.
 But when you think back on it, you realize, and you know, these writers are so good at, and the actors too, obviously, but at setting it up early on, kind of what it's going to be about, and then you just enjoy the story, and at the end, it all ties up, and not in a pretty bow, but just in a sort of full circle sort of way.
 
 [00:15:36] Art Bell:  
-There's one show that really really sticks out in my mind. I was at the time retired. I've been in and out of radio a bunch of times, and I was getting ready to come back in and do the weekend program for the network, and I had a lot of fans, and so I simply went up to a website, and I posted the phrase " mysterious and reassuring." Oh wow! They went berserk, speculating about when I was coming back and all the rest of it. I just fell in love with that phrase, " mysterious and reassuring." That would be the show where you had the photo album, which was not a scrapbook, and entitled it " Mysterious and Reassuring," and I thought that was such a classic piece while you were going through how these people met their endings.
+There's one show that really really sticks out in my mind. I was at the time retired. I've been in and out of radio a bunch of times, and I was getting ready to come back in and do the weekend program for the network, and I had a lot of fans, and so I simply went up to a website, and I posted the phrase "mysterious and reassuring." Oh wow! They went berserk, speculating about when I was coming back and all the rest of it. I just fell in love with that phrase, "mysterious and reassuring." That would be the show where you had the photo album, which was not a scrapbook, and entitled it "Mysterious and Reassuring," and I thought that was such a classic piece while you were going through how these people met their endings.
 
 [00:16:20] Ellen Muth:  
 Yeah, that was funny.
@@ -422,7 +422,7 @@ Yeah.
 When you go out now, do you get recognized a lot?
 
 [00:29:33] Ellen Muth:  
-I do actually. It seems like I mean more so this year than last year, but I've found I can't. Like it's funny, my dad uses the term " busted," and it seems like any time I go out, you know, somebody will come up to me and say, "You look just like the girl from Dead Like Me."
+I do actually. It seems like I mean more so this year than last year, but I've found I can't. Like it's funny, my dad uses the term "busted," and it seems like any time I go out, you know, somebody will come up to me and say, "You look just like the girl from Dead Like Me."
 
 [00:29:51] Art Bell:  
 Oh, they say that.
@@ -2352,10 +2352,10 @@ Ian.
 Ian. Okay, Ian. What's up?
 
 [02:16:40] Caller 18 (Ian):  
-All right. All right. I think, for one thing, because the last caller, it reminds me. I decided a week or five ago that there is such a thing as the " why not" argument, and I don't care for it. It doesn't really move me.
+All right. All right. I think, for one thing, because the last caller, it reminds me. I decided a week or five ago that there is such a thing as the "why not" argument, and I don't care for it. It doesn't really move me.
 
 [02:16:58] Art Bell:  
-Are you applying the " why not" argument to the war?
+Are you applying the "why not" argument to the war?
 
 [02:17:01] Caller 18 (Ian):  
 Right.
@@ -2529,7 +2529,7 @@ Well, I'm not saying he's the Antichrist,
 But well, that's what that implies.
 
 [02:26:21] Caller 23 (Scott):  
-Years ago, about 1980, this computer builder, who built the computer systems for the European Union, said that the word " computer" equals 666. And he was asked, "How do you come up with this?"
+Years ago, about 1980, this computer builder, who built the computer systems for the European Union, said that the word "computer" equals 666. And he was asked, "How do you come up with this?"
 
 [02:26:37] Art Bell:  
 Yeah, good. I'm glad. How did he answer that?

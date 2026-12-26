@@ -1115,7 +1115,7 @@ That's true.
 Because the door is the same door. Right. And so that maybe that's really what it's like. It would be less cinematic though if they portrayed it.
 
 [02:08:00] Art Bell:  
-Doctor, are you the one who coined the phrase " death by black hole"?
+Doctor, are you the one who coined the phrase "death by black hole"?
 
 [02:08:03] Neil deGrasse Tyson:  
 Well, that's the title of one of my books, which is the best-selling of my books is "Death by Black Hole." It's still out there. I'm flattered because there's a lot of energy that I put into its contents and it's how I communicate, and it's called the Death by Black Hole and Other Cosmic Quandaries. So yeah, that is the title of one of my books.

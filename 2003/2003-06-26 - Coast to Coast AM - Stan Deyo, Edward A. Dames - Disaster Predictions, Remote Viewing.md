@@ -1318,7 +1318,7 @@ Yes, you did.
 And so, and by the way, crops are going to start failing for a number of different reasons. But that's after that's next season. So just get ready. This is a grand slam and a mass call, and you know, make some accommodated.
 
 [02:02:42] Art Bell:  
-Now, when you say crops will begin failing next season, that's pinning it down pretty hard, and it's something you can be called on. Is this something you again, just to be sure, Ed, that you remote view that crops will in fact begin failing next season.
+Now, when you say crops will begin failing next season, that's pinning it down pretty hard, and it's something you can be called on. Is this something you again, just to be sure, Ed, that you remote view that crops will in fact begin failing next season?
 
 [02:03:04] Edward A. Dames:  
 And let me reiterate, they're beginning to fail now for weather reasons.

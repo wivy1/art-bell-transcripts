@@ -299,7 +299,7 @@ And that's what we're being currently haunted, both from our own environment and
 Right. And the key is what we're seeing when we talk about global warming and these other issues. We're only seeing the beginning because this problem's getting worse. So these are kind of just the first signs of things to come. And if we don't act now, we really will be facing consequences that we don't want to see.
 
 [00:29:56] Art Bell:  
-No, there are some people who believe, some scientists who believe that not only is it increasing now exponentially, but that somewhere down the line, maybe not too far away, there's some kind of trigger and there's some kind of threshold, and when we pass it, you know, we'll be headed toward the atmosphere of Venus. Is it possible there's some kind of trigger like that out there.
+No, there are some people who believe, some scientists who believe that not only is it increasing now exponentially, but that somewhere down the line, maybe not too far away, there's some kind of trigger and there's some kind of threshold, and when we pass it, you know, we'll be headed toward the atmosphere of Venus. Is it possible there's some kind of trigger like that out there?
 
 [00:30:21] Noam Mohr:  
 Well, there's all sorts of tipping points that they don't necessarily need to lead to something as extreme as the atmosphere of Venus. But take the Arctic ice cap, which is disappearing.

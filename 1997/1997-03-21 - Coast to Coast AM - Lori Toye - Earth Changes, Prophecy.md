@@ -1175,7 +1175,7 @@ You know that it kind of brings up a good question. Here's somebody who feels so
 All the time, in fact, that's what kept this office open is people calling and wondering. You know, very much like Mike. You know, they have had these types of visions, these intuitive feelings, but they have been able to all sort of synthesize it and say, "Aha! This is what it is. This is what's going on." But I I feel that that's part of the process that is going on. That's part of the spiritual awakening that is happening alongside these tremendous times. I think that the times himself are are helping that intuitive knowledge to emerge.
 
 [01:31:59] Art Bell:  
-All right, question from Rancho Mirage by fax, Lori. Is the term " masters" as in ascended masters, a title that you have chosen, or is it one the masters have offered to describe themselves?
+All right, question from Rancho Mirage by fax, Lori. Is the term "masters" as in ascended masters, a title that you have chosen, or is it one the masters have offered to describe themselves?
 
 [01:32:15] Lori Toye:  
 They never call themselves that. That's a that's an excellent question because they never do. I think it's something that we've always called them. It's nothing I invented, believe me. It's existed far beyond my body of knowledge with this. I think it's something that we have probably given them that title, you know. But no, they never they never call themselves those names. In fact, they're quite humble. It's sweet to see that.

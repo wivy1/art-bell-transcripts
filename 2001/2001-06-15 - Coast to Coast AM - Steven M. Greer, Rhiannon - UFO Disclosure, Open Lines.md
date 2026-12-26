@@ -2354,7 +2354,7 @@ Yeah, I have a question about remote viewing.
 Okay.
 
 [02:55:55] Caller 24 (David):  
-Yeah, is it possible that one of these gentlemen or whoever it is could use these powers to find out where these crafts are coming from, the base, and then alert everybody so we could have large groups of people viewing these crafts take off and land, and then all of the curiosity would be solved.
+Yeah, is it possible that one of these gentlemen or whoever it is could use these powers to find out where these crafts are coming from, the base, and then alert everybody so we could have large groups of people viewing these crafts take off and land, and then all of the curiosity would be solved?
 
 [02:56:17] Art Bell:  
 I think the answer.

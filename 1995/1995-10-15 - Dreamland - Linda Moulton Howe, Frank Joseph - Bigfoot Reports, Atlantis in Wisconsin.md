@@ -522,7 +522,7 @@ Yeah.
 Now, who knows whether that's going to strengthen it?
 
 [00:59:58] Frank Joseph:  
-I would say the word " heat" is probably maybe a cover word or not the correct word to stimulate the ionosphere because heating it is not going to do much. But stimulating it, yes. And the way you stimulate it, well, it's an avial thing. But I can imagine that that's extremely interesting. You bring that up.
+I would say the word "heat" is probably maybe a cover word or not the correct word to stimulate the ionosphere because heating it is not going to do much. But stimulating it, yes. And the way you stimulate it, well, it's an avial thing. But I can imagine that that's extremely interesting. You bring that up.
 
 [01:00:18] Art Bell:  
 Well, the sun itself stimulates the ionosphere.

@@ -530,7 +530,7 @@ Okay, that's exactly how it hit me yesterday. Gee, isn't that interesting? So, f
 I think that's very much a possibility. I would not certainly would not be so naive as to say I think he's done. I would have no reason to say that. I hope that he is, but I have no reason to say that. I and I wouldn't presume to think that he is.
 
 [00:38:11] Art Bell:  
-Are we historically creating more of these monsters now than we historically have done.
+Are we historically creating more of these monsters now than we historically have done?
 
 [00:38:19] Candice DeLong:  
 Well, here's the deal, Art. There's so reporting on everything is so much more intense than it ever has been in the past. We have something now we never had before. We have four competing, 24/7 cable news networks.

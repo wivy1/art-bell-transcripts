@@ -245,7 +245,7 @@ Before outbreaks of plague,
 Exactly.
 
 [00:35:10] Art Bell:  
-Would you then jump to the conclusion that they might have been the source.
+Would you then jump to the conclusion that they might have been the source?
 
 [00:35:16] Jim Keith:  
 You know, it's quite possible, and there are other ways that we could look at this as well. You know, to me, one thing that I've looked at is that reality is maybe a little bit more edgy and malleable than we normally give it credit for, and I'm thinking that the men in black and perhaps a lot of other paranormal circumstances manifest as a reaction to trauma. And my guess is that probably the days of the plague in the Middle Ages were pretty traumatic.
@@ -947,7 +947,7 @@ Hi, Art. I love your show.
 Thank you.
 
 [01:17:08] Caller 9 (Sue):  
-I thought I had coined the phrase " the Men in Black." I've been saying this since 1970. I had worked in an electronics, a growing electronics plant out in Boston, and the engineer that I was working with was given this device brought in from. Can I tell you the name of the company?
+I thought I had coined the phrase "the Men in Black." I've been saying this since 1970. I had worked in an electronics, a growing electronics plant out in Boston, and the engineer that I was working with was given this device brought in from. Can I tell you the name of the company?
 
 [01:17:27] Art Bell:  
 Sure.
@@ -977,7 +977,7 @@ And all of a sudden it was done. It was tested, and these three men in black cam
 Ah, petroleum men in black.
 
 [01:18:21] Caller 9 (Sue):  
-Yeah. Well, I've been quoting this phrase, " the men in black," took it away, you know, for years now.
+Yeah. Well, I've been quoting this phrase, "the men in black," took it away, you know, for years now.
 
 [01:18:28] Art Bell:  
 All right. Well, here's one that's not so funny, Jim. When Nikola Tesla passed, there were men who showed up and confiscated every scrap of his work and his records, and they disappeared. Like that. You aware of that story?

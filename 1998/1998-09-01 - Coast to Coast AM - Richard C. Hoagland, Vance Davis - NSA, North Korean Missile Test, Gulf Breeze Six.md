@@ -1142,7 +1142,7 @@ In Russia to bring back power to the communists?
 Yes.
 
 [01:07:19] Richard C. Hoagland:  
-Did you hear tonight the report out of Moscow that the head of the Duma, the communist leadership, was saying that Yeltsin was pushing the country close to civil war.
+Did you hear tonight the report out of Moscow that the head of the Duma, the communist leadership, was saying that Yeltsin was pushing the country close to civil war?
 
 [01:07:31] Art Bell:  
 I absolutely did hear that. Yes. Okay. All right. You two, stay right there. Boy, the plot really thickens, doesn't it? That is true. That statement was made that Yeltsin is pushing the country, Russia, into civil war. That could happen. Well, boy, I'll tell you, we are really in the middle of something here. Vance Davis is here. Vance has a really strange background, say the least, including being in the NSA. He says. Richard quotes Vance as a source for the statement made last night about the missile that was fired. That is strange. I mean, you go look at a world map, folks. Look at Korea. Just find Korea on the map. It's not that hard if you have a globe in your house. And look very carefully at what they could have done versus what they did. North Korea could have fired this missile or missiles, depending on your point of view, directly south. You can see that on a map. They would have crossed nobody's territory. North Korea juts out from the south, so they could have fired it south into the ocean, but they didn't. They fired it or them East toward and over Japan. It would seem on the face of it to be a very poor decision. I mean, go look at the globe yourself or a map, and you'll see what I mean. Vance is saying he's got sources that remain in NSA that have told him all of this. We're about to let the audience ask questions, but we definitely do want to talk a little bit about Russia if Vance has information on Russia.
@@ -1768,7 +1768,7 @@ Caller, you obviously are familiar with what this man was, what Vance was doing.
 Yeah, it does. When you look at the people that are in that that business, sometimes they will buy their wits alone give America what it needs. This sounds like an instance where they weren't able to produce a product that would get submitted. Though it just wasn't in a format appropriate to the system.
 
 [01:36:43] Art Bell:  
-Were you in a similar intelligence field in the military or out of it or in the NSA or whatever.
+Were you in a similar intelligence field in the military or out of it or in the NSA or whatever?
 
 [01:36:51] Caller 7:  
 22 years, Art.

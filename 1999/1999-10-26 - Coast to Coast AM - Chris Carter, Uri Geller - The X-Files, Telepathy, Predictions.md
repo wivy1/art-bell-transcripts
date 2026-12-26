@@ -121,7 +121,7 @@ Well, I was getting ready to be another question, but I'll phrase it a little di
 You know I've been to various functions where I'll have people approach me and they'll tell me that they work in certain levels of government classified, in classified areas, and tell me, ask me where I get my information because they'll say, "You don't know how close you are." But the truth is, is that I'd say more often than not, although we're sort of voracious readers and scavengers of material, that we are really just creators of fiction and using all of the materials that come to us and creating fictions based on what are putative facts.
 
 [00:14:07] Art Bell:  
-I think it's too close, Chris. Even I can't believe that. Have you ever used information from any of those sources, in your stories.
+I think it's too close, Chris. Even I can't believe that. Have you ever used information from any of those sources, in your stories?
 
 [00:14:18] Chris Carter:  
 Well, not those sources in particular, but I'll sometimes hear stories. I was told there was a sound mixer, on-set sound mixer, who told me a story about friends of the family who had a man who had hit sort of rock bottom and had become homeless. And he came back to his family, and he said that he had his teeth hurt, that the aliens had been drilling his teeth, and the family thought he was a nut, and they took him to the dentist, and the dentist came back out into the waiting room and said, " Your brother, or whoever it was, has holes drilled in his teeth, microscopic holes that he doesn't know that there is any tool that could have done that work. I love those kinds of stories. In fact, that became the an episode called Duane Barry in the second season, which was a big part of our mythology.
@@ -331,7 +331,7 @@ I'm a hopeful person, to be honest. I'm a happy person. I'm a person who wants t
 You see, I sort of believe the same thing. I do think there's a change coming. Some sort of you know, it's an overused phrase, paradigm shift. Something's going to happen, something fairly major. And I think that discussing it and having people begin to consider it is a kind of a protective thing. It causes them to begin to think about preparedness and that sort of thing. That's a good idea, no matter what.
 
 [00:32:59] Chris Carter:  
-Right. You know, in the opening credits of the Millennium originally, we had the words " worry" and " wait," and those were significant words to me, be for me or in for Lance Henriksen or Frank Black, because they are a kind of bitter watchword for me.
+Right. You know, in the opening credits of the Millennium originally, we had the words "worry" and "wait," and those were significant words to me, be for me or in for Lance Henriksen or Frank Black, because they are a kind of bitter watchword for me.
 
 [00:33:18] Art Bell:  
 Now, did you tell us a little while ago that essentially Mulder and Scully were going to consummate the Millennium?
@@ -1006,7 +1006,7 @@ What were you saying?
 Well, to be honest with you, it began ticking shortly before he began the experiment. But I found it somewhat a matter of synchronicity that I found this watch that I wasn't even thinking about that I'd totally forgotten that I still had.
 
 [01:27:34] Art Bell:  
-All right. Well, there is a very good point, Uri. In other words, it began ticking before we even did the one, two, three work three times. But is it not possible that the mind itself, which is really doing all this anyway, simply went to work on it the moment we began talking of it.
+All right. Well, there is a very good point, Uri. In other words, it began ticking before we even did the one, two, three work three times. But is it not possible that the mind itself, which is really doing all this anyway, simply went to work on it the moment we began talking of it?
 
 [01:27:51] Uri Geller:  
 Oh, of course, of course. I get many reports that before the person goes to the drawer,

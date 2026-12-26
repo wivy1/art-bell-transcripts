@@ -23,7 +23,7 @@ Were you ever at Area 51, S-4?
 Yeah, I've been in all those areas, but I mainly worked over in Yucca Flats Area 9, Area 12, some of those areas. But I've been to Area 51.
 
 [00:03:32] Linda Moulton Howe (recording):  
-Could we go back to whatever is the first year.
+Could we go back to whatever is the first year?
 
 [00:03:36] Glen Pace (recording):  
 OK, I've got to explain something about my history because they all tie in and unless you know all that. And that is - I grew up in Farmington, New Mexico in the 1940s and 1950s. The first time we saw a UFO over Farmington was somewhere in the neighborhood of 1949, I think. I mean some of these dates - have slipped my mind, the exact dates. I have some paper somewhere on some of this, but I don't remember the exact date. My Dad and we saw them at the playground - briefly, we saw them. We didn't see them as much as my Dad saw them and a bunch of other people downtown. My Dad was the shop foreman for Chevrolet Garage at the time in Farmington. And a bunch of them saw them and watched them for 15 or 20 minutes in the late 1940s. Right after that, the Air Force come to our house and I was still a kid at that time. I would have been 9 years old. And the thing that stuck in my mind is I remember how they put my dad through the mill as far ads questions and all this tuff what he didn't see, what he didsee, and you really didn't see this. All this kind of stuff.

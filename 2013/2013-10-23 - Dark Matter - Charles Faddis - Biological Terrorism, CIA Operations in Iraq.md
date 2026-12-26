@@ -1163,7 +1163,7 @@ Oh, really? Good question.
 Yeah. Well, I think your description of the situation in terms of lack of warning and so forth is pretty accurate. I mean, they don't have the systems. That geographically there's no distance. I mean, yeah, if you know, they're going to be lucky to have notice before something impacts, and then they're just going to fire. What would we do? You know, I think we would do whatever we felt like we could to try to convince them to stop. But I suspect that there's nothing that we could do that would have any effect. We're not going to jump into the middle of the conflict and try to disarm these two powers as they're shooting nuclear weapons at each other. And in any case, I think basically the exchange is going to be over in the course of a couple of days, and then it's all and then you're just left with the aftermath, which is going to be unthinkable. I mean,
 
 [03:16:09] Art Bell:  
-That that would certainly define the term " burn notice," wouldn't
+That that would certainly define the term "burn notice," wouldn't
 
 [03:16:14] Charles Faddis:  
 It? Yeah, there. You know, if you spend time in the subcontinent and you know the challenges there and how difficult life is and how the infrastructure already doesn't work, and power goes out six times a day in Delhi, and water goes out, and the chaos, and the beggars, and all of that stuff. And then you imagine nuking what little infrastructure exists. Wow, I mean, it's going to be hideous. And it is absolutely possible. It is the single most likely place on the entire planet to have the first ever for real nuclear exchange.

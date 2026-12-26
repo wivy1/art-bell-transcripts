@@ -661,7 +661,7 @@ Okay. So when you are not in pain.
 Well, I'd take a remote control right here and I bash them over the head until they stop.
 
 [00:51:56] Lorraine Day:  
-When you are not in pain, we have a tendency to want to do what we want to do. People say to me, " I don't like that," and I say to them, "What does that have to do with it?" Are we going to do whatever feels good? Are we going to look at a later time in our life and make sure that our whole life is healthy rather than saying, "I'm going to do whatever I want now and damn be the consequences"?
+When you are not in pain, we have a tendency to want to do what we want to do. People say to me, "I don't like that," and I say to them, "What does that have to do with it?" Are we going to do whatever feels good? Are we going to look at a later time in our life and make sure that our whole life is healthy rather than saying, "I'm going to do whatever I want now and damn be the consequences"?
 
 [00:52:23] Art Bell:  
 Well, that's most people.
@@ -928,7 +928,7 @@ So then you're suggesting fast onset Alzheimer's is misdiagnosed.
 Yes. Yes. In fact, I have a friend who just died in the last two years. She was healthy. She was healthy until one day she started having rapid dementia and stumbling around, and within a year she was dead. And they call that fast acting Alzheimer's. She was only in her 50s. I'm almost certain that she had mad cow disease.
 
 [01:11:55] Art Bell:  
-Wouldn't they be able to do some sort of brain scan or an autopsy that would confirm that the brain erosion that you had talked about was present.
+Wouldn't they be able to do some sort of brain scan or an autopsy that would confirm that the brain erosion that you had talked about was present?
 
 [01:12:09] Lorraine Day:  
 Oh, of course. Would they tell anybody? Okay. The whole point is we have documents and stories of people who. One man told his story. His son was very very sick, and he went to the doctor with him. And the two neurologists were arguing with each other in front of the father, saying, "You tell him." The other guy says, "No, you tell him." And so then they said, "Your son has mad cow disease." And they said, "But don't tell the press." I mean, this is the kind of thing that's going on. This is juvenile behavior because the government does not, the government is in the business of protecting the beef industry and the whole meat industry. It's a billion-dollar industry.
@@ -1672,7 +1672,7 @@ Yeah.
 Well, I mean, everybody has to make their own choice. I would not suggest that for my own sons. I strongly because all you'll learn in medical school is drugs and surgery. Drugs never cure disease; they only cover up symptoms. And taking out organs doesn't make any sense. You would never take your car if you had problems with your transmission. You would never take your car to an auto mechanic who would just take out your transmission and give you your car back.
 
 [01:59:21] Caller 8:  
-Yeah, but would you could you also look at it and argue it this way that since that is the accepted you know place to get well that you'd be in the have the opportunity to be in the forum to maybe bring if you know someone did come to agree with your views bring those views into the mainstream.
+Yeah, but would you could you also look at it and argue it this way that since that is the accepted you know place to get well that you'd be in the have the opportunity to be in the forum to maybe bring if you know someone did come to agree with your views bring those views into the mainstream?
 
 [01:59:40] Art Bell:  
 Look, if Dr. Day had preached what she's preaching now at San Francisco General, she would have been out on her ear so fast, right, Doctor?

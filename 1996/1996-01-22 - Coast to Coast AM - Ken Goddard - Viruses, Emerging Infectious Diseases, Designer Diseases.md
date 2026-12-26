@@ -1228,7 +1228,7 @@ Yes. Ken.
 Yes. You from physics? You remember conservation laws, like conservation of angular momentum. Oh yes, I remember all that. Things like that. Well, doesn't? Correct me if I'm wrong. Aren't new conservation laws, the virtual ones, being discovered for the soft sciences, such as well in biology, the conservation of genetic information? The thing that causes a DNA molecule to try to get longer, but also shut genes it doesn't any longer need. This is part of the. Trains copies and so forth. Yeah, this is part of the intriguing part. That
 
 [00:52:25] Ken Goddard:  
-My sense is, the more I've learned about DNA, the more in wonder you become. intriguing. I mean, the word " elegant" is the only word that really comes to mind as
+My sense is, the more I've learned about DNA, the more in wonder you become. intriguing. I mean, the word "elegant" is the only word that really comes to mind as
 
 [00:52:39] Caller 12 (Pete):  
 People try to adjust this. Elegant. That's a good word. Now let me put something to you. There are three basic strategies that we see in the gross level for conservation of genetic information. One of them is niche overwhelm that plants do. They spread their genetic material over acres. They try to command the resources, grow as fast as they can, put every other type of genetic information in the shade. We emulate that in agriculture. We slash and burn, and we plant what we want in the new acres and the sterilized acres. All right, listen to both of you. This is a good call.

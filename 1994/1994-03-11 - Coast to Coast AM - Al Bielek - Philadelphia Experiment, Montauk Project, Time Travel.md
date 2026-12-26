@@ -752,7 +752,7 @@ Okay. What about the retired naval officer in New York? Has he been on the circu
 [00:51:00] Al Bielek:  
 He has not. He is not reluctant to tell a story if somebody asks. But I and a person by the name of Preston Nichols are the only ones that ever asked him. And how I came to know of his involvement with it was the fact that Preston Nichols knew him, and suddenly one time, and this was back in 1988, the subject matter came up with the Philadelphia Experiment Act of 89, January February. And he says, "Oh, I know all about it." He says, "How come?" He says, "I was there." And Preston says, "I've got to get you on the phone with somebody."
 
-So we arranged a conference call, and that was back in 1989. And he says, "I'm introducing you this gentleman, who says that he knows of the Philadelphia Experiment, so you talk with him, and so I'll remain on the line." So we talked for 10 or 15 minutes, and finally, this gentleman, whose name I do not want to use in the air without his permission, says to me, " Just keep talking." I did, and he said, "Okay." So I finally asked him. He says, "Do you remember me by any chance?" He says, "Yes." He says, "I recognize your voice." I had not met this man personally at that time, and says, "You remember my voice?" He said, "Yes." I said, " Is part of the Philadelphia Experiment?" He said, "Yes." I says, " Under the name of Al Bielek?" He says, "Absolutely not." Well, what name do you remember me as? He says, " Well, you're asking me to go back 45 years of history." he did, and he came up with the name Edward Cameron.
+So we arranged a conference call, and that was back in 1989. And he says, "I'm introducing you this gentleman, who says that he knows of the Philadelphia Experiment, so you talk with him, and so I'll remain on the line." So we talked for 10 or 15 minutes, and finally, this gentleman, whose name I do not want to use in the air without his permission, says to me, "Just keep talking." I did, and he said, "Okay." So I finally asked him. He says, "Do you remember me by any chance?" He says, "Yes." He says, "I recognize your voice." I had not met this man personally at that time, and says, "You remember my voice?" He said, "Yes." I said, " Is part of the Philadelphia Experiment?" He said, "Yes." I says, " Under the name of Al Bielek?" He says, "Absolutely not." Well, what name do you remember me as? He says, " Well, you're asking me to go back 45 years of history." he did, and he came up with the name Edward Cameron.
 
 [00:52:33] Art Bell:  
 Oh, bang! So there you go.
@@ -1188,7 +1188,7 @@ So he was in fear of what was about to happen, to the degree that he actually sa
 [01:27:27] Al Bielek:  
 He did, and of course he bowed out at that point, saying the test is a failure. I have other things to do. We have a very good man here. You have a good man here who can take over this test, Dr. John von Neumann. Well, of course there is arguments to this day. Did he leave voluntarily, or did the Navy fire him? Regardless, he left, and of course, this history shows he didn't live much longer after that. He died in January 7, 1943, in his hotel room in New York, in the New Yorker in New York City.
 
-John von Neumann takes over, and of course, first thing he says to the Navy is, " Well, I have to study the problem and see what's wrong here." And it didn't take him long to find out what happened, but he decided that he was going to take advantage of this opportunity to redesign the equipment. Tesla's approach was analog, and Neumann was known as a man who liked pulsing equipment and the pulsed approach. So he decided to redesign the equipment for pulse modulation rather than the continuous analog form of modulation.
+John von Neumann takes over, and of course, first thing he says to the Navy is, "Well, I have to study the problem and see what's wrong here." And it didn't take him long to find out what happened, but he decided that he was going to take advantage of this opportunity to redesign the equipment. Tesla's approach was analog, and Neumann was known as a man who liked pulsing equipment and the pulsed approach. So he decided to redesign the equipment for pulse modulation rather than the continuous analog form of modulation.
 
 [01:28:25] Art Bell:  
 All right, I would think, and maybe you can help me out here, but I would think once you moved into the area of pulse, you would be able to achieve higher peak power levels, and that was the idea.
@@ -1226,7 +1226,7 @@ Boy, just intertwined. Your father intertwined all the way through this, didn't 
 [01:31:36] Al Bielek:  
 That is correct. He intertwined a lot later. I'll go into that later. In any case, he was involved. We know this now. And this crew, when it was finished with its training, was assigned to the Philadelphia Navy Yard. The electronics went on board the Eldridge, as it came to be known later. During that period, in January to March.
 
-Now we came back, in there, as I said, the beginning of '42, and we were in for that whole period. And we then said to von Neumann repeatedly, " You're likely to have a problem." Tesla said so. He was not very pleased about the mentioning of the name Tesla. I have to point something out. All of the personnel at the institute had PhDs, but the sole exception is Nikola Tesla, who was not on staff. He was there as a consultant, you might say.
+Now we came back, in there, as I said, the beginning of '42, and we were in for that whole period. And we then said to von Neumann repeatedly, "You're likely to have a problem." Tesla said so. He was not very pleased about the mentioning of the name Tesla. I have to point something out. All of the personnel at the institute had PhDs, but the sole exception is Nikola Tesla, who was not on staff. He was there as a consultant, you might say.
 
 [01:32:25] Art Bell:  
 Were the two of them competitive, Al?
@@ -1453,7 +1453,7 @@ We were there about 12 hours, and von Neumann sprung it on us and told us what h
 
 Well, I'll make a long story short. We did send us back. The equipment sent us back, and we took up axes and smashed the equipment. When enough was smashed, of course, the generator started to wind down, and we knew it was over. So we went out on deck at that point, having accomplished our task. And that's when we saw the sailors buried in the steel. It was still a haze, and it took about two minutes, approximately, from the fields to collapse. The ship did return to the harbor at the same point.
 
-Before it did, however, the episode I referred to earlier, Duncan looking at me and like, " Aren't I going to go with him?" He jumped overboard and he disappeared. As we found out much later, he returned to that project in Simon, late '82 or early '83. We don't know exactly when. And eventually, he died there.
+Before it did, however, the episode I referred to earlier, Duncan looking at me and like, "Aren't I going to go with him?" He jumped overboard and he disappeared. As we found out much later, he returned to that project in Simon, late '82 or early '83. We don't know exactly when. And eventually, he died there.
 
 [01:52:24] Art Bell:  
 Al, I'm curious. What do you think would have occurred, or what's the best guess about what have occurred had you not been able to get back on board and smash that equipment?
@@ -1546,11 +1546,11 @@ Okay.
 Good. All right. So we're coming up now to the final experiment. But just before we get to that, I've already got a fax question here for you. Here, I'll read it to you just the way I got it. It's from Devon Rambo in Bakersfield, and he says, "A question: Are there any books I can go get about this? This is the weirdest, coolest science fiction or non-science fiction story I've ever heard, and I'd like to read about it. So, what about it? Where would he buy a book that would tell him about this?"
 
 [01:58:51] Al Bielek:  
-Well, the history of literature on the subject goes back quite a ways, but in terms of actual books, there was one entitled " Thin Air," published in 1978, which I believe is out of print, and told in a fictionalized form the story of the Philadelphia Experiment.
+Well, the history of literature on the subject goes back quite a ways, but in terms of actual books, there was one entitled "Thin Air," published in 1978, which I believe is out of print, and told in a fictionalized form the story of the Philadelphia Experiment.
 
-The one done by 1979 by Berlitz and Moore, entitled " The Philadelphia Experiment: Project Invisibility" is well known and has been available as a paperback for many years. It's still available, but it does not really tell the detailed history of what exactly happened. Mr. Moore, who did most of the research, was never able to find out very much, and he has done 180 since and says he doesn't think it ever happened.
+The one done by 1979 by Berlitz and Moore, entitled "The Philadelphia Experiment: Project Invisibility" is well known and has been available as a paperback for many years. It's still available, but it does not really tell the detailed history of what exactly happened. Mr. Moore, who did most of the research, was never able to find out very much, and he has done 180 since and says he doesn't think it ever happened.
 
-The other one was the one written by myself and Brad Steiger, entitled " The Philadelphia Experiment and Other UFO Conspiracies." It is available in many of the New Age bookstores, and if the listeners are not able to find it that way, they can contact me and ship it out. I have it available.
+The other one was the one written by myself and Brad Steiger, entitled "The Philadelphia Experiment and Other UFO Conspiracies." It is available in many of the New Age bookstores, and if the listeners are not able to find it that way, they can contact me and ship it out. I have it available.
 
 [01:59:54] Art Bell:  
 Who is the publisher?

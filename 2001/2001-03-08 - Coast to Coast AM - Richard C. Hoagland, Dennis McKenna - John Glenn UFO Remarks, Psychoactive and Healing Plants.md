@@ -278,7 +278,7 @@ Cab. I drive a cab.
 You're a cabbie. All right,
 
 [00:33:02] Caller 2 (James):  
-I am. And can I give a I guess a quick shout out, sort of.
+I am. And can I give a I guess a quick shout out, sort of?
 
 [00:33:07] Art Bell:  
 Quick what?

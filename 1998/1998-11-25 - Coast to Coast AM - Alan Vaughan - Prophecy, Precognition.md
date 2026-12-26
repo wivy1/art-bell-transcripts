@@ -433,7 +433,7 @@ I think. At least I feel that way. I mean, it doesn't look that bad, but I reall
 Yeah. Maybe. Oh gosh, this is the first time I've tried to call you. Like I said, in a few years, and I just got right through. So I don't really have much else to say. I just
 
 [00:36:06] Art Bell:  
-Well, that's all right. I appreciate you saying that much. When I was a kid, I was skinny. Boy, was I skinny! I mean, I looked definitely skinny. I was always skinny. And then somehow, when I got older, that changed. I think that what happened is that you know I've got a very sedentary job. I sit here and I talk. That's what I do. Or I sit and play on ham radio. Or I sit and work on electronics. Or I sit and read. But whatever I do has " sit" in front of it, and that's the main problem. West of the Rockies, you're on the air. Hello.
+Well, that's all right. I appreciate you saying that much. When I was a kid, I was skinny. Boy, was I skinny! I mean, I looked definitely skinny. I was always skinny. And then somehow, when I got older, that changed. I think that what happened is that you know I've got a very sedentary job. I sit here and I talk. That's what I do. Or I sit and play on ham radio. Or I sit and work on electronics. Or I sit and read. But whatever I do has "sit" in front of it, and that's the main problem. West of the Rockies, you're on the air. Hello.
 
 [00:36:49] Caller 7 (Mike):  
 Yeah. Good evening, Art.
@@ -1090,13 +1090,13 @@ Well, of course, you can hypnotize them.
 It's a thought. It's really a thought. All right, doctor, hold on just one moment, and we're going to take a break here at the top of the hour, and we'll be right back. Soon we'll get to the phones, but the doctor has a prediction coming for California that you're going to need to hear about. In fact, we're going to pick his brain about predictions. We will be right back.
 
 [01:28:17] Art Bell:  
-Doctor Alan Vaughan, the only living person profiled in the new book " Visions of Nostradamus and Other Prophets." Now, Doctor Vaughan is documented to be the most successful predictor in the world alive today, and this is all documented by the Central Premonitions Registry, an organization run by a New York Times staffer, 1968 through 1988, and again out of 3,500 people from 28 countries who registered predictions. He was judged as having the greatest number of detailed predictions come true. In fact, 54%, the next closest out of all those, only 10% accuracy. In a moment, we're going to ask what's coming.
+Doctor Alan Vaughan, the only living person profiled in the new book "Visions of Nostradamus and Other Prophets." Now, Doctor Vaughan is documented to be the most successful predictor in the world alive today, and this is all documented by the Central Premonitions Registry, an organization run by a New York Times staffer, 1968 through 1988, and again out of 3,500 people from 28 countries who registered predictions. He was judged as having the greatest number of detailed predictions come true. In fact, 54%, the next closest out of all those, only 10% accuracy. In a moment, we're going to ask what's coming.
 
 [01:31:08] Art Bell:  
 Once again, here is Dr. Alan Vaughan. Dr. Vaughan, would it be? Do you object to the title of prophet?
 
 [01:31:16] Alan Vaughan:  
-No, I don't. You know, I started out as a researcher and learned how to be psychic, as it were. So I play both sides of the street, but often you know the term " prophet" is often has to do with religious prophecy.
+No, I don't. You know, I started out as a researcher and learned how to be psychic, as it were. So I play both sides of the street, but often you know the term "prophet" is often has to do with religious prophecy.
 
 [01:31:40] Art Bell:  
 It's true, and in fact, the Christians, of course, and I'm sure you've heard this a million times. And once is that why any prophet who is short of 100% accuracy is a false prophet. You've heard that, right?
@@ -1327,7 +1327,7 @@ Right,
 And so I mean that's part of the problem that the earthquakes are caused in different ways. So what my hope is is that scientists, seismic scientists, will start taking this seriously, and instead of you know standing there with their arms folded and peering down over their glasses at these people they call themselves psychics, being judgmental, that they'll try to work with them so as to create a new science of seismology. I think there's so much more to be learned, and that the present physical methods have petered out. They just you know don't seem to go anywhere.
 
 [01:45:11] Art Bell:  
-Well, the big problem, of course, is repeatability. The scientists they want repeatability. They if they see it happen once, they say, " interesting."
+Well, the big problem, of course, is repeatability. The scientists they want repeatability. They if they see it happen once, they say, "interesting."
 
 [01:45:20] Alan Vaughan:  
 Yeah. Well-
@@ -1354,7 +1354,7 @@ Yeah, well, as I say, in December I'll take a closer look at this and see now wh
 California is not falling in the ocean, but a lot of buildings.
 
 [01:46:05] Alan Vaughan:  
-Well, you know that whole thing was started by some by a geologist who wrote a book, a little pamphlet about Edgar Cayce's predictions. And what Cayce had said was that there will be inundation by earthquakes, meaning a lot of earthquakes. But the geologist put in the word " caused by," making it sound like a water inundation. And that started it. No, I don't think California is in any danger, whatever, falling into the sea. I think all those predictions have they just become part of the cult shared.
+Well, you know that whole thing was started by some by a geologist who wrote a book, a little pamphlet about Edgar Cayce's predictions. And what Cayce had said was that there will be inundation by earthquakes, meaning a lot of earthquakes. But the geologist put in the word "caused by," making it sound like a water inundation. And that started it. No, I don't think California is in any danger, whatever, falling into the sea. I think all those predictions have they just become part of the cult shared.
 
 [01:46:44] Art Bell:  
 And in some cases, wishful thinking.

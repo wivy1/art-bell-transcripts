@@ -1554,7 +1554,7 @@ Hello there, Vern.
 I was wondering when somebody was some authority is going to have the. I'm kind of nervous, but when somebody was some authority is going to have the balls to say that mosquitoes can spread AIDS.
 
 [01:19:31] Art Bell:  
-Well, I would say that. Thank you, Vern. That when they discover that to be a scientific truth, they would have no problem saying that, or maybe they would. I don't know. That mosquitoes can spread AIDS. I always thought that it would be so. Why would it not be so? Mosquitoes take blood from one person, and they don't exactly deposit it in the other, but surely a bit of that blood could mix with the next victim of the bite. So, I've always thought it possible. Yet I think there is not yet scientific proof. But I mean, how do they know? I mean, if somebody comes down with AIDS, minus a lifestyle difficulty, homosexuality, or IV drug use or something like that. I think the tendency, even if a person says, "Well, I'm not homosexual," or " I'm not an IV drug user," the tendency is to say, "Well, I bet they were." So, how would we know? That's the real question. How would we know? East of the Rockies, you're on the air.
+Well, I would say that. Thank you, Vern. That when they discover that to be a scientific truth, they would have no problem saying that, or maybe they would. I don't know. That mosquitoes can spread AIDS. I always thought that it would be so. Why would it not be so? Mosquitoes take blood from one person, and they don't exactly deposit it in the other, but surely a bit of that blood could mix with the next victim of the bite. So, I've always thought it possible. Yet I think there is not yet scientific proof. But I mean, how do they know? I mean, if somebody comes down with AIDS, minus a lifestyle difficulty, homosexuality, or IV drug use or something like that. I think the tendency, even if a person says, "Well, I'm not homosexual," or "I'm not an IV drug user," the tendency is to say, "Well, I bet they were." So, how would we know? That's the real question. How would we know? East of the Rockies, you're on the air.
 
 [01:20:39] Caller 21 (Kevin):  
 Hello.
@@ -1713,7 +1713,7 @@ And by the way, if you want a copy of the Major Dames's interview, which everybo
 [01:26:37] Art Bell:  
 Good morning everybody. I'm Art Bell, and we're roaring through the night. I just spent the better part of that newscast, the better part of it, concentrating on my remote viewing target. We're providing you with a remote viewing target. We're trying another remote viewing experiment. Still hyped up because of Major Dames's appearance here, and so I've got an item that I brought into the room. that nobody could guess in a million years, unless you really can see it. And what I suggest is you draw it or send me email. Fax it to me. My fax number is area code 702-727-8499. Draw what you think you see. 702-727-8499. If anybody hits this, then there is no doubt about it. Remote viewing is real. Or send me email at the artbell at aol dot com. Artbell at aol dot com. And as much as I'm able during the show, I'm glancing over and really boring in and concentrating on this object. So email or fax if you can. Otherwise, the news of the day: ValuJet flies no more. The FAA shut them down at midnight. I guess that was Eastern time. And there's something about this that really bothers me. All of a sudden, ValuJet is not airworthy after they have checked after the fact of the crash. I remember the day after the crash, FAA said ValuJet has met all safety qualifications; they are safe to fly.
 
-Remember that? Now they're not. Earthquake, 7.9, near the Banda Sea, the Flores Islands, and that's way down in Indonesia, east of Java, Indonesia. Seven point nine-that's a big earthquake. You should note it. Scientists seeking to unlock the secrets of Mount Vesuvius, due to blow up anyway, are going to rattle one of the world's most famous and potentially deadly volcanoes next week with eight tons of high explosives. How would you rate that idea? As great, super, fun, or potentially disastrous? They're going to do it. Church fires, Rocky Point, North Carolina, number thirty-three, predominantly a black church that stood for a hundred and thirty-three years, now gone. Russian elections, Yeltsin and Zyuganov in a runoff, that has a certain rhyming, rhythmic rhyme to it, doesn't it? Yeltsin and Zhirinov in a runoff, and the deal maker will be Lebed, the general who got about 15%. Looks like he'll join up with Yeltsin. They asked him would he join up instead with Zhirinov. He said never, never with the communists. So it looks like Yeltsin may be safe, but you never know. It may be Zhirinov may be that Zhirinov cannot attract Lebed's voters, whether Lebed invites them or not. So we'll just have to see. And a lot of other news. The first lady looks like the ultimate target of Whitewater. I told you. I told you. I told you. And if she is indicted for something like obstruction of justice, which is the avenue they are proceeding down, what do you think that would mean for the president? Would he pardon her? Would he let her twist slowly in the breeze? Would he go on 60 Minutes and say, " Well, yes, there have been mistakes in our marriage, this being the latest, but I'm still a good president"? What would he do?
+Remember that? Now they're not. Earthquake, 7.9, near the Banda Sea, the Flores Islands, and that's way down in Indonesia, east of Java, Indonesia. Seven point nine-that's a big earthquake. You should note it. Scientists seeking to unlock the secrets of Mount Vesuvius, due to blow up anyway, are going to rattle one of the world's most famous and potentially deadly volcanoes next week with eight tons of high explosives. How would you rate that idea? As great, super, fun, or potentially disastrous? They're going to do it. Church fires, Rocky Point, North Carolina, number thirty-three, predominantly a black church that stood for a hundred and thirty-three years, now gone. Russian elections, Yeltsin and Zyuganov in a runoff, that has a certain rhyming, rhythmic rhyme to it, doesn't it? Yeltsin and Zhirinov in a runoff, and the deal maker will be Lebed, the general who got about 15%. Looks like he'll join up with Yeltsin. They asked him would he join up instead with Zhirinov. He said never, never with the communists. So it looks like Yeltsin may be safe, but you never know. It may be Zhirinov may be that Zhirinov cannot attract Lebed's voters, whether Lebed invites them or not. So we'll just have to see. And a lot of other news. The first lady looks like the ultimate target of Whitewater. I told you. I told you. I told you. And if she is indicted for something like obstruction of justice, which is the avenue they are proceeding down, what do you think that would mean for the president? Would he pardon her? Would he let her twist slowly in the breeze? Would he go on 60 Minutes and say, "Well, yes, there have been mistakes in our marriage, this being the latest, but I'm still a good president"? What would he do?
 
 [01:30:33] Art Bell:  
 I will indeed get on the air on ham radio. When I get off the air this morning at 4:00 a.m. Pacific time, I will get on 3.885, 3.885 lower sideband, and say hello to a bunch of you out there. How about that? When I get off the air, 3.885, 3.885 lower sideband.
@@ -1757,7 +1757,7 @@ If you think really hard about it, what he really said was, "Let there be light.
 Yeah. Okay. Well, well, let there be light, but I mean, who, who, who was he talking to when he said, "Let us create man in our in our own image"? And I really how about the angels? Well, did he just have them as companions? I just thought he was kind of all alone in a vacuum.
 
 [01:33:04] Art Bell:  
-Well, look, you're asking me questions that my son asked me, and I can't answer them. I don't know. I just took my best stab at it. Angels, maybe. Archangels. That's a pretty good guess, actually. And and once again, when you consider no time, no light, a good first line is " Let there be light." First time caller line, you're on the air. Hi.
+Well, look, you're asking me questions that my son asked me, and I can't answer them. I don't know. I just took my best stab at it. Angels, maybe. Archangels. That's a pretty good guess, actually. And and once again, when you consider no time, no light, a good first line is "Let there be light." First time caller line, you're on the air. Hi.
 
 [01:33:32] Caller 26 (Sundae):  
 Oh, hi, Art Bell. I’m so happy to talk to you. This is Sundae in Fairbanks, Alaska.
@@ -4729,7 +4729,7 @@ Yeah, and he'll come right back and win. But let me tell you something. D’Amat
 No, he's not.
 
 [03:05:35] Dr. Democrat:  
-Yeah. On January 26, Hillary testified at the grand jury. When she came out of that meeting, the media asked her, " Would she be willing to testify in front of a D’Amato's committee?" She said, "Yes." She's waiting for an invitation.
+Yeah. On January 26, Hillary testified at the grand jury. When she came out of that meeting, the media asked her, "Would she be willing to testify in front of a D’Amato's committee?" She said, "Yes." She's waiting for an invitation.
 
 [03:05:49] Art Bell:  
 Yeah.
@@ -4975,7 +4975,7 @@ Yeah. Well, it ain't over.
 Yeah, I know.
 
 [03:13:56] Art Bell:  
-Far from. And as I told Doc, he's going to. He better start saying the phrase " criminal referrals." And
+Far from. And as I told Doc, he's going to. He better start saying the phrase "criminal referrals." And
 
 [03:14:03] Caller 197:  
 it's going to rub off hard.
@@ -5164,7 +5164,7 @@ What?
 I never said any such thing.
 
 [03:17:36] Caller 201 (Mitch):  
-Well, I have to disagree with you there because I was the person that you were speaking to on the phone, and I asked you straight up, " Do you believe in the Antichrist and and the Mark of the Beast?" And your answer was an unequivocal no.
+Well, I have to disagree with you there because I was the person that you were speaking to on the phone, and I asked you straight up, "Do you believe in the Antichrist and and the Mark of the Beast?" And your answer was an unequivocal no.
 
 [03:17:48] Art Bell:  
 Well, then then I was joking with you.

@@ -1784,7 +1784,7 @@ Okay. Okay,
 Sorry about that. Just a question that has to do with this whole ice age and with the volcanic eruptions and what have you. I've been listening to your program for some time in terms of this Planet X thing coming through, and what's occurring.
 
 [02:26:09] Art Bell:  
-Do you also, sir, see the similarity of not just Planet X, but I mean what the Hopi say, what so many others on this program have said about roughly the same timeline.
+Do you also, sir, see the similarity of not just Planet X, but I mean what the Hopi say, what so many others on this program have said about roughly the same timeline?
 
 [02:26:20] Caller 12 (Brent):  
 Very very much so. This 3,600 year thing. If it's on a rotational orbit and it's coming within 20 million miles of Earth, and if for if we do buy into the idea of it being about two to three to five times the size of the Earth, you look at what the Moon does, just in terms of the pull on the tides. If we have a planetary body coming within that distance of the Earth,

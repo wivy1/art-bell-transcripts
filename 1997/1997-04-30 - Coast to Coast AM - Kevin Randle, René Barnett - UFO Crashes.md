@@ -1243,7 +1243,7 @@ There's a large number of radar cases.
 I actually had the audio of that. It was incredibly compelling. I've still got it somewhere.
 
 [01:47:52] Kevin Randle:  
-And and see that's the thing. Arthur C. Clarke, for example, on his program " Mysterious Universe," whatever the name of it is, said at one point that he was inclined not to believe in UFOs because there were no radar cases, and and my response is always, and first of all, even if there were no radar cases, doesn't our stealth technology render that argument obsolete? But secondly, there are some very very compelling radar cases that suggest the objects, multiple sites, multiple radar sites, multiple witnesses, aircraft intercepts of these things in a single incident. That's extremely important, and I think Bentwaters it ranks right up there as one of the important cases because of the credibility of witnesses such as Colonel Halt.
+And and see that's the thing. Arthur C. Clarke, for example, on his program "Mysterious Universe," whatever the name of it is, said at one point that he was inclined not to believe in UFOs because there were no radar cases, and and my response is always, and first of all, even if there were no radar cases, doesn't our stealth technology render that argument obsolete? But secondly, there are some very very compelling radar cases that suggest the objects, multiple sites, multiple radar sites, multiple witnesses, aircraft intercepts of these things in a single incident. That's extremely important, and I think Bentwaters it ranks right up there as one of the important cases because of the credibility of witnesses such as Colonel Halt.
 
 [01:48:35] Art Bell:  
 Top three, top five.

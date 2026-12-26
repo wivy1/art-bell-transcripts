@@ -3266,7 +3266,7 @@ It's all a matter of political will. The only thing that's going to get us to go
 Gotcha. All right, Wildcard line, you're on the air with Richard. Hello.
 
 [03:39:35] Caller 6:  
-Hello. I've got a quick question for Richard. Do you think that the privatization of space exploration might have a significant effect on how fast we get to Mars, and whether or not we, as a race, will admit that there's anything there.
+Hello. I've got a quick question for Richard. Do you think that the privatization of space exploration might have a significant effect on how fast we get to Mars, and whether or not we, as a race, will admit that there's anything there?
 
 [03:39:56] Richard C. Hoagland:  
 Not in the short term, unless there was a dramatic breakthrough in the form of you know private anti-gravity, some hyper-dimensional technology that was put together with corporate money or private sponsorship or whatever. Because it looks like NASA has chosen the nuclear route, which means they're not going to disclose these technologies that like the thing that flew over Art, you know, and Ramona that night many years ago.

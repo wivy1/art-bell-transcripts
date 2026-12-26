@@ -1267,7 +1267,7 @@ Cheryl.
 Yes.
 
 [01:46:43] Caller 18 (Max):  
-First of all, I'm 18 years old. I came to terms with my sexuality about two years ago, and in that time, I've been somewhat out in the gay community, both in Phoenix and then here in New York City, and I've experienced, you know, the extreme, in-your-face type of people that are gay. You know, that that feel that that is, you know, the biggest thing in their life, and and they have to force that up on people. But then I've been able to also experience homosexuals and bisexuals who just want to live " quote unquote" a normal life as much as as that is possible now, and and that includes definitely finding someone and engaging in a relationship with that person, a one on one relationship, you know that includes truth and honesty and and all the things that you would find in a heterosexual marriage, and and you know that would be my primary reason for engaging in in a homosexual marriage would be just to to share those same truths and and and and that bond and that love.
+First of all, I'm 18 years old. I came to terms with my sexuality about two years ago, and in that time, I've been somewhat out in the gay community, both in Phoenix and then here in New York City, and I've experienced, you know, the extreme, in-your-face type of people that are gay. You know, that that feel that that is, you know, the biggest thing in their life, and and they have to force that up on people. But then I've been able to also experience homosexuals and bisexuals who just want to live "quote unquote" a normal life as much as as that is possible now, and and that includes definitely finding someone and engaging in a relationship with that person, a one on one relationship, you know that includes truth and honesty and and all the things that you would find in a heterosexual marriage, and and you know that would be my primary reason for engaging in in a homosexual marriage would be just to to share those same truths and and and and that bond and that love.
 
 [01:48:12] Caller 19 (Cheryl):  
 Well, and I understand that, and and my problem with the gay marriage is that I do think that as a society we do set limitations to freedom. I just say to say having the freedom word, you know, I think that that can be a cop out because we could use that for to justify any behavior.
@@ -1294,10 +1294,10 @@ But what about? And I'll just say, my speaking as a gay person, my individual ri
 Right? And well, I agree with you that you should have every right to be that part. You know, if you're that chosen person to be there, that number one person in someone's life, I think that those changes could be affected in other ways than just embracing the concept of gay marriage. I mean, it's almost like you can, you know, there can be those kind of legalities can be changed without just accepting the fact that this minority, very small minority of you know, of marriage is going to be accepted.
 
 [01:51:40] Art Bell:  
-But Cheryl, I want to jump in and say how legally, you know, I'm thinking about this too. He brought up a good point-the hospital thing. You go into the hospital, your partner's there, and you cannot go in because only " quote immediate family," I think is the phrase they usually use, is allowed in. So that person wouldn't be allowed in. How do you change that without changing the definition of family?
+But Cheryl, I want to jump in and say how legally, you know, I'm thinking about this too. He brought up a good point-the hospital thing. You go into the hospital, your partner's there, and you cannot go in because only "quote immediate family," I think is the phrase they usually use, is allowed in. So that person wouldn't be allowed in. How do you change that without changing the definition of family?
 
 [01:52:04] Caller 19 (Cheryl):  
-You well, you just don't use the word " legal family." Use " close inner circle," whatever. Look at the changes. I mean, changes have been made everywhere. In just like a, you know, an apartment can no longer you can own private property, and you cannot say a certain person cannot live there. There are changes that have been enacted all over, and I think that those changes can be made. I mean, if it's a definition of semantics, I think that people-but
+You well, you just don't use the word "legal family." Use "close inner circle," whatever. Look at the changes. I mean, changes have been made everywhere. In just like a, you know, an apartment can no longer you can own private property, and you cannot say a certain person cannot live there. There are changes that have been enacted all over, and I think that those changes can be made. I mean, if it's a definition of semantics, I think that people-but
 
 [01:52:32] Art Bell:  
 It's not. It's real. For example, Social Security, Cheryl.
@@ -1330,7 +1330,7 @@ Sure,
 Sure. One thing I can say is, for you, I do believe it's natural to have the homosexual tendency. I believe, and I have to say, this is a change I've had in the last few years. But I have come to believe that this is, you know, something occurring within the individual, and it's not just a matter of environment, you know. But it's still not natural. It's not a natural occurrence. It is within the individual. It's like it's an abnormality. What makes something
 
 [01:56:47] Caller 18 (Max):  
-What makes something natural and and unnatural? Okay, if if I, you know, as I think back as far as I can think, and I've always known, you know, that I was, you know, first of all, " quote unquote" different, and then, you know, and then, okay, I've been able to realize what that difference is, you know, and accept that difference.
+What makes something natural and and unnatural? Okay, if if I, you know, as I think back as far as I can think, and I've always known, you know, that I was, you know, first of all, "quote unquote" different, and then, you know, and then, okay, I've been able to realize what that difference is, you know, and accept that difference.
 
 [01:57:13] Art Bell:  
 I can tell you what contributes to the psychology of it a little bit. When you're talking about natural, talk about reproduction, the plumbing is obvious. Right. Physiology. Yeah, all of that is obvious. That's what seems the natural function. Religious convictions aside, just the plumbing alone tells you what seems to be natural.
@@ -2182,7 +2182,7 @@ You were talking about the Constitution. Constitution,
 Yes.
 
 [02:50:16] Caller 32 (Don):  
-In the preamble, it says, "And secure the blessings of liberty to ourselves and our posterity." I looked up " posterity." It says, "Descendants, seed, breed, children, heirs, rising generation."
+In the preamble, it says, "And secure the blessings of liberty to ourselves and our posterity." I looked up "posterity." It says, "Descendants, seed, breed, children, heirs, rising generation."
 
 [02:50:32] Art Bell:  
 Well, yeah, but the

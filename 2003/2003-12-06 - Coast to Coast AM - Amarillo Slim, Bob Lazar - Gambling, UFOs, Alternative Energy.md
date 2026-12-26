@@ -272,7 +272,7 @@ So I went over there, and they determined that if I smoked in the hall there at 
 Uh-huh.
 
 [00:19:22] Amarillo Slim:  
-So I lit me a cigarette, and I was unable to pay my fine, so it looked like it was on the square, and they put me in there with this fella, and we were sitting on the edge of a little old-I guess you'd call it a bunk-because there's one below and one above. There was a little bench in the front of us, and this guy knew who I was, or he heard some stories about me. And he said, "My God, I bet you could get us some coffee." I said, "Well, probably." " What do you want?" He said, "Man, I'm a coffee hound. I know you are. Let's have some coffee." I said, "Okay." We hollered for what they call the jailer-that's the guy with the keys, I guess. He came back there, and I told him we wanted some coffee, and this guy said, "Slim! I use cream and sugar both." So I said, "Well, can you get us some cream and sugar?" And the guy said, "Yeah." So he brought us some, but the sugar he brought us was lump sugar cubes. Yeah, sure, sure. You've probably seen them.
+So I lit me a cigarette, and I was unable to pay my fine, so it looked like it was on the square, and they put me in there with this fella, and we were sitting on the edge of a little old-I guess you'd call it a bunk-because there's one below and one above. There was a little bench in the front of us, and this guy knew who I was, or he heard some stories about me. And he said, "My God, I bet you could get us some coffee." I said, "Well, probably." "What do you want?" He said, "Man, I'm a coffee hound. I know you are. Let's have some coffee." I said, "Okay." We hollered for what they call the jailer-that's the guy with the keys, I guess. He came back there, and I told him we wanted some coffee, and this guy said, "Slim! I use cream and sugar both." So I said, "Well, can you get us some cream and sugar?" And the guy said, "Yeah." So he brought us some, but the sugar he brought us was lump sugar cubes. Yeah, sure, sure. You've probably seen them.
 
 [00:20:18] Art Bell:  
 Yeah, of course.
@@ -2399,7 +2399,7 @@ There's going to be a place
 To keep an open mind.
 
 [02:42:13] Art Bell:  
-There's going to be a place, Bob, where the metaphysical or something in the metaphysical square on meets science, and science suddenly will say, "Oh my God, there is another side," or " Oh my God, we really now suddenly have proof to some degree of a soul, some way to prove something in the metaphysical." Who knows what it might turn out to be? But somewhere, science and metaphysical will suddenly meet. I predict it. First time caller line, you're on the air with Bob Lazar.
+There's going to be a place, Bob, where the metaphysical or something in the metaphysical square on meets science, and science suddenly will say, "Oh my God, there is another side," or "Oh my God, we really now suddenly have proof to some degree of a soul, some way to prove something in the metaphysical." Who knows what it might turn out to be? But somewhere, science and metaphysical will suddenly meet. I predict it. First time caller line, you're on the air with Bob Lazar.
 
 [02:42:43] Caller 6 (Ken):  
 Hello. Hi, this is Ken in Salt Lake, and I'm just loving your program. You guys are both wonderful.

@@ -18,7 +18,7 @@ Linda, let me interrupt just for a second. Yeah. Underground tunnels and shelter
 [00:02:05] Linda Moulton Howe:  
 Right. Well, the man I interviewed gets into this. And remember when I talked with Program Manager John Heckscher four months ago, he described this wording that was in the 1995 defense authorization budget in a Senate bill, in which Heckscher, the program manager for HAARP, explained to us that he had no congressional funding for 1995 without Pentagon approval from its counterproliferation division, which was supposed to embrace this idea of looking for underground tunnels, shelters, and structures. Because, as Heckscher said, someone had put that wording in the Senate defense authorization bill as being imperative to HAARP going forward, but he himself said he was not certain about what those words intended.
 
-Now, so far we're at April, and in the last four months, residual 1994 monies have been used to test HAARP in Gakona, Alaska, even firing the equipment up to one gigawatt of radiated power. Today, I talked with a co-author of a new book about Project HAARP, scheduled for July release, entitled " Angels Don't Play the HAARP," spelled H-A-A-R-P. A new look at Tesla Technologies by Nick Begich and Jeane Manning.
+Now, so far we're at April, and in the last four months, residual 1994 monies have been used to test HAARP in Gakona, Alaska, even firing the equipment up to one gigawatt of radiated power. Today, I talked with a co-author of a new book about Project HAARP, scheduled for July release, entitled "Angels Don't Play the HAARP," spelled H-A-A-R-P. A new look at Tesla Technologies by Nick Begich and Jeane Manning.
 
 Nick Begich was born and raised in Alaska as the eldest son of the late Alaska Congressman and United States Senator Nick Begich Sr., who disappeared without a trace along with Congressman Hale Boggs on October 16, 1973, in a private plane en route between Anchorage and Juneau. Since then, Nick Begich Jr. has had a great concern in the environmental issues in Alaska. Is currently employed by the Anchorage School District and has devoted several years now to studying issues in Alaska, and felt that Project HAARP was too important not to devote a lot of time and research to, and has produced this book with Jeane Manning.
 
@@ -104,7 +104,7 @@ So Nick Begich and Jeane Manning will self-publish their new book about Project 
 All right, go right ahead.
 
 [00:12:34] Linda Moulton Howe:  
-And the number for information about this new book is area code 907 in Anchorage, Alaska, and the number is 249-9111. Again, 907-249-9111. And the title is " Angels Don't Play the HAARP: A New Look at Tesla Technologies."
+And the number for information about this new book is area code 907 in Anchorage, Alaska, and the number is 249-9111. Again, 907-249-9111. And the title is "Angels Don't Play the HAARP: A New Look at Tesla Technologies."
 
 [00:13:08] Art Bell:  
 Angels don't play the HAARP.

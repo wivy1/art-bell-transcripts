@@ -653,7 +653,7 @@ Ah, alright.
 It's not ethical.
 
 [02:33:29] Art Bell:  
-Alright. Then, do you want to react at all to this report that North Korea appears ready to test a nuclear device, perhaps this weekend.
+Alright. Then, do you want to react at all to this report that North Korea appears ready to test a nuclear device, perhaps this weekend?
 
 [02:33:44] Edward A. Dames:  
 Art, I think we're glossing over, we talk about this a lot and the data is solid as far as PSI TECH is concerned, but it's one of the saddest moments, it's going to be one of the saddest moments in history when that happens because it's not going to stop with just one use. We're talking about a war, here. So I just don't want to talk about it anymore, I think. It's a fait accompli. It's a done deal as far as PSI TECH is concerned and there's nothing more that we want to say about it. It's an unfortunate thing but, in terms of indicators and warning, one of the businesses I used to be in, we can save lives, some lives, even if it's a handful of lives, by building up a good track record and then by stating ahead of time what is coming down the pike.

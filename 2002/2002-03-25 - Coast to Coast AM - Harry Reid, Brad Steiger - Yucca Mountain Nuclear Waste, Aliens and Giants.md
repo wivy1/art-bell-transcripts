@@ -1676,7 +1676,7 @@ No, I've never. I guess they never really look close enough. They kind of look m
 By all means, yes. Yes, by all means.
 
 [02:18:28] Caller 3:  
-But where are these things from? Are they like maybe some people survived in ancient, you know, from ancient all those past civilizations and some little bits of DNA were passed down somehow.
+But where are these things from? Are they like maybe some people survived in ancient, you know, from ancient all those past civilizations and some little bits of DNA were passed down somehow?
 
 [02:18:42] Brad Steiger:  
 Well, the extra nipple thing is quite apart from the other things we're discussing. I have heard one time or another from women who had one extra nipple, but the fact that you have two right beneath again, and you know, I will say as Art did no comparison, but we know of course that there are other mammals who do have rows of nipples, and that's I'm amazed that a doctor has never commented on it.

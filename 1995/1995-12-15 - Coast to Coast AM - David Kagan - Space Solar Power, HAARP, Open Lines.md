@@ -431,7 +431,7 @@ Well, the Energy Department claims that the solar power satellite has an inheren
 Of course,
 
 [00:32:59] David Kagan:  
-You read the book by Eugene Burdick, and you'll understand why I shudder whenever I hear the term " fail safe." It usually means just the opposite. But very briefly, let's look at the satellite's fail safe system. I'll be a little technical. Just hope your listeners can bear with me.
+You read the book by Eugene Burdick, and you'll understand why I shudder whenever I hear the term "fail safe." It usually means just the opposite. But very briefly, let's look at the satellite's fail safe system. I'll be a little technical. Just hope your listeners can bear with me.
 
 [00:33:18] Art Bell:  
 Right.

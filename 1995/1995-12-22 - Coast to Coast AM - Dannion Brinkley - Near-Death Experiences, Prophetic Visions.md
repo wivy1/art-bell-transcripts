@@ -346,7 +346,7 @@ Yeah, it's like a real person. And whether you know what he says is real or will
 Oh
 
 [00:42:11] Art Bell:  
-Yeah, Gordon is predicting the probability. Boy, and I hope people underline that word " probability." Now,
+Yeah, Gordon is predicting the probability. Boy, and I hope people underline that word "probability." Now,
 
 [00:42:19] Dannion Brinkley:  
 Well, because we all have the ability to change and alter all of this.
@@ -952,7 +952,7 @@ No, you. What do you see between now and 2004?
 You said you do see some of the wildest stuff in the world, but I see the potential for us as a group, we the baby boomers, a potential group of spiritual warriors that came here that can really change the course of history towards spirituality. And because we must face our own realities, I uniquely among others have seen how the system works and what the reward system is, and why I write and what I talk about is, listen, guys, we're out here and we're going to deal with these things whether we want to or not. We might as well deal with them as they truly are in the spiritual context, which makes everything else less as painful. All right. We're going through the evolution of our government. We don't have a government anymore. It's collapsed.
 
 [01:44:11] Art Bell:  
-All right. But here, Billy from El Paso asks a good question, one that everybody's asking. I'm surprised your guest hasn't mentioned God or His Creator with reference to his near-death experiences. Seems to me that his whole approach is very secular, even with respect to the quote " being" end quote that he saw. Is that the way you would describe what occurred to you? Secular?
+All right. But here, Billy from El Paso asks a good question, one that everybody's asking. I'm surprised your guest hasn't mentioned God or His Creator with reference to his near-death experiences. Seems to me that his whole approach is very secular, even with respect to the quote "being" end quote that he saw. Is that the way you would describe what occurred to you? Secular?
 
 [01:44:36] Dannion Brinkley:  
 Oh no, no. Because you see, man, I said when we were prefacing as we began, I said this is 20 years later. To describe the near-death experience is to describe that there is a great and powerful loving Lord God, and that there is a life after death, and it is a system that is so wonderful and so spiritual. I can't use the term God so much, although I know there is a God, but I didn't see God. I saw the most wondrous series of events in this world of how a person leaves this world, and then as being a hospice volunteer, dying with people and living right there with them as they're breathing in and out their last breaths and the conversations and the things and some I've known for some I got to know for years, some only knew for one day. That how do I take what I've learned and how do I take what I know and apply it in this world every day so that we're growing spiritually before we get to the other side to prepare us, and that's what my whole nature is about. But I mean, that's what I thought we've been talking about. But there is a great and wondrous God. There a great and powerful spiritual nature that is also us. I I

@@ -1266,7 +1266,7 @@ And your guest is obviously a very well-researched individual. Although I don't 
 You want to take that one on, Don?
 
 [01:27:13] Don Zaidle:  
-That is the only thing that I hear more often than something like that is something along the lines of " But my dog's never bitten anybody before." Let me ask you this: Are you a do you work with one of the animal welfare groups, such as the Humane Society, or something like that?
+That is the only thing that I hear more often than something like that is something along the lines of "But my dog's never bitten anybody before." Let me ask you this: Are you a do you work with one of the animal welfare groups, such as the Humane Society, or something like that?
 
 [01:27:34] Caller 4 (Robert):  
 Oh, absolutely not. No.

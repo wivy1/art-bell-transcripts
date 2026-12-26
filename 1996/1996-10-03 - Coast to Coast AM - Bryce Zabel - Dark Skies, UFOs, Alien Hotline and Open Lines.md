@@ -689,7 +689,7 @@ That's right.
 And I think we were relatively successful with that one.
 
 [00:52:25] Art Bell:  
-Where indeed you were. Where does where did you get the title " Dark Skies" and what does it mean, if anything?
+Where indeed you were. Where does where did you get the title "Dark Skies" and what does it mean, if anything?
 
 [00:52:32] Bryce Zabel:  
 Well, I give Brent the credit for that one. I was working on a series that was that had a lot of the precedents to what "Dark Skies" has become. And when Brent and I started throwing things around one day talking about UFOs, he called me the next day. His wife was my assistant at the time, and he called into her and said, "Tell Bryce to think about Dark Skies, and he can use it if he wants it." And of course, that led to our partnership. And and Dark Skies for us now has taken on. Dark Skies means the resistance that begins to form in 1996 after a TV series is put on the air.
@@ -734,7 +734,7 @@ Yes, this is Howard in Rugby, North Dakota.
 Hello there.
 
 [00:55:55] Caller 4 (Howard):  
-Yes, and great show. And Art, I have just have a quick " what if" for you.
+Yes, and great show. And Art, I have just have a quick "what if" for you.
 
 [00:56:02] Art Bell:  
 For me? Yeah. I've got a guess, sir. So do you have? Okay. Bye. Okay. I guess he just decided not to ask. West of the Rockies, you're on the air with Bryce Zabel. Hi.
@@ -1757,7 +1757,7 @@ Of the real situation. So I think we are dramatic proof that of the negation of 
 Well, in one sense certainly that's true, and I think most people understand it is a TV show, but there are a lot of you know true believers out there that are somewhat offended at what it's psychologically doing to the American people. In other words, if we are being prepared for contact, surely that thing yanked from that guy's brain isn't isn't help anybody to walk up to the nearest spaceship, but you're saying they shouldn't.
 
 [01:53:19] Bryce Zabel:  
-Well, yeah, I think. Well, let me put it this way: I, I wish I, if there, maybe there are some people in this country who absolutely know the " quote unquote" truth. I don't know any of them, and I'm certainly not one of them. So I can't really speak for exactly what the truth is, but I, I think we should, and because of that, I think we should proceed with caution, no matter what we're doing. But in terms of, you know, a lot of people talk about the rollout of this information. You bet. Let's assume that there is a rollout that is being, you know, postured for. First of all, I'm not part of it. I'm just a guy doing a TV show. But to the extent that there is a rollout, this is just a you know another part of the cultural landscape that the that rollout will have to deal with.
+Well, yeah, I think. Well, let me put it this way: I, I wish I, if there, maybe there are some people in this country who absolutely know the "quote unquote" truth. I don't know any of them, and I'm certainly not one of them. So I can't really speak for exactly what the truth is, but I, I think we should, and because of that, I think we should proceed with caution, no matter what we're doing. But in terms of, you know, a lot of people talk about the rollout of this information. You bet. Let's assume that there is a rollout that is being, you know, postured for. First of all, I'm not part of it. I'm just a guy doing a TV show. But to the extent that there is a rollout, this is just a you know another part of the cultural landscape that the that rollout will have to deal with.
 
 [01:54:09] Art Bell:  
 I say the same thing. I'm not part of it. I'm just a guy doing a radio show.
@@ -2612,7 +2612,7 @@ Well, maybe they were smarter than we give them credit for. Maybe they knew that
 Well, there's a lot of evidence that states that the Mayans may, in fact,
 
 [02:27:28] Art Bell:  
-Maybe that's where the old expression " both sides of your mouth" maybe that's where it comes from. That could
+Maybe that's where the old expression "both sides of your mouth" maybe that's where it comes from. That could
 
 [02:27:35] Caller 28:  
 Very well be it.
@@ -4052,7 +4052,7 @@ They've been coming down for 20 years.
 Well, maybe they have, or and you know, they have. They did war games out at the base, so I thought, well, what the heck? Maybe it's something out there, but it wasn't, and so maybe this has just been happening all along, and people weren't awake to see it, or they didn't report it. I don't know, but I think it's the same thing.
 
 [03:18:08] Art Bell:  
-Well, it may be, and slowly they may be taking us over, like in Dark Skies. Each time one lands, more people fall victim. Well, I don't know if " victim" is the right word. They become first-time callers. Call area seven o two seven two seven one two two two. No, digestive problems on that line. Wildcard line, you're on the air. Hello.
+Well, it may be, and slowly they may be taking us over, like in Dark Skies. Each time one lands, more people fall victim. Well, I don't know if "victim" is the right word. They become first-time callers. Call area seven o two seven two seven one two two two. No, digestive problems on that line. Wildcard line, you're on the air. Hello.
 
 [03:18:33] Caller 53 (Al):  
 Hello, Art. This is Al from California.

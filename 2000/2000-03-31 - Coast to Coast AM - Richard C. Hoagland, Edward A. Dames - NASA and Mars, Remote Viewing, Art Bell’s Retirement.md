@@ -1006,7 +1006,7 @@ Hi. Hello, I'm calling from Waco, Texas.
 Waco.
 
 [02:13:26] Caller 3:  
-Could you tell me a little bit more about your prediction for the tornado in Houston, and give us a little bit of a time frame, please.
+Could you tell me a little bit more about your prediction for the tornado in Houston, and give us a little bit of a time frame, please?
 
 [02:13:35] Ed Dames:  
 My guess is anywhere from right now to a week from now. That's my best estimate. It's a very big tornado,

@@ -752,7 +752,7 @@ Isn't that interesting?
 I talked to Harry Drew on the Kingman UFO crash. He said that there was radar tracking towers built there. That was, I believe, a couple years after this.
 
 [01:14:56] Art Bell:  
-Do you have any idea why they would have it set in their minds that if UFO had crashed once, it would likely there be another.
+Do you have any idea why they would have it set in their minds that if UFO had crashed once, it would likely there be another?
 
 [01:15:05] Jeremy Meador:  
 Well, I guess in the past they thought that if one UFO had been there, there had been another, or there would be another. They were thinking this because I guess in the past I don't know if it was Roswell or something. They were getting heavy UFO activity in the area where another you have UFO had crashed in the past. I think they were saying it came from. I think Kecksburg was what the guy was saying, but these radar towers they built them on three mountains overlooking Ely. Squaw Peak, ironically, is where the main station was put, where they were seeing those aliens on the mountain, and it's overlooking the crash site of the southern crash site, so I don't know if that's just a coincidence. I kind of think not, but
@@ -989,7 +989,7 @@ That'd be the usual story, sure.
 So I don't exactly know how long they kept that story up, but like I said, it wasn't reported in the newspapers, so I don't exactly know how they were getting that message out at the same time.
 
 [01:41:07] Art Bell:  
-Okay, have you pretty much stuck with the Ely crash, or have you been involved in ufology otherwise.
+Okay, have you pretty much stuck with the Ely crash, or have you been involved in ufology otherwise?
 
 [01:41:16] Jeremy Meador:  
 Well, funny story, really. There's a place called Mount Potosi. It's right outside Las Vegas. It's in between Pahrump and Las Vegas. I guess it's called Potosi.

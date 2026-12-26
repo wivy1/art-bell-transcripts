@@ -241,7 +241,7 @@ I like the name of the goofball who thought this up in the first place. I think 
 I doubt he'd care. Anybody with the egotistical fortitude to do something like this without having an international conference about it isn't going to give two whits about your email.
 
 [00:24:07] Caller 4 (Jessie):  
-But you know the thing about it that really gets me is that if they do this, and I am not convinced that they have the ability to do, but if they do it, who's going to complain? Everybody's going to go, " Oh, geez, this is a really bad idea," and do nothing about it.
+But you know the thing about it that really gets me is that if they do this, and I am not convinced that they have the ability to do, but if they do it, who's going to complain? Everybody's going to go, "Oh, geez, this is a really bad idea," and do nothing about it.
 
 [00:24:19] Art Bell:  
 I'm going to raise hell. I'm going to raise hell. As a matter of fact, if we have appropriate Star Wars weapons, we had to shoot the damn thing out of the sky.

@@ -384,7 +384,7 @@ My guest is Dr. Courtney Brown, a tenured Ph.D. professor at Emory University. H
 Back now to Professor Brown, Professor, if you had not been a tenured Ph.D. at Emory after Cosmic Voyage was published, would they have blown you out of there like a bad dream?
 
 [01:06:25] Courtney Brown:  
-Well, that possibly could have happened, but you know, to give a good story about this, John Mack, the tenured professor of psychiatry at Harvard, Pulitzer Prize-winning author, founder of his department of psychiatry in Harvard Medical School, when he came out a couple years back, year and a half ago, actually, about two years back, with his book " Abduction," which was about the basically one species of E.T.s called Greys.
+Well, that possibly could have happened, but you know, to give a good story about this, John Mack, the tenured professor of psychiatry at Harvard, Pulitzer Prize-winning author, founder of his department of psychiatry in Harvard Medical School, when he came out a couple years back, year and a half ago, actually, about two years back, with his book "Abduction," which was about the basically one species of E.T.s called Greys.
 
 [01:06:56] Art Bell:  
 Yes.
@@ -519,7 +519,7 @@ I say, look, guys, how would you like to have the latest research, two or three 
 That's already going on. There is a remote viewer, that a military remote viewer, Joe McMoneagle, who's out at the who can be, he often shows up in classes at the Monroe Institute, in Faber, Virginia. He's a natural psychic. He's not trained. He's a natural psychic, and he has an accuracy rate of about 80%. But he works for contracts for private companies all the time, and there are a significant number of patents out there where people hire him and some other remote viewers for technology transfer, for both from off from off planet and from the future, and patents are-you know-people are making money on patents with regard to this stuff. There's another professor, such as myself, and this is a full professor at a very prestigious, one of the most prestigious engineering universities colleges in the country. That is getting patent after patent after patent using a remote viewer, and he has actually tried to show some of his colleagues how they're getting the information. The colleagues just don't want to listen. They just say, "Just take your patents. I don't want to know how you get it." But you know, the point is that he, with the remote viewer, have found has as found an ET lab an ET library, believe it or not, a library, and their works on the level of consciousness, and they're just tapping into it.
 
 [01:21:47] Art Bell:  
-All right, we're going to certainly get to that. But again, the ethics. Now, if I go to a company and I say, "Look, guys, I can steal the latest for you." The key word there is " steal." Theft. It is theft. If you, if you're able to remote view somebody else's technology, then assume it for your own. That, doctor, is theft.
+All right, we're going to certainly get to that. But again, the ethics. Now, if I go to a company and I say, "Look, guys, I can steal the latest for you." The key word there is "steal." Theft. It is theft. If you, if you're able to remote view somebody else's technology, then assume it for your own. That, doctor, is theft.
 
 [01:22:08] Courtney Brown:  
 Yeah. Well, you understand that this level of secrecy that you're talking about being broken, only exists within the limitations of our genetic makeup. Once you break that, there are no secrets anymore. I'll give you an example.

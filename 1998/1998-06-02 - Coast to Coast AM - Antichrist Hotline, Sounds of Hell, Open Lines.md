@@ -466,7 +466,7 @@ Oh no, I think it might have geopolitical implications. That well, there I said 
 That's too. I was wondering if you might have spoken to Jim Berkland. Isn't he the geologist that? Yep. Right.
 
 [00:29:47] Art Bell:  
-Jim has not commented on it, although I would welcome his comments on it. Most geologists are afraid to make such a suggestion. Maybe Jim Berkland, in his retired " who cares what I say" kind of mode, might tell us exactly.
+Jim has not commented on it, although I would welcome his comments on it. Most geologists are afraid to make such a suggestion. Maybe Jim Berkland, in his retired "who cares what I say" kind of mode, might tell us exactly.
 
 [00:30:02] Caller 6 (Doug):  
 Yeah, he seems to just that way. Exactly. He's not afraid of the consequences, and I've listened to him several times. I thought he was.

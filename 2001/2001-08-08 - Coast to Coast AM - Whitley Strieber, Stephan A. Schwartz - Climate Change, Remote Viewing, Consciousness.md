@@ -574,7 +574,7 @@ Indeed, indeed, sure. Do you think that it's generally in our modern world, just
 Right.
 
 [00:59:13] Art Bell:  
-Do you think it's a development? Let's see. How can I put this? Do you think that it's an ability that can be developed, or let's face facts, folks, it's either there, or it's not.
+Do you think it's a development? Let's see. How can I put this? Do you think that it's an ability that can be developed, or let's face facts, folks, it's either there, or it's not?
 
 [00:59:29] Stephan A. Schwartz:  
 I think it's exactly like any other creative ability because it is one of the creative abilities in a way. You have an innate potential that you come in with. That's just whatever you got. You know, just like you have musical skills or mathematical skills, and then on top of that, you have intention, and you have the development of a discipline which allows you to access this part of yourself.

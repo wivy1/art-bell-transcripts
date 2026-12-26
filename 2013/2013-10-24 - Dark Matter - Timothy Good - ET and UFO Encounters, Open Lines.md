@@ -958,7 +958,7 @@ All right, all right, thank you. That's too much. So what? It's a UFO. Big deal.
 Let's go to Texas and Ross. Hello, Ross.
 
 [01:54:12] Caller 7 (Ross):  
-Good evening, Art. Pleasure to speak to you. I used to listen to you back in '95 and '96 a lot. And one story I've never forgotten. And I tried to call in during the Time Traveler segment you had a few weeks ago. I couldn't get through, but we all just get through whenever we're supposed to. I've never forgotten about Jonathan or Single Seven, the Rogue Time Traveler. Could you please tell me what happened to him because he went off the radio and I never found out.
+Good evening, Art. Pleasure to speak to you. I used to listen to you back in '95 and '96 a lot. And one story I've never forgotten. And I tried to call in during the Time Traveler segment you had a few weeks ago. I couldn't get through, but we all just get through whenever we're supposed to. I've never forgotten about Jonathan or Single Seven, the Rogue Time Traveler. Could you please tell me what happened to him because he went off the radio and I never found out?
 
 [01:54:42] Art Bell:  
 Listen, I don't know what happened to any of my time travelers, what I can tell you is this: almost all of them disappeared and have been virtually impossible to contact. I've heard rumors that Doctor David Anderson, who was a pretty convincing guy at the time, is still around or may be around, and I've got somebody trying to contact him. But look, almost everybody who claimed to be a time traveler is gone. What that means, I'll let you imagine for yourself.

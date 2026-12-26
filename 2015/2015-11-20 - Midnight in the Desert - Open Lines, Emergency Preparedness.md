@@ -1096,7 +1096,7 @@ Well, I'm glad you got in too, but now that's going to be on my mind, you know, 
 Well, I don't know. I just thought that would be an interesting insight into ghosts because people are kind of, you know, it's just a residual haunting.
 
 [01:21:46] Art Bell:  
-Appreciate your call, thank you, and that will be on my mind for a while now. That's kind of like the " Don't go to the light." It's a trick. I would like to interview John Lear, if for no other reason than to ask him about that quote. I wonder if John still thinks that. I'm sure that he's been on talk shows and people have asked him, right? I wonder if he still believes that's true. All right, let's go all the way out of the country, Tom. Wherever you are, you're on the air. Hello, Tom. Going once, Tom. We have no audio from you. Going twice, Tom, and gone. My guess is that was probably somebody from North America jumping in on the wrong line. First-time caller, line. You are on the air.
+Appreciate your call, thank you, and that will be on my mind for a while now. That's kind of like the "Don't go to the light." It's a trick. I would like to interview John Lear, if for no other reason than to ask him about that quote. I wonder if John still thinks that. I'm sure that he's been on talk shows and people have asked him, right? I wonder if he still believes that's true. All right, let's go all the way out of the country, Tom. Wherever you are, you're on the air. Hello, Tom. Going once, Tom. We have no audio from you. Going twice, Tom, and gone. My guess is that was probably somebody from North America jumping in on the wrong line. First-time caller, line. You are on the air.
 
 [01:22:43] Caller 15 (Mike):  
 Hello, Art. Hi. My name is Mike. I'm in Las Vegas.
@@ -1759,7 +1759,7 @@ How does a rabbit covered with oil jump 15 feet?
 Well, anyway, it bolted and it ran like a rabbit, about 4 feet tall, and it had the ears and everything. 4 feet tall. Well, I saw it, and I sure as hell wasn't hallucinating. I the rest of the street and everything didn't disappear, so I don't believe I was hallucinating. Everything else I saw around me was perfectly the same.
 
 [01:54:11] Art Bell:  
-What a world, eh? Okay, that's a Canadian thing. I think sometimes that's how it begins with them. They're born. The first thing they ever hear is " He's alive," eh? They are quite a breed up there. Let's go to. It looks like North Carolina. Hello, on the phone.
+What a world, eh? Okay, that's a Canadian thing. I think sometimes that's how it begins with them. They're born. The first thing they ever hear is "He's alive," eh? They are quite a breed up there. Let's go to. It looks like North Carolina. Hello, on the phone.
 
 [01:54:35] Caller 23:  
 From the high mountains of Madison County, North Carolina, I bid you greetings, Mister Art Bell. I've been listening to you since 1995.

@@ -203,7 +203,7 @@ Probably not. the I think the Hubble data that we got from the fall of '95 that 
 70 kilometers, still a big piece of ice.
 
 [00:16:56] Alan Hale:  
-Still a pretty big piece of ice. Again, 40 was the most likely value. Again, put that put that word " most likely" in quote marks.
+Still a pretty big piece of ice. Again, 40 was the most likely value. Again, put that put that word "most likely" in quote marks.
 
 [00:17:04] Art Bell:  
 Mm-hmm.
@@ -2997,7 +2997,7 @@ Well, did did you did you just hear the top sixteen signs that your cat may be p
 Yeah, I like the red rum. The
 
 [02:51:39] Art Bell:  
-Right. Well, there. All right. So apply that to your cocker spaniel and don't lock him in a cage. What's the matter with you? Here's an application for the word " poop." Wildcard line, you're on the air. Hello.
+Right. Well, there. All right. So apply that to your cocker spaniel and don't lock him in a cage. What's the matter with you? Here's an application for the word "poop." Wildcard line, you're on the air. Hello.
 
 [02:51:55] Caller 25 (Sam):  
 Yes. Hi.

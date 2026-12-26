@@ -923,7 +923,7 @@ All right, Sean.
 20 years.
 
 [01:04:34] Art Bell:  
-Hold it right there. In addition to that, it was learned the other day that the movie " The Day After Tomorrow," though admitted by Chinese scientists to be collapsed in time frame, the movie is actually now required viewing for Chinese scientists. I said required viewing. I'm Art Bell.
+Hold it right there. In addition to that, it was learned the other day that the movie "The Day After Tomorrow," though admitted by Chinese scientists to be collapsed in time frame, the movie is actually now required viewing for Chinese scientists. I said required viewing. I'm Art Bell.
 
 [01:05:07] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wild Card Line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll-free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll-free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
@@ -1207,7 +1207,7 @@ Music has great power, and I use it to set the mood. Actually, for myself, my gu
 Hey.
 
 [01:30:07] Art Bell:  
-All right, let's keep you up to date on Jeanne. 115 miles an hour. The eye is nearly entirely on land in Florida right now, but this hurricane has not yet begun to lose very much of its power. In other words, we're still at 115 miles an hour, and the hurricane is moving west. Continues to move west and not make that turn. At 954 millibars, again moving west. One correspondent covering all of this in Fort Pierce just used the phrase " intense devastation." So a lot of damage apparently, and we'll have to keep a very close eye on this. I've been following it on CNN, and right now we are going to go back to Sean David Morton, the controversial psychic. But again, Sean, you wouldn't be if you had a hit rate that just didn't do anything for anybody. You wouldn't be controversial, would you?
+All right, let's keep you up to date on Jeanne. 115 miles an hour. The eye is nearly entirely on land in Florida right now, but this hurricane has not yet begun to lose very much of its power. In other words, we're still at 115 miles an hour, and the hurricane is moving west. Continues to move west and not make that turn. At 954 millibars, again moving west. One correspondent covering all of this in Fort Pierce just used the phrase "intense devastation." So a lot of damage apparently, and we'll have to keep a very close eye on this. I've been following it on CNN, and right now we are going to go back to Sean David Morton, the controversial psychic. But again, Sean, you wouldn't be if you had a hit rate that just didn't do anything for anybody. You wouldn't be controversial, would you?
 
 [01:31:08] Sean David Morton:  
 No, that's right, and it's also, you know, the job of prophecy or prediction. If you're right, nobody likes you, and if you're wrong, nobody likes you. So
@@ -1300,7 +1300,7 @@ Rarely do I ever know what it is. For example, when I'm doing the viewing, rarel
 Yep. Yep.
 
 [01:41:38] Sean David Morton:  
-And we now control. You know, you remember too. There's an economic war going on between Europe, the United States, or should we say the North American Union, which is you know all of North and South America and Asia and China, and eventually the idea is to turn it into a 1984 global superstate where you have you know Eurasia, Eastasia, and Oceania, if you will, being the United States and England and Japan. You know, Asia being China as the primary force and mover in Asia. Then, of course, you know, Europe controlling Eastern Europe and Russia, which is exactly. If you read George Orwell's book " Nineteen Eighty-Four," with Emmanuel Goldstein being the the ever present ominous eternal terrorist, the concept of terrorism, which gives the totalitarian nation state an excuse to constantly surveil its citizens for its own safety, if you will.
+And we now control. You know, you remember too. There's an economic war going on between Europe, the United States, or should we say the North American Union, which is you know all of North and South America and Asia and China, and eventually the idea is to turn it into a 1984 global superstate where you have you know Eurasia, Eastasia, and Oceania, if you will, being the United States and England and Japan. You know, Asia being China as the primary force and mover in Asia. Then, of course, you know, Europe controlling Eastern Europe and Russia, which is exactly. If you read George Orwell's book "Nineteen Eighty-Four," with Emmanuel Goldstein being the the ever present ominous eternal terrorist, the concept of terrorism, which gives the totalitarian nation state an excuse to constantly surveil its citizens for its own safety, if you will.
 
 [01:42:26] Art Bell:  
 Are we at the beginning stages of a war with Islam?

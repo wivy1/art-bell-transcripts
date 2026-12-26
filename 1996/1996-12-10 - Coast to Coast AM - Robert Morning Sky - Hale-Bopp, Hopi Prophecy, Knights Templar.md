@@ -668,7 +668,7 @@ But how does a four-year-old assimilate the information at the very beginning of
 Well, we have not shared with her the idea that it's coming to an end. What we have said is it's going to change. As we have, for example, moved from while I was performing, we were living on a guest ranch, and she could go riding on a horse every day. Daughter, it is now changing. We are going to another place, and it's going to be a different way to live. So now she has the warmth. She has a mall that she can go walking around in. And so what we are saying is there is a change now. Yes, we could say daughter, the living on the guest ranch with the horses, it's at an end. It's over, no more. But we prefer to say it's going to change. And I'm going to suggest the Hopi prophecies are telling us just that. I don't believe Planet Earth is going to come to an end. I think that things are going to change. In some cases, I really do believe there will probably be the light switch will probably go off, probably permanently. To some people, it's going to be the end of the world because they can't plug in their hair dryer, they can't plug in their cable TV. That may very well signal the end of the world to them. I'm suggesting it's a change.
 
 [01:43:01] Art Bell:  
-A lot can be wrapped into that word " change," but I certainly follow you. All right, east of the Rockies, you're on the air with Robert Morning Sky. Good morning. Where are you, please?
+A lot can be wrapped into that word "change," but I certainly follow you. All right, east of the Rockies, you're on the air with Robert Morning Sky. Good morning. Where are you, please?
 
 [01:43:10] Caller 3:  
 I'm in Tennessee.

@@ -1580,7 +1580,7 @@ Yep, I understand. A lot of technology came from Roswell.
 Yeah, well, most of the computer stuff came from Roswell.
 
 [01:15:33] Art Bell:  
-And are there, as reported by some, sections of that underground area where there are craft, extraterrestrial craft, and it is rumored beings that are held there.
+And are there, as reported by some, sections of that underground area where there are craft, extraterrestrial craft, and it is rumored beings that are held there?
 
 [01:15:47] Caller 12:  
 Well, they're not held there against their will.

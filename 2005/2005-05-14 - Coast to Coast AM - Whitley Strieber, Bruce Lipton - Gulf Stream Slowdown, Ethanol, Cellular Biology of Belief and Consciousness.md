@@ -521,7 +521,7 @@ Oh yes.
 Oh yes.
 
 [00:59:56] Bruce Lipton:  
-And yet of course, and it's like, well, I'm happy that that happens. There are a lot of people that could have sworn before that Laetrile cured their cancer, and it did. But it wasn't really through the Laetrile. It was that they took it with the belief that this was the most fantastic cancer cure ever, and they started doing this. So the issue is, I mean, how can you do this? And what we're talking about seems like magic. Is like if I change my belief or perception of what I see, I change my biology. And the answer is through the new understanding called epigenetic control. And the word " epi" is key here because that prefix " epi" means above. So the word, and this is a new area of study.
+And yet of course, and it's like, well, I'm happy that that happens. There are a lot of people that could have sworn before that Laetrile cured their cancer, and it did. But it wasn't really through the Laetrile. It was that they took it with the belief that this was the most fantastic cancer cure ever, and they started doing this. So the issue is, I mean, how can you do this? And what we're talking about seems like magic. Is like if I change my belief or perception of what I see, I change my biology. And the answer is through the new understanding called epigenetic control. And the word "epi" is key here because that prefix "epi" means above. So the word, and this is a new area of study.
 
 [01:00:34] Art Bell:  
 Above genetic control.

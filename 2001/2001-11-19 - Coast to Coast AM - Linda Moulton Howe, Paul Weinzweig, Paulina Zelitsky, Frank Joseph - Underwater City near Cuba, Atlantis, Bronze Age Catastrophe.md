@@ -1019,7 +1019,7 @@ Does he
 Not only has he worked with this in the lab. He has now developed a patent using energy system to accelerate growth rate.
 
 [01:49:07] Art Bell:  
-Linda, is there any way in the world, and I'm sure there've been a lot of tests with regard to this, that anybody with boards and chains can produce this effect, no matter how they hop and jump and move around? Is there any even one time evidence that these kind of things have occurred with people with boards and chains.
+Linda, is there any way in the world, and I'm sure there've been a lot of tests with regard to this, that anybody with boards and chains can produce this effect, no matter how they hop and jump and move around? Is there any even one time evidence that these kind of things have occurred with people with boards and chains?
 
 [01:49:31] Linda Moulton Howe:  
 Let me read from Dr. Levengood's own report: quote, "These pronounced growth differences are never observed under normal conditions. What we are observing here is that seeds from the formation samples that showed reduced seed weights are germinating and growing at faster rates than seeds from the sample sets taken outside the formation, and that microwave energies has to have been involved, not people's feet."

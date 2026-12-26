@@ -410,7 +410,7 @@ The first thing I thought, I felt two hands. I felt the fingers and the thumbs o
 And you knew it was not your partner.
 
 [00:32:16] Caller 10:  
-Yeah, it woke me up. The first thing I thought, I said, " oh, somebody's in my truck." Yeah, And I couldn't move. I couldn't move my arms or my legs, and I just started screaming. And it finally let me go. And as I got to thinking about it, it was like somebody was holding me down, not letting me go nowhere. Like maybe it was my guardian angel. I don't know.
+Yeah, it woke me up. The first thing I thought, I said, "oh, somebody's in my truck." Yeah, And I couldn't move. I couldn't move my arms or my legs, and I just started screaming. And it finally let me go. And as I got to thinking about it, it was like somebody was holding me down, not letting me go nowhere. Like maybe it was my guardian angel. I don't know.
 
 [00:32:40] Art Bell:  
 Now, were you by yourself in the truck, or did you have a partner who was driving at the time?
@@ -1169,7 +1169,7 @@ Such a clear voice, obviously feminine. No chance. It was Barbara, right?
 It's not my voice, and it's not Jenny's voice, and we were the only two females in the Brewery Lodge that night.
 
 [01:12:53] Art Bell:  
-All right, listen closely one more time, folks. Here it is. Now listen closely. The " Are you alone?" Part is coming out of nowhere.
+All right, listen closely one more time, folks. Here it is. Now listen closely. The "Are you alone?" Part is coming out of nowhere.
 
 [01:13:13] Unknown Speaker 1 (recording):  
 Are you alone?
@@ -2443,7 +2443,7 @@ Really?
 Now he. This used to be a doctor's office. It was built in the 1800s by a doctor, and he ran his doctor's office out of this house before it was later turned into a photography studio.
 
 [02:34:34] Art Bell:  
-Here we go. That's a little difficult to make out, but I think the word " sick" is quite clear. One more time. Ah, ah, that that one's tough to make out, isn't it?
+Here we go. That's a little difficult to make out, but I think the word "sick" is quite clear. One more time. Ah, ah, that that one's tough to make out, isn't it?
 
 [02:35:17] Barbara McBeath:  
 A little bit, yes.

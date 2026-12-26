@@ -166,7 +166,7 @@ Yeah,
 Pat Robertson was running for president, and it was it became the show became not something to make people feel good about themselves and uplift them. It became a political soapbox for Pat Robertson's policies, and quite frankly, for some time, I had wearied of trying to adjust myself to political positions that I did not myself believe in, and so by that time, it was a parting of the ways. It was just not a comfortable place for me to be, and since Pat had left the show and his son was now in his shoes, the whole complexion of the program changed, and I left, and shortly thereafter Ben Kinchlow left.
 
 [00:19:01] Art Bell:  
-Well, again, I think it's fair to say that Pat Robertson did not say " kill all you evil believers."
+Well, again, I think it's fair to say that Pat Robertson did not say "kill all you evil believers."
 
 [00:19:08] Danuta Soderman:  
 No, he didn't.

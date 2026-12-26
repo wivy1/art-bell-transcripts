@@ -1412,7 +1412,7 @@ Well, I don't think that the people are redistributing the chaos. I think that t
 What, doctor? What if we're all in agreement on a subconscious level that reality is going to be such and such a way, and that between media and religion and other mass consciousness affecting institutions, actually keep it a certain way.
 
 [02:21:30] Art Bell:  
-All right. Let's ask this, doctor. Do you believe it would be possible for a very talented person to inject a concept into non-locality into mass consciousness, whatever you want to call it, to actually inject a concept.
+All right. Let's ask this, doctor. Do you believe it would be possible for a very talented person to inject a concept into non-locality into mass consciousness, whatever you want to call it, to actually inject a concept?
 
 [02:21:56] Russell Targ:  
 You know, I think that that happens on MTV all the time as a way of getting kids to buy the current brand of sugar water that's being sold. I think that television is the principal vehicle we have for injecting concepts into the society.
@@ -1640,7 +1640,7 @@ I was wondering about remote viewing how that helps in finding people that have 
 Gerard Croiset, the famous Dutch psychic, was extremely good at finding missing children. He's world famous and worked with the police.
 
 [02:40:15] Art Bell:  
-But again, we were talking about Osama bin Laden earlier. In other words, you might be able to locate the child, but all you might find out is, well, the child's in a room, and the room looks like this. And is there any way to say determine what happened to them.
+But again, we were talking about Osama bin Laden earlier. In other words, you might be able to locate the child, but all you might find out is, well, the child's in a room, and the room looks like this. And is there any way to say determine what happened to them?
 
 [02:40:30] Russell Targ:  
 A psychic can often tell you what happens to them. I've done some of that. Psychics can often describe what happened to a missing person. If you want to locate where somebody is, it's good to have several psychics working on the geography. A team of psychics very often can locate a hidden thing or a hidden person. One psychic can usually tell you the condition or what happened to the person.

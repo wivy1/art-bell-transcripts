@@ -761,7 +761,7 @@ You know, this is kind of an event unprecedented, I think, in all of our history
 Exactly, exactly. You know, it's something you don't even want to think about. Just you know, keep my fingers crossed that something happens here and they, you know, they come out okay.
 
 [01:13:45] Art Bell:  
-Lyn, you study the weather. You really study the weather very closely. Are there any serious experiments being done anywhere in the world that you know of to alter the course of hurricanes, to affect hurricanes in any way at all.
+Lyn, you study the weather. You really study the weather very closely. Are there any serious experiments being done anywhere in the world that you know of to alter the course of hurricanes, to affect hurricanes in any way at all?
 
 [01:13:58] Lyn Whitlake:  
 I haven't heard anything since those old silver iodide experiments they did back way what was it the fifties? You know, seeding the clouds and all this.

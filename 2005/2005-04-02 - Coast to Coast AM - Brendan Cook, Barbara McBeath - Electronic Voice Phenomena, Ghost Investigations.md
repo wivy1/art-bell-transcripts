@@ -224,7 +224,7 @@ And then that story was later recanted.
 Right.
 
 [00:34:30] Caller 4:  
-Do you think it's possible that Pope John Paul II was physically unable to perform his duties as pope, and that the Vatican wanted to move into a new direction, and that he agreed to step down and then picked April Fool's Day as his departure date, and once they discovered that that was a signal date being April Fool's, they changed it to April the second today.
+Do you think it's possible that Pope John Paul II was physically unable to perform his duties as pope, and that the Vatican wanted to move into a new direction, and that he agreed to step down and then picked April Fool's Day as his departure date, and once they discovered that that was a signal date being April Fool's, they changed it to April the second today?
 
 [00:34:56] Art Bell:  
 Well, in a word, no.

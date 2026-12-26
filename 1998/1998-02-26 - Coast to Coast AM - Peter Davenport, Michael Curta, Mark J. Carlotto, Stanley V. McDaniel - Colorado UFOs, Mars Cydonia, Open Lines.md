@@ -224,7 +224,7 @@ Sulfur, which is unusual. I've talked to a couple of people, and somebody has to
 No, no, okay, I cannot. No, I'm sorry, I was a medic. I got close, but I don't recall the specific odor.
 
 [00:21:33] Michael Curta:  
-Okay, well, at any rate, on that same night, at just about eight minutes after midnight, a local Denver area police officer reports out on patrol. Reports that he saw this object come across the Denver metro area, headed northeast. Reported a large blue fireball, and just about a minute later, a paramedic who was only six blocks from my house reported it going right over his car while he was traveling on a road here, and again headed northeast away from Denver. Then we jump ahead to January 27th. We have another report: a commercial airline pilot flying over southern Wyoming at high noon reports, " quote a ball of flame trailing smoke past his aircraft." He reported to the FAA that this ball of flame created turbulence on his aircraft.
+Okay, well, at any rate, on that same night, at just about eight minutes after midnight, a local Denver area police officer reports out on patrol. Reports that he saw this object come across the Denver metro area, headed northeast. Reported a large blue fireball, and just about a minute later, a paramedic who was only six blocks from my house reported it going right over his car while he was traveling on a road here, and again headed northeast away from Denver. Then we jump ahead to January 27th. We have another report: a commercial airline pilot flying over southern Wyoming at high noon reports, "quote a ball of flame trailing smoke past his aircraft." He reported to the FAA that this ball of flame created turbulence on his aircraft.
 
 [00:22:31] Art Bell:  
 Wow,
@@ -1466,7 +1466,7 @@ Hi, how are you, Art? This is Brian from Phoenix.
 Hi, Brian.
 
 [02:11:54] Caller 9 (Brian):  
-Let's see here. I sent you a CD with my song " The Quickening" on there. Did you get it yet?
+Let's see here. I sent you a CD with my song "The Quickening" on there. Did you get it yet?
 
 [02:12:00] Art Bell:  
 I did indeed.
@@ -1616,7 +1616,7 @@ No booms or bolides, as far as I can tell over here. Just walked home from work 
 Good. Glad you made it safely back. Yes.
 
 [02:16:44] Caller 11 (Pete):  
-Before I talk about time travel, maybe next time you start a fax war, you could ask the faxes to include some sort of legal phrase like " this is a private communication intended not to be transmitted, retransmitted by fax except within your organization." Something like that.
+Before I talk about time travel, maybe next time you start a fax war, you could ask the faxes to include some sort of legal phrase like "this is a private communication intended not to be transmitted, retransmitted by fax except within your organization." Something like that.
 
 [02:17:00] Art Bell:  
 Nobody pays any attention to that crap anyway.

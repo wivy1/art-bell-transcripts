@@ -517,7 +517,7 @@ But I've still got to ask you to be somewhat speculative with regard to motive. 
 Is it our government, which knows that there's information that would be revealed that would be too much for the public to assimilate? Oh, in other words, why hold this information from the public? Why? What's your best guess?
 
 [00:48:53] Richard C. Hoagland:  
-Well, all right, let me develop this in the next half hour. But let me tease now what I think is going on. I think it's all of the above. I think it's religion, because I think what's driving the system here, driving the train, is a cult, a Mars cult, a " we are not from Earth" kind of cult that harkens back to this ancient Egyptian pattern we have talked about over and over again. Oh,
+Well, all right, let me develop this in the next half hour. But let me tease now what I think is going on. I think it's all of the above. I think it's religion, because I think what's driving the system here, driving the train, is a cult, a Mars cult, a "we are not from Earth" kind of cult that harkens back to this ancient Egyptian pattern we have talked about over and over again. Oh,
 
 [00:49:18] Art Bell:  
 Yes.

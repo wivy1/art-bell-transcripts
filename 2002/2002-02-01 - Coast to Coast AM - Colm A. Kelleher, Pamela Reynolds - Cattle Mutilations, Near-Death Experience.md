@@ -206,7 +206,7 @@ Okay.
 But we are we think that this subtraction analysis procedure that we've done, which we think is the first time it's been done in animal mutilation research, we think this is the way to go for you know animals in the future.
 
 [00:17:10] Art Bell:  
-Does this further suggest to you the possibility of some sort of government something.
+Does this further suggest to you the possibility of some sort of government something?
 
 [00:17:25] Colm Kelleher:  
 Not necessarily, but certainly, we're not going to rule that out because we think that there's been multiple indirect clues over the last. We've been doing this kind of research for about five years now, and we're I think we're getting better as time goes on at asking the relevant questions. But in talking with law enforcement people from all around the country, and in some of the stuff that we've found, like this oxindole, for example, there does seem to be some kind of possible human involvement. Now, who that is, we have no idea.

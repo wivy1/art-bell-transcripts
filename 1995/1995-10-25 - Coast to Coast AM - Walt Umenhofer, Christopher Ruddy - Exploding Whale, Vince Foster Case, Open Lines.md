@@ -871,7 +871,7 @@ Well, it was interesting. Mr. Alton said, you know, he said, any time you have a
 Well, of course, of course. So you
 
 [00:51:44] Christopher Ruddy:  
-Why why why the letter doesn't mention suicide or death because Vince Foster apparently didn't write "I'm going to kill myself" or " Goodbye, world."
+Why why why the letter doesn't mention suicide or death because Vince Foster apparently didn't write "I'm going to kill myself" or "Goodbye, world."
 
 [00:51:55] Art Bell:  
 Uh huh. And yet that sounded like kind of a summary note. Nevertheless, I mean, summarizing everything to this point with some something in mind without having said suicide, it did sound kind of final, a summation of the failure or however you want to look at it.

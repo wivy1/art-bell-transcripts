@@ -466,7 +466,7 @@ And this guy was gone.
 Well, you know, in retrospect, looking back on my research over the last 30 years, I think this type of thing is not that extraordinary. There are cases of near death experiences, you know, throughout the ancient literature, and certainly you can find them on `Amazon.com` in great quantity today. And I think that's exactly what happened. Was this patient probably? Probably was dead for some unknown period of time, and for reasons that we just cannot explain, they came back.
 
 [00:46:42] Art Bell:  
-Did this patient have anything to say? I mean, the nurse said he was alive and alert. Now, did he say, "I've been somewhere," or " I just woke up"? I have no memory of what happened, or was it a heart attack? Or, I mean, what? Well,
+Did this patient have anything to say? I mean, the nurse said he was alive and alert. Now, did he say, "I've been somewhere," or "I just woke up"? I have no memory of what happened, or was it a heart attack? Or, I mean, what? Well,
 
 [00:46:58] T. Lee Baumann:  
 Actually, this patient had had senile dementia, so they were not that coherent. You could not communicate well with them.
@@ -738,7 +738,7 @@ That's right.
 And there is absolutely no medical or physiologic explanation for why the dying brain should see light. There are too many occurrences where people undergo unconsciousness or they're put out under general anesthesia, and the typical scenario you hear is everything goes black. It's not that they see light. So so that at least from a medical standpoint, is why I just cannot buy those arguments.
 
 [01:17:21] Art Bell:  
-It always went black for me. I've been under a few times, and it definitely went black. I didn't see any light. All right. There are multiple descriptions of God. you say in terms of light in the Bible and other religious texts. Yeah. What What kind of descriptions lead you? Or where do you see this in Scripture where it refers to light, other than " Let there be"?
+It always went black for me. I've been under a few times, and it definitely went black. I didn't see any light. All right. There are multiple descriptions of God. you say in terms of light in the Bible and other religious texts. Yeah. What What kind of descriptions lead you? Or where do you see this in Scripture where it refers to light, other than "Let there be"?
 
 [01:17:52] T. Lee Baumann:  
 I can give you multiple examples if you would like.

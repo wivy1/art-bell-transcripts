@@ -210,7 +210,7 @@ Ah, Ken, hold on. We're here at the bottom of the hour. There's more, more to th
 Ken tells me Sherry, his girlfriend, is there and prepared to verify everything you're hearing from Ken right now. I'm Art Bell. Don't move.
 
 [00:23:21] Art Bell:  
-Right, back now to Ken. Ken, you know, if I had encountered a radio blaring out " Time to Kill" my child room, hey, that would be when I'd pack up and haul butt, and that's what some people on Fast Blast are saying here. It would be time to go.
+Right, back now to Ken. Ken, you know, if I had encountered a radio blaring out "Time to Kill" my child room, hey, that would be when I'd pack up and haul butt, and that's what some people on Fast Blast are saying here. It would be time to go.
 
 [00:23:39] Ken:  
 Uh huh. Which is that's one of the things that we have been discussing between ourselves and what was going on because something would happen like that or something else, and it seemed like within fifteen to twenty minutes' time that it was like you never even knew it happened. Like there was some type of control, manipulation, whatever it was, the power that this thing had.
@@ -387,7 +387,7 @@ And there's a bite mark that takes six weeks to heal.
 It took six weeks, and he kept putting peroxide, and it, you know, it was quite something.
 
 [00:29:31] Art Bell:  
-You know, I ask Ken, and I'll ask you too, and maybe, maybe you'll have the same answer. But after going in to your son's room and hearing a radio blaring " Time to Kill, Time to Kill," most people would be so out of there, Sherry.
+You know, I ask Ken, and I'll ask you too, and maybe, maybe you'll have the same answer. But after going in to your son's room and hearing a radio blaring "Time to Kill, Time to Kill," most people would be so out of there, Sherry.
 
 [00:29:45] Sherry:  
 Oh, I tried. I was so terrified. I was so scared, and yet it was there was some kind of a power that took over. And Ken was such a skeptic, even though he was hearing the things that were happening, you know, he said, "Well, nothing happens when you're with me."

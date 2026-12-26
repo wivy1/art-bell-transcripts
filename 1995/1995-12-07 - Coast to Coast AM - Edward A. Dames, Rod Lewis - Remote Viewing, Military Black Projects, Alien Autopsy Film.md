@@ -158,7 +158,7 @@ You're wel-
 Enjoy your program.
 
 [00:28:06] Art Bell:  
-Thank you. Militarily, we won the Cold War, and now we are doing what? We're going to have troops in Bosnia, the Golan Heights next. Maybe we could go insert some troops. In fact, why don't we? It's logical between the Cambodian people and the Khmer Rouge. I'm sure there's a zillion other hot spots we could get into if we wanted You look at the news, you look at social behavior in this country, and if you don't see a quickening, as it were, then you're blind. So, I'm just an observer. You know, I'm just a talk show host. I don't pretend to be more. I'm not more. If I have expertise, it is because I concentrate so heavily every day on international and national news, and I've been watching events over many, many years. And there is no question about it. It is quickening. What is it? Where is it headed? I'm not a philosopher. I'm not a religious icon of any sort. I don't have those answers? About as close as I can come to giving you a sense of where I feel we are is my old airplane analogy. You know, the aircraft going across the Pacific Ocean in the old days of the reciprocal engine aircraft, and you can only carry so much fuel. And there was a little red light in the cockpit that comes on and simply says " point of no return." Now, that doesn't mean the plane is going to crash. What it does mean is you now have only enough fuel to go on to your destination. You can't turn around now and go home. You'll go into the water if you do that and crash for sure. So I think humanity's little red light came on some time ago, in the cockpit of the ship of state. How's that? And we are now headed to whatever is going to come next. I don't know what that is going to be. I just know that is where we're going. I know it is insufficient, and I'm giving you a feeling more than I am facts. I can document the speed and acceleration of events, but beyond that, it is speculation regarding where we're going. West of the Rockies, you're on the air.
+Thank you. Militarily, we won the Cold War, and now we are doing what? We're going to have troops in Bosnia, the Golan Heights next. Maybe we could go insert some troops. In fact, why don't we? It's logical between the Cambodian people and the Khmer Rouge. I'm sure there's a zillion other hot spots we could get into if we wanted You look at the news, you look at social behavior in this country, and if you don't see a quickening, as it were, then you're blind. So, I'm just an observer. You know, I'm just a talk show host. I don't pretend to be more. I'm not more. If I have expertise, it is because I concentrate so heavily every day on international and national news, and I've been watching events over many, many years. And there is no question about it. It is quickening. What is it? Where is it headed? I'm not a philosopher. I'm not a religious icon of any sort. I don't have those answers? About as close as I can come to giving you a sense of where I feel we are is my old airplane analogy. You know, the aircraft going across the Pacific Ocean in the old days of the reciprocal engine aircraft, and you can only carry so much fuel. And there was a little red light in the cockpit that comes on and simply says "point of no return." Now, that doesn't mean the plane is going to crash. What it does mean is you now have only enough fuel to go on to your destination. You can't turn around now and go home. You'll go into the water if you do that and crash for sure. So I think humanity's little red light came on some time ago, in the cockpit of the ship of state. How's that? And we are now headed to whatever is going to come next. I don't know what that is going to be. I just know that is where we're going. I know it is insufficient, and I'm giving you a feeling more than I am facts. I can document the speed and acceleration of events, but beyond that, it is speculation regarding where we're going. West of the Rockies, you're on the air.
 
 [00:30:40] Caller 3:  
 Hi, yeah, I had a question. I missed last night's show, and I would really like to hear the facts sent to you by Gordon Michael Scallion in entirety. If you could do it.
@@ -218,7 +218,7 @@ Could I bring up a point?
 Yes, sir.
 
 [00:35:05] Art Bell:  
-In I don't know how many states now, you can go down to your local police department. I now live in one of them, and you can get a concealed permit. You know, after you take a little course, and learn a little bit, and pay a little money. You get a concealed permit. Now, let's talk about the word " concealed." If you have a permit for a concealed weapon, what do you want to do with it? You want to hide it, right? Correct
+In I don't know how many states now, you can go down to your local police department. I now live in one of them, and you can get a concealed permit. You know, after you take a little course, and learn a little bit, and pay a little money. You get a concealed permit. Now, let's talk about the word "concealed." If you have a permit for a concealed weapon, what do you want to do with it? You want to hide it, right? Correct
 
 [00:35:37] Caller 4:  
 Course. That was one of the beautiful points of the law. You see, just because you couldn't import the gun doesn't mean you couldn't import the parts and then assemble it here.
@@ -733,7 +733,7 @@ Most psychics, when you talk to them, will say, "Here is my prophecy," but it do
 Many of my students who are scientists and doctors do subscribe to that. I'm more pessimistic by nature, having been a soldier for many years. I don't think we're going to pull ourselves up by the bootstraps. I think that our our it's a finger in the dike approach to many things, including ozone problem. So I disagree. I think the situation is going to get grim, and that we will not, in fact, rise to the occasion.
 
 [01:19:31] Art Bell:  
-All right. As you look into the collective unconscious, I too share that half-empty glass of water. View with you, by the way, but I'm not sure what lies upon the other side. I simply know that, like the airplane halfway across the Pacific in the old days, the little red light saying " point of no return." That's already on for humanity. We are going to go on to whatever is next. I just don't know what is next. Maybe you do.
+All right. As you look into the collective unconscious, I too share that half-empty glass of water. View with you, by the way, but I'm not sure what lies upon the other side. I simply know that, like the airplane halfway across the Pacific in the old days, the little red light saying "point of no return." That's already on for humanity. We are going to go on to whatever is next. I just don't know what is next. Maybe you do.
 
 [01:19:59] Edward A. Dames:  
 I really don't. I don't think that this is necessarily the forum to discuss that. It involves things that we perceive in the out ears, and they're fairly esoteric. And I don't want to really, as president of SciTech, talk about those things now because they are sort of off the wall, let's say.
@@ -1057,7 +1057,7 @@ Yes, I am.
 All right. Well, again, thank you for being up at this hour. Here's a fact, referring to you. How does this guy know he's not dabbling in the occult? He seems to think it's some kind of high tech. How does he know this? Isn't it just refined fortune telling?
 
 [01:46:46] Dr. Rod Lewis:  
-Well, as a matter of fact, we were just going to comment on that because Ed Dames or Mr. Dames, Major Dames, used the term " a cult," and he said that this scared a lot of people. And he also alluded to that he was able to train these natural psychics using very specific techniques.
+Well, as a matter of fact, we were just going to comment on that because Ed Dames or Mr. Dames, Major Dames, used the term "a cult," and he said that this scared a lot of people. And he also alluded to that he was able to train these natural psychics using very specific techniques.
 
 [01:47:05] Art Bell:  
 Yes.
@@ -1834,7 +1834,7 @@ And there's a physiological and a psychological reason for this. But you're also
 Oh, now that is interesting.
 
 [02:35:51] Dr. Rod Lewis:  
-Now it's interesting that if you go back to the Bible, the Judeo-Christian Bible, the term " tribulation" literally means compression, and it says something in there: those days will be shortened, or something like that.
+Now it's interesting that if you go back to the Bible, the Judeo-Christian Bible, the term "tribulation" literally means compression, and it says something in there: those days will be shortened, or something like that.
 
 [02:36:06] Art Bell:  
 Or which, which to us, of course, appears to be an acceleration or a-
@@ -1882,7 +1882,7 @@ My, my point is, is I don't either. And-
 Well then, I guess I haven't heard the question yet.
 
 [02:37:01] Caller 18 (Scott):  
-What I'm trying to say is is I don't believe that there's. I believe that there's a lot of kids out there singing this song, and they've got this " I don't care" thing in their head.
+What I'm trying to say is is I don't believe that there's. I believe that there's a lot of kids out there singing this song, and they've got this "I don't care" thing in their head.
 
 [02:37:12] Art Bell:  
 Well, that's part of it, though. In my estimation, thank you. In other words, the doctor just said that children are experiencing an acceleration as well, and I guess that would be one protective psychological attitude you could take about what's occurring, Jimmy Jimmy Crackorn, and I don't care.

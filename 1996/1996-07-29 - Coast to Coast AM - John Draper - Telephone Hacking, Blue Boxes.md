@@ -1597,7 +1597,7 @@ Really?
 Yeah.
 
 [01:13:37] Art Bell:  
-Another thing I want to talk to you about, Captain, is they have the National Security Agency in Washington monitors calls. As a matter of fact, President Clinton right now, because of the terrorism and the horrible stuff going on, is lobbying to be able to do even more of it. But I understand that back in Washington and at NSA there is this big computer that monitors randomly zillions of calls going on all at the same time for keywords. What are called keywords. And for example, a word like " kilo," " kilo," or I'm sure " bomb," or you know, words like that. And when the computer catches those words, it flags somebody who then records the caller. The call is recorded automatically and then monitored. Do you know anything about that?
+Another thing I want to talk to you about, Captain, is they have the National Security Agency in Washington monitors calls. As a matter of fact, President Clinton right now, because of the terrorism and the horrible stuff going on, is lobbying to be able to do even more of it. But I understand that back in Washington and at NSA there is this big computer that monitors randomly zillions of calls going on all at the same time for keywords. What are called keywords. And for example, a word like "kilo," "kilo," or I'm sure "bomb," or you know, words like that. And when the computer catches those words, it flags somebody who then records the caller. The call is recorded automatically and then monitored. Do you know anything about that?
 
 [01:14:25] John Draper:  
 I've heard that rumor from many sources.
@@ -3519,7 +3519,7 @@ Well, we were-I was at a party with about three other people, and one of the per
 Now,
 
 [02:16:02] John Draper:  
-I-I was in the other room at the time, and one guy ran in and brought me into the room. He said, "Listen to this." And just as I was walking in, he was saying, "He was saying, ' Sir, we're in the middle of a national crisis.' Sir," he said, " the president." He says, "What's the national crisis?" He says, "Sir, we're out of toilet paper," and he hung up. I put that on the website, so you'll read
+I-I was in the other room at the time, and one guy ran in and brought me into the room. He said, "Listen to this." And just as I was walking in, he was saying, "He was saying, ' Sir, we're in the middle of a national crisis.' Sir," he said, "the president." He says, "What's the national crisis?" He says, "Sir, we're out of toilet paper," and he hung up. I put that on the website, so you'll read
 
 [02:16:29] Art Bell:  
 It in there. You tell me. got Richard Nixon on the phone.
@@ -4765,7 +4765,7 @@ Ah, yeah.
 You see that? Ah, yeah. Lots to read there. Captain Crunch, John Draper is my guest. You're listening to the CBC Radio Network.
 
 [02:58:12] Art Bell:  
-Back now, Captain Crunch. Captain, where did the expression " phreaking" come from?
+Back now, Captain Crunch. Captain, where did the expression "phreaking" come from?
 
 [02:58:20] John Draper:  
 Okay. When I was recently contacted by the Blind Kids, who turned me on to freaking altogether, they call themselves phone freaks. It was sort of like

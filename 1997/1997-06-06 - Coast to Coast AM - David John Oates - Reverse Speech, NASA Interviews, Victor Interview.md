@@ -170,7 +170,7 @@ Yes, yes, I am, sir.
 Okay, good. David, let's see. What would you think is proper to begin with, in terms of trying to give people sort of a beginning idea, those who have not heard it, what reverse speech is.
 
 [00:23:05] David John Oates:  
-Okay. Well, you know, I did have the fire tape queued up, but let's go before that. This is a classic example of what reverse speech is. This is a segment taken 10 years ago, when I first began my work, and I'm saying forwards, I've been suddenly thrust into this role where people come to me and say, "David, I want to know what's going inside my head." Here we go. Been suddenly thrust into this role where I have people coming to me and saying, "David, I want to know what's going on inside my head," and I think, "Funny, hell, you asking me? All I do is play tapes backwards." Right, and I'm not the giver. And where I say forwards, all I do is play tapes backwards. I mean, you play that section backwards and in reverse. I'm saying, "Look at that, all I am inside." There's a little bit of give between the " look at that" and the " all I am inside." So here we go. Look at that, think you can hear that fairly clearly.
+Okay. Well, you know, I did have the fire tape queued up, but let's go before that. This is a classic example of what reverse speech is. This is a segment taken 10 years ago, when I first began my work, and I'm saying forwards, I've been suddenly thrust into this role where people come to me and say, "David, I want to know what's going inside my head." Here we go. Been suddenly thrust into this role where I have people coming to me and saying, "David, I want to know what's going on inside my head," and I think, "Funny, hell, you asking me? All I do is play tapes backwards." Right, and I'm not the giver. And where I say forwards, all I do is play tapes backwards. I mean, you play that section backwards and in reverse. I'm saying, "Look at that, all I am inside." There's a little bit of give between the "look at that" and the "all I am inside." So here we go. Look at that, think you can hear that fairly clearly.
 
 [00:24:02] Art Bell:  
 Quite clear, yes.
@@ -1733,10 +1733,10 @@ Okay. Okay. Now these next two reversals I'm going to play you now are the only 
 That that was another statement that.
 
 [02:18:09] David John Oates:  
-It is, and he's just talking about the video. And in reverse, he says " produced close up." The P on the close up is not all that clear. Produced close up. Produced close up. Can you hear that?
+It is, and he's just talking about the video. And in reverse, he says "produced close up." The P on the close up is not all that clear. Produced close up. Produced close up. Can you hear that?
 
 [02:18:24] Art Bell:  
-What I hear is, I think " produced." I hear that clearly, but I'm not sure about close up.
+What I hear is, I think "produced." I hear that clearly, but I'm not sure about close up.
 
 [02:18:29] David John Oates:  
 I'm not sure of it either, you know. And I really wasn't going to play it, but I figured I should because it's, you know, it's certainly not enough to say the video is fake, but. Right. Produced close up. Anyway, so there we go. For what it's worth, you know. I certainly wouldn't use that reversal to say it was fake. And then the

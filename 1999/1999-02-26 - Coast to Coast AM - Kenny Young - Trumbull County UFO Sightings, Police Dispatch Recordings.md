@@ -3428,7 +3428,7 @@ Good morning, Mr. Bell. This is Tim up in Fairbanks. I have a couple of question
 Hi, Tim.
 
 [02:22:03] Caller 5 (Tim):  
-The tower guy. Now, isn't this guy under some sort of unwritten rule, kind of like the air airliner captains, that even if you see something, it's a hush-hush situation, or else you may lose your job.
+The tower guy. Now, isn't this guy under some sort of unwritten rule, kind of like the air airliner captains, that even if you see something, it's a hush-hush situation, or else you may lose your job?
 
 [02:22:16] Art Bell:  
 You mean the FAA man?

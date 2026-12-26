@@ -1179,7 +1179,7 @@ I would agree with you. I would do exactly the same thing.
 In other words, listen and learn, or learn and listen.
 
 [02:32:54] Laurie Nadel:  
-You know that there've been studies of survivor personalities, and they find that you know the ability to pay attention to that warning or that premonition and take action immediately is one of the characteristics that keeps people alive. There's a story about Winston Churchill. He used to get into his car at a certain time every day, and one afternoon he heard a voice say " jump," so he jumped back, and a bomb went off, and it killed his chauffeur, but he was saved because he listened to that inner voice that just said " jump." And split second warning. Sometimes-
+You know that there've been studies of survivor personalities, and they find that you know the ability to pay attention to that warning or that premonition and take action immediately is one of the characteristics that keeps people alive. There's a story about Winston Churchill. He used to get into his car at a certain time every day, and one afternoon he heard a voice say "jump," so he jumped back, and a bomb went off, and it killed his chauffeur, but he was saved because he listened to that inner voice that just said "jump." And split second warning. Sometimes-
 
 [02:33:32] Art Bell:  
 That one I had not heard. Todd in Oklahoma City, you're on the air with Doctor Nadel.

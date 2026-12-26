@@ -150,7 +150,7 @@ To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The fir
 It is, and we're talking with Greg Williams, who was a prisoner of Al Qaeda for quite a while. Tortured, beheadings went on. You'll hear all about it. The rest of his story, and what a story it's got to be. I mean, you're a homeless guy. You barely make it to the Philippines. You end up going with somebody you probably shouldn't have into a cab where you, no doubt, shouldn't have been. And guys grab you and throw sacks over your head. And I guess that's how it began.
 
 [00:24:29] Art Bell:  
-By the way, we have a customer standing by on our " Let's Make a Deal" line. But right now, back to Greg. Greg, so you're prisoner of Al Qaeda. You didn't really know they were Al Qaeda. In fact, you didn't know who they were. All you had was bag on your head, and they took you on some journey?
+By the way, we have a customer standing by on our "Let's Make a Deal" line. But right now, back to Greg. Greg, so you're prisoner of Al Qaeda. You didn't really know they were Al Qaeda. In fact, you didn't know who they were. All you had was bag on your head, and they took you on some journey?
 
 [00:24:46] Greg Williams:  
 Yeah, I you know I all I knew about the Philippines was about Marcos and the communist guerrillas, so I assumed these were either just bandits or you know communist guerrillas. They took us several hours over the oceans between the islands. Oh. Took us to the island of Basilan, which is one of the islands, home islands of the Abu Sayyaf. And.

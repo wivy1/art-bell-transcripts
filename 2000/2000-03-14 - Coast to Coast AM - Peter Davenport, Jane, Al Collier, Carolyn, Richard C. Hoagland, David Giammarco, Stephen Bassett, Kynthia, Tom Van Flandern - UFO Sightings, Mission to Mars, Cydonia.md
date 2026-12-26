@@ -788,7 +788,7 @@ It kind of comes off that way. It's like this is so outrageous. I mean, to say t
 Oh yeah, and when I asked him about the evidence of you know what the astronauts have you know what they know all you know after spending all these years in space and with NASA and what they found out about you know UFOs and extraterrestrials and whatnot, he kept repeating the phrase "I've been at the water cooler," and he repeated the water cooler at least eight or nine times in one of his answers, and kept putting emphasis on the water cooler that there is no evidence. But I've been at the water cooler, and that's where it is.
 
 [00:58:36] Art Bell:  
-David, when he began repeating again and again the phrase " there is no cover up," the government and NASA are the most open agencies and governments in the world. Did his eyes kind of glaze over?
+David, when he began repeating again and again the phrase "there is no cover up," the government and NASA are the most open agencies and governments in the world. Did his eyes kind of glaze over?
 
 [00:58:51] David Giammarco:  
 No, but they sort of were. It was an intense stare. We'll put it that way. All right. Yeah, he kept when I you know was pressing him on this sort of evidence. He just he kept repeating the phrase you know it's in the it's at the water cooler it's in the hallways yeah you know but without you know without saying anything

@@ -911,7 +911,7 @@ Nothing.
 Okay, here we go again to Los Angeles and Mark. Hi.
 
 [02:55:34] Caller 3 (Mark):  
-Hello, Jim. It's very interesting content you've been putting out here tonight, and it rings true for me. So if it is true, it strikes me that disclosure is a huge thing, and it would clean up. It would. It would if we could get the technologies to clean up the planet and get affordable energy. This is huge, right? So why not start negotiating with these guys and bring in more people and just bypass the leadership of the planet because they're belligerent, right? Get people to go with you. I'd go. I would go. Could you do this? Could you work on different ways to communicate with these guys and perhaps start introducing a mass of people down here to them.
+Hello, Jim. It's very interesting content you've been putting out here tonight, and it rings true for me. So if it is true, it strikes me that disclosure is a huge thing, and it would clean up. It would. It would if we could get the technologies to clean up the planet and get affordable energy. This is huge, right? So why not start negotiating with these guys and bring in more people and just bypass the leadership of the planet because they're belligerent, right? Get people to go with you. I'd go. I would go. Could you do this? Could you work on different ways to communicate with these guys and perhaps start introducing a mass of people down here to them?
 
 [02:56:21] Art Bell:  
 Jim?

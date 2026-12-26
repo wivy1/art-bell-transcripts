@@ -125,7 +125,7 @@ Well, what I would. I mean, it's definitely in a sense non genetic factors. Now,
 Doctor, we're at the bottom of the hour. Sorry, hold the thought on the brain, and we'll be right back. All right, all right. My guest is Doctor Kevin FitzGerald, and he'll be right back.
 
 [00:22:33] Art Bell:  
-My guest is Dr. Kevin FitzGerald from Loyola University, who is a geneticist, Jesuit priest, and bioethicist. What a combo, huh? Ken in Colorado writes, Art, you said " biological sketch" at the beginning of the program. It should have been " biographical sketch." Why didn't he correct you? Well, Ken, because he understands my sense of humor, apparently, which you don't. I mean, consider the subject. Anyway, we'll get back to the good doctor in a moment. We are discussing obviously cloning, and we are going to continue to do that, but we're going to move into other areas shortly. The technical scientific aspect is fascinating, and I want to get that groundwork laid, and then we'll move into some of the doctor's other areas of expertise.
+My guest is Dr. Kevin FitzGerald from Loyola University, who is a geneticist, Jesuit priest, and bioethicist. What a combo, huh? Ken in Colorado writes, Art, you said "biological sketch" at the beginning of the program. It should have been "biographical sketch." Why didn't he correct you? Well, Ken, because he understands my sense of humor, apparently, which you don't. I mean, consider the subject. Anyway, we'll get back to the good doctor in a moment. We are discussing obviously cloning, and we are going to continue to do that, but we're going to move into other areas shortly. The technical scientific aspect is fascinating, and I want to get that groundwork laid, and then we'll move into some of the doctor's other areas of expertise.
 
 [00:23:54] Art Bell:  
 Back now to Dr. FitzGerald and Dr. It seems to me we were saying something about the brain.
@@ -365,7 +365,7 @@ Well, I mean, if you have identical twins, don't you believe that the two of tho
 Indeed, but it was an entirely natural process, and I'm coming at it from the religious point of view. Now, one you might suggest is God's hand at work. The other seems to be man's hand at work.
 
 [00:55:29] Kevin FitzGerald:  
-Right, and I think that was some of the. around the birth of Louise Brown, the " quote unquote" first test tube baby. Since this was a, again, " quote unquote" unnatural method of reproduction, was she going to have, in the popular parlance, a soul? And I don't know exactly what her state of life is at the moment, but she, I gather, a soulful, very normal teenager.
+Right, and I think that was some of the. around the birth of Louise Brown, the "quote unquote" first test tube baby. Since this was a, again, "quote unquote" unnatural method of reproduction, was she going to have, in the popular parlance, a soul? And I don't know exactly what her state of life is at the moment, but she, I gather, a soulful, very normal teenager.
 
 [00:56:02] Art Bell:  
 Yeah,

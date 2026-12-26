@@ -1008,7 +1008,7 @@ What about some other nations that don't have that four-year problem? Are they l
 Well, probably so. But again, the players in this business are those with industry, and I think that in Russia, for instance, Putin is president for life. I don't see him ever giving up that power. So there, you have someone with a longer-term view. But unfortunately, he's got such huge problems. I mean, they teeter on going from a European country to really a backwater third world nation. I've been to Russia several times. I've just been struck by, boy, you know, my whole life as a child, I'm from the '50s. I was scared, scared of Russia and all the Cold War. And when I finally saw the industrial, sort of ineptitude of the place, it just was both funny and really, really sad. I still think that Southeast Asia is one of the big players, but boy, I think India and China are the name of the game for understanding the next century of climate change.
 
 [01:44:48] Art Bell:  
-Mm-hmm. So we will make it through this. Do you think that out on the other side of all of this pain that is almost seems inevitable, there will come this great, wonderful technological society where man has benefited himself and perhaps lives now a longer life, has extended his life through genetic manipulation or whatever.
+Mm-hmm. So we will make it through this. Do you think that out on the other side of all of this pain that is almost seems inevitable, there will come this great, wonderful technological society where man has benefited himself and perhaps lives now a longer life, has extended his life through genetic manipulation or whatever?
 
 [01:45:15] Peter Ward:  
 A little more cynical than that, I wrote another book actually. Since the last time we talked, it's called *The Future of Evolution*, in which I try to just posit what future evolutionary creatures on the planet may look like.
@@ -1200,7 +1200,7 @@ But having said all that, your theory argues against their existence. If that's 
 Well, we certainly argue against complex life. Although we think there may be a multiplicity of bacterial life,
 
 [02:03:34] Art Bell:  
-Or could it be reasonably argued that by NASA that there is even if there's not life out there, that doesn't mean that we shouldn't go.
+Or could it be reasonably argued that by NASA that there is even if there's not life out there, that doesn't mean that we shouldn't go?
 
 [02:03:43] Peter Ward:  
 Well, one of the NASA has a new mission and a mission statement, and one of the aspects of that mission statement is try to make our world better. Certainly, to understand the fates of worlds that didn't do well may at least give us the wisdom and understanding of how not to screw up this particular planet.

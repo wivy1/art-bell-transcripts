@@ -2945,7 +2945,7 @@ I wonder if
 He has made clear the fact that he absolutely believes what he's saying. And
 
 [03:45:23] Caller 34:  
-neither of you read the book " The Body Electric" by Dr. Robert Becker.
+neither of you read the book "The Body Electric" by Dr. Robert Becker.
 
 [03:45:27] Art Bell:  
 All right. Thank you, John.

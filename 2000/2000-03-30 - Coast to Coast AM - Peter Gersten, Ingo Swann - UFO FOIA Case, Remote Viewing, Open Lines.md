@@ -1238,7 +1238,7 @@ Yeah, but they do everything for a reason.
 Yes, but you have really to look into what those reasons might be. You know, and in my mind, anyway, one of those reasons was that they didn't want to have ever have remote viewing connected with anything extraterrestrial, because you put those two things together, and you have a developing situation that these chains of command don't exactly know how to manage from the get-go. Okay, so apparently they had the situation had gotten to a point where there were so many freedom of information inquiries and things like that those people took the extraordinary step of disclaiming it.
 
 [01:34:21] Art Bell:  
-Are you telling me then that at some point in the program, and maybe you'd like to tell me at what point in the program, the people involved became aware of more than just terrestrial information.
+Are you telling me then that at some point in the program, and maybe you'd like to tell me at what point in the program, the people involved became aware of more than just terrestrial information?
 
 [01:34:38] Ingo Swann:  
 Well, actually, I think it was Pat Price. You've heard of him, haven't you?
@@ -1895,7 +1895,7 @@ All of that came through.
 All of that came through. It was just terrible.
 
 [02:28:32] Art Bell:  
-Ingo, I'm looking at my own website right now, and I know you say you've only got two books, but " Penetration" is the first one listed. "Penetration: The Question of Extraterrestrial and Human Telepathy," but it's followed by " The Great Apparitions of Mary."
+Ingo, I'm looking at my own website right now, and I know you say you've only got two books, but "Penetration" is the first one listed. "Penetration: The Question of Extraterrestrial and Human Telepathy," but it's followed by "The Great Apparitions of Mary."
 
 [02:28:49] Ingo Swann:  
 Yes, that's still in print, but I didn't publish that myself.

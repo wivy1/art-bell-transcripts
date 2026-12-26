@@ -908,7 +908,7 @@ Oh, hey.
 Sorry to stop you laughing, but
 
 [01:12:26] Caller 5:  
-Oh, this is the last caller. Yeah. But yeah, I just was turning you on the internet, and I was hearing that you were within the top 25. Radio. Actually, I just kind of caught at the end. Were you saying that within all the radio shows, you're top 25.
+Oh, this is the last caller. Yeah. But yeah, I just was turning you on the internet, and I was hearing that you were within the top 25. Radio. Actually, I just kind of caught at the end. Were you saying that within all the radio shows, you're top 25?
 
 [01:12:46] Art Bell:  
 You know, I have no idea what you're hearing.

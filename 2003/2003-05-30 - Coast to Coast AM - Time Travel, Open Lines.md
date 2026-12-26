@@ -816,13 +816,13 @@ Yeah, but there's always this possibility of terrible error. I mean, hindsight i
 No, no, no. Here's my point. If we look at the methodology, for example, Noah, Abraham, Moses, Elijah, and Jesus Christ. Okay, you got five big ones. You got about the same thing on the scientific side. How do these men differ in their approach to God than the average theologian or professional preacher? Very, very different. They were in no sense professional theologians, and it's like asking an electrician to critique the Einstein's two theories of relativity.
 
 [00:57:34] Art Bell:  
-All right. Well, let me go back to where I was. What criterion would you lay down for saying " aha, the hand of God intervened here"?
+All right. Well, let me go back to where I was. What criterion would you lay down for saying "aha, the hand of God intervened here"?
 
 [00:57:43] Caller 8 (Michael):  
 Well, first of all, you don't put the prover in the position of having to describe.
 
 [00:57:50] Art Bell:  
-You're not answering my question. I asked you straight out. What criterion would you lay down for saying " aha"? A case where God intervened. Straight question.
+You're not answering my question. I asked you straight out. What criterion would you lay down for saying "aha"? A case where God intervened. Straight question.
 
 [00:58:00] Caller 8 (Michael):  
 Well, I have to respond to your question. I was saying I was answering your question directly. You don't put anybody, including yourself, as you're trying to test this question. You don't put anybody in the position of having to, in any sense, describe what God is like. You do this. You say first of all, were there superior human beings? Did they give evidence that there were superior beings above them?
@@ -2852,7 +2852,7 @@ Do you think it's collective? I think you're in the collective. In other words, 
 Oh, absolutely. Not only on the subconscious level, but also on the superconscious level.
 
 [02:42:43] Art Bell:  
-And is that what Princeton is measuring, perchance.
+And is that what Princeton is measuring, perchance?
 
 [02:42:46] Caller 28 (Jay):  
 I think that's what they're trying to measure.

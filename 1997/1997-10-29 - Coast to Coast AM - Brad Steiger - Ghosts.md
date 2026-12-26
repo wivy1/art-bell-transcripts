@@ -455,7 +455,7 @@ I'm sure. You actually put your hand into this manifestation?
 I thought it was a wonderful opportunity, and I couldn't resist. The manifestation was materializing, taking first it started as like swirling mist. Yeah. Then it acquired more body, more body, more body, and then it was kind of like a sparkling outline of a man. And I couldn't resist. I had to put my hand inside, and it was very cold. But see here again, I guess I really felt it was some sort of repetitive pattern. I didn't fear, you know, the ghost was going to grab me, that you know, that sort of thing. I felt
 
 [01:02:02] Art Bell:  
-Was this incident, Brad, before or after the incident that was really scary that you've told me about, where you were lifted off the ground.
+Was this incident, Brad, before or after the incident that was really scary that you've told me about, where you were lifted off the ground?
 
 [01:02:12] Brad Steiger:  
 This was just before. See, I hadn't had that experience.

@@ -2411,7 +2411,7 @@ Well, you're certainly correct. I mean, it wouldn't be growing exponentially if 
 I mean, why would people do this? And what's interesting about it is that it has is that the population who are interested in this of practitioners is about fifty-fifty, male and female.
 
 [02:41:55] Art Bell:  
-Are we going to have a future world, Stephan, where it is so refined and so many people are doing it that literally it does become the end of secrets.
+Are we going to have a future world, Stephan, where it is so refined and so many people are doing it that literally it does become the end of secrets?
 
 [02:42:06] Stephan A. Schwartz:  
 I think I've not asked that question to 2050 viewers, but I would say based on what's going on, we're never going to get to a place where everybody does it because it takes a certain amount of discipline, and there are a lot of people that you know that just don't develop the discipline.

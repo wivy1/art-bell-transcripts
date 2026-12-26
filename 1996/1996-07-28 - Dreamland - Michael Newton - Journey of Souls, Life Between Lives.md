@@ -397,7 +397,7 @@ All right.
 But I, you know, I hope I'm making progress. I like to think of myself as a messenger, a teacher, if you will. And I've been a teacher in my life, and I look upon what I do now as a form of teaching. But you know, I don't know where I am, to be honest with you.
 
 [00:41:46] Art Bell:  
-All right. Souls have seeded Earth in different cycles. What do you think the term " different cycles" is referring to? Cyclic ice ages, cycles of civilization, as in the whole Atlantean business.
+All right. Souls have seeded Earth in different cycles. What do you think the term "different cycles" is referring to? Cyclic ice ages, cycles of civilization, as in the whole Atlantean business.
 
 [00:41:58] Michael Newton:  
 Well, you know, I've had many clients who've gone back into the Stone Age, and some that have gone back even beyond what we know in terms of fossilized remains, back perhaps as close as 150,000 years. Most of my clients who go back early are somewhere between 20 and 50,000 years old in terms of their experience. So we have cycles on Earth to be sure, but all of the people that I have talked to have been in periods of time that that that I can definitely use as chronology in terms of what we know as far as human development. Now, I have never had a subject, for example, who's been on Earth 65 million years ago during the dinosaur age? Never,
@@ -490,7 +490,7 @@ Souls are not restricted to the human mind under those conditions. They may get 
 Hmm.
 
 [00:47:41] Michael Newton:  
-But they are here for the duration. I don't want to take away from the fact that that souls stay with the bodies that they have chosen and have been assigned to them. This is a contract now for the duration. So this theory that we hear about occasionally, you know, of walk-ins, you've probably heard this term. I do not believe that. I simply have not. None of my research has borne out the fact that we voluntarily turn ourselves over to another more advanced soul, for example, to quote, " finish our assignment." I just don't see it.
+But they are here for the duration. I don't want to take away from the fact that that souls stay with the bodies that they have chosen and have been assigned to them. This is a contract now for the duration. So this theory that we hear about occasionally, you know, of walk-ins, you've probably heard this term. I do not believe that. I simply have not. None of my research has borne out the fact that we voluntarily turn ourselves over to another more advanced soul, for example, to quote, "finish our assignment." I just don't see it.
 
 [00:48:14] Art Bell:  
 All right, this sort of comes out of nowhere, and I, if I could remember the source, I would quote it. Maybe you have heard something about it, or maybe the rumor exists in your field of research. There have been a number of scientists who have actually measured at the moment of death about a three-ounce reduction in weight. Are you familiar with that story, urban legend, or I don't know what it is?

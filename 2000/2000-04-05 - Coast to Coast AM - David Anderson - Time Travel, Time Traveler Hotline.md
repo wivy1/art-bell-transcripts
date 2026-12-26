@@ -1262,7 +1262,7 @@ You know, I understand radiation. Is the laser the modulating agent?
 The laser is used. We need a certain amount of energy in the field to maintain it, and that's what the lasers are used to do. Our first model our first actually our first model of our time warp field generator was included three lasers and one we call it an injector sensor array. Our current model we're using right now has 12 lasers and six injector sensor arrays on it. So we actually have 12 lasers that are used to maintain and modulate the field.
 
 [01:05:50] Art Bell:  
-To create such a field, Doctor, are there do you have any concerns about safety? Has that occurred to you as you've been moving through this obvious, this incredible experimentation that I think nobody knew about until now.
+To create such a field, Doctor, are there do you have any concerns about safety? Has that occurred to you as you've been moving through this obvious, this incredible experimentation that I think nobody knew about until now?
 
 [01:06:06] David Anderson:  
 Well, the answer is yes. You mentioned early on baby steps, and that's something that's actually very important to us. A lot of people ask us why haven't we tested this on animals or people yet? And there's two reasons. The first one is the field size is too small, but more importantly, this Doppler effect or this boundary layer problem, where Dopplers energies and frequencies, literally can have very damaging effects on living tissue, and we know.

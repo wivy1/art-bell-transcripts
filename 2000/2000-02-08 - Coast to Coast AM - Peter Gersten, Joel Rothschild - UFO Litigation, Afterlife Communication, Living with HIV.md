@@ -35,7 +35,7 @@ Right. Well,
 Thank you very much, my friend.
 
 [00:06:07] Art Bell:  
-You're very welcome. Now, now for those who were not standing in there, standing room only courtroom. What was it like? Can you give us, you know, a sense of how it came down, and and you know, the expression on people's faces, the tone of their voices, the things that we all can't get from the story.
+You're very welcome. Now, now for those who were not standing in there, standing room only courtroom. What was it like? Can you give us, you know, a sense of how it came down, and and you know, the expression on people's faces, the tone of their voices, the things that we all can't get from the story?
 
 [00:06:25] Peter Gersten:  
 Well, first of all, the energy was great. I had asked my membership to send me positive energy starting at 10 o'clock Arizona time, and the energy was terrific. It was really positive, and the courtroom was packed, and I had some of my closest friends there as supporters. Ted Loman, the deputy director of CAUS, came all the way up, and you know he's legally blind. Came all the way up from Tucson to sit at the table next to me. We had Jim Dilettoso there. We had some of my other friends who showed up, members, of course. And then we had some people that that came in. It's interesting because after I was on your show the other night, before I even hung up, I got a call from an individual who wanted to know if I wanted him to bring his friends down to federal court in order to be rowdy. So I suggested that this is federal court, and I don't think that's in his best interest.
@@ -781,7 +781,7 @@ Okay, and and what does she have as proof? Only her own story. So this is the wo
 Sure.
 
 [01:11:50] Joel Rothschild:  
-The night he died, I got home and it's about two o'clock in the morning. It's a hot California night. I had the air conditioning on. The blinds were drawn. I had blackout shades. My room was pitch black, and I know this is going to sound like a typical life after life story, but there was a light. There was a veiled, dim light above my bed, and he says to me, " You know it's me, don't you?" And I was frozen, absolutely frozen. And in that moment, I was ready to take my life because I had lost my best friend. I had lost all faith, all hope. And he says to me, " I couldn't even move. I couldn't even acknowledge."
+The night he died, I got home and it's about two o'clock in the morning. It's a hot California night. I had the air conditioning on. The blinds were drawn. I had blackout shades. My room was pitch black, and I know this is going to sound like a typical life after life story, but there was a light. There was a veiled, dim light above my bed, and he says to me, "You know it's me, don't you?" And I was frozen, absolutely frozen. And in that moment, I was ready to take my life because I had lost my best friend. I had lost all faith, all hope. And he says to me, "I couldn't even move. I couldn't even acknowledge."
 
 [01:12:35] Art Bell:  
 At the point that this happened, one of the possibilities that you would have to consider is that this was coming from your own mind,
@@ -2627,7 +2627,7 @@ Yes,
 or the rapture theory, he does not advocate it at all, and he considers himself more or less the lone voice in the wilderness, if you will, that he says that it has not anything to do biblically. That that word rapture does not appear.
 
 [03:11:48] Art Bell:  
-Yeah, I know it's very controversial. You know, I've often frequently asked callers, " What would you do if you woke up one day and all the Christians that you knew were gone?" You know, now maybe it ought to be asked the other way around. What if you woke up one day and and all the others were were gone? The only people left down here wandering around, sort of shaking their heads about where everybody had gone, would be the Christians.
+Yeah, I know it's very controversial. You know, I've often frequently asked callers, "What would you do if you woke up one day and all the Christians that you knew were gone?" You know, now maybe it ought to be asked the other way around. What if you woke up one day and and all the others were were gone? The only people left down here wandering around, sort of shaking their heads about where everybody had gone, would be the Christians.
 
 [03:12:19] Caller 25 (Ron):  
 Well, I mean, you know, that would be really different. But then I've often thought of this angle too. In other words, all these years, all these denominations, everything, and if there's this great war going on between good and evil, okay, doesn't it makes a little bit of sense that the enemy, if the enemy is you know the evil forces, and if they had somehow infiltrated all the churches or most all of them, and brought about this particular way of thinking, and from his point of angle or this the rapture is well that it's a way that everybody has been fooled or a lot of people have been fooled, and that yes there's going to be this great fly away into the air, but they're flying away into the wrong hands.

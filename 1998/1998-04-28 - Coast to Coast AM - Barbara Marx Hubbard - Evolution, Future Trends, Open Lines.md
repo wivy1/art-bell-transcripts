@@ -1172,7 +1172,7 @@ I'm in Southern California.
 Welcome.
 
 [01:34:04] Caller 8:  
-Hi. Is it perhaps true that the current conditions that we're facing are a consequence of 2,000 years or so of many, many generations reading Christian dogma, which says prophecizes the end of the world, and that by dealing with time as a reality, that the culminating of this millennium, people are kind of have it in the back of their minds that time is short and that they're going for all they can get without regard for the future.
+Hi. Is it perhaps true that the current conditions that we're facing are a consequence of 2,000 years or so of many, many generations reading Christian dogma, which says prophecizes the end of the world, and that by dealing with time as a reality, that the culminating of this millennium, people are kind of have it in the back of their minds that time is short and that they're going for all they can get without regard for the future?
 
 [01:34:35] Art Bell:  
 That's a very, very good question.

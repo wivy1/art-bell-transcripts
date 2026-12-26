@@ -2290,7 +2290,7 @@ A lot of fear, a lot of hunger, and it's really that's another very important fl
 Yep.
 
 [03:22:22] John Hogue:  
-And it's like I keep seeing these things coming, and I kind of hold my breath when I see them, think, " Wow, we're going to miss the bullet again," and I kind of hope that maybe we'll just keep. You know, early ninety-two, ninety-one was another window of danger, and we just squeaked by there by having. It could have very easily been a nuclear attack from Israel on Iraq, which could have caused Armageddon to start in the early nineties. We missed the bullet there, and we were on a show just a few days before another crisis. Art, remember when Kofi Annan was off to Baghdad?
+And it's like I keep seeing these things coming, and I kind of hold my breath when I see them, think, "Wow, we're going to miss the bullet again," and I kind of hope that maybe we'll just keep. You know, early ninety-two, ninety-one was another window of danger, and we just squeaked by there by having. It could have very easily been a nuclear attack from Israel on Iraq, which could have caused Armageddon to start in the early nineties. We missed the bullet there, and we were on a show just a few days before another crisis. Art, remember when Kofi Annan was off to Baghdad?
 
 [03:22:56] Art Bell:  
 Yes,

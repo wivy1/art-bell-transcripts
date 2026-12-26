@@ -263,7 +263,7 @@ Yeah, see, everyone has to understand the reason you and I were, shall we say, s
 Well, of course, we had David Oates on a long time ago now, and reversed two NASA employees who came on my program. So tonight, I'm sure they're going to be very gratified to hear the tables turn.
 
 [00:22:18] Richard C. Hoagland:  
-Well, they may or may not be, because it's that old phrase, " birds of a feather, flocked, etc." The information I'm alluding to is not reverse speech. It is. It has to do with some new information developed and communicated to me just in the last half hour, from the time we decided to do this, from Tom Van Flandern.
+Well, they may or may not be, because it's that old phrase, "birds of a feather, flocked, etc." The information I'm alluding to is not reverse speech. It is. It has to do with some new information developed and communicated to me just in the last half hour, from the time we decided to do this, from Tom Van Flandern.
 
 [00:22:38] Art Bell:  
 Oh, really? Really?
@@ -668,7 +668,7 @@ And okay, now we've got two reversals here. The first one says, " See a war, you
 Okay, yeah, see a war, you're wanting it. Very clear.
 
 [00:48:46] David John Oates:  
-Do it again. See why you want it. And then he says, "Had to bring in a new guy." Now the end's very quick, so probably it's probably best to hear " had to bring in." Sorry, " had to bring a new guy." Yeah, bring a new guy. And let's do it again. Yeah, bring a new guy.
+Do it again. See why you want it. And then he says, "Had to bring in a new guy." Now the end's very quick, so probably it's probably best to hear "had to bring in." Sorry, "had to bring a new guy." Yeah, bring a new guy. And let's do it again. Yeah, bring a new guy.
 
 [00:49:04] Art Bell:  
 A new guy or God? It almost sounded like-
@@ -788,7 +788,7 @@ The baggy shore and the baggy earth.
 Okay?
 
 [00:53:31] Art Bell:  
-Mmm. I don't know that I heard " bloody" clearly.
+Mmm. I don't know that I heard "bloody" clearly.
 
 [00:53:36] Richard C. Hoagland:  
 Oh, I didn't either.
@@ -830,7 +830,7 @@ I agree.
 The baggy shore and the baggy earth.
 
 [00:53:57] Richard C. Hoagland:  
-So there's a redundancy. So we need to even more clearly understand what this term " bagish" refers to.
+So there's a redundancy. So we need to even more clearly understand what this term "bagish" refers to.
 
 [00:54:02] David John Oates:  
 Okay, now the other thing too. I haven't checked these reversals. I normally triple check these three times before I go on the air. This is ours. I found them raw and cold. The stuff.
@@ -1010,7 +1010,7 @@ Okay, that's clear.
 Reverse speech.
 
 [01:04:49] David John Oates:  
-And see, he says this twice. He we plan to kill. There's also said at the end of the transcript as well. And by this time, I'm getting nervous. I mean, this is not a courier. This is someone with great knowledge. Obviously, he's planning something out very, very seriously. When we get to the reversal, you'll see it's a clear disinformation campaign. And in this next reversal here also tied this directly back into NASA, the one I'm about to play. He uses the term " reverse ship," which is I have found that on the NASA reversals, constantly about Mars, and only Mars.
+And see, he says this twice. He we plan to kill. There's also said at the end of the transcript as well. And by this time, I'm getting nervous. I mean, this is not a courier. This is someone with great knowledge. Obviously, he's planning something out very, very seriously. When we get to the reversal, you'll see it's a clear disinformation campaign. And in this next reversal here also tied this directly back into NASA, the one I'm about to play. He uses the term "reverse ship," which is I have found that on the NASA reversals, constantly about Mars, and only Mars.
 
 [01:05:31] Richard C. Hoagland:  
 They don't show up in Clinton. They don't show up in Mike Tyson. They don't show up in Hillary. They show up with NASA.

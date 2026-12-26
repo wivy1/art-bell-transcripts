@@ -39,7 +39,7 @@ It's great to be here.
 Well, SARS is the first major new infectious disease to emerge in the 21st century. That's what a doctor said to me this week. It's after AIDS in the early 1980s, the Hong Kong flu in the 1960s, the Asian flu in the 1950s, and the deadly swine flu pandemic of 1918.
 
 [00:25:16] Art Bell:  
-How do you think we get a new bug? If a guy didn't drop a vial somewhere, then how else do we get a new bug? I mean, is it just like Mother Nature saying " now," and the mixture comes together and you get a new bug, or what?
+How do you think we get a new bug? If a guy didn't drop a vial somewhere, then how else do we get a new bug? I mean, is it just like Mother Nature saying "now," and the mixture comes together and you get a new bug, or what?
 
 [00:25:28] Linda Moulton Howe:  
 That is very close to what a CDC doctor said this week. The bio terrorist this time is Mother Nature, and we know that viruses do mutate. And what we've got going here is a stew between animals and humans in proximity in Guangdong Province, China. At least that's what most people think. And just this last weekend, the genetic code was sequenced for the virus, and it is definitely related to coronaviruses that cause colds in humans and a variety of serious diseases in mice, birds, and pigs. But the gene sequence in this SARS virus is so different that it is now classified as its own brand new coronavirus category.

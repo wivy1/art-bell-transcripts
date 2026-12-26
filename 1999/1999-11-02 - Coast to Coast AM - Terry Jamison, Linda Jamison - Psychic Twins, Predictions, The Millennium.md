@@ -515,7 +515,7 @@ Good morning, everybody. We continue to play oldies, music of this recent music 
 Yeah,
 
 [00:46:04] Art Bell:  
-They're lookers, authors, teachers, lecturers. Jamison Twins are truly Renaissance women. Turner Superstations featured them in the acclaimed documentary " Twin Stories," which recently aired globally. Matter of fact, they have been profiled in the 1997 Best of the Top, the 100 Top Psychics in America. They've been on Lisa. They've been on the other side. They've been on all kinds of shows, you know, worldwide, really. They entertained the Reagans at the White House, and on and on and on and on. And they are here. They're going to do some prophecy for you tonight, and we're going to talk to them about the whole concept of twins and what it's been for them, what it's been like for them. Most of us who do not have twins don't know what it's like. So I think we'll explore as best we can tonight and find out.
+They're lookers, authors, teachers, lecturers. Jamison Twins are truly Renaissance women. Turner Superstations featured them in the acclaimed documentary "Twin Stories," which recently aired globally. Matter of fact, they have been profiled in the 1997 Best of the Top, the 100 Top Psychics in America. They've been on Lisa. They've been on the other side. They've been on all kinds of shows, you know, worldwide, really. They entertained the Reagans at the White House, and on and on and on and on. And they are here. They're going to do some prophecy for you tonight, and we're going to talk to them about the whole concept of twins and what it's been for them, what it's been like for them. Most of us who do not have twins don't know what it's like. So I think we'll explore as best we can tonight and find out.
 
 [00:48:36] Art Bell:  
 All right. By the way, for that young man who called me with the short wave sound prior to the top of this hour, I knew it was some sort of a digital mode, but I couldn't quite identify it. I said it sounded like a slow packet. What it actually was is CITOR, which is an error correcting data mode, used commercially, similar to ham radio's AMTOR. And as I suggested, when I heard it, it was slow. An AMTOR is slow. It's a very slow, but very sure error correcting, digital transmission. So that's what he was hearing. All right. Now, the Jamison twins. The Jamison twins, psychic twins. Ladies, welcome to the program.
@@ -1169,7 +1169,7 @@ Yes, it is a good question, and I'm not sure that I know how to answer that.
 I think it certainly is a very important thing that we're twins because we can each predict and coming up with the exact same times, years, dates, locales, countries, past life, future. We we have identical matching information. I mean, it's harder to dispute that. It's a verification, yeah, an instantaneous verification of the information coming through when the other gets the exact same thing.
 
 [01:26:13] Art Bell:  
-Have you ever wondered though whether the information that you're gleaning is not coming through one of you and being telepathically transferred to the other.
+Have you ever wondered though whether the information that you're gleaning is not coming through one of you and being telepathically transferred to the other?
 
 [01:26:22] Terry Jamison:  
 We've thought of that. That has occurred to us. One time we conducted an experiment, and Linda followed me all around the kitchen for maybe 20 minutes, and she gave me seven directions telepathically, and I performed every single one of them correctly. So I know I'm a good receiver.

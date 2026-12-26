@@ -395,7 +395,7 @@ Well, I need to tell you, sir, that I am fanatical about your show. You have rod
 Fire away.
 
 [00:48:25] Caller 6 (Sheila):  
-Do you remember here a couple years ago you had a guy send you a fax letter about this dissertation that he was going to do about semiconductivity with his daughter and a cat, taping toast to the cat, find out if it landed butter side down or back side down.
+Do you remember here a couple years ago you had a guy send you a fax letter about this dissertation that he was going to do about semiconductivity with his daughter and a cat, taping toast to the cat, find out if it landed butter side down or back side down?
 
 [00:48:43] Art Bell:  
 Ah, yes, I do.

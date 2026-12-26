@@ -993,7 +993,7 @@ We'll be right back.
 It is pretty awesome if you'll follow the links and have a computer go to SETI dot org and then simply go to the webcam and you'll see Seth Shostak, my guest, the operator of the telescope itself, and of course Jill Tarter, all sitting there doing their work. And you know what they're looking for, right? It's a big sky up there, folks, a really big sky with more stars than any of us can count. And you know what they're looking for, right?
 
 [01:31:00] Art Bell:  
-All right, back live now to Arecibo in Puerto Rico, the largest telescope of its kind in the world, manned now by the good people from SETI, which is the search for extraterrestrial intelligence. And Seth Shostak, hey Seth, was there ever a moment for Jill Tarter, as there was in the movie, in her career with SETI? Was there ever a moment when the funding was cut and Jill went basically berserk.
+All right, back live now to Arecibo in Puerto Rico, the largest telescope of its kind in the world, manned now by the good people from SETI, which is the search for extraterrestrial intelligence. And Seth Shostak, hey Seth, was there ever a moment for Jill Tarter, as there was in the movie, in her career with SETI? Was there ever a moment when the funding was cut and Jill went basically berserk?
 
 [01:31:30] Seth Shostak:  
 I've never seen Jill go berserk. You know, sometimes she gets pretty, pretty active on the dance floor. She's quite a dancer.

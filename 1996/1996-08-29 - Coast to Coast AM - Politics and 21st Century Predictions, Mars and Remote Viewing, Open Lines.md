@@ -1358,7 +1358,7 @@ Yeah, a missile ruin your day every
 Time. They called it friendly fire, you know, kind of in an amusing tone, sort of.
 
 [01:35:21] Art Bell:  
-I have not quite understood that phrase, " friendly fire." Well, you know, in other words, if you're on the business end of a missile, there's nothing friendly about it.
+I have not quite understood that phrase, "friendly fire." Well, you know, in other words, if you're on the business end of a missile, there's nothing friendly about it.
 
 [01:35:32] Caller 29 (Ron):  
 I know it's kind of a funny phrase, but it sort of makes sense too. It's not from the enemy; it's from your own forces.
@@ -2646,7 +2646,7 @@ Where are we going to? Yeah, but where are we going to get all these people you'
 Well, that's part of the I suppose the evolution of man. God help us if we're able to evolve spiritually. You know, I suppose that's the thing that separates us from our ancestors, even a couple of hundred years ago. You know, I mean, the sword pretty much ruled the planet.
 
 [02:49:38] Art Bell:  
-I know, but the trend- Listen, I've got a lead line, but the trend is going the wrong way. I don't think we're getting more and more individually responsible people who do everything in moderation. In fact, the argument goes the other way that we're getting more people, arguably, who are irresponsible, who are out for whatever they can get. View things as deteriorating and think they're going to grab their big piece of the pie right now and get piece of the pie before everything goes to hell in a handbasket. Sort of a " I'm going to get mine, hell with you" kind of attitude. We're getting more of those people, arguably, not less. Our consciousnesses collectively are not being raised, but are lowering. Wild card line, you're on the air.
+I know, but the trend- Listen, I've got a lead line, but the trend is going the wrong way. I don't think we're getting more and more individually responsible people who do everything in moderation. In fact, the argument goes the other way that we're getting more people, arguably, who are irresponsible, who are out for whatever they can get. View things as deteriorating and think they're going to grab their big piece of the pie right now and get piece of the pie before everything goes to hell in a handbasket. Sort of a "I'm going to get mine, hell with you" kind of attitude. We're getting more of those people, arguably, not less. Our consciousnesses collectively are not being raised, but are lowering. Wild card line, you're on the air.
 
 [02:50:26] Caller 51:  
 Hi, Art. Yeah, it was bizarre hearing for the first time what was happening in the media about the president's official who resigned over the sex scandal.

@@ -1657,7 +1657,7 @@ Well, I sure know it was a hoax. There's no question about that.
 Yeah.
 
 [02:20:11] Art Bell:  
-But is it possible that because everybody was looking for something at that rough location, at that exact location, that the hoax ended up upending something else that that was real.
+But is it possible that because everybody was looking for something at that rough location, at that exact location, that the hoax ended up upending something else that that was real?
 
 [02:20:30] Michael Theroux:  
 Oh, I see what you're saying.

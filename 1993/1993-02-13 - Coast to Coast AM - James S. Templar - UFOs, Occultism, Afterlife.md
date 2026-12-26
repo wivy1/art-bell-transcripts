@@ -877,7 +877,7 @@ No, I understand that. I was pushing it to the limit to see if you would act on 
 Yes, dreams are very deceptive. You have to do it like any other discipline, and that means you have to write down, see if they happen in your life, and follow it through. Most dreams are our minds releasing, and it's a tension thing, and so forth. There's not much credit you can give to dreams unless you're actually following them, seeing if things happen in your.
 
 [00:50:30] Art Bell:  
-Oh yeah, without something flashing at the top of the dream saying " real dream, real dream."
+Oh yeah, without something flashing at the top of the dream saying "real dream, real dream."
 
 [00:50:35] James S. Templar:  
 Right.
@@ -928,7 +928,7 @@ Another KVI.
 All right.
 
 [00:52:06] Caller 16:  
-Actually, I was wondering if these aliens are watching. How does Mr. Templar think that they will announce themselves to the " quote-unquote" human race?
+Actually, I was wondering if these aliens are watching. How does Mr. Templar think that they will announce themselves to the "quote-unquote" human race?
 
 [00:52:17] Art Bell:  
 Oh, that's a good question. Yes, Mr. Templar. Indeed, thank you, caller. How? What form do you expect eventual contact, say within 10 years, to take?

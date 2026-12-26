@@ -1828,7 +1828,7 @@ Why not?
 We're talking about two different things. We're talking about artificial signals being sent, or possibly leakage from other civilizations, which is a reasonable thing to look for, versus the byproducts of propulsion vehicles, propulsion that's approaching our solar system or working within the solar system. And it's just two different sets of physics.
 
 [02:33:27] Art Bell:  
-And but why would we assume that a propulsion system, an extraterrestrial propulsion system, or craft for that matter, would be readily visible in the spectrum that the eye can perceive? Why would we assume that? Wouldn't that be as dangerous an assumption as SETI assuming they're going to get a radio signal.
+And but why would we assume that a propulsion system, an extraterrestrial propulsion system, or craft for that matter, would be readily visible in the spectrum that the eye can perceive? Why would we assume that? Wouldn't that be as dangerous an assumption as SETI assuming they're going to get a radio signal?
 
 [02:33:47] James Oberg:  
 Well, don't UFOs glow at night? I mean, they turn their running lights on so people can see them.

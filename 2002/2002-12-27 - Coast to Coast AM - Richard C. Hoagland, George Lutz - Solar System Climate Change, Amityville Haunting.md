@@ -1532,7 +1532,7 @@ Really?
 And I would think that a clock radio went off, and it was off its off the station or something like that. And there is no clock radio down there. That's the first thing that comes to your mind. You wouldn't know what else it could be. Go down there, and there'd be no noise, and the dog would be asleep right by the front door. Harry was a big black Malamute. He wasn't, you know, he wasn't a shirking little princess. He was a really cool dog, and he was in love with those kids. He was gotten as a tiny puppy.
 
 [01:38:00] Art Bell:  
-This I don't know whether you've ever been asked this, George, but it's a logical question in view of the DeFeo slaughter. Was there ever a time when you found your mind drifting to an awful place where you were perhaps being urged to or considered doing evil yourself, George.
+This I don't know whether you've ever been asked this, George, but it's a logical question in view of the DeFeo slaughter. Was there ever a time when you found your mind drifting to an awful place where you were perhaps being urged to or considered doing evil yourself, George?
 
 [01:38:27] George Lutz:  
 It's not a question I've ever answered in public.

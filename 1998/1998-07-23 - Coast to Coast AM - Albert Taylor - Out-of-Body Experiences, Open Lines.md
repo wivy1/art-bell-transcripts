@@ -1100,7 +1100,7 @@ And can you, like, could you go into the ocean and see what's down in the ocean?
 Well, okay. Now we're not talking about an optic nerve here. We're talking about sensory, let's say, senses that we don't have available to us in the physical body. That's right. Anywhere you can focus your thoughts on, you can go. Anywhere, underwater, outer space, the moon-anywhere you can focus your thoughts on, you can go.
 
 [01:29:12] Caller 13:  
-And there's one more. Can I go to places? Can I go to people that I don't know.
+And there's one more. Can I go to places? Can I go to people that I don't know?
 
 [01:29:17] Albert Taylor:  
 That's difficult because you have to care about them in some kind of way. If you're when you're out of body, if you don't think about them, generally you're not going to go there.

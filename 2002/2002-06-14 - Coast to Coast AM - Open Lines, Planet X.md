@@ -2633,7 +2633,7 @@ Right, like Mary Summer Rain's writings and such.
 That's it. I mean, the end, the kaput, the the very end of all everything. Goodbye, cruel world. Goodbye, cruel world.
 
 [02:26:39] Art Bell:  
-Gonna just change the words to when we're gone? The conversation is about Planet X. Everybody, if you want to see the articles on my website? It's the first item under What's New right now. A couple of mainstream articles. They don't say it's coming to Earth, but they do say they see something out there at the location that all these Planet X people are talking about. That's enough for me to do a " What If" program, and that's what we're doing this morning. What if? What if it's really true and it's coming?
+Gonna just change the words to when we're gone? The conversation is about Planet X. Everybody, if you want to see the articles on my website? It's the first item under What's New right now. A couple of mainstream articles. They don't say it's coming to Earth, but they do say they see something out there at the location that all these Planet X people are talking about. That's enough for me to do a "What If" program, and that's what we're doing this morning. What if? What if it's really true and it's coming?
 
 [02:27:24] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wild card line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.

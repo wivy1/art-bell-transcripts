@@ -529,7 +529,7 @@ I really appreciate your call, sir. Thank you.
 Thank you.
 
 [00:35:57] Art Bell:  
-To me, that's hell. To be trapped in the place of your death. Not in some endlessly repetitive tape loop, mind you. Not that, because that would be an afterimage. That wouldn't be you. Your soul, your consciousness would have gone on, but to actually have your soul and your consciousness be trapped on the earth, doing things like turning on music boxes—very personal things, by the way—you know, you think about it a little bit. If a person buys a music box to play a specific song, that means that song was very personal, kind of like a part of them. That's the way music is. There are some songs I play them here on the air that are part of me, like the Gordon Lightfoot song, for example, " The Highwaymen." There are several, any number of them that I play. And when I'm gone, you will remember me when you hear those songs.
+To me, that's hell. To be trapped in the place of your death. Not in some endlessly repetitive tape loop, mind you. Not that, because that would be an afterimage. That wouldn't be you. Your soul, your consciousness would have gone on, but to actually have your soul and your consciousness be trapped on the earth, doing things like turning on music boxes—very personal things, by the way—you know, you think about it a little bit. If a person buys a music box to play a specific song, that means that song was very personal, kind of like a part of them. That's the way music is. There are some songs I play them here on the air that are part of me, like the Gordon Lightfoot song, for example, "The Highwaymen." There are several, any number of them that I play. And when I'm gone, you will remember me when you hear those songs.
 
 [00:37:07] Art Bell:  
 And so much like, much like me, that lady had a music box, and you wouldn't go to the trouble, would you, of getting a music box that would play a tune that was not meaningful to you? And if you were dead, you just might cause that tune to get played a time or two. This is Ghost to Ghost AM.
@@ -1713,7 +1713,7 @@ But off of that, we'll go up to. I was going to fly up to Ukiah. I flew up there
 In the cockpit?
 
 [01:46:36] Caller 13 (Bob):  
-Yeah, in the cockpit of this little 172 Cessna. And so I reached up and closed the vents, and I pulled on the heater, and it just stayed really cold. And I didn't think much of it, and I listened to a station called 960. It's an old '40s station. I had that going on, and they were playing the old music. And all of a sudden, over my headsets, I hear " Check your six, boy." And I was all by myself in the cockpit, and the communications radio, I didn't even have that on.
+Yeah, in the cockpit of this little 172 Cessna. And so I reached up and closed the vents, and I pulled on the heater, and it just stayed really cold. And I didn't think much of it, and I listened to a station called 960. It's an old '40s station. I had that going on, and they were playing the old music. And all of a sudden, over my headsets, I hear "Check your six, boy." And I was all by myself in the cockpit, and the communications radio, I didn't even have that on.
 
 [01:47:02] Art Bell:  
 Yes.

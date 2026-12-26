@@ -1226,7 +1226,7 @@ And I stood in the desert next to one of next to the Great Pyramid actually, and
 The pyramids were machines. They were an astonishing legacy of a super science, a hyperdimensional science that Gene and I were discussing, that came and went, and probably was left as kind of the terrestrial marker for the kind of science we have to reinvent if we're going to save ourselves as the years progress.
 
 [01:52:53] Art Bell:  
-Do you recall as the year 2000 came about, you two, as we were coming up to the big change, Y2K, Zahi said that there was going to be a capstone put back on the Great Pyramid.
+Do you recall as the year 2000 came about, you two, as we were coming up to the big change, Y2K, Zahi said that there was going to be a capstone put back on the Great Pyramid?
 
 [01:53:10] David Wilcock:  
 I remember that.

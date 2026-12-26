@@ -1091,7 +1091,7 @@ Hey, how are you? How you doing, Doctor Taylor?
 I'm doing great, thank you.
 
 [02:48:59] Caller 9:  
-Yeah, my question is about your robots. If they ever go looking for Bigfoot, and I'm just curious if, say, you have a robot and it comes across Bigfoot, like the real thing, and Bigfoot gets spooked and it comes up and it just comes up the robot and destroys it because it's scared. Is there any way that you know does it transmit video back to you and record audio? Is there any way that you know that it would capture that event or if it if that happens, there's just no chance that you know that would ever be known.
+Yeah, my question is about your robots. If they ever go looking for Bigfoot, and I'm just curious if, say, you have a robot and it comes across Bigfoot, like the real thing, and Bigfoot gets spooked and it comes up and it just comes up the robot and destroys it because it's scared. Is there any way that you know does it transmit video back to you and record audio? Is there any way that you know that it would capture that event or if it if that happens, there's just no chance that you know that would ever be known?
 
 [02:49:32] Albert Taylor:  
 Well, that's a good question, but you got to remember, at least you don't have to remember. But I'm influenced by my experience in the space program. When we send probes to different locations, they always send back data, telemetry of some sort. So that's kind of where I don't put all my eggs in one basket and hope I recover the robot and spend hours and hours of it running and investigating and end up with zero. So everything that it is, my it is videotaping or photographing, I get back to a base station in real time.

@@ -368,7 +368,7 @@ In August. That's going to be a big event. And I also wanted to ask, have you se
 No,
 
 [00:34:24] Caller 8 (Mike):  
-I saw one just the other day for the first time. It was obviously for Clinton, and they showed a couple clips of Dole and Gingrich, and they mentioned about three or four points. About one about gun control, they go. The commentator says something to the effect of, " And of course, Mr. Clinton took more guns off the street. Dole and Gingrich voted no." Then they move on to another point, and of course, they voted no. I mean, all these things that are just ridiculous. It's really sad to see it.
+I saw one just the other day for the first time. It was obviously for Clinton, and they showed a couple clips of Dole and Gingrich, and they mentioned about three or four points. About one about gun control, they go. The commentator says something to the effect of, "And of course, Mr. Clinton took more guns off the street. Dole and Gingrich voted no." Then they move on to another point, and of course, they voted no. I mean, all these things that are just ridiculous. It's really sad to see it.
 
 [00:34:55] Art Bell:  
 Well, I can't get too excited about the race just yet, and I don't know whether I'm going to be until it gets very close to it. It's kind of a boring race right now, and frankly, I don't think Bob Dole has much of a chance, the way I see it at this moment.
@@ -2140,7 +2140,7 @@ Kansas City. All right,
 Dr. Mitchell, honored to speak with you. The question I have for you is: You speak a lot about spirituality, and you speak about that people will not be so paranoid in the future with what they find out from what you believe we will find out. Do you see? Are you? Do you have a religious feeling? I mean, do you believe that there is a higher being controlling us?
 
 [02:46:30] Edgar Mitchell:  
-I don't use the word " being." I interpret it quite differently than that. I work with the idea of the God within, rather than the God without, in other words, I consider the whole universe as divine intelligence. That we must, as I write in my book, that we scientists must rethink the problem that that the gods do exist there throughout the universe. And I say to the theologian, your gods are too small. That the whole universe is in the divine experience, and we just merely need to change the way, subtle way, we think about it a little bit, and it all fits as far as I'm concerned.
+I don't use the word "being." I interpret it quite differently than that. I work with the idea of the God within, rather than the God without, in other words, I consider the whole universe as divine intelligence. That we must, as I write in my book, that we scientists must rethink the problem that that the gods do exist there throughout the universe. And I say to the theologian, your gods are too small. That the whole universe is in the divine experience, and we just merely need to change the way, subtle way, we think about it a little bit, and it all fits as far as I'm concerned.
 
 [02:47:19] Caller 27:  
 So how would you explain life after death, or is there?
@@ -2478,7 +2478,7 @@ Well, I was doing exactly, if you saw Apollo 13, I was doing exactly in the luna
 Was it as frantic as depicted in Apollo 13?
 
 [03:19:28] Edgar Mitchell:  
-Well, I'm not sure " frantic" is the right word. It was high pressure, intense, and very, very methodical. As we tested everything, we knew how to test. We used creativity to to the ultimate extent, because that particular failure, we practiced that failure, and when they gave it to us, we said, "Hey guys, you just killed us. We don't need to practice getting killed." So we never really practiced it, but we knew such a thing could happen. But when it really happened, then we had to go to work and figure out what do about it.
+Well, I'm not sure "frantic" is the right word. It was high pressure, intense, and very, very methodical. As we tested everything, we knew how to test. We used creativity to to the ultimate extent, because that particular failure, we practiced that failure, and when they gave it to us, we said, "Hey guys, you just killed us. We don't need to practice getting killed." So we never really practiced it, but we knew such a thing could happen. But when it really happened, then we had to go to work and figure out what do about it.
 
 So we were just hours ahead of death all the time. These guys could have expired any time the next two or three hours. We were solving problems that were just just warding off the ultimate destiny by hours.
 
@@ -2707,7 +2707,7 @@ We were really eager to go do the job.
 Yes, but at that moment when you were all up in that capsule, up on top of that great big potential bomb, there must have been a moment just before launch when you all looked at each other, busy as you must have been, you sort of looked at each other and said, "Okay, guys, here we go." Knock on wood.
 
 [03:34:48] Edgar Mitchell:  
-Well, Stu Roosa, now deceased, good Princeton command module pilot, used to call those moments " sweaty palms" time.
+Well, Stu Roosa, now deceased, good Princeton command module pilot, used to call those moments "sweaty palms" time.
 
 [03:34:57] Art Bell:  
 Yeah, that's right.

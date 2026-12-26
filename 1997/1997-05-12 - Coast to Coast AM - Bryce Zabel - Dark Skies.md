@@ -488,7 +488,7 @@ Then off it went.
 Off it went. They put all kinds of other things on, and no explanation.
 
 [00:35:53] Art Bell:  
-All right. Well, if if look if Star Trek was saved, so can Dark Skies be saved? And I'll tell you what we've done. As of right now, folks, if you will go up to my website under latest news and items, you will see " Stroke of Midnight," Bryce Zabel, and if you will read that, it will direct you in the way that you can help out. So it's already up there.
+All right. Well, if if look if Star Trek was saved, so can Dark Skies be saved? And I'll tell you what we've done. As of right now, folks, if you will go up to my website under latest news and items, you will see "Stroke of Midnight," Bryce Zabel, and if you will read that, it will direct you in the way that you can help out. So it's already up there.
 
 [00:36:18] Bryce Zabel:  
 Completely amazing that you can do that.

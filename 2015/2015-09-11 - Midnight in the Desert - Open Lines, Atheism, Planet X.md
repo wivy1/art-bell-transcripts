@@ -2758,7 +2758,7 @@ Well, I think it's somehow the truth is in the middle almost always. You see.
 Okay, what would that middle be?
 
 [02:15:51] Caller 32:  
-Well, could it be possible that we are both our own creator and our creator at the same time, the creation and the creator in one.
+Well, could it be possible that we are both our own creator and our creator at the same time, the creation and the creator in one?
 
 [02:16:01] Art Bell:  
 Huh. Well, that sounds like a new religion to me.

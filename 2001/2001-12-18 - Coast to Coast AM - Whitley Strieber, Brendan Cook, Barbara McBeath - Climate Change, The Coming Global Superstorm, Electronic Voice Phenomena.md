@@ -384,7 +384,7 @@ Well, try this one out for size, Whit. Let's imagine for a second, and I think I
 Well, of course, that's one of the things that the chemtrails people claim that there is such a program
 
 [00:35:59] Art Bell:  
-Over the Pahrump Valley earlier today. We had heavy all day type chemtrail activities. It's really starting up again in my area. But yeah, that's one of the things they say. Do you imagine it to be possible, Whitley, that whether it's chemtrails or something else, that there is an effort to somehow modify or lessen what may be coming.
+Over the Pahrump Valley earlier today. We had heavy all day type chemtrail activities. It's really starting up again in my area. But yeah, that's one of the things they say. Do you imagine it to be possible, Whitley, that whether it's chemtrails or something else, that there is an effort to somehow modify or lessen what may be coming?
 
 [00:36:24] Whitley Strieber:  
 I think that such an effort, yeah, I and I would think that there might be a lot of reasons to keep it secret too. Among them, the concerns about the economy, the insurance industry, which would take an unbelievable hit on its stock, on its shares, if anything like this was made public. The fear factor, people wanting to move away from seacoasts or away from areas that they feared might be vulnerable.
@@ -792,7 +792,7 @@ Yes, I would much rather come up against any ghost than somebody lurking around 
 Well, I suppose that's fair. All right, number two here. What do we have?
 
 [01:09:48] Barbara McBeath:  
-This was in a different cemetery. This was recorded by GIS member Jenny, and nothing was really being said at this time. She just recorded this voice that says " really," and I don't know if it was referring to something that we were doing or she was doing or what, but it just
+This was in a different cemetery. This was recorded by GIS member Jenny, and nothing was really being said at this time. She just recorded this voice that says "really," and I don't know if it was referring to something that we were doing or she was doing or what, but it just
 
 [01:10:08] Art Bell:  
 Just came out of nowhere.
@@ -1050,7 +1050,7 @@ Tell me about what you think followed you.
 Well, me personally, I think it was just-I mean, it was just a ghost. I mean, that's all I can-that's all I can say. We had done an investigation, and I mean, it was no more than a few nights later that just weird things had started happening in my house, and I have never questioned that my house was haunted. I mean, it's never even crossed my mind. And you know, suddenly things were turning on, and you know, I'd find things broken in the living room. And
 
 [01:25:50] Art Bell:  
-Is that when you decided to construct the disclaimer for " We're leaving now. Don't follow, please."
+Is that when you decided to construct the disclaimer for "We're leaving now. Don't follow, please."
 
 [01:25:55] Barbara McBeath:  
 No, we've always done that.
@@ -1596,7 +1596,7 @@ Yes, that's what I hear.
 All right, one last time. What do you hear? It could even be we have an important man or we have an important man. Now, now that I've suggested, let's try a little reverse psychology. Listen for we have an important man. We have an important man. Listen. What about it?
 
 [01:57:04] Brendan Cook:  
-See, I can hear the word " have" now. I can't hear " we."
+See, I can hear the word "have" now. I can't hear "we."
 
 [01:57:07] Art Bell:  
 Ah, well. You again. Usually, an audience will, in an attempt to shoot holes in something like this, say, "Oh, come on, you know, play it and don't tell them what's being said." And the audience is correct. I mean, you do come up with a million different interpretations because people's ears are hearing different things. All that is left for them to explain is how these voices get on these tapes.
@@ -1908,7 +1908,7 @@ One more time. Oh, you saved the best for last. That one was really good. I migh
 All right. Well, this was recorded by GIS member Jenny, and in this clip, this was in that same theater, and you'll hear Jenny say it's probably, and she's trying to point out where she had seen an orb on the infrared camera. Okay. She doesn't quite finish her sentence, but right after she says it's probably, you hear a young child say, "Stay with me."
 
 [02:19:07] Art Bell:  
-It's a child again, huh? All right. Here we go. That's so clear. Stay with me is so clear. One more time. Oh, no, question about it. That's a child saying " stay with me."
+It's a child again, huh? All right. Here we go. That's so clear. Stay with me is so clear. One more time. Oh, no, question about it. That's a child saying "stay with me."
 
 [02:19:34] Brendan Cook:  
 And you know, honestly, I think that's one of the clearest child's voices that I've heard. With the exception of that "It's dark in here" that we played on your show before.

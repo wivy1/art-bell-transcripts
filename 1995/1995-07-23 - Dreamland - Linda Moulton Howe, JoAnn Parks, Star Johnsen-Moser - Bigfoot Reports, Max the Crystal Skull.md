@@ -277,7 +277,7 @@ All right.
 And this is what I received. I come to you openly in mind and in heart. I come to you through the corridors of time. I come to restore your gifts long forgotten. I come in remembering and I come in truth. I come in oneness and I come in gladness. I come with the blessings of infinite love. Oh, turn not away in fear or limitation. Oh, turn not away in disdain or despair. I come with the flame of freedom, everlasting. Let us soar through illusion to the heart of the dove. I hold the secrets, the keys to the mysteries. I hold the pattern, and I hold the plan. I hold open the doorways to illumine the chambers. Open your heart and let me come in. Open your mind and enter the doorway. Cast off all entanglements of time. Open your body to the light of the heavens. Open your pathways to the light of the stars. Open your gifts to share with each other. Open your senses to the sound and the light. Open your being to the unified presence. Reach out to each other. Divine reflection. Divine love.
 
 [00:26:55] Art Bell:  
-Well, that sounds like a very beautiful, elongated version of Rodney King's " Can't We All Get Along." That should be it. Is that about right? Yes.
+Well, that sounds like a very beautiful, elongated version of Rodney King's "Can't We All Get Along." That should be it. Is that about right? Yes.
 
 [00:27:11] JoAnn Parks:  
 Oh, sure. I get letters from all over the world. People come here from all over the world because they feel that Max has something to offer them. They have said that they feel a healing, a healing sensation from him. They stress serenity. They even state they have peace of mind and very loving thoughts.

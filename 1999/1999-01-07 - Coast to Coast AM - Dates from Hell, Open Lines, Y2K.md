@@ -148,7 +148,7 @@ And I asked them if we could get their phone numbers, and sure enough, they chec
 Really?
 
 [00:23:27] Caller 2 (Bob):  
-And the issue was homosexuality, and I have to say, I really sort of I'm not very pro homosexuality. And we were talking about a homosexual who died that week in the news, and the bumper music we used was Freddie Mercury singing " Another One Bites the Dust." Well, when we get-
+And the issue was homosexuality, and I have to say, I really sort of I'm not very pro homosexuality. And we were talking about a homosexual who died that week in the news, and the bumper music we used was Freddie Mercury singing "Another One Bites the Dust." Well, when we get-
 
 [00:23:47] Art Bell:  
 Well, that's not really very funny.
@@ -2995,7 +2995,7 @@ That was a good tap on the shoulder for the Y2K. If people aren't paying attenti
 I know.
 
 [02:09:50] Caller 34 (Jeff):  
-Meanwhile, the story goes like this: My date from hell, which is the key word " from," when it hit, we were in hell for quite a while. But I have a neighbor. His name is Dick. I've been here for 26 years, and he's lived next door to me. No electricity, no bell. He works on wood, propane, and outhouse. Everything else, self-sufficient. When the ice storm hit, for him, was just another day. He came over here to my house. He said, Jeff, bring your truck over. He cuts wood all throughout the year. He has wood piled up from here to Ottawa, which is quite a ways.
+Meanwhile, the story goes like this: My date from hell, which is the key word "from," when it hit, we were in hell for quite a while. But I have a neighbor. His name is Dick. I've been here for 26 years, and he's lived next door to me. No electricity, no bell. He works on wood, propane, and outhouse. Everything else, self-sufficient. When the ice storm hit, for him, was just another day. He came over here to my house. He said, Jeff, bring your truck over. He cuts wood all throughout the year. He has wood piled up from here to Ottawa, which is quite a ways.
 
 [02:10:42] Art Bell:  
 Yeah. No. I listen. I understand exactly what you're saying. If you are not dependent on modern day, what we consider to be just conveniences that are almost automatic. And you're not dependent on those in the first place. And everything goes away; you don't care. Doesn't bother you a whit.
@@ -3199,7 +3199,7 @@ And so he says, "You can lay down next to me or sit in the chair."
 So you stay in the chair.
 
 [02:21:54] Caller 35 (Kathy):  
-And so I said, "Can I go to the bathroom again?" He's like, "I'll go with you." You know. Very bizarre. So in the morning, about ten o'clock, he gets up and he's got a station wagon, and he starts throwing all this camping gear in it, and I said, " they're really going to be worried. I mean, they're scared. I haven't come home all night. I have got to get home. I've got to call." And I was extremely calm with him. And so he said, no, we're going fishing. We're going up in the mountains. And I said, no, I don't think so. And I talked to him for a while. And I finally did get home around noon the next day. And I said, they're going to have the police out.
+And so I said, "Can I go to the bathroom again?" He's like, "I'll go with you." You know. Very bizarre. So in the morning, about ten o'clock, he gets up and he's got a station wagon, and he starts throwing all this camping gear in it, and I said, "they're really going to be worried. I mean, they're scared. I haven't come home all night. I have got to get home. I've got to call." And I was extremely calm with him. And so he said, no, we're going fishing. We're going up in the mountains. And I said, no, I don't think so. And I talked to him for a while. And I finally did get home around noon the next day. And I said, they're going to have the police out.
 
 [02:22:37] Art Bell:  
 Yeah.

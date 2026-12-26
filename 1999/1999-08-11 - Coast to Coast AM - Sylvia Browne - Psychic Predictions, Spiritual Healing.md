@@ -302,7 +302,7 @@ That's right. And I think Shakespeare even put it in good words. This is a stage
 I do seem to be able to know when I meet a person what level they seem to be at, and there are a lot of primitive people out there, very, very primitive, and you can tell that spiritually they've not been around, nor have they grown long.
 
 [00:31:52] Sylvia Browne:  
-Exactly, and I think that not in and myself too, and not being discriminatory about it because my God, I probably was at that point, or maybe still in the point of still growing. Hopefully, I don't ever want to feel that I haven't or won't keep growing. But yes, you can tell. There's sort of the people with the beanies with the propellers on their head, which is fine. I mean, but you also can tell that anyone. I think it isn't even a psychic knowledge. I think it's a spiritual knowledge when you can tell that a soul is more advanced. And we used to use the term " old soul," which is kind of a misnomer because we're all as old as each other. I think we should say more than that. How many lives have they had? That gives us more of a definitive answer than just to say an old soul. Because you see, if God always was, so were all of we. If God decided one day to make an Art and a Sylvia, then God's imperfect, and that can't be possible.
+Exactly, and I think that not in and myself too, and not being discriminatory about it because my God, I probably was at that point, or maybe still in the point of still growing. Hopefully, I don't ever want to feel that I haven't or won't keep growing. But yes, you can tell. There's sort of the people with the beanies with the propellers on their head, which is fine. I mean, but you also can tell that anyone. I think it isn't even a psychic knowledge. I think it's a spiritual knowledge when you can tell that a soul is more advanced. And we used to use the term "old soul," which is kind of a misnomer because we're all as old as each other. I think we should say more than that. How many lives have they had? That gives us more of a definitive answer than just to say an old soul. Because you see, if God always was, so were all of we. If God decided one day to make an Art and a Sylvia, then God's imperfect, and that can't be possible.
 
 [00:32:52] Art Bell:  
 That cannot be possible, right? Sylvia, you say that we are looking at a time when there will no longer be a U.S. presidency.
@@ -1295,7 +1295,7 @@ Oh, absolutely, and create. Well, we know for a fact, and it's been demonstrated
 That's right.
 
 [01:43:23] Sylvia Browne:  
-A person can be programmed so much, though, that you know that. Let's face it; it's like brainwashing. The person actually believes it, and the expression " I'm beside myself" really takes on new meaning.
+A person can be programmed so much, though, that you know that. Let's face it; it's like brainwashing. The person actually believes it, and the expression "I'm beside myself" really takes on new meaning.
 
 [01:43:38] Art Bell:  
 Sylvia, I always ask guests as we approach this final hour of the program whether they feel like going to bed or whether they have one more hour, and I always leave it in your hands to make that decision.

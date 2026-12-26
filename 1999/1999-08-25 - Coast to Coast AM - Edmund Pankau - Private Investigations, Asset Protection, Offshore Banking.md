@@ -835,7 +835,7 @@ And they give you shelter and refuge.
 Exactly, and they can stay there. They can figure out what they're going to do.
 
 [01:01:22] Art Bell:  
-Yeah, but what about political pressure? I mean, couldn't it be that somebody, if we want somebody bad enough, badly enough, that our State Department or whoever does this kind of thing, does a bunch of back channel pressure, and you know, he's whisked out in the middle of the night or something like that.
+Yeah, but what about political pressure? I mean, couldn't it be that somebody, if we want somebody bad enough, badly enough, that our State Department or whoever does this kind of thing, does a bunch of back channel pressure, and you know, he's whisked out in the middle of the night or something like that?
 
 [01:01:36] Edmund Pankau:  
 Well, that may happen, but it takes weeks and months to do that. And in the meantime, he could decide to go to Estonia or Moldavia, which would also welcome him with open arms.

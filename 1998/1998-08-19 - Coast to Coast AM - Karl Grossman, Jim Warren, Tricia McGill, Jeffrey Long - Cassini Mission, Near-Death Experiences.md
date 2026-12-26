@@ -431,7 +431,7 @@ Yes.
 And they can be, especially children, can be pulled out of ice water after they stopped breathing and their heart stopped for thirty, forty minutes, and yet their brain function returns and they can return to life. So it's a much more complex issue than we thought before.
 
 [00:43:59] Art Bell:  
-All right. What about room temperature? Let's say that you're working on a patient. You've got a patient in an operating room, and the heart ceases functioning, and you're monitoring brain wave activity. Would you normally expect to see a cessation of measurable activity in three to five minutes at room temperature.
+All right. What about room temperature? Let's say that you're working on a patient. You've got a patient in an operating room, and the heart ceases functioning, and you're monitoring brain wave activity. Would you normally expect to see a cessation of measurable activity in three to five minutes at room temperature?
 
 [00:44:17] Jeffrey Long:  
 Somewhere around three to five minutes, you're talking about some significant damage. You get out five to ten or more minutes, and you're probably going to have some irreversible cessation of brain function, I.e., our current concept of clinical brain death.
@@ -1022,7 +1022,7 @@ All right, here's a controversial question for you. The world is full, and again
 Oh, it'll, it'll. I'm sorry about this beep. It'll be good for another 15 or 20 minutes.
 
 [01:28:44] Art Bell:  
-I see. There are lots of people who seem to report the exact same thing. Is it reasonably then is reasonable scientifically to conclude, yet, that, based on the evidence Tricia was talking about earlier, based on what you know, that there really is a life after death, some sort of existence, some sort of passage of energy that continues.
+I see. There are lots of people who seem to report the exact same thing. Is it reasonably then is reasonable scientifically to conclude, yet, that, based on the evidence Tricia was talking about earlier, based on what you know, that there really is a life after death, some sort of existence, some sort of passage of energy that continues?
 
 [01:29:22] Jeffrey Long:  
 You know, that's my very strong bias that, based on all available evidence that we have, and the near-death experience is probably the strongest evidence that we have. I think from, and I'm a pretty skeptical guy, Art. You know, I don't, you know, jump into believing things or accepting things without some proof that goes along with it. And based on what I've encountered with near-death experience, I get it. I think there's some life after death. I think very clearly there's some consciousness that exists after death and apart from the physical body. There have been near-death experiences are not rare. In 1982, a Gallup poll suggested that as many as 8 million Americans have near-death experiences. Eight million. Yeah, this is not a rare or unusual event.
@@ -1817,7 +1817,7 @@ Let me also add one other thing, if I might. I had lunch yesterday with Dr. Mood
 Right.
 
 [02:21:17] Tricia McGill:  
-And every single one of the staff members that I interviewed, I took an opportunity after lunch to run around and talk to everybody. They were all 100% convinced, beyond a shadow of a doubt, that there is survival of the human spirit after bodily death. They had all seen many cases of people who had what's called the near death vision, where they suddenly perk up, sit up in bed, and say, "Dad," or " Grandpa," or " Mom," or something along this light, and they light up.
+And every single one of the staff members that I interviewed, I took an opportunity after lunch to run around and talk to everybody. They were all 100% convinced, beyond a shadow of a doubt, that there is survival of the human spirit after bodily death. They had all seen many cases of people who had what's called the near death vision, where they suddenly perk up, sit up in bed, and say, "Dad," or "Grandpa," or "Mom," or something along this light, and they light up.
 
 [02:21:51] Art Bell:  
 Doctors, has there ever been a survey of physicians with regard to belief in an afterlife? Forget the religious angle for a second, but has there ever been an official survey in a medical journal or anything?

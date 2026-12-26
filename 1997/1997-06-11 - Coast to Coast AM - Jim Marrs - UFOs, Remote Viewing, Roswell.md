@@ -761,7 +761,7 @@ All right, Jim, you mentioned the Corso book coming out, right? There's a big co
 Oh yeah.
 
 [01:33:31] Art Bell:  
-He wrote the foreword to the book, and in a statement, Thurmond said that he agreed to provide the foreword on the understanding the book was autobiographical, and that now he regrets that it appears to bolster claims of government conspiracy and cover-up. " Quote: I know of no such cover-up," the senator said, " and do not believe that one existed." End quote.
+He wrote the foreword to the book, and in a statement, Thurmond said that he agreed to provide the foreword on the understanding the book was autobiographical, and that now he regrets that it appears to bolster claims of government conspiracy and cover-up. "Quote: I know of no such cover-up," the senator said, "and do not believe that one existed." End quote.
 
 [01:33:59] Jim Marrs:  
 He may very well not. You, we were talking previously about Senator Barry Goldwater.
@@ -905,7 +905,7 @@ I believe flares was the first explanation. Right. Military flares.
 Right. My reason for calling was well, the going to the Roswell incident and a sense of is it not possible, even probable, that our government had the encounter, they had the people, alien, had the information that we are not ready to know what they're doing, and I hate to give our government any credit, but possible that they have kept it secret for that reason, and I've had a lot of anger over them not publicizing, not telling us the truth, but yet they know they cannot tell, and that's the secrecy, and why it's gone to the extreme that it has.
 
 [01:43:14] Jim Marrs:  
-Well, I think that's a good part of it because in my years as a journalist and a newspaper reporter, the higher you get in government bureaucracy, the more you run into this attitude of " I know what's best for the poor old masses." You know, they're just too dumb to figure out anything for themselves, and that is a very prevalent attitude. And as I say, the higher you go, the harder it gets, and I think there's a lot of that to it.
+Well, I think that's a good part of it because in my years as a journalist and a newspaper reporter, the higher you get in government bureaucracy, the more you run into this attitude of "I know what's best for the poor old masses." You know, they're just too dumb to figure out anything for themselves, and that is a very prevalent attitude. And as I say, the higher you go, the harder it gets, and I think there's a lot of that to it.
 
 [01:43:47] Art Bell:  
 I think you're absolutely correct, and a lot of people say the only way to do anything about that is to throw them all out all the time, but that isn't going to happen. Incumbents are returned 90-plus percent of the time, every single time. So I'm sort of at a point where I don't know what to do about it, what to do about the government, how to make them come clean.
@@ -1124,7 +1124,7 @@ Yeah, where you used to work, I think.
 I did. Yes.
 
 [02:00:55] Caller 6 (Mike):  
-Yeah, I'd like to ask Mr. Marrs a question. Mr. Marrs, it's a pleasure to hear you this evening. I would like to know exactly the title of your book, being " Alien Agenda." It sounds to me like you're giving Without much knowledge, a lot of credit to the fact that an advanced species that can travel this far would be harmless. It seems to me that if I
+Yeah, I'd like to ask Mr. Marrs a question. Mr. Marrs, it's a pleasure to hear you this evening. I would like to know exactly the title of your book, being "Alien Agenda." It sounds to me like you're giving Without much knowledge, a lot of credit to the fact that an advanced species that can travel this far would be harmless. It seems to me that if I
 
 [02:01:21] Jim Marrs:  
 Well, now I didn't say they were harmless.
@@ -1160,7 +1160,7 @@ There is definitely a blackout. Let me give you an example of how this works, an
 Right.
 
 [02:05:25] Jim Marrs:  
-Okay, he said that there was only two stories that required prior approval. In other words, he had to take them upstairs to somebody, some brass, to get the approval on it. One of them was terrorism, and I think we can kind of understand why that's there. And but interestingly, he said most of the time. Oh, occasionally they say, "Well, go easy on this," or " Don't talk about this aspect." But most of the time, those stories went ahead and moved on. You know, he said the second topic was UFOs, and he said when it came to UFOs, the stories never came back. In other words, they never got on the network news, and this is what's contributing mightily to the confusion and the controversy that's going on over the UFO issue. Is because there is control, very tight control, over the distribution of the information.
+Okay, he said that there was only two stories that required prior approval. In other words, he had to take them upstairs to somebody, some brass, to get the approval on it. One of them was terrorism, and I think we can kind of understand why that's there. And but interestingly, he said most of the time. Oh, occasionally they say, "Well, go easy on this," or "Don't talk about this aspect." But most of the time, those stories went ahead and moved on. You know, he said the second topic was UFOs, and he said when it came to UFOs, the stories never came back. In other words, they never got on the network news, and this is what's contributing mightily to the confusion and the controversy that's going on over the UFO issue. Is because there is control, very tight control, over the distribution of the information.
 
 [02:06:12] Art Bell:  
 Oh, now that's a hot piece of information, Jim. That's really hot. Yeah, you're pretty sure of that.

@@ -267,7 +267,7 @@ We in fact, if listeners want to listen to this recording, you can click on the 
 And hear it.
 
 [00:32:50] Whitley Strieber:  
-Yeah, and you can well, what will happen is the last four Dreamlands will come up, and at the very bottom there is a tab that says, and I am looking at mystery signal. Click on the " Click here to listen" just below mystery signal, and you will hear me babbling about it for a few minutes, and then you will hear the signal itself.
+Yeah, and you can well, what will happen is the last four Dreamlands will come up, and at the very bottom there is a tab that says, and I am looking at mystery signal. Click on the "Click here to listen" just below mystery signal, and you will hear me babbling about it for a few minutes, and then you will hear the signal itself.
 
 [00:33:09] Art Bell:  
 All right. Well, many many hams, including myself, raised hell about it. It didn't belong there, of course. It doesn't belong right in the middle of the ham band. Nobody knew what it was. It was mysterious, and apparently in the American Southwest, it was heard all across the American West, and in fact, up into Western Canada.
@@ -363,7 +363,7 @@ That's right.
 And you also continue the great tradition of Dreamland. That
 
 [00:41:30] Whitley Strieber:  
-Absolutely Dreamland is on every week. It's on the website. Linda Moulton Howe is with us also every week. This you'll hear the same familiar old Dreamland theme music. Ray Lynch's " Oh a Pleasure." I kept the show going, and I it could very well be the largest radio program on the internet. It's got a quarter of a million listeners a week.
+Absolutely Dreamland is on every week. It's on the website. Linda Moulton Howe is with us also every week. This you'll hear the same familiar old Dreamland theme music. Ray Lynch's "Oh a Pleasure." I kept the show going, and I it could very well be the largest radio program on the internet. It's got a quarter of a million listeners a week.
 
 [00:41:53] Art Bell:  
 That's huge on the internet. Huge. Huge. Yeah.
@@ -759,13 +759,13 @@ Boy, no, I can't breach top secret, but I can diligently research, and I have ot
 It got pulled out. Do you know the mechanism how that got pulled out? Where the pressure came?
 
 [01:37:39] William Thomas:  
-Yes, I do. Yes. According to Columbus Alive, he couldn't get the Union of Concerned Scientists or Federation of American Scientists; those two bodies on board. And apparently, it was because it would break their rice bowl that some of them were involved in these projects and didn't want to see them canceled. And he came under a firestorm and had to back off from that. But he did reveal this government project. If you type in " Vision for 2020" or " Vision 2020,"
+Yes, I do. Yes. According to Columbus Alive, he couldn't get the Union of Concerned Scientists or Federation of American Scientists; those two bodies on board. And apparently, it was because it would break their rice bowl that some of them were involved in these projects and didn't want to see them canceled. And he came under a firestorm and had to back off from that. But he did reveal this government project. If you type in "Vision for 2020" or "Vision 2020,"
 
 [01:38:07] Art Bell:  
 Yes,
 
 [01:38:08] William Thomas:  
-Should find some interesting documentations. Also, type in " Owning the Weather" in Google, and you'll see the U.S. military has been involved in trying to own the weather for some years.
+Should find some interesting documentations. Also, type in "Owning the Weather" in Google, and you'll see the U.S. military has been involved in trying to own the weather for some years.
 
 [01:38:19] Art Bell:  
 Yes, the U.S. military, not NOAA, mind you, folks. But you know, it'd be all right, I suppose, if NOAA owned the weather. I'd be more comfortable with that than the military owning the weather. That's a kind of a bold statement to make for the military, isn't it?

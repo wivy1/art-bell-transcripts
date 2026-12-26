@@ -832,7 +832,7 @@ Well, when I was, I don't know, you know, days old to tell a big secret, I was c
 Right.
 
 [01:07:26] Art Bell:  
-And wouldn't it be somewhat the same if a cat's very very young.
+And wouldn't it be somewhat the same if a cat's very very young?
 
 [01:07:32] Penelope Smith:  
 Again, even if you didn't remember it, it's still lodged in your cells and may have some effect on you.

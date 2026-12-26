@@ -42,7 +42,7 @@ In fact, on October the 1st in 1993, the Church of Scientology has got full reco
 Why did you have that war, Reverend? I mean, what was the contention of the IRS?
 
 [00:04:26] Heber Jentzsch:  
-Well, it was interesting. We had gotten into a long-term battle based on the fact that in 1950, 21 days after Mr. Hubbard wrote the book " Dianetics: Modern Science of Mental Health," the American Money Association, better known probably as the American Medical Association, along with the American Psychiatric Association, got together and issued papers and letters to each other at first, saying, " I don't know what this is, but we don't like it. Let's get rid of it."
+Well, it was interesting. We had gotten into a long-term battle based on the fact that in 1950, 21 days after Mr. Hubbard wrote the book "Dianetics: Modern Science of Mental Health," the American Money Association, better known probably as the American Medical Association, along with the American Psychiatric Association, got together and issued papers and letters to each other at first, saying, " I don't know what this is, but we don't like it. Let's get rid of it."
 
 They felt that if psychosomatic illnesses could be resolved, in which they could by the man in the street who had now, for the first time, workable technology which dealt with the mind, it would encroach upon a very lucrative area of their control.
 
@@ -1048,7 +1048,7 @@ Well, for the first month and a half, I'm talking to the truly needy, and for th
 [01:44:34] Caller 15 (Steve):  
 And we, as our inspectors, went out to look at these properties.
 
-And aside from helping people get housed if they were rendered homeless, which is one one thing which I think is legitimate, they were offering personal property grants. And if you had like damage to essential furnishings and major appliances and stuff, hey, look, you live on a fault line. You know what you're getting yourself into. Our inspectors go to a place, and this woman's like, " Yeah, my refrigerator is damaged."
+And aside from helping people get housed if they were rendered homeless, which is one one thing which I think is legitimate, they were offering personal property grants. And if you had like damage to essential furnishings and major appliances and stuff, hey, look, you live on a fault line. You know what you're getting yourself into. Our inspectors go to a place, and this woman's like, "Yeah, my refrigerator is damaged."
 
 [01:45:05] Art Bell:  
 I take it you didn't tell people that on the phone. Yeah, in other words, you live on a fault line. Tough beans. did you?
@@ -3159,7 +3159,7 @@ Well, good morning, everybody. Welcome back to the most widely distributed all-n
 
 And so I agree with this caller that he's insulated, and I'm sure that I ticked somebody off at NRA because they called me repeatedly for a while and said, "How about this director or this regional director or that person?"
 
-And at first, I politely told them, " Well, thank you, but it is Wayne LaPierre that I would like to have." I've had many of these other people in the past from the NRA, and
+And at first, I politely told them, "Well, thank you, but it is Wayne LaPierre that I would like to have." I've had many of these other people in the past from the NRA, and
 
 I think the situation is I really explained all this to them. I think it's so critical right now with regard to the Second Amendment, guns in America, that I'd like to have the man himself on, and I think we're big enough to more than justify that appearance. And I think that I ticked the guy off.
 

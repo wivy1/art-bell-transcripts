@@ -942,7 +942,7 @@ All right. So, bio level four danger. Now, in America, with bio level four agent
 No, I would not imagine it would be difficult at all.
 
 [01:33:11] Art Bell:  
-All right, I just sort of thought of a term during the news. Think of the term " vectoring martyrs."
+All right, I just sort of thought of a term during the news. Think of the term "vectoring martyrs."
 
 [01:33:22] Ronald Klatz:  
 All right,
@@ -1623,7 +1623,7 @@ Good lord! All right. Look-
 And this information, by the way, about the codex and DSHEA and the healthcare freedoms is available at, of course, `www.worldhealth.net`.
 
 [02:21:29] Art Bell:  
-Well, I'll bet they're humming right over to that website. I hope you've got the. I hope you've got the bandwidth to contend with it, because we've got a lot of notches on our " we've killed a website" log. Anyway, listen,
+Well, I'll bet they're humming right over to that website. I hope you've got the. I hope you've got the bandwidth to contend with it, because we've got a lot of notches on our "we've killed a website" log. Anyway, listen,
 
 [02:21:44] Ronald Klatz:  
 Yep.
@@ -1882,7 +1882,7 @@ Well, when your doctor's worried, folks. You ought to be worried. Usually, docto
 Yeah, and I don't want to. I don't want to cause people to be unduly concerned, but people need to be aware because something has to change, and it's going to take all of us. I mean, all of us, because the leadership to make this thing happen, it's not going to happen from, you know, the guys who are in power. This has got to be a global event. People have to wake up and start taking charge of their own health care, their own health destiny, and you know, the our place on the planet, we have to be looking at a pro-life, pro-longevity, you know, stance.
 
 [02:38:22] Art Bell:  
-All right. Well, that takes us back to what the caller asked prior to the break, and that basically boiled down to a " Did George Bush do it?" question.
+All right. Well, that takes us back to what the caller asked prior to the break, and that basically boiled down to a "Did George Bush do it?" question.
 
 [02:38:31] Ronald Klatz:  
 Oh, thank you, Art. I really appreciate that.

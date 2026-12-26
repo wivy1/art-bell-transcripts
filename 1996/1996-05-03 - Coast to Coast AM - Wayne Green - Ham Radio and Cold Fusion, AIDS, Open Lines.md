@@ -3913,7 +3913,7 @@ It's JB in Central
 Kentucky. Howdy.
 
 [02:53:24] Caller 29:  
-Howdy. I've been thinking about Richard Holblen and this UFO stuff that we've been you've been talking about lately. And you asked the question, "Why now?" and " What's going on?" and " Where did it come from?" and all that stuff. I have a theory that, and I'm not necessarily into the conspiracy idea, but have a theory, and that is that how else would you or would you solidify a group of people except by presenting to them
+Howdy. I've been thinking about Richard Holblen and this UFO stuff that we've been you've been talking about lately. And you asked the question, "Why now?" and "What's going on?" and "Where did it come from?" and all that stuff. I have a theory that, and I'm not necessarily into the conspiracy idea, but have a theory, and that is that how else would you or would you solidify a group of people except by presenting to them
 
 [02:53:53] Art Bell:  
 A common threat, a common enemy? Yes, indeed.

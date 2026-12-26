@@ -857,7 +857,7 @@ Okay, so-
 The celestial agency, if you would.
 
 [01:15:23] Art Bell:  
-Yeah, back to the UFOs for a second. Is it possible to state that the majority of them, or no, even some of them, are indeed piloted by or directed by alien, as we understand that word, alien intelligence.
+Yeah, back to the UFOs for a second. Is it possible to state that the majority of them, or no, even some of them, are indeed piloted by or directed by alien, as we understand that word, alien intelligence?
 
 [01:15:41] Edward A. Dames:  
 I, with, beyond doubt, beyond any doubt that I or my colleagues have,

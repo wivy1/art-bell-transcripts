@@ -3251,7 +3251,7 @@ It's Magic Christian from Ventura, California.
 Yes.
 
 [03:07:18] Caller 69 (Magic Christian):  
-Yeah, I wanted to comment on the fellow that you had a few calls back that was talking about the " eye for an eye" not meaning what it says or what you understand it to mean. Yes. He was mistaken because not only does it mean that in another place in the law of Moses, it specifically states that if a man sheds man's blood by man's hand, shall his blood be shed.
+Yeah, I wanted to comment on the fellow that you had a few calls back that was talking about the "eye for an eye" not meaning what it says or what you understand it to mean. Yes. He was mistaken because not only does it mean that in another place in the law of Moses, it specifically states that if a man sheds man's blood by man's hand, shall his blood be shed.
 
 [03:07:35] Art Bell:  
 Yeah.

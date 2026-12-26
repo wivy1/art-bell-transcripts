@@ -1009,7 +1009,7 @@ We'll be right back.
 Well, I'm gonna try to cheer myself up a little bit with some of the real things. Every now and then you got to do that to reset, especially after Major Dames. Sheesh.
 
 [02:04:29] Art Bell:  
-Just got a fax. Says help. I fell asleep while Major Dames was on. Can you tell me what he said? No, I don't think I can. Maybe we'll repeat that half hour sometime. Maybe. you see that expresses it better than I ever could. Remember the expression " live every day as though it's going to be your last." That's I think that would apply. That would apply to the half hour that we did with Major Dames. That was frightening. I can just play this and play it. Puts me in such a better mood. Oh well, back back to the phones. East of the Rockies, you're on the air. Hello.
+Just got a fax. Says help. I fell asleep while Major Dames was on. Can you tell me what he said? No, I don't think I can. Maybe we'll repeat that half hour sometime. Maybe. you see that expresses it better than I ever could. Remember the expression "live every day as though it's going to be your last." That's I think that would apply. That would apply to the half hour that we did with Major Dames. That was frightening. I can just play this and play it. Puts me in such a better mood. Oh well, back back to the phones. East of the Rockies, you're on the air. Hello.
 
 [02:06:00] Caller 14 (Mike):  
 Oh, let me turn this down. I'm behind the game here.

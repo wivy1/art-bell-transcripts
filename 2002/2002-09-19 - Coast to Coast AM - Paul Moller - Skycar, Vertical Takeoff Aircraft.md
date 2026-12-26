@@ -629,7 +629,7 @@ So that's exactly what you would do with this aircraft. That you'd have that muc
 Absolutely, four computers. We call it quadruple redundancy. It's an essential part of the design.
 
 [01:12:37] Art Bell:  
-Then would it be fair to ask you what percentage of aircraft accidents, military aircraft that do occur are attributed to four computers failing.
+Then would it be fair to ask you what percentage of aircraft accidents, military aircraft that do occur are attributed to four computers failing?
 
 [01:12:49] Paul Moller:  
 We have no record of that occurring. We did a we went on to all the sources we knew about and could find no record of that having happened. That doesn't say it didn't happen because of course we don't have complete access to that. But we found that the dominant failure mode was an engine failure, and then there were many other elements that caused failure, structural failures and other things. But we did not see any indication that computers played a role in any of these quadrotor flight dynamics systems. Computers have played a part in failures of aircraft in many ways, but not in this controlled area as we could determine it. We would have to make sure, of course, that that is the most critically safe part of the flight, because as you say,

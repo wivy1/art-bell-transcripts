@@ -1366,7 +1366,7 @@ You you promise there'll be no. Oh, I see. As president.
 Yeah.
 
 [01:39:06] Art Bell:  
-All right, President Andy promises an immediate end to all racism. That's almost as good as the $1,000 a day promise. You're allowed to promise anything you want, and then you can end it up with " trust me." Your slogan, " trust me." Wildcard line, you're on the air. Hello.
+All right, President Andy promises an immediate end to all racism. That's almost as good as the $1,000 a day promise. You're allowed to promise anything you want, and then you can end it up with "trust me." Your slogan, "trust me." Wildcard line, you're on the air. Hello.
 
 [01:39:29] Caller 23 (Jerry):  
 Good morning, Art.

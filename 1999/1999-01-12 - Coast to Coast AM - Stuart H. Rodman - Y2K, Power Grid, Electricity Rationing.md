@@ -635,7 +635,7 @@ Yes.
 And I did my business, and then I said, " What did you do? Take a week off at the office? Because the office was closed. And she said, what? And I said, the office was closed? And she said, no, no, we were here. I said, well, I called on the 8th at 10:30 in the morning, and the voice said, the office is closed. And she said, oh, and really a long pregnant pause. And she said, well, we've been having phone troubles for three months now.
 
 [00:34:53] Art Bell:  
-Why do you think people use that expression, " pregnant pauses"?
+Why do you think people use that expression, "pregnant pauses"?
 
 [00:34:56] Caller 5 (Carol):  
 Because it was nine months between, you know.

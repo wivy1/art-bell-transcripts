@@ -1136,7 +1136,7 @@ No problem.
 Sorry, it's a tough one. So you would agree with that? The old traditional mass has strayed?
 
 [01:17:18] Rama P. Coomaraswamy:  
-Well, I wouldn't use the word " strayed." I'd be inclined to use that it's the the new mass is is a joke.
+Well, I wouldn't use the word "strayed." I'd be inclined to use that it's the the new mass is is a joke.
 
 [01:17:25] Art Bell:  
 Is a joke?
@@ -1301,7 +1301,7 @@ Well, no, it's a little. I don't think there's any real need to characterize it 
 But nevertheless, it does describe the fact that I adhere to the old rites and so forth.
 
 [01:28:47] Art Bell:  
-Okay. Again, coming back to the church's problem with pedophilia and priests, Father, why does it appear to be? I'm careful. I'm using the word " appear" to be hitting the Catholic Church disproportionately hard as compared with the general population. And I don't have any stats to back me up on that, so I may be wrong. But it seems that way.
+Okay. Again, coming back to the church's problem with pedophilia and priests, Father, why does it appear to be? I'm careful. I'm using the word "appear" to be hitting the Catholic Church disproportionately hard as compared with the general population. And I don't have any stats to back me up on that, so I may be wrong. But it seems that way.
 
 [01:29:14] Rama P. Coomaraswamy:  
 Well, I think it's because they are not using the sacraments because they're incapable of, as we say, confecting the sacraments.
@@ -1922,7 +1922,7 @@ Oh, well, I'll call him Father. Father. Okay. The question I have to ask is conc
 Yes.
 
 [02:02:19] Caller 20:  
-Okay, praise God. Now, I have heard that that's that it was the Catholic Church that got started the term " dad" for a man or a woman's biological father, and why the Catholic Church bestowed upon themselves their priests calling themselves father, and the Pope calling himself a father.
+Okay, praise God. Now, I have heard that that's that it was the Catholic Church that got started the term "dad" for a man or a woman's biological father, and why the Catholic Church bestowed upon themselves their priests calling themselves father, and the Pope calling himself a father.
 
 [02:02:42] Art Bell:  
 All right.

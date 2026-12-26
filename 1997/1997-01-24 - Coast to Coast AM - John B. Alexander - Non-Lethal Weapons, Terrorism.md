@@ -1009,7 +1009,7 @@ Yes. Good morning, gentlemen.
 Hi.
 
 [02:01:57] Caller 6:  
-Your conversation a few minutes ago very interesting. I'm a public school teacher, so I have to disagree a little bit with your ugly American concept. But I was calling about the remote viewing. Every time I hear this discussed, and you seem to be the expert here, I'm not really sure what we're talking about. But the the word " naturals" comes up. You know what those are?
+Your conversation a few minutes ago very interesting. I'm a public school teacher, so I have to disagree a little bit with your ugly American concept. But I was calling about the remote viewing. Every time I hear this discussed, and you seem to be the expert here, I'm not really sure what we're talking about. But the the word "naturals" comes up. You know what those are?
 
 [02:02:20] Art Bell:  
 Sure. Sure. Oh, go ahead, Doctor.

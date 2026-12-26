@@ -730,7 +730,7 @@ David Sereda at hotmail dot com. That's easy enough.
 Yeah.
 
 [01:48:39] Art Bell:  
-Is this how many individuals like this one have you run into, David, who also make similar claims.
+Is this how many individuals like this one have you run into, David, who also make similar claims?
 
 [01:48:45] David B. Sereda:  
 Well, actually, I just got an email. I just checked my emails during the break, and there is another individual who has a very similar story, actually in California, describing you know that he accidentally stumbled upon these documents when he was working for a particular contractor, and you know it's a very similar story. But another thing, Michael Schratt, who's another UFO researcher, he has documentation from Wright-Patterson Air Force Base of a scientist who personally reverse engineered and built a nuclear powered saucer, and we're trying to confirm if it's the same name or friend of Boyd Bushman's who designed this particular one, or who actually you know was one of the senior scientists on this project. Now we know from you know the Majestic documents that, of course, who would once you have all these generals, you know, sequestering the Roswell craft and other crash retrievals, who do they bring in? They bring in scientists, because scientists are the only ones who can understand how these things work, and that is what Boyd Bushman is. He's a senior scientist. He is definitely, in my opinion, one of the most brilliant scientists. Probably the most brilliant scientist I've ever met in my life.

@@ -58,7 +58,7 @@ Not true. Well, I had to ask since the person brought it up. I thought it was a 
 It was a good question.
 
 [00:05:45] Art Bell:  
-Both of you, Robert Raith and Dr. Jonathan Reed, before we encapsulate the story for the audience that might not have heard it. First of all, did you both see the hoaxes, the hoax show tonight on Fox.
+Both of you, Robert Raith and Dr. Jonathan Reed, before we encapsulate the story for the audience that might not have heard it. First of all, did you both see the hoaxes, the hoax show tonight on Fox?
 
 [00:06:01] Robert Raith:  
 Well, I saw it.
@@ -811,7 +811,7 @@ And I will. And we'll at a later tape explain to you why we need to do it very c
 Oh no! I listen. You don't have to explain a thing to me. I am in possession some alleged crash debris from Roswell that is still anomalous after years and years of intense study scientifically, and I've been very careful with who tested it, where it went, and when it was in and out of my hands. You must be very careful.
 
 [00:47:35] Jonathan Reed:  
-Well, I have. I went through the process of taking some of this to what you would call the logical sources, some of the legitimate " quote unquote" sources that will back up this kind of thing and look into it.
+Well, I have. I went through the process of taking some of this to what you would call the logical sources, some of the legitimate "quote unquote" sources that will back up this kind of thing and look into it.
 
 [00:47:53] Art Bell:  
 Right.

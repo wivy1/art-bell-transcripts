@@ -576,7 +576,7 @@ Something. It was like something had changed.
 It was definitely like something had changed, and I was just I just couldn't believe it, and that was it. It was no excitement, no anything after that. And then a third time, they had called me on my cell phone in my truck, and given me a over the phone interview, and that was it.
 
 [01:16:15] Art Bell:  
-Would you characterize their investigation as one that initially the agents were very interested in, and then in the both follow-ups you've described, they suddenly had comparatively a great disinterest in what you had to say.
+Would you characterize their investigation as one that initially the agents were very interested in, and then in the both follow-ups you've described, they suddenly had comparatively a great disinterest in what you had to say?
 
 [01:16:36] Richard Goss:  
 A disinterest, and yeah, I would say that would be accurate.

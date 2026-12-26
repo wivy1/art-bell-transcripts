@@ -1409,7 +1409,7 @@ Okay, doctor.
 Well, I agree. I think the subject of origins should probably not even be addressed in public schools. You're going to offend somebody no matter which way you talk about it, creation or evolution. The bigger question would be: Should we have public schools? You know, you read your Constitution. The Tenth Amendment would prohibit the federal government from being involved in anything having to do with schools. I mean, this is something for the states or for the parents. But yeah, it's really tragic that we've gotten to this point where we have a tax-funded belief system that is totally without any evidence.
 
 [01:28:23] Art Bell:  
-Well, is there any evolutionary group that claim that you're aware of that claims tax exemption based on religion.
+Well, is there any evolutionary group that claim that you're aware of that claims tax exemption based on religion?
 
 [01:28:34] Kent Hovind:  
 Every university is tax exempt.

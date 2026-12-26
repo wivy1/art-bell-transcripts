@@ -467,7 +467,7 @@ No, I don't think so because in the what I call a ghost, the entity repeats a ph
 Okay, delineate then between that for me and what is called up when one uses a Ouija board. Well, I mean, what because we the Ouija board seems to, it seems to have a definite consciousness and purpose behind what it says.
 
 [00:40:18] Brad Steiger:  
-The Ouija board again. I generally launch into a little polemic at this point. If you feel, and I'm using the ubiquitous " you" here, if you feel that you have the proper discipline and training, and you've studied, a Ouija board can be of use. But I definitely am against it with teenage girls at slumber parties, doing it on Friday night type of thing. I've been called in far too often by parents to work with hysterical young women. At one time, a group of college girls came to see me in my office. They had been playing with a Ouija board. Now they had again an intelligence that was giving them all sorts of data. But it so often then we have so many what I call astral masqueraders out there, and you find that too often it ends up with obscenity. It ends up with outright filth. It ends up with having them do ridiculous and suggestive things. So you have to be very, very careful using a Ouija board. It is not. I'm just amazed that it's sold in catalogs as a game for children, like a Monopoly board. You know.
+The Ouija board again. I generally launch into a little polemic at this point. If you feel, and I'm using the ubiquitous "you" here, if you feel that you have the proper discipline and training, and you've studied, a Ouija board can be of use. But I definitely am against it with teenage girls at slumber parties, doing it on Friday night type of thing. I've been called in far too often by parents to work with hysterical young women. At one time, a group of college girls came to see me in my office. They had been playing with a Ouija board. Now they had again an intelligence that was giving them all sorts of data. But it so often then we have so many what I call astral masqueraders out there, and you find that too often it ends up with obscenity. It ends up with outright filth. It ends up with having them do ridiculous and suggestive things. So you have to be very, very careful using a Ouija board. It is not. I'm just amazed that it's sold in catalogs as a game for children, like a Monopoly board. You know.
 
 [00:41:33] Art Bell:  
 It is.
@@ -500,7 +500,7 @@ So it's just a tool.
 Exactly. That's all it is. There's no magic in a Ouija board, but what is happening there is opening up aspects of the unconscious, aspects of the psyche, and for people who are not prepared and don't know how to handle when they're knocking at the door, you're probably going to get an answer, and you better be prepared when that door opens. The entity that might be walking through now, figuratively standing there for you.
 
 [00:42:37] Art Bell:  
-Well, is it possible that in a situation like that, or the one I spoke of, simple concentration, you can actually allow an entity of some kind, any kind, to enter this realm that otherwise would not enter.
+Well, is it possible that in a situation like that, or the one I spoke of, simple concentration, you can actually allow an entity of some kind, any kind, to enter this realm that otherwise would not enter?
 
 [00:42:53] Brad Steiger:  
 I'm convinced of it. I've seen it happen just too often, and as I say, I've been called on the scene far too often with people who have been not judicious in opening up that doorway and have brought things into the this environment, this physical world that they can no longer handle, and that very often expresses itself in poltergeistic manifestations, things being thrown about, things broken, and sometimes in temporary possession of one or more of the people doing the amateur experimentation.
@@ -1103,7 +1103,7 @@ The music of the Moody Blues, according to the questionnaire that I have sent ou
 I play a lot of the Moody Blues, you know.
 
 [01:29:47] Brad Steiger:  
-Sherry brought me the complete collection of the Moody Blues last year. And I think there's something going on there. I know the first time I heard " Nights in White Satin," I was in the car, and I actually had to pull over. I mean, it just that group has touched something that seems to simulate, stimulate, or otherwise encourage mystical experiences.
+Sherry brought me the complete collection of the Moody Blues last year. And I think there's something going on there. I know the first time I heard "Nights in White Satin," I was in the car, and I actually had to pull over. I mean, it just that group has touched something that seems to simulate, stimulate, or otherwise encourage mystical experiences.
 
 [01:30:17] Art Bell:  
 I know.

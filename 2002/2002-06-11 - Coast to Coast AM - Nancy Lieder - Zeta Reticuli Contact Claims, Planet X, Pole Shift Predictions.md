@@ -1529,7 +1529,7 @@ You know they're idiots too because they're so obviously viruses, and there's yo
 Yeah, yeah, yeah. The viruses, certain stamps. I know I delete tons of them. I have the Sircam and the Klez, and every day tons of them. Fortunately, I don't get it.
 
 [02:06:37] Art Bell:  
-Yeah. Oh, you know what? If you just don't open the attachments, you don't. Yeah. You don't. It doesn't happen. And that's right. I, you know, if I get a JPEG, I'll open that. But other than that, forget it. I mean, when it says " my beautiful wife," and then you look inside, it says " wife.exe." You know, only a totally regressed human being would open such a thing. But you know, there's we got a lot of them. All right, let's do it.
+Yeah. Oh, you know what? If you just don't open the attachments, you don't. Yeah. You don't. It doesn't happen. And that's right. I, you know, if I get a JPEG, I'll open that. But other than that, forget it. I mean, when it says "my beautiful wife," and then you look inside, it says "wife.exe." You know, only a totally regressed human being would open such a thing. But you know, there's we got a lot of them. All right, let's do it.
 
 [02:07:07] Art Bell:  
 First time caller line, you're on the air with Nancy Lieder. Hello. Hello.

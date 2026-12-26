@@ -1074,7 +1074,7 @@ That's interesting. I'm getting these facts from pilots who are referring to the
 [02:12:21] Robert Ghost Wolf:  
 Right? Because you get a different perspective. It's like flying over the giant mounds. If you're walking over it, it looks like a hill.
 
-But when you're up in a plane, suddenly you look down and you go, " Well, how come I've got this this serpent that's a mile and a half long?"
+But when you're up in a plane, suddenly you look down and you go, "Well, how come I've got this this serpent that's a mile and a half long?"
 
 [02:12:33] Art Bell:  
 Okay. Well, then you see these then are things intended to be seen, not by those who walk around on the ground, but who are above the ground, one way or the other.

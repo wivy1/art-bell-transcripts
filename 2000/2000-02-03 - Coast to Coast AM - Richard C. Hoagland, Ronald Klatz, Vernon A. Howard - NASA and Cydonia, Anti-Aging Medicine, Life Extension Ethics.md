@@ -1126,7 +1126,7 @@ No, no, no.
 Cancer is a disease. Heart disease. I understand that diseases of the brain, but aging-I've never thought of as a disease. I've thought of it as an inevitability, something that, you know, ashes to ashes. I mean, it's meant to be. And
 
 [01:38:31] Ronald Klatz:  
-All you just said-the magic words are " it's meant to be." Well, as long as aging is meant to be, we're never going to find a cure for it. It wasn't until polio was not meant to be that you know the medical profession was free to actually look for new ways of treating the disorder.
+All you just said-the magic words are "it's meant to be." Well, as long as aging is meant to be, we're never going to find a cure for it. It wasn't until polio was not meant to be that you know the medical profession was free to actually look for new ways of treating the disorder.
 
 [01:38:51] Art Bell:  
 You're right, of course. All right, hold on, please, doctors. We'll be right back.

@@ -794,7 +794,7 @@ Okay, but again, your contention is that DNA, over a period of time, begins to g
 Yes, informational errors, just like every other error correcting or error, just like every other information storage.
 
 [00:55:48] Art Bell:  
-Okay, here's why I bring that up because a lot of abduction cases seem to report what appears to be reproductive DNA type research, and abductees will report seeing their own young. Now, is it then reasonable to conclude that an interdimensional traveler from another complete society that has been around perhaps longer than ours has had a large degrading of their DNA, and they are using our an infusion of our DNA, to in effect correct future generations.
+Okay, here's why I bring that up because a lot of abduction cases seem to report what appears to be reproductive DNA type research, and abductees will report seeing their own young. Now, is it then reasonable to conclude that an interdimensional traveler from another complete society that has been around perhaps longer than ours has had a large degrading of their DNA, and they are using our an infusion of our DNA, to in effect correct future generations?
 
 [00:56:26] Mark Eastman:  
 Well, that you're actually pointing out something that I point out when I teach. In order to reverse the effect of the decay in the DNA molecule, it requires the input of additional information. So yes, I would argue in theory that your contention there is correct. Whether that's really happening is an entirely different issue. But in order to correct the errors in the DNA molecule, chance will not do it. It takes biochemical expertise or know-how.

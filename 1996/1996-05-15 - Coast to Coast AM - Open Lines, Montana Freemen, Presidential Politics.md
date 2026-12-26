@@ -1477,7 +1477,7 @@ Fine. I was listening to the people saying that the Freemen could do what they w
 Yes, sir.
 
 [01:38:05] Caller 26 (Randall):  
-And there's actually a fallacy of logic called the " You Do It Too" fallacy.
+And there's actually a fallacy of logic called the "You Do It Too" fallacy.
 
 [01:38:10] Art Bell:  
 I know. Yeah. No, no, no. You're absolutely correct.

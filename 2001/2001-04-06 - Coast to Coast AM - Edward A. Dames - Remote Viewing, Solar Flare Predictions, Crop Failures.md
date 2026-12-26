@@ -731,7 +731,7 @@ That way, if something really big happens, you'll be included.
 I didn't think about it that way, but-
 
 [00:47:02] Art Bell:  
-All right, Ed. Before we start on anything else, last week we had a sun flare. Ed, actually, earlier this week, last week we had one that produced Aurora as far south as Mexico, the Virgin Islands, Puerto Rico. I mean, it's unheard of. That was followed then by what we believe was an X22 flare, which would be the largest sun flare the sun has ever, ever produced. About an hour before we came on the air tonight, we just had an X5 flare, but this big one that we had, this monster flare, absolutely would qualify. I'm not saying it is, but it certainly would qualify in anybody's opinion as a shot across the bow, big time. Was that? Do you think that might have been the shot across the bow.
+All right, Ed. Before we start on anything else, last week we had a sun flare. Ed, actually, earlier this week, last week we had one that produced Aurora as far south as Mexico, the Virgin Islands, Puerto Rico. I mean, it's unheard of. That was followed then by what we believe was an X22 flare, which would be the largest sun flare the sun has ever, ever produced. About an hour before we came on the air tonight, we just had an X5 flare, but this big one that we had, this monster flare, absolutely would qualify. I'm not saying it is, but it certainly would qualify in anybody's opinion as a shot across the bow, big time. Was that? Do you think that might have been the shot across the bow?
 
 [00:48:01] Edward A. Dames:  
 That's the term that I had used as a technical remote viewer for an over the horizon event. Over the horizon in time, technical remote viewing can look over the horizon when it's used in a professional manner.

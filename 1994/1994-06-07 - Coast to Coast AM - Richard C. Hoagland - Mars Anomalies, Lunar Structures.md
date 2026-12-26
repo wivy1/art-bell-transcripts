@@ -200,7 +200,7 @@ My God, that's the equivalent of an unconstitutional act. In fact, the parallel,
 [00:19:20] Richard C. Hoagland:  
 Well, if you look at the sociology of this institution, and you understand that in the time frame when this recommendation was made by people of the level of competence and authority of Margaret Mead, who was a very well known anthropologist of this period. You know, the head of Harvard, the general counsel for the United Nations. I mean, the names of the people on this blue ribbon commission read like a who's who of American science and industry of the time period.
 
-Coming out of the very paranoid McCarthy period, where we were afraid of our own shadow and everybody else's shadow, the idea that a bunch of very respected academics would basically say to NASA, " Look, if you find ETs, you could destroy civilization if you let it out," I think had a profound chilling effect on the scientists and the administrators and the engineers who have been running NASA for the last 30 years.
+Coming out of the very paranoid McCarthy period, where we were afraid of our own shadow and everybody else's shadow, the idea that a bunch of very respected academics would basically say to NASA, "Look, if you find ETs, you could destroy civilization if you let it out," I think had a profound chilling effect on the scientists and the administrators and the engineers who have been running NASA for the last 30 years.
 
 [00:20:18] Art Bell:  
 What about the contention itself, Richard?
@@ -1210,7 +1210,7 @@ The way we're going to keep this honest is that since we've now identified some 
 And you are putting together a videotape that you might call "Moon: The Big Lie."
 
 [01:08:54] Richard C. Hoagland:  
-Well, no, I'm going to call it " The Moon-Mars Connection."
+Well, no, I'm going to call it "The Moon-Mars Connection."
 
 [01:08:57] Art Bell:  
 The Moon-Mars Connection.
@@ -3805,7 +3805,7 @@ I just have a question for Richard. There. Do you have a book out, and what if y
 Oh, good. Hit your book, Richard.
 
 [03:02:40] Richard C. Hoagland:  
-Okay. Well, this work, of course, began with our Mars investigation, and the book is titled " The Monuments of Mars: A City on the Edge of Forever." We revised it in 1992, including the material we presented at the United Nations.
+Okay. Well, this work, of course, began with our Mars investigation, and the book is titled "The Monuments of Mars: A City on the Edge of Forever." We revised it in 1992, including the material we presented at the United Nations.
 
 We also have a series of video briefings of NASA. Remember, we've been invited in the front door at NASA to show our Mars work now five times, the NASA Lewis presentation is on tape.
 
@@ -3886,7 +3886,7 @@ And I now know, looking at this data, that we almost killed them because they we
 
 And I almost could guarantee that that's the reason that Buzz Aldrin went into a tailspin and became an alcoholic and had all his enormous problems.
 
-I talked with a colleague of his the other day that shared an office with Aldrin and Science Applications Inc. for several years, and he was telling me that they really got very close and very intimate, and they you know went hiking and they did all kinds of things until one day, he asked Aldrin innocently, " Did you guys see anything really interesting on the moon?" And he said that Aldrin got absolutely furious at him and never talked to him again. And I said to my friend, " Don't you think that was a bit of an overreaction?"
+I talked with a colleague of his the other day that shared an office with Aldrin and Science Applications Inc. for several years, and he was telling me that they really got very close and very intimate, and they you know went hiking and they did all kinds of things until one day, he asked Aldrin innocently, "Did you guys see anything really interesting on the moon?" And he said that Aldrin got absolutely furious at him and never talked to him again. And I said to my friend, "Don't you think that was a bit of an overreaction?"
 
 [03:06:28] Art Bell:  
 I'll say.

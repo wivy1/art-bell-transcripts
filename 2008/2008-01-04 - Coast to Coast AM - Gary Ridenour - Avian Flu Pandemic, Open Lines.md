@@ -1385,7 +1385,7 @@ Six billion doses. Yeah. Yeah, that's about the population of the world right no
 It sure is.
 
 [01:57:22] Art Bell:  
-All right, Dr. Gary C. Ridenour is my guest. When we get back, we're going to go to the phones and allow you all to ask whatever questions you wish. This certainly is a frightening scenario. The name of the book is " Pandemic" by Gary C. Ridenour, M.D. I'm Art Bell. Dr. Gary C. Ridenour is my guest. He's written a book called Pandemic, and if you want to know how to get it, there's only one way that I'm aware of right now. So get out a pencil and paper because you're going to want to write this down, and you're probably going to have to go to a website. So you get ready. We'll talk about that when we get back in a moment. Well, okay, Doctor. Welcome back. Let me ask you once again where people go to get a copy of the book.
+All right, Dr. Gary C. Ridenour is my guest. When we get back, we're going to go to the phones and allow you all to ask whatever questions you wish. This certainly is a frightening scenario. The name of the book is "Pandemic" by Gary C. Ridenour, M.D. I'm Art Bell. Dr. Gary C. Ridenour is my guest. He's written a book called Pandemic, and if you want to know how to get it, there's only one way that I'm aware of right now. So get out a pencil and paper because you're going to want to write this down, and you're probably going to have to go to a website. So you get ready. We'll talk about that when we get back in a moment. Well, okay, Doctor. Welcome back. Let me ask you once again where people go to get a copy of the book.
 
 [01:58:12] Gary C. Ridenour:  
 It is called, in one word, `pandemicdirect.com`.
@@ -1757,7 +1757,7 @@ Yeah, that's a good point. The and I'm not sure how I how to answer that one. Th
 Okay, actually, that is a good answer, and there was a lot of that going on. Wildcard line one, you're on the air with Dr. Ridenour.
 
 [02:24:33] Caller 26:  
-Thank you, Dr. Ridenour. You're very well researched, and I agree with your facts. But I have a question. We did not have viruses on planet Earth prior to the earliest vaccine research, and that research was done for bacterial diseases. Are you aware that the bird flu is the same in one way the origin as the Spanish flu, in that the Spanish flu came about from the polluted vaccines given to the World War One soldiers worldwide.
+Thank you, Dr. Ridenour. You're very well researched, and I agree with your facts. But I have a question. We did not have viruses on planet Earth prior to the earliest vaccine research, and that research was done for bacterial diseases. Are you aware that the bird flu is the same in one way the origin as the Spanish flu, in that the Spanish flu came about from the polluted vaccines given to the World War One soldiers worldwide?
 
 [02:25:14] Art Bell:  
 So, in other words, you're blaming these various viruses on vaccines. You're saying there weren't any viruses until we had vaccines. Is that about right?

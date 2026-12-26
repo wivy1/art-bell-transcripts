@@ -341,7 +341,7 @@ That's correct.
 In the 50s.
 
 [00:30:49] Scott Corrales:  
-In the 50s, the gentleman claims that he was a military policeman, and that these creatures had actually been part of the " quote unquote" cargo manifest of a crashed UFO, and
+In the 50s, the gentleman claims that he was a military policeman, and that these creatures had actually been part of the "quote unquote" cargo manifest of a crashed UFO, and
 
 [00:31:03] Art Bell:  
 See, here we go again. Now, you're kind of jumping around here with regard to the UFO connection.
@@ -2289,10 +2289,10 @@ It's your birthday.
 Well, you're right. It is.
 
 [02:50:30] Caller 29:  
-And I haven't heard anyone sing " Happy Birthday" or even say "Happy Birthday" to you.
+And I haven't heard anyone sing "Happy Birthday" or even say "Happy Birthday" to you.
 
 [02:50:34] Art Bell:  
-Do not sing " Happy Birthday."
+Do not sing "Happy Birthday."
 
 [02:50:36] Caller 29:  
 All right, we won't.

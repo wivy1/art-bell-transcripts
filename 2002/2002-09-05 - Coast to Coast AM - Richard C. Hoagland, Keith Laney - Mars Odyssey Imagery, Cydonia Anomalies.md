@@ -758,7 +758,7 @@ Number seven. All right.
 I am there.
 
 [00:31:27] Richard C. Hoagland:  
-Okay. Do you see the black and white picture in the upper left.
+Okay. Do you see the black and white picture in the upper left?
 
 [00:31:33] Art Bell:  
 Actually, Richard, on number seven, well, upper left, yeah, black and white.

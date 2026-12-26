@@ -2273,7 +2273,7 @@ He knew
 only after you mentioned it, and then it was a.
 
 [03:17:01] Art Bell:  
-Look, you've got to remember, we're dealing with English here. When I got down and I said " working for the USSR or the Soviet Union and America," he said, "Oh no!" Immediate reaction. So.
+Look, you've got to remember, we're dealing with English here. When I got down and I said "working for the USSR or the Soviet Union and America," he said, "Oh no!" Immediate reaction. So.
 
 [03:17:11] Caller 19 (Bob):  
 Yeah, after you explained it, and also the little giggle factor when the UFO question was mentioned. Yeah. I wouldn't put too much stock. Well,

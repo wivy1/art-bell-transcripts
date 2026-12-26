@@ -884,7 +884,7 @@ You agree?
 Yes. Oh, yes. No, I don't think there's any big problem with that. That can withstand the solar flares and so forth.
 
 [00:45:41] Art Bell:  
-Do you believe that we are getting the truth from JPL and NASA with regard to the photographs that they've given us so far.
+Do you believe that we are getting the truth from JPL and NASA with regard to the photographs that they've given us so far?
 
 [00:45:51] Wayne Green:  
 Well, do you believe it after that fellow that you had on last night?

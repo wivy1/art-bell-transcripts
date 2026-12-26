@@ -1050,7 +1050,7 @@ Right.
 My political assessment now is that there are so many people in NASA who are desperate to leak the real stuff out. And when we get into our Mars Curiosity part of the evening, you're going to see some far more amazing things that are obvious in every photograph that they're releasing.
 
 [01:00:36] Art Bell:  
-Wouldn't you think by now, Richard, if NASA had been doctoring photographs, that a lot of people would have come forward and wanting nothing to do with hiding a gigantic truth of that magnitude from the world.
+Wouldn't you think by now, Richard, if NASA had been doctoring photographs, that a lot of people would have come forward and wanting nothing to do with hiding a gigantic truth of that magnitude from the world?
 
 [01:00:53] Richard C. Hoagland:  
 Which people are we talking about?
@@ -1992,7 +1992,7 @@ Oh, good. We need to make it through these.
 Yep. We will. We've got just enough time to do this. Number six.
 
 [02:09:27] Art Bell:  
-Isn't it wonderful? Have you noticed, by the way, with extraterrestrial radio, you have actually have time to have a conversation.
+Isn't it wonderful? Have you noticed, by the way, with extraterrestrial radio, you have actually have time to have a conversation?
 
 [02:09:34] Richard C. Hoagland:  
 I've noticed.

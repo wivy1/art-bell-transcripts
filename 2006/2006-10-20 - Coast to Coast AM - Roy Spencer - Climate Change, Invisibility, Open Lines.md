@@ -1850,7 +1850,7 @@ I'm curious, what motivated you to move into a coal mine?
 To get away from the outside world.
 
 [02:11:08] Art Bell:  
-Well, I guess let me rephrase. Are you worried about some natural or unnatural disaster, which you would live through being down there.
+Well, I guess let me rephrase. Are you worried about some natural or unnatural disaster, which you would live through being down there?
 
 [02:11:18] Caller 25 (Remo):  
 Well, I feel I'm safer here in case of a unnatural disaster.

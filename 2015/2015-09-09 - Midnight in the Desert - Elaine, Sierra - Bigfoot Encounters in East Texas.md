@@ -1613,7 +1613,7 @@ But something that I wanted to bring up, you know, there was some mention about 
 That's right.
 
 [02:04:25] Caller 16 (Aaron):  
-And could it be that it's above the 20k limit that humans hear, and they're able to pick it up just as dogs can pick up frequencies higher than we can.
+And could it be that it's above the 20k limit that humans hear, and they're able to pick it up just as dogs can pick up frequencies higher than we can?
 
 [02:04:36] Art Bell:  
 Of course, that could be true, sure.

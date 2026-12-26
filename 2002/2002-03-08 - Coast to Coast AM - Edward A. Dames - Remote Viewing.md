@@ -2006,7 +2006,7 @@ To Ed, your statement: the cattle mutilations.
 Yes.
 
 [02:32:03] Caller 13 (Keith):  
-The DCTs, ah, around the world, we butcher our own animals. Were these extraterrestrials also the cause of the worldwide epidemic of mad cow and the foot and mouth disease.
+The DCTs, ah, around the world, we butcher our own animals. Were these extraterrestrials also the cause of the worldwide epidemic of mad cow and the foot and mouth disease?
 
 [02:32:17] Edward A. Dames:  
 You know what? I didn't call them experts.

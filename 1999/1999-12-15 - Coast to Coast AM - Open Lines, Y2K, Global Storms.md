@@ -406,7 +406,7 @@ Check out CNN. Check out CNN headline news. They're running a story right now in
 Yeah, yeah. Well, we're more than making up for that with the CO2 production of the automobiles and fossil fuel production burning.
 
 [01:00:59] Art Bell:  
-That's right. All right. Well, listen. I appreciate your call. And the fact of the matter is, It'll be just one more clear cut, one last clear cut somewhere, and that'll be the trigger. You know, just one toke over the line, as it were, and that'll be the trigger. I've got this really good song about that. As a matter of fact, maybe I ought to. No, I won't hold it. Do it at the bottom of the hour here. But that's what I think. Whatever it is, you know, one last section of the rainforest cut down, a one final CO2 emission, gigantic CO2 emission, and there'll be a trigger. It'll be like there was a movie called "The Trigger Effect," and we could have called the global superstorm " The Trigger Effect," but this said what it is much better. I think there's going to be some sort of trigger, and boom, the reset begins. East of the Rockies, you're on the air. Hi.
+That's right. All right. Well, listen. I appreciate your call. And the fact of the matter is, It'll be just one more clear cut, one last clear cut somewhere, and that'll be the trigger. You know, just one toke over the line, as it were, and that'll be the trigger. I've got this really good song about that. As a matter of fact, maybe I ought to. No, I won't hold it. Do it at the bottom of the hour here. But that's what I think. Whatever it is, you know, one last section of the rainforest cut down, a one final CO2 emission, gigantic CO2 emission, and there'll be a trigger. It'll be like there was a movie called "The Trigger Effect," and we could have called the global superstorm "The Trigger Effect," but this said what it is much better. I think there's going to be some sort of trigger, and boom, the reset begins. East of the Rockies, you're on the air. Hi.
 
 [01:02:10] Caller 7 (Joe):  
 Hi. How are you, Art?
@@ -592,7 +592,7 @@ And the zip code is 89048.
 No, I will examine it.
 
 [01:14:52] Caller 10 (Bill):  
-Oh, great! Because there's two tunes on it. One of them is " Sick of You," which you could dedicate to Curtis, and it would be more than appropriate.
+Oh, great! Because there's two tunes on it. One of them is "Sick of You," which you could dedicate to Curtis, and it would be more than appropriate.
 
 [01:14:59] Art Bell:  
 All right, where do you say you are?
@@ -1341,7 +1341,7 @@ No, and I oh, I know his real name too, and now I can't think of it.
 That's all right.
 
 [01:50:55] Caller 17 (Lynn):  
-But also, and was it a group called Bread that did that song " Precious and Few"?
+But also, and was it a group called Bread that did that song "Precious and Few"?
 
 [01:51:01] Art Bell:  
 I don't think it was Bread.
@@ -1494,7 +1494,7 @@ That may be true.
 That was about 1970 or '71. Uh huh. Okay.
 
 [01:56:13] Art Bell:  
-But the question was " Precious and Few."
+But the question was "Precious and Few."
 
 [01:56:16] Caller 18:  
 Oh no no, I don't think that was them.
@@ -3009,7 +3009,7 @@ Yes, he will. And I'm hoping to send you some information. And I will mark it in
 Okay.
 
 [03:02:44] Caller 40 (Cherry):  
-And I did watch The Stand again tonight on TV. Did you know, by the way, that Mars is being shown, or some planet, as having things rising from the crust, grabbing upward, on the science fiction channel for their logo now.
+And I did watch The Stand again tonight on TV. Did you know, by the way, that Mars is being shown, or some planet, as having things rising from the crust, grabbing upward, on the science fiction channel for their logo now?
 
 [03:03:01] Art Bell:  
 Really.

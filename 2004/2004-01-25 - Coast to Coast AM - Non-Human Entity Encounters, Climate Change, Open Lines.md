@@ -246,7 +246,7 @@ Yes, I am. You can always tell, can't you?
 Yes.
 
 [00:35:11] Caller 3 (Roland):  
-But I think that last caller. Did you know that in Asia's part of the world, they also grow peyote down in that country.
+But I think that last caller. Did you know that in Asia's part of the world, they also grow peyote down in that country?
 
 [00:35:17] Art Bell:  
 They also what?

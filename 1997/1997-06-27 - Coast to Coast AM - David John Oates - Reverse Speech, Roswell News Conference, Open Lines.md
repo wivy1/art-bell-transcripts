@@ -50,7 +50,7 @@ All right. Now, when I'm not on the air, I will admit freely that I use language
 Right.
 
 [00:12:43] Art Bell:  
-Do you frequently get a lot of that kind of language in reverse.
+Do you frequently get a lot of that kind of language in reverse?
 
 [00:12:47] David John Oates:  
 Well, once again, it varied from person to person. Yeah, that language is reasonably common. Some people will use it a lot more than others, and a person who tends to use it once will use it over and over again. And then other people, you won't find it at all. It really varies from person to person, and each person in reverse speech has their own unique language that they use. You know, you can actually. There's been times in my office, for example, where I, well, particularly after the fire, some of our files got completely scattered all over the place, and I would actually pull off some of the. I pulled off some of the transcripts from the floor. They weren't labeled, and I could read down the reversals and tell you who that person was by the language structure that they were using.
@@ -131,7 +131,7 @@ Right.
 That's very interesting.
 
 [00:17:50] David John Oates:  
-Right. Yeah. I please go to my website and download " Popeye the Sailor Man," and you'll hear a classic example of
+Right. Yeah. I please go to my website and download "Popeye the Sailor Man," and you'll hear a classic example of
 
 [00:18:00] Art Bell:  
 And we can reach that. You folks can reach it by, I'm sure, going to my website, and we've got a link, of course, to David Oates' reverse speech website. So if you have me bookmarked, go there and jump over. Otherwise, David, your website is `www.reversespeech.com`.
@@ -277,7 +277,7 @@ Right.
 And they come back to me with letters and email and faxes, and they say, "Oh my God, I tried it myself, and it's true."
 
 [00:34:04] David John Oates:  
-I know. I get the same thing. I'm amazed no one's discovered this before. I mean, I really am. I'm constantly surprised that someone hasn't spent the time to analyze this before. Yeah. But you know, I mean, I guess that's human nature. We what's staring at us right in front of our face, we forget. And some of the most profound discoveries are very very simple, as is this. Anyway, all of that was leading up to the reversal I'm just about to play, which is one of the old classics, which I'm sure I've played on your program before. And this is back in '87, and I'm saying forwards, I've got people coming to me and saying, "David, I want to know what's going on inside my head," and all I do is play tape backwards. Been suddenly thrust into this role where I have people coming to me and saying, "David, I want to know what's going on inside my head," and I think, "Funny how you're asking me. All I do is play tape backwards, right?" And but I'm standing here. And the reversal here occurs on the section where I actually the actual forward words I use is all I do is play tape backwards. And when you reverse those precise words, you hear this very clear backwards phrase. It says, "Look at that! All I am inside," which is exactly what reverse speech is. All that we are inside. So here we go. Yep, and there's just a little bit of give between the " look at that" and the " all I am." About one second of meaningless sound. Let's do it one more time. And you've got the direct complementary relationship. What happens when you play takes backwards? You see all that we are inside.
+I know. I get the same thing. I'm amazed no one's discovered this before. I mean, I really am. I'm constantly surprised that someone hasn't spent the time to analyze this before. Yeah. But you know, I mean, I guess that's human nature. We what's staring at us right in front of our face, we forget. And some of the most profound discoveries are very very simple, as is this. Anyway, all of that was leading up to the reversal I'm just about to play, which is one of the old classics, which I'm sure I've played on your program before. And this is back in '87, and I'm saying forwards, I've got people coming to me and saying, "David, I want to know what's going on inside my head," and all I do is play tape backwards. Been suddenly thrust into this role where I have people coming to me and saying, "David, I want to know what's going on inside my head," and I think, "Funny how you're asking me. All I do is play tape backwards, right?" And but I'm standing here. And the reversal here occurs on the section where I actually the actual forward words I use is all I do is play tape backwards. And when you reverse those precise words, you hear this very clear backwards phrase. It says, "Look at that! All I am inside," which is exactly what reverse speech is. All that we are inside. So here we go. Yep, and there's just a little bit of give between the "look at that" and the "all I am." About one second of meaningless sound. Let's do it one more time. And you've got the direct complementary relationship. What happens when you play takes backwards? You see all that we are inside.
 
 [00:35:49] Art Bell:  
 Sure.
@@ -631,7 +631,7 @@ It's impossible. It's astronomical. I've never heard Cydonia in reverse ever.
 Listen, that's just-it's so clear. I understand. It's so clear that you don't need to slow it up. Just give us the reversal again, regular speed.
 
 [01:03:18] David John Oates:  
-Here we go. Very loud, Australia. I mean, you know, the " We are where involved with Cydonia" grammatically correct sentence makes complete logical sense. It's totally congruent with what's been spoken forwards. I mean, you tell me this is a coincidence or even imagination. I mean, that's as plain as day.
+Here we go. Very loud, Australia. I mean, you know, the "We are where involved with Cydonia" grammatically correct sentence makes complete logical sense. It's totally congruent with what's been spoken forwards. I mean, you tell me this is a coincidence or even imagination. I mean, that's as plain as day.
 
 [01:03:39] Art Bell:  
 Well, we're all waiting to see if Pathfinder somehow magically ends up at Cydonia instead of the 19.5 degree landing spot they had picked out. Anyway, we're involved with Cydonia. Give me a break. There is no way that cannot be exactly what that man was thinking. Is there any other way? Any of you out there can imagine the word Cydonia could just pop up in reverse? Only in only perhaps in a world where time compression has become a natural fact, right?
@@ -958,7 +958,7 @@ Okay. It's not true.
 No, it's very clear to me.
 
 [01:23:11] David John Oates:  
-Yeah. Okay. No, that's fine. I'm just listening to the tonal glitch on the word " not," and see, this is my really analytical mind. I hear these sounds and I dissect them down to the nth degree because I have to, you know, that's the only way we can preserve accuracy. Well,
+Yeah. Okay. No, that's fine. I'm just listening to the tonal glitch on the word "not," and see, this is my really analytical mind. I hear these sounds and I dissect them down to the nth degree because I have to, you know, that's the only way we can preserve accuracy. Well,
 
 [01:23:29] Art Bell:  
 Without specific knowledge of what did occur at Roswell, but simply with knowledge that what did occur at Roswell, he knew something happened and he knew he was out there presenting inaccurate information. And you would expect that would be about the level of knowledge this poor colonel sent out to do the impossible would have, and that's what I'm getting so far.
@@ -2202,7 +2202,7 @@ You bet. Take care.
 Yes, again and again, Las Vegas, Phoenix, you name it. Millions of Americans have seen things like I have seen, like the people of Las Vegas have seen, like the people of Phoenix have seen, and the people of Roswell, and so many other cities. And if you wish to ignore evidence like that in Mexico, where there have been collisions with UFOs, damaging aircraft, near misses, many, and objects so frequently seen that the Mexican public nearly dismisses them as normal, if you can dismiss that with invective and name calling, then go right ahead. But I think increasingly large numbers of people are not going to be so easily influenced by disinformation. West of the Rockies. You're on the air.
 
 [02:51:16] Caller 10 (Jim):  
-Hi. Hi, David John Oates. That particular one where he says " sell the battle" or " sell the babble." I think it was battle.
+Hi. Hi, David John Oates. That particular one where he says "sell the battle" or "sell the babble." I think it was battle.
 
 [02:51:23] Art Bell:  
 I think it was babble.

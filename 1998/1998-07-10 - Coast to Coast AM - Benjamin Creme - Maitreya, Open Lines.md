@@ -2849,7 +2849,7 @@ She came right out and said that the masters of wisdom are satanic demons.
 Well. And there's a lot of people that believe that. I know.
 
 [02:58:24] Caller 30 (Jeffrey):  
-Yeah, and were you aware that Benjamin's magazine, Share International, is actually supported by the UN for some reason.
+Yeah, and were you aware that Benjamin's magazine, Share International, is actually supported by the UN for some reason?
 
 [02:58:36] Art Bell:  
 Really?

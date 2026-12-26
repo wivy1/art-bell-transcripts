@@ -1391,7 +1391,7 @@ Well, it's a very
 You're you're a you're a slow learner. Five times you went to hell five times.
 
 [02:18:27] Caller 10 (Howard):  
-Well, sir, it's a very short experience. I it's it began when I was like this young Christian. I was all way over zealous, and I kept asking God that I could have this hell experience so I could, you know, I don't know, be better understanding or something. And I never should have done it, but it it after the first time it occurred, it occurred the next four times the same way to me, and each each time after the first, I had no control over when it happened, and it always scared me and troubled me. And I was like, " Why did I ever ask such a stupid?"
+Well, sir, it's a very short experience. I it's it began when I was like this young Christian. I was all way over zealous, and I kept asking God that I could have this hell experience so I could, you know, I don't know, be better understanding or something. And I never should have done it, but it it after the first time it occurred, it occurred the next four times the same way to me, and each each time after the first, I had no control over when it happened, and it always scared me and troubled me. And I was like, "Why did I ever ask such a stupid?"
 
 [02:19:02] Art Bell:  
 Well, I don't mean to be rude, but after the first a couple of times, experiencing hell should have been enough. Well, in other words, that many times, sir.

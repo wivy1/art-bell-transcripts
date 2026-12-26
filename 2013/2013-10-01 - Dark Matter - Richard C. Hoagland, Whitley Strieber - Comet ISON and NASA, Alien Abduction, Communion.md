@@ -1281,7 +1281,7 @@ Right.
 He saw it. He rushed me into a signals acquisition laboratory, and they said they couldn't pick up any signal from it. But the problem is the lab is funded more than 50% by the Central Intelligence by the intelligence community. So who knows whether they picked up anything or not? They wouldn't necessarily be able to even tell me.
 
 [02:23:50] Art Bell:  
-Okay, well, you went to the doctor and they thought it was cyst. Maybe we'll get to that. They thought it was a little cyst. Did they do any imaging at all before they opened you.
+Okay, well, you went to the doctor and they thought it was cyst. Maybe we'll get to that. They thought it was a little cyst. Did they do any imaging at all before they opened you?
 
 [02:24:00] Whitley Strieber:  
 It's in an X-ray, and it was shadowy on the X-ray. Not you couldn't see it. Didn't look like what it was at all. Let me put it that way. And...

@@ -14,7 +14,7 @@ Good morning. You're really in for quite a ride this night. My guest is Lori Toy
 Yes. Hi, Art.
 
 [00:04:23] Art Bell:  
-Hi, Lori. Could you give the audience sort of the 101 biosketch on who you are and how all this happened.
+Hi, Lori. Could you give the audience sort of the 101 biosketch on who you are and how all this happened?
 
 [00:04:33] Lori Toye:  
 Well, this all started for me in 1983. I began having a reoccurring dream, and in that dream, four beings in white robes presented a map, and the map showed that there would be earth changes. It showed United States that was very different from the United States we have now, and I was quite taken with the dream. I remember I called a friend at the time, and I said, "Boy, this is pretty frightening news." And she said, "Well, don't worry about this, Lori, because it's also prophecy that after these types of changes happen on the earth, that we're going to enter into a new time, and that that is what is known as a golden age. And I kind of put everything on a back burner. At the time, I was a farm wife and the mother of three really young children.

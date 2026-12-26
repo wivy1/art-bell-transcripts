@@ -512,7 +512,7 @@ Well, you know, I long for that here. All right, Michael, hold on. Michael Hesem
 Good morning. We're going to activate the live studio cam in about 25 minutes, but I wanted to mention again that you'll see a picture of my spa up there right now on the live studio cam. I went out today, took a little video, brought it back in here, and snapped one up to the web. So that's my spa, the one I always talk about up there.
 
 [01:07:31] Art Bell:  
-Right, back now to Michael Hesemann, who co-authored with Philip Mantle " Beyond Roswell." And Michael, are you there?
+Right, back now to Michael Hesemann, who co-authored with Philip Mantle "Beyond Roswell." And Michael, are you there?
 
 [01:07:39] Michael Hesemann:  
 Yeah.

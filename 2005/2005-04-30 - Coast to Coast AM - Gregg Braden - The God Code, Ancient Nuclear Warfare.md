@@ -1748,7 +1748,7 @@ Gregg, this is Blair in Sedona, Arizona. How you doing?
 Well, good morning. I'm doing well, thank you.
 
 [02:30:19] Caller 16 (Blair):  
-You know, humanity is supposed to know thyself, and we do this through time. José Argüelles, The Mayan Factor author, sort of says the time is like a form of information biology. You know, in other words, Gregg, time informs life. You know, the word " inform" is to place the form within. So from the form within, like from the inside out, we live and externalize that form, and you basically said that earlier with the God Code. And my question to you, the first question is, how does time work as a factor for the God Code?
+You know, humanity is supposed to know thyself, and we do this through time. José Argüelles, The Mayan Factor author, sort of says the time is like a form of information biology. You know, in other words, Gregg, time informs life. You know, the word "inform" is to place the form within. So from the form within, like from the inside out, we live and externalize that form, and you basically said that earlier with the God Code. And my question to you, the first question is, how does time work as a factor for the God Code?
 
 [02:31:00] Gregg Braden:  
 Okay. And there's a second question?

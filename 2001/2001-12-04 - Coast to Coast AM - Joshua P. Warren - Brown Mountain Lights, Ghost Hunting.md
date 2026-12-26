@@ -2009,7 +2009,7 @@ That's right,
 Is very different than watching a regular videotape or broadcast TV, and that it's possible that just like when you turn on a strobe light in a room, which is able to isolate certain types of motions you might not otherwise see, it's possible that the flicker rate of a DVD might influence the eyes, or exercise the eyes, or change the eyes so that they are in some state where they're able to perceive those types of images.
 
 [02:35:01] Art Bell:  
-Oh, you're dead on. Would it surprise you to know I have heard this exact same theory, even down to the DVD flicker theory, from about two other people in recent months.
+Oh, you're dead on. Would it surprise you to know I have heard this exact same theory, even down to the DVD flicker theory, from about two other people in recent months?
 
 [02:35:12] Joshua P. Warren:  
 Really?

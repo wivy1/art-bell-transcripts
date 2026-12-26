@@ -2507,7 +2507,7 @@ I'm curious that all I hear is like one sentence for answers. Have they ever rec
 Really, the longest phrase that we have recorded is a sentence long, and we think it's because it is so hard for them to talk and to actually manifest themselves on tape or a digital recorder. It takes a lot of energy for them to do that.
 
 [02:37:24] Caller 10 (Lee):  
-Have you ever, instead of them interacting with you, have you ever caught them on tape interacting with each other.
+Have you ever, instead of them interacting with you, have you ever caught them on tape interacting with each other?
 
 [02:37:30] Art Bell:  
 Ah,

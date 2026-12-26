@@ -371,7 +371,7 @@ NASA will have a press conference tomorrow.
 Sometime tomorrow, we don't know the time yet.
 
 [00:16:52] Art Bell:  
-All right, Richard, hold tight. We'll get right back to you. Richard C. Hoagland is my guest, and this comes under the category of " I thought you should know." A huge solar plasma ejection has occurred. This may also mean the northern lights are going to come south. We'll talk a little bit about that and more in a moment. I'm Art Bell. This is CBC.
+All right, Richard, hold tight. We'll get right back to you. Richard C. Hoagland is my guest, and this comes under the category of "I thought you should know." A huge solar plasma ejection has occurred. This may also mean the northern lights are going to come south. We'll talk a little bit about that and more in a moment. I'm Art Bell. This is CBC.
 
 [00:17:28] Art Bell:  
 Now to Richard C. Hoagland and Richard, you're the science end of it, but I must tell you, a lot of people are faxing. I had Father Malachi Martin on. He said, "Watch the sky for an event." Now, that's a Catholic priest with a metaphysical sort of a word to us, but it kind of fits in. What might happen regarding the Northern Lights coming south?

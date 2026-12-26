@@ -731,7 +731,7 @@ He was on your show a couple weeks ago.
 We all know Bill.
 
 [01:13:40] John Bro Wilkie:  
-Now, in his article, he was referring to the same objects that I had been seeing. He called his article " Sky Dancer." The difference is, I'm in the San Fernando Valley, and the article subjects were from Antelope Valley, approximately 15 miles, 20 miles to the north of us.
+Now, in his article, he was referring to the same objects that I had been seeing. He called his article "Sky Dancer." The difference is, I'm in the San Fernando Valley, and the article subjects were from Antelope Valley, approximately 15 miles, 20 miles to the north of us.
 
 [01:13:57] Art Bell:  
 Okay.

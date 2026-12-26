@@ -2047,7 +2047,7 @@ There you are. You still, nevertheless, don't believe it.
 Well, I believe that there are people who consider themselves to be vampires, and certainly there are people who drink blood. I don't believe that they are people who have died and come back to life. That they're people like the rest of us who have a taste for certain kinds of crimson fluid that most of us would not particularly find delectable.
 
 [01:46:05] Art Bell:  
-No, I would not. However, I'm going to take a stab in the dark here, or the partially moonlit light. I don't know. There is a lady that I interviewed here not long ago who received the heart and lungs of a young boy in a transplant, a major transplant. Claire Sylvia was her name. When she awoke, she immediately had the cravings of a young teenage boy. She had no idea who her donor was. In fact, he had been a young teenage boy. She then proceeded to actually dream the name of her donor, which she could not possibly have known. That implies some sort of genetic memory. Now, is it not possible that our blood contains some of what we are metaphysically.
+No, I would not. However, I'm going to take a stab in the dark here, or the partially moonlit light. I don't know. There is a lady that I interviewed here not long ago who received the heart and lungs of a young boy in a transplant, a major transplant. Claire Sylvia was her name. When she awoke, she immediately had the cravings of a young teenage boy. She had no idea who her donor was. In fact, he had been a young teenage boy. She then proceeded to actually dream the name of her donor, which she could not possibly have known. That implies some sort of genetic memory. Now, is it not possible that our blood contains some of what we are metaphysically?
 
 [01:47:02] J. Gordon Melton:  
 It's certainly highly possible that the kind of strange relationship that a person who received physical material from another person, you know, there are certainly cases of that that are fairly well documented. You are somehow.
@@ -4561,4 +4561,4 @@ Well, thank you. And I would like one day do me a favor. Try and reach me again 
 Sure.
 
 [03:21:51] Art Bell:  
-Sure. Good. I'll look forward to that. Thank you very much for the call. Boy, you know this night may fit the old saying of " be careful what you ask for." That dude was creepy. Well, listen, a brighter day on Sunday. Dannion Brinkley, Dannion Brinkley is going to be my guest on Dreamland Sunday, and then we'll be back again next week with who knows what. Good night.
+Sure. Good. I'll look forward to that. Thank you very much for the call. Boy, you know this night may fit the old saying of "be careful what you ask for." That dude was creepy. Well, listen, a brighter day on Sunday. Dannion Brinkley, Dannion Brinkley is going to be my guest on Dreamland Sunday, and then we'll be back again next week with who knows what. Good night.

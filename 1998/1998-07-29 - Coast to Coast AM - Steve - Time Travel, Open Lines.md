@@ -83,7 +83,7 @@ All right. Well, even the nation's best theoretical physicists say that multi di
 Mm-hmm. My experience of it has less to do with traveling than it has to do with shifting the attention of where we choose to perceive ourselves in time and space.
 
 [00:21:41] Art Bell:  
-Well, are you suggesting that you can change where you are in time and space mentally.
+Well, are you suggesting that you can change where you are in time and space mentally?
 
 [00:21:50] Caller 2 (Peter):  
 This isn't really a mental process; it's more.
@@ -2195,7 +2195,7 @@ The male ego.
 They have to go out and conquer everything, even if it's a controlled conquer. They have to control.
 
 [02:20:13] Art Bell:  
-Is it possible that somebody like yourself from the future can change something here, now, that will prevent the disaster coming in and right around the year 2000 you just talked about.
+Is it possible that somebody like yourself from the future can change something here, now, that will prevent the disaster coming in and right around the year 2000 you just talked about?
 
 [02:20:28] Caller 20 (Krista):  
 The disaster will come regardless.

@@ -478,7 +478,7 @@ I hope not. Well, there's the you know somewhere out there. There's you know a w
 What do you say to those people? You know, I encounter people wanting to be in my business all the time, and I'm always kind of at a loss to tell them or to advise them. And I'm sure you get a million people ask you that question, so maybe you can answer a million questions at once. Now, somebody who wants to be a Willie Nelson someday, at least from a career point of view, what do you tell them?
 
 [00:35:57] Willie Nelson:  
-Well, I tell them if they really want to be something, they can be be that, and if they really have the talent, then there's nothing that can keep them from being that. And regardless of advice I give them, if they really want to do something, they're going to do it on their own. I believe, you know, the old " if you build a house of quality in the woods, the world will be the path to your door." I really believe in that
+Well, I tell them if they really want to be something, they can be be that, and if they really have the talent, then there's nothing that can keep them from being that. And regardless of advice I give them, if they really want to do something, they're going to do it on their own. I believe, you know, the old "if you build a house of quality in the woods, the world will be the path to your door." I really believe in that
 
 [00:36:20] Art Bell:  
 One. Well, to me, I had a passion for what I wanted to do, and and I loved doing it. And I never really expected anything to come of it, and I didn't care. If you want to know the truth, you know, money wise, I never figured to make much money. Most people in radio don't. Probably most people singing music, you know, and little places every night. They don't make a lot of money either, and the key is not to care. And then somehow or another, when you don't care, it all works.
@@ -601,7 +601,7 @@ I paid them, yeah.
 Yeah. So there's your answer, wherever you are out there. Now, ask Willie what is the brand and model of guitar he plays, and when and how did he get the extra hole in the top, and can he give a recommendation for someone who wants to graduate from a cheap guitar to a good one?
 
 [00:45:15] Willie Nelson:  
-That guitar is a Martin classical guitar, and I've had it for about 35 years. And those guitars normally you're supposed to use a pick guard on those classical guitars, but this one-if you're going to use a pick, use a pick guard. But I didn't have a pick guard, so my fingers just playing and playing. I guess " Whiskey River" too many times or wore a hole in that guitar, and it's just gotten bigger and bigger every year. I've had to go in there and reinforce it on the inside a couple of times, and but I don't think it affects the tone.
+That guitar is a Martin classical guitar, and I've had it for about 35 years. And those guitars normally you're supposed to use a pick guard on those classical guitars, but this one-if you're going to use a pick, use a pick guard. But I didn't have a pick guard, so my fingers just playing and playing. I guess "Whiskey River" too many times or wore a hole in that guitar, and it's just gotten bigger and bigger every year. I've had to go in there and reinforce it on the inside a couple of times, and but I don't think it affects the tone.
 
 [00:45:56] Art Bell:  
 No, is it is it one of those things that I mean, like if all of a sudden you didn't have it, would that be real bad?
@@ -619,7 +619,7 @@ Oh yeah.
 All right. One more. Please ask Willie to say a few words about Patsy Cline.
 
 [00:46:29] Willie Nelson:  
-Well, first of all, Patsy Cline was, you know, one of the greatest of our time. Recorded " Crazy," a song that I wrote, which went on. Her recording of it became the best all-time jukebox song. It played more than any other song in the world ever. You know, I love Patsy.
+Well, first of all, Patsy Cline was, you know, one of the greatest of our time. Recorded "Crazy," a song that I wrote, which went on. Her recording of it became the best all-time jukebox song. It played more than any other song in the world ever. You know, I love Patsy.
 
 [00:46:55] Art Bell:  
 One last, I guess. This is for my audience. We talk about a lot of weird things on this program, Willie. It's somebody's understanding here that you're pretty close friends with Jimmy Carter. You know him pretty well.
@@ -781,7 +781,7 @@ Hello. Hello. Yeah, Willie.
 Yes, sir.
 
 [00:52:03] Caller 2 (Gary Unger):  
-Willie, this is Gary Unger, the real writer of " Born in USA," almost titled "God Bless USA." A very important question for you, and we love you here in Clinton, Iowa.
+Willie, this is Gary Unger, the real writer of "Born in USA," almost titled "God Bless USA." A very important question for you, and we love you here in Clinton, Iowa.
 
 [00:52:10] Willie Nelson:  
 Yes, sir.
@@ -1590,7 +1590,7 @@ How are you doing?
 Well, good morning to you, Temptation.
 
 [01:20:16] Caller 11 (Cindy):  
-Oh, thanks so much. Listen, I wanted to ask you something. I have got a dream that I've told my family about for the last probably 15 years, and what that is is to sing " Amazing Grace" with Willie Nelson in my living room. Well, the thing is, I'm standing in my living room right now, and I was wondering if you'd like to sing it with me, or at least a couple bars.
+Oh, thanks so much. Listen, I wanted to ask you something. I have got a dream that I've told my family about for the last probably 15 years, and what that is is to sing "Amazing Grace" with Willie Nelson in my living room. Well, the thing is, I'm standing in my living room right now, and I was wondering if you'd like to sing it with me, or at least a couple bars.
 
 [01:20:36] Willie Nelson:  
 We'll kick it off.
@@ -1955,7 +1955,7 @@ What was your first question, hon?
 About the Supersuckers? He's been doing some recordings of them.
 
 [01:37:19] Willie Nelson:  
-Yeah, in fact, there was a whole album called "Twisted Willie" that Supersuckers and the Reverend Horton Heat and some more guys got together and did which I thought was great. They did a lot of my songs and they did put their own spin on them. And " Angel Flying Too Close to the Ground" was done with an electric sewing machine playing the rhythm.
+Yeah, in fact, there was a whole album called "Twisted Willie" that Supersuckers and the Reverend Horton Heat and some more guys got together and did which I thought was great. They did a lot of my songs and they did put their own spin on them. And "Angel Flying Too Close to the Ground" was done with an electric sewing machine playing the rhythm.
 
 [01:37:41] Art Bell:  
 Is that right? Hey, I want to. I'm going to switch topics on you real quick and ask you a real serious question. We've had some things happen in this country that're not so good, Willie. Down in Waco,
@@ -2712,7 +2712,7 @@ Good morning, everybody.
 Good morning.
 
 [02:04:43] Caller 28:  
-Yeah, Art, I was surprised a couple breaks ago you played " What a Wonderful World," and not too long ago I sent you Willie's rendition of it.
+Yeah, Art, I was surprised a couple breaks ago you played "What a Wonderful World," and not too long ago I sent you Willie's rendition of it.
 
 [02:04:50] Art Bell:  
 I love that song.

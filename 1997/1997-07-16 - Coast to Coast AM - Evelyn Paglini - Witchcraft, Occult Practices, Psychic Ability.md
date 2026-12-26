@@ -473,7 +473,7 @@ And one day, Evelyn, somebody sent this very old doll, and it was, you know, a c
 I would have too.
 
 [00:53:47] Art Bell:  
-And she said, " oh!" And I watched her. She ran into the kitchen. She got all the salt that we had in the house, and she took this doll, lock, stock, box, and barrel, out Dempsey Dumpster we've got out there, threw it in, and proceeded to use all of our house salt and covered this doll in salt.
+And she said, "oh!" And I watched her. She ran into the kitchen. She got all the salt that we had in the house, and she took this doll, lock, stock, box, and barrel, out Dempsey Dumpster we've got out there, threw it in, and proceeded to use all of our house salt and covered this doll in salt.
 
 [00:54:10] Evelyn Paglini:  
 That's correct.
@@ -758,7 +758,7 @@ Is it possible with magic to take someone's life?
 Yes, unfortunately, it is possible to take someone's life with magic.
 
 [01:28:03] Art Bell:  
-Is this something? I know. Again, I'm going to go back to the theatrical venue to recall a movie. I know maybe a book. I don't know if it was a movie or a book. It was a Stephen King thing, I think. And I recall it was a book. And this man had a curse put upon him by a gypsy, who simply one day came and touched his forehead and said, "Thinner," or " thin." I can't recall. It's a long time ago I read the book. And slowly, but surely, despite the best medical efforts of everybody involved, this man wasted away and got thinner and smaller and emaciated, and finally, the inevitable. Is that the manner in which something like this is done, or how is it done? Evelyn?
+Is this something? I know. Again, I'm going to go back to the theatrical venue to recall a movie. I know maybe a book. I don't know if it was a movie or a book. It was a Stephen King thing, I think. And I recall it was a book. And this man had a curse put upon him by a gypsy, who simply one day came and touched his forehead and said, "Thinner," or "thin." I can't recall. It's a long time ago I read the book. And slowly, but surely, despite the best medical efforts of everybody involved, this man wasted away and got thinner and smaller and emaciated, and finally, the inevitable. Is that the manner in which something like this is done, or how is it done? Evelyn?
 
 [01:29:01] Evelyn Paglini:  
 That is the result of what can be achieved by the concentration and the laser beam that you send another individual, you can have them waste away. You can have them have instant karma for their actions. You can have other people around them turn against them. You can have beings and demons that no one sees but him reach him and touch him. There are many ways to affect people.
@@ -2101,7 +2101,7 @@ Hello. Yeah. Good morning, Art.
 Morning.
 
 [03:08:54] Caller 22:  
-And thanks. First of all, thanks for your show. I love it, and thanks so much for playing that particular bumper tune. It's my favorite. Doctor, I got a question for you. I don't want to seem smart alecky or impertinent, but I've heard so many what I would term a witch. So many witches say that they are also Christians. Ma'am, I don't understand how y'all can do that because and why you would want to pay lip service and give that good advertising to that religion because its Old Testament first of all says, and I quote, " suffer a witch to live." And I realize the Christians are enjoined from actually doing that unless they're sinless now. But still, in all that says that what you do is is terribly evil, and I wouldn't associate myself with anything that said I was terribly evil. What are your thoughts on that?
+And thanks. First of all, thanks for your show. I love it, and thanks so much for playing that particular bumper tune. It's my favorite. Doctor, I got a question for you. I don't want to seem smart alecky or impertinent, but I've heard so many what I would term a witch. So many witches say that they are also Christians. Ma'am, I don't understand how y'all can do that because and why you would want to pay lip service and give that good advertising to that religion because its Old Testament first of all says, and I quote, "suffer a witch to live." And I realize the Christians are enjoined from actually doing that unless they're sinless now. But still, in all that says that what you do is is terribly evil, and I wouldn't associate myself with anything that said I was terribly evil. What are your thoughts on that?
 
 [03:09:48] Evelyn Paglini:  
 Again, because I have realized that there are many religions out there, each religion is trying to achieve the same thing as I am, and is the communion with the God force or the goddess, whichever you want to call it.

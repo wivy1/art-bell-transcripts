@@ -617,7 +617,7 @@ That provided much of the inspiration for my own work, that have encouraged me i
 It is. And that's not, though, among radio astronomers. Among radio astronomers, I think the SETI effort is pretty well considered to be fringy, isn't it?
 
 [00:55:25] Albert A. Harrison:  
-Well, that may be. I think that the you know with people like Phil Morrison at MIT, Frank Drake, formerly of Santa Cruz, and many other places, Carl Sagan. I think the giggle factor is what we refer to it, and I think that's been reduced substantially. My understanding is that if you pick up an introductory astronomy book these days, you're quite likely to find a whole chapter on SETI. But yes, I suspect compared to some physicists, it's seen as fringy, and I've certainly, when I've talked about it to some of my physicist friends on campus, I certainly got different reactions from different physicists, ranging from enthusiasm to " Wouldn't we rather talk about golf?"
+Well, that may be. I think that the you know with people like Phil Morrison at MIT, Frank Drake, formerly of Santa Cruz, and many other places, Carl Sagan. I think the giggle factor is what we refer to it, and I think that's been reduced substantially. My understanding is that if you pick up an introductory astronomy book these days, you're quite likely to find a whole chapter on SETI. But yes, I suspect compared to some physicists, it's seen as fringy, and I've certainly, when I've talked about it to some of my physicist friends on campus, I certainly got different reactions from different physicists, ranging from enthusiasm to "Wouldn't we rather talk about golf?"
 
 [00:56:08] Art Bell:  
 Mm-hmm. Well, one of the reasons for that, I suspect, is that if extraterrestrial life was actually confirmed, it would thoroughly upset you and I talked, and I know that you have never read the Brookings report. It was done at the behest of the government. But basically, the Brookings report concluded that the first group and the biggest group to become more upset than any other over the discovery of extraterrestrial life would be, guess who? Scientists. They would be more upset than any other group. Now we're at the bottom of the hour, Professor. See, I called you Professor.
@@ -1019,7 +1019,7 @@ Portland. All right.
 Yes. I was wondering if the doctor thought that there had been communication already.
 
 [01:51:01] Art Bell:  
-All right. Actually, that's quite a good question. Is it possible that communication has occurred, and we, it simply has not been made public.
+All right. Actually, that's quite a good question. Is it possible that communication has occurred, and we, it simply has not been made public?
 
 [01:51:12] Albert A. Harrison:  
 Ben, it's possible, but I don't know about it. And until it's made public, I can't really do much with it. If it's already occurred, the SETI Institute and many other searchers are certainly going to a great deal of trouble and expense for nothing. So I really don't know. My guess is that it hasn't, but gee, I can't be a hundred percent confident.

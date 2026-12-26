@@ -1021,7 +1021,7 @@ That alone is fascinating. As big of an issue, and it's a giant issue socially. 
 Well, it did cause a lot of stir at the time. I think it's sure. I know a lot of gay men. I wasn't involved in this original research at all, but just in my researching for Adam's Curse, read about the reactions to this. And while a lot of gay men welcomed this research, and many said quite vehemently that research into the genetics of male homosexuality just should not be done at all. But certainly, the fact is that nothing has been done. But I think this maybe this new angle that I'm hinting at-that there's no gay gene, but it's that male homosexuality is a consequence of this deeply embedded war-may stimulate a bit more research. I don't know.
 
 [01:55:13] Art Bell:  
-Would you think that that if something were proven in this area, Professor, that society would then view that as a disease, or do you think society would be sold on the fact that it's just part of an unavoidable evolutionary change.
+Would you think that that if something were proven in this area, Professor, that society would then view that as a disease, or do you think society would be sold on the fact that it's just part of an unavoidable evolutionary change?
 
 [01:55:36] Bryan Sykes:  
 It certainly wouldn't be a disease. It certainly isn't a disease. It's as you said. It's part of this deeply embedded and irreconcilable conflict, genetic conflict that goes on between men and women, between male and female.
@@ -1069,7 +1069,7 @@ And could it be that the only ultimate survival? Remember, we were speculating a
 Yes.
 
 [01:59:56] Art Bell:  
-Could it be that for the ultimate survival of the species, this deterioration and final collapse of the Y chromosome has to happen, and if it doesn't happen, then the world will end.
+Could it be that for the ultimate survival of the species, this deterioration and final collapse of the Y chromosome has to happen, and if it doesn't happen, then the world will end?
 
 [02:00:14] Bryan Sykes:  
 Well, you've actually put your finger on it there, Art. Yeah. Now the question is, if the Y chromosome goes, or when the Y chromosome goes, and if there's no genetic manipulation solution, what will happen then? Well,

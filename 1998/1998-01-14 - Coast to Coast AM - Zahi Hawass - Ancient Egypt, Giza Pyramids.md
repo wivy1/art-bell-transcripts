@@ -89,7 +89,7 @@ Have you now come to some terms? I understand that John Anthony West was over th
 He came to see me, and I think if you talk to him again, maybe he will tell you what's happened between us. I think he understood now completely my side. You know, I told him, John, I don't really have anything against you personally. I'm not your enemy, as you said once in the internet. He said I'm his real enemy, and he said many other things that maybe I cannot say on your show. I told him, yes, if you will go to any university and convince them with your theory, come through this university and work. But you, as an individual, you know, if you open the pyramids, you know, amateurs and people who doesn't have degree in archaeology or scientist, you have billions of ideas that everyone will try to prove his theory, and that's not really fair, Art, for the pyramids and the things.
 
 [00:08:30] Art Bell:  
-All right. Listen, a terrible, terrible tragedy, a second tragedy, occurred at Luxor, and I have information, Doctor Hawass, that it was really much worse than reported in the press. That there was raping and atrocities, terrible atrocities committed at Luxor, and I know that all of this has hurt the tourist industry in Egypt. Can you give me some idea of the impact this has had on the tourist industry in Egypt.
+All right. Listen, a terrible, terrible tragedy, a second tragedy, occurred at Luxor, and I have information, Doctor Hawass, that it was really much worse than reported in the press. That there was raping and atrocities, terrible atrocities committed at Luxor, and I know that all of this has hurt the tourist industry in Egypt. Can you give me some idea of the impact this has had on the tourist industry in Egypt?
 
 [00:09:03] Zahi Hawass:  
 You know, Art, when this accident happened.
@@ -959,7 +959,7 @@ And it went up to a little doorway.
 Yes.
 
 [01:16:57] Caller 5 (Hank):  
-And I, there was never an answer as to what's behind the doorway or what the shaft was. Is there any information that is known now that's further about what's up in that shaft or the purpose of that shaft.
+And I, there was never an answer as to what's behind the doorway or what the shaft was. Is there any information that is known now that's further about what's up in that shaft or the purpose of that shaft?
 
 [01:17:11] Art Bell:  
 Doctor?

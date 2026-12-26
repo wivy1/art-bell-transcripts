@@ -326,7 +326,7 @@ Well, I think the answer is pretty simple. Anyone that advanced, okay, looking b
 You know, Professor Mack at Harvard concentrates on this whole abduction syndrome business, and is it possible that another type one, two, or three may be occasionally plucking us from Earth as we would pluck a fish from water and toss it back in.
 
 [00:46:33] Michio Kaku:  
-Possibly, however, they're not going to be interested in mating with us or eating us, as in the Twilight Zone episode " To Serve Man," because they're not going to have the same DNA as us. We don't like to eat rocks. We don't eat dirt, and aliens are not going to want to eat us because their proteins cannot absorb our proteins, and they may not even be based on proteins at all.
+Possibly, however, they're not going to be interested in mating with us or eating us, as in the Twilight Zone episode "To Serve Man," because they're not going to have the same DNA as us. We don't like to eat rocks. We don't eat dirt, and aliens are not going to want to eat us because their proteins cannot absorb our proteins, and they may not even be based on proteins at all.
 
 [00:46:54] Art Bell:  
 Comforting.
@@ -1500,7 +1500,7 @@ Do time, I mean, do these timelines cross anytime?
 Well, you ask an interesting question because as Einstein pointed out, we sweep out a timeline, as he pointed out, and the timeline used to be thought to be linear, a straight line, and Einstein induced the concept that timeline can curve and bend so that one second on the moon is not one second on the Earth. A clock beats faster on the moon, by the way, than on the Earth. Okay, and a clock on the sun would beat slower than a clock on the Earth, according to Einstein's theory. The new twist is that these lines can turn on themselves and fork. Okay, but again, it takes an enormous amount of energy to do that. Okay, so if you have a feeling of déjà vu, I would tend to think that the brain is tricking you into thinking that an image that you see in front of you was reproduced from the past. However, as I am very careful to point out, all the feats of the paranormal, all the feats of the paranormal, not just déjà vu, but all of them, are conceivably possible if you had enough energy to twist the timeline, to bend time into a pretzel, you could punch a hole in space and leap into the tenth dimension. If you had a sufficient amount of energy, which is again only for really a type two or a type three civilization.
 
 [02:46:00] Art Bell:  
-All right, that provokes then a question that I have. You look at things as a physicist looks at things: the required amount of energy to accomplish what you think might be able to be done. Is it possible, doctor, that your avenue, the avenue of the physicist in trying to achieve all of this, may be the wrong road altogether, and that eventually, through some mental process or some other process that we're able to develop, as we continue to evolve, there may be another way.
+All right, that provokes then a question that I have. You look at things as a physicist looks at things: the required amount of energy to accomplish what you think might be able to be done. Is it possible, doctor, that your avenue, the avenue of the physicist in trying to achieve all of this, may be the wrong road altogether, and that eventually, through some mental process or some other process that we're able to develop, as we continue to evolve, there may be another way?
 
 [02:46:36] Michio Kaku:  
 It's conceivable. Some people have looked into the possibility of type four. Okay, if you watch Star Trek, for example, you know there is a civilization called the Q.
@@ -1593,7 +1593,7 @@ Well, I've interviewed you know physicists from IBM. They're friends of mine, an
 It would also be invented probably along with a replicator.
 
 [02:50:00] Michio Kaku:  
-Yeah. Right. However, you know, Larry Krauss, who wrote the book " The Physics of Star Trek," you know, he's a friend of mine, and he and I both agree that the transporter we haven't got a clue really. With warp drive, we have a theory. You know. You just need dilithium crystals and ten to the nineteen billion electron volts. But with transporters, we don't even know how to start with a transporter. It seems so simple, right? You see it on television every night, right?
+Yeah. Right. However, you know, Larry Krauss, who wrote the book "The Physics of Star Trek," you know, he's a friend of mine, and he and I both agree that the transporter we haven't got a clue really. With warp drive, we have a theory. You know. You just need dilithium crystals and ten to the nineteen billion electron volts. But with transporters, we don't even know how to start with a transporter. It seems so simple, right? You see it on television every night, right?
 
 [02:50:27] Art Bell:  
 Oh yes, reruns.

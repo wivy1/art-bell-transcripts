@@ -1360,7 +1360,7 @@ All three times, and again, this is my solo experience. It was not like where I 
 Yes,
 
 [01:39:02] Paul Pearsall:  
-It was in us to say the word " mist" is wrong. It wasn't what I see here. It was her, but it wasn't a visual image. It wasn't something I saw with my eyes. It's something I, you know what I'm going to say, saw with my heart.
+It was in us to say the word "mist" is wrong. It wasn't what I see here. It was her, but it wasn't a visual image. It wasn't something I saw with my eyes. It's something I, you know what I'm going to say, saw with my heart.
 
 [01:39:16] Art Bell:  
 Okay.
@@ -1597,7 +1597,7 @@ Yes,
 Every indigenous medicine. What's the fourth chakra? The heart. What does Ayurvedic medicine, Chinese medicine, do? It takes the pulses and diagnosis by pulse. It's our modern mechanical medicine that is focused primarily on the brain running the body in a lethal alliance, and the heart is simply a pump sending blood.
 
 [02:04:07] Art Bell:  
-So, would you say that those who did that, who ate the heart for the energy, well, they could have been-they could have been right.
+So, would you say that those who did that, who ate the heart for the energy, well, they could have been-they could have been right?
 
 [02:04:17] Paul Pearsall:  
 It's hard to say because I want to wonder. It's hard to say no. Yeah, it's hard to say no on this, but I doubt that it's going to be a digestive problem. But if we're really talking, as you and I were speculating before, all connections are there.
@@ -2318,7 +2318,7 @@ I'm listening on KNYE broadcasting from Pahrump on 95.1 FM.
 That's the way to do it.
 
 [02:45:27] Caller 6 (Mike):  
-When I was a teenager, I read the teachings of an Indian spiritual teacher who said that whenever people say " I" from all over the world say " I" referring to themselves, they point to the same spot, two digits to the right of the center of the chest, between the two breasts. So I've observed this for about 25 years now, and 100% of the time, when people have said " I" without thinking and instinctively, they have always pointed to the same spot. And so, I was just wondering if Dr. Pearsall has ever observed to see, in terms of the seat of consciousness, where people with their finger actually point to automatically, even young children from all over the world when they say " I."
+When I was a teenager, I read the teachings of an Indian spiritual teacher who said that whenever people say "I" from all over the world say "I" referring to themselves, they point to the same spot, two digits to the right of the center of the chest, between the two breasts. So I've observed this for about 25 years now, and 100% of the time, when people have said "I" without thinking and instinctively, they have always pointed to the same spot. And so, I was just wondering if Dr. Pearsall has ever observed to see, in terms of the seat of consciousness, where people with their finger actually point to automatically, even young children from all over the world when they say "I."
 
 [02:46:09] Paul Pearsall:  
 We we tested even Art on that earlier in the show, and he did that.

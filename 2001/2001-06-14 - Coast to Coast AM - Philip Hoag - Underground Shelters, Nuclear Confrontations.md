@@ -1157,7 +1157,7 @@ Why not?
 The only thing I can figure, when you look at some of the insanity of the other things that we see going on, that you say, how could anybody do that? Is there are people behind the scenes that don't want to see it happen, that are trying to run it into a dead end? And I mean, that's my personal assessment.
 
 [01:23:12] Art Bell:  
-Don't you think it's possible we have some sort of secret technology that nobody knows about, but that they would be afraid to tackle.
+Don't you think it's possible we have some sort of secret technology that nobody knows about, but that they would be afraid to tackle?
 
 [01:23:21] Philip Hoag:  
 Well, I know of some technology we have that is in violation of treaties.

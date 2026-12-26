@@ -93,7 +93,7 @@ From us, the U.S., sir, take it back. They want it back. They say it was a bad d
 [00:18:28] Art Bell:  
 This is Loreena McKennitt, and it's music to take your breath away. She's really interesting, Loreena McKennitt. Saw her in Vancouver live, and she was every bit as good. So was Neil Diamond. God, that was a blast. All right, I've got a lot to say here. I guess so. Let me say a little more of it. The Friday program coming up this Friday is Disclosure '99. It's a big program. Let me give you a few hints. All right, of what's going to occur during the five hours Friday night through Saturday morning. All right, William Birnes, well, Steve Bassett, of course, from Washington D.C. will be here. William Birnes, publisher of UFO magazine and co-author of The Day After Roswell, is going to be here. He'll have new info. Dr. John Brandenburg, a member of the SPSR group, contributor to the Case for the Face, you know, the one on Mars. The gazillionaire Joseph Firmage, way back, responsible for the majestic, new majestic documents that we've got. Founder of USWeb Corporation, author of The Truth, will be here. Dr. Steven Greer, CSETI's Dr. Steven Greer is going to be here. Richard Hoagland, founder of Enterprise Mission, is going to be here. Author of The Monuments of Mars, Peter Gersten of CAUS, and one of ufology's only attorneys will be here. Jim Marrs, author of The Alien Agenda, will be here. Are you beginning to get the idea? It's going to be a big program.
 
-Now, somebody sent me this, and it's I've got a web address here. It's somewhere at ABC News, I guess, Daily News. The subject of cults. Jason in Salem writes, " Hey, Art, here's something that I thought you might like. I emailed you about this as well. Check out the website at blah blah blah, and he says so. CSETI is a millennium cult now. I love the media. Signed, Jason." So they're trying to slide CSETI into the millennium cult category now isn't that something? Then they'll probably put me there too, won't they? They're going to start saying Art Bell is a millennium cult. I bet. And I was thinking maybe I shouldn't disappoint them. Maybe, you know, maybe I should begin. Maybe I should get a robe, like Superman had, and put a giant M on it, and I should wear the robe on the program every night. Wouldn't that give them something to talk about, Mister Millennium and his cult? And ladies and gentlemen, tonight's secret numbers are 19.5, 33 and 11. Those are the secret numbers for tonight.
+Now, somebody sent me this, and it's I've got a web address here. It's somewhere at ABC News, I guess, Daily News. The subject of cults. Jason in Salem writes, "Hey, Art, here's something that I thought you might like. I emailed you about this as well. Check out the website at blah blah blah, and he says so. CSETI is a millennium cult now. I love the media. Signed, Jason." So they're trying to slide CSETI into the millennium cult category now isn't that something? Then they'll probably put me there too, won't they? They're going to start saying Art Bell is a millennium cult. I bet. And I was thinking maybe I shouldn't disappoint them. Maybe, you know, maybe I should begin. Maybe I should get a robe, like Superman had, and put a giant M on it, and I should wear the robe on the program every night. Wouldn't that give them something to talk about, Mister Millennium and his cult? And ladies and gentlemen, tonight's secret numbers are 19.5, 33 and 11. Those are the secret numbers for tonight.
 
 [00:24:08] Art Bell:  
 Ted is in Winston-Salem, North Carolina. Now it's 17 degrees there. See, so it's warmer in Toronto than it is in Winston-Salem, North Carolina. Think about that. He says, "Art, I run a hotel at night. Third shift. Of course, we take credit cards at check-in time. The credit cards are, you know, how they swipe them through their little computer. No problem with the 2000 dates. But credit cards taken in the restaurant or lounge, I have to enter those manually. And guess what? Any credit card with an expiration date in 2000, the computer kicks them back out with a message: ‘Invalid expiration date.’" Isn't that interesting? Because I've got one of my credit cards that ends in zero zero, and it's gone through. I've used it a few times; it's gone through. But I think we are-you know-we're seeing the beginning of the Millennium Bug. Just the first few little flutters of occurrences. East of the Rockies, you're on the air. Hi.
@@ -579,7 +579,7 @@ I love it. You know, we need to feed the media to somebody. I mean, it's not jus
 Indeed, on my website right now, CSETI, which is Dr. Greer's organization, is lambasted as being a cult, a millennium cult. I guess I could be either Mister Millennium or Master Millennium, but either way that'd be M.M. That wouldn't be good.
 
 [00:47:05] William Henry:  
-That works. And as a theme song, might I propose Roy Orbison's " Running Scared"?
+That works. And as a theme song, might I propose Roy Orbison's "Running Scared"?
 
 [00:47:09] Art Bell:  
 Oh, that'd be good
@@ -738,7 +738,7 @@ What is the terrifying thing that he saw?
 That puzzled me for a long, long time. It's always described as a bright white light.
 
 [00:57:28] Art Bell:  
-That's always described to me as a warm, embracing " Hello there, we're your relatives. You're on the way to heaven. Come on in." That's the way it's described to me.
+That's always described to me as a warm, embracing "Hello there, we're your relatives. You're on the way to heaven. Come on in." That's the way it's described to me.
 
 [00:57:39] William Henry:  
 The bright white light.
@@ -747,7 +747,7 @@ The bright white light.
 Yeah,
 
 [00:57:40] William Henry:  
-Yeah. That's why the bright white light is actually the moon. The reason that it's the moon is because the Hebrew word for moon is " ayma." It means mother and it means moon. But a phonetically equivalent word is " ema," which means terror. Christos, of course, which is Jesus Christ or Christos, means anointed, but its original meaning was healing moon man. So the bright white light that was shown, the very terrifying light, is a terrifying story about the moon. Now, what's so terrifying about the moon?
+Yeah. That's why the bright white light is actually the moon. The reason that it's the moon is because the Hebrew word for moon is "ayma." It means mother and it means moon. But a phonetically equivalent word is "ema," which means terror. Christos, of course, which is Jesus Christ or Christos, means anointed, but its original meaning was healing moon man. So the bright white light that was shown, the very terrifying light, is a terrifying story about the moon. Now, what's so terrifying about the moon?
 
 [00:58:17] Art Bell:  
 Yeah,
@@ -810,13 +810,13 @@ Oh, oh, no kidding! Yes, you're right.
 Okay, click on the door.
 
 [01:05:07] Art Bell:  
-It needs to say " click on the door."
+It needs to say "click on the door."
 
 [01:05:09] William Henry:  
 That's what I thought too.
 
 [01:05:10] Art Bell:  
-And when I did, it says " file not found." Oh, oh, so, I clicked on the door, and indeed it was supposed to link to something, but it didn't.
+And when I did, it says "file not found." Oh, oh, so, I clicked on the door, and indeed it was supposed to link to something, but it didn't.
 
 [01:05:21] William Henry:  
 Okay.

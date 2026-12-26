@@ -1479,7 +1479,7 @@ Dark Matter Network News. This is Amy Martin. A retired British policeman claims
 New evidence suggests that King Tut's death mask may have been intended for someone else. British Egyptologist Nicholas Reeves has discovered a royal cartouche on the mask that appears to have been retouched. The original name translates to none other than his mother, Queen Nefertiti. He writes, "Blinded by the piece's sheer beauty and enormous bullion worth, the world has looked and has yet completely failed to see that the gold mask has never been intended for Tutankhamen at all." Another feature which may give away the fact that the mask might have belonged to Nefertiti are earrings. According to some researchers, other ancient Egyptian depictions only show that earrings were typically reserved for women and children. King Tut would have died at around age 18. After the beard was accidentally broken off and reglued by an employee of the Egyptian Museum last January, the incident led to further investigation. At that time, the mask was taken off display and meticulously photographed. Last October, Reeves studied high-resolution images of Tut's burial chamber, which hinted at a hidden room where he believes the body of Queen Nefertiti to be stored. Preliminary infrared scans of the room seem to back up his theory. Nefertiti was the wife of the controversial Egyptian pharaoh Akhenaten, who moved Egypt's capital and established his own religion with a single god. This has been Amy Martin for Dark Matter Network News.
 
 [01:16:03] Art Bell:  
-I have no way of verifying that Parkes has indeed received this. Now, could this be a false flag story? I've been waiting for the right time to use the phrase " false flag." Yeah, could be. You know, we live in an information age, and a lot of it's really twisted. However, it does look like a valid story to me. So we'll see. Hi on the phone. You're on the air.
+I have no way of verifying that Parkes has indeed received this. Now, could this be a false flag story? I've been waiting for the right time to use the phrase "false flag." Yeah, could be. You know, we live in an information age, and a lot of it's really twisted. However, it does look like a valid story to me. So we'll see. Hi on the phone. You're on the air.
 
 [01:16:31] Caller 15:  
 Oh, good, wonderful.
@@ -2436,7 +2436,7 @@ About now,
 Still breaking up a little, but go try it.
 
 [01:55:38] Caller 27 (Bill):  
-All that guy wanted was for people to say " you." I hate the fact that people called up and disrespected him so much. There's we have all the proof that we're going to get.
+All that guy wanted was for people to say "you." I hate the fact that people called up and disrespected him so much. There's we have all the proof that we're going to get.
 
 [01:55:52] Art Bell:  
 Well, I look. I don't think that asking for proof is disrespect.

@@ -1817,7 +1817,7 @@ with the exception that committing suicide is starkly against Scripture.
 That's true.
 
 [02:25:09] John Milor:  
-And people simply disappearing off the planet-that's something God's doing. That's God's in control. So, to me, I would say that would-that should be an eye-opener. If you have people telling you, " Look, the Bible says this is going to happen. The Bible says this is going to happen," you know, over and over again, saying that to you and saying, "You know, you need to read the Bible, or at least, you know, ask God if He's real. Really seek Him out because He'll answer you, and He's a real and personal God, and He won't leave you high and dry if you really want to know." And they're telling you all of this, and then all of a sudden, boom! This happens.
+And people simply disappearing off the planet-that's something God's doing. That's God's in control. So, to me, I would say that would-that should be an eye-opener. If you have people telling you, "Look, the Bible says this is going to happen. The Bible says this is going to happen," you know, over and over again, saying that to you and saying, "You know, you need to read the Bible, or at least, you know, ask God if He's real. Really seek Him out because He'll answer you, and He's a real and personal God, and He won't leave you high and dry if you really want to know." And they're telling you all of this, and then all of a sudden, boom! This happens.
 
 [02:25:49] Art Bell:  
 Well, John, I've asked, and I have not yet had an answer. You know, I've done that. Show me a sign. We all probably have done it in our heads privately, really reverently, with reverence rather. And I've never had an answer yet.

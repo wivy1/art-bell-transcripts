@@ -1103,7 +1103,7 @@ But I've got one here.
 You do. What? What kind of animal?
 
 [01:12:57] Caller 21 (John):  
-She's a dog, and her name is Laika, which I'm sure you will know the history of that dog's name. But anyway, Laika says " mama," and if I can just get her to cooperate right here, sit down, baby. I'll have her say it for you. All right. Sit down, sweetie. Come here. Say " mama." Say " mama." Say it. Say " mama." Say it. Come on. Say " mama," baby. Say it. Want some? Say " mama." Come on. Say it. Say it. Say Come on, she whispered. It. Come on, say it.
+She's a dog, and her name is Laika, which I'm sure you will know the history of that dog's name. But anyway, Laika says "mama," and if I can just get her to cooperate right here, sit down, baby. I'll have her say it for you. All right. Sit down, sweetie. Come here. Say "mama." Say " mama." Say it. Say "mama." Say it. Come on. Say "mama," baby. Say it. Want some? Say "mama." Come on. Say it. Say it. Say Come on, she whispered. It. Come on, say it.
 
 [01:13:37] Art Bell:  
 Wow.

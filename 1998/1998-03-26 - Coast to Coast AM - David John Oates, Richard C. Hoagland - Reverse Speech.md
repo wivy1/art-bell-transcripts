@@ -539,7 +539,7 @@ Let me. Okay, all right. Let's see. Show that the few that are left will be more
 I heard it, but it was not clear.
 
 [00:29:45] David John Oates:  
-Yeah, I'm hearing " feel the heat" or " heal the feet." I mean, it's such a short phrase. It's really nothing. I would want to stake my reputation on that one. And you know, I mean, see what this highlights is this highlights the whole urgency that we need to have some serious accredited research into this. I think what I would love to do is get people like Ken and the thousands of other reverse speech people across the country. Let's get them all together in a consortium, a research body, to make this thing happen and to answer all these questions.
+Yeah, I'm hearing "feel the heat" or "heal the feet." I mean, it's such a short phrase. It's really nothing. I would want to stake my reputation on that one. And you know, I mean, see what this highlights is this highlights the whole urgency that we need to have some serious accredited research into this. I think what I would love to do is get people like Ken and the thousands of other reverse speech people across the country. Let's get them all together in a consortium, a research body, to make this thing happen and to answer all these questions.
 
 [00:30:17] Art Bell:  
 Well, I think the most important point Ken has made so far is that it could have been as easily heal the feet, in at least to my ear.
@@ -899,7 +899,7 @@ Now this one says, "Evil lips are hammering it." Evil lips are hammering it. Evi
 Very clear.
 
 [00:47:31] David John Oates:  
-Yeah. Now it really hit me because I've never heard the word " hammering it" in reverse ever, and here I have it twice now. You're right.
+Yeah. Now it really hit me because I've never heard the word "hammering it" in reverse ever, and here I have it twice now. You're right.
 
 [00:47:40] Art Bell:  
 One, wow. One from Kathleen Willey. One from the First Lady.
@@ -2104,7 +2104,7 @@ Hope you know I warn you. Hope you know I warn you.
 There he is. Hope you know I warn you. Hope you know I warn you. No problem.
 
 [02:10:47] David John Oates:  
-And this is what I think the fourth or the third or fourth reversal I played on the word " warning." It was over and over and over throughout the entire tape. And like I said, I went out for gold this week. Okay, okay. So it's nothing like hearing reversals to make you go into action.
+And this is what I think the fourth or the third or fourth reversal I played on the word "warning." It was over and over and over throughout the entire tape. And like I said, I went out for gold this week. Okay, okay. So it's nothing like hearing reversals to make you go into action.
 
 [02:11:08] Art Bell:  
 I quite agree.

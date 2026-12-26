@@ -470,7 +470,7 @@ Never. I haven't seen them. I'm only seventy-six.
 So it is-it is not, sir-the the classic possession that we all recall from the exorcist. Not that, but a more perfect…
 
 [00:50:56] Malachi Martin:  
-It's a perfect possession. See, the classical form is the person who makes themselves very obnoxious in their behavior, and they're really like a child. When a child is hungry, an infant who can't talk, they bang their heads on the ground and they throw themselves around. They protest and they say, "I'm hungry," or " I'm dirty," or " I'm thirsty." That's one form, and that something can be done about that. But when they're perfectly possessed, they don't ask for any help, and they eschew any help.
+It's a perfect possession. See, the classical form is the person who makes themselves very obnoxious in their behavior, and they're really like a child. When a child is hungry, an infant who can't talk, they bang their heads on the ground and they throw themselves around. They protest and they say, "I'm hungry," or "I'm dirty," or " I'm thirsty." That's one form, and that something can be done about that. But when they're perfectly possessed, they don't ask for any help, and they eschew any help.
 
 [00:51:29] Art Bell:  
 And how many people, Father, do you think are in that condition? Let's just talk about America right now. Forget the rest of the world on a percentile basis.
@@ -2642,7 +2642,7 @@ Yes. Although, yes, it's very hard. Yeah, it's that's a hard question to answer,
 Maybe it's one of those things that it is better not to know.
 
 [03:07:18] Malachi Martin:  
-Well, for the moment, yes. The only word we have on it is " take care of things on this earth. Don't worry about what happens on other planets." But I, it's amazing, isn't it? Let's all reflect on it for a moment. It's amazing how the interest this little machine on the Martian landscape has aroused.
+Well, for the moment, yes. The only word we have on it is "take care of things on this earth. Don't worry about what happens on other planets." But I, it's amazing, isn't it? Let's all reflect on it for a moment. It's amazing how the interest this little machine on the Martian landscape has aroused.
 
 [03:07:44] Art Bell:  
 Yes,

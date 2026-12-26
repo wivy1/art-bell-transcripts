@@ -1882,7 +1882,7 @@ Fascinating.
 At the end of a 20-year period, if we do the search and we do it right, one of two possible outcomes is inevitable. Either we will have discovered irrefutable proof of other civilizations, or we might be forced to reluctantly reconsider our assumptions. Either possibility boggles my imagination.
 
 [02:38:22] Art Bell:  
-Boy, boy, that is something. And doctor, have you thought about it? Have you thought about the possibility that even though there is all that material out there generated, we think at the Big Bang that we see that now is what out fifteen billion light years or something, whatever lookout distance is now, and we might be it.
+Boy, boy, that is something. And doctor, have you thought about it? Have you thought about the possibility that even though there is all that material out there generated, we think at the Big Bang that we see that now is what out fifteen billion light years or something, whatever lookout distance is now, and we might be it?
 
 [02:38:45] H. Paul Shuch:  
 Art, somebody has to be first, so that possibility exists. I think it's unlikely, and I'll tell you why. Ours is a relatively young star; it's only five billion years old, or that's five thousand million years old for our European listeners who use a different billion from the one we use in the States.

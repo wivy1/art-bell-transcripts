@@ -83,7 +83,7 @@ Well, there were a lot of things. I don't have a problem with telling people whe
 Yeah, that's right.
 
 [00:10:28] Frances Emma Barwood:  
-So, and and we can see that in higher up government, a lot of times. So, you know, everybody that's ever asked me anything, they'll get an honest answer. I don't do the " gee, I don't know, I'll have to look into it" type thing.
+So, and and we can see that in higher up government, a lot of times. So, you know, everybody that's ever asked me anything, they'll get an honest answer. I don't do the "gee, I don't know, I'll have to look into it" type thing.
 
 [00:10:42] Art Bell:  
 Now, is it reciprocal? In other words, when you ask questions, either across of other city council members or of the mayor, do you get the kind of straight answers that you dish out to your constituents?
@@ -119,7 +119,7 @@ Some of them do because it appeared in what they kind of call our tabloid type p
 Sure.
 
 [00:13:49] Frances Emma Barwood:  
-And there was an article that this reporter did, Tony Ortega, and you know he found out about this letter because I was so furious I told someone who told someone who told him and then he called me, and they did quite a good article on it. And the title of it was " I've Been Had." And some of the people who are leading this opposition got that article and they called me and they said, you know, well we felt you know that it wasn't you, but you know, are you sure you didn't know about that? And I said there would be no way that I could know about it.
+And there was an article that this reporter did, Tony Ortega, and you know he found out about this letter because I was so furious I told someone who told someone who told him and then he called me, and they did quite a good article on it. And the title of it was "I've Been Had." And some of the people who are leading this opposition got that article and they called me and they said, you know, well we felt you know that it wasn't you, but you know, are you sure you didn't know about that? And I said there would be no way that I could know about it.
 
 [00:14:22] Frances Emma Barwood:  
 And also, when they went down there to pull all the information about this particular area, in case they did not get that letter.
@@ -1506,7 +1506,7 @@ Okay.
 I'm not aware of that. That would be a lesser disciplinary measure in which rank could be taken.
 
 [01:51:31] Caller 13 (Scott):  
-Yeah. If anybody else has heard of that, you know, this thing has just been bugging me to death. I couldn't sleep tonight. I was I was in the Air Force, and and I when I came back from overseas, I made a reference to a new female that had just come in the Air Force, and I said the word " babe." I said, "Hey, babe, shut the trunk." You know, she was walking off to the post because she didn't shut the trunk, and I couldn't drive the car off. Well-
+Yeah. If anybody else has heard of that, you know, this thing has just been bugging me to death. I couldn't sleep tonight. I was I was in the Air Force, and and I when I came back from overseas, I made a reference to a new female that had just come in the Air Force, and I said the word "babe." I said, "Hey, babe, shut the trunk." You know, she was walking off to the post because she didn't shut the trunk, and I couldn't drive the car off. Well-
 
 [01:51:57] Art Bell:  
 Yeah.
@@ -2659,7 +2659,7 @@ Oh, bless your heart. Tell everybody basically what this appeared in your Nashvi
 [02:46:00] Caller 26 (Don):  
 Right.
 
-In other words, in one of the sections, it's the title is " Talk Radio Tuning Out," and it says a razor wire political genre seems to be losing its edge. And actually, Art, this was written by a Ronald D. Elving, and this came from Congressional Quarterly.
+In other words, in one of the sections, it's the title is "Talk Radio Tuning Out," and it says a razor wire political genre seems to be losing its edge. And actually, Art, this was written by a Ronald D. Elving, and this came from Congressional Quarterly.
 
 [02:46:22] Art Bell:  
 Oh no, kidding!

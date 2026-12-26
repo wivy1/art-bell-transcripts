@@ -3161,7 +3161,7 @@ Well, I got a couple riddles for you. Was given to me by my father, and they see
 Let me hear it. I generally don't like this whole thing.
 
 [02:51:18] Caller 34 (Joe):  
-Okay, Dad. The first thing Dad told me was, " How can you say you've been there if you've never been there before?" That was one. I think my answer to it was—
+Okay, Dad. The first thing Dad told me was, "How can you say you've been there if you've never been there before?" That was one. I think my answer to it was—
 
 [02:51:30] Art Bell:  
 Let me stop you right there. How can you say you've been there if you've never been there before? Where is the riddle in that? That's just common sense.
@@ -3355,7 +3355,7 @@ And a third topic is Father Malachi. I heard earlier this evening a gentleman ta
 That's right.
 
 [02:55:28] Caller 35 (Brian):  
-I listened to your program a few nights ago with Father Malachi on the show, and to my amazement, I was-I have two jobs. I'm a screenwriter in the day, and I deliver papers at night. And don't ask me; that's very strange. I was listening to the program, and one of the stops that I made talked with me and said, "Did you know that Father Malachi is on?" And I said, " where have I heard that?" I'm listening to it now, listening to Art Bell talking with this gentleman, and for the last half hour, I've been trying to figure out where have I heard Father Malachi before. Well, I just happened to be reading his book.
+I listened to your program a few nights ago with Father Malachi on the show, and to my amazement, I was-I have two jobs. I'm a screenwriter in the day, and I deliver papers at night. And don't ask me; that's very strange. I was listening to the program, and one of the stops that I made talked with me and said, "Did you know that Father Malachi is on?" And I said, "where have I heard that?" I'm listening to it now, listening to Art Bell talking with this gentleman, and for the last half hour, I've been trying to figure out where have I heard Father Malachi before. Well, I just happened to be reading his book.
 
 [02:56:09] Art Bell:  
 Oh, Windswept House.

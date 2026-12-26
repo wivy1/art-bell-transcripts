@@ -257,7 +257,7 @@ Well, I say this because it sounds like he was preparing you to continue some as
 Well, I don't know. I think then we're all in trouble because you know, if that's the case, then we're at the bottom of the barrel. You know, it is the end times, and you know, I would suggest you know get a relationship with God. Don't rely on anybody else but God.
 
 [00:39:39] Art Bell:  
-You do you think? By the way, you brought it up. So, is it possible that things have gone so far out of kilter that we are knocking on the door of the end times here.
+You do you think? By the way, you brought it up. So, is it possible that things have gone so far out of kilter that we are knocking on the door of the end times here?
 
 [00:39:54] Ralph Sarchie:  
 Well, you know, I've become pretty good friends with some of Father Martin's friends that I've become acquainted with because of the documentary. And one of the things that I was told - a lot of puzzle pieces are being filled by the way,

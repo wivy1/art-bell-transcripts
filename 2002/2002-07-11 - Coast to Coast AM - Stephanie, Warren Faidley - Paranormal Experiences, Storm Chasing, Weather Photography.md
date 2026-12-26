@@ -2216,7 +2216,7 @@ Yeah, that is a very good question. Why not?
 You can have, and that's one of the big mysteries. You can have a storm. I was on one last year. That if you looked at a radar loop, it was the best storm in the Panhandle. It there was tornado warnings. I mean, the thing was perfect, but it would not produce one brief tornado.
 
 [02:02:08] Art Bell:  
-You've got to understand, folks. Translate when he says " best," it means worst.
+You've got to understand, folks. Translate when he says "best," it means worst.
 
 [02:02:13] Warren Faidley:  
 Right, and I don't mean to play that with any kind of disrespect. That's just the terminology.

@@ -1156,7 +1156,7 @@ You don't have to just be a listener to shows like mine. Lately, I think if you 
 But the fact that they lie to the families indicates to me that they probably know who is responsible.
 
 [02:04:39] Art Bell:  
-Well, that's actually a pretty good question, David. Do you think that it indicates that they do have knowledge about what it is, or is it just a complete lack of knowledge, and so, like you, they're not willing to touch it.
+Well, that's actually a pretty good question, David. Do you think that it indicates that they do have knowledge about what it is, or is it just a complete lack of knowledge, and so, like you, they're not willing to touch it?
 
 [02:04:59] David Paulides:  
 I think that the people that are your contact points at the park-the superintendent, the chief ranger-I really don't think they know. But I do think that they're walking to the orders of somebody higher up. And Mr. Martin told me he said, "You know, Dave, I think the superintendent's just a pawn. Somebody else has him doing everything they want him to do. I just don't know who's giving him his orders."

@@ -401,7 +401,7 @@ Now, our government, the American government, has satellites up capable of detec
 Mm-hmm.
 
 [00:23:08] Art Bell:  
-Is it possible that our government, in this time now, is aware of signals that are being sent.
+Is it possible that our government, in this time now, is aware of signals that are being sent?
 
 [00:23:15] Single Seven:  
 I wouldn't think so. They might be aware, but they might not know the origins or what they are right now. I wouldn't think that that the higher ups in the future would allow that the government would know, of course, because they would want to protect their own people.
@@ -431,7 +431,7 @@ How far advanced? I'm sorry to interrupt. How far advanced are the MIM?
 The MIM are quite advanced. We don't know much about them. We do know that they are on a hive collective, much as the same as insects of ant varieties or bee varieties. We don't know if they have higher ups. We don't know too much about them.
 
 [00:24:39] Art Bell:  
-Do you believe them to be a distinctive race or a hybrid of some sort.
+Do you believe them to be a distinctive race or a hybrid of some sort?
 
 [00:24:46] Single Seven:  
 We believe them to be a race.
@@ -1060,7 +1060,7 @@ Hi. Good morning, Jonathan. I'm this is Pam. I'm calling from Vancouver, Washing
 Yes.
 
 [00:52:11] Caller 7 (Pam):  
-I would like to know. In our time, Jonathan here, we have very quite a few people that are in clairvoyancy, prophecies of the future, and what's going to happen. Is there a particular name of anybody that has proven out through history up to your time, to have actually hit the nail on the head.
+I would like to know. In our time, Jonathan here, we have very quite a few people that are in clairvoyancy, prophecies of the future, and what's going to happen. Is there a particular name of anybody that has proven out through history up to your time, to have actually hit the nail on the head?
 
 [00:52:33] Art Bell:  
 Oh, that's a very, very good question. We have prophets in our past, Jonathan, like Edgar Cayce, and others who Nostradamus, who have been reputed to be very accurate in what they saw. We also have modern-day prophets today. When you look back from the year 2063, are there any names that come to mind of people who had it pretty well down today?

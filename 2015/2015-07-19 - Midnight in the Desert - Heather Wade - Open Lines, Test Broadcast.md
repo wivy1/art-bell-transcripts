@@ -1459,7 +1459,7 @@ All right, thank you very much, Redacted. Do you remember Father Malachi Martin?
 Oh, I do very clearly. His stories about the perfectly possessed would make my blood run cold, but I couldn't stop listening.
 
 [01:28:35] Art Bell:  
-Well, he had a point. Have you ever, like, walked down the street of a big city, and you've seen somebody who I don't know-they almost look soulless when you look at them.
+Well, he had a point. Have you ever, like, walked down the street of a big city, and you've seen somebody who I don't know-they almost look soulless when you look at them?
 
 [01:28:49] Heather Wade:  
 Cold, dead eyes, yes, determined look on their face, and you instinctively just step aside to get out of their way. Yes, I have seen those people.

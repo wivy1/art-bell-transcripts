@@ -1135,7 +1135,7 @@ ATM would be like automatic teller machine. That's right. Okay. If you make a pr
 Well, your wildcard caller got to it before me because I was predicting that he would die in captivity. Oh, oh, that whether it be from duress or some kind of foul play.
 
 [00:56:53] Art Bell:  
-Well, you know what? I will just. Do you want me to actually put that down for you, or do you want me to just underline the earlier caller.
+Well, you know what? I will just. Do you want me to actually put that down for you, or do you want me to just underline the earlier caller?
 
 [00:57:03] Caller 15 (Kevin):  
 Well, I could throw in maybe the Mars thing is not happening at all this year. No news, nothing.

@@ -476,7 +476,7 @@ And what did they suggest would occur? What do we know?
 Well, in the hero twin myth, in the Maya creation mythology, we go through humanity goes through a series of world ages, sort of like chapters in the story of humanity's unfolding. And at those critical nexus points between the world ages, humanity has to transform itself in order to move to the next level of development. So they cast back over a period of five world ages. Okay, so now if we remember that one world age cycle is this long count calendar, which lasts some 5,200 years, five of those equal 26,000 years, and that's the precessional cycle. So again, it's this intuition that this cycle of precession, the cycle of our changing relationship to the galactic center, is sort of the evolutionary gestation period of human spiritual unfolding.
 
 [00:54:41] Art Bell:  
-Is it possible that we actually leave the physical as we know it now.
+Is it possible that we actually leave the physical as we know it now?
 
 [00:54:49] John Major Jenkins:  
 Well, this is a great question. It brings up a lot in terms of okay, if we're coming into a situation of resonance with the galactic center, then all planes and all dimensions in between are coming into alignment. Now there's a lot of phenomena happening today. There's crop circles.

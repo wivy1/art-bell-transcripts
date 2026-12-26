@@ -1155,7 +1155,7 @@ Okay. And I tell you what, I thought maybe it was the alcohol because at the tim
 How far was it?
 
 [01:11:50] Caller 1 (Dean):  
-It was only should only been about a 30-minute drive, or an hour and a half into it. After we're listening to the Eagles' album " Long Way," you know, "Long Way Home," and I'm suddenly realizing that I'm starting to see signs for Oklahoma. Maybe there might be a slight problem there. And she's like, "Oh, well, you know, we're just talking and talking and talking." And next thing I suddenly realize that you know this is not okay. So she goes, "Well, let me actually." She goes, "I used to live up here, so we, you know, we wanted."
+It was only should only been about a 30-minute drive, or an hour and a half into it. After we're listening to the Eagles' album "Long Way," you know, "Long Way Home," and I'm suddenly realizing that I'm starting to see signs for Oklahoma. Maybe there might be a slight problem there. And she's like, "Oh, well, you know, we're just talking and talking and talking." And next thing I suddenly realize that you know this is not okay. So she goes, "Well, let me actually." She goes, "I used to live up here, so we, you know, we wanted."
 
 [01:12:13] Art Bell:  
 She said what?
@@ -1505,7 +1505,7 @@ As soon as he reached the door, before he even came over and read what was on th
 Yes,
 
 [01:28:43] Caller 12:  
-It changed to " You have read me" in Portuguese. At that point, I completed getting drunk, and have not touched a Ouija board since.
+It changed to "You have read me" in Portuguese. At that point, I completed getting drunk, and have not touched a Ouija board since.
 
 [01:28:55] Art Bell:  
 How about how about booze?

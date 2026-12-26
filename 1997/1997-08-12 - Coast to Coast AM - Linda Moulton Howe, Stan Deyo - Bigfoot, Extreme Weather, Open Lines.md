@@ -311,7 +311,7 @@ Yes, he does, and his book is called "Resurrecting the Third Reich." It's an exc
 Well, I mean, the Third Reich-that obviously refers to the Nazis-and well, yes,
 
 [00:42:28] Caller 3:  
-But the title is " Resurrecting the Third Reich."
+But the title is "Resurrecting the Third Reich."
 
 [00:42:30] Art Bell:  
 I understand, but the Third Reich, as a new world order, didn't exactly fare so well, did it?
@@ -2849,7 +2849,7 @@ Well, no, I think what's happening is liberal America, led by the liberal govern
 Well, what I believe is that there's not a hell of a lot of difference between the liberals and the conservatives at all, really, and not in the way they govern. You know, they mouth differences when they're running for office, but when they get back there, there's no difference.
 
 [02:45:50] Caller 26:  
-Absolutely, absolutely. I mean, that's why. I mean, a lot of my friends are like, " Well, I'm not going to vote because it doesn't matter what you vote for; they're all going to end up doing what they want to do once they get in office, anyway."
+Absolutely, absolutely. I mean, that's why. I mean, a lot of my friends are like, "Well, I'm not going to vote because it doesn't matter what you vote for; they're all going to end up doing what they want to do once they get in office, anyway."
 
 [02:46:01] Art Bell:  
 Eventually, people get angry, and there'll be a third choice. I really like Harry Browne. I've had him on the air a whole bunch of times. Libertarian Party.

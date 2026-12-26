@@ -2002,7 +2002,7 @@ Yes.
 It's too bad California doesn't have the electric chair, because then we could give O.J. the juice. Because I think he's guilty of sin.
 
 [01:43:11] Art Bell:  
-Well, you know, under the old " we're innocent till proven guilty" routine, Doc, why that was a really sick remark.
+Well, you know, under the old "we're innocent till proven guilty" routine, Doc, why that was a really sick remark.
 
 [01:43:19] Caller 23 (Doctor Democrat):  
 Well, there's just too much piling up. I mean, let's face it. I mean, there's blood trails everywhere. I mean, there's witnesses now about his car being parked out in front of the crime scene.

@@ -272,13 +272,13 @@ Here I am. I find this music very mysterious and reassuring. My guest is Marshal
 For the last several years, I've been absolutely convinced that our weather is undergoing a profound change. I don't wonder about it anymore. I know it is, and obviously, Marshall, you had some reason to believe that the weather, or the changes in it, or what's going on right now, may have been some part of the message. Is that correct?
 
 [00:24:49] Marshall Masters:  
-Well, it could be. You know, we when we left out the last time, you mentioned the word " believe." I want to come right back to that.
+Well, it could be. You know, we when we left out the last time, you mentioned the word "believe." I want to come right back to that.
 
 [00:24:57] Art Bell:  
 Let's do it.
 
 [00:24:58] Marshall Masters:  
-Okay. Now, when the right now on the internet, the big translation of that nineteen or that two thousand two Crabwood formation was, beware the bearers of false gifts and their broken promises. Much pain, but still time. Damaged word. There is good out there. We oppose deception, conduit closing, bell sound. However, when we did a detailed analysis, and that was Morris, Maurice Osborn did that with his video, stepped it through it, and he had the binary code based on the Arecibo message originally been sent by Carl Sagan. Now, in that original Earthfiles translation, where it said 'damaged word' was the word " believe," where it was bell sound, it was a comma. Disinformation always starts with truth, and then you just change it enough to send people down a rabbit hole.
+Okay. Now, when the right now on the internet, the big translation of that nineteen or that two thousand two Crabwood formation was, beware the bearers of false gifts and their broken promises. Much pain, but still time. Damaged word. There is good out there. We oppose deception, conduit closing, bell sound. However, when we did a detailed analysis, and that was Morris, Maurice Osborn did that with his video, stepped it through it, and he had the binary code based on the Arecibo message originally been sent by Carl Sagan. Now, in that original Earthfiles translation, where it said 'damaged word' was the word "believe," where it was bell sound, it was a comma. Disinformation always starts with truth, and then you just change it enough to send people down a rabbit hole.
 
 [00:25:52] Art Bell:  
 Well, sure. Otherwise, people don't believe.
@@ -380,7 +380,7 @@ Well,
 They're not going to lay down messages messages saying you die soon or something like that, right? They're not going to tip their hand. They're going to come at us easily and try to get followers and believers.
 
 [00:35:50] Marshall Masters:  
-Well, they're going to say that, but you know, when I looked at the the message and the Crabwood 2002 message and the word " believe," keep in mind, you go to church on Sunday, and how many times do you hear from the pulpit?
+Well, they're going to say that, but you know, when I looked at the the message and the Crabwood 2002 message and the word "believe," keep in mind, you go to church on Sunday, and how many times do you hear from the pulpit?
 
 [00:36:03] Art Bell:  
 Lots of times.
@@ -2112,7 +2112,7 @@ Yes, Art. Thank you for letting me hold over during the break.
 You're very welcome. Continue on.
 
 [02:10:01] Caller 24 (Sean):  
-Yes, I'm very anxious to continue with my story. So anyway, my brother and I, we decided to grab our binoculars. We each had a pair, and I wanted to take mine along because I have a visual impairment. I have peripheral vision, but I don't have straight-ahead vision. It's called macular degeneration. I was born with it, but anyway. So we're walking down through the neighborhood, and I'm like, " Well, you know, how far away is this thing?" And he says, "Well, it was it was a good ways down." So I'd say we walked a good four or five blocks down through a fairly nice neighborhood, nice homes and such. Well, we got partway down, and he said, "There it is." And I said, "There, what is?" And I looked up, and I seen this thing, and I said, "What in the world is it?" I mean, it was. I would, if if I was guessing, I would estimate that it was probably about three or four hundred feet up, just hovering. I mean, not making a sound. And I looked at my brother, and I said, "Well, you know, describe it to me a little bit better, because you know, with a visual impairment, I wanted to be sure I was seeing what I was seeing." And he's got you know excellent vision, so he could tell me you know what he was seeing you know.
+Yes, I'm very anxious to continue with my story. So anyway, my brother and I, we decided to grab our binoculars. We each had a pair, and I wanted to take mine along because I have a visual impairment. I have peripheral vision, but I don't have straight-ahead vision. It's called macular degeneration. I was born with it, but anyway. So we're walking down through the neighborhood, and I'm like, "Well, you know, how far away is this thing?" And he says, "Well, it was it was a good ways down." So I'd say we walked a good four or five blocks down through a fairly nice neighborhood, nice homes and such. Well, we got partway down, and he said, "There it is." And I said, "There, what is?" And I looked up, and I seen this thing, and I said, "What in the world is it?" I mean, it was. I would, if if I was guessing, I would estimate that it was probably about three or four hundred feet up, just hovering. I mean, not making a sound. And I looked at my brother, and I said, "Well, you know, describe it to me a little bit better, because you know, with a visual impairment, I wanted to be sure I was seeing what I was seeing." And he's got you know excellent vision, so he could tell me you know what he was seeing you know.
 
 [02:11:07] Art Bell:  
 Yes.

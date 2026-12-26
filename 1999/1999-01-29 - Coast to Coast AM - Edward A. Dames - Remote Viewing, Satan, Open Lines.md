@@ -707,7 +707,7 @@ Well, it was John Lear quoting somebody else, but it doesn't matter. The whole i
 Oh yeah, it does. Actually, to be honest with you, it screws with me too.
 
 [01:33:55] Art Bell:  
-And to hear you say " white light," I agree with the emailer here.
+And to hear you say "white light," I agree with the emailer here.
 
 [01:34:00] Edward A. Dames:  
 It gives you cause to, but I'll have more to say about that when we talk about faith.
@@ -863,7 +863,7 @@ That's true.
 So, the numbers of men whose souls will be extinguished, that is not that does not appear to be foreordained. That's why it's important to become aware of how that these agencies exist, that they're real, and how they're operating and where they're operating. I'm going to get down to specifics soon.
 
 [01:54:43] Art Bell:  
-All right. Anytime you're ready. I mean, I, I, I. I mean, what was it like? Can you describe to us in the sessions you went into what it was like and how you made it to your, I'll use the word target, and what it was like.
+All right. Anytime you're ready. I mean, I, I, I. I mean, what was it like? Can you describe to us in the sessions you went into what it was like and how you made it to your, I'll use the word target, and what it was like?
 
 [01:55:01] Edward A. Dames:  
 Most of the time, I'll tell you. I'll use an analogy, not an allegory, but an actual analogy. It's like sitting down in a war room, and I've been in many, very strategic war room, watching the commander in chief of the dark forces and his executive officer allow me to sit there, and just smile because they know I can't do anything about their plans. That's what it was like.

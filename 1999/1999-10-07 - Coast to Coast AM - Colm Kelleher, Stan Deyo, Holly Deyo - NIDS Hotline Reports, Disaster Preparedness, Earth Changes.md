@@ -722,7 +722,7 @@ I didn't mean to overtalk you. That delay there. Ask yourself this. If the gover
 Probably they'd feed me information, Stan. I'm sure of it. Hold on, and we'll break here at the top of the hour. Maybe there's nowhere to run.
 
 [01:13:06] Art Bell:  
-Really, you've got to see this picture that I just took. That's in Holly's book. The caption is " Map of known meteor impact craters on Earth." And if you look very carefully, it's so obvious the northern latitudes have been comparatively clobbered compared to the southern latitudes all across the Earth. Now, anybody want to hazard a guess in Australia there about why this would be?
+Really, you've got to see this picture that I just took. That's in Holly's book. The caption is "Map of known meteor impact craters on Earth." And if you look very carefully, it's so obvious the northern latitudes have been comparatively clobbered compared to the southern latitudes all across the Earth. Now, anybody want to hazard a guess in Australia there about why this would be?
 
 [01:13:35] Stan Deyo:  
 You're talking to us.

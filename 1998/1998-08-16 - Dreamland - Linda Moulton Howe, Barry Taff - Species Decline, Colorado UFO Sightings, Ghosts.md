@@ -872,7 +872,7 @@ Probably the reason why I had to turn off your show the other night on the impen
 No, I know. It scared me too. My own shows frequently do that.
 
 [01:38:37] Caller 1 (Eric):  
-Yeah, it was. That's the first time. That's anyway. Question for Doctor Taff. Don't you think there would be hard empirical data at this point that showing the presence of ghosts or phenomena of the such? Or don't we currently have the technology yet to detect it.
+Yeah, it was. That's the first time. That's anyway. Question for Doctor Taff. Don't you think there would be hard empirical data at this point that showing the presence of ghosts or phenomena of the such? Or don't we currently have the technology yet to detect it?
 
 [01:39:01] Art Bell:  
 All right, that's a really good question. So many years, so many cases. Where is the hard data?
@@ -1091,7 +1091,7 @@ Okay, I've got one line open and available, which is the East of the Rockies tol
 To talk with Art Bell on Dreamland from the Kingdom of Nye, from east of the Rockies, dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. If you're a first-time caller to Dreamland, reach Art at area code 702-727-1222. Is Dreamland with Art Bell.
 
 [02:00:49] Art Bell:  
-It is indeed, and my guest is Dr. Barry Taff, and we're talking about actually many things. His new book is " Aliens Above, Ghosts Below: Explorations of the Unknown." We'll tell you how to get that, by the way, or when it's going to become available. Would love to hear from you. I've got a fax here, and I've got certainly a big question about things demonic. Now, as we were discussing just prior to the break, as you well know, if you're a listener of my show, I've had Father Malachi Martin on many times, and he's a pretty convincing guy when it comes to the fact that these are demonic presences. We'll get back to Dr. Taff in a moment. Well, all right. Once again, Dr. Barry Taff. Doctor, welcome back.
+It is indeed, and my guest is Dr. Barry Taff, and we're talking about actually many things. His new book is "Aliens Above, Ghosts Below: Explorations of the Unknown." We'll tell you how to get that, by the way, or when it's going to become available. Would love to hear from you. I've got a fax here, and I've got certainly a big question about things demonic. Now, as we were discussing just prior to the break, as you well know, if you're a listener of my show, I've had Father Malachi Martin on many times, and he's a pretty convincing guy when it comes to the fact that these are demonic presences. We'll get back to Dr. Taff in a moment. Well, all right. Once again, Dr. Barry Taff. Doctor, welcome back.
 
 [02:03:51] Barry Taff:  
 Great.

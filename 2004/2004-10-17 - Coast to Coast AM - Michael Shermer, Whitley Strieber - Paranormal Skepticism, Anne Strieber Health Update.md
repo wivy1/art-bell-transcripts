@@ -1675,7 +1675,7 @@ Yeah, but wouldn't it be better? I mean, I'd rather they go for somebody like a 
 But where's the harm? And maybe I could even argue that it's a high enough percentage that there's a benefit.
 
 [02:06:36] Michael Shermer:  
-Well, and so for example, somebody let's say is suffering loss, death, and grief. They've lost a child or some such thing. They go to a psychic. Are they really to be able to deal better with grief by pretending that their loved one is not really dead, but is still alive on a different plane and sitting in the room with us.
+Well, and so for example, somebody let's say is suffering loss, death, and grief. They've lost a child or some such thing. They go to a psychic. Are they really to be able to deal better with grief by pretending that their loved one is not really dead, but is still alive on a different plane and sitting in the room with us?
 
 [02:06:54] Art Bell:  
 Well, if they believe that, if that's really, yeah,

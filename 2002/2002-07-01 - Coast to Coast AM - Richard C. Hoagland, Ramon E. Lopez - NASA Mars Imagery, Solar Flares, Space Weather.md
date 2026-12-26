@@ -1286,7 +1286,7 @@ Tell you something: if you go to my website and over on the left-hand side, down
 Thanks, Art.
 
 [01:47:56] Art Bell:  
-So, do you ever see a day when the American public, other than say those going to fly over the pole, will be concerned enough, or will get technological enough that we'll be so concerned with the space weather that we might get it almost like a weather forecast.
+So, do you ever see a day when the American public, other than say those going to fly over the pole, will be concerned enough, or will get technological enough that we'll be so concerned with the space weather that we might get it almost like a weather forecast?
 
 [01:48:14] Ramon E. Lopez:  
 Some people might. It depends on what they're doing. You know, we think about the weather forecast, and there are these prediction centers within the National Weather Service. One of them is the Space Environment Center in Boulder. Space weather is already part of the National Weather Service, and they issue reports. And people whose business or livelihoods or activity in some way depend on space weather are already paying attention to those reports. It's like here, living in Texas, I don't really pay attention to the predictions from the National Hurricane Prediction Center, but if I lived in Florida, I would pay attention.

@@ -61,7 +61,7 @@ And I kept looking for something, you know. And he wanted to go back after about
 Apparently alive or dead?
 
 [00:06:42] Caller 1 (Virginia):  
-Well, it was hard to tell at this point. And so to answer my son's question, I said, "Well, you know, it's a man laying in the surf." Well, you know how, when you shine your light on somebody, you instinctively you just kind of have this " oops" reaction, and you shine the light right back off.
+Well, it was hard to tell at this point. And so to answer my son's question, I said, "Well, you know, it's a man laying in the surf." Well, you know how, when you shine your light on somebody, you instinctively you just kind of have this "oops" reaction, and you shine the light right back off.
 
 [00:07:03] Art Bell:  
 Right.
@@ -427,7 +427,7 @@ My name is Rob.
 Okay, Rob.
 
 [00:25:52] Caller 3 (Rob):  
-Well, my story that I have for you tonight concerns some incidents that occurred to me when I was stationed at the Portsmouth Naval Hospital in Portsmouth, Virginia, and the hospital has an interesting history. It was built in 1830. Was the very first naval hospital ever built, and the building that I was in was the original hospital building. They called it Building One. And when we first got to the command there, they told us a few stories. And one of them they told us was about a specter that they called the Lady in Red. Excuse me. And this had to be a nurse that was supposedly worked on the surgical unit there during the Civil War. And she had apparently hung herself on the fifth floor of the building there, which was the old surgical unit. How she got the term " lady in red," we never quite understood. But they told us when we first got there that there were strange things that would happen periodically, not to be alarmed.
+Well, my story that I have for you tonight concerns some incidents that occurred to me when I was stationed at the Portsmouth Naval Hospital in Portsmouth, Virginia, and the hospital has an interesting history. It was built in 1830. Was the very first naval hospital ever built, and the building that I was in was the original hospital building. They called it Building One. And when we first got to the command there, they told us a few stories. And one of them they told us was about a specter that they called the Lady in Red. Excuse me. And this had to be a nurse that was supposedly worked on the surgical unit there during the Civil War. And she had apparently hung herself on the fifth floor of the building there, which was the old surgical unit. How she got the term "lady in red," we never quite understood. But they told us when we first got there that there were strange things that would happen periodically, not to be alarmed.
 
 [00:27:12] Art Bell:  
 So, in other words, they just got used to a presence.
@@ -1267,7 +1267,7 @@ It was matter of fact. It spelled out "Claro que si," which is, of course. And h
 Yeah.
 
 [01:14:30] Caller 11 (Steve):  
-And he said, "Okay, if you know, you liar." He called it. When? And the güija spelled out in " Esta noche," which is " This night."
+And he said, "Okay, if you know, you liar." He called it. When? And the güija spelled out in "Esta noche," which is "This night."
 
 [01:14:41] Art Bell:  
 Really? Yeah. Huh. A good answer.

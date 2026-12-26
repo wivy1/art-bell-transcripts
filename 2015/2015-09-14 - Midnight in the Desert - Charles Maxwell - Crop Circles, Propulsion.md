@@ -851,7 +851,7 @@ Yeah, Wednesday. We're going Wednesday, and then we're coming. We're going to st
 All right. Sorry. Go ahead for the guest.
 
 [01:21:45] Caller 5 (Ronald):  
-Okay. My first question is: Have you thought about putting up like a closed circuit TV surveillance cameras near the crop circle sites so that you can actually capture footage of the crop circles being made? Which I think would lend a lot of credit. I would. It would lend a lot of credibility to it, I think, and attract some real scientists. And then my second question is, and I've used this to crowd fund web series before. Have you thought about doing like Indiegogo or Kickstarter or GoFundMe to gather not only funds to continue with your project, but also gather the possibly some real technicians who can come in there and make your saucer and drive work for you.
+Okay. My first question is: Have you thought about putting up like a closed circuit TV surveillance cameras near the crop circle sites so that you can actually capture footage of the crop circles being made? Which I think would lend a lot of credit. I would. It would lend a lot of credibility to it, I think, and attract some real scientists. And then my second question is, and I've used this to crowd fund web series before. Have you thought about doing like Indiegogo or Kickstarter or GoFundMe to gather not only funds to continue with your project, but also gather the possibly some real technicians who can come in there and make your saucer and drive work for you?
 
 [01:22:28] Art Bell:  
 Okay, that's those are both good questions. Let's go to the camera one first.

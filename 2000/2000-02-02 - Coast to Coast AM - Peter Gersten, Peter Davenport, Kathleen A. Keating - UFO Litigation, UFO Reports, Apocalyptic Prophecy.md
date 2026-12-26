@@ -1484,7 +1484,7 @@ Oh yes.
 Oh yes. And so I wouldn't rule it out at all.
 
 [01:31:26] Art Bell:  
-No, I don't rule out anything. I've learned not to rule out anything. Your book, The Final Warning, has the subtitle " Your Survival Guide to the New Millennium."
+No, I don't rule out anything. I've learned not to rule out anything. Your book, The Final Warning, has the subtitle "Your Survival Guide to the New Millennium."
 
 [01:31:41] Kathleen A. Keating:  
 Right.
@@ -2202,7 +2202,7 @@ It is, it is, because what are we going to do? How it's going to be explained in
 [02:13:58] Art Bell:  
 Yeah,
 
-I usually get flip answers like, " Okay, well, it's party time then."
+I usually get flip answers like, "Okay, well, it's party time then."
 
 [02:14:02] Unknown Speaker 4:  
 Huh.

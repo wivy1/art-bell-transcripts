@@ -146,7 +146,7 @@ You're going to listen to people who have predictions, particularly guests that 
 Ah, well, I'll tell you, I only have one rule with predictions regarding candidates or those already in office, and that rule is that you're not allowed to predict their death, their assassination. Other than that, if people want to predict their winning or losing, that's fine. But anything else gets me knocks on my door by guys in dark suits with lumps, you know, like guns.
 
 [00:24:36] Caller 3 (Larry):  
-Understand your position, and I appreciate that. Yes, but are you going to say you've never had second thoughts or third thoughts about what happened in 2000 with a couple of your guests predicting Bush coming in and then him slipping by slipping in by a hair.
+Understand your position, and I appreciate that. Yes, but are you going to say you've never had second thoughts or third thoughts about what happened in 2000 with a couple of your guests predicting Bush coming in and then him slipping by slipping in by a hair?
 
 [00:24:51] Art Bell:  
 Well, but that was accurate.

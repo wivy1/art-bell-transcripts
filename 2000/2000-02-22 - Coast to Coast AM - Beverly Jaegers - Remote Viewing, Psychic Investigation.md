@@ -736,7 +736,7 @@ It doesn't mean you can't do it. I hear you. It's hot at the time. It's like yes
 I want to talk to you because you you objected to the word psychic, and I kind of don't blame you. I mean, most Americans' exposure to psychics is late-night TV, where they got three or four girls sitting around, you know,
 
 [00:39:53] Art Bell:  
-And the screen says " certified psychics."
+And the screen says "certified psychics."
 
 [00:39:56] Beverly Jaegers:  
 Yeah,
@@ -2774,7 +2774,7 @@ Okay, and if you remember that on that show, she was saying how she thought she 
 That's right.
 
 [02:26:13] Caller 17 (JD):  
-Did she ever mention during the conversation that night, that she ever mentioned if it would be somebody that you and I would recognize.
+Did she ever mention during the conversation that night, that she ever mentioned if it would be somebody that you and I would recognize?
 
 [02:26:22] Art Bell:  
 I'm trying to. I don't think that I. I think I did ask that actually, and I think her response was yes.

@@ -917,7 +917,7 @@ Anything worthwhile?
 Oh yes. Hang in there. It's in the pile.
 
 [01:34:05] Caller 3:  
-It's in the pile. It's the one that says " open before Michigan trip."
+It's in the pile. It's the one that says "open before Michigan trip."
 
 [01:34:08] Art Bell:  
 I know. I've got it. I've got it.
@@ -1172,7 +1172,7 @@ Naturally, of course they would. It's a very scary. It's a very scary novel. It'
 Okay, thank you.
 
 [01:55:08] William Thomas:  
-He's written an excellent book on Atlantis, and if I had my choice of bumper stickers, Art, it would be " It looks like Atlantis all over again."
+He's written an excellent book on Atlantis, and if I had my choice of bumper stickers, Art, it would be "It looks like Atlantis all over again."
 
 [01:55:17] Art Bell:  
 First time caller line, you're on the air with William Thomas and Art Bell.

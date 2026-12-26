@@ -474,7 +474,7 @@ Okay. Also, on the earthquakes.
 Yes.
 
 [00:34:25] Caller 8 (John):  
-Have you watched your cats for earthquakes that you might not feel, but they might feel.
+Have you watched your cats for earthquakes that you might not feel, but they might feel?
 
 [00:34:31] Art Bell:  
 Well, it's kind of hard to tell with a cat because, you know, I know half the time. Always weird. They're so weird. They'll take off for no reason and go rocketing across the house. Sometimes running into my studio, they get up behind my equipment, knock wires off, and they do this for no apparent reason.

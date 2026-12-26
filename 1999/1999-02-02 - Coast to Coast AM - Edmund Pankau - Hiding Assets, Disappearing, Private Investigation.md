@@ -683,7 +683,7 @@ And that's what you do is improve the odds.
 Exactly.
 
 [00:47:06] Art Bell:  
-Now, did you think real hard before you wrote this book about the negative side of writing this kind of book, telling people how to run away from everything.
+Now, did you think real hard before you wrote this book about the negative side of writing this kind of book, telling people how to run away from everything?
 
 [00:47:18] Edmund Pankau:  
 Well, I thought about it. What had happened is, for many years, I've taught for the government and for professional associations how to find all this. And then one day, somebody came to me and said, "Ed, would you teach the other side? Would you come on a cruise ship, go into the Cayman Islands, and teach a group of people that want to have the privacy? Would you do this?"

@@ -583,7 +583,7 @@ Yeah, but you know, there were some other things involved there too. But now tha
 Mm-hmm.
 
 [00:34:27] Art Bell:  
-Did you really get together the two of you at the end as they showed, go back out to the area.
+Did you really get together the two of you at the end as they showed, go back out to the area?
 
 [00:34:33] Mike Rogers:  
 We've been out there a few times.
@@ -3125,7 +3125,7 @@ Plus, of course, you were there with the actors, and you wouldn't want to insult
 Yeah. You know, even now, I wish that they would redo certain parts of it and tell it how it was.
 
 [03:22:21] Art Bell:  
-Do you find there are many people, for example, in America now, after having seen JFK, the movie, who are absolutely convinced because it was in the movie that's the way it happened.
+Do you find there are many people, for example, in America now, after having seen JFK, the movie, who are absolutely convinced because it was in the movie that's the way it happened?
 
 [03:22:33] Travis Walton:  
 Well, you know, because of having a movie made about my own story, I paid a little more attention to these things, and I've discovered that most movies about real life stories are more fictionalized than mine was. You very rarely get something that's going to, you know, make any attempt at that kind of accuracy. And you know, one thing I'd like to stress is that I had no legal power to enforce my will. Right. Once I agreed to do this, you know, it was entirely their game.

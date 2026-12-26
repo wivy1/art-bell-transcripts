@@ -841,7 +841,7 @@ Well, that's a pretty good question, isn't it? And what's the answer?
 The answer has to do with the soul, with a person that what is in their soul that is blocking them from God, there is like an occlusion, and that is something that a person can remove. In other words, you don't need to open your heart to the Lord. You need to be broken down by the Lord to be built back up the way He wants. And some and this abduction and other demonic oppression is sometimes will stay with a person even though they keep praying and going through deliverance after deliverance.
 
 [01:14:02] Art Bell:  
-Well, I guess I want to understand how literal you intend to fling the word alien. Do you really mean alien as in alien life form from another planet, or do you mean alien as in something projected, which is really either demonic or otherwise.
+Well, I guess I want to understand how literal you intend to fling the word alien. Do you really mean alien as in alien life form from another planet, or do you mean alien as in something projected, which is really either demonic or otherwise?
 
 [01:14:20] Zeph Daniel:  
 Well, let's call it demonic for now. And even though we understand that the demonic is a hierarchy that does also have, you know, they have vessels, they have, they can make beings, if you will. I don't consider them beings with souls exactly, but they
@@ -2140,7 +2140,7 @@ Because we're having our Thanksgiving out here in Toronto.
 Okay.
 
 [02:43:04] Caller 17 (James):  
-Okay. So he's had some issues with satanic abuse. Does he think that he's been hypnotized in any way? Does he think that he's been replaying this idea of abuse in his mind like a movie, trying to correct it, but at the same time he's still giving out the same information that's been programmed into him.
+Okay. So he's had some issues with satanic abuse. Does he think that he's been hypnotized in any way? Does he think that he's been replaying this idea of abuse in his mind like a movie, trying to correct it, but at the same time he's still giving out the same information that's been programmed into him?
 
 [02:43:29] Art Bell:  
 There's a snaggler of a question. That's a good question. What about it, Zeph?

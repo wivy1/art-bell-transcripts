@@ -1154,7 +1154,7 @@ It doesn't have to be manufactured. Could be natural. It could be a war. It coul
 Well, natural. Well, Y2K would be certainly one category. But I mean, generally, a natural crisis could not be timed for somebody who wanted to remove our rights, that would have to be manufactured. Y2K is a maybe.
 
 [01:10:35] Peter Gersten:  
-Well, you have to remember that since we're in a three dimensional reality, and I believe it's an advanced, a futuristic technology. It's not that difficult to create " quote unquote" natural events. So I wouldn't dismiss, you know, the fact that we can't create a natural event. It's the third dimensional reality is similar to what we see on the movie screen. It's just more advanced special effects down here. This is a three dimensional movie.
+Well, you have to remember that since we're in a three dimensional reality, and I believe it's an advanced, a futuristic technology. It's not that difficult to create "quote unquote" natural events. So I wouldn't dismiss, you know, the fact that we can't create a natural event. It's the third dimensional reality is similar to what we see on the movie screen. It's just more advanced special effects down here. This is a three dimensional movie.
 
 [01:11:01] Art Bell:  
 Well, let me say this. Here's one thing I think is going on. I think that our weather is being tampered with. Now I can't take it beyond that. I don't know who's doing it. I don't know if it's a series of military bases, or it's a foreign entity of some sort. I have no idea, but I think I see our weather being tampered with.

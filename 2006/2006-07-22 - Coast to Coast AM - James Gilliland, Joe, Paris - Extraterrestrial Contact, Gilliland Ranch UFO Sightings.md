@@ -401,7 +401,7 @@ Yeah. And so I had to kind of deprogram my some of my programming. And the secon
 All right, so you actually you solicited this. In other words, you wanted to be able to do exactly what you're doing right now, and that's a request you made when you got on the other side. That's it.
 
 [01:01:14] James Gilliland:  
-Exactly. Exactly. The last words I heard were " As you wish," and I was back
+Exactly. Exactly. The last words I heard were "As you wish," and I was back
 
 [01:01:17] Art Bell:  
 On the line. As you, so it is written, or something like that. All right, James, hold on. We're coming up to a break. James Gilliland is my guest, and believe me, folks, this is not all foo foo. Countless numbers of witnesses, many of them working for aerospace firms and that sort of thing, have confirmed what James is saying tonight. So come right back because we'll be right here. I'm Art Bell from Manila in the Philippine Islands.

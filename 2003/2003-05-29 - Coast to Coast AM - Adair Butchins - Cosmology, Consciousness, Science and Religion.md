@@ -164,7 +164,7 @@ Well, it's been a while, and I feel that I'm being healed, sir. So wonderful. An
 Will do.
 
 [00:32:52] Art Bell:  
-Thank you for the questions as well. You know, there really is no good answer to this, or maybe there is, and it's just obvious. I mean, I had Bonnie Crystal. You remember Bonnie Crystal? She was once on the show. She's a caver, and she's an incredible person on antennas. And she happened to be here at the house last night. Just dropped in. Well, she knew I was putting up an antenna, big one, monster. So she was here just as I was finishing the work on the antenna with the crew out there, and she was here for all the testing. And she was just, and I'm telling you, she really knows what she's doing. I mean, she can put me in the dirt technically, and she's that good. And she was just sitting here shaking her head, going " Holy smokes" and stuff.
+Thank you for the questions as well. You know, there really is no good answer to this, or maybe there is, and it's just obvious. I mean, I had Bonnie Crystal. You remember Bonnie Crystal? She was once on the show. She's a caver, and she's an incredible person on antennas. And she happened to be here at the house last night. Just dropped in. Well, she knew I was putting up an antenna, big one, monster. So she was here just as I was finishing the work on the antenna with the crew out there, and she was here for all the testing. And she was just, and I'm telling you, she really knows what she's doing. I mean, she can put me in the dirt technically, and she's that good. And she was just sitting here shaking her head, going "Holy smokes" and stuff.
 
 [00:33:42] Art Bell:  
 West of the Rockies, you're on the air. Hello.

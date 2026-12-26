@@ -873,7 +873,7 @@ How about Laurance Rockefeller? You see, Laurance Rockefeller was the director o
 Of course, what you've got to do is prove at what level that that knowledge reached and where the decision was made to continue to distribute.
 
 [01:10:21] Leonard G. Horowitz:  
-Well, you know what you should do: go out. If you're in New York, you can go out to your newsstands right now and you can get the New York Magazine, the title of which, the cover is " Bad Blood," and goes into how still to this very day New Yorkers are being contaminated like massively from the New York City Blood Bank, as well as they're shipping it overseas as well, and that the Vice President is still associated with that, or the Vice President of Chase Manhattan Bank is still virtually running that organization. That's in this week's New York Magazine.
+Well, you know what you should do: go out. If you're in New York, you can go out to your newsstands right now and you can get the New York Magazine, the title of which, the cover is "Bad Blood," and goes into how still to this very day New Yorkers are being contaminated like massively from the New York City Blood Bank, as well as they're shipping it overseas as well, and that the Vice President is still associated with that, or the Vice President of Chase Manhattan Bank is still virtually running that organization. That's in this week's New York Magazine.
 
 [01:10:56] Art Bell:  
 What can you tell me about Hepatitis C? I have an acquaintance who just found out that she has Hepatitis C, and has apparently quite a bit of damage to her liver, and she believes that she acquired around 1970 before they, I guess, really had a good test for it, and it's spreading like crazy too, isn't it?
@@ -1397,7 +1397,7 @@ Well, most of the schools even have those forms that people have to sign, and mo
 Will most physicians do it, or just some?
 
 [01:46:15] Leonard G. Horowitz:  
-Most will give you an argument, like you're saying, but I would say that these people need to read " Emerging Viruses, AIDS, and Ebola." I mean, that's one of the most urgent reasons why people should read my book.
+Most will give you an argument, like you're saying, but I would say that these people need to read "Emerging Viruses, AIDS, and Ebola." I mean, that's one of the most urgent reasons why people should read my book.
 
 [01:46:28] Art Bell:  
 All right,
@@ -3102,7 +3102,7 @@ Absolutely.
 It does.
 
 [02:44:11] Caller 23 (John):  
-It couldn't have done it. As I said, he couldn't have done it a couple of years ago because the astral plane and the physical plane were too far apart. But now they're being brought together. It's like mentioned in Redfield's " The Tenth Insight," where the afterlife world and the physical world are being brought together. Now, this is essential for bringing about the new age.
+It couldn't have done it. As I said, he couldn't have done it a couple of years ago because the astral plane and the physical plane were too far apart. But now they're being brought together. It's like mentioned in Redfield's "The Tenth Insight," where the afterlife world and the physical world are being brought together. Now, this is essential for bringing about the new age.
 
 [02:44:34] Art Bell:  
 All right. Well, look, that's getting pretty deep. What does he do with this thing?

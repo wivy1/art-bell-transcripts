@@ -1361,7 +1361,7 @@ You know, I saw that conspiracy theory show about the moon, and I'm thinking the
 One sixth.
 
 [02:17:32] Caller 2:  
-One sixth. Okay. Well, you know, the astronauts, even with that equipment on, you know, they should have been able to jump around a little bit. You think if it's one sixth, it's just a simple matter of mathematics and physics to determine how high somebody can jump in the air. And if I'm in a low G environment, I'm thinking, " Yoo hoo! I'm gonna, you know, take a three foot or four foot leap in the air."
+One sixth. Okay. Well, you know, the astronauts, even with that equipment on, you know, they should have been able to jump around a little bit. You think if it's one sixth, it's just a simple matter of mathematics and physics to determine how high somebody can jump in the air. And if I'm in a low G environment, I'm thinking, "Yoo hoo! I'm gonna, you know, take a three foot or four foot leap in the air."
 
 [02:17:51] Art Bell:  
 No, wait a minute. I did see some of that.
@@ -1397,7 +1397,7 @@ All right. Well, there was also a NASA response to the program, which was kind o
 And they quoted this fellow.
 
 [02:20:05] Art Bell:  
-NASA put a put a site up. I guess the title of the program was " Did we go to the moon?" or something like that. And NASA put a site up that said, "Yes, we did." So it was it was interesting. And even I, it kind of wiped the smirk off my face a little bit. It's too bad you didn't see it. There was, I thought, very credible evidence that photographs had been altered. I mean, there was simply no question about it. Now, it may have been done for aesthetics, but somebody who will alter something for aesthetics, you know, to show a little of the American, a bit of the American flag without a line running through it, or a piece of equipment without a line going through it, you know they're airbrushing. I mean, they're airbrushing.
+NASA put a put a site up. I guess the title of the program was "Did we go to the moon?" or something like that. And NASA put a site up that said, "Yes, we did." So it was it was interesting. And even I, it kind of wiped the smirk off my face a little bit. It's too bad you didn't see it. There was, I thought, very credible evidence that photographs had been altered. I mean, there was simply no question about it. Now, it may have been done for aesthetics, but somebody who will alter something for aesthetics, you know, to show a little of the American, a bit of the American flag without a line running through it, or a piece of equipment without a line going through it, you know they're airbrushing. I mean, they're airbrushing.
 
 [02:20:53] Don Ecker:  
 Well, I had a former NASA employee by the name of Donna Tietze a few years ago go on the record emphatically that she witnessed airbrushing of anomalies out of photographs by NASA technicians. So I personally don't think there's any question that yes, they do. But when you come down to the moon program itself, you know, just for the fact of what they were going to show the public, they were going to show the public only their five star stuff.
@@ -1694,7 +1694,7 @@ Okay.
 Yes.
 
 [02:38:56] Don Ecker:  
-Now, later, when this story finally came to light, they recovered part of the submarine. The submarine actually broke in two as they were attempting to raise it from the ocean floor. Later, a CIA spokesman in a documentary came on the air and said, very specifically, " Look, when we want to keep a secret, we can't." The man was speaking absolute truth. Never discount the pressure that can be brought to bear on anyone, including foreign governments, by the American government.
+Now, later, when this story finally came to light, they recovered part of the submarine. The submarine actually broke in two as they were attempting to raise it from the ocean floor. Later, a CIA spokesman in a documentary came on the air and said, very specifically, "Look, when we want to keep a secret, we can't." The man was speaking absolute truth. Never discount the pressure that can be brought to bear on anyone, including foreign governments, by the American government.
 
 [02:39:34] Art Bell:  
 Okay.
@@ -1877,7 +1877,7 @@ Yeah, I certainly do. Don, good morning,
 Good morning.
 
 [02:50:17] Caller 7:  
-Good work you're doing. Have you ever heard of the book " Someone Else Is on the Moon"? Oh, sure. Okay, yeah, those strange anomalies on the moon and whatnot.
+Good work you're doing. Have you ever heard of the book "Someone Else Is on the Moon"? Oh, sure. Okay, yeah, those strange anomalies on the moon and whatnot.
 
 [02:50:28] Don Ecker:  
 George H. Leonard, yes, he was actually one of the very first to document a number of these anomalies back in the mid 1970s. His book came out in '76. It's virtually impossible to find a copy today, which is a shame.

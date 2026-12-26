@@ -1975,7 +1975,7 @@ This is Cat from near San Francisco.
 Yes.
 
 [02:13:53] Caller 25 (Cat):  
-I'm surprised at you. You were in Vietnam. Haven't you ever heard the phrase " making yourself invisible"?
+I'm surprised at you. You were in Vietnam. Haven't you ever heard the phrase "making yourself invisible"?
 
 [02:14:00] Art Bell:  
 Yeah, of course. But that's

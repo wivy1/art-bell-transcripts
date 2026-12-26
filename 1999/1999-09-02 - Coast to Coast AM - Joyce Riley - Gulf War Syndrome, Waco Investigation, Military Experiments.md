@@ -1221,7 +1221,7 @@ All right, that is exactly where we're going to go when we come back, sir. The f
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wild card line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [02:17:36] Art Bell:  
-That's the place, all right. Good morning, everybody. Joyce Riley is here. And earlier, I told you that I was going to try and get a number out. Hopefully, Joyce can find it for veterans who have had their records lost, and I'll put " lost" in quotes. Medical records, exposure records, orders, those kinds of records. You know. Lost. We're going to get you a number here in a moment. I hope. All right, back now to Joyce Riley. You holding up okay, Joyce?
+That's the place, all right. Good morning, everybody. Joyce Riley is here. And earlier, I told you that I was going to try and get a number out. Hopefully, Joyce can find it for veterans who have had their records lost, and I'll put "lost" in quotes. Medical records, exposure records, orders, those kinds of records. You know. Lost. We're going to get you a number here in a moment. I hope. All right, back now to Joyce Riley. You holding up okay, Joyce?
 
 [02:18:10] Joyce Riley:  
 Oh, I'm doing great. Thank you, sir.

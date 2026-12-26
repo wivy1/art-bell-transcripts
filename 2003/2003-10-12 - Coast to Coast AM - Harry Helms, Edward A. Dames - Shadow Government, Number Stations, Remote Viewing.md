@@ -1767,7 +1767,7 @@ If you want to know more about it, again, you can go to `remoteviewing2003.com` 
 You're welcome to sure.
 
 [02:13:17] Edward A. Dames:  
-The number to register for " Danger Close," which is the title of my presentation on November eighth, is 1-866-607-8439.
+The number to register for "Danger Close," which is the title of my presentation on November eighth, is 1-866-607-8439.
 
 [02:13:30] Art Bell:  
 Danger close. That's a good title. I just wish we knew how close, Ed.

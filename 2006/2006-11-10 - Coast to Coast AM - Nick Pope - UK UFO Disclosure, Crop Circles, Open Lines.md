@@ -520,7 +520,7 @@ But what do you think, generally, of the concept of shooting at them? Because th
 Well, I think unless we are actually fired upon, or unless by its actions a UFO displayed some other form of clear hostile intent, I think it's absolute madness to do this. You know, without wanting to be glib about it, you could start a war of the worlds. But so, if any of these things are genuinely extraterrestrial spacecraft, we should be reaching out the hand of friendship to these people. That's not to say I'm buying in. Just to go back to my previous answer, I'm not necessarily buying into the whole sort of new age take on this. But inevitably, whether you take a new age view or not, you would want first contact to be benign, and it would be silly to take any action that might move things the other way.
 
 [01:19:10] Art Bell:  
-What do you think the odds are, Nick, friend or foe? Fifty-fifty, or are you know? Or is it just the mere fact that they're so advanced more likely to mean they're socially advanced as well, and so you could err a little bit on the side of they're probably more friend than foe.
+What do you think the odds are, Nick, friend or foe? Fifty-fifty, or are you know? Or is it just the mere fact that they're so advanced more likely to mean they're socially advanced as well, and so you could err a little bit on the side of they're probably more friend than foe?
 
 [01:19:26] Nick Pope:  
 I think that the way

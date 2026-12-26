@@ -3157,7 +3157,7 @@ What's the matter? What's the matter? You know. So she said- Well, evidently she
 Yeah.
 
 [02:13:38] Caller 86 (Gary):  
-And then she got back in the car, and then as soon as she closed the door, she heard a bang. Something hit her in the back of the head, and she blacked out. Next thing she remembered, she woke up, and she felt this oozing in the back of her head. So she covered the back of her head with both hands, and she she was screaming, " I can feel my brains coming out of my head." The cops, you know, went and got her and tried to help her.
+And then she got back in the car, and then as soon as she closed the door, she heard a bang. Something hit her in the back of the head, and she blacked out. Next thing she remembered, she woke up, and she felt this oozing in the back of her head. So she covered the back of her head with both hands, and she she was screaming, "I can feel my brains coming out of my head." The cops, you know, went and got her and tried to help her.
 
 [02:14:03] Art Bell:  
 Yeah.
@@ -5000,7 +5000,7 @@ You get a chupa that'll suck your blood, deny he ever did it. Well, I feel for y
 That's I feel your pain, sir. First time caller line, you're on the air.
 
 [03:17:02] Caller 238:  
-A very important government official was at a news conference about the economic decline of the United States. A reporter asked this official about why jobs were leaving and going overseas. The official began to croak out some sort of an answer, but after the first two syllables of " Well, it's this way," he coughed, wheezed, convulsed, and fell over into a crumpled heap.
+A very important government official was at a news conference about the economic decline of the United States. A reporter asked this official about why jobs were leaving and going overseas. The official began to croak out some sort of an answer, but after the first two syllables of "Well, it's this way," he coughed, wheezed, convulsed, and fell over into a crumpled heap.
 
 [03:17:25] Art Bell:  
 And the lie killed him. Wildcard line, you're on the air.

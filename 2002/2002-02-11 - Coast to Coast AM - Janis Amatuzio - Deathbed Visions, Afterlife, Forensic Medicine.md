@@ -397,7 +397,7 @@ Boy, that is warm. Yeah. That area.
 Yes.
 
 [00:41:59] Art Bell:  
-Is that an unfair phrase? I said " speaker for the dead." I once read a book. It's one of my favorite books called "Speaker for the Dead." Doesn't relate exactly to forensic anything, but it just works so well. It seems to me for what you do.
+Is that an unfair phrase? I said "speaker for the dead." I once read a book. It's one of my favorite books called "Speaker for the Dead." Doesn't relate exactly to forensic anything, but it just works so well. It seems to me for what you do.
 
 [00:42:14] Janis Amatuzio:  
 That's an excellent way to put it. We really do speak for the dead, and that's an old phrase. They say because the dead can no longer speak for themselves, but I think the importance is who we speak to, and we have to speak to law enforcement, to physicians, to the county attorneys, but most of all to the families.

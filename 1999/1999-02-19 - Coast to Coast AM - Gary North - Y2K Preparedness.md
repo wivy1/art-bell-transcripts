@@ -945,7 +945,7 @@ Listeners, and I say in the report you can click through on kind of step-by-step
 Right.
 
 [01:39:22] Gary North:  
-But I know that there is a remnant, and that's why I call my newsletter " Remnant Review." There's a remnant out there of people, a tiny handful, tiny percentage, who say, "Yeah, I understand this, and I'm willing to put my money where my mouth is, and I will begin to take steps." Now, Art, I'm telling you, the day that the bank runs begin or major breakdowns take place, I'm not going to come back on the show. I'm not pouring gasoline
+But I know that there is a remnant, and that's why I call my newsletter "Remnant Review." There's a remnant out there of people, a tiny handful, tiny percentage, who say, "Yeah, I understand this, and I'm willing to put my money where my mouth is, and I will begin to take steps." Now, Art, I'm telling you, the day that the bank runs begin or major breakdowns take place, I'm not going to come back on the show. I'm not pouring gasoline
 
 [01:39:49] Art Bell:  
 On a fire.

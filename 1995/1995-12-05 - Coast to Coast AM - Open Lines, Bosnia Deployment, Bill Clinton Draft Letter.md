@@ -2601,7 +2601,7 @@ Oh, I hear you. And did you hear that Happy Birthday? Do you know what that remi
 What's that?
 
 [02:29:58] Art Bell:  
-That reminded me of when Marilyn sang " Happy Birthday to John."
+That reminded me of when Marilyn sang "Happy Birthday to John."
 
 [02:30:01] Caller 34 (Mike):  
 Yeah.

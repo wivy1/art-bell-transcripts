@@ -2324,7 +2324,7 @@ Yeah. Well, it's hard to get. I can get you on my stereo.
 Yeah.
 
 [02:16:29] Caller 12:  
-Can I get you on alarm clock.
+Can I get you on alarm clock?
 
 [02:16:30] Art Bell:  
 Well, you need a good antenna. You know, you need to put up a little yagi. It'll be clear as bell.

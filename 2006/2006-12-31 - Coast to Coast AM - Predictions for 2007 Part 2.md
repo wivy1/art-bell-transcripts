@@ -225,7 +225,7 @@ And and so you're thinking it would actually be a something, not necessarily a p
 Yeah, just something. I don't know if it'd if it'd necessarily be a living thing or an inanimate object, but something.
 
 [00:20:13] Art Bell:  
-Don't you don't you think if if they begin to get it right, the airlines are going to buy it up and put it on the shelf with the carburetor that gets a hundred miles per gallon.
+Don't you don't you think if if they begin to get it right, the airlines are going to buy it up and put it on the shelf with the carburetor that gets a hundred miles per gallon?
 
 [00:20:22] Caller 5 (Dan):  
 Well, it's possible. You know, they said they had a light bulb that would never burn out, and they shelved that.
@@ -263,7 +263,7 @@ I've had a feeling, a sense that something musical will unite the people of many
 Really?
 
 [00:24:36] Caller 6 (Mark):  
-Yeah, it could be something as simple as a an update of " We Are the World," which 22 years ago brought a lot of people together to feed the hungry. Or, raising the stakes just a bit, it could be interstellar sound waves, some kind of musical notes that gives us collective reason to believe that there's life beyond Earth, and gives us all a cause to unite, if only for a moment, to realize that we get along better together than warring with one another.
+Yeah, it could be something as simple as a an update of "We Are the World," which 22 years ago brought a lot of people together to feed the hungry. Or, raising the stakes just a bit, it could be interstellar sound waves, some kind of musical notes that gives us collective reason to believe that there's life beyond Earth, and gives us all a cause to unite, if only for a moment, to realize that we get along better together than warring with one another.
 
 [00:25:05] Art Bell:  
 Well, music could well be the way we communicate with an ET life form of some, you know, it's universal.

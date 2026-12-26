@@ -1158,7 +1158,7 @@ Absolutely, huh? And what about the connection to the pyramids? What have you ha
 I've seen NASA photographs of the various structures on the Moon. I've seen digging devices on the moon. I've seen clouds of dust being raised on the moon by these X-shaped. They look like worker drones. They go up to the side of a crater and they seem to flail away at the side of a crater and process rock. The moon's very, very interesting. I mean, I could go on about the moon for quite some time.
 
 [01:47:44] Sean David Morton:  
-Let you know. In my opinion, and I suggest people grab some books on this. Not only stuff Hoagland's writing, but also " Secrets of Our Spaceship Moon" and " Secrets of Our Starship Moon" by Donald Wilson.
+Let you know. In my opinion, and I suggest people grab some books on this. Not only stuff Hoagland's writing, but also "Secrets of Our Spaceship Moon" and "Secrets of Our Starship Moon" by Donald Wilson.
 
 The moon, it is my belief, is some form of artificial construct. The American Indians say that the moon was actually placed in orbit here 74,000 years ago. That it brought the yellow race or the various Oriental races to this planet. That the moon.
 
@@ -1182,7 +1182,7 @@ Well, there's atmosphere on the moon. It is not as NASA is telling us that there
 Wait a minute. What I need to understand this. Why could they not have left footprints? There is, I think, on the moon about one eighth the gravity of Earth, and as long as you come down with some oomph, you leave a mark.
 
 [01:49:26] Sean David Morton:  
-Well, the data that I've seen from the dissident scientists is that the moon doesn't have one sixth the gravity of the earth. It's got almost 50% of the gravity of the earth. That the there's atmosphere on the backside of the moon. There have been photographs of clouds floating across the face of the moon, and these are NASA photos that I that I've seen. And you can pick up in these books once again, "Secrets of Our Starship Moon" and " Secrets of Our Spaceship Moon."
+Well, the data that I've seen from the dissident scientists is that the moon doesn't have one sixth the gravity of the earth. It's got almost 50% of the gravity of the earth. That the there's atmosphere on the backside of the moon. There have been photographs of clouds floating across the face of the moon, and these are NASA photos that I that I've seen. And you can pick up in these books once again, "Secrets of Our Starship Moon" and "Secrets of Our Spaceship Moon."
 
 [01:49:54] Art Bell:  
 That I've got to see.
@@ -1684,7 +1684,7 @@ You're going to see sweeps for guns throughout most of the cities. You're going 
 
 And my long range prediction for this is that by the year 2005, I see no longer the United States of America. I see something called the NAU, which is the North American Union, which consists of what is left of Mexico and Canada, and then 11 other nation states or independent republics that are comprised of a number of city states within the United States.
 
-We're no longer using the stars and stripes as a symbol of federal authority, but in fact we have a what's called the Gadsden flag, which is a large yellow flag with a snake coiled serpent on it, which says " Don't tread on me" on the bottom, and it is my belief that this flag will be adopted officially at that time, and that the capital by 2005 of the United States and eventually of much of the world will be Omaha, Nebraska, specifically a place that will be called New Omaha, with a new economic system that will be based more on food commodities and hard metals rather than stocks and bonds.
+We're no longer using the stars and stripes as a symbol of federal authority, but in fact we have a what's called the Gadsden flag, which is a large yellow flag with a snake coiled serpent on it, which says "Don't tread on me" on the bottom, and it is my belief that this flag will be adopted officially at that time, and that the capital by 2005 of the United States and eventually of much of the world will be Omaha, Nebraska, specifically a place that will be called New Omaha, with a new economic system that will be based more on food commodities and hard metals rather than stocks and bonds.
 
 [02:13:15] Art Bell:  
 Wow. On the wild card line, you're on the air with Sean Morton. Good morning.

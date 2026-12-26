@@ -1112,7 +1112,7 @@ Did say what?
 That you talked.
 
 [01:36:23] Kal Korff:  
-Where? Where's the recording saying I talked? I thought I just heard the word " told."
+Where? Where's the recording saying I talked? I thought I just heard the word "told."
 
 [01:36:27] Art Bell:  
 Told.

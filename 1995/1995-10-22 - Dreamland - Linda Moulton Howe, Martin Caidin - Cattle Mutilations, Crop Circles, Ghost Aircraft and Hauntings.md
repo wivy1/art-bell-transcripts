@@ -1123,7 +1123,7 @@ Well, I know I've seen.
 Well, the gremlins were supposed to be the invisible apparitions that took care of all the troubles that occurred in our airplanes. They would go, gremlins. They were foo fighters on the ground and in the air, but what they they were they were mainly a tongue-in-cheek approach to it, and.
 
 [01:41:20] Art Bell:  
-What exactly? Now a lot of people have heard the term " foo fighters." What are foo? What were or are foo fighters?
+What exactly? Now a lot of people have heard the term "foo fighters." What are foo? What were or are foo fighters?
 
 [01:41:27] Martin Caidin:  
 Well, there was no such thing as a foo fighter. These were electrical phenomena, mainly a collection of electrical forces that would coalesce and then would be attracted by all the electrical emanations of an aircraft, fly alongside it, meld into an electrical arc over the propellers, and sometimes go right through the ship and not hurt anything.
@@ -1495,7 +1495,7 @@ Wow!
 Now, you can tell me or anybody else there's no such thing as a warning like this, but we were there, and this is what happened to us. And if we hadn't made that right turn, I wouldn't be talking to you now.
 
 [02:09:40] Art Bell:  
-Wow is all I can say to that story. Hold on, Martin, and I mean wow. You know, so much of what he says, in debunking what otherwise others might jump on, makes a story like that so credible. Angels in the air. I wonder if maybe that'd be a good title for a book: " Angels in the Air."
+Wow is all I can say to that story. Hold on, Martin, and I mean wow. You know, so much of what he says, in debunking what otherwise others might jump on, makes a story like that so credible. Angels in the air. I wonder if maybe that'd be a good title for a book: "Angels in the Air."
 
 [02:11:24] Art Bell:  
 In a moment, back to Martin Caidin.

@@ -445,7 +445,7 @@ Yes, are you an Antichrist?
 I am the. Well, I'm set up to be the Antichrist.
 
 [00:38:43] Art Bell:  
-What does " set up to be" mean?
+What does "set up to be" mean?
 
 [00:38:45] Caller 5:  
 Well, I can tell you. I can tell you my past. I can tell you the future. I'm not sure I can fit them both in.
@@ -463,7 +463,7 @@ Well, that doesn't make you the Antichrist. That just makes you precognitive.
 Well, let me put it this way: there is only one. There's only one. It's Christ, and it's Antichrist. And some people are going to recognize, I guess, me to be either one or the other, but probably not. There's going to be a little bit of both. I can tell you what my future is going to be, if you want to know what that's going to be about.
 
 [00:39:41] Art Bell:  
-Are you telling me that you are the Antichrist and the Christ, one or the other, or both.
+Are you telling me that you are the Antichrist and the Christ, one or the other, or both?
 
 [00:39:46] Caller 5:  
 Both,

@@ -1759,7 +1759,7 @@ I can't hear what you say. Hepatic what?
 Conjunctivitis.
 
 [02:22:02] Lorraine Day:  
-Can you spell it because I can't hear it.
+Can you spell it because I can't hear it?
 
 [02:22:06] Art Bell:  
 Can you spell that?

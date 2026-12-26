@@ -1873,7 +1873,7 @@ Hi. I wanted to follow up on the last caller on the Richard Preston segment.
 Yes.
 
 [02:58:10] Caller 20:  
-And recommend a couple books to listeners regarding chemical biological weaponry. I think probably the most famous, although it might be a little obscure to some of the listeners, is a higher form of killing, subtitled " The Secret Story of Chemical and Biological Warfare" by Robert Harris.
+And recommend a couple books to listeners regarding chemical biological weaponry. I think probably the most famous, although it might be a little obscure to some of the listeners, is a higher form of killing, subtitled "The Secret Story of Chemical and Biological Warfare" by Robert Harris.
 
 [02:58:33] Art Bell:  
 A higher form of killing.
@@ -1897,7 +1897,7 @@ title is
 kind of like NASA: cheaper, faster.
 
 [02:58:44] Caller 20:  
-Yeah. The second title is " Clouds of Secrecy," subtitled " The Army's Germ Warfare Tests Over Populated Areas" by Leonard Cole.
+Yeah. The second title is "Clouds of Secrecy," subtitled "The Army's Germ Warfare Tests Over Populated Areas" by Leonard Cole.
 
 [02:58:54] Art Bell:  
 Yes.
@@ -2086,7 +2086,7 @@ That's right.
 Another thing too about you know the Bill Clintons will come and the Bill Clintons will go. Our lasting enemy, our endearing threat, is the United Nations, and I'm very disappointed that Linda Moulton Howe has fallen lock, stock, and barrel for this global warming hoax, which is simply going to be used as a an excuse to give us a whole new level of taxation, a United Nations tax.
 
 [03:07:58] Art Bell:  
-Well, all right, but look, listen to me now. Linda Moulton Howe, probably to a greater degree than I have, does seem to buy into the global warming business. I haven't made up my mind about it yet, but greenhouse gases. As a general rule, when I consider the amount of greenhouse gases that we're putting into the air, it's not a good thing. Is there global warming as a result of it? I don't know, but I do know this: greenhouse gases, emissions from automobiles. You do not have to be a rocket scientist, a David Adair, to go and look. I can drive over the hill here, on top of the mountain, and look down on Las Vegas. And on days when there is not an appropriate amount of wind, or the inversion layers are not as they ought be, and these are more days than not. Now there is an appalling pall of a mixture of chemical soup hanging over that city. to the degree that when you're driving around in it and look up at the supposed to be blue sky, it's more like purple or some other color. It's horrible. And if you don't think that we've got to start moving toward something other than emission of these gases, you are out of your tree. So is it adding up to global warming or not? I don't know, but do we have to fix it? You bet your butt we've got to fix it. And if we don't, we're going. Well, there's an old saying about defecating in the place you eat. Even even the wildest of animals aren't that dumb. But we're doing that, so you know it's nice to have you, Rick Meister, something or another, around to take the typical political " it ain't so," it's all a lie, just to get more tax money. No, it's not. There are very serious, real environmental problems right now, and you, sir, represent the human side of that problem. East of the Rockies, you're on the air.
+Well, all right, but look, listen to me now. Linda Moulton Howe, probably to a greater degree than I have, does seem to buy into the global warming business. I haven't made up my mind about it yet, but greenhouse gases. As a general rule, when I consider the amount of greenhouse gases that we're putting into the air, it's not a good thing. Is there global warming as a result of it? I don't know, but I do know this: greenhouse gases, emissions from automobiles. You do not have to be a rocket scientist, a David Adair, to go and look. I can drive over the hill here, on top of the mountain, and look down on Las Vegas. And on days when there is not an appropriate amount of wind, or the inversion layers are not as they ought be, and these are more days than not. Now there is an appalling pall of a mixture of chemical soup hanging over that city. to the degree that when you're driving around in it and look up at the supposed to be blue sky, it's more like purple or some other color. It's horrible. And if you don't think that we've got to start moving toward something other than emission of these gases, you are out of your tree. So is it adding up to global warming or not? I don't know, but do we have to fix it? You bet your butt we've got to fix it. And if we don't, we're going. Well, there's an old saying about defecating in the place you eat. Even even the wildest of animals aren't that dumb. But we're doing that, so you know it's nice to have you, Rick Meister, something or another, around to take the typical political "it ain't so," it's all a lie, just to get more tax money. No, it's not. There are very serious, real environmental problems right now, and you, sir, represent the human side of that problem. East of the Rockies, you're on the air.
 
 [03:10:22] Caller 24:  
 Yes, sir. I was just going to make a comment.
@@ -2314,7 +2314,7 @@ A latter day Satanist.
 There's about as many different branches of Satanism as there are of Christianity.
 
 [03:21:30] Art Bell:  
-Well, she came. All right, she came on the program. She was saying things like, " Hail Satan."
+Well, she came. All right, she came on the program. She was saying things like, "Hail Satan."
 
 [03:21:34] Caller 27:  
 Oh, we do that.

@@ -979,7 +979,7 @@ In answer to that, I said, "Let me think." There's
 Nothing, You're absolutely perfect, just the way you are.
 
 [01:10:33] Caller 17 (Jim):  
-Well, in forward, I just said, "Well, you get mad at me too much sometimes." But in reverse, it just it said things like, "I really love you," " I value you," " and I appreciate you," and " I really love your symbolism." Just all kinds of really cool stuff. And I just want to say that, yeah, the reverse speech is awesome.
+Well, in forward, I just said, "Well, you get mad at me too much sometimes." But in reverse, it just it said things like, "I really love you," "I value you," "and I appreciate you," and "I really love your symbolism." Just all kinds of really cool stuff. And I just want to say that, yeah, the reverse speech is awesome.
 
 [01:10:53] Art Bell:  
 It is. I appreciate your call. Thank you. It could also potentially be extremely dangerous, however. So I do not recommend that you try at home what he just described. First time caller line, you're on the air. Hi.

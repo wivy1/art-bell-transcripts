@@ -460,7 +460,7 @@ A human head. I looked, and there was
 A human head.
 
 [00:23:17] Caller 4 (Burke):  
-Yes, it had purple skin, no eyes, sunken cheeks, and brown disheveled hair. When I saw that, I made a noise like " eh," and I turned away. When I looked back, it was gone.
+Yes, it had purple skin, no eyes, sunken cheeks, and brown disheveled hair. When I saw that, I made a noise like "eh," and I turned away. When I looked back, it was gone.
 
 [00:23:33] Art Bell:  
 The human head was gone.

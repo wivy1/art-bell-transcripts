@@ -941,7 +941,7 @@ All right. Question two.
 Okay. The way that UFOs tend to manipulate light, the way they manipulate electrons and photons, would he consider that an indication possibly of that particular type of propulsion system? And-
 
 [01:45:37] Art Bell:  
-Oh no, that's actually a very good question, Doctor. Have we observed things, fast walkers and others, that would lead you to guess that we have had craft in our vicinity operating in ways that we cannot operate them.
+Oh no, that's actually a very good question, Doctor. Have we observed things, fast walkers and others, that would lead you to guess that we have had craft in our vicinity operating in ways that we cannot operate them?
 
 [01:45:54] Michio Kaku:  
 Well, it's always hard to say. I've talked to some military people who track these things by radar, and they do say that they see something there. It's not just a optical illusion, and it's not a meteorite because meteorites would go in a straight line, and therefore it must be a propulsion system that is far beyond anything that we have. And I think magnetism is perhaps the leading possibility. Some people say matter-antimatter. However, there's a problem there, and that is antimatter-antimatter reactions give you an explosion, and that explosion could be made into an exhaust, but these flying saucers apparently don't have an exhaust. That we see, there's no vapor trail that we see. You know, so therefore would have to be a silent way of generating energy, and no way it would be magnetic.

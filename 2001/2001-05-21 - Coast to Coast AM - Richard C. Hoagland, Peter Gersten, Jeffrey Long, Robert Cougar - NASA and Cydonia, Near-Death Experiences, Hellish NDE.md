@@ -2110,7 +2110,7 @@ Hello, it's Keith from Hamilton, Ontario.
 Yes, sir.
 
 [02:49:19] Caller 10 (Keith):  
-I wanted to ask you about daily coincidences. To give you just a couple of quick examples, my hobby is collecting sports cards. Yes. I was correlating a 600-card set of baseball cards, and I have a game on the background. I pull out one card out of the 600, and I hear in the background, " Great catch by Magglio Ordóñez." What card am I holding? Magglio Ordóñez. And also, before I turn into your show today, I was thinking about the song " Let the Good Times Roll" by the Cars, which is you know an '80s song, and you don't think they're going to play it. I just click on the stereo. There it was. The stuff like this happens to me about five, six, seven times a day. Saying a word, and then the TV says it. Is it a sign? Society is getting closer to something, or
+I wanted to ask you about daily coincidences. To give you just a couple of quick examples, my hobby is collecting sports cards. Yes. I was correlating a 600-card set of baseball cards, and I have a game on the background. I pull out one card out of the 600, and I hear in the background, "Great catch by Magglio Ordóñez." What card am I holding? Magglio Ordóñez. And also, before I turn into your show today, I was thinking about the song "Let the Good Times Roll" by the Cars, which is you know an '80s song, and you don't think they're going to play it. I just click on the stereo. There it was. The stuff like this happens to me about five, six, seven times a day. Saying a word, and then the TV says it. Is it a sign? Society is getting closer to something, or
 
 [02:50:09] Art Bell:  
 well, you're

@@ -2353,7 +2353,7 @@ I'm calling from L.A. Mac.
 Hi Mac. How are you doing? I'm George.
 
 [02:42:16] Caller 13 (Mac):  
-Old yuppieville suburb. But the comment I had was a, it's kind of weird the way humans think with the, you know, profanity and everything. It doesn't really make any sense. Like a teacher at one time brought up a good point. Like if you switch the words " crap" and " red," then it'd be perfectly fine to say, "Yeah, could you hand me that crap pen?" But you say, "Oh, yeah, I really got to take a red." The teacher yells at you.
+Old yuppieville suburb. But the comment I had was a, it's kind of weird the way humans think with the, you know, profanity and everything. It doesn't really make any sense. Like a teacher at one time brought up a good point. Like if you switch the words "crap" and "red," then it'd be perfectly fine to say, "Yeah, could you hand me that crap pen?" But you say, "Oh, yeah, I really got to take a red." The teacher yells at you.
 
 [02:42:53] Art Bell:  
 Right. That's right. Yes, that is right.
@@ -2413,7 +2413,7 @@ So apparently, knowing what he said wouldn't hurt you or corrupt you morally.
 But but actually hearing it.
 
 [02:45:16] George Carlin:  
-It. But to print the actual letters would somehow violate something. This is how how simple minded and how thin this philosophy is of censoring. And other places probably wouldn't say the " f blank blank blank." They just say blank or expletive, and there's no real standard for this. It's all haphazard, and it's all based on religious fear, guilt, and superstition.
+It. But to print the actual letters would somehow violate something. This is how how simple minded and how thin this philosophy is of censoring. And other places probably wouldn't say the "f blank blank blank." They just say blank or expletive, and there's no real standard for this. It's all haphazard, and it's all based on religious fear, guilt, and superstition.
 
 [02:45:39] Art Bell:  
 In the general media, is that ever going to change? In our lifetimes, maybe that's a better question. Is that ever going to change? Is the world going to just open up?

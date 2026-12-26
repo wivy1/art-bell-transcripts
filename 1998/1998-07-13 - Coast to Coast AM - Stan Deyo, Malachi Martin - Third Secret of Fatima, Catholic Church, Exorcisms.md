@@ -540,7 +540,7 @@ Now, I guess I would ask this. I understand that you have taken an oath.
 That's right.
 
 [01:09:31] Art Bell:  
-But have you considered that the shock that is required to turn things around may be this very serious, and that it may be that it should be revealed.
+But have you considered that the shock that is required to turn things around may be this very serious, and that it may be that it should be revealed?
 
 [01:09:54] Malachi Martin:  
 To your last sentence, my full assent. It should be revealed, but here's my difficulty, Art. I'm one small little man. I have no public authority to do that. I do not know if that would be the will of God, and since it would have such dire effects on much more than Christians, on many others, I can't make that decision. Do you understand what I'm trying to say?

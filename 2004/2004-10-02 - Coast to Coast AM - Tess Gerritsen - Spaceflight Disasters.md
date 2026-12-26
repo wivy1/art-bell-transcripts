@@ -154,7 +154,7 @@ Absolutely.
 And you know, it just always idealistically, it always irks me when I hear about human beings vying for more control of the Earth, especially in an ecosystem as fragile as, as you know, the North Pole. You know, looking for resources and stuff buried beneath. I mean, it could eventually, you know, digging under the ice or doing whatever could, you know, contribute to a lot of these Earth changes and just sort of the negative effect that we have on the planet as a species.
 
 [00:29:03] Art Bell:  
-Well, all right, let's just for grins, right now, let us say there is a land connection between Greenland and the North Pole. Would that, for you, make Denmark's case that they basically own it.
+Well, all right, let's just for grins, right now, let us say there is a land connection between Greenland and the North Pole. Would that, for you, make Denmark's case that they basically own it?
 
 [00:29:18] Caller 2:  
 Well, not necessarily. The way the maps have been drawn for hundreds of years, or you know, at least 100 years, Denmark ends at you know the current boundary.
@@ -1933,7 +1933,7 @@ Right. So, you know, they were just so easy to work with and such a lot of fun. 
 Of course.
 
 [02:17:57] Tess Gerritsen:  
-When every American was proud of being an American, there was no sense of " oh, we're fighting about this" or " we're mad at each other for that." We were all
+When every American was proud of being an American, there was no sense of "oh, we're fighting about this" or "we're mad at each other for that." We were all
 
 [02:18:04] Art Bell:  
 Equally

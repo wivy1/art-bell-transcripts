@@ -541,7 +541,7 @@ The Clinton administration is working on. This is a fax I just got on creating a
 
 At the gathering, where security experts convened to discuss business and government applications for smart card and PCMCIA memory card technologies, the Postal Service presented a proposal for a general-purpose U.S. Services smart card, which individuals and companies would use to authenticate their identities when sending and receiving email, transferring funds, and interacting with various government agencies.
 
-Now there it is, the mark of the beastie, everybody. So the Postal Service is considering acting as a distribution point or agency for this hotsy-totsy new card they're talking about. Good idea or bad idea? Will you take yours humbly, or will you loudly proclaim, " I live free or die," and tell them what to do with their card? On the toll-free line, you're on the air. Good morning.
+Now there it is, the mark of the beastie, everybody. So the Postal Service is considering acting as a distribution point or agency for this hotsy-totsy new card they're talking about. Good idea or bad idea? Will you take yours humbly, or will you loudly proclaim, "I live free or die," and tell them what to do with their card? On the toll-free line, you're on the air. Good morning.
 
 [00:30:52] Caller 8 (Eddie):  
 Yeah, I'd like to say.

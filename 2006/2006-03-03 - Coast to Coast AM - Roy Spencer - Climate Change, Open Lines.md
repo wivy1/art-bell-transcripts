@@ -1977,7 +1977,7 @@ I hope, but my reason for calling is I've been trying to get something through t
 Well, of course.
 
 [02:14:31] Caller 20:  
-Of course you do. Do you know their release " Everything You Know Is Wrong"?
+Of course you do. Do you know their release "Everything You Know Is Wrong"?
 
 [02:14:35] Art Bell:  
 Yes.

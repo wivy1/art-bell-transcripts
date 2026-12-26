@@ -203,7 +203,7 @@ Well, maybe you're not prepared to answer this, but I might as well ask. If we g
 Yeah.
 
 [00:28:25] Art Bell:  
-Do you think or have any view on how that would affect terror.
+Do you think or have any view on how that would affect terror?
 
 [00:28:34] Caller 3:  
 Honestly, right off the hip, I don't think it'll do a damn thing.

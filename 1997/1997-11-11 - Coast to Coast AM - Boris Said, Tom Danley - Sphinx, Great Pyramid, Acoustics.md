@@ -746,7 +746,7 @@ So you think that is the beginning of the tunnel that would take you down to the
 Well, I'm not going to it's the beginning. I'm saying that there's a tunnel there. I have a feeling that the tunnels that that the Rosicrucians were probably right that the that that the pyramids, the three pyramids, were linked to the Sphinx, and that there was probably some sort of temple-like structure to which all these tunnels came together and then went off in one grand tunnel to the Sphinx. And that that temple-like structure may even be a part of what we are beginning to see at the bottom of that well chamber, because there are clearly some right angles down there and crumbled pillars and so forth. So what I'm saying is I think that there was an underground access.
 
 [01:20:07] Art Bell:  
-Yes. Do you think that ultimately this is a speculative question, of course, but that when we get to this chamber below the Sphinx or even one below that, that we will discover the reason for the pyramids.
+Yes. Do you think that ultimately this is a speculative question, of course, but that when we get to this chamber below the Sphinx or even one below that, that we will discover the reason for the pyramids?
 
 [01:20:24] Boris Said:  
 Well, it's certainly possible. You know, I wouldn't bet against it. I mean, you know, Edgar Cayce was a pretty clever guy, and he's been pretty accurate. So if he says the records are there, who am I to dispute it? What I think is that that Tom and I are gonna find the answer, possibly before we're allowed to excavate. But in any event, we are certainly bent on getting into that chamber.

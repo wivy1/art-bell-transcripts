@@ -803,7 +803,7 @@ Would you ask Grandfather this: Earlier we asked him about the sun, and he said 
 He believes that you know the axis of the earth itself will change, also shift, and that will cause a great deal of earth changes itself also. And about the stars that you mentioned, there have been a lot of stories about these things, and they pertain to a lot of you know what happened with the stars too. And he says that it is you know he doesn't know you know exactly, but he said that it's true that you know a lot of what happened with the stars and different things and the patterns are true. And now they talk about these things as like just stories and like fairy tale stories, but most of them are true. And but he doesn't know exactly what you know will take place out there again if that should ever happen.
 
 [02:13:51] Art Bell:  
-All right. Would you ask Grandfather to give us some few things that we should all watch and look for to happen in the next say 18 months or a year and a half.
+All right. Would you ask Grandfather to give us some few things that we should all watch and look for to happen in the next say 18 months or a year and a half?
 
 [02:14:48] Grandfather 1:  
 [Speaking Hopi]

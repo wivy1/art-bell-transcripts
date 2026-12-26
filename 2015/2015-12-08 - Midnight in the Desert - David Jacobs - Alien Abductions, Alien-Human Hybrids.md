@@ -408,7 +408,7 @@ In other words, what you're looking at here is is not simply aliens examining us
 You told me a story about a case in which a fetus was removed from a woman about the same way, the same kind of story I told you. You might want to repeat that one here if you are able.
 
 [00:49:00] David Jacobs:  
-This was a woman. Well, I've got a bunch of these, but I think this is the one where a woman had elected to have the pregnancy terminated. She couldn't be pregnant. She couldn't even have imagined how she was pregnant, but she was. She had had it confirmed and all the rest of that, and she elected for a termination. And if this is the story that I told you, I don't know. And she was on the table, and the doctor was there, and he started the procedure. And he said, and he kind of astonished. He said, "Well, there's no fetus here. There's no." And the nurse who was standing there looked at him and put her finger to her lips and said " shh." And the woman who was on the table said, "Huh? What are you talking about? You're sort of out of." And they put her back down, and they continued through the now mock termination procedure because my guess is that everything was a matter of liability at that time, and because they had already told her she was pregnant, and there she is not pregnant, but she didn't know it. There was no expulsion of there was no blood that was there. There was no cramping. There was no nothing like that. Now I'm not a gynecologist, and I would assume that some gynecologists would say, "Well, sometimes it happens that way, and it might be you know on the toilet, and the person doesn't even know it. That might be possible."
+This was a woman. Well, I've got a bunch of these, but I think this is the one where a woman had elected to have the pregnancy terminated. She couldn't be pregnant. She couldn't even have imagined how she was pregnant, but she was. She had had it confirmed and all the rest of that, and she elected for a termination. And if this is the story that I told you, I don't know. And she was on the table, and the doctor was there, and he started the procedure. And he said, and he kind of astonished. He said, "Well, there's no fetus here. There's no." And the nurse who was standing there looked at him and put her finger to her lips and said "shh." And the woman who was on the table said, "Huh? What are you talking about? You're sort of out of." And they put her back down, and they continued through the now mock termination procedure because my guess is that everything was a matter of liability at that time, and because they had already told her she was pregnant, and there she is not pregnant, but she didn't know it. There was no expulsion of there was no blood that was there. There was no cramping. There was no nothing like that. Now I'm not a gynecologist, and I would assume that some gynecologists would say, "Well, sometimes it happens that way, and it might be you know on the toilet, and the person doesn't even know it. That might be possible."
 
 [00:50:33] Art Bell:  
 And I've heard cases of very early term things being absorbed.
@@ -474,7 +474,7 @@ So, so we don't know anything that goes on backstage. Oddly enough, even with pe
 All right. Here's a question for you: At what age, generally, doctor, are these hybrids-ones that can be returned to Earth because they look enough like us. At what point are they returned to Earth?
 
 [00:56:56] David Jacobs:  
-Right. Well, the word " returned" is probably not right. It's set loose on Earth is what it is. They're settling down on Earth. They still live in the UFOs up until they live here. The ages starts around seventeen, eighteen. Now it's impossible to tell because number one, they do not know their own ages because they are not born. They are just taken out of a gestation tank, and age means nothing up there. They don't have birthdays. They don't celebrate ages. So so if they think about it, they- if- my guess is between the age of around 17 and 23.
+Right. Well, the word "returned" is probably not right. It's set loose on Earth is what it is. They're settling down on Earth. They still live in the UFOs up until they live here. The ages starts around seventeen, eighteen. Now it's impossible to tell because number one, they do not know their own ages because they are not born. They are just taken out of a gestation tank, and age means nothing up there. They don't have birthdays. They don't celebrate ages. So so if they think about it, they- if- my guess is between the age of around 17 and 23.
 
 [00:57:38] Art Bell:  
 Okay, and they've been in virtually in tanks until that point, or at some point do they come out of the tanks? Do they go through some sort of oh god, I don't know what the right word is, briefing procedure? I mean, they've got to be told something about Earth,
@@ -582,7 +582,7 @@ That just happened to me last week, actually. So I have experienced the change.
 Yeah.
 
 [01:11:37] David Jacobs:  
-Then I asked them what " soon" meant, because with time means nothing. Soon might mean in ten thousand years, or it might mean in 10 minutes for all we know.
+Then I asked them what "soon" meant, because with time means nothing. Soon might mean in ten thousand years, or it might mean in 10 minutes for all we know.
 
 [01:11:45] Art Bell:  
 Right. Of course, yes.
@@ -1177,7 +1177,7 @@ My guest is Dr. David Jacobs. We're talking about nothing less than the takeover
 Caller, you're back on the air with Doctor Jacobs.
 
 [02:07:48] Caller 9:  
-Okay, I'm going to backtrack a little bit and let you know that this is for real. At my friend's location, the father of this individual who was protecting an extremely high federal official, he had pictures on the wall of his son on inside the private jet of this official, as well as on the tarmac at the airport. Multiple photos, right? So I know this is no BS. So when I asked him, what do you think? How do you think the U.S. would fare in a major engagement with Russia or China or both? And he said, "Believe me," he said, " if it comes to a point where they start pushing buttons, he said, you would not want to survive." He said, " the living would envy the dead."
+Okay, I'm going to backtrack a little bit and let you know that this is for real. At my friend's location, the father of this individual who was protecting an extremely high federal official, he had pictures on the wall of his son on inside the private jet of this official, as well as on the tarmac at the airport. Multiple photos, right? So I know this is no BS. So when I asked him, what do you think? How do you think the U.S. would fare in a major engagement with Russia or China or both? And he said, "Believe me," he said, "if it comes to a point where they start pushing buttons, he said, you would not want to survive." He said, "the living would envy the dead."
 
 [02:08:40] Art Bell:  
 Yes, yes, yes. We know that nuclear war, radiation. Yes.

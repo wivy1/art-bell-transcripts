@@ -1547,7 +1547,7 @@ Then why can't we just tickle the hell out of it and turn the heat way up, or ca
 You can. You can. And what I would suggest to you is that cultural conditioning, social conditioning, prevents us from doing this.
 
 [01:46:20] Art Bell:  
-So then, does it require, or is it enhanced by some sort of concentration meditation exercise that produces an altered state, allowing us to really turn up the temperature.
+So then, does it require, or is it enhanced by some sort of concentration meditation exercise that produces an altered state, allowing us to really turn up the temperature?
 
 [01:46:39] Neil Slade:  
 Can you phrase that question a little different?

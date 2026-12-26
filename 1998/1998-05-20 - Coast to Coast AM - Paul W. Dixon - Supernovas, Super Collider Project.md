@@ -785,7 +785,7 @@ Well, there could be a regional nuclear war, for example, between India and Paki
 That's correct.
 
 [01:13:13] Art Bell:  
-Now, is there any evidence of any explosion that we have seen or witnessed astronomically that, other than the one we talked about a little while ago, that would seem to be what we're talking about here, either in nature or man, why say man-made, made by some intelligence.
+Now, is there any evidence of any explosion that we have seen or witnessed astronomically that, other than the one we talked about a little while ago, that would seem to be what we're talking about here, either in nature or man, why say man-made, made by some intelligence?
 
 [01:13:38] Paul W. Dixon:  
 Well, the Type 1A supernova then have one of the very curious kinds of things associated with them. You have the very famous scientist, Subrahmanyan Chandrasekhar, who is a very well-known physicist, received the Nobel Prize in Physics, and he demonstrated then that in order for a sun to implode, that is, to make a kind of explosion or the beginnings of an explosion, it had to reach 1.4 solar masses. That is about one and a half times the mass of our sun. And some of these Type 1A supernovas are at the level of 0.7. That would be about half of the mass needed to reach the Chandrasekhar limit. So this is very troublesome then to the physicists. But again, I had a very dear friend who was a physicist, and I explained to him how I had been instrumental in stopping the development at the superconducting supercollider in Texas, and he was very angered by this because he felt then that no matter what the dangers were,
@@ -878,7 +878,7 @@ All right. If the public wanted to express its concern about this, how would the
 Well, you can call your congressman, or in Canada, your parliamentary representative, and in this way, make sure that the development at Fermilab is stopped right now. And also, we have the greater development at CERN in Switzerland, and this could also be halted due to public pressure. We have right-I think it was today-across the globe, we have then President Suharto, who was one of the great dictators of all time, who had to step down because of public pressure. So I think the public should not underestimate its ability to halt this kind of thing until the public is satisfied that it's completely safe.
 
 [01:29:00] Art Bell:  
-Well, while that's true, I think they now have a new dictator as opposed to elections. So I'm-I'm in regard-I'm very concerned that they're going to go ahead with this anyway. Are they showing any signs on your communication and worries, and what you had to say about all of this thus far, of slowing down or not doing it.
+Well, while that's true, I think they now have a new dictator as opposed to elections. So I'm-I'm in regard-I'm very concerned that they're going to go ahead with this anyway. Are they showing any signs on your communication and worries, and what you had to say about all of this thus far, of slowing down or not doing it?
 
 [01:29:22] Paul W. Dixon:  
 Well, this again, we look at the actual halting of the development of the SSC, the Super Collider in Texas, and then the ability of the director, I believe, to keep Fermilab from its full energies for about 10 years. 1.8 trillion electron volts would have could have done two trillion, and so I think that there's very good evidence that the people in charge are responsive to public pressure.

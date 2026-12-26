@@ -70,7 +70,7 @@ In other words, a typical gray.
 Yes, yes. They would grab me and float me. Where they float me was down in the basement. Now, and I can remember we had an open stairs in our basement, and I would hold on. The only part of my body that I seemed to have any control of was my arms. I didn't have any control of my legs. I couldn't hardly move my legs, but I could grab onto the stairs with my arms. These open stairs. Right. I recall having slivers on my arms as these things pulled me across the stair. The stair, and I get down in the basement. Yeah. And then it was well, I'd be blank. Most times I didn't remember much after that until.
 
 [00:09:59] Art Bell:  
-No, are you telling me they took you to the basement, and then from there to wherever, because in your memory of wherever there was is gone.
+No, are you telling me they took you to the basement, and then from there to wherever, because in your memory of wherever there was is gone?
 
 [00:10:10] Caller 1:  
 It has been gone. Yes, I've gone. I've been to some of the top research. I talked. I've talked this and discussed this with some of the top researchers in the field. Yes. One was a Dr. Gotlib. I don't know whether you're familiar with him. He used to. He ran. He had a journal called a Bulletin of experience. Yay! That's when he was in Toronto. He's written up several aspects of my experience in his bulletin.
@@ -430,7 +430,7 @@ Okay, it's R. Nichols. So you just hang in there. I've got to hear the rest of t
 Top stories now from KOMO News Talk 1000, K-O-M-O, Seattle's news, traffic, and weather station.
 
 [00:42:46] Dorothy McIntyre:  
-From ABC News, I'm Dorothy McIntyre. Iraq says it has stopped a team of UN inspectors from carrying out searches for banned weapons in Baghdad. However, the Iraqi government says it allowed monitoring of other sites already inspected to continue. No comment from the U.N. Special Commission in Baghdad. Professor Robert Phillips at the University of Connecticut says no one can stop the Iraqi president from playing what the White House calls his " cat-and-mouse game."
+From ABC News, I'm Dorothy McIntyre. Iraq says it has stopped a team of UN inspectors from carrying out searches for banned weapons in Baghdad. However, the Iraqi government says it allowed monitoring of other sites already inspected to continue. No comment from the U.N. Special Commission in Baghdad. Professor Robert Phillips at the University of Connecticut says no one can stop the Iraqi president from playing what the White House calls his "cat-and-mouse game."
 
 [00:43:44] Robert Phillips:  
 There really are no serious sanctions which we can use against him, short of military force, and that's not on the cards. No one is going to sanction military force of a serious nature against Saddam Hussein merely because he does not cooperate with arms inspectors.

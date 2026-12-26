@@ -176,7 +176,7 @@ This is Tony in Las Vegas.
 Yes, Tony.
 
 [00:26:52] Caller 3 (Tony):  
-Wouldn't it be neat to get a guest on your show that could discuss what they do with the, let's say, the UFO videos and so forth.
+Wouldn't it be neat to get a guest on your show that could discuss what they do with the, let's say, the UFO videos and so forth?
 
 [00:27:00] Art Bell:  
 What do you mean?
@@ -803,7 +803,7 @@ Mm-hmm. Do you have any sense at all of what lies ahead with regard to Iraq?
 I think just as a gut feeling, I have not remote viewed the Iraqi situation. Mm-hmm. We're busy on other things. We're going to talk about momentarily, but I agree with you. I think we'll provoke a reason to expend a lot of munitions and this time hit them a little bit harder.
 
 [01:14:45] Art Bell:  
-Well, it'll be interesting. I think seven to ten days, probably somewhere around there. We're getting ready to challenge them. I think we're doing it all on our own timetable, and we know exactly what we're going to do. Mm-hmm. I tend to agree. All right. Are there any projects in the interim since we last talked, major remote viewing projects other than the discontinuity.
+Well, it'll be interesting. I think seven to ten days, probably somewhere around there. We're getting ready to challenge them. I think we're doing it all on our own timetable, and we know exactly what we're going to do. Mm-hmm. I tend to agree. All right. Are there any projects in the interim since we last talked, major remote viewing projects other than the discontinuity?
 
 [01:15:05] Edward A. Dames:  
 We've dropped almost all of our initiative projects. In fact, we've dropped every one. We had a small project that that was very interesting because it lends itself to illustrating our module two tapes, and we're going to put that up on the website. And that deals with looking at the nature of. Are you familiar with the botched Mossad assassination attempt on the Hamas leader?

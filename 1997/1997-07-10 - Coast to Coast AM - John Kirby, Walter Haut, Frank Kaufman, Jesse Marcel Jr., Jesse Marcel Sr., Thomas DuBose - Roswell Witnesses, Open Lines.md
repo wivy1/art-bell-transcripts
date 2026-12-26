@@ -14,7 +14,7 @@ Here we go now up to the Portland area, KEX country, as a matter of fact, and Jo
 Good evening, Art.
 
 [00:03:29] Art Bell:  
-Good evening. It's great to have you back. You have, I know, worked with Kevin Randle on several books, or are mentioned in a couple of his " Conspiracy of Silence," the Randle Report, and I don't know a lot more about your background, so if you wouldn't mind, give us a sort of a brief sketch of who you are.
+Good evening. It's great to have you back. You have, I know, worked with Kevin Randle on several books, or are mentioned in a couple of his "Conspiracy of Silence," the Randle Report, and I don't know a lot more about your background, so if you wouldn't mind, give us a sort of a brief sketch of who you are.
 
 [00:03:51] John Kirby:  
 Sure, I got a bachelor's, a master's in electrical engineering from a school in the Northeast, and I'm currently working in high technology as a manager of a local major high tech firm. And I first got interested in UFOs by doing investigations into abductions back in 1991. But in 1993, I had the good fortune of meeting Kevin Randle and Don Schmitt, who are some of the leading authors in the Roswell case. And so, with Kevin and Don and other people associated with him, for example, Kent Jeffrey, who's been on television recently, Paul Davids, the executive producer of the Roswell movie,
@@ -704,7 +704,7 @@ Huh.
 So that's basically the end of the Frank Kaufmann testimony. Got other things. We can move on to Jesse Marcel when you want to do that.
 
 [01:03:10] Art Bell:  
-All right, we'll do that after the bottom of the hour. Ah, the little people. But definitely, again, and this is an important point: not of this earth. A good look. I guess you would use the word " people" naturally, right?
+All right, we'll do that after the bottom of the hour. Ah, the little people. But definitely, again, and this is an important point: not of this earth. A good look. I guess you would use the word "people" naturally, right?
 
 [01:03:25] John Kirby:  
 But made it clear that it was not of this earth. That's what he told.
@@ -3103,7 +3103,7 @@ Cool.
 And the whole world will know it. It ain't going to be all this surprise stuff. Now it will be, it will just happen one day. Boom.
 
 [03:14:24] Art Bell:  
-Did they have to teach you to use slang like " ain't"?
+Did they have to teach you to use slang like "ain't"?
 
 [03:14:29] Caller 30:  
 Ah, yes.

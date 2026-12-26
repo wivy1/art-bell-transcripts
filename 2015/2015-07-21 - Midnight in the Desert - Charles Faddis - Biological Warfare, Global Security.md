@@ -311,7 +311,7 @@ Hello, Art. This is Daniel.
 Hey, Daniel.
 
 [00:25:57] Caller 5 (Daniel):  
-And if you'd like to learn a little more about the Donald's comments about John McCain, I suggest you look up the book " An Enormous Crime" by former South Carolina Congressman Bill Hendon, which details how the Treaty of Hanoi ended the Vietnam War, and the United States promised to pay a gazillion dollars to North Vietnam to rebuild the infrastructure. So, in good faith, they release half of the 600 POWs, and said you'll get the other 300 back when you pay the reparations. But they've never been paid to this day. And satellite photos, when Hendon wrote the book about 10 years ago, showed the walking K symbol in the rice fields.
+And if you'd like to learn a little more about the Donald's comments about John McCain, I suggest you look up the book "An Enormous Crime" by former South Carolina Congressman Bill Hendon, which details how the Treaty of Hanoi ended the Vietnam War, and the United States promised to pay a gazillion dollars to North Vietnam to rebuild the infrastructure. So, in good faith, they release half of the 600 POWs, and said you'll get the other 300 back when you pay the reparations. But they've never been paid to this day. And satellite photos, when Hendon wrote the book about 10 years ago, showed the walking K symbol in the rice fields.
 
 [00:26:48] Art Bell:  
 Okay, and all of this has what to do with the Donald?

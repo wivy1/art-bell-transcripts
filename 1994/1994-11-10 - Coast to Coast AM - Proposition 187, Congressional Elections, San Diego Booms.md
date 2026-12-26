@@ -2987,7 +2987,7 @@ Listen, the reason I called-has anybody called your attention to Reason magazine
 Ah, no.
 
 [02:46:30] Caller 49:  
-Reason, you know, was the magazine that Reagan said was the single most important influence on his philosophy, his shaping of his philosophy, and let the there's an article in here called " Bill Clinton's Mind." It's by Edith Efron, who is a very respected scientific writer.
+Reason, you know, was the magazine that Reagan said was the single most important influence on his philosophy, his shaping of his philosophy, and let the there's an article in here called "Bill Clinton's Mind." It's by Edith Efron, who is a very respected scientific writer.
 
 [02:46:52] Art Bell:  
 Yes.

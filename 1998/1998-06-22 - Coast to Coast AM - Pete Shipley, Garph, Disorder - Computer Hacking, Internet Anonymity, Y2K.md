@@ -2726,7 +2726,7 @@ The Office of the Inspector General apparently does, but NASA themselves do not.
 I see. How many hackers get caught?
 
 [02:48:47] Disorder:  
-Well, real quick, define " get caught." I mean, define hacker. Well, before that, if you're talking about someone is discovered and mail was sent to their admin saying " cut it out," no,
+Well, real quick, define "get caught." I mean, define hacker. Well, before that, if you're talking about someone is discovered and mail was sent to their admin saying "cut it out," no,
 
 [02:48:59] Art Bell:  
 No, that is no, that isn't what I mean. I mean, how many hackers arrested? Yeah, have somebody come break down their door, that kind of thing.
@@ -3311,7 +3311,7 @@ I've been on a scrambled crossword puzzle or something.
 Yeah.
 
 [03:16:26] Caller 19 (Roy):  
-Can you guys hack into a lottery, one of the lotteries, and find out what the algebraic formula is for picking the numbers.
+Can you guys hack into a lottery, one of the lotteries, and find out what the algebraic formula is for picking the numbers?
 
 [03:16:41] Garph:  
 We're working very hard on our linear algebra
@@ -3392,7 +3392,7 @@ Sort of sideways way, maybe.
 But they rarely, I take it, the companies that or the government agencies that get hacked into don't quite look at it that way.
 
 [03:19:10] Garph:  
-Yeah, that's probably the situation with Randal Schwartz. Was he was securing that? He was securing a system, and someone said, " oh, I don't want him to secure that one. Let's nail him."
+Yeah, that's probably the situation with Randal Schwartz. Was he was securing that? He was securing a system, and someone said, "oh, I don't want him to secure that one. Let's nail him."
 
 [03:19:26] Art Bell:  
 Is there a lot of example making going on with regard to hackers, in other words, a lot of times they might not who they might know who you are, and not get you, and they just pick somebody out, and they throw the book at them?

@@ -610,7 +610,7 @@ Doctor, Catholic priests. How many Catholic priests are capable of or do within 
 Nowadays, are unfortunately a minimum. As you know, in the last 25 or 30 years, belief in the devil, belief in evil incarnate, in an evil spirit, belief in hell, belief in the demons, the existence and the activities, say, of Lucifer and of Satan, they're distinct demons, by the way. People often confuse them, but they're distinct demons. Belief in that has flagged, has got very weak, and the result is that when we started doing a lot of exorcisms here in the northeast corner of America in the 1970s, we finally had to go to Rome and ask permission because the local bishops, some of them, didn't believe. So we went to Rome and said, " Look, these people, we need authority because, by the way, nobody can do an exorcism without being given authority, and it must be a bishop gives authority. So we had to go and get special permission from Rome to do it because we couldn't get it here. Now, some bishops do believe; Some bishops don't believe. Some priests do believe. Some priests don't believe. Most of them want to have nothing to do with it. They know little and they want to know less. That really. And some bishops, some cardinals, we know, say, " Look, don't bother me. You have all the authority you want, but don't tell me a thing about it. I don't want to have anything to do with it."
 
 [01:19:03] Art Bell:  
-Possibly the source of the " hear no evil, see no evil."
+Possibly the source of the "hear no evil, see no evil."
 
 [01:19:06] Malachi Martin:  
 That's part of it. That's part of it because if you have to take into account that so and so, this political leader, this particular borough leader, this particular CEO is possessed, it does complicate life, Art.
@@ -757,7 +757,7 @@ So it's like a war.
 It's a war. It's a war. Once it begins, it's a real confrontation, and this is where people make a mistake about treating with evil spirits. If they think or suspect or know that they're being bothered, they attempt to take it on themselves, and you can't do it. You have no authority.
 
 [01:40:06] Art Bell:  
-He's going to say this is one of those " don't try to home things." In other words,
+He's going to say this is one of those "don't try to home things." In other words,
 
 [01:40:10] Malachi Martin:  
 That's right.
@@ -1369,7 +1369,7 @@ Yeah, the Pope is ailing very much, very much. In fact, within 12 months we may 
 Many things are beginning to happen: volcanoes erupting, the ozone thinning, that's right. Animals beginning to mutate. It seems like all of this is increasing in its occurrence. That's right. Increasing. It is,
 
 [02:38:47] Malachi Martin:  
-And you know, Jesus said about his own generation, he said, "This generation," he said, " can tell me in the evening what tomorrow is going to be like. It reads the signs of the weather, but it cannot read the signs of the times." And we are like that. We don't read the signs of the times very well.
+And you know, Jesus said about his own generation, he said, "This generation," he said, "can tell me in the evening what tomorrow is going to be like. It reads the signs of the weather, but it cannot read the signs of the times." And we are like that. We don't read the signs of the times very well.
 
 [02:39:04] Art Bell:  
 All right, west of the Rockies. You're on the air with Dr. Malachi Martin. Hi.

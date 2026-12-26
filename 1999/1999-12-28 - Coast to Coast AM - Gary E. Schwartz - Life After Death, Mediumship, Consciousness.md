@@ -743,7 +743,7 @@ But the other possibility was that it wasn't just a coincidence.
 That the pump. Doctor, yeah, I know, I got it. A doctor, hold on, we'll be right back. From the high desert, I'm Art Bell, and this is Coast to Coast AM.
 
 [01:19:08] Art Bell:  
-Very interesting. The words to this song, " I'll never be set free as long as I'm a ghost, you can see, you can't see." Doesn't matter either way you read it. I heard it one way, others heard it another way. It may relate precisely to what we're talking about tonight. Somebody remaining here, or something of someone remaining here. We're talking with a real heavyweight. Dr. Gary Schwartz, PhD from Harvard, became a professor of psychology at Yale University, director of Yale University Psychophysiology Center, and co-director of Yale Behavioral Medicine Clinic from 1976 through '88. Now, is doing research into life after death, and I think if you listen carefully, you'll find this makes a whole lot of sense. Is absolutely intriguing, very controversial, and very much worth listening to.
+Very interesting. The words to this song, "I'll never be set free as long as I'm a ghost, you can see, you can't see." Doesn't matter either way you read it. I heard it one way, others heard it another way. It may relate precisely to what we're talking about tonight. Somebody remaining here, or something of someone remaining here. We're talking with a real heavyweight. Dr. Gary Schwartz, PhD from Harvard, became a professor of psychology at Yale University, director of Yale University Psychophysiology Center, and co-director of Yale Behavioral Medicine Clinic from 1976 through '88. Now, is doing research into life after death, and I think if you listen carefully, you'll find this makes a whole lot of sense. Is absolutely intriguing, very controversial, and very much worth listening to.
 
 [01:20:11] Gary E. Schwartz:  
 Thank you.
@@ -872,7 +872,7 @@ However, she calls Linda and tells Linda this amusing anecdote. Of course, by th
 Right, right.
 
 [01:29:33] Gary E. Schwartz:  
-Linda hears this story and she said, "Well, gee, mom," she said, " maybe this was you know dad trying to give you a sign. He was trying to make the clock work." So her mother says, "Yes, that's all very curious, but you know, so what?" She hangs up. She goes back to the bedroom, and lo and behold, the AM/PM light is now working. Now, once the AM/PM light was now working, what could we do? We could then actually test to see if our decision rule was correct.
+Linda hears this story and she said, "Well, gee, mom," she said, "maybe this was you know dad trying to give you a sign. He was trying to make the clock work." So her mother says, "Yes, that's all very curious, but you know, so what?" She hangs up. She goes back to the bedroom, and lo and behold, the AM/PM light is now working. Now, once the AM/PM light was now working, what could we do? We could then actually test to see if our decision rule was correct.
 
 [01:30:03] Art Bell:  
 That's right. You had

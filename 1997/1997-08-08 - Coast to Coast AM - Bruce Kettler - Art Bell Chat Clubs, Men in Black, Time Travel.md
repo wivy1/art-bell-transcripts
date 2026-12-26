@@ -2231,7 +2231,7 @@ California. We have an echo. Hold on a minute here. Let me see what I can do abo
 Yes.
 
 [01:51:45] Art Bell:  
-All right. Do you fit into the category of a man in black, a time traveler, or one who possesses a time machine.
+All right. Do you fit into the category of a man in black, a time traveler, or one who possesses a time machine?
 
 [01:51:53] Caller 19:  
 I'm in the Men in Black.

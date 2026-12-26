@@ -1472,7 +1472,7 @@ Is that what the Dust Bowl was?
 No, the Dust Bowl was probably a much more extreme event than that. The Dust Bowl was something that, based on our records, hadn't been experienced. The Dust Bowl of the 1930s, it hadn't been experienced. You have to go back into the early 1700s to have an event like that. So it's a much rarer event than maybe these 20 to 25 year drought cycles that we're that we seem to be going through.
 
 [02:38:52] Art Bell:  
-I wonder what people were saying when that was going on. Now that's a little before my time, and so I wasn't around. But were there people marching up and down the street with the end of the world signs.
+I wonder what people were saying when that was going on. Now that's a little before my time, and so I wasn't around. But were there people marching up and down the street with the end of the world signs?
 
 [02:39:01] Paul Mayewski:  
 Well, it's before my time too. But looking at movies like The Grapes of Wrath, they were there. Certainly, there was a tons of people were affected, and I'm sure they must have been worrying about whether or not this would continue forever. When you get in the middle of what turned out to be a several year drought,

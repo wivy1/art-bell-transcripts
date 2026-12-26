@@ -1914,7 +1914,7 @@ I think it's a great argument, but Seth, I think you're trying to go to the moon
 All right. So what you're suggesting is don't do the experiment. Sit around and wait. Is that it?
 
 [03:14:43] Caller 15:  
-Well, you're the experiment. Well, you're only on one side of the experiment. Experiment's only listening, not sending so much. So I mean, why don't we look at other possibilities? Somebody brought up these other things. Like, okay, let me ask you this then, Seth. Is there another form that is not electromagnetic that is not within you know from an audio spectrum all the way to an X-ray spectrum that we could somehow receive that would allow us to communication.
+Well, you're the experiment. Well, you're only on one side of the experiment. Experiment's only listening, not sending so much. So I mean, why don't we look at other possibilities? Somebody brought up these other things. Like, okay, let me ask you this then, Seth. Is there another form that is not electromagnetic that is not within you know from an audio spectrum all the way to an X-ray spectrum that we could somehow receive that would allow us to communication?
 
 [03:15:08] Seth Shostak:  
 Well, Art brought up gravity waves a little earlier in the discussion, and you know those are not electromagnetic waves. So yeah, you could conceivably communicate that way. You could use neutrinos. You could just send a beam of neutrinos and turn them on and off very quickly, and that way send information. You could. Some guys at Rutgers said the best thing to do is to load up a rocket with a lot of Blu-ray discs filled with data and just rocket it.

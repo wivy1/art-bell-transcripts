@@ -217,7 +217,7 @@ And even though there's a doubt and uncertainty about the images, it's quite app
 How many people, without the aid of hypnosis, Doctor Sprinkle, do you suppose, become consciously aware of aspects of a prior life? I say again, conscious. People
 
 [00:22:47] Leo Sprinkle:  
-Report these poets and authors, Mark Twain, many many others. A book by Head and Cranston called " Reincarnation in World Thought" provides a series of reports by people who, during reverie or daydreaming, or dreams or meditation, whatever, recall what they feel are impressions of other lives.
+Report these poets and authors, Mark Twain, many many others. A book by Head and Cranston called "Reincarnation in World Thought" provides a series of reports by people who, during reverie or daydreaming, or dreams or meditation, whatever, recall what they feel are impressions of other lives.
 
 So that it may or may not occur on the basis of hypnosis alone, one expert, Dr. Stevenson, professor of psychiatry at the University of Virginia, he's skeptical of use of hypnosis for adults.
 
@@ -582,7 +582,7 @@ Well, the same way a person who goes into the trance state, most people are able
 Is there anything dangerous about hypnosis?
 
 [00:56:30] Leo Sprinkle:  
-The danger is that we might forget to tell ourselves that we're in the trance state, and if we've been telling ourselves, " I shall feel no pain," and then I come out without letting myself know that I am trying to do the same thing I was doing before, there could be some danger.
+The danger is that we might forget to tell ourselves that we're in the trance state, and if we've been telling ourselves, "I shall feel no pain," and then I come out without letting myself know that I am trying to do the same thing I was doing before, there could be some danger.
 
 But the danger is in the suggestion or not recognizing that we are still following the plan. The danger is not so great in terms of the state itself, it's a very natural state.
 
@@ -608,7 +608,7 @@ But a hypnotist brings a patient out of a trance. When you hypnotize yourself, w
 [00:58:18] Leo Sprinkle:  
 Most people who are unskilled would just go into a little nap, and then they wake up in the normal state.
 
-If a person is a trained self-hypnotist or meditator, then he or she could offer the statement: " I will relax deeply, and go deeper and deeper. When I return to the normal state, I can be alert, feeling fine, feeling good." This is kind of the same thing a person would would do under the state of recognizing whatever the person is focusing on.
+If a person is a trained self-hypnotist or meditator, then he or she could offer the statement: "I will relax deeply, and go deeper and deeper. When I return to the normal state, I can be alert, feeling fine, feeling good." This is kind of the same thing a person would would do under the state of recognizing whatever the person is focusing on.
 
 [00:58:50] Art Bell:  
 Can a good hypnotist take a patient into a much deeper state than that patient could achieve by themselves?
@@ -632,11 +632,11 @@ And of course, that means that they won't find it either. And then later, they f
 So, even even in that apparent conscious state, you can do that.
 
 [00:59:55] Leo Sprinkle:  
-Oh yes, people all the time would tell themselves lousy things or good things. They'll tell themselves, " I'm so miserable that I deserve a bad grade, or I'm such a poor student, or I deserve to get sick."
+Oh yes, people all the time would tell themselves lousy things or good things. They'll tell themselves, "I'm so miserable that I deserve a bad grade, or I'm such a poor student, or I deserve to get sick."
 
 They may not be consciously trying to make themselves sick, but if they give themselves little suggestions like that continuously, they set themselves up for a miserable time.
 
-On the other hand, other people give themselves a suggestion: " I'm going to keep working until I solve this problem. I'm going to become a good athlete, a good student." That's the difference between people who have the winning attitude and the losing attitude.
+On the other hand, other people give themselves a suggestion: "I'm going to keep working until I solve this problem. I'm going to become a good athlete, a good student." That's the difference between people who have the winning attitude and the losing attitude.
 
 [01:00:30] Art Bell:  
 All right, doctor. So then, could somebody, for example, give themselves a suggestion that they would see a UFO or have an ESP experience, or something else of that sort,

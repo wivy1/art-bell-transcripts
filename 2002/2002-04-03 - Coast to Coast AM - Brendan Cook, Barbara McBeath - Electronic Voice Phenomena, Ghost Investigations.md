@@ -2099,7 +2099,7 @@ Yeah, like I said, the one you played earlier tonight-I think it was the third o
 Yes.
 
 [02:37:00] Caller 6 (Lace):  
-Yeah. That-I mean, my Latin's a little fuzzy, but it sounded like they might have said "el cuati," which to me sounds like a conjugation of a Latin word, which means "those who talk" or " one who talks."
+Yeah. That-I mean, my Latin's a little fuzzy, but it sounded like they might have said "el cuati," which to me sounds like a conjugation of a Latin word, which means "those who talk" or "one who talks."
 
 [02:37:14] Art Bell:  
 Really?

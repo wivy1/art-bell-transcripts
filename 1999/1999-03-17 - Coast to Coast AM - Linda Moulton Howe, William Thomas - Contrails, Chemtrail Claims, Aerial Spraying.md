@@ -1624,13 +1624,13 @@ Good morning. This is Patrick from San Diego. Thanks for taking my call.
 Sure. Well, William Thomas and Art Bell are here, so fire away.
 
 [03:08:26] Caller 10 (Patrick):  
-I got. I think I have a question. I have some comments. I definitely wanted to end with two suggestions for bumper music that may be a bit trivial. Mr. Thomas, I wanted to let you know that I don't know if you're familiar with these two books that I think complement your work. I haven't gotten " Scorched Earth" or " Bringing the War Home" yet, but I certainly intend to get them. These two books-I don't know if they're out of print or not. The first is kind of a history of germ warfare, a higher form of killing.
+I got. I think I have a question. I have some comments. I definitely wanted to end with two suggestions for bumper music that may be a bit trivial. Mr. Thomas, I wanted to let you know that I don't know if you're familiar with these two books that I think complement your work. I haven't gotten "Scorched Earth" or "Bringing the War Home" yet, but I certainly intend to get them. These two books-I don't know if they're out of print or not. The first is kind of a history of germ warfare, a higher form of killing.
 
 [03:08:56] William Thomas:  
 I've read that book, yes, sir.
 
 [03:08:58] Caller 10 (Patrick):  
-And then the other book, I think, that really, really corroborates at least the history of what you've been talking about on these three broadcasts, as far as spraying over populated areas, is called " Clouds of Secrecy: The Army's Germ Warfare Tests Over Populated Areas," which came out in '89 by Leonard Cole.
+And then the other book, I think, that really, really corroborates at least the history of what you've been talking about on these three broadcasts, as far as spraying over populated areas, is called "Clouds of Secrecy: The Army's Germ Warfare Tests Over Populated Areas," which came out in '89 by Leonard Cole.
 
 [03:09:15] William Thomas:  
 An excellent reference. It's on my list to purchase. I do have extracts of Leonard Cole's work on my computer.
@@ -1678,7 +1678,7 @@ If you are in the media and you would like to follow up, if you have the guts to
 Thanks, Art.
 
 [03:14:14] Art Bell:  
-Delayed Christmas traffic. That's going to go down in the annals of—it's kind of like it's kind of like the young lady who wrote to the SOHO people about the possibility of a super sun flare, and I don't know if you heard this on my program. No, go ahead. I don't know really. Well, she sent them email, and they passed it around. You could see the email was bounced from one scientist to another. Ah, and and you know there were comments like, " Jan, can you take this one?" And Harry, will you please answer this email? And finally, it got through all the scientists. It got to the PR guy, and he sent an answer back to this young lady. And the answer was, to quote Paul McCartney, " Tomorrow it may rain, so I'll follow the sun." Yeah, that that was the answer she got. Tomorrow it may rain, so I'll follow the sun. McCartney quote. First time caller line. You're on the air with William Thomas.
+Delayed Christmas traffic. That's going to go down in the annals of—it's kind of like it's kind of like the young lady who wrote to the SOHO people about the possibility of a super sun flare, and I don't know if you heard this on my program. No, go ahead. I don't know really. Well, she sent them email, and they passed it around. You could see the email was bounced from one scientist to another. Ah, and and you know there were comments like, "Jan, can you take this one?" And Harry, will you please answer this email? And finally, it got through all the scientists. It got to the PR guy, and he sent an answer back to this young lady. And the answer was, to quote Paul McCartney, "Tomorrow it may rain, so I'll follow the sun." Yeah, that that was the answer she got. Tomorrow it may rain, so I'll follow the sun. McCartney quote. First time caller line. You're on the air with William Thomas.
 
 [03:15:18] Caller 11:  
 Hi, Art. Hi, William.
@@ -1813,7 +1813,7 @@ Well, contrails or chemtrails? Well,
 these were in a grid pattern. They looked like tic tac toe in the sky. This was have been southwestern New Jersey. It's hard to tell. They were at a high altitude, so it could have been like the Delaware area, or possibly extending over southeastern Pennsylvania. And it was very strange. I, you know, grew up in this area. It's very heavily traveled area for aircraft, military and civilian. And I've never seen it like this before. It was a bright, clear morning, and very still, very calm, which I would think would be ideal for spraying. Very high altitude. I'm ex-military. I was Air Force. I have seen lots of different things, and as I said, it's a very heavily traveled area. But I'm wondering: where are the air traffic controllers? There must be people who, with the FAA and various airports, must have some knowledge of being at a certain time, certain place, having having things on radar that could verify.
 
 [03:22:24] William Thomas:  
-By law, you must be under radar contact above certain altitudes. Certainly, up in the 30,000 foot range, you must be under radar surveillance. Your transponder must be operating. That transponder will give you heading, airspeed, and altitude. It will give the type aircraft and the airline you belong to, if you belong to an airline. That is, the air traffic controllers are still mum on this issue. They've been called in cities. I've gotten reports, and they say to a man and a woman, " Nothing on our scopes." I have some close friends who called; they were watching the aircraft spread these trails, and as they were watching, the radar controller said, "Nothing on our scopes." Maybe they better get some new radars, or maybe somebody with a conscience can come forward and tell us either nothing is going on and prove it, or give us some inside information.
+By law, you must be under radar contact above certain altitudes. Certainly, up in the 30,000 foot range, you must be under radar surveillance. Your transponder must be operating. That transponder will give you heading, airspeed, and altitude. It will give the type aircraft and the airline you belong to, if you belong to an airline. That is, the air traffic controllers are still mum on this issue. They've been called in cities. I've gotten reports, and they say to a man and a woman, "Nothing on our scopes." I have some close friends who called; they were watching the aircraft spread these trails, and as they were watching, the radar controller said, "Nothing on our scopes." Maybe they better get some new radars, or maybe somebody with a conscience can come forward and tell us either nothing is going on and prove it, or give us some inside information.
 
 [03:23:23] Caller 13 (Dan):  
 Okay, thank you very much.
@@ -1864,7 +1864,7 @@ Yeah. Okay. All right. Well, it certainly gives me something else to go towards,
 Yeah.
 
 [03:27:20] Caller 15:  
-Often we would pass messages to say it's the line before, and it's Although I'm not a big Beatles fan, it seems to me that the line before is " I'll soon be gone."
+Often we would pass messages to say it's the line before, and it's Although I'm not a big Beatles fan, it seems to me that the line before is "I'll soon be gone."
 
 [03:27:27] Art Bell:  
 I know. Okay.
@@ -1891,7 +1891,7 @@ Yes, sir.
 Good evening. I had two two comments and slash questions. The fact that they are doing the grid patterns tells me that it gives us the right to to say, "Hey, you're not hiding something." The the military rules and regulations that say we can't know certain things is is out the window. The minute that they do that in plain daylight in front of the entire country, has anybody gone to the Pentagon press office, knocked on the door, and says, "What's going on?"
 
 [03:28:21] William Thomas:  
-Well, I've approached the Air Force through a DOD source and have gotten no response whatsoever. The only official response from the military has been from an Air Force spokesperson in Las Vegas saying that, " Oh, this is routine fuel dumping." There's nothing routine about dumping fuel and pathogens for hours and hours over populated areas. But the long answer to your question: No, we can't get a straight official answer.
+Well, I've approached the Air Force through a DOD source and have gotten no response whatsoever. The only official response from the military has been from an Air Force spokesperson in Las Vegas saying that, "Oh, this is routine fuel dumping." There's nothing routine about dumping fuel and pathogens for hours and hours over populated areas. But the long answer to your question: No, we can't get a straight official answer.
 
 [03:28:50] Caller 16 (Larry):  
 Well, I would think that the people that are doing this are probably listening to our voices right now.

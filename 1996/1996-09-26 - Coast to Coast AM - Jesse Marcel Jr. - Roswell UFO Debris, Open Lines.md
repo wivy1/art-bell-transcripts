@@ -38,7 +38,7 @@ Can you remember what he actually said he had found?
 Well, you know, I, I don't want to put words in his mouth, but I, I think he said that this was part of a flying saucer or something to that effect. At that time, I really wasn't quite sure what a flying saucer was, but I certainly later found out what the connotation was.
 
 [00:03:54] Art Bell:  
-Well, at 12 years old, the I guess the phrase " flying saucer" would at least get your attention. Oh
+Well, at 12 years old, the I guess the phrase "flying saucer" would at least get your attention. Oh
 
 [00:04:00] Jesse Marcel Jr.:  
 Yeah,

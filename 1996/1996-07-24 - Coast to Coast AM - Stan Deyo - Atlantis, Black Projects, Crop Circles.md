@@ -3792,7 +3792,7 @@ Through what me? Through what means?
 Oh, you know, keeping labor, the cost of wages down. One, that's one big strong means.
 
 [03:11:36] Art Bell:  
-Have you ever heard the expression " take this"? Have you Have you ever heard the expression " take this job and shove it"?
+Have you ever heard the expression "take this"? Have you Have you ever heard the expression "take this job and shove it"?
 
 [03:11:44] Caller 55:  
 Not, not just that. You can't if you're in a position of having no nothing to put on your table. You can't just shove the job.

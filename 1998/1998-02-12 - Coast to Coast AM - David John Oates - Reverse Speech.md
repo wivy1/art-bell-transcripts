@@ -92,10 +92,10 @@ That's one small step for man, one giant leap for mankind.
 And you run that in reverse, and he says backwards, "Man will spacewalk." I'm going to run it at about three different speeds for you. Man will spacewalk. And again, man will spacewalk. And once more, man will spacewalk. And
 
 [00:12:13] Art Bell:  
-Anybody who can't hear " Man will spacewalk" doesn't have ears.
+Anybody who can't hear "Man will spacewalk" doesn't have ears.
 
 [00:12:16] David John Oates:  
-No, that is so clear, and it was very interesting the way I found that. I was just actually running a whole a compilation of famous radio broadcasts backwards, and suddenly heard this very clear phrase. Actually, the very first two words I heard were " spacewalk." I didn't hear the " man will" till I went over it a few times, and I had no idea what was on the forward dialogue, and suddenly reverse this track to hear Neil Armstrong walking on the moon, and I'm going, "What on earth is that?"
+No, that is so clear, and it was very interesting the way I found that. I was just actually running a whole a compilation of famous radio broadcasts backwards, and suddenly heard this very clear phrase. Actually, the very first two words I heard were "spacewalk." I didn't hear the "man will" till I went over it a few times, and I had no idea what was on the forward dialogue, and suddenly reverse this track to hear Neil Armstrong walking on the moon, and I'm going, "What on earth is that?"
 
 [00:12:43] Art Bell:  
 Yep, let me do this at the beginning too. Anybody out there with a tape recorder or with a computer can take these same sound clips and reverse them at normal speed and hear exactly what's being played for you on the air tonight. End of story. If you don't believe it, try it for yourself. Right?
@@ -353,13 +353,13 @@ Ah, yeah. It's like, oh my gosh, here we go again. Almost, you know. Yeah. So, a
 The president is doing anything in particular behind the scenes, but the lawyers are working to, you know, assemble the material that has to be assembled in response to the Office of Independent Counsel.
 
 [00:26:23] David John Oates:  
-And that's when he says, "We will solve the mess, and they will get it." And notice the emphasis on the word " solve." He's deadly serious.
+And that's when he says, "We will solve the mess, and they will get it." And notice the emphasis on the word "solve." He's deadly serious.
 
 [00:26:32] Art Bell:  
 Well, wait a minute. We will solve the mess, and what?
 
 [00:26:35] David John Oates:  
-And they will get her. In other words, they're after Monica. Okay. Yep. Okay, so here we go. Notice the word " solve." He's really emphasizing this. We're thrilled with this, and now he's both getting. We're thrilled with this, and now he's both getting. We're thrilled with this, and now he's both getting. That says we'll solve, not we will solve. So, which brings up an interesting point. Someone actually rang the office today and asked me to say to talk about on the air reversal checkpoints. I actually have very strict research protocols that we follow through before I will quote any reversal. And one is the syllable count must be correct. In other words, that says we'll solve, which is one syllable, which as opposed to we will solve. I'm looking for spacings at the beginnings, the spacings between each word. Sure. Also, reversals tend to have a definite space out of the gibberish. I'm watching out for the beginnings of endings of words, the consonant vowel sounds, and I'm also looking for that continuous melodious tonal flow that is characteristic for all reversal. So that's just part of the research protocols we follow. There's several others, but I just wanted to get that one out.
+And they will get her. In other words, they're after Monica. Okay. Yep. Okay, so here we go. Notice the word "solve." He's really emphasizing this. We're thrilled with this, and now he's both getting. We're thrilled with this, and now he's both getting. We're thrilled with this, and now he's both getting. That says we'll solve, not we will solve. So, which brings up an interesting point. Someone actually rang the office today and asked me to say to talk about on the air reversal checkpoints. I actually have very strict research protocols that we follow through before I will quote any reversal. And one is the syllable count must be correct. In other words, that says we'll solve, which is one syllable, which as opposed to we will solve. I'm looking for spacings at the beginnings, the spacings between each word. Sure. Also, reversals tend to have a definite space out of the gibberish. I'm watching out for the beginnings of endings of words, the consonant vowel sounds, and I'm also looking for that continuous melodious tonal flow that is characteristic for all reversal. So that's just part of the research protocols we follow. There's several others, but I just wanted to get that one out.
 
 [00:27:50] Art Bell:  
 All right. The more of that you do, the better off you are, because a lot of people are trying to reach some kind of understanding about reverse speech, and this really explains it.
@@ -491,7 +491,7 @@ And you know, Norgon is a last name. I did a search on the net for it, and there
 There is no improper relationship, and I intend to cooperate with this inquiry. But that is not true.
 
 [00:34:05] David John Oates:  
-And once again, we can hear his emotional state in this. He says. He says backwards. I see that we're broken, and you can actually hear his voice crack on the word " broken." I see that we're broken. I see that we're broken.
+And once again, we can hear his emotional state in this. He says. He says backwards. I see that we're broken, and you can actually hear his voice crack on the word "broken." I see that we're broken. I see that we're broken.
 
 [00:34:21] Art Bell:  
 I see that we're broken. Okay. See that we're broken. Yep. We, as in the administration, we, as in Hillary and myself, we, as in
@@ -1022,7 +1022,7 @@ Well, the first faxer had a point. I mean, have you done any on Ken Starr yet?
 I have. Yeah, you know what? I did some on Ken Starr and really couldn't find anything quotable. I've got reversals on. I'm just trying to find them right now on Paula Jones's attorney.
 
 [01:04:37] Art Bell:  
-Oh, I'll tell you what. To dig back and get, dig back and get his famous " Kiss the Girls" one.
+Oh, I'll tell you what. To dig back and get, dig back and get his famous "Kiss the Girls" one.
 
 [01:04:45] David John Oates:  
 Oh, you want to hear that one?
@@ -1982,7 +1982,7 @@ Very ironic. And backwards he says, "I skinned them all." I skinned them all. I 
 I skinned them all.
 
 [01:49:42] David John Oates:  
-Yeah, and " skin" is actually slang for " I conned or I fooled them." But you know, I think it's also relating to the intensity and gravity of the crime itself.
+Yeah, and "skin" is actually slang for "I conned or I fooled them." But you know, I think it's also relating to the intensity and gravity of the crime itself.
 
 [01:49:52] Art Bell:  
 Yes.
