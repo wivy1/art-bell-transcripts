@@ -1992,13 +1992,25 @@ Huh.
 Do you know anything on that?
 
 [01:59:03] Unknown Speaker 47:  
-I have not heard a thing about that. I psychically am feeling that that he won't, but that's just what I'm getting right now. Okay. There's a lot of talk about the second coming of Christ and the Antichrist and all this, and we feel that the Antichrist and the Antichrist will actually take form of six in six different bodies.
+I have not heard a thing about that. I psychically am feeling that that he won't, but that's just what I'm getting right now.
+
+[01:59:14] Caller 22 (Nadine):  
+Okay.
+
+[01:59:14] Unknown Speaker 47:  
+There's a lot of talk about the second coming of Christ and the Antichrist and all this, and we feel that the Antichrist and the Antichrist will actually take form of six in six different bodies.
 
 [01:59:25] Caller 22 (Nadine):  
 Oh, really?
 
 [01:59:26] Unknown Speaker 47:  
-Six different human beings. Huh? Yeah, within the next say 80, 85 years.
+Six different human beings.
+
+[01:59:27] Caller 22 (Nadine):  
+Huh.
+
+[01:59:28] Unknown Speaker 47:  
+Yeah, within the next, say, 80, 85 years.
 
 [01:59:31] Caller 22 (Nadine):  
 Wow.
@@ -2729,7 +2741,13 @@ Hi, Art. My name is Ben. I'm calling from Moses Lake, Washington.
 Hi, Ben.
 
 [02:26:20] Caller 34 (Ben):  
-Hi. You know, I don't call talk shows, but I called one. I I live in Washington, and I called one in California, because I wanted to spread the word that we just passed a, an initiative to limit, car tabs to $30 a year. To limit?
+Hi. You know, I don't call talk shows, but I called one. I I live in Washington, and I called one in California, because I wanted to spread the word that we just passed a, an initiative to limit car tabs to $30 a year.
+
+[02:26:35] Art Bell:  
+To limit-
+
+[02:26:35] Caller 34 (Ben):  
+And-
 
 [02:26:35] Art Bell:  
 I'm sorry. To limit what?

@@ -1895,7 +1895,7 @@ I haven't either.
 Yeah, it sounds like you have a unique issue. And so wait a second, you didn't even identify the operating system that you're running with. Yeah. So I think with this caller, it's like a very weird call.
 
 [02:13:25] Art Bell:  
-Well, and you send those $29.95.
+Well, and you send us $29.95.
 
 [02:13:28] Caller 7 (Root User):  
 Yeah. The second question I have.

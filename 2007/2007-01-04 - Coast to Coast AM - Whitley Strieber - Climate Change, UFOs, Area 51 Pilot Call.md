@@ -953,13 +953,31 @@ Thank you. I want to know if he's familiar with the quote that says, "When Jesus
 All right, Whitley. There is the religious take on all this.
 
 [02:02:47] Whitley Strieber:  
-Well, a pole shift. You know, interestingly enough, she brings out a brings up a quite a fascinating point because about every supposedly about every I think about every 250,000 years, there is a magnetic pole shift on planet Earth. Not as far as we know, an actual turning over of the planet, but the magnetic pole shifts, and for a period of time, lasting upwards of anywhere from a few years to a thousand years, we don't really know. The magnetic the magnetosphere of the Earth is in chaos. Now we know that in the past, this has not been associated with big extinction events. Meaning that when this happens, solar energy is not so bad that it reaches the surface of the Earth, but we're living in a very different world now. We are living in a world that is absolutely dependent upon long electrical lines, sensitive electrical electronic circuits, and so on and so forth. If we didn't have a magnetic field to guard us from solar radiation, to say the least, this society as we know it could not function-not for long. It would begin to break down in all kinds of complicated and eventually catastrophic ways. That said, the pole is in the process of shifting. Scientists believe that it's a very slow process. That, in other words, that it'll take at least 1,000 years for it to be in a state of chaos, but we don't actually know whether or not that is the case. So, yes, that's yet another thing that is changing now. We are in the middle, or at the beginning phases, and have been for two or three hundred years of one of these periodic earthly magnetic pole shifts.
+Well, a pole shift. You know, interestingly enough, she brings out a brings up a quite a fascinating point because about every supposedly about every I think about every 250,000 years, there is a magnetic pole shift on planet Earth. Not as far as we know, an actual turning over of the planet, but the magnetic pole shifts, and for a period of time, lasting upwards of anywhere from a few years to a thousand years, we don't really know. The magnetic the magnetosphere of the Earth is in chaos. Now we know that in the past, this has not been associated with big extinction events. Meaning that when this happens, solar energy is not so bad that it reaches the surface of the Earth, but we're living in a very different world now. We are living in a world that is absolutely dependent upon long electrical lines, sensitive electrical electronic circuits, and so on and so forth. If we didn't have a magnetic field to guard us from solar radiation, to say the least, this society as we know it could not function-not for long. It would begin to break down in all kinds of complicated and eventually catastrophic ways. That said, the pole is in the process of shifting.
+
+[02:04:23] Art Bell:  
+Mm-hmm.
+
+[02:04:24] Whitley Strieber:  
+Scientists believe that it's a very slow process. That, in other words, that it'll take at least 1,000 years for it to be in a state of chaos, but we don't actually know whether or not that is the case. So, yes, that's yet another thing that is changing now. We are in the middle, or at the beginning phases, and have been for two or three hundred years of one of these periodic earthly magnetic pole shifts.
 
 [02:04:53] Art Bell:  
-All right, let's go west of the Rockies to Ann in Walnut Creek, California. You're on with Whit.
+All right, let's go west of the Rockies to Ann in Walnut Creek, California.
+
+[02:04:58] Caller 8 (Ann):  
+Hi.
+
+[02:04:58] Art Bell:  
+You're on with Whit.
+
+[02:04:59] Caller 8 (Ann):  
+Hi, Art, and-
+
+[02:05:00] Art Bell:  
+Hi.
 
 [02:05:00] Caller 8 (Ann):  
-Hi, hi, Whitley, and I'm so glad to hear the two of you tonight. Absolutely fascinating. I would like to ask a question I've been wanting to ask for a long time. I'd like to ask you to bring in another element into the discussion to connect the dots between HAARP and everything we've been talking about-how HAARP may have been playing a role, maybe you know, could play a role for good or bad, and and and whether anything that's happened could possibly be attributable to HAARP-and and and last of all, is there any way you can think of that if we were in a in a in a in a electromagnetic celestial pickle that HAARP could actually help?
+Hi, Whitley, and I'm so glad to hear the two of you tonight. Absolutely fascinating. I would like to ask a question I've been wanting to ask for a long time. I'd like to ask you to bring in another element into the discussion to connect the dots between HAARP and everything we've been talking about-how HAARP may have been playing a role, maybe you know, could play a role for good or bad, and and and whether anything that's happened could possibly be attributable to HAARP-and and and last of all, is there any way you can think of that if we were in a in a in a in a electromagnetic celestial pickle that HAARP could actually help?
 
 [02:05:47] Art Bell:  
 All right, HAARP is an interesting subject, Whitley. It's been, as you know, taken over by DARPA. It's cranked up to incredible levels, and it's playing with the ionosphere. So,

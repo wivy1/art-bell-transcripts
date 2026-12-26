@@ -498,11 +498,14 @@ Dinosaurs.
 [01:06:14] Graham Hancock:  
 Dinosaurs. What they call the KT event, when what is calculated to be an asteroid about 10 kilometers in diameter smacked into the Earth in the Gulf of Mexico, created a global firestorm, destabilized the crust of the Earth, sent huge plumes of volcanic smoke rising into the upper atmosphere, changed the climate completely, and in the process rendered extinct the dinosaurs that had been the masters of our planet for you know hundreds of millions of years. Before that, now the view of science was that impacts on this scale, what you call extinction-level events, are very rare. That they happen approximately once every 100 million years. Although how anybody could seriously expect the universe to be as predictable as that, I cannot imagine.
 
-[01:07:10] Art Bell:  
-Like every hundred million years, the alarm clock rings.
+[01:07:10] Graham Hancock:  
+Like every 100 million years, the alarm clock rings.
+
+[01:07:13] Art Bell:  
+Yes.
 
 [01:07:13] Graham Hancock:  
-Yes. You know, but this was the view, and that while it is known that the Earth is in the path of small objects, meteorites that they enter our skies all the time, little shooting stars, they light up, they're very pretty to look at. We don't feel endangered by these? They're the size of a speck of dust, and they're not going to do any harm to the Earth.
+You know, but this was the view, and that while it is known that the Earth is in the path of small objects, meteorites that they enter our skies all the time, little shooting stars, they light up, they're very pretty to look at. We don't feel endangered by these? They're the size of a speck of dust, and they're not going to do any harm to the Earth.
 
 So, historians looking at the story of human civilization, you know, anatomically modern humans like us, at least according to the mainstream view, are supposed to have existed for only the last 200,000 years, and civilization, according to the mainstream view, is only supposed to be about 5,000 years old. So, if you're dealing with time spans of 200,000 years or 5,000 years, why need you concern yourself with time spans of hundreds of millions of years? This is the essential point of history. So, history does not take account of cosmic cataclysms, and that's why with this rigid view that we the last one happened 65 million years ago, that we're not going to see another cataclysm for about another 35 million years. That's why history ignores cataclysms.
 
