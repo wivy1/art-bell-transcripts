@@ -785,10 +785,22 @@ Actually, I'm glad you mentioned the thing in England, Roger. Do you know how th
 No, I don't.
 
 [01:32:19] Art Bell:  
-Don't. I wonder if it could be some sort of electronic surveillance. Because, gee, they were going to blow up all kinds of airliners en route to the U.S. from Great Britain and perhaps other areas in Europe. That would have been really, really horrible. But they stopped it.
+You don't. I wonder if it could be some sort of electronic surveillance. Because, gee, they were going to blow up all kinds of airliners en route to the U.S. from Great Britain and perhaps other areas in Europe. That would have been really, really horrible. But they stopped it.
 
 [01:32:36] Roger Tolces:  
-Yeah, they did. And they did with wiretaps. I know they did have those locations tapped. The question was about that. The question was is whether they got onto who they were through data mining through this NSA flavor surveillance or whether you know what was or was it on the ground type intelligence that really got the main connection going to begin with. So
+Yeah, they did. And they did it with wiretaps. I know they did have those locations tapped. The question was-
+
+[01:32:41] Art Bell:  
+How about that?
+
+[01:32:42] Roger Tolces:  
+The question was is whether they got onto who they were through data mining-
+
+[01:32:46] Art Bell:  
+Mm.
+
+[01:32:47] Roger Tolces:  
+Through this NSA flavor surveillance or whether you know what was or was it on the ground type intelligence that really got the main connection going to begin with. So
 
 [01:32:58] Art Bell:  
 Well, you did just say there was surveillance going on. So
@@ -1379,10 +1391,10 @@ Well, I don't know. There are circumstances under which, in other words, if they
 Well, it would be the typical fishing expedition that you have with the NSA, we'll just go around, turn them on, and see what we can hear. Here, see if we've got any illegal activity.
 
 [02:22:35] Art Bell:  
-I mean, we get very paranoid about this, Roger. And just imagine they're turning on everybody's cell phone and listening to our lovemaking. But I'm, you know, just somehow I don't think they're doing that.
+I mean, we get very paranoid about this, Roger. And just imagine they're turning on everybody's cell phone and listening to our lovemaking. But I'm, you know, just somehow I don't think they're doing that. No, maybe they are. I don't know.
 
 [02:22:44] Roger Tolces:  
-Well, I don't. Can we tell you that I have examined phones that will do this, so that the government has the capability to do that. My question is just on our.
+Well, I can only tell you that we ha- that I have examined phones that will do this, so that the government has the capability to do that. My question is just on our.
 
 [02:22:54] Art Bell:  
 Well, wait. How do you know they have that capability? It's very interesting. How do you know that?

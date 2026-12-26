@@ -322,7 +322,7 @@ They had never seen anything like that. They did not recognize any of this immed
 In other words, I could have the real thing.
 
 [00:34:22] Linda Moulton Howe:  
-You could have. You could have what this man describes in the letter, and unfortunately, we don't have a name. We don't have a physical source of which craft, and that makes this, I think, sadly lacking in the kinds of details that we really need for a real case story. But I also understand that the source is stressed in all three letters that he is concerned about his family, his livelihood, his own career, and feels that it could be jeopardized. And I think that that is probably one of the saddest comments on everything that we're looking into. That we are still living in a paradigm that is saying that much of this must remain off limits. And I wish that this would change so that all of us in the human family could be involved in these investigations of what is this apparent other intelligence that's interacting with our planet now? Whether these pieces are in fact from spacecraft from somewhere else in the universe, we may never know the definitive answer to that question. All we've got are the three letters from an anonymous source, and that right now we sit not being able to dismiss these easily on any normal analysis, saying that this is clearly punchouts, this is scrap, that this is current day aluminum manufacturing. No one has been able to say that either.
+You could have. You could have what this man describes in the letter, and unfortunately, we don't have a name. We don't have a physical source of which crash, and that makes this, I think, sadly lacking in the kinds of details that we really need for a real case story. But I also understand that the source is stressed in all three letters that he is concerned about his family, his livelihood, his own career, and feels that it could be jeopardized. And I think that that is probably one of the saddest comments on everything that we're looking into. That we are still living in a paradigm that is saying that much of this must remain off limits. And I wish that this would change so that all of us in the human family could be involved in these investigations of what is this apparent other intelligence that's interacting with our planet now? Whether these pieces are in fact from spacecraft from somewhere else in the universe, we may never know the definitive answer to that question. All we've got are the three letters from an anonymous source, and that right now we sit not being able to dismiss these easily on any normal analysis, saying that this is clearly punchouts, this is scrap, that this is current day aluminum manufacturing. No one has been able to say that either.
 
 [00:36:00] Art Bell:  
 That gives me the heebie-jeebies, sort of. Yeah, it really it really does.
@@ -907,8 +907,11 @@ All right. Wildcard line, you're on the air with Linda Moulton Howe. Hello.
 [01:33:05] Caller 5 (Danny):  
 Hi, Linda and Art.
 
+[01:33:06] Linda Moulton Howe:  
+Hi. Hi.
+
 [01:33:06] Art Bell:  
-Hi. Hello.
+Hello.
 
 [01:33:07] Caller 5 (Danny):  
 This is Danny from Everett.
@@ -917,7 +920,19 @@ This is Danny from Everett.
 Yes, sir.
 
 [01:33:09] Caller 5 (Danny):  
-On your piece that you described of the layered magnesium and another material, I'd like to give you an business to explore that.
+On your piece that you described of the layered magnesium and another material-
+
+[01:33:15] Linda Moulton Howe:  
+Mm-hmm.
+
+[01:33:15] Caller 5 (Danny):  
+I'd like to give you an-
+
+[01:33:17] Art Bell:  
+Bismuth, sir.
+
+[01:33:17] Caller 5 (Danny):  
+Avenue to explore that.
 
 [01:33:19] Art Bell:  
 Yes.

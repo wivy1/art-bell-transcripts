@@ -152,19 +152,37 @@ Ah.
 So I doubt very seriously they could call. If they want to put out some kind of sign, indicating they're listening to this program, that's fine, and the media can make note of that, and we will then know. But I know anyway. I mean, they've got guards. They're up all night. We put a signal right over the area. Sure, they listen. You betcha. And the FBI listens too. I happen to know that for a fact.
 
 [00:28:39] Caller 2 (Ed):  
-Hey, about Wayne Green, the fellow you had on the Blanco. Yes. He mentioned that he and Buckminster Fuller and someone else started the American Mensa Society. Yes. Well, did you know that Buckminster Fuller knew Tesla and was in contact with him?
+Hey, about Wayne Green, the fellow you had on the-
+
+[00:28:43] Art Bell:  
+Yes.
+
+[00:28:44] Caller 2 (Ed):  
+A while ago. He mentioned that he and Buckminster Fuller and someone else started the American Mensa Society.
+
+[00:28:51] Art Bell:  
+Yes.
+
+[00:28:52] Caller 2 (Ed):  
+Well, did you know that Buckminster Fuller knew Tesla and was in contact with him?
 
 [00:28:57] Art Bell:  
-Well, I'm not surprised. All right, thank you very much. I'm not surprised at all. So the caller raises a very good point. There's no doubt about it. I'm sure that they're listening, the Freemen, and I'm sure the FBI and the ATF and the other agencies that are there enforce are listening as well. So, sure, if you've got some ideas about how this could be resolved without bloodshed, if there is bloodshed, oh, then it could be the shot heard round the world. And I've had some indication that some heavy equipment is moving that way, indicating the possibility of a near-term dynamic entry of some sort. So, I guess now would be the time. West of the Rockies, you're on the air. Hello.
+Well, I'm not surprised. All right, thank you very much. I'm not surprised at all. So the caller raises a very good point. There's no doubt about it. I'm sure that they're listening, the Freemen, and I'm sure the FBI and the ATF and the other agencies that are there in force are listening as well. So, sure, if you've got some ideas about how this could be resolved without bloodshed, if there is bloodshed, oh, then it could be the shot heard round the world. And I've had some indication that some heavy equipment is moving that way, indicating the possibility of a near-term dynamic entry of some sort. So, I guess now would be the time. West of the Rockies, you're on the air. Hello.
 
 [00:29:50] Caller 3:  
-Hi. Hi. I wanted to talk about the La Chuba Cabra.
+Hi.
+
+[00:29:51] Art Bell:  
+Hi.
+
+[00:29:52] Caller 3:  
+I wanted to talk about the La Chupahabra?
 
 [00:29:53] Art Bell:  
-La Chuba Cabra.
+La Chupacabra.
 
 [00:29:55] Caller 3:  
-The Chuba Cabra.
+La Chupacabra.
 
 [00:29:56] Art Bell:  
 There you go.
@@ -1651,16 +1669,19 @@ The guy that was on there earlier, you that you hung up on.
 Yeah. The guy who was saying. The guy who was saying that gun control means what they're doing.
 
 [01:44:55] Caller 28:  
-I don't understand. Is this guy? How old was he when he? Or, I just can't. I am totally, totally in appalled the way that some of the people. out there think, and I'm just hoping that there's not a whole lot of them. And just wanted to tell you that the guy is probably an idiot.
+I don't understand. Is this guy? How old was he when he? Or, I just can't. I am totally, totally in appalled the way that some of the people out there think, and I'm just hoping that there's not a whole lot of them. And just wanted to tell you that the guy is probably an idiot.
 
 [01:45:17] Art Bell:  
-All right. Well, thank you very much for the call. He was confused, just confused. He somehow seems to be confusing the concept of gun ownership, the constitutional right to bear arms, with the right to use them illegally. I don't know how you get that confused, but he had it so. Now, with regard to the chipmunkara, it is an animal that was first apparently detected in Puerto Rico. then South America, Central America, Mexico, where it presently is causing havoc, it attacks its victims, leaves two marks on their neck, and withdraws all the blood of its victim. It seems to favor sheep. It's killed many, but also chickens, other animals, and now some humans. Reports have begun to come in of chupacabras in the U.S., California, Arizona, Texas, the border states. So whatever it is, it's moving fast. That's all we know right now. That's chupacabra. Where is it from? We don't know. Why is it here? We don't know. What's going to come of it? We don't know. But we're keeping track of it here, east of the Rockies. You're on the air. Hello.
+All right. Well, thank you very much for the call. He was confused, just confused. He somehow seems to be confusing the concept of gun ownership, the constitutional right to bear arms, with the right to use them illegally. I don't know how you get that confused, but he had it so. Now, with regard to the chupacabra, it is an animal that was first apparently detected in Puerto Rico, then South America, Central America, Mexico, where it presently is causing havoc, it attacks its victims, leaves two marks on their neck, and withdraws all the blood of its victim. It seems to favor sheep. It's killed many, but also chickens, other animals, and now some humans. Reports have begun to come in of chupacabras in the U.S., California, Arizona, Texas, the border states. So whatever it is, it's moving fast. That's all we know right now. That's chupacabra. Where is it from? We don't know. Why is it here? We don't know. What's going to come of it? We don't know. But we're keeping track of it here. East of the Rockies, you're on the air. Hello.
 
 [01:46:51] Caller 15 (Shane):  
-Hi, Art. Hello.
+Hi, Art.
+
+[01:46:52] Art Bell:  
+Hello.
 
 [01:46:52] Caller 15 (Shane):  
-Shane from Texas again.
+This is Shane from Texas again.
 
 [01:46:54] Art Bell:  
 Shane, you're only allowed to call once.

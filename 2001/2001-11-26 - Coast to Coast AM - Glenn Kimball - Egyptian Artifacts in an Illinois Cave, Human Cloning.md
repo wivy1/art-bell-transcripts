@@ -282,7 +282,7 @@ Well, they can just pursue all they want. I would have nothing to do with anythi
 Oh, you wouldn't.
 
 [00:26:49] Caller 4 (June):  
-And I'd like to say one thing about Ramona. God bless her. I hope she can influence you to have a better feeling about this that it's entirely wrong. Another thing, they can't really can't soul. Only God can do that. So I think these little things that they're trying to do are just monstrous, terrible.
+And I'd like to say one thing about Ramona. God bless her. I hope she can influence you to have a better feeling about this that it's entirely wrong. Another thing, they can't, they really can't create a soul. Only God can do that. So I think these little things that they're trying to do are just monstrous, terrible.
 
 [00:27:05] Art Bell:  
 But how do you know that if we do the creation part and we create a human being, that God would not inculcate that being with a soul?

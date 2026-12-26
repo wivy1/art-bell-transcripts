@@ -572,7 +572,7 @@ Something else has happened in the last month. I've been watching it off the nor
 Yes, of course.
 
 [00:58:30] Stan Deyo:  
-Just before that hit, a week before that hit, I saw something simmer to what I've been seeing now then for three or four weeks off the coast of the United States and up slightly higher, I guess, closer toward the eastern Canadian border. But it's a blue circle, almost perfect, of cooling in the ocean there, and it doesn't move at all in the Atlantic, in the North Atlantic. In fact, people who study this, who grab the OTIS charts off the Navy like we do, go look up there for the last month. I think yeah, at least the last month, we've made a movie of it to see if it drifted. You know, we animated it, and this sucker just sits there like a sinkhole, sucking heat out of the ocean, which was overheated, and you know it's not something that I would think would be natural. You know, you start to wonder if someone's not trying to pump the heat out artificially with something like HAARP.
+Just before that hit, a week before that hit, I saw something similar to what I've been seeing now then for three or four weeks off the coast of the United States and up slightly higher, I guess, closer toward the eastern Canadian border. But it's a blue circle, almost perfect, of cooling in the ocean there, and it doesn't move at all in the Atlantic, in the North Atlantic. In fact, people who study this, who grab the OTIS charts off the Navy like we do, go look up there for the last month. I think yeah, at least the last month, we've made a movie of it to see if it drifted. You know, we animated it, and this sucker just sits there like a sinkhole, sucking heat out of the ocean, which was overheated, and you know it's not something that I would think would be natural. You know, you start to wonder if someone's not trying to pump the heat out artificially with something like HAARP.
 
 [00:59:26] Art Bell:  
 Well, that's really something to hear. You say how large is this circle? Roughly,
@@ -950,10 +950,10 @@ Of course.
 Wasn't like a little tornado or a little monsoon.
 
 [01:33:31] Art Bell:  
-Well, I guess they just intended that to be a symbol of, well, actually, not just disaster, but Armageddon. I was about to say it's just you know a symbol of disaster, but when you consider Noah's Ark, it bad, is it?
+Well, I guess they just intended that to be a symbol of, well, actually, not just disaster, but Armageddon. I was about to say it's just you know a symbol of disaster, but when you consider Noah's Ark, it isn't that, is it?
 
 [01:33:46] Stan Deyo:  
-No, it's worse than Armageddon. It's the end of civilized life on the planet.
+No, it's worse than Armageddon. Well, it's the end of civilized life on the planet.
 
 [01:33:50] Art Bell:  
 Yeah, that's right.

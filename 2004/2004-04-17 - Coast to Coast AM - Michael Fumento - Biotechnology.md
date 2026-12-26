@@ -437,7 +437,13 @@ It's Ted from Windsor, Ontario, Canada, Mr. Bell.
 Hi, Ted.
 
 [00:39:00] Caller 7 (Ted):  
-Earlier this evening on the Fox Network, I saw a news show that said the NRA was going to start up a radio station. Really, combination of yeah, combination of raising money and to get their own word out.
+Earlier this evening on the Fox Network, I saw a news show that said the NRA was going to start up a radio station.
+
+[00:39:10] Art Bell:  
+Really?
+
+[00:39:11] Caller 7 (Ted):  
+Combination of- yeah, combination of raising money and to get their own word out.
 
 [00:39:16] Art Bell:  
 I wonder if it'll be KGUN.
@@ -683,7 +689,7 @@ Well, that's fine, but you also do some projection. I mean, you're looking out t
 Right. I always tell people actually, any prediction past 25 years is just utter folly.
 
 [01:09:04] Art Bell:  
-Well, it is, and you can look back 25 years, and then back 25 years before that, improve it again and again, and we've come much faster than in most cases. There's one exception: robots. By now, when I was a child, we should have robots running around doing everything for us. Well, that never happened. But in other areas, we've moved infinitely faster than anybody could have dreamed in a million years. So forecasting where we'd be farther out than that, good luck. But it's going to be fascinating.
+Well, it is, and you can look back 25 years, and then back 25 years before that and prove it again and again, and we've come much faster than in most cases. There's one exception: robots. By now, when I was a child, we should have robots running around doing everything for us. Well, that never happened. But in other areas, we've moved infinitely faster than anybody could have dreamed in a million years. So forecasting where we'd be farther out than that, good luck. But it's going to be fascinating.
 
 [01:09:36] Michael Fumento:  
 Yeah, you can't do it. And I tell you, one reason you can't do it, which is really fascinating, is and is nothing directly to do with biotech, but in a sense, everything is quantum computing.

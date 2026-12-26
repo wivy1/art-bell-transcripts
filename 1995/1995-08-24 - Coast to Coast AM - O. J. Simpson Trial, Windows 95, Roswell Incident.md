@@ -2439,13 +2439,19 @@ No.
 Okay, that's good. And
 
 [02:35:35] Art Bell:  
-I mean, let's put it this way. There's lots of people out there who hate my guts. I don't understand why,
+I mean, let's put it this way. There's lots of people out there who hate my guts.
 
-[02:35:44] Caller 34 (Alan):  
-But
+[02:35:43] Caller 34 (Alan):  
+I don't understand why, but-
 
 [02:35:44] Art Bell:  
-Well, because you know, if there's eight million, let's say there's eight million people out there listening, all right, and that's a realistic estimate. We're on about 204 affiliates, about eight million people. If only one one hundredth of a percent of the people hate my guts, that's still a fair number of people. You know what I'm saying? No, I so, I have means to protect myself, good means.
+Well, because you know, if there's eight million, let's say there's eight million people out there listening, all right, and that's a realistic estimate. We're on about 204 affiliates, about eight million people. If only one one hundredth of a percent of the people hate my guts, that's still a fair number of people. You know what I'm saying?
+
+[02:36:05] Caller 34 (Alan):  
+Oh, I understand that.
+
+[02:36:06] Art Bell:  
+So, I have means to protect myself, good means.
 
 [02:36:12] Caller 34 (Alan):  
 Oh, I'm glad of that, and I'm staying up all night listening to you. And my wife goes to sleep every night. Does your wife keep any sort of hours to match your schedule, or do you?
