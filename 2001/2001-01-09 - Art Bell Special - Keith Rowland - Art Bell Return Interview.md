@@ -320,10 +320,13 @@ Right, Premiere owned the rights to play those shows, but...
 That's right.
 
 [00:17:37] Keith Rowland:  
-Broadcast.com had the files on their servers, and we couldn't get to them. And the only way we could have ever brought the show back was to re-encode all those hours and hours back into files.
+Broadcast.com had the files on their servers, and we couldn't get to them.
 
-[00:17:37] Art Bell:  
+[00:17:42] Art Bell:  
 That's right.
+
+[00:17:42] Keith Rowland:  
+And the only way we could have ever brought the show back was to re-encode all those hours and hours back into files.
 
 [00:17:47] Art Bell:  
 Which would have taken somebody thousands of hours.

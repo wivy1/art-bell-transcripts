@@ -1481,16 +1481,16 @@ All right. Well, let's back up a little bit. You declared yourself to be, in eff
 Yeah, I've been using the comptroller warrants. I know how they work.
 
 [01:58:32] Art Bell:  
-Are you prepared to go up and defend these Freemen in Montana?
+Are you prepared to go up and defend these Freemen in Montana? Are you-
 
 [01:58:37] Caller 12 (Mark):  
-These guys can defend themselves.
+Hey, these guys can defend themselves.
 
-[01:58:42] Art Bell:  
-Huh. You know, you know. Have you ever played that game Go?
+[01:58:40] Art Bell:  
+Uh-huh.
 
-[01:58:43] Caller 12 (Mark):  
-You know, the FBI has been watching their place for three years.
+[01:58:40] Caller 12 (Mark):  
+You know, you know. Have you ever played that game Go? You know, the FBI has been watching their place for three years.
 
 [01:58:46] Art Bell:  
 Yeah.
@@ -1625,10 +1625,7 @@ Well, hi, yeah, Kentucky.
 Hello there.
 
 [02:07:23] Caller 14:  
-Oh, I thought you would give me an astronomically correct reply, like a reply like “Hale-Bopp.”
-
-[02:07:23] Caller 14:  
-East of the Rockies, here, Oklahoma.
+Oh, I thought you would give me an astronomically correct supply like- reply like “Hale-Bopp.” East of the Rockies, here, Oklahoma.
 
 [02:07:31] Art Bell:  
 Yes, sir.

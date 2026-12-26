@@ -590,16 +590,16 @@ Oh yeah, there's no question about it. The other thing is, I'd like to say this:
 That could easily be true. I don't discount that thought at all. And the sun has an effect on our weather, which has an effect on the shifts that occur. It all works together. Now, let me turn to Robert for a second. Robert, what are your? You have a late publication, don't you? Two, two. What are they?
 
 [00:35:23] Robert Ghost Wolf:  
-One of them is called "Through the Eye of the
+One of them is called "Through the Eye of the Shaman."
 
 [00:35:27] Art Bell:  
-Shaman."
+Through the Eye of the Shaman.
 
 [00:35:27] Robert Ghost Wolf:  
 Through the Eye of the Shaman.
 
 [00:35:29] Art Bell:  
-Through the Eye of the Shaman. I have a copy of it here. By the way, it's beautiful,
+I have a copy of it here. By the way, it's beautiful.
 
 [00:35:30] Robert Ghost Wolf:  
 And that's now available. And the new one that's coming, that's going out now, is "Days of Destiny," which "Days of Destiny," which tells about this site and all of these prophecies that have to do with this particular time, and the importance of activating these ancient sites at this time because they were here for a specific purpose, and the purpose was to protect us against what is, may seem like an unbelievable science fiction cataclysmic period that we're headed into.

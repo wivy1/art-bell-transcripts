@@ -3127,11 +3127,11 @@ Yes. Hello.
 [03:02:16] Caller 64:  
 I was just wondering what kind of information you've been getting on the sightings over Phoenix.
 
-[03:02:17] Art Bell:  
-Well, all there is to get, I presume. Do you have some?
+[03:02:23] Art Bell:  
+Well, all there is to get, I presume. Do you have some I don't?
 
 [03:02:27] Caller 64:  
-I don't. Not that I know of. I've just been trying to follow it as close as possible because I live here in Phoenix.
+Not that I know of. I've just been trying to follow it as close as possible because I live here in Phoenix.
 
 [03:02:35] Art Bell:  
 Uh huh. Another Phoenix call. Well, no, I don't know any more. I did get a call prior to the show of somebody who had had a sighting in Phoenix last night, but that was the only call I got, so I didn't pursue it. First-time caller line, you're on the air. Hi.

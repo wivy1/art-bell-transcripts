@@ -1331,22 +1331,22 @@ Not one bit. Go ahead.
 All right. I send out a publication once per month. My, actually, I have a publishing partner who has one as well. It's called the Web of Light, and my web became came before this web that we have in the computers. And my address is 9462 Rim Rock, one word. Pardon me. Road, Sonora, S-O-N-O-R-A, California, 95370. They're $2 per month, $20 per year. I give a lot of prophecy, and I give a lot of the new teachings of the New Age that's coming in. Nothing is. Everything I give has been proven to the maximum degree I can.
 
 [01:21:40] Art Bell:  
-All right, give that address one more time. Okay,
+All right, give that address one more time.
 
 [01:21:43] Wendy Lockwood:  
-Web of Light, Doctor W Lockwood.
+Okay. Web of Light, Doctor W Lockwood.
 
 [01:21:49] Art Bell:  
-All right. Web of Light.
+All right.
+
+[01:21:50] Wendy Lockwood:  
+Web of Light.
+
+[01:21:51] Art Bell:  
+Right.
 
 [01:21:51] Wendy Lockwood:  
-Right. 9462 Rim Rock Road, Sonora, California, 95370.
-
-[01:21:59] Art Bell:  
-All right, good enough, Doctor. Thank you for being with us, and have a good morning.
-
-[01:22:00] Wendy Lockwood:  
-I have a fax that I can give.
+9462 Rim Rock Road, Sonora, California, 95370. I have a fax that I can give.
 
 [01:22:02] Art Bell:  
 Real quick.
@@ -1355,7 +1355,7 @@ Real quick.
 Okay. In care of Dory Duncan, area code (209) 586-4931. She's my partner.
 
 [01:22:09] Art Bell:  
-All right. Good enough.
+All right, good enough, Doctor. Thank you for being with us, and have a good morning.
 
 [01:22:12] Wendy Lockwood:  
 Thank you.

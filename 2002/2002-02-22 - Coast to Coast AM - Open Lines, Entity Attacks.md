@@ -757,19 +757,43 @@ The cult of Phaedra. The goddesses would be women. Phaedra, the one the pornogra
 No, no, no, no, no, no. Those great goddesses. That's the song, isn't that? That's the one you're talking about, right?
 
 [01:05:09] Caller 11 (J.C.):  
-Yes. Well, what would be? What would be? What would be? What? Talking about having sex in your gate?
+Yes.
+
+[01:05:09] Art Bell:  
+Well, what would be? What would be? What would be wrong?
+
+[01:05:09] Caller 11 (J.C.):  
+With the devil lover himself, Johnny Cash, talking about having sex in your gate?
 
 [01:05:14] Art Bell:  
 Did you say Johnny Cash?
 
 [01:05:16] Caller 11 (J.C.):  
-That's Johnny Cash.
+That's Johnny Cash. I know-
 
 [01:05:16] Art Bell:  
 Is that Johnny Cash? You know that as sure as you know you're sitting there, right, J.C.?
 
-[01:05:16] Caller 11 (J.C.):  
-I can tell every voice of the devil. I know every voice of the devil. Just like you can identify them, you just hear a word or two and you know who they are. Boom! Just like is a devil, Johnny Cash. Listen, listen, Mister Bell. You don't, you rebuke my message. You don't understand it. I have from on high, and listen to me.
+[01:05:22] Caller 11 (J.C.):  
+I can tell every voice of the devil.
+
+[01:05:25] Art Bell:  
+Can you?
+
+[01:05:25] Caller 11 (J.C.):  
+I know every voice of the devil. Just like-
+
+[01:05:27] Art Bell:  
+You can identify them, you just hear a word or two and you know who they are. Boom! Just like I- Is the devil Johnny Cash?
+
+[01:05:33] Caller 11 (J.C.):  
+Listen, listen, Mister Bell. You don't, you rebuke my message. You don't understand it.
+
+[01:05:39] Art Bell:  
+J.C., I do indeed reb-
+
+[01:05:41] Caller 11 (J.C.):  
+I have from on high, and listen to me.
 
 [01:05:44] Art Bell:  
 You know it's Lee Hazlewood, J.C.

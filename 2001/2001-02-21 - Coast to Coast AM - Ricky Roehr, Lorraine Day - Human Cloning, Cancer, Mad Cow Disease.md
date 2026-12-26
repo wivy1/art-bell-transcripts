@@ -2187,10 +2187,16 @@ Yeah, we're speaking to you.
 Okay, thank you. Yeah, I'm Mark from the suburban Philadelphia area.
 
 [02:30:31] Art Bell:  
-And on a cell phone. I can tell a cell phone. Yes, sir.
+And on a cell phone. I can tell a cell phone.
 
 [02:30:32] Caller 14 (Mark):  
-Yes, sir. That's correct. I have kind of a two-pronged question. One's concerning my doctor. I have glaucoma, and I go to a an ophthalmologist who is a surgeon at one of the probably one of the best known hospitals in the country as far as eyes are concerned. And in conversation with her, I listened to something that always struck me as a little strange up until tonight when I listened to some of the things that Dr. Day was saying. This lady has a hobby and spends all of her spare time working in her garden growing vegetables, and she will not use any pesticides or commercial fertilizers. She complains about the grubs and things like that, and she works like a dog to prevent these from spreading. And I'm just wondering if that's because she knows what Dr. Day knows.
+Yes, sir. Yes, sir. That's correct.
+
+[02:30:34] Art Bell:  
+Mm-hmm.
+
+[02:30:35] Caller 14 (Mark):  
+I have kind of a two-pronged question. One's concerning my doctor. I have glaucoma, and I go to a an ophthalmologist who is a surgeon at one of the probably one of the best known hospitals in the country as far as eyes are concerned. And in conversation with her, I listened to something that always struck me as a little strange up until tonight when I listened to some of the things that Dr. Day was saying. This lady has a hobby and spends all of her spare time working in her garden growing vegetables, and she will not use any pesticides or commercial fertilizers. She complains about the grubs and things like that, and she works like a dog to prevent these from spreading. And I'm just wondering if that's because she knows what Dr. Day knows.
 
 [02:31:31] Lorraine Day:  
 Well, that's right. What if you were at my house and I fixed a nice big salad for you, and I said before you can eat it, I have to spray it with Raid.
