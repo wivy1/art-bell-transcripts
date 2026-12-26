@@ -64,7 +64,13 @@ With everybody talking about-
 No, never seen it.
 
 [00:24:21] Caller 1:  
-The underground civilization on Mars, and how they were refugees. The guys put the refugees on Mars, and they had to bring them here and put them under the mountain and send them into Mexico, and everything. Really? It was really, really. It was deja vu.
+The underground civilization on Mars, and how they were refugees. The Greys put the refugees on Mars, and they had to bring them here and put them under the mountain and send them into Mexico, and, and everything.
+
+[00:24:34] Art Bell:  
+Really?
+
+[00:24:35] Caller 1:  
+It was really, really. It was deja vu.
 
 [00:24:37] Art Bell:  
 Well, it must have been. It must have been somebody did a little remote viewing back then or something. East of the Rockies, you're on the air. Hi.
@@ -1376,7 +1382,13 @@ Yeah, a missile ruin your day every
 Time. They called it friendly fire, you know, kind of in an amusing tone, sort of.
 
 [01:35:21] Art Bell:  
-I have not quite understood that phrase, "friendly fire." Well, you know, in other words, if you're on the business end of a missile, there's nothing friendly about it.
+I have not quite understood that phrase, "friendly fire." What-
+
+[01:35:27] Caller 29 (Ron):  
+Well-
+
+[01:35:27] Art Bell:  
+You know, in other words, if you're on the business end of a missile, there's nothing friendly about it.
 
 [01:35:32] Caller 29 (Ron):  
 I know it's kind of a funny phrase, but it sort of makes sense too. It's not from the enemy; it's from your own forces.
@@ -2535,10 +2547,10 @@ Well, you said he was on the first-time caller line.
 Wildcard line.
 
 [02:40:58] Caller 49:  
-Okay. Well, I thought you said first-time
+Okay. Well, I thought you said first-time caller line.
 
 [02:41:01] Art Bell:  
-Caller. No, sir.
+No, sir.
 
 [02:41:02] Caller 49:  
 Yeah.

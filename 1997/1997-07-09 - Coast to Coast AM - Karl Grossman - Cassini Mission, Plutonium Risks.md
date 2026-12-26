@@ -104,7 +104,7 @@ The actual documents. And here, Dr. Horst Poehler, he's a gentleman. He worked 2
 Oh, wait a minute. I wouldn't keep my money in that.
 
 [00:18:59] Karl Grossman:  
-Well, it sure got a bank vault. That was bank vaults. Willie Sutton would have ended up to be a multi-billionaire.
+Well, it's sure not a bank vault. That was bank vaults. Willie Sutton would have ended up to be a multi-billionaire.
 
 [00:19:04] Art Bell:  
 All right, listen. Oh my, Karl, hold on. We're at the bottom of the hour, and we'll be right back.

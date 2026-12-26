@@ -851,7 +851,13 @@ It doesn't matter. I mean, if the British are doing the work for us with a wink 
 Right. And there's a there's
 
 [00:56:39] Art Bell:  
-A very Mr. Ryan. That's a serious serious thing. Yeah. When you think about it.
+A very Mr. Ryan. That's a serious serious thing.
+
+[00:56:43] John A. Nolan:  
+Yeah.
+
+[00:56:43] Art Bell:  
+When you think about it.
 
 [00:56:45] John A. Nolan:  
 Right.
@@ -2061,16 +2067,22 @@ Yeah, we have.
 I do believe there was an action or two at Osama bin Laden, whether it was proper and or just a baby milk factory. I don't know, but we.
 
 [01:56:45] John A. Nolan:  
-Yeah, as a matter of fact, I joke with some people every once in a while that it must have been really a tough job to get those 47 tons of chemically treated sand in there before the inspectors came in
+Yeah, as a matter of fact, I joke with some people every once in a while that it must have been really a tough job to get those 47 tons of chemically treated sand in there before the inspectors came in, around the baby factory. The baby food factory.
 
-[01:56:57] Art Bell:  
-Around
+[01:57:02] Art Bell:  
+I know. East of the Rockies, you're on the air with John Nolan. Hi.
 
-[01:56:58] John A. Nolan:  
-The baby factory,
+[01:57:06] Caller 11:  
+Hello?
 
-[01:57:01] Art Bell:  
-The babies' factory. I know. East of the Rockies, you're on the air with John Nolan. I. Hello. Hello. Well, you're gonna have to yell at us. I can barely hear you. Where are you?
+[01:57:07] Art Bell:  
+Hello.
+
+[01:57:07] Caller 11:  
+Hey.
+
+[01:57:08] Art Bell:  
+Well, you're gonna have to yell at us. I can barely hear you. Where are you?
 
 [01:57:10] Caller 11:  
 I'm in Texas.

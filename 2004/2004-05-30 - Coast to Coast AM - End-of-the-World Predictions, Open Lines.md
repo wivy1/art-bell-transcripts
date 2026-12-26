@@ -685,7 +685,19 @@ Yeah, and the thing is, is that on your perspective?
 So how are they going to get along with aliens?
 
 [00:36:49] Caller 8 (Jack):  
-Not very well. Yeah, they'll get along with them. Bang, bang, bang, bang. Yes, that's the way they'll get along. That's the way they'll.
+Not very well.
+
+[00:36:50] Art Bell:  
+Well-
+
+[00:36:51] Caller 8 (Jack):  
+Oh yeah, they'll get along with them. Bang, bang, bang, bang.
+
+[00:36:53] Art Bell:  
+Yes.
+
+[00:36:54] Caller 8 (Jack):  
+That's the way they'll get along. That's the way they'll-
 
 [00:36:55] Art Bell:  
 I have frequently said the little green guys will never make it to the bottom of the saucer steps. They're just be so full of lead they'll roll.

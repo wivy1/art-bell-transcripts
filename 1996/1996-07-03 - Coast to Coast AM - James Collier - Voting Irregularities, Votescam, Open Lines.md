@@ -707,10 +707,10 @@ Mm-hmm.
 And get rid of all this because all the problems that we're facing and all the civil rights that we're losing-that people listening to this station, I'm sure, know about-all come from people put into power who are voting our rights away.
 
 [00:46:41] Art Bell:  
-We
+Mm-hmm.
 
 [00:46:41] James Collier:  
-Can change that right now. You can't vote them out.
+And we can change that. Right now you can't vote them out.
 
 [00:46:44] Art Bell:  
 Should Bob Dole be the presumptive nominee right now?
@@ -1225,10 +1225,10 @@ No, I said what he did. I said he went and he won in New Hampshire with the ad t
 Yeah,
 
 [01:13:00] James Collier:  
-And that's the name of the game, and that Pat knows it, and that on his page is filled. Just go to Pat Buchanan's page and you'll see all the vote scam stuff all over his. Well, I
+And that's the name of the game, and that Pat knows it, and that on his page is filled. Just go to Pat Buchanan's page and you'll see all the vote scam stuff all over his-
 
 [01:13:09] Art Bell:  
-Can do that better than that. I can go to Pat Buchanan and I can ask him. What do you think he would say?
+Well, I can do that better than that. I can go to Pat Buchanan and I can ask him. What do you think he would say?
 
 [01:13:14] James Collier:  
 CNN. He was on CNN, and I think it was Bernard Shaw or somebody said, "You know, they stole it from you in Arizona." And he said, "Yes."
@@ -1354,16 +1354,16 @@ Run it through a computer?
 By hand. It's a paper ballot, and you count it by hand.
 
 [01:15:40] James Collier:  
-By hand. Oh well, you got it. And they
+By hand. Oh, well, you got an honest precinct.
 
 [01:15:42] Caller 8:  
-Put the ballot in a metal container that has no it's very thin slot
+And they put the ballot in a metal container that has no- it's very thin slot.
 
 [01:15:48] James Collier:  
-And
+Uh-huh.
 
 [01:15:48] Caller 8:  
-The top is secured by a lock
+And the top is secured by a lock.
 
 [01:15:51] James Collier:  
 Right and then
@@ -1384,10 +1384,10 @@ Uh-huh.
 Three different times, then it's turned into the county registrar who also counts it
 
 [01:16:07] James Collier:  
-And he recorded in the precinct on canvass sheets
+And do you record it in the precinct on canvass sheets?
 
 [01:16:10] Caller 8:  
-Right on a well we call tally book
+Right. On a t- well, we call tally book.
 
 [01:16:12] James Collier:  
 Right well you're talking an honest election sir and it's the only way it is
@@ -3595,10 +3595,10 @@ Right.
 Now, if they were rigged in favor of democracy, is that a good thing or a bad thing?
 
 [02:51:00] Caller 37 (Bill):  
-Well, that's a good question. You
+Well, that's a good question.
 
 [02:51:04] Art Bell:  
-Got to think about that one a little bit, huh?
+You got to think about that one a little bit, huh?
 
 [02:51:05] Caller 37 (Bill):  
 That's right. Well, you have a good night.

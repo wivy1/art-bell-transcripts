@@ -562,13 +562,16 @@ Who's Denny Crane?
 Don't ever ask that. Doesn't matter, sir. Go ahead. Take me on about the war.
 
 [00:35:07] Caller 8 (Robert):  
-Well, do you tell me where you stand?
-
-[00:35:09] Art Bell:  
-I don't know where you stand.
+Well, do you tell me where you stand? I don't know where you stand.
 
 [00:35:10] Art Bell:  
-I'm I stand confused. Okay. Confused about why we did it?
+I'm- I stand confused.
+
+[00:35:13] Caller 8 (Robert):  
+Okay.
+
+[00:35:13] Art Bell:  
+Confused about why we did it.
 
 [00:35:16] Caller 8 (Robert):  
 Now you you you said before why did we start the war?
@@ -583,7 +586,13 @@ No, no. You you said why did we start the war?
 Well, yeah. Why?
 
 [00:35:24] Caller 8 (Robert):  
-We didn't start the war. What was that in 1991, sir?
+We didn't start the war. What was that in nineteen-
+
+[00:35:28] Art Bell:  
+Well, this-
+
+[00:35:28] Caller 8 (Robert):  
+Ninety-one, sir?
 
 [00:35:29] Art Bell:  
 No, what this one though?

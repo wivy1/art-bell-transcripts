@@ -3951,10 +3951,16 @@ That's good.
 That's because you have your radio on.
 
 [02:39:36] Caller 57:  
-Oh, really? Okay. Really. Is that delayed?
+Oh, really? Okay.
+
+[02:39:38] Art Bell:  
+Really.
+
+[02:39:38] Caller 57:  
+Is that delayed? Hey.
 
 [02:39:39] Art Bell:  
-Yes. Yes.
+Yes.
 
 [02:39:40] Caller 57:  
 I call you in on a subject I'll get to in a minute. But I had an interesting phone call. I dialed a one-digit wrong, and this lady comes on the phone as one of these exotic, you know, recordings and everything they give.
