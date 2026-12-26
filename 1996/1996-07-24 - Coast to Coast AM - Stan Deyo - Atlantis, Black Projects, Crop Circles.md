@@ -134,13 +134,13 @@ Isn't that really almost a dumb question? I mean, what would the alternative be?
 Well, you know, it's just like, how much money do they need to make?
 
 [00:21:46] Art Bell:  
-Which person? Yeah, but which person is going to answer that way? Would you pay more so that a bomb wouldn't go off on your plane? Ooh, the
+Which person? Yeah, but which person is going to answer that way? Would you pay more so that a bomb wouldn't go off on your plane? Ooh, the- me, no.
 
 [00:21:53] Caller 2:  
-Media people said, yeah, they would. It was
+Plenty of people said, yeah, they would. It was like-
 
 [00:21:55] Art Bell:  
-Like, of course they did. Of course they did.
+Of course they did. Of course they did.
 
 [00:21:59] Caller 2:  
 But it was like, the $60,000 they make on one flight full of people, if they average $200 a ticket. I mean, how much money do they need to make to make sure that people are are that security is up to what it should be? And the other thing was, did you see the Dateline thing about Roswell? Just about oh maybe a week or two ago.

@@ -378,10 +378,28 @@ Meaning what?
 Well, in the sense that he ran into a lot of problems within the military when his remote viewing team started to come up with data results and he, as the good general, started to report it and some of the data dealt with some of this information that was being discarded, some of it being not used, no place for it, not within the right paradigms, and some of the military higher ups looked at General Stubblebine with not not complete favor, and he ran into some professional problems, really due to no fault of himself. The information he was carrying was a little bit too different for a lot of those people, and so you know, within any institution, there are types of information that are accepted within that institution. That is not just the military, but any institution. And some of the remote viewing data absolutely stretched the military's levels to its very edge.
 
 [00:56:51] Art Bell:  
-I mean, if you were trying to figure out where Saddam Hussein was, and you had a team concentrating on that, and somebody came and talked to you about Adam and
+I mean, if you were trying to figure out where Saddam Hussein was, and you had a team concentrating on that, and somebody came and talked to you about Adam and Eve-
 
-[00:56:59] Courtney Brown:  
-Eve, yeah, or or while you were remote viewing, Saddam was saying you saw light being over your shoulder. That's right, observing it. That's right. They think you are nuts. That's right. But the reality is, life is more complicated than we thought with our simple, narrow, limited, three-dimensional plus one time expectation.
+[00:57:00] Courtney Brown:  
+Yeah, or- or while you were remote viewing Saddam Hussein you saw a light being over your shoulder-
+
+[00:57:04] Art Bell:  
+That's right.
+
+[00:57:05] Courtney Brown:  
+Observing it.
+
+[00:57:06] Art Bell:  
+That's right.
+
+[00:57:06] Courtney Brown:  
+They think you are nuts.
+
+[00:57:07] Art Bell:  
+That's right.
+
+[00:57:08] Courtney Brown:  
+But the reality is, life is more complicated than we thought with our simple, narrow, limited, three-dimensional plus one time expectation.
 
 [00:57:18] Art Bell:  
 Believe me, military careers can slow to a crawl over things like that.

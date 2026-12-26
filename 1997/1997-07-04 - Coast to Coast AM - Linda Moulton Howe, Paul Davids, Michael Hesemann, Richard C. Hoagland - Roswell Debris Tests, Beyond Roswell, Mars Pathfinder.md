@@ -575,7 +575,7 @@ And I met him tonight, and I spent half an hour with him doing a preliminary int
 Yes.
 
 [01:12:59] Michael Hesemann:  
-You know the ones that looked like a man signing a theater. Okay. And both he saw during his time working for the Foreign Technology Division. And we have more eyewitnesses.
+You know the ones which look like a man signing a theater. Okay. And both he saw during his time working for the Foreign Technology Division. And we have more eyewitnesses.
 
 [01:13:11] Art Bell:  
 Well, I'm looking forward to interviewing Colonel Corso. I, if you interviewed him, I want to ask you a question. Toward the end of an interview on Dateline, NBC, Colonel Corso said something about a time machine or time travel. Did you ask him about that?

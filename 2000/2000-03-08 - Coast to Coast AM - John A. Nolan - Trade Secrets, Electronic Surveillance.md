@@ -217,8 +217,8 @@ Yeah.
 [00:27:33] Caller 3 (Towasi):  
 Is
 
-[00:27:33] Art Bell:  
-Ease to the Rockies called toll free 1-800-825-5033.
+[00:27:33] Unknown Speaker 1 (recording):  
+East of the Rockies, call toll free 1-800-825-5033.
 
 [00:27:39] Caller 3 (Towasi):  
 Boldface that he smoked marijuana. Now about the global superstorm, I really think that you were right on the money with that at the end of the book, where you talked about solutions for-
@@ -1745,20 +1745,50 @@ Right, John.
 [01:41:10] John A. Nolan:  
 I would I would suggest that there's a possibility of that. There's always a possibility that some guy sitting at a console is going to see that pop up. But in point of fact, the issue is that it's not for the purpose of identifying whether they are statements that support your constitutional right to bear arms, your appropriate personal right to bear arms, whether constitutionally guaranteed or not. But the simple fact of the matter is that you're not saying anything that is inflammatory or or that is well maybe slightly inflammatory to some people's ears. It is nonetheless a legal expression. If you, however, were to be saying,
 
-[01:41:55] Art Bell:  
-First time callers, area code 775-727-1222. That you know what
+[01:41:55] Unknown Speaker 1 (recording):  
+First-time callers, area code 775-727-1222.
+
+[01:42:01] John A. Nolan:  
+That-
+
+[01:42:01] Art Bell:  
+I, you know what, I-
 
 [01:42:02] John A. Nolan:  
-Would be would be much more highly
+Would be, would be much more highly problematic.
 
 [01:42:03] Art Bell:  
-Problematic. John, I'm gonna tell you straight out. I had to just censor that. Oh yeah. I had to censor that. I'm gonna tell you why, John. If I'd let that statement, even the way you just said it,
+John. John. John.
+
+[01:42:05] John A. Nolan:  
+Yep.
+
+[01:42:05] Art Bell:  
+I've got- I'm gonna tell you straight out. I had to just censor that.
+
+[01:42:09] John A. Nolan:  
+Oh. Yeah.
+
+[01:42:10] Art Bell:  
+I, I had to censor that. I'm gonna tell you why, John.
+
+[01:42:13] John A. Nolan:  
+Mm-hmm.
+
+[01:42:13] Art Bell:  
+If I'd let that statement, even the way you just said it,
 
 [01:42:16] John A. Nolan:  
 Right,
 
 [01:42:17] Art Bell:  
-Go out on the air, they'd be knocking on my door, and they've done it plenty of times in the past. The Secret Service would be here before you could say, "how come you didn't hit the button on that one?"
+Go out on the air,
+
+[01:42:18] John A. Nolan:  
+Mm.
+
+[01:42:18] Art Bell:  
+They'd be knocking on my door, and they've done it plenty of times in the past. The Secret Service would be here before you could say, "how come you didn't hit the button on that one?"
 
 [01:42:28] Caller 8 (Dago Dave):  
 Hey, Art.

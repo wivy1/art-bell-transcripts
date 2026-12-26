@@ -1062,10 +1062,10 @@ Oh, absolutely!
 Virtually disappearing before your eyes.
 
 [01:22:11] Charles Ostman:  
-This has already been done. In fact, there are so already
+This has already been done. In fact, there are so-called smart-
 
 [01:22:13] Art Bell:  
-Been done.
+Well, y- already been done?
 
 [01:22:14] Charles Ostman:  
 There are smart windows. You can buy these things if you wish. They're expensive, but you can buy them.
@@ -1575,10 +1575,10 @@ How could we not be working on offensive weapons in this field? How could we not
 That's a fair question. I think the most interesting or most spectacular is the antimatter weapon that the Air Force quietly admitted they were developing. I've seen some evidence of that.
 
 [01:54:44] Art Bell:  
-You think we have an anti-matter? I think we're
+You think we have an anti-matter- matter w-
 
 [01:54:46] Charles Ostman:  
-Trying to get one. Yes, absolutely.
+I think we're trying to get one. Yes, absolutely.
 
 [01:54:49] Art Bell:  
 What would an anti-matter weapon do?
@@ -1716,10 +1716,16 @@ And can I mention an author's name in regards to the show tonight, or not?
 An author's name? Yes, I guess.
 
 [01:59:33] Caller 14 (Clint):  
-Michael Crichton, book *Prey*. My book. Yeah,
+Michael Crichton, book *Prey*.
+
+[01:59:35] Art Bell:  
+Michael-
+
+[01:59:35] Caller 14 (Clint):  
+I, uh-
 
 [01:59:36] Charles Ostman:  
-I know the book all too well. Sadly.
+Yeah, I know the book all too well. Sadly.
 
 [01:59:38] Caller 14 (Clint):  
 I read the book and it's very intriguing. But I had a couple of questions. One was in regards to nanotechnology's use in medicine. He touched on it in use of pointing out or attacking certain illnesses.
