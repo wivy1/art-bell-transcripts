@@ -245,10 +245,22 @@ Right.
 And so what should happen is between the depth of 70 and 150 kilometers, there should no longer be earthquakes, because the pressures are so great that the rock will flow, and there will never be the sharp fracturing that you need for an earthquake.
 
 [00:27:13] Art Bell:  
-It'd be more like the rock-in-a-pond thing, right? In other words, a shock wave hitting liquid would be more like a rock in a pond. It would produce sort of a well.
+It'd be more
+
+[00:27:14] Jan Lamprecht:  
+But...
+
+[00:27:14] Art Bell:  
+More like the rock-in-a-pond thing, right? In other words, a shock wave hitting
+
+[00:27:20] Jan Lamprecht:  
+Yes.
+
+[00:27:20] Art Bell:  
+Liquid would be more like a rock in a pond. It would produce sort of a...
 
 [00:27:24] Jan Lamprecht:  
-In this case, what they say is there can never be there can never be a break because most earthquakes are caused by rocks suddenly fracturing.
+Well, in this case, what they say is there can never be there can never be a break because most earthquakes are caused by rocks suddenly fracturing.
 
 [00:27:35] Art Bell:  
 Yes,
@@ -257,7 +269,19 @@ Yes,
 The earth. If the rock flows, it can't fracture suddenly because it never gets to that point.
 
 [00:27:40] Art Bell:  
-It's like plate tectonics. We understand what happens there because that's pretty close to the surface. But down there, if it were liquid, as was pointed out, you wouldn't have breaks. You couldn't have breaks. You've already got liquid.
+It's like plate tectonics. We understand what happens there because that's pretty
+
+[00:27:43] Jan Lamprecht:  
+Okay.
+
+[00:27:43] Art Bell:  
+Pretty close to the surface. But down there, if it were liquid,
+
+[00:27:47] Jan Lamprecht:  
+Yeah.
+
+[00:27:47] Art Bell:  
+As was pointed out, you wouldn't have breaks. You couldn't have breaks. You've already got liquid.
 
 [00:27:50] Jan Lamprecht:  
 Yes. So, in other words, if the stress builds up, then the stress relieves itself by flowing at a very slow pace. It flows, and so there can never be a sudden stress. So what happens is, according to scientists, and according to all the known materials they have, there is no material known to man which will not be able to flow beneath the depth of 150 kilometers. And therefore, there should between 70 and 150 kilometers we should see less and less seismic activity, and then below 150, none at all. The reality of the matter is that there are things called deep quakes which go down to 700 kilometers beneath the Earth.

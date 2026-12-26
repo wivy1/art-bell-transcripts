@@ -724,10 +724,16 @@ Or 40 or 50 birds, you know, in various locations
 Would hit his car windows and just as though they were disoriented because of his presence.
 
 [01:10:57] George Zeiler:  
-That's what it comes down to. You know, there's lots of things that we could try and perceive. We don't know what's causing it. We're trying to find out, but it is part of that phenomena. That's really part of the mystery. It's you know, it's not common that we've ever, in all the cases I've read and seen, at MUFON, and as you know, there's thousands.
+That's what it comes down to. You know, there's lots of things that we could try and perceive. We don't know what's causing it. We're trying to find out, but it is part of that phenomena. That's really part of the mystery. It's you know, it's not common that we've ever, in all the cases I've read and seen,
+
+[01:11:18] Art Bell:  
+Mm-hmm.
+
+[01:11:19] George Zeiler:  
+At MUFON, and as you know, there's thousands.
 
 [01:11:22] Art Bell:  
-Yes,
+Yes.
 
 [01:11:23] George Zeiler:  
 I've never seen that phenomena or read about it. So it adds another piece into the puzzle that we don't know what it is. You know, and part of you know what we have to do now with Stan is we will go back and do his family history, and you know, part of that goes back where his father was in the military, in the Air Force bases at the missile silos up in North Dakota.

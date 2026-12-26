@@ -879,13 +879,13 @@ There's probably I thought there's probably a seed of something he did say withi
 Yes, there is, because I think this is the same fool who put out the village idiot prophecy during the presidential election controversy, and I think he's learned his lesson a little more. And what he's done now is taken a line from here and from there of authentic Nostradamus's prophecies.
 
 [01:24:45] Art Bell:  
-Okay,
+Okay, what...
 
 [01:24:45] John Hogue:  
 Taken them completely out of context.
 
 [01:24:48] Art Bell:  
-What part of this is authentic in any way?
+Context. What, what part of this is authentic in any way?
 
 [01:24:52] John Hogue:  
 Well, the bits and pieces of it are from Century 10, Quatrain 72, about the year 1999, seven months. The king of terror will descend from the skies. That's been stolen from there. Some of the issues about two great brothers at war. That's been stolen from the Castor Pollux prophecies about Hungary and Hungarian revolution, and a few other things with insertions that link it all together that are totally spurious.

@@ -2403,7 +2403,13 @@ Has already tested and verified.
 Really?
 
 [02:23:41] Caller 23 (Frank):  
-And it's in, and that's in a hard vacuum. And you know they're getting minimal thrust, but the once they start to use a superconducting reaction chamber, which by the way is sealed, there's no exhaust tube.
+And it's in, and that's in a hard vacuum. And you know they're getting minimal thrust, but the once they start to use a superconducting reaction chamber,
+
+[02:23:53] Art Bell:  
+Mm.
+
+[02:23:53] Caller 23 (Frank):  
+Which by the way is sealed, there's no exhaust tube.
 
 [02:23:55] Art Bell:  
 Right.

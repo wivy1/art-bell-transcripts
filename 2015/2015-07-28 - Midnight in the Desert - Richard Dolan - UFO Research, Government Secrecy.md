@@ -618,25 +618,43 @@ Even if you pull him, he doesn't. You're right.
 He's not afraid to say I don't know. He said that many times, and he's just right. He's never gone. He said that he saw a number of flying discs. He saw what he called the sports model UFO, and he is very very explicit, and very particular about it.
 
 [01:39:35] Art Bell:  
-Well, my feeling is that stuff is still there. It would be hard to move. It would be dangerous.
+Well, my feeling is that stuff is still there. It would be hard to move. It would be dangerous to move.
 
 [01:39:43] Richard Dolan:  
-Yeah, exactly. I agree completely with them.
+Yeah, exactly.
+
+[01:39:44] Art Bell:  
+And...
+
+[01:39:44] Richard Dolan:  
+I agree completely with that.
 
 [01:39:45] Art Bell:  
-And it's oh, just over the hill from me. You know where I am, right?
+And it's oh, just over the hill from me. You know where I am, right? I can...
 
 [01:39:50] Richard Dolan:  
-Oh yeah,
+And... Oh yeah, that's right.
 
 [01:39:50] Art Bell:  
 I can actually look at a mountain range and it's right over there.
 
 [01:39:54] Richard Dolan:  
-And you know we say, well, it's the most well-known secret place in the world, but it really is secret. I mean, it's still impossible to get there. Oh, and you know, when you're underground, you can do anything you want basically, and I think that's what they do.
+And you know we say, well, it's the most well-known secret place in the world, but it really is secret. I mean, it's still impossible to get there,
+
+[01:40:00] Art Bell:  
+Oh.
+
+[01:40:00] Richard Dolan:  
+Basically. And you know, when you're underground, you can do anything you want basically, and I think that's what they do.
 
 [01:40:07] Art Bell:  
-You bet your life, literally, if you try to get there. So
+You bet your life, literally,
+
+[01:40:10] Richard Dolan:  
+Yeah.
+
+[01:40:10] Art Bell:  
+If you try to get there. So
 
 [01:40:12] Richard Dolan:  
 And this is part of the really important element of the UFO mystery, which is the secret technology program of which S-4 is a part of, and I'm sure there are other facilities that are part of it. And I really think what they're trying to do, among other things, is weaponize this technology.

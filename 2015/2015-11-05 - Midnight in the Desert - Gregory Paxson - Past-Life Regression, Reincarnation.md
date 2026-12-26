@@ -1906,10 +1906,22 @@ Right.
 That's what she's talking about.
 
 [01:56:09] Gregory Paxson:  
-I have no experience with that. So I can't really address the question, except to say that it would be interesting to have the opportunity. I mean, it would put the detective in me up to everything I can think of.
+I have no experience with that.
 
-[01:56:26] Art Bell:  
-Yes,
+[01:56:14] Art Bell:  
+Can...
+
+[01:56:14] Gregory Paxson:  
+So
+
+[01:56:15] Art Bell:  
+Can you imagine?
+
+[01:56:15] Gregory Paxson:  
+I can't really address the question, except to say that it would be interesting to have the opportunity. I mean, it would put the detective in me up to everything I can think of.
+
+[01:56:25] Art Bell:  
+Mm-hmm. Yes.
 
 [01:56:26] Gregory Paxson:  
 But I don't have any direct experience of it.

@@ -1170,13 +1170,19 @@ Yes,
 Then they're sure not going to understand you.
 
 [01:12:13] Art Bell:  
-Got it?
+Got it.
 
 [01:12:13] Caller 9 (Paul):  
-Because you need to speak the same way. And for a little kid to suddenly get thrown into something like the Civil War, he's not going to understand anything that's going on. People are going to think he's crazy that they're disrespectful.
+Because you need to speak the same way. And for a little kid to suddenly get thrown into
 
-[01:12:26] Art Bell:  
-Oh yeah,
+[01:12:18] Art Bell:  
+Yeah.
+
+[01:12:19] Caller 9 (Paul):  
+Something like the Civil War, he's not going to understand anything that's going on. People are going to think he's crazy, that they're disrespectful.
+
+[01:12:25] Art Bell:  
+Mm. Oh yeah.
 
 [01:12:26] Caller 9 (Paul):  
 And they're just going to shoot the boy on his way.

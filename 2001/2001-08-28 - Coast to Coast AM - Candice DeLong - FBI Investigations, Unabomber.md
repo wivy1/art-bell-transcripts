@@ -2597,10 +2597,16 @@ I was joking. I think you know if you're talking about investigation of UFOs.
 No, no, not necessarily. But there are an awful lot of things. Well, for example, a lot of law enforcement agencies are known to use psychics.
 
 [02:37:36] Candice DeLong:  
-Oh, not us. Want to know what I think about psychics?
+Oh, not us.
+
+[02:37:37] Art Bell:  
+Remote viewers?
+
+[02:37:37] Candice DeLong:  
+Want to know what I think about psychics?
 
 [02:37:39] Art Bell:  
-Yep,
+Yep.
 
 [02:37:39] Candice DeLong:  
 I'll be happy to tell you.

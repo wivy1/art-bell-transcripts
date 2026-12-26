@@ -284,13 +284,37 @@ It certainly is, and I just got a very interesting fast blast. This is interesti
 Well, the James Swan, who is a professor at Cal State Davis, did a study in the Pacific Northwest about 12 years ago, and he noted that a typical Bigfoot sighting involved a feeling of charged energy in the atmosphere, and then you would hear. Typically, you would hear a howling sound. Sometimes you would smell a musky odor. Then people would see. Frequently, would see the wild man or the Sasquatch or the Bigfoot in a range of usually a few miles over a period of a few days, and then it would simply vanish. And many times there have been search parties put together and posses going out with bloodhounds and so on.
 
 [00:25:11] Art Bell:  
-Yeah,
+Yeah, people...
 
 [00:25:12] Rob Riggs:  
-People still they have failed. They have failed to find any of them.
+And still they have failed.
+
+[00:25:12] Art Bell:  
+A lot, a lot...
+
+[00:25:13] Rob Riggs:  
+They have failed to
+
+[00:25:15] Art Bell:  
+Find any of them.
+
+[00:25:15] Rob Riggs:  
+Find them. Yes.
 
 [00:25:16] Art Bell:  
-A lot of people don't know that that's true. That these stories have been sort of more than just stories. So much so that yeah, posses have been formed. People have gone out en masse looking for these things, and they are just gone.
+A lot of people don't know that that's true.
+
+[00:25:18] Rob Riggs:  
+Uh-huh.
+
+[00:25:18] Art Bell:  
+That these stories have been sort of more than just stories. So much so that yeah, posses have been formed.
+
+[00:25:25] Rob Riggs:  
+Mm-hmm.
+
+[00:25:25] Art Bell:  
+People have gone out en masse looking for these things, and they are just gone.
 
 [00:25:31] Rob Riggs:  
 Right. Now, this is why, Art. You know, there's two basic schools in regard to the Bigfoot phenomenon, and that is what they call the flesh and blood, and the paranormal.
@@ -506,31 +530,37 @@ Right.
 And the electrodynamic theory. Well, you know, people trot out theories about earthquake lights and so on and so on, and ball lightning, try to explain them. But those are all discharge phenomena that are very short lived.
 
 [00:38:20] Art Bell:  
-Well, besides, it would behave as it should behave if it was lightning or something like that. You've got an initial charge.
+Well, besides, it would behave as it should behave if it was
+
+[00:38:24] Rob Riggs:  
+Right.
+
+[00:38:24] Art Bell:  
+Lightning or something like that. You've got an initial charge.
 
 [00:38:27] Rob Riggs:  
-Yeah,
+Yes, they're discharge phenomena.
 
 [00:38:27] Art Bell:  
-A third discharge. It creates this whatever it is, and then it dissipates or even explodes. And ball lightning does that.
+It creates this whatever it is, and then it dissipates or even explodes. And ball lightning does that.
 
 [00:38:34] Rob Riggs:  
-Right,
+Right.
 
 [00:38:34] Art Bell:  
-But the same with the swamp gas.
+But these things...
 
-[00:38:36] Rob Riggs:  
-Those are very those. From what I can tell, swamp gas is actually a very rare phenomenon.
+[00:38:35] Rob Riggs:  
+And the same with the swamp gas. Those are very... those... From what I can tell, swamp gas is actually a very rare phenomenon.
 
 [00:38:43] Art Bell:  
 But neither one of us have any evidence of
 
 [00:38:49] Rob Riggs:  
-Swamp gas existing.
+Of swamp gas existing.
 
 [00:38:51] Art Bell:  
-Well, that's right, and yet it has been used to explain.
+Yeah. Well, that's right, and it... yet it has been used to explain.
 
 [00:38:55] Rob Riggs:  
 Yes.

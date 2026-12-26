@@ -347,10 +347,22 @@ Yeah. Yeah. There's no question in my mind what the answer to that question is, 
 And that in itself was interesting. It was like somebody flipped a switch, and we all wondered where the hell the press. This is gigantic, and then this time went by, and like somebody threw a switch, they all went berserk at the same time.
 
 [00:49:47] Peter Davenport:  
-Yeah, and they were criticizing the UFO for not having gotten them the information that would allow them to do articles. Absolute nonsense.
+Yeah, and they were criticizing the UFO for not having gotten them the information
+
+[00:49:54] Art Bell:  
+Ah!
+
+[00:49:54] Peter Davenport:  
+That would allow them to do articles.
+
+[00:49:56] Art Bell:  
+Yeah.
+
+[00:49:56] Peter Davenport:  
+Absolute nonsense.
 
 [00:49:58] Art Bell:  
-Yes,
+Yes.
 
 [00:49:58] Peter Davenport:  
 And I know that for a fact because one of the slides I use in my PowerPoint presentation is my telephone bill for that night and the next day. This is now the 14th of March.

@@ -671,7 +671,7 @@ All right, wonderful. My webmaster is putting up a link then as we speak. All ri
 Well, you know, I think when a kid is about 10, 11, 12, before they hit 13, that's when they're ripe to really have their eyes open to the wonders of physics and cosmology and science. By the time they hit 13, 14, puberty kicks in. The hormones kick in, right?
 
 [00:47:01] Art Bell:  
-Oh yes,
+Mm, oh yes, I recall.
 
 [00:47:01] Michio Kaku:  
 And you start to worry about girls and dating and your appearance and stuff like that.

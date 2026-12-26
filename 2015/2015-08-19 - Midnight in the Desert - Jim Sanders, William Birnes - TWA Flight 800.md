@@ -722,22 +722,52 @@ Oh, absolutely, and it's obvious. You know, all of it is obvious.
 Okay. Well, I'm sorry. I didn't get the. I guess it was a nine eleven kind of question. In other words, could they have faked nine eleven? I think that's.
 
 [01:19:45] Jim Sanders:  
-I think I can answer that because of what my next book, which I won't go into tonight, except to say that the United States government has been doing these massive cover-ups since World War II, and they have become more professional and more professional as the you know they learn by their mistakes. Our media has not kept up with it, and are now, as far as I can tell, hate to say it, Bill, but tools. All right.
+I think I can answer that because of what my next book, which I won't go into tonight, except to say that the United States government has been doing these massive cover-ups since World War II, and they have become more professional and more professional as the you know they learn by their mistakes. Our media has not kept up with it, and are now, as far as I can tell, hate to say it, Bill, but tools.
 
 [01:20:16] Art Bell:  
-Well, so I guess I better ask you straight out the question. I don't think that nine eleven was a cover up.
+All right. Well, I...
+
+[01:20:17] Jim Sanders:  
+And...
+
+[01:20:17] Art Bell:  
+So
+
+[01:20:18] Jim Sanders:  
+Yeah.
+
+[01:20:18] Art Bell:  
+I guess I better ask you straight out the question. I don't think that nine eleven was a cover up.
 
 [01:20:24] Jim Sanders:  
-Yeah,
+Yeah, I don't know if it was or not. I'm just saying they're capable of doing it.
 
 [01:20:24] Art Bell:  
-I don't. I think I did see airplanes crash into the buildings. No, I'm asking you. Is it your view it was a cover up?
+I think I did see airplanes crash into the buildings. No, I'm asking you.
+
+[01:20:28] Jim Sanders:  
+Yeah.
+
+[01:20:29] Art Bell:  
+Is it your view it was a cover up?
 
 [01:20:31] Jim Sanders:  
-I don't know. I don't have time to go into anything but what I'm doing. I'm just saying they, there was a critical national security issue that was going to get them unseated from their positions of power, then yeah.
+I don't know. I don't have time to go into anything but what I'm doing. I'm just saying they... if they... if there was a critical national security issue that was going to get them unseated from their positions of power, then yeah.
 
 [01:20:46] Art Bell:  
-Okay. Well, you know, I know where that caller was trying to go, so I went there for the caller. Yeah. All right. Somewhere in Virginia, you're on the air with Bill Birnes and Jim Sanders. Hi.
+Okay. Well, you know, I know where that caller was trying to go, so I went there for the caller.
+
+[01:20:51] Jim Sanders:  
+Yeah.
+
+[01:20:51] Art Bell:  
+Um...
+
+[01:20:52] Jim Sanders:  
+Yeah.
+
+[01:20:53] Art Bell:  
+All right. Somewhere in Virginia, you're on the air with Bill Birnes and Jim Sanders. Hi.
 
 [01:20:57] Caller 2:  
 Hey. In 1996, I was a Marine radar technician working on F-18 aircraft across the flight line from Air Force One on Andrews Air Force Base, which, by the way, is a 747 aircraft. If that was an electrical spark, then why and what is the FAA's excuse for not grounding that entire fleet of 747s as is their standard operating procedure?

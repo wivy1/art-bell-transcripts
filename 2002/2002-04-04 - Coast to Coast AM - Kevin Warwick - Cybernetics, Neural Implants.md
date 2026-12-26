@@ -1601,13 +1601,25 @@ Yeah. Okay, fine. That goes to your brain. It's. I asked you about the shock que
 That's something we're really worried about. As you might imagine, I mean, you've got the voltage, and it has some effect on movement. That it might cause sudden movement of fingers and so on. But it's the other way. What happens when that heads on up to your brain?
 
 [02:05:08] Art Bell:  
-Well, exactly right. I mean, you can take a little 9-volt battery, and you can put it on your tongue, and you can just barely feel the voltage. It's like a little tickle.
+Well, exactly right. I mean, you can take a little 9-volt battery, and you can put it on your tongue,
+
+[02:05:14] Kevin Warwick:  
+Yep, that's right.
+
+[02:05:14] Art Bell:  
+And you can just barely feel the voltage. It's like a little tickle.
 
 [02:05:18] Kevin Warwick:  
-Yeah,
+Yep, yep.
 
 [02:05:18] Art Bell:  
-But 9 volts across a couple of your wires going straight to your brain.
+But 9 volts across a couple of your wires going straight
+
+[02:05:21] Kevin Warwick:  
+Oh.
+
+[02:05:21] Art Bell:  
+To your brain.
 
 [02:05:22] Kevin Warwick:  
 Oh yeah, that's a whole different thing. Yeah, yeah, and that is a with the whole of this, it's running on a bit of a knife edge as far as what we're doing because, again, nobody's experienced those sort of things before. So I mean, maybe what you're suggesting there, going on the right pathway, could be pretty cool. It could be fun, but maybe it could be extremely dangerous.

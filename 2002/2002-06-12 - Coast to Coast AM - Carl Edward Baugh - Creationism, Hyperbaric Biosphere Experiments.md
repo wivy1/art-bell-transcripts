@@ -1551,13 +1551,25 @@ In fact, I have across the room from me here in my office at home, scientific wo
 Yeah, the Bible code.
 
 [02:22:27] Carl Edward Baugh:  
-The Bible code. In fact, Art. Last evening, I asked one of my staff members who is extremely proficient in this and has published a new book. September the in the Bible codes. Ask him to run.
+The Bible code. In fact, Art. Last evening, I asked one of my staff members who is extremely proficient in this and has published a new book. September 11 is in the Bible codes. Ask him to run your name.
 
 [02:22:40] Art Bell:  
 Did they find- did they find that before September 11th or after?
 
 [02:22:44] Carl Edward Baugh:  
-After, because it doesn't volunteer anything. Yeah. You know, you can't fortune tell with it. Yeah. But I asked him to check Art Bell, and amazingly, he found in the Book of Genesis in relation to some of the work we're doing, encoded your name, Art Bell, at 879 skip sequence, six letters, just all running together in the Hebrew, and the odds that that could be accidentally programmed there is 113.39 million to one. Then I had him check radio and talk and show. All of those came in, broadcaster seven letters, two point four nine billion to one odds, premier, all of those. So you are encoded in the book of Genesis.
+After, because it doesn't volunteer anything.
+
+[02:22:47] Art Bell:  
+Yeah.
+
+[02:22:47] Carl Edward Baugh:  
+You know, you can't fortune tell with it.
+
+[02:22:49] Art Bell:  
+Yeah.
+
+[02:22:49] Carl Edward Baugh:  
+But I asked him to check Art Bell, and amazingly, he found in the Book of Genesis in relation to some of the work we're doing, encoded your name, Art Bell, at 879 skip sequence, six letters, just all running together in the Hebrew, and the odds that that could be accidentally programmed there is 113.39 million to one. Then I had him check radio and talk and show. All of those came in, broadcaster seven letters, two point four nine billion to one odds, premier, all of those. So you are encoded in the book of Genesis.
 
 [02:23:33] Art Bell:  
 All right, I'm going to stop you right there and just ask you another question. I'm not even going to respond to that. Considering that several species are being driven to extinction every day, and assuming that we have lost perhaps millions of species in the past, why are there so many species today? And and and back then, how did Moses squeeze them all on the ark? And if he did get them all on the ark, how did he tend to them during that long period when he had to?
@@ -1569,16 +1581,34 @@ Now we're getting down to serious business. First of all, it wasn't Moses. That'
 I'm sorry.
 
 [02:24:10] Carl Edward Baugh:  
-No, that's right. Yeah, Moses was in a little ark himself as an infant.
+That's Noah.
+
+[02:24:11] Art Bell:  
+Yeah, yeah, that's right.
+
+[02:24:11] Carl Edward Baugh:  
+Yeah, Moses was in a little ark himself
+
+[02:24:14] Art Bell:  
+Yeah.
+
+[02:24:14] Carl Edward Baugh:  
+As an infant.
 
 [02:24:15] Art Bell:  
-Yeah,
+Yeah.
 
 [02:24:15] Carl Edward Baugh:  
 But it was Noah.
 
 [02:24:17] Art Bell:  
-Noah, Noah. I meant.
+Noah.
+
+[02:24:17] Carl Edward Baugh:  
+Okay.
+
+[02:24:17] Art Bell:  
+Noah, I meant, yes.
 
 [02:24:18] Carl Edward Baugh:  
 You know that bothered me for years, and I had to find the answer to that. Okay, most of what we call speciation is simply adaptation and variation. If you take the basic kinds, and in the Hebrew these are called baramin. If you take the basic kinds, you come up with no more than 15,000 basic kinds. You have a horse kind, and from that you have the zebras and the donkeys.

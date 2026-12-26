@@ -1294,13 +1294,19 @@ So now the watch is interesting because the watch the path of that watch through
 That's right.
 
 [01:31:04] J. Richard Gott III:  
-And so that watch never went anywhere near a watch factory. Jane Seymour had it. She gave it to Christopher Reeve.
+And so that watch never went anywhere near a watch factory. You know, Jane Seymour had it. She gave it to Christopher Reeve.
 
 [01:31:14] Art Bell:  
-Yes,
+Yes, yes, yes.
 
 [01:31:14] J. Richard Gott III:  
-Reeve took it back. He gave it to her. Where did they ever visit a watch factory?
+Christopher Reeve took it back. He gave it to her.
+
+[01:31:16] Art Bell:  
+Yes.
+
+[01:31:16] J. Richard Gott III:  
+Where did they ever visit a watch factory?
 
 [01:31:18] Art Bell:  
 I know. I know. It was the one question that could not be answered, of course.

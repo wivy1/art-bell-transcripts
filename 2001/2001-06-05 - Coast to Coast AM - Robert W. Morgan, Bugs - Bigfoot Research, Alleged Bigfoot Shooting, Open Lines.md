@@ -2242,13 +2242,19 @@ Get it?
 Yep.
 
 [02:26:47] Robert W. Morgan:  
-Yeah. How in the hell do they know what you're raising? That's a mechanical device, and you raise it up towards your face and you point it at them, just like a gun.
+Yeah. How in the hell do they know what you're raising? That's a mechanical device, and you raise it up towards your face and you point it at them,
+
+[02:26:55] Art Bell:  
+Good point.
+
+[02:26:55] Robert W. Morgan:  
+Just like a gun.
 
 [02:26:56] Art Bell:  
-Yeah,
+Yeah, that's...
 
 [02:26:56] Robert W. Morgan:  
-That's why most people don't get pictures. It takes a very rare instance to get a picture.
+And that's why most people don't get pictures. It takes a very rare instance to get a picture.
 
 [02:27:03] Art Bell:  
 Are you a believer in the Patterson film? You think that was real thing?

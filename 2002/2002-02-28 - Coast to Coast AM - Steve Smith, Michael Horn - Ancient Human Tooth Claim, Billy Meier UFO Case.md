@@ -1057,19 +1057,19 @@ Being shown and being given the information. This has already been printed in bo
 Does Billy Meier have any pictures of the Pleiadians?
 
 [01:39:22] Michael Horn:  
-He has no. Let me no no portraits in the book. In And Yet They Fly, you will see drawings of some of them that were authorized and are supposed to be extreme good likenesses.
+He has... um, no. Let me... No, no portraits. In the book, in And Yet They Fly, you will see drawings of some of them that were authorized and are supposed to be extreme good likenesses.
 
 [01:39:35] Art Bell:  
-Yes,
+Yes.
 
 [01:39:35] Michael Horn:  
-And there are but no actual photographs.
+And there are...
 
-[01:39:39] Art Bell:  
-They are not allowed.
+[01:39:37] Art Bell:  
+But no actual photographs of the beings?
 
-[01:39:40] Michael Horn:  
-There's a simple reason.
+[01:39:39] Michael Horn:  
+They are not allowed to. There's a simple reason.
 
 [01:39:41] Art Bell:  
 Why?

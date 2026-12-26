@@ -461,11 +461,11 @@ Yeah,
 [00:36:09] Deborah Moffitt:  
 And they'd end up on her chest by her religious statues.
 
-[00:36:13] Art Bell:  
-I see, I see. So it started all around religious artifacts,
+[00:36:12] Art Bell:  
+Oh boy. I see, I see, I see. So it started all around religious artifacts,
 
 [00:36:18] Deborah Moffitt:  
-Right. We went down to a house. It's very hard to explain to the man. Listen, we have your things up at our house. Yes, you know you can't do that. You'd think we took the things from his house.
+Right. We went down to a house. It's very hard to explain to the man. Listen, we have your things up at our house. Yes, you know, you can't. You can't do that. You'd think we took the things from his house.
 
 [00:36:31] Art Bell:  
 That wasn't was that his underwear?

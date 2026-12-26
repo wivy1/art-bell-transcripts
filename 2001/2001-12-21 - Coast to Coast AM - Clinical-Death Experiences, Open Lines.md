@@ -1552,16 +1552,28 @@ And my son, after I guess he made it through the birth canal, I popped out, and 
 Is this the period of time when you were clinically dead?
 
 [02:21:05] Caller 16 (Diana):  
-Yes, yes. They tried to revive me over and over. I guess.
+Yes, yes.
+
+[02:21:06] Art Bell:  
+So...
+
+[02:21:06] Caller 16 (Diana):  
+They had tried to revive me over and over, I guess. And, um...
 
 [02:21:09] Art Bell:  
 So you actually pushed out your own child?
 
 [02:21:12] Caller 16 (Diana):  
-Yeah,
+Yeah.
 
 [02:21:12] Art Bell:  
-And then came out of yourself, and you were outside your body at that moment. You were clinically dead. So you had died giving birth.
+And then came out of yourself,
+
+[02:21:15] Caller 16 (Diana):  
+Yeah.
+
+[02:21:15] Art Bell:  
+And you were outside your body at that moment. You were clinically dead. So you had died giving birth.
 
 [02:21:21] Caller 16 (Diana):  
 Yes, yes.
