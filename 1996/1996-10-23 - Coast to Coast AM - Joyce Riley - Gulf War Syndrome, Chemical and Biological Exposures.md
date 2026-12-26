@@ -1004,13 +1004,13 @@ You're aware of this, Joyce?
 Yes. Yeah, there's so many violations of the Geneva Convention. It's time that it stop. You know our troops have been used as guinea pigs. What this man is talking about is so tragic because his whole life has been affected by this. Not just Agent Orange, but whatever else. I mean there is an unbelievable document that has come out from the government that I would encourage your listeners to get. Senate Report 103-97, in which they state the following: Hundreds of thousands of our military have been experimented upon without their knowledge. It goes into not only this, but Operation White Coat, which was the experimentation on Seventh Day Adventists. That's in the document. It's about a 40-page document. You can get it from your senator. You know this is just one thing he's talking about. The peripheral neuropathy, but my God, what are we doing to mankind by this? That's what we need to look at.
 
 [01:27:52] Art Bell:  
-I don't know. It's suicidal. I don't understand any of it. If we created this and we sold it and we knew it was going to be used and we allowed our troops to be exposed, then we are in essence committing suicide. It just doesn't make
+I don't know. It's suicidal. I don't understand any of it. If we created this and we sold it and we knew it was going to be used and we allowed our troops to be exposed, then we are in essence committing suicide. It just doesn't make sense.
 
 [01:28:07] Joyce Riley:  
-Sense. It is even worse, Art. We are talking about murder now. This is not just a cover up. This is not a conspiracy. We're talking about. Although Dr. Stephen Joseph mentioned conspiracy three times as he was trying to deny the Gulf War illness tonight, we're talking about intentional neglect and criminal intent here. It is time America recognized they have crossed the line in the sand. Our troops need treatment. They are suffering and they are dying.
+It is even worse, Art. We are talking about murder now. This is not just a cover-up. This is not a conspiracy we're talking about. Although Dr. Stephen Joseph mentioned conspiracy three times as he was trying to deny the Gulf War illness tonight, we're talking about intentional neglect and criminal intent here. It is time America recognized they have crossed the line in the sand. Our troops need treatment. They are suffering and they are dying.
 
 [01:28:35] Art Bell:  
-All right. Or west of the Rockies are on the air with Joyce Riley. Hello.
+All right. Or west of the Rockies, you're on the air with Joyce Riley. Hello.
 
 [01:28:39] Caller 6 (Emily):  
 Hi, my name is Emily. I'm calling from Salt Lake City.

@@ -1199,22 +1199,37 @@ All right, hold it right there for a moment. We'll be right back to you. We all 
 Moira Timms back again. Moira, are you there?
 
 [01:44:08] Moira Timms:  
-Hello, Art.
+Hello, Art. Yeah.
 
 [01:44:09] Art Bell:  
 Good. The phone company is nice to us one more time. West of the Rockies, you're on the air with Moira Timms. Hi.
 
 [01:44:15] Caller 9:  
-Hi, Art. Hi, Moira. My question is: first, I need to know. You said you believe there's a God or a good force. Do you also believe there's an evil? Yeah, leads up to my question.
+Hi, Art. Hi, Moira.
 
-[01:44:25] Caller 9:  
+[01:44:16] Moira Timms:  
+Hi there.
+
+[01:44:16] Caller 9:  
+My question is: first, I need to know. You said you believe there's a God or a good force. Do you also believe there's an evil?
+
+[01:44:24] Moira Timms:  
+Yeah, I do.
+
+[01:44:24] Caller 9:  
+Leads up to my question.
+
+[01:44:25] Moira Timms:  
 Mm-hmm. Yeah.
 
+[01:44:26] Caller 9:  
+You do?
+
 [01:44:27] Art Bell:  
-You do. Yes. The answer is yes. Okay.
+Yes. The answer is yes.
 
 [01:44:29] Caller 9:  
-Then I'm a Christian, so kind of. I don't want to. I'm setting you up here. If there is a good and an evil, and I believe the Bible is true, would not the evil, if I was evil, say, I would set up many, many religions. I wouldn't have just Satanism. I would have many religions so close to what the actual truth is to distract and lead people astray and muddy up the waters, so to speak. And I feel that the prophecies in the Bible lead up and tell us about a one-world religion that we'll all believe the same thing in this higher consciousness, and I think that the truth is mixed in so much in your message and many other messages as to distract from the Bible.
+Okay. Then I'm a Christian, so kind of. I don't want to. I'm setting you up here. If there is a good and an evil, and I believe the Bible is true, would not the evil, if I was evil, say, I would set up many, many religions. I wouldn't have just Satanism. I would have many religions so close to what the actual truth is to distract and lead people astray and muddy up the waters, so to speak. And I feel that the prophecies in the Bible lead up and tell us about a one-world religion that we'll all believe the same thing in this higher consciousness, and I think that the truth is mixed in so much in your message and many other messages as to distract from the Bible.
 
 [01:45:12] Art Bell:  
 All right, thank you. My, that's a very interesting point of view. I guess I would say, why would an all powerful God allow such so many people to go down false, misleading trails? That's not my kind of God, Moira.

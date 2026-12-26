@@ -610,16 +610,52 @@ Okay, I see armed rebellion from the American people against their own governmen
 My God, here we go again. The call. We had a caller a little while ago. Thought we'd break off into regional countries.
 
 [00:33:00] Caller 12:  
-Well, I believe that is true too, because our government is not following the Constitution. The people are hard pressed, and they can't take any more of the banks running the country, threatening to call martial
+Well, I believe that is true too, because our government is not following the Constitution. The people are hard pressed, and they can't take any more of the banks running the country, threatening to
+
+[00:33:21] Art Bell:  
+All right.
+
+[00:33:21] Caller 12:  
+Call martial-
 
 [00:33:22] Art Bell:  
-Martial law. All right, listen, I've recorded your prediction as number 57: armed rebellion in the United States. I want to ask you a couple of questions. If armed rebellion began, I take it from what you've said that you would willingly be part of it, huh?
+All right.
+
+[00:33:22] Caller 12:  
+Martial law.
+
+[00:33:22] Art Bell:  
+Listen, I've recorded your prediction as number 57: armed rebellion in the United States. I want to ask you a couple of questions.
+
+[00:33:29] Caller 12:  
+Yeah.
+
+[00:33:29] Art Bell:  
+If armed rebellion began, I take it from what you've said that you would willingly be part of it, huh?
 
 [00:33:38] Caller 12:  
-Yeah, yeah, because I can't take it. Because look at Obama; he won't even prove if he's a citizen or not, by showing his birth certificate, and what about the banks threatening martial law against Congress if they didn't pass the seven hundred dollar
+Yeah, yeah, because
+
+[00:33:39] Art Bell:  
+Yeah.
+
+[00:33:39] Caller 12:  
+I can't take it.
+
+[00:33:40] Art Bell:  
+Can't take it.
+
+[00:33:40] Caller 12:  
+Because look at Obama; he won't even prove if he's a citizen or not,
+
+[00:33:45] Art Bell:  
+Mm-hmm.
+
+[00:33:45] Caller 12:  
+By showing his birth certificate, and what about the banks threatening martial law against Congress if they didn't pass the $700 bailout?
 
 [00:33:56] Art Bell:  
-Some of that billion dollar TARP thing?
+$700 billion TARP thing?
 
 [00:33:59] Caller 12:  
 Yeah, yeah. I mean, who's running the government? The banks, or is it the rich? The poor man doesn't have a stake, so we need to go back to a constitutional era revolution where we mass in arms and take back our government for the people.
