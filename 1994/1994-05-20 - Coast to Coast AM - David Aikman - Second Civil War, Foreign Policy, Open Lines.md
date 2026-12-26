@@ -13,8 +13,8 @@ And so, in view of that, the IRS moves the Red Beckman news this morning. I thin
 
 And here is David Aikman. Let's talk with him, David Aikman. Do you hear me? Well, that's not a good beginning. Let's try this again. David Aikman, now do you hear me? Hello, David. Hello, Dave. Not a good beginning. David, are you there? Well, I wonder what happened. David, where have you gone? David Aikman was supposed to be right there. Of course, supposed to be is not always the way that it works out. So I'll tell you what we'll do. We'll hang this up and redial.
 
-[00:04:22] Unknown Speaker 1:  
-If you'd like to make a call,
+[00:04:22] Unknown Speaker 1 (recording):  
+If you'd like to make a call, please hang up and try-
 
 [00:04:24] Art Bell:  
 Yes, dear. Yes, dear. Yes, dear. Yes, dear. We will recall David Aikman and see what happened. We'll be right back. All right, let's try this again. Now, I hope that David Aikman was able to hear quite a bit of that. David, are you there?
@@ -577,11 +577,17 @@ Well, exactly, David.
 [00:49:03] David Aikman:  
 Well, first of all, I hope this nice gentleman takes the trouble to read my book, which deals very much with this theme. But in fact, the movie was a made for TV miniseries.
 
-[00:49:16] Unknown Speaker 2:  
-Huh.
+[00:49:16] Caller 6:  
+Uh-huh.
 
 [00:49:16] David Aikman:  
-And very often you cannot get hold of those through the regular video channels. You have to go directly to the network. I think it was ABC.
+And very often you cannot get hold of those through the regular video channels. You have to go directly to the network. I think-
+
+[00:49:24] Caller 6:  
+I-
+
+[00:49:25] David Aikman:  
+I think it was ABC.
 
 [00:49:26] Caller 6:  
 I tried ABC. Nobody knows unless I want something off of 20/20. They don't know about it.

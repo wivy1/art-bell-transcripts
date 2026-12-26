@@ -261,7 +261,13 @@ I can just imagine on January 4th they all get sworn in and they'll be singing "
 [00:34:08] Art Bell:  
 Well, that's cute, but Sonny Bono's okay. You know, he's all right. Wonder what Cher thinks of this, huh? I mean, Sonny's now pretty successful, right? Sonny's going to Congress. He's pretty successful. I haven't heard from Cher lately. Have you? So reversal of fortunes, eh?
 
-On the first-time caller line, your call is toll-free at 1-800-618-8255. No, Tim, we don't allow people to use last names on the air, partner.
+On the first-time caller line, you're on-
+
+[00:34:32] Unknown Speaker 1:  
+Call us toll free at 1-800-618-8255.
+
+[00:34:37] Art Bell:  
+No, Tim, we don't allow people to use last names on the air, partner.
 
 [00:34:41] Caller 4 (Tim):  
 I'm sorry.
@@ -1271,8 +1277,8 @@ Oh, okay. Well, then you heard your report.
 [01:22:34] Caller 21 (John Vasquez):  
 Yes, I did.
 
-[01:22:35] Unknown Speaker 1:  
-Huh.
+[01:22:35] Art Bell:  
+Uh-huh.
 
 [01:22:35] Caller 21 (John Vasquez):  
 I sent her copies and documents also.
@@ -2416,17 +2422,17 @@ You know, we have this constitution, this representative republic. Well, we just
 [02:24:28] Caller 41 (Wade):  
 Right. Uh, one—
 
-[02:24:30] Unknown Speaker 2:  
+[02:24:30] Unknown Speaker 1:  
 Call toll free, 1-800-618-8255.
 
 [02:24:34] Art Bell:  
 No, not exactly, but I'll sure find out for you.
 
 [02:24:39] Caller 41 (Wade):  
-Okay. Thanks.
+Okay. Thanks a lot, Art.
 
 [02:24:40] Art Bell:  
-Later. Thank you. And have a good morning.
+Thank you. And have a good morning.
 
 [02:24:47] Art Bell:  
 On the wildcard line, you're on the air. Good morning.
@@ -3994,16 +4000,19 @@ Well, surprise, surprise, sir.
 Kind of mixed feelings, you know. I mean, I've heard some names called tonight on Tom Foley. You know, he was a hell of a guy. Did a lot for apple growers and Boeing workers and stuff like that. But I guess people forget it just because he gun ban. I don't know. You know, I'm kind of mixed on a lot of it. You know, we knock a guy out like
 
 [03:21:47] Art Bell:  
-You know. You know what I think killed Foley? I think he is suing with regard to term limits ticked off a lot of people. I think it made some people angry that, frankly, weren't even in favor of term limits. They just got angry when he turned around and seemingly said, "Hey, screw you guys! We're going to take this thing to court." Term limits, don't be silly. That made a lot of people angry.
+You know. You know what I think killed Foley? I think his suing with regard to term limits ticked off a lot of people. I think it made some people angry that, frankly, weren't even in favor of term limits. They just got angry when he turned around and seemingly said, "Hey, screw you guys! We're going to take this thing to court." Term limits, don't be silly. That made a lot of people angry.
 
 [03:22:12] Caller 63:  
-That's a backdoor way of looking at it, but it's right. Yeah,
-
-[03:22:15] Unknown Speaker 3:  
-No,
+That's a backdoor way of looking at it, but it's right. Yeah, it-
 
 [03:22:15] Art Bell:  
-I honestly believe it to be correct.
+Well-
+
+[03:22:15] Caller 63:  
+That is.
+
+[03:22:15] Art Bell:  
+No, I, I, I honestly believe it to be correct.
 
 [03:22:18] Caller 63:  
 I think the one that bothered me the most, though, is-I don't know if you're familiar with the Tate-Kreidler race.

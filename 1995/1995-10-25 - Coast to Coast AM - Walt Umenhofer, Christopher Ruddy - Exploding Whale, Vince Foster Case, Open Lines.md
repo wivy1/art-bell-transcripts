@@ -1563,14 +1563,14 @@ Yeah.
 [02:02:47] Caller 16 (Diane):  
 It seems to me, and you know, you mentioned Watergate as the beginning of the graft and corruption, but I think it goes back to Chappaquiddick. Money and power seem to be able to buy a man out of any, or a woman out of any kind of horrific act they want to perform. I heard another one coming back from my second home in Oregon today. I was driving back to California, and I never listened to Tom Leykis, but it came on and it was an interesting topic.
 
-[02:03:16] Unknown Speaker 5:  
+[02:03:16] Art Bell:  
 Mm-hmm.
 
 [02:03:17] Caller 16 (Diane):  
 And it was a young man who had flown down to L.A. to picket the new movie Powder that was put out by Disney Studios.
 
 [02:03:26] Art Bell:  
-Yes. Huh.
+Yes. Uh-huh.
 
 [02:03:27] Caller 16 (Diane):  
 Did you hear about that?
@@ -1579,16 +1579,22 @@ Did you hear about that?
 No.
 
 [02:03:28] Caller 16 (Diane):  
-The direct
+The direct-
 
-[02:03:29] Art Bell:  
+[02:03:29] Unknown Speaker 5:  
 Call toll free 1-800-618-8255.
 
 [02:03:35] Caller 16 (Diane):  
 And he's making a Disney movie.
 
 [02:03:37] Art Bell:  
-Oh, well, I'm sure then that organization being very sensitive to that sort of thing. there will be repercussions, but I. That's very interesting. But I'll tell you what. Let me confirm that story, and I'll get it out. All right.
+Oh, well, I'm sure then that organization being very sensitive to that sort of thing. there will be repercussions, but I. That's very interesting. But I-
+
+[02:03:51] Caller 16 (Diane):  
+Their stance was-
+
+[02:03:52] Art Bell:  
+Let- I'll tell you what. Let me confirm that story, and I'll get it out. All right.
 
 [02:03:55] Caller 16 (Diane):  
 Yes.
@@ -1597,7 +1603,7 @@ Yes.
 All right.
 
 [02:03:56] Caller 16 (Diane):  
-It's a very interesting story because Disney's stance was.
+Yes, it's a very interesting story because Disney's stance was-
 
 [02:04:00] Art Bell:  
 Well, I can I I well know what their stance would be, ma'am. Thank you. Let me please investigate that story before I air it. Because that is a very very very serious charge, and I'm not doubting your word. But should you be wrong about something like that, there would be very serious legal repercussions. So let me find out about that. But even if true, it is. It is certainly an isolated incident, not significant compared to what Chris Ruddy seems to have come up with here. You know, Charlie's reaction, of course. I guess you know. I guess it's going to be typical of the liberals, and I guess there is going to be no way, no escape from the accusation that I am and Chris Ruddy is simply going after this president. And maybe it is that the midget liberal mind, the myopic mind of the average liberal like Charlie, cannot react in any other way. even to serious, not mid-level, but high-level forensic expertise that absolutely demands an explanation, demands an explanation, and they can talk it away by saying that it's conservative nutball rhetoric. It isn't even close, Charles, and it really reveals a great deal about you as a person that you would approach it that way. I am quite surprised. Quite surprised. First-time caller line, you're on the air. Hello.
@@ -2037,22 +2043,19 @@ And it, we got in time for your personal signature.
 Then you will get one.
 
 [02:30:26] Caller 23 (Elwood):  
-And so we haven't received anything quite. We haven't received.
+And so we haven't received anything quite. We haven't received anything.
 
-[02:30:29] Unknown Speaker 6:  
-Okay,
-
-[02:30:30] Art Bell:  
-Well they're going out now. I'm getting faxes from people who have received the book now, and they're sort of radiating out from. They're being shipped out of Reno, and they've gone out like books do at book rate. This is a heavy book. This sucker's almost 2 pounds. Okay.
+[02:30:29] Art Bell:  
+Okay, well they're going out now. I'm getting faxes from people who have received the book now, and they're sort of radiating out from. They're being shipped out of Reno, and they've gone out like books do at book rate. This is a heavy book. This sucker's almost 2 pounds.
 
 [02:30:46] Caller 23 (Elwood):  
-And
+Okay.
 
 [02:30:47] Art Bell:  
-So, so listen to me now. It's gone out book rate, and I would say the first people who got them are in Reno. We're beginning to hear people now in California getting them, so it's on the way to you. Bide your time. It'll be there soon.
+And so, so listen to me now. It's gone out book rate, and I would say the first people who got them are in Reno. We're beginning to hear people now in California getting them, so it's on the way to you. Bide your time. It'll be there soon.
 
 [02:31:03] Caller 23 (Elwood):  
-Great. I got a question, Art. Now your book is, of course, nonfiction.
+Great. I got a question, Art. Now your book is, of course, nonfiction. And-
 
 [02:31:09] Art Bell:  
 But you're damn right, it's nonfiction.

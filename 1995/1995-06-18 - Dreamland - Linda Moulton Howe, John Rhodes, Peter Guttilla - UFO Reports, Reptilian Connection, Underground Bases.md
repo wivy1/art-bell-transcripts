@@ -1009,11 +1009,11 @@ All right. East of the Rockies, you're on the air with John Rhodes. Hi.
 [01:30:53] Caller 2:  
 Good evening, gentlemen.
 
-[01:30:54] Unknown Speaker 5:  
+[01:30:54] Art Bell:  
 Hi.
 
 [01:30:54] Caller 2:  
-Recently, all about a year so ago in Northern California, extremely Northern California.
+Recently, oh, about a year or so ago in Northern California, extremely Northern California.
 
 [01:30:59] Art Bell:  
 Where are you, sir?

@@ -441,11 +441,11 @@ Listen, before I lose track of things here, what have you got going on this week
 [00:39:15] Kevin Randle:  
 Well, we're giving a lecture on what we've learned about Roswell, including some of the new testimony that we've developed in the last two or three weeks to corroborate some of the things we found, at the Red Lion Lloyd Center in downtown Portland, Oregon. It starts at 2 o'clock on Sunday afternoon.
 
-[00:39:33] Unknown Speaker 1:  
+[00:39:33] Art Bell:  
 Ah.
 
 [00:39:34] Kevin Randle:  
-Mike Lindemann is going to be there as well, talking about some of his research, and Don Schmitt, my partner from the center, is going to be there. So there's three of us. It'll be-
+And Mike Lindemann is going to be there as well, talking about some of his research, and Don Schmitt, my partner from the center, is going to be there. So there's three of us. It'll be-
 
 [00:39:42] Art Bell:  
 Oh, that's wonderful. I've interviewed Michael Lindemann, and he is a great guy, and he's going to be there too. So again-
@@ -1106,7 +1106,7 @@ Not not as much as I used to. The Roswell case has become so consuming. We've Do
 [01:16:13] Art Bell:  
 Yeah, he was talking about the Oroville area. Oroville area. All right.
 
-[01:16:16] Unknown Speaker 2:  
+[01:16:16] Kevin Randle:  
 Yeah.
 
 [01:16:17] Art Bell:  

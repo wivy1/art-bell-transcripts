@@ -534,8 +534,11 @@ Well, let me let me let me beg to differ with you.
 [01:06:10] Unknown Speaker 1:  
 You may not.
 
+[01:06:11] Art Bell:  
+Go ahead. Go ahead.
+
 [01:06:12] Richard C. Hoagland:  
-The reason is the reason is that there is a very very famous line that my grandmother was so used to quoting to me when we were growing up. You know, something about I'm hoping I remember this correctly. God works in mysterious ways; His wonders to perform.
+And the reason is, the reason is that there is a very very famous line that my grandmother was so used to quoting to me when we were growing up. You know, something about I'm hoping I remember this correctly. God works in mysterious ways; His wonders to perform.
 
 [01:06:29] Art Bell:  
 Yes.
@@ -547,13 +550,13 @@ The fact that we have been missing the details of the story, you know, as Paul H
 Well, it is-it is a very liberal interpretation indeed to imagine that our creation was at the hands of a gray or a Martian or a very ancient.
 
 [01:08:14] Richard C. Hoagland:  
-But art! You're buying the wisdom and the folklore and the stuff that's going on out there. No,
+But, but Art, Art, Art, you're buying the wisdom and the folklore and the stuff that's going on out there.
 
-[01:08:19] Unknown Speaker 2:  
-No,
+[01:08:19] Art Bell:  
+No, I- no, I'm, I'm-
 
 [01:08:19] Richard C. Hoagland:  
-I'm not sitting here tonight.
+You and I cannot sit here tonight.
 
 [01:08:21] Art Bell:  
 No, I'm not, Richard. Over the years, I have talked to so many people who are so who interpret the Bible so literally that I understand there's a large body of people out there who don't have your ability to accept that.
@@ -562,7 +565,19 @@ No, I'm not, Richard. Over the years, I have talked to so many people who are so
 No,
 
 [01:08:42] Richard C. Hoagland:  
-But those people who interpret it that literally are not going to be phased in the slightest by whatever we find in the solar system. It's like their minds are made up. Please don't confuse me with truth. Well, now if there are people who are that narrow, they are perfectly safe. Nothing we find is going to change their perception and their relationship to their personal god, One iota.
+But those people who interpret it that literally are not going to be phased in the slightest by whatever we find in the solar system. It's like their minds are made up. Please don't confuse me with truth.
+
+[01:08:52] Art Bell:  
+Well-
+
+[01:08:53] Richard C. Hoagland:  
+Now if there are people who are that narrow-
+
+[01:08:55] Art Bell:  
+There are.
+
+[01:08:55] Richard C. Hoagland:  
+They are perfectly safe. Nothing we find is going to change their perception and their relationship to their personal god, One iota.
 
 [01:09:04] Art Bell:  
 So, all right, if NASA has been manipulating images, even destroying images to prevent us from knowing some of this for so long, then why are we to imagine they will suddenly open up and do it right? Isn't the real answer that if they've done it and they've been doing it since the story, for example, Ken just told us, they will continue to do it, Richard C. Hoagland's demo demonstration or not?

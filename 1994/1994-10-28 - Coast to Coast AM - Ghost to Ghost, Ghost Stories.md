@@ -144,15 +144,18 @@ But was-
 I don't know.
 
 [00:19:47] Art Bell:  
-Maybe, maybe, maybe it had been wandering the aisles of large discount stores now for months with nobody ever asking a question like that. But I-
+Maybe, maybe, maybe it had been wandering the aisles of large discount stores now for months with nobody ever asking a question like that.
 
 [00:19:59] Caller 2 (Andrea):  
-Oh my God! I remember calling up my friend, and he just didn't believe me, and oh.
+But I- oh my God! I remember calling up my friend, and he just didn't believe me, and oh.
 
 [00:20:06] Art Bell:  
 Well, I believe you.
 
 [00:20:07] Caller 2 (Andrea):  
+Good, good.
+
+[00:20:10] Art Bell:  
 Thank you.
 
 [00:20:10] Caller 2 (Andrea):  

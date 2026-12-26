@@ -238,20 +238,26 @@ Yes, sir.
 [00:20:29] Caller 4 (Nick):  
 Hey, I wanted to let you know that you came up with something a couple months ago, and I wanted to call and tell you that you were right on. But you said that basically the reason that you know we didn't hear anything about UFOs or flying saucers, or even the term flying saucer, didn't come out until 1947. And you said, "Well, did the nuclear bomb have anything to do with it?"
 
-[00:20:46] Unknown Speaker 1:  
-Well,
+[00:20:46] Art Bell:  
+Hmm. Mm-hmm.
 
 [00:20:46] Caller 4 (Nick):  
-The one thing that is definitely constant in the universe is nuclear fusion. If you look at all the suns, most of them work off of that. You know, just by going out there and looking, we can see that.
+Well, the one thing that is definitely constant in the universe is nuclear fusion. If you look at all the suns, most of them work off of that. You know, just by going out there and looking, we can see that.
 
 [00:20:55] Art Bell:  
-Totally, no question about it. I think that any planet suddenly igniting a nuke, it would be like a flashlight going on off in the dark. And if they were out there, they would say, "Oh, look at that!" At least,
+Totally, no question about it. I think that any planet suddenly igniting a nuke, it would be like a flashlight going on off in the dark. And if they were out there, they would say, "Oh, look at that!"
+
+[00:21:08] Caller 4 (Nick):  
+Mm-hmm.
+
+[00:21:09] Art Bell:  
+At least,
 
 [00:21:10] Caller 4 (Nick):  
-Especially an advanced race that would be able to travel outside of their system would understand how their sun works.
+Especially an advanced race that would be able to travel outside of their system would understand how their sun works, of course.
 
 [00:21:17] Art Bell:  
-Of course, yes.
+Yes.
 
 [00:21:17] Caller 4 (Nick):  
 So, and then here we are, just detonate them like their Fourth of July. So, but that's all I wanted to say. And I just want to say thank you for all the work you do, and keep up the good work.
@@ -761,12 +767,15 @@ Well, I think there's no question that Satan is alive and well. if I can use the
 And you have observed this, and then going on to exorcism, the exorcisms that you did and Father Malachi did were these authorized exorcisms by the Catholic Church, or were they sort of? I don't know what the right word is, but decisions made by Father Malachi without the usual, you know, church procedure for authorizing it.
 
 [00:50:14] Rama P. Coomaraswamy:  
-Well, the reason why the church requires a bishop's permission is simply because they don't want people going off who are immature, who are seeking after sensations and so forth.
+Well, the reason why the church requires a bishop's permission is simply because they don't want people going off who are immature, who are seeking after sensations-
 
 [00:50:31] Art Bell:  
 Yes.
 
-[00:50:32] Unknown Speaker 2:  
+[00:50:31] Rama P. Coomaraswamy:  
+And so forth.
+
+[00:50:32] Art Bell:  
 Yes.
 
 [00:50:32] Rama P. Coomaraswamy:  
