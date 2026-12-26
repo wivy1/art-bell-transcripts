@@ -1544,7 +1544,7 @@ Well, I mean, I understand all that, but when do you think you'll actually get i
 I know I've gotten a lot of faxes about that. The process is simple. The need to approach, and others people need to approach. Anybody can play this game. Individuals who are pretty high up in terms of their accomplishments and are fairly well known, who will sign this and sign it by sending me a letterhead signed statement that they wish to be a signature. Obviously they need to see it, but they go to the website and see it. When I have sufficient signatures, then we will approach some funding candidates to simply purchase that ad.
 
 [02:46:57] Art Bell:  
-So you're saying you don't have enough signatures? Yeah.
+So you're saying you don't have enough signatures yet?
 
 [02:47:00] Stephen Bassett:  
 No, I don't. I stopped pursuing the signatures when this business, and I put my attention elsewhere.

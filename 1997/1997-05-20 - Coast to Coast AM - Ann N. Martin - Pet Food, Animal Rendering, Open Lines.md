@@ -856,12 +856,21 @@ All right.
 It was published in 1982, and the chapter that says number two is what's really in pet food, and a lot of what you're saying is in that chapter. And there also is a quote from a federal meat inspector, so that is a resource you have, then.
 
 [00:56:35] Ann N. Martin:  
-Yes.
+Yes. Yes.
 
 [00:56:36] Caller 3:  
-All right. Absolutely. This is a terrible situation, isn't it? It is.
+All right.
 
-[00:56:41] Ann N. Martin:  
+[00:56:37] Ann N. Martin:  
+Definitely.
+
+[00:56:38] Caller 3:  
+This is a terrible situation, isn't it?
+
+[00:56:40] Ann N. Martin:  
+It is.
+
+[00:56:41] Caller 3:  
 Yes.
 
 [00:56:41] Art Bell:  

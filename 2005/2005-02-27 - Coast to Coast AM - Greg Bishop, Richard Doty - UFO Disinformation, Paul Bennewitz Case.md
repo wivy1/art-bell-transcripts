@@ -1040,7 +1040,7 @@ All right. So at the very end of this story, though, it was things going on at K
 Yeah, there were things going on there. There were quite a few different projects. I was able to identify maybe two or three of them that were going on, which were things he was directly looking at, and they didn't want him looking at because if he could see these things, then anybody could, and this was still in the middle of the Cold War, right at the beginning of the Reagan era, '79, '80. There.
 
 [00:59:21] Art Bell:  
-What did these things turn out to be? Do you know?
+Mm-hmm. What did these things turn out to be? Do you know?
 
 [00:59:25] Greg Bishop:  
 Oh, you want to give them away right here at the beginning? Sure.

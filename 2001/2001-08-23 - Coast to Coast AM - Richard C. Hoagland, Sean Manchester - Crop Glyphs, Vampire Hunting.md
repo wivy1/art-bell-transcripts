@@ -68,7 +68,7 @@ Well, yeah, the cell size is bigger, but this is a very artistic and sophisticat
 Right.
 
 [00:06:29] Richard C. Hoagland:  
-This is an incredible. There are probably I haven't counted all of them, but there are probably upwards of 200 individual little cells that are woven in the wheat to make this thing. And the size changes as you go from the right, which is the shadowed side, to the left, which is the sunlit side. The sun is supposed to be shining from the left. You can see a shadow of the nose on the right. You can see these deep eye sockets that indicate to me that we have a massive eyebrow ridge, a primitive hominid. Now, where have you heard me use that phrase before? But to describe the left-hand side of our friend on Mars, right? That's right.
+This is an incredible. There are probably I haven't counted all of them, but there are probably upwards of 200 individual little cells that are woven in the wheat to make this thing. And the size changes as you go from the right, which is the shadowed side, to the left, which is the sunlit side. The sun is supposed to be shining from the left. You can see a shadow of the nose on the right. You can see these deep eye sockets that indicate to me that we have a massive eyebrow ridge, a primitive hominid. Now, where have you heard me use that phrase before? But to describe the left-hand side of our friend on Mars, right?
 
 [00:07:09] Art Bell:  
 That's right, that's right.
@@ -77,7 +77,7 @@ That's right, that's right.
 So I'm looking at this and I'm saying, okay.
 
 [00:07:12] Art Bell:  
-In fact, I can see the eyebrows. You're right. It's thick.
+In fact, I can see the eyebrows. You're right. It thickens...
 
 [00:07:15] Richard C. Hoagland:  
 Heavy browed. This is a primitive hominid. It's not an alien. It's not a gray. It's none of those things. This is us, guys. This is what we used to look like. If you were to get one of these forensic anthropologists that works for the Geographic,

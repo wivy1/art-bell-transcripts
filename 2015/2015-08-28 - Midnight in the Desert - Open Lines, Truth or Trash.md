@@ -1362,7 +1362,7 @@ From the Kingdom of Nye in the high desert, this is Midnight in the Desert with 
 Okay, we're doing Truth or Trash. You can make up a story. You can lie your butt off if you want to, or you can tell an absolutely true story. But it should be wild, no matter what it is. I'm still thinking of the cat falling out of the tree into the anyway. All right, we've got our jury: Sharon, Steve, Lewis, and Ed. And now come the storytellers. Let's go to Jim. Hello, Jim.
 
 [00:51:49] Caller 25 (Jim):  
-Hello. Can you hear me? Okay.
+Hello. Can you hear me okay?
 
 [00:51:50] Art Bell:  
 I can hear you. If you're at a computer, just get good and close to the microphone, please.
@@ -3312,7 +3312,13 @@ Yeah. It. Right. All right. I don't know what to do with that story, Jury. Good 
 Gross.
 
 [01:54:51] Caller 21 (Sharon):  
-I want to know: Is how long has this cyst been on you, or were you living with this?
+I want to know: Is how long has this cyst been on you, or
+
+[01:54:59] Art Bell:  
+Had...
+
+[01:54:59] Caller 21 (Sharon):  
+were you living with this?
 
 [01:55:00] Art Bell:  
 How long had it been there? Yes.

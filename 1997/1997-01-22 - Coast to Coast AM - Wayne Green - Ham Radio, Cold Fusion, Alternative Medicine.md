@@ -1009,11 +1009,8 @@ Well, what they want to do is create an artificial ionosphere, so that they can 
 [01:07:58] Art Bell:  
 Great.
 
-[01:08:00] Wayne Green:  
-Great.
-
 [01:08:00] Art Bell:  
-Well, now I don't exactly know.
+Great. Well, now I don't exactly understand.
 
 [01:08:03] Wayne Green:  
 I'm not sure. You know, are they going to do this to Libya or what? From Alaska? Sure.

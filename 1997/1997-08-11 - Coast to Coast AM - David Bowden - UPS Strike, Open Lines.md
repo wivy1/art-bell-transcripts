@@ -776,10 +776,10 @@ Did you vote to strike?
 Yes, I did.
 
 [00:58:04] Art Bell:  
-And but if that vote came up today, you think you'd probably vote to go back and accept? Right.
+And but if that vote came up today, you think you'd probably vote to go back and accept?
 
 [00:58:09] Caller 7:  
-And there's been new proposals since then, and the unions aren't admitting to that. You know, I think there's been three new proposals, and everyone wants a vote, and the unions are saying, "Well, no, we can't do that right now," and they're avoiding the issue.
+Right. And there's been new proposals since then, and the unions aren't admitting to that. You know, I think there's been three new proposals, and everyone wants a vote, and the unions are saying, "Well, no, we can't do that right now," and they're avoiding the issue.
 
 [00:58:24] Art Bell:  
 All right, I think I've got the picture. I really, really appreciate your call, sir. Thank you.

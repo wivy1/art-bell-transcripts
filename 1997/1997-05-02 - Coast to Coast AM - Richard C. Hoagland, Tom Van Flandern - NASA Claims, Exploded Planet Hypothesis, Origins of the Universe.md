@@ -960,7 +960,7 @@ Okay, well, cutting through the crap, does this mean basically that NASA doesn't
 No, I think it's even worse. I think NASA wants to find it but not tell us. I do not for an instant believe that they have lost any interest in Europa. They're not dumb. They're not crazy. They're just crafty.
 
 [01:27:05] Art Bell:  
-Doctor, are you that cynical about? No, sir.
+Doctor, are you that cynical about NASA?
 
 [01:27:08] Tom Van Flandern:  
 No, I'm not. I don't rule it out as a possibility, but I think it would. That that's a problem that you require too many people to participate in the conspiracy, and you wouldn't be able to hold it together.

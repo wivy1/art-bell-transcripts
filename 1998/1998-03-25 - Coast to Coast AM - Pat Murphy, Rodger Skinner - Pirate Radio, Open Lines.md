@@ -47,16 +47,16 @@ Oh yeah.
 Oh my.
 
 [00:04:42] Caller 1 (Dave):  
-And me and my friend and my dad, we built a little transmitter. We we broadcasting about sixty blocks radius, and the kids from school used to come around and listen to our forty five s and seventy eight s.
+And me and my friend and my dad, we built a little transmitter. We we broadcasting about sixty blocks radius,
+
+[00:04:50] Art Bell:  
+Ah.
+
+[00:04:50] Caller 1 (Dave):  
+and the kids from school used to come around and listen to our 45s and 78s we played.
 
 [00:04:56] Art Bell:  
-Did you play? Yeah.
-
-[00:04:56] Caller 1 (Dave):  
-Yeah, yeah.
-
-[00:04:57] Art Bell:  
-That's what we were playing 45s.
+Yeah. Yeah, yeah. That's what we were playing, 45s.
 
 [00:04:58] Caller 1 (Dave):  
 We had a ball with it.

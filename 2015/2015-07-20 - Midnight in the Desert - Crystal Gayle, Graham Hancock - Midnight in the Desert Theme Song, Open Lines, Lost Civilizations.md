@@ -1531,7 +1531,7 @@ Oh yeah, yes. I was just going to say.
 As in being reborn, for example. Sure.
 
 [02:53:08] Caller 8:  
-Yes, it even plays into the rites of Freemasonry, all kinds of things. So my question was. These commonalities we see across, you know, geographic borders, is it is there a connection here? Is it something to do with universal consciousness? Is there something in our DNA? Yes.
+Yes, it even plays into the rites of Freemasonry, all kinds of things. So my question was. These commonalities we see across, you know, geographic borders, is it is there a connection here? Is it something to do with universal consciousness? Is there something in our DNA? Do you have...
 
 [02:53:30] Graham Hancock:  
 No, I think it's certainly that's part of it. But I trace it back to a universal culture that there was a global advanced civilization during the ice age that it was all but completely wiped out in cataclysms between 12,800 and 11,600 years ago. But that there were survivors and they passed down a common legacy all around the world, and we see the manifestation, the reworking, the reincarnation, the resurrection of those ideas in many different ancient civilizations, which appear to be unconnected, but if you go back far enough to the very roots, you find that they are connected through the shared influence of a lost civilization.

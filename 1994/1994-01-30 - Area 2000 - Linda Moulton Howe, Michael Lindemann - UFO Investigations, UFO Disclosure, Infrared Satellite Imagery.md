@@ -795,7 +795,13 @@ Suppose I said, fine, you go public with this, and a, nobody is going to believe
 Actually, that would be highly believable. That they could ruin me is beyond beyond dispute. If they choose to, yes, that they could do that.
 
 [01:08:06] Art Bell:  
-Would that stop you? Yes.
+Would that stop you?
+
+[01:08:08] Michael Lindemann:  
+Stop me from tattling on them?
+
+[01:08:10] Art Bell:  
+Yes.
 
 [01:08:12] Michael Lindemann:  
 Yeah, it probably would.

@@ -155,7 +155,13 @@ For sure.
 And that's the same way with your body. Our bodies are not really meant to live in the kind of stressful environments we live in now. For thousands of years, people lived in agrarian societies where they didn't have all the stimuli that they have now. They didn't have television, constant television. They didn't have the constant need to keep track of everything they do for the IRS. They didn't have stressful jobs. There were certain stresses, of course, you could be attacked by the neighboring tribe or things like that. But it wasn't the constant minute-to-minute stress that we live in now. Our bodies are not meant to handle that. I had to get the stress out of my life when I changed my diet. That was a necessary thing to do. I changed it dramatically, but until I got the stress out of my life, I could not get well. And see, these are the things that orthodox medicine does not even investigate.
 
 [00:15:59] Art Bell:  
-Do you consider stress and diet to be of equal importance, or you do?
+Do you consider stress and diet to be of equal importance, or...
+
+[00:16:03] Lorraine Day:  
+Yes.
+
+[00:16:03] Art Bell:  
+You do?
 
 [00:16:04] Lorraine Day:  
 Oh well, stress-if anything-stress is more important. But the diet, you cannot rebuild your immune system without changing your diet, because the only place that your body has to get the raw materials to make good new cells is by what you put in your mouth. It's the same way. If you've got a car, if you've got a car, and suppose you buy a new Rolls Royce, and the car dealer says we make this gasoline, this fuel for your car, and it's specially made for your car. If you buy it from us, your car will never break down, and our gas is cheaper than the gas at the gas station. Would you buy that gas? Of course.

@@ -464,7 +464,13 @@ Sometimes through the circumstances of death, for example, someone who's killed 
 Wow.
 
 [00:44:13] Bruce Moen:  
-And the woman who was killed so quickly, many years later, was still in a reality in which she was alone and isolated and still waiting for a bus.
+And the woman who was killed so quickly, many years later, was still in a reality in which she was alone and isolated and
+
+[00:44:24] Art Bell:  
+This is like...
+
+[00:44:25] Bruce Moen:  
+still waiting for a bus.
 
 [00:44:26] Art Bell:  
 This is like right out of Mommy, I See Dead People, huh? Right.

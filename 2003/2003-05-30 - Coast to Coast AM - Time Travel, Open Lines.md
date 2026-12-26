@@ -1238,7 +1238,13 @@ Well, yeah. Well, it can be done. It can be done. But again, they, I actually we
 Yeah, they're probably not producing much to make it worthwhile to install the equipment and everything either.
 
 [01:22:41] Art Bell:  
-No, but there would be certainly incredible joy, wouldn't there, in watching a meter run backwards.
+No, but there would be certainly incredible joy, wouldn't there,
+
+[01:22:44] Caller 13:  
+Mm-hmm.
+
+[01:22:45] Art Bell:  
+in watching a meter run backwards?
 
 [01:22:47] Caller 13:  
 Yes, yes, it would, and maybe getting a little teeny weeny check from the utility company instead of sending them a huge one.
@@ -1247,7 +1253,10 @@ Yes, yes, it would, and maybe getting a little teeny weeny check from the utilit
 Instead of a bill, you mean? Yeah.
 
 [01:22:55] Caller 13:  
-Yeah, that's right.
+Yeah.
+
+[01:22:55] Art Bell:  
+That's right.
 
 [01:22:57] Caller 13:  
 All right, that's all I had to say. I won't monopolize the time.

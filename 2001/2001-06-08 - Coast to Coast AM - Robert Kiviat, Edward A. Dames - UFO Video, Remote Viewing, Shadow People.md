@@ -1087,10 +1087,16 @@ Ah, sure.
 Okay. Think about working a calculus problem, where you sit down and it's just a pain in the neck. And you sit down one night with a cup of coffee and you can't make heads or tails. You sit down the next night, you do it again and doing again. About the fourth or fifth day, you finally start to get it, and then the sixth day it pops in. That's it. Just like that. Just like that. The more time you spend and the more effort that's applied, it pays off. But you have to have the fundamental understanding about what you're doing.
 
 [01:43:53] Art Bell:  
-Is it a linear chain? In other words, where the work you did on the first day is a little piece of the puzzle, and then the second day is more of a piece of the puzzle, until finally it clicks all together at the end, or do you take a wrong? Yes.
+Is it a linear chain? In other words, where the work you did on the first day is a little piece of the puzzle, and then the second day is more of a piece of the puzzle, until finally it clicks all together at the end, or do you
+
+[01:44:11] Ed Dames:  
+Yes.
+
+[01:44:11] Art Bell:  
+take a wrong... Yes?
 
 [01:44:12] Ed Dames:  
-Yes. Generally speaking, is like that. It overlays one piece on top of the other until the pattern emerges. It's unlike our normal types of targets that we teach. Normal types of targets are cut and dried. That the pieces just fit together immediately as they become apparent. But in this case, it's a very difficult problem.
+Yes. Generally speaking, it's like that. It overlays one piece on top of the other until the pattern emerges. It's unlike our normal types of targets that we teach. Normal types of targets are cut and dried. That the pieces just fit together immediately as they become apparent. But in this case, it's a very difficult problem.
 
 [01:44:30] Art Bell:  
 All right. When we get back, which will be in a moment, we really will get to the shadow people. But I guess we did have to delineate between the picture of Trevor, as unsettling as it is, and shadow people, which are yet to come. Hey, Randi. Randi. Somebody email Randi and said I said tell him I said he's chicken. We'll be right back and when we are, it's the Shadow People.

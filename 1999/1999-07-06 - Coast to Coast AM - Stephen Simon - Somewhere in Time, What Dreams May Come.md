@@ -1231,13 +1231,13 @@ Well, that was always- that was a part of the book. I mean, that was Richard's i
 Where did the watch start? That's right.
 
 [01:44:34] Stephen Simon:  
-That's right.
+You know,
 
 [01:44:34] Art Bell:  
-That's right.
+That's right, that's right.
 
 [01:44:35] Stephen Simon:  
-You think about that, boy, and your eyes start rolling around in your head.
+if you think about that, boy, and your eyes start rolling around in your head.
 
 [01:44:39] Art Bell:  
 Yes, that's right. Where did the watch start? We'll let the audience work on that. West of the Rockies, you're on the air with Stephen Simon. Hello.

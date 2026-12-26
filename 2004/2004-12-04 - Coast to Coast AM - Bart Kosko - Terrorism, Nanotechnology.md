@@ -1548,7 +1548,13 @@ To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The fir
 Heaven in a chip. Oh yes. Even if you know, I got to think about it. Even if it was really short little trips, nano trips, so to speak, and you were back fairly rapidly. Well, who wouldn't want another shot of that right away? Oh no. Now I think that'd be illegal as heck. That'd be imported from some, probably from China. Heaven in a chip trips from China could be, huh? We'll be right back. I'll say. Pretty interesting. Brandy in Niagara-on-the-Lake writes, "Heaven chips, what you're describing has been explored in science fiction. There's an episode called 'Better Than Life' in the TV show Red Dwarf. I think they have a book by that name too." So, I, you know, my position is it would be absolutely illegal. No doubt it's coming, and probably from China. They'd probably be the center of it. You know, the way the Golden Triangle is for dope or whatever. Professor, one other thing before we get to the phones, the big question, and that is, do you feel? And this was a question I was entitled to ask you. There is more to the self or soul than memory and signal processing. Now you work in those fields, and you're a scientist. And I wonder how hardcore you are. I mean, is the human brain nothing more than an extremely complex? Oh yes, indeed. But nothing more than signal processing and memory and speed and computation. Is there a soul beyond all of that? Do you think, professor?
 
 [02:14:09] Bart Kosko:  
-Two questions there. The first question is: Just memory and signal processing? Answer: Yes. Is there more? No.
+Two questions there. The first question: Is it just memory and signal processing?
+
+[02:14:13] Art Bell:  
+Hmm.
+
+[02:14:13] Bart Kosko:  
+Answer: Yes. Is there more? No.
 
 [02:14:17] Art Bell:  
 No. That's a big no.
@@ -1560,7 +1566,13 @@ A big no, wish I could say otherwise.
 That's a really big no. That's no to God, no to the afterlife, no to all of that.
 
 [02:14:28] Bart Kosko:  
-Not necessarily no to God, Art, but I'm not convinced of that. I think God's too big a thing for a little 3 pounds of meat we call a brain. But the evidence so far is what we call mind is, in effect, a software like processing of mechanics of the brain, and we understand a lot about that now.
+Not necessarily no to God, Art, but I'm not convinced of that. I think
+
+[02:14:32] Art Bell:  
+Hmm.
+
+[02:14:32] Bart Kosko:  
+God's too big a thing for a little 3 pounds of meat we call a brain. But the evidence so far is what we call mind is, in effect, a software like processing of mechanics of the brain, and we understand a lot about that now.
 
 [02:14:46] Art Bell:  
 You know, well, a fair amount. I don't know how much we actually know about the brain yet. We've it's still pretty big frontier, isn't it?

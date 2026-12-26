@@ -26,7 +26,13 @@ Okay, this is Orville. I'm calling from Miami, Florida. I listen to you on WIOD.
 Yeah. Oh, what the big monster there? Yes.
 
 [00:25:00] Caller 1 (Orville):  
-Oh, yes, it is. I went on your website before the show started about two hours ago and saw the link to Elena's web page and read all 27 chapters, and that is amazing.
+Oh, yes, it is. I went on your website before the show started about two hours ago
+
+[00:25:06] Art Bell:  
+Ah.
+
+[00:25:06] Caller 1 (Orville):  
+and saw the link to Elena's web page and read all 27 chapters, and that is amazing.
 
 [00:25:13] Art Bell:  
 It is.

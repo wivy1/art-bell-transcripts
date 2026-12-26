@@ -214,7 +214,13 @@ Well, anyway.
 Oh, you mean other than the war? Yes.
 
 [00:18:58] Caller 3 (Tom):  
-Yeah, just a suggestion on my part. Yes. I'd like to hear from somebody well-scholared in current methods of alternate reality.
+Yeah, just a suggestion on my part.
+
+[00:19:00] Art Bell:  
+Yes?
+
+[00:19:00] Caller 3 (Tom):  
+I'd like to hear from somebody well-scholared in current methods of alternate reality.
 
 [00:19:09] Art Bell:  
 We do that all the time, sir. Alternate realities-we talk about all the time. Just doing the show is an alternate reality of one sort. East of the Rockies, you're on the air. Hello.

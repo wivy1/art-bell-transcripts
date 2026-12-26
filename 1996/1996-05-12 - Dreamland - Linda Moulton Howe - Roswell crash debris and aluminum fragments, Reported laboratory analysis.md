@@ -50,31 +50,40 @@ Yes. The you gave him ten pieces, and the ten pieces broke down into five small 
 How likely is that? Because the pieces I gave you, Linda, were not all shaped the same. I gave you some circles, I think, some oblongs, and some squares.
 
 [00:03:24] Linda Moulton Howe:  
-That's right. The five squares are exactly perfect squares, and they exactly weigh 160 milligrams each, and they are machined. The edges of each one of those little squares. When they looked at, and this comes to your question, he used an scanning electron microscope, which is used with the scanning electron microscope is used with the energy dispersive spectroscopy. Now, what this all means, these big words, is that they have the ability now with scanning electron microscope to take something. Let's say this is six millimeters wide, which is just a little bit over a quarter of an inch,
+That's right. The five squares are exactly perfect squares, and they exactly weigh 160 milligrams each, and they are machined. The edges of each one of those little squares. When they looked at, and this comes to your question, he used an scanning electron microscope, which is used with the scanning electron microscope is used with the energy dispersive spectroscopy. Now, what this all means, these big words, is that they have the ability now with scanning electron microscope to take something. Let's say this is six millimeters wide, which is just a little bit over a quarter of an inch.
 
 [00:04:11] Art Bell:  
-And
+Mm-hmm.
 
 [00:04:11] Linda Moulton Howe:  
-They can go down to the surface and they can keep going down and down. They get down to 1 to 2 microns. And to show you how small that is, if you could take and isolate a single blood cell out of your bloodstream, it would be about 7 microns in diameter. A blood cell. They're going down to 1 to 2 microns, which is about a third the size of a blood cell, to take a look at things on these artifacts that you sent. And when they get to a place that they're interested in, or various places, they then can ratchet change into a particular kind of switch, which is the energy dispersive spectroscopy. And when you find out what you want to measure, and you're on a spot, this will determine exactly what elements are there. Well, when they did this on the five little squares, on the two ellipticals, which also were 6 millimeters wide.
+And they can go down to the surface and they can keep going down and down. They get down to 1 to 2 microns. And to show you how small that is, if you could take and isolate a single blood cell out of your bloodstream, it would be about 7 microns in diameter. A blood cell. They're going down to 1 to 2 microns, which is about a third the size of a blood cell, to take a look at things on these artifacts that you sent. And when they get to a place that they're interested in, or various places, they then can ratchet change into a particular kind of switch, which is the energy dispersive spectroscopy. And when you find out what you want to measure, and you're on a spot, this will determine exactly what elements are there. Well, when they did this on the five little squares, on the two ellipticals, which also were 6 millimeters wide.
 
 [00:05:15] Art Bell:  
-Then I'm going to ask you to hold on for just just a moment, if you would, and we'll be right back to you. We are at the half hour mark, folks. Linda, are you there? Yes.
+Then I'm going to ask you to hold on
 
-[00:05:25] Linda Moulton Howe:  
+[00:05:16] Linda Moulton Howe:  
+Yeah.
+
+[00:05:16] Art Bell:  
+for just just a moment, if you would, and we'll be right back to you. We are at the half hour mark, folks. Linda, are you there?
+
+[00:05:25] Art Bell:  
 Yes, I hear you.
 
+[00:05:27] Linda Moulton Howe:  
+Yeah.
+
 [00:05:27] Art Bell:  
-Yeah. All right. So we were on the smaller pieces, and you said they weighed 160 grams each.
+All right. So we were on the smaller pieces, and you said they weighed 160 grams each.
 
 [00:05:33] Linda Moulton Howe:  
 Yeah, the five. And out of the ten pieces that you sent, eight of the ten had a common denominator of each being 6 millimeters wide. So there were five that were perfectly square. There were two elliptical that were 6 millimeters by 8 millimeters, and the circle was 6 millimeters in diameter. So 6 millimeter seemed to be a constant at least in some of these dimensions, now on the, we'll call it the very thin blade, it measured exactly 10 inches by 1.5 inches, which the scientists thought was unusual that anything would end up in even inches, which is a terrestrial measurement. That could be that it was sawed off from something that's unknown. He thought that was strange that it should measure so exactly.
 
 [00:06:26] Art Bell:  
-And
+Hmm.
 
 [00:06:26] Linda Moulton Howe:  
-The last piece is the approximately two and three eighths inches by one and fifteen sixteenths inches, not square, almost square. We'll call it the vent. It is this small, very, very thin object with very thin slits throughout it.
+And the last piece is the approximately two and three eighths inches by one and fifteen sixteenths inches, not square, almost square. We'll call it the vent. It is this small, very, very thin object with very thin slits throughout it.
 
 [00:06:47] Art Bell:  
 Yes.
