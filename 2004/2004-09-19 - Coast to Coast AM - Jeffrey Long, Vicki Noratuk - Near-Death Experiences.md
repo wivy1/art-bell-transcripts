@@ -2207,7 +2207,7 @@ Well, that's important, Art, because that understanding that near-death experien
 Are you looking? You mentioned communication. Communication. Well, I do shows with people who do electronic voice phenomena and other things that are very unnerving and not easily cannot easily be explained. And I've been absolutely intrigued with that. How much have you looked at?
 
 [02:47:37] Jeffrey Long:  
-Yeah, very little. I sure don't know a whole. My plate is so full with my very busy full time practice and the you know near-death experience, after death communication, out of body experience thing. I just really wouldn't be able to comment much on some of these other phenomena. You know, I've heard of them, of course, and I think they're very important and significant. I'd love to have more time to learn about them, but gosh, Art, I just don't.
+Yeah, very little. I sure don't know a whole. My plate is so full with my very busy full-time practice and the you know near-death experience, after death communication, out of body experience thing. I just really wouldn't be able to comment much on some of these other phenomena. You know, I've heard of them, of course, and I think they're very important and significant. I'd love to have more time to learn about them, but gosh, Art, I just don't.
 
 [02:47:59] Art Bell:  
 Right. Okay. What about follow-ups to NDE patients? Five years, eight years, 10 years down from their experience, what do you find?
