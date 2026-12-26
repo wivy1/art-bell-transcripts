@@ -3061,10 +3061,16 @@ Hello there. What's going on?
 Oh, not a whole lot. I was listening to all this conspiracy stuff on Masonry here tonight, and I've been a Mason for 25 years.
 
 [02:55:48] Art Bell:  
-Bet you're not ninety nine degree though.
+Bet you're not 99th degree, though.
 
 [02:55:50] Caller 44 (Dave):  
-No, just thirty seconds. And look at me, Art. Is people won't stop to think our founding fathers that wrote up the Constitution. Most of them were Masons.
+No, just 32nd.
+
+[02:55:52] Art Bell:  
+Uh-huh.
+
+[02:55:52] Caller 44 (Dave):  
+And what gets me, Art, is people won't stop to think: our founding fathers that wrote up the Constitution, most of them were Masons.
 
 [02:56:01] Art Bell:  
 That's right.

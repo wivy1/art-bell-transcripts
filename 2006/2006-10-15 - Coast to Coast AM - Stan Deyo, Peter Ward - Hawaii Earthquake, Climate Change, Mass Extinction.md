@@ -633,7 +633,13 @@ All right, well, tease me after we do a tease. We're at a break point here. Pete
 I'm Art Bell. My guest is Professor Peter Ward. And Peter, Mark in Lake Worth, Florida, asks an interesting question: What was the air pressure compared with today? I've always wondered if giant pterodactyls needed higher air pressure to stay aloft. What about that?
 
 [01:02:20] Peter Ward:  
-Paradoxically, Art, I think air pressure was lower during the entire Mesozoic than today. Nitrogen doesn't change; oxygen does. So, when oxygen drops from 21% to 10%, the entire atmospheric pressure at sea level also drops. And conversely, when those big bugs were around three hundred billion years ago, it was thicker air.
+Paradoxically, Art, I think air pressure was lower during the entire Mesozoic than today. Nitrogen doesn't change; oxygen does. So, when oxygen drops from 21% to 10%, the entire atmospheric pressure at sea level also drops.
+
+[01:02:37] Art Bell:  
+Ah.
+
+[01:02:37] Peter Ward:  
+And conversely, when those big bugs were around three hundred billion years ago, it was thicker air.
 
 [01:02:43] Art Bell:  
 Okay. Now back to the ELE. That was sort of an acronym for ELE or Extinction Level Event in a movie that I enjoyed, and I'm sure you saw ELE, Extinction Level Event. Could the oxygen level precipitously fall, or would it be one of those things that occurs very slowly over many, many, many millennia, generations, or what?
