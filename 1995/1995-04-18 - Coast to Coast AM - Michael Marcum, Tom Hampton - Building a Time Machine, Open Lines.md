@@ -1007,7 +1007,7 @@ Yeah. And while it was originally, I didn't really just dumping on the porch. I 
 Oops.
 
 [00:36:45] Michael Marcum:  
-Yeah, and any- anyway, ended up getting it all over me too because it splattered, and evidently the, the- anyhow is like got all the back porch.
+Yeah, and anyway, ended up getting it all over me too because it splattered, and evidently the, the- anyhow is like got all the back porch.
 
 Well, anyhow, the shoes that I was wearing at the time also were the shoes I wear to work. Work. And he thought I tracked PCBs into, into where, where he used to work. He thought I tracked them into his plant. Tracked PCBs in his plant.
 

@@ -3036,7 +3036,7 @@ That's true.
 I think that the only thing that this vast majority of people see - we're like a sleeping giant - and I think a very small portion was all it took to throw out a lot of people in Congress a couple of years ago or last year, and it was just a very small percentage of the voting public did that.
 
 [03:07:47] Art Bell:  
-Yeah, but the thing that scares me and that bothers me is it would take in- indeed a very tiny percentage of the people. What are we? 260 million people in America now, right?
+Yeah, but the thing that scares me and that bothers me is it would take indeed a very tiny percentage of the people. What are we? 260 million people in America now, right?
 
 [03:07:59] Caller 52 (Brian):  
 Correct.

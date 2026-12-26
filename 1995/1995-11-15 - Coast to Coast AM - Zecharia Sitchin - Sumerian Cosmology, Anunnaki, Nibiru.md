@@ -272,7 +272,7 @@ I would like to be convinced, but I'm yet to be convinced.
 There is more and more and more of this kind of thing, coming to us, are we being conditioned for what is to come?
 
 [00:30:07] Zecharia Sitchin:  
-Well, what I believe is that some- somebody is scouting us, and this happened the first time that they came here. First, they sent their scouts or their robots. By the way, these are robots. These are not, you know the biological. These are androids. Let's call them. Okay, so what would happen when the Anunnaki themselves come back? That that was your question.
+Well, what I believe is that somebody is scouting us, and this happened the first time that they came here. First, they sent their scouts or their robots. By the way, these are robots. These are not, you know the biological. These are androids. Let's call them. Okay, so what would happen when the Anunnaki themselves come back? That that was your question.
 
 [00:30:37] Art Bell:  
 Yes, sir.

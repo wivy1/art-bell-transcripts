@@ -61,7 +61,7 @@ And in my newest documentary that has just been released, it is Strange Harvest 
 [00:11:28] Art Bell:  
 All right. Good, Linda. Hold on just a moment. We'll be right back to Linda Moulton Howe.
 
-How many of these mutilations or incidents do you think can be attributed to either predators or Satanists, or, in other words, some- something external to what you believe may be involved?
+How many of these mutilations or incidents do you think can be attributed to either predators or Satanists, or, in other words, something external to what you believe may be involved?
 
 [00:11:50] Linda Moulton Howe:  
 Well, I can give you a summary from my first book, An Alien Harvest, in which I did an interview with the head of the Colorado Bureau of Investigation, which would be comparable to the state's FBI or CIA.
@@ -101,7 +101,7 @@ Yo, why don't we do it after the break? It's going to be a little close.
 Right, and just to let people know, this is an interview with a rancher who last Sunday (this is only one week ago) found his 11th animal mutilation, cattle, essentially, on his ranch east of Taos, New Mexico, the 11th since 1993, and he describes, on this tape, how he compares all 11 and his own comments on a similar question: "Why do you think that many people argue it's only predator?" And he gives his own comments as a rancher who has been dealing with this phenomenon now by almost a dozen cases in 18 months.
 
 [00:17:00] Art Bell:  
-So many of these have come to the fore. Linda, has anybody ever been caught? Any- anybody or anything caught doing these?
+So many of these have come to the fore. Linda, has anybody ever been caught? Anybody or anything caught doing these?
 
 [00:17:10] Linda Moulton Howe:  
 Since 1967, in the first reported mutilation of a horse in southern Colorado, there has never, to date, been an arrest and arraignment of an individual anywhere in the world concerning animal mutilation.

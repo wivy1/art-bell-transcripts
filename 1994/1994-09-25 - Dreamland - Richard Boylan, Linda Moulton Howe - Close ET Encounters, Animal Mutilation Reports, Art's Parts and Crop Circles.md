@@ -1109,7 +1109,7 @@ Another question for the doctor is: If these parts have been released as part of
 Yes. Yes, and that let's form a question from that. That was said to me that these parts could be part of something that came from another time frame or even dimension, our future. What sort of credence do you give to those who discuss the possibility that we are being visited from the future, or, or another dimension?
 
 [01:50:55] Richard Boylan:  
-Yeah. Okay. Well, first of all, it was a part of disinformation. That it's hard to know. Any- anything that's put out in the public has probably already been superseded by black budget research and development. I would probably agree with the caller on that.
+Yeah. Okay. Well, first of all, it was a part of disinformation. That it's hard to know. Anything that's put out in the public has probably already been superseded by black budget research and development. I would probably agree with the caller on that.
 
 As for the parts, if they are authentic and if they are off planet in origin, coming from the future from another dimension, people always raise the question about whether the extraterrestrials are merely from other star systems or whether they're from another time, you know, the future or the past, and have time jumped, or whether they are from other dimensions.
 
