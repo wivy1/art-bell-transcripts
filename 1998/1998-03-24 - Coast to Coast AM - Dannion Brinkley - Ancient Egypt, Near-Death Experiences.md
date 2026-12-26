@@ -562,16 +562,34 @@ Very fun to hear. I wish they could be there.
 Well, look forward. I mean, look forward to the conference in Cairo next year.
 
 [00:47:53] Caller 2 (Scott):  
-Yeah, that possibility.
+Yeah, that's a possibility, you know.
 
 [00:47:55] Art Bell:  
 Anyway, do you have another question?
 
 [00:47:56] Caller 2 (Scott):  
-Yeah, the tomb, I guess, in Toshka. Yes. Would did they find any kind of Egyptian writing, or was it completely foreign from?
+Yeah, the tomb, I guess, in Toshka?
+
+[00:48:00] Art Bell:  
+Yes.
+
+[00:48:01] Caller 2 (Scott):  
+Did they find any kind of Egyptian writing, or was it completely foreign from-
 
 [00:48:05] Dannion Brinkley:  
-Well, you know, whenever you hear that stuff, since I wasn't there, Scott, but when they start saying it's writing that predates any writing that they've seen before, and they know they have writings up to around you know eight, maybe nine, ten thousand years, then who knows? Yeah. I know if you go to the if you ever go to Abydos, which I hope everybody out there makes a pilgrimage to Egypt, it's safe. I mean, it's safe in this in the temples of Abydos. You see inscriptions and drawings on walls that could have any. You have to decide for yourself what you're looking at, but it has. I mean, what looks like UFOs and all kinds of things that were that are now present, but were painted five or seven thousand years ago.
+Well, you know, whenever you hear that stuff, since I wasn't there, Scott, but when they start saying it's writing that predates any writing that they've seen before, and they know they have writings up to around you know eight, maybe nine, ten thousand years-
+
+[00:48:21] Caller 2 (Scott):  
+Mm-hmm.
+
+[00:48:22] Dannion Brinkley:  
+Then who knows?
+
+[00:48:23] Caller 2 (Scott):  
+Yeah.
+
+[00:48:23] Dannion Brinkley:  
+I know if you ever go to Abydos, which I hope everybody out there makes a pilgrimage to Egypt, it's safe. I mean, it's safe in this in the temples of Abydos. You see inscriptions and drawings on walls that could have any. You have to decide for yourself what you're looking at, but it has. I mean, what looks like UFOs and all kinds of things that were that are now present, but were painted five or seven thousand years ago.
 
 [00:48:57] Art Bell:  
 I'm sure. I'm sure that if Zahi were confronted directly with pictographs of UFOs, he would say, "Why, yes, the Egyptians had those back then."

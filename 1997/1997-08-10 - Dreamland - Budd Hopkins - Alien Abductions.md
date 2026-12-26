@@ -317,7 +317,25 @@ I want to take one second out and tell everybody that in a few moments there's a
 AM fifteen hundred KSTP. From the Kingdom of Nye, you're hearing Dreamland with Art Bell. To participate in the program, call toll free 1-800-618-8255 1-800-618-8255. First time callers, area code 702-727-1222, or the wildcard line at 702-727-1295. This is the CBC Radio Network.
 
 [00:44:18] Art Bell:  
-That's what it is. I'm Art Bell. My guest is Budd Hopkins, and he'll be back in a moment. Well, we've searched the Naples News website with no luck. If anybody out there has that particular photograph of Bigfoot, I would really appreciate it if you would send it to me at `ArtBell@aol.com` or my diligent webmaster Keith Rowland at Keith R. That's K E I T H R, all lowercase at `primenet.com`. We're trying to get hold of that photograph, Martin. Well, I guess you know when you're getting close because they begin coming after you, as they have come after me, as they have come after Budd Hopkins, and as I guess the whole thing is going to escalate. But Budd, let's turn away from this stupid war that's going on, and let's talk about what's really going on and what's really important. And you, last time you were on the program, I'm trying to remember when it was. It was during the Roswell. During the Roswell business, you told me the story of Witnessed, and how I missed that, I don't know, but it's got to be one of the best documented in all history. Would you be willing? Yeah. Would you be willing to tell that again?
+That's what it is. I'm Art Bell. My guest is Budd Hopkins, and he'll be back in a moment. Well, we've searched the Naples News website with no luck. If anybody out there has that particular photograph of Bigfoot, I would really appreciate it if you would send it to me at `ArtBell@aol.com` or my diligent webmaster Keith Rowland at Keith R. That's K E I T H R, all lowercase at `primenet.com`. We're trying to get hold of that photograph, Martin. Well, I guess you know when you're getting close because they begin coming after you, as they have come after me, as they have come after Budd Hopkins, and as I guess the whole thing is going to escalate. But Budd, let's turn away from this stupid war that's going on, and let's talk about what's really going on and what's really important. And you, last time you were on the program, I'm trying to remember when it was.
+
+[00:45:17] Budd Hopkins:  
+It was during the Roswell-
+
+[00:45:19] Art Bell:  
+During the Roswell business, you told me the story of Witnessed.
+
+[00:45:23] Budd Hopkins:  
+Yeah.
+
+[00:45:23] Art Bell:  
+And how I missed that, I don't know, but it's got to be one of the best documented in all history.
+
+[00:45:29] Budd Hopkins:  
+Absolutely.
+
+[00:45:29] Art Bell:  
+Would you be willing- Yeah. Would you be willing to tell that again?
 
 [00:45:32] Budd Hopkins:  
 I certainly will. But you know, just one final statement on what we were talking about, and that is, Art. I think that the effectiveness of people like you and me and Linda and a number of other people, in presenting this material, presenting the idea that the evidence exists and had better darn well be looked at and taken seriously. That the UFO phenomenon is a real phenomenon, which is altering our basic understanding of the entire universe. Your effectiveness, and I know about the popularity of your program, how many people it reaches. I've just found that my last book, Intruders, is coming out now in mainland China. It's in really ten or eleven or twelve languages. It's now being reissued as a trade paperback, as well as a mass market book, but it's in very strange languages like Romanian, and you would think small countries, Norwegian, etc. But the books have reached out. Of course, Intruders was a mini series on CBS, which has been shown several times, and that reaches millions and millions of people. Your program's enormous listening audience, the success of a number of other books, and the effectiveness of the presentations, I think, is giving the powers that be something to worry about.
@@ -806,13 +824,25 @@ Yeah, he said there had been some hostilities from the aliens, which was one rea
 Give you a response, and then Budd, will I? I would say that what our government cannot control and does not understand, it will not admit exists. That's just a quick one from me. What do you think? Did you hear? Did you read Corso's book? Have you heard Corso? What do you think?
 
 [01:37:50] Budd Hopkins:  
-Incidentally, one quick thing: Allen Hynek used to have a cartoon which he showed, which showed a couple of overweight Air Force generals leaning over the shoulder of a radar operator who was showing these blips on the screen. And he said, "One officer said to the other, 'I don't know.' He said, 'Why don't we shoot one down and see if they're friendly?'" But the thing here is that, as far as hostile we have some cases, especially one that occurred off of Cuba. It was picked up by our listening devices, I believe, NSA operatives, of a couple of Cuban MiGs intercepting a UFO. And when one of them was ordered to, when it got a radar lock on, to fire fires missiles, the plane disintegrated. Which would seem to be, from the point of view of the UFO, a where did that defensive? Yeah. Now,
+Incidentally, one quick thing: Allen Hynek used to have a cartoon which he showed, which showed a couple of overweight Air Force generals leaning over the shoulder of a radar operator who was showing these blips on the screen. And he said, "One officer said to the other, 'I don't know.' He said, 'Why don't we shoot one down and see if they're friendly?'" But the thing here is that, as far as hostile we have some cases, especially one that occurred off of Cuba. It was picked up by our listening devices, I believe, NSA operatives, of a couple of Cuban MiGs intercepting a UFO. And when one of them was ordered to, when it got a radar lock on, to-
+
+[01:38:39] Art Bell:  
+Fire?
+
+[01:38:39] Budd Hopkins:  
+Fire its missiles, the plane disintegrated. Which would seem to be, from the point of view of the UFO, a where did that defensive? Yeah. Now,
 
 [01:38:50] Art Bell:  
 Where did you get that report, Budd?
 
 [01:38:52] Budd Hopkins:  
-Well, this has been widely reprinted in. I believe Tim Good goes into that that case in *Above Top Secret*, but it's a well known case. Now this was all picked up by Spanish speaking American people who listen in on all the radar radio transmissions from Cuba. Now this happened, I believe, in the '70s. It's quite a long time ago. Now this is another very interesting thing. If this were fantasy, if UFOs were product of human fantasy, we would have all kinds of battles. People would be wresting ray guns out of the hands of the aliens. There would be shoot 'em ups, and look at the movies we have, and so on. Yeah, we don't really get those reports. And certainly the UFO occupants seem to have the technology to blow anything out of the sky if they wanted to.
+Well, this has been widely reprinted in. I believe Tim Good goes into that that case in *Above Top Secret*, but it's a well known case. Now this was all picked up by Spanish speaking American people who listen in on all the radar radio transmissions from Cuba. Now this happened, I believe, in the '70s. It's quite a long time ago. Now this is another very interesting thing. If this were fantasy, if UFOs were product of human fantasy, we would have all kinds of battles. People would be wresting ray guns out of the hands of the aliens. There would be-
+
+[01:39:27] Art Bell:  
+Right.
+
+[01:39:28] Budd Hopkins:  
+Shoot 'em ups, and look at the movies we have, and so on. Yeah, we don't really get those reports. And certainly the UFO occupants seem to have the technology to blow anything out of the sky if they wanted to.
 
 [01:39:40] Art Bell:  
 Well, before we leave movies, I've got to ask you. You must have seen Contact.
@@ -827,16 +857,28 @@ What did you think?
 I didn't like it.
 
 [01:39:48] Art Bell:  
-You didn't like?
+You didn't like it?
 
 [01:39:49] Budd Hopkins:  
 No, I didn't. I thought it was long, slow, rather boring, and muddled.
 
 [01:39:59] Art Bell:  
-Really interesting. I interviewed Leonard Nimoy the other day, and he said virtually the same thing.
+Really interesting. I interviewed Leonard Nimoy the other day.
+
+[01:40:03] Budd Hopkins:  
+Uh-huh.
+
+[01:40:03] Art Bell:  
+And he said virtually the same thing.
 
 [01:40:06] Budd Hopkins:  
-Oh, really? Yes. Well, it's. It was certainly not a movie, and this is on the critical level. I think Jodie Foster is a very cool intellectual actress, and when you put a very cool intellectual actress in a very cool intellectual stage screenplay, then it gets really chilly. So I didn't think much of it. What did you think of it, Art?
+Oh, really?
+
+[01:40:06] Art Bell:  
+Yes.
+
+[01:40:08] Budd Hopkins:  
+Well, it's- it was certainly not a movie movie, and this is on the critical level. I think Jodie Foster is a very cool intellectual actress, and when you put a very cool intellectual actress in a very cool intellectual stage screenplay, then it gets really chilly. So I didn't think much of it. What did you think of it, Art?
 
 [01:40:31] Art Bell:  
 I liked it.

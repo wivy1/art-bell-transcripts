@@ -1219,10 +1219,22 @@ Take care. You be well too. All the way from Switzerland. What a world.
 Ah, that's my sweetie. That's Asia. Good, uh, good morning, good evening, good afternoon, wherever you are in the world. And clearly we cover all of it. This is Midnight in the Desert. And you know, maybe I'll just junk the whole idea of guests, and I'll just do Open Lines all the time. It is so much fun. I'm just kidding. Although I may do more of them. I enjoy them so very much.
 
 [01:00:01] Art Bell:  
-Here we go. Sean on Skype. You're on the air. Hi, Sean. Attention, Sean.
+Here we go. Sean on Skype. You're on the air. Hi, Sean. Attention-
+
+[01:00:07] Caller 10 (Sean):  
+Yeah, this-
+
+[01:00:08] Art Bell:  
+Sean.
 
 [01:00:09] Caller 10 (Sean):  
-Is it? Yes. Art Bell?
+Is it?
+
+[01:00:09] Art Bell:  
+Yes.
+
+[01:00:10] Caller 10 (Sean):  
+Art Bell?
 
 [01:00:10] Art Bell:  
 Yes.

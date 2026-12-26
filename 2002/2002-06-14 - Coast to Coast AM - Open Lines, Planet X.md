@@ -1846,13 +1846,25 @@ Well, not so much like we're talking about the end of the world, but you do hear
 Yes,
 
 [01:53:58] Caller 25 (Mary):  
-I think children do too, because they'll be playing sometimes, and they'll come in and they'll say, "You know, I just love to go see heaven." You know, they talk like, "And and I should go to church, but I believe in God dearly. I just don't. Sometimes when we go to church, we get caught up in all the political stuff within the church.
+I think children do too, because they'll be playing sometimes, and they'll come in and they'll say, "You know, I'd just love to go see heaven." You know, they talk like- And I should go to church, but I believe in God dearly. I just don't. Sometimes when we go to church, we get caught up in all the political stuff within the church.
 
 [01:54:19] Art Bell:  
 A lot of that.
 
 [01:54:20] Caller 25 (Mary):  
-I rather do that at my home, pray to God, and you know, I believe in Jesus, but I just I don't go to church like I should. So I don't know where they got the. I talk to them about heaven and angels, and you know where people go when they don't see them no more. So I don't know if it's because of that, or and they say it like at least once a week. They'll be playing, and all of a sudden they'll say, "Is it time to go to heaven? Right. Right. And and it's just instinctively I try not to think about Planet X too much, but it is there.
+I rather do that at my home, pray to God, and you know, I believe in Jesus, but I just I don't go to church like I should. So I don't know where they got the. I talk to them about heaven and angels, and you know where people go when they don't see them no more. So I don't know if it's because of that, or and they say it like at least once a week. They'll be playing, and all of a sudden they'll say, "Is it time to go to heaven?"
+
+[01:54:45] Art Bell:  
+Right.
+
+[01:54:45] Caller 25 (Mary):  
+You know?
+
+[01:54:46] Art Bell:  
+Right.
+
+[01:54:46] Caller 25 (Mary):  
+And it's just instinctively I try not to think about Planet X too much, but it is there.
 
 [01:54:53] Art Bell:  
 And it well something's there now. Keith has not yet found the right article. There was an article on a mass they found outside, just outside where we are, our solar system. And and so Keith, you haven't found the right article yet. Whoever has that article, would you please email it to Keith? We had it up, oh gosh, several times in the past six months, and apparently Keith hasn't found the right one yet. So if anybody has that particular ABC article, I'd very much appreciate it if you'd send it to webmaster at `artbell.com`. That's webmaster at `artbell.com`. And it's not-it's not the article about the Earth-like possibility planet, the star system like ours. That's the one he's got up there right now. There was another ABC article about something they found just outside our system, sort of lurking. In the way these people are talking about Planet X, and I remember that article because we brought it back about two or three times. Seems so incredible. Wildcard line, you're on the air. Hello.
@@ -2466,10 +2478,16 @@ Hi, Mr. Bell. It's a pleasure to speak with you.
 And with you.
 
 [02:18:35] Caller 33:  
-I'm afraid I have something rather harsh to say to the Pollyanna woman that called in a little while ago.
+I'm afraid I have something rather harsh to say to the Pollyanna woman that called in a little while ago, telling-
 
 [02:18:42] Art Bell:  
-Oh, that was the lady who was really nice. She said she would pack a backpack and start walking across the countryside, telling people would be okay. Right? Yeah. What would we want to say to her?
+Oh, that was the lady who was really nice. She said she would pack a backpack and start walking across the countryside, telling people would be okay. Right?
+
+[02:18:50] Caller 33:  
+Yeah.
+
+[02:18:50] Art Bell:  
+Yeah. What would we want to say to her?
 
 [02:18:51] Caller 33:  
 I have to say to her, I think she'll last between five and ten minutes before she's gang raped and killed.

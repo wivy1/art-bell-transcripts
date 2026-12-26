@@ -524,7 +524,31 @@ Yes.
 And that's a very beautiful thing.
 
 [00:37:46] Art Bell:  
-Well, not many people are willing or able to be fair to them. I mean, yeah, if you live in the middle of a city now, for example, there just simply is not the time. Yeah. There's not the atmosphere. You're just not able to do it. So you're in a very unique position, Teresa. There you are in the middle of nowhere on an island. And we'll talk a little more about that in a moment. Teresa, stand by. We're at the top of the hour, and we'll be right back. All right? Yeah. All right, stay right there. This, of course, is CBC. Listen to what she's saying carefully. It is if you just slow down and check it out a little bit. We'll be right back.
+Well, not many people are willing or able to be fair to them. I mean-
+
+[00:37:51] Teresa Martino:  
+Yeah.
+
+[00:37:52] Art Bell:  
+If you-
+
+[00:37:52] Teresa Martino:  
+Right.
+
+[00:37:52] Art Bell:  
+Live in the middle of a city now, for example, there just simply is not the time.
+
+[00:37:57] Teresa Martino:  
+Yeah.
+
+[00:37:58] Art Bell:  
+There's not the atmosphere. You're just not able to do it. So you're in a very unique position, Teresa. There you are in the middle of nowhere on an island. And we'll talk a little more about that in a moment. Teresa, stand by. We're at the top of the hour, and we'll be right back. All right?
+
+[00:38:15] Teresa Martino:  
+'Kay. Yeah.
+
+[00:38:16] Art Bell:  
+All right, stay right there. This, of course, is CBC. Listen to what she's saying carefully. It is if you just slow down and check it out a little bit. We'll be right back.
 
 [00:39:16] Ross Mitchell (recording):  
 Call Art Bell toll free, west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
@@ -1166,13 +1190,19 @@ Well, listen, it surely has been a pleasure.
 Well, it's been a pleasure talking to you.
 
 [01:18:25] Art Bell:  
-And again, your book, The Wolf, The Woman, The Wilderness, is. I didn't even ask you how much it is. How much is?
+And again, your book, The Wolf, The Woman, The Wilderness, is- I didn't even ask you how much it is. How much is-
 
 [01:18:34] Teresa Martino:  
 It is fourteen ninety five.
 
 [01:18:37] Art Bell:  
-Fourteen ninety five. Really reasonable, folks. Area code five zero three six nine two two, one one. Correct? Yeah. Teresa, we will do it again sometime. We didn't have enough time. I thank you and good luck with your wolves.
+Fourteen ninety five. Really reasonable, folks. Area code 503-695-2211. Correct?
+
+[01:18:48] Teresa Martino:  
+Yeah.
+
+[01:18:49] Art Bell:  
+Teresa, we will do it again sometime. We didn't have enough time. I thank you and good luck with your wolves.
 
 [01:18:58] Teresa Martino:  
 Well, thank you, Art.

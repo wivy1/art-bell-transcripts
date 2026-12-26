@@ -926,13 +926,13 @@ Or more likely, the dog's not going to come out in working condition.
 Exactly.
 
 [01:00:14] Art Bell:  
-You can almost mentally picture it tumbling through the. Well, it's too awful to even talk about. It
+You can almost mentally picture it tumbling through the- Well, it's too awful to even talk about.
 
 [01:00:19] Richard Roeper:  
-Really is,
+It really is, isn't it?
 
 [01:00:21] Art Bell:  
-Isn't it? Yeah. So that that one's zeroed out.
+Yeah. So that one's zeroed out.
 
 [01:00:23] Richard Roeper:  
 I've been told by many people that they swear that they know somebody that happened to, and I just have a standing offer. I said, you know what, you you bring all the principals in this story, you know, in to meet me, and I'll write the story up. And then, of course, the person who supposedly happened to just vaporizes.
@@ -2520,13 +2520,19 @@ Really?
 Yeah. It's very interesting.
 
 [02:26:58] Art Bell:  
-Well, I guess you're going to run into all of it out there because people have really strange motives. I mean, for another thing, aren't you a little bit afraid of? Here you are. I mean, you tell people basically where you are, right?
+Well, I guess you're going to run into all of it out there because people have really strange motives. I mean, for another thing, aren't you a little bit afraid of- Here you are. I mean, you tell people basically where you are, right?
 
 [02:27:11] Chad Martin:  
-When I look-when I go there? Yeah. I usually I just tell people I'm going to the desert and there's a phone booth, but no one I really never took anybody except.
+When I look-when I go there?
+
+[02:27:13] Art Bell:  
+Yeah.
+
+[02:27:14] Chad Martin:  
+I usually- I just tell people I'm going to the desert and there's a phone booth, but no one I really never took anybody except-
 
 [02:27:20] Art Bell:  
-No, no, no. I mean, when when somebody calls you on the phone and they say, “I’ve heard this is a phone booth out in the middle of the desert, out in the middle of nowhere. Where is it really?” You tell them, right?
+No, no, no. I mean, when somebody calls you on the phone and they say, “I’ve heard this is a phone booth out in the middle of the desert, out in the middle of nowhere. Where is it really?” You tell them, right?
 
 [02:27:29] Chad Martin:  
 Oh yes, I describe the surroundings, and they're just blown away.
@@ -2547,19 +2553,37 @@ Three guys from New York City called me two days before New Year's Eve, and they
 What? What? You mean they actually came out?
 
 [02:28:36] Chad Martin:  
-Art, they came out. I was standing on the phone talking to how Germany or something, and this little Willy Jeep comes up, and this guy opens the door and says, "Are you Chad?" I said, "Yeah." He goes, "I'm Nick from New York. I talked to you the day before yesterday." He goes, "Well, a bit." And I tell Art, it was amazing because I started to worry because no one knew no one knew each other, and we were miles from any kind of help. And I'm thinking, there's alcohol. It's New Year's Eve. What if there's a personality clash here? Yeah. What What is going to happen? And you know what? No worries. That phone booth seems to only draw a certain type of person. I figured that out out of everybody that's passed my way up there.
+Art, they came out. I was standing on the phone talking to how Germany or something, and this little Willy Jeep comes up, and this guy opens the door and says, "Are you Chad?" I said, "Yeah." He goes, "I'm Nick from New York. I talked to you the day before yesterday." He goes, "Well, I did." And I'll tell you, Art, it was amazing because I started to worry because no one knew no one knew each other, and we were miles from any kind of help. And I'm thinking, there's alcohol. It's New Year's Eve. What if there's a personality clash here?
+
+[02:29:03] Art Bell:  
+Yeah.
+
+[02:29:03] Chad Martin:  
+What- what is going to happen? And you know what? No worries. That phone booth seems to only draw a certain type of person. I figured that out out of everybody that's passed my way up there.
 
 [02:29:15] Art Bell:  
-Mean, it's like there's a profile for a person
+You mean it's like there's a profile for a person who-
 
 [02:29:16] Chad Martin:  
-Who they are extremely cool, laid back. Respect the landscape, the booth, what's going on with it. Respect the overseas callers. Don't be a jerk to them. You know, be a good American. Exactly.
+They are extremely cool, laid back. Respect the landscape, the booth, what's going on with it. Respect the overseas callers. Don't be a jerk to them, you know.
+
+[02:29:28] Art Bell:  
+Be a good American.
+
+[02:29:29] Chad Martin:  
+Exactly.
 
 [02:29:29] Art Bell:  
-Be a.
+Be a-
 
 [02:29:30] Chad Martin:  
-Even though Art, these guys from Iran. Ooh, let me tell you something about this. You got culture on your end. I can't even say the word on radio, but there's this. Ooh, this guy, he gets me all the time, and I don't let him get me riled on the phone. But sometimes I'm getting a little sick of him. I don't know how he gets through so many times, but he tells me all these nasty things about my mother. And in the background, I hear these guys screaming, "Down with America! Down with America!"
+Even though Art, these guys from Iran. Ooh, let me tell you something about this.
+
+[02:29:33] Art Bell:  
+You got calls from Iran?
+
+[02:29:34] Chad Martin:  
+There's this- I can't even say the word on radio, but there's this. Ooh, this guy, he gets me all the time, and I don't let him get me riled on the phone. But sometimes I'm getting a little sick of him. I don't know how he gets through so many times, but he tells me all these nasty things about my mother. And in the background, I hear these guys screaming, "Down with America! Down with America!"
 
 [02:29:52] Art Bell:  
 He insults you?

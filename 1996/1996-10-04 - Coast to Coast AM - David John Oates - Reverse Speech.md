@@ -895,10 +895,28 @@ Yeah, and it's an interesting reversal because he says deny the habits. The impl
 Would you say that President Clinton is fertile reverse speech ground?
 
 [00:56:52] David John Oates:  
-Oh, he's incredible. I've got hundreds of examples on Bill Clinton. He's a very complex character.
+Oh, he's incredible. I've got hundreds of examples on Bill Clinton. He's a very complex character, you know.
 
 [00:57:01] Art Bell:  
-Oh, he is indeed. David, we're at the bottom of the hour. Crank out some more of the best of Bill Clinton, and we'll do that when we come back. All right? Yes. Would you please ask David to explain to us where we can get the equipment to play tapes backwards? Do we? What do we ask for? How do we do it?
+Oh, he is indeed.
+
+[00:57:02] David John Oates:  
+Yeah.
+
+[00:57:02] Art Bell:  
+David, we're at the bottom of the hour.
+
+[00:57:04] David John Oates:  
+Right.
+
+[00:57:04] Art Bell:  
+Crank out some more of the best of Bill Clinton, and we'll do that when we come back. All right?
+
+[00:57:08] David John Oates:  
+Yes.
+
+[00:57:09] Art Bell:  
+Would you please ask David to explain to us where we can get the equipment to play tapes backwards? Do we? What do we ask for? How do we do it?
 
 [00:57:17] David John Oates:  
 You need to call my office at 619-732-3097. We're currently out of stock, but we have a back load of orders. We'll have new stock in two or three weeks. They need to call in now and pre-order them.

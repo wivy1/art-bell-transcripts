@@ -867,7 +867,13 @@ Oh, thank you, thank you, Art. I have two quick questions, and I'll listen to th
 All right, John.
 
 [01:24:43] John Lear:  
-The first one was about abductees, and what was the question? Oh, the experience. Is any of them affected? Yeah. First of all, I don't think they leave Earth. Some of them go maybe a short ways out, but most of them is done relatively close here. Yes, they do suffer ill effects. Some of them are quite traumatized by the experience. That's why they form these encounter groups where they can talk to others who have had the same experience. Budd Hopkins is quite active in those type of groups where they try to help people who have been traumatized by this.
+The first one was about abductees, and what was the question? Oh, the experience. Any ill effects?
+
+[01:24:50] Art Bell:  
+Yeah.
+
+[01:24:51] John Lear:  
+First of all, I don't think they leave Earth. Some of them go maybe a short ways out, but most of them is done relatively close here. Yes, they do suffer ill effects. Some of them are quite traumatized by the experience. That's why they form these encounter groups where they can talk to others who have had the same experience. Budd Hopkins is quite active in those type of groups where they try to help people who have been traumatized by this.
 
 [01:25:17] Art Bell:  
 Oh right, John. Did you see the one of the sightings? The fellow had the returning red marks on his belly.
@@ -1532,13 +1538,13 @@ No.
 Absolutely not. I'll make a bet on it right now. Absolutely not.
 
 [02:17:03] Art Bell:  
-So what was it that these?
+So what was it that these scien-
 
 [02:17:05] Bob Lazar:  
 Talking about a power source.
 
 [02:17:06] Art Bell:  
-What was it? Yeah. What was it that these scientists came up with that caused the bubbling and the heating and the you know the apparent creation of energy? Any idea what it was?
+What was it- yeah. What was it that these scientists came up with that caused the bubbling and the heating and the you know the apparent creation of energy? Any idea what it was?
 
 [02:17:16] Bob Lazar:  
 I'm sticking with Los Alamos's explanation was essentially an electrochemical reaction that took place. Did fusion occur? No. There was far far too many experiments done that supposedly duplicate experiments and I mean these yielded no results at all. And the physics behind it don't make any sense either.

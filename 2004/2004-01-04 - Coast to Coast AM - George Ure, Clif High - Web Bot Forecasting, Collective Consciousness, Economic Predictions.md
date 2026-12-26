@@ -1322,13 +1322,19 @@ So, have either one of you become rich in the market using predictions made with
 Only because in my own case, I bought gold like crazy at two sixty.
 
 [01:21:46] Art Bell:  
-Oh,
+Oh.
 
 [01:21:47] George Ure:  
-Probably the original work.
+Following the original work.
 
 [01:21:48] Art Bell:  
-Based on what you saw as an output, right? Right. Then at two sixty, it's over four hundred now. Well, gee, you're doing very well. Okay, that was one big question. Now we'll proceed into the, I don't know the, I guess the the heart of what's coming because they will have predictions for us based on what they know.
+Based on what you saw as an output, right?
+
+[01:21:51] George Ure:  
+Right.
+
+[01:21:51] Art Bell:  
+Well then, at two sixty, it's over four hundred now. Well, gee, you're doing very well. Okay, that was one big question. Now we'll proceed into the, I don't know the, I guess the the heart of what's coming because they will have predictions for us based on what they know.
 
 [01:22:29] Unknown Speaker 1:  
 Once upon a time, did one thousand times before?
