@@ -634,7 +634,7 @@ That's quite a few.
 Yeah, and I found about another 170 that I thought are all in favor of the Talmud of Jmmanuel being genuine rather than the Gospel of Matthew.
 
 [00:50:37] Art Bell:  
-Now, when you did your research, Jim, were you, I, you know, there are various ways of setting out to prove something one way or the other, and I'm wondering whether you were sort of trying to prove that the the Talmud of Jmmanuel was authentic and picked out each example that would give credence to that argument, or were you a subjective- objective, rather, as you did it, picking out things on both sides and, in fact, compiling a positive-negative list?
+Now, when you did your research, Jim, were you, I, you know, there are various ways of setting out to prove something one way or the other, and I'm wondering whether you were sort of trying to prove that the Talmud of Jmmanuel was authentic and picked out each example that would give credence to that argument, or were you a subjective- objective, rather, as you did it, picking out things on both sides and, in fact, compiling a positive-negative list?
 
 [00:51:13] James W. Deardorff:  
 No, I was mostly on the positive side because you'd have to be fully interested in it and pretty well convinced in advance that it couldn't be a hoax before you'd want to retire early from a successful career and then spend years looking into this.
@@ -1027,7 +1027,7 @@ Hi. Good evening, Arthur. This is Jim in St. Louis.
 Hello, Jim.
 
 [01:15:59] Caller 8 (Jim):  
-Professor Deardorff, thanks for doing the show. Most interesting discussion. My question for you was, I'd like for you to tell me what you know about the First Council of Nicaea and the editing process that the Bible went through, specifically regarding the the Talmud's teachings of reincarnation and reincarnation and what is your opinion as to the reasons that these men might have chosen to cut these, cut certain things out of the Bible, whereas just take it at face value, take it for what what it originally was.
+Professor Deardorff, thanks for doing the show. Most interesting discussion. My question for you was, I'd like for you to tell me what you know about the First Council of Nicaea and the editing process that the Bible went through, specifically regarding the Talmud's teachings of reincarnation and reincarnation and what is your opinion as to the reasons that these men might have chosen to cut these, cut certain things out of the Bible, whereas just take it at face value, take it for what what it originally was.
 
 [01:16:44] Art Bell:  
 All right. Thank you. That's an interesting question.

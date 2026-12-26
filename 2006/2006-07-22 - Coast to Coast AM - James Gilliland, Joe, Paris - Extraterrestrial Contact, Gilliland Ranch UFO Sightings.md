@@ -418,7 +418,7 @@ Yeah, I was actually returned to the body, and there was a lifeguard that pulled
 Boy, all right. Following this NDE, when did the first contacts actually begin? How quickly?
 
 [01:04:39] James Gilliland:  
-Well, what what happened is what I didn't know is I had contacts ever since I was a child, but I didn't know what they were. And I got very involved in the material world and pretty much put all that behind me. And you know, was in doing commercial real estate. Actually, I had my own office and people working for me. And then I had the NDE, and I just walked away from everything and went up into the forest. But the contacts have been going on ever since I was a child. But I didn't truly understand the nature of the contacts until after after the NDE. They all started becoming very clear.
+Well, what what happened is what I didn't know is I had contacts ever since I was a child, but I didn't know what they were. And I got very involved in the material world and pretty much put all that behind me. And you know, was in doing commercial real estate. Actually, I had my own office and people working for me. And then I had the NDE, and I just walked away from everything and went up into the forest. But the contacts have been going on ever since I was a child. But I didn't truly understand the nature of the contacts until after the NDE. They all started becoming very clear.
 
 [01:05:14] Art Bell:  
 All right. Well, help me understand that. As a child, you say you went through contacts. What do you mean? In other words, you were talking with somebody, or you were getting information in some way, and you simply did not understand that it was coming from elsewhere, or what?

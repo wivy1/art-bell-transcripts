@@ -842,7 +842,7 @@ All right, I've got Professor Brown, as you know, on the line. I'm sure you've b
 Oh yes.
 
 [01:26:44] Art Bell:  
-The professor says he has checked with one of the the big astronomical universities, and they have confirmed that whatever the hell this is, it really is there, and it appears to be very evenly lit, which it should not be.
+The professor says he has checked with one of the big astronomical universities, and they have confirmed that whatever the hell this is, it really is there, and it appears to be very evenly lit, which it should not be.
 
 [01:27:01] Chuck Shramek:  
 That's what I noticed about it.

@@ -1322,7 +1322,7 @@ Pardon me.
 I saw these maps today, but could you tell where is the safe safe areas areas in that?
 
 [01:37:53] Lori Toye:  
-Well, there is an area outlined, and it's north of what after after the times of changes is known as Unity Lake, because all of the lakes sort of flood together and form one huge lake. I'm talking about the Great Lakes. It's quite interesting. There is another protected area that is going to exist after the time that during and after the time of changes. That's in British Columbia, and looks like a part of it is in Alberta. But it's best, really, if you know to observe the changes for Canada. If you want to get up on my website, I've outlined them all under the Canadian prophecies and described them very thoroughly there.
+Well, there is an area outlined, and it's north of what after the times of changes is known as Unity Lake, because all of the lakes sort of flood together and form one huge lake. I'm talking about the Great Lakes. It's quite interesting. There is another protected area that is going to exist after the time that during and after the time of changes. That's in British Columbia, and looks like a part of it is in Alberta. But it's best, really, if you know to observe the changes for Canada. If you want to get up on my website, I've outlined them all under the Canadian prophecies and described them very thoroughly there.
 
 [01:38:40] Art Bell:  
 Well, let me tell you, and let's advise the people again. I'm trying to get back into your website, and I can't make it.

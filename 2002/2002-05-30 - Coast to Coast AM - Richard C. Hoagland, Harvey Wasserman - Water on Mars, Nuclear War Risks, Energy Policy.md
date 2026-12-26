@@ -837,7 +837,7 @@ You sure you got it right, Art?
 [00:44:12] Art Bell:  
 Yeah. Okay. All right. Good. We've got an awful lot to talk about, Harvey. But before we get into the things that I know you and I probably are going to chat about for the lion's share of the evening, we have a situation where India and Pakistan are on the verge of nuclear war, in all probability, war, and it would certainly go nuclear very quickly. I think everybody knows that. Americans are being we're planning to evacuate Americans if necessary from Pakistan, Afghanistan, the or to Afghanistan perhaps from Pakistan. Who knows? Or even further away, maybe even home, because there might be a nuclear exchange. We've got Rumsfeld on the way over to try and broker. I'm sure some kind of let's not do this kind of deal. And and you know when he made a comment to reporters that not to attach too much importance to this trip, which I thought was really well, don't go.
 
-So I wondered if you had any comments. They're saying let's see, twelve between nine and twelve million people would die, another two to seven million would be injured, and then we would have to go in the U.S. We would have to go in and clean up the nuclear mess after after they were done.
+So I wondered if you had any comments. They're saying let's see, twelve between nine and twelve million people would die, another two to seven million would be injured, and then we would have to go in the U.S. We would have to go in and clean up the nuclear mess after they were done.
 
 [00:45:34] Harvey Wasserman:  
 Yeah, well, you know that we is a little suggestive. I mean, the tragedy is that you know Americans can be evacuated from the the that area, but we can't evacuate Americans from America. I mean, the radiation from Chernobyl, which was of one nuclear plant operated only four years, didn't have that much radiation in it. Really, got to the west coast of California in 10 days, and was tracked all the way across the United States. And there are those who believe that we had serious casualties.
@@ -1593,7 +1593,7 @@ No, you you you. Really, we're in a huge transition here.
 Even if it's quadrupling every year, still it's got. When you talk about economies, the oil economy, it's got a long way to go, Harvey.
 
 [01:38:47] Harvey Wasserman:  
-It does, but you have to remember also that there are political dimensions to this, and we are not going to continue to be dependent on the Middle East politically. We can't sustain it militarily. It's extremely expensive, and you wind up with situations, you know, with crazy people flying airplanes into into World Trade Centers. I mean, we're not going to have the political. Well, we're
+It does, but you have to remember also that there are political dimensions to this, and we are not going to continue to be dependent on the Middle East politically. We can't sustain it militarily. It's extremely expensive, and you wind up with situations, you know, with crazy people flying airplanes into World Trade Centers. I mean, we're not going to have the political. Well, we're
 
 [01:39:10] Art Bell:  
 We're kissing the butts of the Saudis who hate our guts right now.
@@ -2130,7 +2130,7 @@ See now, here's one thing. Here's one thing where you're going to be
 Caller. Caller, he's probably right about that. In other words, I'll bet too that you don't see another nuclear plant built.
 
 [02:09:54] Caller 1 (Brian):  
-Well, why do you think so much money is being put into into plant life extensions? Well, that's why.
+Well, why do you think so much money is being put into plant life extensions? Well, that's why.
 
 [02:10:00] Harvey Wasserman:  
 That's because they know no one's going to build any new ones.

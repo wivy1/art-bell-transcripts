@@ -843,7 +843,7 @@ Right. So I think that where we're headed is setting aside a lot of these prejud
 Sure.
 
 [01:24:28] Larry Dossey:  
-You know, currently one of the the favorite darling terms is what's called subtle energy. There isn't any evidence, any empirical evidence that I know of, that any sort of energy, subtle or otherwise, bridges any sort of distance between people.
+You know, currently one of the favorite darling terms is what's called subtle energy. There isn't any evidence, any empirical evidence that I know of, that any sort of energy, subtle or otherwise, bridges any sort of distance between people.
 
 [01:24:46] Art Bell:  
 So, so in other words, if we're trying to use traditional laws of science and physics to try and explain, for example, mental telepathy,

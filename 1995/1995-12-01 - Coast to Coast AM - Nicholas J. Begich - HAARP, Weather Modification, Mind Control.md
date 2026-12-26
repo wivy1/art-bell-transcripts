@@ -545,7 +545,7 @@ Well, you know, these ionospheric heaters have been operating. I mean, they have
 Really.
 
 [01:12:26] Nicholas J. Begich:  
-And then you look at the five transmitters in the former Soviet Union. You look at there's antenna arrays scattered throughout throughout the world, and the and in fact in the research it shows clearly that they can create what what amounts to an artificial magnetic storm. I mean that's exactly what they can create. Wow. The difference is it's controllable, so they can again for for knocking out communications deliberately only by being able to pump huge amounts of energy and being able to manipulate that energy in such a way that in fact they could shut down everyone's communication.
+And then you look at the five transmitters in the former Soviet Union. You look at there's antenna arrays scattered throughout the world, and the and in fact in the research it shows clearly that they can create what what amounts to an artificial magnetic storm. I mean that's exactly what they can create. Wow. The difference is it's controllable, so they can again for for knocking out communications deliberately only by being able to pump huge amounts of energy and being able to manipulate that energy in such a way that in fact they could shut down everyone's communication.
 
 [01:13:04] Art Bell:  
 All right, so they can do that at the power levels they're playing with presently, but you're saying that when it gets to the higher power levels they can create an EMP, an electromagnetic pulse similar to that produced by the detonation of a nuclear device, without the detonation of a nuclear device, and that could literally destroy computers everywhere in the targeted area.
@@ -1314,7 +1314,7 @@ Yes, indeed.
 With input, and I'm sure you want input from other people.
 
 [02:26:25] Nicholas J. Begich:  
-You bet. If people call that number and and get our mailing address off off of that message message system, we sure would like to hear from you. If you have something out there that you believe we need to know about, we sure would like to have it, and we'll get it out to the American people.
+You bet. If people call that number and and get our mailing address off of that message message system, we sure would like to hear from you. If you have something out there that you believe we need to know about, we sure would like to have it, and we'll get it out to the American people.
 
 [02:26:38] Art Bell:  
 Doctor Begich, it has been a pleasure. Thank you.

@@ -211,7 +211,7 @@ Khrushchev kept timing his international promenades, you know, to coincide with 
 I'm old enough to remember Sputnik Day. You know the beep beep beep thing that sent chills up the back of all Americans.
 
 [00:18:38] Richard C. Hoagland:  
-Well, on July 20th, 1965, the spacecraft I'm about to talk about, unmanned Soviet spacecraft Zond 3, and there's a whole rather remarkable discussion about Zond three we could get into if we want to later on in the morning. Was sent to the moon rather suddenly and abruptly by the Soviets. It was not supposed to go anywhere. It in fact was supposed to sit and wait patiently for two years so they could send it to Mars. Suddenly, in July of '65, the the Soviets got a bee up their bonnet. You like that?
+Well, on July 20th, 1965, the spacecraft I'm about to talk about, unmanned Soviet spacecraft Zond 3, and there's a whole rather remarkable discussion about Zond three we could get into if we want to later on in the morning. Was sent to the moon rather suddenly and abruptly by the Soviets. It was not supposed to go anywhere. It in fact was supposed to sit and wait patiently for two years so they could send it to Mars. Suddenly, in July of '65, the Soviets got a bee up their bonnet. You like that?
 
 [00:19:12] Art Bell:  
 I do.

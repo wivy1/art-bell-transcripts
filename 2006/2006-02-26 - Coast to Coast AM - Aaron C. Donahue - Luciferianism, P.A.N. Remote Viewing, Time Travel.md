@@ -1889,7 +1889,7 @@ Do you remember me?
 First time caller line, your turn with Aaron Donahue.
 
 [02:14:38] Caller 15:  
-Hey, yeah, I was wondering how Lucifer relates to like the the Olympian creation tale with Uranus, like the god of the sky, who came and made it with Gaia, because it sounds very similar to me.
+Hey, yeah, I was wondering how Lucifer relates to like the Olympian creation tale with Uranus, like the god of the sky, who came and made it with Gaia, because it sounds very similar to me.
 
 [02:14:51] Art Bell:  
 It does.

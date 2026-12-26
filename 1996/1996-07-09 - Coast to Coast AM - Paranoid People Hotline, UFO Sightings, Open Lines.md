@@ -2771,7 +2771,7 @@ Right. I know that.
 So,
 
 [02:05:50] Caller 35:  
-But but the thing that I saw, the engine that I saw, was a Pratt and Whitney engine that that blew up. But it didn't. You see, it shot this streak. It didn't go towards the cab section. It shot out over over a residential area.
+But but the thing that I saw, the engine that I saw, was a Pratt and Whitney engine that that blew up. But it didn't. You see, it shot this streak. It didn't go towards the cab section. It shot out over a residential area.
 
 [02:06:04] Art Bell:  
 All right, we're giving you an an A plus then on your prediction. So the next time you have one, you need to call us immediately.

@@ -2772,7 +2772,7 @@ Put in a nutshell, yeah. Put in a nutshell, you are supporting isolationism.
 [03:01:55] Caller 33 (Mike):  
 Well, okay. For purposes of this discussion right now, I'm going to say yes, I am. Okay. Well, I think it's fair. I'd like to modify that sometime, but we probably don't have the time.
 
-But, but I agree with the basic principle that if you've got a one-factory town and you move that factory into, into Indonesia, you're going to have social problems in that town in no time, and that's the point Buchanan makes.
+But, but I agree with the basic principle that if you've got a one-factory town and you move that factory into Indonesia, you're going to have social problems in that town in no time, and that's the point Buchanan makes.
 
 [03:02:18] Art Bell:  
 All right, you, now, as president, all right? For a second-

@@ -1614,7 +1614,7 @@ I've had problems deciding which I would do. Actually, I probably wouldn't would
 Has it driven either one of you to begin to get into the whole UFO thing and investigate and do read, you know, get pick up books and read people and that sort of thing?
 
 [01:34:09] Mike Rogers:  
-Since the movie, I've gotten into into it where I didn't before, and I think Travis kind of the same way, reading more and understanding a little more about the entire subject. But that's something that occurred more or less as a result of the movie and an increased amount of interviews and whatnot. But. Would
+Since the movie, I've gotten into it where I didn't before, and I think Travis kind of the same way, reading more and understanding a little more about the entire subject. But that's something that occurred more or less as a result of the movie and an increased amount of interviews and whatnot. But. Would
 
 [01:34:31] Art Bell:  
 Would would both of you like for it to come to some conclusion? In other words, for some craft to come back and for you to then understand exactly what happened and what it means in a larger scheme of things?

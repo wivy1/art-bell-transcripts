@@ -553,7 +553,7 @@ Yes.
 And the other into a landmass, which will, whatever landmass it hits, essentially what, split it?
 
 [00:47:32] Larry Wilson:  
-Bring, bring so much devastation to the continent that it will that it in many places will be totally vacant of of life.
+Bring, bring so much devastation to the continent that it will that it in many places will be totally vacant of life.
 
 [00:47:43] Art Bell:  
 Vacant of life. And you believe this is going to occur prior to the year 2000, in other words, soon.

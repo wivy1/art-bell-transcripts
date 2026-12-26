@@ -896,7 +896,7 @@ I mean, a billion dollars a day of black gold. That black gold is being spent to
 It is. So go ahead.
 
 [01:33:33] Craig Winn:  
-Okay, let me read the the definition right out of the the Koran. It's 80% of the mosques in America, in fact, in the free world, are built by the. the Fahd family in Saudi Arabia. So this definition that I'm going to read is out of the Quran that the Fahd family not only translated but is in all of the mosques in the Western world.
+Okay, let me read the definition right out of the Koran. It's 80% of the mosques in America, in fact, in the free world, are built by the. the Fahd family in Saudi Arabia. So this definition that I'm going to read is out of the Quran that the Fahd family not only translated but is in all of the mosques in the Western world.
 
 [01:33:58] Art Bell:  
 All right.

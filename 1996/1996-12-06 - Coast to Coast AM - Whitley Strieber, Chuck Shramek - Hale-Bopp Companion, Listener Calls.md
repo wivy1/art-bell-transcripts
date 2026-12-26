@@ -964,7 +964,7 @@ All right, caller. I I am. I also I think like this information is like very imp
 All right. Well, I don't. I don't think that they're doing this in some great conspiratorial way.
 
 [01:07:40] Whitley Strieber:  
-No, I don't. I would agree with you there. I think it's all very explainable. You don't have to get into into conspiracy theories to explain it. It's more sociological than it is conspiratorial.
+No, I don't. I would agree with you there. I think it's all very explainable. You don't have to get into conspiracy theories to explain it. It's more sociological than it is conspiratorial.
 
 [01:07:51] Art Bell:  
 Precisely. Precisely. East of the Rockies, you're on the air with Whitley Strieber and Art Bell. Hi.

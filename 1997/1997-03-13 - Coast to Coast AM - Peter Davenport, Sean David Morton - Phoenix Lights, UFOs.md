@@ -1131,7 +1131,7 @@ Yeah, the Dogon tribe.
 Right.
 
 [02:19:07] Sean David Morton:  
-Yeah, we did a I did a story on them a long time ago. The relations are is that the the Dogons for thousands of years have known that Sirius was a binary star. They have all of their festivals are related to a cycle of I think it's thirty-one and a half years, which is the exact rotation of Sirius A around Sirius B. They talk about the black races is actually coming from Sirius B, and the red race is coming from Sirius A. I mean, they knew a great deal about Sirius until we actually even discovered that Sirius was a binary star with the Palomar scopes in the 1940s.
+Yeah, we did a I did a story on them a long time ago. The relations are is that the Dogons for thousands of years have known that Sirius was a binary star. They have all of their festivals are related to a cycle of I think it's thirty-one and a half years, which is the exact rotation of Sirius A around Sirius B. They talk about the black races is actually coming from Sirius B, and the red race is coming from Sirius A. I mean, they knew a great deal about Sirius until we actually even discovered that Sirius was a binary star with the Palomar scopes in the 1940s.
 
 [02:19:42] Caller 2 (John):  
 Okay. Also, in your future world, does cloning play a part?

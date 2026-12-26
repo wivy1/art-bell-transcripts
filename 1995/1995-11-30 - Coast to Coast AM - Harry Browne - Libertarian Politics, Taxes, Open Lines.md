@@ -17,7 +17,7 @@ Well, there you are. It is good to have you. And it I just discovered we share a
 That's right.
 
 [00:04:28] Art Bell:  
-Okay, Harry, you're you want to be the Libertarian nominee for for president, eh?
+Okay, Harry, you're you want to be the Libertarian nominee for president, eh?
 
 [00:04:37] Harry Browne:  
 That's right. I am running for the Libertarian nomination. The convention will be next July fourth weekend, and I am assuming that I am going to be the nominee. And so, after a year of base building and working with the LP, we are now directing our attention to the general public with the publication of my new book, which is called Why Government Doesn't Work, and is now in the bookstores. It's the campaign platform and the campaign message, and explains what it is I want to do.

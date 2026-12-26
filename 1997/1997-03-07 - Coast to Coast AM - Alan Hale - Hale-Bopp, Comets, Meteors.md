@@ -3408,7 +3408,7 @@ Okay, hi, this is John from Racine, Wisconsin.
 That's a better. Go ahead.
 
 [03:04:11] Caller 31 (John):  
-Yeah, I'm wondering when will Hale-Bopp? I know you're out out west. When will Hale-Bopp be best to see here in Wisconsin?
+Yeah, I'm wondering when will Hale-Bopp? I know you're out west. When will Hale-Bopp be best to see here in Wisconsin?
 
 [03:04:20] Art Bell:  
 What time is it there now? Right now.

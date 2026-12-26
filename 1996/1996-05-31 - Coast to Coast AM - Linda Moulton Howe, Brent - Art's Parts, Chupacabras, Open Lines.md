@@ -1099,7 +1099,7 @@ I hear a lot of these guys that call in and sound like they're a lot of experts.
 Yeah, well, that's one of the things we're going to look at. But it wouldn't explain why all of these pieces have a weight that is and a density that is one point six times what it should be. That's the part we're trying to understand. If it does return to normal, then we have also another part of the story. But we haven't done that yet.
 
 [01:44:50] Caller 10:  
-And and I'm oh, I'm not saying whether it was made here or on you know on another planet or you know by extraterrestrials or whatever. I you know I firmly believe that a lot of things that we find today, in you know deep in the ground or whatever that were made, they found metals that we can't even make today, you know around around Noah's Ark. But one of the things that that I'm that I'm suggesting is that this was this metal was made under a very high pressure, you know what you know much higher than the atmospheric pressure you know of the Earth.
+And and I'm oh, I'm not saying whether it was made here or on you know on another planet or you know by extraterrestrials or whatever. I you know I firmly believe that a lot of things that we find today, in you know deep in the ground or whatever that were made, they found metals that we can't even make today, you know around Noah's Ark. But one of the things that that I'm that I'm suggesting is that this was this metal was made under a very high pressure, you know what you know much higher than the atmospheric pressure you know of the Earth.
 
 [01:45:24] Art Bell:  
 Well, that that is one distinct possibility, isn't it, Linda?
@@ -1579,7 +1579,7 @@ Oh, hi, Art. This is Bill from the North Shore of Hawaii.
 Yes. Oh, Hawaii, wonderful. Welcome.
 
 [02:26:23] Caller 22 (Bill):  
-How are you? Say, our quick prediction and the substance of my call: Bill Clinton will never finish his first term. I think he'll resign before before November. And also, you were talking about hurricanes last few days ago, and tornadoes. Excuse me.
+How are you? Say, our quick prediction and the substance of my call: Bill Clinton will never finish his first term. I think he'll resign before November. And also, you were talking about hurricanes last few days ago, and tornadoes. Excuse me.
 
 [02:26:39] Art Bell:  
 Tornadoes, actually.

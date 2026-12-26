@@ -537,7 +537,7 @@ For some people, doctor, it is.
 [00:50:17] Bruce Goldberg:  
 It is, but not for scientists. Okay. All right. The lay public, you know, there's a flat-earth society too. Yeah. I'm not a member. You know, I don't have a card. Anyway, so the presence of the soul is important because it does actually show that there is a life after death. And of course, things like the documented cases and other things that we can do just only add to the data.
 
-What happens in between lives is very interesting. You mentioned a very good, a very dear friend and a very qualified man, Ray Moody, who of course termed the the term near-death experience.
+What happens in between lives is very interesting. You mentioned a very good, a very dear friend and a very qualified man, Ray Moody, who of course termed the term near-death experience.
 
 [00:50:46] Art Bell:  
 Yes.
@@ -961,7 +961,7 @@ Well, it wasn't me nor a relative of mine. But I'll tell you one thing: when I d
 I find that incredible. I've had root canals. I know root canals. I hate them all. My God, you can really do that, Doctor?
 
 [01:33:47] Bruce Goldberg:  
-Oh, sure. Well, I'm retired now at a very young age. But did you have a question, sir, though, about about your experiences?
+Oh, sure. Well, I'm retired now at a very young age. But did you have a question, sir, though, about your experiences?
 
 [01:33:52] Caller 5:  
 Well, no. I just wanted to. I was hoping it was the same, Doctor Goldberg. We had no hypnosis either. But Art and I would like you to know, as you probably know, that to along with a different time span and all the experience, to know one woman well is to know all women.

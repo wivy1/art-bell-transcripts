@@ -2562,7 +2562,7 @@ Well, then I guess then we all hang separately. I don't know,
 Mr. Bell, it's my pleasure.
 
 [02:49:31] Art Bell:  
-Ah, it's good speaking with you, sir. Thank you. I don't know how it would affect health care. It would depend on the attitude, I suppose, in Colorado about about health care. In other words, they will consider each individual mandate or initiative from the federal government separately.
+Ah, it's good speaking with you, sir. Thank you. I don't know how it would affect health care. It would depend on the attitude, I suppose, in Colorado about health care. In other words, they will consider each individual mandate or initiative from the federal government separately.
 
 On our first time caller line, you're on the air. Good morning.
 
@@ -2802,7 +2802,7 @@ From Phoenix, Arizona.
 Good. Okay, you're on the air.
 
 [02:57:46] Caller 41 (Judd):  
-Okay, I'd just like to make a quick comment about previous callers about the grunge scene, or as it were, the the term grunge.
+Okay, I'd just like to make a quick comment about previous callers about the grunge scene, or as it were, the term grunge.
 
 [02:57:55] Art Bell:  
 Right.

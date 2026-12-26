@@ -2083,7 +2083,7 @@ Just like a meteor flashes across the sky, and the optic nerve is sensitive enou
 Were there many worries, doctor, that something the size of, you know, a pebble or even a grain of sand would impact a spacecraft at high velocity?
 
 [02:43:13] Edgar Mitchell:  
-That was all. That that was all part of the computation of how thick the spacecraft was and so forth. And sure, during during periods of high solar, of sunspot activity, we shouldn't be in space not because of meteor particles, but because of the high energy that could penetrate and damage our bodies. And there is always a possibility that a high-velocity particle could fracture a spacecraft cabin. Sure, very low probability, but it's there.
+That was all. That that was all part of the computation of how thick the spacecraft was and so forth. And sure, during periods of high solar, of sunspot activity, we shouldn't be in space not because of meteor particles, but because of the high energy that could penetrate and damage our bodies. And there is always a possibility that a high-velocity particle could fracture a spacecraft cabin. Sure, very low probability, but it's there.
 
 [02:43:50] Art Bell:  
 All right, let's take a few phone calls, if you wouldn't mind.

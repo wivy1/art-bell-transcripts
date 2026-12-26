@@ -488,7 +488,7 @@ All right, it goes on. Would you ask your guest to clarify under what conditions
 Yeah, all good questions. It has exhibited a tolerance for absolute fresh water to absolute seawater, but it clearly prefers brackish water, which is a mix of fresh and seawater.
 
 [00:46:30] Art Bell:  
-It can it can live in in freshwater.
+It can it can live in freshwater.
 
 [00:46:32] Rodney Barker:  
 Yeah, it can live in it, but it seems to like the best a mixture of the salt and the fresh.

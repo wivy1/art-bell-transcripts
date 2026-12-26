@@ -59,7 +59,7 @@ Well, I agree. But it's a known fact even today that the registered Democrats ou
 And
 
 [00:27:06] Caller 1 (Ron):  
-I think my own personal opinion: I think the the political parties have worn out their effectiveness in this country. I think it's kind of it's so much us against them mentality of war.
+I think my own personal opinion: I think the political parties have worn out their effectiveness in this country. I think it's kind of it's so much us against them mentality of war.
 
 [00:27:19] Art Bell:  
 I do not disagree with you.

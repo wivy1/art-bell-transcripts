@@ -2023,7 +2023,7 @@ And they just don't believe it.
 That's right. That's because it's so different than what they're doing during the day.
 
 [02:11:29] Caller 29 (Dean):  
-Yeah, I was online and I was looking through your thing about about how their deficit's going up and up and up.
+Yeah, I was online and I was looking through your thing about how their deficit's going up and up and up.
 
 [02:11:35] Art Bell:  
 Yes.

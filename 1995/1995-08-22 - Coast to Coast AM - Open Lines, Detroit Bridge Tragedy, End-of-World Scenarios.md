@@ -3085,7 +3085,7 @@ Everett, yes.
 Yeah.
 
 [03:11:00] Caller 43:  
-I wanted to say something about the the Wheel of Fortune deal.
+I wanted to say something about the Wheel of Fortune deal.
 
 [03:11:04] Art Bell:  
 Oh,

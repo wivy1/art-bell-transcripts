@@ -1445,7 +1445,7 @@ All of them. All of them.
 All of them.
 
 [01:05:42] David Anderson:  
-All of them. And this anybody who's been involved in any any any satellite research, any astrophysics knows this: is that satellite positions. There was this mystery surrounding them that that they knew every year that they were going to be off in position by one or two meters, and it was not due to error of equipment; it was due to some phenomenon we didn't understand. Well, anyway, we created a mathematical model to help resolve the discrepancy. And after after I left the Air Force and further investigation to that, we discovered a new relationship between time and energy that became the building block of what we're doing today.
+All of them. And this anybody who's been involved in any any any satellite research, any astrophysics knows this: is that satellite positions. There was this mystery surrounding them that that they knew every year that they were going to be off in position by one or two meters, and it was not due to error of equipment; it was due to some phenomenon we didn't understand. Well, anyway, we created a mathematical model to help resolve the discrepancy. And after I left the Air Force and further investigation to that, we discovered a new relationship between time and energy that became the building block of what we're doing today.
 
 [01:06:19] Art Bell:  
 Well, what did you discover? In other words, why was there this error in an absolute calculation? Do we now know?
@@ -2249,7 +2249,7 @@ Great.
 Good answer.
 
 [02:03:17] David Anderson:  
-Great. This is good. It's good. I enjoy these types of conversations. Yeah. Essentially, on every injector sensor array, each of the six, we are pulling in 43 data points. And one of our biggest challenges is, is that our stability. When we retard time rates inside the field, keeping the field stable is difficult. We try to do it with brute force. We read in 43 data points from six injectors. You can do the math. We feed that into into our control system, and then we in turn try to modulate the field real time. And it's one of the biggest challenges we have right now because we cannot keep the field stable. We feel we could modulate it faster, that we'd be able to maintain the stability. So what we've done now is we're trying to, instead of take those forty three data points, we're looking for key characteristics in that data stream and data signal, and we're trying to use those instead of the entire data stream to modulate the field.
+Great. This is good. It's good. I enjoy these types of conversations. Yeah. Essentially, on every injector sensor array, each of the six, we are pulling in 43 data points. And one of our biggest challenges is, is that our stability. When we retard time rates inside the field, keeping the field stable is difficult. We try to do it with brute force. We read in 43 data points from six injectors. You can do the math. We feed that into our control system, and then we in turn try to modulate the field real time. And it's one of the biggest challenges we have right now because we cannot keep the field stable. We feel we could modulate it faster, that we'd be able to maintain the stability. So what we've done now is we're trying to, instead of take those forty three data points, we're looking for key characteristics in that data stream and data signal, and we're trying to use those instead of the entire data stream to modulate the field.
 
 [02:04:14] Caller 7 (Anne):  
 I have two more questions, if that's all right.

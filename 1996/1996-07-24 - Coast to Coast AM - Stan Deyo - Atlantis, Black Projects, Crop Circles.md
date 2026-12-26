@@ -203,7 +203,7 @@ Well, they may have. I can't talk about it, Stan, on the air. Right.
 Right.
 
 [00:25:25] Art Bell:  
-Right. Right. Okay. Glad to tell you privately. I'm trying to hold it as a surprise for the audience, and it is going to be a surprise. What do you know about about Atlantis?
+Right. Right. Okay. Glad to tell you privately. I'm trying to hold it as a surprise for the audience, and it is going to be a surprise. What do you know about Atlantis?
 
 [00:25:34] Stan Deyo:  
 Well, actually, I've kind of renewed my interest in it. My second book, I had a whole couple of chapters on Atlantis and where it would be today, where it is today, from information we got out of the oil exploration files and microfilm from over in Saudi Arabia.

@@ -1034,7 +1034,7 @@ Yeah, that's very true. And in fact, the first ones occurred before that. It occ
 Major event, a war.
 
 [02:16:21] Whitley Strieber:  
-Yeah, yeah, and the great Los Angeles UFO event where they opened fire on a UFO over over Los Angeles during during the early part of the war years. So, incidentally, getting back to the United incident in Chicago.
+Yeah, yeah, and the great Los Angeles UFO event where they opened fire on a UFO over Los Angeles during the early part of the war years. So, incidentally, getting back to the United incident in Chicago.
 
 [02:16:43] Art Bell:  
 Yes.

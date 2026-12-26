@@ -2073,7 +2073,7 @@ Yeah, I had a question about. This is Tillman in Nashville, by the way.
 Yes, sir.
 
 [01:58:50] Caller 32 (Tillman):  
-I believe the guy's story about about the bigfoot.
+I believe the guy's story about the bigfoot.
 
 [01:58:54] Art Bell:  
 I did too.

@@ -1818,7 +1818,7 @@ And you know, I hear your concern.
 Even the people who are doing the research in this area, sir, the deep research, agreed with me that we don't know enough yet.
 
 [01:56:43] Caller 16:  
-What if with the India Pakistan thing, that myth? If you if we did a thing where we were collectively pouring unconditional love into into Kashmir, because that's kind of the flashpoint there. I was just thinking. I wonder if this is a way to.
+What if with the India Pakistan thing, that myth? If you if we did a thing where we were collectively pouring unconditional love into Kashmir, because that's kind of the flashpoint there. I was just thinking. I wonder if this is a way to.
 
 [01:57:03] Art Bell:  
 It's also where Al Qaeda is hiding right now.

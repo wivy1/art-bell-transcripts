@@ -538,7 +538,7 @@ Yep.
 That that we're all going to
 
 [00:39:44] Art Bell:  
-So when they sit there and they say they thank you, they've reached some sort of agreement. It's ludicrous to even listen to it and imagine that it means anything real. They have not, will not, in five years, in my opinion, have reduced the budget to zero. And even if magically they did, that is not going to change what lies ahead because of the size of the the debt, the $5 trillion debt. Now, if interest rates go up, there is no way on God's green earth that we're going to be able to afford to pay the amount of interest that we're going to owe on that $5 trillion debt, as long as interest rates remain low, and things keep going along okay, it's going to be all right. But if interest rates should rise, even several points, we are in sudden, big, deep doo doo. East of the Rockies, you're on the air. Hi.
+So when they sit there and they say they thank you, they've reached some sort of agreement. It's ludicrous to even listen to it and imagine that it means anything real. They have not, will not, in five years, in my opinion, have reduced the budget to zero. And even if magically they did, that is not going to change what lies ahead because of the size of the debt, the $5 trillion debt. Now, if interest rates go up, there is no way on God's green earth that we're going to be able to afford to pay the amount of interest that we're going to owe on that $5 trillion debt, as long as interest rates remain low, and things keep going along okay, it's going to be all right. But if interest rates should rise, even several points, we are in sudden, big, deep doo doo. East of the Rockies, you're on the air. Hi.
 
 [00:40:49] Caller 10:  
 Hey, how you doing?

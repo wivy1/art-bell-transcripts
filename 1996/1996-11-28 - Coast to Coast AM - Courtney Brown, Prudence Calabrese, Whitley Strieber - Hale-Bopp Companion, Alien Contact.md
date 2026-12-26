@@ -1716,7 +1716,7 @@ Yeah, I have in all of my experience from the very first. There's been this what
 If they're bad, we need it.
 
 [02:35:32] Whitley Strieber:  
-Well, we do too. But you know, I don't. I feel very much protected by God, and I don't feel like. I think there are probably limits to what anything really evil in the universe can do to us. I could be wrong about that, but I don't. I don't believe so. I'm not going to lose any sleep over over the idea of being invaded because. Seems to me that if that was going to happen, it would have happened a long time ago. Also, why bother? I mean, we're much more fun this way than we would be if we were just a bunch of slaves. I mean, what are they going to use slaves for? They've already got so much technology. How could they possibly need them?
+Well, we do too. But you know, I don't. I feel very much protected by God, and I don't feel like. I think there are probably limits to what anything really evil in the universe can do to us. I could be wrong about that, but I don't. I don't believe so. I'm not going to lose any sleep over the idea of being invaded because. Seems to me that if that was going to happen, it would have happened a long time ago. Also, why bother? I mean, we're much more fun this way than we would be if we were just a bunch of slaves. I mean, what are they going to use slaves for? They've already got so much technology. How could they possibly need them?
 
 [02:36:09] Art Bell:  
 So you would generally counsel people that, though you don't exactly know what they are and what their motivations are,

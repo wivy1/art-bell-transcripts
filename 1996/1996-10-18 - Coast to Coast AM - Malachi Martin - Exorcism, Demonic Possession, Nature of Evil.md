@@ -1744,7 +1744,7 @@ Genuine ghosts are visitations by people already dead, who are allowed by God to
 Have you had occasion where you have exorcised a spirit or a ghost or whatever it is, from a house, from a structure?
 
 [03:10:33] Malachi Martin:  
-In a house, yes, going from room to room, and expelling the demon. It must be done. I'll be doing that in December in in Washington, DC.
+In a house, yes, going from room to room, and expelling the demon. It must be done. I'll be doing that in December in Washington, DC.
 
 [03:10:46] Art Bell:  
 You are in your seventies again. Again, I ask you, concern about yourself: Is there does there not come a time when physically you should refrain from doing this?

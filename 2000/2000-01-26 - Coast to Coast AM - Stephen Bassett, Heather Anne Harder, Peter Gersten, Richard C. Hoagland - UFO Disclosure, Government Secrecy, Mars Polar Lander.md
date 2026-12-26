@@ -2295,7 +2295,7 @@ Oh no no no no no! Now the highest orbit is now something like fifty some degree
 [02:58:04] Caller 6 (John Vincent Sanders):  
 So so here's my scenario, and see what you think about it.
 
-Do you think it's possible that the Air Force is still trying to? And Jim Wilson commented on this in 1998, Popular Mechanics, with the the new Area 51 story, that the Air Force is trying to create its own space interceptor squadron, which may operate in polar regions as part of the ballistic missile defense program.
+Do you think it's possible that the Air Force is still trying to? And Jim Wilson commented on this in 1998, Popular Mechanics, with the new Area 51 story, that the Air Force is trying to create its own space interceptor squadron, which may operate in polar regions as part of the ballistic missile defense program.
 
 [02:58:27] Richard C. Hoagland:  
 That's a plausible theory. That has legs that we can look at. That the other possibility, of course, is if you're coming back from Mars and you miss your reentry corridor and you want to get home safely, you'll take any place to land.

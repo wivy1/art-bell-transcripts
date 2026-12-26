@@ -779,7 +779,7 @@ Well, to sound like a broken record again, the idea, basic idea of magic and a b
 Well, look together, your comments are very important. You're saying of all these things that they are a commonality.
 
 [00:56:06] James R. Lewis:  
-Yeah, yes, that this is a universal human belief, and it's only been since the rise of a kind of a secular worldview in very recent centuries in the West that there's even a real serious possibility of doubting a lot of these traditional kinds of beliefs because traditionally people people believed in them and you know it was just natural to believe that one's consciousness would continue after death for for example.
+Yeah, yes, that this is a universal human belief, and it's only been since the rise of a kind of a secular worldview in very recent centuries in the West that there's even a real serious possibility of doubting a lot of these traditional kinds of beliefs because traditionally people people believed in them and you know it was just natural to believe that one's consciousness would continue after death for example.
 
 [00:56:42] Art Bell:  
 Do you believe it is possible for one person to put a curse on another, in effect? And even more important question, I guess people can put curses on voodoo and so forth, but in your opinion, does it require the belief of the victim for that curse to be effective?

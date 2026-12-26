@@ -720,7 +720,7 @@ At the beginning. It's hype, why?
 Well, it's hype because it's just like any other event. Y2K. Sorry, Art. I got to grab something on the other side of the room. Hang tight.
 
 [00:39:10] Art Bell:  
-Really? Apparently, he had a written outline of something that he's got to go get. It's interesting to me, and of course, everybody wraps this into into Jade Helm as well.
+Really? Apparently, he had a written outline of something that he's got to go get. It's interesting to me, and of course, everybody wraps this into Jade Helm as well.
 
 [00:39:22] Caller 8:  
 Well, I will I will say that Art, you're going to have a heck of a night, a heck of a time staying on the air that night, so you shouldn't plan a guest.
@@ -1251,7 +1251,7 @@ Well, Jonathan Cahn is talking about a massive global, a massive.
 I am asking what you believe.
 
 [00:59:44] Caller 16 (Johnny):  
-I don't know. I see a lot of things coming. I see the financial collapse as a possibility. There is some talk about a meteor strike, but because the meteor strike thing comes from people, the government building these underground the dumbs they keep underground military bases, and and and the elite right now disappearing like they're all just for the hills. This is a lot of this stuff comes from from Alex.
+I don't know. I see a lot of things coming. I see the financial collapse as a possibility. There is some talk about a meteor strike, but because the meteor strike thing comes from people, the government building these underground the dumbs they keep underground military bases, and and and the elite right now disappearing like they're all just for the hills. This is a lot of this stuff comes from Alex.
 
 [01:00:13] Art Bell:  
 I haven't seen from Alex Jones. I haven't seen any of the elite disappear. Save Rick Perry, who just bailed out today. I mean, the rest of them are prepared to go on CNN here in a few days, right? Have a big debate. So they're still there.

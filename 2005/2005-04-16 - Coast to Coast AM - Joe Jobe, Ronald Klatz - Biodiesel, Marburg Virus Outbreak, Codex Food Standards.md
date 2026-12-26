@@ -891,7 +891,7 @@ Now it begins.
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5 and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [01:29:29] Art Bell:  
-It is, and of course Dr. Ronald Klatz, who is my guest. We're talking about Marburg. We're going to talk about other things, but this current outbreak in Africa certainly is disturbingly suspicious. Would that be a good way to put it? This music is ideal for this sort of thing. You remember the beginning of that movie, Captain Tripsville, and the the music starts. The guy drops the vial, and pretty soon the guard at the gate is running, and that's about it. That is to say, the beginning, the end of the world. We'll be right back.
+It is, and of course Dr. Ronald Klatz, who is my guest. We're talking about Marburg. We're going to talk about other things, but this current outbreak in Africa certainly is disturbingly suspicious. Would that be a good way to put it? This music is ideal for this sort of thing. You remember the beginning of that movie, Captain Tripsville, and the music starts. The guy drops the vial, and pretty soon the guard at the gate is running, and that's about it. That is to say, the beginning, the end of the world. We'll be right back.
 
 [01:30:23] Art Bell:  
 So in Africa, we have this thing called Marburg with near a 100% fatality rate-not quite, but near 100. I mean, just radically, incredibly up from where it was, and with the new apparent added feature of being aerosolized-in other words, droplets in the air, as in a sneeze or a cough, causing another person to get it. These are radical changes, and they're being underpublicized, perhaps for understandable reasons. But you know, here's what I worry about. Let's develop it this way, Doctor. You were referring to the flu, and you said it was a bio level. I would you say three?
@@ -1095,7 +1095,7 @@ Exactly.
 That's a big wow.
 
 [01:43:08] Ronald Klatz:  
-Yeah. You see, stem cells can rebuild the immune system of the body. Stem cells are are this method. We've been doing stem cell therapy for for many years.
+Yeah. You see, stem cells can rebuild the immune system of the body. Stem cells are are this method. We've been doing stem cell therapy for many years.
 
 [01:43:18] Art Bell:  
 Are you referring, just for the record, to fetal stem cells in this case, or are you referring to mature stem stem cells?

@@ -104,7 +104,7 @@ All right. Well, I just think that what's been happening with the Unabomber. I m
 Well, we don't. But I cited what they had so far, and that sounds fairly damning.
 
 [00:31:15] Caller 2 (Frank):  
-I mean, a lot of people. I mean, especially out out west here. I mean, we all make bombs to, or I guess you would call, or get dynamite for stumps and this and that. So I mean, you know, you don't really know. I mean, a lot of people have strong opinions too against the government out here. That doesn't make just because we make something to blow up a stump or we have anti-government feelings doesn't mean that necessarily that that we're out here killing people.
+I mean, a lot of people. I mean, especially out west here. I mean, we all make bombs to, or I guess you would call, or get dynamite for stumps and this and that. So I mean, you know, you don't really know. I mean, a lot of people have strong opinions too against the government out here. That doesn't make just because we make something to blow up a stump or we have anti-government feelings doesn't mean that necessarily that that we're out here killing people.
 
 [00:31:45] Art Bell:  
 How many people blow up stumps with pipe bombs?

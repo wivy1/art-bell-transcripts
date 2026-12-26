@@ -1106,7 +1106,7 @@ Sure. Yeah. Yeah. You find that stuff in the ditches and out in the brush all th
 Sure.
 
 [01:30:04] Caller 7 (Max):  
-You talked a lot about about a lot of scat that you found, and you can tell by the health of the animal by the scat that you're finding. What would you kind of use to describe, you know those piles that you're finding? What does it look like? I mean, deer pellets, bears, you know, what what composition would you call it?
+You talked a lot about a lot of scat that you found, and you can tell by the health of the animal by the scat that you're finding. What would you kind of use to describe, you know those piles that you're finding? What does it look like? I mean, deer pellets, bears, you know, what what composition would you call it?
 
 [01:30:25] Elaine:  
 Well, they're different, you know, according to the seasons. Like right now we're getting ready for harvest season, and there are a lot of persimmons down here, and of course what part of the country you're in too. But I've got pictures of all kinds scats. Matter of fact, I found some scats in the garage and baggies that I threw in the fire the other day, but I just take pictures of them still. But they're usually full of whatever's in season. I have acre, a couple acres of berries. They're kind of like loganberries, I guess, and there'll be a pile of scat that's just nothing but berry seeds, just solid berries.

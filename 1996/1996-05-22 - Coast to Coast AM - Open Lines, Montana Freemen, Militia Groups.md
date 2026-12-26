@@ -2808,7 +2808,7 @@ Well, he had a license to kill.
 A license to kill, 007. Yeah. My use of drugs, the way I use drugs, I don't think. I've you know I've never harmed anybody. I don't have a victim. Oh. I don't steal. I do go to work. I do pay taxes. I don't know. Like here, I'm in the KEX territory, and there used to be a park. It's called Washington Park, where people used to just go get stoned on pot. That's basically all that happened. They tried running everybody out, and the police even said that there's never been a, you know, a vicious type crime ever committed there. So they tried to tell all the people to go there and chase the drug users out. well. If there's never been a vicious type crime there, then why leave you know why not leave people alone?
 
 [03:06:12] Art Bell:  
-Let me ask you a quick question about about your license to use drugs. Huh. Who would have a record of that?
+Let me ask you a quick question about your license to use drugs. Huh. Who would have a record of that?
 
 [03:06:19] Caller 42:  
 The state or county or whomever. To the federal government.

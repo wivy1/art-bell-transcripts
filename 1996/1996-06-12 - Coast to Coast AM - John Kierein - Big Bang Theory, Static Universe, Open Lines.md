@@ -1897,7 +1897,7 @@ I did. Yes.
 Huh.
 
 [02:29:38] Caller 30 (Andy):  
-And I wanted to tell you that I would be most honored if you would at all like to, if you want to put it on your web page, it would make me happy and hopefully make other people happy because you know I know it's difficult for you to play songs on on the radio.
+And I wanted to tell you that I would be most honored if you would at all like to, if you want to put it on your web page, it would make me happy and hopefully make other people happy because you know I know it's difficult for you to play songs on the radio.
 
 [02:29:50] Art Bell:  
 Yeah, well, it's hard for me to play whole songs. You know, whole songs. Yeah, that's right. I rarely do it, and I will consider putting it on the web page.

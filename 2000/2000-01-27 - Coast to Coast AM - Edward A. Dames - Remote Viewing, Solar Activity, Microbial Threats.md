@@ -1833,7 +1833,7 @@ This is Steve calling from Clearwater, Florida.
 Okay, Steve.
 
 [02:28:05] Caller 13 (Steve):  
-And my question is, for Ed Dames, when you remote view the things that that are happening out out here, why do they talk so much about greenhouse? Because I mean, I'm here in Florida and I'm freezing. And what are they talking about? It getting warmer.
+And my question is, for Ed Dames, when you remote view the things that that are happening out here, why do they talk so much about greenhouse? Because I mean, I'm here in Florida and I'm freezing. And what are they talking about? It getting warmer.
 
 [02:28:24] Art Bell:  
 All right. He's another one who does not exactly understand how the greenhouse effect, so-called, or the warming of the atmosphere-however you want to think about it-would eventually produce the opposite effect: cold. Now, I could probably answer that without having to remote view.

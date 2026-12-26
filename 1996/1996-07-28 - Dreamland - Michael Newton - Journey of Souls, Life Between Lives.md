@@ -541,7 +541,7 @@ Is there an endless supply of souls?
 Yes. Art, this is a question that I'm asked at almost every lecture that I give.
 
 [00:53:04] Michael Newton:  
-Of course. And and it makes sense that you would ask such a question because, after all, let's let's just put this into into specifics. If if, for example, you know, we have If we go back to like the first century A.D., we had perhaps somewhere between 100 million, 200 million souls on Earth in human bodies.
+Of course. And and it makes sense that you would ask such a question because, after all, let's let's just put this into specifics. If if, for example, you know, we have If we go back to like the first century A.D., we had perhaps somewhere between 100 million, 200 million souls on Earth in human bodies.
 
 [00:53:24] Art Bell:  
 Exactly.

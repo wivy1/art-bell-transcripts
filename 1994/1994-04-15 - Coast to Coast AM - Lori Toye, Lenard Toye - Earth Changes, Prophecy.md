@@ -927,7 +927,7 @@ That's right, and it was interesting. It was almost as if there was a grooming h
 That is one joy that I have, I love doing the graphic design still, so I try to stick with that as much as possible.
 
 [01:03:06] Art Bell:  
-After after this prophecy, Lori sold her house in order to pursue constructing this map. Roughly correct, Lori?
+After this prophecy, Lori sold her house in order to pursue constructing this map. Roughly correct, Lori?
 
 [01:03:14] Lori Toye:  
 That's correct.

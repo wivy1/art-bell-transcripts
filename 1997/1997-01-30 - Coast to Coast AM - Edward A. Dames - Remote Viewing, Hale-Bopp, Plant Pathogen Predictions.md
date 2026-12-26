@@ -335,7 +335,7 @@ It's David Copperfield through the Great Wall trick. Those kinds of things. How 
 Can you, for example, Ed? Can you, for example, with respect again to the alien autopsy? Can you remote view when there will be solid evidence of this hoax to the public. In other words, when everybody will know through some other means than remote viewing.
 
 [00:39:09] Ed Dames:  
-We'd have to turn it into a project to do that. Rather, in a case like that, if we were interested, and there are far more interesting things, what we would do is actually look for the evidence. That's what we do in the case of the Unabomber, for instance. We're looking for the evidence to walk the bureau into into that site, hoping they don't drop the ball.
+We'd have to turn it into a project to do that. Rather, in a case like that, if we were interested, and there are far more interesting things, what we would do is actually look for the evidence. That's what we do in the case of the Unabomber, for instance. We're looking for the evidence to walk the bureau into that site, hoping they don't drop the ball.
 
 [00:39:31] Art Bell:  
 Did you do any work before we leave bombs altogether? Did you do any work on the Olympic Park bombing?

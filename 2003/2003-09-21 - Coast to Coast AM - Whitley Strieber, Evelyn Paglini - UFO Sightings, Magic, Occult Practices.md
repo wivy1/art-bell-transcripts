@@ -767,7 +767,7 @@ Yes, I have, and I've got so many wonderful testimonials.
 I mean, they can't believe it, but once they first evoke and conjure and create a thought form and give it life, its energy, it will manifest.
 
 [01:03:01] Art Bell:  
-Well, when we get back in a moment, we're at a break point here. When we get back, we'll continue talking about. We're not going to exclusively now, mind you, talk about the wicked sides of magic, but we are going to cover an awful lot of it. I had no idea it was out out there on the highways and the interstates across our nation. Fascinating. My guest is Evelyn Paglini.
+Well, when we get back in a moment, we're at a break point here. When we get back, we'll continue talking about. We're not going to exclusively now, mind you, talk about the wicked sides of magic, but we are going to cover an awful lot of it. I had no idea it was out there on the highways and the interstates across our nation. Fascinating. My guest is Evelyn Paglini.
 
 [01:05:01] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks

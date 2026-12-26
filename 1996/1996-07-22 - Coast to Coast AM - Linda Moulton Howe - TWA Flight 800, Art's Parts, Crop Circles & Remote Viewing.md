@@ -916,7 +916,7 @@ Could be. I mean, your guess is as good as any. I have no idea what it means. Wh
 It just it it kind of looks like maybe a another extended map of the universe.
 
 [01:06:37] Art Bell:  
-Well, could be. All I can say is, go take a look. We have got two of the most magnificent, stunning, heart-stopping, taking breath away kind of photographs up there you've ever seen. One of Stonehenge in England, of the current crop circle, and the other of what is called the the DNA double helix. Now it is not precisely a DNA double helix, but the resemblance is uncanny. So you go take a look. It's up on my web page, which is www dot artbell that's a r t b e l l no space dot com. It is not a hard web address to recall. www dot artbell dot com. West of the Rockies, you're on the air. Hi.
+Well, could be. All I can say is, go take a look. We have got two of the most magnificent, stunning, heart-stopping, taking breath away kind of photographs up there you've ever seen. One of Stonehenge in England, of the current crop circle, and the other of what is called the DNA double helix. Now it is not precisely a DNA double helix, but the resemblance is uncanny. So you go take a look. It's up on my web page, which is www dot artbell that's a r t b e l l no space dot com. It is not a hard web address to recall. www dot artbell dot com. West of the Rockies, you're on the air. Hi.
 
 [01:07:33] Caller 12 (Eric):  
 Yeah, hello.
@@ -1120,7 +1120,7 @@ Yes, I did by my teeth, and all four front teeth got yanked out.
 Oh man! Oh man! Hey, you know, every time I think about it, I grin.
 
 [01:13:36] Art Bell:  
-Hey, do you know there is an award that is given out for things like that called the the annual Darwin Award?
+Hey, do you know there is an award that is given out for things like that called the annual Darwin Award?
 
 [01:13:43] Caller 15 (Ralph):  
 Oh, really?

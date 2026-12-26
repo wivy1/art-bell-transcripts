@@ -1540,7 +1540,7 @@ Hi, and and I have a degree at UCSD in cognitive science. We study the nature of
 Right. So- excuse me, where are you going with this?
 
 [02:18:36] Caller 12 (Steve):  
-Well, my point is, I'm really interested in how could you. I'm very open. I'm really curious about this stuff. How could you convince somebody with hard science in terms of double blind studies, research results available, say on the internet or wherever else that we could look at data that could support in terms of the nature of the studies and the science behind behind it all to convince somebody at UCSD that this is not like my fiance and I reading each other's minds when we just know each other really well?
+Well, my point is, I'm really interested in how could you. I'm very open. I'm really curious about this stuff. How could you convince somebody with hard science in terms of double blind studies, research results available, say on the internet or wherever else that we could look at data that could support in terms of the nature of the studies and the science behind it all to convince somebody at UCSD that this is not like my fiance and I reading each other's minds when we just know each other really well?
 
 [02:19:13] Art Bell:  
 All right. Well, I'll let you answer it, Doctor.
@@ -1705,7 +1705,7 @@ Well, unfortunately, I think most of them are probably not aware because they ar
 Yes,
 
 [02:27:18] Dr. Rod Lewis:  
-And we hear about things like the Talisman and these different phenomenon, Area 51, and I think in case of a national emergency, like a cataclysm of some type, that they're they have these underground tunnels, they have air air freight. They have ways to move most of the the really important personnel and really important quote stuff to these safe areas. And I think that's what they would do.
+And we hear about things like the Talisman and these different phenomenon, Area 51, and I think in case of a national emergency, like a cataclysm of some type, that they're they have these underground tunnels, they have air air freight. They have ways to move most of the really important personnel and really important quote stuff to these safe areas. And I think that's what they would do.
 
 [02:27:45] Art Bell:  
 All right. That having been said, the one person who probably ought to know certainly alluded to the fact that he knows is Major Dames. Correct. What's he doing in California?

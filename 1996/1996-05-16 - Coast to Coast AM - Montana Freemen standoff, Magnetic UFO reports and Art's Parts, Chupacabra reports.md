@@ -1643,7 +1643,7 @@ That's right.
 And you know that that is our. You know, even though we think it's wrong, you know, in you know, I can kind of see that. And
 
 [02:02:28] Art Bell:  
-Did you see the the Carlin special on HBO?
+Did you see the Carlin special on HBO?
 
 [02:02:31] Caller 29 (Mike):  
 I didn't see the new one. I've seen his old HBO specials, and you know, to tell you the truth, I grew up listening to George Carlin.

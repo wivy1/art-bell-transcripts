@@ -197,7 +197,7 @@ All right, very briefly because we've got about a minute. Give us a little bit o
 [00:18:32] Richard Boylan:  
 Well, I'm a clinical psychologist and I also do research and some consulting. I've got a master's in education, a master's in social work, and a PhD in psychology. These degrees are from Fordham and UC Berkeley and UC Davis. I've been a former county mental health director. I've been a psychotherapist for 23 years.
 
-My interest in UFOs stems from 1947 as a little tyke, eight years old, when Kenneth Arnold saw his disk over over Mount Rainier, Washington State, and then the Roswell crash made the papers. I was a disappointed little tyke when the papers came out the next day and say it was instead of was a weather balloon.
+My interest in UFOs stems from 1947 as a little tyke, eight years old, when Kenneth Arnold saw his disk over Mount Rainier, Washington State, and then the Roswell crash made the papers. I was a disappointed little tyke when the papers came out the next day and say it was instead of was a weather balloon.
 
 [00:19:22] Art Bell:  
 By the way, and we're about at the bottom of the hour. Did you believe the recent "We lied. Here's the real truth. It was a balloon" explanation?

@@ -1411,7 +1411,7 @@ How you doing, Art? This is Mac in Hartford, New York.
 Ah, yes, sir.
 
 [01:46:42] Caller 25 (Mac):  
-Ah, whatever happened to that guy that fishing wildlife guy you had on and was going to investigate the cattle mutilations? Because there was a couple mutilations out out your way recently.
+Ah, whatever happened to that guy that fishing wildlife guy you had on and was going to investigate the cattle mutilations? Because there was a couple mutilations out your way recently.
 
 [01:46:55] Art Bell:  
 I'm not exactly sure who you mean. I've had many people on with.

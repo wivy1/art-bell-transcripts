@@ -513,7 +513,7 @@ Absolutely, and I'm going to quote the Bible, and I'm going to show you exactly 
 Well, I don't mind anybody talking about the Bible. As a general rule, I don't allow Bible quoting, but so paraphrase it. What does the Bible say?
 
 [00:40:25] Krsanna Duran:  
-Okay, in the first day, in the first day, in the first verse, Genesis, the you know the light was separated from the dark. Okay, so the Bible starts with light, and in the last book, which is Revelations, in the twenty-first chap-in the twenty-first chapter, the the light is discussed again by John, and what he mentions here, it's really interesting because the numbers mesh with the Mayan calendar.
+Okay, in the first day, in the first day, in the first verse, Genesis, the you know the light was separated from the dark. Okay, so the Bible starts with light, and in the last book, which is Revelations, in the twenty-first chap-in the twenty-first chapter, the light is discussed again by John, and what he mentions here, it's really interesting because the numbers mesh with the Mayan calendar.
 
 [00:40:59] Art Bell:  
 Okay.

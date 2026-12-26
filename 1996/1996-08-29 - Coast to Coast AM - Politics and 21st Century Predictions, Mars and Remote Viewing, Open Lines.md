@@ -187,7 +187,7 @@ Yeah.
 Richter scale, Richter scale, and Hopi, and and so many other types of things. I isn't that what it's all about?
 
 [00:28:54] Art Bell:  
-Well, I don't know. Is it if, in fact, thank you, there is, as you suggest, massive earth changes, then, oh yes, I suppose there will be massive social changes in whatever's left of the structure after after the massive Richter realignment. I would really, for quite a time, picture more of a Mad Max scenario than I would sudden civilization east of the Rockies. You're on the air. Good morning.
+Well, I don't know. Is it if, in fact, thank you, there is, as you suggest, massive earth changes, then, oh yes, I suppose there will be massive social changes in whatever's left of the structure after the massive Richter realignment. I would really, for quite a time, picture more of a Mad Max scenario than I would sudden civilization east of the Rockies. You're on the air. Good morning.
 
 [00:29:31] Caller 5:  
 Yes, I'm calling from Montgomery, Alabama.

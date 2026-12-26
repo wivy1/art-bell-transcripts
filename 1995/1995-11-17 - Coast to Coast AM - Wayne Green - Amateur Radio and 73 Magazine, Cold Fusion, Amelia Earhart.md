@@ -176,7 +176,7 @@ Mm-hmm.
 I rest my case. Now, back to, back to...
 
 [00:07:56] Wayne Green:  
-You know the other side of that coin is that we had the the Nuremberg trials of a bunch of people who said they were following orders.
+You know the other side of that coin is that we had the Nuremberg trials of a bunch of people who said they were following orders.
 
 [00:08:05] Art Bell:  
 Yes, sir. I get a lot of faxes just like that. But you see, going to Macedonia and donning blue and just acting as a trigger, a peacekeeping trigger, is not the same as being ordered to put people in gas chambers.
@@ -1129,7 +1129,7 @@ They have a problem with that all over, and it's unfortunate because you know pe
 All right, it's a good question. It leads to another one. Just before the top of the hour, where is ham radio going? Why why don't we have geostationary satellites in orbit, Wayne? Why are we way behind? Why has ham radio lost people from its ranks? What is the future?
 
 [01:15:26] Wayne Green:  
-Oh dear. We are gaining ranks, but only in the no code tech. And we have found, looking at the figures, that they are not upgrading. Absolutely not upgrading. And so what they're doing is really getting on the repeaters and talking with each other, but they're not making any effort to learn any more, or to take advantage of the tremendous amount of fun we have doing all of the things that we can do in in amateur radio.
+Oh dear. We are gaining ranks, but only in the no code tech. And we have found, looking at the figures, that they are not upgrading. Absolutely not upgrading. And so what they're doing is really getting on the repeaters and talking with each other, but they're not making any effort to learn any more, or to take advantage of the tremendous amount of fun we have doing all of the things that we can do in amateur radio.
 
 [01:15:55] Art Bell:  
 In other words,

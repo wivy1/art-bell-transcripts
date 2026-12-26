@@ -3938,7 +3938,7 @@ You're correct. I take, pardon me for that, but in any event, it's reasonable to
 Yes.
 
 [03:11:35] Caller 50:  
-I have to think that if we wanted to believe that these beings exist below the Antarctic, as Bernard described it, there's a tunnel of some sorts that goes from the pole to, you know, below below the crust, I suppose.
+I have to think that if we wanted to believe that these beings exist below the Antarctic, as Bernard described it, there's a tunnel of some sorts that goes from the pole to, you know, below the crust, I suppose.
 
 [03:12:01] Art Bell:  
 Yes, but again, why have they not come up?

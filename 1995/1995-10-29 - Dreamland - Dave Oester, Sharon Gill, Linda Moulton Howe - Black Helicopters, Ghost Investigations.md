@@ -1140,7 +1140,7 @@ Okay.
 I'm glad that you are doing what you're doing. Very glad because there are not enough people documenting this kind of thing. It's one of the reasons we put out the newsletter. We do, you know, you talk about them on the radio, and it's great. It's the theater of the mind, and we can, you know, tell people about these things. But once you've laid your eyes on a photograph or had an actual experience, it's a whole new realm, isn't it?
 
 [01:24:20] Dave Oester:  
-It really is, and we really enjoy your newsletter, you know, because when you can visually observe an image, there's no doubt about, about what it is you're looking at.
+It really is, and we really enjoy your newsletter, you know, because when you can visually observe an image, there's no doubt about what it is you're looking at.
 
 [01:24:31] Art Bell:  
 Well, if there is, there certainly is less doubt. I mean, words are one thing, photographs, magnetometer readings, there's something else again, and it's a particular area of interest to me because I want to know, myself as you two do, I'm sure, whether this life is it, and then the worms crawl in and the worms crawl out, or whether it doesn't matter and your spirit goes someplace else.

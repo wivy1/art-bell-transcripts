@@ -1717,7 +1717,7 @@ Um.
 So I don't know. I.
 
 [01:37:16] Art Bell:  
-Well, are you asking whether I would shoot somebody over over a tailgate? No.
+Well, are you asking whether I would shoot somebody over a tailgate? No.
 
 [01:37:21] Caller 13 (Tim):  
 No, no, no. I'm talking. Would you just drive away and and what would you do if he followed you? For for an amount.
@@ -2799,7 +2799,7 @@ I am I am suspicious of that.
 Yeah, they're going to do sort of like the X-Files. He said.
 
 [02:22:32] Art Bell:  
-Yeah, I see. All right. Well, thank you. I am suspicious of that reenactments. I could envision, for example, a reenactment of the the Roswell mystery, but why would that necessarily be any more accurate or reliable than anybody else's example? The interview we did in the first hour tonight, I think, is as close to hearing what really happened as you're going to hear. That was Jesse Marcel Jr. And he told us what he really saw, and what he didn't see, and unfortunately, when you do reenactments and you're doing something for dramatic value, you know, as in a television show, you're under pressure to make it interesting. And I'm sorry, and I no reflection on Dan Aykroyd, and I'm sure that it will come out just fine. But there's you know there's pressure to make it look better than it was, and if even the movie Roswell, which even Jesse Marcel said was fairly faithful, found it necessary to put twists in the story, the the un the unfolding foil which Jesse never saw, the piece which Jesse supposedly took or kept, which in real life he did not. And it's a little difficult to separate myth from reality. And when you're doing things in reenactments, it's I think too tempting for people in the TV industry to include things that ought not be. First time caller line, you're on the air. Hi.
+Yeah, I see. All right. Well, thank you. I am suspicious of that reenactments. I could envision, for example, a reenactment of the Roswell mystery, but why would that necessarily be any more accurate or reliable than anybody else's example? The interview we did in the first hour tonight, I think, is as close to hearing what really happened as you're going to hear. That was Jesse Marcel Jr. And he told us what he really saw, and what he didn't see, and unfortunately, when you do reenactments and you're doing something for dramatic value, you know, as in a television show, you're under pressure to make it interesting. And I'm sorry, and I no reflection on Dan Aykroyd, and I'm sure that it will come out just fine. But there's you know there's pressure to make it look better than it was, and if even the movie Roswell, which even Jesse Marcel said was fairly faithful, found it necessary to put twists in the story, the the un the unfolding foil which Jesse never saw, the piece which Jesse supposedly took or kept, which in real life he did not. And it's a little difficult to separate myth from reality. And when you're doing things in reenactments, it's I think too tempting for people in the TV industry to include things that ought not be. First time caller line, you're on the air. Hi.
 
 [02:24:19] Caller 28:  
 Hi. Yeah. About the chupacabra.

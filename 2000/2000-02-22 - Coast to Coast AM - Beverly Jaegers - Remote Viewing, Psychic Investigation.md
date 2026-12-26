@@ -175,7 +175,7 @@ No.
 All right, so that wasn't it. So then, what was it? In other words, what we're talking about the Cold War. I mean, not a lot of information came out of Russia about this kind of thing or anything else, for that matter.
 
 [00:09:13] Beverly Jaegers:  
-Well, I tell you, the the iron curtain slammed down in '64 when they were able to stop the heart of a frog. Until that time, they were open, and suddenly everything went away.
+Well, I tell you, the iron curtain slammed down in '64 when they were able to stop the heart of a frog. Until that time, they were open, and suddenly everything went away.
 
 [00:09:25] Art Bell:  
 Wait a minute. You said stop the heart of a frog.

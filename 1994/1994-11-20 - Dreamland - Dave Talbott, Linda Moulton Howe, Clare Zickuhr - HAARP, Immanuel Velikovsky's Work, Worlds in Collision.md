@@ -919,7 +919,7 @@ Well, the 12 signs of the zodiac, I personally believe, are late, sir. But the a
 The first expressions of the religions were intimately tied to these great mythical traditions. The religions were entirely cosmic in their original orientations, and I mentioned earlier the myth of the original superior sun god. And those religions venerated or worshipped that ancient celestial power around the world. There really is no question on that, and I'd be happy to talk further on that if there's any specific questions that anybody has in that area.
 
 [01:25:33] Art Bell:  
-Well, what would be the best example you could give us of of that tracing some of the modern religions?
+Well, what would be the best example you could give us of that tracing some of the modern religions?
 
 [01:25:38] Dave Talbott:  
 Well, let's just take the ancient Egyptians because they are so ancient and they're so well expressive of the origins of civilization and the profound orientation to the sky. The original sun god, Atum-Ra, is remembered as as having presided over a golden age. He is remembered as the prototype of kings in the sky, organizing a celestial kingdom that became the model, the exemplary kingdom in the sky that was the model for the kingdom on earth. But that figure eventually fades into the background. The end of the age of Atum- Atum-Ra really is characterized by overwhelming catastrophes and wars of the gods.

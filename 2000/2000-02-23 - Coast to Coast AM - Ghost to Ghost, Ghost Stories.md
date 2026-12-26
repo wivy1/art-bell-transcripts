@@ -112,7 +112,7 @@ Exactly what most people would do.
 Right, and he's talking on the phone. I'm hearing him saying, "Oh yes, I've got to get that done. I've got a lot of work to do." And he's going on and on about work, but I couldn't catch what he was talking about. And he was a oh, a young man, probably in his thirties, and he had a baseball cap on.
 
 [00:28:50] Art Bell:  
-So, in other words, he was talking as though he were speaking on the phone in in his house.
+So, in other words, he was talking as though he were speaking on the phone in his house.
 
 [00:28:57] Caller 2 (Mary Ann):  
 Right. Right. As if he came in from outside and said, "Oh, I got a call from somebody to do a job."

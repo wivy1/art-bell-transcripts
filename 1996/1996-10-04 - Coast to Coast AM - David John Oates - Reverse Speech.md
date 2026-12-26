@@ -41,7 +41,7 @@ Backmasking, that's correct. And I had some of my kids were playing these record
 Sure.
 
 [00:07:34] David John Oates:  
-You know, I'm sure all of us had that same thought. And however, I've got a fairly good ear for audio. I'm an amateur radio operator. I've been fiddling around with electronics for most of my life. And I put a tape in the tape player and ran it back. And much to my shock, I heard what I thought was the very clear message. And there was no superimposed soundtrack. And what was happening was it was the backward phrase was occurring purely by the way the forward phrase was put together. In other words, by the way the the phonetics and the syllables were sung forwards, was sung in such a peculiar fashion that it caused a complete intelligent sentence backwards.
+You know, I'm sure all of us had that same thought. And however, I've got a fairly good ear for audio. I'm an amateur radio operator. I've been fiddling around with electronics for most of my life. And I put a tape in the tape player and ran it back. And much to my shock, I heard what I thought was the very clear message. And there was no superimposed soundtrack. And what was happening was it was the backward phrase was occurring purely by the way the forward phrase was put together. In other words, by the way the phonetics and the syllables were sung forwards, was sung in such a peculiar fashion that it caused a complete intelligent sentence backwards.
 
 [00:08:22] Art Bell:  
 That is very interesting. In other words, that was real backmasking, or or is it? I guess real back backmasking in the sense that it was not actually played backwards. You know, there have been a number of groups. I think the Beatles did it, didn't they?

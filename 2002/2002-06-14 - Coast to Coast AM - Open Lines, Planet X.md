@@ -3068,7 +3068,7 @@ Hi, I'm calling from State College, Pennsylvania.
 Okay, well you've only got a minute here. The program appears to be ending.
 
 [02:45:34] Caller 42:  
-Okay, well really quick, back in the early '80s when I was a kid, maybe late '70s, there was a TV show called Thundarr the Barbarian, and at the beginning of the show, the whole premise was that a runaway planet came between the Earth and the Moon and caused the Earth to like go through all these changes and the the Moon broke apart into a million pieces?
+Okay, well really quick, back in the early '80s when I was a kid, maybe late '70s, there was a TV show called Thundarr the Barbarian, and at the beginning of the show, the whole premise was that a runaway planet came between the Earth and the Moon and caused the Earth to like go through all these changes and the Moon broke apart into a million pieces?
 
 [02:45:53] Art Bell:  
 Sounds just like what they're talking about, doesn't it?

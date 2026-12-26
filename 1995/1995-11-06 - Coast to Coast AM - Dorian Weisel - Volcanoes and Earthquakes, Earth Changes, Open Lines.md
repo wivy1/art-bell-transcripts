@@ -724,7 +724,7 @@ Thirty four of our servicemen were killed and one hundred and seventy one wounde
 All right, yeah, I recall.
 
 [00:41:37] Caller 7:  
-And Robert Strange McNamara called the planes, made the planes go back from the aircraft carrier that was trying to help the the Liberty, and then finally they went out again. And Johnson, President Johnson, called them back. And and said that Israel was too important an ally to us. And anyways, but apparently the orders came from Yitzhak Rabin.
+And Robert Strange McNamara called the planes, made the planes go back from the aircraft carrier that was trying to help the Liberty, and then finally they went out again. And Johnson, President Johnson, called them back. And and said that Israel was too important an ally to us. And anyways, but apparently the orders came from Yitzhak Rabin.
 
 [00:42:01] Art Bell:  
 You're still dancing around here. So, really, what you're saying is you're glad Rabin is dead. You think he ordered the hit, in essence?
@@ -1470,7 +1470,7 @@ Yeah, it depends which way those waves come from. But we are in a very very vola
 True, it's true. I tell you, it's true. I saw an Associated Press article that backs up exactly what you just said.
 
 [01:54:46] Dorian Weisel:  
-They're equating the amount of ice that's now free-floating into many tens of feet in ocean sea level rise, and we're not talking about something that happens after we all die. We're talking about something that's happening in a very short period of time, and this is just scientific fact. Go on the net. There's an amazing amount of information on on Antarctica on the net, and they're scared. We're talking about.
+They're equating the amount of ice that's now free-floating into many tens of feet in ocean sea level rise, and we're not talking about something that happens after we all die. We're talking about something that's happening in a very short period of time, and this is just scientific fact. Go on the net. There's an amazing amount of information on Antarctica on the net, and they're scared. We're talking about.
 
 [01:55:10] Art Bell:  
 No,

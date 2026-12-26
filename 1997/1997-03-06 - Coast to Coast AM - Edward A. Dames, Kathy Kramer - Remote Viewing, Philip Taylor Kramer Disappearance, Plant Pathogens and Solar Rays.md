@@ -421,7 +421,7 @@ I'd love to respond. In fact, I've been trying to get a hold of Mr. Amazing Rand
 And a lot of money. It's a lot of money.
 
 [00:45:08] Edward A. Dames:  
-Well, yeah, it's a lot of money, but I mean, you know, very frankly, we could turn this into a media event and make as much money off off of the media as we could, you know, relieving Mr. Randi of his mill. So it's not just the money. It's proving this is a very very important technology. If PSI TECH fails and technical remote viewing is found to be ineffective, we've set back our cause probably another hundred years, and we don't have 100 years left. So we do it for the fun and for the validation. So I would love to talk with Mr. Randi. Can you call him up right now and we'll talk with him?
+Well, yeah, it's a lot of money, but I mean, you know, very frankly, we could turn this into a media event and make as much money off of the media as we could, you know, relieving Mr. Randi of his mill. So it's not just the money. It's proving this is a very very important technology. If PSI TECH fails and technical remote viewing is found to be ineffective, we've set back our cause probably another hundred years, and we don't have 100 years left. So we do it for the fun and for the validation. So I would love to talk with Mr. Randi. Can you call him up right now and we'll talk with him?
 
 [00:45:48] Art Bell:  
 Well, does he want to do that? No, he doesn't want to do that, Ed. He's he's in I think he's in Florida.

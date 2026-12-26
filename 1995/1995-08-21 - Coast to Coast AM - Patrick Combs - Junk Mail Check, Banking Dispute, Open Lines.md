@@ -843,7 +843,7 @@ No, sir. At that point, I would give it all to charity.
 Charity. No, hundred megahertz Pentium laptop. No, I'll tell you why. Sports car, nothing.
 
 [01:16:04] Patrick Combs:  
-I'll tell you why. I would be so proud of the fact that I stood up for myself against against a massive institution, and and I believe as the Indians used to believe that gifts have to stay in motion. If the minute they stop, that they become property, and they you know and you've changed the fundamental nature. So no, I would give it all away, and I'd be really proud of the fact that I've gotten to play a little bit of Robin Hood.
+I'll tell you why. I would be so proud of the fact that I stood up for myself against a massive institution, and and I believe as the Indians used to believe that gifts have to stay in motion. If the minute they stop, that they become property, and they you know and you've changed the fundamental nature. So no, I would give it all away, and I'd be really proud of the fact that I've gotten to play a little bit of Robin Hood.
 
 [01:16:28] Art Bell:  
 You would think of it as a legal gift.

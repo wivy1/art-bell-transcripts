@@ -1256,7 +1256,7 @@ But the bottom line is that, and there was a lot of mixing of information. But b
 Well, yes.
 
 [01:57:29] James McCanney:  
-And we get it. But see, here's my take on it. If you're saying, okay, here is a thing, and it's in historical records, how when something big comes in, how are you going to say, well, that's the thing I'm talking about? Because we're now learning that there are a lot of big things coming into the solar system that we never knew about before, and so I've actually changed the the title of what I talk about, and I call it my search for extrasolar system objects, because now we know that things are coming in that are big.
+And we get it. But see, here's my take on it. If you're saying, okay, here is a thing, and it's in historical records, how when something big comes in, how are you going to say, well, that's the thing I'm talking about? Because we're now learning that there are a lot of big things coming into the solar system that we never knew about before, and so I've actually changed the title of what I talk about, and I call it my search for extrasolar system objects, because now we know that things are coming in that are big.
 
 [01:58:03] Art Bell:  
 Well, we are constantly learning new things. I mean, even ABC ran a story about the probability of another planet, as yet unreally detected, that's out there that they can somehow or another they can measure the fact that it has to be there.

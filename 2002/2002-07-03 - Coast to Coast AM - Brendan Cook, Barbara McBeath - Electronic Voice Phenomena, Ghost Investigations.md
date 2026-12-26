@@ -1106,7 +1106,7 @@ Welcome anyone here to the hospital. We're back.
 That sounds like several children, doesn't it?
 
 [01:12:52] Barbara McBeath:  
-Yes, and we've had a lot of we've recorded a lot of children in that area, and there have been reports of children in that area of of the grounds of that mausoleum and cemetery.
+Yes, and we've had a lot of we've recorded a lot of children in that area, and there have been reports of children in that area of the grounds of that mausoleum and cemetery.
 
 [01:13:09] Art Bell:  
 Well, again, though, that see that that leans us toward the idea that die as a child remain as a child. You know, it tips it back in that direction.

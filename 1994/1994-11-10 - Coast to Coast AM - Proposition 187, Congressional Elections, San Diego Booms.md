@@ -1230,7 +1230,7 @@ Okay.
 It was a roar, roar, and I was waiting for a sonic boom. But
 
 [01:22:04] Art Bell:  
-Maybe, maybe it was somebody from the Clinton administration expressing their emotions about about the election.
+Maybe, maybe it was somebody from the Clinton administration expressing their emotions about the election.
 
 [01:22:12] Caller 21 (John Vasquez):  
 Oh no! Oh, another another news here. I talked to Linda Howe this weekend.

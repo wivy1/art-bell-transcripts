@@ -549,7 +549,7 @@ You're probably there for an hour or so until they call the local sheriff, who e
 All right, you, I'm a scanner nut. I love scanners, and I've got the BC 2500XLT unit in Bearcat. It has the advantage of, you know, covering lots of military frequencies, and I notice it in your book. You list the military frequencies up in that area. Even one called Dreamland Control. Are those accurate frequencies?
 
 [00:51:44] Glenn Campbell:  
-They are probably not accurate as printed in the book because they were changed recently. Whenever the frequencies get published, of course they change. But many of these frequencies are in the clear. You can trace. You can pick up the the Groom Lake Tower, for example, or the Dreamland Control frequency, which would be controlling a military aircraft in and out.
+They are probably not accurate as printed in the book because they were changed recently. Whenever the frequencies get published, of course they change. But many of these frequencies are in the clear. You can trace. You can pick up the Groom Lake Tower, for example, or the Dreamland Control frequency, which would be controlling a military aircraft in and out.
 
 [00:52:06] Art Bell:  
 Do you know what the new one is?
@@ -918,7 +918,7 @@ But upon this, people have piled their whole belief systems and piled on their w
 It really it really brushes up against almost for some being a religion, doesn't it? In other words, they want to believe in this so much.
 
 [01:13:37] Glenn Campbell:  
-Absolutely, this is no different than humans have been all through through the generations. They want to believe certain things, and they will believe those things regardless of what the evidence is.
+Absolutely, this is no different than humans have been all through the generations. They want to believe certain things, and they will believe those things regardless of what the evidence is.
 
 [01:13:49] Art Bell:  
 An article of faith, and that's just like a religion, and that's not far from a cult. Indeed. And there are some out there who say they are ufologists, who might almost be thought of as cult leaders.

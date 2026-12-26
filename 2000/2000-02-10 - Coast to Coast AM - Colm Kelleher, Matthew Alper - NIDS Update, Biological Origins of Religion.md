@@ -1719,7 +1719,7 @@ Of course.
 Okay. Question is God part of the brain, who programmed that? The early civilizations, which had no instructions, I understand organized religion, but the early civilizations had none. It was no had no religion. Begin with.
 
 [02:18:17] Art Bell:  
-Well, how about this? Who who programmed the people to dance around and worship the sun? You know, before before Jesus came.
+Well, how about this? Who who programmed the people to dance around and worship the sun? You know, before Jesus came.
 
 [02:18:26] Caller 4 (Rob):  
 I don't know. I have no idea.

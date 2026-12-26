@@ -1826,7 +1826,7 @@ And I'm listening to KOMO in Seattle here.
 Yes, sir.
 
 [03:12:49] Caller 16 (Randy):  
-And what I'd like to say is, I understand Richard C. Hoagland's suspicions about about NASA. Although I myself believe that we have made it to Mars, but what I feel is that he has reasonable suspicions, and I think that those three people that were killed may have of made it so that possibly that original agenda did not take place in the way that he thought.
+And what I'd like to say is, I understand Richard C. Hoagland's suspicions about NASA. Although I myself believe that we have made it to Mars, but what I feel is that he has reasonable suspicions, and I think that those three people that were killed may have of made it so that possibly that original agenda did not take place in the way that he thought.
 
 [03:13:16] Art Bell:  
 Well, that may be. That I mean, you can lay out all kinds of hypothetical theories or conspiracy theories, but when you're hit between the eyes with the fact that we really are there, then you should revert to those and acknowledge the obvious.

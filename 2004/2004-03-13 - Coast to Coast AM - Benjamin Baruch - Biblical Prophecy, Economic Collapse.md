@@ -1589,7 +1589,7 @@ Absolutely.
 In fact, you know, there is a number of lawsuits that are looking straight to Saudi Arabia for recovering money and damages for what happened on nine eleven, and you can bet that the Saudis had a financial hand, if not more, in the middle of that whole damn thing. So,
 
 [01:39:44] Benjamin Baruch:  
-Well, and if you go back over the history of the last 40 years, the the communist alliance, the Russians, the Red Chinese, they have been the allies of these Arab states that have been sponsoring terrorism. And to think that that's all changed.
+Well, and if you go back over the history of the last 40 years, the communist alliance, the Russians, the Red Chinese, they have been the allies of these Arab states that have been sponsoring terrorism. And to think that that's all changed.
 
 [01:40:03] Art Bell:  
 And who do you think we go to war with? Have you given that any thought?

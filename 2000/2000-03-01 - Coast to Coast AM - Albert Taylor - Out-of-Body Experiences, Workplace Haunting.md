@@ -3382,7 +3382,7 @@ You bet I am.
 Well, you know, it's a it's a it's an experience that we have no conscious memory of. So it's very new. We don't know what's going to happen. It's like being on a roller coaster and you're coming to the edge of a cliff. You don't know what's down there. So that's when you start feeling all that exhilaration and that fear. But after many, and I, I believe me, I was a big scary cat. I mean, I stayed. I went the first few times. I literally jumped out of my bed. I picked up all my covers and I went into the den and I stayed up all night long. So I believe me, I understand fear. But after going to that door and checking it out many, many times, I became more relaxed, and I realized that the only negative experience I ever had was the only the fear that I brought into it. So it isn't necessarily the reality.
 
 [03:26:51] Albert Taylor:  
-Well, it take. I can only say after a while, and and I've taught taught this to people all over the world. I've been in Greece, you name it, and it's all the same thing. After after the people get used to it, it ceases to be a frightening experience.
+Well, it take. I can only say after a while, and and I've taught taught this to people all over the world. I've been in Greece, you name it, and it's all the same thing. After the people get used to it, it ceases to be a frightening experience.
 
 [03:27:04] Caller 18:  
 Because you know you hear all these people and everything's so positive and wonderful, and I'm sitting here going, "Oh yeah."
