@@ -2631,7 +2631,7 @@ And it shook the Midwest. Well, it was felt as far north as Canada.
 I'm curious, Sean. How many earthquakes are that deep? How rare was that?
 
 [03:13:58] Sean David Morton:  
-They're very rare. They're very rare. That's a long way down under the mantle. And when you have earthquakes, as I said, four hundred miles or so down, it means that a fundamental change is coming in the actual mantle of the Earth. They're not. And to give you an example, most of the California fault pins and fault lines probably only go down maybe six miles to ten miles tops. I mean that's a deep deep quake. That's a fundamental shifting in the platelets of the earth.
+They're very rare. They're very rare. That's a long way down under the mantle. And when you have earthquakes, as I said, 400 miles or so down, it means that a fundamental change is coming in the actual mantle of the Earth. They're not. And to give you an example, most of the California fault pins and fault lines probably only go down maybe six miles to ten miles tops. I mean that's a deep deep quake. That's a fundamental shifting in the platelets of the earth.
 
 [03:14:27] Art Bell:  
 So something 400 miles deep is truly fundamental.

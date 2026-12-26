@@ -1010,7 +1010,7 @@ Yeah, we do have it available. I can give a toll free if that's all right.
 It's all right.
 
 [02:00:26] Nicholas J. Begich:  
-All right. It's 888-690-1277, and the book is twenty one dollars.
+All right. It's 888-690-1277, and the book is $21.
 
 [02:00:35] Art Bell:  
 21 bucks, huh?

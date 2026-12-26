@@ -497,7 +497,7 @@ Okay, that's fair enough.
 All right. So what's it for? What's it supposed to be?
 
 [00:54:42] Nicholas J. Begich:  
-Well, the old term for these was ionospheric heaters, and you kind of alluded to that opening this up as it would heat an area of the ionosphere, which begins about 30 miles above the Earth's surface, and push that area, say, a thirty-mile-diameter area, shove it out maybe a couple extra hundred kilometers or more. What then happens is lower atmosphere moves in and fills that space and can be used for intersecting the orbit of a low orbiting satellite, for instance, where then it encovers, you know, encounters atmosphere.
+Well, the old term for these was ionospheric heaters, and you kind of alluded to that opening this up as it would heat an area of the ionosphere, which begins about 30 miles above the Earth's surface, and push that area, say, a 30-mile-diameter area, shove it out maybe a couple extra hundred kilometers or more. What then happens is lower atmosphere moves in and fills that space and can be used for intersecting the orbit of a low orbiting satellite, for instance, where then it encovers, you know, encounters atmosphere.
 
 [00:55:12] Art Bell:  
 So wait a minute, the ionosphere at 30 miles, you're saying, right?

@@ -1909,7 +1909,7 @@ Hello.
 Yeah.
 
 [02:03:22] Caller 26 (Charlie Liberal):  
-Yeah. The facility I work at, it's we pay a flat rate for telephone. I think it's like twelve thousand dollars a month. We tend to exceed that most of the time, so actually we we actually save money for the quote unquote taxpayers. But again, you conservatives look at the dimes and pennies too much for my particular taste. Anyway, let me just say,
+Yeah. The facility I work at, it's we pay a flat rate for telephone. I think it's like $12,000 a month. We tend to exceed that most of the time, so actually we we actually save money for the quote unquote taxpayers. But again, you conservatives look at the dimes and pennies too much for my particular taste. Anyway, let me just say,
 
 [02:03:43] Art Bell:  
 at least nine hundred of that has got to be calls to us.

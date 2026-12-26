@@ -444,7 +444,7 @@ Yes, I can hear you, over.
 Well, you try to come down slowly, and you can always, if you start coming down and it's not working, you can always kind of go off a little bit if you get coming too fast. To track you.
 
 [00:26:07] Larry Walters (recording):  
-Altitude, four thousand seven hundred fifty feet. All systems are normal up here.
+Altitude, 4,750 feet. All systems are normal up here.
 
 [00:26:24] Carol Van Deusen (recording):  
 You're coming down to the San Pedro area now. But I can't promise you what they're... What? How many balloons are there in the area?

@@ -409,7 +409,7 @@ We have a five-foot sphere, all right, about the size of what three or four bask
 Right.
 
 [00:36:25] Richard C. Hoagland:  
-Okay. We then have a thirteen mile, one tenth inch copper wire, all right, covered with a white plastic Kevlar sheath, you know, insulation.
+Okay. We then have a 13 mile, one tenth inch copper wire, all right, covered with a white plastic Kevlar sheath, you know, insulation.
 
 [00:36:41] Art Bell:  
 Right.

@@ -1485,7 +1485,7 @@ Well, of course, but if a cashless society is coming about, then it's not going 
 Yet, you wasn't allowed to own it back in 1930.
 
 [02:07:10] Art Bell:  
-All right, so if you had a $20 bill back then, and you had saved that bill all this time today, what would you get for that twenty-dollar bill?
+All right, so if you had a $20 bill back then, and you had saved that bill all this time today, what would you get for that $20 bill?
 
 [02:07:24] Caller 10:  
 Yeah, you're right on that. But you know, also back in them days, people could like go and build a little wheelbarrow and go pick some apples and they can stand out on a street corner and make a day's rash and to feed themselves. But they're making it now to where people can't even work for themselves. You know they're like tying people's hands in behind their backs. You know to where everything's got to be all accounted for. You know I'm talking about.

@@ -496,7 +496,7 @@ Round number. That's $500. Reasonable.
 Yes, absolutely.
 
 [00:47:08] Gary North:  
-Okay. Five hundred bucks, twenties, tens, whatever.
+Okay. 500 bucks, twenties, tens, whatever.
 
 [00:47:11] Art Bell:  
 In fact, I would say insufficient, but okay.

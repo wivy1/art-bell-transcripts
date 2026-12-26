@@ -161,7 +161,7 @@ It went up.
 Yeah, it got from zero. I mean, to that. I don't. Of course, I don't know. It's just one of those strange things that we don't know anything about.
 
 [00:21:15] Larry Riesel (recording):  
-And the orange object winks out, and the next thing I know, it's probably twenty thousand feet in the air because it looks about the size to be a passenger jet, the light. And now it's two lights together, extremely bright, almost like two stars together, and it's wobbling back and forth. And we watch this for another 10 or 15 minutes or more, and it finally kind of disappears and winks out. But it went from that really round, circular light, and then it went from what 200 to 300 feet off the ground to around 20,000 feet without going in between.
+And the orange object winks out, and the next thing I know, it's probably 20,000 feet in the air because it looks about the size to be a passenger jet, the light. And now it's two lights together, extremely bright, almost like two stars together, and it's wobbling back and forth. And we watch this for another 10 or 15 minutes or more, and it finally kind of disappears and winks out. But it went from that really round, circular light, and then it went from what 200 to 300 feet off the ground to around 20,000 feet without going in between.
 
 [00:22:05] Linda Moulton Howe (recording):  
 Well, from your sky watches the last couple of years, what was the other most astonishing thing you've seen?

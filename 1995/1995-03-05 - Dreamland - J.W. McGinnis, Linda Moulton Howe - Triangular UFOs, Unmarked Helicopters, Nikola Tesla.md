@@ -57,7 +57,7 @@ And it was painted red and white. There were no markings on it whatsoever. I hav
 And now, when you say trailing, were they actually hanging in the air, or were they sort of floating in the air behind the helicopter?
 
 [00:10:10] Tina (recording):  
-They were coming out of the bottom of the helicopters, probably at least, I'd say, two hundred feet of cable dangling behind these helicopters. But they were attached to the choppers themselves.
+They were coming out of the bottom of the helicopters, probably at least, I'd say, 200 feet of cable dangling behind these helicopters. But they were attached to the choppers themselves.
 
 But immediately after these helicopters stopped coming around, there were two green Huey helicopters, as the military would use. No serial numbers. I only saw them one time. They went over the mountain where these other two helicopters had been going. And two days after that, there were two jet fighters that flew through this valley. And there has been no activity since.
 

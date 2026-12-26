@@ -433,7 +433,7 @@ Well, look, hey, I've seen people dragged out of boats by creatures in the movie
 Well, anyways, I also wanted to comment on the movie called -
 
 [00:41:59] Art Bell:  
-You know, the little porthole just shatters, and the hand comes in, and you get yanked out right through a little thin eighteen-inch portal.
+You know, the little porthole just shatters, and the hand comes in, and you get yanked out right through a little thin 18-inch portal.
 
 [00:42:06] Caller 9 (Melissa):  
 Art, have you seen the movie What Dreams Are Made Of?

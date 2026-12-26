@@ -83,7 +83,7 @@ Well, it turned out that a study was done. We've been-I chair the subcommittee o
 Because you don't want a million pieces coming at the Earth.
 
 [00:09:57] Edward Tagliaferri (recording):  
-That's right. Most people don't have a good sense of geometry, but an object that's ten miles across, you could break that up into two thousand one mile across objects. It's the same volume, and the net result will be instead of having just one thing to deal with, you now have two thousand things to deal with, and that is a disaster. And incidentally, in and I've not seen Armageddon, but in Deep Impact, the characteristics of what happens when one of these things impact is very well done.
+That's right. Most people don't have a good sense of geometry, but an object that's 10 miles across, you could break that up into two thousand one mile across objects. It's the same volume, and the net result will be instead of having just one thing to deal with, you now have two thousand things to deal with, and that is a disaster. And incidentally, in and I've not seen Armageddon, but in Deep Impact, the characteristics of what happens when one of these things impact is very well done.
 
 [00:10:31] Linda Moulton Howe (recording):  
 And that includes the gigantic tsunamis coming in on the coast.

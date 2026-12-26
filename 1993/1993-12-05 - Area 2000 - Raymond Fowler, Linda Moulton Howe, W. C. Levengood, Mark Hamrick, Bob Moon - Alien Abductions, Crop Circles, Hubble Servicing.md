@@ -66,7 +66,7 @@ You'd have nothing left.
 [00:06:44] W. C. Levengood (recording):  
 That's right. Absolutely. Now, the other factor which sort of puts the icing on the cake, answering that question, that last evening, is the fact that we received about two weeks ago.
 
-This was from a grass formation that a lady found in England in a field beside her house of grass. There was a ring about 18 inches wide and about 70 feet in diameter of down grass. Then inside this ring was a Y formation, also a perfect Y, and every Y where the Y crossed the ring, the Y also was about eighteen inches wide and extended across this ring. Wherever the arms of the Y lapped over the ring, the plants were dead black, but only in these crossing places. Ah, the
+This was from a grass formation that a lady found in England in a field beside her house of grass. There was a ring about 18 inches wide and about 70 feet in diameter of down grass. Then inside this ring was a Y formation, also a perfect Y, and every Y where the Y crossed the ring, the Y also was about 18 inches wide and extended across this ring. Wherever the arms of the Y lapped over the ring, the plants were dead black, but only in these crossing places. Ah, the
 
 [00:07:50] Linda Moulton Howe (recording):  
 Carbon surface.

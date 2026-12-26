@@ -3308,7 +3308,7 @@ Well, most of them charge. They have different kinds of plans. The one I'm on is
 Wow.
 
 [04:27:59] Caller 33 (Mark):  
-And that costs me about four hundred and fifty dollars a year if I pay in a one-year basis. But the real kicker is, is that every time I dial in to hook up with my ISP, the national telco here gets 25¢. Whereas in the states, you just you know you pay a monthly rental for your local calls.
+And that costs me about $450 a year if I pay in a one-year basis. But the real kicker is, is that every time I dial in to hook up with my ISP, the national telco here gets 25¢. Whereas in the states, you just you know you pay a monthly rental for your local calls.
 
 [04:28:19] Art Bell:  
 Yeah.

@@ -1474,7 +1474,7 @@ Without a question, yeah,
 Without a
 
 [01:18:25] John Hutchison:  
-You know, without a doubt. Because it gives all the energy you need to perform these effects. You can't you can have a you can have a terawatt of radio frequency stuff being poured out. Wouldn't do anything except maybe heat up a metal sample at a little bit at maybe twenty feet. But again, it's a combination of these fields that seem to produce something else.
+You know, without a doubt. Because it gives all the energy you need to perform these effects. You can't you can have a you can have a terawatt of radio frequency stuff being poured out. Wouldn't do anything except maybe heat up a metal sample at a little bit at maybe 20 feet. But again, it's a combination of these fields that seem to produce something else.
 
 [01:18:48] Art Bell:  
 Right, right. In every case we've heard with these sorts of effects, it's been these exact combinations. There was a connection to Area 51 with Lockheed Martin. What was that all about?
