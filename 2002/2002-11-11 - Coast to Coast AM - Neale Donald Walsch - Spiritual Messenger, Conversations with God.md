@@ -204,7 +204,7 @@ Hi, this is Mark in the San Fernando Valley.
 Oh, sure. Hi, Mark. Still part of L.A. After the ballot. Yes.
 
 [00:35:30] Caller 3 (Mark):  
-It is. But I thought I would share a little of my own experience with God, whom I've described in the past as not only His or Her own being, but as also the ultimate split personality. I believe that God speaks through every voice, and I think the clearest means of communication is the events and situations that occur in our day to day lives, with the results and lessons. So I think when would that there is such thing as morality, just from our day-to-day struggles.
+It is. But I thought I would share a little of my own experience with God, whom I've described in the past as not only His or Her own being, but as also the ultimate split personality. I believe that God speaks through every voice, and I think the clearest means of communication is the events and situations that occur in our day-to-day lives, with the results and lessons. So I think when would that there is such thing as morality, just from our day-to-day struggles.
 
 [00:36:07] George Noory:  
 Of course.
@@ -850,7 +850,7 @@ And did you then find yourself converting negativity into something positive at 
 [01:45:57] Neale Donald Walsch:  
 Yes. Well, I just eliminated all negative thoughts. In fact, I didn't convert negativity so much into something that made sense. I just simply didn't have any negativity because after about six or seven months, cumulatively of this experience, after I regained contact, I realized that I was, I want to say, onto something. And I was told directly in the dialogue that what you're thinking and what you believe and how you use your mind creates your exterior reality.
 
-And I began to see that was true. I began to have actual experiences of it and evidence of it in my day to day life, and so from that point on, I had very, very few negative thoughts. And when I did have a negative thought, which was I guess only natural and only human to have, I would dismiss it immediately. I just literally threw it out of my mind and said, sometimes out loud, "I don't choose that. I don't choose that." I can recall doing that at once, driving down the road.
+And I began to see that was true. I began to have actual experiences of it and evidence of it in my day-to-day life, and so from that point on, I had very, very few negative thoughts. And when I did have a negative thought, which was I guess only natural and only human to have, I would dismiss it immediately. I just literally threw it out of my mind and said, sometimes out loud, "I don't choose that. I don't choose that." I can recall doing that at once, driving down the road.
 
 I was just thinking, like we all do sometimes, when we drive along, and I had some kind of a negative thought about the about life, and I just said out loud, "I don't choose that," and I dismissed it out of my mind. It was almost reminded me of the biblical verse, "Satan, get thee behind me."
 

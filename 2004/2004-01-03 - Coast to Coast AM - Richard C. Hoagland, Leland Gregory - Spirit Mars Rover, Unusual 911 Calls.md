@@ -1961,7 +1961,7 @@ That was so sad, but
 But true. You know, you kind of feel sorry for the guy, but then it's a little bizarre.
 
 [01:27:05] Art Bell:  
-Well, and yet, you know, it's understandable. I mean, it's actually understandable when you realize not only how stupid you just were, but what the big right hand turn your life just took. And little regret there, yeah, maybe a little
+Well, and yet, you know, it's understandable. I mean, it's actually understandable when you realize not only how stupid you just were, but what the big right-hand turn your life just took. And little regret there, yeah, maybe a little
 
 [01:27:25] Leland Gregory:  
 Bit, yeah.

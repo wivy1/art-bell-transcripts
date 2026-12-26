@@ -747,7 +747,7 @@ No, in fact, I think there are people in the civilian domain. Certainly, people 
 Actually, you think what's going on is disinformation, decoy, distract, trash, disinformation, right?
 
 [00:56:37] Steven M. Greer:  
-Right. I wrote a paper of a few weeks ago called DDT, and I have a friend who had used to be General Odom's right hand man. General Odom was the head of the National Security Agency for many years, and this man literally carried his briefcase and he works with me. And he said, you know, we have a term DDT, and this is where you set up a decoy to distract people and then trash a subject or take them off the course, and this is done routinely. And I think a great deal of what's put out there is the DDT, and I tend, in that sense, to be a bit of a skeptic about a great many of the positions that are taken to be conventional wisdom.
+Right. I wrote a paper of a few weeks ago called DDT, and I have a friend who had used to be General Odom's right-hand man. General Odom was the head of the National Security Agency for many years, and this man literally carried his briefcase and he works with me. And he said, you know, we have a term DDT, and this is where you set up a decoy to distract people and then trash a subject or take them off the course, and this is done routinely. And I think a great deal of what's put out there is the DDT, and I tend, in that sense, to be a bit of a skeptic about a great many of the positions that are taken to be conventional wisdom.
 
 [00:57:22] Art Bell:  
 Why decoy, distract, and or trash? I mean, why? Why all of that? With regard to the subject, why?

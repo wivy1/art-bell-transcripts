@@ -1305,7 +1305,7 @@ That number is 520-388-8591. When people call in, eight five
 Nine one. All right. So I've had a lot of people who claim they've been abducted who want help, and I never know what to tell them.
 
 [01:06:55] Cecilia:  
-Oh, so you just you have a full page, which I just faxed to you. You're welcome to give them that page. It's a description of what we do at the hotline. It tells you a little bit about the training that each hotline responder has gotten. Everyone has crisis response skills, which they've taken in depth training programs, which Stargate has provided. And the hotline number that I just gave you will reach voicemail, which will tell the caller that they will get a response only to them, and they only need to leave a first name, and when they get a return call, it'll be within 24 hours.
+Oh, so you just you have a full page, which I just faxed to you. You're welcome to give them that page. It's a description of what we do at the hotline. It tells you a little bit about the training that each hotline responder has gotten. Everyone has crisis response skills, which they've taken in-depth training programs, which Stargate has provided. And the hotline number that I just gave you will reach voicemail, which will tell the caller that they will get a response only to them, and they only need to leave a first name, and when they get a return call, it'll be within 24 hours.
 
 [01:07:35] Art Bell:  
 All right, all right, that's a hot piece of information. I really appreciate it. I really have been looking for a place to send these folks. Area code 520-388-8591.

@@ -158,7 +158,7 @@ She was first diagnosed two years ago, and she was diagnosed with late stage fou
 From clear to galloping in six weeks.
 
 [00:12:14] Bob Guccione:  
-Not only did she have breast cancer, but it had metastasized all over the place in six short weeks. We were in the south of France, we were at Cannes at the film fair, and she was complaining of a pain in her stomach, and we thought, well, since Kathy worked very hard, you know, she really had the job of running the company on a day to day basis, and we figured, well, women who have the same kind of stress in business that men do normally get ulcers as men do.
+Not only did she have breast cancer, but it had metastasized all over the place in six short weeks. We were in the south of France, we were at Cannes at the film fair, and she was complaining of a pain in her stomach, and we thought, well, since Kathy worked very hard, you know, she really had the job of running the company on a day-to-day basis, and we figured, well, women who have the same kind of stress in business that men do normally get ulcers as men do.
 
 [00:12:44] Art Bell:  
 Sure.

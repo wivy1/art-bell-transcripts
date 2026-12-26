@@ -2563,7 +2563,7 @@ There's. Oh. The amount that you write on the check.
 Yes.
 
 [02:46:07] Caller 38:  
-Appears in the lower, right hand corner.
+Appears in the lower, right-hand corner.
 
 [02:46:10] Art Bell:  
 Huh.

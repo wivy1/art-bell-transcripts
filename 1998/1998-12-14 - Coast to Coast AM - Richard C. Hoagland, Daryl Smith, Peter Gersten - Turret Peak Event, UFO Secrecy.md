@@ -2223,7 +2223,7 @@ Nope, I have no information on that. I really don't concern myself with Area 51.
 So your main focus now?
 
 [02:30:54] Peter Gersten:  
-Is - well, I guess it's ironic that I'm going to bring a lawsuit for these black triangles when I'm saying that I'm not after technology. But there's another reason that I'm going after the black triangles because they're still flying over the skies, and that's what I'm concerned about. What is in our skies now on a day to day basis? That's why I'm going after them.
+Is - well, I guess it's ironic that I'm going to bring a lawsuit for these black triangles when I'm saying that I'm not after technology. But there's another reason that I'm going after the black triangles because they're still flying over the skies, and that's what I'm concerned about. What is in our skies now on a day-to-day basis? That's why I'm going after them.
 
 [02:31:13] Art Bell:  
 Well, okay, but you are still pressing for information that may be contained within Area 51.

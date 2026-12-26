@@ -2143,7 +2143,7 @@ Well, there are certain people who wouldn't, and because they're Quakers and the
 There you have it. You see it on TV all the time on the news. People getting released after 30 years. Yeah, right. How do you pay them back for that? Fort Lauderdale, I think. Hi. Yes. Hello. Hello. Debbie. I am. You're kind of broken up, caller. All broken up. No, not very well. We'll try again, but not very well. You're breaking up. Is it any better now or no? A little. Try your question. Let's see if we can get it.
 
 [02:06:51] Caller 17:  
-Yeah, just a quick question. I practice the left hand path. I am a Satanist.
+Yeah, just a quick question. I practice the left-hand path. I am a Satanist.
 
 [02:06:57] Art Bell:  
 You're a Satanist.

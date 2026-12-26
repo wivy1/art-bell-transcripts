@@ -2552,7 +2552,7 @@ You too, huh?
 Oh yeah.
 
 [02:44:59] Art Bell:  
-Yeah, and even I wouldn't be sure. How would we know? I mean, the Antichrist is supposed to come and solve seemingly solve all of our problems and lift us out of the day to day drudgery of the world and to you know all those promises. So
+Yeah, and even I wouldn't be sure. How would we know? I mean, the Antichrist is supposed to come and solve seemingly solve all of our problems and lift us out of the day-to-day drudgery of the world and to you know all those promises. So
 
 [02:45:15] Caller 13:  
 And exactly what it preaches, if God were to come down and show us the things and solve all of our problems, just like you're saying, none of us would believe it because we're so wrapped up in the religious rhetoric that none of us would accept it as being true.

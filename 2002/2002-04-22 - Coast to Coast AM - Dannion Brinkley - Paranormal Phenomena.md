@@ -3083,7 +3083,7 @@ Yeah.
 I mean, it was something I noticed more dramatic than the building itself. You know, I'm looking at the what looks like plexiglass brick, and they had each of them had its own nuclei. It had its own energy field, and I was looking at the structure. And then when the being merged with me, which I can't say for sure that's what happened, but I believe that's what happened. Then these fields opened like it was the gateway for me to be able to enter into the Crystal City.
 
 [03:16:08] Caller 19 (Eric):  
-Interesting. Now let me ask you a very pointed question here. What is your greatest challenge as far as meeting your mission? I mean, anywhere from a day to day basis to the overall picture in general. What do you think is your greatest challenge?
+Interesting. Now let me ask you a very pointed question here. What is your greatest challenge as far as meeting your mission? I mean, anywhere from a day-to-day basis to the overall picture in general. What do you think is your greatest challenge?
 
 [03:16:24] Dannion Brinkley:  
 Okay, my personal mission, which is try to be nice to everybody for a full day. I fail that miserably, and I'm still working on it. I mean, this is my personal mission. It is the hardest thing for me to tolerate. I am the most impatient, I mean, irritating, arrogant person you'll ever want to meet.

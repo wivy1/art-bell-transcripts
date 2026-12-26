@@ -1514,7 +1514,7 @@ And it was called a sane policy, but it was called MAD, Mutual Assured Destructi
 Yes.
 
 [02:19:41] Richard C. Hoagland:  
-Who was a quintessential example of a of a man of a madman out of control, wearing a business suit and smoking cigars, who appeared on a day to day basis to be totally sane, but in fact was totally insane, totally insane.
+Who was a quintessential example of a of a man of a madman out of control, wearing a business suit and smoking cigars, who appeared on a day-to-day basis to be totally sane, but in fact was totally insane, totally insane.
 
 [02:19:55] Art Bell:  
 Why do you say that?

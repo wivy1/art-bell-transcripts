@@ -1175,13 +1175,13 @@ Yes, I do.
 Are you convinced that all of the power that you derive with the actions that you take comes from God and not the devil, or does it not matter? Is it just power, not God's power, not the devil's power, but power?
 
 [01:19:46] Evelyn Paglini:  
-Depending on the realm you're in, I believe that all power comes from God, but I also believe that there is a power that evil has, and sometimes or most times God allows this evil to manifest, and so therefore, yes, there is forces of nature that you can tap into. There is the divine force or the God force that you can tap into, but there are those who choose the left hand path and would rather go into demonology, ceremonial ritualistic magic, where they are doing evocations and summations of demons and deities of the dark side.
+Depending on the realm you're in, I believe that all power comes from God, but I also believe that there is a power that evil has, and sometimes or most times God allows this evil to manifest, and so therefore, yes, there is forces of nature that you can tap into. There is the divine force or the God force that you can tap into, but there are those who choose the left-hand path and would rather go into demonology, ceremonial ritualistic magic, where they are doing evocations and summations of demons and deities of the dark side.
 
 [01:20:32] Art Bell:  
 Well, what's the difference between using the power of the sun, Evelyn, and using the power of God? Is the power of sun a neutral power? Is the power of sun a neutral power, or different than the power of God?
 
 [01:20:45] Evelyn Paglini:  
-Yes, because what you're doing is you're tapping into that force of the sun, and you are asking the divine force to help you to manipulate or use this natural force to gain the manifestation you desire. Most people that are on the left hand side are not going to use the God force; they are going to use the dark force, the Prince of Darkness.
+Yes, because what you're doing is you're tapping into that force of the sun, and you are asking the divine force to help you to manipulate or use this natural force to gain the manifestation you desire. Most people that are on the left-hand side are not going to use the God force; they are going to use the dark force, the Prince of Darkness.
 
 [01:21:15] Art Bell:  
 That one, that one. How much do you know about that?

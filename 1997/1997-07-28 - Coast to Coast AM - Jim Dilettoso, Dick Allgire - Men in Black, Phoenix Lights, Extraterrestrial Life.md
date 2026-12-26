@@ -1733,7 +1733,7 @@ Not just the difference between a C note on a piano and an A note. I mean, drast
 Okay.
 
 [01:40:07] Jim Dilettoso:  
-So we had to put a lot of time and attention. I'm a very busy person. I have a lot of things to do in our day to day work, but I addressed the flares and the entire Phoenix Lights issue because it was viewed of such incredible significance by others around the world. And in my studies, I started seeing things in the unknown light objects that I have never seen in my optical analysis of anything before.
+So we had to put a lot of time and attention. I'm a very busy person. I have a lot of things to do in our day-to-day work, but I addressed the flares and the entire Phoenix Lights issue because it was viewed of such incredible significance by others around the world. And in my studies, I started seeing things in the unknown light objects that I have never seen in my optical analysis of anything before.
 
 [01:40:38] Art Bell:  
 What would those be?

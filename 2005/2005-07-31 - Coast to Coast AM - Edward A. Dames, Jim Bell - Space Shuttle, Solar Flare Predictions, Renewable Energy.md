@@ -1730,7 +1730,7 @@ Oh yeah.
 Then you start looking at alternatives.
 
 [01:39:08] Jim Bell:  
-Well, we have experienced that here. You know, people are kind of aware, but we get lulled. You know, like you said before, with the gas price, they go up and they go down a little bit, and they oh what a relief, and then they go up a little higher. You know, they always keep going a little bit higher. You know, and we kind of get lulled into it, and it didn't devastate our life, so we put up with it. And you know, with peak oil and things like that looming ahead of us, you know, there's, you know, peak oil is basically the point where, you know, there's not enough energy on a day to day basis to supply everybody, everybody's demand for it.
+Well, we have experienced that here. You know, people are kind of aware, but we get lulled. You know, like you said before, with the gas price, they go up and they go down a little bit, and they oh what a relief, and then they go up a little higher. You know, they always keep going a little bit higher. You know, and we kind of get lulled into it, and it didn't devastate our life, so we put up with it. And you know, with peak oil and things like that looming ahead of us, you know, there's, you know, peak oil is basically the point where, you know, there's not enough energy on a day-to-day basis to supply everybody, everybody's demand for it.
 
 [01:39:41] Art Bell:  
 I'm not sure that's the definition of peak oil. Are you? I mean, I thought peak oil was when we had the first easy to get half of oil out of the ground, but it isn't where we start to get stopped.

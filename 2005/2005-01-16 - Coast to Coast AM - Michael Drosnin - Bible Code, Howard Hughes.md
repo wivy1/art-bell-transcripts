@@ -1532,7 +1532,7 @@ He would grip the side of his bed in white knuckled terror, and you could see ac
 And can you talk about that man at all? By the way -
 
 [02:17:41] Michael Drosnin:  
-His name is Robert Maheu. He was not a businessman. Howard Hughes chose as his right hand man in these hidden years, not a businessman at all, but a tough guy, a man who had been an FBI agent. But that doesn't begin to touch who Robert Maheu was. He was the go-between for the CIA and the Mafia in the Castro assassination plot. I don't know if you recall that, but there was a time when the CIA actually did conspire with the Mafia to kill Fidel Castro.
+His name is Robert Maheu. He was not a businessman. Howard Hughes chose as his right-hand man in these hidden years, not a businessman at all, but a tough guy, a man who had been an FBI agent. But that doesn't begin to touch who Robert Maheu was. He was the go-between for the CIA and the Mafia in the Castro assassination plot. I don't know if you recall that, but there was a time when the CIA actually did conspire with the Mafia to kill Fidel Castro.
 
 [02:18:20] Art Bell:  
 I remember hearing about it.

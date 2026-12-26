@@ -1612,7 +1612,7 @@ Dayton, Ohio. Okay. Hey, Bob.
 I really believe, and I get evidence of this every day. The people I talk to and things like that. I really think that society's is shaped in a certain way, and I think the government takes advantage of that. I see it. I ask, talk to people every day. I ask them questions and things like that, and people really just are not fascinated anymore. Nobody's really free thinking.
 
 [02:22:32] Art Bell:  
-Okay, that's a that's wonderful. We can take it from there. I think Peter, he's saying politely, he was saying that people aren't thinking for themselves anymore. That they're a bunch of sheep and they just sort of get caught up in day to day living and they don't follow the workings of our government or care very much. He was suggesting they just really don't care.
+Okay, that's a that's wonderful. We can take it from there. I think Peter, he's saying politely, he was saying that people aren't thinking for themselves anymore. That they're a bunch of sheep and they just sort of get caught up in day-to-day living and they don't follow the workings of our government or care very much. He was suggesting they just really don't care.
 
 [02:22:57] Peter Davenport:  
 Yeah. Again, it leads us away from ufology, but of course I did that during the last hour myself.

@@ -122,7 +122,7 @@ That's right, and that was something. John Logan, who wrote the script, who was 
 Uh huh.
 
 [00:15:04] Arnold Leibovit:  
-And and for one reason or another, it didn't work out. You know the way the business is. You know things don't always happen the way they you expect them to do. You get a right hand turn, a left hand turn, and but that elevated things quite a bit. And then maybe I don't know. It may have been another few months later. I got a call from Warner Brothers, and they said Steven Spielberg wants to direct it. And John Logan was going to write. And I think I fell off my chair.
+And and for one reason or another, it didn't work out. You know the way the business is. You know things don't always happen the way they you expect them to do. You get a right-hand turn, a left-hand turn, and but that elevated things quite a bit. And then maybe I don't know. It may have been another few months later. I got a call from Warner Brothers, and they said Steven Spielberg wants to direct it. And John Logan was going to write. And I think I fell off my chair.
 
 [00:15:33] Art Bell:  
 Right at that point, you go, wow.

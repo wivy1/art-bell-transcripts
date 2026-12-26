@@ -395,7 +395,7 @@ All right. So you knew him. Tell me about him. What kind of man was he? You said
 Well, he was he was just a fine gentleman. He was the type of person that if you organized a group of any sort, he was the one you would want to elect president. Everybody liked him. Smiled all the time, and he just had that demeanor. He was about six foot three, six foot four tall man that just had a presence about him.
 
 [00:47:22] Tom Carey:  
-And the other thing was that Blanchard really liked Walter Haut, and Haut could have followed Blanchard all the way to the Pentagon, and certainly at a minimum have be you know been a colonel. But you know, perhaps he could have got a star or two because Blanchard was earmarked for the chief of staff of the Air Force, and being the right hand man of a potential chief of staff, you would just go right up the line yourself. So that was also curious to us as to why he would not follow Blanchard and choose to remain in Roswell.
+And the other thing was that Blanchard really liked Walter Haut, and Haut could have followed Blanchard all the way to the Pentagon, and certainly at a minimum have be you know been a colonel. But you know, perhaps he could have got a star or two because Blanchard was earmarked for the chief of staff of the Air Force, and being the right-hand man of a potential chief of staff, you would just go right up the line yourself. So that was also curious to us as to why he would not follow Blanchard and choose to remain in Roswell.
 
 [00:48:07] Art Bell:  
 How long was Walter Haut in the military service?
@@ -815,7 +815,7 @@ You would think.
 Yeah, this is not like the other evidence, which I admit is compelling. This is really compelling.
 
 [01:34:26] Tom Carey:  
-I mean, again, this man was on the inside. He saw a lot. He was the right hand man of the base commander, who was when he passed away. When the base when Blanchard passed away at age 50, he was second in command of the entire Air Force. He was vice chief of staff, four stars. He was scheduled to become the nice the next chief of staff of the Air Force. Not something you would give to someone who would make a boo boo back in 1947 and get everybody excited over a weather balloon.
+I mean, again, this man was on the inside. He saw a lot. He was the right-hand man of the base commander, who was when he passed away. When the base when Blanchard passed away at age 50, he was second in command of the entire Air Force. He was vice chief of staff, four stars. He was scheduled to become the nice the next chief of staff of the Air Force. Not something you would give to someone who would make a boo boo back in 1947 and get everybody excited over a weather balloon.
 
 [01:35:08] Art Bell:  
 That's right. No, that's exactly right. This really blows it open. Ah, you, you describe these beings three and a half, four feet tall, 40 pounds, perhaps frail, very frail, large heads, slightly slanted eyes, tear shaped eyes, arms that extended down below their knees. I think it's time that our government and our military gave it up. Obviously, they've got these bodies. It's time, Tom.

@@ -20,7 +20,7 @@ Yes, not far from Sacramento.
 Okay, excellent. I'm curious what has led a traditional clinician like yourself in this direction to even begin investigating the nature of the soul and death and what lies beyond.
 
 [00:01:40] Michael Newton:  
-Well, it was a long road. My colleagues, my traditional colleagues, who occasionally write me, think I've gone a little wacko, and they ask themselves what could have happened to somebody who is such a skilled therapist, and have you read that book that he's written? So I'm kind of persona non grata with some of my old colleagues, but essentially I look upon my work today as being so profound that I'm sorry that some of these more traditional kinds of thinking in terms of psychotherapy, aren't involved with some of the age regression techniques that that those of us who now have to call ourselves new agers, I guess, are involved with on a day to day basis. You know, Art, Many books have been written about past lives in the last 25 years.
+Well, it was a long road. My colleagues, my traditional colleagues, who occasionally write me, think I've gone a little wacko, and they ask themselves what could have happened to somebody who is such a skilled therapist, and have you read that book that he's written? So I'm kind of persona non grata with some of my old colleagues, but essentially I look upon my work today as being so profound that I'm sorry that some of these more traditional kinds of thinking in terms of psychotherapy, aren't involved with some of the age regression techniques that that those of us who now have to call ourselves new agers, I guess, are involved with on a day-to-day basis. You know, Art, Many books have been written about past lives in the last 25 years.
 
 [00:02:32] Art Bell:  
 Yes.

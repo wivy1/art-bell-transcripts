@@ -1030,7 +1030,7 @@ Until they go broke too, yes. So, and if we wait to the last minute, we're not t
 Have you had an opportunity to speak to anybody of substance about what we're talking about right now? And I wonder what kind of reactions you've received.
 
 [01:30:03] Joseph McMoneagle:  
-In fact, I've talked to some people who are very concerned about it. I talked to a couple of people who are very tuned to this as a problem? Legal people who are trying to get notable people in different areas to address it. And it's difficult to get people together on these issues. I think as individuals they see the problem and they want to address it, but it's you know in the day to day fight to make a living, they don't seem to be able to find time to come together on it as an issue.
+In fact, I've talked to some people who are very concerned about it. I talked to a couple of people who are very tuned to this as a problem? Legal people who are trying to get notable people in different areas to address it. And it's difficult to get people together on these issues. I think as individuals they see the problem and they want to address it, but it's you know in the day-to-day fight to make a living, they don't seem to be able to find time to come together on it as an issue.
 
 [01:30:52] Art Bell:  
 It's almost not addressable. I mean, look at China. They want what we have, and you can't blame them for that.

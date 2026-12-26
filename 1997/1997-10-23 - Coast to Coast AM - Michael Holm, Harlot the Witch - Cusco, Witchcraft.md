@@ -1223,7 +1223,7 @@ See, it the Wiccans have had this problem for years.
 Oh please.
 
 [01:59:35] Caller 11:  
-Because people like her have always come out and saying that witchcraft is evil and everything, and it's not. We want to help society better itself, just as any other religion of the right hand path does.
+Because people like her have always come out and saying that witchcraft is evil and everything, and it's not. We want to help society better itself, just as any other religion of the right-hand path does.
 
 [01:59:49] Harlot the Witch:  
 Sir.

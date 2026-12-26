@@ -2613,7 +2613,7 @@ Yes, sir. I just did.
 All right.
 
 [03:06:11] Caller 40:  
-I wanted to ask you a question. I haven't been able to listen to you for the last couple of days, and I was wondering when you're going to have that in depth interview with Major Dames.
+I wanted to ask you a question. I haven't been able to listen to you for the last couple of days, and I was wondering when you're going to have that in-depth interview with Major Dames.
 
 [03:06:23] Art Bell:  
 Friday night, beginning at 11 o'clock Pacific time.

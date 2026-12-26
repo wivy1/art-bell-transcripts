@@ -587,7 +587,7 @@ No, but when others validate that for you and say, "I saw you," for instance, wh
 I know.
 
 [00:34:19] Edward A. Dames:  
-And then five years later, when it exactly matches those kinds of things, you begin to actually you can almost perceive other people, this other realm, which is very bizarre, actually, but you know that the dimensions, the parameters of what we think we are in terms of conscious awareness, go way beyond what most people in their day to day life think.
+And then five years later, when it exactly matches those kinds of things, you begin to actually you can almost perceive other people, this other realm, which is very bizarre, actually, but you know that the dimensions, the parameters of what we think we are in terms of conscious awareness, go way beyond what most people in their day-to-day life think.
 
 [00:34:44] Art Bell:  
 Yeah, I hear you. I've really got to do more interviews on out of body. I'm going to line up, I think, a couple of guests on out of body. I haven't done that in a long time.

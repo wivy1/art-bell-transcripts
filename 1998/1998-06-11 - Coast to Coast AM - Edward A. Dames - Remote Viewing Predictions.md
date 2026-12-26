@@ -20,7 +20,7 @@ They did. We have to stand and deliver, as business people.
 That's quite a challenge. I would have thought very hard before accepting it, only because of the difficult conditions. I mean, with reporters around and lights and all the plugs and wires. You would have to worry that you would not be able to properly concentrate but I guess that's what the discipline of remote viewing is all about. You actually allowed them to do a test on camera and it was a very carefully controlled test. There were, am I correct, was it three sets of four numbers generated, is that correct?
 
 [01:03:51] Edward A. Dames:  
-We don't consider these tests, Art. They're just day to day work for us so all that we see this as is someone coming in with a camera and filming us at work. This was a real world problem.
+We don't consider these tests, Art. They're just day-to-day work for us so all that we see this as is someone coming in with a camera and filming us at work. This was a real world problem.
 
 [01:04:19] Art Bell:  
 Oh, I understand but, I mean, you weren't concerned that the distractions would somehow affect the result.

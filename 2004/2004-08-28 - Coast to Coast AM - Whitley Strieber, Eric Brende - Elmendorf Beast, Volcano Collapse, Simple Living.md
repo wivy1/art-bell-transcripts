@@ -909,7 +909,7 @@ Yes, I think those three alone, if we scale back drastically on those,
 Yes.
 
 [01:31:00] Eric Brende:  
-I think that so many social problems would just go away on their own, and so many of our personal psychological problems or problems of lack of contentment of various kinds would also go away on their own. So much of the time, it's hard to trace the symptoms that we experience in day to day life to the actual technologies that may be at the root of those symptoms.
+I think that so many social problems would just go away on their own, and so many of our personal psychological problems or problems of lack of contentment of various kinds would also go away on their own. So much of the time, it's hard to trace the symptoms that we experience in day-to-day life to the actual technologies that may be at the root of those symptoms.
 
 [01:31:28] Art Bell:  
 How old are you?

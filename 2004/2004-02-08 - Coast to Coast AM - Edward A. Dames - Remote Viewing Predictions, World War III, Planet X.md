@@ -893,7 +893,7 @@ I know you have trouble with timelines. How coincident is it?
 I think we're going to start experiencing some massive earthquakes in about 2005. My guess is that between 2005 and 2007, right in there, that's a critical time. I wouldn't. I wouldn't make any. I'm not making any long-range plans at all. It's just month to month.
 
 [01:14:42] Art Bell:  
-Yeah, actually, after usually after having a program with you, I settle into day by day. Yeah, I really do. I mean, that's what this kind of talk causes. You settle into a day to day philosophy. Well, you know, tomorrow.
+Yeah, actually, after usually after having a program with you, I settle into day by day. Yeah, I really do. I mean, that's what this kind of talk causes. You settle into a day-to-day philosophy. Well, you know, tomorrow.
 
 [01:14:58] Edward A. Dames:  
 Well, we. I mean, we go into denial about natural things. Death is very natural.

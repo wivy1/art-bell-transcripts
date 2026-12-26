@@ -870,7 +870,7 @@ That is the question.
 That's right.
 
 [01:35:38] Joe Firmage:  
-That is the question. Well, some of us were taught the true answer to that. Mass is energy. Now, people really don't understand what that means in day to day life. But let me just digress for a quick moment. Energy is you. You are energy. You are a pattern of energy. There's no such thing as matter. It's energy, and it's formed into structures, which we have labeled atoms. And these structures oscillate in time, and build upon themselves to make you. That's what we know. But what this property, this mysterious property of gravity, is, we can describe, but we can't see how it functions.
+That is the question. Well, some of us were taught the true answer to that. Mass is energy. Now, people really don't understand what that means in day-to-day life. But let me just digress for a quick moment. Energy is you. You are energy. You are a pattern of energy. There's no such thing as matter. It's energy, and it's formed into structures, which we have labeled atoms. And these structures oscillate in time, and build upon themselves to make you. That's what we know. But what this property, this mysterious property of gravity, is, we can describe, but we can't see how it functions.
 
 [01:36:24] Art Bell:  
 That's right.

@@ -650,7 +650,7 @@ And they're practicing how to make moves on machines that don't exist. Then he b
 Are you aware of whether there are actually those famed or infamous suitcase bombs out there,
 
 [01:19:31] Howard Bloom:  
-Yes, I've followed it. It's a very confusing trail. There are many seemingly valid claims that there are suitcase bombs out there, and one of the editors of a Pakistani newspaper, who has allegedly interviewed Osama, quite a few times, had a long conversation with Ayman Zawahiri, with Osama's lieutenant, his right hand man.
+Yes, I've followed it. It's a very confusing trail. There are many seemingly valid claims that there are suitcase bombs out there, and one of the editors of a Pakistani newspaper, who has allegedly interviewed Osama, quite a few times, had a long conversation with Ayman Zawahiri, with Osama's lieutenant, his right-hand man.
 
 [01:20:01] Art Bell:  
 Yes,
@@ -1748,7 +1748,7 @@ Well, no, but that is the problem because you're talking about Osama bin Laden. 
 Yes, hello.
 
 [02:45:14] Caller 13:  
-Osama bin Laden, and we get we're getting confused on what they want to blow up. It's not that. What it is is how do they want to live? Is what it is. How do they want to carry on day to day activities?
+Osama bin Laden, and we get we're getting confused on what they want to blow up. It's not that. What it is is how do they want to live? Is what it is. How do they want to carry on day-to-day activities?
 
 [02:45:29] Art Bell:  
 All right, what? But the answer is that they don't. Many of them, the radicalized certainly, have proven how many times, sir, they have to prove to you that their main concern is not living. Their main concern is converting or eliminating, Howard.

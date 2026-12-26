@@ -1648,7 +1648,7 @@ Trying to block off any exit. Well, that didn't work. She said that he exited th
 In other words, you didn't have it all covered,
 
 [02:00:45] Rodney:  
-Right? We flipped the switch, and she said he exited in same same manner, but up in the upper left hand corner of the room.
+Right? We flipped the switch, and she said he exited in same same manner, but up in the upper left-hand corner of the room.
 
 [02:00:52] Art Bell:  
 All right, so this is like a- Before we get to how you sealed it off. This is like something that you leave off. You lure the spirit in,

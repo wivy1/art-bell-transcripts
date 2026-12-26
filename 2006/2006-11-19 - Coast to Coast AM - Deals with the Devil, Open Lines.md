@@ -2060,7 +2060,7 @@ Yeah, just I agree with that one caller, that couple. Well, basically, what it i
 Oh my
 
 [02:29:14] Caller 25 (Tammy):  
-Anton LaVey, the creator of the Satanic Bible and the Church of Satan, castrated his son at the age of 15. Well, his son is now a preacher, and Satan will lie to his followers and you know say that they're going to be his right hand man when in fact they're going to burn in hell like the rest of them.
+Anton LaVey, the creator of the Satanic Bible and the Church of Satan, castrated his son at the age of 15. Well, his son is now a preacher, and Satan will lie to his followers and you know say that they're going to be his right-hand man when in fact they're going to burn in hell like the rest of them.
 
 [02:29:33] Art Bell:  
 Well, you know that's exactly what she said. You know that she was going to be his special assistant, not down in the burning pit of sewage with all the rest of the average sellers.

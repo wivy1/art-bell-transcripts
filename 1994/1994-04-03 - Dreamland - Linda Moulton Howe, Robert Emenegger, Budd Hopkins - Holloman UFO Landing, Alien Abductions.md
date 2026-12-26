@@ -533,7 +533,7 @@ Now, just to give you a quick example, if your if these experiences have happene
 Right.
 
 [00:48:10] Budd Hopkins:  
-What happens, of course, is a terrible kind of split develops between the child and his or her sense of trust of adults. And if the adults begin to feel maybe something like this really is happening, they begin to feel a tremendous sense of impotence, of helplessness in protecting your own families. And much of this can remain unspoken, and it does not help anybody in your day to day existence. Whether you're talking about your first grade teacher or your friends at school, you're afraid to let them know that your these strange things are happening to you. Which you think, Am I crazy? Is this me? Or what? What is this?
+What happens, of course, is a terrible kind of split develops between the child and his or her sense of trust of adults. And if the adults begin to feel maybe something like this really is happening, they begin to feel a tremendous sense of impotence, of helplessness in protecting your own families. And much of this can remain unspoken, and it does not help anybody in your day-to-day existence. Whether you're talking about your first grade teacher or your friends at school, you're afraid to let them know that your these strange things are happening to you. Which you think, Am I crazy? Is this me? Or what? What is this?
 
 [00:48:47] Art Bell:  
 Sure.

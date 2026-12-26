@@ -149,7 +149,7 @@ We've asked for that. We've I've communicated with the Air Force base and the lo
 Right.
 
 [00:14:23] Jim Dilettoso:  
-I have an easy dialogue with these people because in my day to day work, I have reason to talk to a variety of military contractors and people of that ilk. So the dialogue was very open and communicative, starting on the first day, and I couldn't find anyone in the military who agreed that they would ever send up flares at night, particularly over that area. In fact, they denied that they had used that area for 20 years, and it just started confounding me. Why is the UFO research organization saying it's flares and saying it's the military are saying that, and the military is saying that they didn't say that?
+I have an easy dialogue with these people because in my day-to-day work, I have reason to talk to a variety of military contractors and people of that ilk. So the dialogue was very open and communicative, starting on the first day, and I couldn't find anyone in the military who agreed that they would ever send up flares at night, particularly over that area. In fact, they denied that they had used that area for 20 years, and it just started confounding me. Why is the UFO research organization saying it's flares and saying it's the military are saying that, and the military is saying that they didn't say that?
 
 [00:15:12] Art Bell:  
 No, in fact, now of course in the latter reports, the military absolutely denies that there were any flares. The Air Force says, “Uh-uh, we had nothing up that night. We certainly had no flares out. It was not us.”

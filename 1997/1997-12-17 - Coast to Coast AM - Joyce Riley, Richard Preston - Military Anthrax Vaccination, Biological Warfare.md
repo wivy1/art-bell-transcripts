@@ -1456,7 +1456,7 @@ But I have to listen to you through the blowtorch there out of
 Charlotte. Charlotte. All right. Yeah.
 
 [02:30:34] Caller 10:  
-They blow in here. Yeah. You know, several years ago, Art. You know, you've probably seen the movie Bloodsport. The subject of that movie was a fellow by the name of Frank Dux, and he's a real walking, talking, living being. He was William Casey's right hand man, and in his book, The Secret Man, which was supposed to be true to life, he talks about you know his exploits of kind of tracing the Russian mafia, going through the Soviet Union looking for a super secret strain of anthrax.
+They blow in here. Yeah. You know, several years ago, Art. You know, you've probably seen the movie Bloodsport. The subject of that movie was a fellow by the name of Frank Dux, and he's a real walking, talking, living being. He was William Casey's right-hand man, and in his book, The Secret Man, which was supposed to be true to life, he talks about you know his exploits of kind of tracing the Russian mafia, going through the Soviet Union looking for a super secret strain of anthrax.
 
 [02:31:11] Richard Preston:  
 Ah,

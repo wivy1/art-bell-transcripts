@@ -134,7 +134,7 @@ Yeah, but there did get to be a point where most of them that I had contacted we
 I'm curious, too. What launched you on all of this? In other words, why go to law enforcement at all? What launched you into that area of investigation?
 
 [00:21:27] Sue Kovach:  
-Well, I had been at a point in my career where I was getting a little bored with the day to day reporting, and I was thinking about doing a book. I had always had an interest in the paranormal, and I had been talking with some police officers that I knew, which you can imagine reporters do meet a lot of cops, and one of them was telling me about an experience he'd had that was a little odd, and in just the way he explained it, and the details and the observations he made.
+Well, I had been at a point in my career where I was getting a little bored with the day-to-day reporting, and I was thinking about doing a book. I had always had an interest in the paranormal, and I had been talking with some police officers that I knew, which you can imagine reporters do meet a lot of cops, and one of them was telling me about an experience he'd had that was a little odd, and in just the way he explained it, and the details and the observations he made.
 
 [00:21:57] Art Bell:  
 I don't have a really good background on you, or if I do, I haven't found it. You were an investigative journalist for a mainstream kind of newspaper.

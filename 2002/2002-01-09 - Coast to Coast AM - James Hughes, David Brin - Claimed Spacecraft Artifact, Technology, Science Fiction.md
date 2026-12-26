@@ -862,7 +862,7 @@ Oh, it's no diamond.
 That's a very interesting analogy about our society versus others. Most are certainly pyramids, and ours is more like a diamond. You're absolutely right. I'm going to remember that one. That's very good.
 
 [00:44:59] David Brin:  
-I think it should be on our flag. I think it's a symbol of what we the thing that we have the most to be proud of, and it has nothing to do with the day to day agendas of Democrats and Republicans.
+I think it should be on our flag. I think it's a symbol of what we the thing that we have the most to be proud of, and it has nothing to do with the day-to-day agendas of Democrats and Republicans.
 
 [00:45:09] Art Bell:  
 That's very, very insightful. I'm going to remember that forever and steal it from you if I can.

@@ -1781,7 +1781,7 @@ Receiver or
 Whatever you want to call it. It it does yeah, much more reliable than an individual human experience.
 
 [01:48:57] Clif High:  
-There is one problem. How I used to explain it to George and anybody who asked. It's rather odd that you would ask that question about psychics because I used to explain it this way and people could grasp it relatively easily. That imagine that there's 10,000 psychics born to every million people. Only most of these 10,000 don't know they're psychic. They are, but they're just not aware of it. Well, some of that psychic ability is leaking through in the language that they use on a day to day basis.
+There is one problem. How I used to explain it to George and anybody who asked. It's rather odd that you would ask that question about psychics because I used to explain it this way and people could grasp it relatively easily. That imagine that there's 10,000 psychics born to every million people. Only most of these 10,000 don't know they're psychic. They are, but they're just not aware of it. Well, some of that psychic ability is leaking through in the language that they use on a day-to-day basis.
 
 [01:49:23] Art Bell:  
 I'm sure it is

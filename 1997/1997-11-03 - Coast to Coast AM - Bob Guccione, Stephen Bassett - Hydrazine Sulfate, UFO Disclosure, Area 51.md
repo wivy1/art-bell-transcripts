@@ -64,7 +64,7 @@ Not only tainted, they were deliberately sabotaged. And we maintain that in the 
 Basically, they're an auditing agency. In other words, they follow the money.
 
 [00:08:55] Bob Guccione:  
-Right, and they do conduct serious, in depth investigations of wrongdoing on the part of other government departments.
+Right, and they do conduct serious, in-depth investigations of wrongdoing on the part of other government departments.
 
 [00:09:02] Art Bell:  
 Sure,

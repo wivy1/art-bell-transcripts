@@ -1068,7 +1068,7 @@ Right.
 And it was one of the first times that we had used it, and she recorded this voice. It's a kind of a gruff man's voice, and it says, it sounds like it says, that's weird as hell.
 
 [01:26:51] Art Bell:  
-That's weird as hell, huh? All right, let's find out. Is weird as hell. That's weird as hell. Now let's think about that statement for a moment. If that came from the other side, you would think that problems and things to wonder about, you know, once you're dead, those questions would all be answered. And over on the other side, you wouldn't. On this side, there's lots of reason all the time to say that's weird as hell. But over on the other side, you think they've got the same dilemmas going on on a day to day basis?
+That's weird as hell, huh? All right, let's find out. Is weird as hell. That's weird as hell. Now let's think about that statement for a moment. If that came from the other side, you would think that problems and things to wonder about, you know, once you're dead, those questions would all be answered. And over on the other side, you wouldn't. On this side, there's lots of reason all the time to say that's weird as hell. But over on the other side, you think they've got the same dilemmas going on on a day-to-day basis?
 
 [01:27:38] Brendan Cook:  
 Well, you know, really, I think he could have been referring to us. Maybe at the fact we were even looking for them.

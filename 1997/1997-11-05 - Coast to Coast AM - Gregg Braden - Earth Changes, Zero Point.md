@@ -1832,7 +1832,7 @@ Have two questions. One concerns the plate tectonics. Being a geologist, he'll p
 Right.
 
 [02:32:49] Caller 10 (Haley):  
-If you use the right hand rule, it would say that we're generating a current that flows around the Earth. And as that current flows around the Earth, would it not generate our own magnetic field through the core of the Earth?
+If you use the right-hand rule, it would say that we're generating a current that flows around the Earth. And as that current flows around the Earth, would it not generate our own magnetic field through the core of the Earth?
 
 [02:33:02] Art Bell:  
 Do you remember the tethered experiment they did that ended up disastrously burning out the whole thing? Remember that?

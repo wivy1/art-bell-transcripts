@@ -347,7 +347,7 @@ Well, not unless you can prove it.
 I mean, Webb Hubbell got a job too.
 
 [00:21:25] Chris Ruddy:  
-That's right. But if there's a pattern of activity, a jury doesn't have to have one of them admit that that was done. If a jury thinks, and the prosecutors present a good case, that how unusual would be for a White House intern to have Vernon Jordan, the president's right hand attorney in Washington, going up and down the country looking for a job for this young lady. If he can't produce other White House interns where he's done this, he'd be in a little trouble. And of course, there were a lot of meetings with Clinton.
+That's right. But if there's a pattern of activity, a jury doesn't have to have one of them admit that that was done. If a jury thinks, and the prosecutors present a good case, that how unusual would be for a White House intern to have Vernon Jordan, the president's right-hand attorney in Washington, going up and down the country looking for a job for this young lady. If he can't produce other White House interns where he's done this, he'd be in a little trouble. And of course, there were a lot of meetings with Clinton.
 
 [00:22:02] Art Bell:  
 Yeah, but not legal trouble. I mean,

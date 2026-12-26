@@ -2797,7 +2797,7 @@ Actually,
 Congress does know what they're up to.
 
 [02:18:13] Caller 14 (William):  
-I mean, do they have oversight committees that really keep up to their day to day activities?
+I mean, do they have oversight committees that really keep up to their day-to-day activities?
 
 [02:18:16] Art Bell:  
 Let's phrase it another way.

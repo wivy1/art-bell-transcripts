@@ -2438,7 +2438,7 @@ Yeah, very good. That's exactly how we measured... how we measure time, right, D
 Yes, that's a good question. But I guess I would challenge your listener to put him to the test. Okay, so we all know what time is. We see it every day, so we understand it. So, what is it? What is time itself?
 
 [02:14:32] Caller 10:  
-It's got to be just a day to day thing.
+It's got to be just a day-to-day thing.
 
 [02:14:35] Art Bell:  
 Well, but that's insufficient. It is day to day. Yes, the sun we go round, we go round. Sun comes up, sun goes down, and we measure. But is that the totality of time, or is that just sort of our understanding of it as we physically tool around on the planet here?
