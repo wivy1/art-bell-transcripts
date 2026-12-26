@@ -657,13 +657,13 @@ And I think the magnification is the issue, but again, going back to what we sai
 And I want to say this again for those who don't think that they would be developing this as a weapons system, you all are out of your minds because HAARP potentially is a project that could focus an energy beam of low frequency radiation, bounced off the ionosphere, and directed, for example, to a battlefield where it could completely disorient the enemy. At least that's the idea. And so, if you could do that, it would be worth a hell of a lot of black budget money to go after.
 
 [01:30:45] Nicholas J. Begich:  
-And let me tell you something. The where we show that particular application is in a document by Maxwell Air Force Base, and it's called "Low Intensity Conflict and Modern Technology." It was written in June of 1986 and can be obtained through interlibrary loan through most public libraries. But guess who wrote the foreword to that?
+And let me tell you something. The where we show that particular application is in a document by Maxwell Air Force Base, and it's called "Low Intensity Conflict and Modern Technology." It was written in June of 1986 and can be obtained through interlibrary loan through most public libraries. But guess who wrote the- guess who wrote the foreword to that?
 
 [01:31:06] Art Bell:  
-None
+Who?
 
 [01:31:06] Nicholas J. Begich:  
-Other than Congressman Newt Gingrich.
+None other than Congressman Newt Gingrich.
 
 [01:31:09] Art Bell:  
 You're kidding?
@@ -1014,22 +1014,22 @@ Yes.
 Was the idea that José Delgado, while working at Yale University, one of the brightest folks in terms of this kind of technology, in terms of brain entrainment and manipulation of brain patterns, found that energy levels at one fiftieth, one over five zero, of the Earth's naturally occurring energy, was sufficient as long as the energy was rhythmic, you know, or the frequency was rhythmic and in the right waveform. So in that sense, you know, we have tremendously more energy available with HAARP and systems like HAARP to create those effects.
 
 [02:02:46] Art Bell:  
-Well, to imagine that our government would not, given the opportunity, like to be able to control behavior around the world or in areas of conflict, remotely electronically, to imagine they would not move forward in these areas, you would have to be one of the more naive people walking the face of the planet. Wildcard line, you're on the air with Dr. Nick Begich. Hi. Hi, KABC
+Well, to imagine that our government would not, given the opportunity, like to be able to control behavior around the world or in areas of conflict, remotely electronically, to imagine they would not move forward in these areas, you would have to be one of the more naive people walking the face of the planet. Wildcard line, you're on the air with Dr. Nick Begich. Hi.
 
-[02:03:09] Caller 8:  
-Los
+[02:03:10] Caller 8:  
+Hi, KABC, Los Angeles.
 
 [02:03:11] Art Bell:  
-Angeles. Yes, sir.
+Yes, sir.
 
 [02:03:12] Caller 8:  
 Two questions, Dr. Begich. Would this HAARP have any effect on what they call the Schumann resonance? And also, Vladimir Zhirinovsky, that Russian, mentioned in a speech one time a thing called a lepton. Now, would that be similar to what you're talking about-that beam weapon or like a scalar weapon?
 
 [02:03:33] Nicholas J. Begich:  
-Okay. What? Let's let's talk. Let's take the first part of the question first, and and you have to reach data because now it's getting late. The
+Okay. What- let's let's talk- let's take the first part of the question first, and and you're going to have to restate it because now it's getting late.
 
 [02:03:42] Art Bell:  
-Schumann resonance.
+Schumann- the Schumann resonance.
 
 [02:03:43] Nicholas J. Begich:  
 Okay, Schumann resonance.

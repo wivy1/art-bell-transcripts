@@ -230,10 +230,10 @@ I believe that we still have. I'm sure we do a link to your web page from my web
 We make these reports available to the public now for a nominal price, and that it is available through our international office, our website.
 
 [00:20:09] Art Bell:  
-I see. All right. Just very briefly, because it is so important and You said to me during a previous interview that during your military years, you began as sort of a side look to pick up images of many babies dying and the jet stream coming down to the surface. And these were things that you just picked up during the military years and did not really concentrate on because they were not your assignment. So you sort of dismissed them, which is understandable. You had a specific job to do. It must have been a disturbing vision to get then. Is that is there anything new on that? Have you looked further into that since we last talked? We
+I see. All right. Just very briefly, because it is so important and You said to me during a previous interview that during your military years, you began as sort of a side look to pick up images of many babies dying and the jet stream coming down to the surface. And these were things that you just picked up during the military years and did not really concentrate on because they were not your assignment. So you sort of dismissed them, which is understandable. You had a specific job to do. It must have been a disturbing vision to get then. Is that is there anything new on that? Have you looked further into that since we last talked?
 
 [00:20:58] Edward A. Dames:  
-Have not, Art. We've been concentrating on one thing at a time, and it will be a while before we go into those subjects with as much detail as we we have, for instance, on this particular report. I think that the reason that we're concentrating on real time events or near real time events is because there are physical observables involved. It's and this does two things. This this these incidents at Mars that are about to be in a short period of time validated are very important things. These of the our relationship to others in the universe, and as a validation to technical remote viewing, the techniques that we use in the company, and they're near real time. The events, the other events, are going to be are a little bit further out and not so real time. Although those the kinds of things that are happening now that fosters those catastrophes are available to any scientist who really turns their scrutiny in a general way to the to ecological problems at hand. It's only PSI TECH can do the work that we did vis-a-vis the Mars Phobos 2 loss. But any any good ecologist can come up with some of the same conclusions that we do vis-a-vis ecology. So we tend to concentrate on things where only technical remote viewing can solve the problem or provide pieces of the puzzle.
+We have not, Art. We've been concentrating on one thing at a time, and it will be a while before we go into those subjects with as much detail as we we have, for instance, on this particular report. I think that the reason that we're concentrating on real time events or near real time events is because there are physical observables involved. It's and this does two things. This this these incidents at Mars that are about to be in a short period of time validated are very important things. These of the our relationship to others in the universe, and as a validation to technical remote viewing, the techniques that we use in the company, and they're near real time. The events, the other events, are going to be are a little bit further out and not so real time. Although those the kinds of things that are happening now that fosters those catastrophes are available to any scientist who really turns their scrutiny in a general way to the to ecological problems at hand. It's only PSI TECH can do the work that we did vis-a-vis the Mars Phobos 2 loss. But any any good ecologist can come up with some of the same conclusions that we do vis-a-vis ecology. So we tend to concentrate on things where only technical remote viewing can solve the problem or provide pieces of the puzzle.
 
 [00:22:38] Art Bell:  
 All right, an irresistible target, and you had not done any work, and may still not have on it, would be Flight 800. It has everybody totally puzzled. No answers, no technical answers. They pull more wreckage every day. They've got quite a bit now. They have no idea yet what brought down this 747 aircraft, and there are you know equal weight theories given to mechanical failure, the possibility of a missile. As a matter of fact, I've got a photograph of something that might be one.
@@ -245,13 +245,19 @@ I saw that on your website.
 Isn't that something? And then, of course, the bomb theory. And I'm wondering if PSI TECH has done or intends to do any work on this problem.
 
 [00:23:35] Edward A. Dames:  
-Well, Art, this type of problem is very easy for us to do. It's the kind of thing that does not require a lot of work to determine to ascertain the nature of that event, whatever happened. It would be a lot of work to track down if it was indeed a bomb or missile. To track down the culprits, the perpetrators of the event, that would require a lot of work and would take weeks before we could pinpoint the individual or individuals involved. If we do the work, we would make it available to the public. In the past, we've worked with the FBI and other law enforcement agencies and federal agencies. When we work with federal agencies, we have to keep the work quiet, as you might imagine. You don't do things like that and advertise what you're doing. In
+Well, Art, this type of problem is very easy for us to do. It's the kind of thing that does not require a lot of work to determine to ascertain the nature of that event, whatever happened. It would be a lot of work to track down if it was indeed a bomb or missile. To track down the culprits, the perpetrators of the event, that would require a lot of work and would take weeks before we could pinpoint the individual or individuals involved. If we do the work, we would make it available to the public. In the past, we've worked with the FBI and other law enforcement agencies and federal agencies. When we work with federal agencies, we have to keep the work quiet, as you might imagine. You don't do things like that and
+
+[00:24:28] Art Bell:  
+So in other-
+
+[00:24:28] Edward A. Dames:  
+Advertise what you're doing.
 
 [00:24:29] Art Bell:  
-Other words, you could be doing that work now, but couldn't comment.
+In other words, you could be doing that work now, but couldn't comment.
 
 [00:24:32] Edward A. Dames:  
-We are. I I would. I'm not going to prevaricate. I will always tell tell you the truth. Right now, we are not working the flight, the TWA Flight 800 problem, but if we did, we would not work it in conjunction with a federal agency because it they would not provide feedback about our work to the public, and that is something that we demand in our work. We demand credit for what we do.
+We're- we, we are- I, I would- I- I'm not going to prevaricate. I will always tell tell you the truth. Right now, we are not working the flight, the TWA Flight 800 problem, but if we did, we would not work it in conjunction with a federal agency because it they would not provide feedback about our work to the public, and that is something that we demand in our work. We demand credit for what we do.
 
 [00:25:04] Art Bell:  
 I see.
@@ -551,19 +557,25 @@ That's about
 Right. So we could get there. Presumably, if we really devoted ourselves to it, we could send men to Mars. Would you think, under the circumstances, that would not be advisable?
 
 [00:49:11] Edward A. Dames:  
-I don't think it would be prudent under the without studying the problems. Anymore.
+I don't think it would be prudent under the without studying the problem some more.
 
 [00:49:16] Art Bell:  
-All right. I'm
+All right.
 
-[00:49:18] Edward A. Dames:  
-Not certain of that. I just don't know, Art. But I don't think I'd want to be on that initial vehicle. The second one,
+[00:49:17] Edward A. Dames:  
+I'm not certain of that. I just don't know, Art. But I don't think I'd want to be on that initial vehicle. The second one, maybe.
 
 [00:49:27] Art Bell:  
-Maybe. Oh yeah, maybe the second one. That's right. Europa also looks as though it may possibly harbor life. There is talk that there's ice on Europa and below a liquid ocean. And we already know that a new species of life, a third species, even here on Earth, lives without sunlight, any at all, near volcanic vents beneath our ocean. And they feature the same may be occurring even with more advanced life on Europa. Anything on that?
+Oh yeah, maybe the second one. That's right. Europa also looks as though it may possibly harbor life. There is talk that there's ice on Europa and below a liquid ocean. And we already know that a new species of life, a third species, even here on Earth, lives without sunlight, any at all, near volcanic vents beneath our ocean. And they feature the same may be occurring even with more advanced life on Europa. Anything on that?
 
 [00:50:03] Edward A. Dames:  
-We have not studied Europa, but for many years, Titan, the largest moon of Saturn, yes, the only, in fact, the only other body in its solar system that has an atmosphere similar to Earth, has been a constant training target in the early stages for our trainees, and we've done a lot of advanced work. In fact, our our KGB counterpart, the psychic unit that the KGB had after the Cold War was over, PSI TECH, and that that group of officers were going to do a joint project to look through this cloud enshrouded moon to see if there was any life below. And so the company has studied that particular moon for a number of years, and it does appear to be some type of a saprophytic or fungi in a liquid environment. But we found no other life form on Titan, Europa, we haven't looked at it yet.
+We have not studied Europa, but for many years, Titan, the largest moon of Saturn,
+
+[00:50:08] Art Bell:  
+Yes.
+
+[00:50:08] Edward A. Dames:  
+The only, in fact, the only other body in its solar system that has an atmosphere similar to Earth, has been a constant training target in the early stages for our trainees, and we've done a lot of advanced work. In fact, our our KGB counterpart, the psychic unit that the KGB had after the Cold War was over, PSI TECH, and that that group of officers were going to do a joint project to look through this cloud enshrouded moon to see if there was any life below. And so the company has studied that particular moon for a number of years, and it does appear to be some type of a saprophytic or fungi in a liquid environment. But we found no other life form on Titan, Europa, we haven't looked at it yet.
 
 [00:51:02] Art Bell:  
 All right, Major. The Russians really are enamored of the sort of thing that you do. They have their own project. What do you know of the ongoing project in Russia? Are they still doing it, or has it also privatized in Russia? What's going on there?
@@ -605,10 +617,10 @@ This usually occurs in the sleeping state, and it occurs to thousands and thousa
 I understand you had a specific mission, and anything that interfered with that was just that interference.
 
 [00:54:31] Edward A. Dames:  
-That's right. Now that's not to say that we if that if we put more work into inducing out of body states that we couldn't get somebody so used to that state that they would be able to complete their military missions, we just turn to this other technique that we now call technical remote viewing because it works. If it's not broken, don't fix it. Type
+That's right. Now that's not to say that we if that if we put more work into inducing out of body states that we couldn't get somebody so used to that state that they would be able to complete their military missions, we just turn to this other technique that we now call technical remote viewing because it works. If it's not broken, don't fix it type of mentality.
 
 [00:54:56] Art Bell:  
-Of mentality. Right. If I'm a major manufacturer in this country, and I'm manufacturing, you know, some electronic goody, and I have become aware that Japanese are two or three or five steps ahead of me, and I walk into your office with a bundle of cash and say, "Look here, I want to know what Mitsubishi is doing right now. Here's the money. How about it?"
+Right. If I'm a major manufacturer in this country, and I'm manufacturing, you know, some electronic goody, and I have become aware that Japanese are two or three or five steps ahead of me, and I walk into your office with a bundle of cash and say, "Look here, I want to know what Mitsubishi is doing right now. Here's the money. How about it?"
 
 [00:55:21] Edward A. Dames:  
 No, we won't do it. That's called in the old days it was industrial espionage. The buzzword now, as you might know, is business research, research, and that's not
@@ -626,16 +638,22 @@ All right, then let us go the other way, and then we'll go back to the phones. H
 We've used the cue, and this is like a library search where you're searching what we call the matrix sort of the collective unconscious stores information the way we think a library stores it. In fact, I think that our libraries are set up based upon the way the collective unconscious stores it archetypically and primally. But I'm not certain. At any rate, one of the search terms we use is Satan. When we use that search term, not all remote viewers come up. In fact, very, very few individuals come up with the same personages. But they do come up with most, most of the time, contemporary instances of pure, unadulterated evil, particularly having to do with children. So, if we work the remote, we use technical remote viewing against the cue Satan. Remote viewers will come up across the board with individuals that are abusing or keeping children captive, torturing or killing children. Why that is, I can only speculate. But that's what we get when we run that particular search term.
 
 [00:59:33] Art Bell:  
-Oh, that's fascinating! All right, it's
+Oh, that's fascinating! All right-
 
-[00:59:34] Edward A. Dames:  
-Also very grim, and it is not something that's pleasant to look at because you're picking up the viewer, the trainee. In this case, is picking up impressions from individuals that are not very savory, and not someone that if you were there in person you would want to be around.
+[00:59:35] Edward A. Dames:  
+It's also very grim, and
+
+[00:59:36] Art Bell:  
+It is.
+
+[00:59:37] Edward A. Dames:  
+Not something that's pleasant to look at because you're picking up the viewer, the trainee. In this case, is picking up impressions from individuals that are not very savory, and not someone that if you were there in person you would want to be around.
 
 [00:59:50] Art Bell:  
-Not to
+Mm-hmm.
 
 [00:59:51] Edward A. Dames:  
-Mention what's happening to the children.
+Not to mention what's happening to the children.
 
 [00:59:53] Art Bell:  
 Of course not. Pure evil. Wildcard line. You're on the air with Major Dames. Hi,
@@ -1079,15 +1097,27 @@ This is Mary from Rochester, New York.
 Hello, Mary.
 
 [01:34:20] Caller 11 (Mary):  
-And I was wondering if either you or your guest had been listening to Paul Harvey about three weeks ago. He was discussing the 16 children that had been found dead in Norway, and the thing about it all is they had the two marks on the neck, and every single one of them had died from lack of blood. God no! There was this animal that had been sighted there at the occasion. Wow! It looked like an extremely huge pig, but it had wings and could fly.
+And I was wondering if either you or your guest had been listening to Paul Harvey about three weeks ago. He was discussing the 16 children that had been found dead in Norway, and the thing about it all is they had the two marks on the neck, and every single one of them had died from lack of blood.
+
+[01:34:47] Art Bell:  
+God, no, I-
+
+[01:34:47] Caller 11 (Mary):  
+And there was this animal that had been sighted there at the occasion.
+
+[01:34:53] Art Bell:  
+Wow!
+
+[01:34:53] Caller 11 (Mary):  
+It looked like an extremely huge pig, but it had wings and could fly.
 
 [01:35:00] Art Bell:  
-Well, you know what we're talking about, then, Major. I had not heard that story, but I take her on her word that Paul Harvey did report on it. That's an amazing story. Again, we come back to the. I think the Chupacabra. There is something out there, Major. There's
+Well, you know what we're talking about, then, Major. I had not heard that story, but I take her on her word that Paul Harvey did report on it. That's an amazing story. Again, we come back to the. I think the Chupacabra. There is something out there, Major?
 
 [01:35:17] Edward A. Dames:  
-Something that that is that esoteric in nature. We can pin it down. We'll take some work, but a report like this, that this is an actual event, would be a very attractive thing for my company to do. This is the kind of enigma and the kind of serious event that we would turn our attention to. I would drop our ongoing Chupacabra work if this were a real event that police agencies could not solve.
+There's something that that is- that's esoteric in nature. We can pin it down. We'll take some work, but a report like this, that this is an actual event, would be a very attractive thing for my company to do. This is the kind of enigma and the kind of serious event that we would turn our attention to. I would drop our ongoing Chupacabra work if this were a real event that police agencies could not solve.
 
-[01:35:54] Unknown Speaker 3:  
+[01:35:49] Art Bell:  
 Wow.
 
 [01:35:59] Art Bell:  
@@ -1337,13 +1367,13 @@ It hasn't happened.
 Well, actually, it has happened, but in my memory prior to that, it had not happened. There was a very great deal of damage in parts of Arizona, and it was due to 120 mile an hour winds, and when I heard that, I remembered what you said. Now, now somebody else writes: When the major was last on your show, you asked him what he saw regarding earth changes, earthquakes. There was a long pause before he answered. "Quote: Beyond all that, humans are more durable. We appear to undergo some changes." Then he expanded on the durability of future generations and stated, in terms of earth changes, only what my company stands by. In other words, high winds and other atmospheric, geological changes he previously discussed. It appeared to me from the major's long pause and comment regarding human durability that he was specifically sidestepping the earthquake question, Major.
 
 [01:57:04] Edward A. Dames:  
-That was not what I was pausing about in terms of human durability. The pause was because it appears that there's a genetic change in humans, and I don't know what the source of that genetic change is. That was the cause for pause in terms of earthquakes. We're not perceiving and describing anything that is outside of the norm. Yes, we get some big quakes here and there, but I think statistically, no no greater frequency and no greater magnitudes than we have
+That was not what I was pausing about in terms of human durability. The pause was because it appears that there's a genetic change in humans, and I don't know what the source of that genetic change is. That was the cause for pause in terms of earthquakes. We're not perceiving and describing anything that is outside of the norm. Yes, we get some big quakes here and there, but I think statistically, no no greater frequency and no greater magnitudes spreading globally than we have now.
 
 [01:57:48] Art Bell:  
-Now. All right, Major, we have twice now noted shifts in the magnetic north. This has occurred twice on my program, and I have had literally hundreds of faxes of people who have noted for hours, or in one case a full day, a shift in magnetic north-a significant one, ten to fifteen degrees-and we can literally track it across from Hawaii to the Caribbean. In other words, that shift with respect to magnetic north is in a different direction as you travel naturally, but that there has been a shift in magnetic north. Do you know anything at all about this? A
+All right, Major, we have twice now noted shifts in the magnetic north. This has occurred twice on my program, and I have had literally hundreds of faxes of people who have noted for hours, or in one case a full day, a shift in magnetic north-a significant one, ten to fifteen degrees-and we can literally track it across from Hawaii to the Caribbean. In other words, that shift with respect to magnetic north is in a different direction as you travel naturally, but that there has been a shift in magnetic north. Do you know anything at all about this?
 
 [01:58:32] Edward A. Dames:  
-Number of years ago, about eight years ago, the military I had tasked a military team with investigating these kinds of things, pole shift types of ideas.
+A number of years ago, about eight years ago, the military I had tasked a military team with investigating these kinds of things, pole shift types of ideas.
 
 [01:58:42] Art Bell:  
 Right.
@@ -1469,10 +1499,10 @@ All right, that's
 Okay. That's that.
 
 [02:06:29] Art Bell:  
-Now wait, wait, wait, wait, wait, wait. No, that's not that. You did it too fast. They can't write that. Everybody's grabbing for a pencil. You know, half asleep. It's PSI TECH. That's P S I Tech T E C H P O Box three seven six two Beverly Hills, California. What a prestigious address, Beverly Hills, California. But you'll only be there for a few more years. A
+Now wait, wait, wait, wait, wait, wait. No, that's not that. You did it too fast. They can't write that. Everybody's grabbing for a pencil. You know, half asleep. It's PSI TECH. That's P S I Tech T E C H P O Box three seven six two Beverly Hills, California. What a prestigious address, Beverly Hills, California. But you'll only be there for a few more years.
 
 [02:06:52] Edward A. Dames:  
-Couple more years.
+A couple more years.
 
 [02:06:52] Art Bell:  
 A couple more years. Zip code nine zero two one two, and you will send out a packet of info.
@@ -1544,13 +1574,13 @@ Not
 Not quite as right. Another generation of metallurgical technology ahead.
 
 [02:11:38] Art Bell:  
-Let me tell you, a very prestigious research lab undertook trying to duplicate what I have, and they made something, but compared to what we've got, it was crude and not even close. So there you are. A little
+Let me tell you, a very prestigious research lab undertook trying to duplicate what I have, and they made something, but compared to what we've got, it was crude and not even close. So, so there you are.
 
 [02:12:02] Edward A. Dames:  
-Bit more time. That's
+A little bit more time. That's all.
 
 [02:12:03] Art Bell:  
-All. All right. Well, here's a fax to follow up on that from Hawaii. I have an important question. Major says we'll soon be having terrible times, massive disruptions, forced to live ultimately underground. He also says Art's Parts are the result of future high technology sending something into the past. Question is, how do we have high tech, advanced science at the same time we're all struggling to live forced underground in the face of massive disruptions?
+All right. Well, here's a fax to follow up on that from Hawaii. I have an important question. Major says we'll soon be having terrible times, massive disruptions, forced to live ultimately underground. He also says Art's Parts are the result of future high technology sending something into the past. Question is, how do we have high tech, advanced science at the same time we're all struggling to live forced underground in the face of massive disruptions?
 
 [02:12:33] Edward A. Dames:  
 That high tech technology is right around the corner. The massive disruptions are a little bit further out.
@@ -1664,13 +1694,13 @@ In San Francisco. Yes, sir.
 And I'm reading Admiral Byrd's diary of 1947 when he flew into the North Pole, supposedly.
 
 [02:19:06] Art Bell:  
-Right. I
+Right.
 
 [02:19:07] Caller 19 (James):  
-Wonder what the guest thinks about the
+I wonder what the guest thinks about the Hollow Earth theory.
 
 [02:19:09] Art Bell:  
-Hollow Earth theory. Oh yes, Hollow Earth theory-the theory that there is more below the Earth than we might imagine right now. That is to say, before disasters begin here and we take up residence there, there's already something down there.
+Oh yes, Hollow Earth theory-the theory that there is more below the Earth than we might imagine right now. That is to say, before disasters begin here and we take up residence there, there's already something down there.
 
 [02:19:24] Edward A. Dames:  
 None of either my military team members or my commercial team members have ever perceived anything like that.

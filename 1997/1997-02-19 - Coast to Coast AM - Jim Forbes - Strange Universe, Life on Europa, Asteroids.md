@@ -780,10 +780,10 @@ That's right.
 And I was wondering, do you think it was a small meteorite that hit, or? Well, I know it's been attributed to different things like meteorite, black hole, antimatter, nuclear blast, but saying it was a meteorite, do you believe it would have been a rather small one?
 
 [01:04:34] Jim Forbes:  
-As a matter of fact, I spoke to Eugene Shoemaker about that very one. He used that as an illustration, following the point of the asteroid, which was relatively small that hit Meteor Crater outside of Flagstaff, and what it would have done in Manhattan. He said, "Well, just look at Tunguska in 1908," as you mentioned. That- What's remarkable about it is it disintegrated in the atmosphere before touching down. It never touched down, and still burned out what was actually 1,000 square miles of forest. And if you've seen the black-and-white film of that era, it was
+As a matter of fact, I spoke to Eugene Shoemaker about that very one. He used that as an illustration, following the point of the asteroid, which was relatively small that hit Meteor Crater outside of Flagstaff, and what it would have done in Manhattan. He said, "Well, just look at Tunguska in 1908," as you mentioned. That- What's remarkable about it is it disintegrated in the atmosphere before touching down. It never touched down, and still burned out what was actually 1,000 square miles of forest. And if you've seen the black-and-white film of that era, and-
 
 [01:05:11] Art Bell:  
-Like an airburst.
+It was like an airburst.
 
 [01:05:12] Jim Forbes:  
 Absolutely right, and the debate is over whether it was a meteorite or a comet. I had heard as recently as a couple months ago that they were leaning comet, and Shoemaker was saying, "No, actually, now he's leaning meteorite." But it's the subject of debate among great minds.
@@ -1244,14 +1244,20 @@ Hi. I've seen a couple of things that were pretty strange, but I want to make a 
 [01:32:04] Art Bell:  
 And that it was in Central America or South America, right?
 
-[01:32:07] Jim Forbes:  
-Actually, in the
+[01:32:07] Caller 10 (Mike):  
+Off- off the Yucatan Peninsula.
 
-[01:32:08] Caller 10 (Mike):  
-Gulf.
+[01:32:08] Jim Forbes:  
+Actually, in the Gulf.
 
 [01:32:09] Jim Forbes:  
-It was in the Atlantic. The theory being that it was really the timeliness of this couldn't have been more profound. And Gene Shoemaker and I had been talking about it just a month earlier. These particular scientists came up with the idea that there would be evidence. The crater, you know, they pretty much determined is off the Yucatan Peninsula.
+It was in the Atlantic. The theory being that it was- really the timeliness of this couldn't have been any more profound.
+
+[01:32:18] Caller 10 (Mike):  
+Yeah.
+
+[01:32:19] Jim Forbes:  
+And Gene Shoemaker and I had been talking about it just a month earlier. These particular scientists came up with the idea that there would be evidence. The crater, you know, they pretty much determined is off the Yucatan Peninsula.
 
 [01:32:35] Caller 10 (Mike):  
 And they were drilling for it.
@@ -3442,10 +3448,10 @@ Well, this all is all kind of tying together to what I'm starting to believe is 
 What is that?
 
 [03:12:40] Caller 43:  
-My roommate, the same one that saw the- that witnessed the flash of light from the back. She claims that she saw me at a different side of town on a day just this week, while I was sleeping, and she thought it was me and with
+My roommate, the same one that saw the- that witnessed the flash of light from the back. She claims that she saw me at a different side of town on a day just this week, while I was sleeping, and she thought it was me, and-
 
 [03:13:00] Art Bell:  
-Another girl, probably.
+With another girl, probably, huh?
 
 [03:13:01] Caller 43:  
 No, no, no, not at all. Just walking down the street, drinking a soda with my head kind of hunched down. I've got kind of unique features physically, anyway, so it's kind of hard to miss me for somebody else. But she described clothes that she saw. Yep.

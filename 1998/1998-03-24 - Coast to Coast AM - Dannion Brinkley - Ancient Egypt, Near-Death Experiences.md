@@ -1099,19 +1099,19 @@ Yeah, this is Thomas from Oklahoma. I'd like to give some enlightenment.
 Enlighten me, Thomas.
 
 [01:29:16] Caller 12 (Thomas):  
-Oh, all right. The one statement I'd like to say: if everybody loved themselves, the universe. Now wait a see. Let me see it. I'm nervous. The
+Oh, all right. The one statement I'd like to say: if everybody loved themselves, the universe. Now wait a- see, let me, let me see it. I'm nervous. The uni-
 
 [01:29:35] Art Bell:  
-Universe.
+The universe.
 
 [01:29:36] Caller 12 (Thomas):  
-No,
+No, it-
 
-[01:29:38] Art Bell:  
-Self love.
+[01:29:37] Art Bell:  
+Every- self-love.
 
 [01:29:38] Caller 12 (Thomas):  
-If loving self holds the universe together,
+If you- loving self holds the universe together.
 
 [01:29:41] Art Bell:  
 Does it?

@@ -26,13 +26,13 @@ Yes.
 Okay. Well, I'll tell you what. I'm going to send you a videotape if that's okay with you. In reference to that, it is man-made.
 
 [00:30:38] Art Bell:  
-Well, it's
+Well-
 
 [00:30:39] Caller 1:  
-Being engineered.
+It's being engineered.
 
 [00:30:40] Art Bell:  
-Well, you know, put aside the videotape for a second. I'm glad to have it. Glad for you to send it. Are you on a portable phone, sir?
+Well, how do- you know, put aside the videotape for a second. I'm glad to have it. Glad for you to send it. Are you on a portable phone, sir?
 
 [00:30:47] Caller 1:  
 Well, no, not really. Why is it pretty bad?
@@ -866,10 +866,16 @@ Is observing Hale-Bopp.
 Yeah, and they have now now they have a robotic arm.
 
 [01:14:59] Art Bell:  
-Japanese made. Yes. And
+Japanese made, I might add.
 
 [01:15:01] Caller 10:  
-An infrared lens that is viewing Hale-Bopp.
+Yes.
+
+[01:15:01] Art Bell:  
+Mm-hmm.
+
+[01:15:02] Caller 10:  
+And an infrared lens that is viewing Hale-Bopp.
 
 [01:15:07] Art Bell:  
 Correct.
@@ -884,7 +890,7 @@ Looking for the cylinder.
 Mm-hmm.
 
 [01:15:15] Art Bell:  
-Maybe so. I appreciate your call, ma'am. They certainly are looking at Hale-Bopp. They certainly could have had a better view. Quite some time ago. I wonder why they waited this long. I mean, I saw the photographs of Hale-Bopp as observed in IR from the shuttle, and I thought pretty pathetic. I mean, it looked held a lot better from out here in the desert when it was near us, and had they taken a look then, but might have really been something. First time caller line. You're on the air. Hi.
+Maybe so. I appreciate your call, ma'am. They certainly are looking at Hale-Bopp. They certainly could have had a better view. Quite some time ago. I wonder why they waited this long. I mean, I saw the photographs of Hale-Bopp as observed in IR from the shuttle, and I thought pretty pathetic. I mean, it looked a hell of a lot better from out here in the desert when it was near us, and had they taken a look then, but might have really been something. First time caller line. You're on the air. Hi.
 
 [01:15:49] Caller 11:  
 Yes. How you doing, Art?
@@ -3761,19 +3767,19 @@ I'm on the extreme west coast of Canada.
 Another Canadian. Well, get into that phone and yell at us.
 
 [03:31:30] Caller 33:  
-Oh sure, yeah. Art, I just had one idea about Hoagland when he was talking about the peak there, the twin peak coming up on where the
+Oh sure, yeah. Art, I just had one idea about Hoagland when he was talking about the peak there, the twin peak coming up on where the Pathfinder is.
 
 [03:31:40] Art Bell:  
-High-res pictures, yeah.
+The high-res- the high-res pictures, yeah.
 
 [03:31:43] Caller 33:  
-Great. I was just thinking that whole thing came about from a flood and stuff. I'm wondering if that would possibly tie into being Atlantis way over there, and somehow it got flooded out and into our legends here.
+Right. I was just thinking that whole thing came about from a flood and stuff. I'm wondering if that would possibly tie into being Atlantis way over there, and somehow it got flooded out and into our legends here.
 
 [03:31:59] Art Bell:  
-Well, I suppose that's as good a guess as anybody else's. I'm going to do a show on Atlantis. When I find the right person, I'm going to do a show on Atlantis. I've got somebody right now who thinks that Atlantis is below Montserrat. Right.
+Well, I suppose that's as good a guess as anybody else's. I'm going to do a show on Atlantis. When I find the right person, I'm going to do a show on Atlantis. I've got somebody right now who thinks that Atlantis is below Montserrat.
 
 [03:32:11] Caller 33:  
-Well, see if it's Earthbound or not.
+Right. Well, see if it's Earthbound or not.
 
 [03:32:15] Art Bell:  
 Well, anything's possible.
@@ -3785,7 +3791,7 @@ I would like to think so. Certainly, if there is eight dimensions and a hyperdim
 Well, 19.5 to you, sir. Hey,
 
 [03:32:29] Caller 33:  
-Lavivi, I kept on a healthy flipside.
+Lavivi, I catch you on a healthy flipside.
 
 [03:32:31] Art Bell:  
 You rise. That's right. East of the Rockies, you're on the air. Hi.

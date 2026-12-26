@@ -332,16 +332,16 @@ Hand
 In his hand as well.
 
 [00:28:21] Art Bell:  
-And so you pulled out, you put the X ray side by side and said, hey, they were
+And so you pulled out, you put the X ray side by side and said, hey-
 
 [00:28:24] Derrel Sims:  
-Very similar,
+They were very similar, and
 
-[00:28:24] Art Bell:  
-And he
+[00:28:25] Art Bell:  
+Uh-huh.
 
-[00:28:26] Derrel Sims:  
-Was rather amused. Well, what amazed me about the whole thing is neither of these people have any connection to each other whatsoever.
+[00:28:25] Derrel Sims:  
+He was rather, rather amused. Well, what amazed me about the whole thing is neither of these people have any connection to each other whatsoever.
 
 [00:28:33] Art Bell:  
 I'm not sure I'd use the word amused.
@@ -564,7 +564,13 @@ And when you look at the picture of the first rod that you have up on the web pa
 Now, the photograph at the top is this of a completely different?
 
 [00:47:17] Roger Leir:  
-No, this is the
+No, this is the-
+
+[00:47:18] Art Bell:  
+Same-
+
+[00:47:18] Roger Leir:  
+That would be-
 
 [00:47:18] Art Bell:  
 Same one.
@@ -1086,10 +1092,16 @@ And that's as much as I know about it. He was able get some of it out, and he sa
 All right. Here's another one for either one or both of you. How many patients? Whitley, for example, said that there are there have been times when his ear would become almost red hot, when it would literally get hot, as if something was occurring, obviously within. Has there been anything like that associated with any of the other implants?
 
 [01:34:21] Derrel Sims:  
-That's that it definitely is reported, and I think it's real important to state here, Art, that out of several thousand abductees that I've worked with, I have found only a small amount of these people that probably have any kind of an implant. It does not seem to be rampant in that sense of the word at all. A very small percentage of people seem to have what possibly may be an implant, and I realistically wouldn't have any idea what an alien implant would be because I just don't know what that would be. What we certainly have found is alien to the human organism. In answer to a question about people getting hot, a lady called the other day and told me a remarkable story. And basically, she was facing abductions abduction, said, "I have no idea how why this happened." He said, "I'd lose my job if anyone even found out." She says, "But I said, 'Well, you realize that the business I'm in is in physical evidence, and as director of physical evidence, that's I'm interested in that with your case.'" The lady relayed something absolutely astounding that I'm waiting on right now. She says, "Well, I had a car accident not long ago, and the surgeons were working on my back area, and they checked my spine. They opened it up, and they found a scar tissue, and they checked it, and they kept wondering, 'Well, how far does this thing go?'" And it said, "It's about the width of your finger, and it goes all the way up from my tailbone all the way to my cervical vertebrae, and there's no point of incision." Said, "Now, what's really amazing about that is the place where I work has got over 52 reports of abduction in the hospital in the terminal ward." She says, "Now, one might say that that is just the result of in the
+That's that it definitely is reported, and I think it's real important to state here, Art, that out of several thousand abductees that I've worked with, I have found only a small amount of these people that probably have any kind of an implant. It does not seem to be rampant in that sense of the word at all. A very small percentage of people seem to have what possibly may be an implant, and I realistically wouldn't have any idea what an alien implant would be because I just don't know what that would be. What we certainly have found is alien to the human organism. In answer to a question about people getting hot, a lady called the other day and told me a remarkable story. And basically, she was facing abductions abduction, said, "I have no idea how why this happened." He said, "I'd lose my job if anyone even found out." She says, "But I said, 'Well, you realize that the business I'm in is in physical evidence, and as director of physical evidence, that's I'm interested in that with your case.'" The lady relayed something absolutely astounding that I'm waiting on right now. She says, "Well, I had a car accident not long ago, and the surgeons were working on my back area, and they checked my spine. They opened it up, and they found a scar tissue, and they checked it, and they kept wondering, 'Well, how far does this thing go?'" And it said, "It's about the width of your finger, and it goes all the way up from my tailbone all the way to my cervical vertebrae, and there's no point of incision." Said, "Now, what's really amazing about that is the place where I work has got over 52 reports of abduction in the hospital in the terminal ward." She says, "Now,
+
+[01:36:16] Art Bell:  
+In-
+
+[01:36:16] Derrel Sims:  
+One might say that that is just the result of-"
 
 [01:36:20] Art Bell:  
-Terminal ward
+In the terminal ward?
 
 [01:36:21] Derrel Sims:  
 In the terminal ward. These are 52 reports. She says that are available on public federal paper, and I said, 'Of course, you realize what that means when you tell me that.' And I said, 'You're going to have to prove it.' And she says, 'Well, it's coming to you.'

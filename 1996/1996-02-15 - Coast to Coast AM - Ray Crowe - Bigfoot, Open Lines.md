@@ -48,19 +48,19 @@ Oh, okay, good.
 Uh huh. Yes, and so I found a game trail. They told me to watch game trails because the Bigfoot likes to eat deer and elk and things. And right off the bat, there I found trees that were broken at heights that didn't really appear to be something a human would have done. And then I found a big long hair on one of the trees, and to this day, those people won't talk to me because I kept the hair, which has made me think, well, gee, I might very well have a good hair. There are ways this day and age to test these things to see whether they're good or not. But gee, I'm getting an awful lot of mileage out of this, and I hate to give it to some scientist to cut up and lose in his back drawer.
 
 [00:09:20] Art Bell:  
-Well, as a matter of fact, there's some scientist. It's a wire story that is now they are testing some Bigfoot fur or hair or whatever you want to
+Well, as a matter of fact, there's some scientist. It's a wire story that is now they are testing some Bigfoot fur or hair or whatever you want to call it.
 
-[00:09:30] Ray Crowe:  
-Call it. Well, yes and no. The problem with this is the fellow that selected the hair was on Good Morning America once and said that he faked tracks, and so that you know we immediately wonder. Well, I wonder where the hair came from. He submitted some hair once before that turned out to be synthetic fibers.
+[00:09:29] Ray Crowe:  
+Uh-huh. Well, yes and no. The problem with this is the fellow that selected the hair was on Good Morning America once and said that he faked tracks, and so that you know we immediately wonder. Well, I wonder where the hair came from. He submitted some hair once before that turned out to be synthetic fibers.
 
 [00:09:48] Art Bell:  
 Right,
 
 [00:09:48] Ray Crowe:  
-And so you know we're just holding our breath. You know we'll wait and see. You know even the worst drunk hoaxer, drug addict, whatever, could see a Bigfoot and could find Bigfoot evidence. So you know we're not writing him off completely, but we're keeping a pretty jaundiced eye
+And so you know we're just holding our breath. You know we'll wait and see. You know even the worst drunk hoaxer, drug addict, whatever, could see a Bigfoot and could find Bigfoot evidence. So you know we're not writing him off completely, but we're keeping a pretty jaundiced eye on him.
 
 [00:10:08] Art Bell:  
-On him. Okay, I take it you are sort of a even though you speak on the subject, you're a little bit skeptical or skeptical at least of the claims made by many people in the field about Bigfoot.
+Okay, I take it you are sort of a even though you speak on the subject, you're a little bit skeptical or skeptical at least of the claims made by many people in the field about Bigfoot.
 
 [00:10:21] Ray Crowe:  
 Yes, I'm. As a matter of fact, I'm very skeptical. But I listen to everything, and I don't let my skepticism overrun when I'm talking to somebody. No, I think it's healthy. I just let them like they're telling me the truth. I do have a newsletter, and then I write all these things up in my newsletter, and I let my readers decide. Well, hey, is this a good report or not? If something hokey shows up, I'll try to include that too.
@@ -108,13 +108,31 @@ Thank you.
 And I'm the director, and we're just really, really hoping that something comes. He has another year and a half to run on this project, and everything's in place that we know of, and reports keep coming in all the time. We don't know whether they're good or whether they're bad.
 
 [00:13:51] Art Bell:  
-All right, that's one approach. That is a non-lethal approach to Bigfoot. There is a scientist up in Washington State, and in I think it was one of the Seattle papers, and then otherwise in other papers, there was a report that suggested he's saying, "Look, the first Bigfoot any hunter any anybody finds ought to be shot and killed. The
+All right, that's one approach. That is a non-lethal approach to Bigfoot. There is a scientist up in Washington State, and in I think it was one of the Seattle papers, and then otherwise in other papers, there was a report that suggested he's saying, "Look, the first Bigfoot any hunter any anybody finds ought to be shot and killed."
 
 [00:14:17] Ray Crowe:  
 Second one.
 
 [00:14:17] Art Bell:  
-And the second one, when the second one is shot and killed, whoever did it ought to be hung. No. He's saying for the sake of science that at least one Bigfoot ought to be shot, killed, and I presume dissected and examined at great length. And that's the reasoning behind what he's saying. What do you think about that?
+And the second one, when the second one is shot and killed, whoever did it ought to be hung.
+
+[00:14:22] Ray Crowe:  
+No.
+
+[00:14:22] Art Bell:  
+He's saying for the sake of science
+
+[00:14:25] Ray Crowe:  
+Mm-hmm.
+
+[00:14:26] Art Bell:  
+That at least one Bigfoot ought to be shot, killed, and I presume dissected and examined at great length.
+
+[00:14:33] Ray Crowe:  
+Uh-huh.
+
+[00:14:33] Art Bell:  
+And that's the reasoning behind what he's saying. What do you think about that?
 
 [00:14:37] Ray Crowe:  
 Well, we're talking to Doctor Krantz, of course, and he's very well known, and his opinions are very well known. We just think they're rather outdated. It all is all you know. Back in the 1930s and so forth, if you wanted to find a new panda or a new whatever, you always brought in a corpse and dissected it.
@@ -544,19 +562,19 @@ It's Charlie, liberal in California. You know, I never thought I'd be grateful t
 Actually, I think you're expressing your gratitude to Larry Pratt of Gun Owners of America.
 
 [01:16:14] Caller 2 (Charlie Liberal):  
-I think they've done a great job for their country. Let me tell you one thing. Even though Pat Buchanan would basically destroy the Republican Party, I have to say that I consider myself to be an American first, and I think he hurt. I think his getting the nomination would hurt the country, and that's
+I think they've done a great job for their country. Let me tell you one thing. Even though Pat Buchanan would basically destroy the Republican Party, I have to say that I consider myself to be an American first, and I think he hurt. I think his getting the nomination would hurt the country, and that's-
 
 [01:16:29] Art Bell:  
-Why. How?
+Why? How?
 
 [01:16:31] Caller 2 (Charlie Liberal):  
-Oh, I think he'd be too. I think he'd be way too divisive. Way too divisive. Even getting a nomination.
+Oh, I think he'd be too. I think he'd be way too divisive. Way too divisive. Even getting a nomination. So-
 
-[01:16:36] Art Bell:  
-So was Ronald Reagan way too divisive for you? Oh,
+[01:16:37] Art Bell:  
+Was, was Ronald Reagan way too divisive for you?
 
 [01:16:39] Caller 2 (Charlie Liberal):  
-Comparing Ronald Reagan.
+Oh, comparing Ronald Reagan-
 
 [01:16:41] Art Bell:  
 No, no, no. I just asked, was Ronald Reagan too divisive for you?
@@ -631,10 +649,10 @@ I just wanted to. I know that our weather out here in the Northwest has been in 
 Well, it's been that way all over the country, as you know, and up, down, in, out, violent, horrible cold and snow, then ridiculously warm temperatures for the middle of the winter. And I know where you're obviously going. You're playing the HAARP on this one.
 
 [01:25:41] Caller 4 (John):  
-Yeah, you got that right. I was going to say, hey. All right. Well,
+Yeah, you got that right. I was going to say, hey-
 
 [01:25:43] Art Bell:  
-I
+All right. Well, I- I-
 
 [01:25:44] Caller 4 (John):  
 Talk to your guest tomorrow night and say, hey, you know, what's going on in Washington?
@@ -643,13 +661,25 @@ Talk to your guest tomorrow night and say, hey, you know, what's going on in Was
 Well, you can depend on it. And as I said, I spent 30 minutes. Imagine 30 minutes with the program manager of HAARP on the phone, and I hit him with that and a lot more, and I was not pleased with the responses I got. And that's why Nick Begich, Dr. Begich is going to be here tomorrow night. So it's coming.
 
 [01:26:09] Caller 4 (John):  
-So you're going to be talking to him about your conversation and different things Yes. Great, and what? And then
+So you're going to be talking to him about your conversation and different
 
-[01:26:18] Art Bell:  
-I'll let, of course, Doctor Begich go ahead and expand for those who haven't heard it. A lot of people out there on what Harp is.
+[01:26:14] Art Bell:  
+Yes.
+
+[01:26:15] Caller 4 (John):  
+Things that he said?
+
+[01:26:15] Art Bell:  
+Yes.
+
+[01:26:16] Caller 4 (John):  
+Great, and what? And-
+
+[01:26:17] Art Bell:  
+And then I'll let, of course, Doctor Begich go ahead and expand for those who haven't heard it. A lot of people out there on what Harp is.
 
 [01:26:23] Caller 4 (John):  
-Great, Ward. I sure enjoy your show, and thanks for taking my call.
+Great. Well, Art, I sure enjoy your show, and thanks for taking my call.
 
 [01:26:27] Art Bell:  
 Thanks for making it, sir. We will do that tomorrow night. I am compelled to do that after my conversation, and inevitably it's trying to lead me into, and I don't want to do that tonight. It'll make it the center of conversation for tonight. So we'll just hold that one for tomorrow, and I will relate to you then the details of the conversation I had with the program manager of HAARP. It was a very, from my point of view, a very disturbing conversation.
@@ -1305,16 +1335,22 @@ Then I think then Pat Buchanan has no chance because they are going to show othe
 All right, but but let me put this plug in for Pat though. On that note, the fact that that Pratt came to Buchanan and asked for relief from his position only for a period of time so he could straighten this out and then come back. I heard other people say, "Hey, Pat should have just fired the guy out of hand right now. Get rid of him. It's over with. Let's move on." But see, this is one thing about Pat. I think that I think one of the strongest things he has going for him is that he is an honest guy. And he said tonight, or he said it
 
 [02:10:00] Art Bell:  
-Was, sir. He said it was lies. Pat said what was said about Pratt was lies. And if Pat really felt that, then Pat shouldn't have let Pratt go. Pat should have stood by what he said yesterday. He believes and kept him right there and fought for him.
+Was, sir. He said it was lies. Pat said
+
+[02:10:05] Caller 13 (Mark):  
+Yeah.
+
+[02:10:05] Art Bell:  
+What was said about Pratt was lies. And if Pat really felt that, then Pat shouldn't have let Pratt go. Pat should have stood by what he said yesterday. He believes and kept him right there and fought for him.
 
 [02:10:17] Caller 13 (Mark):  
-Well, he did say tonight, though. He said, "Look, he said Larry was standing up for me back in '92, and a lot of other people wouldn't." And he says, "And I'm standing up for him right now." Now, I, you know, maybe well, those
+Well, he did say tonight, though. He said, "Look, he said Larry was standing up for me back in '92, and a lot of other people wouldn't." And he says, "And I'm standing up for him right now." Now, I, you know, maybe-
 
 [02:10:29] Art Bell:  
-Are words. Those are words. But the fact is, they
+Well, those are words. Those are words. But the fact is-
 
 [02:10:31] Caller 13 (Mark):  
-Think it's a fine line. But I don't.
+Maybe you think it's a fine line, but I don't. I- I think-
 
 [02:10:33] Art Bell:  
 Yes, sir, I do. I do. I do. I think that Pat should have put his actions where his words were. And say what? No, Larry, you can't just turn off and go straighten this out. You got to stay in here and be my co-chair. Yes, because to leave is to almost concede that there's a big problem, even if it's just with perception. It's concede there's a big problem, sir, and that's not good for Pat Buchanan. He should have been. He should have put his actions where his words were. I'm Art Bell. This is Coast to Coast AM.
@@ -1439,10 +1475,10 @@ Well, I wouldn't go so far as to say it worries me about Buchanan, but I would s
 Yeah, and another thing I wanted to ask you: exactly how long was it that you first interviewed Linda Thompson and the Bigelow Corporation decided to fire you, raggedy ass?
 
 [02:21:31] Art Bell:  
-Well, about two
+Well, Big-
 
-[02:21:33] Caller 17:  
-Weeks.
+[02:21:32] Caller 17:  
+About two weeks?
 
 [02:21:33] Art Bell:  
 Bigelow didn't fire me at all. The grant ran for a year for your smart-eared little self. The grant ran for a year that supported that program, and that was all. And as far as Linda Thompson is concerned, I interviewed her while she had something to do. Where then was speaking about what went on at Waco. The moment she stepped out of line, I came down on that quickly. Only you probably don't remember that, do you? Your raggedy ass little ears don't remember that, do they?

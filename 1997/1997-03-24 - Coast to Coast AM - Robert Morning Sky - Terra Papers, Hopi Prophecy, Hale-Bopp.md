@@ -185,10 +185,28 @@ What would that then mean?
 If they are one and the same, and my suspicion is that they are, we are looking at at best according to the prophecies, and again this is my interpretation. I'm not speaking for the Hopi, but at best we are looking at a seven-year time frame. In other words, somewhere in the year 2004, according to the prophecies, we will see the return of a figure that is known, and in the prophecies he is named the Purifier, the Purifier who will come. And again, these are the words in the prophecies. He will cleanse the earth. He will purify the earth. Those who do not have a good heart, and in fact, that's what Hopi means, a good person, someone with good heart. It does not mean a person with a kind of blood. It means a kind of heart. This is where sometimes I get in trouble with the elders because I do not believe Hopi means a type of blood. But the purifier arrives. Should now, the prophecy is very clear. When he appears in the sky, and this purifier will have a red tinge. He is not properly called the red star kachina. That is inappropriate. However, he will have a red tinge. So I am predicting a red long-tailed comet, not as long as Hale-Bopp, red tinged, and according to the prophecy, when it arrives in the vicinity of Earth, it will pause. In other words, it's going to hold in place, a la the sun holding in place for 24 hours, and some of the other mysterious phenomena in the sky that we have heard in the past. In seven years, at the outside, it could be sooner, folks. But my guess is seven years. A comet will appear, bright red. It will pause, very likely at the edge of the solar system or at least somewhere in the vicinity of Earth, and that is when we will face our makers. And I don't mean that as a religious comment. I am suggesting that we are going to see our ancestors, our star being ancestors. I know that most of your listeners have probably read people, our authors like Zecharia Sitchin, Mr. Bramley, Mr. Hancock, whom I admire greatly, I had the great opportunity to be with him in Switzerland. We are descended of star beings of extraterrestrials of people from Sirius Orion. Whatever books you read, virtually every researcher who's in this field now is suggesting the same thing. We have been visited in the past. The Sphinx, the pyramids, so many of the structures that we see that we cannot duplicate today, were constructed, if not by these star beings, then under their direction and utilizing their technology. The question that has to come to mind, if that's true, if we have been visited, as I am suggesting, as Mr. Bramley, Hancock, Sitchin are suggesting. Then where are they now? If, as I am suggesting, and others are, that the face on Mars is a creation not of an earthly civilization that went to Mars, but one who was on its way back, where are these beings now? And I am suggesting that in their timeline, in their frame, their perspective of time, they are making a relatively immediate return. The old biblical, and a day shall be as a thousand years, or ten thousand years. I'm sorry. I think that's exactly what's happening. We will, I believe, in seven years, meet and greet the beings who are part of my book of Mr. Sitchin's books. We're going to see our star being ancestors.
 
 [00:35:26] Art Bell:  
-And at that time, what do you, what do you, or is it just an impossible question? But what will be the purpose of the meeting? In other words, what what what is the agenda? What will happen? I've always worried a little bit about this purifier. It sounds kind of like a wiping out of the petri dish, a cleaning out of the crud in your oven. You know, I'm trying to bring it down to earthly terms. Right,
+And at that time, what do you, what do you, or is it just an impossible question? But what will be the purpose of the meeting? In other words, what what what is the agenda? What will happen? I've always worried a little bit about this purifier. It sounds kind of like a wiping out of the petri dish, a cleaning out of the crud in your oven. You know, I'm trying to bring it down to
+
+[00:35:56] Robert Morning Sky:  
+Exactly.
+
+[00:35:56] Art Bell:  
+Earthly terms.
 
 [00:35:58] Robert Morning Sky:  
-And and I think the analogy works quite well. You're not going to destroy the oven. You're not going to do away with the entire experiment, but you will clean out that residue. Or I want to be very careful with the word. You're going to remove that which does not contribute to the function of the
+Right, and and I think the analogy works quite well. You're not going to destroy the oven. You're not going to do away with the entire experiment, but you will clean out that residue. Or I want to be very careful with the word. You're going to remove that which does not contribute to the
+
+[00:36:17] Art Bell:  
+I-
+
+[00:36:17] Robert Morning Sky:  
+Function of the
+
+[00:36:18] Art Bell:  
+Yeah.
+
+[00:36:19] Robert Morning Sky:  
+Whatever.
 
 [00:36:19] Art Bell:  
 Society. I have no problem with residue.
@@ -608,16 +626,16 @@ And I found myself extremely disappointed with the posturing and the way in whic
 Would you say self-aggrandizing, money, money-grubbing slugs?
 
 [01:35:39] Robert Morning Sky:  
-I will tell you that there there are some producers who I my last appearance was well over a year and a half ago, and I still haven't gotten paid for an appearance that I was promised. In most cases, people don't realize that the speakers generally have to cover their own expenses. They have to cover their own hotel. They have to give up a portion of their speakers' fees. they generally produce an audio tape for which the speakers do not receive one penny. And it's an outrageous circus out there. And I know people are going for the right intent, but I am extremely disappointed with the bulk of the promoters that are out there. The second aspect, very quickly, I did about a year and a half ago. I received some information that I passed on. I wrote a report based on some brand new information that I received from Europe in regards to some. How do I say this? There was a secret society, and I don't
+I will tell you that there there are some producers who I my last appearance was well over a year and a half ago, and I still haven't gotten paid for an appearance that I was promised. In most cases, people don't realize that the speakers generally have to cover their own expenses. They have to cover their own hotel. They have to give up a portion of their speakers' fees. they generally produce an audio tape for which the speakers do not receive one penny. And it's an outrageous circus out there. And I know people are going for the right intent, but I am extremely disappointed with the bulk of the promoters that are out there. The second aspect, very quickly, I did about a year and a half ago. I received some information that I passed on. I wrote a report based on some brand new information that I received from Europe in regards to some. How do I say this? There was a secret society, and I don't like-
 
 [01:36:36] Art Bell:  
-Like. And it almost got you killed.
+And it almost got you killed.
 
 [01:36:37] Robert Morning Sky:  
-Yes, and so for my safety, my family safety, and I know this is going to sound extremely corny to some of your listeners, but there are some topics that you just do not talk about. And I know that people say in this day and age it's 97, etc. Folks, I'm sorry. I there are some topics I will not talk about, and I will tell you that I have spoken to most of the major researchers on the planet, and they also have topics they do not talk about. There are just some things you just do not talk about. Oh, you betcha.
+Yes, and so for my safety, my family safety, and I know this is going to sound extremely corny to some of your listeners, but there are some topics that you just do not talk about. And I know that people say in this day and age it's 97, etc. Folks, I'm sorry. I there are some topics I will not talk about, and I will tell you that I have spoken to most of the major researchers on the planet, and they also have topics they do not talk about. There are just some things you just do not talk about.
 
-[01:37:13] Art Bell:  
-There's probably a Marcy Park near you.
+[01:37:12] Art Bell:  
+Oh, you, you, you betcha. There's probably a Marcy Park near you.
 
 [01:37:15] Robert Morning Sky:  
 Yeah.
@@ -800,13 +818,19 @@ Oh, I could give you the litany of the quickening. In fact, I've written a book.
 Yes, thank you. May I give out our phone number?
 
 [01:48:47] Art Bell:  
-You absolutely
+You absolutely may, yes.
 
-[01:48:48] Robert Morning Sky:  
-May. Yes. We have actually we have two books that we're releasing. One on the oldest religion, and the other one on the prophecies. Thanks to my family, they've encouraged the prophecy book we released in Zurich. It's called Morning Sky Prophecies. Not only do we get into really in depth into the scenario of the comets and the Hopi prophecies, but again we include the linguistic analysis of things like wormwood, some of the biblical prophecies, some Egyptian, Sumerian, some Nostradamus, and we put it together in a book and we've released it. If they and it's
+[01:48:49] Robert Morning Sky:  
+We have actually we have two books that we're releasing. One on the oldest religion, and the other one on the prophecies. Thanks to my family, they've encouraged the prophecy book we released in Zurich. It's called Morning Sky Prophecies. Not only do we get into really in depth into the scenario of the comets and the Hopi prophecies, but again we include the linguistic analysis of things like wormwood, some of the biblical prophecies, some Egyptian, Sumerian, some Nostradamus, and we put it together in a book and we've released it. If they- if-
 
 [01:49:22] Art Bell:  
-Called now wait now slow down it's called Morning Sky
+And it's called- now wait, now slow down. It's called
+
+[01:49:24] Robert Morning Sky:  
+Sorry.
+
+[01:49:24] Art Bell:  
+Morning Sky-
 
 [01:49:25] Robert Morning Sky:  
 Morning Sky Prophecies. I include some of my own predictions based on what the prophecies have suggested in the past.
@@ -1091,10 +1115,19 @@ First, I'd like to say great show as always.
 Thank you.
 
 [02:08:04] Caller 10:  
-And I'd like to ask Mr. Morning Sky, if the purifier fulfills his task, with speaking about the Mother Earth as we have been, I was wondering if there would be any geological changes. Are we talking about Earth changes? Yep. Yes. My sense of it is that that's just a natural process of Mother Earth that it's going to
+And I'd like to ask Mr. Morning Sky, if the purifier fulfills his task, with speaking about the Mother Earth as we have been, I was wondering if there would be any geological changes?
 
-[02:08:29] Robert Morning Sky:  
-Happen anyway. However, I do believe that we're causing a lot of the problems that we're going to be confronting. In other words, I think the purifier's task is only going to be aided by some of the things that we are doing. On the other hand, it is amazing to see the ring of fire, the volcanoes, the earthquakes, and all these other natural appearances that are seem to be speeding up. In other words, the number of earthquakes are increasing in number as well as intensity. Certainly, several volcanoes are started smoking. This is one where it could be a process, a natural process of Earth. It could be part of the phenomena. I do not believe that Hale-Bopp is going to cause the pole shift, the ice cap shift. Some of the things that I've been hearing, it is far too small to cause something at the distance that it's at. However, the prophecies do suggest some changes. One of the most probably prominent is the shifting of the poles. This predicted as a natural process of the Earth, but it is going to be in conjunction with the purifier. Do I foresee changes? Yes, very likely pole shift. Very likely the rising of the waters along the seacoasts around the planet, and very unusual. But what is being described in the prophecies as a firestorm, which in my mind, at least the way that it reads, it appears that we're going to have fire from the sky. Now, I don't think that means comet. It may be small pieces, but I don't think it's going to be a huge body like Hale-Bopp. But a firestorm seems to be the most unusual thing predicted in the prophecy.
+[02:08:18] Art Bell:  
+Oh.
+
+[02:08:19] Robert Morning Sky:  
+Are we talking about Earth changes?
+
+[02:08:21] Art Bell:  
+Yep.
+
+[02:08:22] Robert Morning Sky:  
+Yes. My sense of it is that that's just a natural process of Mother Earth that it's going to happen anyway. However, I do believe that we're causing a lot of the problems that we're going to be confronting. In other words, I think the purifier's task is only going to be aided by some of the things that we are doing. On the other hand, it is amazing to see the ring of fire, the volcanoes, the earthquakes, and all these other natural appearances that are seem to be speeding up. In other words, the number of earthquakes are increasing in number as well as intensity. Certainly, several volcanoes are started smoking. This is one where it could be a process, a natural process of Earth. It could be part of the phenomena. I do not believe that Hale-Bopp is going to cause the pole shift, the ice cap shift. Some of the things that I've been hearing, it is far too small to cause something at the distance that it's at. However, the prophecies do suggest some changes. One of the most probably prominent is the shifting of the poles. This predicted as a natural process of the Earth, but it is going to be in conjunction with the purifier. Do I foresee changes? Yes, very likely pole shift. Very likely the rising of the waters along the seacoasts around the planet, and very unusual. But what is being described in the prophecies as a firestorm, which in my mind, at least the way that it reads, it appears that we're going to have fire from the sky. Now, I don't think that means comet. It may be small pieces, but I don't think it's going to be a huge body like Hale-Bopp. But a firestorm seems to be the most unusual thing predicted in the prophecy.
 
 [02:10:20] Art Bell:  
 Does that help?
@@ -1336,19 +1369,19 @@ And I'm in Fairbanks, and even with the lights, you can see it. It's as clear as
 Sure.
 
 [02:27:31] Caller 17:  
-Morning Sky, I've been to the Hopi Reservation to Old Oraibi many many times, and I have a couple friends there. And I would being up here in Alaska, retired now. I'd like to ask you. Could you please explain the first part? What the white angel is that the people on the in Old Oraibi refer to as the white angels? And the second part is. Hold
+Morning Sky, I've been to the Hopi Reservation to Old Oraibi many many times, and I have a couple friends there. And I would being up here in Alaska, retired now. I'd like to ask you. Could you please explain the first part? What the white angel is that the people on the in Old Oraibi refer to as the white angels? And the second part is-
 
 [02:28:05] Art Bell:  
-On, one part at a time.
+Ho- hold on, one part at a time.
 
 [02:28:07] Caller 17:  
 Okay.
 
 [02:28:08] Art Bell:  
-Ah, the white angel. Yes.
+Ah, the white angel.
 
-[02:28:10] Robert Morning Sky:  
-Okay. That. Again, with respect for the tradition and the people that are there, I don't speak for them, and I would not pretend to do that. So, I am not trying to duck the question. It would be appropriate to ask someone who could speak on their behalf. Old Oraibi is the oldest village in the entire United States, there was trading and existence going on in Old Oraibi when the Spanish were landing on the eastern seaboard, and out of respect for them and their tradition, and again my refusal to speak for the Hopi, I apologize. I'm not able to answer that question.
+[02:28:09] Robert Morning Sky:  
+Yes, okay. That. Again, with respect for the tradition and the people that are there, I don't speak for them, and I would not pretend to do that. So, I am not trying to duck the question. It would be appropriate to ask someone who could speak on their behalf. Old Oraibi is the oldest village in the entire United States, there was trading and existence going on in Old Oraibi when the Spanish were landing on the eastern seaboard, and out of respect for them and their tradition, and again my refusal to speak for the Hopi, I apologize. I'm not able to answer that question.
 
 [02:28:46] Caller 17:  
 So, are you saying that none of your prophecies? Because I'm sorry, but we do not get Art Bell until midnight. So you've already been on for two hours. We'll hear it after three o'clock, though. The first two hours, are the white angels at all referred to in any of your prophecies?
@@ -1516,7 +1549,19 @@ You got a twenty ten?
 Yes.
 
 [02:40:40] Art Bell:  
-Okay, I've got one here, and it's a damn good radio. Okay. The only problem with it is, and I'm sure you've noticed this.
+Okay, I've got one here,
+
+[02:40:42] Caller 19:  
+Okay.
+
+[02:40:42] Art Bell:  
+And it's a damn good radio.
+
+[02:40:44] Caller 19:  
+Okay.
+
+[02:40:45] Art Bell:  
+The only problem with it is, and I'm sure you've noticed this.
 
 [02:40:48] Caller 19:  
 Overload?
@@ -1528,13 +1573,31 @@ Yeah.
 Mhm.
 
 [02:40:51] Art Bell:  
-Yeah. But not on short wave. I don't
+Yeah.
+
+[02:40:51] Caller 19:  
+But not on short wave.
+
+[02:40:52] Art Bell:  
+You know, you put-
 
 [02:40:52] Caller 19:  
-Get overload.
+I don't get overload.
 
 [02:40:53] Art Bell:  
-Well, yes, you do. I do as well on short wave. Uh huh. And you'll notice when there is a strong station nearby and you've got a lot of antenna on the Sony, it'll bleed. Okay. Is the word that doesn't happen with the nine oh nine? And what they've got is sharper filtering inside to prevent that.
+Well, yes, you do. I do as well on short wave.
+
+[02:40:57] Caller 19:  
+Uh huh.
+
+[02:40:58] Art Bell:  
+And you'll notice when there is a strong station nearby and you've got a lot of antenna on the Sony, it'll, it'll bleed.
+
+[02:41:06] Caller 19:  
+Okay.
+
+[02:41:06] Art Bell:  
+Is the word. That doesn't happen with the nine oh nine. And what they've got is sharper filtering inside to prevent that.
 
 [02:41:14] Caller 19:  
 Does that also that also the one that has that button where you can log in all the stations?
@@ -1618,16 +1681,22 @@ Did you listen Sunday? I had a minister on a Pentecostal min. Yeah,
 I did, but I don't agree with. I
 
 [02:43:37] Art Bell:  
-See. So in other words, it's only fair if we have your version of religion. No,
+See. So in other words, it's only fair if we have your version of religion?
 
 [02:43:41] Caller 21 (Machine Gun John):  
-No, no, no. That's not. That's not fair at all. But I would just say that, just like the man that you just had on,
+No,
+
+[02:43:41] Art Bell:  
+Is that right?
+
+[02:43:41] Caller 21 (Machine Gun John):  
+No, no, n- That's not. That's not fair at all. But I would just say that, just like the man that you just had on,
 
 [02:43:49] Art Bell:  
-He
+Yeah.
 
 [02:43:49] Caller 21 (Machine Gun John):  
-Even said that there are beings that have come down to this planet or coming that are not necessarily what they appear to be. And in this vision that I had, I was shown exactly that, and I was shown that we're that there's a great deception that is going on on this planet. But there are also, if you want to call them good aliens, which I believe that they are angelic, there is that also going on.
+He even said that there are beings that have come down to this planet or coming that are not necessarily what they appear to be. And in this vision that I had, I was shown exactly that, and I was shown that we're that there's a great deception that is going on on this planet. But there are also, if you want to call them good aliens, which I believe that they are angelic, there is that also going on.
 
 [02:44:16] Art Bell:  
 Well, sir, there's. Look, you're welcome to believe whatever you want to believe. And I have no corner on the absolute truth about it. So, if you want to believe that all of it is religion, one way or the other, you know, UFOs, good or bad, angels or whatever you want to believe, I have no problem with that.
@@ -1708,10 +1777,10 @@ Ah, well, I can only suggest too much light in the city. Can you get in a car an
 East.
 
 [02:48:23] Art Bell:  
-Yep. Well, if you drive west, you're going to mostly be in the ocean pretty soon. So I would drive east, right? How
+Yep. Well, if you drive west, you're going to mostly be in the ocean pretty soon. So I, I would drive east, right?
 
 [02:48:28] Caller 23:  
-Far east?
+How far east?
 
 [02:48:30] Art Bell:  
 Well, until the city lights fade away.
@@ -1831,10 +1900,10 @@ That. Kind of sounded like it would fit. Sort of.
 I can't disagree.
 
 [02:50:37] Caller 24 (Steve):  
-Pretty
+Well-
 
 [02:50:37] Art Bell:  
-Strange stuff, huh?
+Pretty strange stuff, huh?
 
 [02:50:38] Caller 24 (Steve):  
 Absolutely.
@@ -2290,10 +2359,22 @@ Couple things real quick here. First of all, have you seen the incredible progra
 No.
 
 [03:11:53] Caller 34 (Mike):  
-Oh, they're having Alien Invasion Week. Cool. And they've been talking about Area 51. They've had Stanton Friedman. Well, just a whole bunch of people that are talked about on your show all the time. Good, I've had him. Stanton on many
+Oh, they're having Alien Invasion Week.
+
+[03:11:56] Art Bell:  
+Cool.
+
+[03:11:57] Caller 34 (Mike):  
+And they've been talking about Area 51. They've had Stanton Friedman. Well, just a whole bunch of people that are talked about on your show all the time.
+
+[03:12:08] Art Bell:  
+Good, I've had Stan-
+
+[03:12:08] Caller 34 (Mike):  
+And-
 
 [03:12:09] Art Bell:  
-Times.
+Stanton on many times.
 
 [03:12:10] Caller 34 (Mike):  
 Yes, and it's their approach to it has been very serious and quite interesting. And the other thing was, I have an answer to a question you've brought up and some of your guests have brought up several times.

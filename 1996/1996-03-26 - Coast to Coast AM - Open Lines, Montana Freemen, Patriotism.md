@@ -396,19 +396,25 @@ They could, yeah. The militia Montana is pretty much on that end of the spectrum
 And Michigan.
 
 [00:37:34] Caller 5 (Ed):  
-I don't know. Since they got rid of Southwall and that other yo-yo, they've been kind of moving back towards the normal people. So it's highly unlikely, unless, unless the unless
+I don't know. Since they got rid of Southwall and that other yo-yo, they've been kind of moving back towards the normal people.
+
+[00:37:41] Art Bell:  
+Mm-hmm.
+
+[00:37:42] Caller 5 (Ed):  
+So it's highly unlikely, unless, unless the-
 
 [00:37:48] Art Bell:  
-It is perceived
+Unless it is perceived-
 
 [00:37:49] Caller 5 (Ed):  
-The perceived that it is a just an out of salt that
+The- perceived that it is a- just an all-out assault, because I know-
 
 [00:37:52] Art Bell:  
-The government's going to go in and slaughter them or something. Somebody
+That the government's going to go in and slaughter them or something, yes.
 
 [00:37:55] Caller 5 (Ed):  
-Sent out a broadcast back tonight that there was a general roundup of all militia leaders, et cetera.
+At least somebody sent out a broadcast back tonight that there was a general roundup of all militia leaders, et cetera.
 
 [00:38:00] Art Bell:  
 Oh, those are going out all the
@@ -423,10 +429,10 @@ That's what I mean about feeding the paranoia. That's what
 We want to call it. Let's not feed the paranoia. Let's make sure people understand.
 
 [00:38:16] Art Bell:  
-I agree. Thank you.
+I agree. Thank you very-
 
 [00:38:17] Caller 5 (Ed):  
-Apparently, are criminals. So,
+These guys apparently are criminals, so-
 
 [00:38:19] Art Bell:  
 Thank you very much for the call. Well, you know, criminal is an interesting word. I'm sure that if you talk to somebody from or associated with the Freemen, they would certainly say, "The real criminal is the U.S. government." In fact, that is what they're saying here. So it depends on your perspective, but there is a kind of a middle of the road militia opinion. Now, I also have no information to indicate that even the militia of Montana is prepared to go to the aid of the Freemen. I've not heard that. So I am not dispensing that as information to you. That was just that caller's rumination on the subject. It is surely an interesting topic, though. East of the Rockies, you're on the air. Hi.
@@ -825,25 +831,31 @@ I run into a lot of people. I deal a great deal with guns. I buy and sell a lot.
 I'm not sure that you've got what you've got in spite of the government. I think that might be incorrect. You've got what you've got because you worked your fanny off for it.
 
 [01:07:47] Caller 12 (Kevin):  
-Yes, I
+Yes, I have.
 
 [01:07:48] Art Bell:  
-Have, and that's not in spite of the government.
+And that's not in spite of the government.
 
 [01:07:50] Caller 12 (Kevin):  
-Well,
+Well, put it this way.
 
 [01:07:50] Art Bell:  
 That's you know that that almost seems to suggest the government is trying to prevent you from having all this.
 
 [01:07:56] Caller 12 (Kevin):  
-Oh no, that's not what I'm suggesting.
+Oh no, that's not what I'm suggesting. I'm just saying-
 
 [01:07:57] Art Bell:  
 Right, so they're not. You really got what you got because you worked for it, sir, and you live in a system that allows you to do that.
 
 [01:08:03] Caller 12 (Kevin):  
-Yes, I do, and I appreciate what I have. Yes, and I say I'm damn glad I live in a country where I can do these things.
+Yes, I do, and I appreciate what I have.
+
+[01:08:07] Art Bell:  
+Yes.
+
+[01:08:07] Caller 12 (Kevin):  
+And I'll say I'm damn glad I live in a country where I can do these things.
 
 [01:08:10] Art Bell:  
 There you are,
@@ -1232,22 +1244,40 @@ Really, sir, really, we we are, we are, we vote the people in and out.
 The good old boy system votes the people in and out.
 
 [01:36:13] Art Bell:  
-I see. So we have nothing to do with the people that are
+I see. So we have nothing to do with the people that are in power?
 
 [01:36:16] Caller 18 (Wayne):  
-In power. Very little, very little, huh? If you were to put in a third party candidate, and the good old boy system does not like it, do you think the electoral college is going to put them in?
+Very little.
+
+[01:36:17] Art Bell:  
+Very little, huh?
+
+[01:36:18] Caller 18 (Wayne):  
+If you were to put in a third party candidate, and the good old boy system
+
+[01:36:22] Art Bell:  
+Yeah.
+
+[01:36:22] Caller 18 (Wayne):  
+Does not like it,
+
+[01:36:23] Art Bell:  
+Yeah.
+
+[01:36:24] Caller 18 (Wayne):  
+Do you think the electoral college is going to put them in?
 
 [01:36:31] Art Bell:  
-Yes,
+Yes.
 
 [01:36:31] Caller 18 (Wayne):  
-That chance. There's no way. If they're not one of the two major parties,
+Fat chance. There's no way. If they're not one of the two major parties,
 
 [01:36:37] Art Bell:  
-What do you base that on? That's baloney. I mean, look, there are two basic big parties, and people choose to belong for the most part to those two big basic parties, and if there was enough sentiment for somebody to start a third, a third would be there and a third would win. But it doesn't, not because some hidden hand is manipulating the vote, but because that's what the majority of the people choose. I
+What do you base that on? That's baloney. I mean, look, there are two basic big parties, and people choose to belong for the most part to those two big basic parties, and if there was enough sentiment for somebody to start a third, a third would be there and a third would win. But it doesn't, not because some hidden hand is manipulating the vote, but because that's what the majority of the people choose.
 
 [01:37:05] Caller 18 (Wayne):  
-Wish I could say that I had that much faith in the majority of the people, but I don't.
+I wish I could say that I had that much faith in the majority of the people, but I don't.
 
 [01:37:09] Art Bell:  
 That's just a fact. What do you mean, faith? You know, see, that is the kind of talk that I think is absolute, utter garbage, garbage, absolute garbage. The two main schools of thought in this country are a generally conservative, generally liberal, a sprinkling of libertarianism, a support for Ross Perot and others. This man is saying it can't be done. It absolutely can't be done. Of course it can be done. It's just that not enough people want to join you to do it. That's all. But America allows for it. And one day, if the people get disgusted enough with the two main parties, a third will succeed. It could happen. And the fact that people like my last caller have given up on that prospect tell me there's going to be trouble. West of the Rockies, you're on the air. Hello. Hello.
@@ -1343,13 +1373,13 @@ So
 Did you hear what I said, sir? Baloney.
 
 [01:40:34] Caller 19:  
-Oh, well, do you want me? They
+Oh, well, do you want me- I-
 
 [01:40:35] Art Bell:  
-Are not unto themselves alone.
+They are not unto themselves a law.
 
 [01:40:37] Caller 19:  
-Okay, well, I don't want to argue with. I just want to tell you what happened in the courtroom today.
+Okay, well, I don't want to argue with that. I just want to tell you what happened in the courtroom today.
 
 [01:40:40] Art Bell:  
 Well, I'm perfectly willing to listen, but your account of it thus far, and the account in the press are significantly different. In other words, the press is saying that these men intentionally created a disturbance. I didn't hear anything about the judge yelling at them.
@@ -1385,25 +1415,25 @@ Well, then, before all right, before you get going, I really do want to ask a qu
 The only unit I can speak for is the local people that that I went to emergency meeting with yesterday, and these people are not necessarily pushing for the Freeman, but they are very concerned about their safety. And the thing that they're also concerned about is if the Freeman gets taken down, then are the militias next? And so that's the natural concern.
 
 [01:43:03] Art Bell:  
-Why? Why would it be a natural concern? In other words, the Freeman.
+Why- why would it be a natural concern? In other words, the Freemen-
 
 [01:43:08] Caller 19:  
-We don't trust the government.
+We don't- we don't trust the government.
 
 [01:43:09] Art Bell:  
 I see. All right. Well, anyway, go ahead. You interviewed this man about what went on in the court.
 
 [01:43:15] Caller 19:  
-Yes. Who
+Yes. My notes-
 
 [01:43:16] Art Bell:  
-Was it you interviewed, sir?
+Who- who was it you interviewed, sir? Might we know?
 
 [01:43:18] Caller 19:  
-My neighbor.
+Pardon me?
 
 [01:43:18] Art Bell:  
-Who did you interview?
+Who- who did you interview?
 
 [01:43:20] Caller 19:  
 He's a neighbor of mine. Do you want his name?
@@ -1451,16 +1481,16 @@ What what cause for this beating was there? I mean, they just suddenly walked ov
 From what I understand, is they grabbed him and there's a little room somewhere adjacent to the court, the actual courtroom, and they took him in there, and that's where they beat him up.
 
 [01:46:31] Art Bell:  
-So there was no causative reason for this beating. They just felt like this
+So there was no causative reason for this beating. They just felt like- felt like beating-
 
 [01:46:38] Caller 19:  
-Man is a very God-fearing man. I could not understand. He doesn't. He's not a violent man at all.
+I- no, this man is a very God-fearing man. I could not understand. He doesn't- he's not a violent man at all.
 
-[01:46:44] Art Bell:  
-So for no reason they beat him. That's amazing. In a courtroom too, you wouldn't think they would do that.
+[01:46:42] Art Bell:  
+Mm-hmm. So they- for no reason they beat him. That's amazing. In a courtroom too, you wouldn't think they would do that.
 
 [01:46:48] Caller 19:  
-Yes, it's very scary. That's why these other people are afraid to come out. Also, Schweitzer had a big strawberry on the side of his face. I'm not sure where a side it was, but he had a big strawberry on his face too.
+Yes, it's very scary. That's why these other people are afraid to come out. Also, Schweitzer had a big strawberry on the side of his face. I'm not sure where- which side it was, but he had a big strawberry on his face too.
 
 [01:47:00] Art Bell:  
 You don't think there's any possibility that they provoked any of this?
@@ -1468,8 +1498,11 @@ You don't think there's any possibility that they provoked any of this?
 [01:47:05] Caller 19:  
 No, sir, I don't. I really don't.
 
+[01:47:07] Art Bell:  
+Uh-huh.
+
 [01:47:08] Caller 19:  
-Huh. Now some of the things, one of the things that let me go through here, and one of the biggest things, as they were never told what the charges were during this whole thing today. First, they were told that they were it was for issuing fake money. Then later, the government changed it to a bad check, and so which is two completely different charges. So today, these people were not charged.
+Now some of the things, one of the things that let me go through here, and one of the biggest things, as they were never told what the charges were during this whole thing today. First, they were told that they were it was for issuing fake money. Then later, the government changed it to a bad check, and so which is two completely different charges. So today, these people were not charged.
 
 [01:47:33] Art Bell:  
 Well, yes, they were not charged, but the reason is that the proceeding was halted.
@@ -1818,23 +1851,23 @@ Well, if you let me finish, I'll explain.
 [02:04:05] Art Bell:  
 I will.
 
-[02:04:06] Caller 23:  
-Started and completed the petition for Alaska.
+[02:04:05] Caller 23:  
+I started and completed the petition for Alaska.
 
 [02:04:09] Art Bell:  
-Okay. To
+Okay.
 
 [02:04:09] Caller 23:  
-Get him on our ballot.
+To get him on our ballot.
 
 [02:04:11] Art Bell:  
 All right.
 
 [02:04:12] Caller 23:  
-In doing so, I formed a party, which I call the No Party Party. Now, I was one of the people that went to that July meeting in Dallas. It would be a long story to tell you why I left there. Very unchance. Okay,
+In doing so, I formed a party, which I call the No Party Party. Now, I was one of the people that went to that July meeting in Dallas. It would be a long story to tell you why I left there very unchanted.
 
-[02:04:29] Art Bell:  
-You don't you don't have time. I thought it was United We Stand. Was there a party?
+[02:04:27] Art Bell:  
+Well, you- all right, well, you- okay, you don't, you don't have time. I thought it was United We Stand. Was there a party?
 
 [02:04:36] Caller 23:  
 That was Ross Perot's party.
@@ -2031,22 +2064,22 @@ Well, we can't have every little citizen choosing what law they want to believe.
 Well, I agree with that.
 
 [02:14:58] Caller 25 (Jim):  
-Well, that's what those guys are promoting.
+Well, that's what those guys are promoting. They're saying,
 
 [02:15:00] Caller 24 (Bob):  
 No, they're not.
 
 [02:15:01] Caller 25 (Jim):  
-We
+"We are not- we will make our own money. We will, you know, we will do what we want." You know, there's there's nobody that that they answer to.
 
-[02:15:01] Caller 24 (Bob):  
-Are not.
+[02:15:11] Caller 24 (Bob):  
+Okay.
 
-[02:15:01] Caller 25 (Jim):  
-We will make our own money. We will, you know, we will do what we want. You know, there's there's nobody that that they answer to. Okay. Other than themselves.
+[02:15:11] Caller 25 (Jim):  
+Other than themselves.
 
 [02:15:13] Caller 24 (Bob):  
-Let's take your case there. They make their own money. Correct.
+Let's take your case there. They, they make their own money. Correct?
 
 [02:15:18] Caller 25 (Jim):  
 From what I hear, well, I don't. You know, they pass something out, some negotiable instrument that somehow people accept as being worth something, and it turns out to be worthless.
@@ -2151,13 +2184,13 @@ I've been an accountant for quite a while. I've watched this country. I've been 
 In the world,
 
 [02:17:52] Caller 25 (Jim):  
-We're in the next mine. I've seen Texas get hit. I've seen I've seen the South. I've seen the Northeast. I saw L.A. and Southern California get wrecked. There's been foreclosures everywhere. Unfortunately, it's Montana's turn. I guess. I'm sorry about that. I've seen some of my clients lose their property. I've seen them lose. I've seen. I've seen Boy Scout leaders with young kids lose their homes, their careers. I've
+We're in the next mine. I've seen Texas get hit. I've seen I've seen the South. I've seen the Northeast. I saw L.A. and Southern California get wrecked. There's been foreclosures everywhere. Unfortunately, it's Montana's turn. I guess. I'm sorry about that. I've seen some of my clients lose their property. I've seen them lose. I've seen. I've seen Boy Scout leaders with young kids lose their homes, their careers. And-
 
 [02:18:16] Caller 24 (Bob):  
-Lost my child.
+I've lost my child.
 
 [02:18:17] Caller 25 (Jim):  
-I understand. Man, I don't want that to happen to anybody.
+I underst- man, I don't want that to happen to anybody, but-
 
 [02:18:20] Caller 24 (Bob):  
 And there's no court in the world I can go into.
@@ -2172,7 +2205,7 @@ Well, the thing here's the point. Sure, the
 United. You can't take it in your own, man. You can't pick up a gun, start shooting.
 
 [02:18:32] Caller 24 (Bob):  
-I never said that. Matter of fact, we are trying to use the laws. Matter of fact, I wrote art tonight. We tried to arrest our sheriff here.
+I never said that. Matter of fact, we are trying to use the laws. Matter of fact, I wrote Art tonight. We tried to arrest our sheriff here, and we-
 
 [02:18:39] Caller 25 (Jim):  
 That's what's crazy.
@@ -2193,22 +2226,28 @@ What law? According to the Magna Carta? Come on.
 No, no, no. Penal California Penal Code 142A: Citizens' Arrest.
 
 [02:18:56] Caller 25 (Jim):  
-Well, terrific. You know, does that apply in Montana? It
+Well, terrific. You know, does that apply in Montana?
 
 [02:19:01] Caller 24 (Bob):  
-Should apply across this nation. See, here's
+It should apply across this nation. See, here's the key.
 
 [02:19:03] Caller 25 (Jim):  
-The key. It
+It should.
 
 [02:19:04] Caller 24 (Bob):  
-Should. Citizens have more rights up here than government. People in government have no rights. They have power, enumerated power. We say, listen, we give you a gun, you can do certain things, but that's it. You don't go over the line. Now, you tell me where that line is nowadays. Can they kick in your door? Can they take your kid? Can they seize your bank account? Can they seize your car? Where do you want me to stop?
+Citizens have more rights than people in government.
+
+[02:19:05] Caller 25 (Jim):  
+You can't make up your own laws, man.
+
+[02:19:06] Caller 24 (Bob):  
+People in government have no rights. They have power, enumerated power. We say, listen, we give you a gun, you can do certain things, but that's it. You don't go over the line. Now, you tell me where that line is nowadays. Can they kick in your door? Can they take your kid? Can they seize your bank account? Can they seize your car? Where do you want me to stop?
 
 [02:19:25] Caller 25 (Jim):  
 In certain circumstances, they can.
 
 [02:19:27] Caller 24 (Bob):  
-No, in any.
+No, in any circumstance.
 
 [02:19:27] Caller 25 (Jim):  
 I don't like it that they can, but typically, I know that if something like that happens, I know that I know what caused it. If they do it arbitrarily, man, I'll be right. I'll be right beside you.
@@ -2217,16 +2256,16 @@ I don't like it that they can, but typically, I know that if something like that
 Negative.
 
 [02:19:37] Caller 25 (Jim):  
-When I said
+When I said being arbitrary-
 
 [02:19:37] Caller 24 (Bob):  
-Arbitrarily, in L.A., who got killed because government wanted his land? That was his crime.
+There's a gentleman down your- your area in L.A. who got killed because government wanted his land. That was his crime.
 
 [02:19:43] Caller 25 (Jim):  
-There's a lot of citizens out here arbitrarily kill people all the time, man. Yeah,
+There's a lot of citizens out here arbitrarily kill people all the time, man. A lot more than cops.
 
 [02:19:47] Caller 24 (Bob):  
-But government doesn't have the enumerated authority to do it. The government can only do certain things. One, two, essentially one through ten.
+Yeah, but government doesn't have the enumerated authority to do it. The government can only do certain things. One, two, essentially one through ten.
 
 [02:19:56] Art Bell:  
 All right, let me let me for a second step in. Let's discuss some specifics. They say they don't have to pay income tax.
@@ -2367,10 +2406,10 @@ It's all right. That's all right. Go ahead.
 Nonetheless, there is something. There's something wrong. There's something broke someplace.
 
 [02:26:58] Caller 25 (Jim):  
-Yeah, there is. I think it's funny. You've
+Yeah, there is. I think it's money.
 
 [02:26:59] Caller 24 (Bob):  
-Got a government that's whistling a happy tune, saying you know nothing's wrong, everything's okay, and then you've got people at real crisis. Pardon? You've got people, Americans, at real crisis, and I'm talking
+You've got, you've got a government that's whistling a happy tune, saying you know nothing's wrong, everything's okay, and then you've got people at real crisis. Pardon? You've got people, Americans, at real crisis, and I'm talking
 
 [02:27:12] Caller 25 (Jim):  
 About crisis
@@ -2406,25 +2445,25 @@ There's a leak in the American ship and our wealth. We're the richest nation in 
 I saw, I saw Steven Spielberg and company out here. What I like to say, extort the citizens of California out of tens of millions of dollars, so he put his plan here, so he could put us, put some people to work here. And God knows he doesn't need the money.
 
 [02:28:23] Caller 24 (Bob):  
-Well, my our point is the patriot.
+Well, my- our point is, the patriot movement-
 
 [02:28:25] Caller 25 (Jim):  
-You know, the rich get richer. You know, I agree with you. The
+You know, we're- the rich get richer. You know, I agree with you.
 
 [02:28:28] Caller 24 (Bob):  
-Point is, is that the patriot movement wasn't caused by wacko citizens and gun toting militiamen?
+Wait a minute. The point is, is that the patriot movement wasn't caused by wacko citizens and gun-toting militiamen.
 
 [02:28:36] Caller 25 (Jim):  
-You're getting your
+You're getting your fair share these days.
 
 [02:28:36] Caller 24 (Bob):  
-First surety. Patriot movement was caused by government, government intrusion.
+The patriot movement was caused by government, government intrusion.
 
 [02:28:40] Caller 25 (Jim):  
 Well,
 
 [02:28:41] Caller 24 (Bob):  
-Government.
+Government is-
 
 [02:28:42] Caller 25 (Jim):  
 I think more people ought to be angry at the greed of business than they should be at the call it the greed of government.
