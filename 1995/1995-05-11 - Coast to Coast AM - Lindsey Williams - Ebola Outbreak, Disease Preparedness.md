@@ -202,7 +202,7 @@ I was- I was sitting in the studio of KFYI this morning. We were halfway through
 Now, there was only one city as of yesterday, Kikwit. There was 100 people, they said, were dead. Then this morning, look at the progression: 170 people. So they said on Good Morning America, Morning Dean said this morning, 170 people. Now the progression and the rapidity of the multiplication of this thing, and then mid morning this morning, between 11 and 12 o'clock, this off of the newsline saying it had spread to another town. Now just this afternoon, late this afternoon, evening, public television Minneapolis says 6 million are quarantined. I would say this is a rapid spread.
 
 [00:24:01] Art Bell:  
-All right, let's for the sake of- Lindsey, I'm, I'm, you know, you're pretty far out there with this airborne stuff, and I'm gonna- so I'm gonna walk the cautious route here. But, but you're scaring me a little because of this additional quarantine. If they really quarantine 6 million people, then there might be that problem. From a public health point of view, if you were in charge and the mission was stop this outbreak, what would you do?
+All right, let's for the sake of- Lindsey, I'm, I'm, you know, you're pretty far out there with this airborne stuff, and I'm gonna- so I'm gonna walk the cautious route here. But you're scaring me a little because of this additional quarantine. If they really quarantine 6 million people, then there might be that problem. From a public health point of view, if you were in charge and the mission was stop this outbreak, what would you do?
 
 [00:24:35] Lindsey Williams:  
 I think I'd go back and read The Hot Zone as to what the truth was before the outbreak started, and they tried to tell us that it wasn't airborne.

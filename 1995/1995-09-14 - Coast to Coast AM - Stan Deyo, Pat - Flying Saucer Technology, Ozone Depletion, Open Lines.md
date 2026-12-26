@@ -781,7 +781,7 @@ I don't have an answer to that. I think it's time people kind of start looking a
 So you, very much like John Lear, would advise people to enjoy your life, enjoy your families, and don't look too hard at what's ahead because you might not want to know.
 
 [01:20:18] Stan Deyo:  
-Certainly, I would advise you to enjoy your life and your families. But on the other hand, I would encourage you to give some thought that if such a thing, if if it does happen in your lifetime, is there an afterlife? Do we go on beyond this and explore this? Certainly, you know these are areas I've talked about in the magazine and in the books because I think it's important. At this point, we cannot avoid what is coming. We've got to look at whether we're going to live after we die.
+Certainly, I would advise you to enjoy your life and your families. But on the other hand, I would encourage you to give some thought that if such a thing, if it does happen in your lifetime, is there an afterlife? Do we go on beyond this and explore this? Certainly, you know these are areas I've talked about in the magazine and in the books because I think it's important. At this point, we cannot avoid what is coming. We've got to look at whether we're going to live after we die.
 
 [01:20:53] Art Bell:  
 In other words, that that's that's the best thing to look forward to because the cataclysm that's coming is coming.

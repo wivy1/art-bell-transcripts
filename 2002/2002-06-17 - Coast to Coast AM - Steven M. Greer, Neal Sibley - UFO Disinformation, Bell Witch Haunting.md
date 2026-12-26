@@ -1454,7 +1454,7 @@ Yeah, well, I was too. I mean, it's- this is new for me. I'm gonna let me kind o
 It is yes.
 
 [01:54:20] Neal Sibley:  
-And you can't if if you really believe the Bible, you've got to believe in spiritual warfare, the struggle between Satan and his demons and the Lord and good and evil angels.
+And you can't if you really believe the Bible, you've got to believe in spiritual warfare, the struggle between Satan and his demons and the Lord and good and evil angels.
 
 [01:54:30] Art Bell:  
 All right, so what exactly happened to you?

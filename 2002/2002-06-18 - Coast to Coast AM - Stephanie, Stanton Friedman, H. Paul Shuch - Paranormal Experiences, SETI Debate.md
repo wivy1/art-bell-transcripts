@@ -2285,7 +2285,7 @@ Robertson or Jerry Falwell.
 I'm not going to begin to limit the capacity of the divine being. If you have a God that can create life on Earth, He can create life anywhere He chooses. I'm not going to tie His hands.
 
 [02:38:44] Art Bell:  
-Or, or conversely, He could decide not to create life, but in one place.
+Or conversely, He could decide not to create life, but in one place.
 
 [02:38:50] H. Paul Shuch:  
 Well, I wasn't given the choice. The fact is, if we have an all-powerful Supreme Being, and I believe we do, then we should find a universe teeming with life. I mean, my wife and I have been given the capacity to create life, and between us, we've created seven children.

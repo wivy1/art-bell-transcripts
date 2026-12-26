@@ -660,7 +660,7 @@ Yes, sir.
 So he called the same way you just did. So I have no way of knowing if it was drama, just entertainment, or deadly serious.
 
 [00:54:34] Caller 8:  
-Sure. But I was just-that's the next thing I was going to say-is if if you'd ever gotten any follow-up from any other people that called in to maybe substantiate or
+Sure. But I was just-that's the next thing I was going to say-is if you'd ever gotten any follow-up from any other people that called in to maybe substantiate or
 
 [00:54:43] Art Bell:  
 Not yet, but I sure do want it.

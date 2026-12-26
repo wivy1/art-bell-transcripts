@@ -41,7 +41,7 @@ Yes, I do. But I think what Richard C. Hoagland's missing is the fact that you c
 It's a real macabre way to look at all this for sure.
 
 [00:08:07] Stephen Quayle:  
-Yeah, but but I don't think it's unreasonable because again the thing is is that in order to you know to bring quote the world under the one world government and umbrella, they're going to have to say, look at what look at the world's on the verge of destroying stuff. Now, if you throw in the Middle East going up simultaneously,
+Yeah, but I don't think it's unreasonable because again the thing is is that in order to you know to bring quote the world under the one world government and umbrella, they're going to have to say, look at what look at the world's on the verge of destroying stuff. Now, if you throw in the Middle East going up simultaneously,
 
 [00:08:24] Art Bell:  
 Yeah,
@@ -698,7 +698,7 @@ That if I met them on the street here, I'd cross the street to avoid them.
 Well, that's close. In other words, you don't always get what you ask for.
 
 [00:57:58] Bruce Moen:  
-Or, or you may ask to contact somebody and not realize this person is very strange. But let me also say that that one of the techniques I teach deals exactly with this particular situation.
+Or you may ask to contact somebody and not realize this person is very strange. But let me also say that that one of the techniques I teach deals exactly with this particular situation.
 
 [00:58:10] Art Bell:  
 Okay,

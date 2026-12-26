@@ -331,7 +331,7 @@ Well, I don't know what they do. I mean, if you look at the Area 51 case, the en
 And the advantage of a legal process is you can get people under oath, under pain of perjury, to try to tell you the truth. Whereas in the political arena, you are much more dependent on the honor of men and women.
 
 [00:31:08] Art Bell:  
-But but Richard, couldn't they be pushed only to the point of saying it's a matter of national security? End of story.
+But Richard, couldn't they be pushed only to the point of saying it's a matter of national security? End of story.
 
 [00:31:17] Richard C. Hoagland:  
 If they were to admit that,

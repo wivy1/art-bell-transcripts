@@ -1359,7 +1359,7 @@ Well, if you were to get the larger model working, would you take a flight in it
 That's something we can't even really discuss at this point, you know, because right now I'm looking at 20 or 30 years down the road.
 
 [01:38:55] Art Bell:  
-Or, or do you think you'd send a monkey or something, some animal first?
+Or do you think you'd send a monkey or something, some animal first?
 
 [01:38:59] Caller 19 (Scott):  
 Yeah, possibly a hamster.
@@ -1649,7 +1649,7 @@ And and I think it's a great time to be alive.
 That too, I agree with you.
 
 [02:06:15] Caller 21 (Joe):  
-I don't know if if the Quickening is, is what you know. I don't know if that's really happening or not. If it is, I'm just really excited to be a part of it. And if it's not, well, I guess that's okay too because I'm pretty happy with what I'm doing. And well,
+I don't know if the Quickening is, is what you know. I don't know if that's really happening or not. If it is, I'm just really excited to be a part of it. And if it's not, well, I guess that's okay too because I'm pretty happy with what I'm doing. And well,
 
 [02:06:30] Art Bell:  
 I think it is, and it's like any continuing dramatic story. It's going to be interesting to see where it goes. But I think I know.

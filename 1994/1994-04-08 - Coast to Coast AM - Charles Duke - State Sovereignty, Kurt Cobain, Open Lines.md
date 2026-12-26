@@ -2577,7 +2577,7 @@ Yeah, see, I'd like to talk to Art Bell about Representative Duke and its implic
 Okay, Representative Duke was here with us earlier. Did a two-hour interview. He has rewritten the Tenth Amendment for Colorado and basically is declaring the sovereignty of Colorado. What about what?
 
 [02:49:10] Caller 35:  
-No, you know what I'm saying is, if they come up with all these health alliances, what's going to happen if if swing states like California, Texas, or New Jersey say, "Yeah, sorry, we're out."
+No, you know what I'm saying is, if they come up with all these health alliances, what's going to happen if swing states like California, Texas, or New Jersey say, "Yeah, sorry, we're out."
 
 [02:49:23] Art Bell:  
 Well, then I guess then we all hang separately. I don't know,

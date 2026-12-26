@@ -2836,7 +2836,7 @@ Well, cities that are prone to violence, where protection, where you really woul
 Well, we could call it the scene of the crime provision.
 
 [02:25:33] Caller 36:  
-Well, yeah, and if if they step foot within that thousand mile radius,
+Well, yeah, and if they step foot within that thousand mile radius,
 
 [02:25:37] Art Bell:  
 Right,

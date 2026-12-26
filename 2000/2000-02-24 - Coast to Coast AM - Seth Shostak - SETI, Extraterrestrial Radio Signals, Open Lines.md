@@ -1355,7 +1355,7 @@ Yeah, when you really want a big Hollywood searchlight. So you know it depends a
 But there is that political consideration, and really, when you think about it, it is a diplomatic act, isn't it?
 
 [01:34:26] Seth Shostak:  
-Well, I guess you could make that argument. I should mention the other reason that this isn't done very often, and it's much more pragmatic. In fact, there are two other reasons. One is, you know, in addition to this possible, you know, diplomatic problem. Yes. The second thing is that I don't know how many civilizations there are in the galaxy. Obviously, nobody knows. But if if there are say, ten thousand of them,
+Well, I guess you could make that argument. I should mention the other reason that this isn't done very often, and it's much more pragmatic. In fact, there are two other reasons. One is, you know, in addition to this possible, you know, diplomatic problem. Yes. The second thing is that I don't know how many civilizations there are in the galaxy. Obviously, nobody knows. But if there are say, ten thousand of them,
 
 [01:34:50] Art Bell:  
 Right.

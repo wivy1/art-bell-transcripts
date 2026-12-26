@@ -150,7 +150,7 @@ Anger, hostility, and mental stress have long been linked to heart attacks. In a
 From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now toll free at 1-800-618-8255, 1-800-618-TALK. First-time callers, area code 702-727-1222, 702-727-1222, or the wild card line at area code 702-727-1295, 727-1295, in the 702 area code. Now again, here's Art Bell.
 
 [00:23:03] Art Bell:  
-Now again, I am here. We do not have Congressman Schiff. I certainly don't blame it on him. I blame it on his aide, who said, "Why, I can't give you his number, so I'll have to be in here to transfer the call." Well, naturally, he's not there to transfer the call, and so there is as of yet no Congressman Schiff. If, if perchance he should call, we will, with permission of Richard Sauder, and not otherwise, interrupt what we're doing and take a word or two from the Congressman.
+Now again, I am here. We do not have Congressman Schiff. I certainly don't blame it on him. I blame it on his aide, who said, "Why, I can't give you his number, so I'll have to be in here to transfer the call." Well, naturally, he's not there to transfer the call, and so there is as of yet no Congressman Schiff. If perchance he should call, we will, with permission of Richard Sauder, and not otherwise, interrupt what we're doing and take a word or two from the Congressman.
 
 Now, I've got an article here, just faxed to me. It is typical of what is appearing all over the nation now, with the exception of Roswell. This is from The Fresno Bee, and it's simply titled "Roswell Records from '47 Crash Missing." So, headlining around the rest of the country would appear to be the fact that Congressman Schiff is saying, in essence, of course you found nothing. Two years of records that would have given us what we want to know are missing. They were permanent records. They were not to be destroyed, and they were without authorization, as you heard Stan Friedman say. So how they can conclude this means nothing except yet another cover-up is beyond me.
 
@@ -393,7 +393,7 @@ Okay. This leaves the Navy conspicuously out of the equation. Why? Presumably, t
 
 If there's any truth at all to that, then it may be that the Air Force and the Army feels that the Navy has a secret or two that it is keeping from them that they would like to find out.
 
-See, I don't make the assumption at all when I read this that the Project HAARP's tunnel and underground installation locating capability is designed exclusively to detect such facilities or installations in places like Russia or Russia or Korea, North Korea or or China, for example. Though I'm sure those places are locations where the Navy and Air Force will look very carefully.
+See, I don't make the assumption at all when I read this that the Project HAARP's tunnel and underground installation locating capability is designed exclusively to detect such facilities or installations in places like Russia or Russia or Korea, North Korea or China, for example. Though I'm sure those places are locations where the Navy and Air Force will look very carefully.
 
 [00:50:38] Art Bell:  
 Well, I can imagine they would want to know about such things, and that would make such a project understandable. Of course.

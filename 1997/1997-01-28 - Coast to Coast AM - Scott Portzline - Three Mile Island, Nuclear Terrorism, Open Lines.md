@@ -827,7 +827,7 @@ So let me prove to your caller that I do know what I'm talking about.
 Okay, prove it.
 
 [01:17:13] Scott Portzline:  
-I did say that earlier that that's what stuck open and there was a great deal of confusion and they did not know which to believe. As I mentioned earlier in this conversation, that they were looking at their gauges and they were giving false indications. If they had known, if if Three Mile Island hadn't falsified leak rates, which was the first federal offense ever convicted against a nuclear plant, if they had paid attention to their temperatures on the other side of the pour valve, the high temperatures indicated that they had hot coolant going through that valve and they should have known it was still open.
+I did say that earlier that that's what stuck open and there was a great deal of confusion and they did not know which to believe. As I mentioned earlier in this conversation, that they were looking at their gauges and they were giving false indications. If they had known, if Three Mile Island hadn't falsified leak rates, which was the first federal offense ever convicted against a nuclear plant, if they had paid attention to their temperatures on the other side of the pour valve, the high temperatures indicated that they had hot coolant going through that valve and they should have known it was still open.
 
 [01:17:52] Caller 6 (Lenny):  
 I agree with that.

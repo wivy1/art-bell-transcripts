@@ -773,7 +773,7 @@ Um, nano-technology eventually promises to be able to manipulate at the molecula
 Entities, right.
 
 [01:00:45] Art Bell:  
-Or, or combinations of machines and biological beings. It's a pretty frightening prospect. If it were possible for a human being through nano-technology to create another being what have we done?
+Or combinations of machines and biological beings. It's a pretty frightening prospect. If it were possible for a human being through nano-technology to create another being what have we done?
 
 [01:01:02] Frank E. Stranges:  
 I think, basically, we have violated the laws of God. But even if they succeed in doing that the big question is will this entity have a soul?

@@ -443,7 +443,7 @@ That's one of the reasons I'm crazy. By the way, is that I do look into these th
 Well, that makes me crazy.
 
 [00:39:18] Art Bell:  
-Right. In 1989, two research chemists announced they had triggered a nuclear fusion reaction at room temperature, cold fusion. Now, I recall that there was a big hubbub, and I mean, it was sort of like, "Here it comes, the savior for the world, cold fusion, cheap, available power." It was on all the networks, and then, it all fell apart. Other labs tried to duplicate it. Is my recollection is, and they couldn't. And we had story after story after story saying no, it's a mistake. Cold fusion does not work, and it's still being debated today. But but what do you say? Does cold fusion work?
+Right. In 1989, two research chemists announced they had triggered a nuclear fusion reaction at room temperature, cold fusion. Now, I recall that there was a big hubbub, and I mean, it was sort of like, "Here it comes, the savior for the world, cold fusion, cheap, available power." It was on all the networks, and then, it all fell apart. Other labs tried to duplicate it. Is my recollection is, and they couldn't. And we had story after story after story saying no, it's a mistake. Cold fusion does not work, and it's still being debated today. But what do you say? Does cold fusion work?
 
 [00:40:10] Wayne Green:  
 Yes, it works, and boy does it work. And of course, yes, there were a few labs that were unable to duplicate the results that doctors Pons and Fleischmann reported back in 1989. But we found now that some of those labs budge their figures

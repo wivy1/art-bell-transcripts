@@ -1224,7 +1224,7 @@ Just fine. Listen, a quick story for you. I think you'll get a kick out of this.
 Yes, sir.
 
 [01:33:49] Caller 11 (Jeremy):  
-Standing in my front yard yesterday, and one of them come rolling by in a car and wants to know where a local goat farm is. Now, not I don't know if if your all your readers are familiar with the Spanish culture, but they barbecue the goat and eat the goat.
+Standing in my front yard yesterday, and one of them come rolling by in a car and wants to know where a local goat farm is. Now, not I don't know if your all your readers are familiar with the Spanish culture, but they barbecue the goat and eat the goat.
 
 [01:34:02] Art Bell:  
 Yeah.

@@ -1328,7 +1328,7 @@ For the last year and a half, he has had to then prosecute the case under that o
 This is a pretty rough road for a guy doing pro bono work.
 
 [02:29:17] Stephen Bassett:  
-Everything, everything. But, but before I go forward, let me point out that everything I am telling you is public domain information. It is taken from articles on this, which I have an extensive. I have all the articles back on this. If anybody wants these, they can contact me again at paradigmrg@aol.com.
+Everything, everything. But before I go forward, let me point out that everything I am telling you is public domain information. It is taken from articles on this, which I have an extensive. I have all the articles back on this. If anybody wants these, they can contact me again at paradigmrg@aol.com.
 
 [02:29:35] Art Bell:  
 Why do you—

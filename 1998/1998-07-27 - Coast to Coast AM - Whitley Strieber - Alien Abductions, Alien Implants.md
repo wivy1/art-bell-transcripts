@@ -797,7 +797,7 @@ Hello there.
 Hi. I just wanted to answer the question you put forth at the beginning of the show about if we create our own reality and we're making these things happen because I think about this quite a bit.
 
 [00:36:14] Art Bell:  
-Or, or by understanding that they're coming and becoming more spiritual, preventing them from occurring or less or lessening their impact.
+Or by understanding that they're coming and becoming more spiritual, preventing them from occurring or less or lessening their impact.
 
 [00:36:23] Caller 9 (Marianne):  
 Right. That's what I wanted to say. When I left Clear Lake, California, of course, and being here, I think about how I'm going to feel if this happens to the community that I love and love the people there and everything. And so, what I've done and what I did while I was still there is to put white light on the state of California, and then I think, well, why stop there? So then I just visualize the entire planet and put white light. Well,

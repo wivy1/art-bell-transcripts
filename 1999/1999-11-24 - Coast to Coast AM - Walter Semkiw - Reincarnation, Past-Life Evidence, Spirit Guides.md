@@ -2180,7 +2180,7 @@ Okay. And apparently, their lifespan, if they have an end to it, is much longer 
 Right.
 
 [02:46:44] Caller 17 (Greg):  
-So, what does stop a demon from dwelling within somebody's body and faithfully chronicling every moment of their life, and then eventually that person dies, that demon moves on and eventually inhabits another body, and impresses all the memories and thoughts and impressions upon that second person, where they believe that they're they've lived before. You know, the first lie that Satan told to mankind through Eve was, "You shall not surely die." and that and that takes all the weight out of the resurrection. If if we just keep living on and on and on, so we're like cassette recorders.
+So, what does stop a demon from dwelling within somebody's body and faithfully chronicling every moment of their life, and then eventually that person dies, that demon moves on and eventually inhabits another body, and impresses all the memories and thoughts and impressions upon that second person, where they believe that they're they've lived before. You know, the first lie that Satan told to mankind through Eve was, "You shall not surely die." and that and that takes all the weight out of the resurrection. If we just keep living on and on and on, so we're like cassette recorders.
 
 [02:47:25] Art Bell:  
 Yeah, I can't deny it's eminently possible.

@@ -231,7 +231,7 @@ Yeah. Another thing, I was thinking. The guy was talking about Mars. Let me add 
 Good.
 
 [00:31:27] Caller 3 (the Shadow):  
-And I was just thinking, I'm into astronomy and stuff like this. And I was thinking that, that, for example, one place for landing was I would use if I was coming towards the Earth would be landing on the dark side or the far side of the Moon. Okay, in our communication, if if I didn't want you to hear, just like your phones you're talking about, cannot be heard with a scanner.
+And I was just thinking, I'm into astronomy and stuff like this. And I was thinking that, that, for example, one place for landing was I would use if I was coming towards the Earth would be landing on the dark side or the far side of the Moon. Okay, in our communication, if I didn't want you to hear, just like your phones you're talking about, cannot be heard with a scanner.
 
 [00:31:47] Art Bell:  
 Wonder if we could use a tropay from the Moon.

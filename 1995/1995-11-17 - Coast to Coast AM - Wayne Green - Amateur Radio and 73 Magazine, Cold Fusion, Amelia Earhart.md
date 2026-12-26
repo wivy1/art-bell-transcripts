@@ -2056,7 +2056,7 @@ Yeah, I was wondering what are the penalties for broadcasting without a license.
 Well, that's a very complex situation. We've got a fellow out in California that has been broadcasting without a license and been fighting the FCC in court. They have a rule which says that it costs you $500, I believe, a day for doing that. But this fellow has been successfully fighting the FCC on that, so we'll see what happens.
 
 [01:52:59] Art Bell:  
-Well, wouldn't it lead if if he should win ultimately? And I know he's had some victories in lower courts. I know what you're talking about, and it would lead certainly to anarchy, wouldn't it, Wayne?
+Well, wouldn't it lead if he should win ultimately? And I know he's had some victories in lower courts. I know what you're talking about, and it would lead certainly to anarchy, wouldn't it, Wayne?
 
 [01:53:13] Wayne Green:  
 It could, although in some countries they have the FM bands open for that sort of thing, and it has not been a major problem as yet.

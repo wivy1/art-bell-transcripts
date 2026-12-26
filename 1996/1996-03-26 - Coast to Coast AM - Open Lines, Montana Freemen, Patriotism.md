@@ -2472,7 +2472,7 @@ Same here.
 All right. Well, so all right, but here's the thing: you don't pay your phone bill, they're going to shut off your phone.
 
 [02:27:25] Caller 24 (Bob):  
-Correct. But but the point is, when when you work and you buy into the American system, and all of a sudden you're poor. I mean, where did the term "the working poor" come from? Let me pass by a couple terms too: the Rust Belt, the X Generation, the Lesser Generation, the Hourglass Society.
+Correct. But the point is, when when you work and you buy into the American system, and all of a sudden you're poor. I mean, where did the term "the working poor" come from? Let me pass by a couple terms too: the Rust Belt, the X Generation, the Lesser Generation, the Hourglass Society.
 
 [02:27:45] Caller 25 (Jim):  
 I agree.

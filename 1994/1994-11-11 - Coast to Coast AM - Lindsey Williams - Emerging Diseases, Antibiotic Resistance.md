@@ -831,7 +831,7 @@ But never on the face of the earth have we ever had a medical science that is us
 But the people out there, the listening audience, really have nothing to fear whatsoever because the Lord put in these bodies when He created them an immune system, and if that immune system is allowed to operate correctly, we didn't have these mutations in the past because the immune system did that job, but that was before antibiotics.
 
 [01:15:51] Art Bell:  
-All right. Well, here's the “what's a mother to do” question again, Lindsey. Most of us have lived, you know, a normal life, and that means we eat granulated sugar. I do. Many of us smoke. Some of us drink. We're exposed to toxins every day in this modern world, and there's not a whole lot that we can do to not be exposed. So, if- if modern life is killing our immune systems, what do we do to counter that?
+All right. Well, here's the “what's a mother to do” question again, Lindsey. Most of us have lived, you know, a normal life, and that means we eat granulated sugar. I do. Many of us smoke. Some of us drink. We're exposed to toxins every day in this modern world, and there's not a whole lot that we can do to not be exposed. So, if modern life is killing our immune systems, what do we do to counter that?
 
 [01:16:24] Lindsey Williams:  
 Well, of course, one of the greatest things we can do is through our diet, eat correctly, and then, of course, use- well, you had a perfect advertisement on your program a moment ago, and by the way, congratulations!

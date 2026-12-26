@@ -1380,7 +1380,7 @@ Because he has urinary history, but I've almost lost him twice. Well, because I 
 All right.
 
 [01:17:48] Ann N. Martin:  
-Okay. I now, if if you want to feed a homemade diet, if I were you, I would be inclined to get even Dr. Pitcairn's book. Who will that book will give you exactly what you should be feeding the cat. I have a cat that had the same problem, and as I say, he's been on a homemade diet for seven years, and he's never had a reoccurrence of the problem. So,
+Okay. I now, if you want to feed a homemade diet, if I were you, I would be inclined to get even Dr. Pitcairn's book. Who will that book will give you exactly what you should be feeding the cat. I have a cat that had the same problem, and as I say, he's been on a homemade diet for seven years, and he's never had a reoccurrence of the problem. So,
 
 [01:18:13] Art Bell:  
 Is there any way for us to know what percentage of illness that our pets have, or even temperament, or all the rest of it, is due to this horrid, horrid thing we've been talking about?

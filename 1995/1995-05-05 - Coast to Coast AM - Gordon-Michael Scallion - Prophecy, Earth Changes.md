@@ -743,7 +743,7 @@ Yeah, and so it is. It while this is not, it doesn't fulfill the prediction beca
 Let us discuss then when the major cycle quakes of seven plus begin. What then will come when it comes around and gets to the fourth event in California?
 
 [01:08:53] Gordon-Michael Scallion:  
-If if it completes itself, if all four aspects of the quake, let's say that there is a quake in the next 60 days in Japan that is greater than seven, and it completes itself, and then it comes to the west coast. Then in Southern California is where I see the event occurring, and when it does occur, it would be a major quake. In fact, the quake would be it would be it would be reported as the big one that everybody's been waiting for.
+If it completes itself, if all four aspects of the quake, let's say that there is a quake in the next 60 days in Japan that is greater than seven, and it completes itself, and then it comes to the west coast. Then in Southern California is where I see the event occurring, and when it does occur, it would be a major quake. In fact, the quake would be it would be it would be reported as the big one that everybody's been waiting for.
 
 [01:09:23] Art Bell:  
 And you have narrowed that area now. Again, repeat, please. A

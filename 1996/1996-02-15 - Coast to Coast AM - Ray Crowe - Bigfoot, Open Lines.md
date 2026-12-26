@@ -1332,7 +1332,7 @@ Oh, I do too. I'm with you.
 Then I think then Pat Buchanan has no chance because they are going to show other associations.
 
 [02:09:30] Caller 13 (Mark):  
-All right, but but let me put this plug in for Pat though. On that note, the fact that that Pratt came to Buchanan and asked for relief from his position only for a period of time so he could straighten this out and then come back. I heard other people say, "Hey, Pat should have just fired the guy out of hand right now. Get rid of him. It's over with. Let's move on." But see, this is one thing about Pat. I think that I think one of the strongest things he has going for him is that he is an honest guy. And he said tonight, or he said it
+All right, but let me put this plug in for Pat though. On that note, the fact that that Pratt came to Buchanan and asked for relief from his position only for a period of time so he could straighten this out and then come back. I heard other people say, "Hey, Pat should have just fired the guy out of hand right now. Get rid of him. It's over with. Let's move on." But see, this is one thing about Pat. I think that I think one of the strongest things he has going for him is that he is an honest guy. And he said tonight, or he said it
 
 [02:10:00] Art Bell:  
 Was, sir. He said it was lies. Pat said

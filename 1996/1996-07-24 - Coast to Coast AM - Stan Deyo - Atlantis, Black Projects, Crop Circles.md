@@ -3510,7 +3510,7 @@ Mm.
 Now that would be some tornado.
 
 [03:03:02] Caller 52 (D Man):  
-Yes, or or several of them in one area because of the atmosphere. There could be up up in the up in the atmosphere a large wind tunnel, and they're just dropping.
+Yes, or several of them in one area because of the atmosphere. There could be up up in the up in the atmosphere a large wind tunnel, and they're just dropping.
 
 [03:03:15] Art Bell:  
 Oh, look, your explanation is as good as anybody, sir.

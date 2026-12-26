@@ -1868,7 +1868,7 @@ I am not recalling them right now. If you'll,
 They're they're they're from Polaroids.
 
 [02:49:50] Art Bell:  
-Yes, if if you will, if you would be so kind as to send them again and just mark them UFO photos, I'll be sure to look.
+Yes, if you will, if you would be so kind as to send them again and just mark them UFO photos, I'll be sure to look.
 
 [02:49:58] Caller 7:  
 Okay, yeah, because there you know there one thing about Polaroids is that Luckily for me, I didn't have a 35-millimeter camera because you know those can be faked, but Polaroids can't be, at least.

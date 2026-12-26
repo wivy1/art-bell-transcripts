@@ -2360,7 +2360,7 @@ Faxed him.
 I know. I know. That's because the they tried to deliver a diplomatic message and they refused to accept it. So that was the final thing they could do is they faxed it. I know.
 
 [02:47:57] Caller 28 (Tim):  
-Do you think one day there'll be like an email in our national archive somewhere, next to the Constitution, possibility. And getting to Clinton, I think it's an awful political gamble to get involved in this when his he's he's in double digits. I mean, you don't go head first into something that could possibly destroy you, you know, in polls if if things did not work out when you're catching the lead. That's what his back was against the wall.
+Do you think one day there'll be like an email in our national archive somewhere, next to the Constitution, possibility. And getting to Clinton, I think it's an awful political gamble to get involved in this when his he's he's in double digits. I mean, you don't go head first into something that could possibly destroy you, you know, in polls if things did not work out when you're catching the lead. That's what his back was against the wall.
 
 [02:48:26] Art Bell:  
 I've been looking at this all day. He had to do what he did, but it is incredibly risky because I think Saddam has got to respond, and we could be in a war before you know it.

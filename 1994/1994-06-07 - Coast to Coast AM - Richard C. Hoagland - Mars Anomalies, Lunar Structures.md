@@ -1236,7 +1236,7 @@ Oh, because they're incredibly ancient and eroded. They have been bashed to hell
 Very old stuff.
 
 [01:10:22] Richard C. Hoagland:  
-Very old stuff. This is so awesomely old that I can tell you what happened. Now we found this stuff. Somebody in NASA looked at the photographs, or, or you know, put the data together, and they figured it out, and they took it to a tiny handful in this government, and they literally freaked out, and they said, "Oh my God, we can't show anybody this," and they hid it from the rest of NASA, and the rest of us, and they've been terrified that someone would find out for thirty plus years.
+Very old stuff. This is so awesomely old that I can tell you what happened. Now we found this stuff. Somebody in NASA looked at the photographs, or you know, put the data together, and they figured it out, and they took it to a tiny handful in this government, and they literally freaked out, and they said, "Oh my God, we can't show anybody this," and they hid it from the rest of NASA, and the rest of us, and they've been terrified that someone would find out for thirty plus years.
 
 [01:10:49] Art Bell:  
 Richard, I want to run something by you. This last Sunday on Dreamland, I had a physicist on, who is of the opinion that we have had a number of polar changes, polar shifts, and that there have been previous civilizations that are not necessarily, in other words, that our current ETs, if they exist, are not really from any place else, but in fact, from previous civilizations, where humanity has risen to some level or another of technology and then been smashed down, much like the dinosaurs, by polar shifts.

@@ -883,7 +883,7 @@ No, the odd thing is, it didn't actually have a formal title at all.
 Oh.
 
 [00:44:52] Nick Pope:  
-Although back in 1950, the project has its roots in something called the Flying Saucer Working Party. Now that I mean that's very interesting. If if if you're interested in a little bit of history and about how one of the greatest figures in the British establishment got involved in this and started the whole thing off, it was the great World War II radar scientist Sir Henry Tizard, who actually said that UFO sightings shouldn't be dismissed without some form of proper scientific study. And he said this in 1950. Winston Churchill had brought him back into government after the Second World War in the difficult post-war years.
+Although back in 1950, the project has its roots in something called the Flying Saucer Working Party. Now that I mean that's very interesting. If you're interested in a little bit of history and about how one of the greatest figures in the British establishment got involved in this and started the whole thing off, it was the great World War II radar scientist Sir Henry Tizard, who actually said that UFO sightings shouldn't be dismissed without some form of proper scientific study. And he said this in 1950. Winston Churchill had brought him back into government after the Second World War in the difficult post-war years.
 
 [00:45:38] Art Bell:  
 Yes.

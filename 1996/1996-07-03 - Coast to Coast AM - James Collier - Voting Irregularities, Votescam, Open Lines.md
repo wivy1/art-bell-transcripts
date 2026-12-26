@@ -3060,7 +3060,7 @@ And he kind of goes into that a little bit. It's kind of intriguing what he says
 Yeah, I know. They'll go out and chew on whatever's growing.
 
 [02:30:06] Caller 30 (Tom):  
-There'll be somebody in the basement sniffing gasoline through, you know, a straw if if their buddy says it'll get them high. You know.
+There'll be somebody in the basement sniffing gasoline through, you know, a straw if their buddy says it'll get them high. You know.
 
 [02:30:14] Art Bell:  
 I know, but that that still doesn't lead me, thank you, to the point where I think that we should, in essence, condone it by the government dispensing drugs to the people. I just can't buy into that concept, and that's literally what it comes down to, or would have to come down to, to be controlled. Other people suggest partial measures; they would not work to me. Either you have complete legalization, or you don't. A partial measure, people will say, well, you know, you go in and you give the doctor your name and you explain what you're hooked on. He writes you an Rx for whatever it is. That wouldn't work because that would identify people who are the user users of drugs, and then that would perpetuate the black market because people would not want to be identified. They have forty, fifty, sixty, hundred thousand dollar jobs. They don't want their name identified as that of a drug user, so they're going to continue to buy it on the black market. So, if you want to accomplish the goals that so many who advocate legalization suggest, it's got to be all or nothing, in my opinion. West of the Rockies, you are upon the air. Hello.

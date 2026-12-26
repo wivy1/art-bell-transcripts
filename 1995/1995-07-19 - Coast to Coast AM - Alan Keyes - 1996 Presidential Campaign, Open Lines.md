@@ -41,7 +41,7 @@ And so it was in that context that I stood forward and began to articulate in a 
 What do you think of Bob Dole's position on his pro-life position? A little shaky?
 
 [00:04:15] Alan Keyes:  
-Well, more than a little shaky, I think. But, but at the moment, entirely unclear. I think both Dole and Gramm have been very reluctant to deal with this issue in a forthright way, and even though they point to their record and talk about, 'Well, there I am. I don't have to say any more about it.' I think that the key thing that you have to do on the pro-life issue in America is to articulate it. That's what people who are in the national spotlight need to do. That's the way they exert leadership on this issue. So if they're not willing to talk about it, they're not really committed to it.
+Well, more than a little shaky, I think. But at the moment, entirely unclear. I think both Dole and Gramm have been very reluctant to deal with this issue in a forthright way, and even though they point to their record and talk about, 'Well, there I am. I don't have to say any more about it.' I think that the key thing that you have to do on the pro-life issue in America is to articulate it. That's what people who are in the national spotlight need to do. That's the way they exert leadership on this issue. So if they're not willing to talk about it, they're not really committed to it.
 
 [00:04:46] Art Bell:  
 All right. Well, you're cutting up the pro-life pie right now with Pat Buchanan. How would you define a difference between your position and his on pro-life?

@@ -1860,7 +1860,7 @@ Similar to a spacecraft. This is back before they even had much as a hammer. So 
 All right. Would we recognize extraterrestrial life if it was very alien? Obviously, we would. Otherwise, it's a good question. Ed.
 
 [02:41:42] Edward A. Dames:  
-Well, if if they're non-humanoid, we're gonna and and they have weapons, we'll certainly recognize them.
+Well, if they're non-humanoid, we're gonna and and they have weapons, we'll certainly recognize them.
 
 [02:41:49] Art Bell:  
 Mm-hmm. Oh yes. All right. And on the second question, have you? It is a curious question since you've left the employ of government, Ed, have you ever been harassed by the government?

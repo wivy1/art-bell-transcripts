@@ -267,7 +267,7 @@ This is- this is great when you look back at a lot of the old stories of people 
 But these are- these are tunnels, John, that we would have created. So we would therefore, for the most part, know they are there, certainly at high government levels. The implication of HAARP is that we're looking for stuff that we don't know is there.
 
 [00:26:51] John Rhodes:  
-Right. Well, if if it's very simple in terms, I mean, an engineering term, due to this technology to be able to burrow underground, then that leaves us a whole new issue. Not only would NORAD have to worry about missiles coming from overhead, from the north, and also be able to look out for any kind of missile attack from above. Now we've got a whole new issue about how do we prevent other countries or other species from burrowing under the ground into our continent, into the North American country, and coming near sensitive facilities or near sensitive government buildings.
+Right. Well, if it's very simple in terms, I mean, an engineering term, due to this technology to be able to burrow underground, then that leaves us a whole new issue. Not only would NORAD have to worry about missiles coming from overhead, from the north, and also be able to look out for any kind of missile attack from above. Now we've got a whole new issue about how do we prevent other countries or other species from burrowing under the ground into our continent, into the North American country, and coming near sensitive facilities or near sensitive government buildings.
 
 [00:27:26] Art Bell:  
 There's an awful thought.

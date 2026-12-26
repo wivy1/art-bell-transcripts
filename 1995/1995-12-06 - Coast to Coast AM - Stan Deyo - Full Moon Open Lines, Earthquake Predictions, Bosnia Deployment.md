@@ -1601,7 +1601,7 @@ Well, yesterday they said twenty thousand and eighteen thousand in support of th
 I know we're approaching forty thousand. I agree.
 
 [01:55:00] Caller 27:  
-But but Art, what concerns me is what if North Korea, Iraq, some of these characters decide to drop the hammer? What are we going to do? We don't have that many active divisions anymore.
+But Art, what concerns me is what if North Korea, Iraq, some of these characters decide to drop the hammer? What are we going to do? We don't have that many active divisions anymore.
 
 [01:55:12] Art Bell:  
 Our military is now one third smaller than it was after Desert Storm.

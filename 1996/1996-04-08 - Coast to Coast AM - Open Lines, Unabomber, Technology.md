@@ -856,7 +856,7 @@ That his message went out.
 Yep.
 
 [01:19:32] Caller 12 (Elizabeth):  
-But but my point, Art, is that if the paradigm is defective, you cannot change the paradigm by killing the people who are enrolled in that paradigm. I mean, for example, the assumptions that are stated on his show all the time that human beings are destroying the planet, that science is evil, that technology is bad, that the world is overpopulated. None of those assumptions are true in the least.
+But my point, Art, is that if the paradigm is defective, you cannot change the paradigm by killing the people who are enrolled in that paradigm. I mean, for example, the assumptions that are stated on his show all the time that human beings are destroying the planet, that science is evil, that technology is bad, that the world is overpopulated. None of those assumptions are true in the least.
 
 [01:19:55] Art Bell:  
 How do you know?

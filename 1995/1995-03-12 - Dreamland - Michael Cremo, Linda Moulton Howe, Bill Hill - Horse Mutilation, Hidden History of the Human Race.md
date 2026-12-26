@@ -736,7 +736,7 @@ So you mean powers? Powers of eluding hunters?
 Right. Powers for eluding hunters, also having been sighted in connection with these UFO objects. Also, if you look at traditional accounts from the American Indians of these creatures, they tend to manifest some mystic powers, as do many of the other animals that may be mentioned.
 
 [01:02:41] Art Bell:  
-Okay, well, with respect to the UFOs, I guess it would make sense, Michael, that they would keep track of one species or Bigfoot, along with human beings who have been abducted and animals that we consistently hear are abducted for one reason or another. So, if your theory, if, if one accepts your theory, then it would make sense that UFOs would monitor these creatures as much as they might monitor us. Only there would be far fewer of them. So I guess all that would make some sense.
+Okay, well, with respect to the UFOs, I guess it would make sense, Michael, that they would keep track of one species or Bigfoot, along with human beings who have been abducted and animals that we consistently hear are abducted for one reason or another. So, if your theory, if one accepts your theory, then it would make sense that UFOs would monitor these creatures as much as they might monitor us. Only there would be far fewer of them. So I guess all that would make some sense.
 
 East of the Rockies, you're on the air with Michael Cremo. Hi.
 

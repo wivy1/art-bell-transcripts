@@ -96,7 +96,7 @@ I've heard nine nine nine nine.
 [00:12:40] Linda Moulton Howe:  
 Yeah, the Alcoa aluminum people will refer to it as four nines aluminum. Now, one of the small rectangles with the tiny slits in it showed about 1% manganese. So it was at least it had a trace of another element in it.
 
-And there were some very small grains of silicon, about 1 to 2 microns in diameter, attached to two of the metal fragments. But they were not alloyed within the aluminum. It was perhaps contact. This might come into contact if if the pieces had been on the ground. And
+And there were some very small grains of silicon, about 1 to 2 microns in diameter, attached to two of the metal fragments. But they were not alloyed within the aluminum. It was perhaps contact. This might come into contact if the pieces had been on the ground. And
 
 [00:13:18] Art Bell:  
 I heard I heard the word striations too.

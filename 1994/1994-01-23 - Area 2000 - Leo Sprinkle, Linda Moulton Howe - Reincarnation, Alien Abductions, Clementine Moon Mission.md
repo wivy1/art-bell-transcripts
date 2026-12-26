@@ -707,7 +707,7 @@ It's a good question. Of course, you might have to ask a psychiatrist that kind 
 Now there are some cases. I know some friends who have said that they've worked with people who have been institutionalized because of their claims of UFO experiences.
 
 [01:07:01] Art Bell:  
-Or or perhaps, Doctor, what some people describe as hearing voices, and what no doubt we diagnose as schizophrenia of some sort or another. What about that?
+Or perhaps, Doctor, what some people describe as hearing voices, and what no doubt we diagnose as schizophrenia of some sort or another. What about that?
 
 [01:07:11] Leo Sprinkle:  
 Yeah. Well, once again, I'm not a clinical psychologist. I'm not a psychiatrist. I don't work with people in institutions.
@@ -981,7 +981,7 @@ But it may be that instincts go beyond the biological conditions. In the same wa
 Because I've talked to so many people who were taught to fear themselves, hate themselves, hate others, and yet still retained a sense of compassion. And wondered why? Where did I get that?
 
 [01:32:39] Art Bell:  
-Or, or in the case of the human, the fear of high places, or the fear of drowning, or the fear of whatever it is that was.
+Or in the case of the human, the fear of high places, or the fear of drowning, or the fear of whatever it is that was.
 
 [01:32:46] Leo Sprinkle:  
 Of snakes. Where did we get that? Because obviously, some people have never come in contact with a snake, and yet there can still be that same attitude.

@@ -1660,7 +1660,7 @@ That's absolutely right.
 Oh man! All right, so so you didn't have the whole thing covered. How'd you end up finally covering it all?
 
 [02:01:14] Rodney:  
-Well, my friend, he's an electrical engineer, and he's just taking the unit out of its housing and putting it in a housing that would broadcast the sound waves in a larger pattern, so cover the whole thing. Either that, or or buying more units.
+Well, my friend, he's an electrical engineer, and he's just taking the unit out of its housing and putting it in a housing that would broadcast the sound waves in a larger pattern, so cover the whole thing. Either that, or buying more units.
 
 [02:01:27] Art Bell:  
 Right.
@@ -2416,7 +2416,7 @@ Good morning, Art Bob Pocatello.
 Hi, Bob. What's up?
 
 [02:20:33] Caller 13 (Bob):  
-Well, you know, I was laying there sleeping. I just heard part of this, and I said, "Hey, that's something interesting." But just some cautions there, Rodney, and a question. You know, when Art has interviewed Malachi Martin, and especially in this last time, I think it was five times Malachi said that we have to remember that Lucifer can appear as an angel of light. And Courtney made comment about subspace, which he makes reference to what's probably commonly known as the spirit world. Well, the spirit world has hasn't really been emphasized too much, but it is inhabited by both good and evil spirits. And perhaps Art could get the discussion from Brother Malachi in this. But but in any case, you're playing with nitro there, and I can't help but feel that a lot of people that who might be into spirit transferal or remote viewing or anything else, when they start inviting spirits, spiritual experiences-if they're not really aware of what they might be getting into-it'll turn into something like Art's Ouija board experience.
+Well, you know, I was laying there sleeping. I just heard part of this, and I said, "Hey, that's something interesting." But just some cautions there, Rodney, and a question. You know, when Art has interviewed Malachi Martin, and especially in this last time, I think it was five times Malachi said that we have to remember that Lucifer can appear as an angel of light. And Courtney made comment about subspace, which he makes reference to what's probably commonly known as the spirit world. Well, the spirit world has hasn't really been emphasized too much, but it is inhabited by both good and evil spirits. And perhaps Art could get the discussion from Brother Malachi in this. But in any case, you're playing with nitro there, and I can't help but feel that a lot of people that who might be into spirit transferal or remote viewing or anything else, when they start inviting spirits, spiritual experiences-if they're not really aware of what they might be getting into-it'll turn into something like Art's Ouija board experience.
 
 [02:21:50] Art Bell:  
 Oh yeah, it could certainly turn into something negative. Are you at all? I mean, during this whole period, Rodney, surely, especially in the beginning, it must have had you totally freaked out,
@@ -3474,7 +3474,7 @@ And the thing I wanted to comment is that that type of pest control thing that y
 So, in other words, you're suggesting the reaction in the cat had nothing to do with the rid pest lashup.
 
 [02:52:15] Caller 25 (Jason):  
-Exactly, because if you notice, if if you look at any of these mechanisms that do this, it'll say on the box, safe for household pets.
+Exactly, because if you notice, if you look at any of these mechanisms that do this, it'll say on the box, safe for household pets.
 
 [02:52:23] Rodney:  
 That's absolutely right. I remember that. Right.

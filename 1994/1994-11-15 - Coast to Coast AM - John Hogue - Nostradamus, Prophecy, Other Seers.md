@@ -987,7 +987,7 @@ Yes, I'll essentially for a long something very significant happening in our tim
 
 The you have one of the most influential religions in the world is Christianity right now, and you know it has the Judeo-Christian ethic is basically our whether a person is actually a Christian or not is is quite dominant in the world of our modern day civilization.
 
-Also, what is quite dominant is a mass idea of interpreting the Bible a certain way, and one of the dangers in collective interpretation is that you if if you can convince enough people that a certain set of things have to happen before your man, your Messiah comes, then you're almost trying to self-fulfill the destruction of half the world, and that is.
+Also, what is quite dominant is a mass idea of interpreting the Bible a certain way, and one of the dangers in collective interpretation is that you if you can convince enough people that a certain set of things have to happen before your man, your Messiah comes, then you're almost trying to self-fulfill the destruction of half the world, and that is.
 
 And the question that we must all be alert to and be more observant of is that: Am I creating doomsday, self-fulfilling it, or am I being warned not to?
 

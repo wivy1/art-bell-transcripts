@@ -950,7 +950,7 @@ You mean that's all they run now?
 Pretty, they do an occasional some sort of video thing about how to make your own video thing, and church services, and that's it.
 
 [01:02:02] Art Bell:  
-Well, if- if I had to guess, I would guess, and I said this to you earlier today on the phone,
+Well, if I had to guess, I would guess, and I said this to you earlier today on the phone,
 
 [01:02:09] John McKinnon:  
 Right.

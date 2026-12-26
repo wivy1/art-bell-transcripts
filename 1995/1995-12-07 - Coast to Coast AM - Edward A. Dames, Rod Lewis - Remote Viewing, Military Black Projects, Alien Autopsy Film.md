@@ -495,7 +495,7 @@ And and we and we can anyway we proceed along these using these protocols in a v
 In the research at Psi Tech, or in that government work you did, was there ever any research into whether the target at any point becomes aware in any way or of any change, discomfort, probing, aware in any way that he or she is a target?
 
 [00:57:12] Edward A. Dames:  
-There have, if if the target happens to be a natural psychic, somebody that's very gifted, a very gifted natural, and we all have this faculty. It's innate. It just has to be trained to be useful. And there was no structure or grammar, if you will, until the discovery was made. If a trained remote viewer or a natural psychic happens to be the target, then sometimes they can they are aware that they're being targeted. But it's fairly rare. We go in the back door. If our target is a person, Saddam Hussein or Abu Nidal or a terrorist, we go in the back door, so to speak. We can be in their mind, in their dreams, and they will never be consciously aware that they're being targeted.
+There have, if the target happens to be a natural psychic, somebody that's very gifted, a very gifted natural, and we all have this faculty. It's innate. It just has to be trained to be useful. And there was no structure or grammar, if you will, until the discovery was made. If a trained remote viewer or a natural psychic happens to be the target, then sometimes they can they are aware that they're being targeted. But it's fairly rare. We go in the back door. If our target is a person, Saddam Hussein or Abu Nidal or a terrorist, we go in the back door, so to speak. We can be in their mind, in their dreams, and they will never be consciously aware that they're being targeted.
 
 [00:57:54] Art Bell:  
 Major, is it possible to beyond reading somebody, in essence, or remote viewing?
@@ -2044,7 +2044,7 @@ And he called this UFO the Wheel, which was actually something about the size of
 Your bulletin board will it accept new users?
 
 [02:44:38] Dr. Rod Lewis:  
-Yes, it will. The only thing, if if you just leave a message to me that you heard me on Art Bell, we'll get you set up. We won't have to go through all those validation procedure. Just leave a message, and I'll upgrade your access, and you can log on and—
+Yes, it will. The only thing, if you just leave a message to me that you heard me on Art Bell, we'll get you set up. We won't have to go through all those validation procedure. Just leave a message, and I'll upgrade your access, and you can log on and—
 
 [02:44:54] Art Bell:  
 Okay, so the main voice number, Doctor, is area code 713-558-1630.

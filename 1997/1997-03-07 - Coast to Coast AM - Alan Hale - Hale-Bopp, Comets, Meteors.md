@@ -3252,7 +3252,7 @@ This was research.
 Okay.
 
 [02:56:37] Caller 27 (Dan):  
-And so I figured, if if they could, if we could communicate back and forth with them, perhaps I could too.
+And so I figured, if they could, if we could communicate back and forth with them, perhaps I could too.
 
 [02:56:43] Art Bell:  
 Ah, perhaps you could. I'm sending you a mental communication right now, real hard. Can you get it?

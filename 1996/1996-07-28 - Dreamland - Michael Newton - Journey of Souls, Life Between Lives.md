@@ -355,7 +355,7 @@ Who are wondering about my methods for learning this information. Now, first of 
 All right, but if you ask somebody specifically, have you ever lived in another dimension or on another planet? Are you not, in effect, suggesting an avenue of flight of fancy?
 
 [00:34:24] Michael Newton:  
-Mm-hmm. Or, or biasing the findings, yes.
+Mm-hmm. Or biasing the findings, yes.
 
 [00:34:27] Art Bell:  
 Yes.

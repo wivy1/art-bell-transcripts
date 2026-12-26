@@ -1311,7 +1311,7 @@ Well, don't you think it would be interesting to for people to understand about 
 Well, what should they know about it?
 
 [01:49:11] Caller 19 (Dennis):  
-Well, and if if other kinds of communication is out,
+Well, and if other kinds of communication is out,
 
 [01:49:17] Art Bell:  
 Yeah.

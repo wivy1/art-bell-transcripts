@@ -890,7 +890,7 @@ Well, that's why.
 [00:51:53] Art Bell:  
 And you know, and wait a minute, Douglas. Let me finish. Then I'll let you go. And to me, that sounds like war. That sounds like revolution. And I say to you, and McVeigh, and anybody else of that sort, that you know, we'll lose it all. Do you? You know, have you done any study of revolutions and generally how they're betrayed?
 
-Everybody will hold up the Constitution and say, "By God, we're going to go out there and kill, so we can bring back this country to its constitutional foundations." Everybody argues the Constitution on their side, but if, if we go into civil war in this country, Douglas, we're not coming out the other side looking at all like anything we recognize today.
+Everybody will hold up the Constitution and say, "By God, we're going to go out there and kill, so we can bring back this country to its constitutional foundations." Everybody argues the Constitution on their side, but if we go into civil war in this country, Douglas, we're not coming out the other side looking at all like anything we recognize today.
 
 [00:52:40] Douglas Palaschak:  
 My answer to that is, you have to keep in mind. Timothy McVeigh didn't come to me and say, "Should I blow up this building?" Had he, I would have said, "Oh, definitely not." Jeez, that's ridiculous.

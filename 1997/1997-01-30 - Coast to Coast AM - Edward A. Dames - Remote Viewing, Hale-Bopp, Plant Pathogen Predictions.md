@@ -595,7 +595,7 @@ Well, we supply a lot of the food to the rest of the world.
 I'll have more to say about that in a moment.
 
 [01:04:36] Art Bell:  
-Now, when obviously, if if food becomes short, the supplies to the rest of the world will be the first to suffer.
+Now, when obviously, if food becomes short, the supplies to the rest of the world will be the first to suffer.
 
 [01:04:45] Ed Dames:  
 The lesser developed countries will starve first, yes. But but I think this sets the stage for Hale-Bopp.
@@ -676,7 +676,7 @@ That's right. And that's what's coming, Art. And that's what's here. We have a g
 And I began to wonder some time ago. This goes back to last night's show and a lot of other shows That I've done recently, I began to wonder why the Vatican had such an intense interest in astronomy, so much so that they muscled their way onto Mount Graham and they've got an observatory up there in conjunction with the University of Arizona. But they mainly run the lion's share of it. The Vatican does. Why would the Vatican be so doggone interested in astronomy?
 
 [01:10:55] Ed Dames:  
-Well, I thought that the original intent isn't it historically that they were trying to establish or or or disprove Copernican theory or something like that? Wasn't that the original intent?
+Well, I thought that the original intent isn't it historically that they were trying to establish or disprove Copernican theory or something like that? Wasn't that the original intent?
 
 [01:11:06] Art Bell:  
 That that may be.

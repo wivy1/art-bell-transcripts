@@ -3535,7 +3535,7 @@ I mean, you can feel can can you feel this in your soul?
 Yeah.
 
 [02:33:28] Art Bell:  
-Or or do you think it might be more hormonal?
+Or do you think it might be more hormonal?
 
 [02:33:32] Caller 51:  
 Well, I just think that we had some kind of click there.
