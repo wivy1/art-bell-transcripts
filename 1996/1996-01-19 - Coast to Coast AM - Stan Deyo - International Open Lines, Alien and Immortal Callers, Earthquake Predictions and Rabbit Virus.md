@@ -2528,19 +2528,16 @@ I wonder what number of husband you were.
 I have no idea. I think I was... She told me number two, but I kind of doubt that.
 
 [02:26:04] Art Bell:  
-She may.
-
-[02:26:05] Unknown Speaker 4:  
-She
+She may...
 
 [02:26:05] Caller 20:  
-May.
+But I know you have...
 
-[02:26:06] Art Bell:  
-There may have been a couple of zeros after that. Right.
+[02:26:05] Art Bell:  
+She may have... There may have been a couple of zeros after that.
 
 [02:26:08] Caller 20:  
-And I know you have an eye for a pretty woman.
+Right. And I know you have an eye for a pretty woman.
 
 [02:26:12] Art Bell:  
 I do.
@@ -3095,14 +3092,11 @@ You wanted to, but you never did.
 [02:43:32] Art Bell:  
 I never did.
 
-[02:43:32] Unknown Speaker 5:  
-Okay,
-
-[02:43:33] Caller 27 (Tim):  
-I
+[02:43:32] Caller 27 (Tim):  
+Okay, I was...
 
 [02:43:34] Art Bell:  
-Was Ray Ray Briem. I think had a pretty good relationship with Mr. Pozner, and and interviewed him ongoing for a number of years. And I never did get the opportunity, but I would I would I would enjoy that.
+That was Ray. Ray Briem, I think, had a pretty good relationship with Mr. Pozner, and and interviewed him ongoing for a number of years. And I never did get the opportunity, but I would I would I would enjoy that.
 
 [02:43:48] Caller 27 (Tim):  
 Well, I was traveling across country one evening about seven eight years ago, and listening to a talk show, and there was a gentleman that was interviewing him, and I've only listened to you for about a year that I know of. Pretty okay, but I thought maybe I had. No,
@@ -3125,8 +3119,11 @@ Yes, sir. You're on the air. Turn your radio off.
 [02:44:48] Caller 28:  
 Is off now.
 
-[02:44:49] Unknown Speaker 6:  
-That's
+[02:44:49] Art Bell:  
+That's...
+
+[02:44:50] Caller 28:  
+Bell?
 
 [02:44:50] Art Bell:  
 Yes.
@@ -3170,11 +3167,8 @@ So then, as a 99th degree Mason, I could safely become president.
 [02:45:43] Caller 28:  
 Right.
 
-[02:45:44] Unknown Speaker 7:  
-Okay.
-
 [02:45:44] Art Bell:  
-All right, sir. I appreciate the call. I'm not sure on the life form scale, where that call placed you. We'll let the audience be the judge of that. On my alien immortal line, you're on the air.
+Okay. All right, sir. I appreciate the call. I'm not sure on the life form scale, where that call placed you. We'll let the audience be the judge of that. On my alien immortal line, you're on the air.
 
 [02:46:00] Caller 29 (Matt):  
 Art Bell?
@@ -3499,20 +3493,20 @@ I have plenty of money, actually. I'll tell you all about that, also.
 [02:57:30] Art Bell:  
 Oh, cool. All right. Well, then you can definitely hold on. Stay right there. We'll be right back.
 
-[02:57:45] Unknown Speaker 8:  
+[02:57:45] Unknown Speaker 4:  
 Shadows
 
 [02:57:46] Unknown Speaker 2:  
 Painting our faces, traces of romance in our hair. Heaven holding a half
 
-[02:57:57] Unknown Speaker 9:  
+[02:57:57] Unknown Speaker 5:  
 Moon,
 
 [02:58:54] Art Bell:  
 Well, you know she's got all the time in the world. And probably as much money as a Fed. So I take the opportunity to indulge myself a little bit. These, of course, are the Pointer Sisters, and I love them.
 
-[02:59:21] Unknown Speaker 10:  
-I don't like this radio program.
+[02:59:26] Art Bell:  
+Kind of like this radio program.
 
 [02:59:29] Art Bell:  
 Oh, my! Good to be here. The weird middle of the night. I'm Art Bell. Here we go. Okay, now you're back on the air again.
@@ -3685,11 +3679,8 @@ Yeah, so that's regardless. You'll probably pass, and I'll meet you, and I'll ju
 [03:05:04] Caller 32 (Gabriella):  
 Yep, that's true. You may I may be there, but see the ones whoever these beings are, the one destroys others like us are. Can we can see each other? There's just something about the way we look to each other, or I when I see these people or whatever they are, I know instantly. I know that I have to get away, and they know that they have to come after me. So I don't know if I'll do that now, but.
 
-[03:05:30] Unknown Speaker 11:  
-Right.
-
 [03:05:31] Art Bell:  
-Well, see now you've cast out, so you can come to the book signing in Portland because they don't really know whether you're going to be there or not.
+All right. Well, see now you've cast out, so you can come to the book signing in Portland because they don't really know whether you're going to be there or not.
 
 [03:05:39] Caller 32 (Gabriella):  
 So how can I signal you? I can't. I have to be very discreet. There's no way I can tell you who I was.
@@ -3842,19 +3833,10 @@ Well, it could happen. I think it's the only way that I mean, there's no there i
 Now here's a here's a more here's a more important question. Let's say you're on that you're the you're the guy who's got to make the decision. scientists are sitting there advising you, and they're saying, " Look, things are spinning out of control. The environment will not longer, very much longer, support a human life. And if we do not do something, all life will be lost. Do you wish to now release the organism?
 
 [03:10:23] Caller 34 (Mike):  
-Well, I would think I would say it's either going to be that, or the Earth is just going to it's going to reach its carrying capacity for mankind. No, no, I'm not
+Well, I would think I would say it's either going to be that, or the Earth is just going to it's going to reach its carrying capacity for mankind.
 
 [03:10:31] Art Bell:  
-Asking. No, no, no,
-
-[03:10:32] Caller 34 (Mike):  
-No,
-
-[03:10:32] Unknown Speaker 12:  
-No,
-
-[03:10:32] Art Bell:  
-No. You're avoiding my question. You are the dude.
+No, no, no, I'm not asking. No, no, no, no, no, no. You're avoiding my question. You are the dude.
 
 [03:10:36] Caller 34 (Mike):  
 I'm not. It's on me.

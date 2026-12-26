@@ -410,22 +410,13 @@ However, that wasn't his primary function. He was indeed more an analyst, a task
 I got that he did one, didn't he? Oh,
 
 [00:50:43] Paul H. Smith:  
-No,
-
-[00:50:43] Unknown Speaker 5:  
-He
+No, he...
 
 [00:50:43] Lyn Buchanan:  
-Hostage crisis on
+The hostage crisis.
 
 [00:50:44] Paul H. Smith:  
-For on for
-
-[00:50:44] Lyn Buchanan:  
-A
-
-[00:50:44] Paul H. Smith:  
-Number. Yeah, I haven't gone through the list, but I'd say I saw at least six or seven that he was listed as a viewer on.
+He was on for, on for a number. Yeah, I haven't gone through the list, but I'd say I saw at least six or seven that he was listed as a viewer on.
 
 [00:50:53] Lyn Buchanan:  
 Oh, really? I didn't have that in. I didn't remember that from my database.
@@ -595,7 +586,7 @@ Yeah, I'm actually a Mormon, and some people ask, well, has this affected your b
 [01:14:05] Art Bell:  
 You know. It's eerie listening to the three of you agree like this. All right,
 
-[01:14:10] Unknown Speaker 6:  
+[01:14:10] Paul H. Smith:  
 It happens so seldom.
 
 [01:14:13] Lyn Buchanan:  
@@ -742,17 +733,23 @@ Not only on a few TV shows, I think there was one called The Other Side or somet
 [01:26:18] Art Bell:  
 I take it you gentlemen are somewhat familiar with the Courtney Brown episode that unfolded on this program with respect to Comet Hale-Bopp.
 
-[01:26:27] Unknown Speaker 7:  
+[01:26:27] Paul H. Smith:  
 Yes.
 
-[01:26:28] Unknown Speaker 8:  
+[01:26:28] Joseph McMoneagle:  
+Yes.
+
+[01:26:29] Lyn Buchanan:  
 Yes.
 
 [01:26:29] Art Bell:  
 Anybody have comments on it?
 
-[01:26:33] Unknown Speaker 7:  
-I really, I think he was, I think he was set up for a trap and fell into it.
+[01:26:33] Joseph McMoneagle:  
+I...
+
+[01:26:33] Lyn Buchanan:  
+Not really. I think he was, I think he was set up for a trap and fell into it.
 
 [01:26:40] Joseph McMoneagle:  
 I, uh, this is Joe. I, you know, I really enjoyed his book, Cosmic Voyage. I, I think it was a wonderful book. I, I guess one of my problems is whenever someone needs to use remote viewing to validate their perceptions in a way that that creates possible, possible irresponsible panic or problems with the listening viewers. Then, then I think they're possibly playing with some ethical boundaries that need to be underscored or looked at.
@@ -887,22 +884,28 @@ However,
 To say that no, there is not, or yes, there is, I don't know of any, and I've had my friends and contacts, which are also very deep, don't know of any. When people ask me about the closure of the project. I say yes. This project has been fully closed. And if they ask me about any others, I very carefully word it by saying that the United States is the only country I know of which has closed their remote viewing project.
 
 [01:45:09] Art Bell:  
-Okay. Okay. Okay. Then let me carefully word a question. Good. If the three of you knew of an ongoing project, here we are on the air. Could you say it? I wouldn't.
+Okay. Okay. Okay. Then let me carefully word a question.
 
-[01:45:22] Joseph McMoneagle:  
-I
+[01:45:13] Lyn Buchanan:  
+Good.
 
-[01:45:22] Art Bell:  
-Wouldn't either.
+[01:45:13] Art Bell:  
+If the three of you knew of an ongoing project, here we are on the air. Could you say it?
 
-[01:45:24] Paul H. Smith:  
-All
+[01:45:22] Lyn Buchanan:  
+I wouldn't.
 
-[01:45:24] Unknown Speaker 9:  
-Right. Well, then
+[01:45:23] Joseph McMoneagle:  
+I wouldn't either.
 
 [01:45:25] Art Bell:  
-I. That that helps.
+All right. Well, then...
+
+[01:45:25] Paul H. Smith:  
+Nor would I.
+
+[01:45:26] Art Bell:  
+That, that helps.
 
 [01:45:28] Paul H. Smith:  
 Yeah. It's And of course our answers might be different otherwise as well. I don't know exactly how I'd respond to it, maybe no comment or something. But you know, we certainly wouldn't reveal it, particularly because we know how important it could be. We wouldn't want to jeopardize it.
@@ -965,10 +968,7 @@ I would ask if this exonerates Ed Dames. I mean, does this mean that he didn't d
 I will add to that. This is Joe. One one of the one of the normal procedures for finding something out is to claim that someone else has already told you, and then it's just a matter of validating the information by getting it from someone else, this is a pretty common ploy, and it's used by media representatives many times in newspaper articles and things of that nature. Because someone else said it doesn't make it true, and it certainly is no valid reason for violating a the oath that an officer makes or the security oath that someone is committed to. In Ed Dames' case, I would rather not comment directly on him, but I don't see it as a valid reason for what he may or may not have done.
 
 [01:54:24] Paul H. Smith:  
-Yeah, I'd like to kind of weigh in a little bit on Ed's defense here. I think treason is too strong a term here. Treason implies that you're providing Damaging information to a known enemy. Ed didn't do that. He was, you know, in the various venues in which he released whatever information he did. He was, and perhaps you know, I don't know what his motivation was, but he didn't intend for that information necessarily to be used by an enemy or or or someone who wished to harm the United States. You know, of course, by releasing it publicly, you lose control of that information, and you don't know what use it will be put to. But that still doesn't constitute treason.
-
-[01:55:10] Unknown Speaker 10:  
-In the
+Yeah, I'd like to kind of weigh in a little bit on Ed's defense here. I think treason is too strong a term here. Treason implies that you're providing Damaging information to a known enemy. Ed didn't do that. He was, you know, in the various venues in which he released whatever information he did. He was, and perhaps you know, I don't know what his motivation was, but he didn't intend for that information necessarily to be used by an enemy or or or someone who wished to harm the United States. You know, of course, by releasing it publicly, you lose control of that information, and you don't know what use it will be put to. But that still doesn't constitute treason in the...
 
 [01:55:10] Lyn Buchanan:  
 Oh, let me ask you something. Do you know of any country in the world that doesn't have a open source literature office? I mean, San Marino has has a little guy that sits in the building. You know.
@@ -2200,9 +2200,12 @@ Really?
 Yes. There are some things that people always ask about. You know, have you remote viewed Marilyn Monroe's death, the Kennedy assassination, O.J. Simpson? I generally stay away from these simply because you know I can get an answer through remote viewing. But what would the purpose be? I couldn't change it, and the only purpose would be to beat beat on my chest and say, you know, I've remote viewed this, and here's what I found, found, and I don't do that. I keep low key.
 
 [03:21:31] Art Bell:  
-Personally, I think there'd be a lot more joy in remote viewing Marilyn Monroe's life. Right.
+Personally, I think there'd be a lot more joy in remote viewing Marilyn Monroe's life.
 
-[03:21:36] Unknown Speaker 11:  
+[03:21:36] Lyn Buchanan:  
+Right.
+
+[03:21:37] Art Bell:  
 Wildcard.
 
 [03:21:38] Lyn Buchanan:  
@@ -2250,7 +2253,7 @@ Damn! I hate that. I, you know, even though you feel the results will be differe
 [03:24:08] Lyn Buchanan:  
 It is to me too. In fact, one of the questions that I have on that subdirectory of your page, someone asked me about it, and I said that if it shows up on the internet, then these what's called open source intelligence gatherers-they gather intelligence from newspapers, magazines, the internet, and so on. They have search engines, and if I speak about this on the internet, I know that by the next morning, if I have said the word "Hussein," Arab country stuff like this, then that winds up in an intelligence database in a foreign country.
 
-[03:24:56] Unknown Speaker 12:  
+[03:24:56] Art Bell:  
 Really?
 
 [03:24:57] Lyn Buchanan:  
