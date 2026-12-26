@@ -2032,7 +2032,7 @@ Hmm. I'm all right.
 Well, I called and I wanted to tell you I have I would have called sooner if I'd have known you had cats. I have two of the adorable little vicious monsters myself, and I wanted to tell you that cats purr for a lot of different reasons. I know I don't know if you've already heard this tonight because your show cuts off where I am at 5 o'clock
 
 [02:25:42] Art Bell:  
-Right
+Right.
 
 [02:25:42] Caller 31 (Amy):  
 Eastern. So anyway, cats purr for a lot of different reasons, and one of the reasons that they purr is when they're hurt, when they don't want to fight. So basically,

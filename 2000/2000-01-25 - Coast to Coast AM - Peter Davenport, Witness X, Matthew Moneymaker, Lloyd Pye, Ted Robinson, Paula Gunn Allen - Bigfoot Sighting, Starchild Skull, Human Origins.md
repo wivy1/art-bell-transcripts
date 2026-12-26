@@ -1670,7 +1670,7 @@ I do wish I knew the answer. I don't know the answer. I do know that I don't par
 But so many of the abductions that we've heard about have not been exactly voluntary. And
 
 [02:08:10] Paula Gunn Allen:  
-I don't know what that's about. I honestly don't. Unless they're trying to defend themselves. against humans, which is a real possibility when you think about it. Because when they abducted people before, they usually left them with the kids. The kids grew up and did wonderful things, and everybody was thriving and prospering. That's almost always the case, by the way. So I can't think why they would be doing the kind of really ugly stuff they're doing, and it's only one group, and it's not ritual. There's nothing. There's nothing sacred about it. It's just ugly. I don't know why they're doing it.
+I don't know what that's about. I honestly don't. Unless they're trying to defend themselves against humans, which is a real possibility when you think about it. Because when they abducted people before, they usually left them with the kids. The kids grew up and did wonderful things, and everybody was thriving and prospering. That's almost always the case, by the way. So I can't think why they would be doing the kind of really ugly stuff they're doing, and it's only one group, and it's not ritual. There's nothing. There's nothing sacred about it. It's just ugly. I don't know why they're doing it.
 
 [02:08:50] Art Bell:  
 What would be the motivation in mating with human beings to produce Creatures that are part human and part something else.
@@ -2221,7 +2221,7 @@ Yeah, and also it was mentioned that the Neanderthal brain was the same as ours.
 To. Gee, we only, as far as I know, use 10 of our brains. Right.
 
 [02:50:46] Lloyd Pye:  
-He's right in that, and when Ted said that, I think he meant just in general terms, about the same. I don't think he said specifically the same. They averaged about 1500 cubic centimeters. Neanderthals did, and we average 1,400 cubic centimeters today as well.
+He's right in that, and when Ted said that, I think he meant just in general terms, about the same. I don't think he said specifically the same. They averaged about 1,500 cubic centimeters. Neanderthals did, and we average 1,400 cubic centimeters today as well.
 
 [02:51:03] Caller 4:  
 Right.

@@ -338,7 +338,7 @@ The outside help that came came before the technology, which was being able to f
 So then, are you suggesting, apparently, that what they either have already found and haven't told us about, or will find shortly, will be these control rooms?
 
 [00:47:03] Gordon-Michael Scallion:  
-The the they're not. I don't believe they're into the control rooms yet. I believe where they are, however, is into the chambers of science and mathematics. and history. I believe they have gained access to those. So in those hallways, those hallways lead to these archives. It's no different than what we're doing right now. We're burying time capsules all over the planet.
+The the they're not. I don't believe they're into the control rooms yet. I believe where they are, however, is into the chambers of science and mathematics and history. I believe they have gained access to those. So in those hallways, those hallways lead to these archives. It's no different than what we're doing right now. We're burying time capsules all over the planet.
 
 [00:47:30] Art Bell:  
 Yes, we are.

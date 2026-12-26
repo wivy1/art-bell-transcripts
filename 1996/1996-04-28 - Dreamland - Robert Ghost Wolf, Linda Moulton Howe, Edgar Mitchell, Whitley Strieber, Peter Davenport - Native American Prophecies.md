@@ -674,7 +674,7 @@ I'm sorry, give it again, please.
 360.
 
 [01:12:00] Art Bell:  
-Yes
+Yes.
 
 [01:12:00] Robert Ghost Wolf:  
 376-6081.

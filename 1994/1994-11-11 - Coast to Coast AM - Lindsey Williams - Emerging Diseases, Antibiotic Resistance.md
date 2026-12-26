@@ -1438,7 +1438,7 @@ All right. Yeah, they came in contact with white men and new diseases all of a s
 Well, I think what you mentioned a moment ago, Art, that when we're not out in public as much as some people might be, and you've said you haven't had a cold for a long time-
 
 [01:57:23] Art Bell:  
-That's right
+That's right.
 
 [01:57:23] Lindsey Williams:  
 -and we don't come in contact with certain diseases. But that's what we are facing right now: is new mutated diseases that our bodies have not built up an immune system or have not built up antibodies against. And there again, if that immune system is not strong, we definitely are in trouble. But if it is strong, at least we have

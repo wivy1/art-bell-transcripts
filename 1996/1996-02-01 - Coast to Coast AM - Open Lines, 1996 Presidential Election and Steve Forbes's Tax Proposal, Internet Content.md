@@ -1104,7 +1104,7 @@ Wow. Well, how could it not? I mean, if people are allowed not to get insurance 
 Well, that's what they're doing here. We've got a morning talk show that comes on directly after yours does.
 
 [01:00:55] Art Bell:  
-Right
+Right.
 
 [01:00:56] Caller 10 (Forrest):  
 After you go off, well, it's an hour after, but you've still got an hour we don't hear.

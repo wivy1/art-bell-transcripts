@@ -1639,7 +1639,7 @@ I remember it very well.
 Yeah, it was very fierce. Winds were much higher than Andrew, except we don't get the pressway out here. Say, I don't know if you've noticed this past week how the coming election of the Israeli election how crestfallen! Particularly the newscasterettes on CNN have been since.
 
 [02:27:06] Art Bell:  
-I know
+I know.
 
 [02:27:06] Caller 22 (Bill):  
 It was clear that Netanyahu was going to win. Judy Woodruff today looked literally crestfallen.

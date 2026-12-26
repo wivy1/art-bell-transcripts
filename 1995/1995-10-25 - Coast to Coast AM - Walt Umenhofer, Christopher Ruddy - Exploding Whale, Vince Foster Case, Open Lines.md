@@ -1417,7 +1417,7 @@ I don't know. Back in those days, I think you know nobody wanted to report on wh
 Not not quite true. We leave the womanizing or the boozing or the personal things
 
 [01:53:09] Caller 14:  
-Yeah
+Yeah.
 
 [01:53:10] Art Bell:  
 Out, but not this kind of thing.

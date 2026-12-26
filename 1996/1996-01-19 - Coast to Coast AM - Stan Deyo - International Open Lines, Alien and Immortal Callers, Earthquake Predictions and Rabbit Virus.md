@@ -1574,7 +1574,7 @@ Once again, here I am. Hi, everybody. Paul Niskanen. Back in a moment, and we'll
 That's right, Art. Visby is and actually a Swedish fishing port, but it's also a splendid medieval village that's been well preserved for several several centuries. Makes a nice stop and a nice contrast from the larger cities that we've been visiting along the way.
 
 [01:43:49] Art Bell:  
-Right
+Right.
 
 [01:43:49] Paul Niskanen:  
 From Visby, we go to a fascinating place, Warnemünde, Germany. Warnemünde used to be in East Germany until the reunification,
@@ -1958,7 +1958,7 @@ And that's called free will.
 Well, yeah, that's free will. That's where our free will comes in.
 
 [02:00:54] Art Bell:  
-Right
+Right.
 
 [02:00:55] Caller 14 (Leonard):  
 Now, example, you've been looking for something that I found a long time ago, and

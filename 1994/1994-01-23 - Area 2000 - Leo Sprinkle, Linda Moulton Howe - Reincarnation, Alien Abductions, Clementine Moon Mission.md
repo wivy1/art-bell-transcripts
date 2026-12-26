@@ -667,7 +667,7 @@ A lot of people, a lot of researchers now in these fields, tell me that they hav
 Well, that's what I used to think too. Back in the '60s, I was involved along with Dr. Jim Harder with the Aerial Phenomena Research Organization. We were talking to people in the '60s and '70s, and of course now, Dr. Jim Harder is interested in the statements by various people who mentally contact what seem to be ETs about
 
 [01:02:45] Art Bell:  
-Exactly
+Exactly.
 
 [01:02:46] Leo Sprinkle:  
 Other civilizations. And I'm interested in what people say about science and reincarnation, so that it's kind of fascinating. Back in the '60s, there were some people who didn't like our work in regard to UFO contactees and experiencers, and now, and now this is considered big stuff. And we were too far out in those days. Now we're too far because we're listening to what people say about their communications.

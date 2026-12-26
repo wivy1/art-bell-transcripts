@@ -2975,13 +2975,13 @@ At some point, the law really is the law, and I don't think they can be allowed 
 Okay. Well, I also heard, or read in the paper here in Tennessee, that there are some militia groups that have stated that if
 
 [03:13:53] Art Bell:  
-I know
+I know.
 
 [03:13:54] Caller 45:  
 If the government goes in by force,
 
 [03:13:56] Art Bell:  
-I know
+I know.
 
 [03:13:57] Caller 45:  
 Then they will also come in by force.

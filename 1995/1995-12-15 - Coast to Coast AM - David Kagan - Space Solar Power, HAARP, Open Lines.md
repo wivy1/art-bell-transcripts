@@ -212,7 +212,7 @@ Now that's 23,000 watts per slightly larger than a square yard. Now this intensi
 Oh my gosh!
 
 [00:15:56] David Kagan:  
-These are the intensities we're talking about. It's frightening. I was horrified when I actually got a hold of the original 1500-page proposal for this project. It horrified me. I read this and I said, "My God, I've got to get this to the public."
+These are the intensities we're talking about. It's frightening. I was horrified when I actually got a hold of the original 1,500-page proposal for this project. It horrified me. I read this and I said, "My God, I've got to get this to the public."
 
 [00:16:15] Art Bell:  
 Well, it's a double-edged sword. It is energy that doesn't exactly pollute or requires to store high-level nuclear waste.

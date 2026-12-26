@@ -1056,7 +1056,7 @@ Is this going to get profound, or are you just now reaching for something to say
 No, profound. The government thing with- well, with the man, the lawyer man, talked about that Clinton's constituency is
 
 [01:07:05] Art Bell:  
-Yes
+Yes.
 
 [01:07:05] Caller 11:  
 A new world order.
@@ -2932,7 +2932,7 @@ Yes, sir.
 On KLBM. I appreciate. I heard Stan the first time he was on the show, and I appreciate. You know. You know. I think he mentioned that he was concerned about not giving out too information, so too much information where people would be upset or
 
 [02:48:25] Art Bell:  
-Yes
+Yes.
 
 [02:48:25] Caller 29:  
 Closing businesses and stuff like this, right? But you know, you have Scallion now saying what he's saying, and tonight he's also saying that you know it was just not being reported to us for whatever reason, and I would appreciate if he would just be instead of just dancing around it, just be a little bit more specific, as specific as he can be.

@@ -2020,7 +2020,7 @@ We'd be hearing about it.
 Well, I'm just wondering about that. If you haven't heard about it because we just haven't looked into it, but I did want to comment on the fellow. Well, a number of fellows that called earlier said they were fed up with government and
 
 [02:15:43] Art Bell:  
-Sure
+Sure.
 
 [02:15:44] Caller 43:  
 Didn't make any difference. I think that the reason government has become so unresponsive to the people, and in some cases the candidates seem to be so similar, is because that the people have abrogated responsibility to a large extent and their involvement. And I think that you know there's sort of a horse race mentality when it comes to voting. People want to vote for the candidate they think will win, instead of voting for the candidate they want, which is the idea of a republic and a democracy. And that if you are unhappy with your candidates, then at least go cast a blank ballot. Let them know that you are out there and that you are unhappy.

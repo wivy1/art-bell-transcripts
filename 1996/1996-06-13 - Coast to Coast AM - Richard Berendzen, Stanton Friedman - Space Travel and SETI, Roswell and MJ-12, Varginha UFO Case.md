@@ -1941,7 +1941,7 @@ Yeah,
 It was. Started at 5 p.m. local time. That was October 1st, 1994. However,
 
 [03:00:40] Art Bell:  
-Right
+Right.
 
 [03:00:40] Stanton Friedman:  
 It was rerun again for the second time just a couple of weeks ago, and a lot of people weren't aware that you know the show is two years old. And so I got asked about Lazar there, and after worrying about being sued, I did say he was a liar. And I, you know, if people want to know more about that, I can provide them information. But that's the only direct link. And often people want to shoot the messengers. I've found a number of other frauds in ufology, and I got to go where the facts go. That's what we scientists do.

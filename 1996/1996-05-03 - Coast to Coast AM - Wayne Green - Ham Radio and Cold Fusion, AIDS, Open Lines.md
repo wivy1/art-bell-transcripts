@@ -4033,7 +4033,7 @@ Yes.
 Has there been any progress in the
 
 [02:56:42] Art Bell:  
-Yes
+Yes.
 
 [02:56:43] Caller 31 (Val):  
 Area of that venture?

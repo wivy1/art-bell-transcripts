@@ -2030,7 +2030,7 @@ Hi.
 I was just going to respond to Charlie's comment about there not being tens of thousands who have died in the centuries from
 
 [02:47:54] Art Bell:  
-Yes
+Yes.
 
 [02:47:54] Caller 28:  
 Natural disaster. If he would check the World Almanac, he would find that in 1931 a flood in China took three million seven hundred thousand. Another flood in China took two hundred thousand. A cyclone in Bangladesh took three hundred thousand. That was in 1970.

@@ -2090,7 +2090,7 @@ Sorry, I'm not used to talking to anybody this early in the morning.
 Oh, that's quite all right.
 
 [02:58:45] Caller 17:  
-Two weeks ago, we saw an unusual grid in the sky, very low here and spaced very evenly, north, south, east, and west. Contrails. I've been listening to your programs; it's been fascinating. I also heard a report yesterday morning out of St. Mary's Hospital in Grand Junction, where they've had an overwhelming number of cases of something they call RSV virus. And they said they have a few cases this time of year, but it's just overwhelming all of their facilities. And a number of my friends in Arizona. family members in Arizona and all over here on the eastern slope and here in western Colorado, have had this very strange virus that they can't seem to get rid of. It goes on for weeks, and it attacks the muscles around the heart.
+Two weeks ago, we saw an unusual grid in the sky, very low here and spaced very evenly, north, south, east, and west. Contrails. I've been listening to your programs; it's been fascinating. I also heard a report yesterday morning out of St. Mary's Hospital in Grand Junction, where they've had an overwhelming number of cases of something they call RSV virus. And they said they have a few cases this time of year, but it's just overwhelming all of their facilities. And a number of my friends in Arizona, family members in Arizona and all over here on the eastern slope and here in western Colorado, have had this very strange virus that they can't seem to get rid of. It goes on for weeks, and it attacks the muscles around the heart.
 
 [02:59:45] Caller 17:  
 Is this what we've been talking about? Does this sound like the same thing?
@@ -2324,7 +2324,7 @@ it might be
 you know to manipulate the weather. Everybody says it gets overcast, and forget about Y2K. Right? It's like the solar activity.
 
 [03:12:20] Art Bell:  
-Well, there's a number of articles that are suggesting that right around the year 2000, right around the millennium, we are going to be at the solar high. Now, of course, that's kind of a calculated guess because nobody really knows when the solar high is going to come, or how high it's going to be, or whether this is going to be a record. You know, some are saying it's going to be a record cycle, cycle 23, and others are suggesting that it won't be even. a little lump compared to cycle twenty one and twenty two. So we'll just have to wait and see. First-time caller line, you're on the air. Hi. Hello. Going once. Going twice. Gone. Wild card line, you're on the air.
+Well, there's a number of articles that are suggesting that right around the year 2000, right around the millennium, we are going to be at the solar high. Now, of course, that's kind of a calculated guess because nobody really knows when the solar high is going to come, or how high it's going to be, or whether this is going to be a record. You know, some are saying it's going to be a record cycle, cycle 23, and others are suggesting that it won't be even a little lump compared to cycle twenty one and twenty two. So we'll just have to wait and see. First-time caller line, you're on the air. Hi. Hello. Going once. Going twice. Gone. Wild card line, you're on the air.
 
 [03:13:03] Caller 22 (Mike):  
 Hi. Hi, Art. This is Mike in Seward, Alaska.

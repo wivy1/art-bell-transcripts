@@ -50,7 +50,7 @@ Yes.
 That name and the other two pronunciations for it from two different areas from two different basically dialects
 
 [00:15:45] Art Bell:  
-Right
+Right.
 
 [00:15:47] Caller 1 (Jim):  
 Is very similar, and as far as the pronunciation, it sounds very close to Quetzalcoatl, which was Ekan and Mayan God that manifested itself as an airborne beast of some sort. And those particular cultures tended to be very bloody cultures. And there are religious experts that are saying we are entering into a period of transition for the world.

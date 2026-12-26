@@ -1556,19 +1556,19 @@ I'm going to plod along at my snail's pace with my limited resources, and the ne
 Sure. Okay. The picture. I imagine that's going to be easy. The picture of Dean here from 1958. He's using a drill motor. What kind of RPM rotation do you think he got from that motor?
 
 [01:19:47] James Cox:  
-I think it was 1200.
+I think it was 1,200.
 
 [01:19:50] Art Bell:  
-1200\.
+1,200\.
 
 [01:19:50] James Cox:  
-Yeah. Looks like a three eighths drill because usually they're either 1200 or 2400 for the quarter inch.
+Yeah. Looks like a three eighths drill because usually they're either 1,200 or 2,400 for the quarter inch.
 
 [01:20:00] Art Bell:  
 Okay. So you think it's probably 12.
 
 [01:20:03] James Cox:  
-Yeah, 1200 RPM.
+Yeah, 1,200 RPM.
 
 [01:20:05] Art Bell:  
 And so you need some torque. And with that, the story was this machine that we've got in the photograph lifted up off the table.

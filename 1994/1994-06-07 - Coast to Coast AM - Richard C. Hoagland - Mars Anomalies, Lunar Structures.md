@@ -125,7 +125,7 @@ Right.
 Look, ma, no moving parts, no vacuum tubes. Right. All done with chips. The chip camera is probably a thousand to ten thousand times more sensitive. It is 100,000 times more linear, meaning the lightest and darkest things it can photograph and not overexpose or underexpose.
 
 [00:10:39] Art Bell:  
-Right
+Right.
 
 [00:10:39] Richard C. Hoagland:  
 Is enormous compared to the. I mean, bottom line is the modern technology is a thousand times better than what was sent to Mars.

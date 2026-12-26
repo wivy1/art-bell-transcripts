@@ -1573,7 +1573,7 @@ Yeah, and I can't imagine our sovereignty being decided by third world nations.
 Well, and people who were just widely rejected by the American people as well.
 
 [01:40:24] Caller 27 (Mark):  
-Exactly
+Exactly.
 
 [01:40:24] Art Bell:  
 Right. So no, I don't want them deciding about this, and we're going to get it stopped.

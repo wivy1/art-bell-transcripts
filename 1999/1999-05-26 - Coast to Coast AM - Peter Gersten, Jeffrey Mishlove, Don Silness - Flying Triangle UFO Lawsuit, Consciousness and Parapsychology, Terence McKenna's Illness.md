@@ -2550,7 +2550,7 @@ Well, it would probably make better sense for them to clone embryos because they
 It's a good point, but again, would you get these? What do they call these things? The caps, these telomeres. Would you get them? That's what they're going to have to find out. at a fetal point, at a beginning point, or would you get them at the older point? No matter what you did,
 
 [03:19:21] Caller 15:  
-Well, you're probably getting a perfect copy. of their older point. if you start out when they're three.
+Well, you're probably getting a perfect copy of their older point, if you start out when they're three.
 
 [03:19:27] Art Bell:  
 Well, that's a good guess.

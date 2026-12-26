@@ -248,7 +248,7 @@ So what I thought it would be useful to do for all of you is to ask Richard how 
 Well, for one thing, you have to understand that different monitors on different computers are showing these differently. I discovered
 
 [00:22:11] Art Bell:  
-That's true
+That's true.
 
 [00:22:11] Richard C. Hoagland:  
 The other night when Keith Rowland and I were comparing notes that when I've been uploading them, I've been uploading them in a certain scale, and because a lot of monitors have much less resolution than the monitors we're using, that they show up on the browser at twice the scale I've been putting them up. So it's like standing up too close; you are literally seeing pixels, and what you have to do is you have to capture them, put them into some kind of photo imaging program, so you can reduce them, demagnify them,
@@ -1926,7 +1926,7 @@ However, having said that, you heard the letter I just read, didn't you?
 No, I never. I was listening to you on the way home, and
 
 [02:12:26] Art Bell:  
-I see
+I see.
 
 [02:12:27] Caller 15 (Mike):  
 The stereo at home doesn't pick it up.

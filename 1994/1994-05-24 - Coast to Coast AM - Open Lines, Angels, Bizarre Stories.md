@@ -491,7 +491,7 @@ Salem, Oregon. Well, I really appreciate your call and your point of view, and I
 Well, you can know that you're right too because that tingling that went up and down your spine-
 
 [00:38:24] Art Bell:  
-Yes
+Yes.
 
 [00:38:24] Caller 5:  
 That's the ringing the bell of truth in your heart.

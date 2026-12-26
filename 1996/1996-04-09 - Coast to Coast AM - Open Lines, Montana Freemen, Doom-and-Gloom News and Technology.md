@@ -1720,7 +1720,7 @@ I know,
 You know, so much.
 
 [01:49:04] Art Bell:  
-I know
+I know.
 
 [01:49:05] Caller 26 (Lee):  
 That, and then with the other, you know, what do you call it? Oh, the you know the minimum wage go up. That you know I'm getting caught in this middle, you know, and you know like I worked out here about 10 years ago. I'm working for the same wage I was 10 years ago, but doing twice the equipment, twice the work, you know, stuff like that. And listening to these two senators is what I'm. I'm kind of a question I would really like to ask is, you know, I understand a person trying to better themselves anywhere they are at, but you know, I've seen us over the last how many years now pump money into Mexico. Their economy has not gotten any better.

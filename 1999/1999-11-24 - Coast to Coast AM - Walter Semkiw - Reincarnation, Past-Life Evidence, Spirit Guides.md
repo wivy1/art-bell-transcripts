@@ -1886,7 +1886,7 @@ Well, I didn't see any of that, but I can assure you, I felt the vibration.
 You didn't lay there long enough.
 
 [02:30:51] Art Bell:  
-Well, that you may be right. Actually, you know, my time that I did have in the sarcophagus, if that's what it is, at the top of the Great Pyramid, was shocking. I, you know, the word I would use would be shocking. I walked away from that experience. Shock. It just it totally blew my mind. And if you ever get a chance to get to Egypt, try it yourself. Let me know how it comes out. I think you can still get up into the Great Pyramid despite earlier warnings they might close it. I'm Art Bell. this is Coast to Coast AM.
+Well, that you may be right. Actually, you know, my time that I did have in the sarcophagus, if that's what it is, at the top of the Great Pyramid, was shocking. I, you know, the word I would use would be shocking. I walked away from that experience. Shock. It just it totally blew my mind. And if you ever get a chance to get to Egypt, try it yourself. Let me know how it comes out. I think you can still get up into the Great Pyramid despite earlier warnings they might close it. I'm Art Bell. This is Coast to Coast AM.
 
 [02:33:43] Art Bell:  
 Wanna take a ride? You ever been on a camel? Generally picking pieces of camel off you for a long time afterwards, but it's still a romantic notion. We'll be right back. All right, we're headed into the final segment. Open lines all the way. Here we go. East of the Rockies, you're on the air. Good morning.

@@ -2150,7 +2150,7 @@ All right. As an amateur astronomer, how would it appear in our sky?
 Probably, you would see it possibly during the day with a telescope. You'd have to have a now. See, I have one of these 8-inch Celestron telescopes, which is considered a medium-sized telescope.
 
 [02:30:12] Art Bell:  
-Right
+Right.
 
 [02:30:13] Caller 29:  
 Now, I can see surface markings on it at night. And of course, when July comes and the appropriate day, I'm going to set my telescope up and look at it. Now, every magazine that I've read to keep me up on what's going to happen, they say that unless you're looking observing Jupiter just about every day, you're probably not going to notice much of a difference. Because now, of course, the deal is it only takes 10 hours for Jupiter to make a complete revolution because it's spinning extremely fast.

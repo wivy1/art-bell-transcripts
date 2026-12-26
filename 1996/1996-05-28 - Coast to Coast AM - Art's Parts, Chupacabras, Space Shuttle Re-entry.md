@@ -3240,7 +3240,7 @@ Yeah. Right. Well, that's fine. When one of them comes up missing, trying to get
 Yeah, sure will. Anyways, love your show, and surprise-I got through. I usually get the AT&T lady also, and
 
 [02:51:05] Art Bell:  
-I know
+I know.
 
 [02:51:05] Caller 50:  
 I hate her.

@@ -694,7 +694,7 @@ Yes.
 Put in Hooked on Phonics and beyond phonics, so the kids come out learning. You know,
 
 [01:18:08] Art Bell:  
-I know
+I know.
 
 [01:18:09] Caller 4:  
 It would be great.
