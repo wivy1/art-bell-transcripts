@@ -1019,7 +1019,7 @@ Yes, it's the amount of we can keep it very simple. It's the amount of radio par
 That's right.
 
 [01:12:02] Ted Wright:  
-And the and that counter has a register, and when it goes from five to ten roentgens, 10 roentgens mean you should be start looking for cover.
+And the and that counter has a register, and when it goes from 5 to 10 roentgens, 10 roentgens mean you should be start looking for cover.
 
 [01:12:14] Art Bell:  
 At ten.
@@ -1724,7 +1724,7 @@ Yes.
 All right, caller.
 
 [01:57:38] Caller 14 (Vic):  
-On a zero to fifty rads, you start developing the white blood cells are affected. From 50 to 150 rads, the skin and white blood cells and your gastrointestinal tract, you start getting the nausea and vomiting. From one hundred and fifty to four rads affects your bone marrow. You have a three-week assumption. Death is a rate is 5 to 50%, right about there. From 400 to 800 rads, as you'll see in the chart that I'm going to send you, the bone marrow and the gastrointestinal tract is affected. You start vomiting, diarrhea. The death rate is almost 50 to 90% within six weeks.
+On a 0 to 50 rads, you start developing the white blood cells are affected. From 50 to 150 rads, the skin and white blood cells and your gastrointestinal tract, you start getting the nausea and vomiting. From one hundred and fifty to four rads affects your bone marrow. You have a three-week assumption. Death is a rate is 5 to 50%, right about there. From 400 to 800 rads, as you'll see in the chart that I'm going to send you, the bone marrow and the gastrointestinal tract is affected. You start vomiting, diarrhea. The death rate is almost 50 to 90% within six weeks.
 
 [01:58:14] Art Bell:  
 Well,

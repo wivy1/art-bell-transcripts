@@ -1161,7 +1161,7 @@ Yep.
 Yeah. But you're only talking about something that would be a regional disaster, as in, what, the northeast part of the country, for example?
 
 [01:13:47] Roy A. Tucker:  
-Yeah, something like that. Yeah. For example, a hundred-meter object would be equivalent to about oh, 100 megatons, approximately.
+Yeah, something like that. Yeah. For example, a 100-meter object would be equivalent to about oh, 100 megatons, approximately.
 
 [01:13:57] Art Bell:  
 Oh my.
@@ -2193,7 +2193,7 @@ If you were to point Hubble at the moon, would it be able to see footprints or t
 Oh, these are good questions. Originally, NASA said they couldn't point Hubble at the moon; that it was too bright, that there would be damage. And then all of a sudden, they began to use the moon. They did, in fact, point at the moon for calibration, they said. But his question is a good one: What kind of resolution could Hubble get of the moon?
 
 [02:24:28] Roy A. Tucker:  
-Well, let's see here. It's approximately a hundred-inch telescope, and you would expect that to have a resolution of about 0.045 or 45 milliarcseconds. And let's see here times. I expect. Let's see. Oh goodness, it looks like you're going to have a resolution on the order of some tens, perhaps a hundred or two hundred meters on the moon. Just a quick back-of-the-envelope calculation. So you might. I don't think you'd be able to see, for example, the lunar descent module or anything like that. You might be able to, for example, see some of the craters that the S-IVB boosters might have produced when they hit the moon. But I don't think you'd see the moon landing hardware.
+Well, let's see here. It's approximately a 100-inch telescope, and you would expect that to have a resolution of about 0.045 or 45 milliarcseconds. And let's see here times. I expect. Let's see. Oh goodness, it looks like you're going to have a resolution on the order of some tens, perhaps a hundred or two hundred meters on the moon. Just a quick back-of-the-envelope calculation. So you might. I don't think you'd be able to see, for example, the lunar descent module or anything like that. You might be able to, for example, see some of the craters that the S-IVB boosters might have produced when they hit the moon. But I don't think you'd see the moon landing hardware.
 
 [02:25:25] Art Bell:  
 Okay. All right. Wildcard line. You're on the air with Roy A. Tucker. Hi.

@@ -2059,7 +2059,7 @@ And I understand that our artificial human intelligence, you know, computerized 
 All right. He first argued for manned spaceflight, and you seem to argue the other way.
 
 [02:43:16] Harold Levison:  
-It's just a matter of expense. I agree. You know, I use the Hubble Space Telescope, and the we've done a remarkable job fixing it. It works. It is an amazing instrument. We detected things with that telescope that are about as bright as a hundred-watt light bulb, seen 20 times further away than the moon.
+It's just a matter of expense. I agree. You know, I use the Hubble Space Telescope, and the we've done a remarkable job fixing it. It works. It is an amazing instrument. We detected things with that telescope that are about as bright as a 100-watt light bulb, seen 20 times further away than the moon.
 
 [02:43:38] Art Bell:  
 Wow!
